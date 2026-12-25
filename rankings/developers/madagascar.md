@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/rmanantsoa"><img src="https://avatars.githubusercontent.com/u/18415884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmanantsoa"><b>Tianamanantsoa</b></a><br><sub>&#64;rmanantsoa</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">59</td>
 <td><sub>101 Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/AmigosKazz"><img src="https://avatars.githubusercontent.com/u/127631298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmigosKazz"><b>Kaznarah Andrinarivo</b></a><br><sub>&#64;AmigosKazz</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">60</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -1640,10 +1640,10 @@
 | 982 | [TSIALONINA Herin&#39;Iavo Fitahiana](https://github.com/Tsialone) <sub>&#64;Tsialone</sub> | **4** | 27 | <sub>Madagascar</sub> |
 | 983 | [....](https://github.com/CMia03) <sub>&#64;CMia03</sub> | **4** | 26 | <sub>Madagascar - Antananarivo</sub> |
 | 984 | [Alpha Abelandrianarivo](https://github.com/AndrianarivoAlpha) <sub>&#64;AndrianarivoAlpha</sub> | **4** | 25 | <sub>Madagascar</sub> |
-| 985 | [Dedicatus](https://github.com/necessarius545) <sub>&#64;necessarius545</sub> | **4** | 24 | <sub>Antananarivo, Madagascar</sub> |
-| 986 | [Tahiry Ny Aina Lawrena ANDRIANARIMINO](https://github.com/Ainalawrena) <sub>&#64;Ainalawrena</sub> | **4** | 23 | <sub>Madagascar</sub> |
-| 987 | [LionelAndrandraina](https://github.com/Andrandra1na) <sub>&#64;Andrandra1na</sub> | **4** | 23 | <sub>Madagascar</sub> |
-| 988 | [JenniferTantely](https://github.com/JenniferTantely) <sub>&#64;JenniferTantely</sub> | **4** | 23 | <sub>Madagascar</sub> |
+| 985 | [JenniferTantely](https://github.com/JenniferTantely) <sub>&#64;JenniferTantely</sub> | **4** | 24 | <sub>Madagascar</sub> |
+| 986 | [Dedicatus](https://github.com/necessarius545) <sub>&#64;necessarius545</sub> | **4** | 24 | <sub>Antananarivo, Madagascar</sub> |
+| 987 | [Tahiry Ny Aina Lawrena ANDRIANARIMINO](https://github.com/Ainalawrena) <sub>&#64;Ainalawrena</sub> | **4** | 23 | <sub>Madagascar</sub> |
+| 988 | [LionelAndrandraina](https://github.com/Andrandra1na) <sub>&#64;Andrandra1na</sub> | **4** | 23 | <sub>Madagascar</sub> |
 | 989 | [Miirindra](https://github.com/Miirindra) <sub>&#64;Miirindra</sub> | **4** | 23 | <sub>Antananarivo, Madagascar</sub> |
 | 990 | [Rehareha Ranaivo](https://github.com/rehareha261) <sub>&#64;rehareha261</sub> | **4** | 23 | <sub>Antananarivo, Madagascar</sub> |
 | 991 | [Idealy Mamin&#39;ny Aina](https://github.com/idealy-ma) <sub>&#64;idealy-ma</sub> | **4** | 21 | <sub>Madagascar</sub> |
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,150 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 61 of 174 in round 1.
+- Organizations are excluded. 2,148 attributed developers are tracked; the cutoff is 4 followers.
+- **Location discovery:** term 64 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

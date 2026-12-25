@@ -761,10 +761,10 @@
 | 127 | [Eugene Goh](https://github.com/EugeneGohh) <sub>&#64;EugeneGohh</sub> | **132** | 44 | <sub>Kuala Lumpur &#124; Malaysia</sub> |
 | 128 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **132** | 17 | <sub>UTM, Skudai, Johor</sub> |
 | 129 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
-| 130 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **131** | 35 | <sub>Malaysia</sub> |
-| 131 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **131** | 35 | <sub>Malaysia</sub> |
-| 132 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **131** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
-| 133 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **131** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
+| 130 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **131** | 35 | <sub>Malaysia</sub> |
+| 131 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **131** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
+| 132 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **131** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
+| 133 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **130** | 35 | <sub>Malaysia</sub> |
 | 134 | [&#64;Capcon Asia I Headhunter I Executive S…](https://github.com/Capcon-Asia) <sub>&#64;Capcon-Asia</sub> | **130** | 2 | <sub>Kuala Lumpur</sub> |
 | 135 | [LeonardDev](https://github.com/Leonardoleo) <sub>&#64;Leonardoleo</sub> | **127** | 103 | <sub>Selangor,Malaysia</sub> |
 | 136 | [Azizul Hakimi Mohd Yussuf Izzudin](https://github.com/ahmyi) <sub>&#64;ahmyi</sub> | **127** | 53 | <sub>Malaysia</sub> |
@@ -833,7 +833,7 @@
 | 199 | [Theodore Galanos](https://github.com/TheodoreGalanos) <sub>&#64;TheodoreGalanos</sub> | **102** | 41 | <sub>Kuala Lumpur</sub> |
 | 200 | [Indra Gunawan](https://github.com/feedsbrain) <sub>&#64;feedsbrain</sub> | **100** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 201 | [Shang Yi](https://github.com/shangyilim) <sub>&#64;shangyilim</sub> | **99** | 70 | <sub>Malaysia</sub> |
-| 202 | [Tian Fengshou](https://github.com/TianFengshou) <sub>&#64;TianFengshou</sub> | **99** | 55 | <sub>Johor Bahru, Johor, Malaysia</sub> |
+| 202 | [Tian Fengshou](https://github.com/TianFengshou) <sub>&#64;TianFengshou</sub> | **99** | 56 | <sub>Johor Bahru, Johor, Malaysia</sub> |
 | 203 | [Zi Nean Teoh](https://github.com/zineanteoh) <sub>&#64;zineanteoh</sub> | **99** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 204 | [wolfyxbt](https://github.com/wolfyxbt) <sub>&#64;wolfyxbt</sub> | **99** | 28 | <sub>Malaysia</sub> |
 | 205 | [Han-Teng Liao](https://github.com/hanteng) <sub>&#64;hanteng</sub> | **98** | 82 | <sub>Penang, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,406 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/nolus-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolus-protocol/nolus-core"><b>nolus-protocol/nolus-core</b></a><br><sub>Nolus core is a blockchain built using Cosmos SDK and Tendermint</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">51</td>
 <td>Go</td>
 </tr>

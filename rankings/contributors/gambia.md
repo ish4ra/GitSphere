@@ -827,6 +827,15 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/sheriffoadarboe31-lab"><img src="https://avatars.githubusercontent.com/u/267627188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheriffoadarboe31-lab"><b>Sheriffo A Darboe</b></a><br><sub>&#64;sheriffoadarboe31-lab · 1 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">16</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/pascal-baobab"><img src="https://avatars.githubusercontent.com/u/252926003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pascal-baobab"><b>Superlumo</b></a><br><sub>&#64;pascal-baobab · 2 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
@@ -835,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Kebba-Nyass"><img src="https://avatars.githubusercontent.com/u/158166076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kebba-Nyass"><b>Alhagie Kebba Nyass</b></a><br><sub>&#64;Kebba-Nyass · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
@@ -844,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/geniuskidkanyi"><img src="https://avatars.githubusercontent.com/u/14014310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniuskidkanyi"><b>muhammed kanyi</b></a><br><sub>&#64;geniuskidkanyi · 3 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">17</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/CoolFish456"><img src="https://avatars.githubusercontent.com/u/113569700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoolFish456"><b>CoolFish456</b></a><br><sub>&#64;CoolFish456 · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">21</td>
@@ -862,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/SOBA878"><img src="https://avatars.githubusercontent.com/u/201600422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SOBA878"><b>sanyang</b></a><br><sub>&#64;SOBA878 · 1 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">13</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Ibraheem-Solo"><img src="https://avatars.githubusercontent.com/u/87211777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ibraheem-Solo"><b>Ibraheem Solo</b></a><br><sub>&#64;Ibraheem-Solo · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">14</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/johnterry004"><img src="https://avatars.githubusercontent.com/u/154071622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnterry004"><b>JOHN TERRY MBOMEH</b></a><br><sub>&#64;johnterry004 · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">17</td>
@@ -889,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/almamarie"><img src="https://avatars.githubusercontent.com/u/32139122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almamarie"><b>Louis Marie Atoluko Ayariga</b></a><br><sub>&#64;almamarie · 2 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/mustaphajallow"><img src="https://avatars.githubusercontent.com/u/73355497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustaphajallow"><b>mustapha</b></a><br><sub>&#64;mustaphajallow · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
@@ -907,20 +916,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/njieisatoume-cell"><img src="https://avatars.githubusercontent.com/u/226708201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njieisatoume-cell"><b>Aisha Njie</b></a><br><sub>&#64;njieisatoume-cell · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/edrisleigh"><img src="https://avatars.githubusercontent.com/u/64592896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edrisleigh"><b>Edris</b></a><br><sub>&#64;edrisleigh · 4 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">7</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,21 +934,21 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Yaya Jallow](https://github.com/jallow12576) <sub>&#64;jallow12576</sub> | **15** | 14 | 0 | 0 | 0 |
-| 102 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **15** | 9 | 0 | 0 | 0 |
-| 103 | [Mustafa Ibn Abdullah](https://github.com/LRMConsortium) <sub>&#64;LRMConsortium</sub> | **14** | 10 | 1 | 0 | 0 |
-| 104 | [njie lamin](https://github.com/njielam555) <sub>&#64;njielam555</sub> | **14** | 8 | 1 | 0 | 0 |
-| 105 | [Fatoumata Sanyang](https://github.com/FatoumataSanyang) <sub>&#64;FatoumataSanyang</sub> | **13** | 9 | 0 | 0 | 1 |
-| 106 | [Abdoulie Gaye](https://github.com/ab10gaye96-debug) <sub>&#64;ab10gaye96-debug</sub> | **12** | 11 | 0 | 0 | 0 |
-| 107 | [Muhammed Lahai](https://github.com/muhammedlahai28260-code) <sub>&#64;muhammedlahai28260-code</sub> | **12** | 9 | 0 | 0 | 0 |
-| 108 | [Sang Marie Colley](https://github.com/sang105) <sub>&#64;sang105</sub> | **11** | 11 | 0 | 0 | 0 |
-| 109 | [David Ladipo](https://github.com/deedevs) <sub>&#64;deedevs</sub> | **11** | 10 | 0 | 0 | 0 |
-| 110 | [MCodeManuel](https://github.com/Manuel3039) <sub>&#64;Manuel3039</sub> | **11** | 9 | 0 | 0 | 0 |
-| 111 | [Bubacarr M Jallow](https://github.com/bmjallow) <sub>&#64;bmjallow</sub> | **11** | 7 | 1 | 0 | 0 |
-| 112 | [RingoTheBeatle](https://github.com/turkbull) <sub>&#64;turkbull</sub> | **11** | 6 | 0 | 0 | 0 |
-| 113 | [Alhusainou Mi Bah](https://github.com/alhusainoumibah) <sub>&#64;alhusainoumibah</sub> | **11** | 5 | 0 | 0 | 0 |
-| 114 | [Omar Barra](https://github.com/Baraski-jr) <sub>&#64;Baraski-jr</sub> | **11** | 4 | 0 | 0 | 0 |
-| 115 | [Sheriffo A Darboe](https://github.com/sheriffoadarboe31-lab) <sub>&#64;sheriffoadarboe31-lab</sub> | **11** | 4 | 1 | 0 | 0 |
+| 101 | [Edris](https://github.com/edrisleigh) <sub>&#64;edrisleigh</sub> | **16** | 7 | 3 | 0 | 0 |
+| 102 | [Yaya Jallow](https://github.com/jallow12576) <sub>&#64;jallow12576</sub> | **15** | 14 | 0 | 0 | 0 |
+| 103 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **15** | 9 | 0 | 0 | 0 |
+| 104 | [Mustafa Ibn Abdullah](https://github.com/LRMConsortium) <sub>&#64;LRMConsortium</sub> | **14** | 10 | 1 | 0 | 0 |
+| 105 | [njie lamin](https://github.com/njielam555) <sub>&#64;njielam555</sub> | **14** | 8 | 1 | 0 | 0 |
+| 106 | [Fatoumata Sanyang](https://github.com/FatoumataSanyang) <sub>&#64;FatoumataSanyang</sub> | **13** | 9 | 0 | 0 | 1 |
+| 107 | [Abdoulie Gaye](https://github.com/ab10gaye96-debug) <sub>&#64;ab10gaye96-debug</sub> | **12** | 11 | 0 | 0 | 0 |
+| 108 | [Muhammed Lahai](https://github.com/muhammedlahai28260-code) <sub>&#64;muhammedlahai28260-code</sub> | **12** | 9 | 0 | 0 | 0 |
+| 109 | [Sang Marie Colley](https://github.com/sang105) <sub>&#64;sang105</sub> | **11** | 11 | 0 | 0 | 0 |
+| 110 | [David Ladipo](https://github.com/deedevs) <sub>&#64;deedevs</sub> | **11** | 10 | 0 | 0 | 0 |
+| 111 | [MCodeManuel](https://github.com/Manuel3039) <sub>&#64;Manuel3039</sub> | **11** | 9 | 0 | 0 | 0 |
+| 112 | [Bubacarr M Jallow](https://github.com/bmjallow) <sub>&#64;bmjallow</sub> | **11** | 7 | 1 | 0 | 0 |
+| 113 | [RingoTheBeatle](https://github.com/turkbull) <sub>&#64;turkbull</sub> | **11** | 6 | 0 | 0 | 0 |
+| 114 | [Alhusainou Mi Bah](https://github.com/alhusainoumibah) <sub>&#64;alhusainoumibah</sub> | **11** | 5 | 0 | 0 | 0 |
+| 115 | [Omar Barra](https://github.com/Baraski-jr) <sub>&#64;Baraski-jr</sub> | **11** | 4 | 0 | 0 | 0 |
 | 116 | [Ibrahim Ceesay](https://github.com/ibrahimceesay) <sub>&#64;ibrahimceesay</sub> | **11** | 4 | 1 | 0 | 0 |
 | 117 | [Khalil junior](https://github.com/khaliljunior10) <sub>&#64;khaliljunior10</sub> | **10** | 7 | 2 | 0 | 0 |
 | 118 | [Alieu Jallow](https://github.com/AallmAX) <sub>&#64;AallmAX</sub> | **10** | 4 | 4 | 0 | 0 |
@@ -1002,8 +1002,8 @@
 | 166 | [Ismail sissoho](https://github.com/Sissoho4pf) <sub>&#64;Sissoho4pf</sub> | **1** | 0 | 0 | 0 | 0 |
 | 167 | [Edrissa Sarr](https://github.com/edrissa7) <sub>&#64;edrissa7</sub> | **1** | 0 | 0 | 0 | 0 |
 | 168 | [Integify Sms](https://github.com/integifysms) <sub>&#64;integifysms</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Alieu Sarr](https://github.com/Alieusarr12) <sub>&#64;Alieusarr12</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Pycon Senegambia](https://github.com/pyconsenegambia) <sub>&#64;pyconsenegambia</sub> | **1** | 0 | 0 | 0 | 0 |
 | 171 | [Mass Jammeh](https://github.com/MassJammeh) <sub>&#64;MassJammeh</sub> | **1** | 0 | 0 | 0 | 0 |
 | 172 | [Muhammed Dibbasey](https://github.com/muhammeddibbasey) <sub>&#64;muhammeddibbasey</sub> | **1** | 0 | 0 | 0 | 0 |
 | 173 | [Abdul Muizz](https://github.com/aikumapayi24) <sub>&#64;aikumapayi24</sub> | **1** | 0 | 0 | 0 | 0 |

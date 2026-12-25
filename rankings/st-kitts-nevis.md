@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cakewallet-guides"><b>cake-tech/cakewallet-guides</b></a> <sub>archived</sub><br><sub>Cake Wallet Guides and Support Resources</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">11</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/polyseed_dart"><b>cake-tech/polyseed&#95;dart</b></a><br><sub>Mnemonic seed dart library for Monero and other CryptoNote-based currencies.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cakewallet-guides"><b>cake-tech/cakewallet-guides</b></a> <sub>archived</sub><br><sub>Cake Wallet Guides and Support Resources</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">11</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -738,7 +738,7 @@
 | Dart | 9 | █████▏ | 2.2k | #1 <a href="https://github.com/cake-tech/cake_wallet">cake-tech/cake&#95;wallet</a> |
 | No language detected | 9 | █████▏ | 1.2k | #3 <a href="https://github.com/haydenjames/bench-scripts">haydenjames/bench-scripts</a> |
 | Shell | 8 | ████▋ | 89 | #8 <a href="https://github.com/haydenjames/mysqlmonitor-script">haydenjames/mysqlmonitor-script</a> |
-| HTML | 6 | ███▍ | 21 | #18 <a href="https://github.com/cake-tech/cakewallet-guides">cake-tech/cakewallet-guides</a> |
+| HTML | 6 | ███▍ | 22 | #17 <a href="https://github.com/cake-tech/cakewallet-guides">cake-tech/cakewallet-guides</a> |
 | C | 4 | ██▎ | 58 | #9 <a href="https://github.com/Volkanite/TestSpoof">Volkanite/TestSpoof</a> |
 | Jupyter Notebook | 4 | ██▎ | 4 | #65 <a href="https://github.com/Allisterh/billio-etal-2012-econometric-measures-of-connectedness-systemic-risk">Allisterh/billio-etal-2012-econometric-…</a> |
 | Rust | 3 | █▊ | 443 | #4 <a href="https://github.com/RaoFoundation/subtensor">RaoFoundation/subtensor</a> |

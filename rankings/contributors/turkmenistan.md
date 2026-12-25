@@ -937,8 +937,8 @@
 | 101 | [Ruslan Bahtu](https://github.com/RuslanGarant) <sub>&#64;RuslanGarant</sub> | **57** | 53 | 0 | 0 | 0 |
 | 102 | [Abdulla Amangeldiyev](https://github.com/Softdeveloper03) <sub>&#64;Softdeveloper03</sub> | **57** | 8 | 0 | 0 | 47 |
 | 103 | [Rahym Charyyev](https://github.com/RahymCharyyev) <sub>&#64;RahymCharyyev</sub> | **56** | 49 | 0 | 0 | 0 |
-| 104 | [Myrat.A](https://github.com/Myrat204209) <sub>&#64;Myrat204209</sub> | **56** | 46 | 0 | 0 | 0 |
-| 105 | [Kerimberdi Saparow](https://github.com/Kesha005) <sub>&#64;Kesha005</sub> | **56** | 35 | 8 | 0 | 2 |
+| 104 | [Kerimberdi Saparow](https://github.com/Kesha005) <sub>&#64;Kesha005</sub> | **56** | 35 | 8 | 0 | 2 |
+| 105 | [Myrat.A](https://github.com/Myrat204209) <sub>&#64;Myrat204209</sub> | **55** | 46 | 0 | 0 | 0 |
 | 106 | [Gurbanmyrat Ataballyyew](https://github.com/ataballyyev) <sub>&#64;ataballyyev</sub> | **55** | 34 | 21 | 0 | 0 |
 | 107 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **53** | 38 | 10 | 2 | 0 |
 | 108 | [AhmedDev](https://github.com/ahmedbatyrovv) <sub>&#64;ahmedbatyrovv</sub> | **52** | 44 | 2 | 0 | 1 |

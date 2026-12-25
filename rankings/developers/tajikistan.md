@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1221,9 +1221,9 @@
 | 571 | [Ashraf](https://github.com/jabborovaz) <sub>&#64;jabborovaz</sub> | **2** | 12 | <sub>Tajikistan</sub> |
 | 572 | [urinovqamar](https://github.com/urinovqamar) <sub>&#64;urinovqamar</sub> | **2** | 12 | <sub>Tajikistan, Dushanbe</sub> |
 | 573 | [Bobojon Abudlloev](https://github.com/BobojonM) <sub>&#64;BobojonM</sub> | **2** | 11 | <sub>Tajikistan</sub> |
-| 574 | [Mihael](https://github.com/Screem2020) <sub>&#64;Screem2020</sub> | **2** | 11 | <sub>Tadjikistan</sub> |
-| 575 | [Faiziev Shuhrat](https://github.com/SFayziev) <sub>&#64;SFayziev</sub> | **2** | 11 | <sub>Dushanbe</sub> |
-| 576 | [Bunyod Lutfulloev](https://github.com/bunyodl) <sub>&#64;bunyodl</sub> | **2** | 10 | <sub>Dushanbe</sub> |
+| 574 | [Bunyod Lutfulloev](https://github.com/bunyodl) <sub>&#64;bunyodl</sub> | **2** | 11 | <sub>Dushanbe</sub> |
+| 575 | [Mihael](https://github.com/Screem2020) <sub>&#64;Screem2020</sub> | **2** | 11 | <sub>Tadjikistan</sub> |
+| 576 | [Faiziev Shuhrat](https://github.com/SFayziev) <sub>&#64;SFayziev</sub> | **2** | 11 | <sub>Dushanbe</sub> |
 | 577 | [Jamoliddin](https://github.com/beginwebdev2002) <sub>&#64;beginwebdev2002</sub> | **2** | 9 | <sub>Dushanbe Tajikistan</sub> |
 | 578 | [Amirjon Firdavszoda](https://github.com/Firdavszoda) <sub>&#64;Firdavszoda</sub> | **2** | 8 | <sub>Dushanbe</sub> |
 | 579 | [KOMIL MUMINOV](https://github.com/Komil-Muminov) <sub>&#64;Komil-Muminov</sub> | **2** | 8 | <sub>Dushanbe</sub> |

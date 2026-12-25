@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GL.json">JSON</a>
 
 </div>
 
@@ -178,24 +178,24 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/ProjectAtlantis-dev"><img src="https://avatars.githubusercontent.com/u/16494473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectAtlantis-dev"><b>hello kitty</b></a><br><sub>&#64;ProjectAtlantis-dev</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">10</td>
+<td><sub>Greenland</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/nuncle"><img src="https://avatars.githubusercontent.com/u/523577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuncle"><b>Nuncle</b></a><br><sub>&#64;nuncle</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/aqqaluk"><img src="https://avatars.githubusercontent.com/u/15785255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aqqaluk"><b>Aqqaluk Holm</b></a><br><sub>&#64;aqqaluk</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">19</td>
 <td><sub>Nuuk</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/ProjectAtlantis-dev"><img src="https://avatars.githubusercontent.com/u/16494473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectAtlantis-dev"><b>hello kitty</b></a><br><sub>&#64;ProjectAtlantis-dev</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

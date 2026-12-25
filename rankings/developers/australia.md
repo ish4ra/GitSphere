@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/nicknochnack"><img src="https://avatars.githubusercontent.com/u/5948934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a><br><sub>&#64;nicknochnack</sub></td>
-<td align="right"><b>13,150</b></td>
+<td align="right"><b>13,149</b></td>
 <td align="right">221</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/davecheney"><img src="https://avatars.githubusercontent.com/u/7171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davecheney"><b>Dave Cheney</b></a><br><sub>&#64;davecheney</sub></td>
-<td align="right"><b>6,973</b></td>
+<td align="right"><b>6,974</b></td>
 <td align="right">191</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -1294,12 +1294,12 @@
 | 644 | [Mair Swartz](https://github.com/Mair) <sub>&#64;Mair</sub> | **229** | 40 | <sub>Australia Melbourne</sub> |
 | 645 | [Lachlan Hardy](https://github.com/lachlanhardy) <sub>&#64;lachlanhardy</sub> | **229** | 37 | <sub>Mullumbimby, NSW</sub> |
 | 646 | [Alan Skorkin](https://github.com/skorks) <sub>&#64;skorks</sub> | **229** | 31 | <sub>Melbourne</sub> |
-| 647 | [Matthew Setter](https://github.com/settermjd) <sub>&#64;settermjd</sub> | **228** | 367 | <sub>Bundaberg, Australia</sub> |
-| 648 | [Dan Palmer](https://github.com/danpalmer) <sub>&#64;danpalmer</sub> | **228** | 179 | <sub>Sydney, Australia</sub> |
-| 649 | [Jordan West](https://github.com/jordwest) <sub>&#64;jordwest</sub> | **228** | 60 | <sub>Sydney, Australia</sub> |
-| 650 | [Dipjyoti Metia](https://github.com/dipjyotimetia) <sub>&#64;dipjyotimetia</sub> | **228** | 54 | <sub>Melbourne, Australia</sub> |
-| 651 | [King](https://github.com/king3799) <sub>&#64;king3799</sub> | **228** | 47 | <sub>Sydney, Australia</sub> |
-| 652 | [Slava Imameev](https://github.com/slavaim) <sub>&#64;slavaim</sub> | **228** | 19 | <sub>Sydney , Australia</sub> |
+| 647 | [Slava Imameev](https://github.com/slavaim) <sub>&#64;slavaim</sub> | **229** | 19 | <sub>Sydney , Australia</sub> |
+| 648 | [Matthew Setter](https://github.com/settermjd) <sub>&#64;settermjd</sub> | **228** | 367 | <sub>Bundaberg, Australia</sub> |
+| 649 | [Dan Palmer](https://github.com/danpalmer) <sub>&#64;danpalmer</sub> | **228** | 179 | <sub>Sydney, Australia</sub> |
+| 650 | [Jordan West](https://github.com/jordwest) <sub>&#64;jordwest</sub> | **228** | 60 | <sub>Sydney, Australia</sub> |
+| 651 | [Dipjyoti Metia](https://github.com/dipjyotimetia) <sub>&#64;dipjyotimetia</sub> | **228** | 54 | <sub>Melbourne, Australia</sub> |
+| 652 | [King](https://github.com/king3799) <sub>&#64;king3799</sub> | **228** | 47 | <sub>Sydney, Australia</sub> |
 | 653 | [Maksim Lin](https://github.com/maks) <sub>&#64;maks</sub> | **227** | 422 | <sub>Australia</sub> |
 | 654 | [Nick Golding](https://github.com/goldingn) <sub>&#64;goldingn</sub> | **227** | 97 | <sub>The University of Western Austr…</sub> |
 | 655 | [Roger Chapman](https://github.com/rogchap) <sub>&#64;rogchap</sub> | **227** | 49 | <sub>Sydney</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/ibrahimhajjaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimhajjaj/wa-agent"><b>ibrahimhajjaj/wa-agent</b></a><br><sub>Framework for building autonomous AI agents on WhatsApp</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/msafadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msafadi/elancer"><b>msafadi/elancer</b></a><br><sub>eLancer</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Mo7ammadAbuSafat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mo7ammadAbuSafat/ChatSystem-FullStack"><b>Mo7ammadAbuSafat/ChatSystem-FullStack</b></a><br><sub>Chat System is a modern chat application that allows users to have real-time conversations with each other. The project…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AhmadShubita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadShubita/MoviesApp"><b>AhmadShubita/MoviesApp</b></a></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -728,17 +728,17 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by JavaScript (14 repositories)</summary>
+<summary><b>18 languages</b> — led by TypeScript (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
+| TypeScript | 14 | ████████ | 1.7k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
 | JavaScript | 14 | ████████ | 542 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
-| TypeScript | 13 | ███████▍ | 1.7k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | █████▏ | 409 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 474 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
-| Kotlin | 7 | ████ | 198 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | Jupyter Notebook | 6 | ███▍ | 309 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
+| Kotlin | 6 | ███▍ | 183 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | PHP | 5 | ██▉ | 303 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | Java | 5 | ██▉ | 138 | #38 <a href="https://github.com/AhmadShubita/MVVM-with-RXJava-and-Retrofit-Users-Generated-Example-">AhmadShubita/MVVM-with-RXJava-and-Retro…</a> |
 | C# | 4 | ██▎ | 64 | #83 <a href="https://github.com/Nedal-Esrar/LMS-Backend">Nedal-Esrar/LMS-Backend</a> |

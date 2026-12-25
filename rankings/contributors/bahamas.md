@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 70 followers</sub></td>
+<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 72 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">194</td>
 <td align="right">3</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/henryvprwv"><img src="https://avatars.githubusercontent.com/u/151407721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henryvprwv"><b>Henry</b></a><br><sub>&#64;henryvprwv · 2 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">68</td>
+<td align="right"><b>72</b></td>
+<td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

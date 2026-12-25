@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 805</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MS-WEB-BN"><img src="https://avatars.githubusercontent.com/u/56588859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MS-WEB-BN"><b>MS-WEB-BN</b></a><br><sub>&#64;MS-WEB-BN</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">3</td>
 <td><sub>Bijeljina, Bosnia and Herzegovina</sub></td>
 </tr>
@@ -647,31 +647,31 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/goran1010"><img src="https://avatars.githubusercontent.com/u/25707370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goran1010"><b>Goran Jović</b></a><br><sub>&#64;goran1010</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">49</td>
+<td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/berbicanes"><img src="https://avatars.githubusercontent.com/u/259765224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berbicanes"><b>Anes Berbic</b></a><br><sub>&#64;berbicanes</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">14</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/stojankukrika"><img src="https://avatars.githubusercontent.com/u/10199584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stojankukrika"><b>Stojan Kukrika</b></a><br><sub>&#64;stojankukrika</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">119</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/MirzaLeka"><img src="https://avatars.githubusercontent.com/u/23176181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MirzaLeka"><b>Mirza Leka</b></a><br><sub>&#64;MirzaLeka</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">53</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/goran1010"><img src="https://avatars.githubusercontent.com/u/25707370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goran1010"><b>Goran Jović</b></a><br><sub>&#64;goran1010</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">49</td>
-<td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,371 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 19 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

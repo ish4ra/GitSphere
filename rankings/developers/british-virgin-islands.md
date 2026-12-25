@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;733 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;732 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VG.json">JSON</a>
 
 </div>
 
@@ -73,23 +73,23 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/khaliidrahiim"><img src="https://avatars.githubusercontent.com/u/190001751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaliidrahiim"><b>N&#39;Khoy K. R. Stoutt</b></a><br><sub>&#64;khaliidrahiim</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">7</td>
-<td><sub>British Virgin Islands</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/taginternet-opensource"><img src="https://avatars.githubusercontent.com/u/132246237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taginternet-opensource"><b>TAGInternet Opensource</b></a><br><sub>&#64;taginternet-opensource</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/AI-Isaiah"><img src="https://avatars.githubusercontent.com/u/117355363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AI-Isaiah"><b>AI-Isaiah</b></a><br><sub>&#64;AI-Isaiah</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">26</td>
+<td><sub>British Virgin Islands</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/khaliidrahiim"><img src="https://avatars.githubusercontent.com/u/190001751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaliidrahiim"><b>N&#39;Khoy K. R. Stoutt</b></a><br><sub>&#64;khaliidrahiim</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">7</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>

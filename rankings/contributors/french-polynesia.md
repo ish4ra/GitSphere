@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/supaflakes"><img src="https://avatars.githubusercontent.com/u/28495472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/supaflakes"><b>Evans</b></a><br><sub>&#64;supaflakes · 3 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">39</td>
+<td align="right"><b>44</b></td>
+<td align="right">40</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

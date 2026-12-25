@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;683 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;687 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BQ.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/UncleJ4ck"><img src="https://avatars.githubusercontent.com/u/52085661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleJ4ck"><b>Sc4r3Cr0w</b></a><br><sub>&#64;UncleJ4ck · 150 followers</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">63</td>
-<td align="right">112</td>
+<td align="right">115</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -133,7 +133,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sc4r3Cr0w](https://github.com/UncleJ4ck) <sub>&#64;UncleJ4ck</sub> | **112** | #2 |
+| 🥇 | [Sc4r3Cr0w](https://github.com/UncleJ4ck) <sub>&#64;UncleJ4ck</sub> | **115** | #2 |
 | 🥈 | [Bert de Bruijn](https://github.com/debruijn) <sub>&#64;debruijn</sub> | **15** | #1 |
 | 🥉 | [Sander van der Windt](https://github.com/sandervdwnl) <sub>&#64;sandervdwnl</sub> | **7** | #4 |
 
@@ -153,7 +153,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sc4r3Cr0w](https://github.com/UncleJ4ck) <sub>&#64;UncleJ4ck</sub> | **4** | #2 |
+| 🥇 | [Sc4r3Cr0w](https://github.com/UncleJ4ck) <sub>&#64;UncleJ4ck</sub> | **5** | #2 |
 | 🥈 | [Bert de Bruijn](https://github.com/debruijn) <sub>&#64;debruijn</sub> | **1** | #1 |
 
 </details>

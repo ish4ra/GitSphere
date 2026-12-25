@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/compot-dev"><img src="https://avatars.githubusercontent.com/u/328990203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/compot-dev"><b>Compot Developer</b></a><br><sub>&#64;compot-dev · 2 followers</sub></td>
-<td align="right"><b>3,090</b></td>
-<td align="right">2,207</td>
-<td align="right">487</td>
+<td align="right"><b>3,093</b></td>
+<td align="right">2,208</td>
+<td align="right">488</td>
 <td align="right">0</td>
-<td align="right">394</td>
+<td align="right">395</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -215,21 +215,21 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/JerryHamm"><img src="https://avatars.githubusercontent.com/u/106247774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryHamm"><b>Jeremiah Hammond</b></a><br><sub>&#64;JerryHamm · 3 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">38</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/jimidle"><img src="https://avatars.githubusercontent.com/u/1309104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimidle"><b>Jim Idle</b></a><br><sub>&#64;jimidle · 21 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">49</td>
 <td align="right">24</td>
 <td align="right">6</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/JerryHamm"><img src="https://avatars.githubusercontent.com/u/106247774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryHamm"><b>Jeremiah Hammond</b></a><br><sub>&#64;JerryHamm · 3 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">38</td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -974,15 +974,15 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **487** | #1 |
+| 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **488** | #1 |
 | 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **214** | #6 |
 | 🥉 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **187** | #5 |
 | 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **106** | #13 |
 | 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **54** | #4 |
 | 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
-| 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #22 |
+| 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #23 |
 | 8 | [Teryn-Guzman](https://github.com/Teryn-Guzman) <sub>&#64;Teryn-Guzman</sub> | **21** | #9 |
-| 9 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **20** | #23 |
+| 9 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **20** | #22 |
 | 10 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
 
 </details>
@@ -993,7 +993,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **12** | #8 |
-| 🥈 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **6** | #22 |
+| 🥈 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **6** | #23 |
 | 🥉 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **3** | #2 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **1** | #5 |
 | 5 | [Jennessa Sierra](https://github.com/jennxsierra) <sub>&#64;jennxsierra</sub> | **1** | #10 |
@@ -1006,13 +1006,13 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **394** | #1 |
+| 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **395** | #1 |
 | 🥈 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **69** | #13 |
 | 🥉 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **45** | #4 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **37** | #5 |
 | 5 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **35** | #7 |
 | 6 | [CharliePlett](https://github.com/CharliePlett) <sub>&#64;CharliePlett</sub> | **32** | #29 |
-| 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **22** | #23 |
+| 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **23** | #22 |
 | 8 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **8** | #2 |
 | 9 | [Reynerio Samos](https://github.com/ReynerioSamos) <sub>&#64;ReynerioSamos</sub> | **7** | #15 |
 | 10 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **6** | #8 |

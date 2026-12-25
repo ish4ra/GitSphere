@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/msd-amoli"><img src="https://avatars.githubusercontent.com/u/108001148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msd-amoli"><b>Madhusudan Amoli</b></a><br><sub>&#64;msd-amoli</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">23</td>
-<td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/abom-me"><img src="https://avatars.githubusercontent.com/u/111135292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abom-me"><b>Nasr Al-Rahbi</b></a><br><sub>&#64;abom-me</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">33</td>
 <td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/msd-amoli"><img src="https://avatars.githubusercontent.com/u/108001148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msd-amoli"><b>Madhusudan Amoli</b></a><br><sub>&#64;msd-amoli</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">23</td>
+<td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -353,30 +353,30 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/samyakrajbayar"><img src="https://avatars.githubusercontent.com/u/74964793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samyakrajbayar"><b>Samyakraj Bayar</b></a><br><sub>&#64;samyakrajbayar</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">23</td>
+<td><sub>Muscat, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/SaeedARV"><img src="https://avatars.githubusercontent.com/u/41886775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaeedARV"><b>M. Saeed Arvenaghi</b></a><br><sub>&#64;SaeedARV</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">20</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">36</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/falhad"><img src="https://avatars.githubusercontent.com/u/7738359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falhad"><b>Farhad Navayazdan</b></a><br><sub>&#64;falhad</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">27</td>
-<td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/samyakrajbayar"><img src="https://avatars.githubusercontent.com/u/74964793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samyakrajbayar"><b>Samyakraj Bayar</b></a><br><sub>&#64;samyakrajbayar</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">23</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
@@ -764,18 +764,18 @@
 | 130 | [Abdullmajeed Al-Sabqi](https://github.com/Alsabqi96) <sub>&#64;Alsabqi96</sub> | **15** | 47 | <sub>Oman</sub> |
 | 131 | [Salim Al-Yaaqoubi](https://github.com/salimyaqoubi) <sub>&#64;salimyaqoubi</sub> | **15** | 35 | <sub>Al seeb, Muscat, Sultant of Oman</sub> |
 | 132 | [Idris AlTamimi](https://github.com/idrisaltamimi) <sub>&#64;idrisaltamimi</sub> | **15** | 34 | <sub>Oman</sub> |
-| 133 | [Mohammed Al-Marshudi](https://github.com/marshudi) <sub>&#64;marshudi</sub> | **15** | 26 | <sub>Muscat, Oman</sub> |
-| 134 | [Rajiv Rathod](https://github.com/rajiv-rathod) <sub>&#64;rajiv-rathod</sub> | **15** | 22 | <sub>Oman</sub> |
-| 135 | [Fahad Almaani](https://github.com/Fahad-Almaani) <sub>&#64;Fahad-Almaani</sub> | **15** | 20 | <sub>Oman</sub> |
-| 136 | [Alqasim Alzakwani](https://github.com/qzakwani) <sub>&#64;qzakwani</sub> | **15** | 19 | <sub>Oman</sub> |
-| 137 | [Rawdha Alyhayia](https://github.com/R4wdha19) <sub>&#64;R4wdha19</sub> | **15** | 18 | <sub>Oman</sub> |
-| 138 | [Amin Hasanloo](https://github.com/AminHasanloo) <sub>&#64;AminHasanloo</sub> | **15** | 17 | <sub>Muscat, Oman</sub> |
-| 139 | [Ferial Echresh](https://github.com/ferial29) <sub>&#64;ferial29</sub> | **15** | 16 | <sub>Muscat-Oman</sub> |
-| 140 | [Amir Kalantari](https://github.com/amkalantari) <sub>&#64;amkalantari</sub> | **15** | 7 | <sub>Oman, Muscat</sub> |
-| 141 | [Maisa AlHashmi](https://github.com/Maisasul) <sub>&#64;Maisasul</sub> | **15** | 7 | <sub>Muscat, Oman</sub> |
-| 142 | [Omar Qurashi](https://github.com/OmarQurashi868) <sub>&#64;OmarQurashi868</sub> | **14** | 41 | <sub>Muscat, Oman</sub> |
-| 143 | [Fatma Alzadjali](https://github.com/Fatmaazadjali) <sub>&#64;Fatmaazadjali</sub> | **14** | 28 | <sub>Oman</sub> |
-| 144 | [Mojtaba Arvin](https://github.com/mojtaba-arvin) <sub>&#64;mojtaba-arvin</sub> | **14** | 28 | <sub>Muscat, Oman</sub> |
+| 133 | [Mojtaba Arvin](https://github.com/mojtaba-arvin) <sub>&#64;mojtaba-arvin</sub> | **15** | 28 | <sub>Muscat, Oman</sub> |
+| 134 | [Mohammed Al-Marshudi](https://github.com/marshudi) <sub>&#64;marshudi</sub> | **15** | 26 | <sub>Muscat, Oman</sub> |
+| 135 | [Rajiv Rathod](https://github.com/rajiv-rathod) <sub>&#64;rajiv-rathod</sub> | **15** | 22 | <sub>Oman</sub> |
+| 136 | [Fahad Almaani](https://github.com/Fahad-Almaani) <sub>&#64;Fahad-Almaani</sub> | **15** | 20 | <sub>Oman</sub> |
+| 137 | [Alqasim Alzakwani](https://github.com/qzakwani) <sub>&#64;qzakwani</sub> | **15** | 19 | <sub>Oman</sub> |
+| 138 | [Rawdha Alyhayia](https://github.com/R4wdha19) <sub>&#64;R4wdha19</sub> | **15** | 18 | <sub>Oman</sub> |
+| 139 | [Amin Hasanloo](https://github.com/AminHasanloo) <sub>&#64;AminHasanloo</sub> | **15** | 17 | <sub>Muscat, Oman</sub> |
+| 140 | [Ferial Echresh](https://github.com/ferial29) <sub>&#64;ferial29</sub> | **15** | 16 | <sub>Muscat-Oman</sub> |
+| 141 | [Amir Kalantari](https://github.com/amkalantari) <sub>&#64;amkalantari</sub> | **15** | 7 | <sub>Oman, Muscat</sub> |
+| 142 | [Maisa AlHashmi](https://github.com/Maisasul) <sub>&#64;Maisasul</sub> | **15** | 7 | <sub>Muscat, Oman</sub> |
+| 143 | [Omar Qurashi](https://github.com/OmarQurashi868) <sub>&#64;OmarQurashi868</sub> | **14** | 41 | <sub>Muscat, Oman</sub> |
+| 144 | [Fatma Alzadjali](https://github.com/Fatmaazadjali) <sub>&#64;Fatmaazadjali</sub> | **14** | 28 | <sub>Oman</sub> |
 | 145 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **14** | 22 | <sub>Muscat, Masqaţ, Oman</sub> |
 | 146 | [Mehdi Rizvandi](https://github.com/mRizvandi) <sub>&#64;mRizvandi</sub> | **14** | 19 | <sub>Oman</sub> |
 | 147 | [Munther Abu Abedallah](https://github.com/Monther-Abu-Abedalla) <sub>&#64;Monther-Abu-Abedalla</sub> | **14** | 18 | <sub>Sohar, Oman</sub> |
@@ -1675,7 +1675,7 @@
 | Oman - Muscat | 6 | ▎ | #457 <a href="https://github.com/manpowerinnovations">&#64;manpowerinnovations</a> |
 | Salalah | 5 | ▏ | #17 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
 | عمان | 4 | ▏ | #705 <a href="https://github.com/0792842584">&#64;0792842584</a> |
-| Muscat-Oman | 3 | ▏ | #139 <a href="https://github.com/ferial29">&#64;ferial29</a> |
+| Muscat-Oman | 3 | ▏ | #140 <a href="https://github.com/ferial29">&#64;ferial29</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

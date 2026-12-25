@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KN.json">JSON</a>
 
 </div>
 
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/typebrook"><img src="https://avatars.githubusercontent.com/u/19887090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/typebrook"><b>Hsieh Chin Fan</b></a><br><sub>&#64;typebrook · 51 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">56</td>
+<td align="right"><b>69</b></td>
+<td align="right">63</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Volkanite"><img src="https://avatars.githubusercontent.com/u/9159000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Volkanite"><b>Hakim Boyles</b></a><br><sub>&#64;Volkanite · 22 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">46</td>
+<td align="right"><b>49</b></td>
+<td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>

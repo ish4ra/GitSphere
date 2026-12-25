@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,31 +444,31 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/AInelo"><img src="https://avatars.githubusercontent.com/u/128850963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AInelo"><b>TOTON Lionel</b></a><br><sub>&#64;AInelo</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">100</td>
-<td><sub>Benin</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/v1p3r75"><img src="https://avatars.githubusercontent.com/u/61166921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1p3r75"><b>Elfried Fortunatus KIDJE</b></a><br><sub>&#64;v1p3r75</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">42</td>
 <td><sub>Bénin, Cotonou</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Georges987"><img src="https://avatars.githubusercontent.com/u/75196671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Georges987"><b>Digui Georges AYENI</b></a><br><sub>&#64;Georges987</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">233</td>
 <td><sub>Cotonou Bénin</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/D3R50N"><img src="https://avatars.githubusercontent.com/u/67974781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D3R50N"><b>MONSIEUR DEV 💻</b></a><br><sub>&#64;D3R50N</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">111</td>
 <td><sub>Cotonou Bénin</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/AInelo"><img src="https://avatars.githubusercontent.com/u/128850963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AInelo"><b>TOTON Lionel</b></a><br><sub>&#64;AInelo</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">100</td>
+<td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1671,7 +1671,7 @@
 | Bénin | 31 | ▌ | #5 <a href="https://github.com/MikeCHOKKI">&#64;MikeCHOKKI</a> |
 | Parakou | 18 | ▍ | #34 <a href="https://github.com/Lafiasabigado">&#64;Lafiasabigado</a> |
 | Cotonou Benin | 18 | ▍ | #54 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
-| Cotonou Bénin | 16 | ▎ | #63 <a href="https://github.com/Georges987">&#64;Georges987</a> |
+| Cotonou Bénin | 16 | ▎ | #62 <a href="https://github.com/Georges987">&#64;Georges987</a> |
 | Cotonou - Benin | 9 | ▏ | #20 <a href="https://github.com/aploon">&#64;aploon</a> |
 | Abomey Calavi | 7 | ▏ | #95 <a href="https://github.com/FreudArthur">&#64;FreudArthur</a> |
 | Abomey | 4 | ▏ | #237 <a href="https://github.com/hsounton">&#64;hsounton</a> |

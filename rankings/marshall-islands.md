@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-plugin-scanner-action"><b>hashgraph-online/ai-plugin-scanner-action</b></a><br><sub>HOL AI Plugin Scanner GitHub Action</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hashnet-mcp-js"><b>hashgraph-online/hashnet-mcp-js</b></a><br><sub>Universal MCP Server for finding + connecting to agents anywhere on the planet. https://hol.org/mcp</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-plugin-scanner-action"><b>hashgraph-online/ai-plugin-scanner-action</b></a><br><sub>HOL AI Plugin Scanner GitHub Action</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -661,42 +661,42 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-codex-plugin"><b>hashgraph-online/registry-broker-codex-plugin</b></a><br><sub>Codex plugin and MCP server for summoning Registry Broker specialists from inside OpenAI Codex.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO"><b>Charles-Hello/OnePlus&#95;replace&#95;quicksearchbox&#95;searchEVO</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/deltav-deltaverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltav-deltaverse/DeltaVerse"><b>deltav-deltaverse/DeltaVerse</b></a><br><sub>True DELTA VERSE — Self-Verifying NFTs with Three Layers of Truth</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/FxDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxDAO/FxDAO-SDK-JS"><b>FxDAO/FxDAO-SDK-JS</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/GhostXByMcafee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostXByMcafee/ghostx-tech"><b>GhostXByMcafee/ghostx-tech</b></a><br><sub>ghostX provides privacy-focused tools inspired by John McAfee&#39;s vision for digital freedom. This project continues his…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-sdk-registry-broker"><b>hashgraph-online/ai-sdk-registry-broker</b></a><br><sub>Vercel AI SDK tools for Universal AI Agent Discovery - 59,000+ agents across NANDA, MCP, A2A, Virtuals &#124; https://hol.org</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">97</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-codex-plugin"><b>hashgraph-online/registry-broker-codex-plugin</b></a><br><sub>Codex plugin and MCP server for summoning Registry Broker specialists from inside OpenAI Codex.</sub></td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-sdk-registry-broker"><b>hashgraph-online/ai-sdk-registry-broker</b></a><br><sub>Vercel AI SDK tools for Universal AI Agent Discovery - 59,000+ agents across NANDA, MCP, A2A, Virtuals &#124; https://hol.org</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 40 | ████████ | 3.6k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
 | TypeScript | 16 | ███▎ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
-| No language detected | 12 | ██▍ | 670 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
+| No language detected | 12 | ██▍ | 671 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
 | JavaScript | 9 | █▊ | 211 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
 | C++ | 6 | █▎ | 306 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
 | Objective-C | 4 | ▊ | 83 | #14 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
@@ -745,8 +745,8 @@
 | Logos | 1 | ▎ | 4 | #69 <a href="https://github.com/Naville/XAPFree">Naville/XAPFree</a> |
 | PHP | 1 | ▎ | 3 | #74 <a href="https://github.com/jfhs/openplayer">jfhs/openplayer</a> |
 | R | 1 | ▎ | 2 | #86 <a href="https://github.com/jaSunny/digital-health-prediction">jaSunny/digital-health-prediction</a> |
-| Java | 1 | ▎ | 1 | #92 <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO">Charles-Hello/OnePlus&#95;replace&#95;quicksear…</a> |
-| Solidity | 1 | ▎ | 1 | #93 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
+| Java | 1 | ▎ | 1 | #93 <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO">Charles-Hello/OnePlus&#95;replace&#95;quicksear…</a> |
+| Solidity | 1 | ▎ | 1 | #94 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
 
 </details>
 

@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hakanyalcinkaya"><img src="https://avatars.githubusercontent.com/u/3310562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakanyalcinkaya"><b>Hakan Yalcinkaya</b></a><br><sub>&#64;hakanyalcinkaya</sub></td>
-<td align="right"><b>4,835</b></td>
+<td align="right"><b>4,834</b></td>
 <td align="right">12</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/needim"><img src="https://avatars.githubusercontent.com/u/271912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/needim"><b>Nedim Arabacı</b></a><br><sub>&#64;needim</sub></td>
-<td align="right"><b>991</b></td>
+<td align="right"><b>992</b></td>
 <td align="right">31</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

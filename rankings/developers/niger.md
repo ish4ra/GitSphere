@@ -381,45 +381,45 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Carbouba"><img src="https://avatars.githubusercontent.com/u/173389986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carbouba"><b>BOUBACAR MAMANE SANI CHEFFOU</b></a><br><sub>&#64;Carbouba</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">12</td>
-<td><sub>Niamey-Niger</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/F3T1W"><img src="https://avatars.githubusercontent.com/u/45319119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/F3T1W"><b>Vlad Matiushin</b></a><br><sub>&#64;F3T1W</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Zinder, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/mamariam"><img src="https://avatars.githubusercontent.com/u/124029399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamariam"><b>Mariam</b></a><br><sub>&#64;mamariam</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/professeur01"><img src="https://avatars.githubusercontent.com/u/124563602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professeur01"><b>Awalou Massaoudou</b></a><br><sub>&#64;professeur01</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">47</td>
 <td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Mamadousalifou"><img src="https://avatars.githubusercontent.com/u/83241011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadousalifou"><b>Mscodeur</b></a><br><sub>&#64;Mamadousalifou</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">41</td>
 <td><sub>Niger(Niamey)</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Abokai"><img src="https://avatars.githubusercontent.com/u/80283864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abokai"><b>ABOKAI</b></a><br><sub>&#64;Abokai</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">14</td>
 <td><sub>Niamey,Niger</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/Carbouba"><img src="https://avatars.githubusercontent.com/u/173389986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carbouba"><b>BOUBACAR MAMANE SANI CHEFFOU</b></a><br><sub>&#64;Carbouba</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">12</td>
+<td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1187,7 +1187,7 @@
 | Niamey | 178 | ████████ | #2 <a href="https://github.com/kodjodevf">&#64;kodjodevf</a> |
 | Niamey-Niger | 25 | █▏ | #13 <a href="https://github.com/MLMD93">&#64;MLMD93</a> |
 | Niamey Niger | 17 | ▊ | #30 <a href="https://github.com/Transega">&#64;Transega</a> |
-| Zinder | 10 | ▌ | #53 <a href="https://github.com/F3T1W">&#64;F3T1W</a> |
+| Zinder | 10 | ▌ | #52 <a href="https://github.com/F3T1W">&#64;F3T1W</a> |
 | Tahoua | 8 | ▍ | #64 <a href="https://github.com/AbdoulRDaddy">&#64;AbdoulRDaddy</a> |
 | Maradi | 5 | ▎ | #4 <a href="https://github.com/sabiou">&#64;sabiou</a> |
 | Niamey - Niger | 5 | ▎ | #233 <a href="https://github.com/kylsoft">&#64;kylsoft</a> |

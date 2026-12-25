@@ -591,44 +591,44 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/hmhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmhard/ethiopian-books"><b>hmhard/ethiopian-books</b></a><br><sub>Ethiopian books pdf</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">27</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/abiy0747.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiy0747/Netrunner-Os-Abiy"><b>abiy0747/Netrunner-Os-Abiy</b></a></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Gech-1578.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gech-1578/Fuchsia-Documentation"><b>Gech-1578/Fuchsia-Documentation</b></a></td>
 <td align="right"><b>64</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Bethy-de.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bethy-de/Bethelhem"><b>Bethy-de/Bethelhem</b></a></td>
 <td align="right"><b>63</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/Employee-Task-Management-System-using-PHP-and-MySQL"><b>codingWithElias/Employee-Task-Management-System-using-PHP-and-MySQL</b></a><br><sub>Employee Task Management System using PHP and MySQL</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">35</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/hmhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmhard/ethiopian-books"><b>hmhard/ethiopian-books</b></a><br><sub>Ethiopian books pdf</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">27</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">87</td>
 <td><img src="https://github.com/MelakuDemeke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MelakuDemeke/kenat"><b>MelakuDemeke/kenat</b></a><br><sub>https://www.npmjs.com/package/kenat</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Go | 1 | ▌ | 92 | #45 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #47 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #57 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
-| Shell | 1 | ▌ | 62 | #86 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
+| Shell | 1 | ▌ | 64 | #82 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
 | SCSS | 1 | ▌ | 58 | #98 <a href="https://github.com/Chapa-Et/ethiopianlogos">Chapa-Et/ethiopianlogos</a> |
 
 </details>

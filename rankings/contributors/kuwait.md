@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>666</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>666</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
 
 </div>
 
@@ -1293,7 +1293,7 @@
 | 449 | [Stenwil Menezes](https://github.com/Sjm2008) <sub>&#64;Sjm2008</sub> | **9** | 6 | 0 | 0 | 0 |
 | 450 | [Abdullah](https://github.com/buayyad) <sub>&#64;buayyad</sub> | **9** | 6 | 2 | 0 | 0 |
 | 451 | [Sajith Ali S](https://github.com/Sajith-Ali-S) <sub>&#64;Sajith-Ali-S</sub> | **9** | 6 | 2 | 0 | 0 |
-| 452 | [Zaid](https://github.com/ZaidAlsaqabi) <sub>&#64;ZaidAlsaqabi</sub> | **9** | 6 | 0 | 0 | 0 |
+| 452 | [Zaid](https://github.com/DarkJoyless) <sub>&#64;DarkJoyless</sub> | **9** | 6 | 0 | 0 | 0 |
 | 453 | [Ahmed Fathy](https://github.com/ahmedFathy-22) <sub>&#64;ahmedFathy-22</sub> | **9** | 6 | 0 | 0 | 0 |
 | 454 | [Fahad Mahmood](https://github.com/fahad-98-tech) <sub>&#64;fahad-98-tech</sub> | **9** | 6 | 0 | 0 | 0 |
 | 455 | [Fajer Aldousari](https://github.com/fajer-ald27) <sub>&#64;fajer-ald27</sub> | **9** | 5 | 0 | 0 | 0 |
@@ -1579,7 +1579,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,311 of 1,440 discovered developers (129 awaiting measurement).
+- **Measured:** 1,314 of 1,440 discovered developers (126 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

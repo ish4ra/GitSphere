@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>761</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;179k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>761</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;179k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 263 followers</sub></td>
+<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 264 followers</sub></td>
 <td align="right"><b>1,599</b></td>
 <td align="right">1,134</td>
 <td align="right">444</td>
@@ -396,10 +396,10 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/polRk"><img src="https://avatars.githubusercontent.com/u/39828645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polRk"><b>Vladislav Polyakov</b></a><br><sub>&#64;polRk · 36 followers</sub></td>
-<td align="right"><b>834</b></td>
-<td align="right">505</td>
-<td align="right">255</td>
-<td align="right">44</td>
+<td align="right"><b>848</b></td>
+<td align="right">504</td>
+<td align="right">274</td>
+<td align="right">41</td>
 <td align="right">21</td>
 </tr>
 <tr>
@@ -995,8 +995,8 @@
 | 159 | [Anton Sergeenkov](https://github.com/ixxvivxxi) <sub>&#64;ixxvivxxi</sub> | **199** | 187 | 2 | 0 | 1 |
 | 160 | [Voitehovich Xenia](https://github.com/VoitehovichXenia) <sub>&#64;VoitehovichXenia</sub> | **196** | 168 | 23 | 0 | 0 |
 | 161 | [Vitaly Kot](https://github.com/vitalycatt) <sub>&#64;vitalycatt</sub> | **190** | 180 | 1 | 0 | 1 |
-| 162 | [Ilya Mikhaltsou](https://github.com/morpheby) <sub>&#64;morpheby</sub> | **189** | 154 | 15 | 3 | 2 |
-| 163 | [dzmitryNz](https://github.com/dzmitryNz) <sub>&#64;dzmitryNz</sub> | **188** | 170 | 10 | 0 | 0 |
+| 162 | [dzmitryNz](https://github.com/dzmitryNz) <sub>&#64;dzmitryNz</sub> | **188** | 170 | 10 | 0 | 0 |
+| 163 | [Ilya Mikhaltsou](https://github.com/morpheby) <sub>&#64;morpheby</sub> | **187** | 154 | 15 | 3 | 2 |
 | 164 | [Mikhail Matsuyev](https://github.com/MikhailMatsuyev) <sub>&#64;MikhailMatsuyev</sub> | **182** | 154 | 20 | 0 | 0 |
 | 165 | [Pavel Belyavsky](https://github.com/JarKz) <sub>&#64;JarKz</sub> | **181** | 137 | 14 | 0 | 24 |
 | 166 | [Pavel Hetsman](https://github.com/onqqr) <sub>&#64;onqqr</sub> | **181** | 128 | 22 | 14 | 2 |
@@ -1682,7 +1682,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,493 discovered developers (1,193 awaiting measurement).
+- **Measured:** 1,300 of 2,489 discovered developers (1,189 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

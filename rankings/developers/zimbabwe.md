@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Westruva"><img src="https://avatars.githubusercontent.com/u/77727707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Westruva"><b>Sifiso Wayne Moyo</b></a><br><sub>&#64;Westruva</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">51</td>
-<td><sub>Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">46</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/bzmp125"><img src="https://avatars.githubusercontent.com/u/7888243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bzmp125"><b>Bakani ZM Pilime</b></a><br><sub>&#64;bzmp125</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">29</td>
 <td><sub>Harare, ZW</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/Westruva"><img src="https://avatars.githubusercontent.com/u/77727707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Westruva"><b>Sifiso Wayne Moyo</b></a><br><sub>&#64;Westruva</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">51</td>
+<td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/TadiwanasheZvidzaRodney"><img src="https://avatars.githubusercontent.com/u/124642536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadiwanasheZvidzaRodney"><b>Tadiwanashe Zvidza</b></a><br><sub>&#64;TadiwanasheZvidzaRodney</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;269k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;269k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
 
 </div>
 
@@ -45,10 +45,10 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/chapdel"><img src="https://avatars.githubusercontent.com/u/20987014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chapdel"><b>Chapdel KAMGA</b></a><br><sub>&#64;chapdel · 44 followers</sub></td>
-<td align="right"><b>6,670</b></td>
-<td align="right">6,525</td>
-<td align="right">124</td>
-<td align="right">1</td>
+<td align="right"><b>6,821</b></td>
+<td align="right">6,589</td>
+<td align="right">179</td>
+<td align="right">33</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Tomdieu"><img src="https://avatars.githubusercontent.com/u/77198289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomdieu"><b>ivantom</b></a><br><sub>&#64;Tomdieu · 43 followers</sub></td>
+<td align="right"><b>3,185</b></td>
+<td align="right">3,162</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/mrvin100"><img src="https://avatars.githubusercontent.com/u/133717670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrvin100"><b>Vincent Youmssi</b></a><br><sub>&#64;mrvin100 · 5 followers</sub></td>
 <td align="right"><b>3,107</b></td>
 <td align="right">1,816</td>
 <td align="right">1,272</td>
 <td align="right">9</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/Tomdieu"><img src="https://avatars.githubusercontent.com/u/77198289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomdieu"><b>ivantom</b></a><br><sub>&#64;Tomdieu · 43 followers</sub></td>
-<td align="right"><b>3,055</b></td>
-<td align="right">3,037</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vincent Youmssi](https://github.com/mrvin100) <sub>&#64;mrvin100</sub> | **1,272** | #9 |
+| 🥇 | [Vincent Youmssi](https://github.com/mrvin100) <sub>&#64;mrvin100</sub> | **1,272** | #10 |
 | 🥈 | [Jefferson Youashi](https://github.com/clintjeff2) <sub>&#64;clintjeff2</sub> | **748** | #15 |
 | 🥉 | [TENEKEU MODJOU TOSCANI](https://github.com/toscani-tenekeu) <sub>&#64;toscani-tenekeu</sub> | **492** | #16 |
 | 4 | [Nlend Max](https://github.com/MaxPrime7097) <sub>&#64;MaxPrime7097</sub> | **416** | #18 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,117 discovered developers (817 awaiting measurement).
+- **Measured:** 1,300 of 2,114 discovered developers (814 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 115 in round 1.

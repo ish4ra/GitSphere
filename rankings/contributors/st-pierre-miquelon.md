@@ -13,32 +13,32 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;489 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Biscuiterie975"><img src="https://avatars.githubusercontent.com/u/109601150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Biscuiterie975"><b>André URTIZBEREA</b></a><br><sub>&#64;Biscuiterie975 · 0 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">21</td>
-<td align="right">10</td>
+<td><a href="https://github.com/yanreitman"><img src="https://avatars.githubusercontent.com/u/130242697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanreitman"><b>Егорка</b></a><br><sub>&#64;yanreitman · 0 followers</sub></td>
+<td align="right"><b>453</b></td>
+<td align="right">443</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/yanreitman"><img src="https://avatars.githubusercontent.com/u/130242697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanreitman"><b>Егорка</b></a><br><sub>&#64;yanreitman · 0 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td align="right">5</td>
+<td><a href="https://github.com/Biscuiterie975"><img src="https://avatars.githubusercontent.com/u/109601150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Biscuiterie975"><b>André URTIZBEREA</b></a><br><sub>&#64;Biscuiterie975 · 0 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">21</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -79,8 +79,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [André URTIZBEREA](https://github.com/Biscuiterie975) <sub>&#64;Biscuiterie975</sub> | **10** | #1 |
-| 🥈 | [Егорка](https://github.com/yanreitman) <sub>&#64;yanreitman</sub> | **5** | #2 |
+| 🥇 | [André URTIZBEREA](https://github.com/Biscuiterie975) <sub>&#64;Biscuiterie975</sub> | **10** | #2 |
+| 🥈 | [Егорка](https://github.com/yanreitman) <sub>&#64;yanreitman</sub> | **7** | #1 |
 
 </details>
 

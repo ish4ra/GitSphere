@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/mariocesar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariocesar/beside.nvim"><b>mariocesar/beside.nvim</b></a><br><sub>A live rendering of the document you are editing, in a split beside it: leaf, glow, pandoc or any renderer you add</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/freddxvill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freddxvill/Download-platzi"><b>freddxvill/Download-platzi</b></a><br><sub>Descarga automática Platzi usando Playwright</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Frosmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frosmin/Frosmin"><b>Frosmin/Frosmin</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/mariocesar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariocesar/beside.nvim"><b>mariocesar/beside.nvim</b></a><br><sub>A live rendering of the document you are editing, in a split beside it: leaf, glow, pandoc or any renderer you add</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">0</td>
-<td>Lua</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -736,7 +736,7 @@
 | No language detected | 9 | ███▏ | 850 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
 | Rust | 8 | ██▊ | 462 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
-| Lua | 6 | ██▏ | 340 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
+| Lua | 6 | ██▏ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | Dart | 5 | █▊ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
 | JavaScript | 5 | █▊ | 155 | #44 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
 | C | 5 | █▊ | 153 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |

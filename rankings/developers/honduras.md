@@ -1221,9 +1221,9 @@
 | 571 | [Andonys24](https://github.com/Andonys24) <sub>&#64;Andonys24</sub> | **4** | 27 | <sub>Honduras</sub> |
 | 572 | [Gustavo Chi Ham](https://github.com/gchiham) <sub>&#64;gchiham</sub> | **4** | 27 | <sub>Honduras</sub> |
 | 573 | [Jose Caceres](https://github.com/jcaceres85) <sub>&#64;jcaceres85</sub> | **4** | 27 | <sub>Honduras</sub> |
-| 574 | [Dany Allain Franco](https://github.com/DanyAllainFranco) <sub>&#64;DanyAllainFranco</sub> | **4** | 26 | <sub>Honduras</sub> |
-| 575 | [Elvin Javier Rueda](https://github.com/jepon26) <sub>&#64;jepon26</sub> | **4** | 26 | <sub>Honduras</sub> |
-| 576 | [Joann Murillo](https://github.com/jomudev) <sub>&#64;jomudev</sub> | **4** | 26 | <sub>La Ceiba, Honduras</sub> |
+| 574 | [Joann Murillo](https://github.com/jomudev) <sub>&#64;jomudev</sub> | **4** | 27 | <sub>La Ceiba, Honduras</sub> |
+| 575 | [Dany Allain Franco](https://github.com/DanyAllainFranco) <sub>&#64;DanyAllainFranco</sub> | **4** | 26 | <sub>Honduras</sub> |
+| 576 | [Elvin Javier Rueda](https://github.com/jepon26) <sub>&#64;jepon26</sub> | **4** | 26 | <sub>Honduras</sub> |
 | 577 | [Marcio Barrientos](https://github.com/MarcioBarrientos) <sub>&#64;MarcioBarrientos</sub> | **4** | 26 | <sub>Honduras</sub> |
 | 578 | [Mauro Soto](https://github.com/maurosotok) <sub>&#64;maurosotok</sub> | **4** | 26 | <sub>Honduras</sub> |
 | 579 | [Serlis Maldonado](https://github.com/serlismaldonado) <sub>&#64;serlismaldonado</sub> | **4** | 24 | <sub>El Progreso Honduras</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,730 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,727 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 103 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

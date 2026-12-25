@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/diegovalentini"><img src="https://avatars.githubusercontent.com/u/239020052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegovalentini"><b>DiegoValentini</b></a><br><sub>&#64;diegovalentini · 0 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">79</td>
+<td align="right"><b>87</b></td>
+<td align="right">80</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -521,20 +521,20 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/nodex0"><img src="https://avatars.githubusercontent.com/u/1660910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nodex0"><b>Axel</b></a><br><sub>&#64;nodex0 · 2 followers</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">31</td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/roboticswithjulia"><img src="https://avatars.githubusercontent.com/u/16271579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticswithjulia"><b>Júlia Marsal Perendreu</b></a><br><sub>&#64;roboticswithjulia · 88 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">47</td>
 <td align="right">10</td>
 <td align="right">4</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/nodex0"><img src="https://avatars.githubusercontent.com/u/1660910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nodex0"><b>Axel</b></a><br><sub>&#64;nodex0 · 2 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">29</td>
-<td align="right">33</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/ph3t"><img src="https://avatars.githubusercontent.com/u/18530936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ph3t"><b>Juan Broullon</b></a><br><sub>&#64;ph3t · 20 followers</sub></td>
+<td><a href="https://github.com/ph3t"><img src="https://avatars.githubusercontent.com/u/18530936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ph3t"><b>Juan Broullon</b></a><br><sub>&#64;ph3t · 19 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td align="right">9</td>

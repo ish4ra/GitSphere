@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 675</sub> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 676</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>675</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>676</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–675
+### Ranks 101–676
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–675</b></summary>
+<summary><b>Ranks 501–676</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1515,16 +1515,17 @@
 | 663 | [Doryush Normatov](https://github.com/doryush) <sub>&#64;doryush</sub> | **1** | 0 | 0 | 0 | 0 |
 | 664 | [drdxun-wq](https://github.com/drdxun-wq) <sub>&#64;drdxun-wq</sub> | **1** | 0 | 0 | 0 | 0 |
 | 665 | [Dusty](https://github.com/dusty123ofc) <sub>&#64;dusty123ofc</sub> | **1** | 0 | 0 | 0 | 0 |
-| 666 | [Ilyas Mirzaaliev](https://github.com/IlyasMirzaaliev) <sub>&#64;IlyasMirzaaliev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 667 | [Komron](https://github.com/Koha88) <sub>&#64;Koha88</sub> | **1** | 0 | 0 | 0 | 0 |
-| 668 | [Sadriddin Kamolov](https://github.com/lSADRl) <sub>&#64;lSADRl</sub> | **1** | 0 | 0 | 0 | 0 |
-| 669 | [Munavvara Mirzoeva](https://github.com/LunaticMur) <sub>&#64;LunaticMur</sub> | **1** | 0 | 0 | 0 | 0 |
-| 670 | [Nafisa](https://github.com/nafisa336) <sub>&#64;nafisa336</sub> | **1** | 0 | 0 | 0 | 0 |
-| 671 | [Orash](https://github.com/OrashZafari) <sub>&#64;OrashZafari</sub> | **1** | 0 | 0 | 0 | 0 |
-| 672 | [ARRAU](https://github.com/roma2782) <sub>&#64;roma2782</sub> | **1** | 0 | 0 | 0 | 0 |
-| 673 | [Shahboz Loikov](https://github.com/shahbozloikov) <sub>&#64;shahbozloikov</sub> | **1** | 0 | 0 | 0 | 0 |
-| 674 | [Shahboz](https://github.com/shakhboboev) <sub>&#64;shakhboboev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 675 | [VICTUS CODE](https://github.com/victus-code) <sub>&#64;victus-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 666 | [Fayziddin Safarzoda](https://github.com/fayziddinsafarzoda1-tech) <sub>&#64;fayziddinsafarzoda1-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 667 | [Ilyas Mirzaaliev](https://github.com/IlyasMirzaaliev) <sub>&#64;IlyasMirzaaliev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 668 | [Komron](https://github.com/Koha88) <sub>&#64;Koha88</sub> | **1** | 0 | 0 | 0 | 0 |
+| 669 | [Sadriddin Kamolov](https://github.com/lSADRl) <sub>&#64;lSADRl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 670 | [Munavvara Mirzoeva](https://github.com/LunaticMur) <sub>&#64;LunaticMur</sub> | **1** | 0 | 0 | 0 | 0 |
+| 671 | [Nafisa](https://github.com/nafisa336) <sub>&#64;nafisa336</sub> | **1** | 0 | 0 | 0 | 0 |
+| 672 | [Orash](https://github.com/OrashZafari) <sub>&#64;OrashZafari</sub> | **1** | 0 | 0 | 0 | 0 |
+| 673 | [ARRAU](https://github.com/roma2782) <sub>&#64;roma2782</sub> | **1** | 0 | 0 | 0 | 0 |
+| 674 | [Shahboz Loikov](https://github.com/shahbozloikov) <sub>&#64;shahbozloikov</sub> | **1** | 0 | 0 | 0 | 0 |
+| 675 | [Shahboz](https://github.com/shakhboboev) <sub>&#64;shakhboboev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 676 | [VICTUS CODE](https://github.com/victus-code) <sub>&#64;victus-code</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1588,7 +1589,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,243 of 1,312 discovered developers (69 awaiting measurement).
+- **Measured:** 1,246 of 1,312 discovered developers (66 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

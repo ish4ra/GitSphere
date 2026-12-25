@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kwynto"><img src="https://avatars.githubusercontent.com/u/31433211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwynto"><b>Constantine Zavezeon</b></a><br><sub>&#64;Kwynto</sub></td>
-<td align="right"><b>15,262</b></td>
+<td align="right"><b>15,270</b></td>
 <td align="right">20</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Sega757"><img src="https://avatars.githubusercontent.com/u/110115549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sega757"><b>Sega</b></a><br><sub>&#64;Sega757</sub></td>
-<td align="right"><b>1,210</b></td>
+<td align="right"><b>1,211</b></td>
 <td align="right">31</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -1109,9 +1109,9 @@
 | 467 | [Dmitry Kashirin](https://github.com/DimDimich-creator) <sub>&#64;DimDimich-creator</sub> | **134** | 7 | <sub>Russia, Moscow</sub> |
 | 468 | [Mikan Harada](https://github.com/mitian233) <sub>&#64;mitian233</sub> | **133** | 133 | <sub>Sankt-Peterburgskoye Shosse, 10…</sub> |
 | 469 | [Dmitriy Stupin](https://github.com/DmitriyStupin) <sub>&#64;DmitriyStupin</sub> | **133** | 35 | <sub>Russia, Krasnoyarsk</sub> |
-| 470 | [Sergey Mochalov](https://github.com/proweb) <sub>&#64;proweb</sub> | **132** | 30 | <sub>Kazan</sub> |
-| 471 | [Akzhan Abdulin](https://github.com/akzhan) <sub>&#64;akzhan</sub> | **131** | 73 | <sub>Moscow</sub> |
-| 472 | [Victor Tereschenko](https://github.com/sibvic) <sub>&#64;sibvic</sub> | **131** | 54 | <sub>Omsk, Russia</sub> |
+| 470 | [Victor Tereschenko](https://github.com/sibvic) <sub>&#64;sibvic</sub> | **132** | 54 | <sub>Omsk, Russia</sub> |
+| 471 | [Sergey Mochalov](https://github.com/proweb) <sub>&#64;proweb</sub> | **132** | 30 | <sub>Kazan</sub> |
+| 472 | [Akzhan Abdulin](https://github.com/akzhan) <sub>&#64;akzhan</sub> | **131** | 73 | <sub>Moscow</sub> |
 | 473 | [comol](https://github.com/comol) <sub>&#64;comol</sub> | **131** | 39 | <sub>Moscow</sub> |
 | 474 | [Sergey Shuchkin](https://github.com/shuchkin) <sub>&#64;shuchkin</sub> | **131** | 16 | <sub>Russia, Omsk</sub> |
 | 475 | [Irina Voronkova](https://github.com/Afkeomre) <sub>&#64;Afkeomre</sub> | **131** | 15 | <sub>Russia, Kazan</sub> |
@@ -1315,16 +1315,16 @@
 | 665 | [Лига А.](https://github.com/htmlonelove) <sub>&#64;htmlonelove</sub> | **100** | 21 | <sub>Saint-Petersburg, Russia</sub> |
 | 666 | [Polevoy Dmitry](https://github.com/dvpsun) <sub>&#64;dvpsun</sub> | **100** | 8 | <sub>Moscow</sub> |
 | 667 | [Anton](https://github.com/paintdrip) <sub>&#64;paintdrip</sub> | **100** | 6 | <sub>Russian Federation</sub> |
-| 668 | [org](https://github.com/ogamespec) <sub>&#64;ogamespec</sub> | **99** | 103 | <sub>Russia</sub> |
-| 669 | [Ethosa](https://github.com/Ethosa) <sub>&#64;Ethosa</sub> | **99** | 99 | <sub>Russia</sub> |
-| 670 | [Ivan Deylid](https://github.com/Sid1057) <sub>&#64;Sid1057</sub> | **99** | 68 | <sub>Russia. Saint-Petersburg.</sub> |
-| 671 | [Roman Lebedev](https://github.com/LebedevRI) <sub>&#64;LebedevRI</sub> | **99** | 58 | <sub>Moscow, Russia</sub> |
-| 672 | [Evgenii Ivanov](https://github.com/tyz910) <sub>&#64;tyz910</sub> | **99** | 38 | <sub>Moscow, Russia</sub> |
-| 673 | [Viktor Chernyak](https://github.com/wiktorbgu) <sub>&#64;wiktorbgu</sub> | **99** | 0 | <sub>Moscow</sub> |
-| 674 | [Philippe Rigovanov](https://github.com/a1ip) <sub>&#64;a1ip</sub> | **98** | 2,690 | <sub>Novorossiysk, Russia</sub> |
-| 675 | [Sergey S. Volkov](https://github.com/js2me) <sub>&#64;js2me</sub> | **98** | 201 | <sub>Russia</sub> |
-| 676 | [Oleg Dashevskii](https://github.com/be9) <sub>&#64;be9</sub> | **98** | 145 | <sub>Novosibirsk, Russia</sub> |
-| 677 | [Vadim Smirnov](https://github.com/cyberbiosecurity) <sub>&#64;cyberbiosecurity</sub> | **98** | 122 | <sub>Moscow</sub> |
+| 668 | [Vadim Smirnov](https://github.com/cyberbiosecurity) <sub>&#64;cyberbiosecurity</sub> | **99** | 124 | <sub>Moscow</sub> |
+| 669 | [org](https://github.com/ogamespec) <sub>&#64;ogamespec</sub> | **99** | 103 | <sub>Russia</sub> |
+| 670 | [Ethosa](https://github.com/Ethosa) <sub>&#64;Ethosa</sub> | **99** | 99 | <sub>Russia</sub> |
+| 671 | [Ivan Deylid](https://github.com/Sid1057) <sub>&#64;Sid1057</sub> | **99** | 68 | <sub>Russia. Saint-Petersburg.</sub> |
+| 672 | [Roman Lebedev](https://github.com/LebedevRI) <sub>&#64;LebedevRI</sub> | **99** | 58 | <sub>Moscow, Russia</sub> |
+| 673 | [Evgenii Ivanov](https://github.com/tyz910) <sub>&#64;tyz910</sub> | **99** | 38 | <sub>Moscow, Russia</sub> |
+| 674 | [Viktor Chernyak](https://github.com/wiktorbgu) <sub>&#64;wiktorbgu</sub> | **99** | 0 | <sub>Moscow</sub> |
+| 675 | [Philippe Rigovanov](https://github.com/a1ip) <sub>&#64;a1ip</sub> | **98** | 2,690 | <sub>Novorossiysk, Russia</sub> |
+| 676 | [Sergey S. Volkov](https://github.com/js2me) <sub>&#64;js2me</sub> | **98** | 201 | <sub>Russia</sub> |
+| 677 | [Oleg Dashevskii](https://github.com/be9) <sub>&#64;be9</sub> | **98** | 145 | <sub>Novosibirsk, Russia</sub> |
 | 678 | [kostia7alania](https://github.com/kostia7alania) <sub>&#64;kostia7alania</sub> | **98** | 118 | <sub>Moscow</sub> |
 | 679 | [Anton Fedchin](https://github.com/afedchin) <sub>&#64;afedchin</sub> | **98** | 59 | <sub>Russia, Taganrog</sub> |
 | 680 | [Ilya Kirov](https://github.com/kirovilya) <sub>&#64;kirovilya</sub> | **98** | 41 | <sub>Russia, Kazan</sub> |

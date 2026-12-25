@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/asad-albadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asad-albadi/PixelCraft"><b>asad-albadi/PixelCraft</b></a><br><sub>Pixel art, sprites and animation, in a standalone desktop editor.</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
@@ -743,8 +743,8 @@
 | Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
 | HTML | 2 | ▋ | 67 | #40 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
 | Nim | 2 | ▋ | 65 | #39 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
+| Rust | 2 | ▋ | 53 | #43 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | Lua | 2 | ▋ | 52 | #56 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
-| Rust | 2 | ▋ | 52 | #43 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | PHP | 2 | ▋ | 50 | #41 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
 | C++ | 1 | ▍ | 324 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |

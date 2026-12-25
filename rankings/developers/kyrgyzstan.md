@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,24 +444,24 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esen"><b>Esenbek Kydyr uulu</b></a><br><sub>&#64;esen</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">21</td>
+<td><sub>Bishkek, Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/zhumabek"><img src="https://avatars.githubusercontent.com/u/30982372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhumabek"><b>zhumabek</b></a><br><sub>&#64;zhumabek</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">13</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/aiscodes"><img src="https://avatars.githubusercontent.com/u/80562876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiscodes"><b>Aigerim Temirova</b></a><br><sub>&#64;aiscodes</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">40</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esen"><b>Esenbek Kydyr uulu</b></a><br><sub>&#64;esen</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">21</td>
-<td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -1239,8 +1239,8 @@
 | 589 | [erbol](https://github.com/idenmart98) <sub>&#64;idenmart98</sub> | **9** | 35 | <sub>Kyrgystan, Bishkek</sub> |
 | 590 | [jsmaster](https://github.com/AdiletArykbaev) <sub>&#64;AdiletArykbaev</sub> | **9** | 34 | <sub>Bishkek</sub> |
 | 591 | [Mansurshakh Japarov](https://github.com/oxura) <sub>&#64;oxura</sub> | **9** | 34 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 592 | [Arseniy Rybalov](https://github.com/ArseniyRS) <sub>&#64;ArseniyRS</sub> | **9** | 32 | <sub>Kyrgyzstan</sub> |
-| 593 | [ABAMA](https://github.com/1abama1) <sub>&#64;1abama1</sub> | **9** | 31 | <sub>Kyrgyzstan</sub> |
+| 592 | [ABAMA](https://github.com/1abama1) <sub>&#64;1abama1</sub> | **9** | 32 | <sub>Kyrgyzstan</sub> |
+| 593 | [Arseniy Rybalov](https://github.com/ArseniyRS) <sub>&#64;ArseniyRS</sub> | **9** | 32 | <sub>Kyrgyzstan</sub> |
 | 594 | [Aisha Orozbekova](https://github.com/aishkoy) <sub>&#64;aishkoy</sub> | **9** | 31 | <sub>Bishkek</sub> |
 | 595 | [Nursultan Kenzhebaev](https://github.com/BeeworxKenzheSan) <sub>&#64;BeeworxKenzheSan</sub> | **9** | 31 | <sub>Bishkek</sub> |
 | 596 | [Danaker](https://github.com/Dana5371) <sub>&#64;Dana5371</sub> | **9** | 31 | <sub>Bishkek</sub> |
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,284 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 52 of 89 in round 1.
+- Organizations are excluded. 2,281 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 55 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

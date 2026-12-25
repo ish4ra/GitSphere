@@ -346,23 +346,23 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/ph3t"><img src="https://avatars.githubusercontent.com/u/18530936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ph3t"><b>Juan Broullon</b></a><br><sub>&#64;ph3t</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">12</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/marcalj"><img src="https://avatars.githubusercontent.com/u/63667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcalj"><b>Marçal</b></a><br><sub>&#64;marcalj</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/sjuanati"><img src="https://avatars.githubusercontent.com/u/43773820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjuanati"><b>Sergi Juanati</b></a><br><sub>&#64;sjuanati</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">66</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/ph3t"><img src="https://avatars.githubusercontent.com/u/18530936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ph3t"><b>Juan Broullon</b></a><br><sub>&#64;ph3t</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">12</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -874,10 +874,10 @@
 | 240 | [MarekPrim](https://github.com/MarekPrim) <sub>&#64;MarekPrim</sub> | **0** | 16 | <sub>Andorra, La Massana</sub> |
 | 241 | [J4Vi](https://github.com/lmfaogotdeleted) <sub>&#64;lmfaogotdeleted</sub> | **0** | 15 | <sub>Andorra</sub> |
 | 242 | [Olivier](https://github.com/Kannen) <sub>&#64;Kannen</sub> | **0** | 14 | <sub>Andorra</sub> |
-| 243 | [SPCLOUD HOSTING](https://github.com/SPCL0UD) <sub>&#64;SPCL0UD</sub> | **0** | 13 | <sub>Andorra</sub> |
-| 244 | [Malísima](https://github.com/malisima) <sub>&#64;malisima</sub> | **0** | 12 | <sub>Andorra La Vella</sub> |
-| 245 | [DiegoValentini](https://github.com/diegovalentini) <sub>&#64;diegovalentini</sub> | **0** | 10 | <sub>Andorra</sub> |
-| 246 | [kenopk](https://github.com/kenopk) <sub>&#64;kenopk</sub> | **0** | 10 | <sub>Andorra</sub> |
+| 243 | [kenopk](https://github.com/kenopk) <sub>&#64;kenopk</sub> | **0** | 13 | <sub>Andorra</sub> |
+| 244 | [SPCLOUD HOSTING](https://github.com/SPCL0UD) <sub>&#64;SPCL0UD</sub> | **0** | 13 | <sub>Andorra</sub> |
+| 245 | [Malísima](https://github.com/malisima) <sub>&#64;malisima</sub> | **0** | 12 | <sub>Andorra La Vella</sub> |
+| 246 | [DiegoValentini](https://github.com/diegovalentini) <sub>&#64;diegovalentini</sub> | **0** | 10 | <sub>Andorra</sub> |
 | 247 | [Lloyd Ganal](https://github.com/lloydganal) <sub>&#64;lloydganal</sub> | **0** | 10 | <sub>Andorra</sub> |
 | 248 | [M-Exley](https://github.com/M-Exley) <sub>&#64;M-Exley</sub> | **0** | 10 | <sub>Andorra</sub> |
 | 249 | [Nahuel](https://github.com/nahuel10pm) <sub>&#64;nahuel10pm</sub> | **0** | 10 | <sub>Andorra la Vella, Andorra</sub> |

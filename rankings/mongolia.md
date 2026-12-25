@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,31 +479,31 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/atuuuuuuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atuuuuuuu/Convrt"><b>atuuuuuuu/Convrt</b></a><br><sub>Hold Shift while dragging a file to convert it. Free, open-source macOS menu bar app for images, audio, video and PDFs.…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/Ankhbayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ankhbayar/monxansh"><b>Ankhbayar/monxansh</b></a><br><sub>Монголын Банкнуудын ханш татагч</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Tuvshin-Level.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tuvshin-Level/khoroo-map"><b>Tuvshin-Level/khoroo-map</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/actions"><b>tortuvshin/actions</b></a> <sub>archived</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/atuuuuuuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atuuuuuuu/Convrt"><b>atuuuuuuu/Convrt</b></a><br><sub>Hold Shift while dragging a file to convert it. Free, open-source macOS menu bar app for images, audio, video and PDFs.…</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -752,7 +752,7 @@
 | ActionScript | 1 | ▋ | 35 | #30 <a href="https://github.com/dolgion1/FlashPunk-JRPG-Engine">dolgion1/FlashPunk-JRPG-Engine</a> |
 | C | 1 | ▋ | 24 | #42 <a href="https://github.com/ochko/safeexec">ochko/safeexec</a> |
 | Scheme | 1 | ▋ | 22 | #50 <a href="https://github.com/tortuvshin/intelligo-market">tortuvshin/intelligo-market</a> |
-| Swift | 1 | ▋ | 15 | #69 <a href="https://github.com/atuuuuuuu/Convrt">atuuuuuuu/Convrt</a> |
+| Swift | 1 | ▋ | 16 | #66 <a href="https://github.com/atuuuuuuu/Convrt">atuuuuuuu/Convrt</a> |
 | Haskell | 1 | ▋ | 11 | #84 <a href="https://github.com/iohkedu-Mn2020/haskell-2020">iohkedu-Mn2020/haskell-2020</a> |
 | C# | 1 | ▋ | 10 | #92 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
 
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
-- **Location discovery:** term 78 of 152 in round 1.
+- **Location discovery:** term 81 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

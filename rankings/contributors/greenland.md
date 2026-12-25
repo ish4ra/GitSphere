@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,249 followers</sub></td>
-<td align="right"><b>901</b></td>
-<td align="right">756</td>
+<td align="right"><b>899</b></td>
+<td align="right">754</td>
 <td align="right">73</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ibdj"><img src="https://avatars.githubusercontent.com/u/33222877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibdj"><b>ibdj</b></a><br><sub>&#64;ibdj · 0 followers</sub></td>
-<td align="right"><b>659</b></td>
-<td align="right">654</td>
+<td align="right"><b>666</b></td>
+<td align="right">661</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/ProjectAtlantis-dev"><img src="https://avatars.githubusercontent.com/u/16494473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectAtlantis-dev"><b>hello kitty</b></a><br><sub>&#64;ProjectAtlantis-dev · 5 followers</sub></td>
+<td align="right"><b>280</b></td>
+<td align="right">271</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32 · 10 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">233</td>
@@ -88,7 +97,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/johan-ejstrud"><img src="https://avatars.githubusercontent.com/u/11992346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johan-ejstrud"><b>Johan Ejstrud</b></a><br><sub>&#64;johan-ejstrud · 3 followers</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">212</td>
@@ -97,7 +106,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/hecmec"><img src="https://avatars.githubusercontent.com/u/3709827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hecmec"><b>hecmec</b></a><br><sub>&#64;hecmec · 1 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">219</td>
@@ -106,19 +115,10 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/beeduq"><img src="https://avatars.githubusercontent.com/u/142745282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeduq"><b>beeduq</b></a><br><sub>&#64;beeduq · 2 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">222</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/ProjectAtlantis-dev"><img src="https://avatars.githubusercontent.com/u/16494473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectAtlantis-dev"><b>hello kitty</b></a><br><sub>&#64;ProjectAtlantis-dev · 4 followers</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">192</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -506,11 +506,11 @@
 | 🥈 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **73** | #2 |
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **60** | #6 |
 | 4 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **28** | #5 |
-| 5 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #8 |
+| 5 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #9 |
 | 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #22 |
-| 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #7 |
+| 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #8 |
 | 8 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **11** | #14 |
-| 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #9 |
+| 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #10 |
 | 10 | [Mango-pomelo-sago](https://github.com/Mango-pomelo-sago) <sub>&#64;Mango-pomelo-sago</sub> | **9** | #12 |
 
 </details>
@@ -523,7 +523,7 @@
 | 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **54** | #1 |
 | 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **7** | #14 |
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **2** | #6 |
-| 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **1** | #8 |
+| 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **1** | #9 |
 
 </details>
 
@@ -533,12 +533,12 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **44** | #1 |
-| 🥈 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **18** | #8 |
+| 🥈 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **18** | #9 |
 | 🥉 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **12** | #23 |
-| 4 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |
+| 4 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #10 |
 | 5 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **5** | #32 |
 | 6 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **4** | #6 |
-| 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **2** | #7 |
+| 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **2** | #8 |
 | 8 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **1** | #2 |
 | 9 | [ibdj](https://github.com/ibdj) <sub>&#64;ibdj</sub> | **1** | #3 |
 | 10 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **1** | #14 |

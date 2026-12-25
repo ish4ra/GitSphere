@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ilyamiro"><img src="https://avatars.githubusercontent.com/u/142908366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyamiro"><b>Illia Miroshnichenko</b></a><br><sub>&#64;ilyamiro</sub></td>
-<td align="right"><b>942</b></td>
+<td align="right"><b>943</b></td>
 <td align="right">30</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -1294,7 +1294,7 @@
 | 644 | [Bence A. Tóth](https://github.com/bence-toth) <sub>&#64;bence-toth</sub> | **64** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 645 | [Niels G. W. Serup](https://github.com/nqpz) <sub>&#64;nqpz</sub> | **64** | 98 | <sub>Copenhagen, Denmark</sub> |
 | 646 | [Yan Hui](https://github.com/yanhui09) <sub>&#64;yanhui09</sub> | **64** | 86 | <sub>Denmark</sub> |
-| 647 | [Ian Murray](https://github.com/ianmurrays) <sub>&#64;ianmurrays</sub> | **64** | 84 | <sub>Denmark</sub> |
+| 647 | [Ian Murray](https://github.com/ianmurrays) <sub>&#64;ianmurrays</sub> | **64** | 85 | <sub>Denmark</sub> |
 | 648 | [Jørgen Kragh Jakobsen](https://github.com/jorgenkraghjakobsen) <sub>&#64;jorgenkraghjakobsen</sub> | **64** | 78 | <sub>Copenhagen Area Denmark</sub> |
 | 649 | [jstcz](https://github.com/czepluch) <sub>&#64;czepluch</sub> | **64** | 69 | <sub>Copenhagen, Denmark</sub> |
 | 650 | [dopraxcom](https://github.com/dopraxcom) <sub>&#64;dopraxcom</sub> | **64** | 47 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

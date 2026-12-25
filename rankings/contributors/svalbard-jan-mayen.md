@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 16 followers</sub></td>
+<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 17 followers</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">495</td>
 <td align="right">10</td>

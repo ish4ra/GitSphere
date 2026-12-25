@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Saint-Paulin"><img src="https://avatars.githubusercontent.com/u/56250140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saint-Paulin"><b>Saint-Paulin</b></a><br><sub>&#64;Saint-Paulin · 8 followers</sub></td>
+<td><a href="https://github.com/Saint-Paulin"><img src="https://avatars.githubusercontent.com/u/56250140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saint-Paulin"><b>Saint-Paulin</b></a><br><sub>&#64;Saint-Paulin · 7 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">13</td>
 <td align="right">0</td>

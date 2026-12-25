@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,24 +500,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">73</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/mgueyraud"><img src="https://avatars.githubusercontent.com/u/9916318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgueyraud"><b>Mario Gueyraud</b></a><br><sub>&#64;mgueyraud</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">30</td>
 <td><sub>Asuncion, Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/ManuelMaciel"><img src="https://avatars.githubusercontent.com/u/34004828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuelMaciel"><b>Manuel Maciel</b></a><br><sub>&#64;ManuelMaciel</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">67</td>
 <td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">73</td>
-<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>

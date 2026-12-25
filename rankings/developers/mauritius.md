@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 634</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 635</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,7 +780,7 @@
 | 146 | [Arlon Mukeba](https://github.com/ArlonTM) <sub>&#64;ArlonTM</sub> | **13** | 179 | <sub>Mauritius</sub> |
 | 147 | [chrisgeek07](https://github.com/chrisgeek07) <sub>&#64;chrisgeek07</sub> | **13** | 70 | <sub>Mauritius</sub> |
 | 148 | [Soobratty Anas](https://github.com/Nass2912) <sub>&#64;Nass2912</sub> | **13** | 58 | <sub>Mauritius</sub> |
-| 149 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **13** | 42 | <sub>Mauritius</sub> |
+| 149 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **13** | 41 | <sub>Mauritius</sub> |
 | 150 | [Yann Labour](https://github.com/yayann) <sub>&#64;yayann</sub> | **13** | 28 | <sub>Mauritius</sub> |
 | 151 | [Christophe Ramsamy](https://github.com/kyushiro) <sub>&#64;kyushiro</sub> | **13** | 17 | <sub>Mauritius</sub> |
 | 152 | [Paul Schell](https://github.com/paulschell) <sub>&#64;paulschell</sub> | **13** | 15 | <sub>Mauritius</sub> |
@@ -1253,14 +1253,14 @@
 | 603 | [theExplorer](https://github.com/Yona5) <sub>&#64;Yona5</sub> | **1** | 14 | <sub>Mauritius</sub> |
 | 604 | [Andrea Memba](https://github.com/andreamemba7) <sub>&#64;andreamemba7</sub> | **1** | 13 | <sub>Mauritius</sub> |
 | 605 | [Hemwunt Khadun](https://github.com/Hemant-khadun) <sub>&#64;Hemant-khadun</sub> | **1** | 13 | <sub>Mauritius</sub> |
-| 606 | [Nicolas Bagnath](https://github.com/Salocin1979) <sub>&#64;Salocin1979</sub> | **1** | 13 | <sub>Mauritius</sub> |
-| 607 | [Satveer Bhantoo](https://github.com/satveerbhantoo) <sub>&#64;satveerbhantoo</sub> | **1** | 13 | <sub>Mauritius</sub> |
-| 608 | [sylgeekx](https://github.com/sylgeekx) <sub>&#64;sylgeekx</sub> | **1** | 13 | <sub>Curepipe</sub> |
-| 609 | [Arnaud Kalicharam](https://github.com/unipro-ArnaudKalicharam) <sub>&#64;unipro-ArnaudKalicharam</sub> | **1** | 13 | <sub>Ebene, Mauritius</sub> |
-| 610 | [Pranav Nenooth](https://github.com/vnpranav) <sub>&#64;vnpranav</sub> | **1** | 13 | <sub>Mauritius</sub> |
-| 611 | [Haider Razvi](https://github.com/Haiderriz07) <sub>&#64;Haiderriz07</sub> | **1** | 12 | <sub>Mauritius</sub> |
-| 612 | [RFeiz](https://github.com/RFeiz) <sub>&#64;RFeiz</sub> | **1** | 12 | <sub>Rose-Hill, Mauritius</sub> |
-| 613 | [Rhodes Technologies Ltd](https://github.com/Rhodestechnologiesltd) <sub>&#64;Rhodestechnologiesltd</sub> | **1** | 12 | <sub>Mauritius</sub> |
+| 606 | [Rhodes Technologies Ltd](https://github.com/Rhodestechnologiesltd) <sub>&#64;Rhodestechnologiesltd</sub> | **1** | 13 | <sub>Mauritius</sub> |
+| 607 | [Nicolas Bagnath](https://github.com/Salocin1979) <sub>&#64;Salocin1979</sub> | **1** | 13 | <sub>Mauritius</sub> |
+| 608 | [Satveer Bhantoo](https://github.com/satveerbhantoo) <sub>&#64;satveerbhantoo</sub> | **1** | 13 | <sub>Mauritius</sub> |
+| 609 | [sylgeekx](https://github.com/sylgeekx) <sub>&#64;sylgeekx</sub> | **1** | 13 | <sub>Curepipe</sub> |
+| 610 | [Arnaud Kalicharam](https://github.com/unipro-ArnaudKalicharam) <sub>&#64;unipro-ArnaudKalicharam</sub> | **1** | 13 | <sub>Ebene, Mauritius</sub> |
+| 611 | [Pranav Nenooth](https://github.com/vnpranav) <sub>&#64;vnpranav</sub> | **1** | 13 | <sub>Mauritius</sub> |
+| 612 | [Haider Razvi](https://github.com/Haiderriz07) <sub>&#64;Haiderriz07</sub> | **1** | 12 | <sub>Mauritius</sub> |
+| 613 | [RFeiz](https://github.com/RFeiz) <sub>&#64;RFeiz</sub> | **1** | 12 | <sub>Rose-Hill, Mauritius</sub> |
 | 614 | [Bagha Charuduth](https://github.com/Charuduth) <sub>&#64;Charuduth</sub> | **1** | 11 | <sub>Mauritius</sub> |
 | 615 | [Gavina Beharee](https://github.com/Gavina2404) <sub>&#64;Gavina2404</sub> | **1** | 11 | <sub>Curepipe, Mauritius</sub> |
 | 616 | [Shane Brendon](https://github.com/RshaneTD) <sub>&#64;RshaneTD</sub> | **1** | 11 | <sub>mauritius</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,370 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,369 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

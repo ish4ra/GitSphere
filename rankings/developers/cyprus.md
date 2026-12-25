@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/rjrockzz"><img src="https://avatars.githubusercontent.com/u/24719007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjrockzz"><b>codιng вloĸe</b></a><br><sub>&#64;rjrockzz</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">48</td>
+<td><sub>Terra</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/framp"><img src="https://avatars.githubusercontent.com/u/611109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/framp"><b>Federico Rampazzo</b></a><br><sub>&#64;framp</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">223</td>
 <td><sub>Paphos, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/rjrockzz"><img src="https://avatars.githubusercontent.com/u/24719007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjrockzz"><b>codιng вloĸe</b></a><br><sub>&#64;rjrockzz</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">48</td>
-<td><sub>Terra</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,949 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 23 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

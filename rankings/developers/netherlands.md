@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/KenneyNL"><img src="https://avatars.githubusercontent.com/u/6953026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KenneyNL"><b>Kenney</b></a><br><sub>&#64;KenneyNL</sub></td>
-<td align="right"><b>2,928</b></td>
+<td align="right"><b>2,929</b></td>
 <td align="right">14</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soxoj"><b>Soxoj</b></a><br><sub>&#64;soxoj</sub></td>
-<td align="right"><b>2,458</b></td>
+<td align="right"><b>2,459</b></td>
 <td align="right">116</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -962,8 +962,8 @@
 | 320 | [Hidde Beydals](https://github.com/hiddeco) <sub>&#64;hiddeco</sub> | **349** | 117 | <sub>Rotterdam, the Netherlands</sub> |
 | 321 | [Peter Ullrich](https://github.com/PJUllrich) <sub>&#64;PJUllrich</sub> | **348** | 71 | <sub>Leiden, The Netherlands</sub> |
 | 322 | [Alice Boxhall](https://github.com/alice) <sub>&#64;alice</sub> | **348** | 66 | <sub>Netherlands</sub> |
-| 323 | [Koen van Gilst](https://github.com/vnglst) <sub>&#64;vnglst</sub> | **347** | 111 | <sub>The Netherlands</sub> |
-| 324 | [Oğuzhan Soykan](https://github.com/osoykan) <sub>&#64;osoykan</sub> | **347** | 5 | <sub>Netherlands</sub> |
+| 323 | [Oğuzhan Soykan](https://github.com/osoykan) <sub>&#64;osoykan</sub> | **347** | 5 | <sub>Netherlands</sub> |
+| 324 | [Koen van Gilst](https://github.com/vnglst) <sub>&#64;vnglst</sub> | **346** | 111 | <sub>The Netherlands</sub> |
 | 325 | [Ekin Karadag](https://github.com/ekinkaradag) <sub>&#64;ekinkaradag</sub> | **346** | 22 | <sub>The Netherlands</sub> |
 | 326 | [Juraj Majerik](https://github.com/jurajmajerik) <sub>&#64;jurajmajerik</sub> | **346** | 8 | <sub>Amsterdam, Netherlands</sub> |
 | 327 | [Ricardo Tomasi](https://github.com/ricardobeat) <sub>&#64;ricardobeat</sub> | **345** | 228 | <sub>Amsterdam, NL</sub> |

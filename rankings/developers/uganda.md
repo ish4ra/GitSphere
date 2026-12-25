@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -989,7 +989,7 @@
 | 347 | [Irene Nyakate](https://github.com/Irenyak1) <sub>&#64;Irenyak1</sub> | **26** | 113 | <sub>Kampala- Uganda</sub> |
 | 348 | [Angella Mulikatete](https://github.com/Angella-Mulikatete) <sub>&#64;Angella-Mulikatete</sub> | **26** | 97 | <sub>Uganda</sub> |
 | 349 | [Alouzious](https://github.com/Alouzious) <sub>&#64;Alouzious</sub> | **26** | 95 | <sub>Kabale, Uganda</sub> |
-| 350 | [Mark](https://github.com/markbrlaise) <sub>&#64;markbrlaise</sub> | **26** | 74 | <sub>Kampala, Uganda</sub> |
+| 350 | [Mark](https://github.com/markbrlaise) <sub>&#64;markbrlaise</sub> | **26** | 75 | <sub>Kampala, Uganda</sub> |
 | 351 | [Alvin Mutebi](https://github.com/alvienzo720) <sub>&#64;alvienzo720</sub> | **26** | 72 | <sub>Uganda</sub> |
 | 352 | [Akram Mukasa](https://github.com/akram256) <sub>&#64;akram256</sub> | **26** | 63 | <sub>Kampala Uganda</sub> |
 | 353 | [Abu Athman](https://github.com/iAthman83) <sub>&#64;iAthman83</sub> | **26** | 56 | <sub>Uganda</sub> |

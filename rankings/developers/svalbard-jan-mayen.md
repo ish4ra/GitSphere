@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>63</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;368 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>63</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;369 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SJ.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">47</td>
 <td><sub>Svalbard og Jan Mayen</sub></td>
 </tr>

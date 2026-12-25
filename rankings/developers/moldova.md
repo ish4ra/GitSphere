@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 859</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1259,10 +1259,10 @@
 | 609 | [Den](https://github.com/boxden) <sub>&#64;boxden</sub> | **5** | 35 | <sub>Moldova</sub> |
 | 610 | [Iachim Diana](https://github.com/diana7376) <sub>&#64;diana7376</sub> | **5** | 34 | <sub>Chișinău</sub> |
 | 611 | [Dmitri Cercel](https://github.com/RainXC) <sub>&#64;RainXC</sub> | **5** | 31 | <sub>Moldova</sub> |
-| 612 | [Danila Haciaev](https://github.com/DanHaciaev) <sub>&#64;DanHaciaev</sub> | **5** | 30 | <sub>Chisinau, Moldova</sub> |
-| 613 | [Tsakovski Serghei](https://github.com/fastmd) <sub>&#64;fastmd</sub> | **5** | 30 | <sub>Moldova</sub> |
-| 614 | [Serghei Grigoruța](https://github.com/g-serghei) <sub>&#64;g-serghei</sub> | **5** | 30 | <sub>Moldova, Balti</sub> |
-| 615 | [Tăbîrță Adrian](https://github.com/adriantabirta) <sub>&#64;adriantabirta</sub> | **5** | 29 | <sub>Chișinău</sub> |
+| 612 | [Tsakovski Serghei](https://github.com/fastmd) <sub>&#64;fastmd</sub> | **5** | 30 | <sub>Moldova</sub> |
+| 613 | [Serghei Grigoruța](https://github.com/g-serghei) <sub>&#64;g-serghei</sub> | **5** | 30 | <sub>Moldova, Balti</sub> |
+| 614 | [Tăbîrță Adrian](https://github.com/adriantabirta) <sub>&#64;adriantabirta</sub> | **5** | 29 | <sub>Chișinău</sub> |
+| 615 | [Danila Haciaev](https://github.com/DanHaciaev) <sub>&#64;DanHaciaev</sub> | **5** | 29 | <sub>Chisinau, Moldova</sub> |
 | 616 | [Vladimir Petrusevici](https://github.com/vpetrusevici) <sub>&#64;vpetrusevici</sub> | **5** | 27 | <sub>Chisinau, Moldova</sub> |
 | 617 | [dima](https://github.com/krovskiy) <sub>&#64;krovskiy</sub> | **5** | 26 | <sub>Moldova</sub> |
 | 618 | [Ghidion Adrian](https://github.com/ghidion1) <sub>&#64;ghidion1</sub> | **5** | 25 | <sub>Chișinău</sub> |
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,962 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 75 of 126 in round 2.
+- **Location discovery:** term 78 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

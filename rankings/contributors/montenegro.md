@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>652</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;146k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>652</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;146k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -980,10 +980,10 @@
 | 144 | [Axelux](https://github.com/AxelusSS) <sub>&#64;AxelusSS</sub> | **97** | 94 | 0 | 0 | 0 |
 | 145 | [KISELEV VASILII](https://github.com/neo37) <sub>&#64;neo37</sub> | **97** | 44 | 22 | 2 | 1 |
 | 146 | [Alexander Shekhovtsov](https://github.com/Xandir150) <sub>&#64;Xandir150</sub> | **96** | 81 | 7 | 0 | 0 |
-| 147 | [Alexander Extim](https://github.com/extimsu) <sub>&#64;extimsu</sub> | **95** | 54 | 30 | 0 | 1 |
-| 148 | [Darko Milošević](https://github.com/DarkoMilosevic86) <sub>&#64;DarkoMilosevic86</sub> | **94** | 83 | 3 | 0 | 1 |
-| 149 | [German Pokinbara](https://github.com/pokinbara-german) <sub>&#64;pokinbara-german</sub> | **94** | 77 | 14 | 0 | 0 |
-| 150 | [Aleksei Emelianov](https://github.com/rusmemes) <sub>&#64;rusmemes</sub> | **93** | 46 | 35 | 0 | 0 |
+| 147 | [Aleksei Emelianov](https://github.com/rusmemes) <sub>&#64;rusmemes</sub> | **96** | 52 | 35 | 0 | 0 |
+| 148 | [Alexander Extim](https://github.com/extimsu) <sub>&#64;extimsu</sub> | **95** | 54 | 30 | 0 | 1 |
+| 149 | [Darko Milošević](https://github.com/DarkoMilosevic86) <sub>&#64;DarkoMilosevic86</sub> | **94** | 83 | 3 | 0 | 1 |
+| 150 | [German Pokinbara](https://github.com/pokinbara-german) <sub>&#64;pokinbara-german</sub> | **94** | 77 | 14 | 0 | 0 |
 | 151 | [Matheus Goetz](https://github.com/MatheusGoetz) <sub>&#64;MatheusGoetz</sub> | **92** | 78 | 6 | 0 | 0 |
 | 152 | [Nikola Bulatovic](https://github.com/nikolabul) <sub>&#64;nikolabul</sub> | **91** | 91 | 0 | 0 | 0 |
 | 153 | [SergeiF](https://github.com/SiniePalcy) <sub>&#64;SiniePalcy</sub> | **91** | 87 | 1 | 0 | 0 |
@@ -1565,7 +1565,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,293 of 1,349 discovered developers (56 awaiting measurement).
+- **Measured:** 1,296 of 1,349 discovered developers (53 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

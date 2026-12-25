@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
 
 </div>
 
@@ -1323,11 +1323,11 @@
 | 673 | [Franco Ugarte](https://github.com/unifrancouni) <sub>&#64;unifrancouni</sub> | **4** | 7 | <sub>Managua, Nicaragua</sub> |
 | 674 | [Arelis González García](https://github.com/arelisgg) <sub>&#64;arelisgg</sub> | **4** | 6 | <sub>Managua,Nicaragua</sub> |
 | 675 | [Bryan Zuniga](https://github.com/bryanz33) <sub>&#64;bryanz33</sub> | **4** | 6 | <sub>Managua, Nicaragua</sub> |
-| 676 | [José Abraham Miranda Chávez](https://github.com/jabraham1707) <sub>&#64;jabraham1707</sub> | **4** | 6 | <sub>León, Nicaragua</sub> |
-| 677 | [JordyP](https://github.com/jornic) <sub>&#64;jornic</sub> | **4** | 6 | <sub>Nicaragua</sub> |
-| 678 | [Francisco Fernandez Lopez](https://github.com/pelenchim) <sub>&#64;pelenchim</sub> | **4** | 6 | <sub>Nicaragua, Carazo.</sub> |
-| 679 | [Ronald Quino](https://github.com/ronaldquinoo) <sub>&#64;ronaldquinoo</sub> | **4** | 6 | <sub>Nicaragua</sub> |
-| 680 | [Denis Torres](https://github.com/denisjtorresg) <sub>&#64;denisjtorresg</sub> | **4** | 5 | <sub>Nicaragua</sub> |
+| 676 | [Denis Torres](https://github.com/denisjtorresg) <sub>&#64;denisjtorresg</sub> | **4** | 6 | <sub>Nicaragua</sub> |
+| 677 | [José Abraham Miranda Chávez](https://github.com/jabraham1707) <sub>&#64;jabraham1707</sub> | **4** | 6 | <sub>León, Nicaragua</sub> |
+| 678 | [JordyP](https://github.com/jornic) <sub>&#64;jornic</sub> | **4** | 6 | <sub>Nicaragua</sub> |
+| 679 | [Francisco Fernandez Lopez](https://github.com/pelenchim) <sub>&#64;pelenchim</sub> | **4** | 6 | <sub>Nicaragua, Carazo.</sub> |
+| 680 | [Ronald Quino](https://github.com/ronaldquinoo) <sub>&#64;ronaldquinoo</sub> | **4** | 6 | <sub>Nicaragua</sub> |
 | 681 | [Lucila Izaguirre](https://github.com/Lucila95) <sub>&#64;Lucila95</sub> | **4** | 5 | <sub>Nicaragua</sub> |
 | 682 | [Oliver Montalván](https://github.com/olivermontalvanm) <sub>&#64;olivermontalvanm</sub> | **4** | 5 | <sub>Managua, Nicaragua.</sub> |
 | 683 | [Yamil](https://github.com/yvillarreal) <sub>&#64;yvillarreal</sub> | **4** | 5 | <sub>Managua,Nicaragua</sub> |
@@ -1689,10 +1689,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,617 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 111 of 112 in round 1.
+- **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

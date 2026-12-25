@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/dotfiles"><b>vbauerster/dotfiles</b></a> <sub>archived</sub><br><sub>my dot files</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td>Vim Script</td>
 </tr>
 <tr>

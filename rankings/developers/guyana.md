@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>282</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>282</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GY.json">JSON</a>
 
 </div>
 
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">1</td>
 <td><sub>⠀ ⠀ ⠀› ⠀ anywhere or w/ friends &lt;3</sub></td>
 </tr>

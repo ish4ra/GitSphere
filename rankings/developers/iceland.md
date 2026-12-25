@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/jarmitage"><img src="https://avatars.githubusercontent.com/u/2885827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarmitage"><b>Jack Armitage</b></a><br><sub>&#64;jarmitage</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">101</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -816,12 +816,12 @@
 | 182 | [AZARIAH](https://github.com/0bsecuriities) <sub>&#64;0bsecuriities</sub> | **57** | 0 | <sub>above docks / island 🐯</sub> |
 | 183 | [David Blurton](https://github.com/davidblurton) <sub>&#64;davidblurton</sub> | **56** | 85 | <sub>Reykjavik, Iceland</sub> |
 | 184 | [noahwilliamsson](https://github.com/noahwilliamsson) <sub>&#64;noahwilliamsson</sub> | **56** | 44 | <sub>Reykjavík, Iceland</sub> |
-| 185 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **56** | 38 | <sub>Reykjavík, Iceland</sub> |
-| 186 | [lvii](https://github.com/hyp3rdeath) <sub>&#64;hyp3rdeath</sub> | **56** | 3 | <sub>depends - sometimes in PH! area…</sub> |
-| 187 | [Stefan Kjartansson](https://github.com/StefanKjartansson) <sub>&#64;StefanKjartansson</sub> | **55** | 88 | <sub>Reykjavík, Iceland</sub> |
-| 188 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 44 | <sub>Reykjavik, Iceland</sub> |
-| 189 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **55** | 35 | <sub>Iceland</sub> |
-| 190 | [Vera💗/Luna](https://github.com/VeraTomato) <sub>&#64;VeraTomato</sub> | **55** | 3 | <sub>pony town! (will often be at is…</sub> |
+| 185 | [lvii](https://github.com/hyp3rdeath) <sub>&#64;hyp3rdeath</sub> | **56** | 3 | <sub>depends - sometimes in PH! area…</sub> |
+| 186 | [Stefan Kjartansson](https://github.com/StefanKjartansson) <sub>&#64;StefanKjartansson</sub> | **55** | 88 | <sub>Reykjavík, Iceland</sub> |
+| 187 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 44 | <sub>Reykjavik, Iceland</sub> |
+| 188 | [Vera💗/Luna](https://github.com/VeraTomato) <sub>&#64;VeraTomato</sub> | **55** | 3 | <sub>pony town! (will often be at is…</sub> |
+| 189 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **54** | 38 | <sub>Reykjavík, Iceland</sub> |
+| 190 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **54** | 35 | <sub>Iceland</sub> |
 | 191 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **54** | 34 | <sub>Remote Island</sub> |
 | 192 | [William Grosset](https://github.com/williamgrosset) <sub>&#64;williamgrosset</sub> | **54** | 30 | <sub>Vancouver Island</sub> |
 | 193 | [Kiwi](https://github.com/kiwi515) <sub>&#64;kiwi515</sub> | **54** | 24 | <sub>Wuhu Island</sub> |
@@ -845,11 +845,11 @@
 | 211 | [meghan!!](https://github.com/saturnh) <sub>&#64;saturnh</sub> | **48** | 0 | <sub>Greed island !!!</sub> |
 | 212 | [Joshua Samaniego](https://github.com/joshuasamaniego) <sub>&#64;joshuasamaniego</sub> | **47** | 112 | <sub>Reykjavík, Iceland</sub> |
 | 213 | [Joshua Seyda](https://github.com/joshseyda) <sub>&#64;joshseyda</sub> | **47** | 46 | <sub>Turtle Island</sub> |
-| 214 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **47** | 40 | <sub>Reykjavík Iceland</sub> |
-| 215 | [Matt Mueller](https://github.com/mattmueller) <sub>&#64;mattmueller</sub> | **47** | 24 | <sub>Amelia Island, FL</sub> |
-| 216 | [AShujiao](https://github.com/AShujiao) <sub>&#64;AShujiao</sub> | **47** | 20 | <sub>China Ice Fire Island</sub> |
-| 217 | [Marks Polakovs](https://github.com/markspolakovs) <sub>&#64;markspolakovs</sub> | **46** | 56 | <sub>Null Island</sub> |
-| 218 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **45** | 65 | <sub>Reykjavik, Iceland</sub> |
+| 214 | [Matt Mueller](https://github.com/mattmueller) <sub>&#64;mattmueller</sub> | **47** | 24 | <sub>Amelia Island, FL</sub> |
+| 215 | [AShujiao](https://github.com/AShujiao) <sub>&#64;AShujiao</sub> | **47** | 20 | <sub>China Ice Fire Island</sub> |
+| 216 | [Marks Polakovs](https://github.com/markspolakovs) <sub>&#64;markspolakovs</sub> | **46** | 56 | <sub>Null Island</sub> |
+| 217 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **45** | 65 | <sub>Reykjavik, Iceland</sub> |
+| 218 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **45** | 40 | <sub>Reykjavík Iceland</sub> |
 | 219 | [Madeleine](https://github.com/madeleine-patience) <sub>&#64;madeleine-patience</sub> | **45** | 27 | <sub>Vancouver Island</sub> |
 | 220 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **45** | 15 | <sub>The United Kingdom of Great Bri…</sub> |
 | 221 | [Paul G](https://github.com/disegnovitruviano) <sub>&#64;disegnovitruviano</sub> | **44** | 152 | <sub>yoshi&#39;s island</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,329 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 4 of 107 in round 1.
+- Organizations are excluded. 2,331 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 7 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -1010,24 +1010,24 @@
 | 368 | [ShalokShalom](https://github.com/ShalokShalom) <sub>&#64;ShalokShalom</sub> | **136** | 702 | <sub>Vienna</sub> |
 | 369 | [Matthias Zeis](https://github.com/mzeis) <sub>&#64;mzeis</sub> | **136** | 59 | <sub>Vienna, Austria</sub> |
 | 370 | [Luna Seemann](https://github.com/shi-gg) <sub>&#64;shi-gg</sub> | **136** | 53 | <sub>Austria</sub> |
-| 371 | [flopetautschnig](https://github.com/floscodes) <sub>&#64;floscodes</sub> | **136** | 47 | <sub>Vienna, Austria</sub> |
-| 372 | [Kaarel Kaljurand](https://github.com/Kaljurand) <sub>&#64;Kaljurand</sub> | **136** | 41 | <sub>Vienna, Austria</sub> |
-| 373 | [Sara](https://github.com/saragholizadeh) <sub>&#64;saragholizadeh</sub> | **136** | 28 | <sub>Austria</sub> |
-| 374 | [Fabio Valentini](https://github.com/decathorpe) <sub>&#64;decathorpe</sub> | **136** | 24 | <sub>Innsbruck, Austria</sub> |
-| 375 | [Gunter Zeilinger](https://github.com/gunterze) <sub>&#64;gunterze</sub> | **136** | 10 | <sub>Vienna/Europe</sub> |
-| 376 | [Casey Link](https://github.com/Ramblurr) <sub>&#64;Ramblurr</sub> | **135** | 357 | <sub>Innsbruck, Austria</sub> |
-| 377 | [Alberto Barradas](https://github.com/abcsds) <sub>&#64;abcsds</sub> | **135** | 251 | <sub>Graz, AT</sub> |
-| 378 | [dni ⚡](https://github.com/dni) <sub>&#64;dni</sub> | **135** | 129 | <sub>Upper Austria</sub> |
-| 379 | [Johannes Raggam](https://github.com/thet) <sub>&#64;thet</sub> | **135** | 108 | <sub>Graz, Austria</sub> |
-| 380 | [Indermohan Singh](https://github.com/imsingh) <sub>&#64;imsingh</sub> | **135** | 91 | <sub>Vienna, Austria</sub> |
-| 381 | [Rohit Gupta](https://github.com/rohitt-gupta) <sub>&#64;rohitt-gupta</sub> | **135** | 89 | <sub>Vienna, Austria</sub> |
-| 382 | [Nikolaj Kuntner](https://github.com/Nikolaj-K) <sub>&#64;Nikolaj-K</sub> | **135** | 64 | <sub>Vienna</sub> |
-| 383 | [Dmytro Pashchenko](https://github.com/MrPaschenko) <sub>&#64;MrPaschenko</sub> | **135** | 57 | <sub>Vienna, Austria</sub> |
-| 384 | [Michael Schubert](https://github.com/mschubert) <sub>&#64;mschubert</sub> | **135** | 57 | <sub>Innsbruck, AT</sub> |
-| 385 | [Laura](https://github.com/alicetragedy) <sub>&#64;alicetragedy</sub> | **135** | 51 | <sub>Vienna, Austria</sub> |
-| 386 | [Andreas Vogler](https://github.com/vogler75) <sub>&#64;vogler75</sub> | **135** | 48 | <sub>Austria</sub> |
-| 387 | [Susanna](https://github.com/suereact) <sub>&#64;suereact</sub> | **135** | 19 | <sub>Austria</sub> |
-| 388 | [Erik Unger](https://github.com/ungerik) <sub>&#64;ungerik</sub> | **134** | 88 | <sub>Austria</sub> |
+| 371 | [Kaarel Kaljurand](https://github.com/Kaljurand) <sub>&#64;Kaljurand</sub> | **136** | 41 | <sub>Vienna, Austria</sub> |
+| 372 | [Sara](https://github.com/saragholizadeh) <sub>&#64;saragholizadeh</sub> | **136** | 28 | <sub>Austria</sub> |
+| 373 | [Fabio Valentini](https://github.com/decathorpe) <sub>&#64;decathorpe</sub> | **136** | 24 | <sub>Innsbruck, Austria</sub> |
+| 374 | [Gunter Zeilinger](https://github.com/gunterze) <sub>&#64;gunterze</sub> | **136** | 10 | <sub>Vienna/Europe</sub> |
+| 375 | [Casey Link](https://github.com/Ramblurr) <sub>&#64;Ramblurr</sub> | **135** | 357 | <sub>Innsbruck, Austria</sub> |
+| 376 | [Alberto Barradas](https://github.com/abcsds) <sub>&#64;abcsds</sub> | **135** | 251 | <sub>Graz, AT</sub> |
+| 377 | [dni ⚡](https://github.com/dni) <sub>&#64;dni</sub> | **135** | 129 | <sub>Upper Austria</sub> |
+| 378 | [Indermohan Singh](https://github.com/imsingh) <sub>&#64;imsingh</sub> | **135** | 91 | <sub>Vienna, Austria</sub> |
+| 379 | [Rohit Gupta](https://github.com/rohitt-gupta) <sub>&#64;rohitt-gupta</sub> | **135** | 89 | <sub>Vienna, Austria</sub> |
+| 380 | [Nikolaj Kuntner](https://github.com/Nikolaj-K) <sub>&#64;Nikolaj-K</sub> | **135** | 64 | <sub>Vienna</sub> |
+| 381 | [Dmytro Pashchenko](https://github.com/MrPaschenko) <sub>&#64;MrPaschenko</sub> | **135** | 57 | <sub>Vienna, Austria</sub> |
+| 382 | [Michael Schubert](https://github.com/mschubert) <sub>&#64;mschubert</sub> | **135** | 57 | <sub>Innsbruck, AT</sub> |
+| 383 | [Laura](https://github.com/alicetragedy) <sub>&#64;alicetragedy</sub> | **135** | 51 | <sub>Vienna, Austria</sub> |
+| 384 | [Andreas Vogler](https://github.com/vogler75) <sub>&#64;vogler75</sub> | **135** | 49 | <sub>Austria</sub> |
+| 385 | [flopetautschnig](https://github.com/floscodes) <sub>&#64;floscodes</sub> | **135** | 47 | <sub>Vienna, Austria</sub> |
+| 386 | [Susanna](https://github.com/suereact) <sub>&#64;suereact</sub> | **135** | 19 | <sub>Austria</sub> |
+| 387 | [Johannes Raggam](https://github.com/thet) <sub>&#64;thet</sub> | **134** | 108 | <sub>Graz, Austria</sub> |
+| 388 | [Erik Unger](https://github.com/ungerik) <sub>&#64;ungerik</sub> | **134** | 89 | <sub>Austria</sub> |
 | 389 | [Anton Pirker](https://github.com/antonpirker) <sub>&#64;antonpirker</sub> | **134** | 63 | <sub>Vienna</sub> |
 | 390 | [Soheil Alizadeh](https://github.com/soheilxor) <sub>&#64;soheilxor</sub> | **134** | 63 | <sub>Vienna, Austria</sub> |
 | 391 | [Markus Hennerbichler](https://github.com/HennerM) <sub>&#64;HennerM</sub> | **134** | 42 | <sub>Austria</sub> |
@@ -1510,32 +1510,32 @@
 | 852 | [Philip Niedertscheider](https://github.com/philprime) <sub>&#64;philprime</sub> | **62** | 58 | <sub>Austria, Vienna</sub> |
 | 853 | [Pilar Andrea Huidobro Peltier](https://github.com/tamacodechi) <sub>&#64;tamacodechi</sub> | **62** | 33 | <sub>Austria</sub> |
 | 854 | [Stephane Rigaud](https://github.com/StRigaud) <sub>&#64;StRigaud</sub> | **62** | 32 | <sub>Vienna, Austria</sub> |
-| 855 | [Christoph Krassnigg](https://github.com/gebes) <sub>&#64;gebes</sub> | **62** | 26 | <sub>Austria</sub> |
-| 856 | [Valerie De Anda](https://github.com/valdeanda) <sub>&#64;valdeanda</sub> | **62** | 23 | <sub>Austria</sub> |
-| 857 | [Michi Platzer](https://github.com/mplatzer) <sub>&#64;mplatzer</sub> | **62** | 14 | <sub>Vienna, Austria</sub> |
-| 858 | [Rumen Filkov](https://github.com/rfilkov) <sub>&#64;rfilkov</sub> | **62** | 12 | <sub>Austria</sub> |
-| 859 | [Gerhard Stöbich](https://github.com/Flarna) <sub>&#64;Flarna</sub> | **62** | 11 | <sub>Austria</sub> |
-| 860 | [them.es](https://github.com/them-es) <sub>&#64;them-es</sub> | **62** | 11 | <sub>Vienna</sub> |
-| 861 | [Sandra Schipal](https://github.com/sandraschi) <sub>&#64;sandraschi</sub> | **62** | 0 | <sub>Vienna</sub> |
-| 862 | [Ariel Simulevski](https://github.com/Azer0s) <sub>&#64;Azer0s</sub> | **61** | 80 | <sub>Vienna, Austria</sub> |
-| 863 | [Matthias Monschein](https://github.com/MattMoony) <sub>&#64;MattMoony</sub> | **61** | 51 | <sub>Austria</sub> |
-| 864 | [Stephan Meißl](https://github.com/Schpidi) <sub>&#64;Schpidi</sub> | **61** | 39 | <sub>Vienna, Austria</sub> |
-| 865 | [Michael Jakl](https://github.com/mjakl) <sub>&#64;mjakl</sub> | **61** | 29 | <sub>Vienna - Austria</sub> |
-| 866 | [Philipp Süß](https://github.com/philippsuess) <sub>&#64;philippsuess</sub> | **61** | 26 | <sub>Schardenberg, Austria</sub> |
-| 867 | [Dominik Söllinger](https://github.com/dsoellinger) <sub>&#64;dsoellinger</sub> | **61** | 20 | <sub>Salzburg, Austria</sub> |
-| 868 | [Siegfried Goeschl](https://github.com/sgoeschl) <sub>&#64;sgoeschl</sub> | **61** | 19 | <sub>Vienna/Austria</sub> |
-| 869 | [Lolita](https://github.com/zarmonious) <sub>&#64;zarmonious</sub> | **61** | 16 | <sub>Vienna, Austria</sub> |
-| 870 | [Petr Levtonov](https://github.com/TheLevti) <sub>&#64;TheLevti</sub> | **61** | 12 | <sub>Vienna, Austria</sub> |
-| 871 | [Sören Hentzschel](https://github.com/cadeyrn) <sub>&#64;cadeyrn</sub> | **61** | 11 | <sub>Salzburg</sub> |
-| 872 | [Jakob Steiner](https://github.com/kosmoz) <sub>&#64;kosmoz</sub> | **61** | 2 | <sub>Austria</sub> |
-| 873 | [Samuel Hobl](https://github.com/namjul) <sub>&#64;namjul</sub> | **60** | 93 | <sub>Austria, Vienna</sub> |
-| 874 | [💖 Chloe 💖](https://github.com/gaycoderprincess) <sub>&#64;gaycoderprincess</sub> | **60** | 92 | <sub>Austria</sub> |
-| 875 | [Siddhant Sharma](https://github.com/ssiddhantsharma) <sub>&#64;ssiddhantsharma</sub> | **60** | 50 | <sub>Austria</sub> |
-| 876 | [Michael Greifeneder](https://github.com/mikegr) <sub>&#64;mikegr</sub> | **60** | 46 | <sub>Vienna, Austria</sub> |
-| 877 | [Niklas](https://github.com/ceriath) <sub>&#64;ceriath</sub> | **60** | 40 | <sub>Austria</sub> |
-| 878 | [Martin Plattner](https://github.com/mplattner) <sub>&#64;mplattner</sub> | **60** | 37 | <sub>Innsbruck, Austria</sub> |
-| 879 | [Philip Langer](https://github.com/planger) <sub>&#64;planger</sub> | **60** | 30 | <sub>Vienna, Austria</sub> |
-| 880 | [Marcel](https://github.com/hackthedev) <sub>&#64;hackthedev</sub> | **60** | 29 | <sub>Austria</sub> |
+| 855 | [Marcel](https://github.com/hackthedev) <sub>&#64;hackthedev</sub> | **62** | 29 | <sub>Austria</sub> |
+| 856 | [Christoph Krassnigg](https://github.com/gebes) <sub>&#64;gebes</sub> | **62** | 26 | <sub>Austria</sub> |
+| 857 | [Valerie De Anda](https://github.com/valdeanda) <sub>&#64;valdeanda</sub> | **62** | 23 | <sub>Austria</sub> |
+| 858 | [Michi Platzer](https://github.com/mplatzer) <sub>&#64;mplatzer</sub> | **62** | 14 | <sub>Vienna, Austria</sub> |
+| 859 | [Rumen Filkov](https://github.com/rfilkov) <sub>&#64;rfilkov</sub> | **62** | 12 | <sub>Austria</sub> |
+| 860 | [Gerhard Stöbich](https://github.com/Flarna) <sub>&#64;Flarna</sub> | **62** | 11 | <sub>Austria</sub> |
+| 861 | [them.es](https://github.com/them-es) <sub>&#64;them-es</sub> | **62** | 11 | <sub>Vienna</sub> |
+| 862 | [Sandra Schipal](https://github.com/sandraschi) <sub>&#64;sandraschi</sub> | **62** | 0 | <sub>Vienna</sub> |
+| 863 | [Ariel Simulevski](https://github.com/Azer0s) <sub>&#64;Azer0s</sub> | **61** | 80 | <sub>Vienna, Austria</sub> |
+| 864 | [Matthias Monschein](https://github.com/MattMoony) <sub>&#64;MattMoony</sub> | **61** | 51 | <sub>Austria</sub> |
+| 865 | [Stephan Meißl](https://github.com/Schpidi) <sub>&#64;Schpidi</sub> | **61** | 39 | <sub>Vienna, Austria</sub> |
+| 866 | [Michael Jakl](https://github.com/mjakl) <sub>&#64;mjakl</sub> | **61** | 29 | <sub>Vienna - Austria</sub> |
+| 867 | [Philipp Süß](https://github.com/philippsuess) <sub>&#64;philippsuess</sub> | **61** | 26 | <sub>Schardenberg, Austria</sub> |
+| 868 | [Dominik Söllinger](https://github.com/dsoellinger) <sub>&#64;dsoellinger</sub> | **61** | 20 | <sub>Salzburg, Austria</sub> |
+| 869 | [Siegfried Goeschl](https://github.com/sgoeschl) <sub>&#64;sgoeschl</sub> | **61** | 19 | <sub>Vienna/Austria</sub> |
+| 870 | [Lolita](https://github.com/zarmonious) <sub>&#64;zarmonious</sub> | **61** | 16 | <sub>Vienna, Austria</sub> |
+| 871 | [Petr Levtonov](https://github.com/TheLevti) <sub>&#64;TheLevti</sub> | **61** | 12 | <sub>Vienna, Austria</sub> |
+| 872 | [Sören Hentzschel](https://github.com/cadeyrn) <sub>&#64;cadeyrn</sub> | **61** | 11 | <sub>Salzburg</sub> |
+| 873 | [Jakob Steiner](https://github.com/kosmoz) <sub>&#64;kosmoz</sub> | **61** | 2 | <sub>Austria</sub> |
+| 874 | [Samuel Hobl](https://github.com/namjul) <sub>&#64;namjul</sub> | **60** | 93 | <sub>Austria, Vienna</sub> |
+| 875 | [💖 Chloe 💖](https://github.com/gaycoderprincess) <sub>&#64;gaycoderprincess</sub> | **60** | 92 | <sub>Austria</sub> |
+| 876 | [Siddhant Sharma](https://github.com/ssiddhantsharma) <sub>&#64;ssiddhantsharma</sub> | **60** | 50 | <sub>Austria</sub> |
+| 877 | [Michael Greifeneder](https://github.com/mikegr) <sub>&#64;mikegr</sub> | **60** | 46 | <sub>Vienna, Austria</sub> |
+| 878 | [Niklas](https://github.com/ceriath) <sub>&#64;ceriath</sub> | **60** | 40 | <sub>Austria</sub> |
+| 879 | [Martin Plattner](https://github.com/mplattner) <sub>&#64;mplattner</sub> | **60** | 37 | <sub>Innsbruck, Austria</sub> |
+| 880 | [Philip Langer](https://github.com/planger) <sub>&#64;planger</sub> | **60** | 30 | <sub>Vienna, Austria</sub> |
 | 881 | [Werner Lemberg](https://github.com/lemzwerg) <sub>&#64;lemzwerg</sub> | **60** | 24 | <sub>Salzburg, Austria</sub> |
 | 882 | [Christian Möstl](https://github.com/cmoestl) <sub>&#64;cmoestl</sub> | **60** | 22 | <sub>Graz, Austria</sub> |
 | 883 | [Oleksii Bondarenko](https://github.com/alexeybondarenko) <sub>&#64;alexeybondarenko</sub> | **59** | 121 | <sub>Vienna, Austria</sub> |

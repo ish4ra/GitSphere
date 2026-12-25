@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
 
 </div>
 
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Comores-Moroni</sub></td>
 </tr>
 <tr>

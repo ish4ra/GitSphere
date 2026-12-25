@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>609</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>609</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
 
 </div>
 
@@ -593,15 +593,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/Cse21-034"><img src="https://avatars.githubusercontent.com/u/100219407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cse21-034"><b>leatile mosimanyana</b></a><br><sub>&#64;Cse21-034 · 3 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">108</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/KaboSekoto"><img src="https://avatars.githubusercontent.com/u/325670770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaboSekoto"><b>SkottK</b></a><br><sub>&#64;KaboSekoto · 0 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">94</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/skoolboykenny"><img src="https://avatars.githubusercontent.com/u/200666554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skoolboykenny"><b>Ryan Kenaope</b></a><br><sub>&#64;skoolboykenny · 0 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">87</td>
@@ -619,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/maphanyane"><img src="https://avatars.githubusercontent.com/u/192826384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maphanyane"><b>Modisa Maphanyane</b></a><br><sub>&#64;maphanyane · 0 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">99</td>
@@ -628,11 +619,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/bretantonio"><img src="https://avatars.githubusercontent.com/u/8401604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bretantonio"><b>Bret Joseph Antonio</b></a><br><sub>&#64;bretantonio · 5 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">105</td>
+<td align="right"><b>106</b></td>
+<td align="right">106</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/Cse21-034"><img src="https://avatars.githubusercontent.com/u/100219407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cse21-034"><b>leatile mosimanyana</b></a><br><sub>&#64;Cse21-034 · 3 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">97</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/stoicsdielast"><img src="https://avatars.githubusercontent.com/u/153611029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoicsdielast"><b>Parvish Rynal Mohan</b></a><br><sub>&#64;stoicsdielast</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>

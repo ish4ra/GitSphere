@@ -315,11 +315,11 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/mhoareau"><img src="https://avatars.githubusercontent.com/u/517581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhoareau"><b>Mickaël Hoareau</b></a><br><sub>&#64;mhoareau · 11 followers</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">145</td>
 <td align="right">18</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/fvsch"><img src="https://avatars.githubusercontent.com/u/243601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fvsch"><b>Florens Verschelde</b></a><br><sub>&#64;fvsch · 163 followers</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">78</td>
-<td align="right">52</td>
-<td align="right">0</td>
-<td align="right">25</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/greggstyle"><img src="https://avatars.githubusercontent.com/u/20646607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greggstyle"><b>greggstyle</b></a><br><sub>&#64;greggstyle · 6 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">101</td>
 <td align="right">50</td>
 <td align="right">3</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/fvsch"><img src="https://avatars.githubusercontent.com/u/243601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fvsch"><b>Florens Verschelde</b></a><br><sub>&#64;fvsch · 163 followers</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">78</td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1075,7 +1075,7 @@
 | 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #26 |
 | 7 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **31** | #21 |
 | 8 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #41 |
-| 9 | [Florens Verschelde](https://github.com/fvsch) <sub>&#64;fvsch</sub> | **25** | #37 |
+| 9 | [Florens Verschelde](https://github.com/fvsch) <sub>&#64;fvsch</sub> | **25** | #38 |
 | 10 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **23** | #34 |
 
 </details>

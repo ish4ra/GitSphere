@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/chadstewart"><img src="https://avatars.githubusercontent.com/u/11777161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadstewart"><b>Chad Rhonan Stewart</b></a><br><sub>&#64;chadstewart</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">90</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
@@ -269,16 +269,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/David-Donaldson"><img src="https://avatars.githubusercontent.com/u/20446545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Donaldson"><b>David D.</b></a><br><sub>&#64;David-Donaldson</sub></td>
+<td><a href="https://github.com/FikraDev"><img src="https://avatars.githubusercontent.com/u/64227756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FikraDev"><b>Ryan Campbell</b></a><br><sub>&#64;FikraDev</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">8</td>
+<td align="right">26</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/FikraDev"><img src="https://avatars.githubusercontent.com/u/64227756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FikraDev"><b>Ryan Campbell</b></a><br><sub>&#64;FikraDev</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/David-Donaldson"><img src="https://avatars.githubusercontent.com/u/20446545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Donaldson"><b>David D.</b></a><br><sub>&#64;David-Donaldson</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">8</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>

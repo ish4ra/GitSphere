@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1007,8 +1007,8 @@
 | 365 | [Mohamed Bakri](https://github.com/Mohamed-Bakri) <sub>&#64;Mohamed-Bakri</sub> | **3** | 41 | <sub>Khartoum, Sudan</sub> |
 | 366 | [Shahd Abass](https://github.com/ShahdAbass) <sub>&#64;ShahdAbass</sub> | **3** | 40 | <sub>Sudan</sub> |
 | 367 | [Junior Full Stack Web Developer :](https://github.com/waleed-nemer) <sub>&#64;waleed-nemer</sub> | **3** | 36 | <sub>Sudan</sub> |
-| 368 | [El zubair](https://github.com/Elzubair-Dev) <sub>&#64;Elzubair-Dev</sub> | **3** | 31 | <sub>Sudan</sub> |
-| 369 | [Elmahdi Abdallh](https://github.com/almhdy24) <sub>&#64;almhdy24</sub> | **3** | 30 | <sub>Sudan</sub> |
+| 368 | [Elmahdi Abdallh](https://github.com/almhdy24) <sub>&#64;almhdy24</sub> | **3** | 33 | <sub>Sudan</sub> |
+| 369 | [El zubair](https://github.com/Elzubair-Dev) <sub>&#64;Elzubair-Dev</sub> | **3** | 31 | <sub>Sudan</sub> |
 | 370 | [Ali Adam yajoub](https://github.com/ali418) <sub>&#64;ali418</sub> | **3** | 27 | <sub>Sudan</sub> |
 | 371 | [Mohammed El-Bushari](https://github.com/MBushari77) <sub>&#64;MBushari77</sub> | **3** | 27 | <sub>Sudan</sub> |
 | 372 | [Almuez&#95;Abd&#95;Allah](https://github.com/Almuez-Azrg) <sub>&#64;Almuez-Azrg</sub> | **3** | 23 | <sub>Sudan</sub> |

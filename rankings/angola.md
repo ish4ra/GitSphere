@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/tech-companies-angola"><b>kurogai/tech-companies-angola</b></a><br><sub>List of tech companies from angola, their respective languages and information for angolan (and non angolan) devs</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>

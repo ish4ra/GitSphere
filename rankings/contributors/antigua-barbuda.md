@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AG.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jeantkg"><img src="https://avatars.githubusercontent.com/u/102908437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeantkg"><b>Jean</b></a><br><sub>&#64;jeantkg · 12 followers</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">319</td>
-<td align="right">8</td>
+<td align="right"><b>350</b></td>
+<td align="right">334</td>
+<td align="right">9</td>
 <td align="right">2</td>
 <td align="right">0</td>
 </tr>
@@ -242,7 +242,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Citizen&#95;97](https://github.com/FaraPatton) <sub>&#64;FaraPatton</sub> | **14** | #1 |
-| 🥈 | [Jean](https://github.com/jeantkg) <sub>&#64;jeantkg</sub> | **8** | #2 |
+| 🥈 | [Jean](https://github.com/jeantkg) <sub>&#64;jeantkg</sub> | **9** | #2 |
 | 🥉 | [Kemier F. FRANCIS](https://github.com/CasperJasper) <sub>&#64;CasperJasper</sub> | **7** | #5 |
 | 4 | [Mesha](https://github.com/MeshaMakes) <sub>&#64;MeshaMakes</sub> | **3** | #9 |
 | 5 | [K43](https://github.com/K43M1S) <sub>&#64;K43M1S</sub> | **1** | #10 |

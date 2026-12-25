@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,704</b></td>
+<td align="right"><b>22,705</b></td>
 <td align="right">205</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -929,9 +929,9 @@
 | 287 | [pyllyukko](https://github.com/pyllyukko) <sub>&#64;pyllyukko</sub> | **133** | 44 | <sub>🇫🇮</sub> |
 | 288 | [Vadim Kaushan](https://github.com/Disasm) <sub>&#64;Disasm</sub> | **132** | 179 | <sub>Finland</sub> |
 | 289 | [Pablo Markaide](https://github.com/pmarkaide) <sub>&#64;pmarkaide</sub> | **132** | 29 | <sub>Finland</sub> |
-| 290 | [Amirhossein](https://github.com/CleanAmirHosseinDev) <sub>&#64;CleanAmirHosseinDev</sub> | **132** | 26 | <sub>Finland</sub> |
+| 290 | [Amirhossein](https://github.com/CleanAmirHosseinDev) <sub>&#64;CleanAmirHosseinDev</sub> | **132** | 27 | <sub>Finland</sub> |
 | 291 | [Antti Kaihola](https://github.com/akaihola) <sub>&#64;akaihola</sub> | **131** | 307 | <sub>Espoo, Finland</sub> |
-| 292 | [Matias Piipari](https://github.com/mz2) <sub>&#64;mz2</sub> | **131** | 269 | <sub>Espoo, FI</sub> |
+| 292 | [Matias Piipari](https://github.com/mz2) <sub>&#64;mz2</sub> | **131** | 275 | <sub>Espoo, FI</sub> |
 | 293 | [Joonas Pääkkö](https://github.com/joonaspaakko) <sub>&#64;joonaspaakko</sub> | **131** | 28 | <sub>Finland</sub> |
 | 294 | [Boris Gazur](https://github.com/barlukh) <sub>&#64;barlukh</sub> | **131** | 2 | <sub>Finland</sub> |
 | 295 | [Kalle Valo](https://github.com/kvalo) <sub>&#64;kvalo</sub> | **130** | 5 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

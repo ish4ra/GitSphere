@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani</sub></td>
-<td align="right"><b>2,879</b></td>
+<td align="right"><b>2,885</b></td>
 <td align="right">727</td>
 <td><sub>Mzimba, Malawi</sub></td>
 </tr>
@@ -465,24 +465,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/mwatha"><img src="https://avatars.githubusercontent.com/u/13477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwatha"><b>Mwatha Bwanali</b></a><br><sub>&#64;mwatha</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">22</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/munna389"><img src="https://avatars.githubusercontent.com/u/161192978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munna389"><b>Munna Kumar</b></a><br><sub>&#64;munna389</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/michsethowusu"><img src="https://avatars.githubusercontent.com/u/200200197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michsethowusu"><b>Mich-Seth Owusu</b></a><br><sub>&#64;michsethowusu</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">101</td>
 <td><sub>Lilongwe, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/mwatha"><img src="https://avatars.githubusercontent.com/u/13477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwatha"><b>Mwatha Bwanali</b></a><br><sub>&#64;mwatha</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">22</td>
+<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -892,16 +892,16 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Oliver Nyirongo](https://github.com/Nyirongo2000) <sub>&#64;Nyirongo2000</sub> | **12** | 39 | <sub>Malawi</sub> |
 | 252 | [Omega Msiska](https://github.com/mitosisX) <sub>&#64;mitosisX</sub> | **12** | 37 | <sub>Malawi</sub> |
-| 253 | [Wantwa Mwamsamali](https://github.com/Wantwa01) <sub>&#64;Wantwa01</sub> | **12** | 22 | <sub>Lilongwe</sub> |
-| 254 | [yamikani john mnenula](https://github.com/yamikani56) <sub>&#64;yamikani56</sub> | **12** | 15 | <sub>malawi</sub> |
-| 255 | [Lexah Mbale](https://github.com/LEXAHMBALE) <sub>&#64;LEXAHMBALE</sub> | **12** | 7 | <sub>Malawi</sub> |
-| 256 | [Medson Kasese](https://github.com/MedsonKasese) <sub>&#64;MedsonKasese</sub> | **12** | 5 | <sub>Mzuzu</sub> |
-| 257 | [Mphatso](https://github.com/Mphatso-Bendulo) <sub>&#64;Mphatso-Bendulo</sub> | **12** | 3 | <sub>Lilongwe</sub> |
-| 258 | [Levison Msachi](https://github.com/Levisonmsachi) <sub>&#64;Levisonmsachi</sub> | **11** | 42 | <sub>Malawi</sub> |
-| 259 | [Hope Kalitera](https://github.com/hopekali04) <sub>&#64;hopekali04</sub> | **11** | 38 | <sub>Blantyre, Malawi</sub> |
-| 260 | [Blessings Minga](https://github.com/BlessingsMinga) <sub>&#64;BlessingsMinga</sub> | **11** | 35 | <sub>Lilongwe, Malawi</sub> |
-| 261 | [Paul Kasusa](https://github.com/can7wysiwyg) <sub>&#64;can7wysiwyg</sub> | **11** | 24 | <sub>Blantyre, Malawi</sub> |
-| 262 | [James Mkangala](https://github.com/Coding-dude12351) <sub>&#64;Coding-dude12351</sub> | **11** | 24 | <sub>Malawi</sub> |
+| 253 | [yamikani john mnenula](https://github.com/yamikani56) <sub>&#64;yamikani56</sub> | **12** | 15 | <sub>malawi</sub> |
+| 254 | [Lexah Mbale](https://github.com/LEXAHMBALE) <sub>&#64;LEXAHMBALE</sub> | **12** | 7 | <sub>Malawi</sub> |
+| 255 | [Medson Kasese](https://github.com/MedsonKasese) <sub>&#64;MedsonKasese</sub> | **12** | 5 | <sub>Mzuzu</sub> |
+| 256 | [Mphatso](https://github.com/Mphatso-Bendulo) <sub>&#64;Mphatso-Bendulo</sub> | **12** | 3 | <sub>Lilongwe</sub> |
+| 257 | [Levison Msachi](https://github.com/Levisonmsachi) <sub>&#64;Levisonmsachi</sub> | **11** | 42 | <sub>Malawi</sub> |
+| 258 | [Hope Kalitera](https://github.com/hopekali04) <sub>&#64;hopekali04</sub> | **11** | 38 | <sub>Blantyre, Malawi</sub> |
+| 259 | [Blessings Minga](https://github.com/BlessingsMinga) <sub>&#64;BlessingsMinga</sub> | **11** | 35 | <sub>Lilongwe, Malawi</sub> |
+| 260 | [Paul Kasusa](https://github.com/can7wysiwyg) <sub>&#64;can7wysiwyg</sub> | **11** | 24 | <sub>Blantyre, Malawi</sub> |
+| 261 | [James Mkangala](https://github.com/Coding-dude12351) <sub>&#64;Coding-dude12351</sub> | **11** | 24 | <sub>Malawi</sub> |
+| 262 | [Wantwa Mwamsamali](https://github.com/Wantwa01) <sub>&#64;Wantwa01</sub> | **11** | 22 | <sub>Lilongwe</sub> |
 | 263 | [Evance samson](https://github.com/EvanceSamson) <sub>&#64;EvanceSamson</sub> | **11** | 19 | <sub>Dowa, Malawi</sub> |
 | 264 | [innocent chombo](https://github.com/innochombo) <sub>&#64;innochombo</sub> | **11** | 19 | <sub>Malawi, Lilongwe</sub> |
 | 265 | [Mwayanjana Bolokonya](https://github.com/MwayaB) <sub>&#64;MwayaB</sub> | **11** | 19 | <sub>Blantyre, Malawi</sub> |
@@ -918,7 +918,7 @@
 | 276 | [jkumwenda](https://github.com/jkumwenda) <sub>&#64;jkumwenda</sub> | **10** | 46 | <sub>Malawi</sub> |
 | 277 | [PATRICK PHANDERA](https://github.com/patrickphandera) <sub>&#64;patrickphandera</sub> | **10** | 36 | <sub>LIlongwe</sub> |
 | 278 | [Evance](https://github.com/evancechapuma) <sub>&#64;evancechapuma</sub> | **10** | 35 | <sub>Malawi</sub> |
-| 279 | [Rabecca Mulinda](https://github.com/beckymlinda) <sub>&#64;beckymlinda</sub> | **10** | 28 | <sub>Lilongwe</sub> |
+| 279 | [Rabecca Mulinda](https://github.com/beckymlinda) <sub>&#64;beckymlinda</sub> | **10** | 29 | <sub>Lilongwe</sub> |
 | 280 | [Aku](https://github.com/mooshcat07) <sub>&#64;mooshcat07</sub> | **10** | 27 | <sub>Malawi, Lilongwe</sub> |
 | 281 | [Onesimus Kalindawalo](https://github.com/onesimuskalindawalo) <sub>&#64;onesimuskalindawalo</sub> | **10** | 26 | <sub>Lilongwe</sub> |
 | 282 | [Amelia Taylor](https://github.com/avtaylor) <sub>&#64;avtaylor</sub> | **10** | 23 | <sub>Malawi</sub> |
@@ -1059,7 +1059,7 @@
 | 417 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **5** | 32 | <sub>Blantyre, Malawi</sub> |
 | 418 | [Wongani Kaunda](https://github.com/Wongani1) <sub>&#64;Wongani1</sub> | **5** | 32 | <sub>Malawi, Blantyre</sub> |
 | 419 | [Aliforce Biziman](https://github.com/frost289) <sub>&#64;frost289</sub> | **5** | 30 | <sub>malawi</sub> |
-| 420 | [george mustafa taumbe](https://github.com/gmt667) <sub>&#64;gmt667</sub> | **5** | 29 | <sub>Malawi</sub> |
+| 420 | [george mustafa taumbe](https://github.com/gmt667) <sub>&#64;gmt667</sub> | **5** | 30 | <sub>Malawi</sub> |
 | 421 | [Samson K. Mphamba](https://github.com/samiemphamba) <sub>&#64;samiemphamba</sub> | **5** | 22 | <sub>Blantyre, Malawi</sub> |
 | 422 | [Nzeru Creations](https://github.com/FrancisZoeChituwi) <sub>&#64;FrancisZoeChituwi</sub> | **5** | 20 | <sub>Lilongwe, Malawi</sub> |
 | 423 | [George Tembo](https://github.com/GeorgeDrift) <sub>&#64;GeorgeDrift</sub> | **5** | 18 | <sub>malawi</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,576 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,573 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

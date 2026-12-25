@@ -241,23 +241,23 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">35</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/azhareus"><img src="https://avatars.githubusercontent.com/u/40329701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azhareus"><b>Azhar Ali</b></a><br><sub>&#64;azhareus</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/SavageFRVR"><img src="https://avatars.githubusercontent.com/u/45444421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SavageFRVR"><b>Keron Maharaj</b></a><br><sub>&#64;SavageFRVR</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">9</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">35</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

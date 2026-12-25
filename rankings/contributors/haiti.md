@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Doberto555"><img src="https://avatars.githubusercontent.com/u/235633378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doberto555"><b>DOBERTO MRLIT DEV</b></a><br><sub>&#64;Doberto555 · 54 followers</sub></td>
-<td align="right"><b>1,074</b></td>
-<td align="right">1,024</td>
+<td align="right"><b>1,076</b></td>
+<td align="right">1,026</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>

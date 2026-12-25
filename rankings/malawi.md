@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MW.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election"><b>Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidential&#95;Election</b></a><br><sub>This software prompts the user to enter total number of published centers, total number of registered votes, total numb…</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 11 | ███ | 287 | #1 <a href="https://github.com/ngomile/anigrab">ngomile/anigrab</a> |
 | No language detected | 10 | ██▊ | 199 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
 | Go | 7 | █▉ | 210 | #3 <a href="https://github.com/zikani03/groupby">zikani03/groupby</a> |
-| Rust | 6 | █▋ | 133 | #4 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
+| Rust | 6 | █▋ | 134 | #4 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
 | PHP | 6 | █▋ | 85 | #16 <a href="https://github.com/tnmdevs/ussd">tnmdevs/ussd</a> |
 | HTML | 6 | █▋ | 67 | #46 <a href="https://github.com/Cyber-prince-k/portfolio">Cyber-prince-k/portfolio</a> |
 | Java | 5 | █▍ | 151 | #2 <a href="https://github.com/creditdatamw/zerocell">creditdatamw/zerocell</a> |

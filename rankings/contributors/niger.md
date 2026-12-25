@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Carbouba"><img src="https://avatars.githubusercontent.com/u/173389986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carbouba"><b>BOUBACAR MAMANE SANI CHEFFOU</b></a><br><sub>&#64;Carbouba · 7 followers</sub></td>
+<td align="right"><b>409</b></td>
+<td align="right">388</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Transega"><img src="https://avatars.githubusercontent.com/u/66330859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Transega"><b>Collins Asega Amadala</b></a><br><sub>&#64;Transega · 15 followers</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">174</td>
@@ -106,7 +115,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 5 followers</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">295</td>
@@ -115,20 +124,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/blakro"><img src="https://avatars.githubusercontent.com/u/32540286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blakro"><b>Moh Assane</b></a><br><sub>&#64;blakro · 2 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">221</td>
 <td align="right">95</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Carbouba"><img src="https://avatars.githubusercontent.com/u/173389986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carbouba"><b>BOUBACAR MAMANE SANI CHEFFOU</b></a><br><sub>&#64;Carbouba · 8 followers</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">225</td>
-<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1077,10 +1077,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **498** | #1 |
-| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **174** | #9 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **174** | #10 |
 | 🥉 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **130** | #6 |
 | 4 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **117** | #2 |
-| 5 | [Moh Assane](https://github.com/blakro) <sub>&#64;blakro</sub> | **95** | #11 |
+| 5 | [Moh Assane](https://github.com/blakro) <sub>&#64;blakro</sub> | **95** | #12 |
 | 6 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **91** | #8 |
 | 7 | [Aboubacar Sidik Moussa Garba](https://github.com/kidasniger) <sub>&#64;kidasniger</sub> | **88** | #3 |
 | 8 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **63** | #7 |
@@ -1095,7 +1095,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **41** | #1 |
-| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **26** | #9 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **26** | #10 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **3** | #2 |
 | 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **2** | #8 |
 | 5 | [Moustapha Kodjo Amadou](https://github.com/kodjodevf) <sub>&#64;kodjodevf</sub> | **2** | #18 |
@@ -1110,7 +1110,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **288** | #1 |
-| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **20** | #9 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **20** | #10 |
 | 🥉 | [Mahamadou Nouridine](https://github.com/Mahamadou-Nouridine) <sub>&#64;Mahamadou-Nouridine</sub> | **16** | #34 |
 | 4 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **15** | #2 |
 | 5 | [Mamane I.](https://github.com/5mamane) <sub>&#64;5mamane</sub> | **8** | #77 |

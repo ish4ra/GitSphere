@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 931</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,31 +283,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/MiessanEmmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MiessanEmmanuel/site-scroll-video"><b>MiessanEmmanuel/site-scroll-video</b></a><br><sub>Skill Claude Code : landing page « motion design » pilotée au scroll (scénario, vidéo générée ou Blender, GSAP + Lenis)</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/ismaeltoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismaeltoe/android-ocr-test"><b>ismaeltoe/android-ocr-test</b></a><br><sub>OCR (Optical Character Recognition) sample application for lazy programmers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/devakone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devakone/mysql-query-mcp-server"><b>devakone/mysql-query-mcp-server</b></a><br><sub>MySQL Query MCP server for AI assistants - execute read-only MySQL queries</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/lilasgs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lilasgs/canopy"><b>lilasgs/canopy</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/MiessanEmmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MiessanEmmanuel/site-scroll-video"><b>MiessanEmmanuel/site-scroll-video</b></a><br><sub>Skill Claude Code : landing page « motion design » pilotée au scroll (scénario, vidéo générée ou Blender, GSAP + Lenis)</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -738,11 +738,11 @@
 | Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | JavaScript | 7 | ████▎ | 478 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
-| Dart | 6 | ███▊ | 57 | #40 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
+| Dart | 6 | ███▊ | 57 | #41 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
 | HTML | 6 | ███▊ | 54 | #44 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
 | Go | 4 | ██▌ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
 | Jupyter Notebook | 4 | ██▌ | 64 | #21 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
-| Python | 4 | ██▌ | 45 | #37 <a href="https://github.com/kaanari-tech/fastapi-boilerplate">kaanari-tech/fastapi-boilerplate</a> |
+| Python | 4 | ██▌ | 46 | #37 <a href="https://github.com/kaanari-tech/fastapi-boilerplate">kaanari-tech/fastapi-boilerplate</a> |
 | Kotlin | 3 | █▉ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | C++ | 3 | █▉ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
 | Shell | 3 | █▉ | 29 | #46 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |

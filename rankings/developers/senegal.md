@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1158,8 +1158,8 @@
 | 508 | [ndg](https://github.com/ndg23) <sub>&#64;ndg23</sub> | **7** | 54 | <sub>Dakar,Sénégal</sub> |
 | 509 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **7** | 47 | <sub>Senegal</sub> |
 | 510 | [Mouhamadou Moustapha Gueye](https://github.com/MMG739) <sub>&#64;MMG739</sub> | **7** | 47 | <sub>Dakar,Senegal</sub> |
-| 511 | [Nziengui Noukpo Parfait](https://github.com/oksam90) <sub>&#64;oksam90</sub> | **7** | 42 | <sub>Dakar,Sénégal</sub> |
-| 512 | [Harouna Soumare](https://github.com/haroon-eagle) <sub>&#64;haroon-eagle</sub> | **7** | 41 | <sub>Dakar, Senegal</sub> |
+| 511 | [Harouna Soumare](https://github.com/haroon-eagle) <sub>&#64;haroon-eagle</sub> | **7** | 42 | <sub>Dakar, Senegal</sub> |
+| 512 | [Nziengui Noukpo Parfait](https://github.com/oksam90) <sub>&#64;oksam90</sub> | **7** | 42 | <sub>Dakar,Sénégal</sub> |
 | 513 | [Khady Kama](https://github.com/khadija23) <sub>&#64;khadija23</sub> | **7** | 39 | <sub>senegal</sub> |
 | 514 | [Cire DIA](https://github.com/ciremoussadia) <sub>&#64;ciremoussadia</sub> | **7** | 38 | <sub>Dakar, Sénégal</sub> |
 | 515 | [karama Gueye](https://github.com/karamagueye) <sub>&#64;karamagueye</sub> | **7** | 37 | <sub>Dakar, Sénégal</sub> |

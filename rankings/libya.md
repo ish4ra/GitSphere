@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,31 +206,31 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/CyreneLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyreneLauncher/CyreneLauncher"><b>CyreneLauncher/CyreneLauncher</b></a><br><sub>Slopified Minecraft Java edition launcher for Orbis, PS4</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">8</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/xzxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xzxa/ALELAGY"><b>xzxa/ALELAGY</b></a><br><sub>اداة صيد حسابات فيسبوك من قائمة الاصدقاء ، المتابعين ، القروبات ، الايكات</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/alifaraun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifaraun/laravel-moamalat-pay"><b>alifaraun/laravel-moamalat-pay</b></a><br><sub>Laravel moamalat pay package</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/tahaak67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tahaak67/KMP-Flavorizr"><b>tahaak67/KMP-Flavorizr</b></a><br><sub>A Gradle plugin for configuring build flavors (variants) across Android and iOS in Kotlin Multiplatform projects.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/CyreneLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyreneLauncher/CyreneLauncher"><b>CyreneLauncher/CyreneLauncher</b></a><br><sub>Slopified Minecraft Java edition launcher for Orbis, PS4</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">8</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/falak-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/falak-sh/falak"><b>falak-sh/falak</b></a><br><sub>Self-hosted deployments, servers and observability — open-source Forge + Envoyer + Nightwatch on your own servers.</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">4</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/Mahamed-Belkheir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamed-Belkheir/haykal"><b>Mahamed-Belkheir/haykal</b></a><br><sub>A Typescript MVC Framework</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/falak-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/falak-sh/falak"><b>falak-sh/falak</b></a><br><sub>Self-hosted deployments, servers and observability — open-source Forge + Envoyer + Nightwatch on your own servers.</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">4</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -678,7 +678,7 @@
 <td><img src="https://github.com/hiesabx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiesabx/reservoirflow"><b>hiesabx/reservoirflow</b></a><br><sub>ReservoirFlow: Reservoir Simulation and Engineering Library in Python</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
-<td>Python</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -728,24 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by Python (20 repositories)</summary>
+<summary><b>24 languages</b> — led by Python (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 20 | ████████ | 654 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
-| No language detected | 14 | █████▋ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
-| Kotlin | 8 | ███▎ | 536 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
-| Dart | 8 | ███▎ | 136 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
-| JavaScript | 7 | ██▊ | 153 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
-| PHP | 7 | ██▊ | 137 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
-| TypeScript | 5 | ██ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
+| Python | 19 | ████████ | 643 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
+| No language detected | 14 | █████▉ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
+| Kotlin | 8 | ███▍ | 536 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
+| Dart | 8 | ███▍ | 136 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
+| JavaScript | 7 | ███ | 153 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
+| PHP | 7 | ███ | 138 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
+| TypeScript | 5 | ██▏ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
 | HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
-| Java | 4 | █▋ | 82 | #30 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
+| Java | 4 | █▋ | 83 | #27 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
 | Shell | 3 | █▎ | 172 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
 | Rust | 3 | █▎ | 89 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |
-| C++ | 2 | ▊ | 31 | #58 <a href="https://github.com/FaisalFaraj/screentasia">FaisalFaraj/screentasia</a> |
-| CSS | 2 | ▊ | 30 | #50 <a href="https://github.com/Nojaid-Ad/Portfolio">Nojaid-Ad/Portfolio</a> |
+| C++ | 2 | ▉ | 31 | #58 <a href="https://github.com/FaisalFaraj/screentasia">FaisalFaraj/screentasia</a> |
+| CSS | 2 | ▉ | 30 | #50 <a href="https://github.com/Nojaid-Ad/Portfolio">Nojaid-Ad/Portfolio</a> |
+| Jupyter Notebook | 2 | ▉ | 23 | #87 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
 | Swift | 1 | ▍ | 667 | #1 <a href="https://github.com/mohn93/AdvancedPageControl">mohn93/AdvancedPageControl</a> |
 | GLSL | 1 | ▍ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
 | Go | 1 | ▍ | 46 | #17 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
@@ -753,7 +754,6 @@
 | Objective-C | 1 | ▍ | 18 | #49 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
 | Batchfile | 1 | ▍ | 16 | #71 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
 | MQL4 | 1 | ▍ | 14 | #76 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
-| Jupyter Notebook | 1 | ▍ | 12 | #87 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
 | GDScript | 1 | ▍ | 11 | #95 <a href="https://github.com/ibrahimelaradi/Neural-Network-demo">ibrahimelaradi/Neural-Network-demo</a> |
 | TSQL | 1 | ▍ | 11 | #98 <a href="https://github.com/Nojaid-Ad/Software_Engineer_Department">Nojaid-Ad/Software&#95;Engineer&#95;Department</a> |
 

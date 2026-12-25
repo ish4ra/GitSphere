@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/anomrac21"><img src="https://avatars.githubusercontent.com/u/38049465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anomrac21"><b>anomrac21</b></a><br><sub>&#64;anomrac21 · 0 followers</sub></td>
-<td align="right"><b>870</b></td>
-<td align="right">846</td>
+<td align="right"><b>892</b></td>
+<td align="right">868</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420 · 29 followers</sub></td>
+<td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420 · 30 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">353</td>
 <td align="right">0</td>

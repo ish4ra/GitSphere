@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/khaliidrahiim"><img src="https://avatars.githubusercontent.com/u/190001751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaliidrahiim"><b>N&#39;Khoy K. R. Stoutt</b></a><br><sub>&#64;khaliidrahiim · 5 followers</sub></td>
+<td><a href="https://github.com/khaliidrahiim"><img src="https://avatars.githubusercontent.com/u/190001751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaliidrahiim"><b>N&#39;Khoy K. R. Stoutt</b></a><br><sub>&#64;khaliidrahiim · 4 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">37</td>
 <td align="right">5</td>

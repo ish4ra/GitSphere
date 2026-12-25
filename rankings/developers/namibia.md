@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/MTrajK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTrajK/coding-problems"><b>MTrajK/coding-problems</b></a><br><sub>Solutions for various coding/algorithmic problems and many useful resources for learning algorithms and data structures</sub></td>
-<td align="right"><b>3,399</b></td>
+<td align="right"><b>3,400</b></td>
 <td align="right">628</td>
 <td>Python</td>
 </tr>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/Normalised.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Normalised/Prok-Drums-Hardware"><b>Normalised/Prok-Drums-Hardware</b></a></td>
+<td align="right"><b>24</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/srdzank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srdzank/WinSQLite-Editor"><b>srdzank/WinSQLite-Editor</b></a><br><sub>SQLite-Editor - sqlite&#95;vec supported 3D View</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/bs-free"><b>Risto-Stevcev/bs-free</b></a> <sub>archived</sub><br><sub>Free monads for bucklescript</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/talevskiigor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talevskiigor/laravel-recaptcha"><b>talevskiigor/laravel-recaptcha</b></a></td>
 <td align="right"><b>23</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ViksaaSkool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViksaaSkool/RecycleViewTest"><b>ViksaaSkool/RecycleViewTest</b></a></td>
 <td align="right"><b>23</b></td>
 <td align="right">13</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/NikolaDespotoski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikolaDespotoski/DrawerLayoutEdgeToggle"><b>NikolaDespotoski/DrawerLayoutEdgeToggle</b></a><br><sub>DrawerLayoutEdgeToggle is library that adds visible handle to the DrawerLayout. It allows you to slide the handle to op…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/python-bytecode"><b>Risto-Stevcev/python-bytecode</b></a><br><sub>A Python bytecode compiler and bytecode generator.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/martinpetkovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinpetkovski/ImQuick"><b>martinpetkovski/ImQuick</b></a><br><sub>Single header ImGui extension library for clearer separation of interface from logic.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/skid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skid/node-t"><b>skid/node-t</b></a><br><sub>A fast django-like templating engine for node.js</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hstevanoski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hstevanoski/redux-notes-app"><b>hstevanoski/redux-notes-app</b></a><br><sub>A simple Redux notes application built in the article &quot;The only introduction to Redux (and React-Redux) you’ll ever nee…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/hf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hf/kmspgp"><b>hf/kmspgp</b></a><br><sub>Allows you to use AWS KMS asymmetric keys as PGP/GPG keys.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/smihajlovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smihajlovski/instagram-like-backstack"><b>smihajlovski/instagram-like-backstack</b></a><br><sub>Instagram-like backstack</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">7</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 14 | ████████ | 1.8k | #9 <a href="https://github.com/doxout/recluster">doxout/recluster</a> |
-| Java | 13 | ███████▍ | 2.7k | #6 <a href="https://github.com/sAleksovski/react-native-android-widget">sAleksovski/react-native-android-widget</a> |
 | Python | 12 | ██████▉ | 4.6k | #2 <a href="https://github.com/MTrajK/coding-problems">MTrajK/coding-problems</a> |
+| Java | 12 | ██████▉ | 2.7k | #6 <a href="https://github.com/sAleksovski/react-native-android-widget">sAleksovski/react-native-android-widget</a> |
 | TypeScript | 11 | ██████▎ | 13k | #1 <a href="https://github.com/usekaneo/kaneo">usekaneo/kaneo</a> |
 | C++ | 8 | ████▋ | 512 | #24 <a href="https://github.com/bor0/evm-esp32">bor0/evm-esp32</a> |
 | Swift | 6 | ███▍ | 1.3k | #5 <a href="https://github.com/sasojadrovski/SJFluidSegmentedControl">sasojadrovski/SJFluidSegmentedControl</a> |
 | PHP | 5 | ██▉ | 482 | #22 <a href="https://github.com/gdarko/laravel-vue-starter">gdarko/laravel-vue-starter</a> |
+| No language detected | 5 | ██▉ | 232 | #39 <a href="https://github.com/bor0/gidti">bor0/gidti</a> |
 | OCaml | 4 | ██▎ | 337 | #17 <a href="https://github.com/Risto-Stevcev/bastet">Risto-Stevcev/bastet</a> |
-| No language detected | 4 | ██▎ | 208 | #39 <a href="https://github.com/bor0/gidti">bor0/gidti</a> |
 | Go | 3 | █▊ | 312 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
 | C# | 3 | █▊ | 135 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
 | Jupyter Notebook | 2 | █▏ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
-- 71 multi-repository owners are queued for expansion.
+- 69 multi-repository owners are queued for expansion.
 - **Location discovery:** term 79 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

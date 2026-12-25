@@ -288,9 +288,9 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/KDiall"><img src="https://avatars.githubusercontent.com/u/206636385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KDiall"><b>Kadiatou Diallo</b></a><br><sub>&#64;KDiall · 0 followers</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">222</td>
-<td align="right">10</td>
+<td align="right">8</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>

@@ -809,8 +809,8 @@
 | 175 | [Mamadou Bah](https://github.com/Bahbank) <sub>&#64;Bahbank</sub> | **1** | 17 | <sub>Guinea, Conakry</sub> |
 | 176 | [Bailo Conde](https://github.com/bailoCondeGn224) <sub>&#64;bailoCondeGn224</sub> | **1** | 17 | <sub>Guinée conakry</sub> |
 | 177 | [Yaboigui](https://github.com/YabGui224) <sub>&#64;YabGui224</sub> | **1** | 17 | <sub>Guinee/Conakry</sub> |
-| 178 | [Mamadou KABA](https://github.com/kaba2005) <sub>&#64;kaba2005</sub> | **1** | 15 | <sub>Conakry Ratoma</sub> |
-| 179 | [Maxime KPOGHOMOU](https://github.com/MaximeKPOGHOMOU) <sub>&#64;MaximeKPOGHOMOU</sub> | **1** | 15 | <sub>Guinee</sub> |
+| 178 | [Maxime KPOGHOMOU](https://github.com/MaximeKPOGHOMOU) <sub>&#64;MaximeKPOGHOMOU</sub> | **1** | 16 | <sub>Guinee</sub> |
+| 179 | [Mamadou KABA](https://github.com/kaba2005) <sub>&#64;kaba2005</sub> | **1** | 15 | <sub>Conakry Ratoma</sub> |
 | 180 | [Amadou Diallo](https://github.com/amadoudllo) <sub>&#64;amadoudllo</sub> | **1** | 14 | <sub>Guinée, Conakry</sub> |
 | 181 | [MAMADY CHEICK SOUARE](https://github.com/mamadycheicksouare) <sub>&#64;mamadycheicksouare</sub> | **1** | 14 | <sub>Conakry</sub> |
 | 182 | [Daniel Lelano](https://github.com/daniel65684) <sub>&#64;daniel65684</sub> | **1** | 13 | <sub>Guinée-Conakry</sub> |
