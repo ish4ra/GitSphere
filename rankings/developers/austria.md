@@ -790,7 +790,7 @@
 | 156 | [Can Berk Ocalir](https://github.com/canocalir) <sub>&#64;canocalir</sub> | **269** | 78 | <sub>Austria, Wien</sub> |
 | 157 | [Sohaib Mohamed](https://github.com/smalinux) <sub>&#64;smalinux</sub> | **269** | 4 | <sub>Austria</sub> |
 | 158 | [Carmen Huidobro](https://github.com/hola-soy-milk) <sub>&#64;hola-soy-milk</sub> | **267** | 186 | <sub>Vienna, Austria</sub> |
-| 159 | [Yi Zhe Ang](https://github.com/yizhe-ang) <sub>&#64;yizhe-ang</sub> | **266** | 48 | <sub>Vienna, Austria</sub> |
+| 159 | [Yi Zhe Ang](https://github.com/yizhe-ang) <sub>&#64;yizhe-ang</sub> | **265** | 48 | <sub>Vienna, Austria</sub> |
 | 160 | [Marais Devis](https://github.com/Draikth) <sub>&#64;Draikth</sub> | **265** | 19 | <sub>Vienna, Austria</sub> |
 | 161 | [Franz Josef Kaiser](https://github.com/franz-josef-kaiser) <sub>&#64;franz-josef-kaiser</sub> | **259** | 103 | <sub>Vienna</sub> |
 | 162 | [pi](https://github.com/PiMaker) <sub>&#64;PiMaker</sub> | **259** | 67 | <sub>Vienna, Austria</sub> |
@@ -803,13 +803,13 @@
 | 169 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **250** | 35 | <sub>Graz, Austria</sub> |
 | 170 | [Markus Wein](https://github.com/cypher) <sub>&#64;cypher</sub> | **250** | 34 | <sub>Austria</sub> |
 | 171 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **249** | 134 | <sub>Vienna, Austria</sub> |
-| 172 | [Oskar Lang](https://github.com/rxsto) <sub>&#64;rxsto</sub> | **248** | 16 | <sub>Kufstein</sub> |
-| 173 | [Senior Full Stack Engineer](https://github.com/ericlewis966) <sub>&#64;ericlewis966</sub> | **247** | 69 | <sub>Viallch, Carinthia</sub> |
+| 172 | [Senior Full Stack Engineer](https://github.com/ericlewis966) <sub>&#64;ericlewis966</sub> | **248** | 69 | <sub>Viallch, Carinthia</sub> |
+| 173 | [Oskar Lang](https://github.com/rxsto) <sub>&#64;rxsto</sub> | **248** | 16 | <sub>Kufstein</sub> |
 | 174 | [Christoph Falta](https://github.com/cfalta) <sub>&#64;cfalta</sub> | **247** | 16 | <sub>Austria</sub> |
 | 175 | [Harald Pretl](https://github.com/hpretl) <sub>&#64;hpretl</sub> | **245** | 10 | <sub>Linz, Austria</sub> |
-| 176 | [Manuel Matuzovic](https://github.com/matuzo) <sub>&#64;matuzo</sub> | **244** | 70 | <sub>Vienna</sub> |
-| 177 | [Christian Nagel](https://github.com/christiannagel) <sub>&#64;christiannagel</sub> | **243** | 93 | <sub>Austria</sub> |
-| 178 | [Pamphile Roy](https://github.com/tupui) <sub>&#64;tupui</sub> | **243** | 84 | <sub>Graz, Austria</sub> |
+| 176 | [Pamphile Roy](https://github.com/tupui) <sub>&#64;tupui</sub> | **244** | 84 | <sub>Graz, Austria</sub> |
+| 177 | [Manuel Matuzovic](https://github.com/matuzo) <sub>&#64;matuzo</sub> | **244** | 70 | <sub>Vienna</sub> |
+| 178 | [Christian Nagel](https://github.com/christiannagel) <sub>&#64;christiannagel</sub> | **243** | 93 | <sub>Austria</sub> |
 | 179 | [Florian Gavilanes](https://github.com/r0f1) <sub>&#64;r0f1</sub> | **243** | 21 | <sub>Vienna, Austria</sub> |
 | 180 | [Thomas Leitner](https://github.com/gettalong) <sub>&#64;gettalong</sub> | **241** | 29 | <sub>Austria</sub> |
 | 181 | [Kevin Kern](https://github.com/regenrek) <sub>&#64;regenrek</sub> | **241** | 20 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

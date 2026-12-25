@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/RabehX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RabehX/Securify"><b>RabehX/Securify</b></a><br><sub>Yet another root checker and Play Integrity app for Android.</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
@@ -765,8 +765,8 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 154 in round 1.
+- 84 multi-repository owners are queued for expansion.
+- **Location discovery:** term 1 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

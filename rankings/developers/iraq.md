@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -797,12 +797,12 @@
 | 163 | [Sehind Hemzani](https://github.com/sa4hnd) <sub>&#64;sa4hnd</sub> | **42** | 10 | <sub>Iraq</sub> |
 | 164 | [Shelgir](https://github.com/Shelgir) <sub>&#64;Shelgir</sub> | **42** | 4 | <sub>Erbil, Iraq</sub> |
 | 165 | [RawezhCode](https://github.com/rawezhcode) <sub>&#64;rawezhcode</sub> | **41** | 35 | <sub>Iraq ,Sulaymany, Qalat Dizah</sub> |
-| 166 | [Sham](https://github.com/shammlo) <sub>&#64;shammlo</sub> | **41** | 30 | <sub>Erbil, Iraq</sub> |
+| 166 | [Sham](https://github.com/shammlo) <sub>&#64;shammlo</sub> | **41** | 31 | <sub>Erbil, Iraq</sub> |
 | 167 | [Muhammad Esmael](https://github.com/Hamoi1) <sub>&#64;Hamoi1</sub> | **41** | 25 | <sub>Iraq, Sulaymaniyah, Ranya</sub> |
-| 168 | [abdallah alanbary](https://github.com/abdallah-hader) <sub>&#64;abdallah-hader</sub> | **41** | 19 | <sub>iraq</sub> |
-| 169 | [Yousif Faiq Al-Jaf](https://github.com/yousif-faiq) <sub>&#64;yousif-faiq</sub> | **41** | 6 | <sub>Kalar - Sulaymaniyah, Iraq</sub> |
-| 170 | [Amozhgar](https://github.com/Amozhgar99) <sub>&#64;Amozhgar99</sub> | **41** | 5 | <sub>Erbil, Iraq</sub> |
-| 171 | [Mohammeed](https://github.com/mo7AmMeD64) <sub>&#64;mo7AmMeD64</sub> | **40** | 22 | <sub>Iraq</sub> |
+| 168 | [Mohammeed](https://github.com/mo7AmMeD64) <sub>&#64;mo7AmMeD64</sub> | **41** | 22 | <sub>Iraq</sub> |
+| 169 | [abdallah alanbary](https://github.com/abdallah-hader) <sub>&#64;abdallah-hader</sub> | **41** | 19 | <sub>iraq</sub> |
+| 170 | [Yousif Faiq Al-Jaf](https://github.com/yousif-faiq) <sub>&#64;yousif-faiq</sub> | **41** | 6 | <sub>Kalar - Sulaymaniyah, Iraq</sub> |
+| 171 | [Amozhgar](https://github.com/Amozhgar99) <sub>&#64;Amozhgar99</sub> | **41** | 5 | <sub>Erbil, Iraq</sub> |
 | 172 | [Binar omer](https://github.com/binar1) <sub>&#64;binar1</sub> | **40** | 18 | <sub>Iraq - Kurdistan - Sulaimanyah</sub> |
 | 173 | [andam&#95;adam](https://github.com/andam20) <sub>&#64;andam20</sub> | **40** | 17 | <sub>erbil/iraq</sub> |
 | 174 | [Ali farhad](https://github.com/1-Ali-1) <sub>&#64;1-Ali-1</sub> | **40** | 3 | <sub>Iraq/erbil</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,325 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,316 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 18 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

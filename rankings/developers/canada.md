@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/gorhill"><img src="https://avatars.githubusercontent.com/u/585534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorhill"><b>Raymond Hill</b></a><br><sub>&#64;gorhill</sub></td>
-<td align="right"><b>7,274</b></td>
+<td align="right"><b>7,276</b></td>
 <td align="right">28</td>
 <td><sub>Canada / Québec</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/sirupsen"><img src="https://avatars.githubusercontent.com/u/97400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirupsen"><b>Simon Eskildsen</b></a><br><sub>&#64;sirupsen</sub></td>
-<td align="right"><b>3,121</b></td>
+<td align="right"><b>3,122</b></td>
 <td align="right">129</td>
 <td><sub>Ottawa, ON</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/codereport"><img src="https://avatars.githubusercontent.com/u/36027403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codereport"><b>Conor Shakory</b></a><br><sub>&#64;codereport</sub></td>
-<td align="right"><b>1,999</b></td>
+<td align="right"><b>1,998</b></td>
 <td align="right">166</td>
 <td><sub>Toronto, ON</sub></td>
 </tr>
@@ -1627,16 +1627,16 @@
 | 969 | [Jake Runzer](https://github.com/coffee-cup) <sub>&#64;coffee-cup</sub> | **267** | 195 | <sub>Montreal</sub> |
 | 970 | [Jeff Galbraith](https://github.com/hawkeye64) <sub>&#64;hawkeye64</sub> | **267** | 104 | <sub>Bassano, Canada</sub> |
 | 971 | [Pat Morin](https://github.com/patmorin) <sub>&#64;patmorin</sub> | **267** | 98 | <sub>Ottawa, Canada</sub> |
-| 972 | [&quot;the Phoeron&quot; Colin J.E. Lupton](https://github.com/thephoeron) <sub>&#64;thephoeron</sub> | **267** | 81 | <sub>Toronto, Canada</sub> |
-| 973 | [Vincent Morneau](https://github.com/vincentmorneau) <sub>&#64;vincentmorneau</sub> | **266** | 29 | <sub>Montreal, Québec, Canada</sub> |
-| 974 | [Taras Mankovski](https://github.com/taras) <sub>&#64;taras</sub> | **265** | 295 | <sub>Toronto</sub> |
-| 975 | [Simar](https://github.com/iSimar) <sub>&#64;iSimar</sub> | **265** | 56 | <sub>Toronto, Canada</sub> |
-| 976 | [Donald Zou](https://github.com/donaldzou) <sub>&#64;donaldzou</sub> | **265** | 46 | <sub>Toronto, Canada</sub> |
+| 972 | [&quot;the Phoeron&quot; Colin J.E. Lupton](https://github.com/thephoeron) <sub>&#64;thephoeron</sub> | **267** | 82 | <sub>Toronto, Canada</sub> |
+| 973 | [Donald Zou](https://github.com/donaldzou) <sub>&#64;donaldzou</sub> | **266** | 46 | <sub>Toronto, Canada</sub> |
+| 974 | [Vincent Morneau](https://github.com/vincentmorneau) <sub>&#64;vincentmorneau</sub> | **266** | 29 | <sub>Montreal, Québec, Canada</sub> |
+| 975 | [Taras Mankovski](https://github.com/taras) <sub>&#64;taras</sub> | **265** | 295 | <sub>Toronto</sub> |
+| 976 | [Simar](https://github.com/iSimar) <sub>&#64;iSimar</sub> | **265** | 56 | <sub>Toronto, Canada</sub> |
 | 977 | [Bastian Müller](https://github.com/turbolent) <sub>&#64;turbolent</sub> | **264** | 136 | <sub>Victoria, BC, Canada</sub> |
-| 978 | [Demin Yin](https://github.com/deminy) <sub>&#64;deminy</sub> | **264** | 61 | <sub>Vancouver, BC, Canada</sub> |
-| 979 | [NimaQu](https://github.com/NimaQu) <sub>&#64;NimaQu</sub> | **264** | 29 | <sub>Winnipeg, MB Canada</sub> |
-| 980 | [Frank Liu](https://github.com/frank-liu-toronto) <sub>&#64;frank-liu-toronto</sub> | **264** | 17 | <sub>Toronto, Ontario, Canada</sub> |
-| 981 | [Amey Thakur](https://github.com/Amey-Thakur) <sub>&#64;Amey-Thakur</sub> | **263** | 124 | <sub>Canada</sub> |
+| 978 | [Amey Thakur](https://github.com/Amey-Thakur) <sub>&#64;Amey-Thakur</sub> | **264** | 124 | <sub>Canada</sub> |
+| 979 | [Demin Yin](https://github.com/deminy) <sub>&#64;deminy</sub> | **264** | 61 | <sub>Vancouver, BC, Canada</sub> |
+| 980 | [NimaQu](https://github.com/NimaQu) <sub>&#64;NimaQu</sub> | **264** | 29 | <sub>Winnipeg, MB Canada</sub> |
+| 981 | [Frank Liu](https://github.com/frank-liu-toronto) <sub>&#64;frank-liu-toronto</sub> | **264** | 17 | <sub>Toronto, Ontario, Canada</sub> |
 | 982 | [Etienne Caron](https://github.com/kanawish) <sub>&#64;kanawish</sub> | **263** | 49 | <sub>Montreal, Canada</sub> |
 | 983 | [Kai Iyer](https://github.com/kaiiyer) <sub>&#64;kaiiyer</sub> | **262** | 95 | <sub>Toronto</sub> |
 | 984 | [Danial Farid](https://github.com/danialfarid) <sub>&#64;danialfarid</sub> | **262** | 32 | <sub>Toronto</sub> |

@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Ss1107S"><img src="https://avatars.githubusercontent.com/u/152962158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ss1107S"><b>Svetlana</b></a><br><sub>&#64;Ss1107S</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">30</td>
 <td><sub>Croatia, Zagreb</sub></td>
 </tr>
@@ -992,7 +992,7 @@
 | 350 | [Ante Novokmet](https://github.com/ANovokmet) <sub>&#64;ANovokmet</sub> | **28** | 51 | <sub>Zagreb, Croatia</sub> |
 | 351 | [vula](https://github.com/AnteVuletic) <sub>&#64;AnteVuletic</sub> | **28** | 47 | <sub>Croatia,Split</sub> |
 | 352 | [Mario Borna Mjertan](https://github.com/mbmjertan) <sub>&#64;mbmjertan</sub> | **28** | 37 | <sub>Croatia</sub> |
-| 353 | [Marijan Kopčić](https://github.com/mkopcic) <sub>&#64;mkopcic</sub> | **28** | 33 | <sub>Osijek, Croatia</sub> |
+| 353 | [Marijan Kopčić](https://github.com/mkopcic) <sub>&#64;mkopcic</sub> | **28** | 34 | <sub>Osijek, Croatia</sub> |
 | 354 | [Ema Ilic](https://github.com/emailic) <sub>&#64;emailic</sub> | **28** | 16 | <sub>Rijeka, Croatia</sub> |
 | 355 | [Boris Tomas](https://github.com/boristomas) <sub>&#64;boristomas</sub> | **28** | 15 | <sub>Croatia</sub> |
 | 356 | [Josip Kalebic](https://github.com/josipk) <sub>&#64;josipk</sub> | **28** | 14 | <sub>Zadar, Croatia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,161 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,152 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 17 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

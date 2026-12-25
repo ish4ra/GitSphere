@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -817,8 +817,8 @@
 | 183 | [Mike Andrew Msaka](https://github.com/Omikhe) <sub>&#64;Omikhe</sub> | **18** | 36 | <sub>Malawi</sub> |
 | 184 | [Mathews Jere](https://github.com/jahnical) <sub>&#64;jahnical</sub> | **18** | 27 | <sub>Zomba, Malawi</sub> |
 | 185 | [Nathan-kasambara](https://github.com/Nathan-kasambara) <sub>&#64;Nathan-kasambara</sub> | **18** | 21 | <sub>Lilongwe</sub> |
-| 186 | [Misheck Champopa](https://github.com/M8Sh3ck01) <sub>&#64;M8Sh3ck01</sub> | **18** | 9 | <sub>Malawi, Mzuzu</sub> |
-| 187 | [Hope Sain](https://github.com/hopesain) <sub>&#64;hopesain</sub> | **18** | 8 | <sub>Malawi</sub> |
+| 186 | [Hope Sain](https://github.com/hopesain) <sub>&#64;hopesain</sub> | **18** | 9 | <sub>Malawi</sub> |
+| 187 | [Misheck Champopa](https://github.com/M8Sh3ck01) <sub>&#64;M8Sh3ck01</sub> | **18** | 9 | <sub>Malawi, Mzuzu</sub> |
 | 188 | [Mwayi Kamvantope](https://github.com/MFS05Maledixion) <sub>&#64;MFS05Maledixion</sub> | **18** | 5 | <sub>Lilongwe</sub> |
 | 189 | [Francis Makwinja](https://github.com/francisdrizzy) <sub>&#64;francisdrizzy</sub> | **18** | 2 | <sub>Lilongwe, Malawi</sub> |
 | 190 | [Petros Kayange](https://github.com/petroskayange) <sub>&#64;petroskayange</sub> | **17** | 26 | <sub>Malawi</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,529 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,523 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

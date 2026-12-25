@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/recallhollowheart"><img src="https://avatars.githubusercontent.com/u/172941725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recallhollowheart"><b>REMEDY</b></a><br><sub>&#64;recallhollowheart</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">1</td>
 <td><sub>osc, limbus, roblox</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/garbas"><img src="https://avatars.githubusercontent.com/u/20208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garbas"><b>Rok Garbas</b></a><br><sub>&#64;garbas</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">192</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,955 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,946 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 68 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

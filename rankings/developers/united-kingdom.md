@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielroe"><b>Daniel Roe</b></a><br><sub>&#64;danielroe</sub></td>
-<td align="right"><b>6,125</b></td>
+<td align="right"><b>6,126</b></td>
 <td align="right">921</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/willmcgugan"><img src="https://avatars.githubusercontent.com/u/554369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willmcgugan"><b>Will McGugan</b></a><br><sub>&#64;willmcgugan</sub></td>
-<td align="right"><b>5,247</b></td>
+<td align="right"><b>5,248</b></td>
 <td align="right">44</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -1100,7 +1100,7 @@
 | 458 | [Alexander Bayandin](https://github.com/bayandin) <sub>&#64;bayandin</sub> | **741** | 31 | <sub>London, UK</sub> |
 | 459 | [Pierfrancesco Soffritti](https://github.com/PierfrancescoSoffritti) <sub>&#64;PierfrancescoSoffritti</sub> | **740** | 32 | <sub>London, UK</sub> |
 | 460 | [Seyi Onifade](https://github.com/xyluz) <sub>&#64;xyluz</sub> | **738** | 103 | <sub>England</sub> |
-| 461 | [Erisa A](https://github.com/Erisa) <sub>&#64;Erisa</sub> | **737** | 118 | <sub>England, UK</sub> |
+| 461 | [Erisa A](https://github.com/Erisa) <sub>&#64;Erisa</sub> | **736** | 118 | <sub>England, UK</sub> |
 | 462 | [Alexandru Rosianu](https://github.com/aluxian) <sub>&#64;aluxian</sub> | **733** | 177 | <sub>United Kingdom</sub> |
 | 463 | [Lj V. Miranda](https://github.com/ljvmiranda921) <sub>&#64;ljvmiranda921</sub> | **730** | 37 | <sub>United Kingdom</sub> |
 | 464 | [Martin Costello](https://github.com/martincostello) <sub>&#64;martincostello</sub> | **729** | 223 | <sub>London, UK</sub> |

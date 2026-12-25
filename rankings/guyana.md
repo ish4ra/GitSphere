@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/WebPlatformForEmbedded.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WebPlatformForEmbedded/libwpe"><b>WebPlatformForEmbedded/libwpe</b></a><br><sub>General-purpose library specifically developed for the WPE-flavored port of WebKit.</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">38</td>
+<td align="right">40</td>
 <td>C</td>
 </tr>
 <tr>

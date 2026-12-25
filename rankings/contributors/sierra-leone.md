@@ -1000,8 +1000,8 @@
 | 164 | [Osman Abass Kamara](https://github.com/Osmanabasskay) <sub>&#64;Osmanabasskay</sub> | **22** | 21 | 0 | 0 | 0 |
 | 165 | [lovix](https://github.com/jlkanu) <sub>&#64;jlkanu</sub> | **22** | 18 | 1 | 0 | 0 |
 | 166 | [Foday Senesie](https://github.com/Senesie-foday) <sub>&#64;Senesie-foday</sub> | **22** | 16 | 0 | 0 | 0 |
-| 167 | [mohamed sow](https://github.com/codelyA23) <sub>&#64;codelyA23</sub> | **22** | 15 | 0 | 0 | 0 |
-| 168 | [Alhaji Mansaray](https://github.com/alhajimans2) <sub>&#64;alhajimans2</sub> | **21** | 18 | 0 | 0 | 0 |
+| 167 | [Alhaji Mansaray](https://github.com/alhajimans2) <sub>&#64;alhajimans2</sub> | **21** | 18 | 0 | 0 | 0 |
+| 168 | [mohamed sow](https://github.com/codelyA23) <sub>&#64;codelyA23</sub> | **21** | 15 | 0 | 0 | 0 |
 | 169 | [Mohamed Taily Bah](https://github.com/mohamedtailybah) <sub>&#64;mohamedtailybah</sub> | **21** | 15 | 0 | 0 | 0 |
 | 170 | [Ishmeal fofanah](https://github.com/ishmealfofanah414-blip) <sub>&#64;ishmealfofanah414-blip</sub> | **21** | 13 | 0 | 0 | 0 |
 | 171 | [Ishmeal Kamara](https://github.com/Mafaxson) <sub>&#64;Mafaxson</sub> | **20** | 19 | 0 | 0 | 0 |

@@ -20,14 +20,14 @@ Every ranked repository grouped by its primary language.
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
 | 1 | **Python** | 3,366 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 3,125 | ███████▍ | 7.6M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 2 | **JavaScript** | 3,124 | ███████▍ | 7.6M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
 | 3 | **TypeScript** | 2,375 | █████▋ | 9.0M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
 | 4 | **HTML** | 1,190 | ██▉ | 1.1M | 239 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | 5 | **PHP** | 1,105 | ██▋ | 1.1M | 211 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
 | 6 | **Java** | 1,008 | ██▍ | 2.1M | 220 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
 | 7 | **Go** | 822 | ██ | 3.6M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
 | 8 | **C#** | 814 | █▉ | 1.2M | 199 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
-| 9 | **C++** | 770 | █▉ | 2.1M | 205 | <a href="https://github.com/electron/electron">electron/electron</a> |
+| 9 | **C++** | 771 | █▉ | 2.1M | 205 | <a href="https://github.com/electron/electron">electron/electron</a> |
 | 10 | **Rust** | 689 | █▋ | 3.0M | 184 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | 11 | **Shell** | 625 | █▌ | 2.0M | 212 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 12 | **C** | 605 | █▌ | 1.7M | 198 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 3,125 repositories · ★ 7.6M</summary>
+<summary><b>JavaScript</b> — 3,124 repositories · ★ 7.6M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -199,7 +199,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C++</b> — 770 repositories · ★ 2.1M</summary>
+<summary><b>C++</b> — 771 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

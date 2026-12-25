@@ -850,8 +850,8 @@
 | 216 | [Adamou Soumana](https://github.com/userad254) <sub>&#64;userad254</sub> | **0** | 13 | <sub>Niger</sub> |
 | 217 | [Mr.Goy](https://github.com/MrGoyHoy) <sub>&#64;MrGoyHoy</sub> | **0** | 12 | <sub>Dosso, Dosso, Niger</sub> |
 | 218 | [Ramatou MOUSSALE MAHAMANE](https://github.com/ramatou-moussale) <sub>&#64;ramatou-moussale</sub> | **0** | 12 | <sub>Niamey</sub> |
-| 219 | [kmasta](https://github.com/NERTL) <sub>&#64;NERTL</sub> | **0** | 11 | <sub>Niger</sub> |
-| 220 | [Abdoul-Latif Hamadou Ali](https://github.com/funsoftwareafrica) <sub>&#64;funsoftwareafrica</sub> | **0** | 10 | <sub>Niamey, Niger</sub> |
+| 219 | [Abdoul-Latif Hamadou Ali](https://github.com/funsoftwareafrica) <sub>&#64;funsoftwareafrica</sub> | **0** | 11 | <sub>Niamey, Niger</sub> |
+| 220 | [kmasta](https://github.com/NERTL) <sub>&#64;NERTL</sub> | **0** | 11 | <sub>Niger</sub> |
 | 221 | [Ralph Sommer](https://github.com/HighAxolotol) <sub>&#64;HighAxolotol</sub> | **0** | 10 | <sub>Niger Tchirozérine</sub> |
 | 222 | [Mounkaila Abdoulaye](https://github.com/jmasto-dev) <sub>&#64;jmasto-dev</sub> | **0** | 10 | <sub>Cite du progres, Kalley Plateau…</sub> |
 | 223 | [Anicet Web](https://github.com/succesanicet-star) <sub>&#64;succesanicet-star</sub> | **0** | 10 | <sub>Niamey, Niger</sub> |

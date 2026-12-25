@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>314</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>314</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/FaiyaMaiya"><img src="https://avatars.githubusercontent.com/u/206103537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaiyaMaiya"><b>Jeremiah Ewande</b></a><br><sub>&#64;FaiyaMaiya · 0 followers</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">86</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/L0N"><img src="https://avatars.githubusercontent.com/u/14659637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L0N"><b>Frank</b></a><br><sub>&#64;L0N · 2 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">78</td>
@@ -367,31 +376,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/emscodex"><img src="https://avatars.githubusercontent.com/u/253862117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emscodex"><b>Emma-Roseanne Amini</b></a><br><sub>&#64;emscodex · 1 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">66</td>
+<td align="right"><b>89</b></td>
+<td align="right">67</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/RAHTAHTAHTAH"><img src="https://avatars.githubusercontent.com/u/212631701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RAHTAHTAHTAH"><b>RAHTAHTAHTAH</b></a><br><sub>&#64;RAHTAHTAHTAH · 1 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">79</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/FaiyaMaiya"><img src="https://avatars.githubusercontent.com/u/206103537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaiyaMaiya"><b>Jeremiah Ewande</b></a><br><sub>&#64;FaiyaMaiya · 0 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">77</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">42</td>

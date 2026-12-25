@@ -992,12 +992,12 @@
 | 156 | [Ousmaneconde EDNOC](https://github.com/Ousmaneconde-ux) <sub>&#64;Ousmaneconde-ux</sub> | **6** | 4 | 0 | 0 | 0 |
 | 157 | [Mohamed Kissi Camara](https://github.com/medkissi) <sub>&#64;medkissi</sub> | **6** | 3 | 1 | 0 | 0 |
 | 158 | [Sory DABO](https://github.com/sorydabouncG32500941) <sub>&#64;sorydabouncG32500941</sub> | **6** | 3 | 0 | 0 | 0 |
-| 159 | [Thierno Keit](https://github.com/ThiernoKeita) <sub>&#64;ThiernoKeita</sub> | **6** | 3 | 0 | 0 | 0 |
-| 160 | [Mariama Hawaou Diallo](https://github.com/MariamaHawaouDiallo21) <sub>&#64;MariamaHawaouDiallo21</sub> | **6** | 2 | 0 | 0 | 0 |
-| 161 | [Ibrahima kalil keita](https://github.com/Khalil-keita) <sub>&#64;Khalil-keita</sub> | **5** | 4 | 0 | 0 | 0 |
-| 162 | [Abdoulaye DJIKINE](https://github.com/abdoulayedjikine) <sub>&#64;abdoulayedjikine</sub> | **5** | 4 | 0 | 0 | 0 |
-| 163 | [Souleymane BAH](https://github.com/drshudman) <sub>&#64;drshudman</sub> | **5** | 4 | 0 | 0 | 0 |
-| 164 | [ghostG](https://github.com/s17-git) <sub>&#64;s17-git</sub> | **5** | 3 | 0 | 0 | 0 |
+| 159 | [Mariama Hawaou Diallo](https://github.com/MariamaHawaouDiallo21) <sub>&#64;MariamaHawaouDiallo21</sub> | **6** | 2 | 0 | 0 | 0 |
+| 160 | [Ibrahima kalil keita](https://github.com/Khalil-keita) <sub>&#64;Khalil-keita</sub> | **5** | 4 | 0 | 0 | 0 |
+| 161 | [Abdoulaye DJIKINE](https://github.com/abdoulayedjikine) <sub>&#64;abdoulayedjikine</sub> | **5** | 4 | 0 | 0 | 0 |
+| 162 | [Souleymane BAH](https://github.com/drshudman) <sub>&#64;drshudman</sub> | **5** | 4 | 0 | 0 | 0 |
+| 163 | [ghostG](https://github.com/s17-git) <sub>&#64;s17-git</sub> | **5** | 3 | 0 | 0 | 0 |
+| 164 | [Thierno Keit](https://github.com/ThiernoKeita) <sub>&#64;ThiernoKeita</sub> | **5** | 3 | 0 | 0 | 0 |
 | 165 | [Abdoul-rahim](https://github.com/Abdoul-rahim) <sub>&#64;Abdoul-rahim</sub> | **5** | 2 | 0 | 0 | 0 |
 | 166 | [George TOKAU](https://github.com/georgetokau) <sub>&#64;georgetokau</sub> | **4** | 3 | 0 | 0 | 0 |
 | 167 | [Naby Moussa Sylla](https://github.com/nabymoussasylla) <sub>&#64;nabymoussasylla</sub> | **4** | 3 | 0 | 0 | 0 |

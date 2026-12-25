@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2277,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2326,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":16,"terms":115,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCsl9RA","login":"JOELNATHAN544","name":"Joel Nathan Wanko","url":"https://github.com/JOELNATHAN544","avatarUrl":"https://avatars.githubusercontent.com/u/180976964?s=80&v=4","followers":1408,"publicRepos":50,"location":"Cameroon, Bangangté","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"MDQ6VXNlcjYyMjY5Njkz","login":"ln-dev7","name":"LN","url":"https://github.com/ln-dev7","avatarUrl":"https://avatars.githubusercontent.com/u/62269693?s=80&v=4","followers":1274,"publicRepos":280,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg3MTE4OTkz","login":"prims06","name":"Idriss Kamdoum | Prim's","url":"https://github.com/prims06","avatarUrl":"https://avatars.githubusercontent.com/u/87118993?s=80&v=4","followers":5,"publicRepos":29,"location":"DOUALA - CAMEROUN","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjQ2NTYzMzQ5","login":"joker7blue","name":"Georges Fouejio","url":"https://github.com/joker7blue","avatarUrl":"https://avatars.githubusercontent.com/u/46563349?s=80&v=4","followers":5,"publicRepos":28,"location":"Cameroon, Bafoussam","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "d5eeea7e825208a3",
-"updatedAt": "2026-12-25T20:16:58.023Z",
+"contentHash": "eb60c8b8af970400",
+"updatedAt": "2026-12-25T20:56:33.875Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T20:16:58.023Z"
+"generatedAt": "2026-12-25T20:56:33.875Z"
 }

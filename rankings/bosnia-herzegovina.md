@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/EFCore.BulkExtensions"><b>borisdj/EFCore.BulkExtensions</b></a><br><sub>Entity Framework EF Core efcore Bulk Batch Extensions with BulkCopy in .Net for Insert Update Delete Read (CRUD), Trunc…</sub></td>
-<td align="right"><b>3,994</b></td>
-<td align="right">633</td>
+<td align="right"><b>3,993</b></td>
+<td align="right">634</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/WiFi-password-stealer"><b>AleksaMCode/WiFi-password-stealer</b></a><br><sub>Simple Windows and Linux keystroke injection tool that exfiltrates stored WiFi data (SSID and password).</sub></td>
 <td align="right"><b>612</b></td>
-<td align="right">53</td>
+<td align="right">52</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vatri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vatri/spring-rest-ecommerce"><b>vatri/spring-rest-ecommerce</b></a><br><sub>Java Spring Boot - Ecommerce REST API</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">177</td>
 <td>Java</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Status:** Stale. Some entries have not been re-verified in the last 14 days.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

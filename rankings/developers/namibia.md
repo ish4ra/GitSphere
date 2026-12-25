@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 626</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1023,7 +1023,7 @@
 | 381 | [Kuna](https://github.com/Kunaije) <sub>&#64;Kunaije</sub> | **1** | 25 | <sub>Namibia, Windhoek</sub> |
 | 382 | [Giovanni Mostert](https://github.com/mostertg) <sub>&#64;mostertg</sub> | **1** | 25 | <sub>Windhoek, Namibia</sub> |
 | 383 | [Tengeevandu Katjiuongua](https://github.com/OGNamsta) <sub>&#64;OGNamsta</sub> | **1** | 25 | <sub>Windhoek, Namibia</sub> |
-| 384 | [Attlee M. GAMUNDANI](https://github.com/AMG2020) <sub>&#64;AMG2020</sub> | **1** | 22 | <sub>Windhoek, Namibia</sub> |
+| 384 | [Attlee M. GAMUNDANI](https://github.com/AMG2020) <sub>&#64;AMG2020</sub> | **1** | 23 | <sub>Windhoek, Namibia</sub> |
 | 385 | [Scott Young](https://github.com/sc0tty101) <sub>&#64;sc0tty101</sub> | **1** | 21 | <sub>Aus</sub> |
 | 386 | [Tinotenda Panashe Dauti](https://github.com/TinoDCodes) <sub>&#64;TinoDCodes</sub> | **1** | 20 | <sub>Windhoek, Namibia</sub> |
 | 387 | [Geraldo Dieterle](https://github.com/imfromnam) <sub>&#64;imfromnam</sub> | **1** | 19 | <sub>Windhoek, Namibia</sub> |

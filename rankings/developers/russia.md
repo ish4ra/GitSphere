@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/coffinxp"><img src="https://avatars.githubusercontent.com/u/177080559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coffinxp"><b>coffin</b></a><br><sub>&#64;coffinxp</sub></td>
-<td align="right"><b>3,476</b></td>
+<td align="right"><b>3,477</b></td>
 <td align="right">17</td>
 <td><sub>Moscow</sub></td>
 </tr>
@@ -805,9 +805,9 @@
 | 171 | [Egor Koleda](https://github.com/radioegor146) <sub>&#64;radioegor146</sub> | **274** | 94 | <sub>Saint Petersburg, Russia</sub> |
 | 172 | [Peter Sovietov](https://github.com/true-grue) <sub>&#64;true-grue</sub> | **273** | 44 | <sub>Moscow, Russia</sub> |
 | 173 | [Artem Polikarpov](https://github.com/artpolikarpov) <sub>&#64;artpolikarpov</sub> | **272** | 45 | <sub>Saint Petersburg, Russia</sub> |
-| 174 | [Alexandr Chernyaev](https://github.com/tabuna) <sub>&#64;tabuna</sub> | **270** | 84 | <sub>Russia Lipetsk</sub> |
-| 175 | [Tatyana Elizarova](https://github.com/EnjiRouz) <sub>&#64;EnjiRouz</sub> | **270** | 44 | <sub>Ekaterinburg</sub> |
-| 176 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **270** | 23 | <sub>Moscow, Russia</sub> |
+| 174 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **271** | 23 | <sub>Moscow, Russia</sub> |
+| 175 | [Alexandr Chernyaev](https://github.com/tabuna) <sub>&#64;tabuna</sub> | **270** | 84 | <sub>Russia Lipetsk</sub> |
+| 176 | [Tatyana Elizarova](https://github.com/EnjiRouz) <sub>&#64;EnjiRouz</sub> | **270** | 44 | <sub>Ekaterinburg</sub> |
 | 177 | [VK](https://github.com/vk-com) <sub>&#64;vk-com</sub> | **270** | 1 | <sub>St.Petersburg, Russia</sub> |
 | 178 | [Nedzvetskiy Ivan](https://github.com/stels-cs) <sub>&#64;stels-cs</sub> | **269** | 40 | <sub>Санкт-Петербург</sub> |
 | 179 | [Lilia](https://github.com/LiliaKhazieva) <sub>&#64;LiliaKhazieva</sub> | **269** | 22 | <sub>Yekaterinburg</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

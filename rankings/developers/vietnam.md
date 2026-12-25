@@ -766,22 +766,22 @@
 | 132 | [Nguyễn Đức Chiến](https://github.com/nobiit) <sub>&#64;nobiit</sub> | **281** | 123 | <sub>Vietnam</sub> |
 | 133 | [Tung Leo](https://github.com/tungbq) <sub>&#64;tungbq</sub> | **280** | 250 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 134 | [fatDuck](https://github.com/itsfatduck) <sub>&#64;itsfatduck</sub> | **274** | 6 | <sub>Vietnam</sub> |
-| 135 | [Elaina Da Catto](https://github.com/Elaina69) <sub>&#64;Elaina69</sub> | **269** | 37 | <sub>Viet Nam</sub> |
-| 136 | [Nguyen Duy](https://github.com/nomi-san) <sub>&#64;nomi-san</sub> | **268** | 50 | <sub>Vietnam</sub> |
-| 137 | [Anh Tran](https://github.com/rilwis) <sub>&#64;rilwis</sub> | **268** | 17 | <sub>Hanoi, Vietnam</sub> |
-| 138 | [Hồng Thất Công](https://github.com/HongThatCong) <sub>&#64;HongThatCong</sub> | **267** | 36 | <sub>Việt Nam</sub> |
-| 139 | [Bing](https://github.com/nvbinh) <sub>&#64;nvbinh</sub> | **264** | 67 | <sub>Vietnam</sub> |
-| 140 | [Hoang Hong Quan](https://github.com/lzhoang2801) <sub>&#64;lzhoang2801</sub> | **264** | 17 | <sub>Vietnam</sub> |
-| 141 | [Hai, Nguyen Hoang](https://github.com/nguyenhoanghai1605) <sub>&#64;nguyenhoanghai1605</sub> | **261** | 121 | <sub>227 Nguyễn Văn Cừ, Quận 5, TPHCM</sub> |
-| 142 | [Tran Khanh](https://github.com/khanh779-9) <sub>&#64;khanh779-9</sub> | **260** | 28 | <sub>Vietnam</sub> |
+| 135 | [Elaina Da Catto](https://github.com/Elaina69) <sub>&#64;Elaina69</sub> | **270** | 37 | <sub>Viet Nam</sub> |
+| 136 | [Nguyen Duy](https://github.com/nomi-san) <sub>&#64;nomi-san</sub> | **268** | 51 | <sub>Vietnam</sub> |
+| 137 | [Tran Khanh](https://github.com/khanh779-9) <sub>&#64;khanh779-9</sub> | **268** | 28 | <sub>Vietnam</sub> |
+| 138 | [Anh Tran](https://github.com/rilwis) <sub>&#64;rilwis</sub> | **268** | 17 | <sub>Hanoi, Vietnam</sub> |
+| 139 | [Hồng Thất Công](https://github.com/HongThatCong) <sub>&#64;HongThatCong</sub> | **267** | 36 | <sub>Việt Nam</sub> |
+| 140 | [Bing](https://github.com/nvbinh) <sub>&#64;nvbinh</sub> | **264** | 67 | <sub>Vietnam</sub> |
+| 141 | [Hoang Hong Quan](https://github.com/lzhoang2801) <sub>&#64;lzhoang2801</sub> | **264** | 17 | <sub>Vietnam</sub> |
+| 142 | [Hai, Nguyen Hoang](https://github.com/nguyenhoanghai1605) <sub>&#64;nguyenhoanghai1605</sub> | **262** | 121 | <sub>227 Nguyễn Văn Cừ, Quận 5, TPHCM</sub> |
 | 143 | [Long Le](https://github.com/longld) <sub>&#64;longld</sub> | **260** | 2 | <sub>Vietnam</sub> |
 | 144 | [Khoa Nguyen](https://github.com/thangngoc89) <sub>&#64;thangngoc89</sub> | **259** | 236 | <sub>Ho Chi Minh City, Viet Nam</sub> |
 | 145 | [Đào Hoàng Sơn](https://github.com/daohoangson) <sub>&#64;daohoangson</sub> | **259** | 227 | <sub>Vietnam</sub> |
 | 146 | [Toan](https://github.com/tabvn) <sub>&#64;tabvn</sub> | **258** | 69 | <sub>Danang, Vietnam</sub> |
 | 147 | [Nam PHAM](https://github.com/NamPNQ) <sub>&#64;NamPNQ</sub> | **257** | 209 | <sub>Ho Chi Minh</sub> |
 | 148 | [.&#42;Cloudy&#42;٭࿐](https://github.com/MoonCloudys) <sub>&#64;MoonCloudys</sub> | **255** | 1 | <sub>vietnam</sub> |
-| 149 | [Tran Quang Huy](https://github.com/tranquanghuy-09) <sub>&#64;tranquanghuy-09</sub> | **252** | 56 | <sub>Ho Chi Minh City</sub> |
-| 150 | [Hieu Nguyen](https://github.com/ngvahieu) <sub>&#64;ngvahieu</sub> | **251** | 4 | <sub>Da Nang</sub> |
+| 149 | [Hieu Nguyen](https://github.com/ngvahieu) <sub>&#64;ngvahieu</sub> | **253** | 4 | <sub>Da Nang</sub> |
+| 150 | [Tran Quang Huy](https://github.com/tranquanghuy-09) <sub>&#64;tranquanghuy-09</sub> | **252** | 56 | <sub>Ho Chi Minh City</sub> |
 | 151 | [Doan Bui](https://github.com/bxdoan) <sub>&#64;bxdoan</sub> | **248** | 115 | <sub>Vietnam</sub> |
 | 152 | [Khang](https://github.com/khang-nd) <sub>&#64;khang-nd</sub> | **248** | 54 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 153 | [Bao-Hiep Le](https://github.com/hieplpvip) <sub>&#64;hieplpvip</sub> | **246** | 51 | <sub>Ho Chi Minh City, Vietnam</sub> |

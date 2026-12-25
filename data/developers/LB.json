@@ -5,7 +5,7 @@
 "country": {"code":"LB","name":"Lebanon","slug":"lebanon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2202,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":42,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2193,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":42,"terms":61,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI1Mjc5MzM=","login":"SaraSoueidan","name":"Sara Soueidan","url":"https://github.com/SaraSoueidan","avatarUrl":"https://avatars.githubusercontent.com/u/2527933?s=80&v=4","followers":4400,"publicRepos":4,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"MDQ6VXNlcjI3MzU0OTA3","login":"shahednasser","name":"Shahed Nasser","url":"https://github.com/shahednasser","avatarUrl":"https://avatars.githubusercontent.com/u/27354907?s=80&v=4","followers":2912,"publicRepos":146,"location":"Aaramoun, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE0MTA4NTI5","login":"abdallahnh","name":"Abdallah Nehme","url":"https://github.com/abdallahnh","avatarUrl":"https://avatars.githubusercontent.com/u/14108529?s=80&v=4","followers":4,"publicRepos":28,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"U_kgDOB1DNLw","login":"Richard-Younes","name":"Richard Younes","url":"https://github.com/Richard-Younes","avatarUrl":"https://avatars.githubusercontent.com/u/122735919?s=80&v=4","followers":4,"publicRepos":27,"location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "c3d971184120f1da",
-"updatedAt": "2026-12-25T20:16:58.023Z",
+"contentHash": "6baa634c844d3fe6",
+"updatedAt": "2026-12-25T20:56:33.875Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T20:16:58.023Z"
+"generatedAt": "2026-12-25T20:56:33.875Z"
 }

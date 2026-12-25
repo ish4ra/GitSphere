@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy</sub></td>
-<td align="right"><b>2,754</b></td>
+<td align="right"><b>2,755</b></td>
 <td align="right">294</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -774,12 +774,12 @@
 | 140 | [Eugenio](https://github.com/eugenioclrc) <sub>&#64;eugenioclrc</sub> | **273** | 259 | <sub>Argentina</sub> |
 | 141 | [Mariano Iglesias](https://github.com/mariano) <sub>&#64;mariano</sub> | **272** | 52 | <sub>Buenos Aires, Argentina</sub> |
 | 142 | [Electgpl](https://github.com/electgpl) <sub>&#64;electgpl</sub> | **272** | 49 | <sub>Argentina</sub> |
-| 143 | [Leonardo Javier Russo](https://github.com/lrusso) <sub>&#64;lrusso</sub> | **270** | 121 | <sub>Argentina, Buenos Aires</sub> |
-| 144 | [Pablo Conte](https://github.com/contepablod) <sub>&#64;contepablod</sub> | **270** | 40 | <sub>Argentina</sub> |
-| 145 | [JoseAlz](https://github.com/JoseAlz) <sub>&#64;JoseAlz</sub> | **269** | 219 | <sub>Buenos Aires Argentina</sub> |
-| 146 | [Ezequiel Cortés](https://github.com/codelando) <sub>&#64;codelando</sub> | **267** | 35 | <sub>Buenos Aires, Argentina</sub> |
-| 147 | [Brian J. Cardiff](https://github.com/bcardiff) <sub>&#64;bcardiff</sub> | **266** | 168 | <sub>Buenos Aires, Argentina</sub> |
-| 148 | [Guille Gomez](https://github.com/ggEz75) <sub>&#64;ggEz75</sub> | **266** | 5 | <sub>Corrientes, Argentina</sub> |
+| 143 | [JoseAlz](https://github.com/JoseAlz) <sub>&#64;JoseAlz</sub> | **270** | 219 | <sub>Buenos Aires Argentina</sub> |
+| 144 | [Leonardo Javier Russo](https://github.com/lrusso) <sub>&#64;lrusso</sub> | **270** | 121 | <sub>Argentina, Buenos Aires</sub> |
+| 145 | [Pablo Conte](https://github.com/contepablod) <sub>&#64;contepablod</sub> | **270** | 40 | <sub>Argentina</sub> |
+| 146 | [Guille Gomez](https://github.com/ggEz75) <sub>&#64;ggEz75</sub> | **268** | 5 | <sub>Corrientes, Argentina</sub> |
+| 147 | [Ezequiel Cortés](https://github.com/codelando) <sub>&#64;codelando</sub> | **267** | 35 | <sub>Buenos Aires, Argentina</sub> |
+| 148 | [Brian J. Cardiff](https://github.com/bcardiff) <sub>&#64;bcardiff</sub> | **266** | 168 | <sub>Buenos Aires, Argentina</sub> |
 | 149 | [Enzo Notario](https://github.com/enzonotario) <sub>&#64;enzonotario</sub> | **265** | 70 | <sub>Salta, Argentina</sub> |
 | 150 | [Tomás](https://github.com/TomasSorgetti) <sub>&#64;TomasSorgetti</sub> | **265** | 69 | <sub>Argentina, Buenos Aires</sub> |
 | 151 | [Juani Gallo](https://github.com/juanigallo) <sub>&#64;juanigallo</sub> | **263** | 106 | <sub>Buenos Aires - Argentina</sub> |
@@ -1675,7 +1675,7 @@
 | Cordoba | 12 | ▎ | #77 <a href="https://github.com/alanrios21">&#64;alanrios21</a> |
 | Santa Fe | 9 | ▎ | #120 <a href="https://github.com/bcamandone">&#64;bcamandone</a> |
 | Ciudad Autónoma de Buenos Aires | 9 | ▎ | #228 <a href="https://github.com/G4sp4rCS">&#64;G4sp4rCS</a> |
-| Buenos Aires Argentina | 8 | ▎ | #145 <a href="https://github.com/JoseAlz">&#64;JoseAlz</a> |
+| Buenos Aires Argentina | 8 | ▎ | #143 <a href="https://github.com/JoseAlz">&#64;JoseAlz</a> |
 | Mar del Plata | 7 | ▏ | #127 <a href="https://github.com/cgldev">&#64;cgldev</a> |
 | CABA | 7 | ▏ | #129 <a href="https://github.com/azhernan">&#64;azhernan</a> |
 | Capital Federal | 6 | ▏ | #58 <a href="https://github.com/jorgeucano">&#64;jorgeucano</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

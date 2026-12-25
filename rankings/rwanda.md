@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/mugabodannyshafi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugabodannyshafi/nestify"><b>mugabodannyshafi/nestify</b></a><br><sub>An advanced developer CLI for NestJS that helps you generate, structure, and manage production-ready backend apps faste…</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">12</td>
+<td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>

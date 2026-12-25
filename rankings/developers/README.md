@@ -11,7 +11,7 @@ Discover GitHub users ranked by followers.
 
 **250** countries and territories · **168,299** developers ranked
 
-<sub>🟢 151 published · 🟡 99 provisional</sub>
+<sub>🟢 152 published · 🟡 98 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -32,7 +32,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 5 | 🇮🇳 <a href="./india.md">India</a> | **602k** | ██▌ | <sub>&#64;hiteshchoudhary · 62k</sub> |
 | 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **457k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **435k** | █▉ | <sub>&#64;schacon · 15k</sub> |
-| 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **412k** | █▊ | <sub>&#64;antfu · 41k</sub> |
+| 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **413k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **345k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
 | 10 | 🇫🇷 <a href="./france.md">France</a> | **338k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
 | 11 | 🇹🇷 <a href="./turkiye.md">Türkiye</a> | **278k** | █▏ | <sub>&#64;metatimeofficial · 18k</sub> |
@@ -47,7 +47,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌍 Africa
 
-<sub>59 countries and territories · 59 with results · 🟢 38 published · 🟡 21 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>59 countries and territories · 59 with results · 🟢 39 published · 🟡 20 provisional · <a href="../regions/africa.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -73,7 +73,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 20 | 🇧🇯 [Benin](./benin.md) | 🟢 1,000 | 9.7k | <sub>&#64;JideGuru · 2.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 1,000 | 8.7k | <sub>&#64;malgamves · 437</sub> |
 | 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 1,000 | 8.3k | <sub>&#64;DandelionSprout · 459</sub> |
-| 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.9k | <sub>&#64;Mardo-k12 · 701</sub> |
+| 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟢 1,000 | 7.9k | <sub>&#64;Mardo-k12 · 701</sub> |
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟢 443 | 7.2k | <sub>&#64;Shipow · 900</sub> |
 | 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟢 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 728</sub> |
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.8k | <sub>&#64;sealsoro · 440</sub> |
@@ -119,7 +119,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇨🇳 [China](./china.md) | 🟢 1,000 | 1.2M | <sub>&#64;ruanyf · 88k</sub> |
 | 2 | 🇮🇳 [India](./india.md) | 🟢 1,000 | 602k | <sub>&#64;hiteshchoudhary · 62k</sub> |
-| 3 | 🇯🇵 [Japan](./japan.md) | 🟢 1,000 | 412k | <sub>&#64;antfu · 41k</sub> |
+| 3 | 🇯🇵 [Japan](./japan.md) | 🟢 1,000 | 413k | <sub>&#64;antfu · 41k</sub> |
 | 4 | 🇸🇬 [Singapore](./singapore.md) | 🟡 1,000 | 345k | <sub>&#64;yyx990803 · 111k</sub> |
 | 5 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 1,000 | 278k | <sub>&#64;metatimeofficial · 18k</sub> |
 | 6 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 1,000 | 184k | <sub>&#64;htr-tech · 13k</sub> |

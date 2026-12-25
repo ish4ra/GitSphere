@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/tonsky"><img src="https://avatars.githubusercontent.com/u/285292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonsky"><b>Nikita Prokopov</b></a><br><sub>&#64;tonsky</sub></td>
-<td align="right"><b>5,878</b></td>
+<td align="right"><b>5,879</b></td>
 <td align="right">142</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -745,7 +745,7 @@
 | 111 | [Jan Lehnardt](https://github.com/janl) <sub>&#64;janl</sub> | **1,950** | 213 | <sub>Berlin, Germany</sub> |
 | 112 | [Christoph Molnar](https://github.com/christophM) <sub>&#64;christophM</sub> | **1,949** | 49 | <sub>Munich</sub> |
 | 113 | [Fabian Vogelsteller](https://github.com/frozeman) <sub>&#64;frozeman</sub> | **1,930** | 120 | <sub>Berlin, Germany</sub> |
-| 114 | [probonopd](https://github.com/probonopd) <sub>&#64;probonopd</sub> | **1,918** | 766 | <sub>Germany</sub> |
+| 114 | [probonopd](https://github.com/probonopd) <sub>&#64;probonopd</sub> | **1,919** | 766 | <sub>Germany</sub> |
 | 115 | [Santosh Yadav](https://github.com/santoshyadavdev) <sub>&#64;santoshyadavdev</sub> | **1,915** | 269 | <sub>Germany</sub> |
 | 116 | [Lennart Poettering](https://github.com/poettering) <sub>&#64;poettering</sub> | **1,892** | 22 | <sub>Berlin, Germany</sub> |
 | 117 | [Dominik Honnef](https://github.com/dominikh) <sub>&#64;dominikh</sub> | **1,891** | 115 | <sub>Germany</sub> |
@@ -1039,7 +1039,7 @@
 | 397 | [Dongpo Liu](https://github.com/0xPoe) <sub>&#64;0xPoe</sub> | **738** | 200 | <sub>Germany</sub> |
 | 398 | [Shinigami](https://github.com/Shinigami92) <sub>&#64;Shinigami92</sub> | **738** | 161 | <sub>Germany, Hamburg</sub> |
 | 399 | [Ruben Bridgewater](https://github.com/BridgeAR) <sub>&#64;BridgeAR</sub> | **729** | 237 | <sub>Frankfurt, Germany</sub> |
-| 400 | [Marek Kotewicz](https://github.com/debris) <sub>&#64;debris</sub> | **729** | 106 | <sub>Berlin, DE</sub> |
+| 400 | [Marek Kotewicz](https://github.com/debris) <sub>&#64;debris</sub> | **728** | 106 | <sub>Berlin, DE</sub> |
 | 401 | [Himel Das](https://github.com/thehimel) <sub>&#64;thehimel</sub> | **728** | 55 | <sub>Germany</sub> |
 | 402 | [Haylee Schäfer](https://github.com/InventivetalentDev) <sub>&#64;InventivetalentDev</sub> | **726** | 374 | <sub>Germany</sub> |
 | 403 | [Aregtech](https://github.com/aregtech) <sub>&#64;aregtech</sub> | **725** | 14 | <sub>Munich, Germany</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2068,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":73,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2059,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":73,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1198,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":863,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ4ODM1Mzcw","login":"Nariniaina","name":"Nariniaina RAMANANTSALAMA","url":"https://github.com/Nariniaina","avatarUrl":"https://avatars.githubusercontent.com/u/48835370?s=80&v=4","followers":4,"publicRepos":18,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQwNDUyNzU3","login":"OdilonDAlex","name":"Odilon D'Alex Nomenjanahary","url":"https://github.com/OdilonDAlex","avatarUrl":"https://avatars.githubusercontent.com/u/40452757?s=80&v=4","followers":4,"publicRepos":18,"location":"Toamasina","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "15c1ba088a011629",
-"updatedAt": "2026-12-25T20:16:58.023Z",
+"contentHash": "ac5d9be17c87cc49",
+"updatedAt": "2026-12-25T20:56:33.875Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T20:16:58.023Z"
+"generatedAt": "2026-12-25T20:56:33.875Z"
 }

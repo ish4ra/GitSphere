@@ -5,7 +5,7 @@
 "country": {"code":"CO","name":"Colombia","slug":"colombia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":38,"candidates":2493,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":119,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":38,"candidates":2500,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":119,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCQdXzA","login":"elyxdev","name":"Elyx","url":"https://github.com/elyxdev","avatarUrl":"https://avatars.githubusercontent.com/u/151476172?s=80&v=4","followers":27656,"publicRepos":16,"location":"Medellín, Colombia.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOCmT0og","login":"jkdevcode","name":"Dario Zamora","url":"https://github.com/jkdevcode","avatarUrl":"https://avatars.githubusercontent.com/u/174388386?s=80&v=4","followers":7802,"publicRepos":39,"location":"Colombia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI3NzE1Mzc2","login":"JesusPaz","name":"Jesus Paz","url":"https://github.com/JesusPaz","avatarUrl":"https://avatars.githubusercontent.com/u/27715376?s=80&v=4","followers":38,"publicRepos":54,"location":"Colombia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQzOTM4Njk3","login":"JuanesGalvis","name":"Juan Galvis","url":"https://github.com/JuanesGalvis","avatarUrl":"https://avatars.githubusercontent.com/u/43938697?s=80&v=4","followers":38,"publicRepos":49,"location":"Colombia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "0b0734e08e09c525",
-"updatedAt": "2026-12-25T20:16:58.023Z",
+"contentHash": "d0bf61ae62c4c243",
+"updatedAt": "2026-12-25T20:56:33.875Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T20:16:58.023Z"
+"generatedAt": "2026-12-25T20:56:33.875Z"
 }

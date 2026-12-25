@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/alexjercan"><img src="https://avatars.githubusercontent.com/u/48100248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexjercan"><b>Alexandru Jercan</b></a><br><sub>&#64;alexjercan</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">186</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -1445,28 +1445,28 @@
 | 787 | [Radu Weiss](https://github.com/raduweiss) <sub>&#64;raduweiss</sub> | **33** | 3 | <sub>Romania, Bucharest</sub> |
 | 788 | [Cristian Negru](https://github.com/cristiannegru) <sub>&#64;cristiannegru</sub> | **32** | 514 | <sub>Timisoara, Romania</sub> |
 | 789 | [Vlad Gheorghe](https://github.com/vlad-gheorghe) <sub>&#64;vlad-gheorghe</sub> | **32** | 203 | <sub>Iasi/Romania</sub> |
-| 790 | [Mitru Carmen](https://github.com/carmenmitru) <sub>&#64;carmenmitru</sub> | **32** | 73 | <sub>Iasi,Romania</sub> |
-| 791 | [Cristi Fati](https://github.com/CristiFati) <sub>&#64;CristiFati</sub> | **32** | 69 | <sub>Cluj-Napoca, Romania</sub> |
-| 792 | [George Stoica](https://github.com/ancestor-mithril) <sub>&#64;ancestor-mithril</sub> | **32** | 66 | <sub>Iasi, Romania</sub> |
-| 793 | [Ovidiu Galatan](https://github.com/galatanovidiu) <sub>&#64;galatanovidiu</sub> | **32** | 53 | <sub>Romania</sub> |
-| 794 | [Victor Dodon](https://github.com/printesoi) <sub>&#64;printesoi</sub> | **32** | 53 | <sub>Bucharest, Romania</sub> |
-| 795 | [Iulian Popa](https://github.com/iulyanp) <sub>&#64;iulyanp</sub> | **32** | 46 | <sub>Iasi, Romania</sub> |
-| 796 | [Bogdan Teodoru](https://github.com/bogdanteodoru) <sub>&#64;bogdanteodoru</sub> | **32** | 45 | <sub>Bucharest</sub> |
-| 797 | [Eduard Tamsa](https://github.com/TaEduard) <sub>&#64;TaEduard</sub> | **32** | 39 | <sub>A remote village somewhere in R…</sub> |
-| 798 | [Bogdan Cornianu](https://github.com/bogdan-cornianu) <sub>&#64;bogdan-cornianu</sub> | **32** | 33 | <sub>Romania</sub> |
-| 799 | [Josh Kingsley](https://github.com/jkxyz) <sub>&#64;jkxyz</sub> | **32** | 32 | <sub>Cluj-Napoca, Romania</sub> |
-| 800 | [Valentin-Ioan VINTILĂ](https://github.com/w1bb) <sub>&#64;w1bb</sub> | **32** | 31 | <sub>Bucharest, Romania</sub> |
-| 801 | [Vlad Oros](https://github.com/vladoros) <sub>&#64;vladoros</sub> | **32** | 24 | <sub>Timisoara, Romania</sub> |
-| 802 | [Daniel Dughila](https://github.com/intojs) <sub>&#64;intojs</sub> | **32** | 18 | <sub>Iasi, Romania</sub> |
-| 803 | [Mihai Soloi](https://github.com/mihaisoloi) <sub>&#64;mihaisoloi</sub> | **32** | 16 | <sub>Bucharest, Romania</sub> |
-| 804 | [Victor Tudose](https://github.com/VictorTudose) <sub>&#64;VictorTudose</sub> | **32** | 15 | <sub>Bucharest, Romania</sub> |
-| 805 | [Tiutiu Marius Cristian](https://github.com/mtiutiu) <sub>&#64;mtiutiu</sub> | **32** | 9 | <sub>Romania</sub> |
-| 806 | [Cosmin Truta](https://github.com/ctruta) <sub>&#64;ctruta</sub> | **32** | 7 | <sub>Mureș, Romania</sub> |
-| 807 | [Aurelian Tutuianu](https://github.com/padreati) <sub>&#64;padreati</sub> | **32** | 7 | <sub>Iasi, Romania</sub> |
-| 808 | [Eduard Moraru](https://github.com/Enygma2002) <sub>&#64;Enygma2002</sub> | **32** | 6 | <sub>Iasi, Romania</sub> |
-| 809 | [Ciprian (Chip) Borodescu](https://github.com/cborodescu) <sub>&#64;cborodescu</sub> | **32** | 1 | <sub>Bucharest,Romania</sub> |
-| 810 | [Filip Chereches-Tosa](https://github.com/filipcte) <sub>&#64;filipcte</sub> | **32** | 1 | <sub>Cluj-Napoca, Romania</sub> |
-| 811 | [Alex Spînu](https://github.com/spinualexandru) <sub>&#64;spinualexandru</sub> | **31** | 109 | <sub>Romania</sub> |
+| 790 | [Alex Spînu](https://github.com/spinualexandru) <sub>&#64;spinualexandru</sub> | **32** | 109 | <sub>Romania</sub> |
+| 791 | [Mitru Carmen](https://github.com/carmenmitru) <sub>&#64;carmenmitru</sub> | **32** | 73 | <sub>Iasi,Romania</sub> |
+| 792 | [Cristi Fati](https://github.com/CristiFati) <sub>&#64;CristiFati</sub> | **32** | 69 | <sub>Cluj-Napoca, Romania</sub> |
+| 793 | [George Stoica](https://github.com/ancestor-mithril) <sub>&#64;ancestor-mithril</sub> | **32** | 66 | <sub>Iasi, Romania</sub> |
+| 794 | [Ovidiu Galatan](https://github.com/galatanovidiu) <sub>&#64;galatanovidiu</sub> | **32** | 53 | <sub>Romania</sub> |
+| 795 | [Victor Dodon](https://github.com/printesoi) <sub>&#64;printesoi</sub> | **32** | 53 | <sub>Bucharest, Romania</sub> |
+| 796 | [Iulian Popa](https://github.com/iulyanp) <sub>&#64;iulyanp</sub> | **32** | 46 | <sub>Iasi, Romania</sub> |
+| 797 | [Bogdan Teodoru](https://github.com/bogdanteodoru) <sub>&#64;bogdanteodoru</sub> | **32** | 45 | <sub>Bucharest</sub> |
+| 798 | [Eduard Tamsa](https://github.com/TaEduard) <sub>&#64;TaEduard</sub> | **32** | 39 | <sub>A remote village somewhere in R…</sub> |
+| 799 | [Bogdan Cornianu](https://github.com/bogdan-cornianu) <sub>&#64;bogdan-cornianu</sub> | **32** | 33 | <sub>Romania</sub> |
+| 800 | [Josh Kingsley](https://github.com/jkxyz) <sub>&#64;jkxyz</sub> | **32** | 32 | <sub>Cluj-Napoca, Romania</sub> |
+| 801 | [Valentin-Ioan VINTILĂ](https://github.com/w1bb) <sub>&#64;w1bb</sub> | **32** | 31 | <sub>Bucharest, Romania</sub> |
+| 802 | [Vlad Oros](https://github.com/vladoros) <sub>&#64;vladoros</sub> | **32** | 24 | <sub>Timisoara, Romania</sub> |
+| 803 | [Daniel Dughila](https://github.com/intojs) <sub>&#64;intojs</sub> | **32** | 18 | <sub>Iasi, Romania</sub> |
+| 804 | [Mihai Soloi](https://github.com/mihaisoloi) <sub>&#64;mihaisoloi</sub> | **32** | 16 | <sub>Bucharest, Romania</sub> |
+| 805 | [Victor Tudose](https://github.com/VictorTudose) <sub>&#64;VictorTudose</sub> | **32** | 15 | <sub>Bucharest, Romania</sub> |
+| 806 | [Tiutiu Marius Cristian](https://github.com/mtiutiu) <sub>&#64;mtiutiu</sub> | **32** | 9 | <sub>Romania</sub> |
+| 807 | [Cosmin Truta](https://github.com/ctruta) <sub>&#64;ctruta</sub> | **32** | 7 | <sub>Mureș, Romania</sub> |
+| 808 | [Aurelian Tutuianu](https://github.com/padreati) <sub>&#64;padreati</sub> | **32** | 7 | <sub>Iasi, Romania</sub> |
+| 809 | [Eduard Moraru](https://github.com/Enygma2002) <sub>&#64;Enygma2002</sub> | **32** | 6 | <sub>Iasi, Romania</sub> |
+| 810 | [Ciprian (Chip) Borodescu](https://github.com/cborodescu) <sub>&#64;cborodescu</sub> | **32** | 1 | <sub>Bucharest,Romania</sub> |
+| 811 | [Filip Chereches-Tosa](https://github.com/filipcte) <sub>&#64;filipcte</sub> | **32** | 1 | <sub>Cluj-Napoca, Romania</sub> |
 | 812 | [Andrei Verdes](https://github.com/andreiverdes) <sub>&#64;andreiverdes</sub> | **31** | 107 | <sub>Cluj-Napoca, Romania</sub> |
 | 813 | [Florian Stăncioiu](https://github.com/florianstancioiu) <sub>&#64;florianstancioiu</sub> | **31** | 64 | <sub>Romania</sub> |
 | 814 | [Vlad Tarniceru](https://github.com/saintandy) <sub>&#64;saintandy</sub> | **31** | 60 | <sub>Bucharest, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

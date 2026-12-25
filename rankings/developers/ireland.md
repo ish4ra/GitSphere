@@ -1234,17 +1234,17 @@
 | 584 | [Chico Charlesworth](https://github.com/chico) <sub>&#64;chico</sub> | **71** | 73 | <sub>Dublin, Ireland</sub> |
 | 585 | [Shane Curran](https://github.com/shanecurran) <sub>&#64;shanecurran</sub> | **71** | 55 | <sub>Dublin, Ireland</sub> |
 | 586 | [Stephen Kelly](https://github.com/steveire) <sub>&#64;steveire</sub> | **71** | 29 | <sub>Dublin</sub> |
-| 587 | [Kevin Lyda](https://github.com/lyda) <sub>&#64;lyda</sub> | **71** | 28 | <sub>Galway, Ireland</sub> |
-| 588 | [Caique Pires](https://github.com/CaiquePirs) <sub>&#64;CaiquePirs</sub> | **71** | 13 | <sub>Dublin, Ireland</sub> |
-| 589 | [Dylan Neve](https://github.com/dylanneve1) <sub>&#64;dylanneve1</sub> | **70** | 271 | <sub>Ireland</sub> |
-| 590 | [Ross Duggan](https://github.com/duggan) <sub>&#64;duggan</sub> | **70** | 95 | <sub>Ireland</sub> |
-| 591 | [CordlessCoder](https://github.com/CordlessCoder) <sub>&#64;CordlessCoder</sub> | **70** | 87 | <sub>Ireland</sub> |
-| 592 | [Keyang Xiang](https://github.com/Keyang) <sub>&#64;Keyang</sub> | **70** | 71 | <sub>Ireland</sub> |
-| 593 | [Johannes Ahlmann](https://github.com/codinguncut) <sub>&#64;codinguncut</sub> | **70** | 45 | <sub>Cork, Ireland</sub> |
-| 594 | [Vitor Vieira](https://github.com/vitorsvieira) <sub>&#64;vitorsvieira</sub> | **70** | 39 | <sub>Ireland</sub> |
-| 595 | [Diego Cardozo](https://github.com/diegocard) <sub>&#64;diegocard</sub> | **70** | 31 | <sub>Dublin, Ireland</sub> |
-| 596 | [Siddhesh Bangar](https://github.com/SiddheshBangar) <sub>&#64;SiddheshBangar</sub> | **70** | 31 | <sub>Dublin, Ireland</sub> |
-| 597 | [Theodora](https://github.com/DoraTheodora) <sub>&#64;DoraTheodora</sub> | **70** | 29 | <sub>Ireland</sub> |
+| 587 | [Caique Pires](https://github.com/CaiquePirs) <sub>&#64;CaiquePirs</sub> | **71** | 13 | <sub>Dublin, Ireland</sub> |
+| 588 | [Dylan Neve](https://github.com/dylanneve1) <sub>&#64;dylanneve1</sub> | **70** | 271 | <sub>Ireland</sub> |
+| 589 | [Ross Duggan](https://github.com/duggan) <sub>&#64;duggan</sub> | **70** | 95 | <sub>Ireland</sub> |
+| 590 | [CordlessCoder](https://github.com/CordlessCoder) <sub>&#64;CordlessCoder</sub> | **70** | 87 | <sub>Ireland</sub> |
+| 591 | [Keyang Xiang](https://github.com/Keyang) <sub>&#64;Keyang</sub> | **70** | 71 | <sub>Ireland</sub> |
+| 592 | [Johannes Ahlmann](https://github.com/codinguncut) <sub>&#64;codinguncut</sub> | **70** | 45 | <sub>Cork, Ireland</sub> |
+| 593 | [Vitor Vieira](https://github.com/vitorsvieira) <sub>&#64;vitorsvieira</sub> | **70** | 39 | <sub>Ireland</sub> |
+| 594 | [Diego Cardozo](https://github.com/diegocard) <sub>&#64;diegocard</sub> | **70** | 31 | <sub>Dublin, Ireland</sub> |
+| 595 | [Siddhesh Bangar](https://github.com/SiddheshBangar) <sub>&#64;SiddheshBangar</sub> | **70** | 31 | <sub>Dublin, Ireland</sub> |
+| 596 | [Theodora](https://github.com/DoraTheodora) <sub>&#64;DoraTheodora</sub> | **70** | 29 | <sub>Ireland</sub> |
+| 597 | [Kevin Lyda](https://github.com/lyda) <sub>&#64;lyda</sub> | **70** | 28 | <sub>Galway, Ireland</sub> |
 | 598 | [Panagiotis Kostopanagiotis](https://github.com/infinity4471) <sub>&#64;infinity4471</sub> | **70** | 18 | <sub>Dublin, Ireland</sub> |
 | 599 | [Jason Barron](https://github.com/j-barron) <sub>&#64;j-barron</sub> | **70** | 18 | <sub>Ireland</sub> |
 | 600 | [Jonathan Peters](https://github.com/JJPPeters) <sub>&#64;JJPPeters</sub> | **70** | 17 | <sub>Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

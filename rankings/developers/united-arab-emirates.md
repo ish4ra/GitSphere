@@ -736,7 +736,7 @@
 | 102 | [Sagar Choudhary](https://github.com/sagarchoudhary96) <sub>&#64;sagarchoudhary96</sub> | **278** | 101 | <sub>Dubai, UAE 🇦🇪</sub> |
 | 103 | [Illya Barziy](https://github.com/PanPip) <sub>&#64;PanPip</sub> | **278** | 25 | <sub>Abu Dhabi, United Arab Emirates</sub> |
 | 104 | [Andrey Kuznetsov](https://github.com/onsails) <sub>&#64;onsails</sub> | **274** | 200 | <sub>Dubai, UAE</sub> |
-| 105 | [Anshita Bhasin](https://github.com/Anshita-Bhasin) <sub>&#64;Anshita-Bhasin</sub> | **270** | 71 | <sub>Dubai</sub> |
+| 105 | [Anshita Bhasin](https://github.com/Anshita-Bhasin) <sub>&#64;Anshita-Bhasin</sub> | **269** | 71 | <sub>Dubai</sub> |
 | 106 | [Timofey Kachalov](https://github.com/sanex3339) <sub>&#64;sanex3339</sub> | **267** | 66 | <sub>UAE, Dubai</sub> |
 | 107 | [Igor Aleksanov](https://github.com/popzxc) <sub>&#64;popzxc</sub> | **266** | 63 | <sub>Dubai, UAE</sub> |
 | 108 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **266** | 38 | <sub>Ras Al-Khaimah</sub> |
@@ -752,15 +752,15 @@
 | 118 | [Ahmed Shawky](https://github.com/lnxg33k) <sub>&#64;lnxg33k</sub> | **252** | 31 | <sub>Dubai, UAE</sub> |
 | 119 | [Madumarov Davron](https://github.com/menacedjava) <sub>&#64;menacedjava</sub> | **251** | 123 | <sub>United Arab Emirates</sub> |
 | 120 | [Olamilekan Ibrahim](https://github.com/codinger41) <sub>&#64;codinger41</sub> | **251** | 68 | <sub>Dubai, UAE</sub> |
-| 121 | [Dhruv Bhanushali](https://github.com/dhruvkb) <sub>&#64;dhruvkb</sub> | **251** | 33 | <sub>Dubai, UAE</sub> |
+| 121 | [Dhruv Bhanushali](https://github.com/dhruvkb) <sub>&#64;dhruvkb</sub> | **251** | 34 | <sub>Dubai, UAE</sub> |
 | 122 | [Rahul Sethuram](https://github.com/rhlsthrm) <sub>&#64;rhlsthrm</sub> | **250** | 83 | <sub>Dubai, UAE</sub> |
 | 123 | [Dhruv Baldawa](https://github.com/dhruvbaldawa) <sub>&#64;dhruvbaldawa</sub> | **248** | 92 | <sub>Dubai, UAE</sub> |
 | 124 | [DenizParlak](https://github.com/DenizParlak) <sub>&#64;DenizParlak</sub> | **247** | 46 | <sub>Dubai</sub> |
 | 125 | [Dani El-Ayyass](https://github.com/dayyass) <sub>&#64;dayyass</sub> | **246** | 38 | <sub>Dubai, UAE</sub> |
 | 126 | [TechRate](https://github.com/TechRate) <sub>&#64;TechRate</sub> | **246** | 2 | <sub>Dubai, UAE</sub> |
 | 127 | [Fahad Murtaza aka iSuperCoder](https://github.com/fahdi) <sub>&#64;fahdi</sub> | **245** | 343 | <sub>Dubai</sub> |
-| 128 | [Aliza Ali](https://github.com/stackmasteraliza) <sub>&#64;stackmasteraliza</sub> | **243** | 60 | <sub>Dubai</sub> |
-| 129 | [Pranjal Paliwal](https://github.com/betterclever) <sub>&#64;betterclever</sub> | **242** | 112 | <sub>Dubai</sub> |
+| 128 | [Aliza Ali](https://github.com/stackmasteraliza) <sub>&#64;stackmasteraliza</sub> | **244** | 60 | <sub>Dubai</sub> |
+| 129 | [Pranjal Paliwal](https://github.com/betterclever) <sub>&#64;betterclever</sub> | **243** | 112 | <sub>Dubai</sub> |
 | 130 | [Yousef Restom](https://github.com/yrestom) <sub>&#64;yrestom</sub> | **241** | 188 | <sub>UAE</sub> |
 | 131 | [Aman Raj](https://github.com/AmanRaj1608) <sub>&#64;AmanRaj1608</sub> | **241** | 99 | <sub>Dubai, UAE</sub> |
 | 132 | [Blondel Seumo](https://github.com/BlondelSeumo) <sub>&#64;BlondelSeumo</sub> | **238** | 187 | <sub>Dubaî / UAE</sub> |
@@ -1643,7 +1643,7 @@
 | 985 | [Adeel Ali](https://github.com/DevAdeel) <sub>&#64;DevAdeel</sub> | **16** | 26 | <sub>Dubai, United Arab Emirates</sub> |
 | 986 | [Ahmed Elkolaly](https://github.com/Ahmed-Elkollaly) <sub>&#64;Ahmed-Elkollaly</sub> | **16** | 25 | <sub>Dubai, United Arab Emirates</sub> |
 | 987 | [Nariman Adam](https://github.com/narimanadam) <sub>&#64;narimanadam</sub> | **16** | 25 | <sub>Dubai, United Arab Emirates</sub> |
-| 988 | [Imthiaz Rafiq](https://github.com/hmimthiaz) <sub>&#64;hmimthiaz</sub> | **16** | 23 | <sub>Dubai, United Arab Emirates</sub> |
+| 988 | [Imthiaz Rafiq](https://github.com/hmimthiaz) <sub>&#64;hmimthiaz</sub> | **16** | 24 | <sub>Dubai, United Arab Emirates</sub> |
 | 989 | [Ousama Alhennawi](https://github.com/osam7a) <sub>&#64;osam7a</sub> | **16** | 22 | <sub>Ajman, United Arab Emirates</sub> |
 | 990 | [Mahak Aggarwal](https://github.com/MahakAggarwal) <sub>&#64;MahakAggarwal</sub> | **16** | 16 | <sub>United Arab Emirates</sub> |
 | 991 | [Ian Hamilton](https://github.com/ianrhamilton) <sub>&#64;ianrhamilton</sub> | **16** | 15 | <sub>Dubai, United Arab Emirates</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,057 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,051 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

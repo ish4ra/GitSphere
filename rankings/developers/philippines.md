@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">67</td>
+<td><sub>Bulacan, Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/PinoyFreeCoder"><img src="https://avatars.githubusercontent.com/u/56300842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PinoyFreeCoder"><b>PinoyFreeCoder</b></a><br><sub>&#64;PinoyFreeCoder</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">57</td>
 <td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">67</td>
-<td><sub>Bulacan, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><a href="https://github.com/iceyio"><img src="https://avatars.githubusercontent.com/u/136171343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iceyio"><b>Icey</b></a><br><sub>&#64;iceyio</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -1121,13 +1121,13 @@
 | 479 | [Jay](https://github.com/jayaranah) <sub>&#64;jayaranah</sub> | **74** | 18 | <sub>Philippines</sub> |
 | 480 | [Mc Wilford Paclar](https://github.com/ipacs13) <sub>&#64;ipacs13</sub> | **74** | 10 | <sub>Philippines</sub> |
 | 481 | [Ronnie Beltran](https://github.com/ronbeltran) <sub>&#64;ronbeltran</sub> | **73** | 65 | <sub>Manila, Philippines</sub> |
-| 482 | [Richard Eric M. Lope](https://github.com/relminator) <sub>&#64;relminator</sub> | **73** | 15 | <sub>Philippines</sub> |
-| 483 | [Argie Quijano](https://github.com/xanxus47) <sub>&#64;xanxus47</sub> | **73** | 14 | <sub>Philippines</sub> |
-| 484 | [Mark Jonathan Pascual](https://github.com/SomethingJON) <sub>&#64;SomethingJON</sub> | **73** | 6 | <sub>Bulacan, Philippines</sub> |
-| 485 | [anth.dev](https://github.com/EstopaceMA) <sub>&#64;EstopaceMA</sub> | **72** | 118 | <sub>Philippines</sub> |
-| 486 | [SnoopyCodeX](https://github.com/SnoopyCodeX) <sub>&#64;SnoopyCodeX</sub> | **72** | 72 | <sub>Philippines</sub> |
-| 487 | [Gaille Amolong](https://github.com/gael55x) <sub>&#64;gael55x</sub> | **72** | 66 | <sub>Cebu, Philippines</sub> |
-| 488 | [Rafael Mendoza](https://github.com/GReturn) <sub>&#64;GReturn</sub> | **72** | 49 | <sub>Philippines</sub> |
+| 482 | [Rafael Mendoza](https://github.com/GReturn) <sub>&#64;GReturn</sub> | **73** | 49 | <sub>Philippines</sub> |
+| 483 | [Richard Eric M. Lope](https://github.com/relminator) <sub>&#64;relminator</sub> | **73** | 15 | <sub>Philippines</sub> |
+| 484 | [Argie Quijano](https://github.com/xanxus47) <sub>&#64;xanxus47</sub> | **73** | 14 | <sub>Philippines</sub> |
+| 485 | [Mark Jonathan Pascual](https://github.com/SomethingJON) <sub>&#64;SomethingJON</sub> | **73** | 6 | <sub>Bulacan, Philippines</sub> |
+| 486 | [anth.dev](https://github.com/EstopaceMA) <sub>&#64;EstopaceMA</sub> | **72** | 118 | <sub>Philippines</sub> |
+| 487 | [SnoopyCodeX](https://github.com/SnoopyCodeX) <sub>&#64;SnoopyCodeX</sub> | **72** | 72 | <sub>Philippines</sub> |
+| 488 | [Gaille Amolong](https://github.com/gael55x) <sub>&#64;gael55x</sub> | **72** | 66 | <sub>Cebu, Philippines</sub> |
 | 489 | [Yasser Ebad](https://github.com/EbadShelby) <sub>&#64;EbadShelby</sub> | **72** | 35 | <sub>Philippines, Maguindanao</sub> |
 | 490 | [Genesis Cruz](https://github.com/gencrypto24) <sub>&#64;gencrypto24</sub> | **72** | 28 | <sub>Philippines</sub> |
 | 491 | [Ryem Jian Dumlao](https://github.com/mynrjad) <sub>&#64;mynrjad</sub> | **72** | 19 | <sub>Metro Manila, Philippines</sub> |
@@ -1676,7 +1676,7 @@
 | Makati City | 9 | ▋ | #163 <a href="https://github.com/aquinofroilan">&#64;aquinofroilan</a> |
 | Makati | 6 | ▌ | #82 <a href="https://github.com/zakame">&#64;zakame</a> |
 | Baguio City | 6 | ▌ | #100 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
-| Bulacan | 5 | ▍ | #96 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
+| Bulacan | 5 | ▍ | #95 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
 | Laguna | 5 | ▍ | #390 <a href="https://github.com/Erol">&#64;Erol</a> |
 | Lucena City | 4 | ▎ | #28 <a href="https://github.com/JohnAxel04">&#64;JohnAxel04</a> |
 | Bohol | 3 | ▎ | #51 <a href="https://github.com/maxangelo987">&#64;maxangelo987</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

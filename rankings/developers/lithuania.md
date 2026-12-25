@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon</sub></td>
+<td align="right"><b>257</b></td>
+<td align="right">47</td>
+<td><sub>Kaunas</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/p12tic"><img src="https://avatars.githubusercontent.com/u/1056711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p12tic"><b>Povilas Kanapickas</b></a><br><sub>&#64;p12tic</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">154</td>
 <td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">47</td>
-<td><sub>Kaunas</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -738,10 +738,10 @@
 | 104 | [Vidmantas Kabošis](https://github.com/vidmantas) <sub>&#64;vidmantas</sub> | **69** | 15 | <sub>Vilnius, Lithuania</sub> |
 | 105 | [Tomas Vaičiūnas](https://github.com/RunMilkyWay) <sub>&#64;RunMilkyWay</sub> | **69** | 6 | <sub>Panevežys, Lithuania</sub> |
 | 106 | [Vincas Stonys](https://github.com/vincaslt) <sub>&#64;vincaslt</sub> | **68** | 84 | <sub>Vilnius, Lithuania</sub> |
-| 107 | [Gytis Ivaskevicius](https://github.com/gytis-ivaskevicius) <sub>&#64;gytis-ivaskevicius</sub> | **68** | 0 | <sub>Vilnius</sub> |
-| 108 | [Zil Norvilis](https://github.com/zilton7) <sub>&#64;zilton7</sub> | **67** | 94 | <sub>Lithuania</sub> |
-| 109 | [Vytautas](https://github.com/vytkuklys) <sub>&#64;vytkuklys</sub> | **67** | 76 | <sub>Lithuania</sub> |
-| 110 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **67** | 70 | <sub>Kaunas, Lithuania</sub> |
+| 107 | [Arūnas Liuiza](https://github.com/ideag) <sub>&#64;ideag</sub> | **68** | 70 | <sub>Kaunas, Lithuania</sub> |
+| 108 | [Gytis Ivaskevicius](https://github.com/gytis-ivaskevicius) <sub>&#64;gytis-ivaskevicius</sub> | **68** | 0 | <sub>Vilnius</sub> |
+| 109 | [Zil Norvilis](https://github.com/zilton7) <sub>&#64;zilton7</sub> | **67** | 94 | <sub>Lithuania</sub> |
+| 110 | [Vytautas](https://github.com/vytkuklys) <sub>&#64;vytkuklys</sub> | **67** | 76 | <sub>Lithuania</sub> |
 | 111 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **67** | 29 | <sub>Lithuania, Vilnius</sub> |
 | 112 | [Aurimas Gasiulis](https://github.com/aurimasg) <sub>&#64;aurimasg</sub> | **67** | 3 | <sub>Vilnius, Lithuania</sub> |
 | 113 | [Evaldas L.](https://github.com/piratuks) <sub>&#64;piratuks</sub> | **67** | 0 | <sub>Klaipėda</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,236 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,227 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 22 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

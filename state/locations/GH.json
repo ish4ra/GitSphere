@@ -6,9 +6,9 @@
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ghana","kind":"users","queue":[{"metric":[0,0],"created":["2020-12-11T19:58:08Z","2022-02-23T02:08:51Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2019-09-30T13:47:24Z","2020-12-11T19:58:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-07T01:25:55Z","2019-09-30T13:47:23Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T01:25:54Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T02:51:48.881Z","stats":{"splits":43,"leaves":40,"pages":277}},
+"active": {"term":"Ghana","kind":"users","queue":[{"metric":[0,0],"created":["2020-12-11T19:58:08Z","2022-02-23T02:08:51Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2019-09-30T13:47:24Z","2020-12-11T19:58:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-07T01:25:55Z","2019-09-30T13:47:23Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T01:25:54Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T02:51:48.881Z","stats":{"splits":43,"leaves":40,"pages":283}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":320,"pages":277,"accounts":12343},
+"stats": {"requests":326,"pages":283,"accounts":12643},
 "updatedAt": "2026-12-12T02:51:48.881Z"
 }

@@ -563,157 +563,157 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/adanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adanft/TekkenTagDecomp"><b>adanft/TekkenTagDecomp</b></a><br><sub>Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data.</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">3</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/Frosmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frosmin/Frosmin"><b>Frosmin/Frosmin</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Alba070503-Official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alba070503-Official/KoharuBot-MD"><b>Alba070503-Official/KoharuBot-MD</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/andres-guzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andres-guzman/grayscale-graphite"><b>andres-guzman/grayscale-graphite</b></a><br><sub>A coordinated semantic grayscale theme for Arch Linux, GTK, KDE, Kitty, VSCodium, Quickshell, and other desktop applica…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/qwen-image-local"><b>Mats2208/qwen-image-local</b></a><br><sub>Type a prompt or drop up to 10 photos: Qwen-Image-2.1 renders it on your 12 GB GPU in ~35 s. Desktop app + CLI, honest…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">19</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/borispacex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borispacex/273"><b>borispacex/273</b></a><br><sub>Material para la materia de INF/LAB273</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mauforonda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauforonda/emacs"><b>mauforonda/emacs</b></a></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/thinmanj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinmanj/logseq-python-library"><b>thinmanj/logseq-python-library</b></a><br><sub>🐍 Comprehensive Python library for Logseq knowledge graph interaction. Read, query, and modify Logseq data programmati…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/SniferL4bs"><b>Snifer/SniferL4bs</b></a><br><sub>Todos los scripts y locuras del Blog SniferL4bs que sean desarrollados vendran en esta pequeña sección dedicada</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/mcp-images"><b>IA-Programming/mcp-images</b></a><br><sub>## MCP-Images Looking for a powerful image processing server? MCP Server-Image provides enterprise-grade image handling…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/python-la-paz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python-la-paz/100-dias-de-python"><b>python-la-paz/100-dias-de-python</b></a><br><sub>Repositorio publico del reto #100diasdepython. Retos y soluciones</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/mauforonda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauforonda/covid19-bolivia"><b>mauforonda/covid19-bolivia</b></a> <sub>archived</sub><br><sub>Series de tiempo de casos de covid-19 en Bolivia</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mauriciobarroso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauriciobarroso/button"><b>mauriciobarroso/button</b></a><br><sub>Button Driver for Tactile Switches Buttons Compatible with ESP-IDF and STM32CubeIDE</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Raxorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raxorg/Alejandria"><b>Raxorg/Alejandria</b></a><br><sub>Ultimate learning place for libGDX capabilities</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/luifermoron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luifermoron/ocrFireflyMobile"><b>luifermoron/ocrFireflyMobile</b></a><br><sub>Automate your Firefly transactions⚡</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/willmanduran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willmanduran/phonedrop"><b>willmanduran/phonedrop</b></a><br><sub>Transfer files to your phone via QR over a local network. Ultra thin and fast.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/yracnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yracnet/vite-plugin-remix"><b>yracnet/vite-plugin-remix</b></a> <sub>archived</sub><br><sub>Plugin for ViteJS for RemixJS Framework</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/owen2345.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owen2345/camaleon-ecommerce"><b>owen2345/camaleon-ecommerce</b></a><br><sub>This is an ecommerce plugin for CAMALEON CMS</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">21</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Alvardud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alvardud/taller_flutter_CCD2020"><b>Alvardud/taller&#95;flutter&#95;CCD2020</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">12</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/hectorgie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hectorgie/PoC-in-GitHub"><b>hectorgie/PoC-in-GitHub</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/lonelog"><b>Snifer/lonelog</b></a><br><sub>Streamline your solo and group TTRPG journaling with quick shortcuts for &#91;Lonelog notation&#93;(https://zeruhur.itch.io/lon…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hiro2233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiro2233/wimic"><b>hiro2233/wimic</b></a><br><sub>WiMic remote wireless microphone server/client.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/adanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adanft/TekkenTagDecomp"><b>adanft/TekkenTagDecomp</b></a><br><sub>Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data.</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">3</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -738,8 +738,8 @@
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██▏ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | Dart | 5 | █▊ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
+| C | 5 | █▊ | 157 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
 | JavaScript | 5 | █▊ | 155 | #44 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
-| C | 5 | █▊ | 153 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | C# | 3 | █ | 128 | #27 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
 | Ruby | 2 | ▊ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
@@ -758,7 +758,7 @@
 | Nix | 1 | ▍ | 38 | #52 <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme">SergioRibera/s4rchiso-plymouth-theme</a> |
 | TSQL | 1 | ▍ | 33 | #62 <a href="https://github.com/asosab/esp_verbos">asosab/esp&#95;verbos</a> |
 | Component Pascal | 1 | ▍ | 31 | #67 <a href="https://github.com/alphaonex86/Supercopier">alphaonex86/Supercopier</a> |
-| Kotlin | 1 | ▍ | 22 | #91 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
+| Kotlin | 1 | ▍ | 22 | #92 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
 
 </details>
 
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 42 of 125 in round 1.
+- **Location discovery:** term 45 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

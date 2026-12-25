@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1496,9 +1496,9 @@
 | 838 | [Husameldin Hassan](https://github.com/hossamSharif) <sub>&#64;hossamSharif</sub> | **0** | 53 | <sub>Khartoum , Sudan</sub> |
 | 839 | [Bx1](https://github.com/Mido-11) <sub>&#64;Mido-11</sub> | **0** | 49 | <sub>Sudan</sub> |
 | 840 | [moawia abdullah](https://github.com/moawiaab) <sub>&#64;moawiaab</sub> | **0** | 42 | <sub>sudan</sub> |
-| 841 | [Saeed Dai alnoor](https://github.com/saeed-dai-alnoor) <sub>&#64;saeed-dai-alnoor</sub> | **0** | 35 | <sub>sudan</sub> |
-| 842 | [عبدالله حاتم](https://github.com/AbdullahHatim) <sub>&#64;AbdullahHatim</sub> | **0** | 33 | <sub>Sudan</sub> |
-| 843 | [Mutaz Abd Alrhman](https://github.com/moatz286) <sub>&#64;moatz286</sub> | **0** | 32 | <sub>Sudan</sub> |
+| 841 | [Mutaz Abd Alrhman](https://github.com/moatz286) <sub>&#64;moatz286</sub> | **0** | 35 | <sub>Sudan</sub> |
+| 842 | [Saeed Dai alnoor](https://github.com/saeed-dai-alnoor) <sub>&#64;saeed-dai-alnoor</sub> | **0** | 35 | <sub>sudan</sub> |
+| 843 | [عبدالله حاتم](https://github.com/AbdullahHatim) <sub>&#64;AbdullahHatim</sub> | **0** | 33 | <sub>Sudan</sub> |
 | 844 | [Alsiddig abdalwahed](https://github.com/Alsiddigabdo) <sub>&#64;Alsiddigabdo</sub> | **0** | 31 | <sub>Sudan</sub> |
 | 845 | [Harith Haroon](https://github.com/HarithHaroon) <sub>&#64;HarithHaroon</sub> | **0** | 29 | <sub>Khartoum, Sudan</sub> |
 | 846 | [Bashar Muneer](https://github.com/basharmuneer2020-ops) <sub>&#64;basharmuneer2020-ops</sub> | **0** | 28 | <sub>Sudan</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,505 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,503 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

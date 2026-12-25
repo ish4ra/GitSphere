@@ -5,7 +5,7 @@
 "country": {"code":"CD","name":"DR Congo","slug":"dr-congo"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":8,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":110,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":8,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTM1NDYwMTk=","name":"deeplearningtheory","nameWithOwner":"foocker/deeplearningtheory","url":"https://github.com/foocker/deeplearningtheory","description":"AI理论","stars":279,"forks":27,"primaryLanguage":null,"license":{"spdxId":"Apache-2.0"},"createdAt":"2021-04-01T02:14:18Z","pushedAt":"2026-03-14T03:39:20Z","archived":false,"owner":{"login":"foocker","name":"fq","type":"User","url":"https://github.com/foocker","location":"CD","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDMwNDc1MDQ=","name":"vue-dragscroll","nameWithOwner":"donmbelembe/vue-dragscroll","url":"https://github.com/donmbelembe/vue-dragscroll","description":"A vue directive to make a scrollable element scroll by draging to the scroll direction","stars":265,"forks":33,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2017-09-10T17:18:28Z","pushedAt":"2026-09-14T08:07:17Z","archived":false,"owner":{"login":"donmbelembe","name":null,"type":"User","url":"https://github.com/donmbelembe","location":"Kinshasa, DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORnxFkw","name":"pdf_searchIA_v0.1","nameWithOwner":"eliendombe/pdf_searchIA_v0.1","url":"https://github.com/eliendombe/pdf_searchIA_v0.1","description":null,"stars":8,"forks":1,"primaryLanguage":"Python","license":null,"createdAt":"2026-03-15T17:07:32Z","pushedAt":"2026-06-25T17:40:49Z","archived":false,"owner":{"login":"eliendombe","name":"eliendombe","type":"User","url":"https://github.com/eliendombe","location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-24"},
   {"rank":100,"id":"R_kgDORn5Eew","name":"pdfia_v0.1","nameWithOwner":"eliendombe/pdfia_v0.1","url":"https://github.com/eliendombe/pdfia_v0.1","description":null,"stars":8,"forks":1,"primaryLanguage":"CSS","license":null,"createdAt":"2026-03-15T20:45:07Z","pushedAt":"2026-06-25T17:47:19Z","archived":false,"owner":{"login":"eliendombe","name":"eliendombe","type":"User","url":"https://github.com/eliendombe","location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "e07fff727fa73d3f",
-"updatedAt": "2026-12-25T19:39:22.727Z",
+"contentHash": "7750fd94b3519035",
+"updatedAt": "2026-12-25T20:56:33.875Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-25T19:39:22.727Z"
+"generatedAt": "2026-12-25T20:56:33.875Z"
 }

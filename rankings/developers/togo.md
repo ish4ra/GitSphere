@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/Darrylwin"><img src="https://avatars.githubusercontent.com/u/152020049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrylwin"><b>Darryl-win LOGOSSOU</b></a><br><sub>&#64;Darrylwin</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
@@ -269,24 +269,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">175</td>
+<td><sub>Togo</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/Paskod121"><img src="https://avatars.githubusercontent.com/u/191648297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paskod121"><b>PasKod</b></a><br><sub>&#64;Paskod121</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">53</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/HACKER2025998"><img src="https://avatars.githubusercontent.com/u/191906434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HACKER2025998"><b>ADJOGBLE Kossi Bernard Etonam</b></a><br><sub>&#64;HACKER2025998</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
 <td><sub>Lomé,Togo</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">172</td>
-<td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

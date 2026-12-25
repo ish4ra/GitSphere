@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite · 121 followers</sub></td>
+<td align="right"><b>724</b></td>
+<td align="right">704</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/MicrogarbageLabs"><img src="https://avatars.githubusercontent.com/u/278468630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MicrogarbageLabs"><b>MicrogarbageLabs</b></a><br><sub>&#64;MicrogarbageLabs · 0 followers</sub></td>
 <td align="right"><b>688</b></td>
 <td align="right">671</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/nicopancakes"><img src="https://avatars.githubusercontent.com/u/225037280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicopancakes"><b>niko</b></a><br><sub>&#64;nicopancakes · 1 followers</sub></td>
 <td align="right"><b>673</b></td>
 <td align="right">615</td>
@@ -169,7 +178,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/RolandThsive"><img src="https://avatars.githubusercontent.com/u/17876058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RolandThsive"><b>RolandThsive</b></a><br><sub>&#64;RolandThsive · 5 followers</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">436</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Ennius5"><img src="https://avatars.githubusercontent.com/u/89135908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ennius5"><b>Ethan Campomanes</b></a><br><sub>&#64;Ennius5 · 1 followers</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">473</td>
@@ -187,7 +196,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/DrgxByteZone"><img src="https://avatars.githubusercontent.com/u/90963421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrgxByteZone"><b>Mr04</b></a><br><sub>&#64;DrgxByteZone · 8 followers</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">582</td>
@@ -196,21 +205,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/nileshsawant"><img src="https://avatars.githubusercontent.com/u/4525870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nileshsawant"><b>Nilesh</b></a><br><sub>&#64;nileshsawant · 2 followers</sub></td>
 <td align="right"><b>570</b></td>
 <td align="right">522</td>
 <td align="right">33</td>
 <td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite · 121 followers</sub></td>
-<td align="right"><b>544</b></td>
-<td align="right">527</td>
-<td align="right">8</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1375,9 +1375,9 @@
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **381** | #2 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **232** | #6 |
 | 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **168** | #11 |
-| 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #17 |
+| 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #18 |
 | 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #23 |
-| 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #18 |
+| 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #19 |
 
 </details>
 
@@ -1390,7 +1390,7 @@
 | 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **122** | #1 |
 | 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **91** | #7 |
 | 4 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #23 |
-| 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #17 |
+| 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #18 |
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
 | 7 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **18** | #55 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **17** | #63 |

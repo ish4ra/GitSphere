@@ -5,7 +5,7 @@
 "country": {"code":"UZ","name":"Uzbekistan","slug":"uzbekistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":18,"candidates":2500,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":18,"candidates":2498,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI0NjkyNjY3","login":"anvarnarz","name":"Anvar Narzullaev","url":"https://github.com/anvarnarz","avatarUrl":"https://avatars.githubusercontent.com/u/24692667?s=80&v=4","followers":2633,"publicRepos":37,"location":"Tashkent","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOCN2Tgw","login":"Iqbolshoh","name":"Iqbolshoh Ilhomjonov","url":"https://github.com/Iqbolshoh","avatarUrl":"https://avatars.githubusercontent.com/u/148738947?s=80&v=4","followers":2300,"publicRepos":118,"location":"Uzbekistan, Samarqand city","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -41,10 +41,10 @@
   {"rank":32,"id":"U_kgDOCQWpfQ","login":"KhujamovCodes","name":"Khujamov Codes","url":"https://github.com/KhujamovCodes","avatarUrl":"https://avatars.githubusercontent.com/u/151366013?s=80&v=4","followers":275,"publicRepos":57,"location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":33,"id":"MDQ6VXNlcjM3Mjk5MTA5","login":"aeshakhzod","name":"Shakhzod Kudratov","url":"https://github.com/aeshakhzod","avatarUrl":"https://avatars.githubusercontent.com/u/37299109?s=80&v=4","followers":274,"publicRepos":56,"location":"Tashkent, Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":34,"id":"MDQ6VXNlcjgyNjExMDY0","login":"python019","name":"subux","url":"https://github.com/python019","avatarUrl":"https://avatars.githubusercontent.com/u/82611064?s=80&v=4","followers":269,"publicRepos":67,"location":"Navoi, Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
-  {"rank":35,"id":"U_kgDODP1atw","login":"Azizbek432","name":"Azizbek Abdullayev","url":"https://github.com/Azizbek432","avatarUrl":"https://avatars.githubusercontent.com/u/217930423?s=80&v=4","followers":269,"publicRepos":52,"location":"Uzbekistan, Khorezm, Khanka","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
+  {"rank":35,"id":"U_kgDODP1atw","login":"Azizbek432","name":"Azizbek Abdullayev","url":"https://github.com/Azizbek432","avatarUrl":"https://avatars.githubusercontent.com/u/217930423?s=80&v=4","followers":267,"publicRepos":52,"location":"Uzbekistan, Khorezm, Khanka","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":36,"id":"U_kgDOB0u-cg","login":"akbariin","name":"Akbar Fayzen","url":"https://github.com/akbariin","avatarUrl":"https://avatars.githubusercontent.com/u/122404466?s=80&v=4","followers":264,"publicRepos":9,"location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":37,"id":"MDQ6VXNlcjEwMjI3NTM2","login":"kurbanovxurshidbek","name":"Xurshidbek Kurbanov","url":"https://github.com/kurbanovxurshidbek","avatarUrl":"https://avatars.githubusercontent.com/u/10227536?s=80&v=4","followers":261,"publicRepos":138,"location":"Tashkent, Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
-  {"rank":38,"id":"MDQ6VXNlcjUyNDk4MDc0","login":"ElbekDeveloper","name":"Elbek","url":"https://github.com/ElbekDeveloper","avatarUrl":"https://avatars.githubusercontent.com/u/52498074?s=80&v=4","followers":259,"publicRepos":38,"location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":38,"id":"MDQ6VXNlcjUyNDk4MDc0","login":"ElbekDeveloper","name":"Elbek","url":"https://github.com/ElbekDeveloper","avatarUrl":"https://avatars.githubusercontent.com/u/52498074?s=80&v=4","followers":258,"publicRepos":38,"location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":39,"id":"U_kgDODenOWg","login":"ibragimov-owner","name":"Ibragimov Muhammadali","url":"https://github.com/ibragimov-owner","avatarUrl":"https://avatars.githubusercontent.com/u/233426522?s=80&v=4","followers":254,"publicRepos":17,"location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":40,"id":"U_kgDOBn4xng","login":"professorDeveloper","name":"Azamov X","url":"https://github.com/professorDeveloper","avatarUrl":"https://avatars.githubusercontent.com/u/108933534?s=80&v=4","followers":244,"publicRepos":125,"location":"Uzbekistan | Tashkent","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":41,"id":"U_kgDOBgxW3A","login":"shoxa0707","name":"Shaxboz Zohidov","url":"https://github.com/shoxa0707","avatarUrl":"https://avatars.githubusercontent.com/u/101471964?s=80&v=4","followers":236,"publicRepos":25,"location":"Tashkent and Karshi cities, Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBl-Y3w","login":"kalidzo","name":"Shahruz","url":"https://github.com/kalidzo","avatarUrl":"https://avatars.githubusercontent.com/u/106928351?s=80&v=4","followers":18,"publicRepos":12,"location":"Tashkent, Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjMzNTQ0MTU2","login":"laziest-coder","name":"Jasurbek Yuldoshev","url":"https://github.com/laziest-coder","avatarUrl":"https://avatars.githubusercontent.com/u/33544156?s=80&v=4","followers":18,"publicRepos":11,"location":"Uzbekistan, Tashkent","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "29091100cc8ea0c0",
-"updatedAt": "2026-12-25T20:16:58.023Z",
+"contentHash": "d9cf04d2882220c5",
+"updatedAt": "2026-12-25T20:56:33.875Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T20:16:58.023Z"
+"generatedAt": "2026-12-25T20:56:33.875Z"
 }

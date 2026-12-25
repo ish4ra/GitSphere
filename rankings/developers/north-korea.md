@@ -774,11 +774,11 @@
 | 140 | [komand33448](https://github.com/komand33448) <sub>&#64;komand33448</sub> | **1** | 11 | <sub>north korea</sub> |
 | 141 | [Jaison-Rico](https://github.com/Jaison-Rico) <sub>&#64;Jaison-Rico</sub> | **1** | 10 | <sub>North Korea</sub> |
 | 142 | [JOHNXTOPS](https://github.com/johnxedge) <sub>&#64;johnxedge</sub> | **1** | 10 | <sub>North Korea</sub> |
-| 143 | [Morhaf](https://github.com/Morhaf96) <sub>&#64;Morhaf96</sub> | **1** | 8 | <sub>North Korea</sub> |
-| 144 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 8 | <sub>North Korea</sub> |
-| 145 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **1** | 8 | <sub>Pyongyang</sub> |
-| 146 | [Kio](https://github.com/KiokiN) <sub>&#64;KiokiN</sub> | **1** | 7 | <sub>Pyongyang, DPRK</sub> |
-| 147 | [L1V](https://github.com/l1vstudios) <sub>&#64;l1vstudios</sub> | **1** | 7 | <sub>North Korea</sub> |
+| 143 | [L1V](https://github.com/l1vstudios) <sub>&#64;l1vstudios</sub> | **1** | 8 | <sub>North Korea</sub> |
+| 144 | [Morhaf](https://github.com/Morhaf96) <sub>&#64;Morhaf96</sub> | **1** | 8 | <sub>North Korea</sub> |
+| 145 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 8 | <sub>North Korea</sub> |
+| 146 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **1** | 8 | <sub>Pyongyang</sub> |
+| 147 | [Kio](https://github.com/KiokiN) <sub>&#64;KiokiN</sub> | **1** | 7 | <sub>Pyongyang, DPRK</sub> |
 | 148 | [PigObsessedGameDev](https://github.com/Pigatronee) <sub>&#64;Pigatronee</sub> | **1** | 7 | <sub>North Korea</sub> |
 | 149 | [Z-one Tian](https://github.com/ZuyuanTian) <sub>&#64;ZuyuanTian</sub> | **1** | 7 | <sub>North Korea</sub> |
 | 150 | [Ashot](https://github.com/Vocasyan) <sub>&#64;Vocasyan</sub> | **1** | 6 | <sub>North Korea</sub> |

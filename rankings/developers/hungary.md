@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/HelloZeroNet"><img src="https://avatars.githubusercontent.com/u/10350359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelloZeroNet"><b>ZeroNet</b></a><br><sub>&#64;HelloZeroNet</sub></td>
-<td align="right"><b>2,283</b></td>
+<td align="right"><b>2,282</b></td>
 <td align="right">30</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/balika011"><img src="https://avatars.githubusercontent.com/u/1523956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balika011"><b>Balázs Triszka</b></a><br><sub>&#64;balika011</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">128</td>
 <td><sub>Hungary</sub></td>
 </tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/nomiveritas"><img src="https://avatars.githubusercontent.com/u/217231639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomiveritas"><b>MI-ÖNTUDAT: Meta Cognitive Supervisory Architecture</b></a><br><sub>&#64;nomiveritas</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">6</td>
+<td><sub>Hungary-Budapest</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/gs00s"><img src="https://avatars.githubusercontent.com/u/602571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gs00s"><b>Gábor Soós</b></a><br><sub>&#64;gs00s</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">20</td>
 <td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/nomiveritas"><img src="https://avatars.githubusercontent.com/u/217231639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomiveritas"><b>MI-ÖNTUDAT: Meta Cognitive Supervisory Architecture</b></a><br><sub>&#64;nomiveritas</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">6</td>
-<td><sub>Hungary-Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1600,7 +1600,7 @@
 | 942 | [Chamith Udayanga](https://github.com/udayangaac) <sub>&#64;udayangaac</sub> | **18** | 30 | <sub>Budapest, Hungary</sub> |
 | 943 | [Börcsök Balázs Róbert](https://github.com/IPlayZed) <sub>&#64;IPlayZed</sub> | **18** | 29 | <sub>Hungary, Szeged</sub> |
 | 944 | [Gábor Gergely](https://github.com/kodfodrasz) <sub>&#64;kodfodrasz</sub> | **18** | 28 | <sub>Budapest, Hungary</sub> |
-| 945 | [Vince](https://github.com/polymons) <sub>&#64;polymons</sub> | **18** | 28 | <sub>Hungary</sub> |
+| 945 | [Vince](https://github.com/polymons) <sub>&#64;polymons</sub> | **18** | 27 | <sub>Hungary</sub> |
 | 946 | [Vörös Ákos](https://github.com/redakker) <sub>&#64;redakker</sub> | **18** | 27 | <sub>Hungary</sub> |
 | 947 | [Gábor Gyenge](https://github.com/gyengus) <sub>&#64;gyengus</sub> | **18** | 25 | <sub>Hungary</sub> |
 | 948 | [Ervin Áron Tasnádi](https://github.com/etasnadi) <sub>&#64;etasnadi</sub> | **18** | 24 | <sub>Szeged, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

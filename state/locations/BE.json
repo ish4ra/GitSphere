@@ -6,9 +6,9 @@
 "terms": {"count":151,"fingerprint":"151:7ad69eb7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Belgium","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T05:25:10Z","2019-09-18T06:46:27Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T05:25:09Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:19.969Z","stats":{"splits":44,"leaves":42,"pages":322}},
+"active": {"term":"Belgium","kind":"users","queue":[{"metric":[1,1],"created":["2014-12-05T04:03:53Z","2017-04-27T05:25:09Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2012-07-14T02:42:35Z","2014-12-05T04:03:52Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2012-07-14T02:42:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:19.969Z","stats":{"splits":46,"leaves":43,"pages":326}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":366,"pages":322,"accounts":14755},
+"stats": {"requests":372,"pages":326,"accounts":14914},
 "updatedAt": "2026-11-22T10:50:19.969Z"
 }

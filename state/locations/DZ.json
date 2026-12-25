@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:28.920Z",
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Algeria","kind":"organizations","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T16:37:52.377Z","stats":{"splits":24,"leaves":24,"pages":43}},
+"termIndex": 1,
+"specIndex": 0,
+"active": {"term":"Algérie","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-25T20:37:06.006Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":361,"pages":299,"accounts":12436},
-"updatedAt": "2026-12-23T16:37:52.377Z"
+"stats": {"requests":367,"pages":305,"accounts":12717},
+"updatedAt": "2026-12-25T20:37:06.006Z"
 }

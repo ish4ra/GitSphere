@@ -6,9 +6,9 @@
 "terms": {"count":115,"fingerprint":"115:624078a2"},
 "termIndex": 16,
 "specIndex": 0,
-"active": {"term":"Douala","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-03T14:35:37Z","2026-12-23T11:27:28Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2017-05-12T17:43:45Z","2022-03-03T14:35:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T17:43:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:27:28.302Z","stats":{"splits":29,"leaves":27,"pages":47}},
+"active": {"term":"Douala","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-03T14:35:37Z","2026-12-23T11:27:28Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[0,0],"created":["2017-05-12T17:43:45Z","2022-03-03T14:35:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T17:43:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:27:28.302Z","stats":{"splits":29,"leaves":27,"pages":53}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":363,"pages":276,"accounts":8759},
+"stats": {"requests":369,"pages":282,"accounts":9059},
 "updatedAt": "2026-12-23T11:27:28.302Z"
 }

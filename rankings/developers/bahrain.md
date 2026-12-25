@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mufarrah"><img src="https://avatars.githubusercontent.com/u/67714308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mufarrah"><b>A.Rahman Mufarrah</b></a><br><sub>&#64;mufarrah</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">36</td>
 <td><sub>Bahrain</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/tasnim0tantawi"><img src="https://avatars.githubusercontent.com/u/101149675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tasnim0tantawi"><b>Tasnim Tantawi</b></a><br><sub>&#64;tasnim0tantawi</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">33</td>
 <td><sub>Bahrain</sub></td>
 </tr>

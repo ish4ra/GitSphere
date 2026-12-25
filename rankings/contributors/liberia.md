@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/zeahn-tech"><img src="https://avatars.githubusercontent.com/u/77918593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeahn-tech"><b>Emmanuel Y. Zeahn</b></a><br><sub>&#64;zeahn-tech · 0 followers</sub></td>
-<td align="right"><b>1,085</b></td>
-<td align="right">822</td>
-<td align="right">246</td>
+<td align="right"><b>1,135</b></td>
+<td align="right">851</td>
+<td align="right">267</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1221,7 +1221,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Emmanuel Y. Zeahn](https://github.com/zeahn-tech) <sub>&#64;zeahn-tech</sub> | **246** | #4 |
+| 🥇 | [Emmanuel Y. Zeahn](https://github.com/zeahn-tech) <sub>&#64;zeahn-tech</sub> | **267** | #4 |
 | 🥈 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **187** | #5 |
 | 🥉 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **140** | #1 |
 | 4 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #6 |
