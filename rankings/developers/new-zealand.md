@@ -919,9 +919,9 @@
 | 277 | [Nigel Sampson](https://github.com/nigel-sampson) <sub>&#64;nigel-sampson</sub> | **115** | 32 | <sub>Auckland, New Zealand</sub> |
 | 278 | [ilovemycomputr](https://github.com/ilovemycomputr) <sub>&#64;ilovemycomputr</sub> | **115** | 2 | <sub>🇳🇿</sub> |
 | 279 | [Excigma](https://github.com/Excigma) <sub>&#64;Excigma</sub> | **114** | 21 | <sub>Auckland, New Zealand</sub> |
-| 280 | [Jared Recomendable](https://github.com/JDCRecomendable) <sub>&#64;JDCRecomendable</sub> | **113** | 40 | <sub>Auckland, New Zealand</sub> |
-| 281 | [Imran Ismail](https://github.com/imranismail) <sub>&#64;imranismail</sub> | **112** | 135 | <sub>New Zealand</sub> |
-| 282 | [Travis Holton](https://github.com/heytrav) <sub>&#64;heytrav</sub> | **112** | 84 | <sub>Wellington, New Zealand</sub> |
+| 280 | [Travis Holton](https://github.com/heytrav) <sub>&#64;heytrav</sub> | **113** | 84 | <sub>Wellington, New Zealand</sub> |
+| 281 | [Jared Recomendable](https://github.com/JDCRecomendable) <sub>&#64;JDCRecomendable</sub> | **113** | 40 | <sub>Auckland, New Zealand</sub> |
+| 282 | [Imran Ismail](https://github.com/imranismail) <sub>&#64;imranismail</sub> | **112** | 135 | <sub>New Zealand</sub> |
 | 283 | [Roland Warmerdam](https://github.com/Rowno) <sub>&#64;Rowno</sub> | **112** | 24 | <sub>Wellington, New Zealand</sub> |
 | 284 | [Levi](https://github.com/leafypout) <sub>&#64;leafypout</sub> | **112** | 11 | <sub>New Zealand</sub> |
 | 285 | [Simon J Greenhill](https://github.com/SimonGreenhill) <sub>&#64;SimonGreenhill</sub> | **111** | 103 | <sub>Auckland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

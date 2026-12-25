@@ -781,7 +781,7 @@
 | 147 | [Adrià Fontcuberta](https://github.com/afontcu) <sub>&#64;afontcu</sub> | **649** | 82 | <sub>Caldes de Montbui, Catalunya</sub> |
 | 148 | [Luis José Sánchez](https://github.com/LuisJoseSanchez) <sub>&#64;LuisJoseSanchez</sub> | **644** | 154 | <sub>Málaga (Spain)</sub> |
 | 149 | [Syk Houdeib](https://github.com/Syknapse) <sub>&#64;Syknapse</sub> | **643** | 68 | <sub>Madrid, Spain</sub> |
-| 150 | [Francisco Martín Rico](https://github.com/fmrico) <sub>&#64;fmrico</sub> | **620** | 170 | <sub>Madrid</sub> |
+| 150 | [Francisco Martín Rico](https://github.com/fmrico) <sub>&#64;fmrico</sub> | **619** | 170 | <sub>Madrid</sub> |
 | 151 | [XorTroll](https://github.com/XorTroll) <sub>&#64;XorTroll</sub> | **613** | 74 | <sub>Spain</sub> |
 | 152 | [Ricardo J. Ruiz](https://github.com/ricardojoserf) <sub>&#64;ricardojoserf</sub> | **612** | 117 | <sub>Spain</sub> |
 | 153 | [Antonio Rodriguez Farias](https://github.com/AntoniHub) <sub>&#64;AntoniHub</sub> | **611** | 183 | <sub>Spain</sub> |

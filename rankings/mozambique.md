@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/mozdevz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mozdevz/Hacktoberfest"><b>mozdevz/Hacktoberfest</b></a><br><sub>Hacktoberfest na MozDevz - celebrando Open Source.</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">112</td>
+<td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 71 multi-repository owners are queued for expansion.
-- **Location discovery:** term 79 of 92 in round 1.
+- **Location discovery:** term 82 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

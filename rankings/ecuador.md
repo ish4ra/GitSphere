@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/AppManager-GUI"><b>BlassGO/AppManager-GUI</b></a><br><sub>A multiplatform tool using ADB to effortlessly manage Android apps: extract icons, view app info, debloat, reinstall, a…</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>

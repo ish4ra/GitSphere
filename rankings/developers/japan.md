@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craftzdog"><b>Takuya Matsuyama</b></a><br><sub>&#64;craftzdog</sub></td>
-<td align="right"><b>11,847</b></td>
+<td align="right"><b>11,849</b></td>
 <td align="right">172</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/XiaomingX"><img src="https://avatars.githubusercontent.com/u/5387930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XiaomingX"><b>Y11</b></a><br><sub>&#64;XiaomingX</sub></td>
-<td align="right"><b>11,426</b></td>
+<td align="right"><b>11,427</b></td>
 <td align="right">63</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -923,7 +923,7 @@
 | 281 | [nghialv](https://github.com/nghialv) <sub>&#64;nghialv</sub> | **617** | 198 | <sub>Shibuya, Japan</sub> |
 | 282 | [Takumi](https://github.com/Heaven-TS) <sub>&#64;Heaven-TS</sub> | **617** | 10 | <sub>Osaka, Japan</sub> |
 | 283 | [kissy24](https://github.com/kissy24) <sub>&#64;kissy24</sub> | **616** | 50 | <sub>Tokyo, Japan</sub> |
-| 284 | [David Cournapeau](https://github.com/cournape) <sub>&#64;cournape</sub> | **612** | 149 | <sub>Tokyo, Japan</sub> |
+| 284 | [David Cournapeau](https://github.com/cournape) <sub>&#64;cournape</sub> | **613** | 149 | <sub>Tokyo, Japan</sub> |
 | 285 | [baba&#95;s](https://github.com/baba-s) <sub>&#64;baba-s</sub> | **611** | 659 | <sub>Japan</sub> |
 | 286 | [MOGU :\&#39;&lt;-&gt;&quot;/](https://github.com/evi1m0) <sub>&#64;evi1m0</sub> | **610** | 17 | <sub>Shibuya-ku, Tokyo</sub> |
 | 287 | [Shogo Sensui](https://github.com/1000ch) <sub>&#64;1000ch</sub> | **609** | 247 | <sub>Tokyo, Japan</sub> |
@@ -1012,7 +1012,7 @@
 | 370 | [Kang-min Liu](https://github.com/gugod) <sub>&#64;gugod</sub> | **506** | 302 | <sub>Fukuoka, Japan</sub> |
 | 371 | [Masataka Yoneda](https://github.com/E869120) <sub>&#64;E869120</sub> | **506** | 14 | <sub>Tokyo, Japan</sub> |
 | 372 | [Asliddin Boburkhanov](https://github.com/asliddinxanov) <sub>&#64;asliddinxanov</sub> | **503** | 28 | <sub>Tokyo, Japan</sub> |
-| 373 | [Ryota Murakami](https://github.com/ryota-murakami) <sub>&#64;ryota-murakami</sub> | **502** | 127 | <sub>tokyo</sub> |
+| 373 | [Ryota Murakami](https://github.com/ryota-murakami) <sub>&#64;ryota-murakami</sub> | **502** | 128 | <sub>tokyo</sub> |
 | 374 | [Takayuki Maeda](https://github.com/TaKO8Ki) <sub>&#64;TaKO8Ki</sub> | **499** | 251 | <sub>Kyoto, Japan</sub> |
 | 375 | [Hiroshi Watanabe](https://github.com/kaityo256) <sub>&#64;kaityo256</sub> | **499** | 201 | <sub>Japan</sub> |
 | 376 | [Nakata Nobuyuki (仲田将之)](https://github.com/nobnak) <sub>&#64;nobnak</sub> | **498** | 220 | <sub>Tokyo, Japan</sub> |
@@ -1587,19 +1587,19 @@
 | 929 | [Chris Sotraidis](https://github.com/chrissotraidis) <sub>&#64;chrissotraidis</sub> | **244** | 86 | <sub>Tokyo, Japan</sub> |
 | 930 | [PeterCao](https://github.com/CDog34) <sub>&#64;CDog34</sub> | **244** | 57 | <sub>Tokyo</sub> |
 | 931 | [chouchoui](https://github.com/chouchoui) <sub>&#64;chouchoui</sub> | **244** | 13 | <sub>Tokyo, Japan</sub> |
-| 932 | [Rintaro Itokawa](https://github.com/re-taro) <sub>&#64;re-taro</sub> | **243** | 110 | <sub>Tokyo, Japan</sub> |
-| 933 | [Philipp Wollermann](https://github.com/philwo) <sub>&#64;philwo</sub> | **243** | 76 | <sub>Tokyo, Japan</sub> |
-| 934 | [FUJITA Tomonori](https://github.com/fujita) <sub>&#64;fujita</sub> | **243** | 36 | <sub>Tokyo, Japan</sub> |
-| 935 | [Ryo Onodera](https://github.com/ryoqun) <sub>&#64;ryoqun</sub> | **242** | 152 | <sub>Tokyo, Japan</sub> |
-| 936 | [Kingdrone](https://github.com/Junjue-Wang) <sub>&#64;Junjue-Wang</sub> | **242** | 32 | <sub>Tokyo, Japan</sub> |
-| 937 | [LOUIS](https://github.com/louiscenter) <sub>&#64;louiscenter</sub> | **242** | 16 | <sub>東京</sub> |
-| 938 | [Zun](https://github.com/MTZun10) <sub>&#64;MTZun10</sub> | **242** | 12 | <sub>Kyoto, Japan</sub> |
-| 939 | [YUN ZHU](https://github.com/yzhums) <sub>&#64;yzhums</sub> | **241** | 176 | <sub>japan</sub> |
-| 940 | [Pulkit Kathuria](https://github.com/kevincobain2000) <sub>&#64;kevincobain2000</sub> | **241** | 153 | <sub>Tokyo, Japan</sub> |
-| 941 | [Daiki Matsudate](https://github.com/d-date) <sub>&#64;d-date</sub> | **241** | 137 | <sub>Tokyo, Japan</sub> |
-| 942 | [Dharmarajsinh Jethva](https://github.com/Goku-kun) <sub>&#64;Goku-kun</sub> | **241** | 82 | <sub>Shibuya, Tokyo</sub> |
-| 943 | [Tolki](https://github.com/mrtolkien) <sub>&#64;mrtolkien</sub> | **241** | 66 | <sub>Japan</sub> |
-| 944 | [とっきー](https://github.com/imtokky) <sub>&#64;imtokky</sub> | **241** | 9 | <sub>Japan</sub> |
+| 932 | [とっきー](https://github.com/imtokky) <sub>&#64;imtokky</sub> | **244** | 9 | <sub>Japan</sub> |
+| 933 | [Rintaro Itokawa](https://github.com/re-taro) <sub>&#64;re-taro</sub> | **243** | 110 | <sub>Tokyo, Japan</sub> |
+| 934 | [Philipp Wollermann](https://github.com/philwo) <sub>&#64;philwo</sub> | **243** | 76 | <sub>Tokyo, Japan</sub> |
+| 935 | [FUJITA Tomonori](https://github.com/fujita) <sub>&#64;fujita</sub> | **243** | 36 | <sub>Tokyo, Japan</sub> |
+| 936 | [Ryo Onodera](https://github.com/ryoqun) <sub>&#64;ryoqun</sub> | **242** | 152 | <sub>Tokyo, Japan</sub> |
+| 937 | [Kingdrone](https://github.com/Junjue-Wang) <sub>&#64;Junjue-Wang</sub> | **242** | 32 | <sub>Tokyo, Japan</sub> |
+| 938 | [LOUIS](https://github.com/louiscenter) <sub>&#64;louiscenter</sub> | **242** | 16 | <sub>東京</sub> |
+| 939 | [Zun](https://github.com/MTZun10) <sub>&#64;MTZun10</sub> | **242** | 12 | <sub>Kyoto, Japan</sub> |
+| 940 | [YUN ZHU](https://github.com/yzhums) <sub>&#64;yzhums</sub> | **241** | 176 | <sub>japan</sub> |
+| 941 | [Pulkit Kathuria](https://github.com/kevincobain2000) <sub>&#64;kevincobain2000</sub> | **241** | 153 | <sub>Tokyo, Japan</sub> |
+| 942 | [Daiki Matsudate](https://github.com/d-date) <sub>&#64;d-date</sub> | **241** | 137 | <sub>Tokyo, Japan</sub> |
+| 943 | [Dharmarajsinh Jethva](https://github.com/Goku-kun) <sub>&#64;Goku-kun</sub> | **241** | 82 | <sub>Shibuya, Tokyo</sub> |
+| 944 | [Tolki](https://github.com/mrtolkien) <sub>&#64;mrtolkien</sub> | **241** | 66 | <sub>Japan</sub> |
 | 945 | [p-x9](https://github.com/p-x9) <sub>&#64;p-x9</sub> | **240** | 151 | <sub>Japan</sub> |
 | 946 | [Taichi Ishitani](https://github.com/taichi-ishitani) <sub>&#64;taichi-ishitani</sub> | **240** | 66 | <sub>Kanagawa, Japan</sub> |
 | 947 | [tarunon](https://github.com/tarunon) <sub>&#64;tarunon</sub> | **240** | 55 | <sub>Japan</sub> |

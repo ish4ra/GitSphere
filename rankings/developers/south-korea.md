@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/serranoarevalo"><img src="https://avatars.githubusercontent.com/u/3612017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serranoarevalo"><b>니콜라스</b></a><br><sub>&#64;serranoarevalo</sub></td>
-<td align="right"><b>4,208</b></td>
+<td align="right"><b>4,207</b></td>
 <td align="right">154</td>
 <td><sub>Seoul, S. Korea</sub></td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/HyunSeob"><img src="https://avatars.githubusercontent.com/u/6940487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HyunSeob"><b>HyunSeob</b></a><br><sub>&#64;HyunSeob</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">71</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>

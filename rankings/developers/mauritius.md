@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSunshyne"><b>Sandeep Ramgolam</b></a><br><sub>&#64;MrSunshyne</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">198</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,369 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,368 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

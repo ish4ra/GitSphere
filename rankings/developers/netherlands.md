@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuliusBrussee"><b>Julius Brussee</b></a><br><sub>&#64;JuliusBrussee</sub></td>
-<td align="right"><b>3,168</b></td>
+<td align="right"><b>3,173</b></td>
 <td align="right">24</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1154,15 +1154,15 @@
 | 504 | [Anil Gezergen](https://github.com/nlgxzef) <sub>&#64;nlgxzef</sub> | **256** | 38 | <sub>Netherlands</sub> |
 | 505 | [Xin Zhang](https://github.com/zxdawn) <sub>&#64;zxdawn</sub> | **255** | 109 | <sub>Leiden, Netherlands</sub> |
 | 506 | [Shawon Ashraf](https://github.com/shawonashraf) <sub>&#64;shawonashraf</sub> | **254** | 237 | <sub>Eindhoven, Netherlands</sub> |
-| 507 | [Nima Habibkhoda](https://github.com/nimahkh) <sub>&#64;nimahkh</sub> | **253** | 80 | <sub>The Netherlands</sub> |
-| 508 | [Darien](https://github.com/DarienBrito) <sub>&#64;DarienBrito</sub> | **253** | 62 | <sub>Den Haag, Nederlands</sub> |
-| 509 | [Frank Scholten](https://github.com/frankscholten) <sub>&#64;frankscholten</sub> | **253** | 47 | <sub>Utrecht</sub> |
-| 510 | [Timothy Schoen](https://github.com/timothyschoen) <sub>&#64;timothyschoen</sub> | **253** | 39 | <sub>Netherlands</sub> |
-| 511 | [Denis Ineshin](https://github.com/IonDen) <sub>&#64;IonDen</sub> | **253** | 27 | <sub>Amsterdam, Netherlands</sub> |
-| 512 | [Sebastiaan van Steenis](https://github.com/superseb) <sub>&#64;superseb</sub> | **252** | 264 | <sub>Netherlands</sub> |
-| 513 | [Eivind Fonn](https://github.com/TheBB) <sub>&#64;TheBB</sub> | **252** | 202 | <sub>Wageningen, Netherlands</sub> |
-| 514 | [Folgert Karsdorp](https://github.com/fbkarsdorp) <sub>&#64;fbkarsdorp</sub> | **252** | 127 | <sub>Amsterdam, the Netherlands</sub> |
-| 515 | [Cynthia Peter](https://github.com/CynthiaPeter) <sub>&#64;CynthiaPeter</sub> | **252** | 65 | <sub>Amsterdam, Netherlands</sub> |
+| 507 | [Darien](https://github.com/DarienBrito) <sub>&#64;DarienBrito</sub> | **253** | 62 | <sub>Den Haag, Nederlands</sub> |
+| 508 | [Frank Scholten](https://github.com/frankscholten) <sub>&#64;frankscholten</sub> | **253** | 47 | <sub>Utrecht</sub> |
+| 509 | [Timothy Schoen](https://github.com/timothyschoen) <sub>&#64;timothyschoen</sub> | **253** | 39 | <sub>Netherlands</sub> |
+| 510 | [Denis Ineshin](https://github.com/IonDen) <sub>&#64;IonDen</sub> | **253** | 27 | <sub>Amsterdam, Netherlands</sub> |
+| 511 | [Sebastiaan van Steenis](https://github.com/superseb) <sub>&#64;superseb</sub> | **252** | 264 | <sub>Netherlands</sub> |
+| 512 | [Eivind Fonn](https://github.com/TheBB) <sub>&#64;TheBB</sub> | **252** | 202 | <sub>Wageningen, Netherlands</sub> |
+| 513 | [Folgert Karsdorp](https://github.com/fbkarsdorp) <sub>&#64;fbkarsdorp</sub> | **252** | 127 | <sub>Amsterdam, the Netherlands</sub> |
+| 514 | [Cynthia Peter](https://github.com/CynthiaPeter) <sub>&#64;CynthiaPeter</sub> | **252** | 65 | <sub>Amsterdam, Netherlands</sub> |
+| 515 | [Nima Habibkhoda](https://github.com/nimahkh) <sub>&#64;nimahkh</sub> | **251** | 80 | <sub>The Netherlands</sub> |
 | 516 | [Rudger](https://github.com/Rud5G) <sub>&#64;Rud5G</sub> | **250** | 550 | <sub>Rotterdam, NL</sub> |
 | 517 | [Shivam Dixit](https://github.com/shivamdixit) <sub>&#64;shivamdixit</sub> | **250** | 81 | <sub>Amsterdam, Netherlands</sub> |
 | 518 | [Pepijn Verburg](https://github.com/pepijnverburg) <sub>&#64;pepijnverburg</sub> | **249** | 4 | <sub>Eindhoven, The Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

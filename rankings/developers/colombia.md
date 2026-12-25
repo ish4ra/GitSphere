@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jkdevcode"><img src="https://avatars.githubusercontent.com/u/174388386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkdevcode"><b>Dario Zamora</b></a><br><sub>&#64;jkdevcode</sub></td>
-<td align="right"><b>7,799</b></td>
+<td align="right"><b>7,802</b></td>
 <td align="right">39</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -915,7 +915,7 @@
 | 273 | [Ruben Espinosa](https://github.com/rderoldan1) <sub>&#64;rderoldan1</sub> | **110** | 82 | <sub>Medellin, Colombia</sub> |
 | 274 | [Omar Flores Grimontt](https://github.com/omarefg) <sub>&#64;omarefg</sub> | **110** | 81 | <sub>Bogotá</sub> |
 | 275 | [Luis Daniel Ricardo Sayas](https://github.com/LuisRicado77) <sub>&#64;LuisRicado77</sub> | **110** | 50 | <sub>Colombia</sub> |
-| 276 | [Ricardo Trejos](https://github.com/cardotrejos) <sub>&#64;cardotrejos</sub> | **110** | 32 | <sub>Medellín, Colombia</sub> |
+| 276 | [Ricardo Trejos](https://github.com/cardotrejos) <sub>&#64;cardotrejos</sub> | **110** | 34 | <sub>Medellín, Colombia</sub> |
 | 277 | [Juan Francisco Cardona McCormick](https://github.com/jfcmacro) <sub>&#64;jfcmacro</sub> | **109** | 91 | <sub>Medellín, Colombia</sub> |
 | 278 | [Stephannie Jimenez Gacha](https://github.com/steff456) <sub>&#64;steff456</sub> | **109** | 85 | <sub>Bogotá, Colombia</sub> |
 | 279 | [Santiago Cuervo](https://github.com/scuervo91) <sub>&#64;scuervo91</sub> | **109** | 46 | <sub>Bogotá</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

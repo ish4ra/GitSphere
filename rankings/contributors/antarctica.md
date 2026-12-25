@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69 · 257 followers</sub></td>
+<td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69 · 258 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">242</td>
 <td align="right">4</td>
@@ -1160,19 +1160,19 @@
 | 316 | [Infinityvy](https://github.com/Infinityvy) <sub>&#64;Infinityvy</sub> | **8** | 5 | 0 | 0 | 3 |
 | 317 | [0xDDoS](https://github.com/ddos-revenge) <sub>&#64;ddos-revenge</sub> | **8** | 5 | 1 | 0 | 1 |
 | 318 | [dexamp-push](https://github.com/dexamp-push) <sub>&#64;dexamp-push</sub> | **8** | 5 | 0 | 0 | 0 |
-| 319 | [ProfessionalJavaProgrammer](https://github.com/ProfessionalJavaProgrammer) <sub>&#64;ProfessionalJavaProgrammer</sub> | **8** | 4 | 0 | 0 | 0 |
-| 320 | [Candice](https://github.com/4b686f61-2c1b) <sub>&#64;4b686f61-2c1b</sub> | **8** | 3 | 0 | 0 | 0 |
-| 321 | [fariadams](https://github.com/xorebx) <sub>&#64;xorebx</sub> | **8** | 3 | 1 | 0 | 0 |
-| 322 | [Sandres](https://github.com/zendesh) <sub>&#64;zendesh</sub> | **8** | 1 | 0 | 0 | 0 |
-| 323 | [Troy Zhongyi Learning](https://github.com/zhang-zhongyi) <sub>&#64;zhang-zhongyi</sub> | **8** | 0 | 0 | 0 | 0 |
-| 324 | [Lord Abner](https://github.com/Lord-Abner) <sub>&#64;Lord-Abner</sub> | **7** | 6 | 0 | 0 | 0 |
-| 325 | [dlu](https://github.com/chewypotato88) <sub>&#64;chewypotato88</sub> | **7** | 6 | 0 | 0 | 0 |
-| 326 | [Eggshell97](https://github.com/eggshell97) <sub>&#64;eggshell97</sub> | **7** | 6 | 0 | 0 | 0 |
-| 327 | [phanijsp](https://github.com/phanijsp) <sub>&#64;phanijsp</sub> | **7** | 5 | 0 | 0 | 1 |
-| 328 | [CodeMolester](https://github.com/CodeMolester) <sub>&#64;CodeMolester</sub> | **7** | 5 | 0 | 0 | 0 |
-| 329 | [StevenLolzz](https://github.com/lolzzsteven-collab) <sub>&#64;lolzzsteven-collab</sub> | **7** | 5 | 0 | 0 | 0 |
-| 330 | [Machinist](https://github.com/NeptuneArtemis) <sub>&#64;NeptuneArtemis</sub> | **7** | 5 | 0 | 0 | 0 |
-| 331 | [danyar](https://github.com/d26549222-web) <sub>&#64;d26549222-web</sub> | **7** | 4 | 0 | 0 | 0 |
+| 319 | [danyar](https://github.com/d26549222-web) <sub>&#64;d26549222-web</sub> | **8** | 4 | 0 | 0 | 0 |
+| 320 | [ProfessionalJavaProgrammer](https://github.com/ProfessionalJavaProgrammer) <sub>&#64;ProfessionalJavaProgrammer</sub> | **8** | 4 | 0 | 0 | 0 |
+| 321 | [Candice](https://github.com/4b686f61-2c1b) <sub>&#64;4b686f61-2c1b</sub> | **8** | 3 | 0 | 0 | 0 |
+| 322 | [fariadams](https://github.com/xorebx) <sub>&#64;xorebx</sub> | **8** | 3 | 1 | 0 | 0 |
+| 323 | [Sandres](https://github.com/zendesh) <sub>&#64;zendesh</sub> | **8** | 1 | 0 | 0 | 0 |
+| 324 | [Troy Zhongyi Learning](https://github.com/zhang-zhongyi) <sub>&#64;zhang-zhongyi</sub> | **8** | 0 | 0 | 0 | 0 |
+| 325 | [Lord Abner](https://github.com/Lord-Abner) <sub>&#64;Lord-Abner</sub> | **7** | 6 | 0 | 0 | 0 |
+| 326 | [dlu](https://github.com/chewypotato88) <sub>&#64;chewypotato88</sub> | **7** | 6 | 0 | 0 | 0 |
+| 327 | [Eggshell97](https://github.com/eggshell97) <sub>&#64;eggshell97</sub> | **7** | 6 | 0 | 0 | 0 |
+| 328 | [phanijsp](https://github.com/phanijsp) <sub>&#64;phanijsp</sub> | **7** | 5 | 0 | 0 | 1 |
+| 329 | [CodeMolester](https://github.com/CodeMolester) <sub>&#64;CodeMolester</sub> | **7** | 5 | 0 | 0 | 0 |
+| 330 | [StevenLolzz](https://github.com/lolzzsteven-collab) <sub>&#64;lolzzsteven-collab</sub> | **7** | 5 | 0 | 0 | 0 |
+| 331 | [Machinist](https://github.com/NeptuneArtemis) <sub>&#64;NeptuneArtemis</sub> | **7** | 5 | 0 | 0 | 0 |
 | 332 | [ac](https://github.com/culturalize) <sub>&#64;culturalize</sub> | **7** | 3 | 1 | 0 | 0 |
 | 333 | [Daniil Vasilev](https://github.com/SpeedOfMagic) <sub>&#64;SpeedOfMagic</sub> | **7** | 2 | 1 | 1 | 0 |
 | 334 | [zwein.cpp](https://github.com/lastzwein) <sub>&#64;lastzwein</sub> | **7** | 2 | 3 | 0 | 0 |

@@ -1231,12 +1231,12 @@
 | 581 | [Isaac.](https://github.com/bytegen-dev) <sub>&#64;bytegen-dev</sub> | **111** | 158 | <sub>lagos</sub> |
 | 582 | [Sebastine Odeh](https://github.com/CoderNamedHendrick) <sub>&#64;CoderNamedHendrick</sub> | **111** | 99 | <sub>Lagos, NG</sub> |
 | 583 | [Samson Adesanoye](https://github.com/kingzamzon) <sub>&#64;kingzamzon</sub> | **111** | 86 | <sub>Lagos, Nigeria</sub> |
-| 584 | [Chukwunonso prosper](https://github.com/chukwunonsoprosper) <sub>&#64;chukwunonsoprosper</sub> | **111** | 59 | <sub>Lagos, Nigeria</sub> |
-| 585 | [Evans Allison](https://github.com/alli-Codes) <sub>&#64;alli-Codes</sub> | **111** | 45 | <sub>Bonny Island, Rivers State, Nig…</sub> |
-| 586 | [uddes](https://github.com/UbongDavid) <sub>&#64;UbongDavid</sub> | **111** | 17 | <sub>Shelter Afrique, Uyo, Akwa Ibom…</sub> |
-| 587 | [Umar Saidu Auna](https://github.com/UmarAuna) <sub>&#64;UmarAuna</sub> | **110** | 194 | <sub>Minna, Nigeria</sub> |
-| 588 | [Ody Mbegbu](https://github.com/odytrice) <sub>&#64;odytrice</sub> | **110** | 100 | <sub>Lagos, Nigeria</sub> |
-| 589 | [Ife Abimbola-Olulesi](https://github.com/IfeOlulesi) <sub>&#64;IfeOlulesi</sub> | **110** | 77 | <sub>Lagos, Nigeria</sub> |
+| 584 | [Ife Abimbola-Olulesi](https://github.com/IfeOlulesi) <sub>&#64;IfeOlulesi</sub> | **111** | 77 | <sub>Lagos, Nigeria</sub> |
+| 585 | [Chukwunonso prosper](https://github.com/chukwunonsoprosper) <sub>&#64;chukwunonsoprosper</sub> | **111** | 59 | <sub>Lagos, Nigeria</sub> |
+| 586 | [Evans Allison](https://github.com/alli-Codes) <sub>&#64;alli-Codes</sub> | **111** | 45 | <sub>Bonny Island, Rivers State, Nig…</sub> |
+| 587 | [uddes](https://github.com/UbongDavid) <sub>&#64;UbongDavid</sub> | **111** | 17 | <sub>Shelter Afrique, Uyo, Akwa Ibom…</sub> |
+| 588 | [Umar Saidu Auna](https://github.com/UmarAuna) <sub>&#64;UmarAuna</sub> | **110** | 195 | <sub>Minna, Nigeria</sub> |
+| 589 | [Ody Mbegbu](https://github.com/odytrice) <sub>&#64;odytrice</sub> | **110** | 100 | <sub>Lagos, Nigeria</sub> |
 | 590 | [Igboanyika Nnaemeka Robin](https://github.com/codejunk1e) <sub>&#64;codejunk1e</sub> | **110** | 60 | <sub>Asaba, Nigeria</sub> |
 | 591 | [Joseph Isibor](https://github.com/Joseph-01) <sub>&#64;Joseph-01</sub> | **110** | 50 | <sub>Nigeria</sub> |
 | 592 | [Collins Thomas](https://github.com/cicerothoma) <sub>&#64;cicerothoma</sub> | **110** | 35 | <sub>Lagos, Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

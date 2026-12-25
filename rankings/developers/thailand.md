@@ -1153,7 +1153,7 @@
 | 503 | [Igor Bubelov](https://github.com/bubelov) <sub>&#64;bubelov</sub> | **65** | 30 | <sub>Phuket, Thailand</sub> |
 | 504 | [Christof Stanits](https://github.com/mechaniac) <sub>&#64;mechaniac</sub> | **65** | 0 | <sub>Bangkok</sub> |
 | 505 | [Sethanant Pipatpakorn](https://github.com/thetkpark) <sub>&#64;thetkpark</sub> | **64** | 116 | <sub>Thailand</sub> |
-| 506 | [Kyaw Zin Thant](https://github.com/kyawzinthant-coding) <sub>&#64;kyawzinthant-coding</sub> | **64** | 105 | <sub>Bangkok, Thailand</sub> |
+| 506 | [Kyaw Zin Thant](https://github.com/kyawzinthant-coding) <sub>&#64;kyawzinthant-coding</sub> | **64** | 106 | <sub>Bangkok, Thailand</sub> |
 | 507 | [DevL0rd](https://github.com/DevL0rd) <sub>&#64;DevL0rd</sub> | **64** | 95 | <sub>Bangkok Thailand</sub> |
 | 508 | [Frederico Araujo](https://github.com/fred) <sub>&#64;fred</sub> | **64** | 82 | <sub>Thailand</sub> |
 | 509 | [Jérémy Bethmont](https://github.com/jerem) <sub>&#64;jerem</sub> | **64** | 80 | <sub>Bangkok, Thailand</sub> |
@@ -1393,7 +1393,7 @@
 | 743 | [Manop Kongoon](https://github.com/kongoon) <sub>&#64;kongoon</sub> | **46** | 77 | <sub>Thailand</sub> |
 | 744 | [karitthorn](https://github.com/karitthorn) <sub>&#64;karitthorn</sub> | **46** | 65 | <sub>Bangkok, Thailand</sub> |
 | 745 | [Wutipong Wongsakuldej](https://github.com/wutipong) <sub>&#64;wutipong</sub> | **46** | 64 | <sub>Thailand</sub> |
-| 746 | [dudu](https://github.com/Cyb3rDudu) <sub>&#64;Cyb3rDudu</sub> | **46** | 61 | <sub>Thailand</sub> |
+| 746 | [dudu](https://github.com/Cyb3rDudu) <sub>&#64;Cyb3rDudu</sub> | **46** | 62 | <sub>Thailand</sub> |
 | 747 | [Metwara Narksook](https://github.com/hybridknight) <sub>&#64;hybridknight</sub> | **46** | 41 | <sub>Bangkok, Thailand</sub> |
 | 748 | [Hlaing Min Han](https://github.com/Sawglay) <sub>&#64;Sawglay</sub> | **46** | 37 | <sub>Bangkok, Thailand</sub> |
 | 749 | [VLADIMIR SHULGA](https://github.com/godshunter) <sub>&#64;godshunter</sub> | **46** | 33 | <sub>Thailand</sub> |

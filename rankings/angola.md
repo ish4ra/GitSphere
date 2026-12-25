@@ -479,45 +479,45 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/BaziotaBeans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BaziotaBeans/game-landing-page-react"><b>BaziotaBeans/game-landing-page-react</b></a><br><sub>The landingpage</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">1</td>
+<td>SCSS</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/runtechx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/runtechx/oss-stack"><b>runtechx/oss-stack</b></a><br><sub>A public repository dedicated to helping organizations, students, and IT professionals learn, deploy, and operate a pro…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/noejunior299.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noejunior299/gh-accounts"><b>noejunior299/gh-accounts</b></a><br><sub>Manage multiple GitHub SSH identities on Linux, macOS &amp; Windows, securely, scalably, and without external dependencies.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/DVS2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DVS2000/UI-SHOES-STORE"><b>DVS2000/UI-SHOES-STORE</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/AldairAvelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldairAvelino/AldairAvelino"><b>AldairAvelino/AldairAvelino</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/manuelernesto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelernesto/puppy-adoption"><b>manuelernesto/puppy-adoption</b></a><br><sub>#AndroidDevChallenge 2021 #JetpackCompose</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/BaziotaBeans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BaziotaBeans/game-landing-page-react"><b>BaziotaBeans/game-landing-page-react</b></a><br><sub>The landingpage</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">1</td>
-<td>SCSS</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -556,59 +556,59 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/trupakufi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trupakufi/react-native-full-pin"><b>trupakufi/react-native-full-pin</b></a><br><sub>React Native Full Pin - Javascript Module</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/srnunio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srnunio/flutter_annotations"><b>srnunio/flutter&#95;annotations</b></a> <sub>archived</sub><br><sub>Flutter annotations is a notebook.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Ferrozo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ferrozo/ecommerce-app-with-flutter"><b>Ferrozo/ecommerce-app-with-flutter</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/LUK3D-Angola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUK3D-Angola/IC-InteractiveConstructor"><b>LUK3D-Angola/IC-InteractiveConstructor</b></a><br><sub>Construtor Interativo de website.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/noejunior299.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noejunior299/biblia-sagrada"><b>noejunior299/biblia-sagrada</b></a><br><sub>Um aplicativo completo da Bíblia Sagrada King James em Português, desenvolvido em Rust + SQLite3, com interface moderna…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/SaraTuma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaraTuma/Portifolio"><b>SaraTuma/Portifolio</b></a><br><sub>Meu portifolio</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/mauriciocosta404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauriciocosta404/tasks-maneger-nextjs-typescript-nodejs-mysql"><b>mauriciocosta404/tasks-maneger-nextjs-typescript-nodejs-mysql</b></a><br><sub>Tasks</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/skillmio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skillmio/adr"><b>skillmio/adr</b></a> <sub>archived</sub><br><sub>ADR (Auto-Deploy Role) provides modular Linux deployment roles that work like Windows PowerShell’s Install-WindowsFeatu…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/trupakufi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trupakufi/react-native-full-pin"><b>trupakufi/react-native-full-pin</b></a><br><sub>React Native Full Pin - Javascript Module</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -734,21 +734,21 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 3.1k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
 | No language detected | 12 | ███▎ | 632 | #6 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
-| TypeScript | 12 | ███▎ | 337 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| TypeScript | 12 | ███▎ | 338 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
 | Python | 7 | █▉ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
 | JavaScript | 7 | █▉ | 207 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
 | Kotlin | 6 | █▋ | 200 | #18 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
 | C++ | 4 | █▏ | 100 | #32 <a href="https://github.com/antonio-nicolau/chaleno">antonio-nicolau/chaleno</a> |
 | PHP | 4 | █▏ | 81 | #55 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |
-| Shell | 4 | █▏ | 76 | #66 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |
+| Shell | 4 | █▏ | 76 | #67 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |
 | Go | 3 | ▉ | 97 | #25 <a href="https://github.com/ortizdavid/go-nopain">ortizdavid/go-nopain</a> |
 | HTML | 3 | ▉ | 67 | #42 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
 | VBA | 2 | ▌ | 53 | #39 <a href="https://github.com/ricardocamisa/clsTextBox">ricardocamisa/clsTextBox</a> |
 | CSS | 2 | ▌ | 49 | #52 <a href="https://github.com/matheus-x91q/site-simples-com-html-e-css-">matheus-x91q/site-simples-com-html-e-cs…</a> |
 | Nix | 1 | ▎ | 293 | #5 <a href="https://github.com/SenchoPens/base16.nix">SenchoPens/base16.nix</a> |
 | C | 1 | ▎ | 23 | #59 <a href="https://github.com/Creuma-Kuzola/Biblioteca-de-provas-e-materiais">Creuma-Kuzola/Biblioteca-de-provas-e-ma…</a> |
-| SCSS | 1 | ▎ | 20 | #71 <a href="https://github.com/BaziotaBeans/game-landing-page-react">BaziotaBeans/game-landing-page-react</a> |
-| Rust | 1 | ▎ | 18 | #80 <a href="https://github.com/noejunior299/biblia-sagrada">noejunior299/biblia-sagrada</a> |
+| SCSS | 1 | ▎ | 21 | #66 <a href="https://github.com/BaziotaBeans/game-landing-page-react">BaziotaBeans/game-landing-page-react</a> |
+| Rust | 1 | ▎ | 18 | #81 <a href="https://github.com/noejunior299/biblia-sagrada">noejunior299/biblia-sagrada</a> |
 | Java | 1 | ▎ | 17 | #85 <a href="https://github.com/Amaro96/MbongoUIApp">Amaro96/MbongoUIApp</a> |
 
 </details>

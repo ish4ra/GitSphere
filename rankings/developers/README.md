@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,271** developers ranked
+**250** countries and territories · **168,283** developers ranked
 
 <sub>🟢 149 published · 🟡 101 provisional</sub>
 
@@ -212,12 +212,12 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 35 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 861</sub> |
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
-| 38 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 1,000 | 9.9k | <sub>&#64;henryruhs · 650</sub> |
+| 38 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 1,000 | 10.0k | <sub>&#64;henryruhs · 650</sub> |
 | 39 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 9.8k | <sub>&#64;marjanovicbrane · 968</sub> |
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟢 1,000 | 7.6k | <sub>&#64;therustmonk · 799</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 498 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |
 | 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 365 | 4.3k | <sub>&#64;jackmoore · 1.9k</sub> |
-| 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 645 | 3.4k | <sub>&#64;digitalbuddha · 790</sub> |
+| 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 657 | 3.4k | <sub>&#64;digitalbuddha · 790</sub> |
 | 44 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟢 287 | 1.4k | <sub>&#64;mrmotchy · 334</sub> |
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 273 | 1.3k | <sub>&#64;miohtama · 571</sub> |
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
@@ -261,7 +261,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 25 | 🇧🇿 [Belize](./belize.md) | 🟢 373 | 632 | <sub>&#64;AlexDev404 · 107</sub> |
 | 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 206 | 493 | <sub>&#64;johnsBeharry · 140</sub> |
 | 27 | 🇲🇶 [Martinique](./martinique.md) | 🟢 181 | 436 | <sub>&#64;diasjorge · 84</sub> |
-| 28 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 60 | 293 | <sub>&#64;Allisterh · 66</sub> |
+| 28 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 60 | 294 | <sub>&#64;Allisterh · 66</sub> |
 | 29 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 61 | 282 | <sub>&#64;iluvvamps · 152</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 159 | 251 | <sub>&#64;EstherPlomp · 70</sub> |
 | 31 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 48 | 215 | <sub>&#64;UncleJ4ck · 150</sub> |

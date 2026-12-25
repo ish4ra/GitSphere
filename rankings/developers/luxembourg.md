@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 954</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1435,9 +1435,9 @@
 | 777 | [Vilen Jumutc](https://github.com/jumutc) <sub>&#64;jumutc</sub> | **7** | 33 | <sub>Luxembourg</sub> |
 | 778 | [nvdx](https://github.com/nvandamme) <sub>&#64;nvandamme</sub> | **7** | 32 | <sub>Luxembourg</sub> |
 | 779 | [Jonathan Hiben](https://github.com/jhiben) <sub>&#64;jhiben</sub> | **7** | 29 | <sub>Luxembourg</sub> |
-| 780 | [Kevin Kraemer](https://github.com/krake747) <sub>&#64;krake747</sub> | **7** | 29 | <sub>Luxembourg</sub> |
-| 781 | [MayaLb](https://github.com/mayalb) <sub>&#64;mayalb</sub> | **7** | 29 | <sub>Luxembourg</sub> |
-| 782 | [Tim Strasser](https://github.com/timstrasser) <sub>&#64;timstrasser</sub> | **7** | 29 | <sub>Luxembourg</sub> |
+| 780 | [MayaLb](https://github.com/mayalb) <sub>&#64;mayalb</sub> | **7** | 29 | <sub>Luxembourg</sub> |
+| 781 | [Tim Strasser](https://github.com/timstrasser) <sub>&#64;timstrasser</sub> | **7** | 29 | <sub>Luxembourg</sub> |
+| 782 | [Kevin Kraemer](https://github.com/krake747) <sub>&#64;krake747</sub> | **7** | 28 | <sub>Luxembourg</sub> |
 | 783 | [Prashanth Rajasekaran](https://github.com/rprashanthatwork) <sub>&#64;rprashanthatwork</sub> | **7** | 27 | <sub>Luxembourg</sub> |
 | 784 | [Pit Wenkin](https://github.com/PitWenkin) <sub>&#64;PitWenkin</sub> | **7** | 23 | <sub>Luxembourg</sub> |
 | 785 | [Kevin Rosamont](https://github.com/krosamont) <sub>&#64;krosamont</sub> | **7** | 22 | <sub>Luxembourg</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,859 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 69 of 144 in round 1.
+- Organizations are excluded. 1,850 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 72 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

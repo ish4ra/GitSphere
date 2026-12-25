@@ -873,7 +873,7 @@
 | 239 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **110** | 50 | <sub>Israel</sub> |
 | 240 | [Israel Cohen&#39;s Lab](https://github.com/IsraelCohenLab) <sub>&#64;IsraelCohenLab</sub> | **110** | 5 | <sub>Israel</sub> |
 | 241 | [Yaron Shahrabani](https://github.com/yarons) <sub>&#64;yarons</sub> | **109** | 122 | <sub>Israel</sub> |
-| 242 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **108** | 161 | <sub>Israel</sub> |
+| 242 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **108** | 162 | <sub>Israel</sub> |
 | 243 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **108** | 77 | <sub>Israel</sub> |
 | 244 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **108** | 37 | <sub>Israel</sub> |
 | 245 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,459 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

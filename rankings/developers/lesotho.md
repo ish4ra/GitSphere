@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ocaes"><img src="https://avatars.githubusercontent.com/u/55317022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ocaes"><b>Tsitso Mafantiri</b></a><br><sub>&#64;ocaes</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">23</td>
 <td><sub>Lesotho</sub></td>
 </tr>

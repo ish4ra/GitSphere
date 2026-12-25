@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/haydenjames"><img src="https://avatars.githubusercontent.com/u/6467408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haydenjames"><b>Hayden James</b></a><br><sub>&#64;haydenjames · 65 followers</sub></td>
+<td><a href="https://github.com/haydenjames"><img src="https://avatars.githubusercontent.com/u/6467408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haydenjames"><b>Hayden James</b></a><br><sub>&#64;haydenjames · 66 followers</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">212</td>
 <td align="right">0</td>

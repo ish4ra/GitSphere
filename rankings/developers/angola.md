@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/trupakufi"><img src="https://avatars.githubusercontent.com/u/72455038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trupakufi"><b>Mário Varela</b></a><br><sub>&#64;trupakufi</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">17</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/bacarPereira"><img src="https://avatars.githubusercontent.com/u/43761389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacarPereira"><b>Abú-Bakr Pereira K</b></a><br><sub>&#64;bacarPereira</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">7</td>
-<td><sub>Luanda,Angola</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/Jovanysfive"><img src="https://avatars.githubusercontent.com/u/115149298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jovanysfive"><b>Job Bento</b></a><br><sub>&#64;Jovanysfive</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">11</td>
 <td><sub>Angola/Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/bacarPereira"><img src="https://avatars.githubusercontent.com/u/43761389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacarPereira"><b>Abú-Bakr Pereira K</b></a><br><sub>&#64;bacarPereira</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">7</td>
+<td><sub>Luanda,Angola</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/AdilsonFuxe"><img src="https://avatars.githubusercontent.com/u/43540224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdilsonFuxe"><b>Adilson Fuxe</b></a><br><sub>&#64;AdilsonFuxe</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">72</td>
-<td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedin01"><b>Abner Lourenço</b></a><br><sub>&#64;jedin01</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">42</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Joao-Bemba-code"><img src="https://avatars.githubusercontent.com/u/193811728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joao-Bemba-code"><b>Joao Bemba</b></a><br><sub>&#64;Joao-Bemba-code</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">16</td>
 <td><sub>Luanda,Angola</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/AdilsonFuxe"><img src="https://avatars.githubusercontent.com/u/43540224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdilsonFuxe"><b>Adilson Fuxe</b></a><br><sub>&#64;AdilsonFuxe</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">72</td>
+<td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,324 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,315 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 20 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

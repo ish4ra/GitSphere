@@ -915,20 +915,20 @@
 | 273 | [Jehu](https://github.com/j-casimiro) <sub>&#64;j-casimiro</sub> | **115** | 31 | <sub>Philippines</sub> |
 | 274 | [Santos](https://github.com/osakuragi) <sub>&#64;osakuragi</sub> | **115** | 0 | <sub>Oracle Redbull Racing / Real Ma…</sub> |
 | 275 | [Kenneth](https://github.com/brewed-ops) <sub>&#64;brewed-ops</sub> | **114** | 11 | <sub>Philippines</sub> |
-| 276 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **113** | 203 | <sub>Philippines</sub> |
-| 277 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **113** | 33 | <sub>Davao City, Philippines</sub> |
-| 278 | [Stalingrad Dollosa](https://github.com/stalzkie) <sub>&#64;stalzkie</sub> | **113** | 28 | <sub>Philippines</sub> |
-| 279 | [Donutellcode](https://github.com/justyne08) <sub>&#64;justyne08</sub> | **113** | 6 | <sub>Philippines</sub> |
+| 276 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **113** | 33 | <sub>Davao City, Philippines</sub> |
+| 277 | [Stalingrad Dollosa](https://github.com/stalzkie) <sub>&#64;stalzkie</sub> | **113** | 28 | <sub>Philippines</sub> |
+| 278 | [Donutellcode](https://github.com/justyne08) <sub>&#64;justyne08</sub> | **113** | 6 | <sub>Philippines</sub> |
+| 279 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **112** | 203 | <sub>Philippines</sub> |
 | 280 | [Radamanthus Batnag](https://github.com/radamanthus) <sub>&#64;radamanthus</sub> | **111** | 102 | <sub>Philippines</sub> |
 | 281 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **111** | 75 | <sub>Cavite, Philippines</sub> |
-| 282 | [David Bryan Ramboy](https://github.com/David-Ramboy) <sub>&#64;David-Ramboy</sub> | **110** | 40 | <sub>Philippines</sub> |
-| 283 | [Jericho Aquino](https://github.com/eru123) <sub>&#64;eru123</sub> | **109** | 146 | <sub>Palawan, Philippines</sub> |
+| 282 | [Jericho Aquino](https://github.com/eru123) <sub>&#64;eru123</sub> | **110** | 146 | <sub>Palawan, Philippines</sub> |
+| 283 | [David Bryan Ramboy](https://github.com/David-Ramboy) <sub>&#64;David-Ramboy</sub> | **110** | 40 | <sub>Philippines</sub> |
 | 284 | [John Lawrence M. Peñafiel](https://github.com/penafieljlm) <sub>&#64;penafieljlm</sub> | **109** | 31 | <sub>Taguig City, Philippines</sub> |
-| 285 | [Joseph Iansy](https://github.com/Jsphiansy) <sub>&#64;Jsphiansy</sub> | **109** | 8 | <sub>Philippines, Bohol</sub> |
-| 286 | [eD3ath](https://github.com/ed3ath) <sub>&#64;ed3ath</sub> | **108** | 50 | <sub>Philippines</sub> |
-| 287 | [Nicki Marty Pecision](https://github.com/HairyBlue) <sub>&#64;HairyBlue</sub> | **108** | 44 | <sub>Hagonoy, Davao del Sur</sub> |
-| 288 | [Gian Paolo](https://github.com/eun0115) <sub>&#64;eun0115</sub> | **108** | 22 | <sub>Manila, Philippines</sub> |
-| 289 | [Cristian Dave Ordoñez](https://github.com/0-iQpy) <sub>&#64;0-iQpy</sub> | **108** | 17 | <sub>PHILIPPINES</sub> |
+| 285 | [Cristian Dave Ordoñez](https://github.com/0-iQpy) <sub>&#64;0-iQpy</sub> | **109** | 17 | <sub>PHILIPPINES</sub> |
+| 286 | [Joseph Iansy](https://github.com/Jsphiansy) <sub>&#64;Jsphiansy</sub> | **109** | 8 | <sub>Philippines, Bohol</sub> |
+| 287 | [eD3ath](https://github.com/ed3ath) <sub>&#64;ed3ath</sub> | **108** | 50 | <sub>Philippines</sub> |
+| 288 | [Nicki Marty Pecision](https://github.com/HairyBlue) <sub>&#64;HairyBlue</sub> | **108** | 44 | <sub>Hagonoy, Davao del Sur</sub> |
+| 289 | [Gian Paolo](https://github.com/eun0115) <sub>&#64;eun0115</sub> | **108** | 23 | <sub>Manila, Philippines</sub> |
 | 290 | [John Paul Caigas](https://github.com/Mra1k3r0) <sub>&#64;Mra1k3r0</sub> | **107** | 63 | <sub>Philippines</sub> |
 | 291 | [Basti Ortiz](https://github.com/BastiDood) <sub>&#64;BastiDood</sub> | **107** | 56 | <sub>Philippines</sub> |
 | 292 | [Elwyn Ynion](https://github.com/elwynynion) <sub>&#64;elwynynion</sub> | **107** | 15 | <sub>MNL</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

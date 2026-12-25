@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -744,16 +744,16 @@
 | 110 | [Kamran Pulatov](https://github.com/WrldEngine) <sub>&#64;WrldEngine</sub> | **115** | 32 | <sub>Tashkent, Uzbekistan</sub> |
 | 111 | [Botir](https://github.com/Botir) <sub>&#64;Botir</sub> | **115** | 10 | <sub>Uzbekistan Tashkent</sub> |
 | 112 | [Azizbek Nayimov](https://github.com/nayimov717) <sub>&#64;nayimov717</sub> | **114** | 4 | <sub>Bukhara, Uzbekistan</sub> |
-| 113 | [Raheem](https://github.com/raheemadamboev) <sub>&#64;raheemadamboev</sub> | **113** | 296 | <sub>Tashkent</sub> |
-| 114 | [Farrukh Mamatkhalilov](https://github.com/webstyle) <sub>&#64;webstyle</sub> | **113** | 110 | <sub>Tashkent, Uzbekistan</sub> |
-| 115 | [Elzodxon Sharofaddinov](https://github.com/elzodxon) <sub>&#64;elzodxon</sub> | **113** | 61 | <sub>Tashkent</sub> |
+| 113 | [Farrukh Mamatkhalilov](https://github.com/webstyle) <sub>&#64;webstyle</sub> | **113** | 110 | <sub>Tashkent, Uzbekistan</sub> |
+| 114 | [Elzodxon Sharofaddinov](https://github.com/elzodxon) <sub>&#64;elzodxon</sub> | **113** | 61 | <sub>Tashkent</sub> |
+| 115 | [Raheem](https://github.com/raheemadamboev) <sub>&#64;raheemadamboev</sub> | **112** | 296 | <sub>Tashkent</sub> |
 | 116 | [O&#39;tkirbek Sobirjonov](https://github.com/sodiqjonovich) <sub>&#64;sodiqjonovich</sub> | **112** | 46 | <sub>Tashkent, Uzbekistan</sub> |
 | 117 | [Dioo](https://github.com/dioo1505) <sub>&#64;dioo1505</sub> | **111** | 54 | <sub>Namangan, Uzbekistan</sub> |
 | 118 | [Jonibek Uralov](https://github.com/jonibekuralov) <sub>&#64;jonibekuralov</sub> | **110** | 65 | <sub>Khorezm Urgench</sub> |
 | 119 | [Sabokhat Kalandarova](https://github.com/sabohat) <sub>&#64;sabohat</sub> | **110** | 55 | <sub>Tashkent, Uzbekistan</sub> |
 | 120 | [Nuruddin Iminokhunov](https://github.com/Nuruddinjr) <sub>&#64;Nuruddinjr</sub> | **110** | 53 | <sub>Tashkent, Uzbekistan</sub> |
-| 121 | [𝙅𝙖𝙨𝙪𝙧𝙗𝙚𝙠 𝙃𝙖𝙮𝙙𝙖𝙧𝙤𝙫](https://github.com/hexjasur) <sub>&#64;hexjasur</sub> | **109** | 43 | <sub>C. A. Uzbekistan</sub> |
-| 122 | [Musharraf Ibragimov](https://github.com/themusharraf) <sub>&#64;themusharraf</sub> | **109** | 20 | <sub>Uzbekistan Toshkent</sub> |
+| 121 | [Musharraf Ibragimov](https://github.com/themusharraf) <sub>&#64;themusharraf</sub> | **109** | 20 | <sub>Uzbekistan Toshkent</sub> |
+| 122 | [𝙅𝙖𝙨𝙪𝙧𝙗𝙚𝙠 𝙃𝙖𝙮𝙙𝙖𝙧𝙤𝙫](https://github.com/hexjasur) <sub>&#64;hexjasur</sub> | **108** | 43 | <sub>C. A. Uzbekistan</sub> |
 | 123 | [Sirojbek Muxtorov](https://github.com/SirojbekMuxtorov2006) <sub>&#64;SirojbekMuxtorov2006</sub> | **107** | 113 | <sub>Samarqand</sub> |
 | 124 | [Muzaffarbek Mustafayev](https://github.com/muzaffarbekmustafayev) <sub>&#64;muzaffarbekmustafayev</sub> | **106** | 65 | <sub>Uzbekistan, Samarkand</sub> |
 | 125 | [Sherzod Axadov](https://github.com/SherzodAxadov2) <sub>&#64;SherzodAxadov2</sub> | **106** | 47 | <sub>Tashkent, Uzbekistan</sub> |
@@ -1678,7 +1678,7 @@
 | Namangan | 5 | ▏ | #106 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |
 | Uzbekistan Namangan | 5 | ▏ | #191 <a href="https://github.com/Kasimov-Muhammad7">&#64;Kasimov-Muhammad7</a> |
 | Urgench | 4 | ▏ | #338 <a href="https://github.com/amiryusupov">&#64;amiryusupov</a> |
-| Uzbekistan Toshkent | 3 | ▏ | #122 <a href="https://github.com/themusharraf">&#64;themusharraf</a> |
+| Uzbekistan Toshkent | 3 | ▏ | #121 <a href="https://github.com/themusharraf">&#64;themusharraf</a> |
 | Jizzakh | 3 | ▏ | #135 <a href="https://github.com/Alisher778">&#64;Alisher778</a> |
 | Uzbekistan Fergana | 3 | ▏ | #151 <a href="https://github.com/Abdumajidov2005">&#64;Abdumajidov2005</a> |
 

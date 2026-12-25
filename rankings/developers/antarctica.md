@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">39</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -1071,21 +1071,21 @@
 | 429 | [Flōrēre](https://github.com/AlexGrandPierre) <sub>&#64;AlexGrandPierre</sub> | **1** | 3 | <sub>Antarctica</sub> |
 | 430 | [Chef Tooty](https://github.com/ChefTooty) <sub>&#64;ChefTooty</sub> | **1** | 3 | <sub>Antarctica</sub> |
 | 431 | [ac](https://github.com/culturalize) <sub>&#64;culturalize</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 432 | [icecube](https://github.com/icecubedotwtf) <sub>&#64;icecubedotwtf</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 433 | [wisp](https://github.com/jp-co-wisp) <sub>&#64;jp-co-wisp</sub> | **1** | 3 | <sub>Antarctica, Antarctica</sub> |
-| 434 | [KingKittyTurnip](https://github.com/KingKittyTurnip) <sub>&#64;KingKittyTurnip</sub> | **1** | 3 | <sub>antarctica</sub> |
-| 435 | [kubathegreat67](https://github.com/kubathegreat67) <sub>&#64;kubathegreat67</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 436 | [凌日潮汐](https://github.com/Luogu608273) <sub>&#64;Luogu608273</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 437 | [MEH4231](https://github.com/MEH4231) <sub>&#64;MEH4231</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 438 | [neppermint](https://github.com/neppermintp) <sub>&#64;neppermintp</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 439 | [operator](https://github.com/OPERATORx7) <sub>&#64;OPERATORx7</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 440 | [Roger](https://github.com/rhernandez2015) <sub>&#64;rhernandez2015</sub> | **1** | 3 | <sub>Oklahoma City, Antarctica</sub> |
-| 441 | [SUBFROST霜](https://github.com/subfrostdev) <sub>&#64;subfrostdev</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 442 | [xXxhaxmeister42xXx](https://github.com/xXxhaxmeister42xXx) <sub>&#64;xXxhaxmeister42xXx</sub> | **1** | 3 | <sub>Antarctica</sub> |
-| 443 | [onion](https://github.com/0nionman) <sub>&#64;0nionman</sub> | **1** | 2 | <sub>antarctica</sub> |
-| 444 | [Cheezy Dibbles](https://github.com/cheezydibbles) <sub>&#64;cheezydibbles</sub> | **1** | 2 | <sub>Antarctica</sub> |
-| 445 | [Cyklonix](https://github.com/Cyklonix) <sub>&#64;Cyklonix</sub> | **1** | 2 | <sub>The Land Beyond Antarctica</sub> |
-| 446 | [danyar](https://github.com/d26549222-web) <sub>&#64;d26549222-web</sub> | **1** | 2 | <sub>Antarctica</sub> |
+| 432 | [danyar](https://github.com/d26549222-web) <sub>&#64;d26549222-web</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 433 | [icecube](https://github.com/icecubedotwtf) <sub>&#64;icecubedotwtf</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 434 | [wisp](https://github.com/jp-co-wisp) <sub>&#64;jp-co-wisp</sub> | **1** | 3 | <sub>Antarctica, Antarctica</sub> |
+| 435 | [KingKittyTurnip](https://github.com/KingKittyTurnip) <sub>&#64;KingKittyTurnip</sub> | **1** | 3 | <sub>antarctica</sub> |
+| 436 | [kubathegreat67](https://github.com/kubathegreat67) <sub>&#64;kubathegreat67</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 437 | [凌日潮汐](https://github.com/Luogu608273) <sub>&#64;Luogu608273</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 438 | [MEH4231](https://github.com/MEH4231) <sub>&#64;MEH4231</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 439 | [neppermint](https://github.com/neppermintp) <sub>&#64;neppermintp</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 440 | [operator](https://github.com/OPERATORx7) <sub>&#64;OPERATORx7</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 441 | [Roger](https://github.com/rhernandez2015) <sub>&#64;rhernandez2015</sub> | **1** | 3 | <sub>Oklahoma City, Antarctica</sub> |
+| 442 | [SUBFROST霜](https://github.com/subfrostdev) <sub>&#64;subfrostdev</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 443 | [xXxhaxmeister42xXx](https://github.com/xXxhaxmeister42xXx) <sub>&#64;xXxhaxmeister42xXx</sub> | **1** | 3 | <sub>Antarctica</sub> |
+| 444 | [onion](https://github.com/0nionman) <sub>&#64;0nionman</sub> | **1** | 2 | <sub>antarctica</sub> |
+| 445 | [Cheezy Dibbles](https://github.com/cheezydibbles) <sub>&#64;cheezydibbles</sub> | **1** | 2 | <sub>Antarctica</sub> |
+| 446 | [Cyklonix](https://github.com/Cyklonix) <sub>&#64;Cyklonix</sub> | **1** | 2 | <sub>The Land Beyond Antarctica</sub> |
 | 447 | [Baphomet University](https://github.com/DigitalProductPRO) <sub>&#64;DigitalProductPRO</sub> | **1** | 2 | <sub>Antartika</sub> |
 | 448 | [Felix](https://github.com/eliasfelis) <sub>&#64;eliasfelis</sub> | **1** | 2 | <sub>Antarctica</sub> |
 | 449 | [Ellia K](https://github.com/elliakucharski) <sub>&#64;elliakucharski</sub> | **1** | 2 | <sub>Antarctica</sub> |

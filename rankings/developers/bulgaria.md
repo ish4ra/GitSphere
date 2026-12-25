@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,833</b></td>
+<td align="right"><b>21,841</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -818,10 +818,10 @@
 | 184 | [Igor Nepipenko](https://github.com/NepipenkoIgor) <sub>&#64;NepipenkoIgor</sub> | **111** | 150 | <sub>Sveti Vlas, Bulgaria</sub> |
 | 185 | [Atanas Vasilev](https://github.com/NaskoIT) <sub>&#64;NaskoIT</sub> | **111** | 79 | <sub>Sofia, Bulgaria</sub> |
 | 186 | [Ivan Tcholakov](https://github.com/ivantcholakov) <sub>&#64;ivantcholakov</sub> | **111** | 18 | <sub>Sofia, BULGARIA</sub> |
-| 187 | [Nikola Svetoslavov](https://github.com/Justsvetoslavov) <sub>&#64;Justsvetoslavov</sub> | **110** | 5 | <sub>Sofia, Bulgaria</sub> |
-| 188 | [Dimitar Danailov (a.k.a Mitco)](https://github.com/dimitardanailov) <sub>&#64;dimitardanailov</sub> | **109** | 233 | <sub>Bulgaria</sub> |
-| 189 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **108** | 74 | <sub>Bulgaria (EU)</sub> |
-| 190 | [Petar Atanasov](https://github.com/pepiatanasov) <sub>&#64;pepiatanasov</sub> | **108** | 2 | <sub>Bulgaria</sub> |
+| 187 | [Petar Atanasov](https://github.com/pepiatanasov) <sub>&#64;pepiatanasov</sub> | **111** | 2 | <sub>Bulgaria</sub> |
+| 188 | [Nikola Svetoslavov](https://github.com/Justsvetoslavov) <sub>&#64;Justsvetoslavov</sub> | **110** | 5 | <sub>Sofia, Bulgaria</sub> |
+| 189 | [Dimitar Danailov (a.k.a Mitco)](https://github.com/dimitardanailov) <sub>&#64;dimitardanailov</sub> | **109** | 233 | <sub>Bulgaria</sub> |
+| 190 | [Rumen Damyanov](https://github.com/RumenDamyanov) <sub>&#64;RumenDamyanov</sub> | **108** | 74 | <sub>Bulgaria (EU)</sub> |
 | 191 | [Panayot Kindalov](https://github.com/pkindalov) <sub>&#64;pkindalov</sub> | **107** | 115 | <sub>Yambol, Bulgaria</sub> |
 | 192 | [Hristo Deshev](https://github.com/hdeshev) <sub>&#64;hdeshev</sub> | **107** | 95 | <sub>Sofia, Bulgaria</sub> |
 | 193 | [Daniel Georgiev](https://github.com/danielng01) <sub>&#64;danielng01</sub> | **107** | 12 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

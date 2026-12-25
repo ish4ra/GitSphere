@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/gnosis_vpn-client"><b>gnosis/gnosis&#95;vpn-client</b></a><br><sub>Gnosis VPN system service</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">10</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/edgenode"><b>Holo-Host/edgenode</b></a><br><sub>Holochain Edge Nodes for running decentralized hApps</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">6</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/hp-admin"><b>Holo-Host/hp-admin</b></a> <sub>archived</sub><br><sub>The entry point into the world of Holo as a Host</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/delegate-registry"><b>gnosis/delegate-registry</b></a><br><sub>A registry contract that contains delegates for addresses/ contracts.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/LibertyMusicStore"><b>miohtama/LibertyMusicStore</b></a><br><sub>Bitcoin-based MP3 store which artists can add to their own websites</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">12</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/gnosis_vpn-client"><b>gnosis/gnosis&#95;vpn-client</b></a><br><sub>Gnosis VPN system service</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">10</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 26 | ████████ | 3.0k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
 | TypeScript | 12 | ███▊ | 1.0k | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
-| Rust | 12 | ███▊ | 443 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
+| Rust | 12 | ███▊ | 444 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Python | 10 | ███▏ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
 | Vue | 6 | █▉ | 314 | #17 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
 | Go | 4 | █▎ | 743 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |

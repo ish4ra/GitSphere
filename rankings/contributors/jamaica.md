@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/taslangraham"><img src="https://avatars.githubusercontent.com/u/49318261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taslangraham"><b>Taslan A. Graham</b></a><br><sub>&#64;taslangraham · 16 followers</sub></td>
+<td align="right"><b>727</b></td>
+<td align="right">228</td>
+<td align="right">307</td>
+<td align="right">159</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/HughScott2002"><img src="https://avatars.githubusercontent.com/u/48400324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HughScott2002"><b>Hugh Scott</b></a><br><sub>&#64;HughScott2002 · 9 followers</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">515</td>
 <td align="right">61</td>
 <td align="right">1</td>
 <td align="right">107</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/taslangraham"><img src="https://avatars.githubusercontent.com/u/49318261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taslangraham"><b>Taslan A. Graham</b></a><br><sub>&#64;taslangraham · 15 followers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">221</td>
-<td align="right">289</td>
-<td align="right">159</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -170,12 +170,12 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/SirFitz"><img src="https://avatars.githubusercontent.com/u/14838725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirFitz"><b>Romario Fitzgerald</b></a><br><sub>&#64;SirFitz · 7 followers</sub></td>
-<td align="right"><b>637</b></td>
-<td align="right">515</td>
-<td align="right">118</td>
+<td><a href="https://github.com/geo-afk"><img src="https://avatars.githubusercontent.com/u/66272637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geo-afk"><b>Geovanni Stewart</b></a><br><sub>&#64;geo-afk · 3 followers</sub></td>
+<td align="right"><b>673</b></td>
+<td align="right">642</td>
+<td align="right">23</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -188,12 +188,12 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/geo-afk"><img src="https://avatars.githubusercontent.com/u/66272637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geo-afk"><b>Geovanni Stewart</b></a><br><sub>&#64;geo-afk · 3 followers</sub></td>
-<td align="right"><b>603</b></td>
-<td align="right">580</td>
-<td align="right">14</td>
+<td><a href="https://github.com/SirFitz"><img src="https://avatars.githubusercontent.com/u/14838725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirFitz"><b>Romario Fitzgerald</b></a><br><sub>&#64;SirFitz · 7 followers</sub></td>
+<td align="right"><b>620</b></td>
+<td align="right">498</td>
+<td align="right">118</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/dev-murphy"><img src="https://avatars.githubusercontent.com/u/173641909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-murphy"><b>ZenithCodes</b></a><br><sub>&#64;dev-murphy · 6 followers</sub></td>
-<td align="right"><b>550</b></td>
-<td align="right">507</td>
+<td align="right"><b>590</b></td>
+<td align="right">547</td>
 <td align="right">16</td>
 <td align="right">5</td>
 <td align="right">10</td>
@@ -216,29 +216,29 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/cajaun"><img src="https://avatars.githubusercontent.com/u/79994727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cajaun"><b>cajaun</b></a><br><sub>&#64;cajaun · 19 followers</sub></td>
-<td align="right"><b>525</b></td>
-<td align="right">519</td>
+<td align="right"><b>534</b></td>
+<td align="right">527</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/theonlychant"><img src="https://avatars.githubusercontent.com/u/126305902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theonlychant"><b>chant(ψαλμός)</b></a><br><sub>&#64;theonlychant · 19 followers</sub></td>
+<td align="right"><b>521</b></td>
+<td align="right">405</td>
+<td align="right">57</td>
+<td align="right">5</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/daryn-brown"><img src="https://avatars.githubusercontent.com/u/12522517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daryn-brown"><b>Daryn Brown</b></a><br><sub>&#64;daryn-brown · 23 followers</sub></td>
 <td align="right"><b>512</b></td>
 <td align="right">411</td>
 <td align="right">92</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/theonlychant"><img src="https://avatars.githubusercontent.com/u/126305902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theonlychant"><b>chant(ψαλμός)</b></a><br><sub>&#64;theonlychant · 19 followers</sub></td>
-<td align="right"><b>506</b></td>
-<td align="right">396</td>
-<td align="right">52</td>
-<td align="right">5</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1459,15 +1459,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,638** | #1 |
-| 🥈 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **301** | #5 |
-| 🥉 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **289** | #15 |
+| 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **307** | #14 |
+| 🥉 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **301** | #5 |
 | 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **195** | #11 |
 | 5 | [Jobsy](https://github.com/Machell1) <sub>&#64;Machell1</sub> | **160** | #12 |
 | 6 | [Willy London](https://github.com/willylondon) <sub>&#64;willylondon</sub> | **134** | #9 |
 | 7 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **121** | #18 |
-| 8 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **118** | #17 |
+| 8 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **118** | #19 |
 | 9 | [Kevin Leyow](https://github.com/kleyow) <sub>&#64;kleyow</sub> | **112** | #44 |
-| 10 | [Daryn Brown](https://github.com/daryn-brown) <sub>&#64;daryn-brown</sub> | **92** | #23 |
+| 10 | [Daryn Brown](https://github.com/daryn-brown) <sub>&#64;daryn-brown</sub> | **92** | #24 |
 
 </details>
 
@@ -1477,7 +1477,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,545** | #1 |
-| 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #15 |
+| 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #14 |
 | 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **120** | #13 |
 | 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **87** | #6 |
 | 5 | [Gevaun Grant](https://github.com/gevaun) <sub>&#64;gevaun</sub> | **69** | #94 |
@@ -1498,12 +1498,12 @@
 | 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **518** | #8 |
 | 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #52 |
 | 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **111** | #82 |
-| 5 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **107** | #14 |
+| 5 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **107** | #15 |
 | 6 | [Daniel Leith](https://github.com/elixer-prince) <sub>&#64;elixer-prince</sub> | **87** | #7 |
 | 7 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **46** | #20 |
 | 8 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **42** | #43 |
 | 9 | [Yannick Lyn Fatt](https://github.com/ylynfatt) <sub>&#64;ylynfatt</sub> | **35** | #31 |
-| 10 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **25** | #15 |
+| 10 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **30** | #14 |
 
 </details>
 

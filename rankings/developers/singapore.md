@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/auxten"><img src="https://avatars.githubusercontent.com/u/240147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auxten"><b>Auxten Wang</b></a><br><sub>&#64;auxten</sub></td>
-<td align="right"><b>984</b></td>
+<td align="right"><b>985</b></td>
 <td align="right">97</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Wang Han 王晗](https://github.com/wh200720041) <sub>&#64;wh200720041</sub> | **744** | 15 | <sub>Singapore</sub> |
-| 102 | [Qian](https://github.com/SivilTaram) <sub>&#64;SivilTaram</sub> | **738** | 223 | <sub>Singapore</sub> |
+| 102 | [Qian](https://github.com/SivilTaram) <sub>&#64;SivilTaram</sub> | **739** | 223 | <sub>Singapore</sub> |
 | 103 | [Xiangtai Li](https://github.com/lxtGH) <sub>&#64;lxtGH</sub> | **720** | 248 | <sub>Singapore</sub> |
 | 104 | [momika233](https://github.com/momika233) <sub>&#64;momika233</sub> | **718** | 313 | <sub>Singapore</sub> |
 | 105 | [Jeroen Domburg](https://github.com/Spritetm) <sub>&#64;Spritetm</sub> | **716** | 36 | <sub>Singapore</sub> |
@@ -741,7 +741,7 @@
 | 107 | [Guoning Lyu](https://github.com/lgn21st) <sub>&#64;lgn21st</sub> | **712** | 97 | <sub>Singapore</sub> |
 | 108 | [James Ma](https://github.com/jamesmawm) <sub>&#64;jamesmawm</sub> | **706** | 37 | <sub>Singapore</sub> |
 | 109 | [Songting](https://github.com/Plachtaa) <sub>&#64;Plachtaa</sub> | **702** | 8 | <sub>Singapore</sub> |
-| 110 | [Chuong Ho](https://github.com/chuongmep) <sub>&#64;chuongmep</sub> | **695** | 457 | <sub>Singapore</sub> |
+| 110 | [Chuong Ho](https://github.com/chuongmep) <sub>&#64;chuongmep</sub> | **694** | 457 | <sub>Singapore</sub> |
 | 111 | [Sean Cross](https://github.com/xobs) <sub>&#64;xobs</sub> | **691** | 383 | <sub>Singapore</sub> |
 | 112 | [rjl493456442](https://github.com/rjl493456442) <sub>&#64;rjl493456442</sub> | **689** | 79 | <sub>Singapore</sub> |
 | 113 | [Asankhaya Sharma](https://github.com/codelion) <sub>&#64;codelion</sub> | **674** | 122 | <sub>Singapore</sub> |

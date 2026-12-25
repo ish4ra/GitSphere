@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/cajaun"><img src="https://avatars.githubusercontent.com/u/79994727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cajaun"><b>cajaun</b></a><br><sub>&#64;cajaun</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
@@ -740,8 +740,8 @@
 | 106 | [Kevin Hall](https://github.com/Kevin-Halll) <sub>&#64;Kevin-Halll</sub> | **17** | 25 | <sub>Jamaica</sub> |
 | 107 | [Kayon-Marie Douglas](https://github.com/Kayon-Marie) <sub>&#64;Kayon-Marie</sub> | **17** | 21 | <sub>Jamaica</sub> |
 | 108 | [Khalspi](https://github.com/Khalspi) <sub>&#64;Khalspi</sub> | **17** | 0 | <sub>Jamaica</sub> |
-| 109 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **16** | 38 | <sub>Jamaica</sub> |
-| 110 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **15** | 50 | <sub>Jamaica</sub> |
+| 109 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **16** | 51 | <sub>Jamaica</sub> |
+| 110 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **16** | 38 | <sub>Jamaica</sub> |
 | 111 | [Alex Stewart](https://github.com/alexstewartja) <sub>&#64;alexstewartja</sub> | **15** | 44 | <sub>Jamaica</sub> |
 | 112 | [Cosmos Bennett](https://github.com/iCosmosNeuroverse) <sub>&#64;iCosmosNeuroverse</sub> | **15** | 41 | <sub>Jamaica</sub> |
 | 113 | [Simon Maxwell](https://github.com/SDevM) <sub>&#64;SDevM</sub> | **15** | 21 | <sub>Jamaica</sub> |

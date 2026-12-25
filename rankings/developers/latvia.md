@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -755,8 +755,8 @@
 | 121 | [Oleg Oshmyan](https://github.com/astiob) <sub>&#64;astiob</sub> | **44** | 73 | <sub>Rīga, Latvia</sub> |
 | 122 | [Jānis Erdmanis](https://github.com/JanisErdmanis) <sub>&#64;JanisErdmanis</sub> | **44** | 44 | <sub>Latvia</sub> |
 | 123 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **43** | 72 | <sub>Latvia</sub> |
-| 124 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 14 | <sub>Latvia</sub> |
-| 125 | [Kristaps](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 13 | <sub>Latvia</sub> |
+| 124 | [Kristaps Karlsons](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 17 | <sub>Latvia</sub> |
+| 125 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 14 | <sub>Latvia</sub> |
 | 126 | [IOTechnology](https://github.com/SIA-IOTechnology) <sub>&#64;SIA-IOTechnology</sub> | **42** | 9 | <sub>Latvia</sub> |
 | 127 | [Dmitry Finashkin](https://github.com/DmitryFinashkin) <sub>&#64;DmitryFinashkin</sub> | **41** | 10 | <sub>Riga, Latvia</sub> |
 | 128 | [Артур Ефимов](https://github.com/kekcleader) <sub>&#64;kekcleader</sub> | **41** | 0 | <sub>Riga</sub> |
@@ -1219,9 +1219,9 @@
 | 569 | [curious-odd-man](https://github.com/curious-odd-man) <sub>&#64;curious-odd-man</sub> | **11** | 15 | <sub>Latvia</sub> |
 | 570 | [Eddy Gorbunov](https://github.com/egorbunovs) <sub>&#64;egorbunovs</sub> | **11** | 15 | <sub>Latvia, Riga</sub> |
 | 571 | [Kristaps Kūlis](https://github.com/krikulis) <sub>&#64;krikulis</sub> | **11** | 15 | <sub>Rīga, Latvia</sub> |
-| 572 | [OlegApanovich](https://github.com/OlegApanovich) <sub>&#64;OlegApanovich</sub> | **11** | 14 | <sub>Riga, Latvia</sub> |
-| 573 | [Alexey Rehov](https://github.com/Zorato) <sub>&#64;Zorato</sub> | **11** | 14 | <sub>Riga, Latvia</sub> |
-| 574 | [Emir Gunumdogdu](https://github.com/gunumdogdu) <sub>&#64;gunumdogdu</sub> | **11** | 13 | <sub>Riga, Latvia</sub> |
+| 572 | [Emir Gunumdogdu](https://github.com/gunumdogdu) <sub>&#64;gunumdogdu</sub> | **11** | 14 | <sub>Riga, Latvia</sub> |
+| 573 | [OlegApanovich](https://github.com/OlegApanovich) <sub>&#64;OlegApanovich</sub> | **11** | 14 | <sub>Riga, Latvia</sub> |
+| 574 | [Alexey Rehov](https://github.com/Zorato) <sub>&#64;Zorato</sub> | **11** | 14 | <sub>Riga, Latvia</sub> |
 | 575 | [Aleksejs Karelins](https://github.com/Wolferado) <sub>&#64;Wolferado</sub> | **11** | 12 | <sub>Latvia</sub> |
 | 576 | [Kirils Sivokozs](https://github.com/MadCat9k) <sub>&#64;MadCat9k</sub> | **11** | 11 | <sub>Riga, Latvia</sub> |
 | 577 | [Marcis Luksevics](https://github.com/mluksevics) <sub>&#64;mluksevics</sub> | **11** | 10 | <sub>Latvia</sub> |
@@ -1340,14 +1340,14 @@
 | 690 | [Oskars AA](https://github.com/Krumuvecis) <sub>&#64;Krumuvecis</sub> | **9** | 14 | <sub>Latvia</sub> |
 | 691 | [Viktors](https://github.com/viktors1982) <sub>&#64;viktors1982</sub> | **9** | 14 | <sub>Latvia</sub> |
 | 692 | [Andzejs Nereds](https://github.com/aNereds) <sub>&#64;aNereds</sub> | **9** | 13 | <sub>Riga, Latvia</sub> |
-| 693 | [Krisjanis Straupe](https://github.com/gull28) <sub>&#64;gull28</sub> | **9** | 13 | <sub>Riga, Latvia</sub> |
-| 694 | [Mārtiņš Ceske](https://github.com/javagurumc) <sub>&#64;javagurumc</sub> | **9** | 13 | <sub>Latvia, Riga</sub> |
-| 695 | [Ervins Strauhmanis](https://github.com/resoltico) <sub>&#64;resoltico</sub> | **9** | 13 | <sub>Riga, Latvia</sub> |
-| 696 | [pittss](https://github.com/pittss) <sub>&#64;pittss</sub> | **9** | 12 | <sub>Latvia, Riga</sub> |
-| 697 | [Raivis Gelsbergs](https://github.com/gelzis) <sub>&#64;gelzis</sub> | **9** | 11 | <sub>Latvia</sub> |
-| 698 | [Sara Jegorova](https://github.com/kobawan) <sub>&#64;kobawan</sub> | **9** | 11 | <sub>Latvia</sub> |
-| 699 | [Martins Kozlovskis](https://github.com/Kozlo) <sub>&#64;Kozlo</sub> | **9** | 11 | <sub>Riga, Latvia</sub> |
-| 700 | [Staņislavs Petkevičs](https://github.com/256p) <sub>&#64;256p</sub> | **9** | 10 | <sub>Latvia</sub> |
+| 693 | [Mārtiņš Ceske](https://github.com/javagurumc) <sub>&#64;javagurumc</sub> | **9** | 13 | <sub>Latvia, Riga</sub> |
+| 694 | [Ervins Strauhmanis](https://github.com/resoltico) <sub>&#64;resoltico</sub> | **9** | 13 | <sub>Riga, Latvia</sub> |
+| 695 | [pittss](https://github.com/pittss) <sub>&#64;pittss</sub> | **9** | 12 | <sub>Latvia, Riga</sub> |
+| 696 | [Raivis Gelsbergs](https://github.com/gelzis) <sub>&#64;gelzis</sub> | **9** | 11 | <sub>Latvia</sub> |
+| 697 | [Sara Jegorova](https://github.com/kobawan) <sub>&#64;kobawan</sub> | **9** | 11 | <sub>Latvia</sub> |
+| 698 | [Martins Kozlovskis](https://github.com/Kozlo) <sub>&#64;Kozlo</sub> | **9** | 11 | <sub>Riga, Latvia</sub> |
+| 699 | [Staņislavs Petkevičs](https://github.com/256p) <sub>&#64;256p</sub> | **9** | 10 | <sub>Latvia</sub> |
+| 700 | [Krisjanis Straupe](https://github.com/gull28) <sub>&#64;gull28</sub> | **9** | 10 | <sub>Riga, Latvia</sub> |
 | 701 | [Vadims Maksimovs](https://github.com/ledlaux) <sub>&#64;ledlaux</sub> | **9** | 10 | <sub>Latvia</sub> |
 | 702 | [Renārs Gausiņš](https://github.com/SodiumN1trate) <sub>&#64;SodiumN1trate</sub> | **9** | 10 | <sub>Latvia</sub> |
 | 703 | [ruzrobert](https://github.com/ruzrobert) <sub>&#64;ruzrobert</sub> | **9** | 9 | <sub>Latvia</sub> |
@@ -1491,11 +1491,11 @@
 | 833 | [Pēteris Čaurs](https://github.com/peterispzld) <sub>&#64;peterispzld</sub> | **7** | 16 | <sub>Latvia</sub> |
 | 834 | [Didzis Elferts](https://github.com/delferts) <sub>&#64;delferts</sub> | **7** | 15 | <sub>Latvia</sub> |
 | 835 | [Viesturs Teivāns](https://github.com/vteivans) <sub>&#64;vteivans</sub> | **7** | 15 | <sub>Latvija</sub> |
-| 836 | [Armands Malejevs](https://github.com/armands-malejevs) <sub>&#64;armands-malejevs</sub> | **7** | 14 | <sub>Latvia</sub> |
-| 837 | [Asim Qasimzade](https://github.com/Asim777) <sub>&#64;Asim777</sub> | **7** | 14 | <sub>Riga, Latvia</sub> |
-| 838 | [Uģis](https://github.com/BerzinsU) <sub>&#64;BerzinsU</sub> | **7** | 14 | <sub>Riga, Latvia</sub> |
-| 839 | [Viktors Zagorskis](https://github.com/viza12) <sub>&#64;viza12</sub> | **7** | 14 | <sub>Riga, Latvia</sub> |
-| 840 | [Ap3x0s](https://github.com/Ap3x0s) <sub>&#64;Ap3x0s</sub> | **7** | 13 | <sub>Latvia</sub> |
+| 836 | [Ap3x0s](https://github.com/Ap3x0s) <sub>&#64;Ap3x0s</sub> | **7** | 14 | <sub>Latvia</sub> |
+| 837 | [Armands Malejevs](https://github.com/armands-malejevs) <sub>&#64;armands-malejevs</sub> | **7** | 14 | <sub>Latvia</sub> |
+| 838 | [Asim Qasimzade](https://github.com/Asim777) <sub>&#64;Asim777</sub> | **7** | 14 | <sub>Riga, Latvia</sub> |
+| 839 | [Uģis](https://github.com/BerzinsU) <sub>&#64;BerzinsU</sub> | **7** | 14 | <sub>Riga, Latvia</sub> |
+| 840 | [Viktors Zagorskis](https://github.com/viza12) <sub>&#64;viza12</sub> | **7** | 14 | <sub>Riga, Latvia</sub> |
 | 841 | [Vladislav](https://github.com/ideea) <sub>&#64;ideea</sub> | **7** | 13 | <sub>Riga, Latvia</sub> |
 | 842 | [Konstantins](https://github.com/ktarasjuks) <sub>&#64;ktarasjuks</sub> | **7** | 13 | <sub>Latvia</sub> |
 | 843 | [Anrijs Vitolins](https://github.com/salixzs) <sub>&#64;salixzs</sub> | **7** | 13 | <sub>Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,118 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,109 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

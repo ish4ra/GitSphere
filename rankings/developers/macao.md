@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/sou350121"><img src="https://avatars.githubusercontent.com/u/26254602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sou350121"><b>KenSou</b></a><br><sub>&#64;sou350121</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">62</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/igarashikenshin"><img src="https://avatars.githubusercontent.com/u/22168953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igarashikenshin"><b>yanlau</b></a><br><sub>&#64;igarashikenshin</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>

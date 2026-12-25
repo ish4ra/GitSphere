@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tourist7r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tourist7r/Unity-Cube-Simulator-3x3x3"><b>tourist7r/Unity-Cube-Simulator-3x3x3</b></a><br><sub>Unity Rubik Cube Simulator Source</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">20</td>
 <td>C#</td>
 </tr>
@@ -738,7 +738,7 @@
 | Kotlin | 8 | ██▌ | 16k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
 | JavaScript | 8 | ██▌ | 857 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
 | Jupyter Notebook | 5 | █▋ | 164 | #20 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
-| C# | 3 | █ | 99 | #30 <a href="https://github.com/tourist7r/Unity-Cube-Simulator-3x3x3">tourist7r/Unity-Cube-Simulator-3x3x3</a> |
+| C# | 3 | █ | 98 | #30 <a href="https://github.com/tourist7r/Unity-Cube-Simulator-3x3x3">tourist7r/Unity-Cube-Simulator-3x3x3</a> |
 | TeX | 3 | █ | 81 | #34 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
 | Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
 | HTML | 2 | ▋ | 67 | #40 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |

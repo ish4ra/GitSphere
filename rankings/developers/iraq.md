@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 911</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -819,10 +819,10 @@
 | 185 | [Mustafa Eltoum](https://github.com/Xlizer1) <sub>&#64;Xlizer1</sub> | **38** | 49 | <sub>Iraq-Baghdad</sub> |
 | 186 | [Ayoob Mohammed](https://github.com/AyoobMH) <sub>&#64;AyoobMH</sub> | **38** | 45 | <sub>Baghdad, Iraq</sub> |
 | 187 | [Rawa Hamid](https://github.com/rawahamid) <sub>&#64;rawahamid</sub> | **38** | 41 | <sub>Erbil, KRI, Iraq</sub> |
-| 188 | [Ali Faris](https://github.com/alicompiler) <sub>&#64;alicompiler</sub> | **38** | 37 | <sub>Iraq</sub> |
-| 189 | [Mohamad Oday](https://github.com/MohamadOday) <sub>&#64;MohamadOday</sub> | **38** | 5 | <sub>Iraq/Diyala</sub> |
-| 190 | [Ayham Al Ali](https://github.com/AyhamAl-Ali) <sub>&#64;AyhamAl-Ali</sub> | **37** | 86 | <sub>IRAQ</sub> |
-| 191 | [Shko Maghdid Ebrahim](https://github.com/OneAboveAll1964) <sub>&#64;OneAboveAll1964</sub> | **37** | 39 | <sub>Erbil, Iraq</sub> |
+| 188 | [Shko Maghdid Ebrahim](https://github.com/OneAboveAll1964) <sub>&#64;OneAboveAll1964</sub> | **38** | 39 | <sub>Erbil, Iraq</sub> |
+| 189 | [Ali Faris](https://github.com/alicompiler) <sub>&#64;alicompiler</sub> | **38** | 37 | <sub>Iraq</sub> |
+| 190 | [Mohamad Oday](https://github.com/MohamadOday) <sub>&#64;MohamadOday</sub> | **38** | 5 | <sub>Iraq/Diyala</sub> |
+| 191 | [Ayham Al Ali](https://github.com/AyhamAl-Ali) <sub>&#64;AyhamAl-Ali</sub> | **37** | 86 | <sub>IRAQ</sub> |
 | 192 | [Abbas Salah](https://github.com/AbbasPi) <sub>&#64;AbbasPi</sub> | **37** | 24 | <sub>Iraq</sub> |
 | 193 | [Rawand](https://github.com/RawandKurdy) <sub>&#64;RawandKurdy</sub> | **37** | 13 | <sub>Iraq</sub> |
 | 194 | [Zahraa Muhammad](https://github.com/ZahraaMuhammad) <sub>&#64;ZahraaMuhammad</sub> | **37** | 12 | <sub>Iraq , Baghdad</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,278 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,306 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 18 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

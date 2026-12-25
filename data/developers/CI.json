@@ -5,7 +5,7 @@
 "country": {"code":"CI","name":"Côte d'Ivoire","slug":"cote-d-ivoire"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1921,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":82,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1914,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":82,"terms":151,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODNk9bQ","login":"Langageneo","name":"Parfait Guiri","url":"https://github.com/Langageneo","avatarUrl":"https://avatars.githubusercontent.com/u/215563629?s=80&v=4","followers":406,"publicRepos":48,"location":"Abidjan Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":2,"id":"U_kgDOBgfv3g","login":"Bleu-Yves-Sopoude","name":"Bleu Yves Sopoude","url":"https://github.com/Bleu-Yves-Sopoude","avatarUrl":"https://avatars.githubusercontent.com/u/101183454?s=80&v=4","followers":280,"publicRepos":74,"location":"Ivory Coast","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEqnZyw","login":"PaterneAsiehoussou","name":"paterne A.","url":"https://github.com/PaterneAsiehoussou","avatarUrl":"https://avatars.githubusercontent.com/u/313121227?s=80&v=4","followers":1,"publicRepos":2,"location":"Côte d'ivoire","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOCwhiug","login":"raphaelk225","name":"Raphael KOUAMELAN","url":"https://github.com/raphaelk225","avatarUrl":"https://avatars.githubusercontent.com/u/185098938?s=80&v=4","followers":1,"publicRepos":2,"location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "9c6c39270a6be7b1",
-"updatedAt": "2026-12-25T12:18:51.968Z",
+"contentHash": "016d2b7429ad9b79",
+"updatedAt": "2026-12-25T12:57:30.899Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T12:18:51.968Z"
+"generatedAt": "2026-12-25T12:57:30.899Z"
 }

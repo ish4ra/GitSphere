@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/speedtest.cn-CN-ID"><b>spiritLHLS/speedtest.cn-CN-ID</b></a><br><sub>speedtest.cn部分地区的测速节点ID(每天更新一次)</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">8</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/BHViT"><b>IMRL/BHViT</b></a><br><sub>This code is an implementation of CVPR‘25 work &quot;BHViT: Binarized Hybrid Vision Transformer.&quot;</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/speedtest.cn-CN-ID"><b>spiritLHLS/speedtest.cn-CN-ID</b></a><br><sub>speedtest.cn部分地区的测速节点ID(每天更新一次)</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">8</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/Spatial-Intelligence-Handbook"><b>sou350121/Spatial-Intelligence-Handbook</b></a><br><sub>空間智能的跨 embodiment 手冊 —— 把 SLAM / VIO / 3D 表徵 / 感測器堆疊 / 部署坑 在 機械臂 / 無人機 / 自駕 / 人形 / 水下 之間橫向比較，底層共用 3DGS / VGGT / depth f…</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/Awesome-Search-RL"><b>Ruiyang-061X/Awesome-Search-RL</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">4</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/Spatial-Intelligence-Handbook"><b>sou350121/Spatial-Intelligence-Handbook</b></a><br><sub>空間智能的跨 embodiment 手冊 —— 把 SLAM / VIO / 3D 表徵 / 感測器堆疊 / 部署坑 在 機械臂 / 無人機 / 自駕 / 人形 / 水下 之間橫向比較，底層共用 3DGS / VGGT / depth f…</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>

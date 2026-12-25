@@ -773,15 +773,6 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Amaury974"><img src="https://avatars.githubusercontent.com/u/186551283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amaury974"><b>Amaury Jorant</b></a><br><sub>&#64;Amaury974 · 0 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">24</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/TA-12r"><img src="https://avatars.githubusercontent.com/u/263409908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TA-12r"><b>SERVEAUX Théodora</b></a><br><sub>&#64;TA-12r · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">24</td>
@@ -790,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Neo-974"><img src="https://avatars.githubusercontent.com/u/285741393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neo-974"><b>NEOTECHNO.ING</b></a><br><sub>&#64;Neo-974 · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
@@ -799,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/mahabot"><img src="https://avatars.githubusercontent.com/u/996224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahabot"><b>Mickael Mahabot</b></a><br><sub>&#64;mahabot · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
@@ -808,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/irfane-mohamed"><img src="https://avatars.githubusercontent.com/u/233689184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irfane-mohamed"><b>Irfane Mohamed</b></a><br><sub>&#64;irfane-mohamed · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
@@ -817,13 +808,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/ghoareau974"><img src="https://avatars.githubusercontent.com/u/240129509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghoareau974"><b>Guillaume Hoareau</b></a><br><sub>&#64;ghoareau974 · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td align="right">3</td>
 <td align="right">2</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/Amaury974"><img src="https://avatars.githubusercontent.com/u/186551283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amaury974"><b>Amaury Jorant</b></a><br><sub>&#64;Amaury974 · 0 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">90</td>

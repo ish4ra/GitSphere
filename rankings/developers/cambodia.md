@@ -774,12 +774,12 @@
 | 140 | [Touch Sek](https://github.com/TouchSek) <sub>&#64;TouchSek</sub> | **33** | 10 | <sub>Phnom Penh</sub> |
 | 141 | [Leng Lykoura](https://github.com/lenglykoura) <sub>&#64;lenglykoura</sub> | **33** | 3 | <sub>Cambodia</sub> |
 | 142 | [Channa Ly](https://github.com/channainfo) <sub>&#64;channainfo</sub> | **32** | 322 | <sub>Phnom Penh</sub> |
-| 143 | [Hanritheasen Sreng](https://github.com/ritheasen) <sub>&#64;ritheasen</sub> | **32** | 18 | <sub>Cambodia</sub> |
-| 144 | [Socret Lee](https://github.com/Socret360) <sub>&#64;Socret360</sub> | **32** | 17 | <sub>Phnom Penh, Cambodia</sub> |
-| 145 | [Sreyphea Sin](https://github.com/sreypheasin) <sub>&#64;sreypheasin</sub> | **32** | 6 | <sub>Cambodia</sub> |
-| 146 | [Taing PengSreng](https://github.com/taingp) <sub>&#64;taingp</sub> | **32** | 0 | <sub>Phnom Penh, Cambodia</sub> |
-| 147 | [Nalen Srin](https://github.com/NalenSrin123) <sub>&#64;NalenSrin123</sub> | **31** | 154 | <sub>Phnom Penh</sub> |
-| 148 | [President Alien](https://github.com/Choeng-Rayu) <sub>&#64;Choeng-Rayu</sub> | **31** | 87 | <sub>Cambodia</sub> |
+| 143 | [President Alien](https://github.com/Choeng-Rayu) <sub>&#64;Choeng-Rayu</sub> | **32** | 87 | <sub>Cambodia</sub> |
+| 144 | [Hanritheasen Sreng](https://github.com/ritheasen) <sub>&#64;ritheasen</sub> | **32** | 18 | <sub>Cambodia</sub> |
+| 145 | [Socret Lee](https://github.com/Socret360) <sub>&#64;Socret360</sub> | **32** | 17 | <sub>Phnom Penh, Cambodia</sub> |
+| 146 | [Sreyphea Sin](https://github.com/sreypheasin) <sub>&#64;sreypheasin</sub> | **32** | 6 | <sub>Cambodia</sub> |
+| 147 | [Taing PengSreng](https://github.com/taingp) <sub>&#64;taingp</sub> | **32** | 0 | <sub>Phnom Penh, Cambodia</sub> |
+| 148 | [Nalen Srin](https://github.com/NalenSrin123) <sub>&#64;NalenSrin123</sub> | **31** | 154 | <sub>Phnom Penh</sub> |
 | 149 | [vutpov](https://github.com/vutpov) <sub>&#64;vutpov</sub> | **31** | 31 | <sub>Phnom Penh</sub> |
 | 150 | [Mingthean Lay](https://github.com/mingtheanlay) <sub>&#64;mingtheanlay</sub> | **31** | 17 | <sub>Phnom Penh, Cambodia</sub> |
 | 151 | [Rambo SORN](https://github.com/rambosorn) <sub>&#64;rambosorn</sub> | **31** | 15 | <sub>Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,269 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,317 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/navneil-naicker"><img src="https://avatars.githubusercontent.com/u/12376933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navneil-naicker"><b>Navneil Naicker</b></a><br><sub>&#64;navneil-naicker</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">2</td>
-<td><sub>Suva City, Central, Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/rsgrafx"><img src="https://avatars.githubusercontent.com/u/3698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsgrafx"><b>Orion Engleton</b></a><br><sub>&#64;rsgrafx</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">49</td>
 <td><sub>SoCal &#124;&gt; Fiji Islands</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/navneil-naicker"><img src="https://avatars.githubusercontent.com/u/12376933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navneil-naicker"><b>Navneil Naicker</b></a><br><sub>&#64;navneil-naicker</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">2</td>
+<td><sub>Suva City, Central, Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -143,23 +143,23 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/codeshareman"><img src="https://avatars.githubusercontent.com/u/8360377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeshareman"><b>Z° North</b></a><br><sub>&#64;codeshareman</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">2</td>
-<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/Coing"><img src="https://avatars.githubusercontent.com/u/9409595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coing"><b>Coing</b></a><br><sub>&#64;Coing</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td><sub>0588 Emelia Rest,Marceleneport, Idaho Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/phpoh"><img src="https://avatars.githubusercontent.com/u/64546661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpoh"><b>phpoh</b></a><br><sub>&#64;phpoh</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">22</td>
+<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/codeshareman"><img src="https://avatars.githubusercontent.com/u/8360377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeshareman"><b>mrzzz</b></a><br><sub>&#64;codeshareman</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">2</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>

@@ -6,9 +6,9 @@
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
 "termIndex": 18,
 "specIndex": 0,
-"active": {"term":"Baghdad","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:35:15.442Z","stats":{"splits":26,"leaves":26,"pages":34}},
+"active": {"term":"Baghdad","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-12T17:47:38Z","2026-12-23T11:35:15Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T17:47:37Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:35:15.442Z","stats":{"splits":28,"leaves":27,"pages":38}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":306,"pages":248,"accounts":8424},
+"stats": {"requests":312,"pages":252,"accounts":8591},
 "updatedAt": "2026-12-23T09:30:57.550Z"
 }

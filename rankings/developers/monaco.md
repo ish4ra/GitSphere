@@ -788,11 +788,11 @@
 | 154 | [Maxime MULTARI](https://github.com/pol-multar) <sub>&#64;pol-multar</sub> | **0** | 11 | <sub>MONACO</sub> |
 | 155 | [Antoine Bahri](https://github.com/antoinebahri) <sub>&#64;antoinebahri</sub> | **0** | 9 | <sub>Monaco</sub> |
 | 156 | [Berkay Samet Saatçi](https://github.com/bsaatci16) <sub>&#64;bsaatci16</sub> | **0** | 9 | <sub>Saint Julian&#39;s, Monaco</sub> |
-| 157 | [Shigure42](https://github.com/Shigure42) <sub>&#64;Shigure42</sub> | **0** | 8 | <sub>Monaco</sub> |
-| 158 | [T-FL](https://github.com/tfusion666) <sub>&#64;tfusion666</sub> | **0** | 8 | <sub>Monaco</sub> |
-| 159 | [D2A](https://github.com/BenQ98) <sub>&#64;BenQ98</sub> | **0** | 7 | <sub>Monaco</sub> |
-| 160 | [LudoMC](https://github.com/LudoMC) <sub>&#64;LudoMC</sub> | **0** | 7 | <sub>Monaco</sub> |
-| 161 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **0** | 7 | <sub>Monaco</sub> |
+| 157 | [T-FL](https://github.com/tfusion666) <sub>&#64;tfusion666</sub> | **0** | 8 | <sub>Monaco</sub> |
+| 158 | [D2A](https://github.com/BenQ98) <sub>&#64;BenQ98</sub> | **0** | 7 | <sub>Monaco</sub> |
+| 159 | [LudoMC](https://github.com/LudoMC) <sub>&#64;LudoMC</sub> | **0** | 7 | <sub>Monaco</sub> |
+| 160 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **0** | 7 | <sub>Monaco</sub> |
+| 161 | [Shigure42](https://github.com/Shigure42) <sub>&#64;Shigure42</sub> | **0** | 7 | <sub>Monaco</sub> |
 | 162 | [iran adair martinez diaz](https://github.com/Adair3) <sub>&#64;Adair3</sub> | **0** | 6 | <sub>monaco</sub> |
 | 163 | [heidarodorotea](https://github.com/heidarodorotea) <sub>&#64;heidarodorotea</sub> | **0** | 6 | <sub>Monaco (MC)</sub> |
 | 164 | [Kim Dachung](https://github.com/kiminmonaco) <sub>&#64;kiminmonaco</sub> | **0** | 6 | <sub>Monaco</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":69,"fingerprint":"69:ba016c6e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Nepal","kind":"users","queue":[{"metric":[0,0],"created":["2026-04-19T11:33:05Z","2026-08-06T18:19:05Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,0],"created":["2025-09-12T22:01:03Z","2026-04-19T11:33:04Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-02T18:56:59Z","2025-09-12T22:01:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T12:48:51Z","2024-07-02T18:56:58Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:32:34Z","2022-02-09T12:48:50Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:06.549Z","stats":{"splits":47,"leaves":42,"pages":301}},
+"active": {"term":"Nepal","kind":"users","queue":[{"metric":[0,0],"created":["2025-12-31T04:47:04Z","2026-04-19T11:33:04Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2025-09-12T22:01:03Z","2025-12-31T04:47:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-02T18:56:59Z","2025-09-12T22:01:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T12:48:51Z","2024-07-02T18:56:58Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:32:34Z","2022-02-09T12:48:50Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:06.549Z","stats":{"splits":48,"leaves":43,"pages":306}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":348,"pages":301,"accounts":13589},
+"stats": {"requests":354,"pages":306,"accounts":13821},
 "updatedAt": "2026-11-24T01:05:06.549Z"
 }
