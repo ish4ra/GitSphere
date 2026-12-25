@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ridwanediallo"><img src="https://avatars.githubusercontent.com/u/89228743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanediallo"><b>Ridwan Diallo</b></a><br><sub>&#64;ridwanediallo</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>151</b></td>
 <td align="right">123</td>
 <td><sub>Dakar - Senegal</sub></td>
 </tr>
@@ -816,14 +816,14 @@
 | 182 | [Ousmane KA](https://github.com/Ousoka) <sub>&#64;Ousoka</sub> | **26** | 48 | <sub>Diamniadio - Dakar/Senegal</sub> |
 | 183 | [Amadou SALL](https://github.com/Amady01) <sub>&#64;Amady01</sub> | **26** | 35 | <sub>Dakar</sub> |
 | 184 | [paolo](https://github.com/ruskovin) <sub>&#64;ruskovin</sub> | **26** | 20 | <sub>Senegal</sub> |
-| 185 | [Aliou Ba](https://github.com/aliou27) <sub>&#64;aliou27</sub> | **26** | 18 | <sub>Senegal</sub> |
-| 186 | [moussa sow dieme](https://github.com/Mafieuu) <sub>&#64;Mafieuu</sub> | **26** | 18 | <sub>senegal</sub> |
-| 187 | [Moussalydev](https://github.com/Moussalydev) <sub>&#64;Moussalydev</sub> | **26** | 16 | <sub>Dakar</sub> |
-| 188 | [ReddingCode](https://github.com/asseBadiane) <sub>&#64;asseBadiane</sub> | **25** | 112 | <sub>Senegal</sub> |
-| 189 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **25** | 71 | <sub>Dakar, Senegal</sub> |
-| 190 | [Cheikh Seck](https://github.com/kheuch2018) <sub>&#64;kheuch2018</sub> | **25** | 67 | <sub>Dakar, Senegal</sub> |
-| 191 | [Babacar NDONG](https://github.com/babstrap) <sub>&#64;babstrap</sub> | **25** | 43 | <sub>Dakar, Sénégal</sub> |
-| 192 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **25** | 38 | <sub>Dakar</sub> |
+| 185 | [moussa sow dieme](https://github.com/Mafieuu) <sub>&#64;Mafieuu</sub> | **26** | 18 | <sub>senegal</sub> |
+| 186 | [Moussalydev](https://github.com/Moussalydev) <sub>&#64;Moussalydev</sub> | **26** | 16 | <sub>Dakar</sub> |
+| 187 | [ReddingCode](https://github.com/asseBadiane) <sub>&#64;asseBadiane</sub> | **25** | 112 | <sub>Senegal</sub> |
+| 188 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **25** | 71 | <sub>Dakar, Senegal</sub> |
+| 189 | [Cheikh Seck](https://github.com/kheuch2018) <sub>&#64;kheuch2018</sub> | **25** | 67 | <sub>Dakar, Senegal</sub> |
+| 190 | [Babacar NDONG](https://github.com/babstrap) <sub>&#64;babstrap</sub> | **25** | 43 | <sub>Dakar, Sénégal</sub> |
+| 191 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **25** | 38 | <sub>Dakar</sub> |
+| 192 | [Aliou Ba](https://github.com/aliou27) <sub>&#64;aliou27</sub> | **25** | 18 | <sub>Senegal</sub> |
 | 193 | [Abdoulaye Diallo](https://github.com/Vonewman) <sub>&#64;Vonewman</sub> | **24** | 175 | <sub>Dakar</sub> |
 | 194 | [Mahmoud Barry](https://github.com/Mahmoud-Barry) <sub>&#64;Mahmoud-Barry</sub> | **24** | 120 | <sub>Dakar</sub> |
 | 195 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **24** | 107 | <sub>Senegal</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,889 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 71 of 124 in round 1.
+- **Location discovery:** term 74 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

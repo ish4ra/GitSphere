@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 954</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Theodorebinda"><img src="https://avatars.githubusercontent.com/u/133812059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theodorebinda"><b>Theodore SAMBA</b></a><br><sub>&#64;Theodorebinda</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">37</td>
-<td><sub>kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/Leon-Masakuna"><img src="https://avatars.githubusercontent.com/u/106077127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leon-Masakuna"><b>Léon M. Masakuna</b></a><br><sub>&#64;Leon-Masakuna</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">24</td>
 <td><sub>Congo Kinshasa</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/bienvni"><img src="https://avatars.githubusercontent.com/u/221630368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienvni"><b>Bienvni Keba</b></a><br><sub>&#64;bienvni</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">6</td>
+<td><sub>Kinshasa DRC</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Bienvni Keba](https://github.com/bienvni) <sub>&#64;bienvni</sub> | **28** | 6 | <sub>Kinshasa DRC</sub> |
-| 102 | [Arthur KAZA](https://github.com/ArthurStarks) <sub>&#64;ArthurStarks</sub> | **27** | 70 | <sub>Kinshasa, DRC</sub> |
-| 103 | [Heritier EDEMAGA](https://github.com/Edemaga-Heritier) <sub>&#64;Edemaga-Heritier</sub> | **27** | 45 | <sub>Kinshasa</sub> |
-| 104 | [Jude](https://github.com/judempoyo) <sub>&#64;judempoyo</sub> | **27** | 40 | <sub>Kolwezi, RDC</sub> |
+| 101 | [Arthur KAZA](https://github.com/ArthurStarks) <sub>&#64;ArthurStarks</sub> | **27** | 70 | <sub>Kinshasa, DRC</sub> |
+| 102 | [Heritier EDEMAGA](https://github.com/Edemaga-Heritier) <sub>&#64;Edemaga-Heritier</sub> | **27** | 45 | <sub>Kinshasa</sub> |
+| 103 | [Jude](https://github.com/judempoyo) <sub>&#64;judempoyo</sub> | **27** | 40 | <sub>Kolwezi, RDC</sub> |
+| 104 | [Theodore SAMBA](https://github.com/Theodorebinda) <sub>&#64;Theodorebinda</sub> | **27** | 37 | <sub>kinshasa</sub> |
 | 105 | [Joel Tondozi](https://github.com/Joetdz) <sub>&#64;Joetdz</sub> | **27** | 29 | <sub>Congo Kinshasa</sub> |
 | 106 | [Alain ELOMA](https://github.com/rougeEloma) <sub>&#64;rougeEloma</sub> | **27** | 17 | <sub>Kinshasa</sub> |
 | 107 | [Vincent ASANI](https://github.com/vincejs77) <sub>&#64;vincejs77</sub> | **26** | 104 | <sub>Kinshasa - DRC</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,954 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,948 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 98 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1231,7 +1231,7 @@
 | 581 | [Viateur](https://github.com/Viateur-akimana) <sub>&#64;Viateur-akimana</sub> | **21** | 93 | <sub>Kigali</sub> |
 | 582 | [Abbas Omer](https://github.com/Abbaslewa) <sub>&#64;Abbaslewa</sub> | **21** | 92 | <sub>Kigali</sub> |
 | 583 | [hadad dus](https://github.com/dusmel) <sub>&#64;dusmel</sub> | **21** | 85 | <sub>kigali Rwanda</sub> |
-| 584 | [MUGWANEZA MANZI Audace](https://github.com/MUGWANEZAMANZI) <sub>&#64;MUGWANEZAMANZI</sub> | **21** | 80 | <sub>Rwanda</sub> |
+| 584 | [MUGWANEZA MANZI Audace](https://github.com/MUGWANEZAMANZI) <sub>&#64;MUGWANEZAMANZI</sub> | **21** | 79 | <sub>Rwanda</sub> |
 | 585 | [Shoulamite Ishema Shimwa](https://github.com/Ishoula) <sub>&#64;Ishoula</sub> | **21** | 64 | <sub>Musanze, Rwanda</sub> |
 | 586 | [MUGABE INEZA Promesse](https://github.com/Mugabepro-1) <sub>&#64;Mugabepro-1</sub> | **21** | 64 | <sub>Musanze, Rwanda</sub> |
 | 587 | [Adeline Ayinkamiye](https://github.com/AdelineA) <sub>&#64;AdelineA</sub> | **21** | 63 | <sub>Gasabo,Kigali-Rwanda</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,332 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,342 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

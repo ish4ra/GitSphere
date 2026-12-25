@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Ingeniir"><img src="https://avatars.githubusercontent.com/u/60319664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ingeniir"><b>Hoareau Cédric</b></a><br><sub>&#64;Ingeniir · 0 followers</sub></td>
-<td align="right"><b>984</b></td>
-<td align="right">827</td>
-<td align="right">139</td>
+<td align="right"><b>1,014</b></td>
+<td align="right">849</td>
+<td align="right">146</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -98,10 +98,10 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers · 4 followers</sub></td>
-<td align="right"><b>853</b></td>
+<td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers · 3 followers</sub></td>
+<td align="right"><b>849</b></td>
 <td align="right">668</td>
-<td align="right">183</td>
+<td align="right">179</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/John361"><img src="https://avatars.githubusercontent.com/u/20155208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John361"><b>John</b></a><br><sub>&#64;John361 · 4 followers</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">269</td>
+<td align="right"><b>359</b></td>
+<td align="right">270</td>
 <td align="right">53</td>
 <td align="right">0</td>
 <td align="right">31</td>
@@ -225,9 +225,9 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/ju-lit-hein"><img src="https://avatars.githubusercontent.com/u/84654883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ju-lit-hein"><b>Julien Ferdinand</b></a><br><sub>&#64;ju-lit-hein · 12 followers</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">110</td>
-<td align="right">71</td>
+<td align="right"><b>347</b></td>
+<td align="right">118</td>
+<td align="right">91</td>
 <td align="right">115</td>
 <td align="right">22</td>
 </tr>
@@ -1034,13 +1034,13 @@
 | 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **855** | #3 |
 | 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **539** | #1 |
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **268** | #2 |
-| 4 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #9 |
-| 5 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **183** | #11 |
-| 6 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **139** | #7 |
+| 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **183** | #11 |
+| 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **179** | #9 |
+| 6 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **146** | #7 |
 | 7 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #20 |
 | 8 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
-| 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **90** | #4 |
-| 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **74** | #6 |
+| 9 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **91** | #23 |
+| 10 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **90** | #4 |
 
 </details>
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;552k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;552k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AU.json">JSON</a>
 
 </div>
 
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ghuntley"><img src="https://avatars.githubusercontent.com/u/127353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghuntley"><b>Geoffrey Huntley</b></a><br><sub>&#64;ghuntley</sub></td>
-<td align="right"><b>3,075</b></td>
+<td align="right"><b>3,076</b></td>
 <td align="right">829</td>
 <td><sub>Kangaroo Island, Australia</sub></td>
 </tr>
@@ -742,8 +742,8 @@
 | 108 | [Leah Nguyen](https://github.com/ndleah) <sub>&#64;ndleah</sub> | **987** | 40 | <sub>Sydney NSW, Australia</sub> |
 | 109 | [Andrey Sidorov](https://github.com/sidorares) <sub>&#64;sidorares</sub> | **982** | 187 | <sub>Melbourne, Australia</sub> |
 | 110 | [Matt Gallagher](https://github.com/mattgallagher) <sub>&#64;mattgallagher</sub> | **975** | 25 | <sub>Melbourne, Australia.</sub> |
-| 111 | [Merill Fernando](https://github.com/merill) <sub>&#64;merill</sub> | **964** | 107 | <sub>Melbourne, Australia</sub> |
-| 112 | [Simon Vrachliotis](https://github.com/simonswiss) <sub>&#64;simonswiss</sub> | **963** | 109 | <sub>Woolgoolga, Australia</sub> |
+| 111 | [Simon Vrachliotis](https://github.com/simonswiss) <sub>&#64;simonswiss</sub> | **964** | 109 | <sub>Woolgoolga, Australia</sub> |
+| 112 | [Merill Fernando](https://github.com/merill) <sub>&#64;merill</sub> | **964** | 107 | <sub>Melbourne, Australia</sub> |
 | 113 | [Ben Schwarz](https://github.com/benschwarz) <sub>&#64;benschwarz</sub> | **950** | 128 | <sub>Melbourne, Australia</sub> |
 | 114 | [Rifat Nabi](https://github.com/torifat) <sub>&#64;torifat</sub> | **940** | 209 | <sub>Sydney, Australia</sub> |
 | 115 | [Ryan (Narayan) Dhungel](https://github.com/kaloraat) <sub>&#64;kaloraat</sub> | **915** | 67 | <sub>Sydney Australia</sub> |
@@ -827,8 +827,8 @@
 | 193 | [Nathan Hoad](https://github.com/nathanhoad) <sub>&#64;nathanhoad</sub> | **598** | 30 | <sub>Australia</sub> |
 | 194 | [Joshua Hibbert](https://github.com/joshnh) <sub>&#64;joshnh</sub> | **598** | 19 | <sub>Australia</sub> |
 | 195 | [hendrik swanepoel](https://github.com/hendrikswan) <sub>&#64;hendrikswan</sub> | **596** | 102 | <sub>Sydney, Australia</sub> |
-| 196 | [Rick Davidson](https://github.com/rickdavidson) <sub>&#64;rickdavidson</sub> | **594** | 1 | <sub>Australia</sub> |
-| 197 | [Tiago Matos](https://github.com/tiagomatosweb) <sub>&#64;tiagomatosweb</sub> | **593** | 89 | <sub>Sydney - NSW - Australia</sub> |
+| 196 | [Tiago Matos](https://github.com/tiagomatosweb) <sub>&#64;tiagomatosweb</sub> | **594** | 89 | <sub>Sydney - NSW - Australia</sub> |
+| 197 | [Rick Davidson](https://github.com/rickdavidson) <sub>&#64;rickdavidson</sub> | **594** | 1 | <sub>Australia</sub> |
 | 198 | [Oliver](https://github.com/SchrodingersGat) <sub>&#64;SchrodingersGat</sub> | **592** | 30 | <sub>Australia</sub> |
 | 199 | [Jason Zaugg](https://github.com/retronym) <sub>&#64;retronym</sub> | **591** | 300 | <sub>Brisbane, Australia</sub> |
 | 200 | [Tim Riley](https://github.com/timriley) <sub>&#64;timriley</sub> | **591** | 49 | <sub>Canberra, Australia</sub> |
@@ -1650,7 +1650,7 @@
 | 992 | [Hong Ly](https://github.com/honglytech) <sub>&#64;honglytech</sub> | **156** | 34 | <sub>Melbourne, Victoria, Australia</sub> |
 | 993 | [Teray](https://github.com/TerayTech) <sub>&#64;TerayTech</sub> | **156** | 26 | <sub>Sydney, NSW</sub> |
 | 994 | [Andrea Marco Sartori](https://github.com/cerbero90) <sub>&#64;cerbero90</sub> | **155** | 62 | <sub>Australia, Queensland, Gold Coa…</sub> |
-| 995 | [Alister Scott](https://github.com/alisterscott) <sub>&#64;alisterscott</sub> | **155** | 44 | <sub>Brisbane, Australia</sub> |
+| 995 | [Alister Scott](https://github.com/alisterscott) <sub>&#64;alisterscott</sub> | **155** | 45 | <sub>Brisbane, Australia</sub> |
 | 996 | [Christopher Grainger](https://github.com/cigrainger) <sub>&#64;cigrainger</sub> | **155** | 43 | <sub>Melbourne</sub> |
 | 997 | [Long Zhao](https://github.com/KieraDOG) <sub>&#64;KieraDOG</sub> | **155** | 18 | <sub>Melbourne AU</sub> |
 | 998 | [Lubos Hasko](https://github.com/lubos) <sub>&#64;lubos</sub> | **155** | 0 | <sub>Sydney, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

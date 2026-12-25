@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
 
 </div>
 
@@ -38,73 +38,73 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><img src="https://github.com/Hawk-north-long.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawk-north-long/exoside-quad-remesher"><b>Hawk-north-long/exoside-quad-remesher</b></a><br><sub>For 3D artists retopologizing scanned or sculpted meshes, Exoside Quad Remesher is the Windows tool that converts trian…</sub></td>
+<td align="right"><b>390</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/East-app-light.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/East-app-light/red-giant-keying-suite"><b>East-app-light/red-giant-keying-suite</b></a><br><sub>Red Giant Keying Suite; chroma key and matte extraction plugin set for Windows desktop; keying, spill suppression, edge…</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
+<td><img src="https://github.com/Devzhu1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devzhu1987/siemens-wincc"><b>Devzhu1987/siemens-wincc</b></a><br><sub>Siemens WinCC is SCADA software that connects industrial machines and process data to a Windows control system for plan…</sub></td>
+<td align="right"><b>388</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/foodybite"><b>david-legend/foodybite</b></a><br><sub>A beautiful restaurant app with great and exquisite UI for foodies.</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">87</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">7</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/muzika"><b>vixalien/muzika</b></a> <sub>archived</sub><br><sub>Elegant music streaming app</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">8</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/sticky"><b>vixalien/sticky</b></a><br><sub>A simple sticky notes app for GNOME</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/flutter_catalog"><b>david-legend/flutter&#95;catalog</b></a></td>
 <td align="right"><b>301</b></td>
 <td align="right">76</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">10</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/nimbus"><b>david-legend/nimbus</b></a><br><sub>Nimbus is a beautiful portfolio design built using flutter</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">114</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">11</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/david-legend.github.io"><b>david-legend/david-legend.github.io</b></a><br><sub>I present to you the version 2 of my portfolio website https://davidcobbina.com . The design is elegant, simple minimal…</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">67</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><img src="https://github.com/kin-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kin-lang/kin"><b>kin-lang/kin</b></a><br><sub>The Kin Programming Language ( Write computer programs in Kinyarwanda - native language for Rwandans )</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/Hawk-north-long.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawk-north-long/exoside-quad-remesher"><b>Hawk-north-long/exoside-quad-remesher</b></a><br><sub>For 3D artists retopologizing scanned or sculpted meshes, Exoside Quad Remesher is the Windows tool that converts trian…</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/Devzhu1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devzhu1987/siemens-wincc"><b>Devzhu1987/siemens-wincc</b></a><br><sub>Siemens WinCC is SCADA software that connects industrial machines and process data to a Windows control system for plan…</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -735,8 +735,8 @@
 | TypeScript | 30 | ████████ | 2.3k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
 | JavaScript | 18 | ████▊ | 545 | #18 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
 | Python | 11 | ██▉ | 475 | #21 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
-| Dart | 10 | ██▋ | 1.8k | #4 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
-| Rust | 6 | █▋ | 1.5k | #2 <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear">Gardner-zeynep06/telestream-wirecast-ge…</a> |
+| Dart | 10 | ██▋ | 1.8k | #6 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
+| Rust | 6 | █▋ | 1.9k | #2 <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear">Gardner-zeynep06/telestream-wirecast-ge…</a> |
 | HTML | 4 | █▏ | 231 | #19 <a href="https://github.com/izzymeker23/batman-arkham-knight-nsfw-mod">izzymeker23/batman-arkham-knight-nsfw-m…</a> |
 | Kotlin | 4 | █▏ | 203 | #23 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | PHP | 3 | ▊ | 64 | #58 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 72 multi-repository owners are queued for expansion.
+- 70 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

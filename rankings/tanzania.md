@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 944</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/joeljamestech2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeljamestech2/JOEL-XMD"><b>joeljamestech2/JOEL-XMD</b></a><br><sub>JOEL XMD WHATSAPP BOT A POWERFUL WHATSAPP BOT CREATED BY JOELJAMESTECH</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">301</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/ApimorLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApimorLabs/Thinkrchive-Multiplatform"><b>ApimorLabs/Thinkrchive-Multiplatform</b></a><br><sub>An app showing all details for various Lenovo Thinkpad models. Made to try out Jepack Compose for Android and Desktop.…</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/joeljamestech2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joeljamestech2/JOEL-XMD"><b>joeljamestech2/JOEL-XMD</b></a><br><sub>JOEL XMD WHATSAPP BOT A POWERFUL WHATSAPP BOT CREATED BY JOELJAMESTECH</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">301</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>

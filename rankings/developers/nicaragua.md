@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -52,16 +52,16 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/QuesilloLover"><img src="https://avatars.githubusercontent.com/u/114848771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuesilloLover"><b>Adilia Moreno</b></a><br><sub>&#64;QuesilloLover</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14BryanEspinoza"><b>Bryan Espinoza</b></a><br><sub>&#64;14BryanEspinoza</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">16</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/14BryanEspinoza"><img src="https://avatars.githubusercontent.com/u/252781788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14BryanEspinoza"><b>Bryan Espinoza</b></a><br><sub>&#64;14BryanEspinoza</sub></td>
+<td><a href="https://github.com/QuesilloLover"><img src="https://avatars.githubusercontent.com/u/114848771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuesilloLover"><b>Adilia Moreno</b></a><br><sub>&#64;QuesilloLover</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">16</td>
+<td align="right">24</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -897,7 +897,7 @@
 | 255 | [Jairo Guevara](https://github.com/Jguevara99) <sub>&#64;Jguevara99</sub> | **12** | 10 | <sub>Masaya-Nicaragua</sub> |
 | 256 | [Johnny](https://github.com/SeqLaz) <sub>&#64;SeqLaz</sub> | **12** | 8 | <sub>Nicaragua</sub> |
 | 257 | [Jean Guzman](https://github.com/Alberick) <sub>&#64;Alberick</sub> | **12** | 6 | <sub>Nicaragua</sub> |
-| 258 | [SoyBryam06c](https://github.com/BryamContreras) <sub>&#64;BryamContreras</sub> | **12** | 5 | <sub>Nicaragua</sub> |
+| 258 | [SoyBryam06c](https://github.com/BryamContreras) <sub>&#64;BryamContreras</sub> | **12** | 6 | <sub>Nicaragua</sub> |
 | 259 | [Dorian Gabriel Bonilla Gutierrrez](https://github.com/drx-22) <sub>&#64;drx-22</sub> | **12** | 4 | <sub>Nicaragua</sub> |
 | 260 | [Bruno Mazzocchi](https://github.com/BrunoMazzocchi) <sub>&#64;BrunoMazzocchi</sub> | **11** | 104 | <sub>Managua, Nicaragua</sub> |
 | 261 | [Yesser Miranda](https://github.com/yesserm) <sub>&#64;yesserm</sub> | **11** | 74 | <sub>Nicaragua</sub> |

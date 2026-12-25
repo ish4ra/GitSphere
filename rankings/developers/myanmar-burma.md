@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 900</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/thixpin"><img src="https://avatars.githubusercontent.com/u/6492082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thixpin"><b>Soe Thura &#64; thixpin</b></a><br><sub>&#64;thixpin</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">118</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ROM-robotics"><b>ROM Robotics</b></a><br><sub>&#64;ROM-robotics</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">463</td>
+<td align="right">464</td>
 <td><sub>Yangon , Myanmar</sub></td>
 </tr>
 <tr>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/ShoonLeiNaing"><img src="https://avatars.githubusercontent.com/u/63739542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShoonLeiNaing"><b>Shoon</b></a><br><sub>&#64;ShoonLeiNaing</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">33</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/mango-ai-lab"><img src="https://avatars.githubusercontent.com/u/48912393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mango-ai-lab"><b>MANGO AI</b></a><br><sub>&#64;mango-ai-lab</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">10</td>
 <td><sub>Myanmar</sub></td>
 </tr>

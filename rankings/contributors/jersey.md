@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/abominablepug"><img src="https://avatars.githubusercontent.com/u/191069102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abominablepug"><b>Eli Nahoum</b></a><br><sub>&#64;abominablepug · 2 followers</sub></td>
-<td align="right"><b>730</b></td>
-<td align="right">683</td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/PhilETaylor"><img src="https://avatars.githubusercontent.com/u/400092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilETaylor"><b>Phil E. Taylor</b></a><br><sub>&#64;PhilETaylor · 68 followers</sub></td>
 <td align="right"><b>726</b></td>
 <td align="right">617</td>
 <td align="right">65</td>
 <td align="right">11</td>
 <td align="right">27</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/abominablepug"><img src="https://avatars.githubusercontent.com/u/191069102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abominablepug"><b>Eli Nahoum</b></a><br><sub>&#64;abominablepug · 2 followers</sub></td>
+<td align="right"><b>722</b></td>
+<td align="right">675</td>
+<td align="right">26</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/vraic"><img src="https://avatars.githubusercontent.com/u/288215058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vraic"><b>André Tanguy</b></a><br><sub>&#64;vraic · 2 followers</sub></td>
+<td align="right"><b>528</b></td>
+<td align="right">293</td>
+<td align="right">57</td>
+<td align="right">0</td>
+<td align="right">73</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/acjay"><img src="https://avatars.githubusercontent.com/u/1256382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acjay"><b>Alan Johnson</b></a><br><sub>&#64;acjay · 69 followers</sub></td>
 <td align="right"><b>524</b></td>
 <td align="right">287</td>
@@ -124,22 +133,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/mhaddon"><img src="https://avatars.githubusercontent.com/u/2070570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhaddon"><b>Michael Haddon</b></a><br><sub>&#64;mhaddon · 11 followers</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">399</td>
 <td align="right">86</td>
 <td align="right">0</td>
 <td align="right">36</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/vraic"><img src="https://avatars.githubusercontent.com/u/288215058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vraic"><b>André Tanguy</b></a><br><sub>&#64;vraic · 2 followers</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">275</td>
-<td align="right">57</td>
-<td align="right">0</td>
-<td align="right">73</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1077,13 +1077,13 @@
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,313** | #2 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **806** | #3 |
 | 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **405** | #4 |
-| 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **229** | #11 |
+| 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **229** | #12 |
 | 5 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **220** | #10 |
 | 6 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **93** | #22 |
-| 7 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **86** | #12 |
+| 7 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **86** | #13 |
 | 8 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **79** | #9 |
 | 9 | [Roberto Moller](https://github.com/papapitufo) <sub>&#64;papapitufo</sub> | **79** | #23 |
-| 10 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **65** | #7 |
+| 10 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **65** | #6 |
 
 </details>
 
@@ -1097,7 +1097,7 @@
 | 🥉 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **68** | #19 |
 | 4 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **39** | #2 |
 | 5 | [Ged Sargent](https://github.com/GedSargent) <sub>&#64;GedSargent</sub> | **12** | #60 |
-| 6 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **11** | #7 |
+| 6 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **11** | #6 |
 | 7 | [Michael Butler](https://github.com/michaelbutler1998) <sub>&#64;michaelbutler1998</sub> | **7** | #18 |
 | 8 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **7** | #40 |
 | 9 | [Daniel Nunns](https://github.com/nunnsy) <sub>&#64;nunnsy</sub> | **6** | #41 |
@@ -1112,14 +1112,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,098** | #2 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **366** | #3 |
-| 🥉 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **73** | #13 |
+| 🥉 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **73** | #11 |
 | 4 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **66** | #9 |
 | 5 | [Roberto Moller](https://github.com/papapitufo) <sub>&#64;papapitufo</sub> | **65** | #23 |
 | 6 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #19 |
-| 7 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **36** | #12 |
+| 7 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **36** | #13 |
 | 8 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **31** | #62 |
 | 9 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **29** | #22 |
-| 10 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **27** | #7 |
+| 10 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **27** | #6 |
 
 </details>
 
@@ -1127,7 +1127,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 637 of 638 discovered developers (1 awaiting measurement).
+- **Measured:** 638 of 638 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

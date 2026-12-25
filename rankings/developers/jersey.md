@@ -826,7 +826,7 @@
 | 192 | [John Hollis](https://github.com/jhollis) <sub>&#64;jhollis</sub> | **3** | 0 | <sub>Jersey</sub> |
 | 193 | [Phil](https://github.com/meyersp) <sub>&#64;meyersp</sub> | **3** | 0 | <sub>Barcelona (prev New Jersey)</sub> |
 | 194 | [Adam Khodier](https://github.com/atkhodier1297) <sub>&#64;atkhodier1297</sub> | **2** | 152 | <sub>Spotswood New Jersey</sub> |
-| 195 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **2** | 117 | <sub>Jersey</sub> |
+| 195 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **2** | 118 | <sub>Jersey</sub> |
 | 196 | [Tony Roger Wayne](https://github.com/peterparkers) <sub>&#64;peterparkers</sub> | **2** | 105 | <sub>USA New Jersey</sub> |
 | 197 | [David Martinez](https://github.com/unburied) <sub>&#64;unburied</sub> | **2** | 71 | <sub>Jersey</sub> |
 | 198 | [Sorority](https://github.com/nadoer) <sub>&#64;nadoer</sub> | **2** | 33 | <sub>Bailiwick of Jersey</sub> |

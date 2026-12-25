@@ -802,20 +802,20 @@
 | 168 | [Roberto Esteves](https://github.com/restevesd) <sub>&#64;restevesd</sub> | **37** | 839 | <sub>Ecuador</sub> |
 | 169 | [dverap](https://github.com/danielvera69) <sub>&#64;danielvera69</sub> | **37** | 50 | <sub>Ecuador</sub> |
 | 170 | [NullEntity001](https://github.com/NullEntity001) <sub>&#64;NullEntity001</sub> | **37** | 1 | <sub>Guayaquil, Ecuador</sub> |
-| 171 | [Juan Pablo Cadena Aguilar](https://github.com/jpcadena) <sub>&#64;jpcadena</sub> | **36** | 60 | <sub>Guayaquil, Ecuador</sub> |
-| 172 | [SantiagoM](https://github.com/smunoz1988) <sub>&#64;smunoz1988</sub> | **36** | 49 | <sub>Ecuador</sub> |
-| 173 | [David Lucero Sigcho](https://github.com/DavidLuceroSigcho) <sub>&#64;DavidLuceroSigcho</sub> | **36** | 34 | <sub>Quito, Ecuador</sub> |
-| 174 | [Romel Vera](https://github.com/RomelSan) <sub>&#64;RomelSan</sub> | **36** | 34 | <sub>Ecuador</sub> |
-| 175 | [Vanessa Proaño](https://github.com/mishka911) <sub>&#64;mishka911</sub> | **36** | 22 | <sub>Ecuador, Quito</sub> |
-| 176 | [Santi](https://github.com/santiyounger) <sub>&#64;santiyounger</sub> | **36** | 10 | <sub>Quito - Ecuador</sub> |
-| 177 | [Bryan Aguilar](https://github.com/baguilar6174) <sub>&#64;baguilar6174</sub> | **35** | 64 | <sub>Riobamba, Ecuador</sub> |
-| 178 | [Oscar Villagran](https://github.com/oovillagran) <sub>&#64;oovillagran</sub> | **35** | 62 | <sub>Santo Domingo, Ecuador</sub> |
-| 179 | [José Córdova Aragundi](https://github.com/SaTuR) <sub>&#64;SaTuR</sub> | **35** | 27 | <sub>Ecuador</sub> |
-| 180 | [BlassGO](https://github.com/BlassGO) <sub>&#64;BlassGO</sub> | **35** | 17 | <sub>Ecuador</sub> |
-| 181 | [I&#39;am Carlos](https://github.com/CarlosTwT) <sub>&#64;CarlosTwT</sub> | **35** | 12 | <sub>Ecuador</sub> |
-| 182 | [Allan Coloma](https://github.com/AllanColoma1701) <sub>&#64;AllanColoma1701</sub> | **35** | 9 | <sub>Milagro-Ecuador</sub> |
-| 183 | [WHITE HACKS](https://github.com/whitehacks00) <sub>&#64;whitehacks00</sub> | **35** | 1 | <sub>Ecuador</sub> |
-| 184 | [Sebastian Wittenkamp](https://github.com/bitops) <sub>&#64;bitops</sub> | **34** | 63 | <sub>Cotopaxi, Ecuador</sub> |
+| 171 | [SantiagoM](https://github.com/smunoz1988) <sub>&#64;smunoz1988</sub> | **36** | 49 | <sub>Ecuador</sub> |
+| 172 | [David Lucero Sigcho](https://github.com/DavidLuceroSigcho) <sub>&#64;DavidLuceroSigcho</sub> | **36** | 34 | <sub>Quito, Ecuador</sub> |
+| 173 | [Romel Vera](https://github.com/RomelSan) <sub>&#64;RomelSan</sub> | **36** | 34 | <sub>Ecuador</sub> |
+| 174 | [Vanessa Proaño](https://github.com/mishka911) <sub>&#64;mishka911</sub> | **36** | 22 | <sub>Ecuador, Quito</sub> |
+| 175 | [Santi](https://github.com/santiyounger) <sub>&#64;santiyounger</sub> | **36** | 10 | <sub>Quito - Ecuador</sub> |
+| 176 | [Bryan Aguilar](https://github.com/baguilar6174) <sub>&#64;baguilar6174</sub> | **35** | 64 | <sub>Riobamba, Ecuador</sub> |
+| 177 | [Oscar Villagran](https://github.com/oovillagran) <sub>&#64;oovillagran</sub> | **35** | 62 | <sub>Santo Domingo, Ecuador</sub> |
+| 178 | [José Córdova Aragundi](https://github.com/SaTuR) <sub>&#64;SaTuR</sub> | **35** | 27 | <sub>Ecuador</sub> |
+| 179 | [BlassGO](https://github.com/BlassGO) <sub>&#64;BlassGO</sub> | **35** | 17 | <sub>Ecuador</sub> |
+| 180 | [I&#39;am Carlos](https://github.com/CarlosTwT) <sub>&#64;CarlosTwT</sub> | **35** | 12 | <sub>Ecuador</sub> |
+| 181 | [Allan Coloma](https://github.com/AllanColoma1701) <sub>&#64;AllanColoma1701</sub> | **35** | 9 | <sub>Milagro-Ecuador</sub> |
+| 182 | [WHITE HACKS](https://github.com/whitehacks00) <sub>&#64;whitehacks00</sub> | **35** | 1 | <sub>Ecuador</sub> |
+| 183 | [Sebastian Wittenkamp](https://github.com/bitops) <sub>&#64;bitops</sub> | **34** | 63 | <sub>Cotopaxi, Ecuador</sub> |
+| 184 | [Juan Pablo Cadena Aguilar](https://github.com/jpcadena) <sub>&#64;jpcadena</sub> | **34** | 60 | <sub>Guayaquil, Ecuador</sub> |
 | 185 | [Miguel Hernández Giusti](https://github.com/mhernandezve) <sub>&#64;mhernandezve</sub> | **34** | 47 | <sub>Ecuador</sub> |
 | 186 | [Jonathan García Alvarez](https://github.com/ElPitagoras14) <sub>&#64;ElPitagoras14</sub> | **34** | 45 | <sub>Guayaquil, Ecuador</sub> |
 | 187 | [LuisFerUIO](https://github.com/LuisFerUIO) <sub>&#64;LuisFerUIO</sub> | **34** | 28 | <sub>Quito, Ecuador</sub> |

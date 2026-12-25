@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 967</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ever1509"><img src="https://avatars.githubusercontent.com/u/2957653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ever1509"><b>Ever Orellana</b></a><br><sub>&#64;ever1509</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">31</td>
 <td><sub>El Salvador</sub></td>
 </tr>
@@ -1361,9 +1361,9 @@
 | 711 | [Josue Hernandez](https://github.com/josueeE3) <sub>&#64;josueeE3</sub> | **6** | 45 | <sub>San Salvador, El Salvador</sub> |
 | 712 | [Kevin Castro](https://github.com/CastroFR) <sub>&#64;CastroFR</sub> | **6** | 43 | <sub>El Salvador</sub> |
 | 713 | [Jorge Romero](https://github.com/jorgeromero17) <sub>&#64;jorgeromero17</sub> | **6** | 42 | <sub>El Salvador</sub> |
-| 714 | [Josías Alvarenga](https://github.com/Yosiak-alv) <sub>&#64;Yosiak-alv</sub> | **6** | 42 | <sub>El Salvador</sub> |
-| 715 | [Guillermo Molina](https://github.com/gmolinamendez) <sub>&#64;gmolinamendez</sub> | **6** | 41 | <sub>El Salvador</sub> |
-| 716 | [Marvin Galdamez](https://github.com/mgaldamez) <sub>&#64;mgaldamez</sub> | **6** | 41 | <sub>El Salvador</sub> |
+| 714 | [Marvin Galdamez](https://github.com/mgaldamez) <sub>&#64;mgaldamez</sub> | **6** | 42 | <sub>El Salvador</sub> |
+| 715 | [Josías Alvarenga](https://github.com/Yosiak-alv) <sub>&#64;Yosiak-alv</sub> | **6** | 42 | <sub>El Salvador</sub> |
+| 716 | [Guillermo Molina](https://github.com/gmolinamendez) <sub>&#64;gmolinamendez</sub> | **6** | 41 | <sub>El Salvador</sub> |
 | 717 | [Irvin Cortez](https://github.com/Cortezhac) <sub>&#64;Cortezhac</sub> | **6** | 40 | <sub>El Salvador</sub> |
 | 718 | [Arnoldo Umaña](https://github.com/arnoldou) <sub>&#64;arnoldou</sub> | **6** | 39 | <sub>San Miguel, El Salvador</sub> |
 | 719 | [Ricardo Pocasangre](https://github.com/Xx-pocasangre-xX) <sub>&#64;Xx-pocasangre-xX</sub> | **6** | 39 | <sub>El salvador</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,943 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/shinebayar-g"><img src="https://avatars.githubusercontent.com/u/3091558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shinebayar-g"><b>Shinebayar G</b></a><br><sub>&#64;shinebayar-g</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">43</td>
 <td><sub>Mongolia</sub></td>
 </tr>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orshih6"><b>Бат-Орших</b></a><br><sub>&#64;orshih6</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">86</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/anhbaysgalan1"><img src="https://avatars.githubusercontent.com/u/31855776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhbaysgalan1"><b>Ankhbayasgalan Davaadorj</b></a><br><sub>&#64;anhbaysgalan1</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">436</td>
 <td><sub>Mongolia, Ulaanbaatar</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orshih6"><b>Бат-Орших</b></a><br><sub>&#64;orshih6</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">86</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/wesbos"><img src="https://avatars.githubusercontent.com/u/176013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesbos"><b>Wes Bos</b></a><br><sub>&#64;wesbos</sub></td>
-<td align="right"><b>36,850</b></td>
+<td align="right"><b>36,851</b></td>
 <td align="right">444</td>
 <td><sub>Hamilton, Ontario</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jadijadi"><img src="https://avatars.githubusercontent.com/u/1290639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jadijadi"><b>Jadi</b></a><br><sub>&#64;jadijadi</sub></td>
-<td align="right"><b>25,568</b></td>
+<td align="right"><b>25,569</b></td>
 <td align="right">123</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -744,7 +744,7 @@
 | 110 | [Andriy Burkov](https://github.com/aburkov) <sub>&#64;aburkov</sub> | **1,510** | 29 | <sub>Quebec City, Canada</sub> |
 | 111 | [Alec Kazakova](https://github.com/AlecKazakova) <sub>&#64;AlecKazakova</sub> | **1,490** | 33 | <sub>Kitchener, Ontario</sub> |
 | 112 | [chris1111](https://github.com/chris1111) <sub>&#64;chris1111</sub> | **1,474** | 277 | <sub>Montreal Canada</sub> |
-| 113 | [John Capobianco](https://github.com/automateyournetwork) <sub>&#64;automateyournetwork</sub> | **1,470** | 247 | <sub>Val-des-Monts, Quebec, Canada</sub> |
+| 113 | [John Capobianco](https://github.com/automateyournetwork) <sub>&#64;automateyournetwork</sub> | **1,471** | 247 | <sub>Val-des-Monts, Quebec, Canada</sub> |
 | 114 | [Luis Serrano](https://github.com/luisguiserrano) <sub>&#64;luisguiserrano</sub> | **1,468** | 35 | <sub>Toronto, Canada</sub> |
 | 115 | [Princess Charming](https://github.com/PrinceGoblinTech) <sub>&#64;PrinceGoblinTech</sub> | **1,457** | 15 | <sub>Canada</sub> |
 | 116 | [Stephen](https://github.com/steph3nm) <sub>&#64;steph3nm</sub> | **1,446** | 18 | <sub>Canada</sub> |
@@ -941,8 +941,8 @@
 | 299 | [Guillermo Iguaran](https://github.com/guilleiguaran) <sub>&#64;guilleiguaran</sub> | **704** | 265 | <sub>Vancouver, BC</sub> |
 | 300 | [Yongchang He](https://github.com/hyc0812) <sub>&#64;hyc0812</sub> | **703** | 187 | <sub>Saskatoon</sub> |
 | 301 | [Lincoln Stein](https://github.com/lstein) <sub>&#64;lstein</sub> | **703** | 32 | <sub>Toronto, Ontario</sub> |
-| 302 | [Robin Schwartz](https://github.com/hrs) <sub>&#64;hrs</sub> | **699** | 26 | <sub>Vancouver, BC</sub> |
-| 303 | [Marc Laporte](https://github.com/marclaporte) <sub>&#64;marclaporte</sub> | **698** | 58 | <sub>Montréal, Québec, Canada</sub> |
+| 302 | [Marc Laporte](https://github.com/marclaporte) <sub>&#64;marclaporte</sub> | **698** | 58 | <sub>Montréal, Québec, Canada</sub> |
+| 303 | [Robin Schwartz](https://github.com/hrs) <sub>&#64;hrs</sub> | **698** | 26 | <sub>Vancouver, BC</sub> |
 | 304 | [Alex Unnippillil](https://github.com/Alex-Unnippillil) <sub>&#64;Alex-Unnippillil</sub> | **693** | 302 | <sub>Toronto, Canada</sub> |
 | 305 | [Aidan Gomez](https://github.com/aidangomez) <sub>&#64;aidangomez</sub> | **689** | 29 | <sub>Canada</sub> |
 | 306 | [Nuruzzaman Milon](https://github.com/milon) <sub>&#64;milon</sub> | **688** | 82 | <sub>Vancouver, BC, Canada</sub> |
@@ -1620,11 +1620,11 @@
 | 962 | [Natsumi Kosaka](https://github.com/ntsmk) <sub>&#64;ntsmk</sub> | **270** | 9 | <sub>Canada</sub> |
 | 963 | [Yaoyao Ding](https://github.com/yaoyaoding) <sub>&#64;yaoyaoding</sub> | **269** | 45 | <sub>Toronto, ON, Canada</sub> |
 | 964 | [Zhiyong(Johnny) Zhao](https://github.com/DateBro) <sub>&#64;DateBro</sub> | **269** | 34 | <sub>Toronto</sub> |
-| 965 | [Chris Alexiuk](https://github.com/chris-alexiuk) <sub>&#64;chris-alexiuk</sub> | **268** | 59 | <sub>Toronto</sub> |
-| 966 | [Pablo Duboue](https://github.com/DrDub) <sub>&#64;DrDub</sub> | **267** | 259 | <sub>Vancouver, BC, Canada</sub> |
-| 967 | [Brian Peiris](https://github.com/brianpeiris) <sub>&#64;brianpeiris</sub> | **267** | 208 | <sub>Canada</sub> |
-| 968 | [Jake Runzer](https://github.com/coffee-cup) <sub>&#64;coffee-cup</sub> | **267** | 195 | <sub>Montreal</sub> |
-| 969 | [Dustin Lang](https://github.com/dstndstn) <sub>&#64;dstndstn</sub> | **267** | 135 | <sub>Waterloo, Canada</sub> |
+| 965 | [Dustin Lang](https://github.com/dstndstn) <sub>&#64;dstndstn</sub> | **268** | 135 | <sub>Waterloo, Canada</sub> |
+| 966 | [Chris Alexiuk](https://github.com/chris-alexiuk) <sub>&#64;chris-alexiuk</sub> | **268** | 59 | <sub>Toronto</sub> |
+| 967 | [Pablo Duboue](https://github.com/DrDub) <sub>&#64;DrDub</sub> | **267** | 259 | <sub>Vancouver, BC, Canada</sub> |
+| 968 | [Brian Peiris](https://github.com/brianpeiris) <sub>&#64;brianpeiris</sub> | **267** | 208 | <sub>Canada</sub> |
+| 969 | [Jake Runzer](https://github.com/coffee-cup) <sub>&#64;coffee-cup</sub> | **267** | 195 | <sub>Montreal</sub> |
 | 970 | [Jeff Galbraith](https://github.com/hawkeye64) <sub>&#64;hawkeye64</sub> | **267** | 104 | <sub>Bassano, Canada</sub> |
 | 971 | [Pat Morin](https://github.com/patmorin) <sub>&#64;patmorin</sub> | **267** | 98 | <sub>Ottawa, Canada</sub> |
 | 972 | [&quot;the Phoeron&quot; Colin J.E. Lupton](https://github.com/thephoeron) <sub>&#64;thephoeron</sub> | **267** | 81 | <sub>Toronto, Canada</sub> |

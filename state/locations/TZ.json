@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
 "termIndex": 14,
 "specIndex": 0,
-"active": {"term":"Dar es Salaam","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T13:14:04Z","2024-07-27T07:26:24Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2017-05-12T00:49:23Z","2022-03-02T13:14:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T00:49:22Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T01:38:44.008Z","stats":{"splits":30,"leaves":28,"pages":76}},
+"active": {"term":"Dar es Salaam","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T13:14:04Z","2024-07-27T07:26:24Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2017-05-12T00:49:23Z","2022-03-02T13:14:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T00:49:22Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T01:38:44.008Z","stats":{"splits":30,"leaves":28,"pages":82}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":336,"pages":275,"accounts":10049},
+"stats": {"requests":342,"pages":281,"accounts":10349},
 "updatedAt": "2026-12-22T01:38:44.008Z"
 }

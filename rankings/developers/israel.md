@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal</sub></td>
-<td align="right"><b>2,587</b></td>
+<td align="right"><b>2,588</b></td>
 <td align="right">485</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/freak4pc"><img src="https://avatars.githubusercontent.com/u/605076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freak4pc"><b>Shai Mishali</b></a><br><sub>&#64;freak4pc</sub></td>
-<td align="right"><b>1,219</b></td>
+<td align="right"><b>1,220</b></td>
 <td align="right">133</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -782,18 +782,18 @@
 | 148 | [Fil Sviatoslav 🇺🇦🇮🇱](https://github.com/filsv) <sub>&#64;filsv</sub> | **159** | 28 | <sub>Tel Aviv</sub> |
 | 149 | [Omri Bahumi](https://github.com/omribahumi) <sub>&#64;omribahumi</sub> | **157** | 29 | <sub>Israel</sub> |
 | 150 | [Shaked](https://github.com/shaked6540) <sub>&#64;shaked6540</sub> | **157** | 5 | <sub>Israel</sub> |
-| 151 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **155** | 269 | <sub>Israel</sub> |
-| 152 | [Itay Shakury](https://github.com/itaysk) <sub>&#64;itaysk</sub> | **155** | 113 | <sub>Israel</sub> |
+| 151 | [Itay Shakury](https://github.com/itaysk) <sub>&#64;itaysk</sub> | **156** | 113 | <sub>Israel</sub> |
+| 152 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **155** | 269 | <sub>Israel</sub> |
 | 153 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **154** | 136 | <sub>Tel Aviv, Israel</sub> |
 | 154 | [bodaybo](https://github.com/bodaybo) <sub>&#64;bodaybo</sub> | **154** | 5 | <sub>israel</sub> |
 | 155 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **153** | 111 | <sub>Israel</sub> |
 | 156 | [Adam Kariv](https://github.com/akariv) <sub>&#64;akariv</sub> | **152** | 162 | <sub>Israel</sub> |
 | 157 | [Arnold Robbins](https://github.com/arnoldrobbins) <sub>&#64;arnoldrobbins</sub> | **152** | 35 | <sub>Israel</sub> |
 | 158 | [Shai Alon](https://github.com/shaialon) <sub>&#64;shaialon</sub> | **151** | 106 | <sub>Israel</sub> |
-| 159 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **151** | 36 | <sub>Haifa, Israel</sub> |
+| 159 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **151** | 38 | <sub>Haifa, Israel</sub> |
 | 160 | [Shai Almog](https://github.com/shai-almog) <sub>&#64;shai-almog</sub> | **150** | 84 | <sub>Tel Aviv</sub> |
 | 161 | [Tal](https://github.com/mrT23) <sub>&#64;mrT23</sub> | **150** | 37 | <sub>Tel Aviv</sub> |
-| 162 | [Avi Avni](https://github.com/AviAvni) <sub>&#64;AviAvni</sub> | **150** | 26 | <sub>Israel</sub> |
+| 162 | [Avi Avni](https://github.com/AviAvni) <sub>&#64;AviAvni</sub> | **149** | 26 | <sub>Israel</sub> |
 | 163 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **149** | 3 | <sub>Israel</sub> |
 | 164 | [Nir Gazit](https://github.com/nirga) <sub>&#64;nirga</sub> | **148** | 46 | <sub>Israel</sub> |
 | 165 | [Jossef Kadouri](https://github.com/jossef) <sub>&#64;jossef</sub> | **146** | 67 | <sub>Tel Aviv, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

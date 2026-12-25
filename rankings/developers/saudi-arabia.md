@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 946</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -593,27 +593,27 @@
 <td align="right">82</td>
 <td><a href="https://github.com/Mirza-Samad-Ahmed-Baig"><img src="https://avatars.githubusercontent.com/u/89132160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirza-Samad-Ahmed-Baig"><b>MirzaSamadAhmedBaig</b></a><br><sub>&#64;Mirza-Samad-Ahmed-Baig</sub></td>
 <td align="right"><b>152</b></td>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/Hamozoni"><img src="https://avatars.githubusercontent.com/u/96196089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamozoni"><b>Mohamed Yahia</b></a><br><sub>&#64;Hamozoni</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">19</td>
+<td><sub>Eastern Province Khobar</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/Mosaibah"><img src="https://avatars.githubusercontent.com/u/76538765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mosaibah"><b>Abdulrahman Mosaibah</b></a><br><sub>&#64;Mosaibah</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">48</td>
 <td><sub>Dammam, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><a href="https://github.com/Hamozoni"><img src="https://avatars.githubusercontent.com/u/96196089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamozoni"><b>Mohamed Yahia</b></a><br><sub>&#64;Hamozoni</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">19</td>
-<td><sub>Eastern Province Khobar</sub></td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">33</td>
 <td><sub>Riyadh</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,403 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,435 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

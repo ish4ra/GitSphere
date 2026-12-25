@@ -754,8 +754,8 @@
 | 120 | [Peter Ivanov](https://github.com/peter-mw) <sub>&#64;peter-mw</sub> | **156** | 30 | <sub>Bulgaria</sub> |
 | 121 | [Georgi Chorbadzhiyski](https://github.com/gfto) <sub>&#64;gfto</sub> | **156** | 18 | <sub>Sofia, Bulgaria</sub> |
 | 122 | [Mihail Stoykov](https://github.com/mstoykov) <sub>&#64;mstoykov</sub> | **153** | 112 | <sub>Bulgaria</sub> |
-| 123 | [Kiril Kirilov](https://github.com/k1r1L) <sub>&#64;k1r1L</sub> | **153** | 14 | <sub>Sofia, Bulgaria</sub> |
-| 124 | [Nina Nikolova](https://github.com/NinaNikolova) <sub>&#64;NinaNikolova</sub> | **152** | 59 | <sub>Bulgaria, Sofia</sub> |
+| 123 | [Nina Nikolova](https://github.com/NinaNikolova) <sub>&#64;NinaNikolova</sub> | **153** | 59 | <sub>Bulgaria, Sofia</sub> |
+| 124 | [Kiril Kirilov](https://github.com/k1r1L) <sub>&#64;k1r1L</sub> | **153** | 14 | <sub>Sofia, Bulgaria</sub> |
 | 125 | [Jencel](https://github.com/abuseofnotation) <sub>&#64;abuseofnotation</sub> | **152** | 35 | <sub>Sofia, Bulgaria</sub> |
 | 126 | [Petar Georgiev](https://github.com/PKGeorgiev) <sub>&#64;PKGeorgiev</sub> | **151** | 50 | <sub>Sofia, Bulgaria</sub> |
 | 127 | [Ruslan Manov](https://github.com/RMANOV) <sub>&#64;RMANOV</sub> | **150** | 30 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

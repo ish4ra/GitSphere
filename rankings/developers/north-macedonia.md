@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 770</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1318,10 +1318,10 @@
 | 668 | [Miroslav Janeski](https://github.com/janeski) <sub>&#64;janeski</sub> | **4** | 24 | <sub>Skopje, North Macedonia</sub> |
 | 669 | [Simeon Nalovski](https://github.com/simeonnalovski) <sub>&#64;simeonnalovski</sub> | **4** | 23 | <sub>Demir Hisar</sub> |
 | 670 | [Hristina Klincarova](https://github.com/HristinaK) <sub>&#64;HristinaK</sub> | **4** | 21 | <sub>Skopje, Macedonia</sub> |
-| 671 | [Ivan Mitev](https://github.com/MitIvan) <sub>&#64;MitIvan</sub> | **4** | 21 | <sub>Skopje, Macedonia</sub> |
-| 672 | [Boris](https://github.com/borYans) <sub>&#64;borYans</sub> | **4** | 20 | <sub>Skopje, Macedonia</sub> |
-| 673 | [Gor-jan](https://github.com/GLjuben) <sub>&#64;GLjuben</sub> | **4** | 20 | <sub>Macedonia</sub> |
-| 674 | [Martin Milchevski](https://github.com/Macka323) <sub>&#64;Macka323</sub> | **4** | 20 | <sub>Macedonia</sub> |
+| 671 | [Martin Milchevski](https://github.com/Macka323) <sub>&#64;Macka323</sub> | **4** | 21 | <sub>Macedonia</sub> |
+| 672 | [Ivan Mitev](https://github.com/MitIvan) <sub>&#64;MitIvan</sub> | **4** | 21 | <sub>Skopje, Macedonia</sub> |
+| 673 | [Boris](https://github.com/borYans) <sub>&#64;borYans</sub> | **4** | 20 | <sub>Skopje, Macedonia</sub> |
+| 674 | [Gor-jan](https://github.com/GLjuben) <sub>&#64;GLjuben</sub> | **4** | 20 | <sub>Macedonia</sub> |
 | 675 | [Kristijan Manojloski](https://github.com/manojloskikristijan) <sub>&#64;manojloskikristijan</sub> | **4** | 20 | <sub>Skopje, Macedonia</sub> |
 | 676 | [Damjan Lulakov](https://github.com/dlulakov) <sub>&#64;dlulakov</sub> | **4** | 19 | <sub>North Macedonia</sub> |
 | 677 | [Marko Andonov](https://github.com/Marko1703) <sub>&#64;Marko1703</sub> | **4** | 19 | <sub>Skopje, North Macedonia</sub> |

@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/nabilhassen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabilhassen/larasense"><b>nabilhassen/larasense</b></a><br><sub>Larasense is a dedicated, Laravel-focused content aggregator designed for Laravel developers to stay on top of the late…</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">11</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/zerfe-123-abc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerfe-123-abc/OSSP-RAHEL_GEDEFAW"><b>zerfe-123-abc/OSSP-RAHEL&#95;GEDEFAW</b></a><br><sub>Operating systems and system programming course individual assignment that includes installation steps for windows serv…</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/henokrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henokrb/MERN-CRUD"><b>henokrb/MERN-CRUD</b></a><br><sub>MERN CRUD</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">42</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/nabilhassen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabilhassen/larasense"><b>nabilhassen/larasense</b></a><br><sub>Larasense is a dedicated, Laravel-focused content aggregator designed for Laravel developers to stay on top of the late…</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">11</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -735,7 +735,7 @@
 | Dart | 15 | ████████ | 3.0k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
 | C | 15 | ████████ | 1.1k | #40 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
 | Rust | 11 | █████▉ | 6.6k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
-| PHP | 11 | █████▉ | 994 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
+| PHP | 11 | █████▉ | 995 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 10 | █████▍ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | TypeScript | 9 | ████▊ | 1.0k | #13 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 740 | #18 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |

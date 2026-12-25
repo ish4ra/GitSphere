@@ -878,10 +878,10 @@
 | 244 | [Didier Byadunia](https://github.com/didierByadunia) <sub>&#64;didierByadunia</sub> | **2** | 5 | <sub>République démocratiqe du congo</sub> |
 | 245 | [Jean Claude Makangara](https://github.com/jcmakson) <sub>&#64;jcmakson</sub> | **2** | 5 | <sub>Democratic Republic of Congo</sub> |
 | 246 | [Daniel.Degina](https://github.com/DanielDegina) <sub>&#64;DanielDegina</sub> | **2** | 4 | <sub>Congo (République démocratique…</sub> |
-| 247 | [LEX](https://github.com/LexC130) <sub>&#64;LexC130</sub> | **2** | 4 | <sub>Congo</sub> |
-| 248 | [luc-kabobo](https://github.com/luc-kabobo) <sub>&#64;luc-kabobo</sub> | **2** | 4 | <sub>Lubumshi congo</sub> |
-| 249 | [DEV MAMPOLO](https://github.com/MrDev4) <sub>&#64;MrDev4</sub> | **2** | 4 | <sub>Brazzaville - Republic of Congo</sub> |
-| 250 | [Oddet Lionel Richcard Alemao](https://github.com/richcard) <sub>&#64;richcard</sub> | **2** | 4 | <sub>Brazzaville , Congo</sub> |
+| 247 | [Basile Marius NGASSAKI ZONI](https://github.com/Devopsawsapi) <sub>&#64;Devopsawsapi</sub> | **2** | 4 | <sub>Brazzaville</sub> |
+| 248 | [Joel](https://github.com/joelkab90) <sub>&#64;joelkab90</sub> | **2** | 4 | <sub>Democratic Republic of Congo</sub> |
+| 249 | [LEX](https://github.com/LexC130) <sub>&#64;LexC130</sub> | **2** | 4 | <sub>Congo</sub> |
+| 250 | [luc-kabobo](https://github.com/luc-kabobo) <sub>&#64;luc-kabobo</sub> | **2** | 4 | <sub>Lubumshi congo</sub> |
 
 </details>
 
@@ -890,12 +890,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Ming](https://github.com/slmlms) <sub>&#64;slmlms</sub> | **2** | 4 | <sub>Congo</sub> |
-| 252 | [SynapseHub](https://github.com/Synapse-Hub) <sub>&#64;Synapse-Hub</sub> | **2** | 4 | <sub>Democratic Republic of Congo</sub> |
-| 253 | [Trésor NGASSAKI SITA](https://github.com/Zaphnath-paneah) <sub>&#64;Zaphnath-paneah</sub> | **2** | 4 | <sub>BRAZZAVILLE</sub> |
-| 254 | [Chanservain Ibaka](https://github.com/ChanservainIbaka) <sub>&#64;ChanservainIbaka</sub> | **2** | 3 | <sub>Pointe Noire, CONGO</sub> |
-| 255 | [Basile Marius NGASSAKI ZONI](https://github.com/Devopsawsapi) <sub>&#64;Devopsawsapi</sub> | **2** | 3 | <sub>Brazzaville</sub> |
-| 256 | [Joel](https://github.com/joelkab90) <sub>&#64;joelkab90</sub> | **2** | 3 | <sub>Democratic Republic of Congo</sub> |
+| 251 | [DEV MAMPOLO](https://github.com/MrDev4) <sub>&#64;MrDev4</sub> | **2** | 4 | <sub>Brazzaville - Republic of Congo</sub> |
+| 252 | [Oddet Lionel Richcard Alemao](https://github.com/richcard) <sub>&#64;richcard</sub> | **2** | 4 | <sub>Brazzaville , Congo</sub> |
+| 253 | [Ming](https://github.com/slmlms) <sub>&#64;slmlms</sub> | **2** | 4 | <sub>Congo</sub> |
+| 254 | [SynapseHub](https://github.com/Synapse-Hub) <sub>&#64;Synapse-Hub</sub> | **2** | 4 | <sub>Democratic Republic of Congo</sub> |
+| 255 | [Trésor NGASSAKI SITA](https://github.com/Zaphnath-paneah) <sub>&#64;Zaphnath-paneah</sub> | **2** | 4 | <sub>BRAZZAVILLE</sub> |
+| 256 | [Chanservain Ibaka](https://github.com/ChanservainIbaka) <sub>&#64;ChanservainIbaka</sub> | **2** | 3 | <sub>Pointe Noire, CONGO</sub> |
 | 257 | [𝐋𝐎𝐑𝐃 𝐌𝐈𝐍𝐀𝐓𝐎 𝐃𝐄𝐕](https://github.com/LORDMINATODEV) <sub>&#64;LORDMINATODEV</sub> | **2** | 3 | <sub>Congo</sub> |
 | 258 | [Angelo Niansi](https://github.com/Mnapy5) <sub>&#64;Mnapy5</sub> | **2** | 3 | <sub>Congo DR</sub> |
 | 259 | [Nkounkou Gleich](https://github.com/nkounkoul) <sub>&#64;nkounkoul</sub> | **2** | 3 | <sub>Congo</sub> |

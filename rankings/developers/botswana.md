@@ -852,17 +852,17 @@
 | 218 | [Loago Montsho](https://github.com/loagoMov) <sub>&#64;loagoMov</sub> | **4** | 10 | <sub>Gaborone Botswana</sub> |
 | 219 | [Phazha Chakalisa](https://github.com/PhazhaChakalisa) <sub>&#64;PhazhaChakalisa</sub> | **4** | 9 | <sub>Gaborone</sub> |
 | 220 | [Thato Matjologwe](https://github.com/thatochocks) <sub>&#64;thatochocks</sub> | **4** | 9 | <sub>Gaborone, Botswana</sub> |
-| 221 | [Timothy Monyake](https://github.com/timothymonyake) <sub>&#64;timothymonyake</sub> | **4** | 8 | <sub>Gaborone, Botswana</sub> |
-| 222 | [TrixusCode](https://github.com/TrixusCode) <sub>&#64;TrixusCode</sub> | **4** | 8 | <sub>Gaborone</sub> |
-| 223 | [Keletso Joy Ditlhotlhole](https://github.com/KeletsoJoyDitlhotlhole) <sub>&#64;KeletsoJoyDitlhotlhole</sub> | **4** | 7 | <sub>Gaborone, Botswana</sub> |
-| 224 | [Barson, Valentine T](https://github.com/SirBarson) <sub>&#64;SirBarson</sub> | **4** | 7 | <sub>Botswana, Gaborone</sub> |
-| 225 | [Leslie](https://github.com/LesGit-dev) <sub>&#64;LesGit-dev</sub> | **4** | 6 | <sub>Botswana</sub> |
-| 226 | [SADC Climate Services Centre](https://github.com/sadccsc) <sub>&#64;sadccsc</sub> | **4** | 6 | <sub>Gaborone, Botswana</sub> |
-| 227 | [Tshepiso Setsiba](https://github.com/tsetsiba) <sub>&#64;tsetsiba</sub> | **4** | 6 | <sub>Botswana, Gaborone</sub> |
-| 228 | [Gala](https://github.com/gala-m) <sub>&#64;gala-m</sub> | **4** | 4 | <sub>Gaborone</sub> |
-| 229 | [Aubrey Olefile](https://github.com/AubreyOlefile) <sub>&#64;AubreyOlefile</sub> | **4** | 3 | <sub>Botswana</sub> |
-| 230 | [Kgotso Paulo](https://github.com/programmer-kgotso) <sub>&#64;programmer-kgotso</sub> | **4** | 3 | <sub>Gaborone, Botswana</sub> |
-| 231 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 3 | <sub>Botswana</sub> |
+| 221 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 8 | <sub>Botswana</sub> |
+| 222 | [Timothy Monyake](https://github.com/timothymonyake) <sub>&#64;timothymonyake</sub> | **4** | 8 | <sub>Gaborone, Botswana</sub> |
+| 223 | [TrixusCode](https://github.com/TrixusCode) <sub>&#64;TrixusCode</sub> | **4** | 8 | <sub>Gaborone</sub> |
+| 224 | [Keletso Joy Ditlhotlhole](https://github.com/KeletsoJoyDitlhotlhole) <sub>&#64;KeletsoJoyDitlhotlhole</sub> | **4** | 7 | <sub>Gaborone, Botswana</sub> |
+| 225 | [Barson, Valentine T](https://github.com/SirBarson) <sub>&#64;SirBarson</sub> | **4** | 7 | <sub>Botswana, Gaborone</sub> |
+| 226 | [Leslie](https://github.com/LesGit-dev) <sub>&#64;LesGit-dev</sub> | **4** | 6 | <sub>Botswana</sub> |
+| 227 | [SADC Climate Services Centre](https://github.com/sadccsc) <sub>&#64;sadccsc</sub> | **4** | 6 | <sub>Gaborone, Botswana</sub> |
+| 228 | [Tshepiso Setsiba](https://github.com/tsetsiba) <sub>&#64;tsetsiba</sub> | **4** | 6 | <sub>Botswana, Gaborone</sub> |
+| 229 | [Gala](https://github.com/gala-m) <sub>&#64;gala-m</sub> | **4** | 4 | <sub>Gaborone</sub> |
+| 230 | [Aubrey Olefile](https://github.com/AubreyOlefile) <sub>&#64;AubreyOlefile</sub> | **4** | 3 | <sub>Botswana</sub> |
+| 231 | [Kgotso Paulo](https://github.com/programmer-kgotso) <sub>&#64;programmer-kgotso</sub> | **4** | 3 | <sub>Gaborone, Botswana</sub> |
 | 232 | [Ones and Zeros](https://github.com/Boago-1s0s) <sub>&#64;Boago-1s0s</sub> | **4** | 2 | <sub>Botswana</sub> |
 | 233 | [Dylan Viegas](https://github.com/VIEGAS101) <sub>&#64;VIEGAS101</sub> | **4** | 2 | <sub>Gaborone, Botswana</sub> |
 | 234 | [Boitumelo Selelo](https://github.com/Elkhushi) <sub>&#64;Elkhushi</sub> | **4** | 1 | <sub>Gaborone</sub> |

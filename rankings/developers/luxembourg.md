@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 933</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/tinesoft"><img src="https://avatars.githubusercontent.com/u/4053092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinesoft"><b>Tine Kondo</b></a><br><sub>&#64;tinesoft</sub></td>
 <td align="right"><b>150</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -860,16 +860,16 @@
 | 226 | [Sergey Fedorov](https://github.com/Punctuality) <sub>&#64;Punctuality</sub> | **28** | 46 | <sub>Luxembourg</sub> |
 | 227 | [Erik Pillon](https://github.com/ErikPillon) <sub>&#64;ErikPillon</sub> | **28** | 45 | <sub>Luxembourg, Luxembourg</sub> |
 | 228 | [Alberto Zancanaro](https://github.com/jesus-333) <sub>&#64;jesus-333</sub> | **28** | 37 | <sub>Luxembourg</sub> |
-| 229 | [Quentin](https://github.com/Bleeky) <sub>&#64;Bleeky</sub> | **28** | 31 | <sub>Luxembourg</sub> |
-| 230 | [Ayoub Ouarrak](https://github.com/AyoubOuarrak) <sub>&#64;AyoubOuarrak</sub> | **28** | 27 | <sub>Luxembourg</sub> |
-| 231 | [Youssouf Drif](https://github.com/shynuu) <sub>&#64;shynuu</sub> | **28** | 20 | <sub>Luxembourg</sub> |
-| 232 | [Sarah Oberbichler](https://github.com/soberbichler) <sub>&#64;soberbichler</sub> | **28** | 17 | <sub>Luxembourg</sub> |
-| 233 | [Mir Tanvir](https://github.com/mirtanvirislam) <sub>&#64;mirtanvirislam</sub> | **28** | 2 | <sub>Luxembourg, Luxembourg</sub> |
-| 234 | [FemBoysAreCut3 🌺🍓](https://github.com/FemBoysAreCut3) <sub>&#64;FemBoysAreCut3</sub> | **27** | 61 | <sub>Luxemburg</sub> |
-| 235 | [Benoît Durand](https://github.com/duranbe) <sub>&#64;duranbe</sub> | **27** | 41 | <sub>Luxembourg</sub> |
-| 236 | [Pierre PACI](https://github.com/PPACI) <sub>&#64;PPACI</sub> | **27** | 33 | <sub>Luxembourg</sub> |
-| 237 | [Alex Nesovic](https://github.com/alexnesov) <sub>&#64;alexnesov</sub> | **27** | 32 | <sub>Luxembourg</sub> |
-| 238 | [Christophe Trefois](https://github.com/Trefex) <sub>&#64;Trefex</sub> | **27** | 32 | <sub>Luxembourg</sub> |
+| 229 | [Ayoub Ouarrak](https://github.com/AyoubOuarrak) <sub>&#64;AyoubOuarrak</sub> | **28** | 27 | <sub>Luxembourg</sub> |
+| 230 | [Youssouf Drif](https://github.com/shynuu) <sub>&#64;shynuu</sub> | **28** | 20 | <sub>Luxembourg</sub> |
+| 231 | [Sarah Oberbichler](https://github.com/soberbichler) <sub>&#64;soberbichler</sub> | **28** | 17 | <sub>Luxembourg</sub> |
+| 232 | [Mir Tanvir](https://github.com/mirtanvirislam) <sub>&#64;mirtanvirislam</sub> | **28** | 2 | <sub>Luxembourg, Luxembourg</sub> |
+| 233 | [FemBoysAreCut3 🌺🍓](https://github.com/FemBoysAreCut3) <sub>&#64;FemBoysAreCut3</sub> | **27** | 61 | <sub>Luxemburg</sub> |
+| 234 | [Benoît Durand](https://github.com/duranbe) <sub>&#64;duranbe</sub> | **27** | 41 | <sub>Luxembourg</sub> |
+| 235 | [Pierre PACI](https://github.com/PPACI) <sub>&#64;PPACI</sub> | **27** | 33 | <sub>Luxembourg</sub> |
+| 236 | [Alex Nesovic](https://github.com/alexnesov) <sub>&#64;alexnesov</sub> | **27** | 32 | <sub>Luxembourg</sub> |
+| 237 | [Christophe Trefois](https://github.com/Trefex) <sub>&#64;Trefex</sub> | **27** | 32 | <sub>Luxembourg</sub> |
+| 238 | [Quentin](https://github.com/Bleeky) <sub>&#64;Bleeky</sub> | **27** | 31 | <sub>Luxembourg</sub> |
 | 239 | [Johan CHOUQUET](https://github.com/johanchouquet) <sub>&#64;johanchouquet</sub> | **27** | 24 | <sub>Luxembourg</sub> |
 | 240 | [Dr. Wazen Shbair](https://github.com/wshbair) <sub>&#64;wshbair</sub> | **27** | 21 | <sub>Luxembourg</sub> |
 | 241 | [Aleksandr Beliakov](https://github.com/bsanchezb) <sub>&#64;bsanchezb</sub> | **27** | 11 | <sub>Luxembourg</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 868</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1215,79 +1215,79 @@
 | 565 | [Ignacio Nin](https://github.com/Lowercases) <sub>&#64;Lowercases</sub> | **18** | 0 | <sub>Paysandú</sub> |
 | 566 | [Alex Senges](https://github.com/asenges) <sub>&#64;asenges</sub> | **17** | 54 | <sub>Uruguay</sub> |
 | 567 | [Gonzalo M.](https://github.com/gonmb3) <sub>&#64;gonmb3</sub> | **17** | 43 | <sub>Montevideo, Uruguay</sub> |
-| 568 | [Sergio Mathias Curbelo](https://github.com/na7hk3r) <sub>&#64;na7hk3r</sub> | **17** | 43 | <sub>Uruguay</sub> |
-| 569 | [AFornio](https://github.com/AFornio) <sub>&#64;AFornio</sub> | **17** | 42 | <sub>Uruguay</sub> |
-| 570 | [Lucas Pintos](https://github.com/lucaspintos909) <sub>&#64;lucaspintos909</sub> | **17** | 36 | <sub>Uruguay</sub> |
-| 571 | [Noelia Bentancor](https://github.com/NoeliaBentancor) <sub>&#64;NoeliaBentancor</sub> | **17** | 36 | <sub>Uruguay</sub> |
-| 572 | [Alexander Kostrov](https://github.com/bombazook) <sub>&#64;bombazook</sub> | **17** | 30 | <sub>Montevideo, Uruguay</sub> |
-| 573 | [Atenea Castillo Luna](https://github.com/AteCastillo) <sub>&#64;AteCastillo</sub> | **17** | 26 | <sub>Montevideo, Uruguay</sub> |
-| 574 | [Valentino Berta](https://github.com/tinopai) <sub>&#64;tinopai</sub> | **17** | 26 | <sub>Punta del Este, Uruguay</sub> |
-| 575 | [Max](https://github.com/maxibove13) <sub>&#64;maxibove13</sub> | **17** | 24 | <sub>Montevideo, Uruguay</sub> |
-| 576 | [Diego](https://github.com/Diekkan) <sub>&#64;Diekkan</sub> | **17** | 21 | <sub>Montevideo, Uruguay</sub> |
-| 577 | [Laura Ballesté](https://github.com/lataba) <sub>&#64;lataba</sub> | **17** | 21 | <sub>Uruguay</sub> |
-| 578 | [Nicolás Martínez](https://github.com/nmartinezb3) <sub>&#64;nmartinezb3</sub> | **17** | 19 | <sub>Uruguay</sub> |
-| 579 | [Matías Martínez](https://github.com/MatiasMtz) <sub>&#64;MatiasMtz</sub> | **17** | 18 | <sub>Montevideo, Uruguay</sub> |
-| 580 | [Danilo Espino](https://github.com/despinoUY) <sub>&#64;despinoUY</sub> | **17** | 17 | <sub>Montevideo, Uruguay</sub> |
-| 581 | [Emiliano de Sejas](https://github.com/emidesejas) <sub>&#64;emidesejas</sub> | **17** | 15 | <sub>Montevideo, Uruguay</sub> |
-| 582 | [Ernesto Copello](https://github.com/ernius) <sub>&#64;ernius</sub> | **17** | 15 | <sub>Uruguay</sub> |
-| 583 | [Maximiliano Alonso](https://github.com/MaxiAlonso) <sub>&#64;MaxiAlonso</sub> | **17** | 15 | <sub>Uruguay</sub> |
-| 584 | [Alvaro Callero](https://github.com/alvarocallero) <sub>&#64;alvarocallero</sub> | **17** | 13 | <sub>Uruguay</sub> |
-| 585 | [Sebastian Morales](https://github.com/sebastianmorales-lab) <sub>&#64;sebastianmorales-lab</sub> | **17** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 586 | [Martin Clavell](https://github.com/martinclavell) <sub>&#64;martinclavell</sub> | **17** | 12 | <sub>Uruguay</sub> |
-| 587 | [tommympg00](https://github.com/tommympg00) <sub>&#64;tommympg00</sub> | **17** | 12 | <sub>Montevideo, Uruguay</sub> |
-| 588 | [Emiliano Rodriguez](https://github.com/EmilianoJZX100) <sub>&#64;EmilianoJZX100</sub> | **17** | 11 | <sub>Montevideo, Uruguay</sub> |
-| 589 | [Santiago](https://github.com/elsantiF) <sub>&#64;elsantiF</sub> | **17** | 9 | <sub>Paysandú, Uruguay</sub> |
-| 590 | [Matías](https://github.com/mlvieras) <sub>&#64;mlvieras</sub> | **17** | 9 | <sub>Montevideo, Uruguay</sub> |
-| 591 | [Facundo Ruetalo Yanes](https://github.com/fruetalo182) <sub>&#64;fruetalo182</sub> | **17** | 8 | <sub>Uruguay</sub> |
-| 592 | [GimenaMoller](https://github.com/GimenaMoller) <sub>&#64;GimenaMoller</sub> | **17** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 593 | [Mario Paulsen](https://github.com/mario16) <sub>&#64;mario16</sub> | **17** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 594 | [Franco Choca](https://github.com/Francho99) <sub>&#64;Francho99</sub> | **17** | 6 | <sub>Uruguay</sub> |
-| 595 | [Maximiliano Charamello](https://github.com/charamello11) <sub>&#64;charamello11</sub> | **17** | 2 | <sub>Montevideo, Uruguay</sub> |
-| 596 | [Facundo Rodríguez](https://github.com/facuRodLop) <sub>&#64;facuRodLop</sub> | **17** | 0 | <sub>Uruguay</sub> |
-| 597 | [Micaela Wolman](https://github.com/mwolman) <sub>&#64;mwolman</sub> | **17** | 0 | <sub>Montevideo, Uruguay</sub> |
-| 598 | [Dionis López](https://github.com/dionis) <sub>&#64;dionis</sub> | **16** | 89 | <sub>Montevideo, Uruguay</sub> |
-| 599 | [Mariano Bastarreix Blanco](https://github.com/MarianoBB1988) <sub>&#64;MarianoBB1988</sub> | **16** | 47 | <sub>Colonia, Uruguay</sub> |
-| 600 | [Osvaldo Colina](https://github.com/osvald0) <sub>&#64;osvald0</sub> | **16** | 44 | <sub>Montevideo, Uruguay</sub> |
-| 601 | [IPbianco](https://github.com/IPbianco) <sub>&#64;IPbianco</sub> | **16** | 40 | <sub>Uruguay</sub> |
-| 602 | [Dario Nalerio](https://github.com/dariomnalerio) <sub>&#64;dariomnalerio</sub> | **16** | 37 | <sub>Uruguay</sub> |
-| 603 | [Juan Pablo](https://github.com/johnblanco) <sub>&#64;johnblanco</sub> | **16** | 34 | <sub>Uruguay</sub> |
-| 604 | [Federico Montero](https://github.com/federicomontero86) <sub>&#64;federicomontero86</sub> | **16** | 33 | <sub>Montevideo, Uruguay</sub> |
-| 605 | [Oscar Siniscalchi](https://github.com/oscarsiniscalchi) <sub>&#64;oscarsiniscalchi</sub> | **16** | 31 | <sub>Montevideo, Montevideo, Uruguay</sub> |
-| 606 | [Federico Molina](https://github.com/fedemolina) <sub>&#64;fedemolina</sub> | **16** | 30 | <sub>Uruguay</sub> |
-| 607 | [Douglas Lovell](https://github.com/wbreeze) <sub>&#64;wbreeze</sub> | **16** | 28 | <sub>Montevideo, Uruguay</sub> |
-| 608 | [Alain Reguera Delgado](https://github.com/areguera) <sub>&#64;areguera</sub> | **16** | 26 | <sub>Montevideo, Uruguay</sub> |
-| 609 | [Fatima Maldonado](https://github.com/Fatima-yo) <sub>&#64;Fatima-yo</sub> | **16** | 25 | <sub>Montevideo, Uruguay</sub> |
-| 610 | [Ivan Hansen](https://github.com/IHansen225) <sub>&#64;IHansen225</sub> | **16** | 22 | <sub>Montevideo - Uruguay</sub> |
-| 611 | [Guillermo Coelho](https://github.com/guillecoelho) <sub>&#64;guillecoelho</sub> | **16** | 19 | <sub>Montevideo, Uruguay</sub> |
-| 612 | [Lucas Olivera](https://github.com/LMOlivera) <sub>&#64;LMOlivera</sub> | **16** | 19 | <sub>Montevideo, Uruguay</sub> |
-| 613 | [Alexis Zucco](https://github.com/Alxzu) <sub>&#64;Alxzu</sub> | **16** | 18 | <sub>Uruguay</sub> |
-| 614 | [Enzo Faliveni](https://github.com/enzofali) <sub>&#64;enzofali</sub> | **16** | 14 | <sub>Montevideo, Uruguay</sub> |
-| 615 | [Germán &quot;amorcito&quot; Izquierdo](https://github.com/ayamorcito) <sub>&#64;ayamorcito</sub> | **16** | 11 | <sub>Montevideo, Uruguay</sub> |
-| 616 | [Andrés Mauricio Repetto Ferrero](https://github.com/mauricio-repetto) <sub>&#64;mauricio-repetto</sub> | **16** | 11 | <sub>Uruguay</sub> |
-| 617 | [Ezequiel Padilla](https://github.com/Ezequiel-Padilla) <sub>&#64;Ezequiel-Padilla</sub> | **16** | 10 | <sub>Montevideo, Uruguay.</sub> |
-| 618 | [Gabriel](https://github.com/ggrezzi) <sub>&#64;ggrezzi</sub> | **16** | 10 | <sub>Montevieo - Uruguay</sub> |
-| 619 | [Guille](https://github.com/guilledll) <sub>&#64;guilledll</sub> | **16** | 10 | <sub>Uruguay</sub> |
-| 620 | [Felipe Chavat](https://github.com/fchavat) <sub>&#64;fchavat</sub> | **16** | 8 | <sub>Uruguay</sub> |
-| 621 | [Francisco Villegas](https://github.com/fvillegas) <sub>&#64;fvillegas</sub> | **16** | 8 | <sub>Maldonado, Uruguay</sub> |
-| 622 | [Mateo Carlos](https://github.com/mateecarlos) <sub>&#64;mateecarlos</sub> | **16** | 8 | <sub>Montevideo, Uruguay</sub> |
-| 623 | [Andy Oliver](https://github.com/AndreaOliver) <sub>&#64;AndreaOliver</sub> | **16** | 7 | <sub>Uruguay</sub> |
-| 624 | [Juan Pedro Barrios](https://github.com/juampebarrios) <sub>&#64;juampebarrios</sub> | **16** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 625 | [Lucia Viera](https://github.com/luciaviera) <sub>&#64;luciaviera</sub> | **16** | 6 | <sub>Uruguay</sub> |
-| 626 | [David Paley](https://github.com/davidpaley) <sub>&#64;davidpaley</sub> | **16** | 5 | <sub>Punta del Este, Maldonado, Urug…</sub> |
-| 627 | [bruno](https://github.com/drawyorn) <sub>&#64;drawyorn</sub> | **16** | 5 | <sub>Uruguay</sub> |
-| 628 | [Eugenio](https://github.com/erovira) <sub>&#64;erovira</sub> | **16** | 5 | <sub>Montevideo, Uruguay</sub> |
-| 629 | [Marcelo Rossi](https://github.com/chelorossi) <sub>&#64;chelorossi</sub> | **16** | 4 | <sub>Uruguay</sub> |
-| 630 | [Nicolas Maman](https://github.com/nicolas-maman) <sub>&#64;nicolas-maman</sub> | **16** | 4 | <sub>Montevideo,Uruguay</sub> |
-| 631 | [augusto](https://github.com/augus99) <sub>&#64;augus99</sub> | **16** | 0 | <sub>Montevideo, Uruguay</sub> |
-| 632 | [UTIL&#95;TRACELINE](https://github.com/colistro123) <sub>&#64;colistro123</sub> | **16** | 0 | <sub>🇺🇾 LATAM / 🇪🇺 EU</sub> |
-| 633 | [Santiago Camelo](https://github.com/trikanna) <sub>&#64;trikanna</sub> | **15** | 88 | <sub>Montevideo, Uruguay</sub> |
-| 634 | [Martín Suárez](https://github.com/kiddopro) <sub>&#64;kiddopro</sub> | **15** | 71 | <sub>Uruguay</sub> |
-| 635 | [Santiago de Leon](https://github.com/sdeleon28) <sub>&#64;sdeleon28</sub> | **15** | 63 | <sub>Uruguay</sub> |
-| 636 | [Juan Andres Orozco](https://github.com/AnotherEngineerHere) <sub>&#64;AnotherEngineerHere</sub> | **15** | 51 | <sub>Montevideo,Uruguay</sub> |
-| 637 | [Roberto Antonio Berrospe Machin](https://github.com/iBobX) <sub>&#64;iBobX</sub> | **15** | 49 | <sub>Florida, Uruguay</sub> |
-| 638 | [Mauricio.](https://github.com/mauricioamendola) <sub>&#64;mauricioamendola</sub> | **15** | 44 | <sub>Montevideo, Uruguay</sub> |
-| 639 | [missingus3r](https://github.com/missingus3r) <sub>&#64;missingus3r</sub> | **15** | 44 | <sub>Uruguay</sub> |
-| 640 | [Mariano Zunino](https://github.com/marianozunino) <sub>&#64;marianozunino</sub> | **15** | 43 | <sub>Uruguay</sub> |
+| 568 | [AFornio](https://github.com/AFornio) <sub>&#64;AFornio</sub> | **17** | 42 | <sub>Uruguay</sub> |
+| 569 | [Lucas Pintos](https://github.com/lucaspintos909) <sub>&#64;lucaspintos909</sub> | **17** | 36 | <sub>Uruguay</sub> |
+| 570 | [Noelia Bentancor](https://github.com/NoeliaBentancor) <sub>&#64;NoeliaBentancor</sub> | **17** | 36 | <sub>Uruguay</sub> |
+| 571 | [Alexander Kostrov](https://github.com/bombazook) <sub>&#64;bombazook</sub> | **17** | 30 | <sub>Montevideo, Uruguay</sub> |
+| 572 | [Atenea Castillo Luna](https://github.com/AteCastillo) <sub>&#64;AteCastillo</sub> | **17** | 26 | <sub>Montevideo, Uruguay</sub> |
+| 573 | [Valentino Berta](https://github.com/tinopai) <sub>&#64;tinopai</sub> | **17** | 26 | <sub>Punta del Este, Uruguay</sub> |
+| 574 | [Max](https://github.com/maxibove13) <sub>&#64;maxibove13</sub> | **17** | 24 | <sub>Montevideo, Uruguay</sub> |
+| 575 | [Diego](https://github.com/Diekkan) <sub>&#64;Diekkan</sub> | **17** | 21 | <sub>Montevideo, Uruguay</sub> |
+| 576 | [Laura Ballesté](https://github.com/lataba) <sub>&#64;lataba</sub> | **17** | 21 | <sub>Uruguay</sub> |
+| 577 | [Nicolás Martínez](https://github.com/nmartinezb3) <sub>&#64;nmartinezb3</sub> | **17** | 19 | <sub>Uruguay</sub> |
+| 578 | [Matías Martínez](https://github.com/MatiasMtz) <sub>&#64;MatiasMtz</sub> | **17** | 18 | <sub>Montevideo, Uruguay</sub> |
+| 579 | [Danilo Espino](https://github.com/despinoUY) <sub>&#64;despinoUY</sub> | **17** | 17 | <sub>Montevideo, Uruguay</sub> |
+| 580 | [Emiliano de Sejas](https://github.com/emidesejas) <sub>&#64;emidesejas</sub> | **17** | 15 | <sub>Montevideo, Uruguay</sub> |
+| 581 | [Ernesto Copello](https://github.com/ernius) <sub>&#64;ernius</sub> | **17** | 15 | <sub>Uruguay</sub> |
+| 582 | [Maximiliano Alonso](https://github.com/MaxiAlonso) <sub>&#64;MaxiAlonso</sub> | **17** | 15 | <sub>Uruguay</sub> |
+| 583 | [Alvaro Callero](https://github.com/alvarocallero) <sub>&#64;alvarocallero</sub> | **17** | 13 | <sub>Uruguay</sub> |
+| 584 | [Sebastian Morales](https://github.com/sebastianmorales-lab) <sub>&#64;sebastianmorales-lab</sub> | **17** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 585 | [Martin Clavell](https://github.com/martinclavell) <sub>&#64;martinclavell</sub> | **17** | 12 | <sub>Uruguay</sub> |
+| 586 | [tommympg00](https://github.com/tommympg00) <sub>&#64;tommympg00</sub> | **17** | 12 | <sub>Montevideo, Uruguay</sub> |
+| 587 | [Emiliano Rodriguez](https://github.com/EmilianoJZX100) <sub>&#64;EmilianoJZX100</sub> | **17** | 11 | <sub>Montevideo, Uruguay</sub> |
+| 588 | [Santiago](https://github.com/elsantiF) <sub>&#64;elsantiF</sub> | **17** | 9 | <sub>Paysandú, Uruguay</sub> |
+| 589 | [Matías](https://github.com/mlvieras) <sub>&#64;mlvieras</sub> | **17** | 9 | <sub>Montevideo, Uruguay</sub> |
+| 590 | [Facundo Ruetalo Yanes](https://github.com/fruetalo182) <sub>&#64;fruetalo182</sub> | **17** | 8 | <sub>Uruguay</sub> |
+| 591 | [GimenaMoller](https://github.com/GimenaMoller) <sub>&#64;GimenaMoller</sub> | **17** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 592 | [Mario Paulsen](https://github.com/mario16) <sub>&#64;mario16</sub> | **17** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 593 | [Franco Choca](https://github.com/Francho99) <sub>&#64;Francho99</sub> | **17** | 6 | <sub>Uruguay</sub> |
+| 594 | [Maximiliano Charamello](https://github.com/charamello11) <sub>&#64;charamello11</sub> | **17** | 2 | <sub>Montevideo, Uruguay</sub> |
+| 595 | [Facundo Rodríguez](https://github.com/facuRodLop) <sub>&#64;facuRodLop</sub> | **17** | 0 | <sub>Uruguay</sub> |
+| 596 | [Micaela Wolman](https://github.com/mwolman) <sub>&#64;mwolman</sub> | **17** | 0 | <sub>Montevideo, Uruguay</sub> |
+| 597 | [Dionis López](https://github.com/dionis) <sub>&#64;dionis</sub> | **16** | 89 | <sub>Montevideo, Uruguay</sub> |
+| 598 | [Mariano Bastarreix Blanco](https://github.com/MarianoBB1988) <sub>&#64;MarianoBB1988</sub> | **16** | 47 | <sub>Colonia, Uruguay</sub> |
+| 599 | [Osvaldo Colina](https://github.com/osvald0) <sub>&#64;osvald0</sub> | **16** | 44 | <sub>Montevideo, Uruguay</sub> |
+| 600 | [IPbianco](https://github.com/IPbianco) <sub>&#64;IPbianco</sub> | **16** | 40 | <sub>Uruguay</sub> |
+| 601 | [Dario Nalerio](https://github.com/dariomnalerio) <sub>&#64;dariomnalerio</sub> | **16** | 37 | <sub>Uruguay</sub> |
+| 602 | [Juan Pablo](https://github.com/johnblanco) <sub>&#64;johnblanco</sub> | **16** | 34 | <sub>Uruguay</sub> |
+| 603 | [Federico Montero](https://github.com/federicomontero86) <sub>&#64;federicomontero86</sub> | **16** | 33 | <sub>Montevideo, Uruguay</sub> |
+| 604 | [Oscar Siniscalchi](https://github.com/oscarsiniscalchi) <sub>&#64;oscarsiniscalchi</sub> | **16** | 31 | <sub>Montevideo, Montevideo, Uruguay</sub> |
+| 605 | [Federico Molina](https://github.com/fedemolina) <sub>&#64;fedemolina</sub> | **16** | 30 | <sub>Uruguay</sub> |
+| 606 | [Douglas Lovell](https://github.com/wbreeze) <sub>&#64;wbreeze</sub> | **16** | 28 | <sub>Montevideo, Uruguay</sub> |
+| 607 | [Alain Reguera Delgado](https://github.com/areguera) <sub>&#64;areguera</sub> | **16** | 26 | <sub>Montevideo, Uruguay</sub> |
+| 608 | [Fatima Maldonado](https://github.com/Fatima-yo) <sub>&#64;Fatima-yo</sub> | **16** | 25 | <sub>Montevideo, Uruguay</sub> |
+| 609 | [Ivan Hansen](https://github.com/IHansen225) <sub>&#64;IHansen225</sub> | **16** | 22 | <sub>Montevideo - Uruguay</sub> |
+| 610 | [Guillermo Coelho](https://github.com/guillecoelho) <sub>&#64;guillecoelho</sub> | **16** | 19 | <sub>Montevideo, Uruguay</sub> |
+| 611 | [Lucas Olivera](https://github.com/LMOlivera) <sub>&#64;LMOlivera</sub> | **16** | 19 | <sub>Montevideo, Uruguay</sub> |
+| 612 | [Alexis Zucco](https://github.com/Alxzu) <sub>&#64;Alxzu</sub> | **16** | 18 | <sub>Uruguay</sub> |
+| 613 | [Enzo Faliveni](https://github.com/enzofali) <sub>&#64;enzofali</sub> | **16** | 14 | <sub>Montevideo, Uruguay</sub> |
+| 614 | [Germán &quot;amorcito&quot; Izquierdo](https://github.com/ayamorcito) <sub>&#64;ayamorcito</sub> | **16** | 11 | <sub>Montevideo, Uruguay</sub> |
+| 615 | [Andrés Mauricio Repetto Ferrero](https://github.com/mauricio-repetto) <sub>&#64;mauricio-repetto</sub> | **16** | 11 | <sub>Uruguay</sub> |
+| 616 | [Ezequiel Padilla](https://github.com/Ezequiel-Padilla) <sub>&#64;Ezequiel-Padilla</sub> | **16** | 10 | <sub>Montevideo, Uruguay.</sub> |
+| 617 | [Gabriel](https://github.com/ggrezzi) <sub>&#64;ggrezzi</sub> | **16** | 10 | <sub>Montevieo - Uruguay</sub> |
+| 618 | [Guille](https://github.com/guilledll) <sub>&#64;guilledll</sub> | **16** | 10 | <sub>Uruguay</sub> |
+| 619 | [Felipe Chavat](https://github.com/fchavat) <sub>&#64;fchavat</sub> | **16** | 8 | <sub>Uruguay</sub> |
+| 620 | [Francisco Villegas](https://github.com/fvillegas) <sub>&#64;fvillegas</sub> | **16** | 8 | <sub>Maldonado, Uruguay</sub> |
+| 621 | [Mateo Carlos](https://github.com/mateecarlos) <sub>&#64;mateecarlos</sub> | **16** | 8 | <sub>Montevideo, Uruguay</sub> |
+| 622 | [Andy Oliver](https://github.com/AndreaOliver) <sub>&#64;AndreaOliver</sub> | **16** | 7 | <sub>Uruguay</sub> |
+| 623 | [Juan Pedro Barrios](https://github.com/juampebarrios) <sub>&#64;juampebarrios</sub> | **16** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 624 | [Lucia Viera](https://github.com/luciaviera) <sub>&#64;luciaviera</sub> | **16** | 6 | <sub>Uruguay</sub> |
+| 625 | [David Paley](https://github.com/davidpaley) <sub>&#64;davidpaley</sub> | **16** | 5 | <sub>Punta del Este, Maldonado, Urug…</sub> |
+| 626 | [bruno](https://github.com/drawyorn) <sub>&#64;drawyorn</sub> | **16** | 5 | <sub>Uruguay</sub> |
+| 627 | [Eugenio](https://github.com/erovira) <sub>&#64;erovira</sub> | **16** | 5 | <sub>Montevideo, Uruguay</sub> |
+| 628 | [Marcelo Rossi](https://github.com/chelorossi) <sub>&#64;chelorossi</sub> | **16** | 4 | <sub>Uruguay</sub> |
+| 629 | [Nicolas Maman](https://github.com/nicolas-maman) <sub>&#64;nicolas-maman</sub> | **16** | 4 | <sub>Montevideo,Uruguay</sub> |
+| 630 | [augusto](https://github.com/augus99) <sub>&#64;augus99</sub> | **16** | 0 | <sub>Montevideo, Uruguay</sub> |
+| 631 | [UTIL&#95;TRACELINE](https://github.com/colistro123) <sub>&#64;colistro123</sub> | **16** | 0 | <sub>🇺🇾 LATAM / 🇪🇺 EU</sub> |
+| 632 | [Santiago Camelo](https://github.com/trikanna) <sub>&#64;trikanna</sub> | **15** | 88 | <sub>Montevideo, Uruguay</sub> |
+| 633 | [Martín Suárez](https://github.com/kiddopro) <sub>&#64;kiddopro</sub> | **15** | 71 | <sub>Uruguay</sub> |
+| 634 | [Santiago de Leon](https://github.com/sdeleon28) <sub>&#64;sdeleon28</sub> | **15** | 63 | <sub>Uruguay</sub> |
+| 635 | [Juan Andres Orozco](https://github.com/AnotherEngineerHere) <sub>&#64;AnotherEngineerHere</sub> | **15** | 51 | <sub>Montevideo,Uruguay</sub> |
+| 636 | [Roberto Antonio Berrospe Machin](https://github.com/iBobX) <sub>&#64;iBobX</sub> | **15** | 49 | <sub>Florida, Uruguay</sub> |
+| 637 | [Mauricio.](https://github.com/mauricioamendola) <sub>&#64;mauricioamendola</sub> | **15** | 44 | <sub>Montevideo, Uruguay</sub> |
+| 638 | [missingus3r](https://github.com/missingus3r) <sub>&#64;missingus3r</sub> | **15** | 44 | <sub>Uruguay</sub> |
+| 639 | [Mariano Zunino](https://github.com/marianozunino) <sub>&#64;marianozunino</sub> | **15** | 43 | <sub>Uruguay</sub> |
+| 640 | [Sergio Mathias Curbelo](https://github.com/na7hk3r) <sub>&#64;na7hk3r</sub> | **15** | 43 | <sub>Uruguay</sub> |
 | 641 | [Matias Borba](https://github.com/19Mega) <sub>&#64;19Mega</sub> | **15** | 41 | <sub>Uruguay</sub> |
 | 642 | [Mauro Goyeneche](https://github.com/maurogoyeneche) <sub>&#64;maurogoyeneche</sub> | **15** | 40 | <sub>Uruguay</sub> |
 | 643 | [Ezequiel Santiago Sanchez](https://github.com/squiel91) <sub>&#64;squiel91</sub> | **15** | 39 | <sub>Montevideo, Uruguay</sub> |
@@ -1536,7 +1536,7 @@
 | 878 | [Daniel Waksman](https://github.com/chewax) <sub>&#64;chewax</sub> | **11** | 48 | <sub>Uruguay</sub> |
 | 879 | [Elwin Ernst](https://github.com/ElwinErnst) <sub>&#64;ElwinErnst</sub> | **11** | 47 | <sub>Montevideo, Uruguay</sub> |
 | 880 | [ANDRE ABREO](https://github.com/AndreAbreo) <sub>&#64;AndreAbreo</sub> | **11** | 45 | <sub>Uruguay</sub> |
-| 881 | [Manu Farfaro](https://github.com/manufarfaro) <sub>&#64;manufarfaro</sub> | **11** | 43 | <sub>Colonia del Sacramento, Uruguay</sub> |
+| 881 | [Manu Farfaro](https://github.com/manufarfaro) <sub>&#64;manufarfaro</sub> | **11** | 44 | <sub>Colonia del Sacramento, Uruguay</sub> |
 | 882 | [Fede Paganini](https://github.com/federico-paganini) <sub>&#64;federico-paganini</sub> | **11** | 42 | <sub>Las Piedras, Canelones - Uruguay</sub> |
 | 883 | [Ponce1969](https://github.com/Ponce1969) <sub>&#64;Ponce1969</sub> | **11** | 34 | <sub>Uruguay - Montevideo</sub> |
 | 884 | [Juanse](https://github.com/JuanseMastrangelo) <sub>&#64;JuanseMastrangelo</sub> | **11** | 28 | <sub>Montevideo, Uruguay</sub> |

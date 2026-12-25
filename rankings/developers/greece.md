@@ -775,18 +775,18 @@
 | 141 | [George Kouros](https://github.com/gkouros) <sub>&#64;gkouros</sub> | **158** | 57 | <sub>Heraklion, Greece</sub> |
 | 142 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **157** | 2,617 | <sub>Athens, Greece</sub> |
 | 143 | [Angelos Orfanakos](https://github.com/angorf) <sub>&#64;angorf</sub> | **157** | 14 | <sub>Athens, Greece</sub> |
-| 144 | [petrostrak](https://github.com/petrostrak) <sub>&#64;petrostrak</sub> | **155** | 230 | <sub>Athens, Greece</sub> |
+| 144 | [petrostrak](https://github.com/petrostrak) <sub>&#64;petrostrak</sub> | **156** | 230 | <sub>Athens, Greece</sub> |
 | 145 | [Filippos Vasilakis](https://github.com/vasilakisfil) <sub>&#64;vasilakisfil</sub> | **155** | 65 | <sub>Athens, Greece</sub> |
 | 146 | [Rantouan Achmet](https://github.com/rept0id) <sub>&#64;rept0id</sub> | **155** | 45 | <sub>Pireaus, Attiki, Greece</sub> |
-| 147 | [Giorgos Sfikas](https://github.com/sfikas) <sub>&#64;sfikas</sub> | **154** | 47 | <sub>Athens, Greece</sub> |
-| 148 | [Sergios Karagiannakos](https://github.com/SergiosKar) <sub>&#64;SergiosKar</sub> | **154** | 43 | <sub>Athens, Greece</sub> |
-| 149 | [Stavros](https://github.com/steveiliop56) <sub>&#64;steveiliop56</sub> | **153** | 51 | <sub>Athens/Greece</sub> |
+| 147 | [Stavros](https://github.com/steveiliop56) <sub>&#64;steveiliop56</sub> | **154** | 51 | <sub>Athens/Greece</sub> |
+| 148 | [Giorgos Sfikas](https://github.com/sfikas) <sub>&#64;sfikas</sub> | **154** | 47 | <sub>Athens, Greece</sub> |
+| 149 | [Sergios Karagiannakos](https://github.com/SergiosKar) <sub>&#64;SergiosKar</sub> | **154** | 43 | <sub>Athens, Greece</sub> |
 | 150 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **152** | 160 | <sub>Athens Greece</sub> |
 | 151 | [Panagiotis Vryonis](https://github.com/vrypan) <sub>&#64;vrypan</sub> | **151** | 113 | <sub>Athens, Greece</sub> |
 | 152 | [Nick Palladinos](https://github.com/palladin) <sub>&#64;palladin</sub> | **149** | 47 | <sub>Greece</sub> |
-| 153 | [Pierros Papadeas](https://github.com/ppapadeas) <sub>&#64;ppapadeas</sub> | **146** | 94 | <sub>Athens, Greece</sub> |
-| 154 | [GFOSS Developers](https://github.com/ellakdev) <sub>&#64;ellakdev</sub> | **146** | 17 | <sub>Athens, Greece</sub> |
-| 155 | [Alchemy](https://github.com/AlchemyTweaks) <sub>&#64;AlchemyTweaks</sub> | **146** | 10 | <sub>Greece</sub> |
+| 153 | [Alchemy](https://github.com/AlchemyTweaks) <sub>&#64;AlchemyTweaks</sub> | **147** | 10 | <sub>Greece</sub> |
+| 154 | [Pierros Papadeas](https://github.com/ppapadeas) <sub>&#64;ppapadeas</sub> | **146** | 94 | <sub>Athens, Greece</sub> |
+| 155 | [GFOSS Developers](https://github.com/ellakdev) <sub>&#64;ellakdev</sub> | **146** | 17 | <sub>Athens, Greece</sub> |
 | 156 | [Antonis Kalipetis](https://github.com/akalipetis) <sub>&#64;akalipetis</sub> | **144** | 118 | <sub>Athens, Greece</sub> |
 | 157 | [Zoe Paraskevopoulou](https://github.com/zoep) <sub>&#64;zoep</sub> | **144** | 29 | <sub>Athens, Greece</sub> |
 | 158 | [Marios Kanellopoulos](https://github.com/mariosknl) <sub>&#64;mariosknl</sub> | **142** | 214 | <sub>Patras, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

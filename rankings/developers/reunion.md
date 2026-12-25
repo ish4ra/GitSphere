@@ -598,80 +598,80 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">13</td>
-<td><sub>La Réunion</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/John361"><img src="https://avatars.githubusercontent.com/u/20155208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John361"><b>John</b></a><br><sub>&#64;John361</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/arthur-girardin-calbe"><img src="https://avatars.githubusercontent.com/u/159119425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthur-girardin-calbe"><b>Arthur Girardin--Calbe</b></a><br><sub>&#64;arthur-girardin-calbe</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/PBoissier"><img src="https://avatars.githubusercontent.com/u/5516529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PBoissier"><b>Patrice Boissier</b></a><br><sub>&#64;PBoissier</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Ile de la Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/jonathan-pyt"><img src="https://avatars.githubusercontent.com/u/10241192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-pyt"><b>Payet Jonathan</b></a><br><sub>&#64;jonathan-pyt</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Reunion</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/pmialhe"><img src="https://avatars.githubusercontent.com/u/12606356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmialhe"><b>Pauline Mialhe</b></a><br><sub>&#64;pmialhe</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td><sub>Saint Denis, La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/lepic974"><img src="https://avatars.githubusercontent.com/u/40179692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepic974"><b>Johan LEPINAY</b></a><br><sub>&#64;lepic974</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">49</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/oseyphine"><img src="https://avatars.githubusercontent.com/u/28858058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oseyphine"><b>Josephine LE GLEUT</b></a><br><sub>&#64;oseyphine</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">38</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jubasse"><img src="https://avatars.githubusercontent.com/u/9433110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jubasse"><b>Julien Metral</b></a><br><sub>&#64;jubasse</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">30</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/alvinedidier"><img src="https://avatars.githubusercontent.com/u/760525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvinedidier"><b>Alvine</b></a><br><sub>&#64;alvinedidier</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">19</td>
 <td><sub>Ile de la Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/kaboumk"><img src="https://avatars.githubusercontent.com/u/24787540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaboumk"><b>kaboumk</b></a><br><sub>&#64;kaboumk</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">18</td>
 <td><sub>Saint Leu, Réunion</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">13</td>
+<td><sub>La Réunion</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -842,8 +842,8 @@
 | 208 | [Raphael](https://github.com/horaphael) <sub>&#64;horaphael</sub> | **0** | 21 | <sub>La Réunion</sub> |
 | 209 | [Johan Louise](https://github.com/Johan-glitch) <sub>&#64;Johan-glitch</sub> | **0** | 21 | <sub>Réunion</sub> |
 | 210 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **0** | 20 | <sub>Réunion</sub> |
-| 211 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **0** | 19 | <sub>La Réunion</sub> |
-| 212 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **0** | 18 | <sub>Saint-Benoît, La Réunion</sub> |
+| 211 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **0** | 19 | <sub>Saint-Benoît, La Réunion</sub> |
+| 212 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **0** | 19 | <sub>La Réunion</sub> |
 | 213 | [RPSebb](https://github.com/RPSebb) <sub>&#64;RPSebb</sub> | **0** | 18 | <sub>Réunion</sub> |
 | 214 | [Soham](https://github.com/SohamHUG) <sub>&#64;SohamHUG</sub> | **0** | 16 | <sub>Réunion</sub> |
 | 215 | [Matthias Hoarau](https://github.com/h-matthias) <sub>&#64;h-matthias</sub> | **0** | 14 | <sub>Île de la Réunion</sub> |

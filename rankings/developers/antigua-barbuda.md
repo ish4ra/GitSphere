@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;283 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;282 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AG.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/iluvvamps"><img src="https://avatars.githubusercontent.com/u/217296195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iluvvamps"><b>, ᥣ𝐢𝘻 🍷</b></a><br><sub>&#64;iluvvamps</sub></td>
-<td align="right"><b>153</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">0</td>
 <td><sub>anywhere , SIGN / READ THESE PRETTY PLEASE!!!!!…</sub></td>
 </tr>

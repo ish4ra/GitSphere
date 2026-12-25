@@ -53,6 +53,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/Asunoke"><img src="https://avatars.githubusercontent.com/u/178122410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asunoke"><b>Asuno</b></a><br><sub>&#64;Asunoke · 4 followers</sub></td>
+<td align="right"><b>1,250</b></td>
+<td align="right">1,107</td>
+<td align="right">99</td>
+<td align="right">0</td>
+<td align="right">41</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoping01"><b>sed</b></a><br><sub>&#64;sudoping01 · 41 followers</sub></td>
 <td align="right"><b>1,238</b></td>
 <td align="right">1,096</td>
@@ -61,22 +70,13 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/rgaudin"><img src="https://avatars.githubusercontent.com/u/57929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgaudin"><b>rgaudin</b></a><br><sub>&#64;rgaudin · 131 followers</sub></td>
 <td align="right"><b>1,211</b></td>
 <td align="right">844</td>
 <td align="right">27</td>
 <td align="right">82</td>
 <td align="right">256</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/Asunoke"><img src="https://avatars.githubusercontent.com/u/178122410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asunoke"><b>Asuno</b></a><br><sub>&#64;Asunoke · 3 followers</sub></td>
-<td align="right"><b>1,156</b></td>
-<td align="right">1,027</td>
-<td align="right">87</td>
-<td align="right">0</td>
-<td align="right">41</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1232,9 +1232,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **275** | #3 |
 | 🥈 | [Professor Issa Minta](https://github.com/Professor-minta) <sub>&#64;Professor-minta</sub> | **148** | #11 |
-| 🥉 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **87** | #6 |
+| 🥉 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **99** | #4 |
 | 4 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **72** | #21 |
-| 5 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **69** | #4 |
+| 5 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **69** | #5 |
 | 6 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **67** | #7 |
 | 7 | [Yattus](https://github.com/Yatt-us) <sub>&#64;Yatt-us</sub> | **57** | #42 |
 | 8 | [Souleymane Guindo](https://github.com/GUIND0) <sub>&#64;GUIND0</sub> | **56** | #25 |
@@ -1248,9 +1248,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [rgaudin](https://github.com/rgaudin) <sub>&#64;rgaudin</sub> | **82** | #5 |
+| 🥇 | [rgaudin](https://github.com/rgaudin) <sub>&#64;rgaudin</sub> | **82** | #6 |
 | 🥈 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **20** | #3 |
-| 🥉 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **15** | #4 |
+| 🥉 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **15** | #5 |
 | 4 | [Mohamed Lamine KONE](https://github.com/malladev) <sub>&#64;malladev</sub> | **12** | #27 |
 | 5 | [Emmanuel Elisé Koné](https://github.com/BinaryMaoGenius) <sub>&#64;BinaryMaoGenius</sub> | **4** | #43 |
 | 6 | [Yattus](https://github.com/Yatt-us) <sub>&#64;Yatt-us</sub> | **3** | #42 |
@@ -1266,11 +1266,11 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [rgaudin](https://github.com/rgaudin) <sub>&#64;rgaudin</sub> | **256** | #5 |
+| 🥇 | [rgaudin](https://github.com/rgaudin) <sub>&#64;rgaudin</sub> | **256** | #6 |
 | 🥈 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **46** | #3 |
 | 🥉 | [Victor ZUGADI](https://github.com/bamatic) <sub>&#64;bamatic</sub> | **46** | #49 |
-| 4 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **41** | #6 |
-| 5 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **27** | #4 |
+| 4 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **41** | #4 |
+| 5 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **27** | #5 |
 | 6 | [fantome](https://github.com/fantome2025) <sub>&#64;fantome2025</sub> | **21** | #132 |
 | 7 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **19** | #7 |
 | 8 | [Sékou Dayifourou KEITA](https://github.com/Dayifour) <sub>&#64;Dayifour</sub> | **19** | #13 |

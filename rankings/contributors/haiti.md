@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/kingsGuillaume99"><img src="https://avatars.githubusercontent.com/u/149527438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingsGuillaume99"><b>Guillaume Kingsley</b></a><br><sub>&#64;kingsGuillaume99 · 3 followers</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">119</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/pdawens78-a11y"><img src="https://avatars.githubusercontent.com/u/230029412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pdawens78-a11y"><b>DAWENS HOLTZMAN PIERRE</b></a><br><sub>&#64;pdawens78-a11y · 2 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">94</td>
@@ -349,20 +358,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/DybyTechX"><img src="https://avatars.githubusercontent.com/u/248158357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DybyTechX"><b>DybyTechX</b></a><br><sub>&#64;DybyTechX · 33 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">125</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/kingsGuillaume99"><img src="https://avatars.githubusercontent.com/u/149527438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingsGuillaume99"><b>Guillaume Kingsley</b></a><br><sub>&#64;kingsGuillaume99 · 3 followers</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">116</td>
-<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

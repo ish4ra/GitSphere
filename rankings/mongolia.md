@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/find-cve-agent"><b>ByamB4/find-cve-agent</b></a><br><sub>CVE hunting harness for Claude Code - 20 skills, 5-agent team, systematic vulnerability research with false positive el…</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/boldbat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boldbat/image-test"><b>boldbat/image-test</b></a></td>
 <td align="right"><b>66</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/find-cve-agent"><b>ByamB4/find-cve-agent</b></a><br><sub>CVE hunting harness for Claude Code - 20 skills, 5-agent team, systematic vulnerability research with false positive el…</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">14</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/orshih6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orshih6/webmail"><b>orshih6/webmail</b></a><br><sub>A fast, secure, self-hosted webmail client for any IMAP/SMTP server — Rust + Svelte</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/doljko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doljko/dayofcode"><b>doljko/dayofcode</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ebattulga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebattulga/LongToMongolString"><b>ebattulga/LongToMongolString</b></a><br><sub>Тоог Монгол үг болгон бичихэд зориулсан функц</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/orshih6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orshih6/webmail"><b>orshih6/webmail</b></a><br><sub>A fast, secure, self-hosted webmail client for any IMAP/SMTP server — Rust + Svelte</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Java | 14 | ████████ | 804 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
-| JavaScript | 14 | ████████ | 521 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
+| JavaScript | 14 | ████████ | 522 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
 | TypeScript | 13 | ███████▍ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
 | Dart | 12 | ██████▉ | 1.1k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | PHP | 6 | ███▍ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
@@ -747,14 +747,14 @@
 | C++ | 2 | █▏ | 84 | #19 <a href="https://github.com/bilguun0203/WSL-ArchLinux">bilguun0203/WSL-ArchLinux</a> |
 | HTML | 2 | █▏ | 46 | #34 <a href="https://github.com/Pekly/modern-html5-music-player">Pekly/modern-html5-music-player</a> |
 | CSS | 2 | █▏ | 29 | #61 <a href="https://github.com/tortuvshin/intelligo-game">tortuvshin/intelligo-game</a> |
-| Rust | 2 | █▏ | 20 | #92 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
+| Rust | 2 | █▏ | 21 | #90 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
 | Astro | 1 | ▋ | 4.5k | #1 <a href="https://github.com/tortuvshin/open-apps">tortuvshin/open-apps</a> |
 | ActionScript | 1 | ▋ | 35 | #30 <a href="https://github.com/dolgion1/FlashPunk-JRPG-Engine">dolgion1/FlashPunk-JRPG-Engine</a> |
 | C | 1 | ▋ | 24 | #42 <a href="https://github.com/ochko/safeexec">ochko/safeexec</a> |
 | Scheme | 1 | ▋ | 22 | #50 <a href="https://github.com/tortuvshin/intelligo-market">tortuvshin/intelligo-market</a> |
 | Swift | 1 | ▋ | 15 | #69 <a href="https://github.com/atuuuuuuu/Convrt">atuuuuuuu/Convrt</a> |
 | Haskell | 1 | ▋ | 11 | #84 <a href="https://github.com/iohkedu-Mn2020/haskell-2020">iohkedu-Mn2020/haskell-2020</a> |
-| C# | 1 | ▋ | 10 | #91 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
+| C# | 1 | ▋ | 10 | #92 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
 
 </details>
 

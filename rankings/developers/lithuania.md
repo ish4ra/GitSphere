@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 864</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,38 +682,38 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/KarabulutCan"><img src="https://avatars.githubusercontent.com/u/34143879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarabulutCan"><b>Can Karabulut</b></a><br><sub>&#64;KarabulutCan</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">43</td>
-<td><sub>Lithuania / Vilnius</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/Artis-Dev"><img src="https://avatars.githubusercontent.com/u/20213395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Artis-Dev"><b>Artūr Guk</b></a><br><sub>&#64;Artis-Dev</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">13</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/jvitkauskas"><img src="https://avatars.githubusercontent.com/u/9928675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvitkauskas"><b>Julius Vitkauskas</b></a><br><sub>&#64;jvitkauskas</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">108</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/zaibacu"><img src="https://avatars.githubusercontent.com/u/606346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaibacu"><b>Šarūnas Navickas</b></a><br><sub>&#64;zaibacu</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">80</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/norkunas"><img src="https://avatars.githubusercontent.com/u/2722872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norkunas"><b>Tomas Norkūnas</b></a><br><sub>&#64;norkunas</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">78</td>
 <td><sub>Kaunas, Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/KarabulutCan"><img src="https://avatars.githubusercontent.com/u/34143879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarabulutCan"><b>Can Karabulut</b></a><br><sub>&#64;KarabulutCan</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">43</td>
+<td><sub>Lithuania / Vilnius</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,310 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,309 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 10 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

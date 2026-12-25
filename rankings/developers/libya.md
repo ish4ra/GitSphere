@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1070,14 +1070,14 @@
 | 428 | [Mohammed Almargany](https://github.com/Mohammedelmargane) <sub>&#64;Mohammedelmargane</sub> | **3** | 10 | <sub>Libya</sub> |
 | 429 | [Saeeda Alnaluti](https://github.com/saeda-alnaluti) <sub>&#64;saeda-alnaluti</sub> | **3** | 10 | <sub>Libya</sub> |
 | 430 | [Tarek Siala](https://github.com/Tarksiala) <sub>&#64;Tarksiala</sub> | **3** | 10 | <sub>Tripoli - Libya</sub> |
-| 431 | [hamza mohammad](https://github.com/lysudo) <sub>&#64;lysudo</sub> | **3** | 9 | <sub>libya</sub> |
-| 432 | [Ayoub Bleblo](https://github.com/AyobBleblo) <sub>&#64;AyobBleblo</sub> | **3** | 8 | <sub>Libya Benghazi</sub> |
-| 433 | [mohammed ensaia](https://github.com/Ensaia) <sub>&#64;Ensaia</sub> | **3** | 8 | <sub>zintan libya</sub> |
-| 434 | [Mohammed Zaid](https://github.com/MohammedZaid20) <sub>&#64;MohammedZaid20</sub> | **3** | 8 | <sub>Tripoli, Libya</sub> |
-| 435 | [Ahmed Reeh](https://github.com/vegatron) <sub>&#64;vegatron</sub> | **3** | 8 | <sub>Libya</sub> |
-| 436 | [Yosef Alhashm](https://github.com/yosefibrahemali) <sub>&#64;yosefibrahemali</sub> | **3** | 8 | <sub>Libya/Misurata</sub> |
-| 437 | [Abdo Nouh](https://github.com/abdonouh) <sub>&#64;abdonouh</sub> | **3** | 7 | <sub>libya</sub> |
-| 438 | [Najib S Gadamsi](https://github.com/Chiqwa50) <sub>&#64;Chiqwa50</sub> | **3** | 7 | <sub>Tripoli, Libya</sub> |
+| 431 | [Najib S Gadamsi](https://github.com/Chiqwa50) <sub>&#64;Chiqwa50</sub> | **3** | 9 | <sub>Tripoli, Libya</sub> |
+| 432 | [hamza mohammad](https://github.com/lysudo) <sub>&#64;lysudo</sub> | **3** | 9 | <sub>libya</sub> |
+| 433 | [Ayoub Bleblo](https://github.com/AyobBleblo) <sub>&#64;AyobBleblo</sub> | **3** | 8 | <sub>Libya Benghazi</sub> |
+| 434 | [mohammed ensaia](https://github.com/Ensaia) <sub>&#64;Ensaia</sub> | **3** | 8 | <sub>zintan libya</sub> |
+| 435 | [Mohammed Zaid](https://github.com/MohammedZaid20) <sub>&#64;MohammedZaid20</sub> | **3** | 8 | <sub>Tripoli, Libya</sub> |
+| 436 | [Ahmed Reeh](https://github.com/vegatron) <sub>&#64;vegatron</sub> | **3** | 8 | <sub>Libya</sub> |
+| 437 | [Yosef Alhashm](https://github.com/yosefibrahemali) <sub>&#64;yosefibrahemali</sub> | **3** | 8 | <sub>Libya/Misurata</sub> |
+| 438 | [Abdo Nouh](https://github.com/abdonouh) <sub>&#64;abdonouh</sub> | **3** | 7 | <sub>libya</sub> |
 | 439 | [SterbenDen](https://github.com/HamzaLayas) <sub>&#64;HamzaLayas</sub> | **3** | 7 | <sub>Libya</sub> |
 | 440 | [Omar Belgasem](https://github.com/OmarBelgasem) <sub>&#64;OmarBelgasem</sub> | **3** | 7 | <sub>Tripoli, Libya</sub> |
 | 441 | [HafithRootUsr](https://github.com/AbdulHafith169) <sub>&#64;AbdulHafith169</sub> | **3** | 6 | <sub>Tripoli/Libya</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,351 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,350 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

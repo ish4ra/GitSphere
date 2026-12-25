@@ -987,8 +987,8 @@
 | 345 | [iwstyd](https://github.com/1wtsyd) <sub>&#64;1wtsyd</sub> | **3** | 3 | <sub>Turkmenistan</sub> |
 | 346 | [azatabd](https://github.com/azatabd) <sub>&#64;azatabd</sub> | **3** | 3 | <sub>Turkmenistan</sub> |
 | 347 | [Pirmurat Ataev](https://github.com/pirataev) <sub>&#64;pirataev</sub> | **3** | 3 | <sub>Ashgabat</sub> |
-| 348 | [Saparmyrat](https://github.com/saparmyrat90) <sub>&#64;saparmyrat90</sub> | **3** | 3 | <sub>Turkmenistan</sub> |
-| 349 | [TURKMEN LABS](https://github.com/TurkmenLabs) <sub>&#64;TurkmenLabs</sub> | **3** | 3 | <sub>Ashgabat</sub> |
+| 348 | [Sanly Hub](https://github.com/SanlyHub) <sub>&#64;SanlyHub</sub> | **3** | 3 | <sub>Ashgabat</sub> |
+| 349 | [Saparmyrat](https://github.com/saparmyrat90) <sub>&#64;saparmyrat90</sub> | **3** | 3 | <sub>Turkmenistan</sub> |
 | 350 | [Berdimyrat Bayramov](https://github.com/bayramov73) <sub>&#64;bayramov73</sub> | **3** | 2 | <sub>Ashgabat/Turkmenistan</sub> |
 | 351 | [Nejep Ballyyev](https://github.com/nejep) <sub>&#64;nejep</sub> | **3** | 2 | <sub>Turkmenistan</sub> |
 | 352 | [Merdan NURIYEV](https://github.com/nouryev) <sub>&#64;nouryev</sub> | **3** | 2 | <sub>Ashgabat Turkmenistan</sub> |

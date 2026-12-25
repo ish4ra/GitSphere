@@ -1037,13 +1037,13 @@
 | 201 | [Elie](https://github.com/ElieYossa) <sub>&#64;ElieYossa</sub> | **25** | 21 | 0 | 0 | 0 |
 | 202 | [Jason MUKOMBELA](https://github.com/cerveau-bleu) <sub>&#64;cerveau-bleu</sub> | **25** | 18 | 0 | 0 | 0 |
 | 203 | [le&#95;pheonix](https://github.com/kouakira-wil) <sub>&#64;kouakira-wil</sub> | **24** | 21 | 0 | 0 | 0 |
-| 204 | [MUTUZI](https://github.com/mtuzi) <sub>&#64;mtuzi</sub> | **24** | 19 | 0 | 0 | 0 |
-| 205 | [oscar-root](https://github.com/oscar-root) <sub>&#64;oscar-root</sub> | **24** | 19 | 0 | 0 | 0 |
-| 206 | [David Kitenge Emedi](https://github.com/webmaster019) <sub>&#64;webmaster019</sub> | **24** | 16 | 8 | 0 | 0 |
-| 207 | [Johann MOULEO](https://github.com/Johannmbo) <sub>&#64;Johannmbo</sub> | **24** | 15 | 6 | 2 | 0 |
-| 208 | [dauphin&#95;ngatse](https://github.com/dazergf) <sub>&#64;dazergf</sub> | **24** | 14 | 3 | 0 | 0 |
-| 209 | [IBONGO Okiessi Bénit](https://github.com/Ibongo-collab) <sub>&#64;Ibongo-collab</sub> | **23** | 21 | 0 | 0 | 0 |
-| 210 | [Basile Marius NGASSAKI ZONI](https://github.com/Devopsawsapi) <sub>&#64;Devopsawsapi</sub> | **23** | 20 | 0 | 0 | 0 |
+| 204 | [Basile Marius NGASSAKI ZONI](https://github.com/Devopsawsapi) <sub>&#64;Devopsawsapi</sub> | **24** | 20 | 0 | 0 | 0 |
+| 205 | [MUTUZI](https://github.com/mtuzi) <sub>&#64;mtuzi</sub> | **24** | 19 | 0 | 0 | 0 |
+| 206 | [oscar-root](https://github.com/oscar-root) <sub>&#64;oscar-root</sub> | **24** | 19 | 0 | 0 | 0 |
+| 207 | [David Kitenge Emedi](https://github.com/webmaster019) <sub>&#64;webmaster019</sub> | **24** | 16 | 8 | 0 | 0 |
+| 208 | [Johann MOULEO](https://github.com/Johannmbo) <sub>&#64;Johannmbo</sub> | **24** | 15 | 6 | 2 | 0 |
+| 209 | [dauphin&#95;ngatse](https://github.com/dazergf) <sub>&#64;dazergf</sub> | **24** | 14 | 3 | 0 | 0 |
+| 210 | [IBONGO Okiessi Bénit](https://github.com/Ibongo-collab) <sub>&#64;Ibongo-collab</sub> | **23** | 21 | 0 | 0 | 0 |
 | 211 | [Francis-ny Itoua](https://github.com/Francisny03) <sub>&#64;Francisny03</sub> | **23** | 19 | 1 | 0 | 0 |
 | 212 | [Christ Diamoneka](https://github.com/christdiamoneka22-maker) <sub>&#64;christdiamoneka22-maker</sub> | **23** | 18 | 0 | 0 | 0 |
 | 213 | [LEX](https://github.com/LexC130) <sub>&#64;LexC130</sub> | **23** | 16 | 2 | 1 | 0 |

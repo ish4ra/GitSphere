@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 918</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,31 +633,31 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/YassineManai"><img src="https://avatars.githubusercontent.com/u/98694575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassineManai"><b>Manai Yassine</b></a><br><sub>&#64;YassineManai</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">42</td>
+<td><sub>Tunis</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/omarbenfathallah"><img src="https://avatars.githubusercontent.com/u/58521576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbenfathallah"><b>Omar Ben Fathallah</b></a><br><sub>&#64;omarbenfathallah</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">22</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/TalelMejri"><img src="https://avatars.githubusercontent.com/u/96019025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TalelMejri"><b>Talel Mejri</b></a><br><sub>&#64;TalelMejri</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">140</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/doctorcode9"><img src="https://avatars.githubusercontent.com/u/56220506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doctorcode9"><b>Mouheb Boucherb</b></a><br><sub>&#64;doctorcode9</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">44</td>
 <td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/YassineManai"><img src="https://avatars.githubusercontent.com/u/98694575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassineManai"><b>Manai Yassine</b></a><br><sub>&#64;YassineManai</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">42</td>
-<td><sub>Tunis</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/mouna0404"><img src="https://avatars.githubusercontent.com/u/72932545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouna0404"><b>Mouna TABARKI</b></a><br><sub>&#64;mouna0404</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">16</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -1426,7 +1426,7 @@
 | 768 | [Hamza kouki](https://github.com/KoukiHamzaa) <sub>&#64;KoukiHamzaa</sub> | **19** | 104 | <sub>Tunis - Tunisia</sub> |
 | 769 | [Mohamed Amine Ben Ammar](https://github.com/MohamedAmineBenAmmar) <sub>&#64;MohamedAmineBenAmmar</sub> | **19** | 84 | <sub>Tunisia</sub> |
 | 770 | [Oussama Gammoudi](https://github.com/oussama) <sub>&#64;oussama</sub> | **19** | 70 | <sub>Tunisia</sub> |
-| 771 | [Marwen Labidi](https://github.com/MarwenLabidi) <sub>&#64;MarwenLabidi</sub> | **19** | 59 | <sub>Tunis, Tunisia</sub> |
+| 771 | [Marwen Labidi](https://github.com/MarwenLabidi) <sub>&#64;MarwenLabidi</sub> | **19** | 60 | <sub>Tunis, Tunisia</sub> |
 | 772 | [Mohamed Habib Allah Bibani](https://github.com/GitHackerz) <sub>&#64;GitHackerz</sub> | **19** | 54 | <sub>Tunis, Tunisia</sub> |
 | 773 | [Khairi Abidi](https://github.com/abidikhairi) <sub>&#64;abidikhairi</sub> | **19** | 50 | <sub>Jendouba, Tunisia</sub> |
 | 774 | [Aymen haddaji](https://github.com/Aymen-haddaji-hub) <sub>&#64;Aymen-haddaji-hub</sub> | **19** | 50 | <sub>Tunisia</sub> |

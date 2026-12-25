@@ -521,150 +521,150 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/fideldaluz"><img src="https://avatars.githubusercontent.com/u/9537227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fideldaluz"><b>Fidel da Luz</b></a><br><sub>&#64;fideldaluz</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">77</td>
-<td><sub>Praia, Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">63</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/rcostadev"><img src="https://avatars.githubusercontent.com/u/61021602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcostadev"><b>Ricardo Costa</b></a><br><sub>&#64;rcostadev</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td><sub>Cabo verde</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Elvix10"><img src="https://avatars.githubusercontent.com/u/62935403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elvix10"><b>Elvix10</b></a><br><sub>&#64;Elvix10</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">14</td>
 <td><sub>cape verde, praia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Yasuhiii"><img src="https://avatars.githubusercontent.com/u/188174603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yasuhiii"><b>Eric Costa</b></a><br><sub>&#64;Yasuhiii</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td><sub>Mindelo, Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/MauroFurtado"><img src="https://avatars.githubusercontent.com/u/186520257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MauroFurtado"><b>Mauro Lucio Lopes Furtado</b></a><br><sub>&#64;MauroFurtado</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">22</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/RonyGomesK78"><img src="https://avatars.githubusercontent.com/u/60585346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RonyGomesK78"><b>Rony78K</b></a><br><sub>&#64;RonyGomesK78</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">17</td>
 <td><sub>Mindelo, Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/KleitonDaRosa"><img src="https://avatars.githubusercontent.com/u/82580588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KleitonDaRosa"><b>Kleiton Da Rosa</b></a><br><sub>&#64;KleitonDaRosa</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">15</td>
 <td><sub>Mindelo - São Vicente - Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/tiagorspires"><img src="https://avatars.githubusercontent.com/u/65879894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagorspires"><b>Tiago Pires</b></a><br><sub>&#64;tiagorspires</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">28</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/GiovaniSantos9"><img src="https://avatars.githubusercontent.com/u/168835162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiovaniSantos9"><b>GiovaniSantosDev</b></a><br><sub>&#64;GiovaniSantos9</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Rafael2883Sousa"><img src="https://avatars.githubusercontent.com/u/128843458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafael2883Sousa"><b>Rafael Souza</b></a><br><sub>&#64;Rafael2883Sousa</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">23</td>
 <td><sub>Mindelo, São Vicente/Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/gabrielfilippe"><img src="https://avatars.githubusercontent.com/u/146259619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielfilippe"><b>Gabriel Filippe</b></a><br><sub>&#64;gabrielfilippe</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/RodrigoMF545"><img src="https://avatars.githubusercontent.com/u/122645101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodrigoMF545"><b>RodrigoMFortes</b></a><br><sub>&#64;RodrigoMF545</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Smithmayowa20"><img src="https://avatars.githubusercontent.com/u/27036877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Smithmayowa20"><b>Alli-smith Mayowa</b></a><br><sub>&#64;Smithmayowa20</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">58</td>
 <td><sub>Priar, Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/kcfurtado"><img src="https://avatars.githubusercontent.com/u/20630363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kcfurtado"><b>Kelton Furtado</b></a><br><sub>&#64;kcfurtado</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">23</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/hericlesLima"><img src="https://avatars.githubusercontent.com/u/69437349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hericlesLima"><b>Héricles Lima</b></a><br><sub>&#64;hericlesLima</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">19</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/JMauricio14"><img src="https://avatars.githubusercontent.com/u/85712741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JMauricio14"><b>João Maurício</b></a><br><sub>&#64;JMauricio14</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td><sub>Cabo Verde, Africa</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/RafaelPires06"><img src="https://avatars.githubusercontent.com/u/74110474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RafaelPires06"><b>Rafael Pires</b></a><br><sub>&#64;RafaelPires06</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td><sub>Cabo Verde, São Vicente, Mindelo</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/eduardospencer"><img src="https://avatars.githubusercontent.com/u/165029875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardospencer"><b>eduardospencer</b></a><br><sub>&#64;eduardospencer</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>São Vicente, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/EdmilsonJrT"><img src="https://avatars.githubusercontent.com/u/82100214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdmilsonJrT"><b>Edmilson Jr. M. Tavares</b></a><br><sub>&#64;EdmilsonJrT</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/ricard0dev"><img src="https://avatars.githubusercontent.com/u/154459177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricard0dev"><b>Ricardo Oliveira</b></a><br><sub>&#64;ricard0dev</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>Mindelo, Cape Verde</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/fideldaluz"><img src="https://avatars.githubusercontent.com/u/9537227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fideldaluz"><b>Fidel da Luz</b></a><br><sub>&#64;fideldaluz</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">77</td>
+<td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1098,7 +1098,7 @@
 | Mindelo | 42 | ██▊ | #21 <a href="https://github.com/NunoLima10">&#64;NunoLima10</a> |
 | SF | 18 | █▏ | #2 <a href="https://github.com/tinabyte">&#64;tinabyte</a> |
 | Praia Cabo Verde | 10 | ▋ | #95 <a href="https://github.com/AdilsonRTB">&#64;AdilsonRTB</a> |
-| São Vicente | 7 | ▌ | #90 <a href="https://github.com/eduardospencer">&#64;eduardospencer</a> |
+| São Vicente | 7 | ▌ | #89 <a href="https://github.com/eduardospencer">&#64;eduardospencer</a> |
 | Praia - Cabo Verde | 6 | ▍ | #20 <a href="https://github.com/cdfortes">&#64;cdfortes</a> |
 | Cabo Verde - Praia | 5 | ▍ | #142 <a href="https://github.com/kjunior-dev">&#64;kjunior-dev</a> |
 | Assomada | 4 | ▎ | #163 <a href="https://github.com/wladitavar">&#64;wladitavar</a> |

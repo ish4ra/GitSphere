@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1122,7 +1122,7 @@
 | 480 | [Fernando González](https://github.com/Fernando0107) <sub>&#64;Fernando0107</sub> | **12** | 78 | <sub>Guatemala</sub> |
 | 481 | [IPablo271](https://github.com/IPablo271) <sub>&#64;IPablo271</sub> | **12** | 75 | <sub>Guatemala</sub> |
 | 482 | [Johan Emanuel Palacios Rivera](https://github.com/Johan-Palacios) <sub>&#64;Johan-Palacios</sub> | **12** | 72 | <sub>Guatemala</sub> |
-| 483 | [Rudik Rompich](https://github.com/RudiksChess) <sub>&#64;RudiksChess</sub> | **12** | 64 | <sub>Guatemala City</sub> |
+| 483 | [Rudik Rompich](https://github.com/RudiksChess) <sub>&#64;RudiksChess</sub> | **12** | 65 | <sub>Guatemala City</sub> |
 | 484 | [Semi Invader](https://github.com/jmanywhere) <sub>&#64;jmanywhere</sub> | **12** | 63 | <sub>Guatemala</sub> |
 | 485 | [Cristian Gerardo Hernandez Barrios](https://github.com/Crigerprogrammer) <sub>&#64;Crigerprogrammer</sub> | **12** | 62 | <sub>Guatemala</sub> |
 | 486 | [Gabriela Paola Contreras Guerra](https://github.com/Paola-Contreras) <sub>&#64;Paola-Contreras</sub> | **12** | 61 | <sub>Guatemala, Guatemala</sub> |
@@ -1327,7 +1327,7 @@
 | 677 | [Anggelie Velásquez](https://github.com/Anggelie) <sub>&#64;Anggelie</sub> | **9** | 70 | <sub>Guatemala, Guatemala</sub> |
 | 678 | [Alexander Garzo](https://github.com/garzo94) <sub>&#64;garzo94</sub> | **9** | 70 | <sub>Guatemala</sub> |
 | 679 | [Franco Paiz](https://github.com/fpaiz-2022134) <sub>&#64;fpaiz-2022134</sub> | **9** | 63 | <sub>Guatemala</sub> |
-| 680 | [Kevin Contreras](https://github.com/Kevin-Contreras) <sub>&#64;Kevin-Contreras</sub> | **9** | 60 | <sub>Guatemala</sub> |
+| 680 | [Kevin Contreras](https://github.com/Kevin-Contreras) <sub>&#64;Kevin-Contreras</sub> | **9** | 59 | <sub>Guatemala</sub> |
 | 681 | [Luis Ortiz](https://github.com/ChutLuis) <sub>&#64;ChutLuis</sub> | **9** | 58 | <sub>Guatemala</sub> |
 | 682 | [Diana Fernández](https://github.com/FernandezDL) <sub>&#64;FernandezDL</sub> | **9** | 58 | <sub>Guatemala</sub> |
 | 683 | [Kristen Brandt](https://github.com/KristenBrandt) <sub>&#64;KristenBrandt</sub> | **9** | 58 | <sub>Guatemala, Guatemala</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,211 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,202 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 49 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
