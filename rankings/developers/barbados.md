@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
 
 </div>
 
@@ -802,13 +802,13 @@
 | 168 | [Shakib Small](https://github.com/8pack) <sub>&#64;8pack</sub> | **0** | 7 | <sub>Barbados</sub> |
 | 169 | [Joshua Jupiter](https://github.com/AceTech101) <sub>&#64;AceTech101</sub> | **0** | 7 | <sub>Barbados</sub> |
 | 170 | [Toika Forde](https://github.com/fairlady96) <sub>&#64;fairlady96</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 171 | [Michelle Carmichael](https://github.com/Mimicarmi) <sub>&#64;Mimicarmi</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 172 | [mwarne97](https://github.com/mwarne97) <sub>&#64;mwarne97</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 173 | [Nasean Belgrave](https://github.com/Nasean03) <sub>&#64;Nasean03</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 174 | [Cherise](https://github.com/CheriseTrotman) <sub>&#64;CheriseTrotman</sub> | **0** | 6 | <sub>Barbados</sub> |
-| 175 | [Caribbean New Media](https://github.com/cnm-Git) <sub>&#64;cnm-Git</sub> | **0** | 6 | <sub>Barbados</sub> |
-| 176 | [Draculust](https://github.com/Draculust) <sub>&#64;Draculust</sub> | **0** | 6 | <sub>barbados</sub> |
-| 177 | [five92 LLC](https://github.com/five92llc) <sub>&#64;five92llc</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 171 | [five92 LLC](https://github.com/five92llc) <sub>&#64;five92llc</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 172 | [Michelle Carmichael](https://github.com/Mimicarmi) <sub>&#64;Mimicarmi</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 173 | [mwarne97](https://github.com/mwarne97) <sub>&#64;mwarne97</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 174 | [Nasean Belgrave](https://github.com/Nasean03) <sub>&#64;Nasean03</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 175 | [Cherise](https://github.com/CheriseTrotman) <sub>&#64;CheriseTrotman</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 176 | [Caribbean New Media](https://github.com/cnm-Git) <sub>&#64;cnm-Git</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 177 | [Draculust](https://github.com/Draculust) <sub>&#64;Draculust</sub> | **0** | 6 | <sub>barbados</sub> |
 | 178 | [Peter](https://github.com/guycpsi) <sub>&#64;guycpsi</sub> | **0** | 6 | <sub>BarbADOS</sub> |
 | 179 | [Keemar Haynes](https://github.com/Keemar246) <sub>&#64;Keemar246</sub> | **0** | 6 | <sub>Barbados</sub> |
 | 180 | [Mali Carter](https://github.com/malitech-adm) <sub>&#64;malitech-adm</sub> | **0** | 6 | <sub>Bridgetown, Barbados</sub> |

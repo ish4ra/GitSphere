@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-watermark"><b>bashu/django-watermark</b></a><br><sub>💋 Quick and efficient way to apply watermarks to images in django</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">43</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -748,7 +748,7 @@
 | Rust | 1 | ▎ | 361 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
 | Pug | 1 | ▎ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |
 | Clojure | 1 | ▎ | 117 | #20 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |
-| TypeScript | 1 | ▎ | 76 | #25 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
+| TypeScript | 1 | ▎ | 77 | #24 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
 | C# | 1 | ▎ | 71 | #27 <a href="https://github.com/vagrod/zara">vagrod/zara</a> |
 | Lua | 1 | ▎ | 61 | #34 <a href="https://github.com/artur-shaik/jc.nvim">artur-shaik/jc.nvim</a> |
 | PowerShell | 1 | ▎ | 49 | #43 <a href="https://github.com/toksaitov/AndroidStudioPortable">toksaitov/AndroidStudioPortable</a> |

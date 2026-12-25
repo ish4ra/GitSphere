@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 740</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,24 +591,24 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/tutankhamun"><b>dalerank/tutankhamun</b></a><br><sub>Open-source re-implementation of Pharaoh + Cleopatra (Impressions Games, 2000) in C: same game logic, original saves, n…</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">9</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/nats-roundtripper"><b>ripienaar/nats-roundtripper</b></a> <sub>archived</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/olljanat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olljanat/csi-plugins-for-docker-swarm"><b>olljanat/csi-plugins-for-docker-swarm</b></a></td>
 <td align="right"><b>81</b></td>
 <td align="right">13</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/tutankhamun"><b>dalerank/tutankhamun</b></a><br><sub>Open-source re-implementation of Pharaoh + Cleopatra (Impressions Games, 2000) in C: same game logic, original saves, n…</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">9</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/TF2"><b>CM2Walki/TF2</b></a><br><sub>Dockerfile for automated build of a TF2 gameserver: https://hub.docker.com/r/cm2network/tf2/</sub></td>
 <td align="right"><b>79</b></td>
-<td align="right">32</td>
+<td align="right">31</td>
 <td>Shell</td>
 </tr>
 <tr>

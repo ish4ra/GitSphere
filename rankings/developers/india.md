@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -983,7 +983,7 @@
 | 341 | [Apurba Adhikary⚡](https://github.com/itsApurba) <sub>&#64;itsApurba</sub> | **932** | 112 | <sub>Kolkata, India</sub> |
 | 342 | [Brijesh kumar sharma](https://github.com/Brijesh-kumar-sharma) <sub>&#64;Brijesh-kumar-sharma</sub> | **929** | 49 | <sub>Faridabad</sub> |
 | 343 | [Archie Sengupta](https://github.com/ArchishmanSengupta) <sub>&#64;ArchishmanSengupta</sub> | **928** | 47 | <sub>india</sub> |
-| 344 | [Rishikesh (ऋषिकेश)](https://github.com/rishikksh20) <sub>&#64;rishikksh20</sub> | **926** | 128 | <sub>New Delhi, India</sub> |
+| 344 | [Rishikesh (ऋषिकेश)](https://github.com/rishikksh20) <sub>&#64;rishikksh20</sub> | **927** | 128 | <sub>New Delhi, India</sub> |
 | 345 | [Indrajith C](https://github.com/indrajithc) <sub>&#64;indrajithc</sub> | **924** | 118 | <sub>Kerala, India</sub> |
 | 346 | [Raunak](https://github.com/bajrangCoder) <sub>&#64;bajrangCoder</sub> | **923** | 108 | <sub>Bihar, India</sub> |
 | 347 | [Thirumurugan(AI with Thiru)](https://github.com/Thirumurugan240) <sub>&#64;Thirumurugan240</sub> | **922** | 90 | <sub>chennai</sub> |
@@ -1103,7 +1103,7 @@
 | 461 | [Arun Mutharasu](https://github.com/CSharpDesignPro) <sub>&#64;CSharpDesignPro</sub> | **728** | 21 | <sub>India</sub> |
 | 462 | [Prashant Jain](https://github.com/omprashantjain) <sub>&#64;omprashantjain</sub> | **726** | 2 | <sub>India</sub> |
 | 463 | [Shruti Agarwal](https://github.com/Shruti3004) <sub>&#64;Shruti3004</sub> | **723** | 109 | <sub>JSS Academy of Technical Educat…</sub> |
-| 464 | [Sanidhya Kumar Verma](https://github.com/sanidhyy) <sub>&#64;sanidhyy</sub> | **722** | 90 | <sub>Sitapur, UP, India</sub> |
+| 464 | [Sanidhya Kumar Verma](https://github.com/sanidhyy) <sub>&#64;sanidhyy</sub> | **723** | 90 | <sub>Sitapur, UP, India</sub> |
 | 465 | [Anirudh Jwala](https://github.com/anirudhuuu) <sub>&#64;anirudhuuu</sub> | **722** | 13 | <sub>India</sub> |
 | 466 | [Aditya Agarwal](https://github.com/itaditya) <sub>&#64;itaditya</sub> | **720** | 379 | <sub>Bangalore, India</sub> |
 | 467 | [Suhel Hasan](https://github.com/suhelhasan) <sub>&#64;suhelhasan</sub> | **720** | 29 | <sub>India</sub> |

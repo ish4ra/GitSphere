@@ -6,9 +6,9 @@
 "terms": {"count":105,"fingerprint":"105:a2074f74"},
 "termIndex": 23,
 "specIndex": 0,
-"active": {"term":"Limassol","kind":"users","queue":[{"metric":[191,381],"created":null,"cursor":null,"page":1},{"metric":[0,190],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:28:35.014Z","stats":{"splits":19,"leaves":18,"pages":18}},
+"active": {"term":"Limassol","kind":"users","queue":[{"metric":[24,47],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:28:35.014Z","stats":{"splits":22,"leaves":21,"pages":21}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":330,"pages":254,"accounts":7196},
+"stats": {"requests":336,"pages":257,"accounts":7237},
 "updatedAt": "2026-12-23T11:28:35.014Z"
 }

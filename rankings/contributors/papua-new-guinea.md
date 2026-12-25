@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>314</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>314</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 257 followers</sub></td>
+<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 258 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">96</td>
 <td align="right">13</td>

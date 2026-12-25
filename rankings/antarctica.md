@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 509</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">90</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/frostyard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frostyard/nsl"><b>frostyard/nsl</b></a><br><sub>NSpawn Subsystem for Linux: development environments for atomic hosts and people who want to keep the host clean</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">5</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/akmods"><b>ublue-os/akmods</b></a><br><sub>A caching layer for pre-built Fedora akmod RPMs</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">91</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -689,24 +689,24 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">207</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/homebrew-tap"><b>ublue-os/homebrew-tap</b></a></td>
 <td align="right"><b>111</b></td>
 <td align="right">33</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/RedCarlos26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedCarlos26/HIGTools"><b>RedCarlos26/HIGTools</b></a><br><sub>Highway Tools for Meteor Client.</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">19</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Moviebox-API"><b>walterwhite-69/Moviebox-API</b></a> <sub>archived</sub><br><sub>High-performance, asynchronous REST API for MovieBox Featuring real-time metadata scraping, search suggestions, and dir…</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">206</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>

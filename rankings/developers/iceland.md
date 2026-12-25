@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/ravensev"><img src="https://avatars.githubusercontent.com/u/271373026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravensev"><b>♡﹑＋﹐ravensev ﹑🍨</b></a><br><sub>&#64;ravensev</sub></td>
-<td align="right"><b>267</b></td>
-<td align="right">2</td>
-<td><sub>always in safe serv #1, normally at island, for…</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/avibryant"><img src="https://avatars.githubusercontent.com/u/9892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avibryant"><b>Avi Bryant</b></a><br><sub>&#64;avibryant</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">46</td>
 <td><sub>Galiano Island, BC</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/ravensev"><img src="https://avatars.githubusercontent.com/u/271373026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravensev"><b>♡﹑＋﹐ravensev ﹑🍨</b></a><br><sub>&#64;ravensev</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">2</td>
+<td><sub>always in safe serv #1, normally at island, for…</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

@@ -1151,28 +1151,28 @@
 | 501 | [Dr ONDIMA MOUABORE FEROL ESPOIR](https://github.com/ODF24) <sub>&#64;ODF24</sub> | **0** | 11 | <sub>Brazzaville, République du Congo</sub> |
 | 502 | [Sethios Académie](https://github.com/SethiosAcademie) <sub>&#64;SethiosAcademie</sub> | **0** | 11 | <sub>Goma - Dem. Rep. of Congo</sub> |
 | 503 | [Arsene Maloba](https://github.com/Setpars) <sub>&#64;Setpars</sub> | **0** | 11 | <sub>Congo (République démocratique…</sub> |
-| 504 | [Mboyo marcel grolain](https://github.com/Marcel-grolain) <sub>&#64;Marcel-grolain</sub> | **0** | 10 | <sub>République du Congo, Brazzaville</sub> |
-| 505 | [JEAN CLAUDE MODAMBE](https://github.com/MODAMBE) <sub>&#64;MODAMBE</sub> | **0** | 10 | <sub>Congo (République démocratique…</sub> |
-| 506 | [Trésor Sembeya](https://github.com/sembeyatresorkihuna) <sub>&#64;sembeyatresorkihuna</sub> | **0** | 10 | <sub>Congo (République démocratique…</sub> |
-| 507 | [Wilfrid Kimbatsa](https://github.com/WILFRID-kimbatsa) <sub>&#64;WILFRID-kimbatsa</sub> | **0** | 10 | <sub>Brazzaville, République du Congo</sub> |
-| 508 | [Chadrack ITSIA](https://github.com/chadrackitsia) <sub>&#64;chadrackitsia</sub> | **0** | 9 | <sub>Kinshasa, R.D Congo</sub> |
-| 509 | [BAKALUBA EDWARD](https://github.com/EDIBAKS) <sub>&#64;EDIBAKS</sub> | **0** | 9 | <sub>Congo Brazzaville</sub> |
-| 510 | [GUIMBI E.I](https://github.com/eguimbi873-lab) <sub>&#64;eguimbi873-lab</sub> | **0** | 9 | <sub>REPUBLIQUE DU CONGO</sub> |
-| 511 | [Prince](https://github.com/francprince29) <sub>&#64;francprince29</sub> | **0** | 9 | <sub>Congo</sub> |
-| 512 | [hermannngouala](https://github.com/hermannngouala) <sub>&#64;hermannngouala</sub> | **0** | 9 | <sub>Brazzaville</sub> |
-| 513 | [Yohanh SENGA](https://github.com/LFYMALE) <sub>&#64;LFYMALE</sub> | **0** | 9 | <sub>Brazzaville/Congo</sub> |
-| 514 | [M-ei Ho&#95;Nova AI](https://github.com/limyoun298-ai) <sub>&#64;limyoun298-ai</sub> | **0** | 9 | <sub>Lubumbashi, Congo</sub> |
-| 515 | [doris](https://github.com/martyna32) <sub>&#64;martyna32</sub> | **0** | 9 | <sub>congo</sub> |
-| 516 | [TSHIMUANGA BIANYI Maxim](https://github.com/maximbiani1405-afk) <sub>&#64;maximbiani1405-afk</sub> | **0** | 9 | <sub>Congo (République démocratique…</sub> |
-| 517 | [Mohamed El hadj issa](https://github.com/MohammedAli73) <sub>&#64;MohammedAli73</sub> | **0** | 9 | <sub>Congo (Republic of)</sub> |
-| 518 | [christian nkayilu](https://github.com/nkwxdddd) <sub>&#64;nkwxdddd</sub> | **0** | 9 | <sub>Kinshasa DR Congo</sub> |
-| 519 | [oscar-root](https://github.com/oscar-root) <sub>&#64;oscar-root</sub> | **0** | 9 | <sub>Congo (République démocratique…</sub> |
-| 520 | [PRAKASH BISHT](https://github.com/prakashbisht1641993-byte) <sub>&#64;prakashbisht1641993-byte</sub> | **0** | 9 | <sub>congo</sub> |
-| 521 | [RLX](https://github.com/RlxTechs) <sub>&#64;RlxTechs</sub> | **0** | 9 | <sub>Congo</sub> |
-| 522 | [Cabinet de conseil stratégique et techn…](https://github.com/vertex-strategy) <sub>&#64;vertex-strategy</sub> | **0** | 9 | <sub>Congo (Brazzaville)</sub> |
-| 523 | [Ir. Cédric Mangala](https://github.com/cedricmangala96-hue) <sub>&#64;cedricmangala96-hue</sub> | **0** | 8 | <sub>Congo RD - Kinshasa</sub> |
-| 524 | [David Jonathan Bienvenu MOUKOURI](https://github.com/CG242) <sub>&#64;CG242</sub> | **0** | 8 | <sub>Congo</sub> |
-| 525 | [gyll Dev.by SmartDev](https://github.com/gyllmagnoungou-netizen) <sub>&#64;gyllmagnoungou-netizen</sub> | **0** | 8 | <sub>Brazzaville</sub> |
+| 504 | [gyll Dev.by SmartDev](https://github.com/gyllmagnoungou-netizen) <sub>&#64;gyllmagnoungou-netizen</sub> | **0** | 10 | <sub>Brazzaville</sub> |
+| 505 | [Mboyo marcel grolain](https://github.com/Marcel-grolain) <sub>&#64;Marcel-grolain</sub> | **0** | 10 | <sub>République du Congo, Brazzaville</sub> |
+| 506 | [JEAN CLAUDE MODAMBE](https://github.com/MODAMBE) <sub>&#64;MODAMBE</sub> | **0** | 10 | <sub>Congo (République démocratique…</sub> |
+| 507 | [Trésor Sembeya](https://github.com/sembeyatresorkihuna) <sub>&#64;sembeyatresorkihuna</sub> | **0** | 10 | <sub>Congo (République démocratique…</sub> |
+| 508 | [Wilfrid Kimbatsa](https://github.com/WILFRID-kimbatsa) <sub>&#64;WILFRID-kimbatsa</sub> | **0** | 10 | <sub>Brazzaville, République du Congo</sub> |
+| 509 | [Chadrack ITSIA](https://github.com/chadrackitsia) <sub>&#64;chadrackitsia</sub> | **0** | 9 | <sub>Kinshasa, R.D Congo</sub> |
+| 510 | [BAKALUBA EDWARD](https://github.com/EDIBAKS) <sub>&#64;EDIBAKS</sub> | **0** | 9 | <sub>Congo Brazzaville</sub> |
+| 511 | [GUIMBI E.I](https://github.com/eguimbi873-lab) <sub>&#64;eguimbi873-lab</sub> | **0** | 9 | <sub>REPUBLIQUE DU CONGO</sub> |
+| 512 | [Prince](https://github.com/francprince29) <sub>&#64;francprince29</sub> | **0** | 9 | <sub>Congo</sub> |
+| 513 | [hermannngouala](https://github.com/hermannngouala) <sub>&#64;hermannngouala</sub> | **0** | 9 | <sub>Brazzaville</sub> |
+| 514 | [Yohanh SENGA](https://github.com/LFYMALE) <sub>&#64;LFYMALE</sub> | **0** | 9 | <sub>Brazzaville/Congo</sub> |
+| 515 | [M-ei Ho&#95;Nova AI](https://github.com/limyoun298-ai) <sub>&#64;limyoun298-ai</sub> | **0** | 9 | <sub>Lubumbashi, Congo</sub> |
+| 516 | [doris](https://github.com/martyna32) <sub>&#64;martyna32</sub> | **0** | 9 | <sub>congo</sub> |
+| 517 | [TSHIMUANGA BIANYI Maxim](https://github.com/maximbiani1405-afk) <sub>&#64;maximbiani1405-afk</sub> | **0** | 9 | <sub>Congo (République démocratique…</sub> |
+| 518 | [Mohamed El hadj issa](https://github.com/MohammedAli73) <sub>&#64;MohammedAli73</sub> | **0** | 9 | <sub>Congo (Republic of)</sub> |
+| 519 | [christian nkayilu](https://github.com/nkwxdddd) <sub>&#64;nkwxdddd</sub> | **0** | 9 | <sub>Kinshasa DR Congo</sub> |
+| 520 | [oscar-root](https://github.com/oscar-root) <sub>&#64;oscar-root</sub> | **0** | 9 | <sub>Congo (République démocratique…</sub> |
+| 521 | [PRAKASH BISHT](https://github.com/prakashbisht1641993-byte) <sub>&#64;prakashbisht1641993-byte</sub> | **0** | 9 | <sub>congo</sub> |
+| 522 | [RLX](https://github.com/RlxTechs) <sub>&#64;RlxTechs</sub> | **0** | 9 | <sub>Congo</sub> |
+| 523 | [Cabinet de conseil stratégique et techn…](https://github.com/vertex-strategy) <sub>&#64;vertex-strategy</sub> | **0** | 9 | <sub>Congo (Brazzaville)</sub> |
+| 524 | [Ir. Cédric Mangala](https://github.com/cedricmangala96-hue) <sub>&#64;cedricmangala96-hue</sub> | **0** | 8 | <sub>Congo RD - Kinshasa</sub> |
+| 525 | [David Jonathan Bienvenu MOUKOURI](https://github.com/CG242) <sub>&#64;CG242</sub> | **0** | 8 | <sub>Congo</sub> |
 | 526 | [lalalipa31-bit](https://github.com/lalalipa31-bit) <sub>&#64;lalalipa31-bit</sub> | **0** | 8 | <sub>Congo</sub> |
 | 527 | [Socrate Mwamba Kasongo](https://github.com/SocrateEdgard) <sub>&#64;SocrateEdgard</sub> | **0** | 8 | <sub>Kolwezi République Démocratique…</sub> |
 | 528 | [Ardi Gedeon NGAMI NGATA](https://github.com/TheHeadOfTheTable) <sub>&#64;TheHeadOfTheTable</sub> | **0** | 8 | <sub>Congo Brazzaville</sub> |

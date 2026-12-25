@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 622</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 624</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MU.json">JSON</a>
 
 </div>
 
@@ -1508,14 +1508,14 @@
 | 850 | [1inker](https://github.com/1inker) <sub>&#64;1inker</sub> | **0** | 14 | <sub>Flic-en-Flac, Mauritius</sub> |
 | 851 | [foolingcoder](https://github.com/foolingcoder) <sub>&#64;foolingcoder</sub> | **0** | 14 | <sub>Mauritius</sub> |
 | 852 | [Jaden Ah Yuen](https://github.com/JadenAhYuen) <sub>&#64;JadenAhYuen</sub> | **0** | 14 | <sub>Mauritius</sub> |
-| 853 | [Scythe756](https://github.com/Scythe756) <sub>&#64;Scythe756</sub> | **0** | 14 | <sub>mauritius</sub> |
-| 854 | [Farzana Nurwoollah](https://github.com/falzana) <sub>&#64;falzana</sub> | **0** | 13 | <sub>Mauritius</sub> |
-| 855 | [Feiz Chowtee](https://github.com/feizchowtee) <sub>&#64;feizchowtee</sub> | **0** | 13 | <sub>Pamplemousses , Mauritius</sub> |
-| 856 | [Sudi Hagestam](https://github.com/Hagestam) <sub>&#64;Hagestam</sub> | **0** | 13 | <sub>Pamplemousses, Mauritius</sub> |
-| 857 | [Bibi Jamila](https://github.com/JamilaBibi) <sub>&#64;JamilaBibi</sub> | **0** | 13 | <sub>Mauritius</sub> |
-| 858 | [Jesse Chukwuemeka Egwuonwu](https://github.com/jessefantasy) <sub>&#64;jessefantasy</sub> | **0** | 13 | <sub>Mauritius</sub> |
-| 859 | [Jordy](https://github.com/JorCoded) <sub>&#64;JorCoded</sub> | **0** | 13 | <sub>Mauritius</sub> |
-| 860 | [Warren LELACK](https://github.com/lelackwarren-ui) <sub>&#64;lelackwarren-ui</sub> | **0** | 13 | <sub>Mauritius</sub> |
+| 853 | [Warren LELACK](https://github.com/lelackwarren-ui) <sub>&#64;lelackwarren-ui</sub> | **0** | 14 | <sub>Mauritius</sub> |
+| 854 | [Scythe756](https://github.com/Scythe756) <sub>&#64;Scythe756</sub> | **0** | 14 | <sub>mauritius</sub> |
+| 855 | [Farzana Nurwoollah](https://github.com/falzana) <sub>&#64;falzana</sub> | **0** | 13 | <sub>Mauritius</sub> |
+| 856 | [Feiz Chowtee](https://github.com/feizchowtee) <sub>&#64;feizchowtee</sub> | **0** | 13 | <sub>Pamplemousses , Mauritius</sub> |
+| 857 | [Sudi Hagestam](https://github.com/Hagestam) <sub>&#64;Hagestam</sub> | **0** | 13 | <sub>Pamplemousses, Mauritius</sub> |
+| 858 | [Bibi Jamila](https://github.com/JamilaBibi) <sub>&#64;JamilaBibi</sub> | **0** | 13 | <sub>Mauritius</sub> |
+| 859 | [Jesse Chukwuemeka Egwuonwu](https://github.com/jessefantasy) <sub>&#64;jessefantasy</sub> | **0** | 13 | <sub>Mauritius</sub> |
+| 860 | [Jordy](https://github.com/JorCoded) <sub>&#64;JorCoded</sub> | **0** | 13 | <sub>Mauritius</sub> |
 | 861 | [Neal Ramjeawan](https://github.com/neal-ramjeawan) <sub>&#64;neal-ramjeawan</sub> | **0** | 13 | <sub>Mauritius</sub> |
 | 862 | [Thiruthiraj Pather](https://github.com/ThiruthirajPat) <sub>&#64;ThiruthirajPat</sub> | **0** | 13 | <sub>Mauritius</sub> |
 | 863 | [Vilorshini](https://github.com/Vilorshini) <sub>&#64;Vilorshini</sub> | **0** | 13 | <sub>Mauritius</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 886</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
 
 </div>
 
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/AyaAbukharma"><img src="https://avatars.githubusercontent.com/u/176384238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyaAbukharma"><b>Aya AbuKharma 🔥</b></a><br><sub>&#64;AyaAbukharma</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">20</td>
-<td><sub>Palestine - Tulkarm</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/Huthaifa-Dev"><img src="https://avatars.githubusercontent.com/u/62269745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Huthaifa-Dev"><b>Huthaifa Salman</b></a><br><sub>&#64;Huthaifa-Dev</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">58</td>
 <td><sub>Westbank, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/AyaAbukharma"><img src="https://avatars.githubusercontent.com/u/176384238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyaAbukharma"><b>Aya AbuKharma 🔥</b></a><br><sub>&#64;AyaAbukharma</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">20</td>
+<td><sub>Palestine - Tulkarm</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1218,7 +1218,7 @@
 | 568 | [Mohammed Serhy](https://github.com/m0sirhy) <sub>&#64;m0sirhy</sub> | **14** | 52 | <sub>Gaza,Palestine</sub> |
 | 569 | [Sally Ibaid](https://github.com/sallyibaid19) <sub>&#64;sallyibaid19</sub> | **14** | 45 | <sub>Palestine,gaza</sub> |
 | 570 | [Salam Adel Quran](https://github.com/SE-SalamAQuran) <sub>&#64;SE-SalamAQuran</sub> | **14** | 45 | <sub>Palestine, Ramallah</sub> |
-| 571 | [OsssGhoul](https://github.com/Osama-Alghoul) <sub>&#64;Osama-Alghoul</sub> | **14** | 42 | <sub>Palestine</sub> |
+| 571 | [OsssGhoul](https://github.com/Osama-Alghoul) <sub>&#64;Osama-Alghoul</sub> | **14** | 43 | <sub>Palestine</sub> |
 | 572 | [Muhaimen Khatib](https://github.com/m5atib) <sub>&#64;m5atib</sub> | **14** | 41 | <sub>Palestine</sub> |
 | 573 | [Ibrahem Alward](https://github.com/Ibrahemherzallah) <sub>&#64;Ibrahemherzallah</sub> | **14** | 39 | <sub>Palestine-Jenin</sub> |
 | 574 | [Ameed Sayeh](https://github.com/ameedsayeh) <sub>&#64;ameedsayeh</sub> | **14** | 37 | <sub>Nablus</sub> |

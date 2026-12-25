@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MK.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Shekswess"><img src="https://avatars.githubusercontent.com/u/72557383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shekswess"><b>Bojan Jakimovski</b></a><br><sub>&#64;Shekswess</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">22</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
@@ -458,45 +458,45 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/fikisipi"><img src="https://avatars.githubusercontent.com/u/8115972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fikisipi"><b>Filip Dimitrovski</b></a><br><sub>&#64;fikisipi</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">0</td>
-<td><sub>Skopje</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/IvanJasenov"><img src="https://avatars.githubusercontent.com/u/7082127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanJasenov"><b>IvanJasenov</b></a><br><sub>&#64;IvanJasenov</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">108</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/jugosack"><img src="https://avatars.githubusercontent.com/u/4833083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jugosack"><b>Jugoslav Achkoski</b></a><br><sub>&#64;jugosack</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">57</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Vortex"><img src="https://avatars.githubusercontent.com/u/5388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vortex"><b>Peco Danajlovski</b></a><br><sub>&#64;Vortex</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">43</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/yoshimkd"><img src="https://avatars.githubusercontent.com/u/3770381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoshimkd"><b>Jovan Jovanovski</b></a><br><sub>&#64;yoshimkd</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">5</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/skechboy"><img src="https://avatars.githubusercontent.com/u/399599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skechboy"><b>Trajche Petrov</b></a><br><sub>&#64;skechboy</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">1</td>
 <td><sub>Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/fikisipi"><img src="https://avatars.githubusercontent.com/u/8115972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fikisipi"><b>Filip Dimitrovski</b></a><br><sub>&#64;fikisipi</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">0</td>
+<td><sub>Skopje</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/ewigelisse"><img src="https://avatars.githubusercontent.com/u/127046210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ewigelisse"><b>Muhterem Hoser</b></a><br><sub>&#64;ewigelisse</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">6</td>
+<td><sub>North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/arsovskidario"><img src="https://avatars.githubusercontent.com/u/29378234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsovskidario"><b>Dario Arsovski</b></a><br><sub>&#64;arsovskidario</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">15</td>
 <td><sub>Kumanovo, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Darko"><img src="https://avatars.githubusercontent.com/u/10568927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darko"><b>Darko Efremov</b></a><br><sub>&#64;Darko</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">10</td>
 <td><sub>Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/ewigelisse"><img src="https://avatars.githubusercontent.com/u/127046210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ewigelisse"><b>Muhterem Hoser</b></a><br><sub>&#64;ewigelisse</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">6</td>
-<td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>

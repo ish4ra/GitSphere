@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/WabweniBrian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WabweniBrian/bgvault"><b>WabweniBrian/bgvault</b></a><br><sub>A collection of free, modern, and customizable css backgrounds for your projects. Easily copy and use them to enhance y…</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/mizani"><b>has2k1/mizani</b></a><br><sub>A scales package for python</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Python | 32 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
 | JavaScript | 14 | ███▌ | 819 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | PHP | 11 | ██▊ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
-| TypeScript | 9 | ██▎ | 327 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
+| TypeScript | 9 | ██▎ | 326 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | HTML | 5 | █▎ | 299 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | C | 4 | █ | 306 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | No language detected | 4 | █ | 178 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |

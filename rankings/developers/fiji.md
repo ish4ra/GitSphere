@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FJ.json">JSON</a>
 
 </div>
 
@@ -849,7 +849,7 @@
 | 215 | [listen Echo](https://github.com/listenecho) <sub>&#64;listenecho</sub> | **1** | 55 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 216 | [Chenliwei](https://github.com/OrangeClw) <sub>&#64;OrangeClw</sub> | **1** | 38 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 217 | [Timothy Fulankl](https://github.com/TimothyFlankl) <sub>&#64;TimothyFlankl</sub> | **1** | 37 | <sub>012 ,Emelia Rest ,Marceleneport…</sub> |
-| 218 | [DENG XUNZHE](https://github.com/magician-Jackson) <sub>&#64;magician-Jackson</sub> | **1** | 33 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 218 | [DENG XUNZHE](https://github.com/magician-Jackson) <sub>&#64;magician-Jackson</sub> | **1** | 34 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 219 | [Michael Jason](https://github.com/MichaelJ9000) <sub>&#64;MichaelJ9000</sub> | **1** | 33 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 220 | [ming ye](https://github.com/guming123416) <sub>&#64;guming123416</sub> | **1** | 32 | <sub>0583 ,Emelia Rest ,Marcelenepor…</sub> |
 | 221 | [Mohammed Muqtadir Ahad](https://github.com/kulahad) <sub>&#64;kulahad</sub> | **1** | 27 | <sub>Fiji</sub> |

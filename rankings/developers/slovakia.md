@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/haad"><img src="https://avatars.githubusercontent.com/u/67790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haad"><b>Adam Hamsik</b></a><br><sub>&#64;haad</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">136</td>
 <td><sub>Bratislava Slovakia</sub></td>
 </tr>
@@ -1374,8 +1374,8 @@
 | 724 | [Vanderhell](https://github.com/Vanderhell) <sub>&#64;Vanderhell</sub> | **11** | 111 | <sub>Slovakia</sub> |
 | 725 | [Radovan Skolnik](https://github.com/Rad0van) <sub>&#64;Rad0van</sub> | **11** | 53 | <sub>Bratislava, Slovakia</sub> |
 | 726 | [RoboTech Vision](https://github.com/robotechvision) <sub>&#64;robotechvision</sub> | **11** | 48 | <sub>Slovakia</sub> |
-| 727 | [Dominik Zajíček](https://github.com/Zaijo) <sub>&#64;Zaijo</sub> | **11** | 45 | <sub>Slovakia</sub> |
-| 728 | [Max Chernikov](https://github.com/Maksikos-ctrl) <sub>&#64;Maksikos-ctrl</sub> | **11** | 44 | <sub>Bratislava, Slovakia</sub> |
+| 727 | [Max Chernikov](https://github.com/Maksikos-ctrl) <sub>&#64;Maksikos-ctrl</sub> | **11** | 45 | <sub>Bratislava, Slovakia</sub> |
+| 728 | [Dominik Zajíček](https://github.com/Zaijo) <sub>&#64;Zaijo</sub> | **11** | 45 | <sub>Slovakia</sub> |
 | 729 | [Bukaj Sytlos](https://github.com/bukajsytlos) <sub>&#64;bukajsytlos</sub> | **11** | 43 | <sub>Slovakia</sub> |
 | 730 | [Yurii Chernichenko](https://github.com/nikosid) <sub>&#64;nikosid</sub> | **11** | 41 | <sub>Bratislava, Slovakia</sub> |
 | 731 | [Peter Neupauer](https://github.com/neupauer) <sub>&#64;neupauer</sub> | **11** | 39 | <sub>Slovakia</sub> |

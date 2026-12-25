@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 917</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 915</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/oluiscabral"><img src="https://avatars.githubusercontent.com/u/58452540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oluiscabral"><b>oluiscabral</b></a><br><sub>&#64;oluiscabral</sub></td>
-<td align="right"><b>6,475</b></td>
+<td align="right"><b>6,479</b></td>
 <td align="right">41</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,876</b></td>
+<td align="right"><b>5,878</b></td>
 <td align="right">330</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -771,7 +771,7 @@
 | 137 | [Kevin Oliveira](https://github.com/kvnol) <sub>&#64;kvnol</sub> | **1,654** | 184 | <sub>Santo André, SP</sub> |
 | 138 | [Sérgio Lopes](https://github.com/sergiolopes) <sub>&#64;sergiolopes</sub> | **1,638** | 46 | <sub>São Paulo, Brazil</sub> |
 | 139 | [Rafael Gonzaga](https://github.com/RafaelGSS) <sub>&#64;RafaelGSS</sub> | **1,632** | 238 | <sub>Brazil</sub> |
-| 140 | [Dalton Menezes](https://github.com/daltonmenezes) <sub>&#64;daltonmenezes</sub> | **1,622** | 45 | <sub>Cansanção, Bahia, Brazil</sub> |
+| 140 | [Dalton Menezes](https://github.com/daltonmenezes) <sub>&#64;daltonmenezes</sub> | **1,623** | 45 | <sub>Cansanção, Bahia, Brazil</sub> |
 | 141 | [Igor Luiz Halfeld](https://github.com/IgorHalfeld) <sub>&#64;IgorHalfeld</sub> | **1,591** | 108 | <sub>Sao Paulo, Brazil</sub> |
 | 142 | [Rafael Gomes](https://github.com/gomex) <sub>&#64;gomex</sub> | **1,585** | 219 | <sub>Salvador-BA-Brasil</sub> |
 | 143 | [Athos F. Bernardo](https://github.com/AthosFB) <sub>&#64;AthosFB</sub> | **1,575** | 13 | <sub>Campinas</sub> |
@@ -860,9 +860,9 @@
 | 226 | [Fulvio Pimentel](https://github.com/FulvioFPimentel) <sub>&#64;FulvioFPimentel</sub> | **1,138** | 31 | <sub>São Paulo, Brasil</sub> |
 | 227 | [Cristiano](https://github.com/cristianoAbudu) <sub>&#64;cristianoAbudu</sub> | **1,133** | 70 | <sub>São Paulo - SP / Brasil</sub> |
 | 228 | [Angélica Weiler (Javanauta)](https://github.com/angelicaweiler) <sub>&#64;angelicaweiler</sub> | **1,131** | 36 | <sub>Brazil</sub> |
-| 229 | [Leonardo Castillo Lacruz](https://github.com/ljcl79) <sub>&#64;ljcl79</sub> | **1,129** | 162 | <sub>Brasil</sub> |
-| 230 | [Carlos Antonio da Silva](https://github.com/carlosantoniodasilva) <sub>&#64;carlosantoniodasilva</sub> | **1,129** | 77 | <sub>Rio do Sul, SC, Brasil</sub> |
-| 231 | [Denilson Bonatti](https://github.com/denilsonbonatti) <sub>&#64;denilsonbonatti</sub> | **1,129** | 48 | <sub>Brazil</sub> |
+| 229 | [Denilson Bonatti](https://github.com/denilsonbonatti) <sub>&#64;denilsonbonatti</sub> | **1,130** | 48 | <sub>Brazil</sub> |
+| 230 | [Leonardo Castillo Lacruz](https://github.com/ljcl79) <sub>&#64;ljcl79</sub> | **1,129** | 162 | <sub>Brasil</sub> |
+| 231 | [Carlos Antonio da Silva](https://github.com/carlosantoniodasilva) <sub>&#64;carlosantoniodasilva</sub> | **1,129** | 77 | <sub>Rio do Sul, SC, Brasil</sub> |
 | 232 | [OSINT Brazuca](https://github.com/osintbrazuca) <sub>&#64;osintbrazuca</sub> | **1,122** | 9 | <sub>Brazil</sub> |
 | 233 | [Fernando Mercês](https://github.com/merces) <sub>&#64;merces</sub> | **1,119** | 26 | <sub>Brazil</sub> |
 | 234 | [Hugo Duarte](https://github.com/fhugoduarte) <sub>&#64;fhugoduarte</sub> | **1,109** | 55 | <sub>Pedra Branca-CE, Brazil</sub> |

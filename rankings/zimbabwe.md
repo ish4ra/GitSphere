@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -227,31 +227,31 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/munashe-chivandire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munashe-chivandire/zimra-fdms"><b>munashe-chivandire/zimra-fdms</b></a><br><sub>TypeScript SDK for ZIMRA FDMS fiscalisation — direct device registration, mTLS, receipt signing, fiscal days, offline q…</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">27</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/crewai_conversational_chatbot"><b>zinyando/crewai&#95;conversational&#95;chatbot</b></a><br><sub>A conversational chatbot powered by CrewAI, Groq, Chromadb and Mem0</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/dubezOniner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp"><b>dubezOniner/Deep-QLearning-Demo-csharp</b></a><br><sub>This demo is a C# port of ConvNetJS RLDemo (https://cs.stanford.edu/people/karpathy/convnetjs/demo/rldemo.html) by Andr…</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">22</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/docxtpl"><b>DonnC/docxtpl</b></a> <sub>archived</sub><br><sub>a word document .docx template plugin to easily populate and generate word documents from templates</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">18</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/munashe-chivandire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munashe-chivandire/zimra-fdms"><b>munashe-chivandire/zimra-fdms</b></a><br><sub>TypeScript SDK for ZIMRA FDMS fiscalisation — direct device registration, mTLS, receipt signing, fiscal days, offline q…</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">28</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -741,7 +741,7 @@
 | PHP | 2 | ▌ | 245 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
 | 1C Enterprise | 1 | ▎ | 117 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 60 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
-| C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
+| C# | 1 | ▎ | 48 | #32 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
 | Kotlin | 1 | ▎ | 28 | #53 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | CSS | 1 | ▎ | 27 | #69 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
 | Jupyter Notebook | 1 | ▎ | 27 | #61 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |

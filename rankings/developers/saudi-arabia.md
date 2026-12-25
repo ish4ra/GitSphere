@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/ibrasho"><img src="https://avatars.githubusercontent.com/u/188776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrasho"><b>Ibrahim AshShohail</b></a><br><sub>&#64;ibrasho</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">24</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/smashah"><img src="https://avatars.githubusercontent.com/u/5903821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smashah"><b>smashah</b></a><br><sub>&#64;smashah</sub></td>
 <td align="right"><b>241</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><sub>LHR/JED</sub></td>
 </tr>
 <tr>
@@ -782,7 +782,7 @@
 | 148 | [Wadah Esam](https://github.com/WadhahEssam) <sub>&#64;WadhahEssam</sub> | **97** | 110 | <sub>Riyadh , Saudi Arabia</sub> |
 | 149 | [iWAN Research Group](https://github.com/iwan-rg) <sub>&#64;iwan-rg</sub> | **97** | 26 | <sub>Riyadh, Saudi Arabia</sub> |
 | 150 | [Athoug](https://github.com/athoug) <sub>&#64;athoug</sub> | **96** | 11 | <sub>Saudi Arabia</sub> |
-| 151 | [Basel](https://github.com/mrbasel) <sub>&#64;mrbasel</sub> | **93** | 61 | <sub>Saudi Arabia</sub> |
+| 151 | [Basel](https://github.com/mrbasel) <sub>&#64;mrbasel</sub> | **94** | 61 | <sub>Saudi Arabia</sub> |
 | 152 | [Omar AlFares](https://github.com/andiwibowow) <sub>&#64;andiwibowow</sub> | **92** | 15 | <sub>Riyadh, Saudi Arabia</sub> |
 | 153 | [Khalid77](https://github.com/KhalidAlEssa) <sub>&#64;KhalidAlEssa</sub> | **92** | 7 | <sub>Saudi Arabia</sub> |
 | 154 | [Marco Canini](https://github.com/mcanini) <sub>&#64;mcanini</sub> | **92** | 0 | <sub>KSA</sub> |
@@ -823,10 +823,10 @@
 | 189 | [az7rb](https://github.com/az7rb) <sub>&#64;az7rb</sub> | **77** | 36 | <sub>saudi arabia</sub> |
 | 190 | [Oliver Lopez](https://github.com/lopezvoliver) <sub>&#64;lopezvoliver</sub> | **77** | 29 | <sub>Saudi Arabia</sub> |
 | 191 | [Ziyi Yang](https://github.com/echo-yiyiyi) <sub>&#64;echo-yiyiyi</sub> | **77** | 18 | <sub>Jeddah, Saudi Arabia</sub> |
-| 192 | [Mohamed Wael](https://github.com/MohamedWael) <sub>&#64;MohamedWael</sub> | **76** | 61 | <sub>Saudi Arabia</sub> |
-| 193 | [Hossein Bukhamseen](https://github.com/hbu50) <sub>&#64;hbu50</sub> | **76** | 38 | <sub>Riyadh, Saudi Arabia</sub> |
-| 194 | [Ahmed Omar](https://github.com/ahmadomar) <sub>&#64;ahmadomar</sub> | **76** | 20 | <sub>Riyadh, Saudi Arabia</sub> |
-| 195 | [Xiaoqian Shen](https://github.com/xiaoqian-shen) <sub>&#64;xiaoqian-shen</sub> | **76** | 9 | <sub>Saudi Arabia</sub> |
+| 192 | [Hossein Bukhamseen](https://github.com/hbu50) <sub>&#64;hbu50</sub> | **76** | 38 | <sub>Riyadh, Saudi Arabia</sub> |
+| 193 | [Ahmed Omar](https://github.com/ahmadomar) <sub>&#64;ahmadomar</sub> | **76** | 20 | <sub>Riyadh, Saudi Arabia</sub> |
+| 194 | [Xiaoqian Shen](https://github.com/xiaoqian-shen) <sub>&#64;xiaoqian-shen</sub> | **76** | 9 | <sub>Saudi Arabia</sub> |
+| 195 | [Mohamed Wael](https://github.com/MohamedWael) <sub>&#64;MohamedWael</sub> | **75** | 61 | <sub>Saudi Arabia</sub> |
 | 196 | [Ali](https://github.com/y0u-0) <sub>&#64;y0u-0</sub> | **75** | 38 | <sub>Saudi Arabia</sub> |
 | 197 | [Abdullah](https://github.com/iiAbady) <sub>&#64;iiAbady</sub> | **74** | 111 | <sub>Jeddah, Saudi Arabia</sub> |
 | 198 | [Ahmad Ra&#39;fat](https://github.com/AhmedRaafat14) <sub>&#64;AhmedRaafat14</sub> | **74** | 96 | <sub>Riyadh, Saudi Arabia</sub> |

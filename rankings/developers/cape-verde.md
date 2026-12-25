@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>443</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>443</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CV.json">JSON</a>
 
 </div>
 
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">7</td>
+<td><sub>Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/bdbergeron"><img src="https://avatars.githubusercontent.com/u/4922613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdbergeron"><b>Brad Bergeron</b></a><br><sub>&#64;bdbergeron</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">16</td>
 <td><sub>SF, CA</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">7</td>
-<td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -745,7 +745,7 @@
 | 111 | [Angelo Semedo](https://github.com/asemedo9715654) <sub>&#64;asemedo9715654</sub> | **5** | 34 | <sub>Praia - Cabo Verde</sub> |
 | 112 | [Elias](https://github.com/EliasTuga98) <sub>&#64;EliasTuga98</sub> | **5** | 18 | <sub>Cape Verde</sub> |
 | 113 | [silvinosg](https://github.com/SG-Silvino) <sub>&#64;SG-Silvino</sub> | **5** | 16 | <sub>Cabo Verde</sub> |
-| 114 | [Stiven Dias](https://github.com/SDStiven) <sub>&#64;SDStiven</sub> | **5** | 13 | <sub>cabo Verde</sub> |
+| 114 | [Stiven Dias](https://github.com/SDStiven) <sub>&#64;SDStiven</sub> | **5** | 14 | <sub>cabo Verde</sub> |
 | 115 | [MarcoFortes](https://github.com/MarcoFortes) <sub>&#64;MarcoFortes</sub> | **5** | 12 | <sub>São Vicente - Cabo Verde</sub> |
 | 116 | [Eric Tavares](https://github.com/eric-martial) <sub>&#64;eric-martial</sub> | **5** | 11 | <sub>Cape-Verde</sub> |
 | 117 | [Leonardo Sabino](https://github.com/Leonardo-Sabino) <sub>&#64;Leonardo-Sabino</sub> | **5** | 11 | <sub>Cape Verde</sub> |

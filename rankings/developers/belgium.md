@@ -770,14 +770,14 @@
 | 136 | [Ignace Nyamagana Butera](https://github.com/nyamsprod) <sub>&#64;nyamsprod</sub> | **269** | 8 | <sub>brussels</sub> |
 | 137 | [GenericName1911](https://github.com/GenericName1911) <sub>&#64;GenericName1911</sub> | **267** | 9 | <sub>Belgium</sub> |
 | 138 | [Glen De Cauwsemaecker](https://github.com/GlenDC) <sub>&#64;GlenDC</sub> | **266** | 312 | <sub>Ghent, Belgium</sub> |
-| 139 | [Dzhelianchyk](https://github.com/9elmaz9) <sub>&#64;9elmaz9</sub> | **264** | 114 | <sub>Belgium</sub> |
-| 140 | [Erdem Özgen](https://github.com/ErdemOzgen) <sub>&#64;ErdemOzgen</sub> | **263** | 162 | <sub>Belgium</sub> |
+| 139 | [Dzhelianchyk](https://github.com/9elmaz9) <sub>&#64;9elmaz9</sub> | **265** | 114 | <sub>Belgium</sub> |
+| 140 | [Erdem Özgen](https://github.com/ErdemOzgen) <sub>&#64;ErdemOzgen</sub> | **263** | 163 | <sub>Belgium</sub> |
 | 141 | [Casper Iversen](https://github.com/casperiv0) <sub>&#64;casperiv0</sub> | **263** | 100 | <sub>Belgium</sub> |
 | 142 | [Tim Van Damme](https://github.com/maxvoltar) <sub>&#64;maxvoltar</sub> | **263** | 8 | <sub>Belgium</sub> |
 | 143 | [Meredith L. Patterson](https://github.com/abiggerhammer) <sub>&#64;abiggerhammer</sub> | **262** | 42 | <sub>Belgium</sub> |
-| 144 | [kasper](https://github.com/azumarilled) <sub>&#64;azumarilled</sub> | **258** | 0 | <sub>spa / port servers - safe serve…</sub> |
+| 144 | [kasper](https://github.com/azumarilled) <sub>&#64;azumarilled</sub> | **260** | 0 | <sub>spa / port servers - safe serve…</sub> |
 | 145 | [Jeroen Desloovere](https://github.com/jeroendesloovere) <sub>&#64;jeroendesloovere</sub> | **257** | 142 | <sub>Belgium / Waregem</sub> |
-| 146 | [Frédéric Descamps](https://github.com/lefred) <sub>&#64;lefred</sub> | **256** | 192 | <sub>Belgium</sub> |
+| 146 | [Frédéric Descamps](https://github.com/lefred) <sub>&#64;lefred</sub> | **256** | 193 | <sub>Belgium</sub> |
 | 147 | [Bert Jansen](https://github.com/jansenbe) <sub>&#64;jansenbe</sub> | **256** | 12 | <sub>Belgium</sub> |
 | 148 | [Plancke](https://github.com/Plancke) <sub>&#64;Plancke</sub> | **255** | 9 | <sub>Belgium</sub> |
 | 149 | [Xander Steenbrugge](https://github.com/aiXander) <sub>&#64;aiXander</sub> | **251** | 49 | <sub>Ghent, Belgium</sub> |
@@ -1255,16 +1255,16 @@
 | 605 | [Dylan Van Assche](https://github.com/DylanVanAssche) <sub>&#64;DylanVanAssche</sub> | **75** | 132 | <sub>Belgium</sub> |
 | 606 | [Ryan M.](https://github.com/nightwolfz) <sub>&#64;nightwolfz</sub> | **75** | 112 | <sub>Belgium</sub> |
 | 607 | [Patrick Hochstenbach](https://github.com/phochste) <sub>&#64;phochste</sub> | **75** | 102 | <sub>Ghent, Belgium</sub> |
-| 608 | [Vincent Claes](https://github.com/vincentclaes) <sub>&#64;vincentclaes</sub> | **75** | 94 | <sub>Belgium</sub> |
-| 609 | [Emeric Beaufays](https://github.com/ebeaufay) <sub>&#64;ebeaufay</sub> | **75** | 9 | <sub>Belgium</sub> |
-| 610 | [Sébastien Santoro](https://github.com/dereckson) <sub>&#64;dereckson</sub> | **74** | 235 | <sub>Belgium</sub> |
-| 611 | [Bart De Lathouwer](https://github.com/lathoub) <sub>&#64;lathoub</sub> | **74** | 44 | <sub>Brussels, Belgium</sub> |
-| 612 | [Slimani Mohammed](https://github.com/mohammedSlimani) <sub>&#64;mohammedSlimani</sub> | **74** | 34 | <sub>Belgium</sub> |
-| 613 | [Jonathan McHugh](https://github.com/indieterminacy) <sub>&#64;indieterminacy</sub> | **73** | 145 | <sub>Brussels, Belgium</sub> |
-| 614 | [Jeroen Op &#39;t Eynde](https://github.com/Duologic) <sub>&#64;Duologic</sub> | **73** | 136 | <sub>Belgium</sub> |
-| 615 | [Innocent Akilimali Cizungu](https://github.com/Innocent-Akim) <sub>&#64;Innocent-Akim</sub> | **73** | 132 | <sub>Liège, Belgium</sub> |
-| 616 | [Tim Schraepen](https://github.com/Sch3lp) <sub>&#64;Sch3lp</sub> | **73** | 108 | <sub>Bierbeek, Belgium</sub> |
-| 617 | [doniaskima](https://github.com/doniaskima) <sub>&#64;doniaskima</sub> | **73** | 99 | <sub>Belgium</sub> |
+| 608 | [Emeric Beaufays](https://github.com/ebeaufay) <sub>&#64;ebeaufay</sub> | **75** | 9 | <sub>Belgium</sub> |
+| 609 | [Sébastien Santoro](https://github.com/dereckson) <sub>&#64;dereckson</sub> | **74** | 235 | <sub>Belgium</sub> |
+| 610 | [Bart De Lathouwer](https://github.com/lathoub) <sub>&#64;lathoub</sub> | **74** | 44 | <sub>Brussels, Belgium</sub> |
+| 611 | [Slimani Mohammed](https://github.com/mohammedSlimani) <sub>&#64;mohammedSlimani</sub> | **74** | 34 | <sub>Belgium</sub> |
+| 612 | [Jonathan McHugh](https://github.com/indieterminacy) <sub>&#64;indieterminacy</sub> | **73** | 145 | <sub>Brussels, Belgium</sub> |
+| 613 | [Jeroen Op &#39;t Eynde](https://github.com/Duologic) <sub>&#64;Duologic</sub> | **73** | 136 | <sub>Belgium</sub> |
+| 614 | [Innocent Akilimali Cizungu](https://github.com/Innocent-Akim) <sub>&#64;Innocent-Akim</sub> | **73** | 132 | <sub>Liège, Belgium</sub> |
+| 615 | [Tim Schraepen](https://github.com/Sch3lp) <sub>&#64;Sch3lp</sub> | **73** | 108 | <sub>Bierbeek, Belgium</sub> |
+| 616 | [doniaskima](https://github.com/doniaskima) <sub>&#64;doniaskima</sub> | **73** | 99 | <sub>Belgium</sub> |
+| 617 | [Vincent Claes](https://github.com/vincentclaes) <sub>&#64;vincentclaes</sub> | **73** | 94 | <sub>Belgium</sub> |
 | 618 | [Muhammad Izaz Haider](https://github.com/mizazhaider-ceh) <sub>&#64;mizazhaider-ceh</sub> | **73** | 90 | <sub>Belgium</sub> |
 | 619 | [Philippe Matray](https://github.com/phmatray) <sub>&#64;phmatray</sub> | **73** | 88 | <sub>Belgium</sub> |
 | 620 | [Maarten Merken](https://github.com/merken) <sub>&#64;merken</sub> | **73** | 78 | <sub>Beringen, BE</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

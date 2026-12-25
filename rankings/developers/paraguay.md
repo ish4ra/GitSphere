@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -755,12 +755,12 @@
 | 121 | [Javier Pelozo](https://github.com/javierpelozo) <sub>&#64;javierpelozo</sub> | **38** | 23 | <sub>Paraguay</sub> |
 | 122 | [Ignacio Rojas](https://github.com/imroca) <sub>&#64;imroca</sub> | **38** | 7 | <sub>Asuncion, Paraguay</sub> |
 | 123 | [Steven Rey](https://github.com/reybritez) <sub>&#64;reybritez</sub> | **37** | 39 | <sub>Paraguay (SouthAmerica)</sub> |
-| 124 | [Santiago Valdez](https://github.com/SantiagoValdez) <sub>&#64;SantiagoValdez</sub> | **37** | 33 | <sub>Paraguay</sub> |
-| 125 | [Marcelo Sosa](https://github.com/sosa-marcelo) <sub>&#64;sosa-marcelo</sub> | **37** | 22 | <sub>Paraguay</sub> |
-| 126 | [Roberto::Gamarra &#91; icarus &#93;](https://github.com/mcrose) <sub>&#64;mcrose</sub> | **37** | 18 | <sub>Paraguay</sub> |
-| 127 | [Clau Melgarejo](https://github.com/cvmelgarejo) <sub>&#64;cvmelgarejo</sub> | **37** | 13 | <sub>Paraguay</sub> |
-| 128 | [Jesus Krauer](https://github.com/jkrauer) <sub>&#64;jkrauer</sub> | **37** | 5 | <sub>Asuncion, Paraguay</sub> |
-| 129 | [Dario Garcia](https://github.com/dario61081) <sub>&#64;dario61081</sub> | **36** | 77 | <sub>Villeta, Paraguay</sub> |
+| 124 | [Marcelo Sosa](https://github.com/sosa-marcelo) <sub>&#64;sosa-marcelo</sub> | **37** | 22 | <sub>Paraguay</sub> |
+| 125 | [Roberto::Gamarra &#91; icarus &#93;](https://github.com/mcrose) <sub>&#64;mcrose</sub> | **37** | 18 | <sub>Paraguay</sub> |
+| 126 | [Clau Melgarejo](https://github.com/cvmelgarejo) <sub>&#64;cvmelgarejo</sub> | **37** | 13 | <sub>Paraguay</sub> |
+| 127 | [Jesus Krauer](https://github.com/jkrauer) <sub>&#64;jkrauer</sub> | **37** | 5 | <sub>Asuncion, Paraguay</sub> |
+| 128 | [Dario Garcia](https://github.com/dario61081) <sub>&#64;dario61081</sub> | **36** | 77 | <sub>Villeta, Paraguay</sub> |
+| 129 | [Santiago Valdez](https://github.com/SantiagoValdez) <sub>&#64;SantiagoValdez</sub> | **36** | 33 | <sub>Paraguay</sub> |
 | 130 | [Nelba Barreto](https://github.com/NelbaBarreto) <sub>&#64;NelbaBarreto</sub> | **36** | 19 | <sub>Paraguay</sub> |
 | 131 | [Giulliano Albrecht](https://github.com/giullianocht) <sub>&#64;giullianocht</sub> | **36** | 15 | <sub>Paraguay</sub> |
 | 132 | [Diego Díaz](https://github.com/berithpy) <sub>&#64;berithpy</sub> | **35** | 45 | <sub>Paraguay</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EC.json">JSON</a>
 
 </div>
 
@@ -1128,8 +1128,8 @@
 | 486 | [Alex Reinoso](https://github.com/aReinoso007) <sub>&#64;aReinoso007</sub> | **15** | 110 | <sub>Macas, Ecuador</sub> |
 | 487 | [Leo Alvarado](https://github.com/leoAlvTor) <sub>&#64;leoAlvTor</sub> | **15** | 90 | <sub>Ecuador</sub> |
 | 488 | [Cristopher Vanegas Santi](https://github.com/CristopherVanegas) <sub>&#64;CristopherVanegas</sub> | **15** | 80 | <sub>Guayas, Ecuador</sub> |
-| 489 | [Diego Balseiro](https://github.com/dbalseiro) <sub>&#64;dbalseiro</sub> | **15** | 65 | <sub>Quito, Ecuador</sub> |
-| 490 | [Jordan Murillo](https://github.com/jmurillov1) <sub>&#64;jmurillov1</sub> | **15** | 65 | <sub>Cuenca, Ecuador</sub> |
+| 489 | [Jordan Murillo](https://github.com/jmurillov1) <sub>&#64;jmurillov1</sub> | **15** | 66 | <sub>Cuenca, Ecuador</sub> |
+| 490 | [Diego Balseiro](https://github.com/dbalseiro) <sub>&#64;dbalseiro</sub> | **15** | 65 | <sub>Quito, Ecuador</sub> |
 | 491 | [gonzalo ruiz](https://github.com/gonzaruiz) <sub>&#64;gonzaruiz</sub> | **15** | 64 | <sub>ecuador</sub> |
 | 492 | [Gabriel Tumbaco](https://github.com/Gatumbac) <sub>&#64;Gatumbac</sub> | **15** | 52 | <sub>Ecuador</sub> |
 | 493 | [Carlos Santín](https://github.com/kabala) <sub>&#64;kabala</sub> | **15** | 52 | <sub>Quito, Ecuador</sub> |

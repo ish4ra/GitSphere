@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KZ.json">JSON</a>
 
 </div>
 
@@ -808,11 +808,11 @@
 | 174 | [Aryn](https://github.com/arynyklas) <sub>&#64;arynyklas</sub> | **46** | 53 | <sub>🇰🇿 Kazakhstan</sub> |
 | 175 | [ItsJesewe](https://github.com/Jesewe) <sub>&#64;Jesewe</sub> | **46** | 14 | <sub>Kazakhstan</sub> |
 | 176 | [Berkut Karlibay](https://github.com/indicozy) <sub>&#64;indicozy</sub> | **45** | 67 | <sub>Astana, Kazakhstan</sub> |
-| 177 | [Meiran Zhiyenbayev](https://github.com/Mikanebu) <sub>&#64;Mikanebu</sub> | **45** | 50 | <sub>Kazakhstan</sub> |
-| 178 | [Denis Dyakov](https://github.com/d2r2) <sub>&#64;d2r2</sub> | **45** | 39 | <sub>Almaty, Kazakhstan</sub> |
-| 179 | [Aitugan](https://github.com/Aitugan) <sub>&#64;Aitugan</sub> | **45** | 29 | <sub>Almaty, Kazakhstan</sub> |
-| 180 | [Akhmetov Anuar](https://github.com/An4ik) <sub>&#64;An4ik</sub> | **45** | 21 | <sub>Kazakhstan/ Almaty</sub> |
-| 181 | [Dossan Alseiit](https://github.com/dossanalseiit) <sub>&#64;dossanalseiit</sub> | **45** | 12 | <sub>Astana, Kazakhstan</sub> |
+| 177 | [Denis Dyakov](https://github.com/d2r2) <sub>&#64;d2r2</sub> | **45** | 39 | <sub>Almaty, Kazakhstan</sub> |
+| 178 | [Aitugan](https://github.com/Aitugan) <sub>&#64;Aitugan</sub> | **45** | 29 | <sub>Almaty, Kazakhstan</sub> |
+| 179 | [Akhmetov Anuar](https://github.com/An4ik) <sub>&#64;An4ik</sub> | **45** | 21 | <sub>Kazakhstan/ Almaty</sub> |
+| 180 | [Dossan Alseiit](https://github.com/dossanalseiit) <sub>&#64;dossanalseiit</sub> | **45** | 12 | <sub>Astana, Kazakhstan</sub> |
+| 181 | [Meiran Zhiyenbayev](https://github.com/Mikanebu) <sub>&#64;Mikanebu</sub> | **44** | 50 | <sub>Kazakhstan</sub> |
 | 182 | [Alisher Abenov](https://github.com/TheAlisher) <sub>&#64;TheAlisher</sub> | **44** | 45 | <sub>Almaty, Kazakhstan</sub> |
 | 183 | [Vladimir Solodkov](https://github.com/VladimirSolo) <sub>&#64;VladimirSolo</sub> | **43** | 117 | <sub>Kazakhstan</sub> |
 | 184 | [Mukhammedali Beriktassuly](https://github.com/beriktassuly) <sub>&#64;beriktassuly</sub> | **43** | 48 | <sub>Astana, Kazakhstan</sub> |

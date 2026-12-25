@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/dryajov"><img src="https://avatars.githubusercontent.com/u/1094341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dryajov"><b>Dmitriy Ryajov</b></a><br><sub>&#64;dryajov</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">213</td>
 <td><sub>San Jose, Costa Rica</sub></td>
 </tr>
@@ -827,16 +827,16 @@
 | 193 | [Juan Carballo](https://github.com/juaquercv) <sub>&#64;juaquercv</sub> | **28** | 66 | <sub>Costa Rica</sub> |
 | 194 | [Juan Arce](https://github.com/arcesoftware) <sub>&#64;arcesoftware</sub> | **28** | 55 | <sub>Costa Rica</sub> |
 | 195 | [Fabian Conejo](https://github.com/facose) <sub>&#64;facose</sub> | **28** | 55 | <sub>San Jose, Costa Rica</sub> |
-| 196 | [Joseph Vargas](https://github.com/JosephTico) <sub>&#64;JosephTico</sub> | **28** | 45 | <sub>Costa Rica</sub> |
-| 197 | [Carlos Luis Rojas Aragonés](https://github.com/crojasaragonez) <sub>&#64;crojasaragonez</sub> | **28** | 42 | <sub>Costa Rica</sub> |
-| 198 | [Stefano Ramirez](https://github.com/ramirezStefano) <sub>&#64;ramirezStefano</sub> | **28** | 42 | <sub>Costa Rica</sub> |
-| 199 | [Kenneth P. Barquero](https://github.com/kenpb) <sub>&#64;kenpb</sub> | **28** | 41 | <sub>Cartago, Costa Rica</sub> |
-| 200 | [Keylor David Barrantes Montero](https://github.com/keylorforward-prog) <sub>&#64;keylorforward-prog</sub> | **28** | 34 | <sub>Costa Rica</sub> |
-| 201 | [José Pablo Ramírez Vargas](https://github.com/webJose) <sub>&#64;webJose</sub> | **28** | 29 | <sub>Costa Rica</sub> |
-| 202 | [Andrés Peña](https://github.com/lapc506) <sub>&#64;lapc506</sub> | **28** | 24 | <sub>Heredia, Costa Rica</sub> |
-| 203 | [Julio Arias](https://github.com/jarias) <sub>&#64;jarias</sub> | **28** | 11 | <sub>Costa Rica</sub> |
-| 204 | [Jose Vargas](https://github.com/Sleepful) <sub>&#64;Sleepful</sub> | **27** | 89 | <sub>Costa Rica</sub> |
-| 205 | [Brandon Carrillo Álvarez](https://github.com/BrandonJafeth) <sub>&#64;BrandonJafeth</sub> | **27** | 53 | <sub>Costa Rica</sub> |
+| 196 | [Brandon Carrillo Álvarez](https://github.com/BrandonJafeth) <sub>&#64;BrandonJafeth</sub> | **28** | 53 | <sub>Costa Rica</sub> |
+| 197 | [Joseph Vargas](https://github.com/JosephTico) <sub>&#64;JosephTico</sub> | **28** | 45 | <sub>Costa Rica</sub> |
+| 198 | [Carlos Luis Rojas Aragonés](https://github.com/crojasaragonez) <sub>&#64;crojasaragonez</sub> | **28** | 42 | <sub>Costa Rica</sub> |
+| 199 | [Stefano Ramirez](https://github.com/ramirezStefano) <sub>&#64;ramirezStefano</sub> | **28** | 42 | <sub>Costa Rica</sub> |
+| 200 | [Kenneth P. Barquero](https://github.com/kenpb) <sub>&#64;kenpb</sub> | **28** | 41 | <sub>Cartago, Costa Rica</sub> |
+| 201 | [Keylor David Barrantes Montero](https://github.com/keylorforward-prog) <sub>&#64;keylorforward-prog</sub> | **28** | 34 | <sub>Costa Rica</sub> |
+| 202 | [José Pablo Ramírez Vargas](https://github.com/webJose) <sub>&#64;webJose</sub> | **28** | 29 | <sub>Costa Rica</sub> |
+| 203 | [Andrés Peña](https://github.com/lapc506) <sub>&#64;lapc506</sub> | **28** | 24 | <sub>Heredia, Costa Rica</sub> |
+| 204 | [Julio Arias](https://github.com/jarias) <sub>&#64;jarias</sub> | **28** | 11 | <sub>Costa Rica</sub> |
+| 205 | [Jose Vargas](https://github.com/Sleepful) <sub>&#64;Sleepful</sub> | **27** | 89 | <sub>Costa Rica</sub> |
 | 206 | [Alejandro Zamora Esquivel](https://github.com/alitoxSB) <sub>&#64;alitoxSB</sub> | **27** | 24 | <sub>Costa Rica</sub> |
 | 207 | [Robert Ramírez](https://github.com/robertram) <sub>&#64;robertram</sub> | **26** | 93 | <sub>San José, Costa Rica</sub> |
 | 208 | [Guayo Mena](https://github.com/guayom) <sub>&#64;guayom</sub> | **26** | 68 | <sub>Costa Rica</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 898</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 905</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
 
 </div>
 
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/autograph"><b>smixs/autograph</b></a><br><sub>Schema-as-code memory for AI agents in Obsidian: typed cards, entity dedup, link repair, update-in-place, and Ebbinghau…</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/kurikomi-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurikomi-labs/komi-learn"><b>kurikomi-labs/komi-learn</b></a> <sub>archived</sub><br><sub>Continuous memory + self-improvement for AI agents. Learns how you work, recalls it automatically, no commands. Claude…</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/incrediblesy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/incrediblesy/Meloplay"><b>incrediblesy/Meloplay</b></a><br><sub>A clean, fast, offline-first local music player for Android built with Flutter and Material 3.</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">28</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/iYaroslav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iYaroslav/esc-pos-android"><b>iYaroslav/esc-pos-android</b></a><br><sub>ESC/POS printer library wrapper</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/hyprland-rice"><b>Andrey0189/hyprland-rice</b></a><br><sub>My hyprland configuration files</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">6</td>
 <td>CSS</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/kurikomi-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurikomi-labs/komi-learn"><b>kurikomi-labs/komi-learn</b></a> <sub>archived</sub><br><sub>Continuous memory + self-improvement for AI agents. Learns how you work, recalls it automatically, no commands. Claude…</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">3</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -746,7 +746,7 @@
 | C++ | 2 | ▋ | 998 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
 | Go | 2 | ▋ | 580 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 318 | #33 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
-| Dart | 2 | ▋ | 213 | #68 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| Dart | 2 | ▋ | 214 | #68 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | Vue | 1 | ▎ | 457 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | Ruby | 1 | ▎ | 287 | #28 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #43 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;150k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;150k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CO.json">JSON</a>
 
 </div>
 
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/mayefa10"><img src="https://avatars.githubusercontent.com/u/90971238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayefa10"><b>July Quintero</b></a><br><sub>&#64;mayefa10</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">35</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/profejuanjosegallego"><img src="https://avatars.githubusercontent.com/u/181095213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profejuanjosegallego"><b>Juan José Gallego Mesa</b></a><br><sub>&#64;profejuanjosegallego</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">371</td>
 <td><sub>Medellin</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/mayefa10"><img src="https://avatars.githubusercontent.com/u/90971238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayefa10"><b>July Quintero</b></a><br><sub>&#64;mayefa10</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">35</td>
+<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/ema28pro"><img src="https://avatars.githubusercontent.com/u/183181665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ema28pro"><b>Emanuel López Franco</b></a><br><sub>&#64;ema28pro</sub></td>
 <td align="right"><b>240</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
@@ -1198,17 +1198,17 @@
 | 548 | [Marco Fidel Sanabria](https://github.com/marcof90) <sub>&#64;marcof90</sub> | **62** | 28 | <sub>Colombia</sub> |
 | 549 | [Yulimar Duque de Alba](https://github.com/LaDuquesaDev) <sub>&#64;LaDuquesaDev</sub> | **62** | 19 | <sub>Medellín, Colombia</sub> |
 | 550 | [Davis](https://github.com/Davis-3450) <sub>&#64;Davis-3450</sub> | **61** | 127 | <sub>Colombia</sub> |
-| 551 | [Zulma Rocio Martinez Guarin](https://github.com/Rocio01) <sub>&#64;Rocio01</sub> | **61** | 95 | <sub>Bogota - Colombia</sub> |
-| 552 | [Ricardo Alfonso Camayo Erazo](https://github.com/ricardo1470) <sub>&#64;ricardo1470</sub> | **61** | 84 | <sub>Cali Colombia</sub> |
-| 553 | [Carlos Goyeneche](https://github.com/Goye) <sub>&#64;Goye</sub> | **61** | 67 | <sub>Bogotá - Colombia</sub> |
-| 554 | [Fabian Perez &#42;-&#42;](https://github.com/Factral) <sub>&#64;Factral</sub> | **61** | 50 | <sub>Colombia</sub> |
-| 555 | [Miguel Ballén](https://github.com/mballen-1) <sub>&#64;mballen-1</sub> | **61** | 50 | <sub>Colombia</sub> |
-| 556 | [Emmanuel Giraldo](https://github.com/EmmanuelSGiraldo) <sub>&#64;EmmanuelSGiraldo</sub> | **61** | 43 | <sub>Medellin - Colombia</sub> |
-| 557 | [Claudia Yamile Gómez Llanez](https://github.com/claudiagomezll) <sub>&#64;claudiagomezll</sub> | **61** | 42 | <sub>Cúcuta - Colombia</sub> |
-| 558 | [Julian Figueroa](https://github.com/unmultimedio) <sub>&#64;unmultimedio</sub> | **61** | 36 | <sub>Colombia</sub> |
-| 559 | [naiker.codes](https://github.com/Naiker12) <sub>&#64;Naiker12</sub> | **61** | 33 | <sub>Colombia</sub> |
-| 560 | [Miguel Prada](https://github.com/mapra99) <sub>&#64;mapra99</sub> | **60** | 110 | <sub>Bogotá, Colombia</sub> |
-| 561 | [Alejandra Ocampo](https://github.com/aleocampodev) <sub>&#64;aleocampodev</sub> | **60** | 99 | <sub>Medellin,Colombia</sub> |
+| 551 | [Alejandra Ocampo](https://github.com/aleocampodev) <sub>&#64;aleocampodev</sub> | **61** | 101 | <sub>Medellin,Colombia</sub> |
+| 552 | [Zulma Rocio Martinez Guarin](https://github.com/Rocio01) <sub>&#64;Rocio01</sub> | **61** | 95 | <sub>Bogota - Colombia</sub> |
+| 553 | [Ricardo Alfonso Camayo Erazo](https://github.com/ricardo1470) <sub>&#64;ricardo1470</sub> | **61** | 84 | <sub>Cali Colombia</sub> |
+| 554 | [Carlos Goyeneche](https://github.com/Goye) <sub>&#64;Goye</sub> | **61** | 67 | <sub>Bogotá - Colombia</sub> |
+| 555 | [Fabian Perez &#42;-&#42;](https://github.com/Factral) <sub>&#64;Factral</sub> | **61** | 50 | <sub>Colombia</sub> |
+| 556 | [Miguel Ballén](https://github.com/mballen-1) <sub>&#64;mballen-1</sub> | **61** | 50 | <sub>Colombia</sub> |
+| 557 | [Emmanuel Giraldo](https://github.com/EmmanuelSGiraldo) <sub>&#64;EmmanuelSGiraldo</sub> | **61** | 43 | <sub>Medellin - Colombia</sub> |
+| 558 | [Claudia Yamile Gómez Llanez](https://github.com/claudiagomezll) <sub>&#64;claudiagomezll</sub> | **61** | 42 | <sub>Cúcuta - Colombia</sub> |
+| 559 | [Julian Figueroa](https://github.com/unmultimedio) <sub>&#64;unmultimedio</sub> | **61** | 36 | <sub>Colombia</sub> |
+| 560 | [naiker.codes](https://github.com/Naiker12) <sub>&#64;Naiker12</sub> | **61** | 33 | <sub>Colombia</sub> |
+| 561 | [Miguel Prada](https://github.com/mapra99) <sub>&#64;mapra99</sub> | **60** | 110 | <sub>Bogotá, Colombia</sub> |
 | 562 | [Nicolas Vargas](https://github.com/MrUprizing) <sub>&#64;MrUprizing</sub> | **60** | 82 | <sub>Bogotá - Colombia</sub> |
 | 563 | [Carlos Zabala Roqueme](https://github.com/czabala847) <sub>&#64;czabala847</sub> | **60** | 67 | <sub>Barranquilla, Colombia</sub> |
 | 564 | [Nicolas Mena](https://github.com/nmenag) <sub>&#64;nmenag</sub> | **60** | 62 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

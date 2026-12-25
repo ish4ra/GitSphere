@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
 
 </div>
 
@@ -1278,8 +1278,8 @@
 | 628 | [Daniel García Batres](https://github.com/danielbatres) <sub>&#64;danielbatres</sub> | **7** | 52 | <sub>El Salvador</sub> |
 | 629 | [Josué Mercadillo](https://github.com/Mercally) <sub>&#64;Mercally</sub> | **7** | 50 | <sub>San Salvador, El Salvador</sub> |
 | 630 | [Melissa Pleitez](https://github.com/MelissaPleitez) <sub>&#64;MelissaPleitez</sub> | **7** | 44 | <sub>El Salvador, San Salvador</sub> |
-| 631 | [Sebastián Flores](https://github.com/Sebs14) <sub>&#64;Sebs14</sub> | **7** | 44 | <sub>El Salvador</sub> |
-| 632 | [Salmerón Alvarado](https://github.com/DanielSalmeron3b) <sub>&#64;DanielSalmeron3b</sub> | **7** | 43 | <sub>San Salvador, El Salvador</sub> |
+| 631 | [Salmerón Alvarado](https://github.com/DanielSalmeron3b) <sub>&#64;DanielSalmeron3b</sub> | **7** | 43 | <sub>San Salvador, El Salvador</sub> |
+| 632 | [Sebastián Flores](https://github.com/Sebs14) <sub>&#64;Sebs14</sub> | **7** | 43 | <sub>El Salvador</sub> |
 | 633 | [Kevin Chinchilla](https://github.com/kchinchillam98) <sub>&#64;kchinchillam98</sub> | **7** | 42 | <sub>Santa Ana, El Salvador</sub> |
 | 634 | [Carlos Daniel Rauda Contreras](https://github.com/CarlosRauda64) <sub>&#64;CarlosRauda64</sub> | **7** | 39 | <sub>El Salvador</sub> |
 | 635 | [Luis Gonzalez](https://github.com/luigis07) <sub>&#64;luigis07</sub> | **7** | 38 | <sub>El Salvador</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,989 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,983 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

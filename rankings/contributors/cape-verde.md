@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -260,19 +260,19 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Fragoso05"><img src="https://avatars.githubusercontent.com/u/165586404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fragoso05"><b>Fragoso&#39;s W</b></a><br><sub>&#64;Fragoso05 · 2 followers</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">141</td>
-<td align="right">0</td>
+<td><a href="https://github.com/SDStiven"><img src="https://avatars.githubusercontent.com/u/234536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SDStiven"><b>Stiven Dias</b></a><br><sub>&#64;SDStiven · 5 followers</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">123</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/SDStiven"><img src="https://avatars.githubusercontent.com/u/234536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SDStiven"><b>Stiven Dias</b></a><br><sub>&#64;SDStiven · 5 followers</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">121</td>
-<td align="right">11</td>
+<td><a href="https://github.com/Fragoso05"><img src="https://avatars.githubusercontent.com/u/165586404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fragoso05"><b>Fragoso&#39;s W</b></a><br><sub>&#64;Fragoso05 · 2 followers</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">141</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2 · 32 followers</sub></td>
+<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2 · 36 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">108</td>
 <td align="right">0</td>
@@ -449,19 +449,19 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Leoxznn"><img src="https://avatars.githubusercontent.com/u/153086721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leoxznn"><b>Leonardo</b></a><br><sub>&#64;Leoxznn · 3 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">68</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Jota935"><img src="https://avatars.githubusercontent.com/u/147872543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jota935"><b>Jota935</b></a><br><sub>&#64;Jota935 · 0 followers</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">63</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Jota935"><img src="https://avatars.githubusercontent.com/u/147872543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jota935"><b>Jota935</b></a><br><sub>&#64;Jota935 · 0 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">62</td>
-<td align="right">11</td>
+<td><a href="https://github.com/Leoxznn"><img src="https://avatars.githubusercontent.com/u/153086721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leoxznn"><b>Leonardo</b></a><br><sub>&#64;Leoxznn · 3 followers</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">68</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

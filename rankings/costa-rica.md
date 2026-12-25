@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
 
 </div>
 
@@ -689,37 +689,37 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/salazarsebas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salazarsebas/cougr"><b>salazarsebas/cougr</b></a><br><sub>ECS framework for on-chain games on Stellar 🎮</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">178</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/ronnythedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronnythedev/dotnet-clean-architecture-skills"><b>ronnythedev/dotnet-clean-architecture-skills</b></a><br><sub>27 AI-ready skills for generating production-grade .NET code — Clean Architecture, CQRS, DDD. Works with Claude Code, G…</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/pencelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pencelab/CollapsingToolbarInCompose"><b>pencelab/CollapsingToolbarInCompose</b></a><br><sub>A Coordinator Layout-like component in Jetpack Compose.</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/edurojasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edurojasr/Windows-Terminal-Night-Owl-Theme"><b>edurojasr/Windows-Terminal-Night-Owl-Theme</b></a><br><sub>Color schemes inspired by the Night Owl theme for VS Code by Sarah Drasner for Windows Terminal</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/davidacm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidacm/NVDA-IBMTTS-Driver"><b>davidacm/NVDA-IBMTTS-Driver</b></a><br><sub>This project is aimed at developing and maintaining the NVDA IBMTTS driver. IBMTTS is a synthesizer similar to Eloquenc…</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">31</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/michaelhidalgo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhidalgo/attack-to-elk"><b>michaelhidalgo/attack-to-elk</b></a><br><sub>This program exports MITRE ATT&amp;CK framework in ELK dashboard</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">36</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by Python (21 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 21 | ████████ | 4.4k | #2 <a href="https://github.com/Jeffser/Alpaca">Jeffser/Alpaca</a> |
-| No language detected | 16 | ██████▏ | 2.5k | #7 <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity">r0r0x-xx/AeroSpace-Cybersecurity</a> |
-| TypeScript | 12 | ████▋ | 4.5k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
-| JavaScript | 8 | ███ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
-| Java | 5 | █▉ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
-| Dart | 5 | █▉ | 906 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
-| HTML | 5 | █▉ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
-| Shell | 4 | █▌ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
-| C++ | 3 | █▏ | 738 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
-| PHP | 3 | █▏ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
-| Ruby | 3 | █▏ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
+| Python | 20 | ████████ | 4.3k | #2 <a href="https://github.com/Jeffser/Alpaca">Jeffser/Alpaca</a> |
+| No language detected | 16 | ██████▍ | 2.5k | #7 <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity">r0r0x-xx/AeroSpace-Cybersecurity</a> |
+| TypeScript | 12 | ████▊ | 4.5k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
+| JavaScript | 8 | ███▎ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
+| Java | 5 | ██ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
+| Dart | 5 | ██ | 906 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
+| HTML | 5 | ██ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
+| Shell | 4 | █▋ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
+| C++ | 3 | █▎ | 738 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
+| PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
+| Ruby | 3 | █▎ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
 | Jupyter Notebook | 2 | ▊ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
 | Go | 2 | ▊ | 435 | #28 <a href="https://github.com/ctreminiom/go-atlassian">ctreminiom/go-atlassian</a> |
 | CSS | 2 | ▊ | 387 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
 | Lua | 2 | ▊ | 290 | #33 <a href="https://github.com/datwaft/bubbly.nvim">datwaft/bubbly.nvim</a> |
+| Rust | 2 | ▊ | 222 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
 | Vue | 2 | ▊ | 179 | #84 <a href="https://github.com/simovilab/infobus-web">simovilab/infobus-web</a> |
 | CoffeeScript | 1 | ▍ | 492 | #8 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |
-| Rust | 1 | ▍ | 139 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
 | C# | 1 | ▍ | 96 | #74 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
 | Zig | 1 | ▍ | 93 | #79 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |
-| Kotlin | 1 | ▍ | 83 | #97 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
+| Kotlin | 1 | ▍ | 83 | #98 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 81 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 82 stars; 150 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

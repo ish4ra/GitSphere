@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -134,15 +134,6 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/admindau"><img src="https://avatars.githubusercontent.com/u/232372263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admindau"><b>Savvy Rilla Technologies</b></a><br><sub>&#64;admindau · 0 followers</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">384</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/dupuziwe0m7ih9"><img src="https://avatars.githubusercontent.com/u/309733254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dupuziwe0m7ih9"><b>NeuroDesigner</b></a><br><sub>&#64;dupuziwe0m7ih9 · 0 followers</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">379</td>
@@ -151,11 +142,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uojai"><b>UoJ Artificial Intelligence</b></a><br><sub>&#64;uojai · 33 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">362</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/admindau"><img src="https://avatars.githubusercontent.com/u/232372263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admindau"><b>Savvy Rilla Technologies</b></a><br><sub>&#64;admindau · 0 followers</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">353</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -243,8 +243,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/NebuTNBMiner"><img src="https://avatars.githubusercontent.com/u/261852673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NebuTNBMiner"><b>NebuTNBMiner</b></a><br><sub>&#64;NebuTNBMiner · 0 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">104</td>
+<td align="right"><b>115</b></td>
+<td align="right">106</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

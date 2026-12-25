@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TZ.json">JSON</a>
 
 </div>
 
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/6alaile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/6alaile/MetaTrader5-to-Telegram"><b>6alaile/MetaTrader5-to-Telegram</b></a><br><sub>An expert advisor to help traders connect their MT5 account, via the terminal with a Telegram Bot to broadcast messages…</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">42</td>
 <td>MQL5</td>
 </tr>
@@ -741,7 +741,7 @@
 | HTML | 3 | ▉ | 349 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
 | C | 2 | ▋ | 641 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
-| MQL5 | 2 | ▋ | 391 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
+| MQL5 | 2 | ▋ | 392 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
 | CSS | 2 | ▋ | 186 | #41 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #33 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
 | Vue | 2 | ▋ | 125 | #59 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |

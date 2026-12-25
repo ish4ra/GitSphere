@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 886</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. Devil Music: a full player for the YouTube Music catalog and your own files, with…</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">19</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/ScrollingMadness"><b>andreyvit/ScrollingMadness</b></a> <sub>archived</sub><br><sub>A catalog of UIScrollView samples (iPhone)</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">23</td>
 <td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. DevilMusic plays the YouTube Music catalog and your own files with synced lyrics,…</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">19</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -733,12 +733,12 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 18 | ████████ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
-| JavaScript | 17 | ███████▌ | 11k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
+| JavaScript | 16 | ███████▏ | 11k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
 | Python | 13 | █████▊ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
 | C# | 10 | ████▌ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
 | PHP | 9 | ████ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
 | No language detected | 6 | ██▋ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
-| Rust | 5 | ██▎ | 3.1k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
+| Rust | 6 | ██▋ | 3.3k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
 | Shell | 3 | █▍ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | HTML | 2 | ▉ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 198 stars; 150 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

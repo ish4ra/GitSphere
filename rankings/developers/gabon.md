@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>361</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>361</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GA.json">JSON</a>
 
 </div>
 
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [ingrid-github](https://github.com/IngridGit24) <sub>&#64;IngridGit24</sub> | **2** | 22 | <sub>Gabon</sub> |
-| 102 | [ODZOUNALO OFOU Hance Welandi Cruz](https://github.com/cruz-welandi) <sub>&#64;cruz-welandi</sub> | **2** | 20 | <sub>Gabon</sub> |
+| 102 | [ODZOUNALO OFOU Hance Welandi Cruz](https://github.com/cruz-welandi) <sub>&#64;cruz-welandi</sub> | **2** | 21 | <sub>Gabon</sub> |
 | 103 | [jennigs241](https://github.com/jennigs241) <sub>&#64;jennigs241</sub> | **2** | 20 | <sub>Gabon</sub> |
 | 104 | [MBONGO ESSINGONE Ghandy Steeve](https://github.com/rhamsesfa) <sub>&#64;rhamsesfa</sub> | **2** | 14 | <sub>GABON</sub> |
 | 105 | [alfran-wei](https://github.com/alfran-wei) <sub>&#64;alfran-wei</sub> | **2** | 13 | <sub>Libreville,Gabon</sub> |

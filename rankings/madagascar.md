@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/RajaRakoto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RajaRakoto/cntemad-repository"><b>RajaRakoto/cntemad-repository</b></a><br><sub>Repository for students of CNTEMAD Madagascar who wish to help each other and share their knowledge...👨🏽🎓👩🏻🎓</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
 </tr>
@@ -739,7 +739,7 @@
 | PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | C | 5 | █▉ | 125 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | Lua | 4 | █▌ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
-| JavaScript | 4 | █▌ | 168 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
+| JavaScript | 4 | █▌ | 169 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 2 | ▊ | 144 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
 | Java | 2 | ▊ | 78 | #36 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |

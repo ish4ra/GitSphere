@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:398facee"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Hungary","kind":"users","queue":[{"metric":[0,0],"created":["2020-11-28T18:34:16Z","2022-02-08T20:15:32Z"],"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0},{"metric":[0,0],"created":["2019-09-18T16:52:58Z","2020-11-28T18:34:15Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:30:22Z","2019-09-18T16:52:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:43.942Z","stats":{"splits":42,"leaves":39,"pages":282}},
+"active": {"term":"Hungary","kind":"users","queue":[{"metric":[0,0],"created":["2020-04-24T05:43:37Z","2020-11-28T18:34:15Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2019-09-18T16:52:58Z","2020-04-24T05:43:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:30:22Z","2019-09-18T16:52:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:43.942Z","stats":{"splits":43,"leaves":40,"pages":287}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":324,"pages":282,"accounts":12672},
+"stats": {"requests":330,"pages":287,"accounts":12888},
 "updatedAt": "2026-11-23T03:00:43.942Z"
 }

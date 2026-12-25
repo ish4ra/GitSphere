@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:d539c29e"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Ethiopia","kind":"organizations","queue":[{"metric":[781251,1562500],"created":null,"cursor":null,"page":1},{"metric":[0,781250],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-24T09:47:49.126Z","stats":{"splits":7,"leaves":6,"pages":6}},
+"active": {"term":"Ethiopia","kind":"organizations","queue":[{"metric":[97657,195312],"created":null,"cursor":null,"page":1},{"metric":[0,97656],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-24T09:47:49.126Z","stats":{"splits":10,"leaves":9,"pages":9}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":330,"pages":282,"accounts":12476},
+"stats": {"requests":336,"pages":285,"accounts":12476},
 "updatedAt": "2026-12-24T09:47:49.126Z"
 }

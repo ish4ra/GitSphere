@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
 
 </div>
 
@@ -1068,59 +1068,59 @@
 | 426 | [Ali Al Ahmad](https://github.com/Ali-Al-Ahmad) <sub>&#64;Ali-Al-Ahmad</sub> | **11** | 35 | <sub>Beirut, Lebanon</sub> |
 | 427 | [Mohammad Sidani](https://github.com/mohammadsidani) <sub>&#64;mohammadsidani</sub> | **11** | 35 | <sub>Beirut, Lebanon</sub> |
 | 428 | [Khalil Sarabey](https://github.com/khalilsarabey) <sub>&#64;khalilsarabey</sub> | **11** | 34 | <sub>Lebanon</sub> |
-| 429 | [Safaa Hammoud](https://github.com/safaahammoud) <sub>&#64;safaahammoud</sub> | **11** | 32 | <sub>Lebanon</sub> |
-| 430 | [Sinal Breiche](https://github.com/BreicheSinal) <sub>&#64;BreicheSinal</sub> | **11** | 30 | <sub>Lebanon</sub> |
-| 431 | [Fouad Abdeen](https://github.com/fouad-abdeen) <sub>&#64;fouad-abdeen</sub> | **11** | 30 | <sub>Tripoli, Lebanon</sub> |
-| 432 | [Francis Sougué](https://github.com/FrancisSG) <sub>&#64;FrancisSG</sub> | **11** | 30 | <sub>Lebanon</sub> |
-| 433 | [Mohamad Sharafeddine](https://github.com/MohamadSharafeddine) <sub>&#64;MohamadSharafeddine</sub> | **11** | 30 | <sub>Beirut, Lebanon</sub> |
-| 434 | [Bachir](https://github.com/Bicho45) <sub>&#64;Bicho45</sub> | **11** | 29 | <sub>Lebanon, Tripoli</sub> |
-| 435 | [Karim Hassanieh](https://github.com/KarimHassanieh) <sub>&#64;KarimHassanieh</sub> | **11** | 28 | <sub>Beirut, Lebanon</sub> |
-| 436 | [Mohammad Abdelkhalek](https://github.com/mohamad-abdelkhalek) <sub>&#64;mohamad-abdelkhalek</sub> | **11** | 28 | <sub>Lebanon</sub> |
-| 437 | [Mahmoud Abdallah](https://github.com/mabd-dev) <sub>&#64;mabd-dev</sub> | **11** | 27 | <sub>Beirut, Lebanon</sub> |
-| 438 | [Hadi Diab](https://github.com/hadi21k) <sub>&#64;hadi21k</sub> | **11** | 26 | <sub>Lebanon-Beirut</sub> |
-| 439 | [Elie Hannouch](https://github.com/eliehannouch) <sub>&#64;eliehannouch</sub> | **11** | 24 | <sub>Lebanon</sub> |
-| 440 | [Mohamad Abdel Rahman](https://github.com/mohamad27911) <sub>&#64;mohamad27911</sub> | **11** | 20 | <sub>Lebanon</sub> |
-| 441 | [Charbel Assaad](https://github.com/Sydiepus) <sub>&#64;Sydiepus</sub> | **11** | 20 | <sub>Lebanon</sub> |
-| 442 | [Bassem Marji](https://github.com/bassemmarji) <sub>&#64;bassemmarji</sub> | **11** | 19 | <sub>Lebanon</sub> |
-| 443 | [Mohammad Jawad El Sayed](https://github.com/JawadElSayed) <sub>&#64;JawadElSayed</sub> | **11** | 19 | <sub>beirut, Lebanon</sub> |
-| 444 | [Mohammad Jaffal](https://github.com/mohammad-jaffal) <sub>&#64;mohammad-jaffal</sub> | **11** | 19 | <sub>Nabatieh, Lebanon</sub> |
-| 445 | [Ahmad AlBashash](https://github.com/AhmadBsh) <sub>&#64;AhmadBsh</sub> | **11** | 18 | <sub>Lebanon</sub> |
-| 446 | [Mohammad Adel Alsoheil](https://github.com/MohammadAdel-Alsoheil) <sub>&#64;MohammadAdel-Alsoheil</sub> | **11** | 18 | <sub>Beirut</sub> |
-| 447 | [Andy Abi Haidar](https://github.com/andyabih) <sub>&#64;andyabih</sub> | **11** | 17 | <sub>Beirut</sub> |
-| 448 | [Ali Assaad](https://github.com/assaad-ali) <sub>&#64;assaad-ali</sub> | **11** | 16 | <sub>Lebanon</sub> |
-| 449 | [Abbass Jaber](https://github.com/AbbassJaber) <sub>&#64;AbbassJaber</sub> | **11** | 13 | <sub>Beirut, Lebanon</sub> |
-| 450 | [Bahaa EL Rawass](https://github.com/BahaaRawass) <sub>&#64;BahaaRawass</sub> | **11** | 13 | <sub>Abra, Saida, Lebanon</sub> |
-| 451 | [Marc Gulgulian](https://github.com/developedbymarc) <sub>&#64;developedbymarc</sub> | **11** | 13 | <sub>Lebanon</sub> |
-| 452 | [Mohammad Abbass](https://github.com/Mohammad-y-abbass) <sub>&#64;Mohammad-y-abbass</sub> | **11** | 13 | <sub>Beirut,Lebanon</sub> |
-| 453 | [Bruno](https://github.com/BrunoFares) <sub>&#64;BrunoFares</sub> | **11** | 11 | <sub>Lebanon</sub> |
-| 454 | [Neil Al Hakim](https://github.com/Hawkim) <sub>&#64;Hawkim</sub> | **11** | 10 | <sub>Beirut</sub> |
-| 455 | [Hamza Zant](https://github.com/xam3a) <sub>&#64;xam3a</sub> | **11** | 9 | <sub>Lebanon</sub> |
-| 456 | [Dina Bader](https://github.com/DinaBader) <sub>&#64;DinaBader</sub> | **11** | 8 | <sub>Lebanon</sub> |
-| 457 | [Mohammad Attar](https://github.com/mattar88) <sub>&#64;mattar88</sub> | **11** | 8 | <sub>Beirut/Lebanon</sub> |
-| 458 | [Asal](https://github.com/moe-assal) <sub>&#64;moe-assal</sub> | **11** | 8 | <sub>Beirut, Lebanon</sub> |
-| 459 | [Karim](https://github.com/KarimElSamarji) <sub>&#64;KarimElSamarji</sub> | **11** | 7 | <sub>Lebanon</sub> |
-| 460 | [Abbas Borji](https://github.com/Abbas-Borji) <sub>&#64;Abbas-Borji</sub> | **11** | 6 | <sub>Beirut , Lebanon</sub> |
-| 461 | [Muhammad Bhaa Asfour](https://github.com/mbasfour) <sub>&#64;mbasfour</sub> | **11** | 6 | <sub>Beirut, Lebanon</sub> |
-| 462 | [Khaled Jamal](https://github.com/dequaviousthe7th) <sub>&#64;dequaviousthe7th</sub> | **11** | 5 | <sub>Beirut, Lebanon</sub> |
-| 463 | [Jad Abou Najem](https://github.com/jadan58) <sub>&#64;jadan58</sub> | **11** | 5 | <sub>Beirut, Lebanon</sub> |
-| 464 | [Mahmoud Osman (MLT)](https://github.com/Mahmoud8Osman) <sub>&#64;Mahmoud8Osman</sub> | **11** | 5 | <sub>Lebanon</sub> |
-| 465 | [Boghos](https://github.com/B0GH0S) <sub>&#64;B0GH0S</sub> | **11** | 4 | <sub>Lebanon</sub> |
-| 466 | [Stephanelle Rachwan](https://github.com/stephanelle-rachwan) <sub>&#64;stephanelle-rachwan</sub> | **11** | 4 | <sub>Lebanon</sub> |
-| 467 | [Youssef Jradeh](https://github.com/yjradeh) <sub>&#64;yjradeh</sub> | **11** | 4 | <sub>Lebanon</sub> |
-| 468 | [Mohammad Amro](https://github.com/Amro32) <sub>&#64;Amro32</sub> | **11** | 3 | <sub>Beirut, Lebanon</sub> |
-| 469 | [Mahmoud Younes](https://github.com/mahmoud-y) <sub>&#64;mahmoud-y</sub> | **11** | 3 | <sub>Lebanon</sub> |
-| 470 | [Mahmood Al Sarraj](https://github.com/mahmood-alsarraj) <sub>&#64;mahmood-alsarraj</sub> | **11** | 2 | <sub>Beirut, Lebanon</sub> |
-| 471 | [Maryam Abdel-karim](https://github.com/MaryamAK7) <sub>&#64;MaryamAK7</sub> | **10** | 118 | <sub>Tripoli, Lebanon</sub> |
-| 472 | [Mazen Hassani](https://github.com/MazenHassani) <sub>&#64;MazenHassani</sub> | **10** | 108 | <sub>Beirut, Lebanon</sub> |
-| 473 | [omarsaade](https://github.com/omarsaade) <sub>&#64;omarsaade</sub> | **10** | 105 | <sub>Lebanon</sub> |
-| 474 | [Marwa Hakmi](https://github.com/MARWAHAKMI) <sub>&#64;MARWAHAKMI</sub> | **10** | 99 | <sub>Beirut, Lebanon</sub> |
-| 475 | [Abdulrahman Qabbout](https://github.com/Qabbout) <sub>&#64;Qabbout</sub> | **10** | 56 | <sub>Lebanon</sub> |
-| 476 | [Hadi Hamoud](https://github.com/hadikhamoud) <sub>&#64;hadikhamoud</sub> | **10** | 52 | <sub>Beirut, Lebanon</sub> |
-| 477 | [Mohamad Tarhini](https://github.com/MhdTarhini) <sub>&#64;MhdTarhini</sub> | **10** | 42 | <sub>Beirut,Lebanon</sub> |
-| 478 | [Mhamad Mostafa](https://github.com/moudzx) <sub>&#64;moudzx</sub> | **10** | 42 | <sub>Tripoli, Lebanon</sub> |
-| 479 | [Mohammad Kanaan](https://github.com/MohammadKanaan) <sub>&#64;MohammadKanaan</sub> | **10** | 38 | <sub>Lebanon</sub> |
-| 480 | [Omair Khoder](https://github.com/OmAiR1Kh) <sub>&#64;OmAiR1Kh</sub> | **10** | 35 | <sub>Tripoli, Lebanon</sub> |
-| 481 | [Amen](https://github.com/amen6) <sub>&#64;amen6</sub> | **10** | 32 | <sub>Lebanon</sub> |
+| 429 | [Sinal Breiche](https://github.com/BreicheSinal) <sub>&#64;BreicheSinal</sub> | **11** | 30 | <sub>Lebanon</sub> |
+| 430 | [Fouad Abdeen](https://github.com/fouad-abdeen) <sub>&#64;fouad-abdeen</sub> | **11** | 30 | <sub>Tripoli, Lebanon</sub> |
+| 431 | [Francis Sougué](https://github.com/FrancisSG) <sub>&#64;FrancisSG</sub> | **11** | 30 | <sub>Lebanon</sub> |
+| 432 | [Mohamad Sharafeddine](https://github.com/MohamadSharafeddine) <sub>&#64;MohamadSharafeddine</sub> | **11** | 30 | <sub>Beirut, Lebanon</sub> |
+| 433 | [Bachir](https://github.com/Bicho45) <sub>&#64;Bicho45</sub> | **11** | 29 | <sub>Lebanon, Tripoli</sub> |
+| 434 | [Karim Hassanieh](https://github.com/KarimHassanieh) <sub>&#64;KarimHassanieh</sub> | **11** | 28 | <sub>Beirut, Lebanon</sub> |
+| 435 | [Mohammad Abdelkhalek](https://github.com/mohamad-abdelkhalek) <sub>&#64;mohamad-abdelkhalek</sub> | **11** | 28 | <sub>Lebanon</sub> |
+| 436 | [Mahmoud Abdallah](https://github.com/mabd-dev) <sub>&#64;mabd-dev</sub> | **11** | 27 | <sub>Beirut, Lebanon</sub> |
+| 437 | [Hadi Diab](https://github.com/hadi21k) <sub>&#64;hadi21k</sub> | **11** | 26 | <sub>Lebanon-Beirut</sub> |
+| 438 | [Elie Hannouch](https://github.com/eliehannouch) <sub>&#64;eliehannouch</sub> | **11** | 24 | <sub>Lebanon</sub> |
+| 439 | [Mohamad Abdel Rahman](https://github.com/mohamad27911) <sub>&#64;mohamad27911</sub> | **11** | 20 | <sub>Lebanon</sub> |
+| 440 | [Charbel Assaad](https://github.com/Sydiepus) <sub>&#64;Sydiepus</sub> | **11** | 20 | <sub>Lebanon</sub> |
+| 441 | [Bassem Marji](https://github.com/bassemmarji) <sub>&#64;bassemmarji</sub> | **11** | 19 | <sub>Lebanon</sub> |
+| 442 | [Mohammad Jawad El Sayed](https://github.com/JawadElSayed) <sub>&#64;JawadElSayed</sub> | **11** | 19 | <sub>beirut, Lebanon</sub> |
+| 443 | [Mohammad Jaffal](https://github.com/mohammad-jaffal) <sub>&#64;mohammad-jaffal</sub> | **11** | 19 | <sub>Nabatieh, Lebanon</sub> |
+| 444 | [Ahmad AlBashash](https://github.com/AhmadBsh) <sub>&#64;AhmadBsh</sub> | **11** | 18 | <sub>Lebanon</sub> |
+| 445 | [Mohammad Adel Alsoheil](https://github.com/MohammadAdel-Alsoheil) <sub>&#64;MohammadAdel-Alsoheil</sub> | **11** | 18 | <sub>Beirut</sub> |
+| 446 | [Andy Abi Haidar](https://github.com/andyabih) <sub>&#64;andyabih</sub> | **11** | 17 | <sub>Beirut</sub> |
+| 447 | [Ali Assaad](https://github.com/assaad-ali) <sub>&#64;assaad-ali</sub> | **11** | 16 | <sub>Lebanon</sub> |
+| 448 | [Abbass Jaber](https://github.com/AbbassJaber) <sub>&#64;AbbassJaber</sub> | **11** | 13 | <sub>Beirut, Lebanon</sub> |
+| 449 | [Bahaa EL Rawass](https://github.com/BahaaRawass) <sub>&#64;BahaaRawass</sub> | **11** | 13 | <sub>Abra, Saida, Lebanon</sub> |
+| 450 | [Marc Gulgulian](https://github.com/developedbymarc) <sub>&#64;developedbymarc</sub> | **11** | 13 | <sub>Lebanon</sub> |
+| 451 | [Mohammad Abbass](https://github.com/Mohammad-y-abbass) <sub>&#64;Mohammad-y-abbass</sub> | **11** | 13 | <sub>Beirut,Lebanon</sub> |
+| 452 | [Bruno](https://github.com/BrunoFares) <sub>&#64;BrunoFares</sub> | **11** | 11 | <sub>Lebanon</sub> |
+| 453 | [Neil Al Hakim](https://github.com/Hawkim) <sub>&#64;Hawkim</sub> | **11** | 10 | <sub>Beirut</sub> |
+| 454 | [Hamza Zant](https://github.com/xam3a) <sub>&#64;xam3a</sub> | **11** | 9 | <sub>Lebanon</sub> |
+| 455 | [Dina Bader](https://github.com/DinaBader) <sub>&#64;DinaBader</sub> | **11** | 8 | <sub>Lebanon</sub> |
+| 456 | [Mohammad Attar](https://github.com/mattar88) <sub>&#64;mattar88</sub> | **11** | 8 | <sub>Beirut/Lebanon</sub> |
+| 457 | [Asal](https://github.com/moe-assal) <sub>&#64;moe-assal</sub> | **11** | 8 | <sub>Beirut, Lebanon</sub> |
+| 458 | [Karim](https://github.com/KarimElSamarji) <sub>&#64;KarimElSamarji</sub> | **11** | 7 | <sub>Lebanon</sub> |
+| 459 | [Abbas Borji](https://github.com/Abbas-Borji) <sub>&#64;Abbas-Borji</sub> | **11** | 6 | <sub>Beirut , Lebanon</sub> |
+| 460 | [Muhammad Bhaa Asfour](https://github.com/mbasfour) <sub>&#64;mbasfour</sub> | **11** | 6 | <sub>Beirut, Lebanon</sub> |
+| 461 | [Khaled Jamal](https://github.com/dequaviousthe7th) <sub>&#64;dequaviousthe7th</sub> | **11** | 5 | <sub>Beirut, Lebanon</sub> |
+| 462 | [Jad Abou Najem](https://github.com/jadan58) <sub>&#64;jadan58</sub> | **11** | 5 | <sub>Beirut, Lebanon</sub> |
+| 463 | [Mahmoud Osman (MLT)](https://github.com/Mahmoud8Osman) <sub>&#64;Mahmoud8Osman</sub> | **11** | 5 | <sub>Lebanon</sub> |
+| 464 | [Boghos](https://github.com/B0GH0S) <sub>&#64;B0GH0S</sub> | **11** | 4 | <sub>Lebanon</sub> |
+| 465 | [Stephanelle Rachwan](https://github.com/stephanelle-rachwan) <sub>&#64;stephanelle-rachwan</sub> | **11** | 4 | <sub>Lebanon</sub> |
+| 466 | [Youssef Jradeh](https://github.com/yjradeh) <sub>&#64;yjradeh</sub> | **11** | 4 | <sub>Lebanon</sub> |
+| 467 | [Mohammad Amro](https://github.com/Amro32) <sub>&#64;Amro32</sub> | **11** | 3 | <sub>Beirut, Lebanon</sub> |
+| 468 | [Mahmoud Younes](https://github.com/mahmoud-y) <sub>&#64;mahmoud-y</sub> | **11** | 3 | <sub>Lebanon</sub> |
+| 469 | [Mahmood Al Sarraj](https://github.com/mahmood-alsarraj) <sub>&#64;mahmood-alsarraj</sub> | **11** | 2 | <sub>Beirut, Lebanon</sub> |
+| 470 | [Maryam Abdel-karim](https://github.com/MaryamAK7) <sub>&#64;MaryamAK7</sub> | **10** | 118 | <sub>Tripoli, Lebanon</sub> |
+| 471 | [Mazen Hassani](https://github.com/MazenHassani) <sub>&#64;MazenHassani</sub> | **10** | 108 | <sub>Beirut, Lebanon</sub> |
+| 472 | [omarsaade](https://github.com/omarsaade) <sub>&#64;omarsaade</sub> | **10** | 105 | <sub>Lebanon</sub> |
+| 473 | [Marwa Hakmi](https://github.com/MARWAHAKMI) <sub>&#64;MARWAHAKMI</sub> | **10** | 99 | <sub>Beirut, Lebanon</sub> |
+| 474 | [Abdulrahman Qabbout](https://github.com/Qabbout) <sub>&#64;Qabbout</sub> | **10** | 56 | <sub>Lebanon</sub> |
+| 475 | [Hadi Hamoud](https://github.com/hadikhamoud) <sub>&#64;hadikhamoud</sub> | **10** | 52 | <sub>Beirut, Lebanon</sub> |
+| 476 | [Mohamad Tarhini](https://github.com/MhdTarhini) <sub>&#64;MhdTarhini</sub> | **10** | 42 | <sub>Beirut,Lebanon</sub> |
+| 477 | [Mhamad Mostafa](https://github.com/moudzx) <sub>&#64;moudzx</sub> | **10** | 42 | <sub>Tripoli, Lebanon</sub> |
+| 478 | [Mohammad Kanaan](https://github.com/MohammadKanaan) <sub>&#64;MohammadKanaan</sub> | **10** | 38 | <sub>Lebanon</sub> |
+| 479 | [Omair Khoder](https://github.com/OmAiR1Kh) <sub>&#64;OmAiR1Kh</sub> | **10** | 35 | <sub>Tripoli, Lebanon</sub> |
+| 480 | [Safaa Hammoud](https://github.com/safaahammoud) <sub>&#64;safaahammoud</sub> | **10** | 33 | <sub>Lebanon</sub> |
+| 481 | [Amen](https://github.com/amen6) <sub>&#64;amen6</sub> | **10** | 31 | <sub>Lebanon</sub> |
 | 482 | [Ramzi Rich](https://github.com/ramzirich) <sub>&#64;ramzirich</sub> | **10** | 31 | <sub>Sidon, Lebanon</sub> |
 | 483 | [Pierre Sabbagh](https://github.com/sabbaghpierre) <sub>&#64;sabbaghpierre</sub> | **10** | 31 | <sub>Biaqout, Lebanon</sub> |
 | 484 | [Ali El Mowed](https://github.com/Ali-ElMowed) <sub>&#64;Ali-ElMowed</sub> | **10** | 28 | <sub>Lebanon</sub> |

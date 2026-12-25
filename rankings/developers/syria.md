@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z44d"><b>Za¡d</b></a><br><sub>&#64;z44d</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">22</td>
+<td><sub>Damascus, Syria</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">50</td>
 <td><sub>Syria</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/z44d"><img src="https://avatars.githubusercontent.com/u/162994967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z44d"><b>Za¡d</b></a><br><sub>&#64;z44d</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">22</td>
-<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -995,9 +995,9 @@
 | 353 | [Naser Dakhel](https://github.com/naser-da) <sub>&#64;naser-da</sub> | **8** | 36 | <sub>Aleppo,Syria</sub> |
 | 354 | [Ali Alhussein](https://github.com/3li7u) <sub>&#64;3li7u</sub> | **8** | 30 | <sub>Aleppo, Syria</sub> |
 | 355 | [BassamXYZ](https://github.com/BassamXYZ) <sub>&#64;BassamXYZ</sub> | **8** | 30 | <sub>Syria</sub> |
-| 356 | [Abd Allah alharisy](https://github.com/aboodalh1) <sub>&#64;aboodalh1</sub> | **8** | 28 | <sub>Damascus</sub> |
-| 357 | [Mohamad AlJasem](https://github.com/m-aljasem) <sub>&#64;m-aljasem</sub> | **8** | 27 | <sub>Deir Ezzor , Syria</sub> |
-| 358 | [Mohamad Yamen AL-Mohamad](https://github.com/yamenetoo) <sub>&#64;yamenetoo</sub> | **8** | 27 | <sub>syria</sub> |
+| 356 | [Mohamad Yamen AL-Mohamad](https://github.com/yamenetoo) <sub>&#64;yamenetoo</sub> | **8** | 29 | <sub>syria</sub> |
+| 357 | [Abd Allah alharisy](https://github.com/aboodalh1) <sub>&#64;aboodalh1</sub> | **8** | 28 | <sub>Damascus</sub> |
+| 358 | [Mohamad AlJasem](https://github.com/m-aljasem) <sub>&#64;m-aljasem</sub> | **8** | 27 | <sub>Deir Ezzor , Syria</sub> |
 | 359 | [LindaAldali123](https://github.com/LindaAldali123) <sub>&#64;LindaAldali123</sub> | **8** | 25 | <sub>hims-syria</sub> |
 | 360 | [Mohammed Attar](https://github.com/MohammedAttar002997) <sub>&#64;MohammedAttar002997</sub> | **8** | 24 | <sub>Syria, Aleppo</sub> |
 | 361 | [mohammad khaddour](https://github.com/mohamaadkhadoor503) <sub>&#64;mohamaadkhadoor503</sub> | **8** | 23 | <sub>Syria,Damascus,Barzee</sub> |

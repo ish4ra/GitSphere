@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -136,38 +136,38 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">7</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/truthofmatthew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truthofmatthew/ronevis"><b>truthofmatthew/ronevis</b></a><br><sub>Ronvis is an Android app for photo text creation, specializing in Persian and Arabic font rendering. It offers custom f…</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">12</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/sqlalchemy-media"><b>pylover/sqlalchemy-media</b></a><br><sub>Another attachment extension for SqlAlchemy to manage assets which are associated with database models but you don&#39;t wa…</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/persian_ocr_project"><b>prp-e/persian&#95;ocr&#95;project</b></a> <sub>archived</sub><br><sub>A FLOSS software for Persian Optical Character Recognition</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">11</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/HPouyanmehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HPouyanmehr/mui-markdown"><b>HPouyanmehr/mui-markdown</b></a><br><sub>mui-markdown helps you render MD/MDX files with MUI components.</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>A breath of fresh air for your music. A premium, open-source Android music player featuring a fluid Liquid Glass UI.</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -737,7 +737,7 @@
 | No language detected | 10 | ███▎ | 1.3k | #4 <a href="https://github.com/AhmedBafkir/DLiPA">AhmedBafkir/DLiPA</a> |
 | Kotlin | 8 | ██▌ | 16k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
 | JavaScript | 8 | ██▌ | 857 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
-| Jupyter Notebook | 5 | █▋ | 164 | #19 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
+| Jupyter Notebook | 5 | █▋ | 164 | #20 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
 | C# | 3 | █ | 99 | #30 <a href="https://github.com/tourist7r/Unity-Cube-Simulator-3x3x3">tourist7r/Unity-Cube-Simulator-3x3x3</a> |
 | TeX | 3 | █ | 81 | #34 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
 | Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
@@ -748,7 +748,7 @@
 | PHP | 2 | ▋ | 50 | #41 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
 | C++ | 1 | ▍ | 324 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
-| C | 1 | ▍ | 100 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
+| C | 1 | ▍ | 100 | #18 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
 | Svelte | 1 | ▍ | 76 | #22 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
 | QML | 1 | ▍ | 59 | #28 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
 | Tree-sitter Query | 1 | ▍ | 53 | #29 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |

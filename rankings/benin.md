@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,24 +192,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">18</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/bagistoplus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bagistoplus/visual"><b>bagistoplus/visual</b></a><br><sub>A modern theme framework &amp; visual editor for Bagisto</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/SalesApp"><b>JideGuru/SalesApp</b></a><br><sub>Just a Flutter implementation of a UI i found on Uplabs</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">25</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">18</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -737,7 +737,7 @@
 | Python | 10 | ██▊ | 357 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
 | JavaScript | 8 | ██▎ | 388 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
-| PHP | 4 | █▏ | 158 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
+| PHP | 4 | █▏ | 158 | #26 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | Jupyter Notebook | 3 | ▉ | 182 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | Vue | 3 | ▉ | 140 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
 | MQL5 | 3 | ▉ | 75 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 81 of 86 in round 1.
+- **Location discovery:** term 84 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

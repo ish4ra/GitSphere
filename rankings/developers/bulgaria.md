@@ -466,14 +466,14 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/wqweto"><img src="https://avatars.githubusercontent.com/u/987963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wqweto"><b>Vladimir Vissoultchev</b></a><br><sub>&#64;wqweto</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">84</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Stradivario"><img src="https://avatars.githubusercontent.com/u/19847933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stradivario"><b>Kristiqn Tachev</b></a><br><sub>&#64;Stradivario</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">153</td>
 <td><sub>Sofia/Bulgaria</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/TonyTroeff"><img src="https://avatars.githubusercontent.com/u/33567383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyTroeff"><b>Tonyslav Troeff</b></a><br><sub>&#64;TonyTroeff</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">25</td>
+<td><sub>Shumen, Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/mguludag"><img src="https://avatars.githubusercontent.com/u/12413639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mguludag"><b>M. Galib Uludag</b></a><br><sub>&#64;mguludag</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">83</td>
 <td><sub>Sofia, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/TonyTroeff"><img src="https://avatars.githubusercontent.com/u/33567383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyTroeff"><b>Tonyslav Troeff</b></a><br><sub>&#64;TonyTroeff</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">25</td>
-<td><sub>Shumen, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1088,14 +1088,14 @@
 | 446 | [Denis Dinkov](https://github.com/Denis-Dinkov) <sub>&#64;Denis-Dinkov</sub> | **51** | 31 | <sub>Sofia, Bulgaria</sub> |
 | 447 | [Adrian Dimitrov](https://github.com/dimitrov-adrian) <sub>&#64;dimitrov-adrian</sub> | **51** | 31 | <sub>Bulgaria</sub> |
 | 448 | [Spas Vutov](https://github.com/Vutov) <sub>&#64;Vutov</sub> | **51** | 24 | <sub>Sofia, Bulgaria</sub> |
-| 449 | [Seyhan Dzhamur](https://github.com/drac) <sub>&#64;drac</sub> | **51** | 23 | <sub>Bulgaria</sub> |
-| 450 | [Georgi Kostadinov](https://github.com/gkostadinov) <sub>&#64;gkostadinov</sub> | **51** | 22 | <sub>Bulgaria</sub> |
-| 451 | [Dimitar Uzunov](https://github.com/dimitaruzunov) <sub>&#64;dimitaruzunov</sub> | **51** | 19 | <sub>Sofia, Bulgaria</sub> |
-| 452 | [AntoanetaYordanova](https://github.com/AntoanetaYordanova) <sub>&#64;AntoanetaYordanova</sub> | **51** | 17 | <sub>Varna, Bulgaria</sub> |
-| 453 | [Stefan Shivarov Jr.](https://github.com/StefanShivarov) <sub>&#64;StefanShivarov</sub> | **51** | 11 | <sub>Sofia, Bulgaria</sub> |
-| 454 | [Svetoslav Dekov](https://github.com/scdekov) <sub>&#64;scdekov</sub> | **50** | 36 | <sub>Sofia, Bulgaria</sub> |
-| 455 | [sial (lz4sl) todorov](https://github.com/sial-ari) <sub>&#64;sial-ari</sub> | **50** | 29 | <sub>Sofia;Bulgaria</sub> |
-| 456 | [Lyuben Kikov](https://github.com/BaiGanio) <sub>&#64;BaiGanio</sub> | **50** | 27 | <sub>Plovdiv, Bulgaria</sub> |
+| 449 | [Georgi Kostadinov](https://github.com/gkostadinov) <sub>&#64;gkostadinov</sub> | **51** | 22 | <sub>Bulgaria</sub> |
+| 450 | [Dimitar Uzunov](https://github.com/dimitaruzunov) <sub>&#64;dimitaruzunov</sub> | **51** | 19 | <sub>Sofia, Bulgaria</sub> |
+| 451 | [AntoanetaYordanova](https://github.com/AntoanetaYordanova) <sub>&#64;AntoanetaYordanova</sub> | **51** | 17 | <sub>Varna, Bulgaria</sub> |
+| 452 | [Stefan Shivarov Jr.](https://github.com/StefanShivarov) <sub>&#64;StefanShivarov</sub> | **51** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 453 | [Svetoslav Dekov](https://github.com/scdekov) <sub>&#64;scdekov</sub> | **50** | 36 | <sub>Sofia, Bulgaria</sub> |
+| 454 | [sial (lz4sl) todorov](https://github.com/sial-ari) <sub>&#64;sial-ari</sub> | **50** | 29 | <sub>Sofia;Bulgaria</sub> |
+| 455 | [Lyuben Kikov](https://github.com/BaiGanio) <sub>&#64;BaiGanio</sub> | **50** | 27 | <sub>Plovdiv, Bulgaria</sub> |
+| 456 | [Seyhan Dzhamur](https://github.com/drac) <sub>&#64;drac</sub> | **50** | 23 | <sub>Bulgaria</sub> |
 | 457 | [Todor Kolev](https://github.com/todorkolev) <sub>&#64;todorkolev</sub> | **50** | 19 | <sub>Sofia, Bulgaria</sub> |
 | 458 | [Georgi Yunchov](https://github.com/Yunchov98) <sub>&#64;Yunchov98</sub> | **50** | 13 | <sub>Sofia, Bulgaria</sub> |
 | 459 | [Νικόλαος-Διγενής Καραγιάννης](https://github.com/Digenis) <sub>&#64;Digenis</sub> | **50** | 11 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

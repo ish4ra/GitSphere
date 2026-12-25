@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/Chat-App-UI"><b>BenjaminMahmic/Chat-App-UI</b></a></td>
-<td align="right"><b>74</b></td>
-<td align="right">30</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><img src="https://github.com/BranislavLazic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BranislavLazic/spring-thymeleaf-pagination"><b>BranislavLazic/spring-thymeleaf-pagination</b></a><br><sub>Spring Boot application that demonstrates pagination with Thymeleaf template engine</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">37</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/Chat-App-UI"><b>BenjaminMahmic/Chat-App-UI</b></a></td>
+<td align="right"><b>73</b></td>
+<td align="right">30</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -739,7 +739,7 @@
 | C# | 8 | ███▎ | 9.1k | #3 <a href="https://github.com/borisdj/EFCore.BulkExtensions">borisdj/EFCore.BulkExtensions</a> |
 | Shell | 7 | ██▊ | 2.7k | #17 <a href="https://github.com/MS-WEB-BN/h4rpy">MS-WEB-BN/h4rpy</a> |
 | PHP | 5 | ██ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
-| Dart | 5 | ██ | 589 | #51 <a href="https://github.com/BenjaminMahmic/collapsible_drawer">BenjaminMahmic/collapsible&#95;drawer</a> |
+| Dart | 5 | ██ | 588 | #51 <a href="https://github.com/BenjaminMahmic/collapsible_drawer">BenjaminMahmic/collapsible&#95;drawer</a> |
 | No language detected | 3 | █▎ | 9.2k | #2 <a href="https://github.com/inputsh/awesome-linux">inputsh/awesome-linux</a> |
 | Python | 3 | █▎ | 389 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
 | HTML | 3 | █▎ | 352 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |

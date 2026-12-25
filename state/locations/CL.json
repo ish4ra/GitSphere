@@ -6,9 +6,9 @@
 "terms": {"count":113,"fingerprint":"113:a7e59b47"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Chile","kind":"users","queue":[{"metric":[2,2],"created":["2017-04-27T11:00:17Z","2019-09-18T13:45:20Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:16Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:32.221Z","stats":{"splits":43,"leaves":41,"pages":287}},
+"active": {"term":"Chile","kind":"users","queue":[{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:16Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:32.221Z","stats":{"splits":43,"leaves":42,"pages":293}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":330,"pages":287,"accounts":12986},
+"stats": {"requests":336,"pages":293,"accounts":13248},
 "updatedAt": "2026-11-22T22:00:32.221Z"
 }

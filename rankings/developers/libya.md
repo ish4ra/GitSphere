@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
 
 </div>
 
@@ -1161,8 +1161,8 @@
 | 511 | [Moukhtar Aboukhabta](https://github.com/MAK-1024) <sub>&#64;MAK-1024</sub> | **2** | 10 | <sub>Libya</sub> |
 | 512 | [Yazeed Alkalmi](https://github.com/Zeedart) <sub>&#64;Zeedart</sub> | **2** | 10 | <sub>Tripoli, Libya</sub> |
 | 513 | [Soha-Haddar](https://github.com/Soha-Haddar) <sub>&#64;Soha-Haddar</sub> | **2** | 9 | <sub>tripoli-libya</sub> |
-| 514 | [Abdul Salam bin Ali](https://github.com/abdslam-1781973) <sub>&#64;abdslam-1781973</sub> | **2** | 8 | <sub>libya zliten</sub> |
-| 515 | [Ahmed Milad](https://github.com/AhmedMilad) <sub>&#64;AhmedMilad</sub> | **2** | 8 | <sub>Tripoli, Libya</sub> |
+| 514 | [Ahmed Milad](https://github.com/whitemau5) <sub>&#64;whitemau5</sub> | **2** | 9 | <sub>Tripoli, Libya</sub> |
+| 515 | [Abdul Salam bin Ali](https://github.com/abdslam-1781973) <sub>&#64;abdslam-1781973</sub> | **2** | 8 | <sub>libya zliten</sub> |
 | 516 | [Ahmed Mansour](https://github.com/Be-Japanese) <sub>&#64;Be-Japanese</sub> | **2** | 8 | <sub>Misurata - Libya</sub> |
 | 517 | [Emad Ebaid](https://github.com/Ebaid) <sub>&#64;Ebaid</sub> | **2** | 8 | <sub>Misrata - Libya</sub> |
 | 518 | [kusai shhem](https://github.com/kusaiq) <sub>&#64;kusaiq</sub> | **2** | 8 | <sub>libya</sub> |
