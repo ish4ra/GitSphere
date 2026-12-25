@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 95 of 113 in round 1.
+- **Location discovery:** term 96 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

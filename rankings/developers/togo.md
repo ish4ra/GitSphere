@@ -1051,8 +1051,8 @@
 | 409 | [Renaud](https://github.com/RenaudMoumouni) <sub>&#64;RenaudMoumouni</sub> | **3** | 14 | <sub>Lomé/TOGO</sub> |
 | 410 | [Kofi Serge GAMLIGO](https://github.com/Serge-Kofi-GAMLIGO) <sub>&#64;Serge-Kofi-GAMLIGO</sub> | **3** | 14 | <sub>Lomé,Adidogomé</sub> |
 | 411 | [Komlan Junior GBODJO](https://github.com/assielking) <sub>&#64;assielking</sub> | **3** | 13 | <sub>Lomé, TOGO</sub> |
-| 412 | [Eli](https://github.com/Awoesso) <sub>&#64;Awoesso</sub> | **3** | 13 | <sub>Lomé, Togo</sub> |
-| 413 | [METSOKO K. A. Daniel](https://github.com/hermestrimegiste) <sub>&#64;hermestrimegiste</sub> | **3** | 13 | <sub>Lomé TOGO</sub> |
+| 412 | [METSOKO K. A. Daniel](https://github.com/hermestrimegiste) <sub>&#64;hermestrimegiste</sub> | **3** | 13 | <sub>Lomé TOGO</sub> |
+| 413 | [Eli](https://github.com/Awoesso) <sub>&#64;Awoesso</sub> | **3** | 12 | <sub>Lomé, Togo</sub> |
 | 414 | [Cedric Agoliki](https://github.com/CedricAgoliki) <sub>&#64;CedricAgoliki</sub> | **3** | 12 | <sub>Lome, Togo</sub> |
 | 415 | [Sename](https://github.com/kkedji) <sub>&#64;kkedji</sub> | **3** | 12 | <sub>Lome,Togo</sub> |
 | 416 | [Béni APATIO](https://github.com/MindJust) <sub>&#64;MindJust</sub> | **3** | 12 | <sub>Lomé, TOGO</sub> |

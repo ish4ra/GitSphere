@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 982</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 986</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
 
 </div>
 
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/PushoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PushoDev/proyecto-inventario"><b>PushoDev/proyecto-inventario</b></a><br><sub>Proyecto de Logística del Negocio (Maquetado)</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 26 | ████████ | 1.1k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
 | Shell | 8 | ██▌ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
-| TypeScript | 7 | ██▏ | 199 | #22 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
+| TypeScript | 7 | ██▏ | 200 | #22 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | No language detected | 6 | █▉ | 427 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Dart | 6 | █▉ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |

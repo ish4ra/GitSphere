@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/hirushavinushka99"><img src="https://avatars.githubusercontent.com/u/169069562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirushavinushka99"><b>Hirusha De Silva</b></a><br><sub>&#64;hirushavinushka99</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">9</td>
 <td><sub>Negambo, Sri lanka</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shenald-dev"><b>Shenal Diluksha</b></a><br><sub>&#64;shenald-dev</sub></td>
-<td align="right"><b>737</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">21</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -180,13 +180,13 @@
 <td align="right">23</td>
 <td><a href="https://github.com/ksenginew"><img src="https://avatars.githubusercontent.com/u/89186091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ksenginew"><b>Kavindu Santhusa</b></a><br><sub>&#64;ksenginew</sub></td>
 <td align="right"><b>712</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/rohithadassanayake"><img src="https://avatars.githubusercontent.com/u/110165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohithadassanayake"><b>ROHITHA DASSANAYAKE</b></a><br><sub>&#64;rohithadassanayake</sub></td>
-<td align="right"><b>647</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">5</td>
 <td><sub>SRI LANKA</sub></td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NipunaRanasinghe"><b>Nipuna Ranasinghe</b></a><br><sub>&#64;NipunaRanasinghe</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">315</td>
+<td align="right">318</td>
 <td><sub>Colombo,Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -1067,25 +1067,25 @@
 | 425 | [Kalana Didulanga Koralegedara](https://github.com/kalanadidulanga) <sub>&#64;kalanadidulanga</sub> | **67** | 41 | <sub>Sri Lanka</sub> |
 | 426 | [Nethmi Rodrigo](https://github.com/NethmiRodrigo) <sub>&#64;NethmiRodrigo</sub> | **67** | 32 | <sub>Sri Lanka</sub> |
 | 427 | [Oshadi Godage](https://github.com/oshgodage) <sub>&#64;oshgodage</sub> | **67** | 32 | <sub>Sri Lanka</sub> |
-| 428 | [Navin Peiris](https://github.com/navinpeiris) <sub>&#64;navinpeiris</sub> | **67** | 31 | <sub>Colombo, Sri Lanka</sub> |
-| 429 | [Hasitha Chandula](https://github.com/Hasi6) <sub>&#64;Hasi6</sub> | **66** | 109 | <sub>Kelaniya, Sri lanka</sub> |
-| 430 | [Delaksan Sritharan](https://github.com/Delaksan-Sritharan) <sub>&#64;Delaksan-Sritharan</sub> | **66** | 83 | <sub>Colombo, Western, Sri Lanka</sub> |
-| 431 | [Nimash Eshan](https://github.com/nimash3eshan) <sub>&#64;nimash3eshan</sub> | **66** | 62 | <sub>Sri Lanka</sub> |
-| 432 | [Anuka Mithara Karunanayaka](https://github.com/AnukaMithara) <sub>&#64;AnukaMithara</sub> | **66** | 60 | <sub>Wennappuwa, Sri lanka</sub> |
-| 433 | [K.D. Sunera Avinash Chandrasiri](https://github.com/kdsuneraavinash) <sub>&#64;kdsuneraavinash</sub> | **66** | 51 | <sub>Sri Lanka</sub> |
-| 434 | [Udaya Sri](https://github.com/UdayaSri0) <sub>&#64;UdayaSri0</sub> | **66** | 42 | <sub>Sri Lanka</sub> |
-| 435 | [Kavindu wickramasinghe](https://github.com/kavindu9611) <sub>&#64;kavindu9611</sub> | **66** | 38 | <sub>colombo,Sri Lanka</sub> |
-| 436 | [Heshan Eranga](https://github.com/heshanera) <sub>&#64;heshanera</sub> | **66** | 34 | <sub>Sri Lanka</sub> |
-| 437 | [Thushan Madhusanka](https://github.com/ThushanMadu) <sub>&#64;ThushanMadu</sub> | **66** | 31 | <sub>Galle, Sri Lanka</sub> |
-| 438 | [Sandakan Nipunajith](https://github.com/Sandakan) <sub>&#64;Sandakan</sub> | **66** | 30 | <sub>Colombo, Sri Lanka</sub> |
-| 439 | [Rajsuthan Gopinath](https://github.com/Rajsuthan) <sub>&#64;Rajsuthan</sub> | **66** | 28 | <sub>Colombo, Sri Lanka</sub> |
-| 440 | [Helitha Cooray](https://github.com/ItzSmudge) <sub>&#64;ItzSmudge</sub> | **66** | 21 | <sub>Sri Lanka</sub> |
-| 441 | [Hemash](https://github.com/ThumSH) <sub>&#64;ThumSH</sub> | **66** | 19 | <sub>Sri Lanka</sub> |
-| 442 | [Layan Yasoda](https://github.com/layanyashoda) <sub>&#64;layanyashoda</sub> | **66** | 18 | <sub>Colombo, Sri Lanka</sub> |
-| 443 | [Deshan](https://github.com/deshanm) <sub>&#64;deshanm</sub> | **66** | 1 | <sub>Colombo, Sri Lanka.</sub> |
-| 444 | [Mohamed Nizar](https://github.com/mohamednizar) <sub>&#64;mohamednizar</sub> | **65** | 130 | <sub>Colombo, Sri Lanka</sub> |
-| 445 | [Lasitha Amarasinghe](https://github.com/LasithaAmarasinghe) <sub>&#64;LasithaAmarasinghe</sub> | **65** | 76 | <sub>Sri Lanka</sub> |
-| 446 | [Kumuditha Karunarathna](https://github.com/kumuditha-udayanga) <sub>&#64;kumuditha-udayanga</sub> | **65** | 68 | <sub>Sri Lanka</sub> |
+| 428 | [Hasitha Chandula](https://github.com/Hasi6) <sub>&#64;Hasi6</sub> | **66** | 109 | <sub>Kelaniya, Sri lanka</sub> |
+| 429 | [Delaksan Sritharan](https://github.com/Delaksan-Sritharan) <sub>&#64;Delaksan-Sritharan</sub> | **66** | 83 | <sub>Colombo, Western, Sri Lanka</sub> |
+| 430 | [Nimash Eshan](https://github.com/nimash3eshan) <sub>&#64;nimash3eshan</sub> | **66** | 62 | <sub>Sri Lanka</sub> |
+| 431 | [Anuka Mithara Karunanayaka](https://github.com/AnukaMithara) <sub>&#64;AnukaMithara</sub> | **66** | 60 | <sub>Wennappuwa, Sri lanka</sub> |
+| 432 | [K.D. Sunera Avinash Chandrasiri](https://github.com/kdsuneraavinash) <sub>&#64;kdsuneraavinash</sub> | **66** | 51 | <sub>Sri Lanka</sub> |
+| 433 | [Udaya Sri](https://github.com/UdayaSri0) <sub>&#64;UdayaSri0</sub> | **66** | 42 | <sub>Sri Lanka</sub> |
+| 434 | [Kavindu wickramasinghe](https://github.com/kavindu9611) <sub>&#64;kavindu9611</sub> | **66** | 38 | <sub>colombo,Sri Lanka</sub> |
+| 435 | [Heshan Eranga](https://github.com/heshanera) <sub>&#64;heshanera</sub> | **66** | 34 | <sub>Sri Lanka</sub> |
+| 436 | [Thushan Madhusanka](https://github.com/ThushanMadu) <sub>&#64;ThushanMadu</sub> | **66** | 31 | <sub>Galle, Sri Lanka</sub> |
+| 437 | [Sandakan Nipunajith](https://github.com/Sandakan) <sub>&#64;Sandakan</sub> | **66** | 30 | <sub>Colombo, Sri Lanka</sub> |
+| 438 | [Rajsuthan Gopinath](https://github.com/Rajsuthan) <sub>&#64;Rajsuthan</sub> | **66** | 28 | <sub>Colombo, Sri Lanka</sub> |
+| 439 | [Helitha Cooray](https://github.com/ItzSmudge) <sub>&#64;ItzSmudge</sub> | **66** | 21 | <sub>Sri Lanka</sub> |
+| 440 | [Hemash](https://github.com/ThumSH) <sub>&#64;ThumSH</sub> | **66** | 19 | <sub>Sri Lanka</sub> |
+| 441 | [Layan Yasoda](https://github.com/layanyashoda) <sub>&#64;layanyashoda</sub> | **66** | 18 | <sub>Colombo, Sri Lanka</sub> |
+| 442 | [Deshan](https://github.com/deshanm) <sub>&#64;deshanm</sub> | **66** | 1 | <sub>Colombo, Sri Lanka.</sub> |
+| 443 | [Mohamed Nizar](https://github.com/mohamednizar) <sub>&#64;mohamednizar</sub> | **65** | 130 | <sub>Colombo, Sri Lanka</sub> |
+| 444 | [Lasitha Amarasinghe](https://github.com/LasithaAmarasinghe) <sub>&#64;LasithaAmarasinghe</sub> | **65** | 76 | <sub>Sri Lanka</sub> |
+| 445 | [Kumuditha Karunarathna](https://github.com/kumuditha-udayanga) <sub>&#64;kumuditha-udayanga</sub> | **65** | 68 | <sub>Sri Lanka</sub> |
+| 446 | [Navin Peiris](https://github.com/navinpeiris) <sub>&#64;navinpeiris</sub> | **65** | 31 | <sub>Colombo, Sri Lanka</sub> |
 | 447 | [Yeran Kodithuwakku](https://github.com/yeran-kods) <sub>&#64;yeran-kods</sub> | **65** | 31 | <sub>Sri Lanka</sub> |
 | 448 | [Shakeeb Sadikeen](https://github.com/shakee93) <sub>&#64;shakee93</sub> | **65** | 23 | <sub>Colombo, Sri Lanka</sub> |
 | 449 | [Saliya Bandara](https://github.com/SaliyaBandara) <sub>&#64;SaliyaBandara</sub> | **65** | 22 | <sub>Sri Lanka</sub> |
@@ -1201,19 +1201,19 @@
 | 551 | [Nirojan Selvanathan](https://github.com/sshniro) <sub>&#64;sshniro</sub> | **56** | 7 | <sub>Colombo, Sri Lanka</sub> |
 | 552 | [Sasika Amarasinghe](https://github.com/SasikaA073) <sub>&#64;SasikaA073</sub> | **55** | 99 | <sub>Sri Lanka</sub> |
 | 553 | [SujahathX112](https://github.com/SujahathMSM) <sub>&#64;SujahathMSM</sub> | **55** | 94 | <sub>Sri Lanka</sub> |
-| 554 | [Tharindu Kalhara](https://github.com/tharinduk001) <sub>&#64;tharinduk001</sub> | **55** | 80 | <sub>Colombo, Sri Lanka</sub> |
-| 555 | [Vipula S Anandapiya](https://github.com/vipulasa) <sub>&#64;vipulasa</sub> | **55** | 75 | <sub>Sri Lanka</sub> |
-| 556 | [Dinuksha Ishwari](https://github.com/dinuish94) <sub>&#64;dinuish94</sub> | **55** | 73 | <sub>Colombo, Sri Lanka</sub> |
-| 557 | [Kaveen](https://github.com/kaveenr) <sub>&#64;kaveenr</sub> | **55** | 64 | <sub>Sri Lanka</sub> |
-| 558 | [MJ Marapperuma](https://github.com/Manithj) <sub>&#64;Manithj</sub> | **55** | 64 | <sub>Sri Lanka</sub> |
-| 559 | [Lakmina Pramodya Gamage](https://github.com/lakminagamage) <sub>&#64;lakminagamage</sub> | **55** | 53 | <sub>Sri Lanka</sub> |
-| 560 | [Osada](https://github.com/osadavc) <sub>&#64;osadavc</sub> | **55** | 47 | <sub>Sri Lanka</sub> |
-| 561 | [Senthalan Vyravanathan](https://github.com/SenthVyra) <sub>&#64;SenthVyra</sub> | **55** | 30 | <sub>Colombo, Sri Lanka</sub> |
-| 562 | [Supun Wellappili](https://github.com/SupunWellappili) <sub>&#64;SupunWellappili</sub> | **55** | 21 | <sub>Sri Lanka</sub> |
-| 563 | [Prabodhani Karunarathne](https://github.com/PrabodhaniKarunarathne) <sub>&#64;PrabodhaniKarunarathne</sub> | **55** | 14 | <sub>Kadawatha, Sri Lanka</sub> |
-| 564 | [Kasun Kodagoda](https://github.com/kasunkv) <sub>&#64;kasunkv</sub> | **54** | 151 | <sub>Sri Lanka</sub> |
-| 565 | [Lakindu Hewawasam](https://github.com/lakindu2002) <sub>&#64;lakindu2002</sub> | **54** | 94 | <sub>Sri Lanka</sub> |
-| 566 | [kalpana udara de silva](https://github.com/udarakalpana) <sub>&#64;udarakalpana</sub> | **54** | 89 | <sub>Sri Lanka</sub> |
+| 554 | [kalpana udara de silva](https://github.com/udarakalpana) <sub>&#64;udarakalpana</sub> | **55** | 89 | <sub>Sri Lanka</sub> |
+| 555 | [Tharindu Kalhara](https://github.com/tharinduk001) <sub>&#64;tharinduk001</sub> | **55** | 80 | <sub>Colombo, Sri Lanka</sub> |
+| 556 | [Vipula S Anandapiya](https://github.com/vipulasa) <sub>&#64;vipulasa</sub> | **55** | 75 | <sub>Sri Lanka</sub> |
+| 557 | [Dinuksha Ishwari](https://github.com/dinuish94) <sub>&#64;dinuish94</sub> | **55** | 73 | <sub>Colombo, Sri Lanka</sub> |
+| 558 | [Kaveen](https://github.com/kaveenr) <sub>&#64;kaveenr</sub> | **55** | 64 | <sub>Sri Lanka</sub> |
+| 559 | [MJ Marapperuma](https://github.com/Manithj) <sub>&#64;Manithj</sub> | **55** | 64 | <sub>Sri Lanka</sub> |
+| 560 | [Lakmina Pramodya Gamage](https://github.com/lakminagamage) <sub>&#64;lakminagamage</sub> | **55** | 53 | <sub>Sri Lanka</sub> |
+| 561 | [Osada](https://github.com/osadavc) <sub>&#64;osadavc</sub> | **55** | 47 | <sub>Sri Lanka</sub> |
+| 562 | [Senthalan Vyravanathan](https://github.com/SenthVyra) <sub>&#64;SenthVyra</sub> | **55** | 30 | <sub>Colombo, Sri Lanka</sub> |
+| 563 | [Supun Wellappili](https://github.com/SupunWellappili) <sub>&#64;SupunWellappili</sub> | **55** | 21 | <sub>Sri Lanka</sub> |
+| 564 | [Prabodhani Karunarathne](https://github.com/PrabodhaniKarunarathne) <sub>&#64;PrabodhaniKarunarathne</sub> | **55** | 14 | <sub>Kadawatha, Sri Lanka</sub> |
+| 565 | [Kasun Kodagoda](https://github.com/kasunkv) <sub>&#64;kasunkv</sub> | **54** | 151 | <sub>Sri Lanka</sub> |
+| 566 | [Lakindu Hewawasam](https://github.com/lakindu2002) <sub>&#64;lakindu2002</sub> | **54** | 94 | <sub>Sri Lanka</sub> |
 | 567 | [Upeksha Perera](https://github.com/upekshaip) <sub>&#64;upekshaip</sub> | **54** | 72 | <sub>Sri Lanka</sub> |
 | 568 | [Binoj Madhuranga](https://github.com/binojmadhuranga) <sub>&#64;binojmadhuranga</sub> | **54** | 65 | <sub>Gampaha, Sri Lanka</sub> |
 | 569 | [Sanjaya Senevirathne](https://github.com/sanjayaharshana) <sub>&#64;sanjayaharshana</sub> | **54** | 65 | <sub>Colombo,Sri Lanka</sub> |
@@ -1272,17 +1272,17 @@
 | 622 | [Tharaka Rajasekara](https://github.com/TharakaRajasekara) <sub>&#64;TharakaRajasekara</sub> | **50** | 78 | <sub>Sri Lanka</sub> |
 | 623 | [Dulkith Bataduwa](https://github.com/dulkith) <sub>&#64;dulkith</sub> | **50** | 77 | <sub>Sri Lanka</sub> |
 | 624 | [Asiri Alwis](https://github.com/asirialwis) <sub>&#64;asirialwis</sub> | **50** | 64 | <sub>Colombo, Sri Lanka</sub> |
-| 625 | [rithakith](https://github.com/rithakith) <sub>&#64;rithakith</sub> | **50** | 53 | <sub>Sri Lanka</sub> |
-| 626 | [Thisen Ekanayake](https://github.com/Thisen-Ekanayake) <sub>&#64;Thisen-Ekanayake</sub> | **50** | 46 | <sub>Colombo, Sri Lanka</sub> |
-| 627 | [Pasan Jayawickrama](https://github.com/pasanjaya) <sub>&#64;pasanjaya</sub> | **50** | 39 | <sub>Sri Lanka</sub> |
-| 628 | [Nethma De Silva](https://github.com/nethmavilhandesilva) <sub>&#64;nethmavilhandesilva</sub> | **50** | 32 | <sub>Sri Lanka</sub> |
-| 629 | [Ravin Hewage](https://github.com/ravinhwg) <sub>&#64;ravinhwg</sub> | **50** | 20 | <sub>Sri Lanka</sub> |
-| 630 | [Sevani Dileesha](https://github.com/SevaniDileesha) <sub>&#64;SevaniDileesha</sub> | **50** | 15 | <sub>Matara , Sri Lanka</sub> |
-| 631 | [Eranga Madhushan (EM956)](https://github.com/Erangamadhushan) <sub>&#64;Erangamadhushan</sub> | **49** | 94 | <sub>Kegalle, Sri Lanka.</sub> |
-| 632 | [Rusiru Devinda](https://github.com/RUSIRUDEVINDA) <sub>&#64;RUSIRUDEVINDA</sub> | **49** | 81 | <sub>Piliyandala, Sri Lanka</sub> |
-| 633 | [Amil Srinath](https://github.com/AmilSrinath) <sub>&#64;AmilSrinath</sub> | **49** | 70 | <sub>Sri lanka</sub> |
-| 634 | [Shaheer Ahamed](https://github.com/spicybirsge) <sub>&#64;spicybirsge</sub> | **49** | 63 | <sub>Sri Lanka</sub> |
-| 635 | [Dinith Rathnayaka](https://github.com/dinithrathnayaka23) <sub>&#64;dinithrathnayaka23</sub> | **49** | 58 | <sub>Kegalle District, Sri Lanka</sub> |
+| 625 | [Dinith Rathnayaka](https://github.com/dinithrathnayaka23) <sub>&#64;dinithrathnayaka23</sub> | **50** | 58 | <sub>Kegalle District, Sri Lanka</sub> |
+| 626 | [rithakith](https://github.com/rithakith) <sub>&#64;rithakith</sub> | **50** | 53 | <sub>Sri Lanka</sub> |
+| 627 | [Thisen Ekanayake](https://github.com/Thisen-Ekanayake) <sub>&#64;Thisen-Ekanayake</sub> | **50** | 46 | <sub>Colombo, Sri Lanka</sub> |
+| 628 | [Pasan Jayawickrama](https://github.com/pasanjaya) <sub>&#64;pasanjaya</sub> | **50** | 39 | <sub>Sri Lanka</sub> |
+| 629 | [Nethma De Silva](https://github.com/nethmavilhandesilva) <sub>&#64;nethmavilhandesilva</sub> | **50** | 32 | <sub>Sri Lanka</sub> |
+| 630 | [Ravin Hewage](https://github.com/ravinhwg) <sub>&#64;ravinhwg</sub> | **50** | 20 | <sub>Sri Lanka</sub> |
+| 631 | [Sevani Dileesha](https://github.com/SevaniDileesha) <sub>&#64;SevaniDileesha</sub> | **50** | 15 | <sub>Matara , Sri Lanka</sub> |
+| 632 | [Eranga Madhushan (EM956)](https://github.com/Erangamadhushan) <sub>&#64;Erangamadhushan</sub> | **49** | 94 | <sub>Kegalle, Sri Lanka.</sub> |
+| 633 | [Rusiru Devinda](https://github.com/RUSIRUDEVINDA) <sub>&#64;RUSIRUDEVINDA</sub> | **49** | 81 | <sub>Piliyandala, Sri Lanka</sub> |
+| 634 | [Amil Srinath](https://github.com/AmilSrinath) <sub>&#64;AmilSrinath</sub> | **49** | 70 | <sub>Sri lanka</sub> |
+| 635 | [Shaheer Ahamed](https://github.com/spicybirsge) <sub>&#64;spicybirsge</sub> | **49** | 63 | <sub>Sri Lanka</sub> |
 | 636 | [Gamunu Balagalla](https://github.com/gamunu) <sub>&#64;gamunu</sub> | **49** | 58 | <sub>Sri Lanka</sub> |
 | 637 | [Dulaj Thiwanka](https://github.com/DThiwanka) <sub>&#64;DThiwanka</sub> | **49** | 51 | <sub>Sri Lanka</sub> |
 | 638 | [Terance Edmonds](https://github.com/taedmonds) <sub>&#64;taedmonds</sub> | **49** | 50 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1002,8 +1002,8 @@
 | 360 | [Suruceanu Valentin](https://github.com/emptyshell) <sub>&#64;emptyshell</sub> | **9** | 38 | <sub>Moldova</sub> |
 | 361 | [Tudor Victor](https://github.com/tudorvictor) <sub>&#64;tudorvictor</sub> | **9** | 33 | <sub>Moldova</sub> |
 | 362 | [Vadim Costin](https://github.com/vcostin) <sub>&#64;vcostin</sub> | **9** | 31 | <sub>Chisinau, Moldova</sub> |
-| 363 | [Laurentiu Ciocan](https://github.com/LichcrazeLC) <sub>&#64;LichcrazeLC</sub> | **9** | 26 | <sub>Moldova, Chisinau</sub> |
-| 364 | [Nicolai Bargan](https://github.com/Nikba-Creative-Studio) <sub>&#64;Nikba-Creative-Studio</sub> | **9** | 26 | <sub>Moldova, Chisinau</sub> |
+| 363 | [Nicolai Bargan](https://github.com/Nikba-Creative-Studio) <sub>&#64;Nikba-Creative-Studio</sub> | **9** | 28 | <sub>Moldova, Chisinau</sub> |
+| 364 | [Laurentiu Ciocan](https://github.com/LichcrazeLC) <sub>&#64;LichcrazeLC</sub> | **9** | 26 | <sub>Moldova, Chisinau</sub> |
 | 365 | [Sologan Artemios](https://github.com/Kwameldx666) <sub>&#64;Kwameldx666</sub> | **9** | 23 | <sub>Moldova</sub> |
 | 366 | [Alexei Dvorac](https://github.com/lesh1k) <sub>&#64;lesh1k</sub> | **9** | 22 | <sub>Chisinau, Moldova</sub> |
 | 367 | [Roman Andreev](https://github.com/romfold) <sub>&#64;romfold</sub> | **9** | 22 | <sub>Moldova</sub> |
@@ -1108,8 +1108,8 @@
 | 466 | [Belinski Dima](https://github.com/belinskidima) <sub>&#64;belinskidima</sub> | **7** | 29 | <sub>Chisinau, Republic of Moldova</sub> |
 | 467 | [Băbuță Luminița](https://github.com/hopeniitssaa) <sub>&#64;hopeniitssaa</sub> | **7** | 28 | <sub>Bălți, Moldova</sub> |
 | 468 | [Liviu Mocanu](https://github.com/liviumocanup) <sub>&#64;liviumocanup</sub> | **7** | 28 | <sub>Chișinău, Moldova</sub> |
-| 469 | [Russu Iulia](https://github.com/russuiulia) <sub>&#64;russuiulia</sub> | **7** | 28 | <sub>Chișinău, Moldova</sub> |
-| 470 | [Mihai Gurduza](https://github.com/m33ga) <sub>&#64;m33ga</sub> | **7** | 27 | <sub>Chisinau, Moldova</sub> |
+| 469 | [Mihai Gurduza](https://github.com/m33ga) <sub>&#64;m33ga</sub> | **7** | 28 | <sub>Chisinau, Moldova</sub> |
+| 470 | [Russu Iulia](https://github.com/russuiulia) <sub>&#64;russuiulia</sub> | **7** | 28 | <sub>Chișinău, Moldova</sub> |
 | 471 | [Mikhail Vedernikov](https://github.com/Smertos) <sub>&#64;Smertos</sub> | **7** | 27 | <sub>Moldova, Chișinău</sub> |
 | 472 | [Daniel Ras](https://github.com/thedanielras) <sub>&#64;thedanielras</sub> | **7** | 26 | <sub>Chisinau, Moldova</sub> |
 | 473 | [Ina Vivdici](https://github.com/InagoesIT) <sub>&#64;InagoesIT</sub> | **7** | 23 | <sub>Chisinau, Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,911 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,907 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 84 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

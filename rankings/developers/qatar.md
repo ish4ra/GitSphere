@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 854</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/maljefairi"><img src="https://avatars.githubusercontent.com/u/45969744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maljefairi"><b>Mohammed Al-Jefairi</b></a><br><sub>&#64;maljefairi</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">5</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/TarikKaanKoc"><img src="https://avatars.githubusercontent.com/u/83168207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TarikKaanKoc"><b>Tarık Kaan Koç</b></a><br><sub>&#64;TarikKaanKoc</sub></td>
+<td><a href="https://github.com/TarikKaanKoc"><img src="https://avatars.githubusercontent.com/u/83168207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TarikKaanKoc"><b>Tarik Kaan Koc</b></a><br><sub>&#64;TarikKaanKoc</sub></td>
 <td align="right"><b>563</b></td>
 <td align="right">53</td>
 <td><sub>Qatar</sub></td>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Offensive-Panda"><img src="https://avatars.githubusercontent.com/u/76246439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Offensive-Panda"><b>Usman Sikander</b></a><br><sub>&#64;Offensive-Panda</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">68</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -821,7 +821,7 @@
 | 187 | [EL-hager](https://github.com/Ifazawezk) <sub>&#64;Ifazawezk</sub> | **10** | 27 | <sub>Qatar</sub> |
 | 188 | [Abdulaziz Al-Homaid](https://github.com/abalhomaid) <sub>&#64;abalhomaid</sub> | **10** | 26 | <sub>Qatar</sub> |
 | 189 | [agbor jonathan tambe](https://github.com/tambe-jonathan) <sub>&#64;tambe-jonathan</sub> | **10** | 19 | <sub>Doha,Qatar</sub> |
-| 190 | [Marcus](https://github.com/marcus-mm2206892) <sub>&#64;marcus-mm2206892</sub> | **10** | 14 | <sub>Doha, Qatar</sub> |
+| 190 | [Marcus](https://github.com/marcuswein) <sub>&#64;marcuswein</sub> | **10** | 14 | <sub>Doha, Qatar</sub> |
 | 191 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **10** | 13 | <sub>Qatar</sub> |
 | 192 | [Fathima.P](https://github.com/fathihh) <sub>&#64;fathihh</sub> | **10** | 12 | <sub>DOHA,QATAR</sub> |
 | 193 | [Aly Soliman](https://github.com/zkander) <sub>&#64;zkander</sub> | **10** | 12 | <sub>Doha, Qatar</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,559 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,557 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -811,7 +811,7 @@
 | 177 | [Arseniy Chekanov](https://github.com/SenchoPens) <sub>&#64;SenchoPens</sub> | **35** | 0 | <sub>Macondo</sub> |
 | 178 | [Francisco Fetapi](https://github.com/Francisco-Fetapi) <sub>&#64;Francisco-Fetapi</sub> | **34** | 62 | <sub>Lobito, Benguela, Angola</sub> |
 | 179 | [João Afonso Katombela](https://github.com/Katumbela) <sub>&#64;Katumbela</sub> | **34** | 53 | <sub>Angola</sub> |
-| 180 | [Jessé Inglês](https://github.com/JesseIngles) <sub>&#64;JesseIngles</sub> | **34** | 25 | <sub>Angola</sub> |
+| 180 | [Jessé Inglês](https://github.com/JesseIngles) <sub>&#64;JesseIngles</sub> | **34** | 26 | <sub>Angola</sub> |
 | 181 | [Domingos Canhanga](https://github.com/dcanhanga) <sub>&#64;dcanhanga</sub> | **34** | 17 | <sub>Angola</sub> |
 | 182 | [Anderson Mário Neto](https://github.com/andersonmarioneto) <sub>&#64;andersonmarioneto</sub> | **34** | 15 | <sub>Talatona, Luanda - Angola</sub> |
 | 183 | [Fabrício Gonga](https://github.com/fgonga) <sub>&#64;fgonga</sub> | **34** | 11 | <sub>Angola</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,292 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,287 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 23 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

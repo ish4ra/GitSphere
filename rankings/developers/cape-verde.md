@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Shipow"><img src="https://avatars.githubusercontent.com/u/976175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shipow"><b>Kevin Granger</b></a><br><sub>&#64;Shipow</sub></td>
-<td align="right"><b>899</b></td>
+<td align="right"><b>900</b></td>
 <td align="right">161</td>
 <td><sub>Paris – SF</sub></td>
 </tr>

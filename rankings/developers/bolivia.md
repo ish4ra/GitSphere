@@ -1098,7 +1098,7 @@
 | 456 | [Huáscar](https://github.com/Huascar321) <sub>&#64;Huascar321</sub> | **9** | 50 | <sub>Bolivia</sub> |
 | 457 | [William Chou](https://github.com/WilliamChou06) <sub>&#64;WilliamChou06</sub> | **9** | 50 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 458 | [Aaron Luna](https://github.com/aaronyamil) <sub>&#64;aaronyamil</sub> | **9** | 47 | <sub>Cochabamba, BO</sub> |
-| 459 | [Ariel Rodrigo Colque Garcia](https://github.com/rodrygo-c-garcia) <sub>&#64;rodrygo-c-garcia</sub> | **9** | 43 | <sub>Sucre - Bolivia</sub> |
+| 459 | [Ariel Rodrigo Colque Garcia](https://github.com/rodrygo-c-garcia) <sub>&#64;rodrygo-c-garcia</sub> | **9** | 44 | <sub>Sucre - Bolivia</sub> |
 | 460 | [Marvin Fernandez](https://github.com/marvinero1) <sub>&#64;marvinero1</sub> | **9** | 41 | <sub>Bolivia</sub> |
 | 461 | [Yuliana Marcela Montaño Perez](https://github.com/imponicornio) <sub>&#64;imponicornio</sub> | **9** | 40 | <sub>Santa Cruz, Bolivia</sub> |
 | 462 | [Abidan Triguero](https://github.com/abidantriguero) <sub>&#64;abidantriguero</sub> | **9** | 36 | <sub>Bolivia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,284 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 39 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

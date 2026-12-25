@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/giulioz"><img src="https://avatars.githubusercontent.com/u/1353142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giulioz"><b>Giulio Zausa</b></a><br><sub>&#64;giulioz</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">114</td>
 <td><sub>Graz, Austria</sub></td>
 </tr>
@@ -1561,12 +1561,12 @@
 | 903 | [Maria Ronacher](https://github.com/mkalininait) <sub>&#64;mkalininait</sub> | **57** | 16 | <sub>Vienna, Austria</sub> |
 | 904 | [Martin Sudmanns](https://github.com/whisperingpixel) <sub>&#64;whisperingpixel</sub> | **57** | 16 | <sub>Salzburg, Austria</sub> |
 | 905 | [Christoph Kührer](https://github.com/christxph) <sub>&#64;christxph</sub> | **57** | 12 | <sub>Vienna, Austria</sub> |
-| 906 | [Andreas Altendorfer](https://github.com/iboard) <sub>&#64;iboard</sub> | **56** | 124 | <sub>Haid, Austria</sub> |
-| 907 | [Laurens Kropf](https://github.com/laurensk) <sub>&#64;laurensk</sub> | **56** | 41 | <sub>Austria</sub> |
-| 908 | [Thomas Greiner](https://github.com/ThomasGreiner) <sub>&#64;ThomasGreiner</sub> | **56** | 30 | <sub>Vienna, Austria</sub> |
-| 909 | [Martin Macheiner](https://github.com/shockbytes) <sub>&#64;shockbytes</sub> | **56** | 28 | <sub>Linz, Austria</sub> |
-| 910 | [Sebastian Geiger](https://github.com/lanoxx) <sub>&#64;lanoxx</sub> | **56** | 26 | <sub>Vienna, Austria</sub> |
-| 911 | [Adis Durakovic](https://github.com/ad-on-is) <sub>&#64;ad-on-is</sub> | **56** | 0 | <sub>Vienna</sub> |
+| 906 | [Laurens Kropf](https://github.com/laurensk) <sub>&#64;laurensk</sub> | **56** | 41 | <sub>Austria</sub> |
+| 907 | [Thomas Greiner](https://github.com/ThomasGreiner) <sub>&#64;ThomasGreiner</sub> | **56** | 30 | <sub>Vienna, Austria</sub> |
+| 908 | [Martin Macheiner](https://github.com/shockbytes) <sub>&#64;shockbytes</sub> | **56** | 28 | <sub>Linz, Austria</sub> |
+| 909 | [Sebastian Geiger](https://github.com/lanoxx) <sub>&#64;lanoxx</sub> | **56** | 26 | <sub>Vienna, Austria</sub> |
+| 910 | [Adis Durakovic](https://github.com/ad-on-is) <sub>&#64;ad-on-is</sub> | **56** | 0 | <sub>Vienna</sub> |
+| 911 | [Andreas Altendorfer](https://github.com/iboard) <sub>&#64;iboard</sub> | **55** | 124 | <sub>Haid, Austria</sub> |
 | 912 | [Fabian Schlager](https://github.com/ghtyrant) <sub>&#64;ghtyrant</sub> | **55** | 87 | <sub>Graz, Austria</sub> |
 | 913 | [Simon Waiblinger](https://github.com/simwai) <sub>&#64;simwai</sub> | **55** | 76 | <sub>Austria</sub> |
 | 914 | [Thomas Deinhamer](https://github.com/thasmo) <sub>&#64;thasmo</sub> | **55** | 61 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1847,17 +1847,17 @@
 | 987 | [Hiren Patel](https://github.com/heshington) <sub>&#64;heshington</sub> | **5** | 1 | 0 | 0 | 0 |
 | 988 | [Fabian Cook](https://github.com/fabiancook) <sub>&#64;fabiancook</sub> | **5** | 0 | 1 | 0 | 2 |
 | 989 | [Kent Barber](https://github.com/kentbarber) <sub>&#64;kentbarber</sub> | **5** | 0 | 1 | 0 | 0 |
-| 990 | [vj2201](https://github.com/vj2201) <sub>&#64;vj2201</sub> | **5** | 0 | 0 | 0 | 0 |
-| 991 | [Bryce Seager van Dyk](https://github.com/SingingTree) <sub>&#64;SingingTree</sub> | **5** | 0 | 3 | 0 | 1 |
-| 992 | [Ryan CrawCour](https://github.com/ryancrawcour) <sub>&#64;ryancrawcour</sub> | **5** | 0 | 0 | 0 | 1 |
-| 993 | [Dónal McMullan](https://github.com/donalm) <sub>&#64;donalm</sub> | **5** | 0 | 2 | 0 | 1 |
-| 994 | [Anthony L](https://github.com/Anthlis) <sub>&#64;Anthlis</sub> | **5** | 0 | 0 | 0 | 0 |
-| 995 | [Dr Khalid Arif](https://github.com/kmarif) <sub>&#64;kmarif</sub> | **5** | 0 | 0 | 0 | 0 |
-| 996 | [Simon Casey](https://github.com/simon-jk-casey) <sub>&#64;simon-jk-casey</sub> | **4** | 4 | 0 | 0 | 0 |
-| 997 | [Stevie Mayhew](https://github.com/stevie-mayhew) <sub>&#64;stevie-mayhew</sub> | **4** | 3 | 0 | 0 | 0 |
-| 998 | [Craig Smith](https://github.com/phpsa) <sub>&#64;phpsa</sub> | **4** | 3 | 0 | 0 | 0 |
-| 999 | [Taylor Hamling](https://github.com/sanctus671) <sub>&#64;sanctus671</sub> | **4** | 3 | 0 | 0 | 1 |
-| 1000 | [M MADHU KALYAN](https://github.com/madhu2b4u) <sub>&#64;madhu2b4u</sub> | **4** | 3 | 0 | 0 | 0 |
+| 990 | [Ivan Ivanov](https://github.com/obiwanus) <sub>&#64;obiwanus</sub> | **5** | 0 | 0 | 4 | 0 |
+| 991 | [vj2201](https://github.com/vj2201) <sub>&#64;vj2201</sub> | **5** | 0 | 0 | 0 | 0 |
+| 992 | [Bryce Seager van Dyk](https://github.com/SingingTree) <sub>&#64;SingingTree</sub> | **5** | 0 | 3 | 0 | 1 |
+| 993 | [Ryan CrawCour](https://github.com/ryancrawcour) <sub>&#64;ryancrawcour</sub> | **5** | 0 | 0 | 0 | 1 |
+| 994 | [Dónal McMullan](https://github.com/donalm) <sub>&#64;donalm</sub> | **5** | 0 | 2 | 0 | 1 |
+| 995 | [Anthony L](https://github.com/Anthlis) <sub>&#64;Anthlis</sub> | **5** | 0 | 0 | 0 | 0 |
+| 996 | [Dr Khalid Arif](https://github.com/kmarif) <sub>&#64;kmarif</sub> | **5** | 0 | 0 | 0 | 0 |
+| 997 | [Simon Casey](https://github.com/simon-jk-casey) <sub>&#64;simon-jk-casey</sub> | **4** | 4 | 0 | 0 | 0 |
+| 998 | [Stevie Mayhew](https://github.com/stevie-mayhew) <sub>&#64;stevie-mayhew</sub> | **4** | 3 | 0 | 0 | 0 |
+| 999 | [Craig Smith](https://github.com/phpsa) <sub>&#64;phpsa</sub> | **4** | 3 | 0 | 0 | 0 |
+| 1000 | [Taylor Hamling](https://github.com/sanctus671) <sub>&#64;sanctus671</sub> | **4** | 3 | 0 | 0 | 1 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,351 discovered developers (1,051 awaiting measurement).
+- **Measured:** 1,300 of 2,356 discovered developers (1,056 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

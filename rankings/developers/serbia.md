@@ -1319,7 +1319,7 @@
 | 669 | [2501](https://github.com/kirinokirino) <sub>&#64;kirinokirino</sub> | **28** | 106 | <sub>Serbia</sub> |
 | 670 | [Aleksandar Bingulac](https://github.com/sashaPlavi) <sub>&#64;sashaPlavi</sub> | **28** | 105 | <sub>Belgrade, Serbia</sub> |
 | 671 | [Anatoly (Till) Lazarev](https://github.com/lazarevtill) <sub>&#64;lazarevtill</sub> | **28** | 59 | <sub>Serbia</sub> |
-| 672 | [Milan Lazarević](https://github.com/MrLaki5) <sub>&#64;MrLaki5</sub> | **28** | 48 | <sub>Serbia</sub> |
+| 672 | [Milan Lazarević](https://github.com/MrLaki5) <sub>&#64;MrLaki5</sub> | **28** | 50 | <sub>Serbia</sub> |
 | 673 | [Vladimir Filipovic](https://github.com/vladofilipovic) <sub>&#64;vladofilipovic</sub> | **28** | 45 | <sub>Belgrade, Serbia</sub> |
 | 674 | [Mićić Filip](https://github.com/MicicFilip) <sub>&#64;MicicFilip</sub> | **28** | 32 | <sub>Belgrade, Serbia</sub> |
 | 675 | [Filip Petrovic](https://github.com/ffpetrovic) <sub>&#64;ffpetrovic</sub> | **28** | 30 | <sub>Novi Sad, Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

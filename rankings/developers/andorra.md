@@ -598,45 +598,45 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/josephyuen"><img src="https://avatars.githubusercontent.com/u/22300160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephyuen"><b>商洛柳田</b></a><br><sub>&#64;josephyuen</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">34</td>
-<td><sub>安道尔</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/guillemfrancisco"><img src="https://avatars.githubusercontent.com/u/28984116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillemfrancisco"><b>Guillem Francisco</b></a><br><sub>&#64;guillemfrancisco</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">14</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/pathrom"><img src="https://avatars.githubusercontent.com/u/24878554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pathrom"><b>Daniel Patón La Rosa - Pathrøm</b></a><br><sub>&#64;pathrom</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">14</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/KaratelSH"><img src="https://avatars.githubusercontent.com/u/195018478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaratelSH"><b>Karatel</b></a><br><sub>&#64;KaratelSH</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/vlatynski"><img src="https://avatars.githubusercontent.com/u/890496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vlatynski"><b>Vlad</b></a><br><sub>&#64;vlatynski</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td><sub>Andorra la Vella</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/andcacador"><img src="https://avatars.githubusercontent.com/u/9819441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andcacador"><b>André Caçador</b></a><br><sub>&#64;andcacador</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/josephyuen"><img src="https://avatars.githubusercontent.com/u/22300160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephyuen"><b>商洛柳田</b></a><br><sub>&#64;josephyuen</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">34</td>
+<td><sub>安道尔</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1154,7 +1154,7 @@
 | La Massana | 6 | █▏ | #108 <a href="https://github.com/Spiderbezno">&#64;Spiderbezno</a> |
 | Escaldes-Engordany | 5 | █ | #91 <a href="https://github.com/kapsule">&#64;kapsule</a> |
 | Andora | 3 | ▋ | #48 <a href="https://github.com/RubenCordeiro">&#64;RubenCordeiro</a> |
-| 安道尔 | 3 | ▋ | #83 <a href="https://github.com/josephyuen">&#64;josephyuen</a> |
+| 安道尔 | 3 | ▋ | #88 <a href="https://github.com/josephyuen">&#64;josephyuen</a> |
 | Encamp | 3 | ▋ | #263 <a href="https://github.com/pabloosmo">&#64;pabloosmo</a> |
 | Andorra (AD) | 3 | ▋ | #265 <a href="https://github.com/whiteblackamaep">&#64;whiteblackamaep</a> |
 

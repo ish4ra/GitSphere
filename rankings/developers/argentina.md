@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/deanmlittle"><img src="https://avatars.githubusercontent.com/u/10921578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deanmlittle"><b>Dean 利迪恩</b></a><br><sub>&#64;deanmlittle</sub></td>
 <td align="right"><b>842</b></td>
-<td align="right">126</td>
+<td align="right">125</td>
 <td><sub>Formosa</sub></td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/fedebayer"><img src="https://avatars.githubusercontent.com/u/89879671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedebayer"><b>Fedebayer</b></a><br><sub>&#64;fedebayer</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>723</b></td>
 <td align="right">25</td>
 <td><sub>Tandil, Buenos Aires, Argentina</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Axel-07"><img src="https://avatars.githubusercontent.com/u/69872620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axel-07"><b>Axel Riveros</b></a><br><sub>&#64;Axel-07</sub></td>
-<td align="right"><b>658</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">32</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/62Javi"><img src="https://avatars.githubusercontent.com/u/115485014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/62Javi"><b>Castro Cope Sixto Javier</b></a><br><sub>&#64;62Javi</sub></td>
-<td align="right"><b>617</b></td>
+<td align="right"><b>616</b></td>
 <td align="right">3</td>
 <td><sub>Buenos Aires</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateolafalce"><b>Mateo Lafalce</b></a><br><sub>&#64;mateolafalce</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">85</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -1316,8 +1316,8 @@
 | 666 | [Diego Mayer](https://github.com/Chrono79) <sub>&#64;Chrono79</sub> | **78** | 11 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
 | 667 | [Erick Nunes](https://github.com/malucooo) <sub>&#64;malucooo</sub> | **78** | 8 | <sub>Rosário - Argentina</sub> |
 | 668 | [Cristian Cortez](https://github.com/cortezcristian) <sub>&#64;cortezcristian</sub> | **77** | 154 | <sub>Rosario, Santa Fe, Argentina</sub> |
-| 669 | [Agus Marchi](https://github.com/agusmdev) <sub>&#64;agusmdev</sub> | **77** | 78 | <sub>Argentina, Cordoba</sub> |
-| 670 | [Marcos Antonio Maceo](https://github.com/stdevMac) <sub>&#64;stdevMac</sub> | **77** | 77 | <sub>Buenos Aires, Argentina</sub> |
+| 669 | [Marcos Antonio Maceo](https://github.com/stdevMac) <sub>&#64;stdevMac</sub> | **77** | 79 | <sub>Buenos Aires, Argentina</sub> |
+| 670 | [Agus Marchi](https://github.com/agusmdev) <sub>&#64;agusmdev</sub> | **77** | 78 | <sub>Argentina, Cordoba</sub> |
 | 671 | [Sergio Rafael Gianazza](https://github.com/gianu) <sub>&#64;gianu</sub> | **77** | 53 | <sub>Buenos Aires, Argentina</sub> |
 | 672 | [Pablo Tilotta](https://github.com/ptilotta) <sub>&#64;ptilotta</sub> | **77** | 20 | <sub>Argentina</sub> |
 | 673 | [Valentina Marenda](https://github.com/valenmarenda) <sub>&#64;valenmarenda</sub> | **77** | 15 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

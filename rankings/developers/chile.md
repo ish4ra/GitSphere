@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/xThreeh"><img src="https://avatars.githubusercontent.com/u/16139465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xThreeh"><b>Franco Ceballos Rastello</b></a><br><sub>&#64;xThreeh</sub></td>
-<td align="right"><b>693</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">10</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -1001,7 +1001,7 @@
 | 359 | [Ricardo Vega M.](https://github.com/ricardovv) <sub>&#64;ricardovv</sub> | **61** | 45 | <sub>Santiago, Chile</sub> |
 | 360 | [Franco Sanllehi](https://github.com/DmACKGL) <sub>&#64;DmACKGL</sub> | **60** | 115 | <sub>Santiago, Chile</sub> |
 | 361 | [Vicente Canales](https://github.com/vcanales) <sub>&#64;vcanales</sub> | **60** | 100 | <sub>Santiago, Chile</sub> |
-| 362 | [Matías Serrano](https://github.com/misaaaaaa) <sub>&#64;misaaaaaa</sub> | **60** | 72 | <sub>Santiago, Chile</sub> |
+| 362 | [Matías Serrano](https://github.com/misaaaaaa) <sub>&#64;misaaaaaa</sub> | **60** | 73 | <sub>Santiago, Chile</sub> |
 | 363 | [Ricardo Yepez](https://github.com/ricardoyepezz) <sub>&#64;ricardoyepezz</sub> | **60** | 46 | <sub>Chile</sub> |
 | 364 | [Cecy Geraldo](https://github.com/ceciliaGeraldo) <sub>&#64;ceciliaGeraldo</sub> | **60** | 41 | <sub>Santiago, Chile.</sub> |
 | 365 | [Javiera Tapia](https://github.com/Javieratapiab) <sub>&#64;Javieratapiab</sub> | **60** | 40 | <sub>Santiago, Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

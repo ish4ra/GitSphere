@@ -756,10 +756,10 @@
 | 122 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **54** | 95 | <sub>Amman, Jordan</sub> |
 | 123 | [Amal A. Al-Dajah](https://github.com/AmalAldajah) <sub>&#64;AmalAldajah</sub> | **54** | 7 | <sub>Jordan</sub> |
 | 124 | [Salam Mustafa](https://github.com/salammustafa728) <sub>&#64;salammustafa728</sub> | **53** | 68 | <sub>Amman, Jordan</sub> |
-| 125 | [Samir Sabri](https://github.com/hopewise) <sub>&#64;hopewise</sub> | **53** | 48 | <sub>Jordan</sub> |
-| 126 | [Mohamad Sheikh Alshabab](https://github.com/MohamadSheikhAlshabab) <sub>&#64;MohamadSheikhAlshabab</sub> | **52** | 226 | <sub>Amman, Jordan</sub> |
-| 127 | [Jaber-Said](https://github.com/Jaber-Saed) <sub>&#64;Jaber-Saed</sub> | **52** | 125 | <sub>Amman Jordan</sub> |
-| 128 | [Mahdi Suleiman](https://github.com/Mahdi-Suleiman) <sub>&#64;Mahdi-Suleiman</sub> | **52** | 58 | <sub>Amman, Jordan</sub> |
+| 125 | [Mohamad Sheikh Alshabab](https://github.com/MohamadSheikhAlshabab) <sub>&#64;MohamadSheikhAlshabab</sub> | **52** | 226 | <sub>Amman, Jordan</sub> |
+| 126 | [Jaber-Said](https://github.com/Jaber-Saed) <sub>&#64;Jaber-Saed</sub> | **52** | 125 | <sub>Amman Jordan</sub> |
+| 127 | [Mahdi Suleiman](https://github.com/Mahdi-Suleiman) <sub>&#64;Mahdi-Suleiman</sub> | **52** | 58 | <sub>Amman, Jordan</sub> |
+| 128 | [Samir Sabri](https://github.com/hopewise) <sub>&#64;hopewise</sub> | **52** | 48 | <sub>Jordan</sub> |
 | 129 | [Ahmad Swedani](https://github.com/ahmad-swedani) <sub>&#64;ahmad-swedani</sub> | **52** | 35 | <sub>jordan</sub> |
 | 130 | [Ahmad AlSofi](https://github.com/Ahmadalsofi) <sub>&#64;Ahmadalsofi</sub> | **52** | 14 | <sub>Amman, Jordan</sub> |
 | 131 | [Mohammad Al Jadallah](https://github.com/mohammadjadallah) <sub>&#64;mohammadjadallah</sub> | **51** | 58 | <sub>Amman,Jordan</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,184 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,180 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

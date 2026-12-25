@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/aypeg"><img src="https://avatars.githubusercontent.com/u/204620829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aypeg"><b>SIMON/WILL</b></a><br><sub>&#64;aypeg</sub></td>
-<td align="right"><b>594</b></td>
+<td align="right"><b>595</b></td>
 <td align="right">1</td>
 <td><sub>cod/crk area or mcyt area! (ponytown)</sub></td>
 </tr>
@@ -1042,10 +1042,10 @@
 | 400 | [Eva Lavinia Bucur](https://github.com/BucurEva87) <sub>&#64;BucurEva87</sub> | **58** | 70 | <sub>Bucharest, Romania</sub> |
 | 401 | [Petre Diana](https://github.com/petrediana) <sub>&#64;petrediana</sub> | **58** | 47 | <sub>Bucharest, Romania</sub> |
 | 402 | [Alex Ciobica](https://github.com/c10b10) <sub>&#64;c10b10</sub> | **58** | 36 | <sub>Cluj-Napoca, Romania</sub> |
-| 403 | [Popescu Filimon Andrei Cosmin](https://github.com/andreipopescufilimon) <sub>&#64;andreipopescufilimon</sub> | **58** | 28 | <sub>Romania</sub> |
-| 404 | [Cristian Geambasu](https://github.com/daemon3000) <sub>&#64;daemon3000</sub> | **58** | 21 | <sub>Bucharest, Romania</sub> |
-| 405 | [Pibee - C++](https://github.com/Pibee08) <sub>&#64;Pibee08</sub> | **58** | 8 | <sub>Romania</sub> |
-| 406 | [Andrei](https://github.com/Sank34) <sub>&#64;Sank34</sub> | **57** | 35 | <sub>Romania, Braila</sub> |
+| 403 | [Andrei](https://github.com/Sank34) <sub>&#64;Sank34</sub> | **58** | 35 | <sub>Romania, Braila</sub> |
+| 404 | [Popescu Filimon Andrei Cosmin](https://github.com/andreipopescufilimon) <sub>&#64;andreipopescufilimon</sub> | **58** | 28 | <sub>Romania</sub> |
+| 405 | [Cristian Geambasu](https://github.com/daemon3000) <sub>&#64;daemon3000</sub> | **58** | 21 | <sub>Bucharest, Romania</sub> |
+| 406 | [Pibee - C++](https://github.com/Pibee08) <sub>&#64;Pibee08</sub> | **58** | 8 | <sub>Romania</sub> |
 | 407 | [Răzvan Filea](https://github.com/razvanfilea) <sub>&#64;razvanfilea</sub> | **57** | 30 | <sub>Romania</sub> |
 | 408 | [Radu-Sebastian Amarie](https://github.com/eek) <sub>&#64;eek</sub> | **57** | 29 | <sub>Bucharest, Romania</sub> |
 | 409 | [Iftimie Florentin Alexandru](https://github.com/Iftimie) <sub>&#64;Iftimie</sub> | **57** | 19 | <sub>Bucharest, Romania</sub> |
@@ -1323,7 +1323,7 @@
 | 673 | [Alexandru Sisu](https://github.com/alexsisu) <sub>&#64;alexsisu</sub> | **37** | 132 | <sub>Romania</sub> |
 | 674 | [Ionel Condor](https://github.com/icondor) <sub>&#64;icondor</sub> | **37** | 121 | <sub>Cluj-Napoca, Romania</sub> |
 | 675 | [Alexandru Cretu](https://github.com/alxcrt) <sub>&#64;alxcrt</sub> | **37** | 98 | <sub>Romania</sub> |
-| 676 | [Andrei Lupu](https://github.com/andreilupu) <sub>&#64;andreilupu</sub> | **37** | 59 | <sub>Iasi, Romania</sub> |
+| 676 | [Andrei Lupu](https://github.com/andreilupu) <sub>&#64;andreilupu</sub> | **37** | 60 | <sub>Iasi, Romania</sub> |
 | 677 | [Tomescu Vlad-Costin](https://github.com/DoubleNico) <sub>&#64;DoubleNico</sub> | **37** | 44 | <sub>Romania</sub> |
 | 678 | [Flavius Mosneagu](https://github.com/evilvodun) <sub>&#64;evilvodun</sub> | **37** | 44 | <sub>Romania</sub> |
 | 679 | [return1101](https://github.com/return1101) <sub>&#64;return1101</sub> | **37** | 31 | <sub>Romania</sub> |
@@ -1541,7 +1541,7 @@
 | 883 | [Tedy Stoica](https://github.com/Tedyst) <sub>&#64;Tedyst</sub> | **29** | 98 | <sub>Romania</sub> |
 | 884 | [Dragos Niculai](https://github.com/dragos-niculai) <sub>&#64;dragos-niculai</sub> | **29** | 79 | <sub>Romania</sub> |
 | 885 | [Iulian Radu](https://github.com/iulianR) <sub>&#64;iulianR</sub> | **29** | 67 | <sub>Bucharest, Romania</sub> |
-| 886 | [Madalin Tatarciuc](https://github.com/madalintat) <sub>&#64;madalintat</sub> | **29** | 60 | <sub>Romania · remote</sub> |
+| 886 | [Madalin Tatarciuc](https://github.com/madalintat) <sub>&#64;madalintat</sub> | **29** | 62 | <sub>Romania · remote</sub> |
 | 887 | [Viorel Craescu](https://github.com/vcraescu) <sub>&#64;vcraescu</sub> | **29** | 42 | <sub>Romania</sub> |
 | 888 | [Ovi Anca](https://github.com/ovidiuanca) <sub>&#64;ovidiuanca</sub> | **29** | 41 | <sub>Cluj-Napoca, Romania</sub> |
 | 889 | [Razvan Grigore](https://github.com/razvanphp) <sub>&#64;razvanphp</sub> | **29** | 39 | <sub>Transylvania, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

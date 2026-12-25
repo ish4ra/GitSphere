@@ -863,7 +863,7 @@
 | 229 | [Juan E. GM](https://github.com/juane619) <sub>&#64;juane619</sub> | **10** | 38 | <sub>Granada</sub> |
 | 230 | [Adriano García-Giralda Milena](https://github.com/adrianoggm) <sub>&#64;adrianoggm</sub> | **10** | 33 | <sub>Granada</sub> |
 | 231 | [Bianca Mesa](https://github.com/BiancaMesa) <sub>&#64;BiancaMesa</sub> | **10** | 18 | <sub>Granada</sub> |
-| 232 | [Alberto](https://github.com/4lverto) <sub>&#64;4lverto</sub> | **10** | 16 | <sub>Granada</sub> |
+| 232 | [Alberto](https://github.com/4lverto) <sub>&#64;4lverto</sub> | **10** | 17 | <sub>Granada</sub> |
 | 233 | [Marina Muñoz](https://github.com/marinamuca) <sub>&#64;marinamuca</sub> | **10** | 16 | <sub>Granada</sub> |
 | 234 | [Rubén Perblac](https://github.com/perblac) <sub>&#64;perblac</sub> | **10** | 16 | <sub>Granada</sub> |
 | 235 | [Jose Bolivar](https://github.com/Brolivar) <sub>&#64;Brolivar</sub> | **10** | 12 | <sub>Granada</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,422 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,420 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

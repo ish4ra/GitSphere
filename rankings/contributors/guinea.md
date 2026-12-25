@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev · 73 followers</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">538</td>
+<td align="right"><b>563</b></td>
+<td align="right">543</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -81,17 +81,17 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/IbrahimaSS"><img src="https://avatars.githubusercontent.com/u/160127548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimaSS"><b>Ibrahima Sory Soumah</b></a><br><sub>&#64;IbrahimaSS · 1 followers</sub></td>
-<td align="right"><b>532</b></td>
-<td align="right">399</td>
-<td align="right">125</td>
+<td align="right"><b>535</b></td>
+<td align="right">401</td>
+<td align="right">126</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/diallo2026"><img src="https://avatars.githubusercontent.com/u/272228572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diallo2026"><b>SOULEYMANE DIALLO</b></a><br><sub>&#64;diallo2026 · 0 followers</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">462</td>
+<td align="right"><b>490</b></td>
+<td align="right">477</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Hayy-Balde"><img src="https://avatars.githubusercontent.com/u/105126163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hayy-Balde"><b>Mamadou Oury Baldé</b></a><br><sub>&#64;Hayy-Balde · 1 followers</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">444</td>
-<td align="right">3</td>
+<td align="right"><b>487</b></td>
+<td align="right">472</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1093,7 +1093,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **716** | #1 |
 | 🥈 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **257** | #3 |
-| 🥉 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **125** | #7 |
+| 🥉 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **126** | #7 |
 | 4 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **118** | #5 |
 | 5 | [MARX](https://github.com/Mrmara32) <sub>&#64;Mrmara32</sub> | **104** | #11 |
 | 6 | [Amadou Doumbouya](https://github.com/amadou11doumbouya10-lgtm) <sub>&#64;amadou11doumbouya10-lgtm</sub> | **40** | #12 |

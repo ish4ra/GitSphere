@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/ypersyntelykos"><img src="https://avatars.githubusercontent.com/u/10236771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ypersyntelykos"><b>ypersyntelykos</b></a><br><sub>&#64;ypersyntelykos</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">61</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablof7z"><b>Pablo Fernandez</b></a><br><sub>&#64;pablof7z</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">218</td>
 <td><sub>Kalymnos, Greece</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/weiserdev"><img src="https://avatars.githubusercontent.com/u/112249710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weiserdev"><b>Peter Weiser</b></a><br><sub>&#64;weiserdev</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">16</td>
 <td><sub>Kallithea, Greece</sub></td>
 </tr>
@@ -1033,13 +1033,13 @@
 | 391 | [Jason Manesis](https://github.com/jasonmanesis) <sub>&#64;jasonmanesis</sub> | **69** | 6 | <sub>Athens, Greece</sub> |
 | 392 | [Olibia Tsati](https://github.com/olibia) <sub>&#64;olibia</sub> | **69** | 5 | <sub>Athens, Greece</sub> |
 | 393 | [Georgios Migdos](https://github.com/cyberpython) <sub>&#64;cyberpython</sub> | **68** | 69 | <sub>Athens, Greece</sub> |
-| 394 | [Omer CHATZI ALI](https://github.com/Omer1977) <sub>&#64;Omer1977</sub> | **68** | 48 | <sub>Komotini, Greece</sub> |
-| 395 | [Anna Kavvada](https://github.com/AriannaK97) <sub>&#64;AriannaK97</sub> | **68** | 26 | <sub>Athens, Greece</sub> |
-| 396 | [Nikos Gk](https://github.com/ngkogkos) <sub>&#64;ngkogkos</sub> | **68** | 22 | <sub>Greece</sub> |
-| 397 | [Stefanos](https://github.com/StefanosStefanidis93) <sub>&#64;StefanosStefanidis93</sub> | **68** | 6 | <sub>Thessaloniki, Greece</sub> |
-| 398 | [Rakeden](https://github.com/rakeden) <sub>&#64;rakeden</sub> | **68** | 3 | <sub>Greece</sub> |
-| 399 | [Jesse Jafa](https://github.com/awareness481) <sub>&#64;awareness481</sub> | **67** | 132 | <sub>Greece</sub> |
-| 400 | [Ioannis Kyranis](https://github.com/ikiranis) <sub>&#64;ikiranis</sub> | **67** | 93 | <sub>Ptolemaida, Greece</sub> |
+| 394 | [Anna Kavvada](https://github.com/AriannaK97) <sub>&#64;AriannaK97</sub> | **68** | 26 | <sub>Athens, Greece</sub> |
+| 395 | [Nikos Gk](https://github.com/ngkogkos) <sub>&#64;ngkogkos</sub> | **68** | 22 | <sub>Greece</sub> |
+| 396 | [Stefanos](https://github.com/StefanosStefanidis93) <sub>&#64;StefanosStefanidis93</sub> | **68** | 6 | <sub>Thessaloniki, Greece</sub> |
+| 397 | [Rakeden](https://github.com/rakeden) <sub>&#64;rakeden</sub> | **68** | 3 | <sub>Greece</sub> |
+| 398 | [Jesse Jafa](https://github.com/awareness481) <sub>&#64;awareness481</sub> | **67** | 132 | <sub>Greece</sub> |
+| 399 | [Ioannis Kyranis](https://github.com/ikiranis) <sub>&#64;ikiranis</sub> | **67** | 93 | <sub>Ptolemaida, Greece</sub> |
+| 400 | [Omer CHATZI ALI](https://github.com/Omer1977) <sub>&#64;Omer1977</sub> | **67** | 48 | <sub>Komotini, Greece</sub> |
 | 401 | [Harry Kalogirou](https://github.com/harkal) <sub>&#64;harkal</sub> | **67** | 41 | <sub>Larissa, Greece</sub> |
 | 402 | [Nikos Katsos](https://github.com/katsos) <sub>&#64;katsos</sub> | **67** | 37 | <sub>Athens, Greece</sub> |
 | 403 | [Vasilis Kiriakopoulos](https://github.com/MediaBilly) <sub>&#64;MediaBilly</sub> | **67** | 29 | <sub>Athens, Greece</sub> |
@@ -1047,10 +1047,10 @@
 | 405 | [Megaklis Vasilakis](https://github.com/momegas) <sub>&#64;momegas</sub> | **67** | 21 | <sub>Athens, Greece</sub> |
 | 406 | [Gerasimos Tsiamalos](https://github.com/tsiger) <sub>&#64;tsiger</sub> | **67** | 6 | <sub>Athens, Greece</sub> |
 | 407 | [Christos Kasketis](https://github.com/kasketis) <sub>&#64;kasketis</sub> | **67** | 5 | <sub>Athens, Greece</sub> |
-| 408 | [abed](https://github.com/abed42) <sub>&#64;abed42</sub> | **66** | 49 | <sub>Athens, Greece</sub> |
-| 409 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **66** | 16 | <sub>Heraklion, Crete. Greece</sub> |
-| 410 | [Παναγιώτης Γεωργακόπουλος](https://github.com/pankgeorg) <sub>&#64;pankgeorg</sub> | **65** | 200 | <sub>Neo Psychiko, Athens, Greece</sub> |
-| 411 | [Vassilios Karakoidas](https://github.com/bkarak) <sub>&#64;bkarak</sub> | **65** | 52 | <sub>Athens, Greece</sub> |
+| 408 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **66** | 16 | <sub>Heraklion, Crete. Greece</sub> |
+| 409 | [Παναγιώτης Γεωργακόπουλος](https://github.com/pankgeorg) <sub>&#64;pankgeorg</sub> | **65** | 200 | <sub>Neo Psychiko, Athens, Greece</sub> |
+| 410 | [Vassilios Karakoidas](https://github.com/bkarak) <sub>&#64;bkarak</sub> | **65** | 52 | <sub>Athens, Greece</sub> |
+| 411 | [abed](https://github.com/abed42) <sub>&#64;abed42</sub> | **65** | 49 | <sub>Athens, Greece</sub> |
 | 412 | [Vassilis Zafeiris](https://github.com/bzafiris) <sub>&#64;bzafiris</sub> | **65** | 38 | <sub>Athens, Greece</sub> |
 | 413 | [Myrto Inglezou](https://github.com/Myrto-Inglezou) <sub>&#64;Myrto-Inglezou</sub> | **65** | 19 | <sub>Athens,Greece</sub> |
 | 414 | [Zoe Kotti](https://github.com/zkotti) <sub>&#64;zkotti</sub> | **65** | 8 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -136,22 +136,22 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
+<td align="right"><b>839</b></td>
+<td align="right">131</td>
+<td><sub>Kathmandu, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/ritesh-chauhan0x1"><img src="https://avatars.githubusercontent.com/u/155845254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritesh-chauhan0x1"><b>Ritesh Chauhan</b></a><br><sub>&#64;ritesh-chauhan0x1</sub></td>
 <td align="right"><b>839</b></td>
 <td align="right">99</td>
 <td><sub>Birgunj , Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
-<td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
-<td align="right"><b>838</b></td>
-<td align="right">131</td>
-<td><sub>Kathmandu, Nepal</sub></td>
-</tr>
-<tr>
 <td align="right">19</td>
 <td><a href="https://github.com/sanamhub"><img src="https://avatars.githubusercontent.com/u/31341013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanamhub"><b>Sanam Pakuwal</b></a><br><sub>&#64;sanamhub</sub></td>
-<td align="right"><b>829</b></td>
+<td align="right"><b>828</b></td>
 <td align="right">80</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/SajanGhimire1"><img src="https://avatars.githubusercontent.com/u/122589374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SajanGhimire1"><b>Sajan Ghimire</b></a><br><sub>&#64;SajanGhimire1</sub></td>
-<td align="right"><b>747</b></td>
+<td align="right"><b>748</b></td>
 <td align="right">84</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Nabinji"><img src="https://avatars.githubusercontent.com/u/69665995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nabinji"><b>Nabin paudyal</b></a><br><sub>&#64;Nabinji</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">31</td>
 <td><sub>Surkhet Nepal</sub></td>
 </tr>
@@ -1320,8 +1320,8 @@
 | 670 | [Manoj](https://github.com/mkmpvtltd1) <sub>&#64;mkmpvtltd1</sub> | **41** | 82 | <sub>Katmandu, Nepal</sub> |
 | 671 | [Bikram Aryal](https://github.com/aryalg) <sub>&#64;aryalg</sub> | **41** | 81 | <sub>Kathmandu, Nepal</sub> |
 | 672 | [Ashish Pokhrel](https://github.com/ashishpokhrel123) <sub>&#64;ashishpokhrel123</sub> | **41** | 77 | <sub>Kathmadu,Nepal</sub> |
-| 673 | [Manish Chhetri](https://github.com/chhetri123) <sub>&#64;chhetri123</sub> | **41** | 75 | <sub>Syangja ,Nepal</sub> |
-| 674 | [Abhishek Sharma](https://github.com/4bhisheksharma) <sub>&#64;4bhisheksharma</sub> | **41** | 73 | <sub>Sundarharaincha-5, Morang, Nepal</sub> |
+| 673 | [Abhishek Sharma](https://github.com/4bhisheksharma) <sub>&#64;4bhisheksharma</sub> | **41** | 75 | <sub>Sundarharaincha-5, Morang, Nepal</sub> |
+| 674 | [Manish Chhetri](https://github.com/chhetri123) <sub>&#64;chhetri123</sub> | **41** | 75 | <sub>Syangja ,Nepal</sub> |
 | 675 | [Gaurav Nyaupane](https://github.com/nightmaregaurav) <sub>&#64;nightmaregaurav</sub> | **41** | 70 | <sub>Kathmandu, Nepal</sub> |
 | 676 | [Krishna Dhakal](https://github.com/krishnemd) <sub>&#64;krishnemd</sub> | **41** | 68 | <sub>Lalitpur, Nepal</sub> |
 | 677 | [Bijay Shrestha](https://github.com/Bijay-Shre-stha) <sub>&#64;Bijay-Shre-stha</sub> | **41** | 57 | <sub>Kathmandu, Nepal</sub> |
@@ -1679,7 +1679,7 @@
 | Chitwan | 5 | ▏ | #107 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
 | Dharan | 5 | ▏ | #269 <a href="https://github.com/achyutkneupane">&#64;achyutkneupane</a> |
 | Banepa | 4 | ▏ | #362 <a href="https://github.com/divyaswormakai">&#64;divyaswormakai</a> |
-| Birgunj | 3 | ▏ | #17 <a href="https://github.com/ritesh-chauhan0x1">&#64;ritesh-chauhan0x1</a> |
+| Birgunj | 3 | ▏ | #18 <a href="https://github.com/ritesh-chauhan0x1">&#64;ritesh-chauhan0x1</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

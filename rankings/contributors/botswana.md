@@ -972,13 +972,13 @@
 | 136 | [KasiStack](https://github.com/Kasistack) <sub>&#64;Kasistack</sub> | **44** | 36 | 1 | 0 | 0 |
 | 137 | [Thabang Kgopisi](https://github.com/Thkgopisi) <sub>&#64;Thkgopisi</sub> | **43** | 41 | 0 | 0 | 0 |
 | 138 | [Hailey&#95;Makane](https://github.com/HaileyMakane) <sub>&#64;HaileyMakane</sub> | **43** | 39 | 0 | 0 | 0 |
-| 139 | [Kitso Gidion Namane](https://github.com/kitsoNamane) <sub>&#64;kitsoNamane</sub> | **43** | 27 | 6 | 0 | 0 |
-| 140 | [Billi](https://github.com/billylebogang) <sub>&#64;billylebogang</sub> | **43** | 24 | 19 | 0 | 0 |
-| 141 | [Gerald Mashonga](https://github.com/gmashonga) <sub>&#64;gmashonga</sub> | **42** | 42 | 0 | 0 | 0 |
-| 142 | [Keolebogile Leatile Rodgers](https://github.com/keolebogilerodgers-dev) <sub>&#64;keolebogilerodgers-dev</sub> | **42** | 41 | 0 | 0 | 0 |
-| 143 | [Mmoloki](https://github.com/Nickie-NicTech) <sub>&#64;Nickie-NicTech</sub> | **42** | 41 | 0 | 0 | 0 |
-| 144 | [Tetlo Aone Nkadile](https://github.com/TetloNkadile) <sub>&#64;TetloNkadile</sub> | **42** | 31 | 0 | 0 | 0 |
-| 145 | [Phazha Chakalisa](https://github.com/PhazhaChakalisa) <sub>&#64;PhazhaChakalisa</sub> | **41** | 39 | 0 | 0 | 0 |
+| 139 | [Billi](https://github.com/billylebogang) <sub>&#64;billylebogang</sub> | **43** | 24 | 19 | 0 | 0 |
+| 140 | [Gerald Mashonga](https://github.com/gmashonga) <sub>&#64;gmashonga</sub> | **42** | 42 | 0 | 0 | 0 |
+| 141 | [Keolebogile Leatile Rodgers](https://github.com/keolebogilerodgers-dev) <sub>&#64;keolebogilerodgers-dev</sub> | **42** | 41 | 0 | 0 | 0 |
+| 142 | [Mmoloki](https://github.com/Nickie-NicTech) <sub>&#64;Nickie-NicTech</sub> | **42** | 41 | 0 | 0 | 0 |
+| 143 | [Tetlo Aone Nkadile](https://github.com/TetloNkadile) <sub>&#64;TetloNkadile</sub> | **42** | 31 | 0 | 0 | 0 |
+| 144 | [Phazha Chakalisa](https://github.com/PhazhaChakalisa) <sub>&#64;PhazhaChakalisa</sub> | **41** | 39 | 0 | 0 | 0 |
+| 145 | [Kitso Gidion Namane](https://github.com/kitsoNamane) <sub>&#64;kitsoNamane</sub> | **41** | 26 | 6 | 0 | 0 |
 | 146 | [motheomoshageng](https://github.com/motheomoshageng) <sub>&#64;motheomoshageng</sub> | **40** | 36 | 0 | 0 | 0 |
 | 147 | [OpTech](https://github.com/OpMatrix1) <sub>&#64;OpMatrix1</sub> | **40** | 36 | 0 | 0 | 0 |
 | 148 | [Jakida](https://github.com/jak-ida) <sub>&#64;jak-ida</sub> | **40** | 34 | 0 | 0 | 0 |

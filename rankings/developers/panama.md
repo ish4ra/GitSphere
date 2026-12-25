@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1408,13 +1408,13 @@
 | --: | :-- | --: | --: | :-- |
 | 751 | [Eric Fernandez](https://github.com/effr2) <sub>&#64;effr2</sub> | **1** | 15 | <sub>Panama, Panama</sub> |
 | 752 | [Juan Rafael V. Baloyes](https://github.com/PoligamerYT) <sub>&#64;PoligamerYT</sub> | **1** | 15 | <sub>Panama</sub> |
-| 753 | [Omar Rivera - Caballero](https://github.com/MrOmar507) <sub>&#64;MrOmar507</sub> | **1** | 14 | <sub>Panama, Panama</sub> |
-| 754 | [Alejandro Alberto Carrasco Ruiz](https://github.com/QuantumDevGlitcher) <sub>&#64;QuantumDevGlitcher</sub> | **1** | 14 | <sub>Juan Diaz, Calle W, edificio F,…</sub> |
-| 755 | [Vladimir Valladares](https://github.com/vladimir3006) <sub>&#64;vladimir3006</sub> | **1** | 14 | <sub>Panama</sub> |
-| 756 | [Danny Barton](https://github.com/danny-abm) <sub>&#64;danny-abm</sub> | **1** | 13 | <sub>Panama</sub> |
-| 757 | [Fernando Cordero](https://github.com/darkblitzrc) <sub>&#64;darkblitzrc</sub> | **1** | 13 | <sub>Panama</sub> |
-| 758 | [Emilie Evans](https://github.com/emieevans) <sub>&#64;emieevans</sub> | **1** | 13 | <sub>Panama</sub> |
-| 759 | [Hernán Valencia](https://github.com/frjr17) <sub>&#64;frjr17</sub> | **1** | 13 | <sub>Panama,Panama</sub> |
+| 753 | [Hernán Valencia](https://github.com/frjr17) <sub>&#64;frjr17</sub> | **1** | 14 | <sub>Panama,Panama</sub> |
+| 754 | [Omar Rivera - Caballero](https://github.com/MrOmar507) <sub>&#64;MrOmar507</sub> | **1** | 14 | <sub>Panama, Panama</sub> |
+| 755 | [Alejandro Alberto Carrasco Ruiz](https://github.com/QuantumDevGlitcher) <sub>&#64;QuantumDevGlitcher</sub> | **1** | 14 | <sub>Juan Diaz, Calle W, edificio F,…</sub> |
+| 756 | [Vladimir Valladares](https://github.com/vladimir3006) <sub>&#64;vladimir3006</sub> | **1** | 14 | <sub>Panama</sub> |
+| 757 | [Danny Barton](https://github.com/danny-abm) <sub>&#64;danny-abm</sub> | **1** | 13 | <sub>Panama</sub> |
+| 758 | [Fernando Cordero](https://github.com/darkblitzrc) <sub>&#64;darkblitzrc</sub> | **1** | 13 | <sub>Panama</sub> |
+| 759 | [Emilie Evans](https://github.com/emieevans) <sub>&#64;emieevans</sub> | **1** | 13 | <sub>Panama</sub> |
 | 760 | [Guajardo Pandiella](https://github.com/guajardo1990) <sub>&#64;guajardo1990</sub> | **1** | 13 | <sub>Panama</sub> |
 | 761 | [Haim Kortovich](https://github.com/HaimKortovich) <sub>&#64;HaimKortovich</sub> | **1** | 13 | <sub>Ciudad del Saber, Panama City,…</sub> |
 | 762 | [Humberto Valiente](https://github.com/hvalienteitm) <sub>&#64;hvalienteitm</sub> | **1** | 13 | <sub>Panama</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,500 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,499 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

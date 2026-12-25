@@ -733,13 +733,13 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Dusyant Goolab](https://github.com/doushan) <sub>&#64;doushan</sub> | **19** | 30 | <sub>Mauritius</sub> |
-| 102 | [Lee](https://github.com/KingshukChatterjee007) <sub>&#64;KingshukChatterjee007</sub> | **19** | 29 | <sub>quatre bornes</sub> |
+| 102 | [Lee](https://github.com/KingshukChatterjee007) <sub>&#64;KingshukChatterjee007</sub> | **19** | 30 | <sub>quatre bornes</sub> |
 | 103 | [Rahul Golam](https://github.com/technoLord) <sub>&#64;technoLord</sub> | **19** | 15 | <sub>Republic of Mauritius</sub> |
 | 104 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **19** | 11 | <sub>Mauritius</sub> |
-| 105 | [Nicolas Mannoo](https://github.com/nicolasstrands) <sub>&#64;nicolasstrands</sub> | **19** | 9 | <sub>Mauritius</sub> |
-| 106 | [Mahima Ramgolam](https://github.com/mahima98) <sub>&#64;mahima98</sub> | **18** | 49 | <sub>Mauritius</sub> |
-| 107 | [Dereck Lam Hon Wah](https://github.com/derecklhw) <sub>&#64;derecklhw</sub> | **18** | 32 | <sub>Mauritius</sub> |
-| 108 | [Cédric Thonney](https://github.com/cedgeek) <sub>&#64;cedgeek</sub> | **18** | 11 | <sub>Mauritius</sub> |
+| 105 | [Mahima Ramgolam](https://github.com/mahima98) <sub>&#64;mahima98</sub> | **18** | 49 | <sub>Mauritius</sub> |
+| 106 | [Dereck Lam Hon Wah](https://github.com/derecklhw) <sub>&#64;derecklhw</sub> | **18** | 32 | <sub>Mauritius</sub> |
+| 107 | [Cédric Thonney](https://github.com/cedgeek) <sub>&#64;cedgeek</sub> | **18** | 11 | <sub>Mauritius</sub> |
+| 108 | [Nicolas Mannoo](https://github.com/nicolasstrands) <sub>&#64;nicolasstrands</sub> | **18** | 9 | <sub>Mauritius</sub> |
 | 109 | [Dubs](https://github.com/masterdubs) <sub>&#64;masterdubs</sub> | **17** | 148 | <sub>Mauritius</sub> |
 | 110 | [YourFavouriteOreo](https://github.com/YourFavouriteOreo) <sub>&#64;YourFavouriteOreo</sub> | **17** | 38 | <sub>Mauritius</sub> |
 | 111 | [Fei](https://github.com/argonemyth) <sub>&#64;argonemyth</sub> | **17** | 37 | <sub>Mauritius</sub> |

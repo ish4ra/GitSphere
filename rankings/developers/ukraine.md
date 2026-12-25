@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Latand"><b>Kostiantyn Kriuchkov</b></a><br><sub>&#64;Latand</sub></td>
 <td align="right"><b>735</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/mervick"><img src="https://avatars.githubusercontent.com/u/2429298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mervick"><b>Andrey Izman</b></a><br><sub>&#64;mervick</sub></td>
-<td align="right"><b>611</b></td>
+<td align="right"><b>612</b></td>
 <td align="right">243</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -493,16 +493,16 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/tailhook"><img src="https://avatars.githubusercontent.com/u/321799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tailhook"><b>Paul Colomiets</b></a><br><sub>&#64;tailhook</sub></td>
-<td align="right"><b>523</b></td>
-<td align="right">251</td>
+<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv</sub></td>
+<td align="right"><b>524</b></td>
+<td align="right">136</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv</sub></td>
+<td><a href="https://github.com/tailhook"><img src="https://avatars.githubusercontent.com/u/321799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tailhook"><b>Paul Colomiets</b></a><br><sub>&#64;tailhook</sub></td>
 <td align="right"><b>523</b></td>
-<td align="right">136</td>
+<td align="right">251</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

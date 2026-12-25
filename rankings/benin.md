@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/AnalyticAce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnalyticAce/binance-mcp-server"><b>AnalyticAce/binance-mcp-server</b></a><br><sub>Unofficial tools and server implementation for Binance&#39;s Model Context Protocol (MCP). Designed to support developers b…</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>

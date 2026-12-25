@@ -530,6 +530,15 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/amoskortub-create"><img src="https://avatars.githubusercontent.com/u/263505817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoskortub-create"><b>Amos B Kortu</b></a><br><sub>&#64;amoskortub-create · 0 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">71</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Edouble01"><img src="https://avatars.githubusercontent.com/u/289409814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouble01"><b>Emmanuel Khalifa</b></a><br><sub>&#64;Edouble01 · 10 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">61</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Morrisicode"><img src="https://avatars.githubusercontent.com/u/199629020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morrisicode"><b>Morris B. Kamara</b></a><br><sub>&#64;Morrisicode · 2 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">61</td>
@@ -547,20 +556,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Jerry2001397"><img src="https://avatars.githubusercontent.com/u/195163245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry2001397"><b>Emmanuel Jerry Jr</b></a><br><sub>&#64;Jerry2001397 · 1 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">71</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/amoskortub-create"><img src="https://avatars.githubusercontent.com/u/263505817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoskortub-create"><b>Amos B Kortu</b></a><br><sub>&#64;amoskortub-create · 0 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">69</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

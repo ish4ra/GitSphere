@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 697</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/coleman415"><img src="https://avatars.githubusercontent.com/u/25097802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coleman415"><b>Coleman Maher</b></a><br><sub>&#64;coleman415</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">20</td>
+<td><sub>San Juan, Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/DannyDesert"><img src="https://avatars.githubusercontent.com/u/6620224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DannyDesert"><b>Troy Murray</b></a><br><sub>&#64;DannyDesert</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/GuillermoCasanova"><img src="https://avatars.githubusercontent.com/u/9218601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuillermoCasanova"><b>Guillermo</b></a><br><sub>&#64;GuillermoCasanova</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
 <td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/vramirez122000"><img src="https://avatars.githubusercontent.com/u/1976664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vramirez122000"><b>Víctor Ramírez</b></a><br><sub>&#64;vramirez122000</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">19</td>
-<td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Coleman Maher](https://github.com/coleman415) <sub>&#64;coleman415</sub> | **23** | 17 | <sub>San Juan, Puerto Rico</sub> |
+| 101 | [Víctor Ramírez](https://github.com/vramirez122000) <sub>&#64;vramirez122000</sub> | **23** | 19 | <sub>San Juan, Puerto Rico</sub> |
 | 102 | [𖤐 Melody H. Song 𖤐](https://github.com/MelodyHSong) <sub>&#64;MelodyHSong</sub> | **23** | 17 | <sub>Puerto Rico</sub> |
 | 103 | [Karelys Lopez Rivera](https://github.com/karelyslopez18) <sub>&#64;karelyslopez18</sub> | **23** | 9 | <sub>Puerto Rico</sub> |
 | 104 | [Carlos Villalobos](https://github.com/DnQjte) <sub>&#64;DnQjte</sub> | **23** | 3 | <sub>Puerto Rico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,716 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,712 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

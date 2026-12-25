@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/mhjensen"><img src="https://avatars.githubusercontent.com/u/2732953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhjensen"><b>Morten Hjorth-Jensen</b></a><br><sub>&#64;mhjensen</sub></td>
-<td align="right"><b>710</b></td>
+<td align="right"><b>711</b></td>
 <td align="right">24</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/prasmussen"><img src="https://avatars.githubusercontent.com/u/720405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prasmussen"><b>Petter</b></a><br><sub>&#64;prasmussen</sub></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">62</td>
 <td><sub>Oslo</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/cybergalactic"><img src="https://avatars.githubusercontent.com/u/43878665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybergalactic"><b>Thor I. Fossen</b></a><br><sub>&#64;cybergalactic</sub></td>
-<td align="right"><b>549</b></td>
+<td align="right"><b>551</b></td>
 <td align="right">4</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -1410,18 +1410,18 @@
 | 752 | [olkal](https://github.com/olkal) <sub>&#64;olkal</sub> | **59** | 8 | <sub>Bergen, Norway</sub> |
 | 753 | [Håvard Vasshaug](https://github.com/vasshaug) <sub>&#64;vasshaug</sub> | **59** | 2 | <sub>Oslo, Norway</sub> |
 | 754 | [Per Buer](https://github.com/perbu) <sub>&#64;perbu</sub> | **59** | 0 | <sub>Oslo</sub> |
-| 755 | [HASAN AHAMED](https://github.com/LitHaxor) <sub>&#64;LitHaxor</sub> | **58** | 107 | <sub>Oslo, Norway</sub> |
-| 756 | [Njal Karevoll](https://github.com/nkvoll) <sub>&#64;nkvoll</sub> | **58** | 77 | <sub>Voss, Norway</sub> |
-| 757 | [Andreas Gangsø](https://github.com/andreasgangso) <sub>&#64;andreasgangso</sub> | **58** | 76 | <sub>Moss, Norway</sub> |
-| 758 | [Fredrik Bakken](https://github.com/FredrikBakken) <sub>&#64;FredrikBakken</sub> | **58** | 66 | <sub>Oslo, Norway</sub> |
-| 759 | [Ludvig Hozman](https://github.com/LudvigHz) <sub>&#64;LudvigHz</sub> | **58** | 53 | <sub>Oslo, Norway</sub> |
-| 760 | [Henrik Fisser](https://github.com/hfisser) <sub>&#64;hfisser</sub> | **58** | 23 | <sub>Tromsø</sub> |
-| 761 | [Lars T. Kyllingstad](https://github.com/kyllingstad) <sub>&#64;kyllingstad</sub> | **58** | 23 | <sub>Trondheim, Norway</sub> |
-| 762 | [Berkan Uslu](https://github.com/berkanuslu) <sub>&#64;berkanuslu</sub> | **58** | 17 | <sub>Oslo, Norway</sub> |
-| 763 | [Gunnstein T. Frøseth](https://github.com/Gunnstein) <sub>&#64;Gunnstein</sub> | **58** | 17 | <sub>Trondheim</sub> |
-| 764 | [Christian Pagot](https://github.com/capagot) <sub>&#64;capagot</sub> | **58** | 15 | <sub>Norway</sub> |
-| 765 | [Hector Mejia](https://github.com/Thimael) <sub>&#64;Thimael</sub> | **58** | 2 | <sub>Norway</sub> |
-| 766 | [Lars Tobias Skjong-Børsting](https://github.com/larstobi) <sub>&#64;larstobi</sub> | **57** | 133 | <sub>Oslo, Norway</sub> |
+| 755 | [Lars Tobias Skjong-Børsting](https://github.com/larstobi) <sub>&#64;larstobi</sub> | **58** | 133 | <sub>Oslo, Norway</sub> |
+| 756 | [HASAN AHAMED](https://github.com/LitHaxor) <sub>&#64;LitHaxor</sub> | **58** | 107 | <sub>Oslo, Norway</sub> |
+| 757 | [Njal Karevoll](https://github.com/nkvoll) <sub>&#64;nkvoll</sub> | **58** | 77 | <sub>Voss, Norway</sub> |
+| 758 | [Andreas Gangsø](https://github.com/andreasgangso) <sub>&#64;andreasgangso</sub> | **58** | 76 | <sub>Moss, Norway</sub> |
+| 759 | [Fredrik Bakken](https://github.com/FredrikBakken) <sub>&#64;FredrikBakken</sub> | **58** | 66 | <sub>Oslo, Norway</sub> |
+| 760 | [Ludvig Hozman](https://github.com/LudvigHz) <sub>&#64;LudvigHz</sub> | **58** | 53 | <sub>Oslo, Norway</sub> |
+| 761 | [Henrik Fisser](https://github.com/hfisser) <sub>&#64;hfisser</sub> | **58** | 23 | <sub>Tromsø</sub> |
+| 762 | [Lars T. Kyllingstad](https://github.com/kyllingstad) <sub>&#64;kyllingstad</sub> | **58** | 23 | <sub>Trondheim, Norway</sub> |
+| 763 | [Berkan Uslu](https://github.com/berkanuslu) <sub>&#64;berkanuslu</sub> | **58** | 17 | <sub>Oslo, Norway</sub> |
+| 764 | [Gunnstein T. Frøseth](https://github.com/Gunnstein) <sub>&#64;Gunnstein</sub> | **58** | 17 | <sub>Trondheim</sub> |
+| 765 | [Christian Pagot](https://github.com/capagot) <sub>&#64;capagot</sub> | **58** | 15 | <sub>Norway</sub> |
+| 766 | [Hector Mejia](https://github.com/Thimael) <sub>&#64;Thimael</sub> | **58** | 2 | <sub>Norway</sub> |
 | 767 | [Terje Sandstrom](https://github.com/OsirisTerje) <sub>&#64;OsirisTerje</sub> | **57** | 133 | <sub>Oslo, Norway</sub> |
 | 768 | [Thomas Viktil](https://github.com/mandarinx) <sub>&#64;mandarinx</sub> | **57** | 127 | <sub>Kolbotn, Norway</sub> |
 | 769 | [KazTraZ](https://github.com/kaztraz) <sub>&#64;kaztraz</sub> | **57** | 91 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

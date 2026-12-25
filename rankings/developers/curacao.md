@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;887 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;888 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
 
 </div>
 
@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">21</td>
+<td><sub>Willemstad, Curaçao</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/LuukDAO"><img src="https://avatars.githubusercontent.com/u/59537248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuukDAO"><b>LuukDAO</b></a><br><sub>&#64;LuukDAO</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>Curaçao</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">21</td>
-<td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

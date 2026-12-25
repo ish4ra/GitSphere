@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/contactochronoshield-cyber"><img src="https://avatars.githubusercontent.com/u/250069304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/contactochronoshield-cyber"><b>Chrono Shield Systems</b></a><br><sub>&#64;contactochronoshield-cyber</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">35</td>
-<td><sub>Bogotá,Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/iosamuel"><img src="https://avatars.githubusercontent.com/u/1578540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iosamuel"><b>Samuel Burbano</b></a><br><sub>&#64;iosamuel</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">86</td>
 <td><sub>Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/contactochronoshield-cyber"><img src="https://avatars.githubusercontent.com/u/250069304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/contactochronoshield-cyber"><b>Chrono Shield Systems</b></a><br><sub>&#64;contactochronoshield-cyber</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">35</td>
+<td><sub>Bogotá,Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -999,7 +999,7 @@
 | 357 | [AG](https://github.com/psirusteam) <sub>&#64;psirusteam</sub> | **88** | 63 | <sub>Colombia</sub> |
 | 358 | [Gerson Lázaro](https://github.com/GersonLazaro) <sub>&#64;GersonLazaro</sub> | **88** | 15 | <sub>Bogotá, Colombia</sub> |
 | 359 | [Sebastian Ospina](https://github.com/Ethodeus) <sub>&#64;Ethodeus</sub> | **88** | 14 | <sub>Bogota, Colombia</sub> |
-| 360 | [Juan Marcos Caicedo Mejía](https://github.com/juanmarcosdev) <sub>&#64;juanmarcosdev</sub> | **87** | 85 | <sub>Cali, Colombia</sub> |
+| 360 | [Juan Marcos Caicedo Mejía](https://github.com/juanmarcosdev) <sub>&#64;juanmarcosdev</sub> | **87** | 86 | <sub>Cali, Colombia</sub> |
 | 361 | [Juan M. Reyes G.](https://github.com/seyerman) <sub>&#64;seyerman</sub> | **87** | 57 | <sub>Cali, Colombia</sub> |
 | 362 | [Leonardo Calderon](https://github.com/leocjj) <sub>&#64;leocjj</sub> | **87** | 32 | <sub>Cali, Colombia</sub> |
 | 363 | [Luisa Restrepo](https://github.com/LuisaRestrepo) <sub>&#64;LuisaRestrepo</sub> | **87** | 16 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

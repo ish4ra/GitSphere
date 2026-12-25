@@ -6,9 +6,9 @@
 "terms": {"count":80,"fingerprint":"80:547a2d31"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Uruguay","kind":"organizations","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T10:48:31.521Z","stats":{"splits":26,"leaves":26,"pages":43}},
+"active": {"term":"Uruguay","kind":"organizations","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T10:48:31.521Z","stats":{"splits":26,"leaves":26,"pages":49}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":354,"pages":291,"accounts":12117},
+"stats": {"requests":360,"pages":297,"accounts":12417},
 "updatedAt": "2026-12-23T10:48:31.521Z"
 }

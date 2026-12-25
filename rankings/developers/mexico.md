@@ -234,31 +234,31 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
+<td align="right"><b>717</b></td>
+<td align="right">171</td>
+<td><sub>Mexico City</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/romarpla"><img src="https://avatars.githubusercontent.com/u/18484319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romarpla"><b>Romarpla</b></a><br><sub>&#64;romarpla</sub></td>
 <td align="right"><b>713</b></td>
 <td align="right">19</td>
 <td><sub>Mexico</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/urielhdz"><img src="https://avatars.githubusercontent.com/u/1594405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urielhdz"><b>Uriel Hernández</b></a><br><sub>&#64;urielhdz</sub></td>
 <td align="right"><b>711</b></td>
 <td align="right">105</td>
 <td><sub>México</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/IgnacioAntonioCruzPerez"><img src="https://avatars.githubusercontent.com/u/262681588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgnacioAntonioCruzPerez"><b>Ignacio Antonio Cruz Perez</b></a><br><sub>&#64;IgnacioAntonioCruzPerez</sub></td>
-<td align="right"><b>704</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">27</td>
 <td><sub>Mexico</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
-<td align="right"><b>695</b></td>
-<td align="right">171</td>
-<td><sub>Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Mata13"><img src="https://avatars.githubusercontent.com/u/36939966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mata13"><b>Space Marc 🪐</b></a><br><sub>&#64;Mata13</sub></td>
-<td align="right"><b>641</b></td>
+<td align="right"><b>642</b></td>
 <td align="right">27</td>
 <td><sub>Mexico City, Mexico</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/Elteoremadebeethoven"><img src="https://avatars.githubusercontent.com/u/43224662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elteoremadebeethoven"><b>Alexander Vázquez</b></a><br><sub>&#64;Elteoremadebeethoven</sub></td>
-<td align="right"><b>585</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">33</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/ivam3"><img src="https://avatars.githubusercontent.com/u/27752315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivam3"><b>Milton Mújica</b></a><br><sub>&#64;ivam3</sub></td>
-<td align="right"><b>559</b></td>
+<td align="right"><b>560</b></td>
 <td align="right">15</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/Siedrix"><img src="https://avatars.githubusercontent.com/u/188538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siedrix"><b>Siedrix Zavala</b></a><br><sub>&#64;Siedrix</sub></td>
 <td align="right"><b>556</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><sub>Mexico</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

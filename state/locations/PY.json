@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:07:53.474Z",
 "terms": {"count":113,"fingerprint":"113:9144086"},
-"termIndex": 95,
-"specIndex": 1,
-"active": null,
+"termIndex": 96,
+"specIndex": 0,
+"active": {"term":"Sapucaí","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-25T17:56:57.436Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":352,"pages":322,"accounts":5637},
-"updatedAt": "2026-12-25T13:13:30.959Z"
+"stats": {"requests":358,"pages":328,"accounts":5887},
+"updatedAt": "2026-12-25T17:56:57.436Z"
 }

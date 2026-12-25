@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1120,9 +1120,9 @@
 | 478 | [Enkuushka](https://github.com/Enkuushka) <sub>&#64;Enkuushka</sub> | **3** | 12 | <sub>Mongolia</sub> |
 | 479 | [Batbayar Tutaa](https://github.com/t-batbayar) <sub>&#64;t-batbayar</sub> | **3** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 480 | [Temuulen Munkhochir](https://github.com/Temukk-dev) <sub>&#64;Temukk-dev</sub> | **3** | 11 | <sub>ULAANBAATAR</sub> |
-| 481 | [gerelmaa battsetseg](https://github.com/bgerelmaa) <sub>&#64;bgerelmaa</sub> | **3** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 482 | [heisenbergjs](https://github.com/heisenberg-kz) <sub>&#64;heisenberg-kz</sub> | **3** | 10 | <sub>Ulan Bator</sub> |
-| 483 | [bagi369](https://github.com/bagi369) <sub>&#64;bagi369</sub> | **3** | 9 | <sub>Mongolia</sub> |
+| 481 | [bagi369](https://github.com/bagi369) <sub>&#64;bagi369</sub> | **3** | 10 | <sub>Mongolia</sub> |
+| 482 | [gerelmaa battsetseg](https://github.com/bgerelmaa) <sub>&#64;bgerelmaa</sub> | **3** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 483 | [heisenbergjs](https://github.com/heisenberg-kz) <sub>&#64;heisenberg-kz</sub> | **3** | 10 | <sub>Ulan Bator</sub> |
 | 484 | [Galch Otgonbileg](https://github.com/galch99) <sub>&#64;galch99</sub> | **3** | 9 | <sub>Mongolia</sub> |
 | 485 | [Bat-Erdene Sukh-Ochir](https://github.com/baburyx) <sub>&#64;baburyx</sub> | **3** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 486 | [Энх-Амгалан](https://github.com/enkh-amgalan-e) <sub>&#64;enkh-amgalan-e</sub> | **3** | 8 | <sub>Mongolia</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,913 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,910 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 87 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

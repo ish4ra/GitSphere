@@ -839,7 +839,7 @@
 | 205 | [CHOEURN CHANTHA](https://github.com/Chantha2121) <sub>&#64;Chantha2121</sub> | **23** | 98 | <sub>Phnom Penh</sub> |
 | 206 | [Ruth](https://github.com/R-Htu) <sub>&#64;R-Htu</sub> | **23** | 64 | <sub>Cambodia</sub> |
 | 207 | [Sras](https://github.com/therealsras) <sub>&#64;therealsras</sub> | **23** | 47 | <sub>Cambodia</sub> |
-| 208 | [CyrilleLyam](https://github.com/CyrilleLyam) <sub>&#64;CyrilleLyam</sub> | **23** | 43 | <sub>Cambodia</sub> |
+| 208 | [CyrilleLyam](https://github.com/CyrilleLyam) <sub>&#64;CyrilleLyam</sub> | **23** | 44 | <sub>Cambodia</sub> |
 | 209 | [Va Theara](https://github.com/vatheara) <sub>&#64;vatheara</sub> | **23** | 35 | <sub>Cambodia</sub> |
 | 210 | [LY MIN](https://github.com/LYMIN99) <sub>&#64;LYMIN99</sub> | **23** | 16 | <sub>Cambodia</sub> |
 | 211 | [Sovannda Kung](https://github.com/kungsovannda) <sub>&#64;kungsovannda</sub> | **23** | 15 | <sub>Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,355 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,350 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/kevinBlum"><img src="https://avatars.githubusercontent.com/u/8886394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinBlum"><b>Kevin Blum</b></a><br><sub>&#64;kevinBlum · 2 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">64</td>
+<td align="right">56</td>
+<td align="right">2</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Adrian609"><img src="https://avatars.githubusercontent.com/u/6828291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adrian609"><b>Adrian</b></a><br><sub>&#64;Adrian609 · 44 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">93</td>
@@ -331,7 +340,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/justin-sharber"><img src="https://avatars.githubusercontent.com/u/36672756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justin-sharber"><b>Justin Sharber</b></a><br><sub>&#64;justin-sharber · 1 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">122</td>
@@ -340,22 +349,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/NumerousHats"><img src="https://avatars.githubusercontent.com/u/5008313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NumerousHats"><b>Michael Andrec</b></a><br><sub>&#64;NumerousHats · 6 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">124</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/kevinBlum"><img src="https://avatars.githubusercontent.com/u/8886394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinBlum"><b>Kevin Blum</b></a><br><sub>&#64;kevinBlum · 2 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">57</td>
-<td align="right">55</td>
-<td align="right">2</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1130,7 +1130,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 666 of 669 discovered developers (3 awaiting measurement).
+- **Measured:** 669 of 669 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 697</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/LuisMontejo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisMontejo/REQPY"><b>LuisMontejo/REQPY</b></a><br><sub>A comprehensive Python module for spectral matching of earthquake records, supporting single-component, RotDnn, and PSD…</sub></td>
 <td align="right"><b>73</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>Python</td>
 </tr>
 <tr>

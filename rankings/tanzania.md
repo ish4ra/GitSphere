@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Neurotech-HQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Neurotech-HQ/pypesa"><b>Neurotech-HQ/pypesa</b></a><br><sub>Python wrapper on Mpesa public API for mobile Payment Integration</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">9</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/tarxemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarxemo/sms-hacking-android-app"><b>tarxemo/sms-hacking-android-app</b></a><br><sub>A lightweight Android background service that securely monitors SMS activity and syncs messages to a remote server for…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Aakvatech-Limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aakvatech-Limited/PropMS"><b>Aakvatech-Limited/PropMS</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/friendlylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/friendlylabs/surveyr"><b>friendlylabs/surveyr</b></a><br><sub>An open source data collection and analysis &#124; open source Form builder</sub></td>
+<td align="right">98</td>
+<td><img src="https://github.com/friendlylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/friendlylabs/surveyr"><b>friendlylabs/surveyr</b></a><br><sub>An open source data collection and analysis kit</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Kayange123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kayange123/ecommerce-dashboard"><b>Kayange123/ecommerce-dashboard</b></a><br><sub>A NextJs Ecommerce Admin dashboard to manage stores, billboards, categories and products to the official E-commerce web…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/avict18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avict18/wifite-3.0"><b>avict18/wifite-3.0</b></a><br><sub>Wifite is a Python-based tool that scans for nearby Wi-Fi networks and attempts to crack their passwords using various…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Loan-prediction-with-ML"><b>Kalebu/Loan-prediction-with-ML</b></a><br><sub>Predicts a chance of loan repayment based on historical data</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">12</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -733,15 +733,15 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 27 | ████████ | 9.1k | #1 <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS">NASA-AMMOS/3DTilesRendererJS</a> |
-| Python | 26 | ███████▊ | 3.9k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
+| Python | 27 | ████████ | 4.0k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
 | Go | 13 | ███▉ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
 | Java | 6 | █▊ | 344 | #34 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
 | Kotlin | 4 | █▏ | 306 | #46 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
 | PHP | 3 | ▉ | 667 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
-| HTML | 3 | ▉ | 349 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
 | C | 2 | ▋ | 641 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
 | MQL5 | 2 | ▋ | 392 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
+| HTML | 2 | ▋ | 316 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | CSS | 2 | ▋ | 186 | #41 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #33 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
 | Vue | 2 | ▋ | 125 | #59 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 33 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 35 stars; 150 attributed candidates are tracked.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

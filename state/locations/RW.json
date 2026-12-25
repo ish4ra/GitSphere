@@ -6,9 +6,9 @@
 "terms": {"count":36,"fingerprint":"36:10b669c6"},
 "termIndex": 8,
 "specIndex": 0,
-"active": {"term":"Kigali","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T05:34:00Z","2024-07-26T22:29:39Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-11T19:42:40Z","2022-03-02T05:33:59Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T19:42:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T15:25:18.612Z","stats":{"splits":31,"leaves":29,"pages":111}},
+"active": {"term":"Kigali","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T05:34:00Z","2024-07-26T22:29:39Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2017-05-11T19:42:40Z","2022-03-02T05:33:59Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T19:42:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T15:25:18.612Z","stats":{"splits":31,"leaves":29,"pages":117}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":353,"pages":291,"accounts":11507},
+"stats": {"requests":359,"pages":297,"accounts":11807},
 "updatedAt": "2026-12-21T15:25:18.612Z"
 }

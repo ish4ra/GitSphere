@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/pxy"><b>openlibrecommunity/pxy</b></a> <sub>archived</sub><br><sub>one click server bypass installer</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">7</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Party-Event-Application"><b>afgprogrammer/Flutter-Party-Event-Application</b></a><br><sub>Flutter Party Event Application Ui Design, UI/UX design - day 9 Flutter Animation and UI Design.</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">23</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/pxy"><b>openlibrecommunity/pxy</b></a> <sub>archived</sub><br><sub>one click server bypass installer</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">7</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/osmanahmadxai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osmanahmadxai/SYNCLE"><b>osmanahmadxai/SYNCLE</b></a><br><sub>SYNCLE keeps multiple databases in sync, live, without kafka.</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | JavaScript | 12 | ███ | 936 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
 | No language detected | 11 | ██▊ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
-| Go | 6 | █▌ | 938 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
+| Go | 6 | █▌ | 939 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | Python | 6 | █▌ | 368 | #27 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 977 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 171 in round 1.
+- **Location discovery:** term 54 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
