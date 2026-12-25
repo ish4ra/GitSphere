@@ -953,16 +953,16 @@
 | 117 | [Tshepang O&#39;Brien Christmas](https://github.com/tshepang-christmas) <sub>&#64;tshepang-christmas</sub> | **53** | 51 | 0 | 0 | 0 |
 | 118 | [RODNEY MPEDINYANE](https://github.com/RodneyMp-studios) <sub>&#64;RodneyMp-studios</sub> | **53** | 47 | 0 | 0 | 0 |
 | 119 | [Paschal Mosupi](https://github.com/spocha27) <sub>&#64;spocha27</sub> | **53** | 40 | 1 | 0 | 0 |
-| 120 | [Lungile Shadreck](https://github.com/LungileShadreck) <sub>&#64;LungileShadreck</sub> | **52** | 32 | 0 | 0 | 0 |
-| 121 | [Obakeng Maikano](https://github.com/obmaikano) <sub>&#64;obmaikano</sub> | **52** | 26 | 21 | 0 | 0 |
-| 122 | [Frankie Mooketsi](https://github.com/fmroster) <sub>&#64;fmroster</sub> | **51** | 45 | 1 | 0 | 0 |
-| 123 | [Kopano Koodirile](https://github.com/Koodirilek) <sub>&#64;Koodirilek</sub> | **51** | 45 | 0 | 0 | 0 |
-| 124 | [Thuto Gaotingwe](https://github.com/Thutos) <sub>&#64;Thutos</sub> | **51** | 34 | 12 | 0 | 0 |
+| 120 | [Thuto Gaotingwe](https://github.com/Thutos) <sub>&#64;Thutos</sub> | **53** | 35 | 13 | 0 | 0 |
+| 121 | [Lungile Shadreck](https://github.com/LungileShadreck) <sub>&#64;LungileShadreck</sub> | **52** | 32 | 0 | 0 | 0 |
+| 122 | [Obakeng Maikano](https://github.com/obmaikano) <sub>&#64;obmaikano</sub> | **52** | 26 | 21 | 0 | 0 |
+| 123 | [Frankie Mooketsi](https://github.com/fmroster) <sub>&#64;fmroster</sub> | **51** | 45 | 1 | 0 | 0 |
+| 124 | [Kopano Koodirile](https://github.com/Koodirilek) <sub>&#64;Koodirilek</sub> | **51** | 45 | 0 | 0 | 0 |
 | 125 | [Ernest Monyatsi](https://github.com/thabange14) <sub>&#64;thabange14</sub> | **50** | 46 | 0 | 0 | 0 |
 | 126 | [Kgosietsile](https://github.com/kgosietsileRM) <sub>&#64;kgosietsileRM</sub> | **50** | 42 | 0 | 0 | 0 |
-| 127 | [Tlatso Tsebe](https://github.com/tlatsotsebe) <sub>&#64;tlatsotsebe</sub> | **49** | 43 | 0 | 0 | 0 |
-| 128 | [Ruby O Khupe](https://github.com/Rubywiz) <sub>&#64;Rubywiz</sub> | **49** | 40 | 0 | 0 | 0 |
-| 129 | [MAITUMELO RADIPODI](https://github.com/mai-rad98) <sub>&#64;mai-rad98</sub> | **49** | 38 | 3 | 0 | 0 |
+| 127 | [MAITUMELO RADIPODI](https://github.com/mai-rad98) <sub>&#64;mai-rad98</sub> | **50** | 39 | 3 | 0 | 0 |
+| 128 | [Tlatso Tsebe](https://github.com/tlatsotsebe) <sub>&#64;tlatsotsebe</sub> | **49** | 43 | 0 | 0 | 0 |
+| 129 | [Ruby O Khupe](https://github.com/Rubywiz) <sub>&#64;Rubywiz</sub> | **49** | 40 | 0 | 0 | 0 |
 | 130 | [Tawanda Mudonhi](https://github.com/Tawanda21) <sub>&#64;Tawanda21</sub> | **49** | 38 | 1 | 0 | 0 |
 | 131 | [Tawanda Zhuwao](https://github.com/AmeizT) <sub>&#64;AmeizT</sub> | **47** | 42 | 5 | 0 | 0 |
 | 132 | [Larona Othapile](https://github.com/laronaot) <sub>&#64;laronaot</sub> | **47** | 41 | 0 | 0 | 0 |

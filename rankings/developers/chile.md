@@ -1036,23 +1036,23 @@
 | 394 | [Ignacio Tolosa](https://github.com/itolosa) <sub>&#64;itolosa</sub> | **57** | 42 | <sub>Santiago, Chile</sub> |
 | 395 | [adigenova](https://github.com/adigenova) <sub>&#64;adigenova</sub> | **57** | 19 | <sub>Chile</sub> |
 | 396 | [Bastián Mavrakis Córdova](https://github.com/bamavrakis) <sub>&#64;bamavrakis</sub> | **57** | 18 | <sub>Chile</sub> |
-| 397 | [Justo Miguel Vargas](https://github.com/justomiguel) <sub>&#64;justomiguel</sub> | **56** | 1,124 | <sub>Santiago de Chile, Región Metro…</sub> |
-| 398 | [Pablo Schaffner](https://github.com/puntorigen) <sub>&#64;puntorigen</sub> | **56** | 168 | <sub>Santiago, Chile</sub> |
-| 399 | [Cris Hernandez](https://github.com/crishernandezmaps) <sub>&#64;crishernandezmaps</sub> | **56** | 134 | <sub>Santiago, Chile</sub> |
-| 400 | [Miguel Cantillana](https://github.com/mcantillana) <sub>&#64;mcantillana</sub> | **56** | 126 | <sub>Chile</sub> |
-| 401 | [Felipe Velasquez Castro](https://github.com/develasquez) <sub>&#64;develasquez</sub> | **56** | 119 | <sub>Chile</sub> |
-| 402 | [Giovanni Caceres](https://github.com/lonkodev) <sub>&#64;lonkodev</sub> | **56** | 61 | <sub>Graneros,Chile</sub> |
-| 403 | [MrVicho13](https://github.com/Hancapo) <sub>&#64;Hancapo</sub> | **56** | 50 | <sub>Chile</sub> |
-| 404 | [Joseluis González](https://github.com/joseluis2g) <sub>&#64;joseluis2g</sub> | **56** | 48 | <sub>Arica - Chile</sub> |
-| 405 | [Miguel Rodriguez](https://github.com/so77id) <sub>&#64;so77id</sub> | **56** | 46 | <sub>Santiago, Chile</sub> |
-| 406 | [Octavio Robleto](https://github.com/orobleto) <sub>&#64;orobleto</sub> | **56** | 36 | <sub>Chile</sub> |
-| 407 | [elarayax](https://github.com/elarayax) <sub>&#64;elarayax</sub> | **56** | 33 | <sub>Chile</sub> |
-| 408 | [Lukas Zorich](https://github.com/lezorich) <sub>&#64;lezorich</sub> | **56** | 32 | <sub>Santiago, Chile</sub> |
-| 409 | [Claudio Aracena](https://github.com/caracena) <sub>&#64;caracena</sub> | **56** | 30 | <sub>Santiago, Chile</sub> |
-| 410 | [Pablo Aguirre Hörmann](https://github.com/pjaguirreh) <sub>&#64;pjaguirreh</sub> | **56** | 30 | <sub>Santiago, Chile</sub> |
-| 411 | [Sebastián Torrealba](https://github.com/storrealbac) <sub>&#64;storrealbac</sub> | **56** | 23 | <sub>Algarrobo, Chile</sub> |
-| 412 | [keymer](https://github.com/keymergamez) <sub>&#64;keymergamez</sub> | **56** | 20 | <sub>Santiago- chile</sub> |
-| 413 | [Paul B.](https://github.com/paulRbr) <sub>&#64;paulRbr</sub> | **56** | 0 | <sub>Antartica</sub> |
+| 397 | [Paul B.](https://github.com/paulRbr) <sub>&#64;paulRbr</sub> | **57** | 0 | <sub>Antartica</sub> |
+| 398 | [Justo Miguel Vargas](https://github.com/justomiguel) <sub>&#64;justomiguel</sub> | **56** | 1,124 | <sub>Santiago de Chile, Región Metro…</sub> |
+| 399 | [Pablo Schaffner](https://github.com/puntorigen) <sub>&#64;puntorigen</sub> | **56** | 168 | <sub>Santiago, Chile</sub> |
+| 400 | [Cris Hernandez](https://github.com/crishernandezmaps) <sub>&#64;crishernandezmaps</sub> | **56** | 134 | <sub>Santiago, Chile</sub> |
+| 401 | [Miguel Cantillana](https://github.com/mcantillana) <sub>&#64;mcantillana</sub> | **56** | 126 | <sub>Chile</sub> |
+| 402 | [Felipe Velasquez Castro](https://github.com/develasquez) <sub>&#64;develasquez</sub> | **56** | 119 | <sub>Chile</sub> |
+| 403 | [Giovanni Caceres](https://github.com/lonkodev) <sub>&#64;lonkodev</sub> | **56** | 61 | <sub>Graneros,Chile</sub> |
+| 404 | [MrVicho13](https://github.com/Hancapo) <sub>&#64;Hancapo</sub> | **56** | 50 | <sub>Chile</sub> |
+| 405 | [Joseluis González](https://github.com/joseluis2g) <sub>&#64;joseluis2g</sub> | **56** | 48 | <sub>Arica - Chile</sub> |
+| 406 | [Miguel Rodriguez](https://github.com/so77id) <sub>&#64;so77id</sub> | **56** | 46 | <sub>Santiago, Chile</sub> |
+| 407 | [Octavio Robleto](https://github.com/orobleto) <sub>&#64;orobleto</sub> | **56** | 36 | <sub>Chile</sub> |
+| 408 | [elarayax](https://github.com/elarayax) <sub>&#64;elarayax</sub> | **56** | 33 | <sub>Chile</sub> |
+| 409 | [Lukas Zorich](https://github.com/lezorich) <sub>&#64;lezorich</sub> | **56** | 32 | <sub>Santiago, Chile</sub> |
+| 410 | [Claudio Aracena](https://github.com/caracena) <sub>&#64;caracena</sub> | **56** | 30 | <sub>Santiago, Chile</sub> |
+| 411 | [Pablo Aguirre Hörmann](https://github.com/pjaguirreh) <sub>&#64;pjaguirreh</sub> | **56** | 30 | <sub>Santiago, Chile</sub> |
+| 412 | [Sebastián Torrealba](https://github.com/storrealbac) <sub>&#64;storrealbac</sub> | **56** | 23 | <sub>Algarrobo, Chile</sub> |
+| 413 | [keymer](https://github.com/keymergamez) <sub>&#64;keymergamez</sub> | **56** | 20 | <sub>Santiago- chile</sub> |
 | 414 | [César Cancino](https://github.com/peligro) <sub>&#64;peligro</sub> | **55** | 125 | <sub>Chile</sub> |
 | 415 | [#manosenelcódigo](https://github.com/manosenelcodigo) <sub>&#64;manosenelcodigo</sub> | **55** | 103 | <sub>Chile</sub> |
 | 416 | [Mateo L.](https://github.com/endlessloop2) <sub>&#64;endlessloop2</sub> | **55** | 52 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

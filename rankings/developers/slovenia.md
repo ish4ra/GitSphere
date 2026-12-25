@@ -738,9 +738,9 @@
 | 104 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
 | 105 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
 | 106 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **64** | 23 | <sub>Slovenia</sub> |
-| 107 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **64** | 0 | <sub>Ljubljana</sub> |
-| 108 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |
-| 109 | [Zhivko Stoimchev](https://github.com/zstoimchev) <sub>&#64;zstoimchev</sub> | **63** | 55 | <sub>Koper, Slovenia</sub> |
+| 107 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |
+| 108 | [Zhivko Stoimchev](https://github.com/zstoimchev) <sub>&#64;zstoimchev</sub> | **63** | 55 | <sub>Koper, Slovenia</sub> |
+| 109 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **63** | 0 | <sub>Ljubljana</sub> |
 | 110 | [Blaž Dular](https://github.com/xBlaz3kx) <sub>&#64;xBlaz3kx</sub> | **62** | 59 | <sub>Ljubljana, Slovenia</sub> |
 | 111 | [Bojan Jurca](https://github.com/BojanJurca) <sub>&#64;BojanJurca</sub> | **62** | 18 | <sub>Slovenia</sub> |
 | 112 | [Alexander Pletnev](https://github.com/RusAlex) <sub>&#64;RusAlex</sub> | **61** | 47 | <sub>Litija, Slovenia</sub> |
@@ -1007,20 +1007,20 @@
 | 365 | [Žiga Povhe](https://github.com/zigapovhe) <sub>&#64;zigapovhe</sub> | **22** | 44 | <sub>Slovenia</sub> |
 | 366 | [Primož Hadalin](https://github.com/hadalin) <sub>&#64;hadalin</sub> | **22** | 40 | <sub>Slovenia</sub> |
 | 367 | [Mato Žgajner](https://github.com/mzgajner) <sub>&#64;mzgajner</sub> | **22** | 38 | <sub>Slovenia</sub> |
-| 368 | [Ervin MARGUC](https://github.com/Formator) <sub>&#64;Formator</sub> | **22** | 35 | <sub>Slovenia</sub> |
-| 369 | [mxtejj](https://github.com/mxtejj) <sub>&#64;mxtejj</sub> | **22** | 24 | <sub>slovenia</sub> |
-| 370 | [Pavel](https://github.com/Paveljolak) <sub>&#64;Paveljolak</sub> | **22** | 22 | <sub>Koper 6000, Slovenia.</sub> |
-| 371 | [Demir Halilbašić](https://github.com/demirhalilbasic) <sub>&#64;demirhalilbasic</sub> | **22** | 18 | <sub>Nova Gorica, Slovenia</sub> |
-| 372 | [Matic Bončina](https://github.com/maticboncina) <sub>&#64;maticboncina</sub> | **22** | 14 | <sub>Ljubljana, Slovenia</sub> |
-| 373 | [Gašper Funda Povše](https://github.com/GasperFunda) <sub>&#64;GasperFunda</sub> | **22** | 10 | <sub>Slovenia</sub> |
-| 374 | [Martin Zibert](https://github.com/peks) <sub>&#64;peks</sub> | **22** | 8 | <sub>Slovenia</sub> |
-| 375 | [Mateja Žvegler](https://github.com/matejaz) <sub>&#64;matejaz</sub> | **22** | 6 | <sub>Slovenia</sub> |
-| 376 | [Luka Potočnik](https://github.com/lpoto) <sub>&#64;lpoto</sub> | **22** | 1 | <sub>Slovenia</sub> |
-| 377 | [Domen Vake](https://github.com/VakeDomen) <sub>&#64;VakeDomen</sub> | **21** | 105 | <sub>Slovenia</sub> |
-| 378 | [Jani Šumak](https://github.com/dasdachs) <sub>&#64;dasdachs</sub> | **21** | 85 | <sub>Maribor, Slovenija</sub> |
-| 379 | [Amadej Kastelic](https://github.com/amadejkastelic) <sub>&#64;amadejkastelic</sub> | **21** | 76 | <sub>Ljubljana, Slovenia</sub> |
-| 380 | [Gasper Oblak](https://github.com/bl4ko) <sub>&#64;bl4ko</sub> | **21** | 44 | <sub>Slovenia</sub> |
-| 381 | [Miha Jakovac](https://github.com/mihaj) <sub>&#64;mihaj</sub> | **21** | 37 | <sub>Slovenia</sub> |
+| 368 | [mxtejj](https://github.com/mxtejj) <sub>&#64;mxtejj</sub> | **22** | 24 | <sub>slovenia</sub> |
+| 369 | [Pavel](https://github.com/Paveljolak) <sub>&#64;Paveljolak</sub> | **22** | 22 | <sub>Koper 6000, Slovenia.</sub> |
+| 370 | [Demir Halilbašić](https://github.com/demirhalilbasic) <sub>&#64;demirhalilbasic</sub> | **22** | 18 | <sub>Nova Gorica, Slovenia</sub> |
+| 371 | [Matic Bončina](https://github.com/maticboncina) <sub>&#64;maticboncina</sub> | **22** | 14 | <sub>Ljubljana, Slovenia</sub> |
+| 372 | [Gašper Funda Povše](https://github.com/GasperFunda) <sub>&#64;GasperFunda</sub> | **22** | 10 | <sub>Slovenia</sub> |
+| 373 | [Martin Zibert](https://github.com/peks) <sub>&#64;peks</sub> | **22** | 8 | <sub>Slovenia</sub> |
+| 374 | [Mateja Žvegler](https://github.com/matejaz) <sub>&#64;matejaz</sub> | **22** | 6 | <sub>Slovenia</sub> |
+| 375 | [Luka Potočnik](https://github.com/lpoto) <sub>&#64;lpoto</sub> | **22** | 1 | <sub>Slovenia</sub> |
+| 376 | [Domen Vake](https://github.com/VakeDomen) <sub>&#64;VakeDomen</sub> | **21** | 105 | <sub>Slovenia</sub> |
+| 377 | [Jani Šumak](https://github.com/dasdachs) <sub>&#64;dasdachs</sub> | **21** | 85 | <sub>Maribor, Slovenija</sub> |
+| 378 | [Amadej Kastelic](https://github.com/amadejkastelic) <sub>&#64;amadejkastelic</sub> | **21** | 76 | <sub>Ljubljana, Slovenia</sub> |
+| 379 | [Gasper Oblak](https://github.com/bl4ko) <sub>&#64;bl4ko</sub> | **21** | 44 | <sub>Slovenia</sub> |
+| 380 | [Miha Jakovac](https://github.com/mihaj) <sub>&#64;mihaj</sub> | **21** | 37 | <sub>Slovenia</sub> |
+| 381 | [Ervin MARGUC](https://github.com/Formator) <sub>&#64;Formator</sub> | **21** | 35 | <sub>Slovenia</sub> |
 | 382 | [Demjan](https://github.com/VesterDe) <sub>&#64;VesterDe</sub> | **21** | 32 | <sub>Slovenia</sub> |
 | 383 | [Vid Drobnič](https://github.com/viddrobnic) <sub>&#64;viddrobnic</sub> | **21** | 29 | <sub>Slovenia</sub> |
 | 384 | [Luka Prebil Grintal](https://github.com/LukaPrebil) <sub>&#64;LukaPrebil</sub> | **21** | 28 | <sub>Slovenia</sub> |
@@ -1156,62 +1156,62 @@
 | 506 | [Alen Horvat](https://github.com/alenhorvat) <sub>&#64;alenhorvat</sub> | **16** | 17 | <sub>Ljubljana, Slovenia</sub> |
 | 507 | [Matej Janežič](https://github.com/janezicmatej) <sub>&#64;janezicmatej</sub> | **16** | 17 | <sub>Slovenia</sub> |
 | 508 | [Jan Merhar](https://github.com/janmerhar) <sub>&#64;janmerhar</sub> | **16** | 17 | <sub>Ljubljana, Slovenia</sub> |
-| 509 | [Uroš Hekić](https://github.com/uroshekic) <sub>&#64;uroshekic</sub> | **16** | 16 | <sub>Slovenia</sub> |
-| 510 | [Nadica Miljković](https://github.com/NadicaSm) <sub>&#64;NadicaSm</sub> | **16** | 15 | <sub>Belgrade, Serbia and Ljubljana,…</sub> |
-| 511 | [k.et](https://github.com/etiank) <sub>&#64;etiank</sub> | **16** | 12 | <sub>Slovenia</sub> |
-| 512 | [Sašo Karakatič](https://github.com/karakatic) <sub>&#64;karakatic</sub> | **16** | 12 | <sub>Slovenia</sub> |
-| 513 | [nuri özalp](https://github.com/nuriozalp) <sub>&#64;nuriozalp</sub> | **16** | 12 | <sub>slovenia</sub> |
-| 514 | [Luka Golob](https://github.com/Golobii) <sub>&#64;Golobii</sub> | **16** | 10 | <sub>Slovenia</sub> |
-| 515 | [Niko Bec](https://github.com/imnotbeno) <sub>&#64;imnotbeno</sub> | **16** | 10 | <sub>Ljubljana, Slovenia</sub> |
-| 516 | [Damjan Adamic](https://github.com/projectkk2glider) <sub>&#64;projectkk2glider</sub> | **16** | 8 | <sub>Slovenia</sub> |
-| 517 | [Mia Arh](https://github.com/zmija) <sub>&#64;zmija</sub> | **16** | 4 | <sub>Slovenia</sub> |
-| 518 | [Miha Grabner](https://github.com/mihagrabner) <sub>&#64;mihagrabner</sub> | **16** | 3 | <sub>Slovenia</sub> |
-| 519 | [Toni Dezman](https://github.com/tonidezman) <sub>&#64;tonidezman</sub> | **15** | 121 | <sub>Ljubljana, Slovenia</sub> |
-| 520 | [Žiga Leber](https://github.com/brokenpylons) <sub>&#64;brokenpylons</sub> | **15** | 97 | <sub>Slovenia</sub> |
-| 521 | [Žane Suhadolnik](https://github.com/zasuh) <sub>&#64;zasuh</sub> | **15** | 72 | <sub>Slovenia, Ljubljana</sub> |
-| 522 | [Simon Goričar](https://github.com/simongoricar) <sub>&#64;simongoricar</sub> | **15** | 51 | <sub>Slovenia</sub> |
-| 523 | [Marcin Kaczmarek](https://github.com/mkatch) <sub>&#64;mkatch</sub> | **15** | 42 | <sub>Ljubljana, Slovenia</sub> |
-| 524 | [Bostjan](https://github.com/BostjanOb) <sub>&#64;BostjanOb</sub> | **15** | 39 | <sub>Slovenia</sub> |
-| 525 | [George Gale](https://github.com/gmgale) <sub>&#64;gmgale</sub> | **15** | 39 | <sub>Slovenia</sub> |
-| 526 | [Miha Čančula](https://github.com/Noughmad) <sub>&#64;Noughmad</sub> | **15** | 39 | <sub>Ljubljana, Slovenia</sub> |
-| 527 | [Tom Kern](https://github.com/Tomasinjo) <sub>&#64;Tomasinjo</sub> | **15** | 33 | <sub>Slovenia</sub> |
-| 528 | [jaKa](https://github.com/jkmcnk) <sub>&#64;jkmcnk</sub> | **15** | 32 | <sub>Slovenia</sub> |
-| 529 | [Žiga Stopinšek](https://github.com/ddksr) <sub>&#64;ddksr</sub> | **15** | 29 | <sub>Slovenia</sub> |
-| 530 | [Frenk Dragar](https://github.com/frenkd) <sub>&#64;frenkd</sub> | **15** | 27 | <sub>Ljubljana, Slovenia</sub> |
-| 531 | [Anže Kožar](https://github.com/nzkozar) <sub>&#64;nzkozar</sub> | **15** | 27 | <sub>Slovenia</sub> |
-| 532 | [Peter A. Pirc](https://github.com/papsl) <sub>&#64;papsl</sub> | **15** | 26 | <sub>Slovenia</sub> |
-| 533 | [Liam Mislej](https://github.com/15minutOdmora) <sub>&#64;15minutOdmora</sub> | **15** | 25 | <sub>Slovenia</sub> |
-| 534 | [Jure Slak](https://github.com/jureslak) <sub>&#64;jureslak</sub> | **15** | 24 | <sub>Ljubljana, Slovenia</sub> |
-| 535 | [Nootey](https://github.com/nootey) <sub>&#64;nootey</sub> | **15** | 23 | <sub>Ljubljana, Slovenia</sub> |
-| 536 | [dParadiz](https://github.com/dParadiz) <sub>&#64;dParadiz</sub> | **15** | 22 | <sub>Slovenija</sub> |
-| 537 | [Tilen Tinta](https://github.com/TilenTinta) <sub>&#64;TilenTinta</sub> | **15** | 21 | <sub>Slovenia</sub> |
-| 538 | [Boris](https://github.com/drb0r1s) <sub>&#64;drb0r1s</sub> | **15** | 19 | <sub>Slovenia</sub> |
-| 539 | [Danijel Pančić](https://github.com/Pancho) <sub>&#64;Pancho</sub> | **15** | 17 | <sub>Ljubljana, Slovenia</sub> |
-| 540 | [Tomaž Hočevar](https://github.com/thocevar) <sub>&#64;thocevar</sub> | **15** | 17 | <sub>Slovenia</sub> |
-| 541 | [Tomaž Poljanšek](https://github.com/Tomaz12345) <sub>&#64;Tomaz12345</sub> | **15** | 17 | <sub>Slovenia</sub> |
-| 542 | [Nik Klemenc](https://github.com/Scorpio3310) <sub>&#64;Scorpio3310</sub> | **15** | 16 | <sub>Slovenia</sub> |
-| 543 | [Miha](https://github.com/mihasket) <sub>&#64;mihasket</sub> | **15** | 12 | <sub>Slovenia</sub> |
-| 544 | [Ömer Atagün](https://github.com/omeratagunn) <sub>&#64;omeratagunn</sub> | **15** | 12 | <sub>Slovenia</sub> |
-| 545 | [Anze Znidarsic](https://github.com/anzeznidarsic) <sub>&#64;anzeznidarsic</sub> | **15** | 11 | <sub>Slovenia</sub> |
-| 546 | [Pavle Boškoski](https://github.com/pavleb) <sub>&#64;pavleb</sub> | **15** | 11 | <sub>Slovenia</sub> |
-| 547 | [Maj](https://github.com/TasTyy) <sub>&#64;TasTyy</sub> | **15** | 11 | <sub>Slovenia</sub> |
-| 548 | [Benjamin Benčina](https://github.com/bbencina) <sub>&#64;bbencina</sub> | **15** | 10 | <sub>Ljubljana, Slovenia</sub> |
-| 549 | [Lucija Brezočnik](https://github.com/lucijabrezocnik) <sub>&#64;lucijabrezocnik</sub> | **15** | 10 | <sub>Maribor, Slovenia</sub> |
-| 550 | [Rok Mohar](https://github.com/rokmohar) <sub>&#64;rokmohar</sub> | **15** | 10 | <sub>Ljubljana, Slovenia</sub> |
-| 551 | [Andrej Benedik](https://github.com/abenedik) <sub>&#64;abenedik</sub> | **15** | 7 | <sub>Slovenia</sub> |
-| 552 | [Luka Ločniškar](https://github.com/lukalocniskar) <sub>&#64;lukalocniskar</sub> | **15** | 7 | <sub>Ljubljana, Slovenia</sub> |
-| 553 | [Matic Conradi](https://github.com/MaticConradi) <sub>&#64;MaticConradi</sub> | **15** | 7 | <sub>Slovenia</sub> |
-| 554 | [Maja Ferle](https://github.com/mferle) <sub>&#64;mferle</sub> | **15** | 7 | <sub>Slovenia</sub> |
-| 555 | [Marko Bregant](https://github.com/eMarek) <sub>&#64;eMarek</sub> | **15** | 6 | <sub>Slovenia</sub> |
-| 556 | [Ljubomir Marković](https://github.com/ljubomirm) <sub>&#64;ljubomirm</sub> | **15** | 5 | <sub>Velenje, Slovenija</sub> |
-| 557 | [Jure Pirc](https://github.com/cryptosi) <sub>&#64;cryptosi</sub> | **15** | 3 | <sub>Slovenija</sub> |
-| 558 | [Sam Petrov](https://github.com/u9fcf2013fc) <sub>&#64;u9fcf2013fc</sub> | **15** | 3 | <sub>Ljubljana, Slovenia</sub> |
-| 559 | [Janko Mivšek](https://github.com/mivsek) <sub>&#64;mivsek</sub> | **15** | 1 | <sub>Ajdovščina, Slovenia</sub> |
-| 560 | [#designfailure](https://github.com/designfailure) <sub>&#64;designfailure</sub> | **14** | 68 | <sub>Slovenia</sub> |
-| 561 | [Borut Balazek](https://github.com/bobalazek) <sub>&#64;bobalazek</sub> | **14** | 52 | <sub>Slovenia, Europe</sub> |
-| 562 | [Marko](https://github.com/markoftw) <sub>&#64;markoftw</sub> | **14** | 41 | <sub>Slovenia</sub> |
-| 563 | [Tilen Gimpelj](https://github.com/Tiggax) <sub>&#64;Tiggax</sub> | **14** | 40 | <sub>Slovenia</sub> |
-| 564 | [Tadej Stanic](https://github.com/mydnicq) <sub>&#64;mydnicq</sub> | **14** | 35 | <sub>Ljubljana, Slovenia, Europe</sub> |
+| 509 | [Nik Klemenc](https://github.com/Scorpio3310) <sub>&#64;Scorpio3310</sub> | **16** | 16 | <sub>Slovenia</sub> |
+| 510 | [Uroš Hekić](https://github.com/uroshekic) <sub>&#64;uroshekic</sub> | **16** | 16 | <sub>Slovenia</sub> |
+| 511 | [Nadica Miljković](https://github.com/NadicaSm) <sub>&#64;NadicaSm</sub> | **16** | 15 | <sub>Belgrade, Serbia and Ljubljana,…</sub> |
+| 512 | [k.et](https://github.com/etiank) <sub>&#64;etiank</sub> | **16** | 12 | <sub>Slovenia</sub> |
+| 513 | [Sašo Karakatič](https://github.com/karakatic) <sub>&#64;karakatic</sub> | **16** | 12 | <sub>Slovenia</sub> |
+| 514 | [nuri özalp](https://github.com/nuriozalp) <sub>&#64;nuriozalp</sub> | **16** | 12 | <sub>slovenia</sub> |
+| 515 | [Luka Golob](https://github.com/Golobii) <sub>&#64;Golobii</sub> | **16** | 10 | <sub>Slovenia</sub> |
+| 516 | [Niko Bec](https://github.com/imnotbeno) <sub>&#64;imnotbeno</sub> | **16** | 10 | <sub>Ljubljana, Slovenia</sub> |
+| 517 | [Damjan Adamic](https://github.com/projectkk2glider) <sub>&#64;projectkk2glider</sub> | **16** | 8 | <sub>Slovenia</sub> |
+| 518 | [Mia Arh](https://github.com/zmija) <sub>&#64;zmija</sub> | **16** | 4 | <sub>Slovenia</sub> |
+| 519 | [Miha Grabner](https://github.com/mihagrabner) <sub>&#64;mihagrabner</sub> | **16** | 3 | <sub>Slovenia</sub> |
+| 520 | [Toni Dezman](https://github.com/tonidezman) <sub>&#64;tonidezman</sub> | **15** | 121 | <sub>Ljubljana, Slovenia</sub> |
+| 521 | [Žiga Leber](https://github.com/brokenpylons) <sub>&#64;brokenpylons</sub> | **15** | 97 | <sub>Slovenia</sub> |
+| 522 | [Žane Suhadolnik](https://github.com/zasuh) <sub>&#64;zasuh</sub> | **15** | 72 | <sub>Slovenia, Ljubljana</sub> |
+| 523 | [Simon Goričar](https://github.com/simongoricar) <sub>&#64;simongoricar</sub> | **15** | 51 | <sub>Slovenia</sub> |
+| 524 | [Marcin Kaczmarek](https://github.com/mkatch) <sub>&#64;mkatch</sub> | **15** | 42 | <sub>Ljubljana, Slovenia</sub> |
+| 525 | [Bostjan](https://github.com/BostjanOb) <sub>&#64;BostjanOb</sub> | **15** | 39 | <sub>Slovenia</sub> |
+| 526 | [George Gale](https://github.com/gmgale) <sub>&#64;gmgale</sub> | **15** | 39 | <sub>Slovenia</sub> |
+| 527 | [Miha Čančula](https://github.com/Noughmad) <sub>&#64;Noughmad</sub> | **15** | 39 | <sub>Ljubljana, Slovenia</sub> |
+| 528 | [Tadej Stanic](https://github.com/mydnicq) <sub>&#64;mydnicq</sub> | **15** | 35 | <sub>Ljubljana, Slovenia, Europe</sub> |
+| 529 | [Tom Kern](https://github.com/Tomasinjo) <sub>&#64;Tomasinjo</sub> | **15** | 33 | <sub>Slovenia</sub> |
+| 530 | [jaKa](https://github.com/jkmcnk) <sub>&#64;jkmcnk</sub> | **15** | 32 | <sub>Slovenia</sub> |
+| 531 | [Žiga Stopinšek](https://github.com/ddksr) <sub>&#64;ddksr</sub> | **15** | 29 | <sub>Slovenia</sub> |
+| 532 | [Frenk Dragar](https://github.com/frenkd) <sub>&#64;frenkd</sub> | **15** | 27 | <sub>Ljubljana, Slovenia</sub> |
+| 533 | [Anže Kožar](https://github.com/nzkozar) <sub>&#64;nzkozar</sub> | **15** | 27 | <sub>Slovenia</sub> |
+| 534 | [Peter A. Pirc](https://github.com/papsl) <sub>&#64;papsl</sub> | **15** | 26 | <sub>Slovenia</sub> |
+| 535 | [Liam Mislej](https://github.com/15minutOdmora) <sub>&#64;15minutOdmora</sub> | **15** | 25 | <sub>Slovenia</sub> |
+| 536 | [Jure Slak](https://github.com/jureslak) <sub>&#64;jureslak</sub> | **15** | 24 | <sub>Ljubljana, Slovenia</sub> |
+| 537 | [Nootey](https://github.com/nootey) <sub>&#64;nootey</sub> | **15** | 23 | <sub>Ljubljana, Slovenia</sub> |
+| 538 | [dParadiz](https://github.com/dParadiz) <sub>&#64;dParadiz</sub> | **15** | 22 | <sub>Slovenija</sub> |
+| 539 | [Tilen Tinta](https://github.com/TilenTinta) <sub>&#64;TilenTinta</sub> | **15** | 21 | <sub>Slovenia</sub> |
+| 540 | [Boris](https://github.com/drb0r1s) <sub>&#64;drb0r1s</sub> | **15** | 19 | <sub>Slovenia</sub> |
+| 541 | [Danijel Pančić](https://github.com/Pancho) <sub>&#64;Pancho</sub> | **15** | 17 | <sub>Ljubljana, Slovenia</sub> |
+| 542 | [Tomaž Hočevar](https://github.com/thocevar) <sub>&#64;thocevar</sub> | **15** | 17 | <sub>Slovenia</sub> |
+| 543 | [Tomaž Poljanšek](https://github.com/Tomaz12345) <sub>&#64;Tomaz12345</sub> | **15** | 17 | <sub>Slovenia</sub> |
+| 544 | [Miha](https://github.com/mihasket) <sub>&#64;mihasket</sub> | **15** | 12 | <sub>Slovenia</sub> |
+| 545 | [Ömer Atagün](https://github.com/omeratagunn) <sub>&#64;omeratagunn</sub> | **15** | 12 | <sub>Slovenia</sub> |
+| 546 | [Anze Znidarsic](https://github.com/anzeznidarsic) <sub>&#64;anzeznidarsic</sub> | **15** | 11 | <sub>Slovenia</sub> |
+| 547 | [Pavle Boškoski](https://github.com/pavleb) <sub>&#64;pavleb</sub> | **15** | 11 | <sub>Slovenia</sub> |
+| 548 | [Maj](https://github.com/TasTyy) <sub>&#64;TasTyy</sub> | **15** | 11 | <sub>Slovenia</sub> |
+| 549 | [Benjamin Benčina](https://github.com/bbencina) <sub>&#64;bbencina</sub> | **15** | 10 | <sub>Ljubljana, Slovenia</sub> |
+| 550 | [Lucija Brezočnik](https://github.com/lucijabrezocnik) <sub>&#64;lucijabrezocnik</sub> | **15** | 10 | <sub>Maribor, Slovenia</sub> |
+| 551 | [Rok Mohar](https://github.com/rokmohar) <sub>&#64;rokmohar</sub> | **15** | 10 | <sub>Ljubljana, Slovenia</sub> |
+| 552 | [Andrej Benedik](https://github.com/abenedik) <sub>&#64;abenedik</sub> | **15** | 7 | <sub>Slovenia</sub> |
+| 553 | [Luka Ločniškar](https://github.com/lukalocniskar) <sub>&#64;lukalocniskar</sub> | **15** | 7 | <sub>Ljubljana, Slovenia</sub> |
+| 554 | [Matic Conradi](https://github.com/MaticConradi) <sub>&#64;MaticConradi</sub> | **15** | 7 | <sub>Slovenia</sub> |
+| 555 | [Maja Ferle](https://github.com/mferle) <sub>&#64;mferle</sub> | **15** | 7 | <sub>Slovenia</sub> |
+| 556 | [Marko Bregant](https://github.com/eMarek) <sub>&#64;eMarek</sub> | **15** | 6 | <sub>Slovenia</sub> |
+| 557 | [Ljubomir Marković](https://github.com/ljubomirm) <sub>&#64;ljubomirm</sub> | **15** | 5 | <sub>Velenje, Slovenija</sub> |
+| 558 | [Jure Pirc](https://github.com/cryptosi) <sub>&#64;cryptosi</sub> | **15** | 3 | <sub>Slovenija</sub> |
+| 559 | [Sam Petrov](https://github.com/u9fcf2013fc) <sub>&#64;u9fcf2013fc</sub> | **15** | 3 | <sub>Ljubljana, Slovenia</sub> |
+| 560 | [Janko Mivšek](https://github.com/mivsek) <sub>&#64;mivsek</sub> | **15** | 1 | <sub>Ajdovščina, Slovenia</sub> |
+| 561 | [#designfailure](https://github.com/designfailure) <sub>&#64;designfailure</sub> | **14** | 68 | <sub>Slovenia</sub> |
+| 562 | [Borut Balazek](https://github.com/bobalazek) <sub>&#64;bobalazek</sub> | **14** | 52 | <sub>Slovenia, Europe</sub> |
+| 563 | [Marko](https://github.com/markoftw) <sub>&#64;markoftw</sub> | **14** | 41 | <sub>Slovenia</sub> |
+| 564 | [Tilen Gimpelj](https://github.com/Tiggax) <sub>&#64;Tiggax</sub> | **14** | 40 | <sub>Slovenia</sub> |
 | 565 | [Anže Pintar](https://github.com/anzepintar) <sub>&#64;anzepintar</sub> | **14** | 34 | <sub>Slovenia</sub> |
 | 566 | [Marko Novak](https://github.com/nouvak) <sub>&#64;nouvak</sub> | **14** | 30 | <sub>Ljubljana, Slovenia</sub> |
 | 567 | [Tomaz Mazej](https://github.com/TomazMazej) <sub>&#64;TomazMazej</sub> | **14** | 30 | <sub>Slovenia</sub> |
@@ -1672,7 +1672,7 @@
 | Koper | 13 | ▍ | #7 <a href="https://github.com/aksonov">&#64;aksonov</a> |
 | Kranj | 10 | ▍ | #60 <a href="https://github.com/zmilan">&#64;zmilan</a> |
 | Celje | 7 | ▎ | #390 <a href="https://github.com/DejanL">&#64;DejanL</a> |
-| Novo mesto | 6 | ▎ | #108 <a href="https://github.com/craftbyte">&#64;craftbyte</a> |
+| Novo mesto | 6 | ▎ | #107 <a href="https://github.com/craftbyte">&#64;craftbyte</a> |
 | Nova Gorica | 4 | ▏ | #122 <a href="https://github.com/MihaMarkic">&#64;MihaMarkic</a> |
 | Tolmin | 3 | ▏ | #637 <a href="https://github.com/matejk">&#64;matejk</a> |
 
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,988 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,982 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 62 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

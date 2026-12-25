@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -626,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/Socialpranker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Socialpranker/agentburn"><b>Socialpranker/agentburn</b></a><br><sub>Local profiler for Claude Code, OpenClaw and Hermes Agent: shows what used up your limits and how to fix it.</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/micnic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micnic/uv"><b>micnic/uv</b></a> <sub>archived</sub><br><sub>Ultrafast UTF-8 data validation</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/johnsmithm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsmithm/handwritten-tf-1.0"><b>johnsmithm/handwritten-tf-1.0</b></a><br><sub>Handwritten recognition with slice+cnn+lstm/multidimentional lstm/cnn+lstm</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">38</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/go-cache-benchmark"><b>vmihailenco/go-cache-benchmark</b></a><br><sub>Cache benchmark for Golang</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/0xbj"><b>face-hh/0xbj</b></a></td>
 <td align="right"><b>74</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/PlugaruT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlugaruT/wingpanel-monitor"><b>PlugaruT/wingpanel-monitor</b></a><br><sub>System Monitor Indicator for Wingpanel</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">10</td>
 <td>Vala</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/nyku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyku/ezmetrics"><b>nyku/ezmetrics</b></a><br><sub>Simple, lightweight and fast metrics aggregation for Rails.</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/discordmium"><b>face-hh/discordmium</b></a><br><sub>Discordmium brings the Chromium browser instance in Discord, of course limited to the Discord API. - Made for Documatic…</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/01e9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01e9/snake-game-opengl"><b>01e9/snake-game-opengl</b></a><br><sub>:snake: Snake game in OpenGL using GLFW</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">13</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/tfarras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfarras/nestjs-firebase-auth"><b>tfarras/nestjs-firebase-auth</b></a><br><sub>Firebase Authentication Strategy for NestJS Passport Integration</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-treemux-realworld-example-app"><b>uptrace/go-treemux-realworld-example-app</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">12</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-realworld-example-app"><b>uptrace/go-realworld-example-app</b></a><br><sub>Exemplary real world application built with Go, Gin, and go-pg</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">11</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/yoda-digital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoda-digital/mcp-gitlab-server"><b>yoda-digital/mcp-gitlab-server</b></a><br><sub>Production-grade GitLab MCP server with 86 tools — full GitLab control from any AI agent (Claude, Cursor, Zed).</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/nickmessing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickmessing/babel-plugin-jsx-vue-functional"><b>nickmessing/babel-plugin-jsx-vue-functional</b></a><br><sub>JSX Syntactic Sugar Plugin for Vue Functional Components</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/powersemmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/powersemmi/ruststream"><b>powersemmi/ruststream</b></a><br><sub>An async messaging framework for Rust</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">1</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -734,12 +734,12 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 2.2k | #20 <a href="https://github.com/alexeisavca/webtorrentapp">alexeisavca/webtorrentapp</a> |
 | Go | 13 | ██████▏ | 15k | #1 <a href="https://github.com/uptrace/bun">uptrace/bun</a> |
-| Python | 11 | █████▏ | 1.8k | #31 <a href="https://github.com/Socialpranker/deepdive">Socialpranker/deepdive</a> |
+| Python | 12 | █████▋ | 1.9k | #31 <a href="https://github.com/Socialpranker/deepdive">Socialpranker/deepdive</a> |
 | TypeScript | 8 | ███▊ | 1.7k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
 | D | 7 | ███▎ | 2.5k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
 | PHP | 7 | ███▎ | 1.1k | #22 <a href="https://github.com/matiaspub/bxApiDocs">matiaspub/bxApiDocs</a> |
-| Rust | 5 | ██▍ | 2.5k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
 | C# | 5 | ██▍ | 2.4k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
+| Rust | 4 | █▉ | 2.4k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
 | Swift | 3 | █▍ | 448 | #40 <a href="https://github.com/andrei-zgirvaci/expo-stable-diffusion">andrei-zgirvaci/expo-stable-diffusion</a> |
 | Ruby | 2 | █ | 389 | #19 <a href="https://github.com/alisnic/nyny">alisnic/nyny</a> |
 | Pascal | 2 | █ | 295 | #42 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
@@ -759,7 +759,7 @@
 | C | 1 | ▌ | 129 | #57 <a href="https://github.com/CyberShadow/hax11">CyberShadow/hax11</a> |
 | HTML | 1 | ▌ | 128 | #58 <a href="https://github.com/face-hh/fuck">face-hh/fuck</a> |
 | Java | 1 | ▌ | 100 | #69 <a href="https://github.com/blainepwnz/AndroidContacts">blainepwnz/AndroidContacts</a> |
-| Jupyter Notebook | 1 | ▌ | 76 | #88 <a href="https://github.com/johnsmithm/handwritten-tf-1.0">johnsmithm/handwritten-tf-1.0</a> |
+| Jupyter Notebook | 1 | ▌ | 76 | #89 <a href="https://github.com/johnsmithm/handwritten-tf-1.0">johnsmithm/handwritten-tf-1.0</a> |
 
 </details>
 
@@ -768,7 +768,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 60 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 65 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 81 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

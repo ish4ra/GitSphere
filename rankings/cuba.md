@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/Walkercito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walkercito/CopyClip"><b>Walkercito/CopyClip</b></a><br><sub>A native, open-source clipboard manager for Linux, inspired by the Windows clipboard. Fast, lightweight, and keyboard-f…</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">4</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/gia-uh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gia-uh/lovelaice"><b>gia-uh/lovelaice</b></a><br><sub>An AI-powered assistant for your terminal and editor</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">9</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/Walkercito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walkercito/CopyClip"><b>Walkercito/CopyClip</b></a><br><sub>A native, open-source clipboard manager for Linux, inspired by the Windows clipboard. Fast, lightweight, and keyboard-f…</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">4</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -738,7 +738,7 @@
 | JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | No language detected | 6 | █▉ | 427 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Dart | 6 | █▉ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
-| C++ | 5 | █▌ | 788 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
+| C++ | 5 | █▌ | 790 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | Rust | 5 | █▌ | 580 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
 | C# | 5 | █▌ | 183 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Java | 5 | █▌ | 139 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |

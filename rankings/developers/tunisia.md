@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,639</b></td>
+<td align="right"><b>3,641</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -778,7 +778,7 @@
 | 144 | [Sayed Hamdi](https://github.com/sayedhamdi) <sub>&#64;sayedhamdi</sub> | **103** | 111 | <sub>Tunisia</sub> |
 | 145 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **103** | 49 | <sub>Tunisia</sub> |
 | 146 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
-| 147 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 512 | <sub>Tunisia</sub> |
+| 147 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 513 | <sub>Tunisia</sub> |
 | 148 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
 | 149 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
 | 150 | [Mohamed Reguigui](https://github.com/ReguiguiMohamed) <sub>&#64;ReguiguiMohamed</sub> | **100** | 52 | <sub>Sfax , Tunisia</sub> |
@@ -1384,8 +1384,8 @@
 | 734 | [Brody Gaudel](https://github.com/BrodyGaudel) <sub>&#64;BrodyGaudel</sub> | **21** | 0 | <sub>Tunis</sub> |
 | 735 | [Abdallah Ben Salem](https://github.com/AbdallahBS) <sub>&#64;AbdallahBS</sub> | **20** | 81 | <sub>Tunisia</sub> |
 | 736 | [Ayoub Trabelsi](https://github.com/devpayoub) <sub>&#64;devpayoub</sub> | **20** | 79 | <sub>Tunisia</sub> |
-| 737 | [Majdi Aribi](https://github.com/majdideveloper) <sub>&#64;majdideveloper</sub> | **20** | 59 | <sub>Tunis, Tunisia</sub> |
-| 738 | [HAMMOUDA Ahmed Mustapha](https://github.com/HAMMOUDAmustaphaahmed) <sub>&#64;HAMMOUDAmustaphaahmed</sub> | **20** | 58 | <sub>Tunisia</sub> |
+| 737 | [HAMMOUDA Ahmed Mustapha](https://github.com/HAMMOUDAmustaphaahmed) <sub>&#64;HAMMOUDAmustaphaahmed</sub> | **20** | 59 | <sub>Tunisia</sub> |
+| 738 | [Majdi Aribi](https://github.com/majdideveloper) <sub>&#64;majdideveloper</sub> | **20** | 59 | <sub>Tunis, Tunisia</sub> |
 | 739 | [jingaba](https://github.com/Zanned-Amir) <sub>&#64;Zanned-Amir</sub> | **20** | 46 | <sub>Tunisia</sub> |
 | 740 | [Selmen Arous](https://github.com/selmen2004) <sub>&#64;selmen2004</sub> | **20** | 42 | <sub>Tunisia</sub> |
 | 741 | [Mohamed Amine Bouali](https://github.com/CASANOVA660) <sub>&#64;CASANOVA660</sub> | **20** | 39 | <sub>Tunisia</sub> |

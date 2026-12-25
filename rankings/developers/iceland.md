@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,391</b></td>
+<td align="right"><b>6,392</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,490</b></td>
+<td align="right"><b>2,495</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/IoonatheworId"><img src="https://avatars.githubusercontent.com/u/310084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoonatheworId"><b>˙˚ ᕱ⑅ᕱ ɞ˚˙</b></a><br><sub>&#64;IoonatheworId</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">2</td>
+<td><sub>pjsk area , enneahumans area , brawl stars area…</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/farm32df1"><img src="https://avatars.githubusercontent.com/u/230605600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farm32df1"><b>limbanjang</b></a><br><sub>&#64;farm32df1</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">12</td>
 <td><sub>hippie&#39;s island</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/IoonatheworId"><img src="https://avatars.githubusercontent.com/u/310084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoonatheworId"><b>˙˚ ᕱ⑅ᕱ ɞ˚˙</b></a><br><sub>&#64;IoonatheworId</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">2</td>
-<td><sub>pjsk area , enneahumans area , brawl stars area…</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,295 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,286 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 10 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

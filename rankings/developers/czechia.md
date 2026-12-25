@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/george0st"><img src="https://avatars.githubusercontent.com/u/95856749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/george0st"><b>jist</b></a><br><sub>&#64;george0st</sub></td>
-<td align="right"><b>13,654</b></td>
+<td align="right"><b>13,656</b></td>
 <td align="right">29</td>
 <td><sub>Europe, Czech Republic, Prague</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Dump-GUY"><img src="https://avatars.githubusercontent.com/u/59492005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dump-GUY"><b>Dump-GUY</b></a><br><sub>&#64;Dump-GUY</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">111</td>
 <td><sub>CZE</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

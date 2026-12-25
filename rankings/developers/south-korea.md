@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jojoldu"><img src="https://avatars.githubusercontent.com/u/7760496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoldu"><b>DongUk Lee</b></a><br><sub>&#64;jojoldu</sub></td>
-<td align="right"><b>6,726</b></td>
+<td align="right"><b>6,727</b></td>
 <td align="right">231</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Gezine"><img src="https://avatars.githubusercontent.com/u/30000519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gezine"><b>Gezine</b></a><br><sub>&#64;Gezine</sub></td>
-<td align="right"><b>4,606</b></td>
+<td align="right"><b>4,605</b></td>
 <td align="right">6</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/yunjey"><img src="https://avatars.githubusercontent.com/u/15663219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunjey"><b>Yunjey Choi</b></a><br><sub>&#64;yunjey</sub></td>
-<td align="right"><b>3,528</b></td>
+<td align="right"><b>3,529</b></td>
 <td align="right">12</td>
 <td><sub>South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hahwul"><b>hahwul</b></a><br><sub>&#64;hahwul</sub></td>
-<td align="right"><b>3,161</b></td>
+<td align="right"><b>3,162</b></td>
 <td align="right">234</td>
 <td><sub>Republic of Korea</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revfactory"><b>Minho Hwang</b></a><br><sub>&#64;revfactory</sub></td>
-<td align="right"><b>1,118</b></td>
+<td align="right"><b>1,119</b></td>
 <td align="right">348</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/ParkSangGwon"><img src="https://avatars.githubusercontent.com/u/8275048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParkSangGwon"><b>Ted Park</b></a><br><sub>&#64;ParkSangGwon</sub></td>
-<td align="right"><b>897</b></td>
+<td align="right"><b>896</b></td>
 <td align="right">54</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/Q00"><img src="https://avatars.githubusercontent.com/u/31264094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Q00"><b>Q00</b></a><br><sub>&#64;Q00</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>682</b></td>
 <td align="right">180</td>
 <td><sub>seoul</sub></td>
 </tr>

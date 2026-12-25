@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/stryker-project"><img src="https://avatars.githubusercontent.com/u/93190160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stryker-project"><b>Stryker</b></a><br><sub>&#64;stryker-project</sub></td>
-<td align="right"><b>1,535</b></td>
+<td align="right"><b>1,536</b></td>
 <td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1093,11 +1093,11 @@
 | 451 | [Web3 Jobs](https://github.com/AndreyAzimov) <sub>&#64;AndreyAzimov</sub> | **101** | 52 | <sub>Ukraine</sub> |
 | 452 | [Nikita Sutulov](https://github.com/NikitaSutulov) <sub>&#64;NikitaSutulov</sub> | **101** | 38 | <sub>Kyiv, Ukraine</sub> |
 | 453 | [Konstantin Belousov](https://github.com/kostikbel) <sub>&#64;kostikbel</sub> | **101** | 35 | <sub>Kiev</sub> |
-| 454 | [OleksiiJS](https://github.com/OleksiiJS-dev) <sub>&#64;OleksiiJS-dev</sub> | **101** | 27 | <sub>Kyiv, Ukraine</sub> |
-| 455 | [Anton Serputko](https://github.com/serputko) <sub>&#64;serputko</sub> | **101** | 16 | <sub>Kyiv</sub> |
-| 456 | [Andrii Shumada](https://github.com/eagleeye) <sub>&#64;eagleeye</sub> | **100** | 79 | <sub>Kyiv, Ukraine</sub> |
-| 457 | [Anton Babaskin](https://github.com/Anton-Babaskin) <sub>&#64;Anton-Babaskin</sub> | **100** | 38 | <sub>Ukraine</sub> |
-| 458 | [yugoslavskiy](https://github.com/yugoslavskiy) <sub>&#64;yugoslavskiy</sub> | **100** | 28 | <sub>Kyiv</sub> |
+| 454 | [yugoslavskiy](https://github.com/yugoslavskiy) <sub>&#64;yugoslavskiy</sub> | **101** | 28 | <sub>Kyiv</sub> |
+| 455 | [OleksiiJS](https://github.com/OleksiiJS-dev) <sub>&#64;OleksiiJS-dev</sub> | **101** | 27 | <sub>Kyiv, Ukraine</sub> |
+| 456 | [Anton Serputko](https://github.com/serputko) <sub>&#64;serputko</sub> | **101** | 16 | <sub>Kyiv</sub> |
+| 457 | [Andrii Shumada](https://github.com/eagleeye) <sub>&#64;eagleeye</sub> | **100** | 79 | <sub>Kyiv, Ukraine</sub> |
+| 458 | [Anton Babaskin](https://github.com/Anton-Babaskin) <sub>&#64;Anton-Babaskin</sub> | **100** | 38 | <sub>Ukraine</sub> |
 | 459 | [Elizabeth](https://github.com/Liza-Nadieieva) <sub>&#64;Liza-Nadieieva</sub> | **100** | 11 | <sub>Kyiv</sub> |
 | 460 | [Yehoshkin Danila](https://github.com/KnightDanila) <sub>&#64;KnightDanila</sub> | **99** | 52 | <sub>Ukraine</sub> |
 | 461 | [Uğur Aktaş](https://github.com/uguraktas) <sub>&#64;uguraktas</sub> | **99** | 41 | <sub>Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

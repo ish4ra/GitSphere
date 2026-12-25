@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,081</b></td>
+<td align="right"><b>2,082</b></td>
 <td align="right">134</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/elmual"><img src="https://avatars.githubusercontent.com/u/60645247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmual"><b>Elmaddin Ahmadzada</b></a><br><sub>&#64;elmual</sub></td>
 <td align="right"><b>101</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -1535,7 +1535,7 @@
 | 877 | [DerdliAsiq](https://github.com/DerdliAsiq) <sub>&#64;DerdliAsiq</sub> | **15** | 53 | <sub>Azerbaijan</sub> |
 | 878 | [Ayxan Mustafayev](https://github.com/ayxan04lord) <sub>&#64;ayxan04lord</sub> | **15** | 51 | <sub>Baku, Azerbaijan</sub> |
 | 879 | [FuadBabayev](https://github.com/FuadBabayev) <sub>&#64;FuadBabayev</sub> | **15** | 51 | <sub>Baku, Azerbaijan</sub> |
-| 880 | [Nijat](https://github.com/nijat-akhundzada) <sub>&#64;nijat-akhundzada</sub> | **15** | 48 | <sub>Baku, Baku Ekonomic Zone, Azerb…</sub> |
+| 880 | [Nijat](https://github.com/nijat-akhundzada) <sub>&#64;nijat-akhundzada</sub> | **15** | 49 | <sub>Baku, Baku Ekonomic Zone, Azerb…</sub> |
 | 881 | [Mehin Melikova](https://github.com/Melikova) <sub>&#64;Melikova</sub> | **15** | 47 | <sub>Azerbaijan, Baku</sub> |
 | 882 | [Xeyal Ismayilov](https://github.com/IsmXeyal) <sub>&#64;IsmXeyal</sub> | **15** | 43 | <sub>Sumgait, Azerbaijan</sub> |
 | 883 | [Etibar](https://github.com/etibarsaidbayli) <sub>&#64;etibarsaidbayli</sub> | **15** | 40 | <sub>Azerbaijan,Baku</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,985 attributed developers are tracked; the cutoff is 13 followers.
-- **Location discovery:** term 69 of 185 in round 1.
+- Organizations are excluded. 1,978 attributed developers are tracked; the cutoff is 13 followers.
+- **Location discovery:** term 72 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

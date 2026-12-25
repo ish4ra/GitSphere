@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/ahmkindi"><img src="https://avatars.githubusercontent.com/u/39785006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmkindi"><b>Ahmed Al Kindi</b></a><br><sub>&#64;ahmkindi</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">16</td>
-<td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/bshbsh404"><img src="https://avatars.githubusercontent.com/u/44275879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bshbsh404"><b>Bashir Hassan</b></a><br><sub>&#64;bshbsh404</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">129</td>
 <td><sub>Muscat, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/ahmkindi"><img src="https://avatars.githubusercontent.com/u/39785006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmkindi"><b>Ahmed Al Kindi</b></a><br><sub>&#64;ahmkindi</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">16</td>
+<td><sub>Oman</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,524 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,521 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 22 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

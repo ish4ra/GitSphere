@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 973</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1180,23 +1180,23 @@
 | 530 | [Ahmad](https://github.com/onemoreahmad) <sub>&#64;onemoreahmad</sub> | **27** | 63 | <sub>Riyadh, Saudi Arabia</sub> |
 | 531 | [Umair Iqbal](https://github.com/UmairIqbal92) <sub>&#64;UmairIqbal92</sub> | **27** | 61 | <sub>Riyadh, Saudi Arabia</sub> |
 | 532 | [Suliman Yousef](https://github.com/Su03l) <sub>&#64;Su03l</sub> | **27** | 59 | <sub>Saudi Arabia</sub> |
-| 533 | [Abdul-Malik](https://github.com/malekdev97) <sub>&#64;malekdev97</sub> | **27** | 54 | <sub>Saudi Arabia</sub> |
-| 534 | [Mohammed](https://github.com/malnakli) <sub>&#64;malnakli</sub> | **27** | 37 | <sub>Riyadh, Saudi Arabia</sub> |
-| 535 | [Saud AlSaud](https://github.com/Shiawaseu) <sub>&#64;Shiawaseu</sub> | **27** | 35 | <sub>🇸🇦 (AR) / Saudi Arabia</sub> |
-| 536 | [Beshir Saeed](https://github.com/BishoSBA) <sub>&#64;BishoSBA</sub> | **27** | 31 | <sub>Riyadh, Saudi Arabia</sub> |
-| 537 | [Shaikh Shahid Iqbal](https://github.com/nilgadia) <sub>&#64;nilgadia</sub> | **27** | 29 | <sub>Riyadh, Saudi Arabia</sub> |
-| 538 | [Osamah Sarraj](https://github.com/Osraj) <sub>&#64;Osraj</sub> | **27** | 26 | <sub>Riyadh, Saudi Arabia</sub> |
-| 539 | [Yahya Osais](https://github.com/yosais) <sub>&#64;yosais</sub> | **27** | 24 | <sub>Dhahran, Al-Sharqiyah, Saudi Ar…</sub> |
-| 540 | [Esraa Alsharit](https://github.com/EsraaAlsharit) <sub>&#64;EsraaAlsharit</sub> | **27** | 23 | <sub>Saudi Arabia</sub> |
-| 541 | [Fatimah Alhelal](https://github.com/fatmahhelal) <sub>&#64;fatmahhelal</sub> | **27** | 22 | <sub>Saudi Arabia</sub> |
-| 542 | [Kamaluddin Osman Musa Osman](https://github.com/KamaluddinOsman) <sub>&#64;KamaluddinOsman</sub> | **27** | 19 | <sub>Al riyadh, Saudi Arabia</sub> |
-| 543 | [MuniraAlzhrani](https://github.com/MuniraAlzhrani) <sub>&#64;MuniraAlzhrani</sub> | **27** | 14 | <sub>Saudi Arabia, Riyadh</sub> |
-| 544 | [qw3](https://github.com/fqw3) <sub>&#64;fqw3</sub> | **27** | 7 | <sub>Saudi Arabia</sub> |
-| 545 | [Mohammed Badwi](https://github.com/ibadwi) <sub>&#64;ibadwi</sub> | **27** | 7 | <sub>Saudi Arabia</sub> |
-| 546 | [Psyko](https://github.com/eiss55rw-ship-it) <sub>&#64;eiss55rw-ship-it</sub> | **27** | 0 | <sub>Saudi Arabia</sub> |
-| 547 | [Ahmed Basuony](https://github.com/a-basuony) <sub>&#64;a-basuony</sub> | **26** | 151 | <sub>Jeddah, Saudi Arabia</sub> |
-| 548 | [Ali Bello Imoukhuede](https://github.com/devalibello) <sub>&#64;devalibello</sub> | **26** | 69 | <sub>Dammam, Saudi Arabia</sub> |
-| 549 | [Ali Radwan](https://github.com/AliRadwan) <sub>&#64;AliRadwan</sub> | **26** | 59 | <sub>Riyadh,Saudi Arabia</sub> |
+| 533 | [Mohammed](https://github.com/malnakli) <sub>&#64;malnakli</sub> | **27** | 37 | <sub>Riyadh, Saudi Arabia</sub> |
+| 534 | [Saud AlSaud](https://github.com/Shiawaseu) <sub>&#64;Shiawaseu</sub> | **27** | 35 | <sub>🇸🇦 (AR) / Saudi Arabia</sub> |
+| 535 | [Beshir Saeed](https://github.com/BishoSBA) <sub>&#64;BishoSBA</sub> | **27** | 31 | <sub>Riyadh, Saudi Arabia</sub> |
+| 536 | [Shaikh Shahid Iqbal](https://github.com/nilgadia) <sub>&#64;nilgadia</sub> | **27** | 29 | <sub>Riyadh, Saudi Arabia</sub> |
+| 537 | [Osamah Sarraj](https://github.com/Osraj) <sub>&#64;Osraj</sub> | **27** | 26 | <sub>Riyadh, Saudi Arabia</sub> |
+| 538 | [Yahya Osais](https://github.com/yosais) <sub>&#64;yosais</sub> | **27** | 24 | <sub>Dhahran, Al-Sharqiyah, Saudi Ar…</sub> |
+| 539 | [Esraa Alsharit](https://github.com/EsraaAlsharit) <sub>&#64;EsraaAlsharit</sub> | **27** | 23 | <sub>Saudi Arabia</sub> |
+| 540 | [Fatimah Alhelal](https://github.com/fatmahhelal) <sub>&#64;fatmahhelal</sub> | **27** | 22 | <sub>Saudi Arabia</sub> |
+| 541 | [Kamaluddin Osman Musa Osman](https://github.com/KamaluddinOsman) <sub>&#64;KamaluddinOsman</sub> | **27** | 19 | <sub>Al riyadh, Saudi Arabia</sub> |
+| 542 | [MuniraAlzhrani](https://github.com/MuniraAlzhrani) <sub>&#64;MuniraAlzhrani</sub> | **27** | 14 | <sub>Saudi Arabia, Riyadh</sub> |
+| 543 | [qw3](https://github.com/fqw3) <sub>&#64;fqw3</sub> | **27** | 7 | <sub>Saudi Arabia</sub> |
+| 544 | [Mohammed Badwi](https://github.com/ibadwi) <sub>&#64;ibadwi</sub> | **27** | 7 | <sub>Saudi Arabia</sub> |
+| 545 | [Psyko](https://github.com/eiss55rw-ship-it) <sub>&#64;eiss55rw-ship-it</sub> | **27** | 0 | <sub>Saudi Arabia</sub> |
+| 546 | [Ahmed Basuony](https://github.com/a-basuony) <sub>&#64;a-basuony</sub> | **26** | 151 | <sub>Jeddah, Saudi Arabia</sub> |
+| 547 | [Ali Bello Imoukhuede](https://github.com/devalibello) <sub>&#64;devalibello</sub> | **26** | 69 | <sub>Dammam, Saudi Arabia</sub> |
+| 548 | [Ali Radwan](https://github.com/AliRadwan) <sub>&#64;AliRadwan</sub> | **26** | 59 | <sub>Riyadh,Saudi Arabia</sub> |
+| 549 | [Abdul-Malik](https://github.com/malekdev97) <sub>&#64;malekdev97</sub> | **26** | 54 | <sub>Saudi Arabia</sub> |
 | 550 | [Mohamed Idris](https://github.com/hnooz) <sub>&#64;hnooz</sub> | **26** | 49 | <sub>Saudi Arabia, Riyadh</sub> |
 | 551 | [Mohammed Mahmoud Mohammed Ameen](https://github.com/menoo20) <sub>&#64;menoo20</sub> | **26** | 38 | <sub>Saudi Arabia</sub> |
 | 552 | [Muhannad Alnemer](https://github.com/MhndMousa) <sub>&#64;MhndMousa</sub> | **26** | 38 | <sub>Riyadh, Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

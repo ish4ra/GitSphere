@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,304</b></td>
+<td align="right"><b>1,306</b></td>
 <td align="right">236</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><a href="https://github.com/zbalkan"><img src="https://avatars.githubusercontent.com/u/39981909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbalkan"><b>Zafer Balkan</b></a><br><sub>&#64;zbalkan</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">164</td>
+<td align="right">162</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -1028,17 +1028,17 @@
 | 386 | [Mehmet Arif Emre Şen](https://github.com/maemresen) <sub>&#64;maemresen</sub> | **32** | 17 | <sub>Estonia</sub> |
 | 387 | [Filipp Keks](https://github.com/taphos) <sub>&#64;taphos</sub> | **32** | 14 | <sub>Tallinn, Estonia</sub> |
 | 388 | [Ramin Moradi](https://github.com/slashramin) <sub>&#64;slashramin</sub> | **32** | 13 | <sub>Estonia</sub> |
-| 389 | [Nikita Borodenko](https://github.com/EXG1O) <sub>&#64;EXG1O</sub> | **32** | 7 | <sub>Estonia</sub> |
-| 390 | [Aliaksei Saroka](https://github.com/lehaSVV2009) <sub>&#64;lehaSVV2009</sub> | **31** | 97 | <sub>Tallinn, Estonia</sub> |
-| 391 | [Enis Kurtay YILMAZ](https://github.com/eniskurtayyilmaz) <sub>&#64;eniskurtayyilmaz</sub> | **31** | 64 | <sub>Tallinn, Estonia</sub> |
-| 392 | [Mark Brocato](https://github.com/markbrocato) <sub>&#64;markbrocato</sub> | **31** | 62 | <sub>Tallinn, Estonia</sub> |
-| 393 | [Karl Martin Teras](https://github.com/kmteras) <sub>&#64;kmteras</sub> | **31** | 38 | <sub>Tartu, Estonia</sub> |
-| 394 | [Roger Andersen](https://github.com/hexjelly) <sub>&#64;hexjelly</sub> | **31** | 33 | <sub>Tallinn, Estonia</sub> |
-| 395 | [Nika Mgaloblishvili](https://github.com/nmgalo) <sub>&#64;nmgalo</sub> | **31** | 31 | <sub>Estonia</sub> |
-| 396 | [Marko Klopets](https://github.com/mklopets) <sub>&#64;mklopets</sub> | **31** | 28 | <sub>Tallinn, Estonia</sub> |
-| 397 | [Ott Tooming](https://github.com/otttooming) <sub>&#64;otttooming</sub> | **31** | 23 | <sub>Tallinn, Estonia</sub> |
-| 398 | [Erik Uus](https://github.com/erikuus) <sub>&#64;erikuus</sub> | **31** | 19 | <sub>Estonia</sub> |
-| 399 | [Agshin Rajabov](https://github.com/agshinrajabov) <sub>&#64;agshinrajabov</sub> | **31** | 12 | <sub>Tallinn, Estonia</sub> |
+| 389 | [Agshin Rajabov](https://github.com/agshinrajabov) <sub>&#64;agshinrajabov</sub> | **32** | 12 | <sub>Tallinn, Estonia</sub> |
+| 390 | [Nikita Borodenko](https://github.com/EXG1O) <sub>&#64;EXG1O</sub> | **32** | 7 | <sub>Estonia</sub> |
+| 391 | [Aliaksei Saroka](https://github.com/lehaSVV2009) <sub>&#64;lehaSVV2009</sub> | **31** | 97 | <sub>Tallinn, Estonia</sub> |
+| 392 | [Enis Kurtay YILMAZ](https://github.com/eniskurtayyilmaz) <sub>&#64;eniskurtayyilmaz</sub> | **31** | 64 | <sub>Tallinn, Estonia</sub> |
+| 393 | [Mark Brocato](https://github.com/markbrocato) <sub>&#64;markbrocato</sub> | **31** | 62 | <sub>Tallinn, Estonia</sub> |
+| 394 | [Karl Martin Teras](https://github.com/kmteras) <sub>&#64;kmteras</sub> | **31** | 38 | <sub>Tartu, Estonia</sub> |
+| 395 | [Roger Andersen](https://github.com/hexjelly) <sub>&#64;hexjelly</sub> | **31** | 33 | <sub>Tallinn, Estonia</sub> |
+| 396 | [Nika Mgaloblishvili](https://github.com/nmgalo) <sub>&#64;nmgalo</sub> | **31** | 31 | <sub>Estonia</sub> |
+| 397 | [Marko Klopets](https://github.com/mklopets) <sub>&#64;mklopets</sub> | **31** | 28 | <sub>Tallinn, Estonia</sub> |
+| 398 | [Ott Tooming](https://github.com/otttooming) <sub>&#64;otttooming</sub> | **31** | 23 | <sub>Tallinn, Estonia</sub> |
+| 399 | [Erik Uus](https://github.com/erikuus) <sub>&#64;erikuus</sub> | **31** | 19 | <sub>Estonia</sub> |
 | 400 | [Lauri Liivamägi](https://github.com/lauriliivamagi) <sub>&#64;lauriliivamagi</sub> | **31** | 9 | <sub>Estonia</sub> |
 | 401 | [Mamdouh El-Nakeeb](https://github.com/MamdouhRElNakeeb) <sub>&#64;MamdouhRElNakeeb</sub> | **30** | 57 | <sub>Tallinn, Estonia</sub> |
 | 402 | [Sergei Vizel](https://github.com/cravler) <sub>&#64;cravler</sub> | **30** | 49 | <sub>Tallinn, Estonia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,102 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 8 of 142 in round 1.
+- Organizations are excluded. 2,093 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 11 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

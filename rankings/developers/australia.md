@@ -46,28 +46,28 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/brendangregg"><img src="https://avatars.githubusercontent.com/u/1101211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a><br><sub>&#64;brendangregg</sub></td>
-<td align="right"><b>9,031</b></td>
+<td align="right"><b>9,035</b></td>
 <td align="right">42</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jph00"><img src="https://avatars.githubusercontent.com/u/346999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jph00"><b>Jeremy Howard</b></a><br><sub>&#64;jph00</sub></td>
-<td align="right"><b>7,815</b></td>
+<td align="right"><b>7,816</b></td>
 <td align="right">71</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jesseduffield"><img src="https://avatars.githubusercontent.com/u/8456633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesseduffield"><b>Jesse Duffield</b></a><br><sub>&#64;jesseduffield</sub></td>
-<td align="right"><b>7,126</b></td>
+<td align="right"><b>7,129</b></td>
 <td align="right">63</td>
 <td><sub>Melbourne</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/davecheney"><img src="https://avatars.githubusercontent.com/u/7171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davecheney"><b>Dave Cheney</b></a><br><sub>&#64;davecheney</sub></td>
-<td align="right"><b>6,974</b></td>
+<td align="right"><b>6,975</b></td>
 <td align="right">191</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/kyal102"><img src="https://avatars.githubusercontent.com/u/277543146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyal102"><b>Jarvi3.com</b></a><br><sub>&#64;kyal102</sub></td>
-<td align="right"><b>3,664</b></td>
+<td align="right"><b>3,666</b></td>
 <td align="right">34</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/petercorke"><img src="https://avatars.githubusercontent.com/u/11801682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petercorke"><b>Peter Corke</b></a><br><sub>&#64;petercorke</sub></td>
-<td align="right"><b>2,264</b></td>
+<td align="right"><b>2,265</b></td>
 <td align="right">54</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/livinamuk"><img src="https://avatars.githubusercontent.com/u/7821313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livinamuk"><b>Chris Burrows</b></a><br><sub>&#64;livinamuk</sub></td>
-<td align="right"><b>2,251</b></td>
+<td align="right"><b>2,254</b></td>
 <td align="right">12</td>
 <td><sub>Tasmania, Australia</sub></td>
 </tr>
@@ -896,7 +896,7 @@
 | 254 | [Aaron Lun](https://github.com/LTLA) <sub>&#64;LTLA</sub> | **490** | 172 | <sub>Sydney</sub> |
 | 255 | [Owen Lamont](https://github.com/owenlamont) <sub>&#64;owenlamont</sub> | **490** | 45 | <sub>Perth, Australia</sub> |
 | 256 | [Eric Guo](https://github.com/Eric-Guo) <sub>&#64;Eric-Guo</sub> | **489** | 362 | <sub>Perth, Australia</sub> |
-| 257 | [David Carpenter](https://github.com/voidtools) <sub>&#64;voidtools</sub> | **488** | 12 | <sub>Australia</sub> |
+| 257 | [David Carpenter](https://github.com/voidtools) <sub>&#64;voidtools</sub> | **489** | 12 | <sub>Australia</sub> |
 | 258 | [Anton Malinski](https://github.com/Malinskiy) <sub>&#64;Malinskiy</sub> | **486** | 113 | <sub>Brisbane, Australia</sub> |
 | 259 | [DelphiWorlds](https://github.com/DelphiWorlds) <sub>&#64;DelphiWorlds</sub> | **486** | 40 | <sub>Adelaide, Australia</sub> |
 | 260 | [Trevor Stephens](https://github.com/trevorstephens) <sub>&#64;trevorstephens</sub> | **486** | 7 | <sub>Melbourne, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

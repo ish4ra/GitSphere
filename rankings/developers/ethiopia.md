@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile Weldetsadik</b></a><br><sub>&#64;yonana-sahile</sub></td>
-<td align="right"><b>3,457</b></td>
+<td align="right"><b>3,456</b></td>
 <td align="right">15</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Makitey"><img src="https://avatars.githubusercontent.com/u/125828184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makitey"><b>Makda Abraham</b></a><br><sub>&#64;Makitey</sub></td>
-<td align="right"><b>2,848</b></td>
+<td align="right"><b>2,849</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -766,8 +766,8 @@
 | 132 | [Aklilu Tamirat](https://github.com/ake144) <sub>&#64;ake144</sub> | **102** | 96 | <sub>Ethiopia</sub> |
 | 133 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **102** | 72 | <sub>Ethiopia</sub> |
 | 134 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **102** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
-| 135 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
-| 136 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **100** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
+| 135 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **101** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
+| 136 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
 | 137 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
 | 138 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 101 | <sub>Ethiopia</sub> |
 | 139 | [Madiso Melese](https://github.com/MadisoMelese) <sub>&#64;MadisoMelese</sub> | **97** | 40 | <sub>Ethiopia</sub> |
@@ -1647,15 +1647,15 @@
 | 989 | [Fekreselassie](https://github.com/zsegla) <sub>&#64;zsegla</sub> | **17** | 83 | <sub>Addis Ababa, Ethiopia</sub> |
 | 990 | [Yisacc Aberham](https://github.com/yisacc) <sub>&#64;yisacc</sub> | **17** | 78 | <sub>Addis Ababa, Ethiopia</sub> |
 | 991 | [Alazar Getachew](https://github.com/AlazarG19) <sub>&#64;AlazarG19</sub> | **17** | 75 | <sub>Ethiopia</sub> |
-| 992 | [Abel Kidanemariam](https://github.com/abelkm99) <sub>&#64;abelkm99</sub> | **17** | 65 | <sub>Addis Ababa, Ethiopia</sub> |
-| 993 | [Yonatan Tesfaye](https://github.com/yoni1342) <sub>&#64;yoni1342</sub> | **17** | 61 | <sub>Ethiopia</sub> |
-| 994 | [Naol Gonfa](https://github.com/Naol724) <sub>&#64;Naol724</sub> | **17** | 57 | <sub>Harar Ethiopia</sub> |
-| 995 | [Ashenafi Endashaw](https://github.com/Ashe546) <sub>&#64;Ashe546</sub> | **17** | 55 | <sub>Addis Abeba, Ethiopia</sub> |
-| 996 | [Haileyesus Ayanaw](https://github.com/haileyesus2433) <sub>&#64;haileyesus2433</sub> | **17** | 53 | <sub>Addis Ababa,Ethiopia</sub> |
-| 997 | [Bethelhem Degsew Alem](https://github.com/Bethy-de) <sub>&#64;Bethy-de</sub> | **17** | 49 | <sub>Ethiopia</sub> |
-| 998 | [Abiy Aman](https://github.com/abiy006) <sub>&#64;abiy006</sub> | **17** | 48 | <sub>Addis Ababa, Ethiopia</sub> |
-| 999 | [Ezekiel M.](https://github.com/EzekielMisgae) <sub>&#64;EzekielMisgae</sub> | **17** | 47 | <sub>Addis Ababa, Ethiopia</sub> |
-| 1000 | [Bereket Kibru](https://github.com/bereketkibru) <sub>&#64;bereketkibru</sub> | **17** | 45 | <sub>Ethiopia</sub> |
+| 992 | [Yonatan Tesfaye](https://github.com/yoni1342) <sub>&#64;yoni1342</sub> | **17** | 61 | <sub>Ethiopia</sub> |
+| 993 | [Naol Gonfa](https://github.com/Naol724) <sub>&#64;Naol724</sub> | **17** | 57 | <sub>Harar Ethiopia</sub> |
+| 994 | [Ashenafi Endashaw](https://github.com/Ashe546) <sub>&#64;Ashe546</sub> | **17** | 55 | <sub>Addis Abeba, Ethiopia</sub> |
+| 995 | [Haileyesus Ayanaw](https://github.com/haileyesus2433) <sub>&#64;haileyesus2433</sub> | **17** | 53 | <sub>Addis Ababa,Ethiopia</sub> |
+| 996 | [Bethelhem Degsew Alem](https://github.com/Bethy-de) <sub>&#64;Bethy-de</sub> | **17** | 49 | <sub>Ethiopia</sub> |
+| 997 | [Abiy Aman](https://github.com/abiy006) <sub>&#64;abiy006</sub> | **17** | 48 | <sub>Addis Ababa, Ethiopia</sub> |
+| 998 | [Ezekiel M.](https://github.com/EzekielMisgae) <sub>&#64;EzekielMisgae</sub> | **17** | 47 | <sub>Addis Ababa, Ethiopia</sub> |
+| 999 | [Bereket Kibru](https://github.com/bereketkibru) <sub>&#64;bereketkibru</sub> | **17** | 45 | <sub>Ethiopia</sub> |
+| 1000 | [Eden](https://github.com/edu80) <sub>&#64;edu80</sub> | **17** | 45 | <sub>Addis Ababa, Ethiopia</sub> |
 
 </details>
 
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,274 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,265 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

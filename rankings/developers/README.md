@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,283** developers ranked
+**250** countries and territories · **168,282** developers ranked
 
 <sub>🟢 149 published · 🟡 101 provisional</sub>
 
@@ -25,7 +25,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 
 | # | Country | Combined followers | | Leader |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **2.4M** | ██████████ | <sub>&#64;torvalds · 335k</sub> |
+| 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **2.4M** | ██████████ | <sub>&#64;torvalds · 336k</sub> |
 | 🥈 | 🇨🇳 <a href="./china.md">China</a> | **1.2M** | █████▎ | <sub>&#64;ruanyf · 88k</sub> |
 | 🥉 | 🇧🇷 <a href="./brazil.md">Brazil</a> | **734k** | ███▏ | <sub>&#64;gustavoguanabara · 119k</sub> |
 | 4 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **673k** | ██▉ | <sub>&#64;mattpocock · 62k</sub> |
@@ -92,7 +92,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 159</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 469</sub> |
-| 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 443 | 1.6k | <sub>&#64;pquentin · 191</sub> |
+| 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 442 | 1.6k | <sub>&#64;pquentin · 191</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 361 | 1.4k | <sub>&#64;yvan-ngoahitsi · 126</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 256</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 89</sub> |
@@ -234,7 +234,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
-| 1 | 🇺🇸 [United States](./united-states.md) | 🟢 1,000 | 2.4M | <sub>&#64;torvalds · 335k</sub> |
+| 1 | 🇺🇸 [United States](./united-states.md) | 🟢 1,000 | 2.4M | <sub>&#64;torvalds · 336k</sub> |
 | 2 | 🇨🇦 [Canada](./canada.md) | 🟢 1,000 | 457k | <sub>&#64;wesbos · 37k</sub> |
 | 3 | 🇲🇽 [Mexico](./mexico.md) | 🟡 1,000 | 79k | <sub>&#64;LeonidasEsteban · 5.1k</sub> |
 | 4 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟡 1,000 | 28k | <sub>&#64;Klerith · 16k</sub> |

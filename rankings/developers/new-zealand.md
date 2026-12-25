@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ageron"><b>Aurélien Geron</b></a><br><sub>&#64;ageron</sub></td>
-<td align="right"><b>18,107</b></td>
+<td align="right"><b>18,108</b></td>
 <td align="right">111</td>
 <td><sub>Auckland</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ChenYilong"><img src="https://avatars.githubusercontent.com/u/2911921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYilong"><b>ChenYilong</b></a><br><sub>&#64;ChenYilong</sub></td>
-<td align="right"><b>8,555</b></td>
+<td align="right"><b>8,556</b></td>
 <td align="right">39</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Jason-Cooke"><img src="https://avatars.githubusercontent.com/u/5185660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jason-Cooke"><b>Jason Cooke</b></a><br><sub>&#64;Jason-Cooke</sub></td>
-<td align="right"><b>2,244</b></td>
+<td align="right"><b>2,245</b></td>
 <td align="right">551</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -1132,9 +1132,9 @@
 | 490 | [James Kiesel](https://github.com/gdpelican) <sub>&#64;gdpelican</sub> | **68** | 104 | <sub>Wellington, New Zealand</sub> |
 | 491 | [Hamish Campbell](https://github.com/hamishcampbell) <sub>&#64;hamishcampbell</sub> | **68** | 52 | <sub>Auckland, New Zealand</sub> |
 | 492 | [Zane Ashby](https://github.com/ZaneA) <sub>&#64;ZaneA</sub> | **68** | 42 | <sub>New Zealand</sub> |
-| 493 | [Owen Evans](https://github.com/buildmaster) <sub>&#64;buildmaster</sub> | **68** | 41 | <sub>Wellington, New Zealand</sub> |
-| 494 | [Ellen Bauer](https://github.com/ellenbauer) <sub>&#64;ellenbauer</sub> | **68** | 8 | <sub>Aotearoa New Zealand</sub> |
-| 495 | [A](https://github.com/magician11) <sub>&#64;magician11</sub> | **67** | 77 | <sub>New Zealand</sub> |
+| 493 | [Ellen Bauer](https://github.com/ellenbauer) <sub>&#64;ellenbauer</sub> | **68** | 8 | <sub>Aotearoa New Zealand</sub> |
+| 494 | [A](https://github.com/magician11) <sub>&#64;magician11</sub> | **67** | 77 | <sub>New Zealand</sub> |
+| 495 | [Owen Evans](https://github.com/buildmaster) <sub>&#64;buildmaster</sub> | **67** | 41 | <sub>Wellington, New Zealand</sub> |
 | 496 | [Rafael Carvalho](https://github.com/rpaschoal) <sub>&#64;rpaschoal</sub> | **67** | 32 | <sub>New Zealand</sub> |
 | 497 | [Matty G](https://github.com/heymatthew) <sub>&#64;heymatthew</sub> | **67** | 30 | <sub>New Plymouth, New Zealand</sub> |
 | 498 | [Jack Purvis](https://github.com/EmperorJack) <sub>&#64;EmperorJack</sub> | **67** | 23 | <sub>Wellington, New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,369 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,360 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

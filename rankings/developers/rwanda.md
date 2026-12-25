@@ -777,9 +777,9 @@
 | 143 | [Asiati Magana](https://github.com/MaganaAsiati) <sub>&#64;MaganaAsiati</sub> | **68** | 98 | <sub>Rwanda/kigali/Gisozi</sub> |
 | 144 | [Abdi Bekele](https://github.com/Lul-Abdifan) <sub>&#64;Lul-Abdifan</sub> | **68** | 78 | <sub>kigali,Rwanda</sub> |
 | 145 | [Cedric Izabayo](https://github.com/izabayo7) <sub>&#64;izabayo7</sub> | **68** | 63 | <sub>Rwanda</sub> |
-| 146 | [U. Leslie](https://github.com/u-leslie) <sub>&#64;u-leslie</sub> | **68** | 14 | <sub>Kigali - Rwanda</sub> |
-| 147 | [Niyonzima Nshuti Fabrice](https://github.com/nshutifabrice09) <sub>&#64;nshutifabrice09</sub> | **67** | 70 | <sub>Kigali, Rwanda</sub> |
-| 148 | [MBARUSHIMANA Fabrice](https://github.com/MbarushimanaFabrice) <sub>&#64;MbarushimanaFabrice</sub> | **67** | 35 | <sub>Rwanda</sub> |
+| 146 | [Niyonzima Nshuti Fabrice](https://github.com/nshutifabrice09) <sub>&#64;nshutifabrice09</sub> | **67** | 70 | <sub>Kigali, Rwanda</sub> |
+| 147 | [MBARUSHIMANA Fabrice](https://github.com/MbarushimanaFabrice) <sub>&#64;MbarushimanaFabrice</sub> | **67** | 35 | <sub>Rwanda</sub> |
+| 148 | [U. Leslie](https://github.com/u-leslie) <sub>&#64;u-leslie</sub> | **67** | 14 | <sub>Kigali - Rwanda</sub> |
 | 149 | [Christian Biringanine](https://github.com/christianbiring1) <sub>&#64;christianbiring1</sub> | **66** | 72 | <sub>Rwanda, Kigali</sub> |
 | 150 | [Divine Akisa](https://github.com/DIVINEakisa) <sub>&#64;DIVINEakisa</sub> | **66** | 39 | <sub>Kigali - Kicukiro</sub> |
 | 151 | [NIYOMUGABO Dan Christian](https://github.com/danchristian2) <sub>&#64;danchristian2</sub> | **66** | 30 | <sub>Kigali-Rwanda</sub> |
@@ -1669,7 +1669,7 @@
 | Kigali | 540 | ████████ | #1 <a href="https://github.com/Edouard144">&#64;Edouard144</a> |
 | Kigali Rwanda | 62 | ▉ | #3 <a href="https://github.com/NailTechLtd">&#64;NailTechLtd</a> |
 | Kigali-Rwanda | 53 | ▊ | #15 <a href="https://github.com/Mucyo-chris">&#64;Mucyo-chris</a> |
-| Kigali - Rwanda | 28 | ▍ | #146 <a href="https://github.com/u-leslie">&#64;u-leslie</a> |
+| Kigali - Rwanda | 28 | ▍ | #148 <a href="https://github.com/u-leslie">&#64;u-leslie</a> |
 | Musanze | 7 | ▏ | #55 <a href="https://github.com/josue12554">&#64;josue12554</a> |
 | Rwanda - Kigali | 6 | ▏ | #75 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
 | Kigali- Rwanda | 6 | ▏ | #200 <a href="https://github.com/Reconfort">&#64;Reconfort</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,381 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elyxdev"><img src="https://avatars.githubusercontent.com/u/151476172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyxdev"><b>Elyx</b></a><br><sub>&#64;elyxdev</sub></td>
-<td align="right"><b>27,655</b></td>
+<td align="right"><b>27,656</b></td>
 <td align="right">16</td>
 <td><sub>Medellín, Colombia.</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/guevaraStian"><img src="https://avatars.githubusercontent.com/u/22348210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guevaraStian"><b>GuevaraStian</b></a><br><sub>&#64;guevaraStian</sub></td>
-<td align="right"><b>2,939</b></td>
+<td align="right"><b>2,940</b></td>
 <td align="right">19</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -946,10 +946,10 @@
 | 304 | [Kevin Hernández](https://github.com/kevteg) <sub>&#64;kevteg</sub> | **101** | 56 | <sub>Medellin</sub> |
 | 305 | [Moisés Cantillo](https://github.com/moicanbas) <sub>&#64;moicanbas</sub> | **101** | 35 | <sub>Barranquilla</sub> |
 | 306 | [Camesenin](https://github.com/camesenin) <sub>&#64;camesenin</sub> | **101** | 22 | <sub>Colombia</sub> |
-| 307 | [Daniel Valencia](https://github.com/dafevara) <sub>&#64;dafevara</sub> | **101** | 14 | <sub>Colombia</sub> |
-| 308 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **100** | 95 | <sub>ATL/MPK</sub> |
-| 309 | [Fabián Barrera Prieto](https://github.com/FBarreraP) <sub>&#64;FBarreraP</sub> | **100** | 21 | <sub>Bogotá, Colombia</sub> |
-| 310 | [David Arias Fuentes](https://github.com/david4tech) <sub>&#64;david4tech</sub> | **100** | 17 | <sub>Medellín</sub> |
+| 307 | [David Arias Fuentes](https://github.com/david4tech) <sub>&#64;david4tech</sub> | **101** | 17 | <sub>Medellín</sub> |
+| 308 | [Daniel Valencia](https://github.com/dafevara) <sub>&#64;dafevara</sub> | **101** | 14 | <sub>Colombia</sub> |
+| 309 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **100** | 95 | <sub>ATL/MPK</sub> |
+| 310 | [Fabián Barrera Prieto](https://github.com/FBarreraP) <sub>&#64;FBarreraP</sub> | **100** | 21 | <sub>Bogotá, Colombia</sub> |
 | 311 | [Alex Ramirez](https://github.com/RamirezAlex) <sub>&#64;RamirezAlex</sub> | **99** | 78 | <sub>Medellin, Colombia</sub> |
 | 312 | [Johann Perez E](https://github.com/johannpereze) <sub>&#64;johannpereze</sub> | **99** | 59 | <sub>Medellín. Colombia</sub> |
 | 313 | [Daniel Lozano Navas](https://github.com/DLozanoNavas) <sub>&#64;DLozanoNavas</sub> | **99** | 38 | <sub>Medellín, Colombia</sub> |
@@ -1076,11 +1076,11 @@
 | 434 | [Álvaro Iván Martínez Gamba](https://github.com/nsxa) <sub>&#64;nsxa</sub> | **73** | 651 | <sub>Cundinamarca Colombia</sub> |
 | 435 | [Ricardo Enrique Cantillo Carrillo](https://github.com/recantilloSena) <sub>&#64;recantilloSena</sub> | **73** | 66 | <sub>Barranquilla, Colombia.</sub> |
 | 436 | [Osmandi Gomez](https://github.com/osmandi) <sub>&#64;osmandi</sub> | **73** | 62 | <sub>Colombia</sub> |
-| 437 | [Kevin Morales](https://github.com/iKenshu) <sub>&#64;iKenshu</sub> | **73** | 58 | <sub>Bogotá, Colombia</sub> |
-| 438 | [Javier Daza](https://github.com/pyjavo) <sub>&#64;pyjavo</sub> | **73** | 50 | <sub>Colombia</sub> |
-| 439 | [Jorge Enrique Zafra](https://github.com/jorgezafra94) <sub>&#64;jorgezafra94</sub> | **73** | 35 | <sub>Bogotá, Colombia</sub> |
-| 440 | [Carlos David Páez Ferreira](https://github.com/carlos-paezf) <sub>&#64;carlos-paezf</sub> | **72** | 102 | <sub>Santander, Colombia</sub> |
-| 441 | [Juan Batty](https://github.com/jmbl1685) <sub>&#64;jmbl1685</sub> | **72** | 66 | <sub>Cartagena, Colombia</sub> |
+| 437 | [Javier Daza](https://github.com/pyjavo) <sub>&#64;pyjavo</sub> | **73** | 50 | <sub>Colombia</sub> |
+| 438 | [Jorge Enrique Zafra](https://github.com/jorgezafra94) <sub>&#64;jorgezafra94</sub> | **73** | 35 | <sub>Bogotá, Colombia</sub> |
+| 439 | [Carlos David Páez Ferreira](https://github.com/carlos-paezf) <sub>&#64;carlos-paezf</sub> | **72** | 102 | <sub>Santander, Colombia</sub> |
+| 440 | [Juan Batty](https://github.com/jmbl1685) <sub>&#64;jmbl1685</sub> | **72** | 66 | <sub>Cartagena, Colombia</sub> |
+| 441 | [Kevin Morales](https://github.com/iKenshu) <sub>&#64;iKenshu</sub> | **72** | 58 | <sub>Bogotá, Colombia</sub> |
 | 442 | [Verónica Alcaraz](https://github.com/Lukaina) <sub>&#64;Lukaina</sub> | **72** | 37 | <sub>Colombia</sub> |
 | 443 | [Santiago Espinosa Giraldo](https://github.com/espinosacodes) <sub>&#64;espinosacodes</sub> | **71** | 98 | <sub>Colombia</sub> |
 | 444 | [Robin Quintero](https://github.com/rohaquinlop) <sub>&#64;rohaquinlop</sub> | **71** | 90 | <sub>Palmira, Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

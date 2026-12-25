@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed</sub></td>
-<td align="right"><b>2,818</b></td>
+<td align="right"><b>2,826</b></td>
 <td align="right">45</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -1055,11 +1055,11 @@
 | 413 | [Luke McGuinness](https://github.com/mcguinlu) <sub>&#64;mcguinlu</sub> | **101** | 72 | <sub>Dublin, Ireland</sub> |
 | 414 | [Keith Gaughan](https://github.com/kgaughan) <sub>&#64;kgaughan</sub> | **101** | 69 | <sub>Dublin, Ireland</sub> |
 | 415 | [Chinmay Rane](https://github.com/Chinmayrane16) <sub>&#64;Chinmayrane16</sub> | **101** | 62 | <sub>Dublin, Ireland</sub> |
-| 416 | [Manab Kumar Biswas](https://github.com/manab-kb) <sub>&#64;manab-kb</sub> | **101** | 40 | <sub>Dublin, Ireland</sub> |
-| 417 | [Stephen Howell (MSFT)](https://github.com/stephen-howell) <sub>&#64;stephen-howell</sub> | **101** | 10 | <sub>Dublin</sub> |
-| 418 | [Mark McLoughlin](https://github.com/markmc) <sub>&#64;markmc</sub> | **100** | 122 | <sub>Dublin, Ireland</sub> |
-| 419 | [Conor O&#39;Neill](https://github.com/conoro) <sub>&#64;conoro</sub> | **100** | 119 | <sub>Bandon, Cork, Ireland</sub> |
-| 420 | [Jeethu Rao](https://github.com/jeethu) <sub>&#64;jeethu</sub> | **100** | 60 | <sub>Dublin, Ireland</sub> |
+| 416 | [Stephen Howell (MSFT)](https://github.com/stephen-howell) <sub>&#64;stephen-howell</sub> | **101** | 10 | <sub>Dublin</sub> |
+| 417 | [Mark McLoughlin](https://github.com/markmc) <sub>&#64;markmc</sub> | **100** | 122 | <sub>Dublin, Ireland</sub> |
+| 418 | [Conor O&#39;Neill](https://github.com/conoro) <sub>&#64;conoro</sub> | **100** | 119 | <sub>Bandon, Cork, Ireland</sub> |
+| 419 | [Jeethu Rao](https://github.com/jeethu) <sub>&#64;jeethu</sub> | **100** | 60 | <sub>Dublin, Ireland</sub> |
+| 420 | [Manab Kumar Biswas](https://github.com/manab-kb) <sub>&#64;manab-kb</sub> | **100** | 40 | <sub>Dublin, Ireland</sub> |
 | 421 | [Mel Gorman](https://github.com/gormanm) <sub>&#64;gormanm</sub> | **100** | 8 | <sub>Ireland</sub> |
 | 422 | [Marc O&#39;Morain](https://github.com/marcomorain) <sub>&#64;marcomorain</sub> | **99** | 151 | <sub>Cavan, Ireland</sub> |
 | 423 | [Lucas Oliveira](https://github.com/jucasoliveira) <sub>&#64;jucasoliveira</sub> | **99** | 144 | <sub>Irlanda</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

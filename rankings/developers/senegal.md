@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 970</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 977</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/GNING221"><img src="https://avatars.githubusercontent.com/u/190273485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GNING221"><b>Mamadou GNING</b></a><br><sub>&#64;GNING221</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">54</td>
 <td><sub>Dakar, Sénégal</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/PENE18"><img src="https://avatars.githubusercontent.com/u/96478871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PENE18"><b>Mamadou PENE</b></a><br><sub>&#64;PENE18</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">37</td>
 <td><sub>Dakar</sub></td>
 </tr>
@@ -1238,10 +1238,10 @@
 | 588 | [Bertrand MAPPA](https://github.com/bmappa1342) <sub>&#64;bmappa1342</sub> | **6** | 13 | <sub>Dakar - Sénégal</sub> |
 | 589 | [Papa Ibrahima Diallo](https://github.com/Dialloibrahima221) <sub>&#64;Dialloibrahima221</sub> | **6** | 13 | <sub>Dakar, Senegal</sub> |
 | 590 | [Ismaila gning](https://github.com/Izo12) <sub>&#64;Izo12</sub> | **6** | 12 | <sub>Dakar</sub> |
-| 591 | [Mouhamed SONKO](https://github.com/Msonko07) <sub>&#64;Msonko07</sub> | **6** | 11 | <sub>Dakar, Sénégal</sub> |
-| 592 | [Amadou DIOP](https://github.com/AmadouBenito) <sub>&#64;AmadouBenito</sub> | **6** | 10 | <sub>Dakar, Diamniadio</sub> |
-| 593 | [EL Hadji Kabe Gaye](https://github.com/Ekg96) <sub>&#64;Ekg96</sub> | **6** | 10 | <sub>DAKAR/Hanne Mariste</sub> |
-| 594 | [Jack Philpott](https://github.com/JackPhilpott) <sub>&#64;JackPhilpott</sub> | **6** | 10 | <sub>Dakar, Senegal</sub> |
+| 591 | [Jack Philpott](https://github.com/JackPhilpott) <sub>&#64;JackPhilpott</sub> | **6** | 12 | <sub>Dakar, Senegal</sub> |
+| 592 | [Mouhamed SONKO](https://github.com/Msonko07) <sub>&#64;Msonko07</sub> | **6** | 11 | <sub>Dakar, Sénégal</sub> |
+| 593 | [Amadou DIOP](https://github.com/AmadouBenito) <sub>&#64;AmadouBenito</sub> | **6** | 10 | <sub>Dakar, Diamniadio</sub> |
+| 594 | [EL Hadji Kabe Gaye](https://github.com/Ekg96) <sub>&#64;Ekg96</sub> | **6** | 10 | <sub>DAKAR/Hanne Mariste</sub> |
 | 595 | [OUS&#95;M&#95;ANE](https://github.com/OUS-M-ANE01) <sub>&#64;OUS-M-ANE01</sub> | **6** | 10 | <sub>SENEGAL</sub> |
 | 596 | [Abdou-Niang](https://github.com/Papabdou12) <sub>&#64;Papabdou12</sub> | **6** | 10 | <sub>Dakar, Sénégal 🇸🇳</sub> |
 | 597 | [Papa Alioune CISSE](https://github.com/papaalioune) <sub>&#64;papaalioune</sub> | **6** | 9 | <sub>Ziguinchor</sub> |
@@ -1298,7 +1298,7 @@
 | 648 | [Papa Bécaye FALL](https://github.com/Papa-Becaye) <sub>&#64;Papa-Becaye</sub> | **5** | 16 | <sub>Dakar/SENEGAL</sub> |
 | 649 | [Ibrahima Diallo](https://github.com/ikhalild) <sub>&#64;ikhalild</sub> | **5** | 14 | <sub>Dakar, Sénégal</sub> |
 | 650 | [Mame Mar Niang](https://github.com/rootniang) <sub>&#64;rootniang</sub> | **5** | 13 | <sub>Dakar/ Saint Louis, Sénégal</sub> |
-| 651 | [Bachir Diankha](https://github.com/dnkbach) <sub>&#64;dnkbach</sub> | **5** | 10 | <sub>Dakar,Senegal</sub> |
+| 651 | [Bachir Diankha](https://github.com/dnkbach) <sub>&#64;dnkbach</sub> | **5** | 11 | <sub>Dakar,Senegal</sub> |
 | 652 | [MADI](https://github.com/MaDi-12) <sub>&#64;MaDi-12</sub> | **5** | 10 | <sub>DAKAR</sub> |
 | 653 | [hackdev](https://github.com/devHack23) <sub>&#64;devHack23</sub> | **5** | 9 | <sub>Senegal,Tambacounda</sub> |
 | 654 | [Sadio](https://github.com/Sadio1207) <sub>&#64;Sadio1207</sub> | **5** | 9 | <sub>Keur Massa, Dakar, Sénégal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,888 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,879 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 80 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

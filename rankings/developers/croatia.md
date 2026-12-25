@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/AntonioErdeljac"><img src="https://avatars.githubusercontent.com/u/23248726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntonioErdeljac"><b>Antonio Erdeljac</b></a><br><sub>&#64;AntonioErdeljac</sub></td>
-<td align="right"><b>9,106</b></td>
+<td align="right"><b>9,105</b></td>
 <td align="right">117</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -739,8 +739,8 @@
 | 105 | [Darko Macesic](https://github.com/dark64) <sub>&#64;dark64</sub> | **93** | 65 | <sub>Croatia</sub> |
 | 106 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **92** | 35 | <sub>Croatia</sub> |
 | 107 | [Marin Heđeš](https://github.com/SincerelyFaust) <sub>&#64;SincerelyFaust</sub> | **92** | 13 | <sub>Croatia</sub> |
-| 108 | [Miro](https://github.com/MiroDojkic) <sub>&#64;MiroDojkic</sub> | **91** | 34 | <sub>Split, Croatia / Johannesburg,…</sub> |
-| 109 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **90** | 62 | <sub>Zagreb, Croatia</sub> |
+| 108 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **90** | 62 | <sub>Zagreb, Croatia</sub> |
+| 109 | [Miro](https://github.com/MiroDojkic) <sub>&#64;MiroDojkic</sub> | **90** | 34 | <sub>Split, Croatia / Johannesburg,…</sub> |
 | 110 | [Aleksandar Topuzović](https://github.com/atopuzov) <sub>&#64;atopuzov</sub> | **89** | 180 | <sub>Zagreb, Croatia</sub> |
 | 111 | [Denis Kasak](https://github.com/dkasak) <sub>&#64;dkasak</sub> | **89** | 147 | <sub>Croatia</sub> |
 | 112 | [Filip Lauc](https://github.com/flauc) <sub>&#64;flauc</sub> | **89** | 40 | <sub>Osijek, Croatia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,210 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,201 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 11 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

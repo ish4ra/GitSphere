@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 933</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Osama-Alathwari"><img src="https://avatars.githubusercontent.com/u/102828046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osama-Alathwari"><b>Osama Alathwari</b></a><br><sub>&#64;Osama-Alathwari</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">16</td>
-<td><sub>Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/AbdulmalekDev"><img src="https://avatars.githubusercontent.com/u/222861953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulmalekDev"><b>Abdulmalek Hatem</b></a><br><sub>&#64;AbdulmalekDev</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">13</td>
 <td><sub>Sana&#39;a, Yemen 🇾🇪</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/Osama-Alathwari"><img src="https://avatars.githubusercontent.com/u/102828046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osama-Alathwari"><b>Osama Alathwari</b></a><br><sub>&#64;Osama-Alathwari</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">16</td>
+<td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

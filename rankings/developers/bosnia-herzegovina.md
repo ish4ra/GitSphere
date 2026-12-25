@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/mirzap"><img src="https://avatars.githubusercontent.com/u/991967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirzap"><b>Mirza Pasic</b></a><br><sub>&#64;mirzap</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">80</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
@@ -764,7 +764,7 @@
 | 130 | [Admir de Mir](https://github.com/DemirAdmir) <sub>&#64;DemirAdmir</sub> | **28** | 33 | <sub>Zug-CH/Sarajevo-BiH</sub> |
 | 131 | [Armin](https://github.com/ZulianTiger) <sub>&#64;ZulianTiger</sub> | **28** | 22 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
 | 132 | [Salih Agić](https://github.com/salihagic) <sub>&#64;salihagic</sub> | **28** | 15 | <sub>Mostar, Bosnia and Herzegovina</sub> |
-| 133 | [Imad Husanovic](https://github.com/deadoverflow-git) <sub>&#64;deadoverflow-git</sub> | **28** | 12 | <sub>Bosnia and Herzegovina</sub> |
+| 133 | [Imad Husanovic](https://github.com/deadoverflow-git) <sub>&#64;deadoverflow-git</sub> | **28** | 13 | <sub>Bosnia and Herzegovina</sub> |
 | 134 | [Kenan Klisura](https://github.com/kklisura) <sub>&#64;kklisura</sub> | **28** | 7 | <sub>Sarajevo, BiH</sub> |
 | 135 | [Ahmed Haracic](https://github.com/qoobes) <sub>&#64;qoobes</sub> | **27** | 47 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 136 | [Amar Sahinovic](https://github.com/amarsahinovic) <sub>&#64;amarsahinovic</sub> | **27** | 40 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,353 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,371 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 19 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

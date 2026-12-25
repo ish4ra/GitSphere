@@ -5,7 +5,7 @@
 "country": {"code":"JO","name":"Jordan","slug":"jordan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2153,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2144,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":106,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCieh9A","login":"waelodeh98","name":"Wael Samer | Software Engineer","url":"https://github.com/waelodeh98","avatarUrl":"https://avatars.githubusercontent.com/u/170369524?s=80&v=4","followers":1150,"publicRepos":8,"location":"Amman , Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"MDQ6VXNlcjg1ODc0ODYz","login":"Asaqa988","name":"Abedalraheem","url":"https://github.com/Asaqa988","avatarUrl":"https://avatars.githubusercontent.com/u/85874863?s=80&v=4","followers":741,"publicRepos":40,"location":"Amman, Amman Governorate, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU1OTQwNzY4","login":"munaalshorman","name":"Muna","url":"https://github.com/munaalshorman","avatarUrl":"https://avatars.githubusercontent.com/u/55940768?s=80&v=4","followers":9,"publicRepos":32,"location":"Amman-Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjI5Nzg1OTg3","login":"Abd-Mohammed","name":"Abd Al-Rahman Odeh","url":"https://github.com/Abd-Mohammed","avatarUrl":"https://avatars.githubusercontent.com/u/29785987?s=80&v=4","followers":9,"publicRepos":31,"location":"Jordan, Amman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "528e2916792bb830",
-"updatedAt": "2026-12-25T13:34:07.791Z",
+"contentHash": "835ed87b5aca2b6f",
+"updatedAt": "2026-12-25T14:13:13.781Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T13:34:07.791Z"
+"generatedAt": "2026-12-25T14:13:13.781Z"
 }

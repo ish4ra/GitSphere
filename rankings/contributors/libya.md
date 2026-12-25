@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 681</sub> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 681</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;212k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;211k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LY.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Abdlrrahman"><img src="https://avatars.githubusercontent.com/u/56532938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdlrrahman"><b>Abdlrrahman Shibani</b></a><br><sub>&#64;Abdlrrahman · 18 followers</sub></td>
-<td align="right"><b>162,849</b></td>
-<td align="right">162,840</td>
+<td align="right"><b>162,495</b></td>
+<td align="right">162,486</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -36,35 +36,35 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohn93"><b>Mohaned Benmesken</b></a><br><sub>&#64;mohn93 · 60 followers</sub></td>
-<td align="right"><b>2,876</b></td>
-<td align="right">2,606</td>
-<td align="right">228</td>
+<td align="right"><b>2,830</b></td>
+<td align="right">2,521</td>
+<td align="right">269</td>
 <td align="right">4</td>
-<td align="right">16</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khengari77"><b>Abdulrahman Khengari</b></a><br><sub>&#64;khengari77 · 38 followers</sub></td>
-<td align="right"><b>2,205</b></td>
-<td align="right">1,569</td>
-<td align="right">364</td>
+<td align="right"><b>2,268</b></td>
+<td align="right">1,596</td>
+<td align="right">387</td>
 <td align="right">17</td>
-<td align="right">229</td>
+<td align="right">240</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/AbdurahmanAlmehdi"><img src="https://avatars.githubusercontent.com/u/56024526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdurahmanAlmehdi"><b>Abdurahman Ibrahem</b></a><br><sub>&#64;AbdurahmanAlmehdi · 11 followers</sub></td>
-<td align="right"><b>1,722</b></td>
-<td align="right">1,315</td>
-<td align="right">252</td>
+<td align="right"><b>1,822</b></td>
+<td align="right">1,385</td>
+<td align="right">277</td>
 <td align="right">2</td>
 <td align="right">100</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/OthmanHaba"><img src="https://avatars.githubusercontent.com/u/124089971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OthmanHaba"><b>Othman Haba (ง&#39;̀-&#39;́)ง</b></a><br><sub>&#64;OthmanHaba · 30 followers</sub></td>
-<td align="right"><b>1,349</b></td>
-<td align="right">1,198</td>
+<td align="right"><b>1,345</b></td>
+<td align="right">1,193</td>
 <td align="right">118</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -72,38 +72,38 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Uldy-USDBOT"><img src="https://avatars.githubusercontent.com/u/273348295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uldy-USDBOT"><b>ULDY</b></a><br><sub>&#64;Uldy-USDBOT · 2 followers</sub></td>
-<td align="right"><b>1,256</b></td>
-<td align="right">1,195</td>
+<td align="right"><b>1,282</b></td>
+<td align="right">1,221</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-800"><b>Sohaib Kamash</b></a><br><sub>&#64;Nick-800 · 23 followers</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">852</td>
-<td align="right">47</td>
+<td><a href="https://github.com/Nick-800"><img src="https://avatars.githubusercontent.com/u/114080498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-800"><b>Sohaib Kamash</b></a><br><sub>&#64;Nick-800 · 24 followers</sub></td>
+<td align="right"><b>948</b></td>
+<td align="right">879</td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almontasser"><b>Mahmoud Almontasser</b></a><br><sub>&#64;almontasser · 28 followers</sub></td>
-<td align="right"><b>812</b></td>
-<td align="right">775</td>
-<td align="right">15</td>
-<td align="right">3</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/hazembook"><img src="https://avatars.githubusercontent.com/u/110746420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hazembook"><b>Hazem Shaban</b></a><br><sub>&#64;hazembook · 25 followers</sub></td>
 <td align="right"><b>804</b></td>
 <td align="right">792</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almontasser"><b>Mahmoud Almontasser</b></a><br><sub>&#64;almontasser · 29 followers</sub></td>
+<td align="right"><b>789</b></td>
+<td align="right">754</td>
+<td align="right">15</td>
+<td align="right">3</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1541,9 +1541,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **364** | #3 |
-| 🥈 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **252** | #4 |
-| 🥉 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **228** | #2 |
+| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **387** | #3 |
+| 🥈 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **277** | #4 |
+| 🥉 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **269** | #2 |
 | 4 | [Mohamed Elkmeshi](https://github.com/MElkmeshi) <sub>&#64;MElkmeshi</sub> | **145** | #11 |
 | 5 | [Othman Haba (ง&#39;̀-&#39;́)ง](https://github.com/OthmanHaba) <sub>&#64;OthmanHaba</sub> | **118** | #5 |
 | 6 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **114** | #17 |
@@ -1567,7 +1567,7 @@
 | 6 | [Marwan Elamami](https://github.com/marwanelamami) <sub>&#64;marwanelamami</sub> | **6** | #46 |
 | 7 | [Ahmed Al-forjani](https://github.com/Ahmedelforjani) <sub>&#64;Ahmedelforjani</sub> | **5** | #288 |
 | 8 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **4** | #2 |
-| 9 | [Mahmoud Almontasser](https://github.com/almontasser) <sub>&#64;almontasser</sub> | **3** | #8 |
+| 9 | [Mahmoud Almontasser](https://github.com/almontasser) <sub>&#64;almontasser</sub> | **3** | #9 |
 | 10 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **3** | #14 |
 
 </details>
@@ -1577,7 +1577,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **229** | #3 |
+| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **240** | #3 |
 | 🥈 | [Mohamed S. Belaid](https://github.com/x414i) <sub>&#64;x414i</sub> | **164** | #16 |
 | 🥉 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **127** | #17 |
 | 4 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **100** | #4 |
@@ -1593,8 +1593,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,326 of 1,327 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,326 of 1,326 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 24 Dec 2026.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 949</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Iqbolshoh"><img src="https://avatars.githubusercontent.com/u/148738947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iqbolshoh"><b>Iqbolshoh Ilhomjonov</b></a><br><sub>&#64;Iqbolshoh</sub></td>
-<td align="right"><b>2,298</b></td>
+<td align="right"><b>2,300</b></td>
 <td align="right">118</td>
 <td><sub>Uzbekistan, Samarqand city</sub></td>
 </tr>
@@ -767,7 +767,7 @@
 | 133 | [𓊈 𝗞𝗮𝗺𝗼𝗹𝗯𝗲𝗸 𓊉](https://github.com/orgkamolbek) <sub>&#64;orgkamolbek</sub> | **101** | 20 | <sub>Uzbekistan, Xorazm, Xonqa📍</sub> |
 | 134 | [Sukhrob Khakimov](https://github.com/sukhrobkhakimov) <sub>&#64;sukhrobkhakimov</sub> | **101** | 10 | <sub>Tashkent, Uzbekistan</sub> |
 | 135 | [Alisher Musurmonov](https://github.com/Alisher778) <sub>&#64;Alisher778</sub> | **100** | 89 | <sub>Jizzakh, Uzbekistan</sub> |
-| 136 | [Bekzod Raximov](https://github.com/bekzod818) <sub>&#64;bekzod818</sub> | **100** | 52 | <sub>Showot, Khorezm / Tashkent, Uzb…</sub> |
+| 136 | [Bekzod Raximov](https://github.com/bekzod818) <sub>&#64;bekzod818</sub> | **100** | 53 | <sub>Showot, Khorezm / Tashkent, Uzb…</sub> |
 | 137 | [Doniyorbek Tursunov](https://github.com/frontendoniyorbek) <sub>&#64;frontendoniyorbek</sub> | **99** | 143 | <sub>Uzbekistan Toshkent</sub> |
 | 138 | [Abdusamad](https://github.com/sevbo2003) <sub>&#64;sevbo2003</sub> | **99** | 50 | <sub>Uzbekistan</sub> |
 | 139 | [Shukrullo Turgunov](https://github.com/vodiylik) <sub>&#64;vodiylik</sub> | **98** | 52 | <sub>Andijan, Uzbekistan</sub> |

@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/krasimir"><img src="https://avatars.githubusercontent.com/u/528677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krasimir"><b>Krasimir Tsonev</b></a><br><sub>&#64;krasimir</sub></td>
-<td align="right"><b>2,048</b></td>
+<td align="right"><b>2,047</b></td>
 <td align="right">228</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -1358,24 +1358,24 @@
 | 708 | [Nikolay Ninov](https://github.com/nikolayninov) <sub>&#64;nikolayninov</sub> | **33** | 35 | <sub>Blagoevgrad, Bulgaria</sub> |
 | 709 | [Rusi Dimitrov](https://github.com/rddim) <sub>&#64;rddim</sub> | **33** | 34 | <sub>Bulgaria</sub> |
 | 710 | [Vencislav Atanasov](https://github.com/user890104) <sub>&#64;user890104</sub> | **33** | 32 | <sub>Bulgaria</sub> |
-| 711 | [Mert Sami](https://github.com/MertJSX) <sub>&#64;MertJSX</sub> | **33** | 28 | <sub>Bulgaria</sub> |
-| 712 | [Ivan Bobev](https://github.com/marsilvdilva) <sub>&#64;marsilvdilva</sub> | **33** | 27 | <sub>Sliven, Bulgaria</sub> |
-| 713 | [Georgi Keranov](https://github.com/GeorgiKeranov) <sub>&#64;GeorgiKeranov</sub> | **33** | 17 | <sub>Sofia, Bulgaria</sub> |
-| 714 | [Nasko](https://github.com/Nasko-5) <sub>&#64;Nasko-5</sub> | **33** | 13 | <sub>Bulgaria</sub> |
-| 715 | [Mariyan](https://github.com/NeenGame) <sub>&#64;NeenGame</sub> | **33** | 13 | <sub>Bulgaria</sub> |
-| 716 | [Peio Popov](https://github.com/peio) <sub>&#64;peio</sub> | **33** | 13 | <sub>Sofia, Bulgaria</sub> |
-| 717 | [Roburt Syulev](https://github.com/Roburt96) <sub>&#64;Roburt96</sub> | **33** | 13 | <sub>Bulgaria</sub> |
-| 718 | [Nataliya Bogdanova](https://github.com/nataliyabogdanova) <sub>&#64;nataliyabogdanova</sub> | **33** | 8 | <sub>Varna, Bulgaria</sub> |
-| 719 | [H. Nikolova](https://github.com/helavolokin) <sub>&#64;helavolokin</sub> | **33** | 0 | <sub>Sofia, Bulgaria</sub> |
-| 720 | [Dmitri Livotov](https://github.com/livotov) <sub>&#64;livotov</sub> | **32** | 126 | <sub>Varna, Bulgaria</sub> |
-| 721 | [Manol.](https://github.com/man0l) <sub>&#64;man0l</sub> | **32** | 87 | <sub>Bulgaria, Sofia</sub> |
-| 722 | [Harry G](https://github.com/harrygg) <sub>&#64;harrygg</sub> | **32** | 63 | <sub>Bulgaria</sub> |
-| 723 | [Nedko Hristov](https://github.com/NedkoHristov) <sub>&#64;NedkoHristov</sub> | **32** | 53 | <sub>Varna, Bulgaria</sub> |
-| 724 | [Evgeni Atanasov](https://github.com/goodlifeinc) <sub>&#64;goodlifeinc</sub> | **32** | 50 | <sub>Bulgaria</sub> |
-| 725 | [Rosen Stoqnov Yordanov](https://github.com/RosenYordanov2003) <sub>&#64;RosenYordanov2003</sub> | **32** | 37 | <sub>Sofia,Bulgaria</sub> |
-| 726 | [David Petkov](https://github.com/dpS1lence) <sub>&#64;dpS1lence</sub> | **32** | 31 | <sub>Varna, Bulgaria</sub> |
-| 727 | [Ivan Dokov](https://github.com/ivandokov) <sub>&#64;ivandokov</sub> | **32** | 31 | <sub>Bulgaria</sub> |
-| 728 | [Mihail Dobroslavski](https://github.com/MishoMish) <sub>&#64;MishoMish</sub> | **32** | 30 | <sub>Sofia - Bulgaria</sub> |
+| 711 | [Mihail Dobroslavski](https://github.com/MishoMish) <sub>&#64;MishoMish</sub> | **33** | 30 | <sub>Sofia - Bulgaria</sub> |
+| 712 | [Mert Sami](https://github.com/MertJSX) <sub>&#64;MertJSX</sub> | **33** | 28 | <sub>Bulgaria</sub> |
+| 713 | [Ivan Bobev](https://github.com/marsilvdilva) <sub>&#64;marsilvdilva</sub> | **33** | 27 | <sub>Sliven, Bulgaria</sub> |
+| 714 | [Georgi Keranov](https://github.com/GeorgiKeranov) <sub>&#64;GeorgiKeranov</sub> | **33** | 17 | <sub>Sofia, Bulgaria</sub> |
+| 715 | [Nasko](https://github.com/Nasko-5) <sub>&#64;Nasko-5</sub> | **33** | 13 | <sub>Bulgaria</sub> |
+| 716 | [Mariyan](https://github.com/NeenGame) <sub>&#64;NeenGame</sub> | **33** | 13 | <sub>Bulgaria</sub> |
+| 717 | [Peio Popov](https://github.com/peio) <sub>&#64;peio</sub> | **33** | 13 | <sub>Sofia, Bulgaria</sub> |
+| 718 | [Roburt Syulev](https://github.com/Roburt96) <sub>&#64;Roburt96</sub> | **33** | 13 | <sub>Bulgaria</sub> |
+| 719 | [Nataliya Bogdanova](https://github.com/nataliyabogdanova) <sub>&#64;nataliyabogdanova</sub> | **33** | 8 | <sub>Varna, Bulgaria</sub> |
+| 720 | [H. Nikolova](https://github.com/helavolokin) <sub>&#64;helavolokin</sub> | **33** | 0 | <sub>Sofia, Bulgaria</sub> |
+| 721 | [Dmitri Livotov](https://github.com/livotov) <sub>&#64;livotov</sub> | **32** | 126 | <sub>Varna, Bulgaria</sub> |
+| 722 | [Manol.](https://github.com/man0l) <sub>&#64;man0l</sub> | **32** | 87 | <sub>Bulgaria, Sofia</sub> |
+| 723 | [Harry G](https://github.com/harrygg) <sub>&#64;harrygg</sub> | **32** | 63 | <sub>Bulgaria</sub> |
+| 724 | [Nedko Hristov](https://github.com/NedkoHristov) <sub>&#64;NedkoHristov</sub> | **32** | 53 | <sub>Varna, Bulgaria</sub> |
+| 725 | [Evgeni Atanasov](https://github.com/goodlifeinc) <sub>&#64;goodlifeinc</sub> | **32** | 50 | <sub>Bulgaria</sub> |
+| 726 | [Rosen Stoqnov Yordanov](https://github.com/RosenYordanov2003) <sub>&#64;RosenYordanov2003</sub> | **32** | 37 | <sub>Sofia,Bulgaria</sub> |
+| 727 | [David Petkov](https://github.com/dpS1lence) <sub>&#64;dpS1lence</sub> | **32** | 31 | <sub>Varna, Bulgaria</sub> |
+| 728 | [Ivan Dokov](https://github.com/ivandokov) <sub>&#64;ivandokov</sub> | **32** | 31 | <sub>Bulgaria</sub> |
 | 729 | [Tea Aleksov](https://github.com/TheaAleksovDev) <sub>&#64;TheaAleksovDev</sub> | **32** | 28 | <sub>Bulgaria</sub> |
 | 730 | [Vladimir Konushliev](https://github.com/bikezilla) <sub>&#64;bikezilla</sub> | **32** | 24 | <sub>Plovdiv, Bulgaria</sub> |
 | 731 | [Anislav Atanasov](https://github.com/Anislav) <sub>&#64;Anislav</sub> | **32** | 19 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,427 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,439 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
