@@ -892,14 +892,14 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Offer Shmuely](https://github.com/offer-shmuely) <sub>&#64;offer-shmuely</sub> | **105** | 11 | <sub>Israel</sub> |
 | 252 | [Natan Rolnik](https://github.com/natanrolnik) <sub>&#64;natanrolnik</sub> | **104** | 152 | <sub>Israel</sub> |
-| 253 | [Shai Berger](https://github.com/shaib) <sub>&#64;shaib</sub> | **104** | 55 | <sub>Israel</sub> |
-| 254 | [Boaz Ziniman](https://github.com/ziniman) <sub>&#64;ziniman</sub> | **104** | 45 | <sub>Israel</sub> |
-| 255 | [Dany Shaanan](https://github.com/danyshaanan) <sub>&#64;danyshaanan</sub> | **104** | 21 | <sub>Tel Aviv</sub> |
-| 256 | [Elisha Kramer](https://github.com/ElishaKay) <sub>&#64;ElishaKay</sub> | **103** | 1,717 | <sub>Jerusalem</sub> |
-| 257 | [Elad Meidar](https://github.com/eladmeidar) <sub>&#64;eladmeidar</sub> | **103** | 81 | <sub>Israel, Israel</sub> |
-| 258 | [Avi Haiat](https://github.com/thaiat) <sub>&#64;thaiat</sub> | **103** | 80 | <sub>Israel</sub> |
-| 259 | [Gabriel Grinberg](https://github.com/GabiGrin) <sub>&#64;GabiGrin</sub> | **103** | 70 | <sub>Tel Aviv, Israel</sub> |
-| 260 | [Nimrod Gutman](https://github.com/ngutman) <sub>&#64;ngutman</sub> | **103** | 56 | <sub>Tel Aviv</sub> |
+| 253 | [Nimrod Gutman](https://github.com/ngutman) <sub>&#64;ngutman</sub> | **104** | 56 | <sub>Tel Aviv</sub> |
+| 254 | [Shai Berger](https://github.com/shaib) <sub>&#64;shaib</sub> | **104** | 55 | <sub>Israel</sub> |
+| 255 | [Boaz Ziniman](https://github.com/ziniman) <sub>&#64;ziniman</sub> | **104** | 45 | <sub>Israel</sub> |
+| 256 | [Dany Shaanan](https://github.com/danyshaanan) <sub>&#64;danyshaanan</sub> | **104** | 21 | <sub>Tel Aviv</sub> |
+| 257 | [Elisha Kramer](https://github.com/ElishaKay) <sub>&#64;ElishaKay</sub> | **103** | 1,717 | <sub>Jerusalem</sub> |
+| 258 | [Elad Meidar](https://github.com/eladmeidar) <sub>&#64;eladmeidar</sub> | **103** | 81 | <sub>Israel, Israel</sub> |
+| 259 | [Avi Haiat](https://github.com/thaiat) <sub>&#64;thaiat</sub> | **103** | 80 | <sub>Israel</sub> |
+| 260 | [Gabriel Grinberg](https://github.com/GabiGrin) <sub>&#64;GabiGrin</sub> | **103** | 70 | <sub>Tel Aviv, Israel</sub> |
 | 261 | [Avi Lumelsky](https://github.com/avilum) <sub>&#64;avilum</sub> | **103** | 33 | <sub>Israel</sub> |
 | 262 | [Esty Kauftiel](https://github.com/EstyKauftiel) <sub>&#64;EstyKauftiel</sub> | **103** | 9 | <sub>Jerusalem, Israel</sub> |
 | 263 | [Danny Grander](https://github.com/grnd) <sub>&#64;grnd</sub> | **103** | 5 | <sub>Tel Aviv, Israel</sub> |
@@ -929,7 +929,7 @@
 | 287 | [Yakov K.](https://github.com/purplenoodlesoop) <sub>&#64;purplenoodlesoop</sub> | **94** | 56 | <sub>Israel</sub> |
 | 288 | [Omri Harel](https://github.com/omriharel) <sub>&#64;omriharel</sub> | **94** | 24 | <sub>Israel</sub> |
 | 289 | [Alon Bukai](https://github.com/Alonski) <sub>&#64;Alonski</sub> | **93** | 187 | <sub>Israel</sub> |
-| 290 | [Moshe Jonathan Gordon Radian](https://github.com/VehpuS) <sub>&#64;VehpuS</sub> | **93** | 76 | <sub>Israel</sub> |
+| 290 | [Moshe Jonathan Gordon Radian](https://github.com/VehpuS) <sub>&#64;VehpuS</sub> | **93** | 77 | <sub>Israel</sub> |
 | 291 | [Inbal Tish](https://github.com/Inbal-Tish) <sub>&#64;Inbal-Tish</sub> | **93** | 7 | <sub>Tel-Aviv, Israel</sub> |
 | 292 | [Plum Audio](https://github.com/Shayshez) <sub>&#64;Shayshez</sub> | **93** | 0 | <sub>Tel Aviv</sub> |
 | 293 | [Sergey Lukin](https://github.com/sergeylukin) <sub>&#64;sergeylukin</sub> | **92** | 315 | <sub>Tel Aviv, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

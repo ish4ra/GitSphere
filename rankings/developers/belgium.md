@@ -934,12 +934,12 @@
 | 292 | [Jérôme Coupé](https://github.com/jeromecoupe) <sub>&#64;jeromecoupe</sub> | **145** | 70 | <sub>Bruxelles</sub> |
 | 293 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **145** | 1 | <sub>Brussel</sub> |
 | 294 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **143** | 191 | <sub>Belgium</sub> |
-| 295 | [Nedjima Belgacem](https://github.com/NEDJIMAbelgacem) <sub>&#64;NEDJIMAbelgacem</sub> | **143** | 32 | <sub>Belgium</sub> |
-| 296 | [Christophe Beyls](https://github.com/cbeyls) <sub>&#64;cbeyls</sub> | **143** | 27 | <sub>Belgium</sub> |
-| 297 | [Olivier Bonaventure](https://github.com/obonaventure) <sub>&#64;obonaventure</sub> | **142** | 78 | <sub>Louvain-la-Neuve, Belgium</sub> |
-| 298 | [Nicolas De Boose](https://github.com/Nikoms) <sub>&#64;Nikoms</sub> | **142** | 55 | <sub>Brussels</sub> |
-| 299 | [Ramkrishna Acharya](https://github.com/q-viper) <sub>&#64;q-viper</sub> | **142** | 49 | <sub>Leuven, Belgium</sub> |
-| 300 | [ERDesigns - Ernst Reidinga](https://github.com/erdesigns-eu) <sub>&#64;erdesigns-eu</sub> | **142** | 39 | <sub>Belgium</sub> |
+| 295 | [ERDesigns - Ernst Reidinga](https://github.com/erdesigns-eu) <sub>&#64;erdesigns-eu</sub> | **143** | 39 | <sub>Belgium</sub> |
+| 296 | [Nedjima Belgacem](https://github.com/NEDJIMAbelgacem) <sub>&#64;NEDJIMAbelgacem</sub> | **143** | 32 | <sub>Belgium</sub> |
+| 297 | [Christophe Beyls](https://github.com/cbeyls) <sub>&#64;cbeyls</sub> | **143** | 27 | <sub>Belgium</sub> |
+| 298 | [Olivier Bonaventure](https://github.com/obonaventure) <sub>&#64;obonaventure</sub> | **142** | 78 | <sub>Louvain-la-Neuve, Belgium</sub> |
+| 299 | [Nicolas De Boose](https://github.com/Nikoms) <sub>&#64;Nikoms</sub> | **142** | 55 | <sub>Brussels</sub> |
+| 300 | [Ramkrishna Acharya](https://github.com/q-viper) <sub>&#64;q-viper</sub> | **142** | 49 | <sub>Leuven, Belgium</sub> |
 | 301 | [Azdine](https://github.com/AzdineElJattari) <sub>&#64;AzdineElJattari</sub> | **142** | 1 | <sub>Belgium</sub> |
 | 302 | [Gammasoft](https://github.com/gammasoft71) <sub>&#64;gammasoft71</sub> | **141** | 43 | <sub>Liège, Belgium</sub> |
 | 303 | [Charles Moulliard](https://github.com/cmoulliard) <sub>&#64;cmoulliard</sub> | **141** | 17 | <sub>Belgium</sub> |
@@ -952,7 +952,7 @@
 | 310 | [Pablo Huijse](https://github.com/phuijse) <sub>&#64;phuijse</sub> | **139** | 40 | <sub>Belgium</sub> |
 | 311 | [Simone Chiaretta](https://github.com/simonech) <sub>&#64;simonech</sub> | **139** | 17 | <sub>Bruxelles, Belgium</sub> |
 | 312 | [Mattias Buelens](https://github.com/MattiasBuelens) <sub>&#64;MattiasBuelens</sub> | **138** | 135 | <sub>Belgium</sub> |
-| 313 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 123 | <sub>Belgium</sub> |
+| 313 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 124 | <sub>Belgium</sub> |
 | 314 | [Devoxx4Kids](https://github.com/devoxx4kids) <sub>&#64;devoxx4kids</sub> | **138** | 2 | <sub>Belgium</sub> |
 | 315 | [Alyx](https://github.com/ephys) <sub>&#64;ephys</sub> | **137** | 94 | <sub>Remote, Belgium</sub> |
 | 316 | [Ridan Vandenbergh](https://github.com/zeroeightysix) <sub>&#64;zeroeightysix</sub> | **137** | 55 | <sub>Holsbeek, Belgium</sub> |
@@ -1106,7 +1106,7 @@
 | 464 | [Vincent Botta](https://github.com/0asa) <sub>&#64;0asa</sub> | **96** | 44 | <sub>Belgium</sub> |
 | 465 | [Lou !](https://github.com/Louciole) <sub>&#64;Louciole</sub> | **96** | 8 | <sub>Belgium</sub> |
 | 466 | [Maxime Vincent](https://github.com/maximevince) <sub>&#64;maximevince</sub> | **95** | 117 | <sub>Hasselt, Belgium</sub> |
-| 467 | [Lori Karikari](https://github.com/LoriKarikari) <sub>&#64;LoriKarikari</sub> | **95** | 79 | <sub>Genk, Belgium</sub> |
+| 467 | [Lori Karikari](https://github.com/LoriKarikari) <sub>&#64;LoriKarikari</sub> | **95** | 78 | <sub>Genk, Belgium</sub> |
 | 468 | [Mathieu David](https://github.com/azerupi) <sub>&#64;azerupi</sub> | **95** | 61 | <sub>Bruxelles, Belgium</sub> |
 | 469 | [Tibo](https://github.com/Tibowl) <sub>&#64;Tibowl</sub> | **95** | 24 | <sub>Belgium</sub> |
 | 470 | [Serge van Ginderachter](https://github.com/srgvg) <sub>&#64;srgvg</sub> | **94** | 52 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,384</b></td>
+<td align="right"><b>41,385</b></td>
 <td align="right">392</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn</sub></td>
-<td align="right"><b>13,535</b></td>
+<td align="right"><b>13,536</b></td>
 <td align="right">2,261</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/dai-shi"><img src="https://avatars.githubusercontent.com/u/490574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dai-shi"><b>Daishi Kato</b></a><br><sub>&#64;dai-shi</sub></td>
 <td align="right"><b>8,240</b></td>
-<td align="right">130</td>
+<td align="right">129</td>
 <td><sub>Tokyo</sub></td>
 </tr>
 <tr>
@@ -977,10 +977,10 @@
 | 335 | [Yad Smood](https://github.com/ysmood) <sub>&#64;ysmood</sub> | **547** | 152 | <sub>Tokyo</sub> |
 | 336 | [松舘 剛志](https://github.com/t-matsudate) <sub>&#64;t-matsudate</sub> | **546** | 8 | <sub>Japan</sub> |
 | 337 | [rigaya](https://github.com/rigaya) <sub>&#64;rigaya</sub> | **545** | 66 | <sub>Kanagawa, Japan</sub> |
-| 338 | [Ibai Gorordo](https://github.com/ibaiGorordo) <sub>&#64;ibaiGorordo</sub> | **544** | 139 | <sub>Japan</sub> |
-| 339 | [Penk Chen](https://github.com/penk) <sub>&#64;penk</sub> | **544** | 65 | <sub>Tokyo, Japan</sub> |
-| 340 | [RINEARN](https://github.com/RINEARN) <sub>&#64;RINEARN</sub> | **544** | 14 | <sub>Kyoto, Japan</sub> |
-| 341 | [k-tanaka](https://github.com/neka-nat) <sub>&#64;neka-nat</sub> | **543** | 215 | <sub>JAPAN</sub> |
+| 338 | [k-tanaka](https://github.com/neka-nat) <sub>&#64;neka-nat</sub> | **544** | 215 | <sub>JAPAN</sub> |
+| 339 | [Ibai Gorordo](https://github.com/ibaiGorordo) <sub>&#64;ibaiGorordo</sub> | **544** | 139 | <sub>Japan</sub> |
+| 340 | [Penk Chen](https://github.com/penk) <sub>&#64;penk</sub> | **544** | 65 | <sub>Tokyo, Japan</sub> |
+| 341 | [RINEARN](https://github.com/RINEARN) <sub>&#64;RINEARN</sub> | **544** | 14 | <sub>Kyoto, Japan</sub> |
 | 342 | [isao takaesu](https://github.com/13o-bbr-bbq) <sub>&#64;13o-bbr-bbq</sub> | **543** | 16 | <sub>Tokyo, Japan.</sub> |
 | 343 | [Kentaro Kuribayashi](https://github.com/kentaro) <sub>&#64;kentaro</sub> | **542** | 453 | <sub>Tokyo, Japan</sub> |
 | 344 | [Daisuke Majima (MLBoy)](https://github.com/john-rocky) <sub>&#64;john-rocky</sub> | **541** | 246 | <sub>Japan</sub> |

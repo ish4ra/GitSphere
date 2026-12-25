@@ -785,7 +785,7 @@
 | 151 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **146** | 32 | <sub>Cluj-Napoca Romania</sub> |
 | 152 | [CRISTIAN CIUREA](https://github.com/cristianciurea) <sub>&#64;cristianciurea</sub> | **144** | 3 | <sub>Bucharest, Romania</sub> |
 | 153 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **143** | 28 | <sub>Bucharest</sub> |
-| 154 | [Liviu Epure](https://github.com/liviuepure) <sub>&#64;liviuepure</sub> | **141** | 335 | <sub>Romania</sub> |
+| 154 | [Liviu Epure](https://github.com/liviuepure) <sub>&#64;liviuepure</sub> | **142** | 336 | <sub>Romania</sub> |
 | 155 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **140** | 29 | <sub>Bucharest</sub> |
 | 156 | [Viorel Mocanu](https://github.com/ViorelMocanu) <sub>&#64;ViorelMocanu</sub> | **139** | 32 | <sub>Bucharest, Romania</sub> |
 | 157 | [Cosmin Apreutesei](https://github.com/capr) <sub>&#64;capr</sub> | **138** | 46 | <sub>Bucharest</sub> |
@@ -1467,7 +1467,7 @@
 | 809 | [Filip Chereches-Tosa](https://github.com/filipcte) <sub>&#64;filipcte</sub> | **32** | 1 | <sub>Cluj-Napoca, Romania</sub> |
 | 810 | [Alex Spînu](https://github.com/spinualexandru) <sub>&#64;spinualexandru</sub> | **31** | 109 | <sub>Romania</sub> |
 | 811 | [Andrei Verdes](https://github.com/andreiverdes) <sub>&#64;andreiverdes</sub> | **31** | 107 | <sub>Cluj-Napoca, Romania</sub> |
-| 812 | [Florian Stăncioiu](https://github.com/florianstancioiu) <sub>&#64;florianstancioiu</sub> | **31** | 63 | <sub>Romania</sub> |
+| 812 | [Florian Stăncioiu](https://github.com/florianstancioiu) <sub>&#64;florianstancioiu</sub> | **31** | 64 | <sub>Romania</sub> |
 | 813 | [Vlad Tarniceru](https://github.com/saintandy) <sub>&#64;saintandy</sub> | **31** | 60 | <sub>Bucharest, Romania</sub> |
 | 814 | [Andrei Chelaru](https://github.com/codebicycle) <sub>&#64;codebicycle</sub> | **31** | 44 | <sub>Iasi, Romania</sub> |
 | 815 | [N. Rares Ailincai](https://github.com/RaresAil) <sub>&#64;RaresAil</sub> | **31** | 41 | <sub>Romania</sub> |

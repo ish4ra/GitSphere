@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">5</td>
+<td><sub>Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/snglenote"><img src="https://avatars.githubusercontent.com/u/77485946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snglenote"><b>Calvin Akoonyatse</b></a><br><sub>&#64;snglenote</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">16</td>
 <td><sub>Gaborone, Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">5</td>
-<td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -938,7 +938,7 @@
 | 296 | [Thabo C. Selelo](https://github.com/Thabo94) <sub>&#64;Thabo94</sub> | **3** | 0 | <sub>Gaborone Botswana</sub> |
 | 297 | [victor.baseki](https://github.com/vb18aai) <sub>&#64;vb18aai</sub> | **3** | 0 | <sub>Gaborone, Botswana</sub> |
 | 298 | [Isaac N. Beas](https://github.com/nobeas) <sub>&#64;nobeas</sub> | **2** | 142 | <sub>Botswana Gaborone</sub> |
-| 299 | [EDMND-SRC](https://github.com/EDMND-SRC) <sub>&#64;EDMND-SRC</sub> | **2** | 132 | <sub>Gaborone, Botswana</sub> |
+| 299 | [EDMND-SRC](https://github.com/EDMND-SRC) <sub>&#64;EDMND-SRC</sub> | **2** | 131 | <sub>Gaborone, Botswana</sub> |
 | 300 | [Adonai Chaitezvi](https://github.com/AdonaiChaitezvi) <sub>&#64;AdonaiChaitezvi</sub> | **2** | 72 | <sub>Gaborone, Botswana</sub> |
 | 301 | [Thato Mmusi](https://github.com/Mmusi) <sub>&#64;Mmusi</sub> | **2** | 37 | <sub>Gaborone</sub> |
 | 302 | [Munashe Shonge](https://github.com/DevMunashe) <sub>&#64;DevMunashe</sub> | **2** | 36 | <sub>Botswana</sub> |

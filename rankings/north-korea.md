@@ -115,24 +115,24 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/lijiaxing1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lijiaxing1997/xinghe-AI"><b>lijiaxing1997/xinghe-AI</b></a><br><sub>打造有温度的AI助手，让人工智能更贴近生活</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">13</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><img src="https://github.com/dofera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dofera/dofedex"><b>dofera/dofedex</b></a><br><sub>A Dofus Retro encyclopedia</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">34</td>
 <td>ActionScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><img src="https://github.com/chihongze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chihongze/girlfriend"><b>chihongze/girlfriend</b></a><br><sub>基于工作流的Python脚本引擎，从此写代码就像做填空题 ~</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">15</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/lijiaxing1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lijiaxing1997/xinghe-AI"><b>lijiaxing1997/xinghe-AI</b></a><br><sub>打造有温度的AI助手，让人工智能更贴近生活</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">13</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 26 | ████████ | 7.4k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
-| No language detected | 15 | ████▋ | 942 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
+| No language detected | 15 | ████▋ | 941 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
 | Go | 13 | ████ | 881 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
 | Java | 8 | ██▌ | 91 | #27 <a href="https://github.com/zhuchangwu/lawyer-lover-cloud-backend">zhuchangwu/lawyer-lover-cloud-backend</a> |
 | JavaScript | 4 | █▎ | 52 | #28 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
@@ -746,7 +746,7 @@
 | C++ | 2 | ▋ | 97 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |
 | Shell | 2 | ▋ | 33 | #33 <a href="https://github.com/The-Red-Serpent/Red-Teaming">The-Red-Serpent/Red-Teaming</a> |
 | PHP | 1 | ▎ | 157 | #10 <a href="https://github.com/EwingYangs/weixin-order">EwingYangs/weixin-order</a> |
-| ActionScript | 1 | ▎ | 87 | #15 <a href="https://github.com/dofera/dofedex">dofera/dofedex</a> |
+| ActionScript | 1 | ▎ | 87 | #14 <a href="https://github.com/dofera/dofedex">dofera/dofedex</a> |
 | Vue | 1 | ▎ | 25 | #29 <a href="https://github.com/zhuchangwu/lawyer-lover-vue-frontend">zhuchangwu/lawyer-lover-vue-frontend</a> |
 | Dart | 1 | ▎ | 15 | #36 <a href="https://github.com/sunyuchentrx/xiaov2bclient">sunyuchentrx/xiaov2bclient</a> |
 | ShaderLab | 1 | ▎ | 15 | #37 <a href="https://github.com/Duzopy/VRChat-Crasher">Duzopy/VRChat-Crasher</a> |

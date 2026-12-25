@@ -5,7 +5,7 @@
 "country": {"code":"GT","name":"Guatemala","slug":"guatemala"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":24,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":49,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":24,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":81,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":52,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNDY4NDIxMzY=","name":"flutter_ecommerce_template","nameWithOwner":"robertodevs/flutter_ecommerce_template","url":"https://github.com/robertodevs/flutter_ecommerce_template","description":"This is an eCommerce minimalist template with a clean and beautiful design for Flutter.","stars":1591,"forks":712,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-03-12T13:31:33Z","pushedAt":"2024-08-14T13:59:13Z","archived":false,"owner":{"login":"robertodevs","name":"Roberto Juarez","type":"User","url":"https://github.com/robertodevs","location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOSGPyiQ","name":"docky","nameWithOwner":"josejuanqm/docky","url":"https://github.com/josejuanqm/docky","description":"Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quieter, smarter, and native-feeling, with a…","stars":1466,"forks":91,"primaryLanguage":"Swift","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-04-18T17:14:25Z","pushedAt":"2026-11-22T15:34:26Z","archived":false,"owner":{"login":"josejuanqm","name":"Jose Quintero","type":"User","url":"https://github.com/josejuanqm","location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOSp0gbw","name":"campuslands-devs-javascript","nameWithOwner":"anndreloopez012/campuslands-devs-javascript","url":"https://github.com/anndreloopez012/campuslands-devs-javascript","description":"Ejercicios basicos de JavaScript para estudiantes de Campuslands","stars":24,"forks":16,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-05-27T23:56:01Z","pushedAt":"2026-08-31T12:31:57Z","archived":false,"owner":{"login":"anndreloopez012","name":"Andre Lopez","type":"User","url":"https://github.com/anndreloopez012","location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDORUM_HA","name":"melody","nameWithOwner":"josejuanqm/melody","url":"https://github.com/josejuanqm/melody","description":"A declarative UI framework that interprets YAML configuration and Lua scripting into fully native SwiftUI and Jetpack Compose — no web views, no hybrid layers.","stars":24,"forks":0,"primaryLanguage":"C","license":null,"createdAt":"2026-02-19T19:54:40Z","pushedAt":"2026-03-06T08:15:15Z","archived":false,"owner":{"login":"josejuanqm","name":"Jose Quintero","type":"User","url":"https://github.com/josejuanqm","location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "b245d7276125aa70",
-"updatedAt": "2026-12-25T06:24:57.512Z",
+"contentHash": "1746128be4d62528",
+"updatedAt": "2026-12-25T07:02:38.391Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-25T06:24:57.512Z"
+"generatedAt": "2026-12-25T07:02:38.391Z"
 }

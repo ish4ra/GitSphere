@@ -27,7 +27,7 @@
   {"rank":18,"id":"MDQ6VXNlcjE2MjA5Mjk=","login":"bor0","name":"Boro Sitnikovski","url":"https://github.com/bor0","avatarUrl":"https://avatars.githubusercontent.com/u/1620929?s=80&v=4","followers":169,"publicRepos":40,"location":"Skopje, North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":19,"id":"MDQ6VXNlcjI3MDc0NDY=","login":"tino097","name":"Konstantin Sivakov","url":"https://github.com/tino097","avatarUrl":"https://avatars.githubusercontent.com/u/2707446?s=80&v=4","followers":168,"publicRepos":89,"location":"Bitola, North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":20,"id":"MDQ6VXNlcjgxNjU0","login":"gdamjan","name":"Дамјан Георгиевски","url":"https://github.com/gdamjan","avatarUrl":"https://avatars.githubusercontent.com/u/81654?s=80&v=4","followers":145,"publicRepos":175,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
-  {"rank":21,"id":"MDQ6VXNlcjY3NjczNzQ=","login":"Risto-Stevcev","name":"Risto Stevcev","url":"https://github.com/Risto-Stevcev","avatarUrl":"https://avatars.githubusercontent.com/u/6767374?s=80&v=4","followers":125,"publicRepos":304,"location":"Skopje, North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
+  {"rank":21,"id":"MDQ6VXNlcjY3NjczNzQ=","login":"Risto-Stevcev","name":"Risto Stevcev","url":"https://github.com/Risto-Stevcev","avatarUrl":"https://avatars.githubusercontent.com/u/6767374?s=80&v=4","followers":125,"publicRepos":304,"location":"Skopje, North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":22,"id":"MDQ6VXNlcjU3NjAyNDk=","login":"gdarko","name":"Darko Gjorgjijoski","url":"https://github.com/gdarko","avatarUrl":"https://avatars.githubusercontent.com/u/5760249?s=80&v=4","followers":121,"publicRepos":32,"location":"Macedonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":23,"id":"MDQ6VXNlcjM4MTcyNzk=","login":"ViksaaSkool","name":"ViksaaSkool","url":"https://github.com/ViksaaSkool","avatarUrl":"https://avatars.githubusercontent.com/u/3817279?s=80&v=4","followers":118,"publicRepos":29,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":24,"id":"MDQ6VXNlcjg0MzE3Mg==","login":"oliverlaz","name":"Oliver Lazoroski","url":"https://github.com/oliverlaz","avatarUrl":"https://avatars.githubusercontent.com/u/843172?s=80&v=4","followers":114,"publicRepos":14,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjYzNjcyMTAz","login":"MuratUseini123","name":"Murat","url":"https://github.com/MuratUseini123","avatarUrl":"https://avatars.githubusercontent.com/u/63672103?s=80&v=4","followers":2,"publicRepos":11,"location":"North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDOBcwshg","login":"XTRAGES","name":"XTRAGES","url":"https://github.com/XTRAGES","avatarUrl":"https://avatars.githubusercontent.com/u/97266822?s=80&v=4","followers":2,"publicRepos":11,"location":"Tetovo, North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "5e28438fe9463365",
-"updatedAt": "2026-12-25T06:24:57.512Z",
+"contentHash": "3340f98b0c711ed3",
+"updatedAt": "2026-12-25T07:02:38.391Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T06:24:57.512Z"
+"generatedAt": "2026-12-25T07:02:38.391Z"
 }

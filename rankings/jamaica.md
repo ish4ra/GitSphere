@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/stefanocudini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanocudini/leaflet-layerJSON"><b>stefanocudini/leaflet-layerJSON</b></a><br><sub>Build dynamic JSON Layer via Ajax/JSONP with caching</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,8 +733,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Qusay Al Amarat](https://github.com/Qusay114) <sub>&#64;Qusay114</sub> | **61** | 52 | <sub>Jordan</sub> |
-| 102 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **60** | 159 | <sub>Amman, Jordan</sub> |
-| 103 | [Yahia Qous](https://github.com/yahiaqous) <sub>&#64;yahiaqous</sub> | **60** | 51 | <sub>Amman - Jordan</sub> |
+| 102 | [Yahia Qous](https://github.com/yahiaqous) <sub>&#64;yahiaqous</sub> | **61** | 51 | <sub>Amman - Jordan</sub> |
+| 103 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **60** | 159 | <sub>Amman, Jordan</sub> |
 | 104 | [Abdulhakim Zatar](https://github.com/AbdulhakimZatar) <sub>&#64;AbdulhakimZatar</sub> | **60** | 48 | <sub>Jordan</sub> |
 | 105 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **60** | 23 | <sub>Amman, Jordan</sub> |
 | 106 | [Bana Tawalbeh](https://github.com/rknastenka) <sub>&#64;rknastenka</sub> | **60** | 21 | <sub>Amman, Jordan</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,149 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,141 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

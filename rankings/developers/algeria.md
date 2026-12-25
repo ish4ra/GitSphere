@@ -749,10 +749,10 @@
 | 115 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
 | 116 | [Ayman Nedjmeddine](https://github.com/IOAyman) <sub>&#64;IOAyman</sub> | **138** | 118 | <sub>Algeria</sub> |
 | 117 | [Sim sim](https://github.com/simsim-ai-2026) <sub>&#64;simsim-ai-2026</sub> | **138** | 26 | <sub>algeria</sub> |
-| 118 | [Boucenna Chiraz](https://github.com/Chiraz-hub) <sub>&#64;Chiraz-hub</sub> | **138** | 13 | <sub>Alger, Algeria</sub> |
-| 119 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **137** | 16 | <sub>Algiers, Algeria</sub> |
+| 118 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **138** | 16 | <sub>Algiers, Algeria</sub> |
+| 119 | [Boucenna Chiraz](https://github.com/Chiraz-hub) <sub>&#64;Chiraz-hub</sub> | **138** | 13 | <sub>Alger, Algeria</sub> |
 | 120 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **136** | 45 | <sub>Algeria/Oran</sub> |
-| 121 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **135** | 5 | <sub>Bejaia - Algeria</sub> |
+| 121 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **136** | 5 | <sub>Bejaia - Algeria</sub> |
 | 122 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **135** | 5 | <sub>Algeria</sub> |
 | 123 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **134** | 40 | <sub>Algeria</sub> |
 | 124 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,189 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

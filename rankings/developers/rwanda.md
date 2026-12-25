@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144</sub></td>
-<td align="right"><b>1,897</b></td>
+<td align="right"><b>1,896</b></td>
 <td align="right">95</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -333,14 +333,14 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/ISONIC0788"><img src="https://avatars.githubusercontent.com/u/134501684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ISONIC0788"><b>ITUZE Agacyo Ebed Meleck</b></a><br><sub>&#64;ISONIC0788</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">78</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/mugisha12john"><img src="https://avatars.githubusercontent.com/u/167216174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugisha12john"><b>Jean Baptiste Mugisha</b></a><br><sub>&#64;mugisha12john</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">54</td>
 <td><sub>Kicukiro center, Rwanda</sub></td>
 </tr>

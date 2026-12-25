@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><a href="https://github.com/Riff911"><img src="https://avatars.githubusercontent.com/u/61094059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riff911"><b>Sheriff Ahmed Fadil Sonko</b></a><br><sub>&#64;Riff911</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

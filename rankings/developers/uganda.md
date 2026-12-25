@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 927</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,21 +277,21 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/SekibaalaMark"><img src="https://avatars.githubusercontent.com/u/183920047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekibaalaMark"><b>Sekibaala Mark</b></a><br><sub>&#64;SekibaalaMark</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">74</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/rubanzasilva"><img src="https://avatars.githubusercontent.com/u/27724348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubanzasilva"><b>Rubanza Silver</b></a><br><sub>&#64;rubanzasilva</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">94</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/AmaniJordanDev"><img src="https://avatars.githubusercontent.com/u/196569708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaniJordanDev"><b>Amani Jordan Dev</b></a><br><sub>&#64;AmaniJordanDev</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">60</td>
 <td><sub>uganda</sub></td>
 </tr>
@@ -768,7 +768,7 @@
 | 134 | [Agasha Bornittah](https://github.com/Bornittah) <sub>&#64;Bornittah</sub> | **56** | 83 | <sub>Mbarara, Uganda</sub> |
 | 135 | [hakifred](https://github.com/hakizimana-fred) <sub>&#64;hakizimana-fred</sub> | **55** | 166 | <sub>uganda</sub> |
 | 136 | [Raymond Njagala](https://github.com/Rhyz26) <sub>&#64;Rhyz26</sub> | **55** | 83 | <sub>Uganda</sub> |
-| 137 | [Dev Kiran](https://github.com/Shakiran-Nannyombi) <sub>&#64;Shakiran-Nannyombi</sub> | **55** | 74 | <sub>Kampala,Uganda</sub> |
+| 137 | [Dev Kiran](https://github.com/Shakiran-Nannyombi) <sub>&#64;Shakiran-Nannyombi</sub> | **55** | 75 | <sub>Kampala,Uganda</sub> |
 | 138 | [Munir Mujuzi](https://github.com/Muhnj) <sub>&#64;Muhnj</sub> | **55** | 48 | <sub>Uganda</sub> |
 | 139 | [Simon Peter Ojok](https://github.com/simonpojok) <sub>&#64;simonpojok</sub> | **54** | 207 | <sub>Kampala - Uganda</sub> |
 | 140 | [Fanny](https://github.com/Nyayic) <sub>&#64;Nyayic</sub> | **54** | 128 | <sub>Kampala, Uganda</sub> |
@@ -1505,7 +1505,7 @@
 | 847 | [juuko henry](https://github.com/JuukoHenry12) <sub>&#64;JuukoHenry12</sub> | **10** | 82 | <sub>Kampala Uganda</sub> |
 | 848 | [Kimtai Lewis](https://github.com/lewiskimtai) <sub>&#64;lewiskimtai</sub> | **10** | 78 | <sub>UGANDA-Kampala</sub> |
 | 849 | [Agani Daniel .S](https://github.com/StrongTheDev) <sub>&#64;StrongTheDev</sub> | **10** | 78 | <sub>Kampala, Uganda</sub> |
-| 850 | [Juma Shafara](https://github.com/jumashafara) <sub>&#64;jumashafara</sub> | **10** | 75 | <sub>Kampala, Uganda</sub> |
+| 850 | [Juma Shafara](https://github.com/jumashafara) <sub>&#64;jumashafara</sub> | **10** | 77 | <sub>Kampala, Uganda</sub> |
 | 851 | [Stephen B Bamwite](https://github.com/RonKbS) <sub>&#64;RonKbS</sub> | **10** | 70 | <sub>Kampala, Uganda</sub> |
 | 852 | [Nuwarimpa Victor](https://github.com/vicxtunespro) <sub>&#64;vicxtunespro</sub> | **10** | 68 | <sub>Kampala Uganda</sub> |
 | 853 | [Mugenyi Kevin](https://github.com/MrXeskevin) <sub>&#64;MrXeskevin</sub> | **10** | 66 | <sub>Uganda</sub> |

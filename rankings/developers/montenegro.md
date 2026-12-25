@@ -1161,8 +1161,8 @@
 | 511 | [DanLavro](https://github.com/DanLavro) <sub>&#64;DanLavro</sub> | **2** | 17 | <sub>Montenegro</sub> |
 | 512 | [Valentin Permiakov](https://github.com/valentin-permiakov) <sub>&#64;valentin-permiakov</sub> | **2** | 17 | <sub>Budva, Montenegro</sub> |
 | 513 | [Uros Stesevic](https://github.com/stesevicuros) <sub>&#64;stesevicuros</sub> | **2** | 16 | <sub>Budva, Montenegro</sub> |
-| 514 | [Kate](https://github.com/noelregnier) <sub>&#64;noelregnier</sub> | **2** | 15 | <sub>Herceg Novi, Montenegro</sub> |
-| 515 | [Danilo Kovacevic](https://github.com/DaniloK77) <sub>&#64;DaniloK77</sub> | **2** | 14 | <sub>Nikšić, Montenegro</sub> |
+| 514 | [Danilo Kovacevic](https://github.com/DaniloK77) <sub>&#64;DaniloK77</sub> | **2** | 15 | <sub>Nikšić, Montenegro</sub> |
+| 515 | [Kate](https://github.com/noelregnier) <sub>&#64;noelregnier</sub> | **2** | 15 | <sub>Herceg Novi, Montenegro</sub> |
 | 516 | [mrpetrukovich](https://github.com/mrpetrukovich) <sub>&#64;mrpetrukovich</sub> | **2** | 14 | <sub>Topla, Herceg Novi, Montenegro</sub> |
 | 517 | [Viktor Popov](https://github.com/Popov-VV) <sub>&#64;Popov-VV</sub> | **2** | 14 | <sub>Montenegro/Podgorica</sub> |
 | 518 | [Nikita Tikhonov](https://github.com/Tciganskybaron) <sub>&#64;Tciganskybaron</sub> | **2** | 14 | <sub>Montenegro</sub> |

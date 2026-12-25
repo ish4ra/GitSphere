@@ -739,7 +739,7 @@
 | 105 | [kerol](https://github.com/k11q) <sub>&#64;k11q</sub> | **147** | 38 | <sub>Malaysia</sub> |
 | 106 | [Shravan](https://github.com/macvsrpro) <sub>&#64;macvsrpro</sub> | **144** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 107 | [yllvar](https://github.com/yllvar) <sub>&#64;yllvar</sub> | **143** | 301 | <sub>Kuala Lumpur</sub> |
-| 108 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **141** | 71 | <sub>Malaysia</sub> |
+| 108 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **141** | 72 | <sub>Malaysia</sub> |
 | 109 | [Leonardo Losoviz](https://github.com/leoloso) <sub>&#64;leoloso</sub> | **140** | 59 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 110 | [Tan Yu Xuan](https://github.com/weareblahs) <sub>&#64;weareblahs</sub> | **140** | 35 | <sub>Penang / Kuala Lumpur, Malaysia</sub> |
 | 111 | [Subba Rayudu](https://github.com/subbarayudu-j) <sub>&#64;subbarayudu-j</sub> | **140** | 11 | <sub>Malaysia</sub> |
@@ -754,7 +754,7 @@
 | 120 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 121 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **137** | 41 | <sub>Malaysia</sub> |
 | 122 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
-| 123 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **136** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 123 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **135** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 124 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **135** | 7 | <sub>malaysia</sub> |
 | 125 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **134** | 24 | <sub>Malaysia</sub> |
 | 126 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

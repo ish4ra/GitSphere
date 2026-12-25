@@ -6,9 +6,9 @@
 "terms": {"count":115,"fingerprint":"115:624078a2"},
 "termIndex": 16,
 "specIndex": 0,
-"active": {"term":"Douala","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:27:28.302Z","stats":{"splits":25,"leaves":24,"pages":27}},
+"active": {"term":"Douala","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:27:28.302Z","stats":{"splits":26,"leaves":25,"pages":32}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":339,"pages":256,"accounts":7846},
+"stats": {"requests":345,"pages":261,"accounts":8059},
 "updatedAt": "2026-12-23T11:27:28.302Z"
 }

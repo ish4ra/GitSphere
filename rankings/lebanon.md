@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,24 +269,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/win11-kernel-execution-syscall-hijack"><b>V-i-x-x/win11-kernel-execution-syscall-hijack</b></a><br><sub>Executing Kernel Routines via Syscall Table Hijack (Kernel Code Execution)</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">13</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/teddyzeenny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teddyzeenny/ember-data-factory"><b>teddyzeenny/ember-data-factory</b></a></td>
 <td align="right"><b>91</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/medusa-marketplace"><b>shahednasser/medusa-marketplace</b></a><br><sub>Create a Marketplace with Medusa</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/win11-kernel-execution-syscall-hijack"><b>V-i-x-x/win11-kernel-execution-syscall-hijack</b></a><br><sub>Executing Kernel Routines via Syscall Table Hijack (Kernel Code Execution)</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">13</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -736,7 +736,7 @@
 | JavaScript | 14 | ███████▌ | 1.1k | #16 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
 | TypeScript | 9 | ████▊ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
 | No language detected | 8 | ████▎ | 3.0k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
-| C++ | 7 | ███▊ | 691 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
+| C++ | 7 | ███▊ | 692 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
 | PHP | 6 | ███▎ | 850 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |

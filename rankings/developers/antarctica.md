@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">39</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/t1st3"><img src="https://avatars.githubusercontent.com/u/1469638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t1st3"><b>t1st3</b></a><br><sub>&#64;t1st3</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">37</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/optimisticside"><img src="https://avatars.githubusercontent.com/u/47266822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/optimisticside"><b>OptimisticSide</b></a><br><sub>&#64;optimisticside</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">41</td>
 <td><sub>antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/t1st3"><img src="https://avatars.githubusercontent.com/u/1469638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t1st3"><b>t1st3</b></a><br><sub>&#64;t1st3</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">37</td>
-<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

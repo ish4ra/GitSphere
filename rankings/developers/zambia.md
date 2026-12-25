@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1151,8 +1151,8 @@
 | 501 | [Kanyanta Musonda](https://github.com/KMusonda) <sub>&#64;KMusonda</sub> | **6** | 27 | <sub>Kitwe Zambia</sub> |
 | 502 | [Jack Tembo](https://github.com/jacktembo) <sub>&#64;jacktembo</sub> | **6** | 26 | <sub>Lusaka</sub> |
 | 503 | [Marco Moreira](https://github.com/justmvrco) <sub>&#64;justmvrco</sub> | **6** | 25 | <sub>Zambia,Lusaka</sub> |
-| 504 | [Daniel Seta](https://github.com/Danielseta) <sub>&#64;Danielseta</sub> | **6** | 23 | <sub>Zambia/Mongu / Lusaka</sub> |
-| 505 | [Wamunyima Mukelabai](https://github.com/wamunyima3) <sub>&#64;wamunyima3</sub> | **6** | 23 | <sub>Zambia</sub> |
+| 504 | [Wamunyima Mukelabai](https://github.com/wamunyima3) <sub>&#64;wamunyima3</sub> | **6** | 24 | <sub>Zambia</sub> |
+| 505 | [Daniel Seta](https://github.com/Danielseta) <sub>&#64;Danielseta</sub> | **6** | 23 | <sub>Zambia/Mongu / Lusaka</sub> |
 | 506 | [Lumas](https://github.com/lumastech) <sub>&#64;lumastech</sub> | **6** | 22 | <sub>Lusaka, Zambia</sub> |
 | 507 | [Kango Chipaila](https://github.com/KangoChipaila) <sub>&#64;KangoChipaila</sub> | **6** | 21 | <sub>Zambia</sub> |
 | 508 | [mukoma mpashi](https://github.com/mukoma-mpashi) <sub>&#64;mukoma-mpashi</sub> | **6** | 21 | <sub>Kitwe , Zambia</sub> |

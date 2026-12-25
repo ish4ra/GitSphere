@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/sijad"><img src="https://avatars.githubusercontent.com/u/7693001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sijad"><b>Sajjad Hashemian</b></a><br><sub>&#64;sijad</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">97</td>
+<td><sub>Armenia, Remote</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/urumo"><img src="https://avatars.githubusercontent.com/u/25629578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urumo"><b>urumo</b></a><br><sub>&#64;urumo</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">7</td>
 <td><sub>Armenia, Yerevan</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/sijad"><img src="https://avatars.githubusercontent.com/u/7693001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sijad"><b>Sajjad Hashemian</b></a><br><sub>&#64;sijad</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">98</td>
-<td><sub>Armenia, Remote</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

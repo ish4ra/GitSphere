@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/alexeygrigorev"><img src="https://avatars.githubusercontent.com/u/875246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexeygrigorev"><b>Alexey Grigorev</b></a><br><sub>&#64;alexeygrigorev</sub></td>
-<td align="right"><b>6,479</b></td>
+<td align="right"><b>6,482</b></td>
 <td align="right">223</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/pepelsbey"><img src="https://avatars.githubusercontent.com/u/105274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pepelsbey"><b>Vadim Makeev</b></a><br><sub>&#64;pepelsbey</sub></td>
-<td align="right"><b>2,488</b></td>
+<td align="right"><b>2,487</b></td>
 <td align="right">33</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -829,7 +829,7 @@
 | 195 | [Peter Jung](https://github.com/ptr1337) <sub>&#64;ptr1337</sub> | **1,238** | 161 | <sub>Germany</sub> |
 | 196 | [Stefan Scherer](https://github.com/StefanScherer) <sub>&#64;StefanScherer</sub> | **1,231** | 180 | <sub>Erlangen, Germany</sub> |
 | 197 | [Andreas Rumpf](https://github.com/Araq) <sub>&#64;Araq</sub> | **1,225** | 97 | <sub>Germany</sub> |
-| 198 | [cytopia](https://github.com/cytopia) <sub>&#64;cytopia</sub> | **1,222** | 118 | <sub>Berlin, Germany</sub> |
+| 198 | [cytopia](https://github.com/cytopia) <sub>&#64;cytopia</sub> | **1,223** | 118 | <sub>Berlin, Germany</sub> |
 | 199 | [Junus Ergin](https://github.com/JunusErgin) <sub>&#64;JunusErgin</sub> | **1,220** | 81 | <sub>Munich, Germany</sub> |
 | 200 | [Guilherme Samora](https://github.com/guipsamora) <sub>&#64;guipsamora</sub> | **1,219** | 41 | <sub>Munich - Germany</sub> |
 | 201 | [Alexander Farkas](https://github.com/aFarkas) <sub>&#64;aFarkas</sub> | **1,215** | 71 | <sub>Berlin</sub> |
@@ -864,7 +864,7 @@
 | 230 | [Felix Kratz](https://github.com/FelixKratz) <sub>&#64;FelixKratz</sub> | **1,098** | 18 | <sub>Germany</sub> |
 | 231 | [Bosch Sensortec](https://github.com/BST-Github-Admin) <sub>&#64;BST-Github-Admin</sub> | **1,098** | 11 | <sub>Germany</sub> |
 | 232 | [Sujin Lee](https://github.com/sujinleeme) <sub>&#64;sujinleeme</sub> | **1,092** | 54 | <sub>Berlin, Germany</sub> |
-| 233 | [Johannes Millan](https://github.com/johannesjo) <sub>&#64;johannesjo</sub> | **1,066** | 110 | <sub>Berlin</sub> |
+| 233 | [Johannes Millan](https://github.com/johannesjo) <sub>&#64;johannesjo</sub> | **1,067** | 110 | <sub>Berlin</sub> |
 | 234 | [Simon Grimm](https://github.com/saimon24) <sub>&#64;saimon24</sub> | **1,060** | 90 | <sub>Germany</sub> |
 | 235 | [Marvin W](https://github.com/mar-v-in) <sub>&#64;mar-v-in</sub> | **1,059** | 45 | <sub>Germany</sub> |
 | 236 | [NeverSink](https://github.com/NeverSinkDev) <sub>&#64;NeverSinkDev</sub> | **1,057** | 16 | <sub>Lübeck, Germany</sub> |
@@ -893,8 +893,8 @@
 | 251 | [Dr. Larysa Visengeriyeva](https://github.com/visenger) <sub>&#64;visenger</sub> | **1,024** | 79 | <sub>Berlin, Germany</sub> |
 | 252 | [Rúben Sousa](https://github.com/rubensousa) <sub>&#64;rubensousa</sub> | **1,024** | 56 | <sub>Munich, Germany</sub> |
 | 253 | [Mario](https://github.com/kmario23) <sub>&#64;kmario23</sub> | **1,023** | 89 | <sub>Stuttgart, DE</sub> |
-| 254 | [Takashi Iwai](https://github.com/tiwai) <sub>&#64;tiwai</sub> | **1,013** | 32 | <sub>Nuremberg</sub> |
-| 255 | [Friedrich Lindenberg](https://github.com/pudo) <sub>&#64;pudo</sub> | **1,012** | 50 | <sub>Berlin</sub> |
+| 254 | [Friedrich Lindenberg](https://github.com/pudo) <sub>&#64;pudo</sub> | **1,013** | 50 | <sub>Berlin</sub> |
+| 255 | [Takashi Iwai](https://github.com/tiwai) <sub>&#64;tiwai</sub> | **1,013** | 32 | <sub>Nuremberg</sub> |
 | 256 | [Pedro Piñera Buendía](https://github.com/pepicrft) <sub>&#64;pepicrft</sub> | **1,007** | 126 | <sub>Berlin</sub> |
 | 257 | [Travis Brown](https://github.com/travisbrown) <sub>&#64;travisbrown</sub> | **1,003** | 342 | <sub>Berlin</sub> |
 | 258 | [Redowan Delowar](https://github.com/rednafi) <sub>&#64;rednafi</sub> | **1,003** | 85 | <sub>Berlin</sub> |

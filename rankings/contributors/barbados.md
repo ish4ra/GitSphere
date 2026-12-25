@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/yourbloodyvalentine"><img src="https://avatars.githubusercontent.com/u/150941076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yourbloodyvalentine"><b>𝗮𝗿𝗰𝗵𝗶𝗲</b></a><br><sub>&#64;yourbloodyvalentine · 138 followers</sub></td>
+<td><a href="https://github.com/yourbloodyvalentine"><img src="https://avatars.githubusercontent.com/u/150941076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yourbloodyvalentine"><b>𝗮𝗿𝗰𝗵𝗶𝗲</b></a><br><sub>&#64;yourbloodyvalentine · 139 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">93</td>
 <td align="right">0</td>

@@ -404,15 +404,6 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/FaZeTitans"><img src="https://avatars.githubusercontent.com/u/39236593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaZeTitans"><b>Axel DA SILVA</b></a><br><sub>&#64;FaZeTitans · 2 followers</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">105</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/orimarti"><img src="https://avatars.githubusercontent.com/u/5805792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orimarti"><b>Oriol Martí</b></a><br><sub>&#64;orimarti · 8 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">81</td>
@@ -421,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/lmfaogotdeleted"><img src="https://avatars.githubusercontent.com/u/103111817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmfaogotdeleted"><b>J4Vi</b></a><br><sub>&#64;lmfaogotdeleted · 0 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">102</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/1wise"><img src="https://avatars.githubusercontent.com/u/13821744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1wise"><b>Henri W. Sirkia</b></a><br><sub>&#64;1wise · 15 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">94</td>
@@ -439,7 +430,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/jpamvdd"><img src="https://avatars.githubusercontent.com/u/5726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpamvdd"><b>VBF PRO</b></a><br><sub>&#64;jpamvdd · 0 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">105</td>
@@ -448,11 +439,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/psychedel"><img src="https://avatars.githubusercontent.com/u/13717891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psychedel"><b>Anatol Myshkin</b></a><br><sub>&#64;psychedel · 14 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">83</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/FaZeTitans"><img src="https://avatars.githubusercontent.com/u/39236593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaZeTitans"><b>Axel DA SILVA</b></a><br><sub>&#64;FaZeTitans · 2 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">98</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -471,8 +471,8 @@
 <td align="right"><b>96</b></td>
 <td align="right">28</td>
 <td align="right">34</td>
-<td align="right">32</td>
-<td align="right">1</td>
+<td align="right">31</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1090,7 +1090,7 @@
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #39 |
 | 6 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **32** | #26 |
-| 7 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **32** | #50 |
+| 7 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **31** | #50 |
 | 8 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **29** | #29 |
 | 9 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **24** | #49 |
 | 10 | [Jorge Arco](https://github.com/jorge07) <sub>&#64;jorge07</sub> | **18** | #41 |

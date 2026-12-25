@@ -1136,8 +1136,8 @@
 | 494 | [Behruz Isoev](https://github.com/aryansoer) <sub>&#64;aryansoer</sub> | **3** | 13 | <sub>Dushanbe, Tajikistan</sub> |
 | 495 | [Badriddin Nazhmudinov](https://github.com/badri70) <sub>&#64;badri70</sub> | **3** | 12 | <sub>Dushanbe</sub> |
 | 496 | [Akmal Narziev](https://github.com/Akmaljon2008) <sub>&#64;Akmaljon2008</sub> | **3** | 10 | <sub>Dushanbe</sub> |
-| 497 | [Maruf](https://github.com/Maruf981) <sub>&#64;Maruf981</sub> | **3** | 10 | <sub>Dushanbe</sub> |
-| 498 | [Sulton Abdukadyrov](https://github.com/Suwentong) <sub>&#64;Suwentong</sub> | **3** | 10 | <sub>Tajikistan, Dushanbe</sub> |
+| 497 | [Sulton Abdukadyrov](https://github.com/Suwentong) <sub>&#64;Suwentong</sub> | **3** | 10 | <sub>Tajikistan, Dushanbe</sub> |
+| 498 | [Maruf](https://github.com/Maruf981) <sub>&#64;Maruf981</sub> | **3** | 9 | <sub>Dushanbe</sub> |
 | 499 | [Zubaydullo Nematov](https://github.com/znematov) <sub>&#64;znematov</sub> | **3** | 9 | <sub>Khujand, Tajikistan</sub> |
 | 500 | [Bakhtovar Ismatjonov](https://github.com/Ismatjonov) <sub>&#64;Ismatjonov</sub> | **3** | 8 | <sub>Tajikistan, Khujand</sub> |
 

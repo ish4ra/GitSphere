@@ -782,12 +782,12 @@
 | 148 | [Martin Hrabovcin](https://github.com/mhrabovcin) <sub>&#64;mhrabovcin</sub> | **55** | 64 | <sub>Slovakia</sub> |
 | 149 | [Igor Mihalik](https://github.com/igm) <sub>&#64;igm</sub> | **55** | 39 | <sub>Bratislava, Slovakia</sub> |
 | 150 | [miroslava ka](https://github.com/miroslavaka) <sub>&#64;miroslavaka</sub> | **54** | 56 | <sub>Bratislava, Slovakia</sub> |
-| 151 | [Stano Peťko](https://github.com/satano) <sub>&#64;satano</sub> | **54** | 40 | <sub>Žilina, Slovakia</sub> |
-| 152 | [Adrián Matejov](https://github.com/Adman) <sub>&#64;Adman</sub> | **53** | 69 | <sub>Slovakia</sub> |
-| 153 | [Randy Bias](https://github.com/randybias) <sub>&#64;randybias</sub> | **53** | 66 | <sub>Slovakia</sub> |
-| 154 | [Pavel Struhar](https://github.com/pavestru) <sub>&#64;pavestru</sub> | **53** | 63 | <sub>Bratislava, Slovakia</sub> |
-| 155 | [Peter Výboch](https://github.com/petereon) <sub>&#64;petereon</sub> | **53** | 54 | <sub>Slovakia</sub> |
-| 156 | [Filip Seman](https://github.com/xseman) <sub>&#64;xseman</sub> | **53** | 51 | <sub>Slovakia - Bratislava</sub> |
+| 151 | [Adrián Matejov](https://github.com/Adman) <sub>&#64;Adman</sub> | **53** | 69 | <sub>Slovakia</sub> |
+| 152 | [Randy Bias](https://github.com/randybias) <sub>&#64;randybias</sub> | **53** | 66 | <sub>Slovakia</sub> |
+| 153 | [Pavel Struhar](https://github.com/pavestru) <sub>&#64;pavestru</sub> | **53** | 63 | <sub>Bratislava, Slovakia</sub> |
+| 154 | [Peter Výboch](https://github.com/petereon) <sub>&#64;petereon</sub> | **53** | 54 | <sub>Slovakia</sub> |
+| 155 | [Filip Seman](https://github.com/xseman) <sub>&#64;xseman</sub> | **53** | 51 | <sub>Slovakia - Bratislava</sub> |
+| 156 | [Stano Peťko](https://github.com/satano) <sub>&#64;satano</sub> | **53** | 40 | <sub>Žilina, Slovakia</sub> |
 | 157 | [Dmytro Cheshun](https://github.com/dmytro-ch) <sub>&#64;dmytro-ch</sub> | **53** | 24 | <sub>Slovakia</sub> |
 | 158 | [Michal Dorner](https://github.com/dorny) <sub>&#64;dorny</sub> | **52** | 42 | <sub>Bratislava, Slovakia</sub> |
 | 159 | [Milan Pikula](https://github.com/milankowww) <sub>&#64;milankowww</sub> | **52** | 38 | <sub>Bratislava, Slovakia</sub> |
@@ -1669,7 +1669,7 @@
 | Bratislava | 258 | ████████ | #3 <a href="https://github.com/MartinHeinz">&#64;MartinHeinz</a> |
 | Košice | 28 | ▉ | #4 <a href="https://github.com/ResoDev">&#64;ResoDev</a> |
 | Kosice | 20 | ▋ | #22 <a href="https://github.com/mareksuscak">&#64;mareksuscak</a> |
-| Žilina | 9 | ▎ | #151 <a href="https://github.com/satano">&#64;satano</a> |
+| Žilina | 9 | ▎ | #156 <a href="https://github.com/satano">&#64;satano</a> |
 | Trnava | 8 | ▎ | #64 <a href="https://github.com/michalkvasnicak">&#64;michalkvasnicak</a> |
 | Zilina | 7 | ▎ | #263 <a href="https://github.com/martinadamek">&#64;martinadamek</a> |
 | Nitra | 6 | ▏ | #389 <a href="https://github.com/Gmod4phun">&#64;Gmod4phun</a> |
