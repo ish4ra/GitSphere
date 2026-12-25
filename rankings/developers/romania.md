@@ -844,9 +844,9 @@
 | 210 | [Alex Objelean](https://github.com/alexo) <sub>&#64;alexo</sub> | **106** | 69 | <sub>Cluj-Napoca, Romania</sub> |
 | 211 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **106** | 59 | <sub>Bucharest</sub> |
 | 212 | [Alexandra Iordache](https://github.com/alxiord) <sub>&#64;alxiord</sub> | **106** | 41 | <sub>Bucharest</sub> |
-| 213 | [Cristi Pufu](https://github.com/cristipufu) <sub>&#64;cristipufu</sub> | **106** | 23 | <sub>Bucharest</sub> |
-| 214 | [Andrei Diaconu](https://github.com/andreidiaconu) <sub>&#64;andreidiaconu</sub> | **105** | 42 | <sub>Iasi, Romania</sub> |
-| 215 | [Catalin Cristu](https://github.com/catalinc) <sub>&#64;catalinc</sub> | **105** | 40 | <sub>Bucharest, Romania</sub> |
+| 213 | [Catalin Cristu](https://github.com/catalinc) <sub>&#64;catalinc</sub> | **106** | 40 | <sub>Bucharest, Romania</sub> |
+| 214 | [Cristi Pufu](https://github.com/cristipufu) <sub>&#64;cristipufu</sub> | **106** | 23 | <sub>Bucharest</sub> |
+| 215 | [Andrei Diaconu](https://github.com/andreidiaconu) <sub>&#64;andreidiaconu</sub> | **105** | 42 | <sub>Iasi, Romania</sub> |
 | 216 | [Oana Dima](https://github.com/DimaOanaTeodora) <sub>&#64;DimaOanaTeodora</sub> | **104** | 38 | <sub>Bucharest, Romania</sub> |
 | 217 | [Daniel Baluta](https://github.com/dbaluta) <sub>&#64;dbaluta</sub> | **104** | 34 | <sub>Bucharest</sub> |
 | 218 | [Costin Pal](https://github.com/YouGotHitByGunner) <sub>&#64;YouGotHitByGunner</sub> | **104** | 12 | <sub>Bucharest, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/adamako"><img src="https://avatars.githubusercontent.com/u/40002929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamako"><b>Adama KO</b></a><br><sub>&#64;adamako</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">89</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/faso-dev"><img src="https://avatars.githubusercontent.com/u/40303326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faso-dev"><b>Clovis S.J Onadja</b></a><br><sub>&#64;faso-dev</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">131</td>
 <td><sub>Burkina-Faso,Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/adamako"><img src="https://avatars.githubusercontent.com/u/40002929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamako"><b>Adama KO</b></a><br><sub>&#64;adamako</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">89</td>
+<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1671,7 +1671,7 @@
 | Bobo Dioulasso | 12 | ▎ | #72 <a href="https://github.com/syounoussa">&#64;syounoussa</a> |
 | Ouagadougou Burkina Faso | 11 | ▎ | #89 <a href="https://github.com/Miracle-Zidouemba">&#64;Miracle-Zidouemba</a> |
 | Koudougou | 10 | ▏ | #16 <a href="https://github.com/Zangafigue">&#64;Zangafigue</a> |
-| Burkina-Faso | 7 | ▏ | #10 <a href="https://github.com/faso-dev">&#64;faso-dev</a> |
+| Burkina-Faso | 7 | ▏ | #9 <a href="https://github.com/faso-dev">&#64;faso-dev</a> |
 | Ouagadougou (Burkina Faso) | 5 | ▏ | #1 <a href="https://github.com/Yonaba">&#64;Yonaba</a> |
 | Burkina Faso - Ouagadougou | 4 | ▏ | #12 <a href="https://github.com/bsrodrigue">&#64;bsrodrigue</a> |
 | Burkina Faso 🇧🇫 | 4 | ▏ | #81 <a href="https://github.com/SoryRonald">&#64;SoryRonald</a> |

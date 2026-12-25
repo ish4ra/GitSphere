@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/dee2323"><img src="https://avatars.githubusercontent.com/u/67292105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dee2323"><b>Deema Isleem</b></a><br><sub>&#64;dee2323</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">36</td>
-<td><sub>Qaliqlia,Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/RawanFarakhnah"><img src="https://avatars.githubusercontent.com/u/61967715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RawanFarakhnah"><b>Rawan Farakhna</b></a><br><sub>&#64;RawanFarakhnah</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">13</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Sameeh-hussein"><img src="https://avatars.githubusercontent.com/u/86573596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sameeh-hussein"><b>Sameeh Hussein</b></a><br><sub>&#64;Sameeh-hussein</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">11</td>
 <td><sub>Ramallah, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/wesamhamed"><img src="https://avatars.githubusercontent.com/u/19163652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesamhamed"><b>wesamhamed</b></a><br><sub>&#64;wesamhamed</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">101</td>
+<td><sub>palestine-gaza</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [wesamhamed](https://github.com/wesamhamed) <sub>&#64;wesamhamed</sub> | **52** | 101 | <sub>palestine-gaza</sub> |
-| 102 | [Nabeel Kayed](https://github.com/nabeelkayed) <sub>&#64;nabeelkayed</sub> | **52** | 27 | <sub>Remote &#124; Based in Nablus, Pales…</sub> |
-| 103 | [Haneen E.Shahwan](https://github.com/hshahwan) <sub>&#64;hshahwan</sub> | **52** | 15 | <sub>Gaza,Palestine</sub> |
-| 104 | [Fara7](https://github.com/Farah315) <sub>&#64;Farah315</sub> | **51** | 32 | <sub>khan Younis , Palestine</sub> |
-| 105 | [Eslam AlBaik](https://github.com/eslamalbaik) <sub>&#64;eslamalbaik</sub> | **50** | 100 | <sub>palestine</sub> |
-| 106 | [Abdulhamid Abuzanunah](https://github.com/abozanona) <sub>&#64;abozanona</sub> | **50** | 46 | <sub>Palestine</sub> |
+| 101 | [Nabeel Kayed](https://github.com/nabeelkayed) <sub>&#64;nabeelkayed</sub> | **52** | 27 | <sub>Remote &#124; Based in Nablus, Pales…</sub> |
+| 102 | [Haneen E.Shahwan](https://github.com/hshahwan) <sub>&#64;hshahwan</sub> | **52** | 15 | <sub>Gaza,Palestine</sub> |
+| 103 | [Fara7](https://github.com/Farah315) <sub>&#64;Farah315</sub> | **51** | 32 | <sub>khan Younis , Palestine</sub> |
+| 104 | [Eslam AlBaik](https://github.com/eslamalbaik) <sub>&#64;eslamalbaik</sub> | **50** | 100 | <sub>palestine</sub> |
+| 105 | [Abdulhamid Abuzanunah](https://github.com/abozanona) <sub>&#64;abozanona</sub> | **50** | 46 | <sub>Palestine</sub> |
+| 106 | [Deema Isleem](https://github.com/dee2323) <sub>&#64;dee2323</sub> | **50** | 36 | <sub>Qaliqlia,Palestine</sub> |
 | 107 | [Foo-Manroot](https://github.com/Foo-Manroot) <sub>&#64;Foo-Manroot</sub> | **50** | 36 | <sub>Free Palestine 🇵🇸</sub> |
 | 108 | [Mays Al-Reem](https://github.com/MaysHroub) <sub>&#64;MaysHroub</sub> | **50** | 29 | <sub>Birzeit, Palestine</sub> |
 | 109 | [Abdallah Al-Shaikh Ali](https://github.com/SupervisionT) <sub>&#64;SupervisionT</sub> | **50** | 24 | <sub>Palestine</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,047 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 80 of 141 in round 1.
+- Organizations are excluded. 2,038 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 83 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 970</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,52 +472,52 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/tamsir"><img src="https://avatars.githubusercontent.com/u/13514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsir"><b>Tamsir SENE</b></a><br><sub>&#64;tamsir</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">70</td>
-<td><sub>Dakar (Sénégal)</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/bayethiernodiop"><img src="https://avatars.githubusercontent.com/u/11850258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayethiernodiop"><b>Thierno Ibrahima DIOP</b></a><br><sub>&#64;bayethiernodiop</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">67</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/SSMM0498"><img src="https://avatars.githubusercontent.com/u/45408444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SSMM0498"><b>Serigne Saliou Mbacké Mbaye</b></a><br><sub>&#64;SSMM0498</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">27</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/superMass14"><img src="https://avatars.githubusercontent.com/u/150387702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/superMass14"><b>Masseck THIAW</b></a><br><sub>&#64;superMass14</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">16</td>
 <td><sub>Dakar, Sénégal</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/makhtardiouf"><img src="https://avatars.githubusercontent.com/u/6615396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makhtardiouf"><b>Makhtar</b></a><br><sub>&#64;makhtardiouf</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">15</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/mansour-dx"><img src="https://avatars.githubusercontent.com/u/119750378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansour-dx"><b>Mansour Diop</b></a><br><sub>&#64;mansour-dx</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/bayembacke221"><img src="https://avatars.githubusercontent.com/u/85942141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayembacke221"><b>Mbacke Mbaye</b></a><br><sub>&#64;bayembacke221</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">80</td>
 <td><sub>Dakar</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/tamsir"><img src="https://avatars.githubusercontent.com/u/13514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsir"><b>Tamsir SENE</b></a><br><sub>&#64;tamsir</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">71</td>
+<td><sub>Dakar (Sénégal)</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,889 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 77 of 124 in round 1.
+- Organizations are excluded. 1,888 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 80 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

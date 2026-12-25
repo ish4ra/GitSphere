@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -757,8 +757,8 @@
 | 123 | [Sirojbek Muxtorov](https://github.com/SirojbekMuxtorov2006) <sub>&#64;SirojbekMuxtorov2006</sub> | **107** | 113 | <sub>Samarqand</sub> |
 | 124 | [Muzaffarbek Mustafayev](https://github.com/muzaffarbekmustafayev) <sub>&#64;muzaffarbekmustafayev</sub> | **106** | 65 | <sub>Uzbekistan, Samarkand</sub> |
 | 125 | [Sherzod Axadov](https://github.com/SherzodAxadov2) <sub>&#64;SherzodAxadov2</sub> | **106** | 47 | <sub>Tashkent, Uzbekistan</sub> |
-| 126 | [Akbarjon](https://github.com/akbarjondev) <sub>&#64;akbarjondev</sub> | **104** | 180 | <sub>Tashkent, Uzbekistan</sub> |
-| 127 | [Rustam Tolipov](https://github.com/rustam-tolipov) <sub>&#64;rustam-tolipov</sub> | **104** | 22 | <sub>Tashkent, Tashkent, Uzbekistan</sub> |
+| 126 | [Rustam Tolipov](https://github.com/rustam-tolipov) <sub>&#64;rustam-tolipov</sub> | **105** | 22 | <sub>Tashkent, Tashkent, Uzbekistan</sub> |
+| 127 | [Akbarjon](https://github.com/akbarjondev) <sub>&#64;akbarjondev</sub> | **104** | 180 | <sub>Tashkent, Uzbekistan</sub> |
 | 128 | [Azizbek Nayimov](https://github.com/nayimov747) <sub>&#64;nayimov747</sub> | **104** | 10 | <sub>Bukhara, Uzbekistan</sub> |
 | 129 | [Ibrohim](https://github.com/aibrohim) <sub>&#64;aibrohim</sub> | **103** | 69 | <sub>Tashkent, Uzbekistan</sub> |
 | 130 | [Asadbek](https://github.com/Asadbek682) <sub>&#64;Asadbek682</sub> | **103** | 16 | <sub>Uzbekistan</sub> |

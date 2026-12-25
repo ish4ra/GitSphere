@@ -521,24 +521,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/TraftG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TraftG/opencode-game-studio"><b>TraftG/opencode-game-studio</b></a></td>
+<td align="right"><b>58</b></td>
+<td align="right">9</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/serkanalgur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serkanalgur/phpfuncs"><b>serkanalgur/phpfuncs</b></a><br><sub>PHP functions implementation to Golang. This package is for the Go beginners who have developed PHP code before. You ca…</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/init1lham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/init1lham/AirUx"><b>init1lham/AirUx</b></a><br><sub>AirPlay For Linux</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/TraftG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TraftG/opencode-game-studio"><b>TraftG/opencode-game-studio</b></a></td>
-<td align="right"><b>57</b></td>
-<td align="right">9</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -749,7 +749,7 @@
 | HTML | 1 | ▍ | 299 | #15 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | QML | 1 | ▍ | 165 | #26 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #66 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
-| Shell | 1 | ▍ | 57 | #74 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
+| Shell | 1 | ▍ | 58 | #72 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #86 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
 
 </details>

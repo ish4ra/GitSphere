@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -775,7 +775,7 @@
 | 141 | [Adem Baccara](https://github.com/Adembc) <sub>&#64;Adembc</sub> | **105** | 56 | <sub>Tunisia</sub> |
 | 142 | [Eya Laouini](https://github.com/Eya-Laouini) <sub>&#64;Eya-Laouini</sub> | **104** | 19 | <sub>Tunisia</sub> |
 | 143 | [bettaieb](https://github.com/medalibettaieb) <sub>&#64;medalibettaieb</sub> | **103** | 251 | <sub>Tunis</sub> |
-| 144 | [Sayed Hamdi](https://github.com/sayedhamdi) <sub>&#64;sayedhamdi</sub> | **103** | 110 | <sub>Tunisia</sub> |
+| 144 | [Sayed Hamdi](https://github.com/sayedhamdi) <sub>&#64;sayedhamdi</sub> | **103** | 111 | <sub>Tunisia</sub> |
 | 145 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **103** | 49 | <sub>Tunisia</sub> |
 | 146 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
 | 147 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 512 | <sub>Tunisia</sub> |

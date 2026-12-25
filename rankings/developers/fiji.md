@@ -206,23 +206,23 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/mark-up"><img src="https://avatars.githubusercontent.com/u/1034349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mark-up"><b>Mark Simpson</b></a><br><sub>&#64;mark-up</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">2</td>
-<td><sub>Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/stoicsdielast"><img src="https://avatars.githubusercontent.com/u/153611029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoicsdielast"><b>Parvish Rynal Mohan</b></a><br><sub>&#64;stoicsdielast</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">23</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/rvdeo"><img src="https://avatars.githubusercontent.com/u/24847245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvdeo"><b>Ratneel Deo</b></a><br><sub>&#64;rvdeo</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">20</td>
+<td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/mark-up"><img src="https://avatars.githubusercontent.com/u/1034349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mark-up"><b>Mark Simpson</b></a><br><sub>&#64;mark-up</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">2</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
@@ -493,94 +493,94 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/kobeng"><img src="https://avatars.githubusercontent.com/u/3805839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobeng"><b>suidong wu</b></a><br><sub>&#64;kobeng</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/hull1234"><img src="https://avatars.githubusercontent.com/u/24793561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hull1234"><b>jackhu</b></a><br><sub>&#64;hull1234</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">103</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/kongdecheng"><img src="https://avatars.githubusercontent.com/u/24289636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kongdecheng"><b>Jerry</b></a><br><sub>&#64;kongdecheng</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">25</td>
 <td><sub>0872 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/shadowzey"><img src="https://avatars.githubusercontent.com/u/14288608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadowzey"><b>Ze Yan</b></a><br><sub>&#64;shadowzey</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">25</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/indextg"><img src="https://avatars.githubusercontent.com/u/30791833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indextg"><b>Tian Geng</b></a><br><sub>&#64;indextg</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">19</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/PRC-Cc"><img src="https://avatars.githubusercontent.com/u/20449131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PRC-Cc"><b>cache</b></a><br><sub>&#64;PRC-Cc</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">17</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/rjnl"><img src="https://avatars.githubusercontent.com/u/4531184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjnl"><b>Rajneel Totaram</b></a><br><sub>&#64;rjnl</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td><sub>Suva, Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/GuangZhouzhu"><img src="https://avatars.githubusercontent.com/u/29331271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuangZhouzhu"><b>Ordynn</b></a><br><sub>&#64;GuangZhouzhu</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Solo-Tuilagivou"><img src="https://avatars.githubusercontent.com/u/43298776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Solo-Tuilagivou"><b>Solo Tuilagivou</b></a><br><sub>&#64;Solo-Tuilagivou</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td><sub>Suva, Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/navalkumar007"><img src="https://avatars.githubusercontent.com/u/61232452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navalkumar007"><b>Naval Kumar</b></a><br><sub>&#64;navalkumar007</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Fiji Islands</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/PranavKumar590"><img src="https://avatars.githubusercontent.com/u/84750642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PranavKumar590"><b>Pranav Kumar</b></a><br><sub>&#64;PranavKumar590</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Teahana"><img src="https://avatars.githubusercontent.com/u/163715653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teahana"><b>Adrian Alamu</b></a><br><sub>&#64;Teahana</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/kr7stech"><img src="https://avatars.githubusercontent.com/u/225353111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kr7stech"><b>Kartik Kris Pillay</b></a><br><sub>&#64;kr7stech</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/kobeng"><img src="https://avatars.githubusercontent.com/u/3805839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobeng"><b>suidong wu</b></a><br><sub>&#64;kobeng</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">2</td>
+<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -765,8 +765,8 @@
 | 131 | [maiwang li](https://github.com/limaiwang) <sub>&#64;limaiwang</sub> | **3** | 26 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 132 | [rick147](https://github.com/rick147) <sub>&#64;rick147</sub> | **3** | 25 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 133 | [Mao YanJ](https://github.com/mjayeey) <sub>&#64;mjayeey</sub> | **3** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 134 | [libing](https://github.com/lb290) <sub>&#64;lb290</sub> | **3** | 20 | <sub>0598 ,Emelia Rest ,Marcelenepor…</sub> |
-| 135 | [Morton Lv](https://github.com/morton666) <sub>&#64;morton666</sub> | **3** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 134 | [Morton Lv](https://github.com/morton666) <sub>&#64;morton666</sub> | **3** | 21 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 135 | [libing](https://github.com/lb290) <sub>&#64;lb290</sub> | **3** | 20 | <sub>0598 ,Emelia Rest ,Marcelenepor…</sub> |
 | 136 | [Nick](https://github.com/MKNick) <sub>&#64;MKNick</sub> | **3** | 14 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 137 | [yangstar](https://github.com/hxtsg) <sub>&#64;hxtsg</sub> | **3** | 11 | <sub>0588, Emelia Rest, Marcelenepor…</sub> |
 | 138 | [Kaushik Goundar](https://github.com/K-Goundar00) <sub>&#64;K-Goundar00</sub> | **3** | 9 | <sub>Fiji 🇫🇯</sub> |
@@ -1680,7 +1680,7 @@
 | 588 | 4 | ▏ | #42 <a href="https://github.com/heyyyss">&#64;heyyyss</a> |
 | 0578 | 4 | ▏ | #53 <a href="https://github.com/Boxser567">&#64;Boxser567</a> |
 | 0587 | 4 | ▏ | #214 <a href="https://github.com/zld1005">&#64;zld1005</a> |
-| 0598 | 3 | ▏ | #134 <a href="https://github.com/lb290">&#64;lb290</a> |
+| 0598 | 3 | ▏ | #135 <a href="https://github.com/lb290">&#64;lb290</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

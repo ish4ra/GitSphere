@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Alan-TheGentleman"><img src="https://avatars.githubusercontent.com/u/6935240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alan-TheGentleman"><b>Alan Buscaglia</b></a><br><sub>&#64;Alan-TheGentleman</sub></td>
-<td align="right"><b>2,354</b></td>
+<td align="right"><b>2,355</b></td>
 <td align="right">49</td>
 <td><sub>Spain, Barcelona</sub></td>
 </tr>
@@ -913,8 +913,8 @@
 | 271 | [Julio Faerman](https://github.com/faermanj) <sub>&#64;faermanj</sub> | **374** | 136 | <sub>Spain</sub> |
 | 272 | [Ana Polo](https://github.com/AnnaPS) <sub>&#64;AnnaPS</sub> | **374** | 82 | <sub>Spain</sub> |
 | 273 | [Víctor Albertos](https://github.com/VictorAlbertos) <sub>&#64;VictorAlbertos</sub> | **374** | 44 | <sub>Alicante (Spain)</sub> |
-| 274 | [Marina Borisenko](https://github.com/marina-bor-23) <sub>&#64;marina-bor-23</sub> | **372** | 5 | <sub>Spain</sub> |
-| 275 | [Domenico Luciani](https://github.com/dlion) <sub>&#64;dlion</sub> | **371** | 129 | <sub>Spain</sub> |
+| 274 | [Domenico Luciani](https://github.com/dlion) <sub>&#64;dlion</sub> | **372** | 129 | <sub>Spain</sub> |
+| 275 | [Marina Borisenko](https://github.com/marina-bor-23) <sub>&#64;marina-bor-23</sub> | **372** | 5 | <sub>Spain</sub> |
 | 276 | [Julian Stecklina](https://github.com/blitz) <sub>&#64;blitz</sub> | **370** | 170 | <sub>Palma de Mallorca, Spain</sub> |
 | 277 | [Aura](https://github.com/kyranet) <sub>&#64;kyranet</sub> | **369** | 153 | <sub>Madrid, Spain</sub> |
 | 278 | [Nya](https://github.com/NyaGarcia) <sub>&#64;NyaGarcia</sub> | **369** | 28 | <sub>Málaga, Spain</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/en-taha-saad"><img src="https://avatars.githubusercontent.com/u/59686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-taha-saad"><b>Taha Saad</b></a><br><sub>&#64;en-taha-saad</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">90</td>
-<td><sub>Iraq, Baghdad</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/rebaz36"><img src="https://avatars.githubusercontent.com/u/66506429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebaz36"><b>Rebaz Farid</b></a><br><sub>&#64;rebaz36</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">56</td>
 <td><sub>As sulaymaniyah, Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/en-taha-saad"><img src="https://avatars.githubusercontent.com/u/59686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-taha-saad"><b>Taha Saad</b></a><br><sub>&#64;en-taha-saad</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">90</td>
+<td><sub>Iraq, Baghdad</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -751,7 +751,7 @@
 | 117 | [Raafat Turki](https://github.com/RaafatTurki) <sub>&#64;RaafatTurki</sub> | **53** | 61 | <sub>Iraq</sub> |
 | 118 | [Zahraa resen](https://github.com/zahraamohamed) <sub>&#64;zahraamohamed</sub> | **53** | 48 | <sub>iraq</sub> |
 | 119 | [Sajjad Asaad](https://github.com/iq5sa) <sub>&#64;iq5sa</sub> | **52** | 60 | <sub>Baghdad, iraq</sub> |
-| 120 | [Naly Moslih](https://github.com/Nalymoslih) <sub>&#64;Nalymoslih</sub> | **52** | 35 | <sub>Erbil, iraq</sub> |
+| 120 | [Naly Moslih](https://github.com/Nalymoslih) <sub>&#64;Nalymoslih</sub> | **51** | 35 | <sub>Erbil, iraq</sub> |
 | 121 | [Alhasan A. Al-Nasiry](https://github.com/AlhasanIQ) <sub>&#64;AlhasanIQ</sub> | **51** | 27 | <sub>Iraq</sub> |
 | 122 | [m7zr](https://github.com/m7zr) <sub>&#64;m7zr</sub> | **51** | 3 | <sub>iraq</sub> |
 | 123 | [Hussein Fadhil](https://github.com/Husseinfadhel) <sub>&#64;Husseinfadhel</sub> | **50** | 31 | <sub>Baghdad</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,306 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,297 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 18 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/gsouf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsouf/google-url"><b>gsouf/google-url</b></a><br><sub>Library for navigation over google SERP (php written google scraper)</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">31</td>
+<td align="right">30</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -489,7 +489,7 @@
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 62 attributed candidates are tracked.
-- **Location discovery:** round completed 10 Dec 2026.
+- **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

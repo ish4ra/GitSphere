@@ -1024,8 +1024,8 @@
 | 382 | [Stijn de Gooijer](https://github.com/stinodego) <sub>&#64;stinodego</sub> | **314** | 21 | <sub>Amsterdam, Netherlands</sub> |
 | 383 | [Dutch&#95;Osintguy](https://github.com/Dutchosintguy) <sub>&#64;Dutchosintguy</sub> | **313** | 265 | <sub>Netherlands</sub> |
 | 384 | [Erjan K](https://github.com/erjanmx) <sub>&#64;erjanmx</sub> | **313** | 152 | <sub>Netherlands</sub> |
-| 385 | [Tom](https://github.com/TomGrobbe) <sub>&#64;TomGrobbe</sub> | **313** | 22 | <sub>Netherlands</sub> |
-| 386 | [Marc Köhlbrugge](https://github.com/marckohlbrugge) <sub>&#64;marckohlbrugge</sub> | **312** | 144 | <sub>Eindhoven, The Netherlands</sub> |
+| 385 | [Marc Köhlbrugge](https://github.com/marckohlbrugge) <sub>&#64;marckohlbrugge</sub> | **313** | 144 | <sub>Eindhoven, The Netherlands</sub> |
+| 386 | [Tom](https://github.com/TomGrobbe) <sub>&#64;TomGrobbe</sub> | **313** | 22 | <sub>Netherlands</sub> |
 | 387 | [Joaquin Vanschoren](https://github.com/joaquinvanschoren) <sub>&#64;joaquinvanschoren</sub> | **311** | 55 | <sub>Netherlands</sub> |
 | 388 | [Rico Hermans](https://github.com/rix0rrr) <sub>&#64;rix0rrr</sub> | **310** | 105 | <sub>Netherlands</sub> |
 | 389 | [Mick Vleeshouwer](https://github.com/iMicknl) <sub>&#64;iMicknl</sub> | **310** | 82 | <sub>Amsterdam, Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

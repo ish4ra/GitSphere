@@ -801,17 +801,17 @@
 | 167 | [Artur Neumann](https://github.com/individual-it) <sub>&#64;individual-it</sub> | **108** | 53 | <sub>Nepal / Pokhara</sub> |
 | 168 | [yaman](https://github.com/yaman1337) <sub>&#64;yaman1337</sub> | **107** | 67 | <sub>Kathmandu, Nepal</sub> |
 | 169 | [Sandip Bhagat](https://github.com/sandipbgt) <sub>&#64;sandipbgt</sub> | **107** | 37 | <sub>Biratnagar, Nepal</sub> |
-| 170 | [Siddhant128-bit](https://github.com/Siddhant128-bit) <sub>&#64;Siddhant128-bit</sub> | **106** | 64 | <sub>Bhaktapur, Nepal</sub> |
-| 171 | [Santa Basnet](https://github.com/santabasnet) <sub>&#64;santabasnet</sub> | **106** | 36 | <sub>Kathmandu, Nepal</sub> |
-| 172 | [Silson Sapkota](https://github.com/Sls0n) <sub>&#64;Sls0n</sub> | **106** | 26 | <sub>Nepal</sub> |
-| 173 | [Manoj Chand Thaquree](https://github.com/M13chand) <sub>&#64;M13chand</sub> | **106** | 15 | <sub>Nepal</sub> |
-| 174 | [Anish Shilpakar](https://github.com/JuJu2181) <sub>&#64;JuJu2181</sub> | **105** | 276 | <sub>Bhaktapur,Nepal</sub> |
-| 175 | [Nischal Dahal](https://github.com/broisnees) <sub>&#64;broisnees</sub> | **105** | 244 | <sub>Kathmandu, Nepal</sub> |
+| 170 | [Anish Shilpakar](https://github.com/JuJu2181) <sub>&#64;JuJu2181</sub> | **106** | 276 | <sub>Bhaktapur,Nepal</sub> |
+| 171 | [Siddhant128-bit](https://github.com/Siddhant128-bit) <sub>&#64;Siddhant128-bit</sub> | **106** | 64 | <sub>Bhaktapur, Nepal</sub> |
+| 172 | [Santa Basnet](https://github.com/santabasnet) <sub>&#64;santabasnet</sub> | **106** | 36 | <sub>Kathmandu, Nepal</sub> |
+| 173 | [Silson Sapkota](https://github.com/Sls0n) <sub>&#64;Sls0n</sub> | **106** | 26 | <sub>Nepal</sub> |
+| 174 | [Manoj Chand Thaquree](https://github.com/M13chand) <sub>&#64;M13chand</sub> | **106** | 15 | <sub>Nepal</sub> |
+| 175 | [Nischal Dahal](https://github.com/broisnees) <sub>&#64;broisnees</sub> | **105** | 245 | <sub>Kathmandu, Nepal</sub> |
 | 176 | [Satya Raj Awasthi](https://github.com/SatyaRajAwasth1) <sub>&#64;SatyaRajAwasth1</sub> | **105** | 50 | <sub>Kathmandu Nepal</sub> |
-| 177 | [Aayush Adhikari](https://github.com/kripaz777) <sub>&#64;kripaz777</sub> | **104** | 244 | <sub>Bijulibazar,Kathmandu,Nepal</sub> |
-| 178 | [Jagadishwor Dulal](https://github.com/jdulal) <sub>&#64;jdulal</sub> | **104** | 98 | <sub>Kathmandu, Nepal</sub> |
-| 179 | [Binod Jung Bogati](https://github.com/bjungbogati) <sub>&#64;bjungbogati</sub> | **104** | 90 | <sub>Kathmandu, Nepal</sub> |
-| 180 | [Bishwas Shrestha](https://github.com/BishwasGit) <sub>&#64;BishwasGit</sub> | **104** | 31 | <sub>Kathmandu</sub> |
+| 177 | [Bishwas Shrestha](https://github.com/BishwasGit) <sub>&#64;BishwasGit</sub> | **105** | 31 | <sub>Kathmandu</sub> |
+| 178 | [Aayush Adhikari](https://github.com/kripaz777) <sub>&#64;kripaz777</sub> | **104** | 244 | <sub>Bijulibazar,Kathmandu,Nepal</sub> |
+| 179 | [Jagadishwor Dulal](https://github.com/jdulal) <sub>&#64;jdulal</sub> | **104** | 98 | <sub>Kathmandu, Nepal</sub> |
+| 180 | [Binod Jung Bogati](https://github.com/bjungbogati) <sub>&#64;bjungbogati</sub> | **104** | 90 | <sub>Kathmandu, Nepal</sub> |
 | 181 | [Nalem7](https://github.com/nabim777) <sub>&#64;nabim777</sub> | **103** | 41 | <sub>Nepal</sub> |
 | 182 | [Bishwa Jung Shah](https://github.com/beesou777) <sub>&#64;beesou777</sub> | **102** | 77 | <sub>Nepal</sub> |
 | 183 | [Aashish Dhakal](https://github.com/AashishDhakal) <sub>&#64;AashishDhakal</sub> | **102** | 55 | <sub>Gorkha,Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

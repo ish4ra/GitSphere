@@ -931,7 +931,7 @@
 | 289 | [Shaun Lawrie](https://github.com/ShaunLawrie) <sub>&#64;ShaunLawrie</sub> | **109** | 48 | <sub>New Zealand</sub> |
 | 290 | [Tom Clark](https://github.com/tclark) <sub>&#64;tclark</sub> | **109** | 23 | <sub>Dunedin, New Zealand</sub> |
 | 291 | [Jan Larres](https://github.com/janlarres) <sub>&#64;janlarres</sub> | **108** | 35 | <sub>New Zealand</sub> |
-| 292 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **107** | 189 | <sub>Wellington, New Zealand</sub> |
+| 292 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **107** | 190 | <sub>Wellington, New Zealand</sub> |
 | 293 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **107** | 83 | <sub>New Zealand</sub> |
 | 294 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
 | 295 | [Eugene Oskin](https://github.com/EvgeneOskin) <sub>&#64;EvgeneOskin</sub> | **106** | 144 | <sub>Auckland, New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,369 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

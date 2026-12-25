@@ -934,15 +934,15 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Jhonatan GALAIS](https://github.com/komiifo) <sub>&#64;komiifo</sub> | **17** | 15 | 0 | 0 | 0 |
-| 102 | [Pier](https://github.com/gitkyo) <sub>&#64;gitkyo</sub> | **17** | 14 | 0 | 0 | 0 |
-| 103 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **17** | 12 | 0 | 0 | 0 |
-| 104 | [DAMOUR ROUGEMONT Maxime](https://github.com/MaximeRougemont) <sub>&#64;MaximeRougemont</sub> | **16** | 12 | 0 | 0 | 0 |
-| 105 | [nicojennyamelia19-png](https://github.com/nicojennyamelia19-png) <sub>&#64;nicojennyamelia19-png</sub> | **15** | 12 | 2 | 0 | 0 |
-| 106 | [Dina Rajaonson](https://github.com/dinaraj) <sub>&#64;dinaraj</sub> | **14** | 10 | 0 | 0 | 0 |
-| 107 | [Etienne VAYTILINGOM](https://github.com/Arro38) <sub>&#64;Arro38</sub> | **14** | 9 | 2 | 0 | 0 |
-| 108 | [Ludovic](https://github.com/alidorludovic) <sub>&#64;alidorludovic</sub> | **14** | 9 | 3 | 1 | 0 |
-| 109 | [Daphné ANTILOPE](https://github.com/DaphneAntilope) <sub>&#64;DaphneAntilope</sub> | **14** | 8 | 1 | 0 | 0 |
+| 101 | [Pier](https://github.com/gitkyo) <sub>&#64;gitkyo</sub> | **17** | 14 | 0 | 0 | 0 |
+| 102 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **17** | 12 | 0 | 0 | 0 |
+| 103 | [DAMOUR ROUGEMONT Maxime](https://github.com/MaximeRougemont) <sub>&#64;MaximeRougemont</sub> | **16** | 12 | 0 | 0 | 0 |
+| 104 | [nicojennyamelia19-png](https://github.com/nicojennyamelia19-png) <sub>&#64;nicojennyamelia19-png</sub> | **15** | 12 | 2 | 0 | 0 |
+| 105 | [Dina Rajaonson](https://github.com/dinaraj) <sub>&#64;dinaraj</sub> | **14** | 10 | 0 | 0 | 0 |
+| 106 | [Etienne VAYTILINGOM](https://github.com/Arro38) <sub>&#64;Arro38</sub> | **14** | 9 | 2 | 0 | 0 |
+| 107 | [Ludovic](https://github.com/alidorludovic) <sub>&#64;alidorludovic</sub> | **14** | 9 | 3 | 1 | 0 |
+| 108 | [Daphné ANTILOPE](https://github.com/DaphneAntilope) <sub>&#64;DaphneAntilope</sub> | **14** | 8 | 1 | 0 | 0 |
+| 109 | [Jhonatan GALAIS](https://github.com/komiifo) <sub>&#64;komiifo</sub> | **13** | 12 | 0 | 0 | 0 |
 | 110 | [Adilson CAMALON](https://github.com/Dibou974) <sub>&#64;Dibou974</sub> | **13** | 11 | 0 | 0 | 0 |
 | 111 | [RPSebb](https://github.com/RPSebb) <sub>&#64;RPSebb</sub> | **12** | 9 | 0 | 0 | 0 |
 | 112 | [PIGNOLET Alexandre](https://github.com/Konker974) <sub>&#64;Konker974</sub> | **12** | 7 | 0 | 0 | 0 |

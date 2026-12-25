@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/LeonardM01"><img src="https://avatars.githubusercontent.com/u/86668031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonardM01"><b>Leonard Martinis</b></a><br><sub>&#64;LeonardM01</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,219 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,210 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 11 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

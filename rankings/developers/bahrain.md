@@ -853,7 +853,7 @@
 | 219 | [Ahmed Ashlw](https://github.com/AhmedAshlw) <sub>&#64;AhmedAshlw</sub> | **5** | 54 | <sub>Manama, Bahrain</sub> |
 | 220 | [Zainab Althamer](https://github.com/zainnalthamer) <sub>&#64;zainnalthamer</sub> | **5** | 50 | <sub>Bahrain</sub> |
 | 221 | [Mohamed khira](https://github.com/Mkhira) <sub>&#64;Mkhira</sub> | **5** | 39 | <sub>Bahrain</sub> |
-| 222 | [Ali Almahari](https://github.com/almahari) <sub>&#64;almahari</sub> | **5** | 33 | <sub>Bahrain</sub> |
+| 222 | [Ali Almahari](https://github.com/almahari) <sub>&#64;almahari</sub> | **5** | 34 | <sub>Bahrain</sub> |
 | 223 | [walaa](https://github.com/wxmohd) <sub>&#64;wxmohd</sub> | **5** | 32 | <sub>Bahrain</sub> |
 | 224 | [Khalid Al-Kooheji](https://github.com/Noplace) <sub>&#64;Noplace</sub> | **5** | 21 | <sub>Bahrain</sub> |
 | 225 | [HussainWorld](https://github.com/HussainWorld) <sub>&#64;HussainWorld</sub> | **5** | 17 | <sub>Bahrain</sub> |

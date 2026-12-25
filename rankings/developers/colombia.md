@@ -1058,19 +1058,19 @@
 | 416 | [Aldair Luis De Hoyos Teran](https://github.com/dehoyos9804) <sub>&#64;dehoyos9804</sub> | **77** | 21 | <sub>Sincelejo, Tuchin, Colombia</sub> |
 | 417 | [Sneyder Barreto](https://github.com/sneyderdev) <sub>&#64;sneyderdev</sub> | **77** | 19 | <sub>Colombia</sub> |
 | 418 | [Jeffrey Benjamin Brown](https://github.com/JeffreyBenjaminBrown) <sub>&#64;JeffreyBenjaminBrown</sub> | **76** | 107 | <sub>Bogota</sub> |
-| 419 | [Ikdem Ben Mbarek](https://github.com/Ikdemm) <sub>&#64;Ikdemm</sub> | **76** | 58 | <sub>Colombia</sub> |
-| 420 | [Vanessa Rodriguez](https://github.com/vanevrb) <sub>&#64;vanevrb</sub> | **76** | 57 | <sub>Colombia</sub> |
-| 421 | [Santiago Guerrero Jimenez](https://github.com/sguerrero-dev) <sub>&#64;sguerrero-dev</sub> | **76** | 38 | <sub>Colombia</sub> |
-| 422 | [Gustavo Enríquez](https://github.com/gustavoeenriquez) <sub>&#64;gustavoeenriquez</sub> | **76** | 16 | <sub>Colombia</sub> |
-| 423 | [Jorge Argüelles](https://github.com/jorgearguellles) <sub>&#64;jorgearguellles</sub> | **75** | 217 | <sub>Colombia</sub> |
-| 424 | [Katherine Aguilera](https://github.com/KatherinAguilera) <sub>&#64;KatherinAguilera</sub> | **75** | 137 | <sub>Colombia</sub> |
-| 425 | [Aldrin Leal](https://github.com/aldrinleal) <sub>&#64;aldrinleal</sub> | **75** | 123 | <sub>Envigado, Colombia</sub> |
-| 426 | [Sara Bermudez](https://github.com/SaraBermudez4) <sub>&#64;SaraBermudez4</sub> | **75** | 84 | <sub>Medellín, Colombia</sub> |
-| 427 | [David Toca](https://github.com/DavidToca) <sub>&#64;DavidToca</sub> | **75** | 50 | <sub>Colombia</sub> |
-| 428 | [Christian Poveda Ruiz](https://github.com/pvdrz) <sub>&#64;pvdrz</sub> | **75** | 27 | <sub>Bogotá, Colombia</sub> |
-| 429 | [Santiago Vélez G.](https://github.com/svelezg) <sub>&#64;svelezg</sub> | **75** | 24 | <sub>Colombia</sub> |
-| 430 | [Jose Ferney Medina Serrato](https://github.com/Fermec28) <sub>&#64;Fermec28</sub> | **74** | 91 | <sub>Bogota - Colombia</sub> |
-| 431 | [Rami Grisales](https://github.com/orimarselasirg) <sub>&#64;orimarselasirg</sub> | **74** | 71 | <sub>Medellin, Colombia</sub> |
+| 419 | [Vanessa Rodriguez](https://github.com/vanevrb) <sub>&#64;vanevrb</sub> | **76** | 57 | <sub>Colombia</sub> |
+| 420 | [Santiago Guerrero Jimenez](https://github.com/sguerrero-dev) <sub>&#64;sguerrero-dev</sub> | **76** | 38 | <sub>Colombia</sub> |
+| 421 | [Gustavo Enríquez](https://github.com/gustavoeenriquez) <sub>&#64;gustavoeenriquez</sub> | **76** | 16 | <sub>Colombia</sub> |
+| 422 | [Jorge Argüelles](https://github.com/jorgearguellles) <sub>&#64;jorgearguellles</sub> | **75** | 217 | <sub>Colombia</sub> |
+| 423 | [Katherine Aguilera](https://github.com/KatherinAguilera) <sub>&#64;KatherinAguilera</sub> | **75** | 137 | <sub>Colombia</sub> |
+| 424 | [Aldrin Leal](https://github.com/aldrinleal) <sub>&#64;aldrinleal</sub> | **75** | 123 | <sub>Envigado, Colombia</sub> |
+| 425 | [Sara Bermudez](https://github.com/SaraBermudez4) <sub>&#64;SaraBermudez4</sub> | **75** | 84 | <sub>Medellín, Colombia</sub> |
+| 426 | [David Toca](https://github.com/DavidToca) <sub>&#64;DavidToca</sub> | **75** | 50 | <sub>Colombia</sub> |
+| 427 | [Christian Poveda Ruiz](https://github.com/pvdrz) <sub>&#64;pvdrz</sub> | **75** | 27 | <sub>Bogotá, Colombia</sub> |
+| 428 | [Santiago Vélez G.](https://github.com/svelezg) <sub>&#64;svelezg</sub> | **75** | 24 | <sub>Colombia</sub> |
+| 429 | [Jose Ferney Medina Serrato](https://github.com/Fermec28) <sub>&#64;Fermec28</sub> | **74** | 91 | <sub>Bogota - Colombia</sub> |
+| 430 | [Rami Grisales](https://github.com/orimarselasirg) <sub>&#64;orimarselasirg</sub> | **74** | 71 | <sub>Medellin, Colombia</sub> |
+| 431 | [Ikdem Ben Mbarek](https://github.com/Ikdemm) <sub>&#64;Ikdemm</sub> | **74** | 58 | <sub>Colombia</sub> |
 | 432 | [Gabriel Lidenor](https://github.com/GabrielLidenor) <sub>&#64;GabrielLidenor</sub> | **74** | 31 | <sub>Colombia</sub> |
 | 433 | [J. Camilo G.C.](https://github.com/kmilo17pet) <sub>&#64;kmilo17pet</sub> | **74** | 26 | <sub>Medellín, Colombia</sub> |
 | 434 | [Álvaro Iván Martínez Gamba](https://github.com/nsxa) <sub>&#64;nsxa</sub> | **73** | 651 | <sub>Cundinamarca Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

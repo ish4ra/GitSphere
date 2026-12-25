@@ -1053,11 +1053,11 @@
 | 411 | [Matteo Iervasi](https://github.com/JackHack96) <sub>&#64;JackHack96</sub> | **104** | 31 | <sub>Stavanger, Norway</sub> |
 | 412 | [Øyvind Raddum Berg](https://github.com/oyvindberg) <sub>&#64;oyvindberg</sub> | **103** | 86 | <sub>Oslo, Norway</sub> |
 | 413 | [Marek Magdziak](https://github.com/mkmarek) <sub>&#64;mkmarek</sub> | **103** | 29 | <sub>Oslo, Norway</sub> |
-| 414 | [Trond Hindenes](https://github.com/trondhindenes) <sub>&#64;trondhindenes</sub> | **102** | 154 | <sub>Norway</sub> |
-| 415 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **102** | 150 | <sub>Sandefjord, Norway</sub> |
-| 416 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **102** | 147 | <sub>Trondheim, Norway</sub> |
-| 417 | [Sigurd Gartmann](https://github.com/sigurdga) <sub>&#64;sigurdga</sub> | **102** | 53 | <sub>Trondheim, Norway</sub> |
-| 418 | [Kristoffer Vassbø](https://github.com/vassbo) <sub>&#64;vassbo</sub> | **102** | 27 | <sub>Lyefjell / Norway</sub> |
+| 414 | [Kristoffer Vassbø](https://github.com/vassbo) <sub>&#64;vassbo</sub> | **103** | 27 | <sub>Lyefjell / Norway</sub> |
+| 415 | [Trond Hindenes](https://github.com/trondhindenes) <sub>&#64;trondhindenes</sub> | **102** | 154 | <sub>Norway</sub> |
+| 416 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **102** | 150 | <sub>Sandefjord, Norway</sub> |
+| 417 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **102** | 147 | <sub>Trondheim, Norway</sub> |
+| 418 | [Sigurd Gartmann](https://github.com/sigurdga) <sub>&#64;sigurdga</sub> | **102** | 53 | <sub>Trondheim, Norway</sub> |
 | 419 | [Amund Tveit](https://github.com/atveit) <sub>&#64;atveit</sub> | **101** | 173 | <sub>Trondheim, Norway</sub> |
 | 420 | [Ole-André](https://github.com/rodlie) <sub>&#64;rodlie</sub> | **101** | 104 | <sub>Norway</sub> |
 | 421 | [Morten Johan Sørvig](https://github.com/msorvig) <sub>&#64;msorvig</sub> | **101** | 85 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

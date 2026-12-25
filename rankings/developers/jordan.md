@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1639,23 +1639,23 @@
 | 981 | [Rami Ghanem](https://github.com/ramighanem1) <sub>&#64;ramighanem1</sub> | **9** | 51 | <sub>Amman Jordan</sub> |
 | 982 | [Ala&#39;](https://github.com/AlaAlmuhsen) <sub>&#64;AlaAlmuhsen</sub> | **9** | 50 | <sub>Jordan</sub> |
 | 983 | [Ihab Abbas](https://github.com/ihababbas) <sub>&#64;ihababbas</sub> | **9** | 50 | <sub>Jordan</sub> |
-| 984 | [Reham Alfaqeer](https://github.com/rehamjuma) <sub>&#64;rehamjuma</sub> | **9** | 50 | <sub>JORDAN</sub> |
-| 985 | [Emad Almajdalawi](https://github.com/emad-almajdalawi) <sub>&#64;emad-almajdalawi</sub> | **9** | 49 | <sub>Jordan</sub> |
-| 986 | [Ramadan Saidi](https://github.com/ramadan35) <sub>&#64;ramadan35</sub> | **9** | 49 | <sub>Jordan</sub> |
-| 987 | [Tawfeeq Zaghlool](https://github.com/tawfeeqzaghlool) <sub>&#64;tawfeeqzaghlool</sub> | **9** | 49 | <sub>Jordan- Amman</sub> |
-| 988 | [Eyas Tayyem](https://github.com/Eytyy) <sub>&#64;Eytyy</sub> | **9** | 47 | <sub>Amman, Jordan</sub> |
-| 989 | [Issam Haimour (Systems &amp; Automation Eng…](https://github.com/issamHaimour5) <sub>&#64;issamHaimour5</sub> | **9** | 44 | <sub>Amman Jordan</sub> |
-| 990 | [Shadi Aslan](https://github.com/shadilios) <sub>&#64;shadilios</sub> | **9** | 44 | <sub>Jordan</sub> |
-| 991 | [Mohammad Al Farwan](https://github.com/MohammadFarwan) <sub>&#64;MohammadFarwan</sub> | **9** | 43 | <sub>Amman, Jordan</sub> |
-| 992 | [alaa281997](https://github.com/alaa281997) <sub>&#64;alaa281997</sub> | **9** | 41 | <sub>Jordan</sub> |
-| 993 | [Hussein Tirawi](https://github.com/htirawi) <sub>&#64;htirawi</sub> | **9** | 41 | <sub>Jordan</sub> |
-| 994 | [Malek E. Al-Rshaidat](https://github.com/malik9931) <sub>&#64;malik9931</sub> | **9** | 41 | <sub>jordan</sub> |
-| 995 | [mohammadabdalla](https://github.com/mohammadabdalla) <sub>&#64;mohammadabdalla</sub> | **9** | 40 | <sub>Jordan</sub> |
-| 996 | [Qusai Alhanaktah](https://github.com/Qusai-alhanaktah) <sub>&#64;Qusai-alhanaktah</sub> | **9** | 40 | <sub>Jordan</sub> |
-| 997 | [mhamdNaser](https://github.com/mhamdNaser) <sub>&#64;mhamdNaser</sub> | **9** | 39 | <sub>Jordan/Aqaba</sub> |
-| 998 | [Ahmad Ali](https://github.com/byAhmadAli) <sub>&#64;byAhmadAli</sub> | **9** | 33 | <sub>Amman, Jordan</sub> |
-| 999 | [Fuad Abuawad](https://github.com/fuad-bassam) <sub>&#64;fuad-bassam</sub> | **9** | 33 | <sub>Jordan - Amman</sub> |
-| 1000 | [Muna](https://github.com/munaalshorman) <sub>&#64;munaalshorman</sub> | **9** | 32 | <sub>Amman-Jordan</sub> |
+| 984 | [Emad Almajdalawi](https://github.com/emad-almajdalawi) <sub>&#64;emad-almajdalawi</sub> | **9** | 49 | <sub>Jordan</sub> |
+| 985 | [Ramadan Saidi](https://github.com/ramadan35) <sub>&#64;ramadan35</sub> | **9** | 49 | <sub>Jordan</sub> |
+| 986 | [Tawfeeq Zaghlool](https://github.com/tawfeeqzaghlool) <sub>&#64;tawfeeqzaghlool</sub> | **9** | 49 | <sub>Jordan- Amman</sub> |
+| 987 | [Eyas Tayyem](https://github.com/Eytyy) <sub>&#64;Eytyy</sub> | **9** | 47 | <sub>Amman, Jordan</sub> |
+| 988 | [Issam Haimour (Systems &amp; Automation Eng…](https://github.com/issamHaimour5) <sub>&#64;issamHaimour5</sub> | **9** | 44 | <sub>Amman Jordan</sub> |
+| 989 | [Shadi Aslan](https://github.com/shadilios) <sub>&#64;shadilios</sub> | **9** | 44 | <sub>Jordan</sub> |
+| 990 | [Mohammad Al Farwan](https://github.com/MohammadFarwan) <sub>&#64;MohammadFarwan</sub> | **9** | 43 | <sub>Amman, Jordan</sub> |
+| 991 | [alaa281997](https://github.com/alaa281997) <sub>&#64;alaa281997</sub> | **9** | 41 | <sub>Jordan</sub> |
+| 992 | [Hussein Tirawi](https://github.com/htirawi) <sub>&#64;htirawi</sub> | **9** | 41 | <sub>Jordan</sub> |
+| 993 | [Malek E. Al-Rshaidat](https://github.com/malik9931) <sub>&#64;malik9931</sub> | **9** | 41 | <sub>jordan</sub> |
+| 994 | [mohammadabdalla](https://github.com/mohammadabdalla) <sub>&#64;mohammadabdalla</sub> | **9** | 40 | <sub>Jordan</sub> |
+| 995 | [Qusai Alhanaktah](https://github.com/Qusai-alhanaktah) <sub>&#64;Qusai-alhanaktah</sub> | **9** | 40 | <sub>Jordan</sub> |
+| 996 | [mhamdNaser](https://github.com/mhamdNaser) <sub>&#64;mhamdNaser</sub> | **9** | 39 | <sub>Jordan/Aqaba</sub> |
+| 997 | [Ahmad Ali](https://github.com/byAhmadAli) <sub>&#64;byAhmadAli</sub> | **9** | 33 | <sub>Amman, Jordan</sub> |
+| 998 | [Fuad Abuawad](https://github.com/fuad-bassam) <sub>&#64;fuad-bassam</sub> | **9** | 33 | <sub>Jordan - Amman</sub> |
+| 999 | [Muna](https://github.com/munaalshorman) <sub>&#64;munaalshorman</sub> | **9** | 32 | <sub>Amman-Jordan</sub> |
+| 1000 | [Abd Al-Rahman Odeh](https://github.com/Abd-Mohammed) <sub>&#64;Abd-Mohammed</sub> | **9** | 31 | <sub>Jordan, Amman</sub> |
 
 </details>
 
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,162 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,153 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

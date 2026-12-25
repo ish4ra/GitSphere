@@ -791,9 +791,9 @@
 | 157 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **105** | 13 | <sub>Algeria</sub> |
 | 158 | [Younes1](https://github.com/Younes1u) <sub>&#64;Younes1u</sub> | **105** | 7 | <sub>Algérie</sub> |
 | 159 | [Toumi Meriem](https://github.com/Eve-SatOrU) <sub>&#64;Eve-SatOrU</sub> | **104** | 39 | <sub>algeria</sub> |
-| 160 | [Elaziz Dhia eddine](https://github.com/dhiaa00) <sub>&#64;dhiaa00</sub> | **104** | 28 | <sub>Algeria</sub> |
-| 161 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **103** | 162 | <sub>Algeria</sub> |
-| 162 | [hiba NEHILI](https://github.com/hibounashi) <sub>&#64;hibounashi</sub> | **103** | 34 | <sub>Algeria , Skikda &#124; Bejaia</sub> |
+| 160 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **103** | 162 | <sub>Algeria</sub> |
+| 161 | [hiba NEHILI](https://github.com/hibounashi) <sub>&#64;hibounashi</sub> | **103** | 34 | <sub>Algeria , Skikda &#124; Bejaia</sub> |
+| 162 | [Elaziz Dhia eddine](https://github.com/dhiaa00) <sub>&#64;dhiaa00</sub> | **103** | 28 | <sub>Algeria</sub> |
 | 163 | [Aicha Aid](https://github.com/GitTeaching) <sub>&#64;GitTeaching</sub> | **102** | 62 | <sub>Algiers, Algeria</sub> |
 | 164 | [GATTAL Hamza](https://github.com/hmzgtl16) <sub>&#64;hmzgtl16</sub> | **102** | 27 | <sub>Tebessa - Algeria</sub> |
 | 165 | [Mohamed El Mehdi Khalfoun](https://github.com/useCallback) <sub>&#64;useCallback</sub> | **101** | 47 | <sub>Algeria</sub> |
@@ -911,14 +911,14 @@
 | 269 | [Ammar Hamlaoui](https://github.com/mirouhml) <sub>&#64;mirouhml</sub> | **65** | 83 | <sub>Constantine, Algeria</sub> |
 | 270 | [Zitouni Lokmane](https://github.com/iAmLaZa) <sub>&#64;iAmLaZa</sub> | **65** | 48 | <sub>ALGERIA</sub> |
 | 271 | [Nawel BELLIL](https://github.com/Nawel-Bellil) <sub>&#64;Nawel-Bellil</sub> | **65** | 25 | <sub>Algiers, Algeria</sub> |
-| 272 | [Youcef&#95;Allaoua](https://github.com/YoucefAllaoua) <sub>&#64;YoucefAllaoua</sub> | **65** | 23 | <sub>Bejaia , Algeria.</sub> |
-| 273 | [Issam Seghir](https://github.com/issam-seghir) <sub>&#64;issam-seghir</sub> | **65** | 11 | <sub>Algeria</sub> |
-| 274 | [Atallah khedrane](https://github.com/akhedrane) <sub>&#64;akhedrane</sub> | **65** | 10 | <sub>Algeria</sub> |
-| 275 | [Abdullah Chehri](https://github.com/chrhi) <sub>&#64;chrhi</sub> | **64** | 78 | <sub>algeria</sub> |
-| 276 | [Mouloud Hasrane](https://github.com/mouloud240) <sub>&#64;mouloud240</sub> | **64** | 54 | <sub>Algeria</sub> |
-| 277 | [Hayet Fellah](https://github.com/laiifuu) <sub>&#64;laiifuu</sub> | **64** | 53 | <sub>Algeria</sub> |
-| 278 | [kanyo](https://github.com/Chaelsoo) <sub>&#64;Chaelsoo</sub> | **64** | 37 | <sub>Algeria</sub> |
-| 279 | [Salim ABDOUNE](https://github.com/S4L1Mabd) <sub>&#64;S4L1Mabd</sub> | **64** | 30 | <sub>BLIDA , Algeria</sub> |
+| 272 | [Issam Seghir](https://github.com/issam-seghir) <sub>&#64;issam-seghir</sub> | **65** | 11 | <sub>Algeria</sub> |
+| 273 | [Atallah khedrane](https://github.com/akhedrane) <sub>&#64;akhedrane</sub> | **65** | 10 | <sub>Algeria</sub> |
+| 274 | [Abdullah Chehri](https://github.com/chrhi) <sub>&#64;chrhi</sub> | **64** | 78 | <sub>algeria</sub> |
+| 275 | [Mouloud Hasrane](https://github.com/mouloud240) <sub>&#64;mouloud240</sub> | **64** | 54 | <sub>Algeria</sub> |
+| 276 | [Hayet Fellah](https://github.com/laiifuu) <sub>&#64;laiifuu</sub> | **64** | 53 | <sub>Algeria</sub> |
+| 277 | [kanyo](https://github.com/Chaelsoo) <sub>&#64;Chaelsoo</sub> | **64** | 37 | <sub>Algeria</sub> |
+| 278 | [Salim ABDOUNE](https://github.com/S4L1Mabd) <sub>&#64;S4L1Mabd</sub> | **64** | 30 | <sub>BLIDA , Algeria</sub> |
+| 279 | [Youcef&#95;Allaoua](https://github.com/YoucefAllaoua) <sub>&#64;YoucefAllaoua</sub> | **64** | 23 | <sub>Bejaia , Algeria.</sub> |
 | 280 | [amine louni](https://github.com/amine-louni) <sub>&#64;amine-louni</sub> | **64** | 15 | <sub>Algeria</sub> |
 | 281 | [Yasser Belatreche](https://github.com/Yasser-Belatreche) <sub>&#64;Yasser-Belatreche</sub> | **63** | 57 | <sub>Jijel, Algeria</sub> |
 | 282 | [Badreddine Zatout](https://github.com/BadreddineZatout) <sub>&#64;BadreddineZatout</sub> | **63** | 41 | <sub>Batna/Algiers - Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,160 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,151 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

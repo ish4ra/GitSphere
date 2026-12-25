@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:9a5e019d"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Uzbekistan","kind":"users","queue":[{"metric":[0,0],"created":["2020-11-29T16:44:32Z","2022-02-09T20:26:44Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2019-09-19T13:02:18Z","2020-11-29T16:44:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:50Z","2019-09-19T13:02:17Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:49Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:38.448Z","stats":{"splits":45,"leaves":42,"pages":303}},
+"active": {"term":"Uzbekistan","kind":"users","queue":[{"metric":[0,0],"created":["2020-11-29T16:44:32Z","2022-02-09T20:26:44Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[0,0],"created":["2019-09-19T13:02:18Z","2020-11-29T16:44:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:50Z","2019-09-19T13:02:17Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:49Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:38.448Z","stats":{"splits":45,"leaves":42,"pages":309}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":348,"pages":303,"accounts":13774},
+"stats": {"requests":354,"pages":309,"accounts":14074},
 "updatedAt": "2026-11-24T11:15:38.448Z"
 }

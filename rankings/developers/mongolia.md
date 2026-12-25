@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1436,16 +1436,16 @@
 | 778 | [Namuun](https://github.com/Namuun0521) <sub>&#64;Namuun0521</sub> | **1** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 779 | [YOKO](https://github.com/yoko0122) <sub>&#64;yoko0122</sub> | **1** | 12 | <sub>Mongolia</sub> |
 | 780 | [Baljaa1996](https://github.com/Baljaa411) <sub>&#64;Baljaa411</sub> | **1** | 11 | <sub>Mongolia</sub> |
-| 781 | [Эрка. У](https://github.com/Erkadaflown) <sub>&#64;Erkadaflown</sub> | **1** | 11 | <sub>Mongolia</sub> |
-| 782 | [Ganaa Mongol](https://github.com/Gandavaa-zz) <sub>&#64;Gandavaa-zz</sub> | **1** | 11 | <sub>Ulaanbaatar</sub> |
-| 783 | [ideree](https://github.com/idereee314) <sub>&#64;idereee314</sub> | **1** | 11 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 784 | [Batzorig](https://github.com/kenji-07) <sub>&#64;kenji-07</sub> | **1** | 11 | <sub>Mongolia</sub> |
-| 785 | [aphrodite𖤐](https://github.com/sdmitri6) <sub>&#64;sdmitri6</sub> | **1** | 11 | <sub>Mongolia</sub> |
-| 786 | [Byambaa](https://github.com/thebyambaa) <sub>&#64;thebyambaa</sub> | **1** | 11 | <sub>Ulaanbaatar</sub> |
-| 787 | [uuganbayar davaasuren](https://github.com/u0690b) <sub>&#64;u0690b</sub> | **1** | 11 | <sub>Mongolia</sub> |
-| 788 | [Adiyabat Enkhjargal](https://github.com/adiyabat0325) <sub>&#64;adiyabat0325</sub> | **1** | 10 | <sub>Ulaanbaatar,Mongolia</sub> |
-| 789 | [Bayaraa](https://github.com/Bayartsetsegley01) <sub>&#64;Bayartsetsegley01</sub> | **1** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 790 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **1** | 10 | <sub>mongolia</sub> |
+| 781 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **1** | 11 | <sub>mongolia</sub> |
+| 782 | [Эрка. У](https://github.com/Erkadaflown) <sub>&#64;Erkadaflown</sub> | **1** | 11 | <sub>Mongolia</sub> |
+| 783 | [Ganaa Mongol](https://github.com/Gandavaa-zz) <sub>&#64;Gandavaa-zz</sub> | **1** | 11 | <sub>Ulaanbaatar</sub> |
+| 784 | [ideree](https://github.com/idereee314) <sub>&#64;idereee314</sub> | **1** | 11 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 785 | [Batzorig](https://github.com/kenji-07) <sub>&#64;kenji-07</sub> | **1** | 11 | <sub>Mongolia</sub> |
+| 786 | [aphrodite𖤐](https://github.com/sdmitri6) <sub>&#64;sdmitri6</sub> | **1** | 11 | <sub>Mongolia</sub> |
+| 787 | [Byambaa](https://github.com/thebyambaa) <sub>&#64;thebyambaa</sub> | **1** | 11 | <sub>Ulaanbaatar</sub> |
+| 788 | [uuganbayar davaasuren](https://github.com/u0690b) <sub>&#64;u0690b</sub> | **1** | 11 | <sub>Mongolia</sub> |
+| 789 | [Adiyabat Enkhjargal](https://github.com/adiyabat0325) <sub>&#64;adiyabat0325</sub> | **1** | 10 | <sub>Ulaanbaatar,Mongolia</sub> |
+| 790 | [Bayaraa](https://github.com/Bayartsetsegley01) <sub>&#64;Bayartsetsegley01</sub> | **1** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 791 | [E n z o m e s](https://github.com/EnzomesHacker) <sub>&#64;EnzomesHacker</sub> | **1** | 10 | <sub>Mongolia</sub> |
 | 792 | [Kholboo](https://github.com/Kholboo) <sub>&#64;Kholboo</sub> | **1** | 10 | <sub>Mongolia</sub> |
 | 793 | [Khatanbold Munkhtur](https://github.com/KrowKuro) <sub>&#64;KrowKuro</sub> | **1** | 10 | <sub>Mongolia</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,931 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,923 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 84 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

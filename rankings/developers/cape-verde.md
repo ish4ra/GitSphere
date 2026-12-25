@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 443</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟢 211</sub></a> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 443</sub> | <a href="../contributors/cape-verde.md">🔥<br><sub>Contributors</sub><br><sub>🟢 212</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -912,9 +912,9 @@
 | 270 | [Somos.Cv](https://github.com/SomosCv) <sub>&#64;SomosCv</sub> | **0** | 10 | <sub>Praia, Cabo Verde</sub> |
 | 271 | [Anilton Cabral](https://github.com/aniltoncabral) <sub>&#64;aniltoncabral</sub> | **0** | 9 | <sub>Praia, Cabo-Verde</sub> |
 | 272 | [Helton Ribeiro](https://github.com/Heltonrib) <sub>&#64;Heltonrib</sub> | **0** | 9 | <sub>Ilha Santiago Cabo Verde</sub> |
-| 273 | [Bernaldino centeio Fernandes](https://github.com/DevBernaldino-Fernandes) <sub>&#64;DevBernaldino-Fernandes</sub> | **0** | 8 | <sub>Cabo verde - Praia - Palmarejo…</sub> |
-| 274 | [Kleivy Gomes](https://github.com/KleivyGomes) <sub>&#64;KleivyGomes</sub> | **0** | 8 | <sub>Cape Verde</sub> |
-| 275 | [Marvin Neves](https://github.com/Nivram2001) <sub>&#64;Nivram2001</sub> | **0** | 8 | <sub>Praia, Cabo Verde</sub> |
+| 273 | [Marvin Neves](https://github.com/Nivram2001) <sub>&#64;Nivram2001</sub> | **0** | 9 | <sub>Praia, Cabo Verde</sub> |
+| 274 | [Bernaldino centeio Fernandes](https://github.com/DevBernaldino-Fernandes) <sub>&#64;DevBernaldino-Fernandes</sub> | **0** | 8 | <sub>Cabo verde - Praia - Palmarejo…</sub> |
+| 275 | [Kleivy Gomes](https://github.com/KleivyGomes) <sub>&#64;KleivyGomes</sub> | **0** | 8 | <sub>Cape Verde</sub> |
 | 276 | [TJ](https://github.com/quatemu) <sub>&#64;quatemu</sub> | **0** | 8 | <sub>Cape Verde</sub> |
 | 277 | [Altino Ferreira](https://github.com/Altino2020) <sub>&#64;Altino2020</sub> | **0** | 7 | <sub>Praia, Cape Verde</sub> |
 | 278 | [Jair Mendes](https://github.com/Jair-Mendes) <sub>&#64;Jair-Mendes</sub> | **0** | 7 | <sub>Achada São Filipe, Praia - Cabo…</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/juliusberner"><img src="https://avatars.githubusercontent.com/u/37328030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusberner"><b>Julius Berner</b></a><br><sub>&#64;juliusberner</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">37</td>
+<td><sub>Santa Clara, US</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/tarnfeld"><img src="https://avatars.githubusercontent.com/u/217279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarnfeld"><b>Tom Arnfeld</b></a><br><sub>&#64;tarnfeld</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">113</td>
 <td><sub>San Francisco, US</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/juliusberner"><img src="https://avatars.githubusercontent.com/u/37328030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusberner"><b>Julius Berner</b></a><br><sub>&#64;juliusberner</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">37</td>
-<td><sub>Santa Clara, US</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,911 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,902 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

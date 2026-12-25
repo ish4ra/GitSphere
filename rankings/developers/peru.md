@@ -775,8 +775,8 @@
 | 141 | [Alonso Alvarez](https://github.com/DeluxeAlonso) <sub>&#64;DeluxeAlonso</sub> | **103** | 24 | <sub>Lima, Perú</sub> |
 | 142 | [Michelle Seguil](https://github.com/michellesegv) <sub>&#64;michellesegv</sub> | **102** | 132 | <sub>Perú</sub> |
 | 143 | [Pedro Rau](https://github.com/hydrocodes) <sub>&#64;hydrocodes</sub> | **102** | 13 | <sub>Lima</sub> |
-| 144 | [Diego Torres](https://github.com/diegotc86) <sub>&#64;diegotc86</sub> | **101** | 36 | <sub>Lima, Peru</sub> |
-| 145 | [᧔♡᧓། ྀི𓈒 𓈒 Archy / Kururin ⑅𓏼 𓎢𓎡༢](https://github.com/ivanbadthings) <sub>&#64;ivanbadthings</sub> | **101** | 7 | <sub>𓏼 ‿ །་ 𐂯 ݂ ۫⠀𝒑eru (not from…</sub> |
+| 144 | [᧔♡᧓། ྀི𓈒 𓈒 Archy / Kururin ⑅𓏼 𓎢𓎡༢](https://github.com/ivanbadthings) <sub>&#64;ivanbadthings</sub> | **102** | 7 | <sub>𓏼 ‿ །་ 𐂯 ݂ ۫⠀𝒑eru (not from…</sub> |
+| 145 | [Diego Torres](https://github.com/diegotc86) <sub>&#64;diegotc86</sub> | **101** | 36 | <sub>Lima, Peru</sub> |
 | 146 | [Jheyson Eduardo Galvis Valencia](https://github.com/JheysonGalvis) <sub>&#64;JheysonGalvis</sub> | **100** | 271 | <sub>Perú</sub> |
 | 147 | [Johan López](https://github.com/GxJohan) <sub>&#64;GxJohan</sub> | **100** | 109 | <sub>Perú</sub> |
 | 148 | [Mariano Crowe](https://github.com/merunga) <sub>&#64;merunga</sub> | **100** | 78 | <sub>Lima, Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

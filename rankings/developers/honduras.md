@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/StarSheriff2"><img src="https://avatars.githubusercontent.com/u/61250665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StarSheriff2"><b>Arturo Alvarez</b></a><br><sub>&#64;StarSheriff2</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">85</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/AbrilSamay"><img src="https://avatars.githubusercontent.com/u/76850828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbrilSamay"><b>Alexis Romana</b></a><br><sub>&#64;AbrilSamay</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
@@ -867,8 +867,8 @@
 | 233 | [Tyler](https://github.com/KysTyler) <sub>&#64;KysTyler</sub> | **10** | 31 | <sub>Honduras</sub> |
 | 234 | [Bryan Martínez](https://github.com/thebryanmartinez) <sub>&#64;thebryanmartinez</sub> | **10** | 27 | <sub>Tegucigalpa, Honduras</sub> |
 | 235 | [Daniel Varela](https://github.com/danvarela-dev) <sub>&#64;danvarela-dev</sub> | **10** | 26 | <sub>San Pedro Sula</sub> |
-| 236 | [Christian Conary](https://github.com/conary-h) <sub>&#64;conary-h</sub> | **10** | 22 | <sub>Honduras</sub> |
-| 237 | [Cesar Bonel](https://github.com/cesarabl2894) <sub>&#64;cesarabl2894</sub> | **10** | 21 | <sub>Honduras</sub> |
+| 236 | [Cesar Bonel](https://github.com/cesarabl2894) <sub>&#64;cesarabl2894</sub> | **10** | 21 | <sub>Honduras</sub> |
+| 237 | [Christian Conary](https://github.com/conary-h) <sub>&#64;conary-h</sub> | **10** | 21 | <sub>Honduras</sub> |
 | 238 | [John Mackay](https://github.com/ceteco) <sub>&#64;ceteco</sub> | **10** | 20 | <sub>San Pedro Sula honduras</sub> |
 | 239 | [Ramón Ventura](https://github.com/Ramon-Ventura) <sub>&#64;Ramon-Ventura</sub> | **10** | 20 | <sub>Honduras</sub> |
 | 240 | [Allan Villatoro](https://github.com/allanvillatoro) <sub>&#64;allanvillatoro</sub> | **10** | 18 | <sub>San Pedro Sula</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,702 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,693 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 106 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
