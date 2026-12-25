@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamk-S"><b>Melvin López</b></a><br><sub>&#64;Lamk-S · 306 followers</sub></td>
+<td><a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamk-S"><b>Melvin López</b></a><br><sub>&#64;Lamk-S · 307 followers</sub></td>
 <td align="right"><b>1,245</b></td>
 <td align="right">1,044</td>
 <td align="right">196</td>
@@ -1532,74 +1532,74 @@
 | 680 | [Andrés De la Barra Vásquez](https://github.com/andrucar25) <sub>&#64;andrucar25</sub> | **26** | 23 | 0 | 0 | 0 |
 | 681 | [Joaquin Orihuela](https://github.com/axd3r) <sub>&#64;axd3r</sub> | **26** | 22 | 0 | 0 | 0 |
 | 682 | [victor benavente](https://github.com/templario01) <sub>&#64;templario01</sub> | **26** | 21 | 0 | 0 | 0 |
-| 683 | [Javier Solis Flores](https://github.com/JavierSolis) <sub>&#64;JavierSolis</sub> | **26** | 20 | 0 | 0 | 0 |
-| 684 | [Pedro Rau](https://github.com/hydrocodes) <sub>&#64;hydrocodes</sub> | **25** | 25 | 0 | 0 | 0 |
-| 685 | [Leandro](https://github.com/LeandroPalma27) <sub>&#64;LeandroPalma27</sub> | **25** | 22 | 0 | 0 | 0 |
-| 686 | [Marco Manrique](https://github.com/marcomnrq) <sub>&#64;marcomnrq</sub> | **25** | 21 | 0 | 0 | 0 |
-| 687 | [Leonardo Vidal](https://github.com/lvidal1) <sub>&#64;lvidal1</sub> | **25** | 19 | 5 | 0 | 0 |
-| 688 | [Piero Chavez](https://github.com/PieroChavez) <sub>&#64;PieroChavez</sub> | **25** | 19 | 0 | 0 | 1 |
-| 689 | [Javier Richard Cuicapuza Antonio](https://github.com/Cuica20) <sub>&#64;Cuica20</sub> | **25** | 18 | 2 | 0 | 0 |
-| 690 | [David Motta](https://github.com/dmotta) <sub>&#64;dmotta</sub> | **25** | 17 | 3 | 0 | 0 |
-| 691 | [Wilson zauma](https://github.com/wzorroman) <sub>&#64;wzorroman</sub> | **25** | 17 | 0 | 0 | 0 |
-| 692 | [Heberth López](https://github.com/heblopez) <sub>&#64;heblopez</sub> | **24** | 23 | 0 | 0 | 0 |
-| 693 | [Ali Lozano](https://github.com/AliLozano) <sub>&#64;AliLozano</sub> | **24** | 23 | 0 | 0 | 0 |
-| 694 | [Jhonatan Macazana](https://github.com/jhonatanmacazana) <sub>&#64;jhonatanmacazana</sub> | **24** | 21 | 0 | 0 | 0 |
-| 695 | [Aryans](https://github.com/ArnnySnaydher) <sub>&#64;ArnnySnaydher</sub> | **24** | 20 | 0 | 0 | 0 |
-| 696 | [Rubén Alvarado Orozco](https://github.com/rubenao) <sub>&#64;rubenao</sub> | **24** | 20 | 0 | 0 | 0 |
-| 697 | [Jose Diestra](https://github.com/jdiestramelendez) <sub>&#64;jdiestramelendez</sub> | **24** | 18 | 0 | 0 | 0 |
-| 698 | [Arturo Cuya](https://github.com/arturocuya) <sub>&#64;arturocuya</sub> | **24** | 17 | 1 | 0 | 2 |
-| 699 | [Fernando Palacios](https://github.com/fernandops26) <sub>&#64;fernandops26</sub> | **24** | 15 | 8 | 0 | 0 |
-| 700 | [Cristhian Custodio Hinostroza](https://github.com/cristhiancustodio) <sub>&#64;cristhiancustodio</sub> | **24** | 15 | 0 | 0 | 0 |
-| 701 | [Reisson Saavedra](https://github.com/reissaavedra) <sub>&#64;reissaavedra</sub> | **24** | 11 | 7 | 0 | 2 |
-| 702 | [Jhonatan Tirado](https://github.com/jhonatantirado) <sub>&#64;jhonatantirado</sub> | **23** | 21 | 0 | 0 | 0 |
-| 703 | [Max](https://github.com/maxaqquepucho) <sub>&#64;maxaqquepucho</sub> | **23** | 17 | 2 | 0 | 1 |
-| 704 | [Geogz.JS](https://github.com/George-Fran) <sub>&#64;George-Fran</sub> | **23** | 17 | 0 | 0 | 0 |
-| 705 | [Kevin Davila Benavides](https://github.com/kevindaviladev) <sub>&#64;kevindaviladev</sub> | **23** | 14 | 2 | 0 | 2 |
-| 706 | [Oliver Sandoval](https://github.com/developerpe) <sub>&#64;developerpe</sub> | **23** | 12 | 1 | 0 | 1 |
-| 707 | [Romel Gomez](https://github.com/romelgomez) <sub>&#64;romelgomez</sub> | **23** | 5 | 0 | 0 | 0 |
-| 708 | [Gonzalo Garcia Martinez](https://github.com/zalogarciam) <sub>&#64;zalogarciam</sub> | **22** | 22 | 0 | 0 | 0 |
-| 709 | [Diego Cuevas](https://github.com/DiegoCuevas) <sub>&#64;DiegoCuevas</sub> | **22** | 20 | 0 | 0 | 0 |
-| 710 | [Rodrigo](https://github.com/rodrileonel) <sub>&#64;rodrileonel</sub> | **22** | 19 | 0 | 0 | 0 |
-| 711 | [Samuel Gonzales](https://github.com/samusfree) <sub>&#64;samusfree</sub> | **22** | 19 | 1 | 0 | 0 |
-| 712 | [Leao Urbina](https://github.com/leurjim) <sub>&#64;leurjim</sub> | **22** | 18 | 2 | 0 | 0 |
-| 713 | [Jostin moran](https://github.com/jostin987456321) <sub>&#64;jostin987456321</sub> | **22** | 12 | 0 | 0 | 0 |
-| 714 | [Heberth del Carpio M](https://github.com/HeberthDCM) <sub>&#64;HeberthDCM</sub> | **22** | 11 | 0 | 0 | 0 |
-| 715 | [Leonardo Alipazaga](https://github.com/leoalipazaga) <sub>&#64;leoalipazaga</sub> | **22** | 7 | 9 | 0 | 3 |
-| 716 | [Javier A. Pernia](https://github.com/ApoEXE) <sub>&#64;ApoEXE</sub> | **21** | 21 | 0 | 0 | 0 |
-| 717 | [Carlo López Balbín](https://github.com/carlolb1232) <sub>&#64;carlolb1232</sub> | **21** | 19 | 0 | 0 | 0 |
-| 718 | [Oliver. FP.](https://github.com/Oliver-Fj) <sub>&#64;Oliver-Fj</sub> | **21** | 19 | 0 | 0 | 0 |
-| 719 | [Walter Diaz](https://github.com/imwaltdiaz) <sub>&#64;imwaltdiaz</sub> | **21** | 18 | 0 | 0 | 0 |
-| 720 | [Percy Bobbio](https://github.com/percybobbio) <sub>&#64;percybobbio</sub> | **21** | 17 | 0 | 0 | 0 |
-| 721 | [Oscar Alejandro Flavio García Fuentes](https://github.com/UskoKruM) <sub>&#64;UskoKruM</sub> | **21** | 16 | 0 | 0 | 0 |
-| 722 | [Keny47](https://github.com/Keny4747) <sub>&#64;Keny4747</sub> | **21** | 13 | 3 | 1 | 1 |
-| 723 | [Luiggi Vela](https://github.com/LuiggiVela) <sub>&#64;LuiggiVela</sub> | **21** | 9 | 0 | 0 | 0 |
-| 724 | [Christian](https://github.com/christianxx12) <sub>&#64;christianxx12</sub> | **20** | 19 | 0 | 0 | 0 |
-| 725 | [José Alfredo Ponciano Carranza](https://github.com/mectoys) <sub>&#64;mectoys</sub> | **20** | 19 | 0 | 0 | 0 |
-| 726 | [Chris Leon](https://github.com/zeroark) <sub>&#64;zeroark</sub> | **20** | 18 | 0 | 0 | 0 |
-| 727 | [JGQuispeAnyaipoma](https://github.com/JGabriel19) <sub>&#64;JGabriel19</sub> | **20** | 16 | 0 | 0 | 0 |
-| 728 | [Jahir Medina](https://github.com/jahirmedinacs) <sub>&#64;jahirmedinacs</sub> | **20** | 13 | 1 | 1 | 0 |
-| 729 | [Paul urbina](https://github.com/paulurbina) <sub>&#64;paulurbina</sub> | **20** | 13 | 3 | 0 | 0 |
-| 730 | [Nicolas Ticona](https://github.com/NicolasTicona) <sub>&#64;NicolasTicona</sub> | **20** | 10 | 1 | 0 | 5 |
-| 731 | [Barthur Thomsen](https://github.com/bardurt) <sub>&#64;bardurt</sub> | **19** | 17 | 0 | 0 | 0 |
-| 732 | [David Robles](https://github.com/DavidRoblesAquije) <sub>&#64;DavidRoblesAquije</sub> | **19** | 16 | 0 | 0 | 0 |
-| 733 | [Mariana Navarro](https://github.com/maronare10) <sub>&#64;maronare10</sub> | **19** | 14 | 0 | 0 | 0 |
-| 734 | [Alvaro](https://github.com/zetav0) <sub>&#64;zetav0</sub> | **19** | 14 | 2 | 0 | 0 |
-| 735 | [Ruben Maldonado](https://github.com/rmaldonado) <sub>&#64;rmaldonado</sub> | **19** | 13 | 0 | 0 | 0 |
-| 736 | [Diego](https://github.com/dice9030) <sub>&#64;dice9030</sub> | **19** | 12 | 0 | 0 | 0 |
-| 737 | [Luis Huaman](https://github.com/luizhuaman) <sub>&#64;luizhuaman</sub> | **19** | 10 | 0 | 0 | 0 |
-| 738 | [Lenin Jose](https://github.com/leninplts) <sub>&#64;leninplts</sub> | **19** | 0 | 3 | 0 | 0 |
-| 739 | [Raul Mendez](https://github.com/raulingg) <sub>&#64;raulingg</sub> | **18** | 17 | 0 | 0 | 0 |
-| 740 | [jose manuel rios vega](https://github.com/necritos) <sub>&#64;necritos</sub> | **18** | 17 | 0 | 0 | 0 |
-| 741 | [Ericka Castillo](https://github.com/erickact) <sub>&#64;erickact</sub> | **18** | 17 | 0 | 0 | 0 |
-| 742 | [Victor Herrera](https://github.com/VictorHerrera10) <sub>&#64;VictorHerrera10</sub> | **18** | 15 | 0 | 1 | 0 |
-| 743 | [Ruben Torres Lima](https://github.com/RubenJTL) <sub>&#64;RubenJTL</sub> | **18** | 14 | 0 | 0 | 0 |
-| 744 | [Gutierrez Tineo, Cesar](https://github.com/tineo) <sub>&#64;tineo</sub> | **18** | 13 | 0 | 0 | 0 |
-| 745 | [Juan de Dios Huarancca Cahuana](https://github.com/jhuarancca) <sub>&#64;jhuarancca</sub> | **18** | 13 | 0 | 0 | 0 |
-| 746 | [Javier Pacheco](https://github.com/JPachecoZ) <sub>&#64;JPachecoZ</sub> | **18** | 12 | 0 | 0 | 1 |
-| 747 | [Jefferson Cabrera Villacorta](https://github.com/JeffersonCabrera) <sub>&#64;JeffersonCabrera</sub> | **18** | 12 | 1 | 0 | 1 |
-| 748 | [Daniel](https://github.com/statunizaga) <sub>&#64;statunizaga</sub> | **18** | 11 | 3 | 0 | 4 |
-| 749 | [Edinson Villon Espinoza](https://github.com/xedinsonx) <sub>&#64;xedinsonx</sub> | **18** | 11 | 2 | 0 | 0 |
-| 750 | [marvinjoel](https://github.com/marvinjoel) <sub>&#64;marvinjoel</sub> | **18** | 10 | 1 | 0 | 0 |
+| 683 | [kevin Riveros](https://github.com/kevin-riveros) <sub>&#64;kevin-riveros</sub> | **26** | 20 | 0 | 0 | 0 |
+| 684 | [Javier Solis Flores](https://github.com/JavierSolis) <sub>&#64;JavierSolis</sub> | **26** | 20 | 0 | 0 | 0 |
+| 685 | [Pedro Rau](https://github.com/hydrocodes) <sub>&#64;hydrocodes</sub> | **25** | 25 | 0 | 0 | 0 |
+| 686 | [Leandro](https://github.com/LeandroPalma27) <sub>&#64;LeandroPalma27</sub> | **25** | 22 | 0 | 0 | 0 |
+| 687 | [Marco Manrique](https://github.com/marcomnrq) <sub>&#64;marcomnrq</sub> | **25** | 21 | 0 | 0 | 0 |
+| 688 | [Leonardo Vidal](https://github.com/lvidal1) <sub>&#64;lvidal1</sub> | **25** | 19 | 5 | 0 | 0 |
+| 689 | [Piero Chavez](https://github.com/PieroChavez) <sub>&#64;PieroChavez</sub> | **25** | 19 | 0 | 0 | 1 |
+| 690 | [Javier Richard Cuicapuza Antonio](https://github.com/Cuica20) <sub>&#64;Cuica20</sub> | **25** | 18 | 2 | 0 | 0 |
+| 691 | [David Motta](https://github.com/dmotta) <sub>&#64;dmotta</sub> | **25** | 17 | 3 | 0 | 0 |
+| 692 | [Wilson zauma](https://github.com/wzorroman) <sub>&#64;wzorroman</sub> | **25** | 17 | 0 | 0 | 0 |
+| 693 | [Heberth López](https://github.com/heblopez) <sub>&#64;heblopez</sub> | **24** | 23 | 0 | 0 | 0 |
+| 694 | [Ali Lozano](https://github.com/AliLozano) <sub>&#64;AliLozano</sub> | **24** | 23 | 0 | 0 | 0 |
+| 695 | [Jhonatan Macazana](https://github.com/jhonatanmacazana) <sub>&#64;jhonatanmacazana</sub> | **24** | 21 | 0 | 0 | 0 |
+| 696 | [Aryans](https://github.com/ArnnySnaydher) <sub>&#64;ArnnySnaydher</sub> | **24** | 20 | 0 | 0 | 0 |
+| 697 | [Rubén Alvarado Orozco](https://github.com/rubenao) <sub>&#64;rubenao</sub> | **24** | 20 | 0 | 0 | 0 |
+| 698 | [Jose Diestra](https://github.com/jdiestramelendez) <sub>&#64;jdiestramelendez</sub> | **24** | 18 | 0 | 0 | 0 |
+| 699 | [Arturo Cuya](https://github.com/arturocuya) <sub>&#64;arturocuya</sub> | **24** | 17 | 1 | 0 | 2 |
+| 700 | [Fernando Palacios](https://github.com/fernandops26) <sub>&#64;fernandops26</sub> | **24** | 15 | 8 | 0 | 0 |
+| 701 | [Cristhian Custodio Hinostroza](https://github.com/cristhiancustodio) <sub>&#64;cristhiancustodio</sub> | **24** | 15 | 0 | 0 | 0 |
+| 702 | [Reisson Saavedra](https://github.com/reissaavedra) <sub>&#64;reissaavedra</sub> | **24** | 11 | 7 | 0 | 2 |
+| 703 | [Jhonatan Tirado](https://github.com/jhonatantirado) <sub>&#64;jhonatantirado</sub> | **23** | 21 | 0 | 0 | 0 |
+| 704 | [Max](https://github.com/maxaqquepucho) <sub>&#64;maxaqquepucho</sub> | **23** | 17 | 2 | 0 | 1 |
+| 705 | [Geogz.JS](https://github.com/George-Fran) <sub>&#64;George-Fran</sub> | **23** | 17 | 0 | 0 | 0 |
+| 706 | [Kevin Davila Benavides](https://github.com/kevindaviladev) <sub>&#64;kevindaviladev</sub> | **23** | 14 | 2 | 0 | 2 |
+| 707 | [Oliver Sandoval](https://github.com/developerpe) <sub>&#64;developerpe</sub> | **23** | 12 | 1 | 0 | 1 |
+| 708 | [Romel Gomez](https://github.com/romelgomez) <sub>&#64;romelgomez</sub> | **23** | 5 | 0 | 0 | 0 |
+| 709 | [Gonzalo Garcia Martinez](https://github.com/zalogarciam) <sub>&#64;zalogarciam</sub> | **22** | 22 | 0 | 0 | 0 |
+| 710 | [Diego Cuevas](https://github.com/DiegoCuevas) <sub>&#64;DiegoCuevas</sub> | **22** | 20 | 0 | 0 | 0 |
+| 711 | [Rodrigo](https://github.com/rodrileonel) <sub>&#64;rodrileonel</sub> | **22** | 19 | 0 | 0 | 0 |
+| 712 | [Samuel Gonzales](https://github.com/samusfree) <sub>&#64;samusfree</sub> | **22** | 19 | 1 | 0 | 0 |
+| 713 | [Leao Urbina](https://github.com/leurjim) <sub>&#64;leurjim</sub> | **22** | 18 | 2 | 0 | 0 |
+| 714 | [Jostin moran](https://github.com/jostin987456321) <sub>&#64;jostin987456321</sub> | **22** | 12 | 0 | 0 | 0 |
+| 715 | [Heberth del Carpio M](https://github.com/HeberthDCM) <sub>&#64;HeberthDCM</sub> | **22** | 11 | 0 | 0 | 0 |
+| 716 | [Leonardo Alipazaga](https://github.com/leoalipazaga) <sub>&#64;leoalipazaga</sub> | **22** | 7 | 9 | 0 | 3 |
+| 717 | [Javier A. Pernia](https://github.com/ApoEXE) <sub>&#64;ApoEXE</sub> | **21** | 21 | 0 | 0 | 0 |
+| 718 | [Carlo López Balbín](https://github.com/carlolb1232) <sub>&#64;carlolb1232</sub> | **21** | 19 | 0 | 0 | 0 |
+| 719 | [Oliver. FP.](https://github.com/Oliver-Fj) <sub>&#64;Oliver-Fj</sub> | **21** | 19 | 0 | 0 | 0 |
+| 720 | [Walter Diaz](https://github.com/imwaltdiaz) <sub>&#64;imwaltdiaz</sub> | **21** | 18 | 0 | 0 | 0 |
+| 721 | [Percy Bobbio](https://github.com/percybobbio) <sub>&#64;percybobbio</sub> | **21** | 17 | 0 | 0 | 0 |
+| 722 | [Oscar Alejandro Flavio García Fuentes](https://github.com/UskoKruM) <sub>&#64;UskoKruM</sub> | **21** | 16 | 0 | 0 | 0 |
+| 723 | [Keny47](https://github.com/Keny4747) <sub>&#64;Keny4747</sub> | **21** | 13 | 3 | 1 | 1 |
+| 724 | [Luiggi Vela](https://github.com/LuiggiVela) <sub>&#64;LuiggiVela</sub> | **21** | 9 | 0 | 0 | 0 |
+| 725 | [Christian](https://github.com/christianxx12) <sub>&#64;christianxx12</sub> | **20** | 19 | 0 | 0 | 0 |
+| 726 | [José Alfredo Ponciano Carranza](https://github.com/mectoys) <sub>&#64;mectoys</sub> | **20** | 19 | 0 | 0 | 0 |
+| 727 | [Chris Leon](https://github.com/zeroark) <sub>&#64;zeroark</sub> | **20** | 18 | 0 | 0 | 0 |
+| 728 | [JGQuispeAnyaipoma](https://github.com/JGabriel19) <sub>&#64;JGabriel19</sub> | **20** | 16 | 0 | 0 | 0 |
+| 729 | [Jahir Medina](https://github.com/jahirmedinacs) <sub>&#64;jahirmedinacs</sub> | **20** | 13 | 1 | 1 | 0 |
+| 730 | [Paul urbina](https://github.com/paulurbina) <sub>&#64;paulurbina</sub> | **20** | 13 | 3 | 0 | 0 |
+| 731 | [Nicolas Ticona](https://github.com/NicolasTicona) <sub>&#64;NicolasTicona</sub> | **20** | 10 | 1 | 0 | 5 |
+| 732 | [Barthur Thomsen](https://github.com/bardurt) <sub>&#64;bardurt</sub> | **19** | 17 | 0 | 0 | 0 |
+| 733 | [David Robles](https://github.com/DavidRoblesAquije) <sub>&#64;DavidRoblesAquije</sub> | **19** | 16 | 0 | 0 | 0 |
+| 734 | [Mariana Navarro](https://github.com/maronare10) <sub>&#64;maronare10</sub> | **19** | 14 | 0 | 0 | 0 |
+| 735 | [Alvaro](https://github.com/zetav0) <sub>&#64;zetav0</sub> | **19** | 14 | 2 | 0 | 0 |
+| 736 | [Ruben Maldonado](https://github.com/rmaldonado) <sub>&#64;rmaldonado</sub> | **19** | 13 | 0 | 0 | 0 |
+| 737 | [Diego](https://github.com/dice9030) <sub>&#64;dice9030</sub> | **19** | 12 | 0 | 0 | 0 |
+| 738 | [Luis Huaman](https://github.com/luizhuaman) <sub>&#64;luizhuaman</sub> | **19** | 10 | 0 | 0 | 0 |
+| 739 | [Lenin Jose](https://github.com/leninplts) <sub>&#64;leninplts</sub> | **19** | 0 | 3 | 0 | 0 |
+| 740 | [Raul Mendez](https://github.com/raulingg) <sub>&#64;raulingg</sub> | **18** | 17 | 0 | 0 | 0 |
+| 741 | [jose manuel rios vega](https://github.com/necritos) <sub>&#64;necritos</sub> | **18** | 17 | 0 | 0 | 0 |
+| 742 | [Ericka Castillo](https://github.com/erickact) <sub>&#64;erickact</sub> | **18** | 17 | 0 | 0 | 0 |
+| 743 | [Victor Herrera](https://github.com/VictorHerrera10) <sub>&#64;VictorHerrera10</sub> | **18** | 15 | 0 | 1 | 0 |
+| 744 | [Ruben Torres Lima](https://github.com/RubenJTL) <sub>&#64;RubenJTL</sub> | **18** | 14 | 0 | 0 | 0 |
+| 745 | [Gutierrez Tineo, Cesar](https://github.com/tineo) <sub>&#64;tineo</sub> | **18** | 13 | 0 | 0 | 0 |
+| 746 | [Juan de Dios Huarancca Cahuana](https://github.com/jhuarancca) <sub>&#64;jhuarancca</sub> | **18** | 13 | 0 | 0 | 0 |
+| 747 | [Javier Pacheco](https://github.com/JPachecoZ) <sub>&#64;JPachecoZ</sub> | **18** | 12 | 0 | 0 | 1 |
+| 748 | [Jefferson Cabrera Villacorta](https://github.com/JeffersonCabrera) <sub>&#64;JeffersonCabrera</sub> | **18** | 12 | 1 | 0 | 1 |
+| 749 | [Daniel](https://github.com/statunizaga) <sub>&#64;statunizaga</sub> | **18** | 11 | 3 | 0 | 4 |
+| 750 | [Edinson Villon Espinoza](https://github.com/xedinsonx) <sub>&#64;xedinsonx</sub> | **18** | 11 | 2 | 0 | 0 |
 
 </details>
 
@@ -1608,256 +1608,256 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Gustavo Leon](https://github.com/hpneo) <sub>&#64;hpneo</sub> | **17** | 17 | 0 | 0 | 0 |
-| 752 | [Tineo](https://github.com/tineojf) <sub>&#64;tineojf</sub> | **17** | 17 | 0 | 0 | 0 |
-| 753 | [Juan Carlos Castro Socla](https://github.com/JuanKaCS2910) <sub>&#64;JuanKaCS2910</sub> | **17** | 14 | 0 | 0 | 0 |
-| 754 | [Joaquin Huauya Arotinco](https://github.com/jhadevback) <sub>&#64;jhadevback</sub> | **17** | 14 | 0 | 0 | 0 |
-| 755 | [Jesus More](https://github.com/jesuszmore) <sub>&#64;jesuszmore</sub> | **17** | 13 | 0 | 0 | 0 |
-| 756 | [Angel Hidalgo Curo](https://github.com/Mael7w7) <sub>&#64;Mael7w7</sub> | **17** | 12 | 0 | 0 | 0 |
-| 757 | [Eduardo Alexis](https://github.com/u201314147) <sub>&#64;u201314147</sub> | **17** | 12 | 0 | 0 | 0 |
-| 758 | [Gian Paul Ramirez Pacheco](https://github.com/gianpaul) <sub>&#64;gianpaul</sub> | **17** | 9 | 0 | 0 | 0 |
-| 759 | [Pablo Layme](https://github.com/playmepe) <sub>&#64;playmepe</sub> | **17** | 8 | 0 | 0 | 0 |
-| 760 | [Gustavo Mamani](https://github.com/gustarting) <sub>&#64;gustarting</sub> | **16** | 15 | 0 | 0 | 0 |
-| 761 | [Roseny Quintanilla](https://github.com/Rogocita) <sub>&#64;Rogocita</sub> | **16** | 15 | 1 | 0 | 0 |
-| 762 | [hebert villafuerte](https://github.com/hebertdev) <sub>&#64;hebertdev</sub> | **16** | 14 | 0 | 0 | 0 |
-| 763 | [Flowired](https://github.com/cflorenu) <sub>&#64;cflorenu</sub> | **16** | 11 | 1 | 0 | 0 |
-| 764 | [Patiño Jauja Saturnino](https://github.com/sa-pa-ja) <sub>&#64;sa-pa-ja</sub> | **16** | 11 | 0 | 0 | 0 |
-| 765 | [Ricardo Zárate Sotelo](https://github.com/jlzarates) <sub>&#64;jlzarates</sub> | **16** | 9 | 0 | 0 | 0 |
-| 766 | [Frank Moreno](https://github.com/kranfix) <sub>&#64;kranfix</sub> | **16** | 8 | 8 | 0 | 0 |
-| 767 | [Carlos E. Vasquez Roque](https://github.com/CVasquezroque) <sub>&#64;CVasquezroque</sub> | **16** | 7 | 0 | 0 | 0 |
-| 768 | [aldosiu](https://github.com/aldosiu) <sub>&#64;aldosiu</sub> | **16** | 2 | 0 | 0 | 0 |
-| 769 | [Piero Galindo](https://github.com/Piero7210) <sub>&#64;Piero7210</sub> | **16** | 0 | 8 | 0 | 4 |
-| 770 | [Miguel Angel Sarmiento Tico](https://github.com/miguelsarmientotico) <sub>&#64;miguelsarmientotico</sub> | **15** | 15 | 0 | 0 | 0 |
-| 771 | [Elmerson Portugal](https://github.com/Emerson-Portugal) <sub>&#64;Emerson-Portugal</sub> | **15** | 14 | 0 | 0 | 0 |
-| 772 | [Jherson Lopez Pérez](https://github.com/Retr066) <sub>&#64;Retr066</sub> | **15** | 14 | 0 | 0 | 0 |
-| 773 | [Lubeck Huaman](https://github.com/LubeckHuaman) <sub>&#64;LubeckHuaman</sub> | **15** | 13 | 0 | 0 | 0 |
-| 774 | [Salvador Eliot Hilares Barrios](https://github.com/SalvadorHilares) <sub>&#64;SalvadorHilares</sub> | **15** | 12 | 0 | 0 | 0 |
-| 775 | [Isaac Alexis Rivera Sanchez](https://github.com/r00t-64) <sub>&#64;r00t-64</sub> | **15** | 12 | 0 | 0 | 0 |
-| 776 | [Alfredo Aro Terleira](https://github.com/alfredoaroterleira) <sub>&#64;alfredoaroterleira</sub> | **15** | 11 | 0 | 0 | 0 |
-| 777 | [Pedro Curich](https://github.com/pcurich) <sub>&#64;pcurich</sub> | **15** | 11 | 0 | 0 | 0 |
-| 778 | [jmendozaore](https://github.com/jmendozaore) <sub>&#64;jmendozaore</sub> | **15** | 3 | 0 | 0 | 0 |
-| 779 | [Anderley Candela](https://github.com/anderasdfg) <sub>&#64;anderasdfg</sub> | **14** | 13 | 0 | 0 | 0 |
-| 780 | [Daniel Jesús Echegaray Apac](https://github.com/danqwas) <sub>&#64;danqwas</sub> | **14** | 12 | 0 | 0 | 0 |
-| 781 | [ROGER MESTANZA](https://github.com/2ROGHER) <sub>&#64;2ROGHER</sub> | **14** | 12 | 0 | 0 | 0 |
-| 782 | [G. Chaico P.](https://github.com/chaicopadillag) <sub>&#64;chaicopadillag</sub> | **14** | 10 | 0 | 0 | 1 |
-| 783 | [Andrea Albitres](https://github.com/dalbitresb12) <sub>&#64;dalbitresb12</sub> | **14** | 9 | 1 | 1 | 0 |
-| 784 | [Gustavo Joaquin](https://github.com/gustavojoaquin) <sub>&#64;gustavojoaquin</sub> | **14** | 8 | 2 | 0 | 0 |
-| 785 | [Hugo Cam](https://github.com/HugoECam) <sub>&#64;HugoECam</sub> | **14** | 7 | 0 | 0 | 0 |
-| 786 | [Denis J. Palma Abanto](https://github.com/softalchemy) <sub>&#64;softalchemy</sub> | **14** | 6 | 5 | 0 | 1 |
-| 787 | [Christopher Dongo Huarancca](https://github.com/christopherdongo) <sub>&#64;christopherdongo</sub> | **14** | 3 | 0 | 0 | 1 |
-| 788 | [Valeria Belén Cerpa Salas](https://github.com/vcerpasalas) <sub>&#64;vcerpasalas</sub> | **14** | 1 | 1 | 0 | 0 |
-| 789 | [Henry Nawrocki Sztanski](https://github.com/hsztan) <sub>&#64;hsztan</sub> | **13** | 12 | 0 | 0 | 0 |
-| 790 | [Kevin A. Paye Zamata](https://github.com/arkezam) <sub>&#64;arkezam</sub> | **13** | 11 | 0 | 0 | 0 |
-| 791 | [Felix Bossio](https://github.com/Fbossio) <sub>&#64;Fbossio</sub> | **13** | 11 | 0 | 0 | 0 |
-| 792 | [Erick Salazar Aliaga](https://github.com/lerickl) <sub>&#64;lerickl</sub> | **13** | 8 | 0 | 0 | 1 |
-| 793 | [Manu Riveros](https://github.com/Mnuel24RiverosPolo) <sub>&#64;Mnuel24RiverosPolo</sub> | **13** | 7 | 0 | 0 | 1 |
-| 794 | [.](https://github.com/pixiepixeled) <sub>&#64;pixiepixeled</sub> | **13** | 3 | 7 | 0 | 0 |
-| 795 | [Flavio Alvarado Tucto](https://github.com/LilXhan) <sub>&#64;LilXhan</sub> | **13** | 0 | 8 | 0 | 4 |
-| 796 | [Roger Cruz](https://github.com/RogerBCA) <sub>&#64;RogerBCA</sub> | **12** | 11 | 0 | 0 | 0 |
-| 797 | [Carlos Enciso O](https://github.com/carlosenciso) <sub>&#64;carlosenciso</sub> | **12** | 10 | 0 | 0 | 0 |
-| 798 | [Rafael Livise Larico](https://github.com/RavilcoDev) <sub>&#64;RavilcoDev</sub> | **12** | 10 | 0 | 0 | 0 |
-| 799 | [Open Sec](https://github.com/Open-Sec) <sub>&#64;Open-Sec</sub> | **12** | 9 | 0 | 0 | 0 |
-| 800 | [Gino Quispe Calixto](https://github.com/GinoQuispe21) <sub>&#64;GinoQuispe21</sub> | **12** | 9 | 3 | 0 | 0 |
-| 801 | [WHNM](https://github.com/wilsonn) <sub>&#64;wilsonn</sub> | **12** | 9 | 1 | 0 | 0 |
-| 802 | [Marco Alzamora Cueto](https://github.com/immalz) <sub>&#64;immalz</sub> | **12** | 9 | 0 | 0 | 0 |
-| 803 | [Piero Rolando](https://github.com/pierorolando1) <sub>&#64;pierorolando1</sub> | **12** | 7 | 0 | 0 | 0 |
-| 804 | [Daniel Mosvich](https://github.com/danielMosvich) <sub>&#64;danielMosvich</sub> | **12** | 7 | 0 | 0 | 0 |
-| 805 | [Paul Alexander Luque Ccosi](https://github.com/PaulLuqueCcosi) <sub>&#64;PaulLuqueCcosi</sub> | **12** | 6 | 0 | 0 | 0 |
-| 806 | [Josue](https://github.com/j05u3) <sub>&#64;j05u3</sub> | **12** | 5 | 2 | 3 | 1 |
-| 807 | [Jonatan Moreno](https://github.com/jonatanmoreno777) <sub>&#64;jonatanmoreno777</sub> | **11** | 10 | 0 | 0 | 0 |
-| 808 | [Adonis Ventocilla Sanchez](https://github.com/adonisventocilla) <sub>&#64;adonisventocilla</sub> | **11** | 10 | 0 | 0 | 0 |
-| 809 | [Maribel Maza](https://github.com/mysticBel) <sub>&#64;mysticBel</sub> | **11** | 9 | 0 | 0 | 0 |
-| 810 | [Elderson Laborit](https://github.com/enderlabo) <sub>&#64;enderlabo</sub> | **11** | 9 | 0 | 0 | 0 |
-| 811 | [Arnol Cáceres](https://github.com/arnolcb) <sub>&#64;arnolcb</sub> | **11** | 8 | 0 | 0 | 0 |
-| 812 | [miguelvega](https://github.com/miguelvega) <sub>&#64;miguelvega</sub> | **11** | 8 | 0 | 0 | 0 |
-| 813 | [Alejandro Merino](https://github.com/2huBrulee) <sub>&#64;2huBrulee</sub> | **11** | 7 | 1 | 0 | 0 |
-| 814 | [Juan Carlos Ramón Condezo](https://github.com/rcjuancarlosuwu) <sub>&#64;rcjuancarlosuwu</sub> | **11** | 6 | 1 | 0 | 1 |
-| 815 | [Rai](https://github.com/alexRai98) <sub>&#64;alexRai98</sub> | **11** | 4 | 2 | 0 | 0 |
-| 816 | [Ivan Miguel Alarcón Quispe](https://github.com/ivanalarconq) <sub>&#64;ivanalarconq</sub> | **11** | 4 | 0 | 0 | 0 |
-| 817 | [Cesar Cueva](https://github.com/ccum) <sub>&#64;ccum</sub> | **11** | 1 | 1 | 0 | 0 |
-| 818 | [Kevin (Kevo) Perez Garcia](https://github.com/kevinPerezGarcia) <sub>&#64;kevinPerezGarcia</sub> | **11** | 0 | 0 | 0 | 0 |
-| 819 | [Gustavo Gavancho León](https://github.com/gustavogavancho) <sub>&#64;gustavogavancho</sub> | **11** | 0 | 6 | 0 | 0 |
-| 820 | [Jorge L. C. Musaja](https://github.com/musajajorge) <sub>&#64;musajajorge</sub> | **10** | 10 | 0 | 0 | 0 |
-| 821 | [JosephSB](https://github.com/JosephSB) <sub>&#64;JosephSB</sub> | **10** | 10 | 0 | 0 | 0 |
-| 822 | [Javier Escobar](https://github.com/javierescobare) <sub>&#64;javierescobare</sub> | **10** | 9 | 0 | 0 | 0 |
-| 823 | [Juan Deyby Carlos-Chullo](https://github.com/Juandeyby) <sub>&#64;Juandeyby</sub> | **10** | 9 | 1 | 0 | 0 |
-| 824 | [Julio Castillo](https://github.com/zcastle) <sub>&#64;zcastle</sub> | **10** | 9 | 0 | 0 | 0 |
-| 825 | [Jeancarlos De la Cruz Criollo](https://github.com/jeandelacruz) <sub>&#64;jeandelacruz</sub> | **10** | 8 | 0 | 0 | 0 |
-| 826 | [Arturo Romero](https://github.com/arturoromeroae) <sub>&#64;arturoromeroae</sub> | **10** | 8 | 0 | 0 | 0 |
-| 827 | [FrankSVP](https://github.com/FrankSVP) <sub>&#64;FrankSVP</sub> | **10** | 7 | 0 | 0 | 0 |
-| 828 | [Fredy Álvarez](https://github.com/Fredy) <sub>&#64;Fredy</sub> | **10** | 7 | 0 | 2 | 0 |
-| 829 | [Frank Huaylinos Velasquez](https://github.com/frankrhv) <sub>&#64;frankrhv</sub> | **10** | 7 | 0 | 0 | 0 |
-| 830 | [Enzo](https://github.com/egomezv19) <sub>&#64;egomezv19</sub> | **10** | 7 | 0 | 0 | 0 |
-| 831 | [Alexander O.N](https://github.com/AlexanderDevelopment69) <sub>&#64;AlexanderDevelopment69</sub> | **10** | 6 | 0 | 0 | 1 |
-| 832 | [Franklin Quispe](https://github.com/FranklinXPe) <sub>&#64;FranklinXPe</sub> | **10** | 6 | 0 | 0 | 0 |
-| 833 | [Joeloff](https://github.com/ITDevSolution) <sub>&#64;ITDevSolution</sub> | **10** | 4 | 0 | 0 | 0 |
-| 834 | [Cesar Perez](https://github.com/cesaruni84) <sub>&#64;cesaruni84</sub> | **10** | 2 | 0 | 0 | 0 |
-| 835 | [John Kelvie](https://github.com/jkelvie) <sub>&#64;jkelvie</sub> | **9** | 8 | 1 | 0 | 0 |
-| 836 | [Ivo](https://github.com/ivoscc) <sub>&#64;ivoscc</sub> | **9** | 8 | 0 | 0 | 0 |
-| 837 | [Gabriela Paredes Paredes](https://github.com/gabiprds93) <sub>&#64;gabiprds93</sub> | **9** | 8 | 0 | 0 | 0 |
-| 838 | [Luis Tupa](https://github.com/ltsfran) <sub>&#64;ltsfran</sub> | **9** | 8 | 0 | 0 | 0 |
-| 839 | [Enrique Mejia](https://github.com/mejiaej) <sub>&#64;mejiaej</sub> | **9** | 8 | 0 | 0 | 0 |
-| 840 | [mijo](https://github.com/parramiguel) <sub>&#64;parramiguel</sub> | **9** | 8 | 0 | 0 | 0 |
-| 841 | [Pablo S](https://github.com/pschonffeldt) <sub>&#64;pschonffeldt</sub> | **9** | 8 | 0 | 0 | 0 |
-| 842 | [Asis Melgarejo](https://github.com/asismelgarejo) <sub>&#64;asismelgarejo</sub> | **9** | 6 | 0 | 0 | 0 |
-| 843 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **9** | 5 | 2 | 0 | 0 |
-| 844 | [Luis Saavedra Falcon](https://github.com/luisdevelop23) <sub>&#64;luisdevelop23</sub> | **9** | 5 | 0 | 0 | 0 |
-| 845 | [Tayler Viera Ipanaque](https://github.com/TyViera) <sub>&#64;TyViera</sub> | **9** | 5 | 0 | 0 | 0 |
-| 846 | [Jhon Thomas Ticona Chambi](https://github.com/jhonticonachambi) <sub>&#64;jhonticonachambi</sub> | **9** | 5 | 3 | 0 | 0 |
-| 847 | [Carlos&#95;dev](https://github.com/CarlosRoqueM) <sub>&#64;CarlosRoqueM</sub> | **9** | 5 | 3 | 0 | 0 |
-| 848 | [Juan pablo](https://github.com/juanpablocs) <sub>&#64;juanpablocs</sub> | **9** | 4 | 2 | 0 | 1 |
-| 849 | [Luis Cornejo](https://github.com/luiscornejo1) <sub>&#64;luiscornejo1</sub> | **9** | 3 | 0 | 0 | 0 |
-| 850 | [edwin Macalopú](https://github.com/edwinmacalopu) <sub>&#64;edwinmacalopu</sub> | **8** | 8 | 0 | 0 | 0 |
-| 851 | [Luis Miguel Domínguez Piel](https://github.com/luismdp05) <sub>&#64;luismdp05</sub> | **8** | 8 | 0 | 0 | 0 |
-| 852 | [Guillermo Alfaro](https://github.com/galfarotolon) <sub>&#64;galfarotolon</sub> | **8** | 7 | 1 | 0 | 0 |
-| 853 | [Yandira Condo](https://github.com/Aria14cs) <sub>&#64;Aria14cs</sub> | **8** | 7 | 0 | 0 | 0 |
-| 854 | [Jair](https://github.com/NigthDragon5000) <sub>&#64;NigthDragon5000</sub> | **8** | 7 | 0 | 0 | 0 |
-| 855 | [Giordano Díaz](https://github.com/diazgio) <sub>&#64;diazgio</sub> | **8** | 6 | 2 | 0 | 0 |
-| 856 | [elnw](https://github.com/elnw) <sub>&#64;elnw</sub> | **8** | 6 | 0 | 0 | 0 |
-| 857 | [AndreRamosDroidex](https://github.com/AndreRamosDroidex) <sub>&#64;AndreRamosDroidex</sub> | **8** | 6 | 0 | 0 | 0 |
-| 858 | [Elmer Coro Huaman](https://github.com/elmer-coro) <sub>&#64;elmer-coro</sub> | **8** | 6 | 0 | 0 | 0 |
-| 859 | [Mario Camayo](https://github.com/MarioCamayo) <sub>&#64;MarioCamayo</sub> | **8** | 6 | 0 | 0 | 0 |
-| 860 | [Carlos Santander](https://github.com/Gilgammesh) <sub>&#64;Gilgammesh</sub> | **8** | 5 | 0 | 0 | 0 |
-| 861 | [Joshu.Dev](https://github.com/JosueP0721) <sub>&#64;JosueP0721</sub> | **8** | 4 | 0 | 0 | 0 |
-| 862 | [Manuel Alvarado Estanga](https://github.com/manuxo) <sub>&#64;manuxo</sub> | **8** | 4 | 1 | 0 | 0 |
-| 863 | [Wels Theory](https://github.com/WelsTheory) <sub>&#64;WelsTheory</sub> | **8** | 3 | 0 | 0 | 0 |
-| 864 | [Maria Cornejo Lupa](https://github.com/Alex23013) <sub>&#64;Alex23013</sub> | **8** | 3 | 0 | 1 | 0 |
-| 865 | [Kayla de Vivanco](https://github.com/kdevivanco) <sub>&#64;kdevivanco</sub> | **8** | 3 | 2 | 0 | 0 |
-| 866 | [Fabrizio](https://github.com/fabr0d) <sub>&#64;fabr0d</sub> | **8** | 3 | 0 | 0 | 0 |
-| 867 | [&gt;&#95; gpradinett](https://github.com/gpradinett) <sub>&#64;gpradinett</sub> | **8** | 3 | 4 | 0 | 0 |
-| 868 | [Octavio Lafourcade](https://github.com/tavolafourcade) <sub>&#64;tavolafourcade</sub> | **8** | 2 | 0 | 0 | 0 |
-| 869 | [Jefry](https://github.com/jefrydep) <sub>&#64;jefrydep</sub> | **8** | 1 | 0 | 0 | 1 |
-| 870 | [Arctix lecana](https://github.com/dobregon96) <sub>&#64;dobregon96</sub> | **8** | 0 | 0 | 0 | 0 |
-| 871 | [Orestes Ramirez](https://github.com/Oreramirez) <sub>&#64;Oreramirez</sub> | **7** | 7 | 0 | 0 | 0 |
-| 872 | [Cesar Zegarra](https://github.com/czegarram) <sub>&#64;czegarram</sub> | **7** | 6 | 0 | 0 | 0 |
-| 873 | [Walter Vivar](https://github.com/waltervivar1133) <sub>&#64;waltervivar1133</sub> | **7** | 6 | 0 | 0 | 0 |
-| 874 | [Giovanni Ascarza Hinostroza](https://github.com/gascarzah) <sub>&#64;gascarzah</sub> | **7** | 6 | 0 | 0 | 0 |
-| 875 | [Geral Castillo](https://github.com/Hokaid) <sub>&#64;Hokaid</sub> | **7** | 5 | 0 | 0 | 0 |
-| 876 | [Pablo Fernando Guzman Quispe](https://github.com/guzman890) <sub>&#64;guzman890</sub> | **7** | 5 | 0 | 0 | 0 |
-| 877 | [Richarth](https://github.com/sinchijackal) <sub>&#64;sinchijackal</sub> | **7** | 4 | 0 | 0 | 2 |
-| 878 | [Daniel Sanchez](https://github.com/daneelsan) <sub>&#64;daneelsan</sub> | **7** | 3 | 2 | 0 | 0 |
-| 879 | [Abel Anthony Ssc](https://github.com/abelssc) <sub>&#64;abelssc</sub> | **7** | 3 | 0 | 0 | 0 |
-| 880 | [Gerson Alexander Pardo Gamez](https://github.com/jerson) <sub>&#64;jerson</sub> | **7** | 2 | 0 | 0 | 0 |
-| 881 | [Jhon Poma Rosales](https://github.com/jhon2301922021) <sub>&#64;jhon2301922021</sub> | **7** | 2 | 0 | 5 | 0 |
-| 882 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **7** | 1 | 0 | 0 | 0 |
-| 883 | [Raul Rodriguez](https://github.com/raul782) <sub>&#64;raul782</sub> | **7** | 1 | 2 | 0 | 0 |
-| 884 | [Angelo Midieri Rivera](https://github.com/amrcode1) <sub>&#64;amrcode1</sub> | **7** | 0 | 0 | 0 | 0 |
-| 885 | [Cesar-Marca](https://github.com/cesarmarca14) <sub>&#64;cesarmarca14</sub> | **7** | 0 | 0 | 0 | 0 |
-| 886 | [David Elías Esparza Sánchez](https://github.com/desparzas) <sub>&#64;desparzas</sub> | **7** | 0 | 7 | 0 | 0 |
-| 887 | [Elizabeth Flores](https://github.com/Elizabeth02fh) <sub>&#64;Elizabeth02fh</sub> | **6** | 6 | 0 | 0 | 0 |
-| 888 | [Daniela Gonzales](https://github.com/Danielalab) <sub>&#64;Danielalab</sub> | **6** | 5 | 0 | 0 | 0 |
-| 889 | [me](https://github.com/ex) <sub>&#64;ex</sub> | **6** | 5 | 0 | 0 | 0 |
-| 890 | [Jesus Alvan](https://github.com/Yei-Linux) <sub>&#64;Yei-Linux</sub> | **6** | 5 | 0 | 0 | 0 |
-| 891 | [GroverTB](https://github.com/grovertb) <sub>&#64;grovertb</sub> | **6** | 5 | 0 | 0 | 0 |
-| 892 | [Erick Orlando ©](https://github.com/erickorlando) <sub>&#64;erickorlando</sub> | **6** | 4 | 0 | 0 | 0 |
-| 893 | [Carlos Becerra Rodriguez](https://github.com/carlosCharz) <sub>&#64;carlosCharz</sub> | **6** | 4 | 0 | 0 | 0 |
-| 894 | [V1llena17](https://github.com/CarlosVillena17) <sub>&#64;CarlosVillena17</sub> | **6** | 4 | 2 | 0 | 0 |
-| 895 | [greciagarciav](https://github.com/greciagarciav) <sub>&#64;greciagarciav</sub> | **6** | 4 | 0 | 0 | 0 |
-| 896 | [Christian Rivero Arnez](https://github.com/DwijanX) <sub>&#64;DwijanX</sub> | **6** | 4 | 0 | 0 | 0 |
-| 897 | [Rodrigo](https://github.com/Aley-r-t) <sub>&#64;Aley-r-t</sub> | **6** | 4 | 0 | 0 | 0 |
-| 898 | [Erick Felipa](https://github.com/Efelipa) <sub>&#64;Efelipa</sub> | **6** | 4 | 0 | 0 | 0 |
-| 899 | [Renato Postigo](https://github.com/Naateri) <sub>&#64;Naateri</sub> | **6** | 4 | 1 | 0 | 0 |
-| 900 | [Sonny Del Valle](https://github.com/SonnyLD) <sub>&#64;SonnyLD</sub> | **6** | 4 | 0 | 0 | 0 |
-| 901 | [leo2105](https://github.com/leo2105) <sub>&#64;leo2105</sub> | **6** | 3 | 0 | 0 | 0 |
-| 902 | [José Berríos](https://github.com/surphury) <sub>&#64;surphury</sub> | **6** | 3 | 0 | 0 | 0 |
-| 903 | [Marvin Abisrror](https://github.com/Marvinsky) <sub>&#64;Marvinsky</sub> | **6** | 3 | 0 | 0 | 0 |
-| 904 | [Kevin J. Monter Zea.](https://github.com/kvto) <sub>&#64;kvto</sub> | **6** | 3 | 0 | 0 | 0 |
-| 905 | [Mariley](https://github.com/Mariley20) <sub>&#64;Mariley20</sub> | **6** | 3 | 0 | 0 | 0 |
-| 906 | [Pierre Guillen](https://github.com/cerberodev) <sub>&#64;cerberodev</sub> | **6** | 2 | 0 | 0 | 0 |
-| 907 | [Sebastian Acosta Alonso](https://github.com/jaggervlad) <sub>&#64;jaggervlad</sub> | **6** | 2 | 2 | 0 | 0 |
-| 908 | [Ruben Jesus Quispe Montoya](https://github.com/rquispem) <sub>&#64;rquispem</sub> | **6** | 2 | 0 | 0 | 2 |
-| 909 | [Roger Natividad](https://github.com/RogerNatividad) <sub>&#64;RogerNatividad</sub> | **6** | 1 | 0 | 0 | 1 |
-| 910 | [Jean Lau](https://github.com/jlaua) <sub>&#64;jlaua</sub> | **6** | 1 | 0 | 0 | 0 |
-| 911 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **6** | 0 | 3 | 0 | 0 |
-| 912 | [Henry Leon](https://github.com/Lionous) <sub>&#64;Lionous</sub> | **5** | 5 | 0 | 0 | 0 |
-| 913 | [Luis Maldonado de la Torre](https://github.com/LuisMaldonado-py) <sub>&#64;LuisMaldonado-py</sub> | **5** | 5 | 0 | 0 | 0 |
-| 914 | [Junihor Moran](https://github.com/newiclus) <sub>&#64;newiclus</sub> | **5** | 5 | 0 | 0 | 0 |
-| 915 | [Diego Matienzo](https://github.com/diegomc365) <sub>&#64;diegomc365</sub> | **5** | 4 | 0 | 0 | 0 |
-| 916 | [Renato Valer](https://github.com/valer9826) <sub>&#64;valer9826</sub> | **5** | 4 | 0 | 0 | 0 |
-| 917 | [Reiner Marquez](https://github.com/rmaceissoft) <sub>&#64;rmaceissoft</sub> | **5** | 3 | 0 | 0 | 0 |
-| 918 | [Michael Larico Barzola](https://github.com/mlaricobar) <sub>&#64;mlaricobar</sub> | **5** | 3 | 2 | 0 | 0 |
-| 919 | [Carlos Javier Bazan Huaman](https://github.com/pacoyx) <sub>&#64;pacoyx</sub> | **5** | 2 | 0 | 0 | 0 |
-| 920 | [Josh Ospina Tafur](https://github.com/JoshDev1205) <sub>&#64;JoshDev1205</sub> | **5** | 1 | 0 | 0 | 0 |
-| 921 | [Luis Sardon](https://github.com/luissardon) <sub>&#64;luissardon</sub> | **5** | 1 | 1 | 0 | 2 |
-| 922 | [Edwin Ortiz](https://github.com/kaspydev) <sub>&#64;kaspydev</sub> | **5** | 0 | 0 | 0 | 0 |
-| 923 | [Jonathan Ceferino](https://github.com/mcholy) <sub>&#64;mcholy</sub> | **5** | 0 | 0 | 0 | 0 |
-| 924 | [Jorge](https://github.com/anarquia17) <sub>&#64;anarquia17</sub> | **5** | 0 | 0 | 0 | 0 |
-| 925 | [Washington Acero](https://github.com/washyn) <sub>&#64;washyn</sub> | **5** | 0 | 0 | 0 | 0 |
-| 926 | [Raul Contreras](https://github.com/hendrul) <sub>&#64;hendrul</sub> | **5** | 0 | 0 | 0 | 0 |
-| 927 | [Anna Absi](https://github.com/annaabsi) <sub>&#64;annaabsi</sub> | **4** | 4 | 0 | 0 | 0 |
-| 928 | [Jimena Alexandra Ruiz Cerna](https://github.com/LaMalditaProgramadora) <sub>&#64;LaMalditaProgramadora</sub> | **4** | 3 | 0 | 0 | 0 |
-| 929 | [Alexis Mendoza](https://github.com/texsmv) <sub>&#64;texsmv</sub> | **4** | 3 | 0 | 0 | 0 |
-| 930 | [Kurt Angeles](https://github.com/kurttck) <sub>&#64;kurttck</sub> | **4** | 3 | 0 | 0 | 0 |
-| 931 | [Luis Solier](https://github.com/lsolier) <sub>&#64;lsolier</sub> | **4** | 3 | 0 | 0 | 0 |
-| 932 | [Adrian AB](https://github.com/AdrianAB30) <sub>&#64;AdrianAB30</sub> | **4** | 3 | 0 | 0 | 0 |
-| 933 | [M7kxy](https://github.com/JuniorSebastian) <sub>&#64;JuniorSebastian</sub> | **4** | 3 | 0 | 0 | 0 |
-| 934 | [Andrés Josué Neyra Derteano](https://github.com/AJ-Derteano) <sub>&#64;AJ-Derteano</sub> | **4** | 2 | 0 | 0 | 0 |
-| 935 | [Ytalo Elias Borja Mori](https://github.com/ytachi0026) <sub>&#64;ytachi0026</sub> | **4** | 2 | 0 | 0 | 0 |
-| 936 | [Angely Rosario](https://github.com/AngelyRosario) <sub>&#64;AngelyRosario</sub> | **4** | 2 | 0 | 0 | 0 |
-| 937 | [Alex Mamani](https://github.com/AlessS4ndro69) <sub>&#64;AlessS4ndro69</sub> | **4** | 2 | 0 | 0 | 0 |
-| 938 | [Andre Acosta](https://github.com/Andre-Acosta2022) <sub>&#64;Andre-Acosta2022</sub> | **4** | 2 | 0 | 0 | 0 |
-| 939 | [Uzi Mamani](https://github.com/uzigula) <sub>&#64;uzigula</sub> | **4** | 1 | 0 | 0 | 0 |
-| 940 | [Alain Alejo](https://github.com/alainno) <sub>&#64;alainno</sub> | **4** | 1 | 0 | 0 | 0 |
-| 941 | [jonathan](https://github.com/jonaqp) <sub>&#64;jonaqp</sub> | **4** | 1 | 1 | 0 | 0 |
-| 942 | [Irwin Estrada](https://github.com/irwinet) <sub>&#64;irwinet</sub> | **4** | 1 | 1 | 0 | 0 |
-| 943 | [Juan Carlos Espinoza Zurita](https://github.com/seethersan) <sub>&#64;seethersan</sub> | **4** | 0 | 1 | 0 | 0 |
-| 944 | [César Marcelo Ortega Godoy](https://github.com/CesarOG) <sub>&#64;CesarOG</sub> | **4** | 0 | 0 | 0 | 0 |
-| 945 | [Freddy Mendoza Ticona](https://github.com/freddy120) <sub>&#64;freddy120</sub> | **4** | 0 | 0 | 0 | 0 |
-| 946 | [Kattya Cuevas](https://github.com/KattyaCuevas) <sub>&#64;KattyaCuevas</sub> | **3** | 3 | 0 | 0 | 0 |
-| 947 | [Michelle Seguil](https://github.com/michellesegv) <sub>&#64;michellesegv</sub> | **3** | 3 | 0 | 0 | 0 |
-| 948 | [Vanessa Paco Ramos](https://github.com/vanessapr) <sub>&#64;vanessapr</sub> | **3** | 3 | 0 | 0 | 0 |
-| 949 | [Lissa Casas](https://github.com/lissavcasas) <sub>&#64;lissavcasas</sub> | **3** | 2 | 0 | 0 | 0 |
-| 950 | [Alejandro](https://github.com/AngelRodRo) <sub>&#64;AngelRodRo</sub> | **3** | 2 | 0 | 0 | 0 |
-| 951 | [Frank](https://github.com/frankdev7) <sub>&#64;frankdev7</sub> | **3** | 2 | 0 | 0 | 0 |
-| 952 | [Sanchez Emir](https://github.com/SanchezEmir) <sub>&#64;SanchezEmir</sub> | **3** | 2 | 1 | 0 | 0 |
-| 953 | [David Paul Porras Cordova](https://github.com/dporrascordova) <sub>&#64;dporrascordova</sub> | **3** | 2 | 0 | 0 | 0 |
-| 954 | [Dani Romero Chávez](https://github.com/dxdsdev) <sub>&#64;dxdsdev</sub> | **3** | 2 | 0 | 0 | 0 |
-| 955 | [Giorgio](https://github.com/gventuraagramonte) <sub>&#64;gventuraagramonte</sub> | **3** | 2 | 0 | 0 | 0 |
-| 956 | [César Quispe](https://github.com/CesarQD98) <sub>&#64;CesarQD98</sub> | **3** | 2 | 0 | 0 | 0 |
-| 957 | [Juan Diego Laredo](https://github.com/DarKNeSsJuaN25) <sub>&#64;DarKNeSsJuaN25</sub> | **3** | 2 | 0 | 0 | 0 |
-| 958 | [Elizabeth Morales Muñoz](https://github.com/eloyina) <sub>&#64;eloyina</sub> | **3** | 2 | 0 | 0 | 0 |
-| 959 | [Josimar Albert Castro López](https://github.com/devjclopez) <sub>&#64;devjclopez</sub> | **3** | 2 | 0 | 0 | 0 |
-| 960 | [Blenda Reyes](https://github.com/BLENDA23) <sub>&#64;BLENDA23</sub> | **3** | 2 | 0 | 0 | 0 |
-| 961 | [Devender singh shekhawat](https://github.com/devender18) <sub>&#64;devender18</sub> | **3** | 2 | 0 | 0 | 0 |
-| 962 | [Jhon Mallcco](https://github.com/Mallco14) <sub>&#64;Mallco14</sub> | **3** | 2 | 0 | 0 | 0 |
-| 963 | [Mario Chois](https://github.com/hunter4466) <sub>&#64;hunter4466</sub> | **3** | 1 | 0 | 0 | 0 |
-| 964 | [Cabos Manuel](https://github.com/CabosManuel) <sub>&#64;CabosManuel</sub> | **3** | 1 | 0 | 0 | 0 |
-| 965 | [Abigail Fernanda Ticlavilca Camac](https://github.com/fernandatc17) <sub>&#64;fernandatc17</sub> | **3** | 1 | 0 | 0 | 0 |
-| 966 | [Edix Carlos](https://github.com/EdixCarlos) <sub>&#64;EdixCarlos</sub> | **3** | 1 | 0 | 0 | 0 |
-| 967 | [Jhonny Mauricio](https://github.com/jhonnyblatez) <sub>&#64;jhonnyblatez</sub> | **3** | 1 | 0 | 0 | 0 |
-| 968 | [Kenny](https://github.com/mokuzaru) <sub>&#64;mokuzaru</sub> | **3** | 0 | 0 | 0 | 0 |
-| 969 | [miglio esaud](https://github.com/mig1098) <sub>&#64;mig1098</sub> | **3** | 0 | 0 | 0 | 0 |
-| 970 | [Kenyo Joel Pecho Ñaupari](https://github.com/kenyoJoel903) <sub>&#64;kenyoJoel903</sub> | **3** | 0 | 0 | 0 | 0 |
-| 971 | [Rommel Samanez](https://github.com/rsamanez) <sub>&#64;rsamanez</sub> | **3** | 0 | 0 | 0 | 0 |
-| 972 | [alexandr campos](https://github.com/alexandr28) <sub>&#64;alexandr28</sub> | **3** | 0 | 0 | 0 | 0 |
-| 973 | [Paolo Paz](https://github.com/Devpaz) <sub>&#64;Devpaz</sub> | **3** | 0 | 0 | 0 | 0 |
-| 974 | [Jesus Agüero](https://github.com/jesusaguero) <sub>&#64;jesusaguero</sub> | **3** | 0 | 0 | 0 | 0 |
-| 975 | [Omar Benites Alfaro](https://github.com/omarbenites) <sub>&#64;omarbenites</sub> | **2** | 2 | 0 | 0 | 0 |
-| 976 | [MitoCode](https://github.com/mitocode21) <sub>&#64;mitocode21</sub> | **2** | 1 | 0 | 0 | 0 |
-| 977 | [Gerald Moreno Morales](https://github.com/geraldmoreno993) <sub>&#64;geraldmoreno993</sub> | **2** | 1 | 0 | 0 | 0 |
-| 978 | [Moisés Cachay Tello](https://github.com/Xpktro) <sub>&#64;Xpktro</sub> | **2** | 1 | 0 | 0 | 0 |
-| 979 | [Joaquín G. L. Z.](https://github.com/Kakalanp) <sub>&#64;Kakalanp</sub> | **2** | 1 | 0 | 0 | 0 |
-| 980 | [Ana Lucia Carhuaz Meneses](https://github.com/Alucia) <sub>&#64;Alucia</sub> | **2** | 1 | 0 | 0 | 0 |
-| 981 | [Jack Chavez Saravia](https://github.com/programadorescs) <sub>&#64;programadorescs</sub> | **2** | 1 | 0 | 0 | 0 |
-| 982 | [Sebastian Ferreyra](https://github.com/Sanki0) <sub>&#64;Sanki0</sub> | **2** | 1 | 0 | 0 | 0 |
-| 983 | [Edwin Donato Dominguez](https://github.com/donnatto) <sub>&#64;donnatto</sub> | **2** | 1 | 0 | 0 | 0 |
-| 984 | [Diego Sullon](https://github.com/DiegoSullon) <sub>&#64;DiegoSullon</sub> | **2** | 1 | 0 | 0 | 0 |
-| 985 | [Fidel Villanueva](https://github.com/fvillanuevape) <sub>&#64;fvillanuevape</sub> | **2** | 1 | 0 | 0 | 0 |
-| 986 | [Felix Ramos](https://github.com/felixrp74) <sub>&#64;felixrp74</sub> | **2** | 1 | 0 | 0 | 0 |
-| 987 | [Jesus Alarcon](https://github.com/JesArc5) <sub>&#64;JesArc5</sub> | **2** | 1 | 0 | 0 | 0 |
-| 988 | [Richard J Inga Aliaga](https://github.com/rxrdsoft18) <sub>&#64;rxrdsoft18</sub> | **2** | 1 | 0 | 0 | 0 |
-| 989 | [Nicolas Prado](https://github.com/tremix) <sub>&#64;tremix</sub> | **2** | 1 | 0 | 0 | 0 |
-| 990 | [Wilmer Negron](https://github.com/xxgdexx) <sub>&#64;xxgdexx</sub> | **2** | 1 | 0 | 0 | 0 |
-| 991 | [John](https://github.com/cjmgalindo) <sub>&#64;cjmgalindo</sub> | **2** | 1 | 0 | 0 | 0 |
-| 992 | [Rebeca Soledad Huallpa Centeno](https://github.com/rhuallpa) <sub>&#64;rhuallpa</sub> | **2** | 1 | 0 | 0 | 0 |
-| 993 | [Renzo Avila](https://github.com/renzo-blockchain) <sub>&#64;renzo-blockchain</sub> | **2** | 0 | 0 | 0 | 0 |
-| 994 | [Lino Cruz](https://github.com/LinoCruz) <sub>&#64;LinoCruz</sub> | **2** | 0 | 0 | 0 | 0 |
-| 995 | [Jean Pierre](https://github.com/JeanGut) <sub>&#64;JeanGut</sub> | **2** | 0 | 0 | 0 | 0 |
-| 996 | [Joseph](https://github.com/martip07) <sub>&#64;martip07</sub> | **2** | 0 | 0 | 0 | 0 |
-| 997 | [Carlos Soria Otárola](https://github.com/Soria-c) <sub>&#64;Soria-c</sub> | **2** | 0 | 2 | 0 | 0 |
-| 998 | [elvis24](https://github.com/elvis24) <sub>&#64;elvis24</sub> | **2** | 0 | 0 | 0 | 0 |
-| 999 | [Esclender Lugo](https://github.com/Esclender) <sub>&#64;Esclender</sub> | **2** | 0 | 0 | 0 | 0 |
-| 1000 | [CESAR MARTIN ORTIZ PINTADO](https://github.com/arcmop) <sub>&#64;arcmop</sub> | **2** | 0 | 0 | 0 | 0 |
+| 751 | [marvinjoel](https://github.com/marvinjoel) <sub>&#64;marvinjoel</sub> | **18** | 10 | 1 | 0 | 0 |
+| 752 | [Gustavo Leon](https://github.com/hpneo) <sub>&#64;hpneo</sub> | **17** | 17 | 0 | 0 | 0 |
+| 753 | [Tineo](https://github.com/tineojf) <sub>&#64;tineojf</sub> | **17** | 17 | 0 | 0 | 0 |
+| 754 | [Juan Carlos Castro Socla](https://github.com/JuanKaCS2910) <sub>&#64;JuanKaCS2910</sub> | **17** | 14 | 0 | 0 | 0 |
+| 755 | [Joaquin Huauya Arotinco](https://github.com/jhadevback) <sub>&#64;jhadevback</sub> | **17** | 14 | 0 | 0 | 0 |
+| 756 | [Jesus More](https://github.com/jesuszmore) <sub>&#64;jesuszmore</sub> | **17** | 13 | 0 | 0 | 0 |
+| 757 | [Angel Hidalgo Curo](https://github.com/Mael7w7) <sub>&#64;Mael7w7</sub> | **17** | 12 | 0 | 0 | 0 |
+| 758 | [Eduardo Alexis](https://github.com/u201314147) <sub>&#64;u201314147</sub> | **17** | 12 | 0 | 0 | 0 |
+| 759 | [Gian Paul Ramirez Pacheco](https://github.com/gianpaul) <sub>&#64;gianpaul</sub> | **17** | 9 | 0 | 0 | 0 |
+| 760 | [Pablo Layme](https://github.com/playmepe) <sub>&#64;playmepe</sub> | **17** | 8 | 0 | 0 | 0 |
+| 761 | [Gustavo Mamani](https://github.com/gustarting) <sub>&#64;gustarting</sub> | **16** | 15 | 0 | 0 | 0 |
+| 762 | [Roseny Quintanilla](https://github.com/Rogocita) <sub>&#64;Rogocita</sub> | **16** | 15 | 1 | 0 | 0 |
+| 763 | [hebert villafuerte](https://github.com/hebertdev) <sub>&#64;hebertdev</sub> | **16** | 14 | 0 | 0 | 0 |
+| 764 | [Flowired](https://github.com/cflorenu) <sub>&#64;cflorenu</sub> | **16** | 11 | 1 | 0 | 0 |
+| 765 | [Patiño Jauja Saturnino](https://github.com/sa-pa-ja) <sub>&#64;sa-pa-ja</sub> | **16** | 11 | 0 | 0 | 0 |
+| 766 | [Ricardo Zárate Sotelo](https://github.com/jlzarates) <sub>&#64;jlzarates</sub> | **16** | 9 | 0 | 0 | 0 |
+| 767 | [Frank Moreno](https://github.com/kranfix) <sub>&#64;kranfix</sub> | **16** | 8 | 8 | 0 | 0 |
+| 768 | [Carlos E. Vasquez Roque](https://github.com/CVasquezroque) <sub>&#64;CVasquezroque</sub> | **16** | 7 | 0 | 0 | 0 |
+| 769 | [aldosiu](https://github.com/aldosiu) <sub>&#64;aldosiu</sub> | **16** | 2 | 0 | 0 | 0 |
+| 770 | [Piero Galindo](https://github.com/Piero7210) <sub>&#64;Piero7210</sub> | **16** | 0 | 8 | 0 | 4 |
+| 771 | [Miguel Angel Sarmiento Tico](https://github.com/miguelsarmientotico) <sub>&#64;miguelsarmientotico</sub> | **15** | 15 | 0 | 0 | 0 |
+| 772 | [Elmerson Portugal](https://github.com/Emerson-Portugal) <sub>&#64;Emerson-Portugal</sub> | **15** | 14 | 0 | 0 | 0 |
+| 773 | [Jherson Lopez Pérez](https://github.com/Retr066) <sub>&#64;Retr066</sub> | **15** | 14 | 0 | 0 | 0 |
+| 774 | [Lubeck Huaman](https://github.com/LubeckHuaman) <sub>&#64;LubeckHuaman</sub> | **15** | 13 | 0 | 0 | 0 |
+| 775 | [Salvador Eliot Hilares Barrios](https://github.com/SalvadorHilares) <sub>&#64;SalvadorHilares</sub> | **15** | 12 | 0 | 0 | 0 |
+| 776 | [Isaac Alexis Rivera Sanchez](https://github.com/r00t-64) <sub>&#64;r00t-64</sub> | **15** | 12 | 0 | 0 | 0 |
+| 777 | [Alfredo Aro Terleira](https://github.com/alfredoaroterleira) <sub>&#64;alfredoaroterleira</sub> | **15** | 11 | 0 | 0 | 0 |
+| 778 | [Pedro Curich](https://github.com/pcurich) <sub>&#64;pcurich</sub> | **15** | 11 | 0 | 0 | 0 |
+| 779 | [jmendozaore](https://github.com/jmendozaore) <sub>&#64;jmendozaore</sub> | **15** | 3 | 0 | 0 | 0 |
+| 780 | [Bailon Paucar](https://github.com/Bailon18) <sub>&#64;Bailon18</sub> | **14** | 13 | 0 | 0 | 0 |
+| 781 | [Anderley Candela](https://github.com/anderasdfg) <sub>&#64;anderasdfg</sub> | **14** | 13 | 0 | 0 | 0 |
+| 782 | [Daniel Jesús Echegaray Apac](https://github.com/danqwas) <sub>&#64;danqwas</sub> | **14** | 12 | 0 | 0 | 0 |
+| 783 | [ROGER MESTANZA](https://github.com/2ROGHER) <sub>&#64;2ROGHER</sub> | **14** | 12 | 0 | 0 | 0 |
+| 784 | [G. Chaico P.](https://github.com/chaicopadillag) <sub>&#64;chaicopadillag</sub> | **14** | 10 | 0 | 0 | 1 |
+| 785 | [Andrea Albitres](https://github.com/dalbitresb12) <sub>&#64;dalbitresb12</sub> | **14** | 9 | 1 | 1 | 0 |
+| 786 | [Gustavo Joaquin](https://github.com/gustavojoaquin) <sub>&#64;gustavojoaquin</sub> | **14** | 8 | 2 | 0 | 0 |
+| 787 | [Hugo Cam](https://github.com/HugoECam) <sub>&#64;HugoECam</sub> | **14** | 7 | 0 | 0 | 0 |
+| 788 | [Denis J. Palma Abanto](https://github.com/softalchemy) <sub>&#64;softalchemy</sub> | **14** | 6 | 5 | 0 | 1 |
+| 789 | [Christopher Dongo Huarancca](https://github.com/christopherdongo) <sub>&#64;christopherdongo</sub> | **14** | 3 | 0 | 0 | 1 |
+| 790 | [Valeria Belén Cerpa Salas](https://github.com/vcerpasalas) <sub>&#64;vcerpasalas</sub> | **14** | 1 | 1 | 0 | 0 |
+| 791 | [Henry Nawrocki Sztanski](https://github.com/hsztan) <sub>&#64;hsztan</sub> | **13** | 12 | 0 | 0 | 0 |
+| 792 | [Kevin A. Paye Zamata](https://github.com/arkezam) <sub>&#64;arkezam</sub> | **13** | 11 | 0 | 0 | 0 |
+| 793 | [Felix Bossio](https://github.com/Fbossio) <sub>&#64;Fbossio</sub> | **13** | 11 | 0 | 0 | 0 |
+| 794 | [Erick Salazar Aliaga](https://github.com/lerickl) <sub>&#64;lerickl</sub> | **13** | 8 | 0 | 0 | 1 |
+| 795 | [Manu Riveros](https://github.com/Mnuel24RiverosPolo) <sub>&#64;Mnuel24RiverosPolo</sub> | **13** | 7 | 0 | 0 | 1 |
+| 796 | [.](https://github.com/pixiepixeled) <sub>&#64;pixiepixeled</sub> | **13** | 3 | 7 | 0 | 0 |
+| 797 | [Flavio Alvarado Tucto](https://github.com/LilXhan) <sub>&#64;LilXhan</sub> | **13** | 0 | 8 | 0 | 4 |
+| 798 | [Roger Cruz](https://github.com/RogerBCA) <sub>&#64;RogerBCA</sub> | **12** | 11 | 0 | 0 | 0 |
+| 799 | [Carlos Enciso O](https://github.com/carlosenciso) <sub>&#64;carlosenciso</sub> | **12** | 10 | 0 | 0 | 0 |
+| 800 | [Rafael Livise Larico](https://github.com/RavilcoDev) <sub>&#64;RavilcoDev</sub> | **12** | 10 | 0 | 0 | 0 |
+| 801 | [Open Sec](https://github.com/Open-Sec) <sub>&#64;Open-Sec</sub> | **12** | 9 | 0 | 0 | 0 |
+| 802 | [Gino Quispe Calixto](https://github.com/GinoQuispe21) <sub>&#64;GinoQuispe21</sub> | **12** | 9 | 3 | 0 | 0 |
+| 803 | [WHNM](https://github.com/wilsonn) <sub>&#64;wilsonn</sub> | **12** | 9 | 1 | 0 | 0 |
+| 804 | [Marco Alzamora Cueto](https://github.com/immalz) <sub>&#64;immalz</sub> | **12** | 9 | 0 | 0 | 0 |
+| 805 | [Piero Rolando](https://github.com/pierorolando1) <sub>&#64;pierorolando1</sub> | **12** | 7 | 0 | 0 | 0 |
+| 806 | [Daniel Mosvich](https://github.com/danielMosvich) <sub>&#64;danielMosvich</sub> | **12** | 7 | 0 | 0 | 0 |
+| 807 | [Paul Alexander Luque Ccosi](https://github.com/PaulLuqueCcosi) <sub>&#64;PaulLuqueCcosi</sub> | **12** | 6 | 0 | 0 | 0 |
+| 808 | [Josue](https://github.com/j05u3) <sub>&#64;j05u3</sub> | **12** | 5 | 2 | 3 | 1 |
+| 809 | [Jonatan Moreno](https://github.com/jonatanmoreno777) <sub>&#64;jonatanmoreno777</sub> | **11** | 10 | 0 | 0 | 0 |
+| 810 | [Adonis Ventocilla Sanchez](https://github.com/adonisventocilla) <sub>&#64;adonisventocilla</sub> | **11** | 10 | 0 | 0 | 0 |
+| 811 | [Maribel Maza](https://github.com/mysticBel) <sub>&#64;mysticBel</sub> | **11** | 9 | 0 | 0 | 0 |
+| 812 | [Elderson Laborit](https://github.com/enderlabo) <sub>&#64;enderlabo</sub> | **11** | 9 | 0 | 0 | 0 |
+| 813 | [Arnol Cáceres](https://github.com/arnolcb) <sub>&#64;arnolcb</sub> | **11** | 8 | 0 | 0 | 0 |
+| 814 | [miguelvega](https://github.com/miguelvega) <sub>&#64;miguelvega</sub> | **11** | 8 | 0 | 0 | 0 |
+| 815 | [Alejandro Merino](https://github.com/2huBrulee) <sub>&#64;2huBrulee</sub> | **11** | 7 | 1 | 0 | 0 |
+| 816 | [Juan Carlos Ramón Condezo](https://github.com/rcjuancarlosuwu) <sub>&#64;rcjuancarlosuwu</sub> | **11** | 6 | 1 | 0 | 1 |
+| 817 | [Rai](https://github.com/alexRai98) <sub>&#64;alexRai98</sub> | **11** | 4 | 2 | 0 | 0 |
+| 818 | [Ivan Miguel Alarcón Quispe](https://github.com/ivanalarconq) <sub>&#64;ivanalarconq</sub> | **11** | 4 | 0 | 0 | 0 |
+| 819 | [Cesar Cueva](https://github.com/ccum) <sub>&#64;ccum</sub> | **11** | 1 | 1 | 0 | 0 |
+| 820 | [Kevin (Kevo) Perez Garcia](https://github.com/kevinPerezGarcia) <sub>&#64;kevinPerezGarcia</sub> | **11** | 0 | 0 | 0 | 0 |
+| 821 | [Gustavo Gavancho León](https://github.com/gustavogavancho) <sub>&#64;gustavogavancho</sub> | **11** | 0 | 6 | 0 | 0 |
+| 822 | [Jorge L. C. Musaja](https://github.com/musajajorge) <sub>&#64;musajajorge</sub> | **10** | 10 | 0 | 0 | 0 |
+| 823 | [JosephSB](https://github.com/JosephSB) <sub>&#64;JosephSB</sub> | **10** | 10 | 0 | 0 | 0 |
+| 824 | [Javier Escobar](https://github.com/javierescobare) <sub>&#64;javierescobare</sub> | **10** | 9 | 0 | 0 | 0 |
+| 825 | [Juan Deyby Carlos-Chullo](https://github.com/Juandeyby) <sub>&#64;Juandeyby</sub> | **10** | 9 | 1 | 0 | 0 |
+| 826 | [Julio Castillo](https://github.com/zcastle) <sub>&#64;zcastle</sub> | **10** | 9 | 0 | 0 | 0 |
+| 827 | [Jeancarlos De la Cruz Criollo](https://github.com/jeandelacruz) <sub>&#64;jeandelacruz</sub> | **10** | 8 | 0 | 0 | 0 |
+| 828 | [Arturo Romero](https://github.com/arturoromeroae) <sub>&#64;arturoromeroae</sub> | **10** | 8 | 0 | 0 | 0 |
+| 829 | [FrankSVP](https://github.com/FrankSVP) <sub>&#64;FrankSVP</sub> | **10** | 7 | 0 | 0 | 0 |
+| 830 | [Fredy Álvarez](https://github.com/Fredy) <sub>&#64;Fredy</sub> | **10** | 7 | 0 | 2 | 0 |
+| 831 | [Frank Huaylinos Velasquez](https://github.com/frankrhv) <sub>&#64;frankrhv</sub> | **10** | 7 | 0 | 0 | 0 |
+| 832 | [Enzo](https://github.com/egomezv19) <sub>&#64;egomezv19</sub> | **10** | 7 | 0 | 0 | 0 |
+| 833 | [Alexander O.N](https://github.com/AlexanderDevelopment69) <sub>&#64;AlexanderDevelopment69</sub> | **10** | 6 | 0 | 0 | 1 |
+| 834 | [Franklin Quispe](https://github.com/FranklinXPe) <sub>&#64;FranklinXPe</sub> | **10** | 6 | 0 | 0 | 0 |
+| 835 | [Joeloff](https://github.com/ITDevSolution) <sub>&#64;ITDevSolution</sub> | **10** | 4 | 0 | 0 | 0 |
+| 836 | [Cesar Perez](https://github.com/cesaruni84) <sub>&#64;cesaruni84</sub> | **10** | 2 | 0 | 0 | 0 |
+| 837 | [John Kelvie](https://github.com/jkelvie) <sub>&#64;jkelvie</sub> | **9** | 8 | 1 | 0 | 0 |
+| 838 | [Ivo](https://github.com/ivoscc) <sub>&#64;ivoscc</sub> | **9** | 8 | 0 | 0 | 0 |
+| 839 | [Gabriela Paredes Paredes](https://github.com/gabiprds93) <sub>&#64;gabiprds93</sub> | **9** | 8 | 0 | 0 | 0 |
+| 840 | [Luis Tupa](https://github.com/ltsfran) <sub>&#64;ltsfran</sub> | **9** | 8 | 0 | 0 | 0 |
+| 841 | [Enrique Mejia](https://github.com/mejiaej) <sub>&#64;mejiaej</sub> | **9** | 8 | 0 | 0 | 0 |
+| 842 | [mijo](https://github.com/parramiguel) <sub>&#64;parramiguel</sub> | **9** | 8 | 0 | 0 | 0 |
+| 843 | [Pablo S](https://github.com/pschonffeldt) <sub>&#64;pschonffeldt</sub> | **9** | 8 | 0 | 0 | 0 |
+| 844 | [Asis Melgarejo](https://github.com/asismelgarejo) <sub>&#64;asismelgarejo</sub> | **9** | 6 | 0 | 0 | 0 |
+| 845 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **9** | 5 | 2 | 0 | 0 |
+| 846 | [Luis Saavedra Falcon](https://github.com/luisdevelop23) <sub>&#64;luisdevelop23</sub> | **9** | 5 | 0 | 0 | 0 |
+| 847 | [Tayler Viera Ipanaque](https://github.com/TyViera) <sub>&#64;TyViera</sub> | **9** | 5 | 0 | 0 | 0 |
+| 848 | [Jhon Thomas Ticona Chambi](https://github.com/jhonticonachambi) <sub>&#64;jhonticonachambi</sub> | **9** | 5 | 3 | 0 | 0 |
+| 849 | [Carlos&#95;dev](https://github.com/CarlosRoqueM) <sub>&#64;CarlosRoqueM</sub> | **9** | 5 | 3 | 0 | 0 |
+| 850 | [Juan pablo](https://github.com/juanpablocs) <sub>&#64;juanpablocs</sub> | **9** | 4 | 2 | 0 | 1 |
+| 851 | [Luis Cornejo](https://github.com/luiscornejo1) <sub>&#64;luiscornejo1</sub> | **9** | 3 | 0 | 0 | 0 |
+| 852 | [edwin Macalopú](https://github.com/edwinmacalopu) <sub>&#64;edwinmacalopu</sub> | **8** | 8 | 0 | 0 | 0 |
+| 853 | [Luis Miguel Domínguez Piel](https://github.com/luismdp05) <sub>&#64;luismdp05</sub> | **8** | 8 | 0 | 0 | 0 |
+| 854 | [Guillermo Alfaro](https://github.com/galfarotolon) <sub>&#64;galfarotolon</sub> | **8** | 7 | 1 | 0 | 0 |
+| 855 | [Yandira Condo](https://github.com/Aria14cs) <sub>&#64;Aria14cs</sub> | **8** | 7 | 0 | 0 | 0 |
+| 856 | [Jair](https://github.com/NigthDragon5000) <sub>&#64;NigthDragon5000</sub> | **8** | 7 | 0 | 0 | 0 |
+| 857 | [Giordano Díaz](https://github.com/diazgio) <sub>&#64;diazgio</sub> | **8** | 6 | 2 | 0 | 0 |
+| 858 | [elnw](https://github.com/elnw) <sub>&#64;elnw</sub> | **8** | 6 | 0 | 0 | 0 |
+| 859 | [AndreRamosDroidex](https://github.com/AndreRamosDroidex) <sub>&#64;AndreRamosDroidex</sub> | **8** | 6 | 0 | 0 | 0 |
+| 860 | [Elmer Coro Huaman](https://github.com/elmer-coro) <sub>&#64;elmer-coro</sub> | **8** | 6 | 0 | 0 | 0 |
+| 861 | [Mario Camayo](https://github.com/MarioCamayo) <sub>&#64;MarioCamayo</sub> | **8** | 6 | 0 | 0 | 0 |
+| 862 | [Carlos Santander](https://github.com/Gilgammesh) <sub>&#64;Gilgammesh</sub> | **8** | 5 | 0 | 0 | 0 |
+| 863 | [Joshu.Dev](https://github.com/JosueP0721) <sub>&#64;JosueP0721</sub> | **8** | 4 | 0 | 0 | 0 |
+| 864 | [Manuel Alvarado Estanga](https://github.com/manuxo) <sub>&#64;manuxo</sub> | **8** | 4 | 1 | 0 | 0 |
+| 865 | [Wels Theory](https://github.com/WelsTheory) <sub>&#64;WelsTheory</sub> | **8** | 3 | 0 | 0 | 0 |
+| 866 | [Maria Cornejo Lupa](https://github.com/Alex23013) <sub>&#64;Alex23013</sub> | **8** | 3 | 0 | 1 | 0 |
+| 867 | [Kayla de Vivanco](https://github.com/kdevivanco) <sub>&#64;kdevivanco</sub> | **8** | 3 | 2 | 0 | 0 |
+| 868 | [Fabrizio](https://github.com/fabr0d) <sub>&#64;fabr0d</sub> | **8** | 3 | 0 | 0 | 0 |
+| 869 | [&gt;&#95; gpradinett](https://github.com/gpradinett) <sub>&#64;gpradinett</sub> | **8** | 3 | 4 | 0 | 0 |
+| 870 | [Octavio Lafourcade](https://github.com/tavolafourcade) <sub>&#64;tavolafourcade</sub> | **8** | 2 | 0 | 0 | 0 |
+| 871 | [Jefry](https://github.com/jefrydep) <sub>&#64;jefrydep</sub> | **8** | 1 | 0 | 0 | 1 |
+| 872 | [Arctix lecana](https://github.com/dobregon96) <sub>&#64;dobregon96</sub> | **8** | 0 | 0 | 0 | 0 |
+| 873 | [Orestes Ramirez](https://github.com/Oreramirez) <sub>&#64;Oreramirez</sub> | **7** | 7 | 0 | 0 | 0 |
+| 874 | [Cesar Zegarra](https://github.com/czegarram) <sub>&#64;czegarram</sub> | **7** | 6 | 0 | 0 | 0 |
+| 875 | [Walter Vivar](https://github.com/waltervivar1133) <sub>&#64;waltervivar1133</sub> | **7** | 6 | 0 | 0 | 0 |
+| 876 | [Giovanni Ascarza Hinostroza](https://github.com/gascarzah) <sub>&#64;gascarzah</sub> | **7** | 6 | 0 | 0 | 0 |
+| 877 | [Geral Castillo](https://github.com/Hokaid) <sub>&#64;Hokaid</sub> | **7** | 5 | 0 | 0 | 0 |
+| 878 | [Pablo Fernando Guzman Quispe](https://github.com/guzman890) <sub>&#64;guzman890</sub> | **7** | 5 | 0 | 0 | 0 |
+| 879 | [Richarth](https://github.com/sinchijackal) <sub>&#64;sinchijackal</sub> | **7** | 4 | 0 | 0 | 2 |
+| 880 | [Daniel Sanchez](https://github.com/daneelsan) <sub>&#64;daneelsan</sub> | **7** | 3 | 2 | 0 | 0 |
+| 881 | [Abel Anthony Ssc](https://github.com/abelssc) <sub>&#64;abelssc</sub> | **7** | 3 | 0 | 0 | 0 |
+| 882 | [Gerson Alexander Pardo Gamez](https://github.com/jerson) <sub>&#64;jerson</sub> | **7** | 2 | 0 | 0 | 0 |
+| 883 | [Jhon Poma Rosales](https://github.com/jhon2301922021) <sub>&#64;jhon2301922021</sub> | **7** | 2 | 0 | 5 | 0 |
+| 884 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **7** | 1 | 0 | 0 | 0 |
+| 885 | [Raul Rodriguez](https://github.com/raul782) <sub>&#64;raul782</sub> | **7** | 1 | 2 | 0 | 0 |
+| 886 | [Angelo Midieri Rivera](https://github.com/amrcode1) <sub>&#64;amrcode1</sub> | **7** | 0 | 0 | 0 | 0 |
+| 887 | [Cesar-Marca](https://github.com/cesarmarca14) <sub>&#64;cesarmarca14</sub> | **7** | 0 | 0 | 0 | 0 |
+| 888 | [David Elías Esparza Sánchez](https://github.com/desparzas) <sub>&#64;desparzas</sub> | **7** | 0 | 7 | 0 | 0 |
+| 889 | [Elizabeth Flores](https://github.com/Elizabeth02fh) <sub>&#64;Elizabeth02fh</sub> | **6** | 6 | 0 | 0 | 0 |
+| 890 | [Daniela Gonzales](https://github.com/Danielalab) <sub>&#64;Danielalab</sub> | **6** | 5 | 0 | 0 | 0 |
+| 891 | [me](https://github.com/ex) <sub>&#64;ex</sub> | **6** | 5 | 0 | 0 | 0 |
+| 892 | [Jesus Alvan](https://github.com/Yei-Linux) <sub>&#64;Yei-Linux</sub> | **6** | 5 | 0 | 0 | 0 |
+| 893 | [GroverTB](https://github.com/grovertb) <sub>&#64;grovertb</sub> | **6** | 5 | 0 | 0 | 0 |
+| 894 | [Erick Orlando ©](https://github.com/erickorlando) <sub>&#64;erickorlando</sub> | **6** | 4 | 0 | 0 | 0 |
+| 895 | [Carlos Becerra Rodriguez](https://github.com/carlosCharz) <sub>&#64;carlosCharz</sub> | **6** | 4 | 0 | 0 | 0 |
+| 896 | [V1llena17](https://github.com/CarlosVillena17) <sub>&#64;CarlosVillena17</sub> | **6** | 4 | 2 | 0 | 0 |
+| 897 | [greciagarciav](https://github.com/greciagarciav) <sub>&#64;greciagarciav</sub> | **6** | 4 | 0 | 0 | 0 |
+| 898 | [Christian Rivero Arnez](https://github.com/DwijanX) <sub>&#64;DwijanX</sub> | **6** | 4 | 0 | 0 | 0 |
+| 899 | [Rodrigo](https://github.com/Aley-r-t) <sub>&#64;Aley-r-t</sub> | **6** | 4 | 0 | 0 | 0 |
+| 900 | [Erick Felipa](https://github.com/Efelipa) <sub>&#64;Efelipa</sub> | **6** | 4 | 0 | 0 | 0 |
+| 901 | [Renato Postigo](https://github.com/Naateri) <sub>&#64;Naateri</sub> | **6** | 4 | 1 | 0 | 0 |
+| 902 | [Sonny Del Valle](https://github.com/SonnyLD) <sub>&#64;SonnyLD</sub> | **6** | 4 | 0 | 0 | 0 |
+| 903 | [leo2105](https://github.com/leo2105) <sub>&#64;leo2105</sub> | **6** | 3 | 0 | 0 | 0 |
+| 904 | [José Berríos](https://github.com/surphury) <sub>&#64;surphury</sub> | **6** | 3 | 0 | 0 | 0 |
+| 905 | [Marvin Abisrror](https://github.com/Marvinsky) <sub>&#64;Marvinsky</sub> | **6** | 3 | 0 | 0 | 0 |
+| 906 | [Kevin J. Monter Zea.](https://github.com/kvto) <sub>&#64;kvto</sub> | **6** | 3 | 0 | 0 | 0 |
+| 907 | [Mariley](https://github.com/Mariley20) <sub>&#64;Mariley20</sub> | **6** | 3 | 0 | 0 | 0 |
+| 908 | [Pierre Guillen](https://github.com/cerberodev) <sub>&#64;cerberodev</sub> | **6** | 2 | 0 | 0 | 0 |
+| 909 | [Sebastian Acosta Alonso](https://github.com/jaggervlad) <sub>&#64;jaggervlad</sub> | **6** | 2 | 2 | 0 | 0 |
+| 910 | [Ruben Jesus Quispe Montoya](https://github.com/rquispem) <sub>&#64;rquispem</sub> | **6** | 2 | 0 | 0 | 2 |
+| 911 | [Roger Natividad](https://github.com/RogerNatividad) <sub>&#64;RogerNatividad</sub> | **6** | 1 | 0 | 0 | 1 |
+| 912 | [Jean Lau](https://github.com/jlaua) <sub>&#64;jlaua</sub> | **6** | 1 | 0 | 0 | 0 |
+| 913 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **6** | 0 | 3 | 0 | 0 |
+| 914 | [Henry Leon](https://github.com/Lionous) <sub>&#64;Lionous</sub> | **5** | 5 | 0 | 0 | 0 |
+| 915 | [Luis Maldonado de la Torre](https://github.com/LuisMaldonado-py) <sub>&#64;LuisMaldonado-py</sub> | **5** | 5 | 0 | 0 | 0 |
+| 916 | [Junihor Moran](https://github.com/newiclus) <sub>&#64;newiclus</sub> | **5** | 5 | 0 | 0 | 0 |
+| 917 | [Diego Matienzo](https://github.com/diegomc365) <sub>&#64;diegomc365</sub> | **5** | 4 | 0 | 0 | 0 |
+| 918 | [Renato Valer](https://github.com/valer9826) <sub>&#64;valer9826</sub> | **5** | 4 | 0 | 0 | 0 |
+| 919 | [Reiner Marquez](https://github.com/rmaceissoft) <sub>&#64;rmaceissoft</sub> | **5** | 3 | 0 | 0 | 0 |
+| 920 | [Michael Larico Barzola](https://github.com/mlaricobar) <sub>&#64;mlaricobar</sub> | **5** | 3 | 2 | 0 | 0 |
+| 921 | [Carlos Javier Bazan Huaman](https://github.com/pacoyx) <sub>&#64;pacoyx</sub> | **5** | 2 | 0 | 0 | 0 |
+| 922 | [Josh Ospina Tafur](https://github.com/JoshDev1205) <sub>&#64;JoshDev1205</sub> | **5** | 1 | 0 | 0 | 0 |
+| 923 | [Luis Sardon](https://github.com/luissardon) <sub>&#64;luissardon</sub> | **5** | 1 | 1 | 0 | 2 |
+| 924 | [Edwin Ortiz](https://github.com/kaspydev) <sub>&#64;kaspydev</sub> | **5** | 0 | 0 | 0 | 0 |
+| 925 | [Jonathan Ceferino](https://github.com/mcholy) <sub>&#64;mcholy</sub> | **5** | 0 | 0 | 0 | 0 |
+| 926 | [Jorge](https://github.com/anarquia17) <sub>&#64;anarquia17</sub> | **5** | 0 | 0 | 0 | 0 |
+| 927 | [Washington Acero](https://github.com/washyn) <sub>&#64;washyn</sub> | **5** | 0 | 0 | 0 | 0 |
+| 928 | [Raul Contreras](https://github.com/hendrul) <sub>&#64;hendrul</sub> | **5** | 0 | 0 | 0 | 0 |
+| 929 | [Anna Absi](https://github.com/annaabsi) <sub>&#64;annaabsi</sub> | **4** | 4 | 0 | 0 | 0 |
+| 930 | [Jimena Alexandra Ruiz Cerna](https://github.com/LaMalditaProgramadora) <sub>&#64;LaMalditaProgramadora</sub> | **4** | 3 | 0 | 0 | 0 |
+| 931 | [Alexis Mendoza](https://github.com/texsmv) <sub>&#64;texsmv</sub> | **4** | 3 | 0 | 0 | 0 |
+| 932 | [Kurt Angeles](https://github.com/kurttck) <sub>&#64;kurttck</sub> | **4** | 3 | 0 | 0 | 0 |
+| 933 | [Luis Solier](https://github.com/lsolier) <sub>&#64;lsolier</sub> | **4** | 3 | 0 | 0 | 0 |
+| 934 | [Adrian AB](https://github.com/AdrianAB30) <sub>&#64;AdrianAB30</sub> | **4** | 3 | 0 | 0 | 0 |
+| 935 | [M7kxy](https://github.com/JuniorSebastian) <sub>&#64;JuniorSebastian</sub> | **4** | 3 | 0 | 0 | 0 |
+| 936 | [Andrés Josué Neyra Derteano](https://github.com/AJ-Derteano) <sub>&#64;AJ-Derteano</sub> | **4** | 2 | 0 | 0 | 0 |
+| 937 | [Ytalo Elias Borja Mori](https://github.com/ytachi0026) <sub>&#64;ytachi0026</sub> | **4** | 2 | 0 | 0 | 0 |
+| 938 | [Angely Rosario](https://github.com/AngelyRosario) <sub>&#64;AngelyRosario</sub> | **4** | 2 | 0 | 0 | 0 |
+| 939 | [Alex Mamani](https://github.com/AlessS4ndro69) <sub>&#64;AlessS4ndro69</sub> | **4** | 2 | 0 | 0 | 0 |
+| 940 | [Andre Acosta](https://github.com/Andre-Acosta2022) <sub>&#64;Andre-Acosta2022</sub> | **4** | 2 | 0 | 0 | 0 |
+| 941 | [Uzi Mamani](https://github.com/uzigula) <sub>&#64;uzigula</sub> | **4** | 1 | 0 | 0 | 0 |
+| 942 | [Alain Alejo](https://github.com/alainno) <sub>&#64;alainno</sub> | **4** | 1 | 0 | 0 | 0 |
+| 943 | [jonathan](https://github.com/jonaqp) <sub>&#64;jonaqp</sub> | **4** | 1 | 1 | 0 | 0 |
+| 944 | [Irwin Estrada](https://github.com/irwinet) <sub>&#64;irwinet</sub> | **4** | 1 | 1 | 0 | 0 |
+| 945 | [Juan Carlos Espinoza Zurita](https://github.com/seethersan) <sub>&#64;seethersan</sub> | **4** | 0 | 1 | 0 | 0 |
+| 946 | [César Marcelo Ortega Godoy](https://github.com/CesarOG) <sub>&#64;CesarOG</sub> | **4** | 0 | 0 | 0 | 0 |
+| 947 | [Freddy Mendoza Ticona](https://github.com/freddy120) <sub>&#64;freddy120</sub> | **4** | 0 | 0 | 0 | 0 |
+| 948 | [Kattya Cuevas](https://github.com/KattyaCuevas) <sub>&#64;KattyaCuevas</sub> | **3** | 3 | 0 | 0 | 0 |
+| 949 | [Michelle Seguil](https://github.com/michellesegv) <sub>&#64;michellesegv</sub> | **3** | 3 | 0 | 0 | 0 |
+| 950 | [Vanessa Paco Ramos](https://github.com/vanessapr) <sub>&#64;vanessapr</sub> | **3** | 3 | 0 | 0 | 0 |
+| 951 | [Lissa Casas](https://github.com/lissavcasas) <sub>&#64;lissavcasas</sub> | **3** | 2 | 0 | 0 | 0 |
+| 952 | [Alejandro](https://github.com/AngelRodRo) <sub>&#64;AngelRodRo</sub> | **3** | 2 | 0 | 0 | 0 |
+| 953 | [Frank](https://github.com/frankdev7) <sub>&#64;frankdev7</sub> | **3** | 2 | 0 | 0 | 0 |
+| 954 | [Sanchez Emir](https://github.com/SanchezEmir) <sub>&#64;SanchezEmir</sub> | **3** | 2 | 1 | 0 | 0 |
+| 955 | [David Paul Porras Cordova](https://github.com/dporrascordova) <sub>&#64;dporrascordova</sub> | **3** | 2 | 0 | 0 | 0 |
+| 956 | [Dani Romero Chávez](https://github.com/dxdsdev) <sub>&#64;dxdsdev</sub> | **3** | 2 | 0 | 0 | 0 |
+| 957 | [Giorgio](https://github.com/gventuraagramonte) <sub>&#64;gventuraagramonte</sub> | **3** | 2 | 0 | 0 | 0 |
+| 958 | [César Quispe](https://github.com/CesarQD98) <sub>&#64;CesarQD98</sub> | **3** | 2 | 0 | 0 | 0 |
+| 959 | [Juan Diego Laredo](https://github.com/DarKNeSsJuaN25) <sub>&#64;DarKNeSsJuaN25</sub> | **3** | 2 | 0 | 0 | 0 |
+| 960 | [Elizabeth Morales Muñoz](https://github.com/eloyina) <sub>&#64;eloyina</sub> | **3** | 2 | 0 | 0 | 0 |
+| 961 | [Josimar Albert Castro López](https://github.com/devjclopez) <sub>&#64;devjclopez</sub> | **3** | 2 | 0 | 0 | 0 |
+| 962 | [Blenda Reyes](https://github.com/BLENDA23) <sub>&#64;BLENDA23</sub> | **3** | 2 | 0 | 0 | 0 |
+| 963 | [Devender singh shekhawat](https://github.com/devender18) <sub>&#64;devender18</sub> | **3** | 2 | 0 | 0 | 0 |
+| 964 | [Jhon Mallcco](https://github.com/Mallco14) <sub>&#64;Mallco14</sub> | **3** | 2 | 0 | 0 | 0 |
+| 965 | [Mario Chois](https://github.com/hunter4466) <sub>&#64;hunter4466</sub> | **3** | 1 | 0 | 0 | 0 |
+| 966 | [Cabos Manuel](https://github.com/CabosManuel) <sub>&#64;CabosManuel</sub> | **3** | 1 | 0 | 0 | 0 |
+| 967 | [Abigail Fernanda Ticlavilca Camac](https://github.com/fernandatc17) <sub>&#64;fernandatc17</sub> | **3** | 1 | 0 | 0 | 0 |
+| 968 | [Edix Carlos](https://github.com/EdixCarlos) <sub>&#64;EdixCarlos</sub> | **3** | 1 | 0 | 0 | 0 |
+| 969 | [Jhonny Mauricio](https://github.com/jhonnyblatez) <sub>&#64;jhonnyblatez</sub> | **3** | 1 | 0 | 0 | 0 |
+| 970 | [Kenny](https://github.com/mokuzaru) <sub>&#64;mokuzaru</sub> | **3** | 0 | 0 | 0 | 0 |
+| 971 | [miglio esaud](https://github.com/mig1098) <sub>&#64;mig1098</sub> | **3** | 0 | 0 | 0 | 0 |
+| 972 | [Kenyo Joel Pecho Ñaupari](https://github.com/kenyoJoel903) <sub>&#64;kenyoJoel903</sub> | **3** | 0 | 0 | 0 | 0 |
+| 973 | [Rommel Samanez](https://github.com/rsamanez) <sub>&#64;rsamanez</sub> | **3** | 0 | 0 | 0 | 0 |
+| 974 | [alexandr campos](https://github.com/alexandr28) <sub>&#64;alexandr28</sub> | **3** | 0 | 0 | 0 | 0 |
+| 975 | [Paolo Paz](https://github.com/Devpaz) <sub>&#64;Devpaz</sub> | **3** | 0 | 0 | 0 | 0 |
+| 976 | [Jesus Agüero](https://github.com/jesusaguero) <sub>&#64;jesusaguero</sub> | **3** | 0 | 0 | 0 | 0 |
+| 977 | [Omar Benites Alfaro](https://github.com/omarbenites) <sub>&#64;omarbenites</sub> | **2** | 2 | 0 | 0 | 0 |
+| 978 | [MitoCode](https://github.com/mitocode21) <sub>&#64;mitocode21</sub> | **2** | 1 | 0 | 0 | 0 |
+| 979 | [Gerald Moreno Morales](https://github.com/geraldmoreno993) <sub>&#64;geraldmoreno993</sub> | **2** | 1 | 0 | 0 | 0 |
+| 980 | [Moisés Cachay Tello](https://github.com/Xpktro) <sub>&#64;Xpktro</sub> | **2** | 1 | 0 | 0 | 0 |
+| 981 | [Joaquín G. L. Z.](https://github.com/Kakalanp) <sub>&#64;Kakalanp</sub> | **2** | 1 | 0 | 0 | 0 |
+| 982 | [Ana Lucia Carhuaz Meneses](https://github.com/Alucia) <sub>&#64;Alucia</sub> | **2** | 1 | 0 | 0 | 0 |
+| 983 | [Jack Chavez Saravia](https://github.com/programadorescs) <sub>&#64;programadorescs</sub> | **2** | 1 | 0 | 0 | 0 |
+| 984 | [Sebastian Ferreyra](https://github.com/Sanki0) <sub>&#64;Sanki0</sub> | **2** | 1 | 0 | 0 | 0 |
+| 985 | [Edwin Donato Dominguez](https://github.com/donnatto) <sub>&#64;donnatto</sub> | **2** | 1 | 0 | 0 | 0 |
+| 986 | [Diego Sullon](https://github.com/DiegoSullon) <sub>&#64;DiegoSullon</sub> | **2** | 1 | 0 | 0 | 0 |
+| 987 | [Fidel Villanueva](https://github.com/fvillanuevape) <sub>&#64;fvillanuevape</sub> | **2** | 1 | 0 | 0 | 0 |
+| 988 | [Felix Ramos](https://github.com/felixrp74) <sub>&#64;felixrp74</sub> | **2** | 1 | 0 | 0 | 0 |
+| 989 | [Jesus Alarcon](https://github.com/JesArc5) <sub>&#64;JesArc5</sub> | **2** | 1 | 0 | 0 | 0 |
+| 990 | [Richard J Inga Aliaga](https://github.com/rxrdsoft18) <sub>&#64;rxrdsoft18</sub> | **2** | 1 | 0 | 0 | 0 |
+| 991 | [Nicolas Prado](https://github.com/tremix) <sub>&#64;tremix</sub> | **2** | 1 | 0 | 0 | 0 |
+| 992 | [Wilmer Negron](https://github.com/xxgdexx) <sub>&#64;xxgdexx</sub> | **2** | 1 | 0 | 0 | 0 |
+| 993 | [John](https://github.com/cjmgalindo) <sub>&#64;cjmgalindo</sub> | **2** | 1 | 0 | 0 | 0 |
+| 994 | [Rebeca Soledad Huallpa Centeno](https://github.com/rhuallpa) <sub>&#64;rhuallpa</sub> | **2** | 1 | 0 | 0 | 0 |
+| 995 | [Renzo Avila](https://github.com/renzo-blockchain) <sub>&#64;renzo-blockchain</sub> | **2** | 0 | 0 | 0 | 0 |
+| 996 | [Lino Cruz](https://github.com/LinoCruz) <sub>&#64;LinoCruz</sub> | **2** | 0 | 0 | 0 | 0 |
+| 997 | [Jean Pierre](https://github.com/JeanGut) <sub>&#64;JeanGut</sub> | **2** | 0 | 0 | 0 | 0 |
+| 998 | [Joseph](https://github.com/martip07) <sub>&#64;martip07</sub> | **2** | 0 | 0 | 0 | 0 |
+| 999 | [Carlos Soria Otárola](https://github.com/Soria-c) <sub>&#64;Soria-c</sub> | **2** | 0 | 2 | 0 | 0 |
+| 1000 | [elvis24](https://github.com/elvis24) <sub>&#64;elvis24</sub> | **2** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,407 discovered developers (1,107 awaiting measurement).
+- **Measured:** 1,300 of 2,398 discovered developers (1,098 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

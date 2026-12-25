@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;241k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;241k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>26,954</b></td>
+<td align="right"><b>26,955</b></td>
 <td align="right">353</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -779,7 +779,7 @@
 | 145 | [Taher Fattahi Tabalvandan](https://github.com/taherfattahi) <sub>&#64;taherfattahi</sub> | **286** | 78 | <sub>Graz-Austria</sub> |
 | 146 | [Stefan Marr](https://github.com/smarr) <sub>&#64;smarr</sub> | **283** | 152 | <sub>Linz, Austria</sub> |
 | 147 | [Michaela Greiler](https://github.com/mgreiler) <sub>&#64;mgreiler</sub> | **283** | 28 | <sub>Austria</sub> |
-| 148 | [Helmut Januschka](https://github.com/hjanuschka) <sub>&#64;hjanuschka</sub> | **282** | 422 | <sub>Vienna/Austria</sub> |
+| 148 | [Helmut Januschka](https://github.com/hjanuschka) <sub>&#64;hjanuschka</sub> | **282** | 423 | <sub>Vienna/Austria</sub> |
 | 149 | [Simon Legner](https://github.com/simon04) <sub>&#64;simon04</sub> | **281** | 495 | <sub>Innsbruck, Austria</sub> |
 | 150 | [Thomas Rausch](https://github.com/thrau) <sub>&#64;thrau</sub> | **279** | 53 | <sub>Vienna, Austria</sub> |
 | 151 | [stamp / Fabian](https://github.com/stampFabian) <sub>&#64;stampFabian</sub> | **275** | 13 | <sub>Austria</sub> |
@@ -1219,8 +1219,8 @@
 | 569 | [Jana Lasser](https://github.com/JanaLasser) <sub>&#64;JanaLasser</sub> | **94** | 31 | <sub>Austria</sub> |
 | 570 | [Esmaeil Bahrani Fard](https://github.com/esmaeilbahrani) <sub>&#64;esmaeilbahrani</sub> | **94** | 15 | <sub>Austria</sub> |
 | 571 | [Alfred Bach](https://github.com/alfbach) <sub>&#64;alfbach</sub> | **94** | 11 | <sub>Langenrohr / Austria</sub> |
-| 572 | [Robert Ladstätter](https://github.com/rladstaetter) <sub>&#64;rladstaetter</sub> | **93** | 68 | <sub>Graz, Austria</sub> |
-| 573 | [Christoph Neumüller](https://github.com/discostu105) <sub>&#64;discostu105</sub> | **93** | 67 | <sub>Linz, Austria</sub> |
+| 572 | [Christoph Neumüller](https://github.com/discostu105) <sub>&#64;discostu105</sub> | **93** | 68 | <sub>Linz, Austria</sub> |
+| 573 | [Robert Ladstätter](https://github.com/rladstaetter) <sub>&#64;rladstaetter</sub> | **93** | 68 | <sub>Graz, Austria</sub> |
 | 574 | [Tobi Schäfer](https://github.com/p3k) <sub>&#64;p3k</sub> | **93** | 35 | <sub>Vienna, Austria</sub> |
 | 575 | [Oleh Aloshkin](https://github.com/AleshaOleg) <sub>&#64;AleshaOleg</sub> | **93** | 19 | <sub>Vienna, Austria</sub> |
 | 576 | [Thomas Zoechling](https://github.com/weichsel) <sub>&#64;weichsel</sub> | **93** | 1 | <sub>Vienna, Austria</sub> |
@@ -1653,9 +1653,9 @@
 | 995 | [movAX13h](https://github.com/movAX13h) <sub>&#64;movAX13h</sub> | **50** | 15 | <sub>Austria</sub> |
 | 996 | [Markus Dang (formerly Slabina)](https://github.com/mslabina) <sub>&#64;mslabina</sub> | **50** | 5 | <sub>Vienna, Austria</sub> |
 | 997 | [Marek Marecki](https://github.com/marekjm) <sub>&#64;marekjm</sub> | **50** | 0 | <sub>Kärnten, Österreich</sub> |
-| 998 | [Advaith](https://github.com/sai-advaith) <sub>&#64;sai-advaith</sub> | **50** | 0 | <sub>Vienna</sub> |
-| 999 | [Dennis Addo](https://github.com/seekaddo) <sub>&#64;seekaddo</sub> | **49** | 149 | <sub>Vienna,Austria</sub> |
-| 1000 | [Stefan Tauner](https://github.com/stefanct) <sub>&#64;stefanct</sub> | **49** | 142 | <sub>Vienna, Austria</sub> |
+| 998 | [Dennis Addo](https://github.com/seekaddo) <sub>&#64;seekaddo</sub> | **49** | 149 | <sub>Vienna,Austria</sub> |
+| 999 | [Stefan Tauner](https://github.com/stefanct) <sub>&#64;stefanct</sub> | **49** | 142 | <sub>Vienna, Austria</sub> |
+| 1000 | [Harald Sitter](https://github.com/hsitter) <sub>&#64;hsitter</sub> | **49** | 124 | <sub>Austria</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Vienna | 441 | ████████ | #2 <a href="https://github.com/NeuralNine">&#64;NeuralNine</a> |
+| Vienna | 440 | ████████ | #2 <a href="https://github.com/NeuralNine">&#64;NeuralNine</a> |
 | Graz | 56 | █ | #8 <a href="https://github.com/manfredsteyer">&#64;manfredsteyer</a> |
 | Linz | 42 | ▊ | #3 <a href="https://github.com/mikepenz">&#64;mikepenz</a> |
 | Salzburg | 25 | ▌ | #77 <a href="https://github.com/six7">&#64;six7</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

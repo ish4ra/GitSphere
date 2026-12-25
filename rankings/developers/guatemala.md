@@ -836,17 +836,17 @@
 | 202 | [Francisco Castillo](https://github.com/FranzCastillo) <sub>&#64;FranzCastillo</sub> | **23** | 80 | <sub>Guatemala</sub> |
 | 203 | [Andrés Alonzo](https://github.com/aalonzolu) <sub>&#64;aalonzolu</sub> | **23** | 72 | <sub>Huehuetenango, Guatemala</sub> |
 | 204 | [Fernando Martínez](https://github.com/Frnn4268) <sub>&#64;Frnn4268</sub> | **23** | 64 | <sub>Guatemala (GT)</sub> |
-| 205 | [AlvaroGarcia1318](https://github.com/AlvaroG13191704) <sub>&#64;AlvaroG13191704</sub> | **23** | 52 | <sub>Guatemala</sub> |
-| 206 | [Emilio Solano Orozco](https://github.com/emiliosolanoo21) <sub>&#64;emiliosolanoo21</sub> | **23** | 52 | <sub>Guatemala</sub> |
-| 207 | [Hugo Estrada S.](https://github.com/hugoestradas) <sub>&#64;hugoestradas</sub> | **23** | 48 | <sub>Guatemala City</sub> |
-| 208 | [Pablo Andres Rodriguez Lima](https://github.com/PabloR03) <sub>&#64;PabloR03</sub> | **23** | 30 | <sub>Guatemala</sub> |
-| 209 | [Hugo Arias](https://github.com/shigerudev) <sub>&#64;shigerudev</sub> | **23** | 28 | <sub>Guatemala</sub> |
-| 210 | [Angel Cajas](https://github.com/angelboxes) <sub>&#64;angelboxes</sub> | **23** | 21 | <sub>Guatemala</sub> |
-| 211 | [Alexander Ramos](https://github.com/alxndrdiaz) <sub>&#64;alxndrdiaz</sub> | **23** | 14 | <sub>Guatemala</sub> |
-| 212 | [Régimen FEL SAT](https://github.com/fel-sat-gob-gt) <sub>&#64;fel-sat-gob-gt</sub> | **23** | 1 | <sub>Ciudad de Guatemala</sub> |
-| 213 | [ElrohirGT](https://github.com/ElrohirGT) <sub>&#64;ElrohirGT</sub> | **22** | 171 | <sub>Guatemala</sub> |
-| 214 | [Josue Marroquin](https://github.com/josuemj) <sub>&#64;josuemj</sub> | **22** | 99 | <sub>Guatemala</sub> |
-| 215 | [Sara Zavala](https://github.com/saritazavala) <sub>&#64;saritazavala</sub> | **22** | 83 | <sub>Guatemala</sub> |
+| 205 | [AlvaroGarcia1318](https://github.com/AlvaroG13191704) <sub>&#64;AlvaroG13191704</sub> | **23** | 53 | <sub>Guatemala</sub> |
+| 206 | [Hugo Estrada S.](https://github.com/hugoestradas) <sub>&#64;hugoestradas</sub> | **23** | 48 | <sub>Guatemala City</sub> |
+| 207 | [Pablo Andres Rodriguez Lima](https://github.com/PabloR03) <sub>&#64;PabloR03</sub> | **23** | 30 | <sub>Guatemala</sub> |
+| 208 | [Hugo Arias](https://github.com/shigerudev) <sub>&#64;shigerudev</sub> | **23** | 28 | <sub>Guatemala</sub> |
+| 209 | [Angel Cajas](https://github.com/angelboxes) <sub>&#64;angelboxes</sub> | **23** | 21 | <sub>Guatemala</sub> |
+| 210 | [Alexander Ramos](https://github.com/alxndrdiaz) <sub>&#64;alxndrdiaz</sub> | **23** | 14 | <sub>Guatemala</sub> |
+| 211 | [Régimen FEL SAT](https://github.com/fel-sat-gob-gt) <sub>&#64;fel-sat-gob-gt</sub> | **23** | 1 | <sub>Ciudad de Guatemala</sub> |
+| 212 | [ElrohirGT](https://github.com/ElrohirGT) <sub>&#64;ElrohirGT</sub> | **22** | 171 | <sub>Guatemala</sub> |
+| 213 | [Josue Marroquin](https://github.com/josuemj) <sub>&#64;josuemj</sub> | **22** | 99 | <sub>Guatemala</sub> |
+| 214 | [Sara Zavala](https://github.com/saritazavala) <sub>&#64;saritazavala</sub> | **22** | 83 | <sub>Guatemala</sub> |
+| 215 | [Emilio Solano Orozco](https://github.com/emiliosolanoo21) <sub>&#64;emiliosolanoo21</sub> | **22** | 52 | <sub>Guatemala</sub> |
 | 216 | [kevin-Illu](https://github.com/Kevin-Illu) <sub>&#64;Kevin-Illu</sub> | **22** | 42 | <sub>Guatemala</sub> |
 | 217 | [Fernando Barrios](https://github.com/jfernandogt) <sub>&#64;jfernandogt</sub> | **22** | 17 | <sub>Guatemala</sub> |
 | 218 | [William Corado](https://github.com/coradowilly) <sub>&#64;coradowilly</sub> | **22** | 14 | <sub>Guatemala</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,124 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,115 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 61 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

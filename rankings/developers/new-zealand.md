@@ -661,24 +661,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwulf"><b>Josh Wulf</b></a><br><sub>&#64;jwulf</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">454</td>
+<td><sub>New Zealand</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/bnolan"><img src="https://avatars.githubusercontent.com/u/17499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnolan"><b>Ben Nolan</b></a><br><sub>&#64;bnolan</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">148</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/unclecheese"><img src="https://avatars.githubusercontent.com/u/654636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unclecheese"><b>Aaron Carlino</b></a><br><sub>&#64;unclecheese</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">138</td>
 <td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwulf"><b>Josh Wulf</b></a><br><sub>&#64;jwulf</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">454</td>
-<td><sub>New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/xlc"><img src="https://avatars.githubusercontent.com/u/1201310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlc"><b>Xiliang Chen</b></a><br><sub>&#64;xlc</sub></td>
-<td align="right"><b>279</b></td>
-<td align="right">116</td>
-<td><sub>Auckland</sub></td>
+<td><a href="https://github.com/cyplx"><img src="https://avatars.githubusercontent.com/u/86808954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyplx"><b>cyplx</b></a><br><sub>&#64;cyplx</sub></td>
+<td align="right"><b>280</b></td>
+<td align="right">9</td>
+<td><sub>Auckland, New Zealand</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [cyplx](https://github.com/cyplx) <sub>&#64;cyplx</sub> | **279** | 9 | <sub>Auckland, New Zealand</sub> |
+| 101 | [Xiliang Chen](https://github.com/xlc) <sub>&#64;xlc</sub> | **279** | 116 | <sub>Auckland</sub> |
 | 102 | [Daniel Scott-Raynsford](https://github.com/PlagueHO) <sub>&#64;PlagueHO</sub> | **277** | 131 | <sub>Auckland, New Zealand</sub> |
 | 103 | [Josh King](https://github.com/Windos) <sub>&#64;Windos</sub> | **275** | 62 | <sub>New Zealand</sub> |
 | 104 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **269** | 266 | <sub>Nelson, New Zealand</sub> |
@@ -770,10 +770,10 @@
 | 136 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **210** | 159 | <sub>Tākaka, NZ</sub> |
 | 137 | [Andrew Chilton](https://github.com/chilts) <sub>&#64;chilts</sub> | **209** | 224 | <sub>Palmerston North, New Zealand</sub> |
 | 138 | [Nicolas Fauchereau](https://github.com/nicolasfauchereau) <sub>&#64;nicolasfauchereau</sub> | **206** | 83 | <sub>Wellington, Aotearoa (New Zeala…</sub> |
-| 139 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 6 | <sub>New Zealand</sub> |
-| 140 | [jesselau76](https://github.com/jesselau76) <sub>&#64;jesselau76</sub> | **203** | 76 | <sub>New Zealand</sub> |
-| 141 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **202** | 41 | <sub>New Zealand</sub> |
-| 142 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **202** | 22 | <sub>Auckland, New Zealand</sub> |
+| 139 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **206** | 22 | <sub>Auckland, New Zealand</sub> |
+| 140 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 6 | <sub>New Zealand</sub> |
+| 141 | [jesselau76](https://github.com/jesselau76) <sub>&#64;jesselau76</sub> | **203** | 76 | <sub>New Zealand</sub> |
+| 142 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **202** | 41 | <sub>New Zealand</sub> |
 | 143 | [Greg Dennis](https://github.com/gregsdennis) <sub>&#64;gregsdennis</sub> | **198** | 47 | <sub>Auckland, NZ, Earth, Sector ZZ9…</sub> |
 | 144 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **197** | 89 | <sub>New Zealand</sub> |
 | 145 | [Randy Reddig](https://github.com/ydnar) <sub>&#64;ydnar</sub> | **195** | 45 | <sub>California and New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,341 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,332 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

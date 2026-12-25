@@ -894,7 +894,7 @@
 | 252 | [Rafał Pocztarski](https://github.com/rsp) <sub>&#64;rsp</sub> | **310** | 301 | <sub>Warsaw, Poland</sub> |
 | 253 | [Szymon Tworkowski](https://github.com/syzymon) <sub>&#64;syzymon</sub> | **308** | 26 | <sub>Warsaw, Poland</sub> |
 | 254 | [Greg Ziółkowski](https://github.com/gziolo) <sub>&#64;gziolo</sub> | **306** | 10 | <sub>Oleśnica, Poland</sub> |
-| 255 | [Piotr Kulpinski](https://github.com/piotrkulpinski) <sub>&#64;piotrkulpinski</sub> | **304** | 48 | <sub>Krakow, Poland</sub> |
+| 255 | [Piotr Kulpinski](https://github.com/piotrkulpinski) <sub>&#64;piotrkulpinski</sub> | **305** | 48 | <sub>Krakow, Poland</sub> |
 | 256 | [Adam](https://github.com/donadigo) <sub>&#64;donadigo</sub> | **302** | 40 | <sub>Poland</sub> |
 | 257 | [Andriy Plokhotnyuk](https://github.com/plokhotnyuk) <sub>&#64;plokhotnyuk</sub> | **300** | 159 | <sub>Kraków, Poland</sub> |
 | 258 | [krypton](https://github.com/Ace-Krypton) <sub>&#64;Ace-Krypton</sub> | **299** | 35 | <sub>Warsaw, Poland</sub> |
@@ -913,14 +913,14 @@
 | 271 | [Norbert Orzechowicz](https://github.com/norberttech) <sub>&#64;norberttech</sub> | **287** | 117 | <sub>Kraków, Poland</sub> |
 | 272 | [hotline](https://github.com/hotline1337) <sub>&#64;hotline1337</sub> | **285** | 30 | <sub>Warsaw, Poland</sub> |
 | 273 | [Kuba Suder](https://github.com/mackuba) <sub>&#64;mackuba</sub> | **284** | 84 | <sub>Kraków, Poland</sub> |
-| 274 | [Kamil Monicz](https://github.com/Zaczero) <sub>&#64;Zaczero</sub> | **281** | 99 | <sub>Poland</sub> |
-| 275 | [Damian Szczepanik](https://github.com/damianszczepanik) <sub>&#64;damianszczepanik</sub> | **281** | 8 | <sub>Poland</sub> |
-| 276 | [0ct0](https://github.com/0ct0sec) <sub>&#64;0ct0sec</sub> | **281** | 7 | <sub>Krakow, PL</sub> |
+| 274 | [Damian Szczepanik](https://github.com/damianszczepanik) <sub>&#64;damianszczepanik</sub> | **282** | 8 | <sub>Poland</sub> |
+| 275 | [0ct0](https://github.com/0ct0sec) <sub>&#64;0ct0sec</sub> | **282** | 7 | <sub>Krakow, PL</sub> |
+| 276 | [Kamil Monicz](https://github.com/Zaczero) <sub>&#64;Zaczero</sub> | **281** | 99 | <sub>Poland</sub> |
 | 277 | [Rafał Pitoń](https://github.com/rafalp) <sub>&#64;rafalp</sub> | **279** | 60 | <sub>Poland/Wrocław</sub> |
 | 278 | [Dariusz Baciński](https://github.com/dbacinski) <sub>&#64;dbacinski</sub> | **278** | 29 | <sub>Warsaw</sub> |
 | 279 | [Wojtek Gawroński](https://github.com/afronski) <sub>&#64;afronski</sub> | **277** | 159 | <sub>Warsaw, Poland</sub> |
-| 280 | [Piotr Górski](https://github.com/sirlucjan) <sub>&#64;sirlucjan</sub> | **276** | 53 | <sub>Krakow, Poland</sub> |
-| 281 | [Natasha](https://github.com/Natasha2121) <sub>&#64;Natasha2121</sub> | **276** | 5 | <sub>Poland, Krakow</sub> |
+| 280 | [Natasha](https://github.com/Natasha2121) <sub>&#64;Natasha2121</sub> | **277** | 5 | <sub>Poland, Krakow</sub> |
+| 281 | [Piotr Górski](https://github.com/sirlucjan) <sub>&#64;sirlucjan</sub> | **276** | 53 | <sub>Krakow, Poland</sub> |
 | 282 | [Ania Warzecha](https://github.com/aniav) <sub>&#64;aniav</sub> | **275** | 49 | <sub>Wrocław, Poland</sub> |
 | 283 | [Tomkovich](https://github.com/tomkovich) <sub>&#64;tomkovich</sub> | **274** | 29 | <sub>Poland</sub> |
 | 284 | [Dominic Lubanski](https://github.com/Dominic6018) <sub>&#64;Dominic6018</sub> | **273** | 6 | <sub>Warsaw, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

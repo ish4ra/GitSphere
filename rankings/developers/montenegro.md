@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/sozidatel"><img src="https://avatars.githubusercontent.com/u/1482409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sozidatel"><b>Soz</b></a><br><sub>&#64;sozidatel</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">23</td>
+<td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/aidvu"><img src="https://avatars.githubusercontent.com/u/1103398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aidvu"><b>Andrija Vučinić</b></a><br><sub>&#64;aidvu</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">21</td>
 <td><sub>Podgorica, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/sozidatel"><img src="https://avatars.githubusercontent.com/u/1482409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sozidatel"><b>Soz</b></a><br><sub>&#64;sozidatel</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">21</td>
-<td><sub>Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

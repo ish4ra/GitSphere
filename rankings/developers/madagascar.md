@@ -1522,12 +1522,12 @@
 | 864 | [Rindra Mijoro](https://github.com/rindramijoro) <sub>&#64;rindramijoro</sub> | **5** | 28 | <sub>madagascar</sub> |
 | 865 | [Angelo Ramarovahoaka](https://github.com/Angelo-Ramarovahoaka) <sub>&#64;Angelo-Ramarovahoaka</sub> | **5** | 27 | <sub>Ambohipo Antananarivo Madagascar</sub> |
 | 866 | [Faneva Mamitiana](https://github.com/Mamitiana2004) <sub>&#64;Mamitiana2004</sub> | **5** | 27 | <sub>Madagascar</sub> |
-| 867 | [Tombo ANDRIAMAHATANA](https://github.com/Tomixbo) <sub>&#64;Tomixbo</sub> | **5** | 27 | <sub>Madagascar</sub> |
-| 868 | [ANGELO EMADALY](https://github.com/BAGATHE) <sub>&#64;BAGATHE</sub> | **5** | 26 | <sub>Antananarivo</sub> |
-| 869 | [Fransnella Girousse](https://github.com/FransnellaGirousse) <sub>&#64;FransnellaGirousse</sub> | **5** | 25 | <sub>Madagasikara</sub> |
-| 870 | [Livanirina Bernardin RAZAFIMAHATRATRA](https://github.com/masteroskaik) <sub>&#64;masteroskaik</sub> | **5** | 25 | <sub>Fianarantsoa Madagascar</sub> |
-| 871 | [RAFALIMANANA Mialy Stella](https://github.com/mialy0105) <sub>&#64;mialy0105</sub> | **5** | 25 | <sub>Fianarantsoa</sub> |
-| 872 | [RAKOTONDRAMANANA Ny Avotiana Joanël](https://github.com/NyAvotiana23) <sub>&#64;NyAvotiana23</sub> | **5** | 25 | <sub>Madagascar</sub> |
+| 867 | [RAKOTONDRAMANANA Ny Avotiana Joanël](https://github.com/NyAvotiana23) <sub>&#64;NyAvotiana23</sub> | **5** | 27 | <sub>Madagascar</sub> |
+| 868 | [Tombo ANDRIAMAHATANA](https://github.com/Tomixbo) <sub>&#64;Tomixbo</sub> | **5** | 27 | <sub>Madagascar</sub> |
+| 869 | [ANGELO EMADALY](https://github.com/BAGATHE) <sub>&#64;BAGATHE</sub> | **5** | 26 | <sub>Antananarivo</sub> |
+| 870 | [Fransnella Girousse](https://github.com/FransnellaGirousse) <sub>&#64;FransnellaGirousse</sub> | **5** | 25 | <sub>Madagasikara</sub> |
+| 871 | [Livanirina Bernardin RAZAFIMAHATRATRA](https://github.com/masteroskaik) <sub>&#64;masteroskaik</sub> | **5** | 25 | <sub>Fianarantsoa Madagascar</sub> |
+| 872 | [RAFALIMANANA Mialy Stella](https://github.com/mialy0105) <sub>&#64;mialy0105</sub> | **5** | 25 | <sub>Fianarantsoa</sub> |
 | 873 | [Judex Randriamihanta](https://github.com/RandriamihantaJudex) <sub>&#64;RandriamihantaJudex</sub> | **5** | 25 | <sub>Madagascar,Toamasina</sub> |
 | 874 | [Steeven](https://github.com/5teeve) <sub>&#64;5teeve</sub> | **5** | 24 | <sub>Antananarivo</sub> |
 | 875 | [Mahefa Bienvenu](https://github.com/mahf-TB) <sub>&#64;mahf-TB</sub> | **5** | 24 | <sub>Madagascar</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,077 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,068 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 73 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

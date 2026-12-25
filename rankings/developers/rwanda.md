@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/alexissengangabo07"><img src="https://avatars.githubusercontent.com/u/55744981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexissengangabo07"><b>Dr. Code</b></a><br><sub>&#64;alexissengangabo07</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">63</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">100</td>
 <td><sub>Rwanda</sub></td>
 </tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/PATRICKNDIZEYE"><img src="https://avatars.githubusercontent.com/u/116964464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PATRICKNDIZEYE"><b>PATRICKNDIZEYE</b></a><br><sub>&#64;PATRICKNDIZEYE</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><sub>rwanda</sub></td>
 </tr>
 <tr>
@@ -949,19 +949,19 @@
 | 307 | [Tuyisenge Jacqueline](https://github.com/JacquelineTuyisenge) <sub>&#64;JacquelineTuyisenge</sub> | **39** | 74 | <sub>Kigali, Rwanda</sub> |
 | 308 | [UWIMANA Lowami](https://github.com/Sonlowami) <sub>&#64;Sonlowami</sub> | **39** | 44 | <sub>Kigali, Rwanda</sub> |
 | 309 | [Kenny Ruzindana](https://github.com/lazer10) <sub>&#64;lazer10</sub> | **39** | 17 | <sub>Kigali, Rwanda</sub> |
-| 310 | [Audace Nakeshimana](https://github.com/heyaudace) <sub>&#64;heyaudace</sub> | **39** | 13 | <sub>Cambridge, Massachusetts from K…</sub> |
-| 311 | [NTAKOSA](https://github.com/MBONOMA) <sub>&#64;MBONOMA</sub> | **39** | 7 | <sub>Kamembe Rwanda</sub> |
-| 312 | [Gad Igisubizo](https://github.com/gad2005) <sub>&#64;gad2005</sub> | **39** | 0 | <sub>Kigali,Rwanda</sub> |
-| 313 | [Cyatangabo Didier](https://github.com/aimedidierm) <sub>&#64;aimedidierm</sub> | **38** | 86 | <sub>Kigali, Rwanda</sub> |
-| 314 | [Pray Eddy SHIMWA](https://github.com/EddyShimwa) <sub>&#64;EddyShimwa</sub> | **38** | 77 | <sub>Rwanda</sub> |
-| 315 | [Moise BYIRINGIRO](https://github.com/Moise-code) <sub>&#64;Moise-code</sub> | **38** | 66 | <sub>Kigali/Rwanda</sub> |
-| 316 | [Ishimwe Clement](https://github.com/clementus360) <sub>&#64;clementus360</sub> | **38** | 52 | <sub>Kigali, Rwanda</sub> |
-| 317 | [Daniel Nziranziza](https://github.com/Nziranziza) <sub>&#64;Nziranziza</sub> | **38** | 51 | <sub>Kigali, Rwanda</sub> |
-| 318 | [Louis](https://github.com/Louis2324) <sub>&#64;Louis2324</sub> | **38** | 33 | <sub>Rwanda Kigali</sub> |
-| 319 | [Frank Kwizera](https://github.com/Frankkwizera) <sub>&#64;Frankkwizera</sub> | **38** | 26 | <sub>Kigali Rwanda</sub> |
-| 320 | [Prince Christian ISHIMWE](https://github.com/princechrix) <sub>&#64;princechrix</sub> | **38** | 24 | <sub>Kigali, Rwanda</sub> |
-| 321 | [Eunice](https://github.com/EuniceAtete) <sub>&#64;EuniceAtete</sub> | **38** | 23 | <sub>Rwanda</sub> |
-| 322 | [Thierry Donambi](https://github.com/Elthiero) <sub>&#64;Elthiero</sub> | **38** | 22 | <sub>Kigali, Rwanda</sub> |
+| 310 | [NTAKOSA](https://github.com/MBONOMA) <sub>&#64;MBONOMA</sub> | **39** | 7 | <sub>Kamembe Rwanda</sub> |
+| 311 | [Gad Igisubizo](https://github.com/gad2005) <sub>&#64;gad2005</sub> | **39** | 0 | <sub>Kigali,Rwanda</sub> |
+| 312 | [Cyatangabo Didier](https://github.com/aimedidierm) <sub>&#64;aimedidierm</sub> | **38** | 86 | <sub>Kigali, Rwanda</sub> |
+| 313 | [Pray Eddy SHIMWA](https://github.com/EddyShimwa) <sub>&#64;EddyShimwa</sub> | **38** | 77 | <sub>Rwanda</sub> |
+| 314 | [Moise BYIRINGIRO](https://github.com/Moise-code) <sub>&#64;Moise-code</sub> | **38** | 66 | <sub>Kigali/Rwanda</sub> |
+| 315 | [Ishimwe Clement](https://github.com/clementus360) <sub>&#64;clementus360</sub> | **38** | 52 | <sub>Kigali, Rwanda</sub> |
+| 316 | [Daniel Nziranziza](https://github.com/Nziranziza) <sub>&#64;Nziranziza</sub> | **38** | 51 | <sub>Kigali, Rwanda</sub> |
+| 317 | [Louis](https://github.com/Louis2324) <sub>&#64;Louis2324</sub> | **38** | 33 | <sub>Rwanda Kigali</sub> |
+| 318 | [Frank Kwizera](https://github.com/Frankkwizera) <sub>&#64;Frankkwizera</sub> | **38** | 26 | <sub>Kigali Rwanda</sub> |
+| 319 | [Prince Christian ISHIMWE](https://github.com/princechrix) <sub>&#64;princechrix</sub> | **38** | 24 | <sub>Kigali, Rwanda</sub> |
+| 320 | [Eunice](https://github.com/EuniceAtete) <sub>&#64;EuniceAtete</sub> | **38** | 23 | <sub>Rwanda</sub> |
+| 321 | [Thierry Donambi](https://github.com/Elthiero) <sub>&#64;Elthiero</sub> | **38** | 22 | <sub>Kigali, Rwanda</sub> |
+| 322 | [Audace Nakeshimana](https://github.com/heyaudace) <sub>&#64;heyaudace</sub> | **38** | 13 | <sub>Cambridge, Massachusetts from K…</sub> |
 | 323 | [NGABO Patrick](https://github.com/NGABO61) <sub>&#64;NGABO61</sub> | **38** | 1 | <sub>RWANDA</sub> |
 | 324 | [Rebecca Mutoni](https://github.com/Beccatoni) <sub>&#64;Beccatoni</sub> | **37** | 133 | <sub>Kigali, Rwanda</sub> |
 | 325 | [Apotre Mwenedata (Zesta)](https://github.com/Hallcoder) <sub>&#64;Hallcoder</sub> | **37** | 126 | <sub>Kigali, Rwanda</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,365 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -395,22 +395,22 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Maitisa"><img src="https://avatars.githubusercontent.com/u/144735912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maitisa"><b>Thato M.</b></a><br><sub>&#64;Maitisa</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">1</td>
-<td><sub>Johannesburg, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/ChappyInnova"><img src="https://avatars.githubusercontent.com/u/117151443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChappyInnova"><b>Chappy Strydom</b></a><br><sub>&#64;ChappyInnova</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">0</td>
 <td><sub>Port Elizabeth</sub></td>
 </tr>
 <tr>
+<td align="right">55</td>
+<td><a href="https://github.com/Maitisa"><img src="https://avatars.githubusercontent.com/u/144735912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maitisa"><b>Thato M.</b></a><br><sub>&#64;Maitisa</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">1</td>
+<td><sub>Johannesburg, South Africa</sub></td>
+</tr>
+<tr>
 <td align="right">56</td>
 <td><a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizonesoft"><b>Derick Payne</b></a><br><sub>&#64;rizonesoft</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">36</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -892,9 +892,9 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Leslie Gudo](https://github.com/Leeoasis) <sub>&#64;Leeoasis</sub> | **97** | 67 | <sub>Capetown South Africa</sub> |
 | 252 | [Aaliyah Jardien](https://github.com/aaliyah-jardien) <sub>&#64;aaliyah-jardien</sub> | **97** | 62 | <sub>Cape Town, South Africa</sub> |
-| 253 | [Katleho Nyoni](https://github.com/Katleho-Nyoni) <sub>&#64;Katleho-Nyoni</sub> | **97** | 45 | <sub>South Africa</sub> |
-| 254 | [George T Chakama](https://github.com/gtchakama) <sub>&#64;gtchakama</sub> | **96** | 92 | <sub>Sandton, South Africa</sub> |
-| 255 | [Nicholas Wiersma](https://github.com/nrwiersma) <sub>&#64;nrwiersma</sub> | **96** | 56 | <sub>Durban, South Africa</sub> |
+| 253 | [George T Chakama](https://github.com/gtchakama) <sub>&#64;gtchakama</sub> | **96** | 92 | <sub>Sandton, South Africa</sub> |
+| 254 | [Nicholas Wiersma](https://github.com/nrwiersma) <sub>&#64;nrwiersma</sub> | **96** | 56 | <sub>Durban, South Africa</sub> |
+| 255 | [Katleho Nyoni](https://github.com/Katleho-Nyoni) <sub>&#64;Katleho-Nyoni</sub> | **96** | 45 | <sub>South Africa</sub> |
 | 256 | [George Hlongwane](https://github.com/V-FOR-VEND3TTA) <sub>&#64;V-FOR-VEND3TTA</sub> | **95** | 342 | <sub>Johannesburg, South Africa</sub> |
 | 257 | [Stephen](https://github.com/WeebNetsu) <sub>&#64;WeebNetsu</sub> | **95** | 94 | <sub>South Africa</sub> |
 | 258 | [Glamour](https://github.com/Glamour95) <sub>&#64;Glamour95</sub> | **95** | 32 | <sub>south africa</sub> |
@@ -1675,9 +1675,9 @@
 | Midrand | 7 | ▎ | #72 <a href="https://github.com/TebogoYungMercykay">&#64;TebogoYungMercykay</a> |
 | Stellenbosch | 6 | ▎ | #135 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |
 | Cape Town South Africa | 4 | ▏ | #170 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
-| Sandton | 4 | ▏ | #254 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |
+| Sandton | 4 | ▏ | #253 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |
 | Remote | 3 | ▏ | #34 <a href="https://github.com/mrackwitz">&#64;mrackwitz</a> |
-| Port Elizabeth | 3 | ▏ | #55 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
+| Port Elizabeth | 3 | ▏ | #54 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
 | George | 3 | ▏ | #109 <a href="https://github.com/Louisvdw">&#64;Louisvdw</a> |
 | East London | 3 | ▏ | #122 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
 | Polokwane | 3 | ▏ | #123 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

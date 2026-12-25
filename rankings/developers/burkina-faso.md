@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jomvick"><b>koanda chekib</b></a><br><sub>&#64;jomvick</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">16</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafik226"><b>Oumar Abdoul Rafik Sawadogo</b></a><br><sub>&#64;Rafik226</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">16</td>
 <td><sub>Burkina Faso, Kadiogo, Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jomvick"><b>koanda chekib</b></a><br><sub>&#64;jomvick</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">15</td>
+<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

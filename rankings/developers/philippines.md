@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/JohnEsleyer"><img src="https://avatars.githubusercontent.com/u/66754038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnEsleyer"><b>Ralph John Policarpio</b></a><br><sub>&#64;JohnEsleyer</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">133</td>
+<td align="right"><b>323</b></td>
+<td align="right">134</td>
 <td><sub>Koronadal City, South Cotabato, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/aivantuquero"><img src="https://avatars.githubusercontent.com/u/54162088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivantuquero"><b>Aivan Carlos Tuquero</b></a><br><sub>&#64;aivantuquero</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">21</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/zakame"><img src="https://avatars.githubusercontent.com/u/110625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakame"><b>Zak B. Elep</b></a><br><sub>&#64;zakame</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">242</td>
 <td><sub>Makati, Philippines</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/princedev-toptal"><img src="https://avatars.githubusercontent.com/u/179485206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princedev-toptal"><b>PrinceDev</b></a><br><sub>&#64;princedev-toptal</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">17</td>
 <td><sub>Angeles, Central Luzon, Philippines</sub></td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/mrdcvlsc"><img src="https://avatars.githubusercontent.com/u/59404502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdcvlsc"><b>Jubal Mordecai Velasco</b></a><br><sub>&#64;mrdcvlsc</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">57</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/markneilcordero"><img src="https://avatars.githubusercontent.com/u/61368246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markneilcordero"><b>Mark Neil</b></a><br><sub>&#64;markneilcordero</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">40</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

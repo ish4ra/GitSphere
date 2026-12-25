@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 973</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AbdAlftahSalem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdAlftahSalem/flutter_remote"><b>AbdAlftahSalem/flutter&#95;remote</b></a><br><sub>Run Flutter iOS applications on a real iOS Simulator on GitHub macOS runners and stream interactively to your browser.</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 14 | ████████ | 1.7k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
-| JavaScript | 14 | ████████ | 542 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
+| JavaScript | 14 | ████████ | 543 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | █████▏ | 408 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 474 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 149 attributed candidates are tracked.
 - 73 multi-repository owners are queued for expansion.
-- **Location discovery:** term 86 of 141 in round 1.
+- **Location discovery:** term 89 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -841,18 +841,18 @@
 | 207 | [Zohrab Samadzade](https://github.com/Zohrab039) <sub>&#64;Zohrab039</sub> | **49** | 16 | <sub>Sumqayit, Azerbaijan</sub> |
 | 208 | [Shahzada Mustafayev](https://github.com/mstfyvshzde) <sub>&#64;mstfyvshzde</sub> | **49** | 15 | <sub>Baku, Azerbaijan</sub> |
 | 209 | [Huseyn Mammadov](https://github.com/huseynmv) <sub>&#64;huseynmv</sub> | **48** | 67 | <sub>Baku, Azerbaijan</sub> |
-| 210 | [Suleyman Aliyev](https://github.com/SuleymanAli) <sub>&#64;SuleymanAli</sub> | **48** | 44 | <sub>Baku, Azerbaijan</sub> |
-| 211 | [Vugar Ahmadov](https://github.com/VugarAhmadov) <sub>&#64;VugarAhmadov</sub> | **47** | 76 | <sub>Baku, Azerbaijan</sub> |
-| 212 | [Bagirova Zeynab](https://github.com/zeyno12) <sub>&#64;zeyno12</sub> | **47** | 35 | <sub>Azerbaijan,Baku</sub> |
-| 213 | [Aykhan Valiyev](https://github.com/aykhan-dev) <sub>&#64;aykhan-dev</sub> | **47** | 33 | <sub>Baku, Azerbaijan</sub> |
-| 214 | [Mahmood Garibov](https://github.com/thegaribov) <sub>&#64;thegaribov</sub> | **47** | 22 | <sub>Azerbaijan / Baku</sub> |
-| 215 | [Farnam Javadi](https://github.com/FarnamJavadi) <sub>&#64;FarnamJavadi</sub> | **47** | 8 | <sub>Azerbaijan</sub> |
-| 216 | [Samir Valizada Gisman](https://github.com/SamirValizade-Gisman) <sub>&#64;SamirValizade-Gisman</sub> | **47** | 5 | <sub>Baki</sub> |
-| 217 | [Sabuhi Gasimzada](https://github.com/s3bu7i) <sub>&#64;s3bu7i</sub> | **46** | 61 | <sub>Azerbaijan</sub> |
-| 218 | [Samir Yusifov](https://github.com/samiryusifov) <sub>&#64;samiryusifov</sub> | **46** | 59 | <sub>Qazax, Azerbaijan</sub> |
-| 219 | [Kanan](https://github.com/kananbayramli) <sub>&#64;kananbayramli</sub> | **46** | 55 | <sub>Azerbaijan, Baku</sub> |
-| 220 | [Ravan Zakaryali](https://github.com/ravanzakaryali) <sub>&#64;ravanzakaryali</sub> | **46** | 55 | <sub>Baku, Azerbaijan</sub> |
-| 221 | [Jamil Alisgandarov](https://github.com/jamilalisgandarov) <sub>&#64;jamilalisgandarov</sub> | **46** | 45 | <sub>Baku, Azerbaijan</sub> |
+| 210 | [Vugar Ahmadov](https://github.com/VugarAhmadov) <sub>&#64;VugarAhmadov</sub> | **47** | 76 | <sub>Baku, Azerbaijan</sub> |
+| 211 | [Bagirova Zeynab](https://github.com/zeyno12) <sub>&#64;zeyno12</sub> | **47** | 35 | <sub>Azerbaijan,Baku</sub> |
+| 212 | [Aykhan Valiyev](https://github.com/aykhan-dev) <sub>&#64;aykhan-dev</sub> | **47** | 33 | <sub>Baku, Azerbaijan</sub> |
+| 213 | [Mahmood Garibov](https://github.com/thegaribov) <sub>&#64;thegaribov</sub> | **47** | 22 | <sub>Azerbaijan / Baku</sub> |
+| 214 | [Farnam Javadi](https://github.com/FarnamJavadi) <sub>&#64;FarnamJavadi</sub> | **47** | 8 | <sub>Azerbaijan</sub> |
+| 215 | [Samir Valizada Gisman](https://github.com/SamirValizade-Gisman) <sub>&#64;SamirValizade-Gisman</sub> | **47** | 5 | <sub>Baki</sub> |
+| 216 | [Sabuhi Gasimzada](https://github.com/s3bu7i) <sub>&#64;s3bu7i</sub> | **46** | 61 | <sub>Azerbaijan</sub> |
+| 217 | [Samir Yusifov](https://github.com/samiryusifov) <sub>&#64;samiryusifov</sub> | **46** | 59 | <sub>Qazax, Azerbaijan</sub> |
+| 218 | [Kanan](https://github.com/kananbayramli) <sub>&#64;kananbayramli</sub> | **46** | 55 | <sub>Azerbaijan, Baku</sub> |
+| 219 | [Ravan Zakaryali](https://github.com/ravanzakaryali) <sub>&#64;ravanzakaryali</sub> | **46** | 55 | <sub>Baku, Azerbaijan</sub> |
+| 220 | [Jamil Alisgandarov](https://github.com/jamilalisgandarov) <sub>&#64;jamilalisgandarov</sub> | **46** | 45 | <sub>Baku, Azerbaijan</sub> |
+| 221 | [Suleyman Aliyev](https://github.com/SuleymanAli) <sub>&#64;SuleymanAli</sub> | **46** | 44 | <sub>Baku, Azerbaijan</sub> |
 | 222 | [Sabuhi Gasimov](https://github.com/Sabuhi0) <sub>&#64;Sabuhi0</sub> | **46** | 29 | <sub>Baku,Azerbaijan</sub> |
 | 223 | [Merlin Sparrow](https://github.com/ndiuky) <sub>&#64;ndiuky</sub> | **46** | 21 | <sub>Azerbaijan</sub> |
 | 224 | [Ilkin Rzayev](https://github.com/ilkinrzayeev) <sub>&#64;ilkinrzayeev</sub> | **46** | 20 | <sub>Baku Azerbaijan</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,946 attributed developers are tracked; the cutoff is 13 followers.
+- Organizations are excluded. 1,937 attributed developers are tracked; the cutoff is 13 followers.
 - **Location discovery:** term 75 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

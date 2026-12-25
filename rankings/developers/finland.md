@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/farskid"><img src="https://avatars.githubusercontent.com/u/8332043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farskid"><b>Farzad Yousefzadeh</b></a><br><sub>&#64;farskid</sub></td>
 <td align="right"><b>321</b></td>
-<td align="right">183</td>
+<td align="right">184</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
@@ -752,10 +752,10 @@
 | 118 | [Juha Paananen](https://github.com/raimohanska) <sub>&#64;raimohanska</sub> | **272** | 193 | <sub>Helsinki, Finland</sub> |
 | 119 | [Risto the Chef](https://github.com/Rochet2) <sub>&#64;Rochet2</sub> | **271** | 114 | <sub>Finland</sub> |
 | 120 | [Dmitry Sergeyev](https://github.com/DmitrySerg) <sub>&#64;DmitrySerg</sub> | **271** | 48 | <sub>Helsinki</sub> |
-| 121 | [Tony Kovanen](https://github.com/rase-) <sub>&#64;rase-</sub> | **270** | 93 | <sub>Helsinki, Finland</sub> |
-| 122 | [Pravin Mishra](https://github.com/pravinmishraaws) <sub>&#64;pravinmishraaws</sub> | **270** | 45 | <sub>Finland</sub> |
-| 123 | [Joshua Strobl](https://github.com/JoshStrobl) <sub>&#64;JoshStrobl</sub> | **270** | 27 | <sub>Helsinki, Finland</sub> |
-| 124 | [Aapo Kyrola](https://github.com/akyrola) <sub>&#64;akyrola</sub> | **270** | 8 | <sub>Finland</sub> |
+| 121 | [Aapo Kyrola](https://github.com/akyrola) <sub>&#64;akyrola</sub> | **271** | 8 | <sub>Finland</sub> |
+| 122 | [Tony Kovanen](https://github.com/rase-) <sub>&#64;rase-</sub> | **270** | 93 | <sub>Helsinki, Finland</sub> |
+| 123 | [Pravin Mishra](https://github.com/pravinmishraaws) <sub>&#64;pravinmishraaws</sub> | **270** | 45 | <sub>Finland</sub> |
+| 124 | [Joshua Strobl](https://github.com/JoshStrobl) <sub>&#64;JoshStrobl</sub> | **270** | 27 | <sub>Helsinki, Finland</sub> |
 | 125 | [Tommi Reiman](https://github.com/ikitommi) <sub>&#64;ikitommi</sub> | **269** | 128 | <sub>Tampere, Finland</sub> |
 | 126 | [Luigi Acerbi](https://github.com/lacerbi) <sub>&#64;lacerbi</sub> | **265** | 63 | <sub>Helsinki, Finland</sub> |
 | 127 | [VK88](https://github.com/VilleK88) <sub>&#64;VilleK88</sub> | **261** | 21 | <sub>Helsinki</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

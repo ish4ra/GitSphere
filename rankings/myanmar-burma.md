@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/sethuaung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sethuaung/ITIL_V4_Materials"><b>sethuaung/ITIL&#95;V4&#95;Materials</b></a><br><sub>ITIL Foundation is for anyone who needs to understand the key concepts of IT and digital service delivery, and who is i…</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">27</td>
 <td>Swift</td>
 </tr>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/rsd24"><b>eimg/rsd24</b></a><br><sub>Rockstar Developer Course - 2024</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/lwinmoepaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lwinmoepaing/typescript-baby"><b>lwinmoepaing/typescript-baby</b></a></td>
 <td align="right"><b>50</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/rsd24"><b>eimg/rsd24</b></a><br><sub>Rockstar Developer Course - 2024</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -735,7 +735,7 @@
 | No language detected | 17 | ████████ | 1.4k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | ██████▏ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
 | Python | 11 | █████▏ | 770 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
-| JavaScript | 10 | ████▊ | 1.6k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
+| JavaScript | 10 | ████▊ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▎ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | Java | 5 | ██▍ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
 | C++ | 5 | ██▍ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
@@ -749,7 +749,7 @@
 | Rust | 2 | █ | 77 | #76 <a href="https://github.com/arkarmin-gg/curlio">arkarmin-gg/curlio</a> |
 | Go | 1 | ▌ | 901 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
 | VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
-| Swift | 1 | ▌ | 66 | #44 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
+| Swift | 1 | ▌ | 67 | #44 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
 | Clojure | 1 | ▌ | 65 | #48 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
 | CSS | 1 | ▌ | 45 | #71 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
 | C# | 1 | ▌ | 41 | #77 <a href="https://github.com/sannlynnhtun-coding/DotNetTrainingBatch4">sannlynnhtun-coding/DotNetTrainingBatch4</a> |

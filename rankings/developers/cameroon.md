@@ -1214,8 +1214,8 @@
 | 564 | [Kamadje Allen](https://github.com/allenbangai) <sub>&#64;allenbangai</sub> | **11** | 50 | <sub>Buea, Cameroon</sub> |
 | 565 | [JUA YUOH](https://github.com/juayuohcarineneng19) <sub>&#64;juayuohcarineneng19</sub> | **11** | 50 | <sub>Buea Cameroon</sub> |
 | 566 | [Nchinde Josue](https://github.com/nchindejosue) <sub>&#64;nchindejosue</sub> | **11** | 49 | <sub>Bamenda, Cameroon</sub> |
-| 567 | [WilBrown&#95;D&#64;rkness](https://github.com/BrownofDarkness) <sub>&#64;BrownofDarkness</sub> | **11** | 42 | <sub>Cameroon-Yaounde</sub> |
-| 568 | [Nfor Nde Nyambi](https://github.com/ndenyambi) <sub>&#64;ndenyambi</sub> | **11** | 42 | <sub>Buea, Cameroon</sub> |
+| 567 | [Nfor Nde Nyambi](https://github.com/ndenyambi) <sub>&#64;ndenyambi</sub> | **11** | 46 | <sub>Buea, Cameroon</sub> |
+| 568 | [WilBrown&#95;D&#64;rkness](https://github.com/BrownofDarkness) <sub>&#64;BrownofDarkness</sub> | **11** | 42 | <sub>Cameroon-Yaounde</sub> |
 | 569 | [Djifack daril](https://github.com/Dadv-a11y) <sub>&#64;Dadv-a11y</sub> | **11** | 41 | <sub>Douala , cameroon</sub> |
 | 570 | [Frank Zohim](https://github.com/frankzohim) <sub>&#64;frankzohim</sub> | **11** | 41 | <sub>Douala, Cameroun</sub> |
 | 571 | [Rodrick Nfinyoh M](https://github.com/mernxl) <sub>&#64;mernxl</sub> | **11** | 40 | <sub>Bamenda, Cameroon</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,277 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 16 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

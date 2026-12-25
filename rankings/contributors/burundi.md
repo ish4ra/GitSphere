@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/mfabricerwath"><img src="https://avatars.githubusercontent.com/u/8184445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfabricerwath"><b>Fabrice Mugisha</b></a><br><sub>&#64;mfabricerwath · 3 followers</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">86</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/VincentDobingar"><img src="https://avatars.githubusercontent.com/u/33218243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentDobingar"><b>Dobingar Vincent</b></a><br><sub>&#64;VincentDobingar · 0 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">75</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/radsungura"><img src="https://avatars.githubusercontent.com/u/82069620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radsungura"><b>Aimé RUKUNDO</b></a><br><sub>&#64;radsungura · 31 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">74</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev · 3 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">61</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/ArtcalO"><img src="https://avatars.githubusercontent.com/u/44280172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtcalO"><b>The Lone Wolf</b></a><br><sub>&#64;ArtcalO · 64 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">79</td>
@@ -466,22 +475,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagintel"><b>sagintel</b></a><br><sub>&#64;sagintel · 11 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/mfabricerwath"><img src="https://avatars.githubusercontent.com/u/8184445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfabricerwath"><b>Fabrice Mugisha</b></a><br><sub>&#64;mfabricerwath · 3 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">74</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>

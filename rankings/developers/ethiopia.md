@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/biruk1122"><img src="https://avatars.githubusercontent.com/u/97092282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biruk1122"><b>Biruk Fikadu</b></a><br><sub>&#64;biruk1122</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">47</td>
 <td><sub>Addis Abeba Ethiopia</sub></td>
 </tr>
@@ -771,7 +771,7 @@
 | 137 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
 | 138 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 101 | <sub>Ethiopia</sub> |
 | 139 | [Madiso Melese](https://github.com/MadisoMelese) <sub>&#64;MadisoMelese</sub> | **97** | 40 | <sub>Ethiopia</sub> |
-| 140 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **97** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
+| 140 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **96** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
 | 141 | [Umar Ahmad](https://github.com/babasaraki) <sub>&#64;babasaraki</sub> | **95** | 415 | <sub>Ethiopia</sub> |
 | 142 | [Mohamed (cakeintech) Ibrahim](https://github.com/CakeInTech) <sub>&#64;CakeInTech</sub> | **95** | 94 | <sub>Addis ababa, Ethiopia</sub> |
 | 143 | [Biruk Worku](https://github.com/birukbr7) <sub>&#64;birukbr7</sub> | **95** | 0 | <sub>Addis abeba</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,253 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,251 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

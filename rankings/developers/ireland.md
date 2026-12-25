@@ -857,9 +857,9 @@
 | 223 | [Ivan G.](https://github.com/dreamos82) <sub>&#64;dreamos82</sub> | **156** | 20 | <sub>Dublin</sub> |
 | 224 | [tsk](https://github.com/thesimplekid) <sub>&#64;thesimplekid</sub> | **155** | 150 | <sub>Dublin, Ireland</sub> |
 | 225 | [Senan Kelly](https://github.com/sentriz) <sub>&#64;sentriz</sub> | **155** | 100 | <sub>Republic of Ireland</sub> |
-| 226 | [Zer0xFF](https://github.com/Zer0xFF) <sub>&#64;Zer0xFF</sub> | **155** | 77 | <sub>Ireland</sub> |
-| 227 | [Cathal McCabe](https://github.com/cathalmccabe) <sub>&#64;cathalmccabe</sub> | **155** | 75 | <sub>Dublin, Ireland</sub> |
-| 228 | [Krystian Czekalski](https://github.com/Nogostradamus) <sub>&#64;Nogostradamus</sub> | **155** | 27 | <sub>Ireland</sub> |
+| 226 | [Cathal McCabe](https://github.com/cathalmccabe) <sub>&#64;cathalmccabe</sub> | **155** | 75 | <sub>Dublin, Ireland</sub> |
+| 227 | [Krystian Czekalski](https://github.com/Nogostradamus) <sub>&#64;Nogostradamus</sub> | **155** | 27 | <sub>Ireland</sub> |
+| 228 | [Zer0xFF](https://github.com/Zer0xFF) <sub>&#64;Zer0xFF</sub> | **154** | 77 | <sub>Ireland</sub> |
 | 229 | [Sarah Hodne](https://github.com/sarahhodne) <sub>&#64;sarahhodne</sub> | **153** | 187 | <sub>Dún Laoghaire, Éire</sub> |
 | 230 | [Chris Hokamp](https://github.com/chrishokamp) <sub>&#64;chrishokamp</sub> | **153** | 82 | <sub>Dublin, Ireland</sub> |
 | 231 | [Chris Dermody](https://github.com/Chippd) <sub>&#64;Chippd</sub> | **153** | 45 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

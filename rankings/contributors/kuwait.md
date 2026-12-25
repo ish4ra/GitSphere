@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 674</sub> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 675</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>674</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>675</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–674
+### Ranks 101–675
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–674</b></summary>
+<summary><b>Ranks 501–675</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1508,22 +1508,23 @@
 | 656 | [AbdulrahMan](https://github.com/blackcatq82) <sub>&#64;blackcatq82</sub> | **1** | 0 | 0 | 0 | 0 |
 | 657 | [Meshal Alameeri](https://github.com/busalo7) <sub>&#64;busalo7</sub> | **1** | 0 | 0 | 0 | 0 |
 | 658 | [Dar Al Libas Kwt](https://github.com/Darallibaskwt) <sub>&#64;Darallibaskwt</sub> | **1** | 0 | 0 | 0 | 0 |
-| 659 | [Abdullah Al-Osaimi](https://github.com/jkuwait) <sub>&#64;jkuwait</sub> | **1** | 0 | 0 | 0 | 0 |
-| 660 | [Melroy Rodrigues](https://github.com/melroy-bsk) <sub>&#64;melroy-bsk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 661 | [Hasan](https://github.com/mr-alrs) <sub>&#64;mr-alrs</sub> | **1** | 0 | 1 | 0 | 0 |
-| 662 | [Qaiss Dashti](https://github.com/qaissdashti) <sub>&#64;qaissdashti</sub> | **1** | 0 | 0 | 0 | 0 |
-| 663 | [Riad Sabbagh](https://github.com/RiadSabbagh) <sub>&#64;RiadSabbagh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 664 | [Sania sohail](https://github.com/Sania-tech09) <sub>&#64;Sania-tech09</sub> | **1** | 0 | 0 | 0 | 0 |
-| 665 | [Mohammad AME Alawadi](https://github.com/Therealawadi) <sub>&#64;Therealawadi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 666 | [unending universe](https://github.com/unendiverse) <sub>&#64;unendiverse</sub> | **1** | 0 | 0 | 0 | 1 |
-| 667 | [AbdullahAlEid](https://github.com/AbdullahAlEid) <sub>&#64;AbdullahAlEid</sub> | **1** | 0 | 0 | 0 | 0 |
-| 668 | [Ali Abakar](https://github.com/Aliwiiz) <sub>&#64;Aliwiiz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 669 | [Derangula Venkataramana](https://github.com/Derans4u) <sub>&#64;Derans4u</sub> | **1** | 0 | 0 | 0 | 0 |
-| 670 | [Ghassan Maklad](https://github.com/GhassanMaklad) <sub>&#64;GhassanMaklad</sub> | **1** | 0 | 0 | 0 | 0 |
-| 671 | [ahmed mohamed](https://github.com/noba2003) <sub>&#64;noba2003</sub> | **1** | 0 | 0 | 0 | 0 |
-| 672 | [shamim08sust](https://github.com/shamim08sust) <sub>&#64;shamim08sust</sub> | **1** | 0 | 0 | 0 | 0 |
-| 673 | [Silpa CS](https://github.com/silpacs001) <sub>&#64;silpacs001</sub> | **1** | 0 | 0 | 0 | 1 |
-| 674 | [Talal Diwaniya Devart](https://github.com/Talal-Diwaniya-devart) <sub>&#64;Talal-Diwaniya-devart</sub> | **1** | 0 | 0 | 0 | 0 |
+| 659 | [Fadi Shebib](https://github.com/fadishebib) <sub>&#64;fadishebib</sub> | **1** | 0 | 0 | 0 | 0 |
+| 660 | [Abdullah Al-Osaimi](https://github.com/jkuwait) <sub>&#64;jkuwait</sub> | **1** | 0 | 0 | 0 | 0 |
+| 661 | [Melroy Rodrigues](https://github.com/melroy-bsk) <sub>&#64;melroy-bsk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 662 | [Hasan](https://github.com/mr-alrs) <sub>&#64;mr-alrs</sub> | **1** | 0 | 1 | 0 | 0 |
+| 663 | [Qaiss Dashti](https://github.com/qaissdashti) <sub>&#64;qaissdashti</sub> | **1** | 0 | 0 | 0 | 0 |
+| 664 | [Riad Sabbagh](https://github.com/RiadSabbagh) <sub>&#64;RiadSabbagh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 665 | [Sania sohail](https://github.com/Sania-tech09) <sub>&#64;Sania-tech09</sub> | **1** | 0 | 0 | 0 | 0 |
+| 666 | [Mohammad AME Alawadi](https://github.com/Therealawadi) <sub>&#64;Therealawadi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 667 | [unending universe](https://github.com/unendiverse) <sub>&#64;unendiverse</sub> | **1** | 0 | 0 | 0 | 1 |
+| 668 | [AbdullahAlEid](https://github.com/AbdullahAlEid) <sub>&#64;AbdullahAlEid</sub> | **1** | 0 | 0 | 0 | 0 |
+| 669 | [Ali Abakar](https://github.com/Aliwiiz) <sub>&#64;Aliwiiz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 670 | [Derangula Venkataramana](https://github.com/Derans4u) <sub>&#64;Derans4u</sub> | **1** | 0 | 0 | 0 | 0 |
+| 671 | [Ghassan Maklad](https://github.com/GhassanMaklad) <sub>&#64;GhassanMaklad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 672 | [ahmed mohamed](https://github.com/noba2003) <sub>&#64;noba2003</sub> | **1** | 0 | 0 | 0 | 0 |
+| 673 | [shamim08sust](https://github.com/shamim08sust) <sub>&#64;shamim08sust</sub> | **1** | 0 | 0 | 0 | 0 |
+| 674 | [Silpa CS](https://github.com/silpacs001) <sub>&#64;silpacs001</sub> | **1** | 0 | 0 | 0 | 1 |
+| 675 | [Talal Diwaniya Devart](https://github.com/Talal-Diwaniya-devart) <sub>&#64;Talal-Diwaniya-devart</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1587,7 +1588,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,371 of 1,421 discovered developers (50 awaiting measurement).
+- **Measured:** 1,377 of 1,418 discovered developers (41 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

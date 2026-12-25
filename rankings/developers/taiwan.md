@@ -810,18 +810,18 @@
 | 176 | [Sunnyweng](https://github.com/Zenobia000) <sub>&#64;Zenobia000</sub> | **326** | 131 | <sub>Taiwan, Taipei</sub> |
 | 177 | [Chih-Hsuan Yen](https://github.com/yan12125) <sub>&#64;yan12125</sub> | **326** | 39 | <sub>Taipei, Taiwan</sub> |
 | 178 | [Yin-Chiuan Chen](https://github.com/leovincentseles) <sub>&#64;leovincentseles</sub> | **326** | 15 | <sub>Taipei, Taiwan (ROC)</sub> |
-| 179 | [Yao-Jen Kuo](https://github.com/yaojenkuo) <sub>&#64;yaojenkuo</sub> | **322** | 156 | <sub>Taipei, Taiwan</sub> |
-| 180 | [Giancarlo Buomprisco](https://github.com/Gbuomprisco) <sub>&#64;Gbuomprisco</sub> | **322** | 62 | <sub>Taipei, Taiwan</sub> |
-| 181 | [Dandelion Huang](https://github.com/dandedotdev) <sub>&#64;dandedotdev</sub> | **322** | 35 | <sub>Taipei, Taiwan</sub> |
-| 182 | [Peter Lai](https://github.com/sc0Vu) <sub>&#64;sc0Vu</sub> | **321** | 325 | <sub>Taiwan</sub> |
+| 179 | [Giancarlo Buomprisco](https://github.com/Gbuomprisco) <sub>&#64;Gbuomprisco</sub> | **323** | 62 | <sub>Taipei, Taiwan</sub> |
+| 180 | [Dandelion Huang](https://github.com/dandedotdev) <sub>&#64;dandedotdev</sub> | **323** | 34 | <sub>Taipei, Taiwan</sub> |
+| 181 | [Yao-Jen Kuo](https://github.com/yaojenkuo) <sub>&#64;yaojenkuo</sub> | **322** | 156 | <sub>Taipei, Taiwan</sub> |
+| 182 | [Peter Lai](https://github.com/sc0Vu) <sub>&#64;sc0Vu</sub> | **320** | 325 | <sub>Taiwan</sub> |
 | 183 | [RuiSiang](https://github.com/RuiSiang) <sub>&#64;RuiSiang</sub> | **319** | 44 | <sub>Taipei, Taiwan</sub> |
 | 184 | [Eddy Chang](https://github.com/eyesofkids) <sub>&#64;eyesofkids</sub> | **317** | 96 | <sub>Taipei, Taiwan</sub> |
-| 185 | [不知火 Shiranui](https://github.com/supersonictw) <sub>&#64;supersonictw</sub> | **314** | 162 | <sub>Taiwan</sub> |
-| 186 | [x213212](https://github.com/x213212) <sub>&#64;x213212</sub> | **314** | 146 | <sub>Taiwan</sub> |
-| 187 | [Nyanako](https://github.com/Nanako0129) <sub>&#64;Nanako0129</sub> | **314** | 72 | <sub>Taiwan</sub> |
-| 188 | [Willie](https://github.com/runkids) <sub>&#64;runkids</sub> | **314** | 58 | <sub>Taiwan</sub> |
-| 189 | [Lin Jen-Shin (godfat)](https://github.com/godfat) <sub>&#64;godfat</sub> | **312** | 155 | <sub>Taiwan</sub> |
-| 190 | [Tzu-Wei Huang](https://github.com/lanpa) <sub>&#64;lanpa</sub> | **312** | 32 | <sub>Taipei, Taiwan</sub> |
+| 185 | [Willie](https://github.com/runkids) <sub>&#64;runkids</sub> | **315** | 58 | <sub>Taiwan</sub> |
+| 186 | [不知火 Shiranui](https://github.com/supersonictw) <sub>&#64;supersonictw</sub> | **314** | 162 | <sub>Taiwan</sub> |
+| 187 | [x213212](https://github.com/x213212) <sub>&#64;x213212</sub> | **314** | 146 | <sub>Taiwan</sub> |
+| 188 | [Nyanako](https://github.com/Nanako0129) <sub>&#64;Nanako0129</sub> | **314** | 72 | <sub>Taiwan</sub> |
+| 189 | [Tzu-Wei Huang](https://github.com/lanpa) <sub>&#64;lanpa</sub> | **313** | 32 | <sub>Taipei, Taiwan</sub> |
+| 190 | [Lin Jen-Shin (godfat)](https://github.com/godfat) <sub>&#64;godfat</sub> | **312** | 155 | <sub>Taiwan</sub> |
 | 191 | [galaxychuck](https://github.com/galaxychuck) <sub>&#64;galaxychuck</sub> | **311** | 17 | <sub>Taiwan</sub> |
 | 192 | [Wush Wu](https://github.com/wush978) <sub>&#64;wush978</sub> | **310** | 190 | <sub>Taipei</sub> |
 | 193 | [Yvictor](https://github.com/Yvictor) <sub>&#64;Yvictor</sub> | **310** | 150 | <sub>Taiwan</sub> |
@@ -834,7 +834,7 @@
 | 200 | [Casper](https://github.com/vn7n24fzkq) <sub>&#64;vn7n24fzkq</sub> | **301** | 63 | <sub>Taiwan</sub> |
 | 201 | [Jay Chung](https://github.com/chungchiehlun) <sub>&#64;chungchiehlun</sub> | **300** | 0 | <sub>Taipei, Taiwan</sub> |
 | 202 | [Marcus Schiesser](https://github.com/marcusschiesser) <sub>&#64;marcusschiesser</sub> | **298** | 163 | <sub>Taiwan</sub> |
-| 203 | [Wei Lee](https://github.com/Lee-W) <sub>&#64;Lee-W</sub> | **298** | 124 | <sub>Taiwan</sub> |
+| 203 | [Wei Lee](https://github.com/Lee-W) <sub>&#64;Lee-W</sub> | **298** | 125 | <sub>Taiwan</sub> |
 | 204 | [Poga Po](https://github.com/poga) <sub>&#64;poga</sub> | **296** | 165 | <sub>Taiwan</sub> |
 | 205 | [Yen-Chin,Lee](https://github.com/coldnew) <sub>&#64;coldnew</sub> | **295** | 316 | <sub>Taipei, Taiwan</sub> |
 | 206 | [Phil Huang](https://github.com/pichuang) <sub>&#64;pichuang</sub> | **295** | 299 | <sub>Taipei, Taiwan</sub> |
@@ -842,7 +842,7 @@
 | 208 | [簡煒航 (Weihang Jian)](https://github.com/tonytonyjan) <sub>&#64;tonytonyjan</sub> | **293** | 193 | <sub>Taiwan</sub> |
 | 209 | [Hzllaga](https://github.com/Hzllaga) <sub>&#64;Hzllaga</sub> | **293** | 36 | <sub>Taiwan</sub> |
 | 210 | [Pionxzh](https://github.com/pionxzh) <sub>&#64;pionxzh</sub> | **290** | 62 | <sub>Taiwan</sub> |
-| 211 | [leng leng](https://github.com/lltx) <sub>&#64;lltx</sub> | **289** | 140 | <sub>Taiwan</sub> |
+| 211 | [leng leng](https://github.com/lltx) <sub>&#64;lltx</sub> | **289** | 141 | <sub>Taiwan</sub> |
 | 212 | [hlb](https://github.com/hlb) <sub>&#64;hlb</sub> | **289** | 22 | <sub>Taiwan</sub> |
 | 213 | [CeShine Lee](https://github.com/ceshine) <sub>&#64;ceshine</sub> | **288** | 190 | <sub>Taiwan</sub> |
 | 214 | [Toomore Chiang](https://github.com/toomore) <sub>&#64;toomore</sub> | **288** | 96 | <sub>Taipei, Taiwan</sub> |
@@ -1436,14 +1436,14 @@
 | 778 | [Ming-Hsuan-Tu](https://github.com/twmht) <sub>&#64;twmht</sub> | **88** | 20 | <sub>Taiwan</sub> |
 | 779 | [yclin1209](https://github.com/yclin1209) <sub>&#64;yclin1209</sub> | **88** | 20 | <sub>Taiwan</sub> |
 | 780 | [Grimmer Kang](https://github.com/grimmerk) <sub>&#64;grimmerk</sub> | **87** | 234 | <sub>Taipei, Taiwan · Remote</sub> |
-| 781 | [David Lin](https://github.com/yoxisem544) <sub>&#64;yoxisem544</sub> | **87** | 112 | <sub>Taipei, Taiwan</sub> |
-| 782 | [Kirk Chen](https://github.com/kirkchen) <sub>&#64;kirkchen</sub> | **87** | 78 | <sub>Taiwan</sub> |
-| 783 | [Alberto Fanton](https://github.com/albertodvp) <sub>&#64;albertodvp</sub> | **87** | 62 | <sub>Taipei, Taiwan</sub> |
-| 784 | [justin0u0](https://github.com/justin0u0) <sub>&#64;justin0u0</sub> | **87** | 62 | <sub>Taipei, Taiwan</sub> |
-| 785 | [scars](https://github.com/scars377) <sub>&#64;scars377</sub> | **87** | 43 | <sub>Taipei, Taiwan</sub> |
-| 786 | [Nick.Huang](https://github.com/nick-jy-huang) <sub>&#64;nick-jy-huang</sub> | **87** | 22 | <sub>Taiwan</sub> |
-| 787 | [Rosdyana Kusuma](https://github.com/rosdyana) <sub>&#64;rosdyana</sub> | **86** | 263 | <sub>Taiwan</sub> |
-| 788 | [Chun-Yu Wang](https://github.com/wicanr2) <sub>&#64;wicanr2</sub> | **86** | 191 | <sub>Taiwan (R.O.C)</sub> |
+| 781 | [Chun-Yu Wang](https://github.com/wicanr2) <sub>&#64;wicanr2</sub> | **87** | 191 | <sub>Taiwan (R.O.C)</sub> |
+| 782 | [David Lin](https://github.com/yoxisem544) <sub>&#64;yoxisem544</sub> | **87** | 112 | <sub>Taipei, Taiwan</sub> |
+| 783 | [Kirk Chen](https://github.com/kirkchen) <sub>&#64;kirkchen</sub> | **87** | 78 | <sub>Taiwan</sub> |
+| 784 | [Alberto Fanton](https://github.com/albertodvp) <sub>&#64;albertodvp</sub> | **87** | 62 | <sub>Taipei, Taiwan</sub> |
+| 785 | [justin0u0](https://github.com/justin0u0) <sub>&#64;justin0u0</sub> | **87** | 62 | <sub>Taipei, Taiwan</sub> |
+| 786 | [scars](https://github.com/scars377) <sub>&#64;scars377</sub> | **87** | 43 | <sub>Taipei, Taiwan</sub> |
+| 787 | [Nick.Huang](https://github.com/nick-jy-huang) <sub>&#64;nick-jy-huang</sub> | **87** | 22 | <sub>Taiwan</sub> |
+| 788 | [Rosdyana Kusuma](https://github.com/rosdyana) <sub>&#64;rosdyana</sub> | **86** | 263 | <sub>Taiwan</sub> |
 | 789 | [Bestian Tang](https://github.com/bestian) <sub>&#64;bestian</sub> | **86** | 157 | <sub>New Taipei, Taiwan</sub> |
 | 790 | [samzhu](https://github.com/samzhu) <sub>&#64;samzhu</sub> | **86** | 147 | <sub>TAIWAN,Taipei</sub> |
 | 791 | [MROS](https://github.com/MROS) <sub>&#64;MROS</sub> | **86** | 75 | <sub>Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

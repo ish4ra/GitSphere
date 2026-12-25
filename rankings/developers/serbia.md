@@ -283,16 +283,16 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/dusanrsc"><img src="https://avatars.githubusercontent.com/u/149257819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusanrsc"><b>Dušan Rosić</b></a><br><sub>&#64;dusanrsc</sub></td>
+<td><a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s3rius"><b>Pavel Kirilin</b></a><br><sub>&#64;s3rius</sub></td>
 <td align="right"><b>310</b></td>
-<td align="right">31</td>
+<td align="right">94</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s3rius"><b>Pavel Kirilin</b></a><br><sub>&#64;s3rius</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">94</td>
+<td><a href="https://github.com/dusanrsc"><img src="https://avatars.githubusercontent.com/u/149257819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusanrsc"><b>Dušan Rosić</b></a><br><sub>&#64;dusanrsc</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">31</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/igr"><img src="https://avatars.githubusercontent.com/u/2280001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igr"><b>Igor Spasić</b></a><br><sub>&#64;igr</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">94</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
@@ -897,11 +897,11 @@
 | 255 | [Ivan Jovanovic](https://github.com/IvanJov) <sub>&#64;IvanJov</sub> | **67** | 53 | <sub>Belgrade, Serbia</sub> |
 | 256 | [Ivan R. Mršulja](https://github.com/ivanmrsulja) <sub>&#64;ivanmrsulja</sub> | **67** | 33 | <sub>Novi Sad, Serbia</sub> |
 | 257 | [Marko Šolajić](https://github.com/msolajic) <sub>&#64;msolajic</sub> | **67** | 20 | <sub>Serbia</sub> |
-| 258 | [Dragan Bajcic](https://github.com/kodi) <sub>&#64;kodi</sub> | **66** | 62 | <sub>Belgrade, Serbia</sub> |
-| 259 | [Aleksandar Skrbic](https://github.com/aleksandarskrbic) <sub>&#64;aleksandarskrbic</sub> | **66** | 50 | <sub>Novi Sad, Serbia</sub> |
-| 260 | [Miša Stefanović](https://github.com/MikMik1011) <sub>&#64;MikMik1011</sub> | **66** | 40 | <sub>Novi Sad, Serbia</sub> |
-| 261 | [Nikolay Matrosov](https://github.com/nikolaymatrosov) <sub>&#64;nikolaymatrosov</sub> | **65** | 118 | <sub>Serbia, Belgrade</sub> |
-| 262 | [Stanislav Deviatov](https://github.com/stn1slv) <sub>&#64;stn1slv</sub> | **65** | 75 | <sub>Novi Sad, Serbia</sub> |
+| 258 | [Aleksandar Skrbic](https://github.com/aleksandarskrbic) <sub>&#64;aleksandarskrbic</sub> | **66** | 50 | <sub>Novi Sad, Serbia</sub> |
+| 259 | [Miša Stefanović](https://github.com/MikMik1011) <sub>&#64;MikMik1011</sub> | **66** | 40 | <sub>Novi Sad, Serbia</sub> |
+| 260 | [Nikolay Matrosov](https://github.com/nikolaymatrosov) <sub>&#64;nikolaymatrosov</sub> | **65** | 118 | <sub>Serbia, Belgrade</sub> |
+| 261 | [Stanislav Deviatov](https://github.com/stn1slv) <sub>&#64;stn1slv</sub> | **65** | 75 | <sub>Novi Sad, Serbia</sub> |
+| 262 | [Dragan Bajcic](https://github.com/kodi) <sub>&#64;kodi</sub> | **65** | 62 | <sub>Belgrade, Serbia</sub> |
 | 263 | [Aleksandar Dezelin](https://github.com/dezelin) <sub>&#64;dezelin</sub> | **65** | 4 | <sub>Novi Sad, Serbia</sub> |
 | 264 | [Marko](https://github.com/ajdara91) <sub>&#64;ajdara91</sub> | **65** | 1 | <sub>Serbia</sub> |
 | 265 | [Sergey Vladimirov](https://github.com/vlsergey) <sub>&#64;vlsergey</sub> | **65** | 0 | <sub>Belgrade</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

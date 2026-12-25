@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/LuisMaldonado-py"><img src="https://avatars.githubusercontent.com/u/85284891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisMaldonado-py"><b>Luis Maldonado de la Torre</b></a><br><sub>&#64;LuisMaldonado-py</sub></td>
 <td align="right"><b>313</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamk-S"><b>Melvin López</b></a><br><sub>&#64;Lamk-S</sub></td>
-<td align="right"><b>306</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">18</td>
 <td><sub>Trujillo/La Libertad</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,398 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

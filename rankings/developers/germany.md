@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,237</b></td>
+<td align="right"><b>4,238</b></td>
 <td align="right">105</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/anaisbetts"><img src="https://avatars.githubusercontent.com/u/1396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaisbetts"><b>Ani Betts</b></a><br><sub>&#64;anaisbetts</sub></td>
-<td align="right"><b>2,461</b></td>
+<td align="right"><b>2,462</b></td>
 <td align="right">370</td>
 <td><sub>Berlin</sub></td>
 </tr>

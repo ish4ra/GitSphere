@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/temirlanZH"><img src="https://avatars.githubusercontent.com/u/86709653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirlanZH"><b>tima?!</b></a><br><sub>&#64;temirlanZH</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">86</td>
-<td><sub>Astana, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/ce0th"><img src="https://avatars.githubusercontent.com/u/45222492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ce0th"><b>Serik Serikbay</b></a><br><sub>&#64;ce0th</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">17</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/0x7CFE"><img src="https://avatars.githubusercontent.com/u/3784017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x7CFE"><b>Dmitry</b></a><br><sub>&#64;0x7CFE</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">21</td>
 <td><sub>Almaty</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/temirlanZH"><img src="https://avatars.githubusercontent.com/u/86709653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirlanZH"><b>tima</b></a><br><sub>&#64;temirlanZH</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">86</td>
+<td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -63,34 +63,34 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Georginio-prod"><img src="https://avatars.githubusercontent.com/u/132018437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Georginio-prod"><b>Georginio</b></a><br><sub>&#64;Georginio-prod · 7 followers</sub></td>
-<td align="right"><b>3,411</b></td>
-<td align="right">2,849</td>
-<td align="right">281</td>
-<td align="right">32</td>
-<td align="right">240</td>
+<td align="right"><b>3,440</b></td>
+<td align="right">2,863</td>
+<td align="right">292</td>
+<td align="right">33</td>
+<td align="right">243</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Rahim10020"><img src="https://avatars.githubusercontent.com/u/175829995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rahim10020"><b>Rahim ALI</b></a><br><sub>&#64;Rahim10020 · 3 followers</sub></td>
-<td align="right"><b>3,010</b></td>
-<td align="right">2,996</td>
-<td align="right">2</td>
+<td align="right"><b>2,754</b></td>
+<td align="right">2,731</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/horacioskrp"><img src="https://avatars.githubusercontent.com/u/36052706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horacioskrp"><b>Kudayah Sassou Horacio Herve</b></a><br><sub>&#64;horacioskrp · 8 followers</sub></td>
-<td align="right"><b>2,340</b></td>
-<td align="right">1,667</td>
-<td align="right">659</td>
+<td align="right"><b>2,485</b></td>
+<td align="right">1,744</td>
+<td align="right">727</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/gnimdoupatrice"><img src="https://avatars.githubusercontent.com/u/229918937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnimdoupatrice"><b>Gnimdou Patrice</b></a><br><sub>&#64;gnimdoupatrice · 0 followers</sub></td>
-<td align="right"><b>2,092</b></td>
+<td align="right"><b>2,090</b></td>
 <td align="right">2,063</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -117,17 +117,17 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henocn"><b>Henoc N&#39;GASAMA</b></a><br><sub>&#64;henocn · 19 followers</sub></td>
-<td align="right"><b>1,576</b></td>
-<td align="right">1,341</td>
-<td align="right">208</td>
+<td align="right"><b>1,493</b></td>
+<td align="right">1,268</td>
+<td align="right">200</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/GYFX35"><img src="https://avatars.githubusercontent.com/u/134739293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GYFX35"><b>GOUNTANTE yendoukoa</b></a><br><sub>&#64;GYFX35 · 7 followers</sub></td>
-<td align="right"><b>1,419</b></td>
-<td align="right">1,104</td>
+<td align="right"><b>1,403</b></td>
+<td align="right">1,088</td>
 <td align="right">312</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Docteur-Parfait"><b>Tech Pastor</b></a><br><sub>&#64;Docteur-Parfait · 136 followers</sub></td>
-<td align="right"><b>1,182</b></td>
+<td align="right"><b>1,181</b></td>
 <td align="right">982</td>
 <td align="right">172</td>
 <td align="right">7</td>
@@ -1721,14 +1721,14 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Kudayah Sassou Horacio Herve](https://github.com/horacioskrp) <sub>&#64;horacioskrp</sub> | **659** | #7 |
+| 🥇 | [Kudayah Sassou Horacio Herve](https://github.com/horacioskrp) <sub>&#64;horacioskrp</sub> | **727** | #7 |
 | 🥈 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **487** | #3 |
 | 🥉 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **374** | #22 |
 | 4 | [GOUNTANTE yendoukoa](https://github.com/GYFX35) <sub>&#64;GYFX35</sub> | **312** | #12 |
-| 5 | [Samuel Nova](https://github.com/Nova2026-graphik) <sub>&#64;Nova2026-graphik</sub> | **283** | #13 |
-| 6 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **281** | #5 |
+| 5 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **292** | #5 |
+| 6 | [Samuel Nova](https://github.com/Nova2026-graphik) <sub>&#64;Nova2026-graphik</sub> | **283** | #13 |
 | 7 | [chaminade Dondah Adjolou](https://github.com/Donchaminade) <sub>&#64;Donchaminade</sub> | **271** | #16 |
-| 8 | [Henoc N&#39;GASAMA](https://github.com/henocn) <sub>&#64;henocn</sub> | **208** | #11 |
+| 8 | [Henoc N&#39;GASAMA](https://github.com/henocn) <sub>&#64;henocn</sub> | **200** | #11 |
 | 9 | [Taas S. Ekpaye](https://github.com/woueziou) <sub>&#64;woueziou</sub> | **188** | #23 |
 | 10 | [Gauthier Eholoum](https://github.com/gausoft) <sub>&#64;gausoft</sub> | **179** | #29 |
 
@@ -1741,7 +1741,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **250** | #3 |
 | 🥈 | [Jules Zhou](https://github.com/iruzen-dono) <sub>&#64;iruzen-dono</sub> | **39** | #20 |
-| 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **32** | #5 |
+| 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **33** | #5 |
 | 4 | [Ali BARRY](https://github.com/nemesis228ux) <sub>&#64;nemesis228ux</sub> | **28** | #80 |
 | 5 | [Josué HOUNKPATI](https://github.com/JOJO165556) <sub>&#64;JOJO165556</sub> | **24** | #30 |
 | 6 | [Kodjo Touglo](https://github.com/KodjoTouglo) <sub>&#64;KodjoTouglo</sub> | **11** | #60 |
@@ -1758,7 +1758,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **657** | #3 |
-| 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **240** | #5 |
+| 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **243** | #5 |
 | 🥉 | [SINGO Yao Dieu Donné](https://github.com/Singosirutonamikaze) <sub>&#64;Singosirutonamikaze</sub> | **145** | #73 |
 | 4 | [Amouzougan Kangni Juvanio](https://github.com/boboPrem1) <sub>&#64;boboPrem1</sub> | **134** | #17 |
 | 5 | [Samuel Nova](https://github.com/Nova2026-graphik) <sub>&#64;Nova2026-graphik</sub> | **126** | #13 |

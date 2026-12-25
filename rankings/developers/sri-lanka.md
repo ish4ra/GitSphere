@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">28</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -893,10 +893,10 @@
 | 251 | [kavindu praneeth](https://github.com/praneeth724) <sub>&#64;praneeth724</sub> | **100** | 115 | <sub>Kuliyapitiya</sub> |
 | 252 | [Anuradha Weeraman](https://github.com/aweeraman) <sub>&#64;aweeraman</sub> | **100** | 99 | <sub>Sri Lanka</sub> |
 | 253 | [Pramuditha](https://github.com/PramudithaWeerakoon) <sub>&#64;PramudithaWeerakoon</sub> | **100** | 82 | <sub>Sri Lanka</sub> |
-| 254 | [Mirosh kavinda](https://github.com/mirosh-kavinda) <sub>&#64;mirosh-kavinda</sub> | **100** | 32 | <sub>Matara,sri lanka.</sub> |
-| 255 | [Fahith KRM](https://github.com/FahithKRM) <sub>&#64;FahithKRM</sub> | **100** | 31 | <sub>Srilanka</sub> |
-| 256 | [Eshan M. Herath](https://github.com/eshanmherath) <sub>&#64;eshanmherath</sub> | **99** | 67 | <sub>Colombo, Sri Lanka</sub> |
-| 257 | [Denver Shenal](https://github.com/Paradox2405) <sub>&#64;Paradox2405</sub> | **97** | 59 | <sub>Kandy, Sri Lanka</sub> |
+| 254 | [Fahith KRM](https://github.com/FahithKRM) <sub>&#64;FahithKRM</sub> | **100** | 31 | <sub>Srilanka</sub> |
+| 255 | [Eshan M. Herath](https://github.com/eshanmherath) <sub>&#64;eshanmherath</sub> | **99** | 67 | <sub>Colombo, Sri Lanka</sub> |
+| 256 | [Denver Shenal](https://github.com/Paradox2405) <sub>&#64;Paradox2405</sub> | **97** | 59 | <sub>Kandy, Sri Lanka</sub> |
+| 257 | [Mirosh kavinda](https://github.com/mirosh-kavinda) <sub>&#64;mirosh-kavinda</sub> | **97** | 32 | <sub>Matara,sri lanka.</sub> |
 | 258 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **96** | 218 | <sub>Sri Lanka</sub> |
 | 259 | [Rukmal Weerawarana](https://github.com/rukmal) <sub>&#64;rukmal</sub> | **96** | 90 | <sub>Colombo, Sri Lanka</sub> |
 | 260 | [Oshadhi Goonewardena](https://github.com/goagoonewardena) <sub>&#64;goagoonewardena</sub> | **96** | 16 | <sub>Colombo, Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
 <td align="right"><b>324</b></td>
-<td align="right">28,946</td>
+<td align="right">28,948</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/annakrystalli"><img src="https://avatars.githubusercontent.com/u/5583057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annakrystalli"><b>Anna Krystalli</b></a><br><sub>&#64;annakrystalli</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">245</td>
-<td><sub>Syros, Greece</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/VisualEhrmanntraut"><img src="https://avatars.githubusercontent.com/u/30368284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisualEhrmanntraut"><b>Visual Ehrmanntraut</b></a><br><sub>&#64;VisualEhrmanntraut</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">6</td>
 <td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/annakrystalli"><img src="https://avatars.githubusercontent.com/u/5583057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annakrystalli"><b>Anna Krystalli</b></a><br><sub>&#64;annakrystalli</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">245</td>
+<td><sub>Syros, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -921,10 +921,10 @@
 | 279 | [Eleftherios Kosmas](https://github.com/elkos) <sub>&#64;elkos</sub> | **90** | 16 | <sub>Athens, Greece</sub> |
 | 280 | [Andreas Karabetian](https://github.com/adreaskar) <sub>&#64;adreaskar</sub> | **90** | 9 | <sub>Greece</sub> |
 | 281 | [Georgios Soloupis](https://github.com/farmaker47) <sub>&#64;farmaker47</sub> | **89** | 109 | <sub>Greece</sub> |
-| 282 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **89** | 37 | <sub>Athens, Greece</sub> |
-| 283 | [DaRk&#95;dOg](https://github.com/boubounokefalos) <sub>&#64;boubounokefalos</sub> | **89** | 12 | <sub>Greece</sub> |
-| 284 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **89** | 7 | <sub>Kavala, Greece</sub> |
-| 285 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
+| 282 | [DaRk&#95;dOg](https://github.com/boubounokefalos) <sub>&#64;boubounokefalos</sub> | **89** | 12 | <sub>Greece</sub> |
+| 283 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **89** | 7 | <sub>Kavala, Greece</sub> |
+| 284 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
+| 285 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **88** | 37 | <sub>Athens, Greece</sub> |
 | 286 | [DamMarin](https://github.com/DamMarin) <sub>&#64;DamMarin</sub> | **88** | 27 | <sub>Athens, Greece</sub> |
 | 287 | [frizchar](https://github.com/frizchar) <sub>&#64;frizchar</sub> | **88** | 22 | <sub>Athens, Greece</sub> |
 | 288 | [Tasos Latsas](https://github.com/tlatsas) <sub>&#64;tlatsas</sub> | **87** | 87 | <sub>Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,420 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

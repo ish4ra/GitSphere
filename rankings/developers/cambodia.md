@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/rimsila"><img src="https://avatars.githubusercontent.com/u/51617383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rimsila"><b>Sila Rim</b></a><br><sub>&#64;rimsila</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,379 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

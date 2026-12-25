@@ -5,7 +5,7 @@
 "country": {"code":"ZW","name":"Zimbabwe","slug":"zimbabwe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":41,"terms":66,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":44,"terms":66,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOUZaeg","name":"MALVIN-XD","nameWithOwner":"MalvinTechInfo/MALVIN-XD","url":"https://github.com/MalvinTechInfo/MALVIN-XD","description":"MALVIN XD Whatsapp Bot | World Best Whatsapp Bot | Made In Zimbabwe ɓy Malvin King","stars":1594,"forks":3755,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-04-05T10:39:29Z","pushedAt":"2026-10-15T10:57:36Z","archived":false,"owner":{"login":"MalvinTechInfo","name":"Malvin Tech","type":"Organization","url":"https://github.com/MalvinTechInfo","location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOO_8xKA","name":"star-xd","nameWithOwner":"mrxdking/star-xd","url":"https://github.com/mrxdking/star-xd","description":"✨ Star XD - Advanced WhatsApp bot with AI features, media tools, and group management. Built on Baileys by Malvin King.","stars":630,"forks":1391,"primaryLanguage":"Python","license":null,"createdAt":"2025-06-22T15:23:52Z","pushedAt":"2026-09-21T19:17:51Z","archived":false,"owner":{"login":"mrxdking","name":"Malvin King","type":"User","url":"https://github.com/mrxdking","location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNDYzNTUxNzA=","name":"react-apple-mapkitjs","nameWithOwner":"tonyduanesmith/react-apple-mapkitjs","url":"https://github.com/tonyduanesmith/react-apple-mapkitjs","description":"React wrapper for Apple MapkitJS","stars":22,"forks":10,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2018-08-27T21:14:29Z","pushedAt":"2022-12-29T21:27:26Z","archived":false,"owner":{"login":"tonyduanesmith","name":"Tony Duane Smith","type":"User","url":"https://github.com/tonyduanesmith","location":"Midlands","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOPg01xg","name":"Space-XMD","nameWithOwner":"iconic05/Space-XMD","url":"https://github.com/iconic05/Space-XMD","description":"Free Whatsapp mult device coded by iconic tech enjoy","stars":21,"forks":35,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-08-19T23:06:40Z","pushedAt":"2025-09-16T07:46:09Z","archived":false,"owner":{"login":"iconic05","name":"Iconic tech ♻️","type":"User","url":"https://github.com/iconic05","location":"Bulawayo","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "71005743d40ae4e0",
-"updatedAt": "2026-12-25T18:21:12.878Z",
+"contentHash": "e10905a3b22317da",
+"updatedAt": "2026-12-25T20:16:58.023Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-25T18:21:12.878Z"
+"generatedAt": "2026-12-25T20:16:58.023Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"IQ","name":"Iraq","slug":"iraq"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2334,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":18,"terms":149,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2325,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":18,"terms":149,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc0OTgwMjEy","login":"Aziz-AXG","name":"Aziz falah","url":"https://github.com/Aziz-AXG","avatarUrl":"https://avatars.githubusercontent.com/u/74980212?s=80&v=4","followers":3585,"publicRepos":23,"location":"Baghdad, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOBp1f3w","login":"sajjad-salam","name":"sajjad_salam","url":"https://github.com/sajjad-salam","avatarUrl":"https://avatars.githubusercontent.com/u/110976991?s=80&v=4","followers":2990,"publicRepos":76,"location":"iraq-baghdad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -21,9 +21,9 @@
   {"rank":12,"id":"MDQ6VXNlcjE2MDcxNDEy","login":"yousifnimah","name":"Yousif N. Abbas","url":"https://github.com/yousifnimah","avatarUrl":"https://avatars.githubusercontent.com/u/16071412?s=80&v=4","followers":470,"publicRepos":29,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":13,"id":"U_kgDOD5pNzw","login":"Islam-Raad-dev","name":"Islam Raad","url":"https://github.com/Islam-Raad-dev","avatarUrl":"https://avatars.githubusercontent.com/u/261770703?s=80&v=4","followers":416,"publicRepos":23,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":14,"id":"MDQ6VXNlcjIwMjYxNjI3","login":"munafio","name":"Munaf A. Mahdi","url":"https://github.com/munafio","avatarUrl":"https://avatars.githubusercontent.com/u/20261627?s=80&v=4","followers":411,"publicRepos":33,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
-  {"rank":15,"id":"MDQ6VXNlcjE3ODM1NDk3","login":"devmuaz","name":"AbdulMuaz Aqeel","url":"https://github.com/devmuaz","avatarUrl":"https://avatars.githubusercontent.com/u/17835497?s=80&v=4","followers":322,"publicRepos":53,"location":"Iraq, Baghdad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
-  {"rank":16,"id":"MDQ6VXNlcjExMzU3NzIz","login":"FardinRastakhiz","name":"Fardin Rastakhiz","url":"https://github.com/FardinRastakhiz","avatarUrl":"https://avatars.githubusercontent.com/u/11357723?s=80&v=4","followers":320,"publicRepos":19,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
-  {"rank":17,"id":"MDQ6VXNlcjczOTkxOTA2","login":"arikarim","name":"Ari Karim","url":"https://github.com/arikarim","avatarUrl":"https://avatars.githubusercontent.com/u/73991906?s=80&v=4","followers":287,"publicRepos":60,"location":"Kurdistan/Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
+  {"rank":15,"id":"MDQ6VXNlcjE3ODM1NDk3","login":"devmuaz","name":"AbdulMuaz Aqeel","url":"https://github.com/devmuaz","avatarUrl":"https://avatars.githubusercontent.com/u/17835497?s=80&v=4","followers":322,"publicRepos":53,"location":"Iraq, Baghdad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
+  {"rank":16,"id":"MDQ6VXNlcjExMzU3NzIz","login":"FardinRastakhiz","name":"Fardin Rastakhiz","url":"https://github.com/FardinRastakhiz","avatarUrl":"https://avatars.githubusercontent.com/u/11357723?s=80&v=4","followers":321,"publicRepos":19,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":17,"id":"MDQ6VXNlcjczOTkxOTA2","login":"arikarim","name":"Ari Karim","url":"https://github.com/arikarim","avatarUrl":"https://avatars.githubusercontent.com/u/73991906?s=80&v=4","followers":287,"publicRepos":60,"location":"Kurdistan/Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":18,"id":"MDQ6VXNlcjIyNTA5NjQx","login":"omarnasser199789","name":"Omar Nasser","url":"https://github.com/omarnasser199789","avatarUrl":"https://avatars.githubusercontent.com/u/22509641?s=80&v=4","followers":224,"publicRepos":71,"location":"Iraq-Erbil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":19,"id":"U_kgDOBo_WZg","login":"ShahramShakiba","name":"Shahram Shakiba","url":"https://github.com/ShahramShakiba","avatarUrl":"https://avatars.githubusercontent.com/u/110089830?s=80&v=4","followers":221,"publicRepos":51,"location":"Erbil, Erbil Governorate, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":20,"id":"U_kgDODIXCsA","login":"TARQkop","name":"TARIQ","url":"https://github.com/TARQkop","avatarUrl":"https://avatars.githubusercontent.com/u/210092720?s=80&v=4","followers":216,"publicRepos":28,"location":"IRAQ","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCHANlQ","login":"MuslimKhAhmed1","name":"Muslim Kh Ahmed","url":"https://github.com/MuslimKhAhmed1","avatarUrl":"https://avatars.githubusercontent.com/u/141561237?s=80&v=4","followers":6,"publicRepos":13,"location":"Erbil , Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjU1MDM1NDYz","login":"itsmaream","name":"Maream Mohammed","url":"https://github.com/itsmaream","avatarUrl":"https://avatars.githubusercontent.com/u/55035463?s=80&v=4","followers":6,"publicRepos":12,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "b51dbe05e49e9df1",
-"updatedAt": "2026-12-25T19:39:22.727Z",
+"contentHash": "2482fba4b169dc62",
+"updatedAt": "2026-12-25T20:16:58.023Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T19:39:22.727Z"
+"generatedAt": "2026-12-25T20:16:58.023Z"
 }

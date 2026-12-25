@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/edisnord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisnord/relapse-y2jb"><b>edisnord/relapse-y2jb</b></a><br><sub>Relapse exploit ported to Y2JB.</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
@@ -423,38 +423,38 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/licavalentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/licavalentin/audiobookbay"><b>licavalentin/audiobookbay</b></a><br><sub>✨🎧AudioBookBay Scraper🎧✨</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">9</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/olso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olso/go-wasm-cat-game-on-canvas-with-docker"><b>olso/go-wasm-cat-game-on-canvas-with-docker</b></a><br><sub>The world’s easiest introduction to WebAssembly with Golang</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/imatix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imatix/zguide2"><b>imatix/zguide2</b></a> <sub>archived</sub><br><sub>The Guide for 0MQ/2.2</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">31</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/redispade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redispade/device_xiaomi_grus-twrp"><b>redispade/device&#95;xiaomi&#95;grus-twrp</b></a> <sub>archived</sub><br><sub>TWRP device tree for Xiaomi Mi 9 SE(treble)</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">7</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/theringsofsaturn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theringsofsaturn/virtual-museum-tour-threejs"><b>theringsofsaturn/virtual-museum-tour-threejs</b></a><br><sub>Imagine a virtual interactive tour of the hotel, apartment, or for tourist attractions, a guided informative virtual to…</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">22</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/licavalentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/licavalentin/audiobookbay"><b>licavalentin/audiobookbay</b></a><br><sub>✨🎧AudioBookBay Scraper🎧✨</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -746,7 +746,7 @@
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
 | Swift | 2 | █ | 548 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | Java | 2 | █ | 115 | #40 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
-| Makefile | 2 | █ | 79 | #60 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
+| Makefile | 2 | █ | 79 | #61 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
 | Elixir | 1 | ▌ | 424 | #13 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
 | Nix | 1 | ▌ | 228 | #20 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 91 of 141 in round 1.
+- **Location discovery:** term 94 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

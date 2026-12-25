@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Toussaint-Coder"><img src="https://avatars.githubusercontent.com/u/121985376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Toussaint-Coder"><b>toussaint iradukunda</b></a><br><sub>&#64;Toussaint-Coder</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">20</td>
 <td><sub>bujumbura, burundi</sub></td>
 </tr>

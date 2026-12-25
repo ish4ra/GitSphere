@@ -839,14 +839,14 @@
 | 205 | [Ivanka Todorova](https://github.com/fakeheal) <sub>&#64;fakeheal</sub> | **101** | 27 | <sub>Sofia, Bulgaria</sub> |
 | 206 | [Atanas Atanasov](https://github.com/ata-nas) <sub>&#64;ata-nas</sub> | **101** | 1 | <sub>Sofia City, Bulgaria</sub> |
 | 207 | [Deyan Slavov](https://github.com/didoslavov) <sub>&#64;didoslavov</sub> | **100** | 25 | <sub>Pomorie, Bulgaria</sub> |
-| 208 | [Raphaël Oester](https://github.com/raphoester) <sub>&#64;raphoester</sub> | **100** | 16 | <sub>Bulgaria</sub> |
-| 209 | [Yavor Ivanov](https://github.com/YavorGIvanov) <sub>&#64;YavorGIvanov</sub> | **100** | 12 | <sub>Sofia, Bulgaria</sub> |
-| 210 | [Darin Dimitrov](https://github.com/darind) <sub>&#64;darind</sub> | **100** | 9 | <sub>Sofia, Bulgaria</sub> |
-| 211 | [Pavel Atanasov](https://github.com/reo101) <sub>&#64;reo101</sub> | **99** | 119 | <sub>Sofia, Bulgaria</sub> |
-| 212 | [Stefan Dobrev](https://github.com/ligaz) <sub>&#64;ligaz</sub> | **99** | 74 | <sub>Sofia, Bulgaria</sub> |
-| 213 | [Kadir Yazadzhi](https://github.com/KadirYazadzhi) <sub>&#64;KadirYazadzhi</sub> | **99** | 22 | <sub>Bulgaria</sub> |
-| 214 | [Desislava Shunina](https://github.com/desiish) <sub>&#64;desiish</sub> | **99** | 17 | <sub>Sofia, Bulgaria</sub> |
-| 215 | [Ivan Ivanov](https://github.com/A4B5TQ) <sub>&#64;A4B5TQ</sub> | **99** | 16 | <sub>Sofia, Bulgaria</sub> |
+| 208 | [Yavor Ivanov](https://github.com/YavorGIvanov) <sub>&#64;YavorGIvanov</sub> | **100** | 12 | <sub>Sofia, Bulgaria</sub> |
+| 209 | [Darin Dimitrov](https://github.com/darind) <sub>&#64;darind</sub> | **100** | 9 | <sub>Sofia, Bulgaria</sub> |
+| 210 | [Pavel Atanasov](https://github.com/reo101) <sub>&#64;reo101</sub> | **99** | 119 | <sub>Sofia, Bulgaria</sub> |
+| 211 | [Stefan Dobrev](https://github.com/ligaz) <sub>&#64;ligaz</sub> | **99** | 74 | <sub>Sofia, Bulgaria</sub> |
+| 212 | [Kadir Yazadzhi](https://github.com/KadirYazadzhi) <sub>&#64;KadirYazadzhi</sub> | **99** | 22 | <sub>Bulgaria</sub> |
+| 213 | [Desislava Shunina](https://github.com/desiish) <sub>&#64;desiish</sub> | **99** | 17 | <sub>Sofia, Bulgaria</sub> |
+| 214 | [Ivan Ivanov](https://github.com/A4B5TQ) <sub>&#64;A4B5TQ</sub> | **99** | 16 | <sub>Sofia, Bulgaria</sub> |
+| 215 | [Raphaël Oester](https://github.com/raphoester) <sub>&#64;raphoester</sub> | **98** | 16 | <sub>Bulgaria</sub> |
 | 216 | [Alex Milanov](https://github.com/alex-milanov) <sub>&#64;alex-milanov</sub> | **97** | 163 | <sub>Sofia, Bulgaria</sub> |
 | 217 | [Lora Mitova](https://github.com/lorindi) <sub>&#64;lorindi</sub> | **97** | 15 | <sub>Bulgaria, Sofia</sub> |
 | 218 | [Zoran Nikolov](https://github.com/ZoranNikolov) <sub>&#64;ZoranNikolov</sub> | **97** | 15 | <sub>Ruse, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,420 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

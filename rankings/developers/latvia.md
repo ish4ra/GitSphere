@@ -1202,8 +1202,8 @@
 | 552 | [Leonid Trofymchuk](https://github.com/stesel) <sub>&#64;stesel</sub> | **11** | 37 | <sub>Latvia, Riga</sub> |
 | 553 | [Kristofers Ozoliņš](https://github.com/raideer) <sub>&#64;raideer</sub> | **11** | 34 | <sub>Riga, Latvia</sub> |
 | 554 | [Artjoms](https://github.com/beegoodd) <sub>&#64;beegoodd</sub> | **11** | 32 | <sub>Latvia, Riga</sub> |
-| 555 | [Kaspars Kusiņš](https://github.com/KaspijaALT) <sub>&#64;KaspijaALT</sub> | **11** | 32 | <sub>Riga, Latvia</sub> |
-| 556 | [Vyacheslav Odinokov](https://github.com/Kagayakashi) <sub>&#64;Kagayakashi</sub> | **11** | 31 | <sub>Latvia</sub> |
+| 555 | [Vyacheslav Odinokov](https://github.com/Kagayakashi) <sub>&#64;Kagayakashi</sub> | **11** | 31 | <sub>Latvia</sub> |
+| 556 | [Kaspars Kusiņš](https://github.com/KaspijaALT) <sub>&#64;KaspijaALT</sub> | **11** | 31 | <sub>Riga, Latvia</sub> |
 | 557 | [Ian Johnston](https://github.com/ianjojo) <sub>&#64;ianjojo</sub> | **11** | 28 | <sub>Riga, Latvia</sub> |
 | 558 | [Agris Ameriks](https://github.com/Ameriks) <sub>&#64;Ameriks</sub> | **11** | 26 | <sub>Riga, Latvia</sub> |
 | 559 | [Martin Valentine](https://github.com/HoldMySoul) <sub>&#64;HoldMySoul</sub> | **11** | 26 | <sub>Latvia, Aizpute</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,061 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,052 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -62,7 +62,7 @@
 | 7 | <img src="https://avatars.githubusercontent.com/u/21212?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mithro"><b>Tim &#39;mithro&#39; Ansell</b></a> <sub>&#64;mithro</sub> | <b>29,995</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/89651523?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a> <sub>&#64;leonshimizu</sub> | <b>28,607</b> | 🇬🇺 <a href="../contributors/guam.md">Guam</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/1046448?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/XertroV"><b>Max Kaye</b></a> <sub>&#64;XertroV</sub> | <b>27,182</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/10430890?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Hona"><b>Luke Parker</b></a> <sub>&#64;Hona</sub> | <b>24,882</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/1530643?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mikalstill"><b>Michael Still</b></a> <sub>&#64;mikalstill</sub> | <b>26,564</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |
 
 ## 📋 Compare countries
 

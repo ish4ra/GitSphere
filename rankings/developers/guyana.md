@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/frillette"><img src="https://avatars.githubusercontent.com/u/213782635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frillette"><b>ᶠʳⁱˡˡʸ</b></a><br><sub>&#64;frillette</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">0</td>
 <td><sub>𝘔𝘏𝘈 𝘢𝘳𝘦𝘢, 𝘸/ 𝘧𝘳𝘪𝘦𝘯𝘥𝘴, 𝘢𝘯𝘥, 𝘰…</sub></td>
 </tr>

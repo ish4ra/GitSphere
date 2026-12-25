@@ -893,12 +893,12 @@
 | 251 | [Peter Wilcsinszky](https://github.com/pepov) <sub>&#64;pepov</sub> | **59** | 87 | <sub>Budapest, Hungary</sub> |
 | 252 | [Adam Groszer](https://github.com/agroszer) <sub>&#64;agroszer</sub> | **59** | 66 | <sub>Hungary</sub> |
 | 253 | [Csaba Hoch](https://github.com/hcs42) <sub>&#64;hcs42</sub> | **59** | 49 | <sub>Budapest, Hungary</sub> |
-| 254 | [Viktor Lázár](https://github.com/lazarv) <sub>&#64;lazarv</sub> | **59** | 26 | <sub>Budapest, Hungary</sub> |
-| 255 | [vaperion](https://github.com/vaperion) <sub>&#64;vaperion</sub> | **59** | 4 | <sub>Hungary</sub> |
-| 256 | [SlejmUr](https://github.com/SlejmUr) <sub>&#64;SlejmUr</sub> | **58** | 63 | <sub>Hungary</sub> |
-| 257 | [PÁLI Gábor János](https://github.com/pgj) <sub>&#64;pgj</sub> | **58** | 55 | <sub>Hungary</sub> |
-| 258 | [Győző Horváth](https://github.com/horvathgyozo) <sub>&#64;horvathgyozo</sub> | **58** | 53 | <sub>Budapest, Hungary</sub> |
-| 259 | [Andras Barthazi](https://github.com/boogie) <sub>&#64;boogie</sub> | **58** | 39 | <sub>Budapest, Hungary</sub> |
+| 254 | [Andras Barthazi](https://github.com/boogie) <sub>&#64;boogie</sub> | **59** | 39 | <sub>Budapest, Hungary</sub> |
+| 255 | [Viktor Lázár](https://github.com/lazarv) <sub>&#64;lazarv</sub> | **59** | 26 | <sub>Budapest, Hungary</sub> |
+| 256 | [vaperion](https://github.com/vaperion) <sub>&#64;vaperion</sub> | **59** | 4 | <sub>Hungary</sub> |
+| 257 | [SlejmUr](https://github.com/SlejmUr) <sub>&#64;SlejmUr</sub> | **58** | 63 | <sub>Hungary</sub> |
+| 258 | [PÁLI Gábor János](https://github.com/pgj) <sub>&#64;pgj</sub> | **58** | 55 | <sub>Hungary</sub> |
+| 259 | [Győző Horváth](https://github.com/horvathgyozo) <sub>&#64;horvathgyozo</sub> | **58** | 53 | <sub>Budapest, Hungary</sub> |
 | 260 | [Márton Sági](https://github.com/martonsagi) <sub>&#64;martonsagi</sub> | **58** | 30 | <sub>Hungary</sub> |
 | 261 | [Szilárd Pfeiffer](https://github.com/c0r0n3r) <sub>&#64;c0r0n3r</sub> | **58** | 27 | <sub>Budapest</sub> |
 | 262 | [Alexandra Leopold](https://github.com/Axidlopoel) <sub>&#64;Axidlopoel</sub> | **58** | 25 | <sub>Budapest, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

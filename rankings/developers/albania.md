@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -873,15 +873,15 @@
 | 239 | [eriseld181](https://github.com/eriseld181) <sub>&#64;eriseld181</sub> | **11** | 30 | <sub>Albania</sub> |
 | 240 | [Eriola Ndoj](https://github.com/Eriola-al) <sub>&#64;Eriola-al</sub> | **11** | 27 | <sub>Tirana, Albania</sub> |
 | 241 | [Ferlando](https://github.com/Ferlandoo) <sub>&#64;Ferlandoo</sub> | **11** | 24 | <sub>Albania</sub> |
-| 242 | [Arenc](https://github.com/Arenc10) <sub>&#64;Arenc10</sub> | **11** | 20 | <sub>Albania</sub> |
-| 243 | [Arbri çoçka](https://github.com/cocka11) <sub>&#64;cocka11</sub> | **11** | 20 | <sub>Albania</sub> |
-| 244 | [Arbri](https://github.com/yxngrbree) <sub>&#64;yxngrbree</sub> | **11** | 17 | <sub>Albania</sub> |
-| 245 | [Jul Kreshpaj](https://github.com/jkreshpaj) <sub>&#64;jkreshpaj</sub> | **11** | 16 | <sub>Tirana, Albania</sub> |
-| 246 | [Loren K.](https://github.com/lor1x) <sub>&#64;lor1x</sub> | **11** | 16 | <sub>Albania</sub> |
-| 247 | [Ilvio Cumani](https://github.com/IlviCumani) <sub>&#64;IlviCumani</sub> | **11** | 15 | <sub>Tirana/Albania</sub> |
-| 248 | [Anest](https://github.com/Anest2009) <sub>&#64;Anest2009</sub> | **11** | 14 | <sub>Albania</sub> |
-| 249 | [Endi](https://github.com/EndiYmeri) <sub>&#64;EndiYmeri</sub> | **11** | 14 | <sub>Tirana</sub> |
-| 250 | [Arbër Mustafa](https://github.com/arbermustafa) <sub>&#64;arbermustafa</sub> | **11** | 8 | <sub>Tirana, Albania</sub> |
+| 242 | [Gerind](https://github.com/GerindT) <sub>&#64;GerindT</sub> | **11** | 24 | <sub>Tirane,Albania</sub> |
+| 243 | [Arenc](https://github.com/Arenc10) <sub>&#64;Arenc10</sub> | **11** | 20 | <sub>Albania</sub> |
+| 244 | [Arbri çoçka](https://github.com/cocka11) <sub>&#64;cocka11</sub> | **11** | 20 | <sub>Albania</sub> |
+| 245 | [Arbri](https://github.com/yxngrbree) <sub>&#64;yxngrbree</sub> | **11** | 17 | <sub>Albania</sub> |
+| 246 | [Jul Kreshpaj](https://github.com/jkreshpaj) <sub>&#64;jkreshpaj</sub> | **11** | 16 | <sub>Tirana, Albania</sub> |
+| 247 | [Loren K.](https://github.com/lor1x) <sub>&#64;lor1x</sub> | **11** | 16 | <sub>Albania</sub> |
+| 248 | [Ilvio Cumani](https://github.com/IlviCumani) <sub>&#64;IlviCumani</sub> | **11** | 15 | <sub>Tirana/Albania</sub> |
+| 249 | [Anest](https://github.com/Anest2009) <sub>&#64;Anest2009</sub> | **11** | 14 | <sub>Albania</sub> |
+| 250 | [Endi](https://github.com/EndiYmeri) <sub>&#64;EndiYmeri</sub> | **11** | 14 | <sub>Tirana</sub> |
 
 </details>
 
@@ -890,20 +890,20 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Samir Vllaço](https://github.com/samirvllaco) <sub>&#64;samirvllaco</sub> | **11** | 7 | <sub>Albania</sub> |
-| 252 | [Ennio Sinanaj](https://github.com/dreameral) <sub>&#64;dreameral</sub> | **11** | 6 | <sub>Albania, Tirane</sub> |
-| 253 | [Eden Kollçinaku](https://github.com/edenkollcinaku) <sub>&#64;edenkollcinaku</sub> | **11** | 5 | <sub>Albania</sub> |
-| 254 | [Joel Bollo](https://github.com/joelbollo97) <sub>&#64;joelbollo97</sub> | **11** | 5 | <sub>Tirana, Albania</sub> |
-| 255 | [Juxhino Kapllanaj](https://github.com/uJ1NO) <sub>&#64;uJ1NO</sub> | **11** | 4 | <sub>Tirane Albania</sub> |
-| 256 | [Alteo Caka](https://github.com/alteocaka) <sub>&#64;alteocaka</sub> | **11** | 3 | <sub>Tiranë, Albania</sub> |
-| 257 | [Xhoel Bano](https://github.com/xhoel-bano) <sub>&#64;xhoel-bano</sub> | **11** | 2 | <sub>Tirane,Albania</sub> |
-| 258 | [Arben Fisnik](https://github.com/arben-fisnik) <sub>&#64;arben-fisnik</sub> | **11** | 1 | <sub>Tirana, Albania</sub> |
-| 259 | [Masteralb](https://github.com/masteralb) <sub>&#64;masteralb</sub> | **11** | 1 | <sub>Tirana</sub> |
-| 260 | [Timur Fayzrakhmanov](https://github.com/timfayz) <sub>&#64;timfayz</sub> | **11** | 0 | <sub>Planet</sub> |
-| 261 | [Xhino-Kurtaj](https://github.com/XhinoKurtaj) <sub>&#64;XhinoKurtaj</sub> | **10** | 32 | <sub>Tirana, Albania</sub> |
-| 262 | [Aleksander](https://github.com/AleksanderDishnica) <sub>&#64;AleksanderDishnica</sub> | **10** | 30 | <sub>Tirana, Albania</sub> |
-| 263 | [Mateo Malaj](https://github.com/911mateo911) <sub>&#64;911mateo911</sub> | **10** | 25 | <sub>Tirana, Albania</sub> |
-| 264 | [Gerind](https://github.com/GerindT) <sub>&#64;GerindT</sub> | **10** | 24 | <sub>Tirane,Albania</sub> |
+| 251 | [Arbër Mustafa](https://github.com/arbermustafa) <sub>&#64;arbermustafa</sub> | **11** | 8 | <sub>Tirana, Albania</sub> |
+| 252 | [Samir Vllaço](https://github.com/samirvllaco) <sub>&#64;samirvllaco</sub> | **11** | 7 | <sub>Albania</sub> |
+| 253 | [Ennio Sinanaj](https://github.com/dreameral) <sub>&#64;dreameral</sub> | **11** | 6 | <sub>Albania, Tirane</sub> |
+| 254 | [Eden Kollçinaku](https://github.com/edenkollcinaku) <sub>&#64;edenkollcinaku</sub> | **11** | 5 | <sub>Albania</sub> |
+| 255 | [Joel Bollo](https://github.com/joelbollo97) <sub>&#64;joelbollo97</sub> | **11** | 5 | <sub>Tirana, Albania</sub> |
+| 256 | [Juxhino Kapllanaj](https://github.com/uJ1NO) <sub>&#64;uJ1NO</sub> | **11** | 4 | <sub>Tirane Albania</sub> |
+| 257 | [Alteo Caka](https://github.com/alteocaka) <sub>&#64;alteocaka</sub> | **11** | 3 | <sub>Tiranë, Albania</sub> |
+| 258 | [Xhoel Bano](https://github.com/xhoel-bano) <sub>&#64;xhoel-bano</sub> | **11** | 2 | <sub>Tirane,Albania</sub> |
+| 259 | [Arben Fisnik](https://github.com/arben-fisnik) <sub>&#64;arben-fisnik</sub> | **11** | 1 | <sub>Tirana, Albania</sub> |
+| 260 | [Masteralb](https://github.com/masteralb) <sub>&#64;masteralb</sub> | **11** | 1 | <sub>Tirana</sub> |
+| 261 | [Timur Fayzrakhmanov](https://github.com/timfayz) <sub>&#64;timfayz</sub> | **11** | 0 | <sub>Planet</sub> |
+| 262 | [Xhino-Kurtaj](https://github.com/XhinoKurtaj) <sub>&#64;XhinoKurtaj</sub> | **10** | 32 | <sub>Tirana, Albania</sub> |
+| 263 | [Aleksander](https://github.com/AleksanderDishnica) <sub>&#64;AleksanderDishnica</sub> | **10** | 30 | <sub>Tirana, Albania</sub> |
+| 264 | [Mateo Malaj](https://github.com/911mateo911) <sub>&#64;911mateo911</sub> | **10** | 25 | <sub>Tirana, Albania</sub> |
 | 265 | [Kreshnik Palushi](https://github.com/kreshnikpalushi) <sub>&#64;kreshnikpalushi</sub> | **10** | 24 | <sub>Tirana, Albania</sub> |
 | 266 | [Erli](https://github.com/ErliK1) <sub>&#64;ErliK1</sub> | **10** | 20 | <sub>Tirana, Albania</sub> |
 | 267 | [Alexander](https://github.com/whoyax) <sub>&#64;whoyax</sub> | **10** | 19 | <sub>Albania</sub> |
@@ -1690,8 +1690,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,740 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 91 of 141 in round 1.
+- Organizations are excluded. 1,731 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 94 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

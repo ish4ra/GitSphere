@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/PALOUKI"><img src="https://avatars.githubusercontent.com/u/161507086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PALOUKI"><b>PALOUKI SOBO Eham Godbless</b></a><br><sub>&#64;PALOUKI</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">54</td>
+<td><sub>Lomé-Togo</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOJO165556"><b>Josué HOUNKPATI</b></a><br><sub>&#64;JOJO165556</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/kpotia"><img src="https://avatars.githubusercontent.com/u/24486253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpotia"><b>Kpoti Ametepe</b></a><br><sub>&#64;kpotia</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">58</td>
 <td><sub>Lome-TOGO</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/PALOUKI"><img src="https://avatars.githubusercontent.com/u/161507086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PALOUKI"><b>PALOUKI SOBO Eham Godbless</b></a><br><sub>&#64;PALOUKI</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">54</td>
-<td><sub>Lomé-Togo</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -877,7 +877,7 @@
 | 243 | [nintche-san](https://github.com/Latif-Tg) <sub>&#64;Latif-Tg</sub> | **7** | 2 | <sub>Lomé</sub> |
 | 244 | [Thershold](https://github.com/alikizang) <sub>&#64;alikizang</sub> | **6** | 92 | <sub>Lomé-Togo</sub> |
 | 245 | [Modson Tande](https://github.com/Modsontech45) <sub>&#64;Modsontech45</sub> | **6** | 70 | <sub>Togo, Lome</sub> |
-| 246 | [FulbertDev-AI](https://github.com/FulbertDev-AI) <sub>&#64;FulbertDev-AI</sub> | **6** | 59 | <sub>Lomé,Togo</sub> |
+| 246 | [FulbertDev-AI](https://github.com/FulbertDev-AI) <sub>&#64;FulbertDev-AI</sub> | **6** | 60 | <sub>Lomé,Togo</sub> |
 | 247 | [Jean-Christ BODJONA](https://github.com/jean-chr) <sub>&#64;jean-chr</sub> | **6** | 50 | <sub>Togo</sub> |
 | 248 | [Michel&#95;DJREKE](https://github.com/Michel-DJREKE) <sub>&#64;Michel-DJREKE</sub> | **6** | 50 | <sub>Togo &#124; GMT+0</sub> |
 | 249 | [ditoma KEGDIGOMA](https://github.com/rigo1999) <sub>&#64;rigo1999</sub> | **6** | 50 | <sub>Lomé Togo</sub> |
@@ -1028,7 +1028,7 @@
 | 386 | [Dambé SANWOGOU](https://github.com/ansthaanselme) <sub>&#64;ansthaanselme</sub> | **3** | 31 | <sub>Lomé</sub> |
 | 387 | [Anthelme2606](https://github.com/Anthelme2606) <sub>&#64;Anthelme2606</sub> | **3** | 31 | <sub>Lomé Togo</sub> |
 | 388 | [Honoré Adjago](https://github.com/honoredev7) <sub>&#64;honoredev7</sub> | **3** | 31 | <sub>Lomé, Togo</sub> |
-| 389 | [Rahim ALI](https://github.com/Rahim10020) <sub>&#64;Rahim10020</sub> | **3** | 29 | <sub>Lome -TOGO</sub> |
+| 389 | [Rahim ALI](https://github.com/Rahim10020) <sub>&#64;Rahim10020</sub> | **3** | 27 | <sub>Lomé, Togo</sub> |
 | 390 | [Hanna](https://github.com/HannaBaba2) <sub>&#64;HannaBaba2</sub> | **3** | 25 | <sub>Sokode,Togo</sub> |
 | 391 | [Tine Antonio ETCHE](https://github.com/Hodler-maker) <sub>&#64;Hodler-maker</sub> | **3** | 23 | <sub>TOGO</sub> |
 | 392 | [AWOUGNO Kofi Yosua](https://github.com/awougno-kofi-josue) <sub>&#64;awougno-kofi-josue</sub> | **3** | 22 | <sub>Togo</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Lomé | 342 | ████████ | #2 <a href="https://github.com/mayonorris">&#64;mayonorris</a> |
+| Lomé | 343 | ████████ | #2 <a href="https://github.com/mayonorris">&#64;mayonorris</a> |
 | Lomé-Togo | 93 | ██▏ | #4 <a href="https://github.com/kpidiba">&#64;kpidiba</a> |
 | Lome | 56 | █▎ | #23 <a href="https://github.com/agnilondapakou">&#64;agnilondapakou</a> |
 | Lome-Togo | 42 | █ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |

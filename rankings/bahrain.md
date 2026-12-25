@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/haqbany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haqbany/Bigtreetouch-SKR-Mini-E3V3.0"><b>haqbany/Bigtreetouch-SKR-Mini-E3V3.0</b></a><br><sub>This is optimized firmware for 3D printers , BIGTREETECH SKR Mini E3 V3.0</sub></td>
 <td align="right"><b>51</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>

@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/johnlennonsjoyfulnight"><img src="https://avatars.githubusercontent.com/u/189540924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnlennonsjoyfulnight"><b>⌖</b></a><br><sub>&#64;johnlennonsjoyfulnight</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">1</td>
 <td><sub>̣̣ 𓏫 ͜͝ &#124; ྀི ,, &#64; SS2, spawn / bakery, ;; 𓏼✚…</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/ziinede"><img src="https://avatars.githubusercontent.com/u/256926105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziinede"><b>hijo</b></a><br><sub>&#64;ziinede</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">9</td>
 <td><sub>Malaysia, Sarawak</sub></td>
 </tr>
@@ -870,11 +870,11 @@
 | 236 | [RoslanWahab](https://github.com/RoslanWahab) <sub>&#64;RoslanWahab</sub> | **86** | 7 | <sub>Malaysia</sub> |
 | 237 | [SzeMeng76](https://github.com/SzeMeng76) <sub>&#64;SzeMeng76</sub> | **85** | 93 | <sub>Malaysia</sub> |
 | 238 | [Max Saad](https://github.com/mazemax) <sub>&#64;mazemax</sub> | **85** | 74 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 239 | [ddr dushy](https://github.com/ddrdushy) <sub>&#64;ddrdushy</sub> | **85** | 69 | <sub>Malaysia</sub> |
-| 240 | [Mohd Hafiz](https://github.com/xmhafiz) <sub>&#64;xmhafiz</sub> | **85** | 59 | <sub>Malaysia</sub> |
-| 241 | [KwongTN](https://github.com/kwongtn) <sub>&#64;kwongtn</sub> | **85** | 54 | <sub>Subang Jaya, Selangor, Malaysia.</sub> |
-| 242 | [Habib Talib](https://github.com/habibtalib) <sub>&#64;habibtalib</sub> | **84** | 2,385 | <sub>Malaysia</sub> |
-| 243 | [Sheikh Hanif](https://github.com/sheikhhanif) <sub>&#64;sheikhhanif</sub> | **84** | 90 | <sub>Malaysia</sub> |
+| 239 | [Mohd Hafiz](https://github.com/xmhafiz) <sub>&#64;xmhafiz</sub> | **85** | 59 | <sub>Malaysia</sub> |
+| 240 | [KwongTN](https://github.com/kwongtn) <sub>&#64;kwongtn</sub> | **85** | 54 | <sub>Subang Jaya, Selangor, Malaysia.</sub> |
+| 241 | [Habib Talib](https://github.com/habibtalib) <sub>&#64;habibtalib</sub> | **84** | 2,385 | <sub>Malaysia</sub> |
+| 242 | [Sheikh Hanif](https://github.com/sheikhhanif) <sub>&#64;sheikhhanif</sub> | **84** | 90 | <sub>Malaysia</sub> |
+| 243 | [ddr dushy](https://github.com/ddrdushy) <sub>&#64;ddrdushy</sub> | **84** | 69 | <sub>Malaysia</sub> |
 | 244 | [Paul Fauchon](https://github.com/lamarios) <sub>&#64;lamarios</sub> | **84** | 63 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 245 | [Wan Azims](https://github.com/AzimsTech) <sub>&#64;AzimsTech</sub> | **84** | 45 | <sub>Malaysia</sub> |
 | 246 | [林果皞](https://github.com/limkokhole) <sub>&#64;limkokhole</sub> | **84** | 39 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,355 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,346 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

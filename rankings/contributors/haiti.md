@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Feddy509"><img src="https://avatars.githubusercontent.com/u/210743359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feddy509"><b>Fednel&#95;Charite</b></a><br><sub>&#64;Feddy509 · 0 followers</sub></td>
+<td align="right"><b>340</b></td>
+<td align="right">236</td>
+<td align="right">53</td>
+<td align="right">0</td>
+<td align="right">34</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/FoundationAAKLAMActionede509"><img src="https://avatars.githubusercontent.com/u/290597575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FoundationAAKLAMActionede509"><b>FoundationAAKLAMActionede509</b></a><br><sub>&#64;FoundationAAKLAMActionede509 · 0 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">331</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/samoentrepreneur"><img src="https://avatars.githubusercontent.com/u/235780786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoentrepreneur"><b>samoentrepreneur</b></a><br><sub>&#64;samoentrepreneur · 1 followers</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">320</td>
@@ -133,19 +142,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Feddy509"><img src="https://avatars.githubusercontent.com/u/210743359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feddy509"><b>Fednel&#95;Charite</b></a><br><sub>&#64;Feddy509 · 0 followers</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">235</td>
-<td align="right">53</td>
-<td align="right">0</td>
-<td align="right">21</td>
-</tr>
-<tr>
 <td align="right">14</td>
 <td><a href="https://github.com/blessedwingtech"><img src="https://avatars.githubusercontent.com/u/180119526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessedwingtech"><b>Blessed Wing Technology</b></a><br><sub>&#64;blessedwingtech · 1 followers</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">294</td>
+<td align="right"><b>317</b></td>
+<td align="right">300</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1183,7 +1183,7 @@
 | 🥉 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **111** | #5 |
 | 4 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **79** | #2 |
 | 5 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #17 |
-| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #13 |
+| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #11 |
 | 7 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **41** | #16 |
 | 8 | [Beaudry Jean Sauvenel](https://github.com/jsbeaudry) <sub>&#64;jsbeaudry</sub> | **34** | #30 |
 | 9 | [Bendy SERVILUS](https://github.com/bendy2509) <sub>&#64;bendy2509</sub> | **32** | #19 |
@@ -1215,7 +1215,7 @@
 | 🥈 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #10 |
 | 🥉 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #18 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |
-| 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **21** | #13 |
+| 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **34** | #11 |
 | 6 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **5** | #25 |
 | 7 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #71 |
 | 8 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #57 |

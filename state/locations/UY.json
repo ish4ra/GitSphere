@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:15:25.016Z",
 "terms": {"count":80,"fingerprint":"80:547a2d31"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Uruguay","kind":"organizations","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T10:48:31.521Z","stats":{"splits":26,"leaves":26,"pages":49}},
+"termIndex": 3,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":360,"pages":297,"accounts":12417},
-"updatedAt": "2026-12-23T10:48:31.521Z"
+"stats": {"requests":366,"pages":303,"accounts":12491},
+"updatedAt": "2026-12-25T19:59:16.636Z"
 }

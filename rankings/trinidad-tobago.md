@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Awesome-Mint-Setup"><b>trinib/Awesome-Mint-Setup</b></a><br><sub>😎 Awesome setup for Linux Mint Cinnamon (Ubuntu)</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
@@ -737,7 +737,7 @@
 | CSS | 12 | ██████ | 1.8k | #13 <a href="https://github.com/callmenick/Animating-Hamburger-Icons">callmenick/Animating-Hamburger-Icons</a> |
 | Go | 7 | ███▌ | 36k | #1 <a href="https://github.com/labstack/echo">labstack/echo</a> |
 | JavaScript | 7 | ███▌ | 713 | #17 <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS">nimit95/Real-world-Design-Patterns-Node…</a> |
-| Lua | 7 | ███▌ | 582 | #19 <a href="https://github.com/creativenull/efmls-configs-nvim">creativenull/efmls-configs-nvim</a> |
+| Lua | 7 | ███▌ | 583 | #19 <a href="https://github.com/creativenull/efmls-configs-nvim">creativenull/efmls-configs-nvim</a> |
 | Swift | 5 | ██▌ | 2.5k | #4 <a href="https://github.com/inket/MacSymbolicator">inket/MacSymbolicator</a> |
 | Shell | 4 | ██ | 9.8k | #2 <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools">toniblyx/my-arsenal-of-aws-security-too…</a> |
 | C | 4 | ██ | 232 | #37 <a href="https://github.com/ArmstrongSubero/PIC16-Projects">ArmstrongSubero/PIC16-Projects</a> |

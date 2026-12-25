@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:14:31.405Z",
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
-"termIndex": 14,
-"specIndex": 1,
-"active": {"term":"Dar es Salaam","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-25T18:00:22.056Z","stats":{"pages":1}},
+"termIndex": 15,
+"specIndex": 0,
+"active": {"term":"Dodoma","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-25T19:58:20.304Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":360,"pages":299,"accounts":11136},
-"updatedAt": "2026-12-25T18:00:22.056Z"
+"stats": {"requests":366,"pages":305,"accounts":11409},
+"updatedAt": "2026-12-25T19:58:20.304Z"
 }
