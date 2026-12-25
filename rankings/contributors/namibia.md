@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 596</sub> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 599</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>596</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>599</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–596
+### Ranks 101–599
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–596</b></summary>
+<summary><b>Ranks 501–599</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1439,13 +1439,16 @@
 | 587 | [Celin336](https://github.com/Celin336) <sub>&#64;Celin336</sub> | **1** | 0 | 0 | 0 | 0 |
 | 588 | [Charles Siveregi](https://github.com/Charles-Siveregi) <sub>&#64;Charles-Siveregi</sub> | **1** | 0 | 0 | 0 | 0 |
 | 589 | [Joseph Kamolakamwe](https://github.com/civicpulseapp1-lab) <sub>&#64;civicpulseapp1-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 590 | [Cornkamwi Paragon Technologies cc](https://github.com/Cornkamwi) <sub>&#64;Cornkamwi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 591 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 592 | [Geo](https://github.com/Geomxn) <sub>&#64;Geomxn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 593 | [Ndina Eriki](https://github.com/honeypot-ui) <sub>&#64;honeypot-ui</sub> | **1** | 0 | 0 | 0 | 0 |
-| 594 | [Nelvin Munyama](https://github.com/munyamankn-coder) <sub>&#64;munyamankn-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 595 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
-| 596 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
+| 590 | [Fatima Kahiriri](https://github.com/commercecollege) <sub>&#64;commercecollege</sub> | **1** | 0 | 0 | 0 | 0 |
+| 591 | [Cornkamwi Paragon Technologies cc](https://github.com/Cornkamwi) <sub>&#64;Cornkamwi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 592 | [Cornelius Nanghama](https://github.com/cvnanghama) <sub>&#64;cvnanghama</sub> | **1** | 0 | 0 | 0 | 0 |
+| 593 | [Dab](https://github.com/dabpolki69-sudo) <sub>&#64;dabpolki69-sudo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 594 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 595 | [Geo](https://github.com/Geomxn) <sub>&#64;Geomxn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 596 | [Ndina Eriki](https://github.com/honeypot-ui) <sub>&#64;honeypot-ui</sub> | **1** | 0 | 0 | 0 | 0 |
+| 597 | [Nelvin Munyama](https://github.com/munyamankn-coder) <sub>&#64;munyamankn-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 598 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
+| 599 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1509,7 +1512,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,259 of 1,554 discovered developers (295 awaiting measurement).
+- **Measured:** 1,267 of 1,554 discovered developers (287 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

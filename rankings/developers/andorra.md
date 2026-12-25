@@ -101,16 +101,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/georgeee"><img src="https://avatars.githubusercontent.com/u/1295394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgeee"><b>George Agapov</b></a><br><sub>&#64;georgeee</sub></td>
+<td><a href="https://github.com/facundomedica"><img src="https://avatars.githubusercontent.com/u/14063057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facundomedica"><b>Facundo Medica</b></a><br><sub>&#64;facundomedica</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">84</td>
+<td align="right">34</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/facundomedica"><img src="https://avatars.githubusercontent.com/u/14063057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facundomedica"><b>Facundo Medica</b></a><br><sub>&#64;facundomedica</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">34</td>
+<td><a href="https://github.com/georgeee"><img src="https://avatars.githubusercontent.com/u/1295394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgeee"><b>George Agapov</b></a><br><sub>&#64;georgeee</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">84</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

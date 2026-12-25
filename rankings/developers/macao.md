@@ -1236,23 +1236,23 @@
 | 586 | [Jm](https://github.com/Cz0923) <sub>&#64;Cz0923</sub> | **0** | 6 | <sub>Macau</sub> |
 | 587 | [Justice Abban](https://github.com/jayabban) <sub>&#64;jayabban</sub> | **0** | 6 | <sub>Macau</sub> |
 | 588 | [Xu Junzhe](https://github.com/junzhexuA) <sub>&#64;junzhexuA</sub> | **0** | 6 | <sub>macau</sub> |
-| 589 | [Yan Licheng](https://github.com/Li-ChengYan) <sub>&#64;Li-ChengYan</sub> | **0** | 6 | <sub>University of Macau Avenida da…</sub> |
-| 590 | [Nicholas](https://github.com/Reformatsky) <sub>&#64;Reformatsky</sub> | **0** | 6 | <sub>Macau S.A.R</sub> |
-| 591 | [Yunchu Yang](https://github.com/RockYangYYC) <sub>&#64;RockYangYYC</sub> | **0** | 6 | <sub>Macao</sub> |
-| 592 | [WONGMEIKEIMiki](https://github.com/WONGMEIKEIMiki) <sub>&#64;WONGMEIKEIMiki</sub> | **0** | 6 | <sub>Macau</sub> |
-| 593 | [Zhao Yi](https://github.com/ZhaoYi-822) <sub>&#64;ZhaoYi-822</sub> | **0** | 6 | <sub>Macao</sub> |
-| 594 | [alphaprancing](https://github.com/alphaprancing) <sub>&#64;alphaprancing</sub> | **0** | 5 | <sub>Macau SAR van China (MO)</sub> |
-| 595 | [Andreas](https://github.com/Andi0902) <sub>&#64;Andi0902</sub> | **0** | 5 | <sub>Macau</sub> |
-| 596 | [Chengsy](https://github.com/Chengsy-design) <sub>&#64;Chengsy-design</sub> | **0** | 5 | <sub>Macau</sub> |
-| 597 | [Cora Yang](https://github.com/Cora0923) <sub>&#64;Cora0923</sub> | **0** | 5 | <sub>Macao</sub> |
-| 598 | [dakidlosleon](https://github.com/dakidlosleon) <sub>&#64;dakidlosleon</sub> | **0** | 5 | <sub>Macau SAR van China (MO)</sub> |
-| 599 | [Dante De La Cruz](https://github.com/dantecruz) <sub>&#64;dantecruz</sub> | **0** | 5 | <sub>Macao SAR</sub> |
-| 600 | [James](https://github.com/DrFermion) <sub>&#64;DrFermion</sub> | **0** | 5 | <sub>Macau</sub> |
-| 601 | [Frank Leong](https://github.com/frankleong) <sub>&#64;frankleong</sub> | **0** | 5 | <sub>Macau</sub> |
-| 602 | [haibaraemily](https://github.com/haibaraemily) <sub>&#64;haibaraemily</sub> | **0** | 5 | <sub>Macau</sub> |
-| 603 | [herogirlnonstop](https://github.com/herogirlnonstop) <sub>&#64;herogirlnonstop</sub> | **0** | 5 | <sub>Macau SAR van China (MO)</sub> |
-| 604 | [D.H](https://github.com/hforda) <sub>&#64;hforda</sub> | **0** | 5 | <sub>macau</sub> |
-| 605 | [WANG](https://github.com/HZZ2Z) <sub>&#64;HZZ2Z</sub> | **0** | 5 | <sub>University of Macau</sub> |
+| 589 | [Nicholas](https://github.com/Reformatsky) <sub>&#64;Reformatsky</sub> | **0** | 6 | <sub>Macau S.A.R</sub> |
+| 590 | [Yunchu Yang](https://github.com/RockYangYYC) <sub>&#64;RockYangYYC</sub> | **0** | 6 | <sub>Macao</sub> |
+| 591 | [WONGMEIKEIMiki](https://github.com/WONGMEIKEIMiki) <sub>&#64;WONGMEIKEIMiki</sub> | **0** | 6 | <sub>Macau</sub> |
+| 592 | [Zhao Yi](https://github.com/ZhaoYi-822) <sub>&#64;ZhaoYi-822</sub> | **0** | 6 | <sub>Macao</sub> |
+| 593 | [alphaprancing](https://github.com/alphaprancing) <sub>&#64;alphaprancing</sub> | **0** | 5 | <sub>Macau SAR van China (MO)</sub> |
+| 594 | [Andreas](https://github.com/Andi0902) <sub>&#64;Andi0902</sub> | **0** | 5 | <sub>Macau</sub> |
+| 595 | [Chengsy](https://github.com/Chengsy-design) <sub>&#64;Chengsy-design</sub> | **0** | 5 | <sub>Macau</sub> |
+| 596 | [Cora Yang](https://github.com/Cora0923) <sub>&#64;Cora0923</sub> | **0** | 5 | <sub>Macao</sub> |
+| 597 | [dakidlosleon](https://github.com/dakidlosleon) <sub>&#64;dakidlosleon</sub> | **0** | 5 | <sub>Macau SAR van China (MO)</sub> |
+| 598 | [Dante De La Cruz](https://github.com/dantecruz) <sub>&#64;dantecruz</sub> | **0** | 5 | <sub>Macao SAR</sub> |
+| 599 | [James](https://github.com/DrFermion) <sub>&#64;DrFermion</sub> | **0** | 5 | <sub>Macau</sub> |
+| 600 | [Frank Leong](https://github.com/frankleong) <sub>&#64;frankleong</sub> | **0** | 5 | <sub>Macau</sub> |
+| 601 | [haibaraemily](https://github.com/haibaraemily) <sub>&#64;haibaraemily</sub> | **0** | 5 | <sub>Macau</sub> |
+| 602 | [herogirlnonstop](https://github.com/herogirlnonstop) <sub>&#64;herogirlnonstop</sub> | **0** | 5 | <sub>Macau SAR van China (MO)</sub> |
+| 603 | [D.H](https://github.com/hforda) <sub>&#64;hforda</sub> | **0** | 5 | <sub>macau</sub> |
+| 604 | [WANG](https://github.com/HZZ2Z) <sub>&#64;HZZ2Z</sub> | **0** | 5 | <sub>University of Macau</sub> |
+| 605 | [Yan Licheng](https://github.com/Li-ChengYan) <sub>&#64;Li-ChengYan</sub> | **0** | 5 | <sub>University of Macau Avenida da…</sub> |
 | 606 | [DESIGN MIIU LIMITADA](https://github.com/miiumiiudesign-cool) <sub>&#64;miiumiiudesign-cool</sub> | **0** | 5 | <sub>Macau</sub> |
 | 607 | [天才般的爱抖露撒嘛](https://github.com/NagasakiSakiko) <sub>&#64;NagasakiSakiko</sub> | **0** | 5 | <sub>MACAO</sub> |
 | 608 | [nicole](https://github.com/nicoleathenatian) <sub>&#64;nicoleathenatian</sub> | **0** | 5 | <sub>Macau</sub> |

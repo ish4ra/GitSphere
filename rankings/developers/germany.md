@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/nikic"><img src="https://avatars.githubusercontent.com/u/216080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikic"><b>Nikita Popov</b></a><br><sub>&#64;nikic</sub></td>
-<td align="right"><b>6,674</b></td>
+<td align="right"><b>6,675</b></td>
 <td align="right">116</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/philschmid"><img src="https://avatars.githubusercontent.com/u/32632186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philschmid"><b>Philipp Schmid</b></a><br><sub>&#64;philschmid</sub></td>
-<td align="right"><b>4,286</b></td>
+<td align="right"><b>4,289</b></td>
 <td align="right">254</td>
 <td><sub>Nuremberg</sub></td>
 </tr>
@@ -1242,7 +1242,7 @@
 | 592 | [codeworkx](https://github.com/codeworkx) <sub>&#64;codeworkx</sub> | **530** | 84 | <sub>Germany</sub> |
 | 593 | [Oliver Kopp](https://github.com/koppor) <sub>&#64;koppor</sub> | **529** | 554 | <sub>Germany</sub> |
 | 594 | [Sebastian Raff](https://github.com/hobbyquaker) <sub>&#64;hobbyquaker</sub> | **526** | 272 | <sub>Stuttgart, Germany</sub> |
-| 595 | [aap](https://github.com/aap) <sub>&#64;aap</sub> | **525** | 68 | <sub>Berlin</sub> |
+| 595 | [aap](https://github.com/aap) <sub>&#64;aap</sub> | **526** | 68 | <sub>Berlin</sub> |
 | 596 | [Reini Urban](https://github.com/rurban) <sub>&#64;rurban</sub> | **524** | 455 | <sub>Dresden, Germany</sub> |
 | 597 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **524** | 358 | <sub>Germany</sub> |
 | 598 | [Nuh Koca](https://github.com/nuhkoca) <sub>&#64;nuhkoca</sub> | **524** | 132 | <sub>Berlin, Germany</sub> |

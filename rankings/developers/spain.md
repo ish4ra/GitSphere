@@ -1296,19 +1296,19 @@
 | 646 | [Ferran Basora](https://github.com/fcsonline) <sub>&#64;fcsonline</sub> | **180** | 133 | <sub>Barcelona, Spain</sub> |
 | 647 | [Victoriano Izquierdo](https://github.com/victoriano) <sub>&#64;victoriano</sub> | **180** | 57 | <sub>Madrid, Spain</sub> |
 | 648 | [Dulce](https://github.com/iamdulce) <sub>&#64;iamdulce</sub> | **180** | 33 | <sub>Madrid, Spain</sub> |
-| 649 | [Miguel Fernández](https://github.com/miguelff) <sub>&#64;miguelff</sub> | **178** | 43 | <sub>Getxo, Basque Country, Spain</sub> |
-| 650 | [Nekodificador](https://github.com/Nekodificador) <sub>&#64;Nekodificador</sub> | **178** | 18 | <sub>Spain</sub> |
-| 651 | [Juan](https://github.com/sobhanrafi) <sub>&#64;sobhanrafi</sub> | **178** | 1 | <sub>Granada, Spain</sub> |
+| 649 | [Juan](https://github.com/sobhanrafi) <sub>&#64;sobhanrafi</sub> | **179** | 1 | <sub>Granada, Spain</sub> |
+| 650 | [Miguel Fernández](https://github.com/miguelff) <sub>&#64;miguelff</sub> | **178** | 43 | <sub>Getxo, Basque Country, Spain</sub> |
+| 651 | [Nekodificador](https://github.com/Nekodificador) <sub>&#64;Nekodificador</sub> | **178** | 18 | <sub>Spain</sub> |
 | 652 | [Arananet](https://github.com/arananet) <sub>&#64;arananet</sub> | **177** | 132 | <sub>Spain</sub> |
-| 653 | [Dan Tamas](https://github.com/rborn) <sub>&#64;rborn</sub> | **176** | 349 | <sub>Spain</sub> |
-| 654 | [Israel Herraiz](https://github.com/iht) <sub>&#64;iht</sub> | **176** | 123 | <sub>Madrid, Spain</sub> |
-| 655 | [Sergio Sánchez](https://github.com/sergio11) <sub>&#64;sergio11</sub> | **176** | 104 | <sub>Spain</sub> |
-| 656 | [Javier Sánchez - Marín](https://github.com/vieron) <sub>&#64;vieron</sub> | **176** | 96 | <sub>Barcelona, Spain</sub> |
-| 657 | [Yamila Moreno](https://github.com/yamila-moreno) <sub>&#64;yamila-moreno</sub> | **176** | 82 | <sub>Madrid, Spain</sub> |
-| 658 | [Jaime Huerta-Cepas](https://github.com/jhcepas) <sub>&#64;jhcepas</sub> | **176** | 34 | <sub>Madrid - Spain</sub> |
-| 659 | [miguelmtz](https://github.com/miguelmtzinf) <sub>&#64;miguelmtzinf</sub> | **176** | 25 | <sub>Spain</sub> |
-| 660 | [Borja Paz Rodríguez](https://github.com/borjapazr) <sub>&#64;borjapazr</sub> | **176** | 20 | <sub>Galicia, Spain</sub> |
-| 661 | [Jordi Garcia Castillon](https://github.com/gcjordi) <sub>&#64;gcjordi</sub> | **175** | 523 | <sub>Catalonia</sub> |
+| 653 | [Jordi Garcia Castillon](https://github.com/gcjordi) <sub>&#64;gcjordi</sub> | **176** | 523 | <sub>Catalonia</sub> |
+| 654 | [Dan Tamas](https://github.com/rborn) <sub>&#64;rborn</sub> | **176** | 349 | <sub>Spain</sub> |
+| 655 | [Israel Herraiz](https://github.com/iht) <sub>&#64;iht</sub> | **176** | 123 | <sub>Madrid, Spain</sub> |
+| 656 | [Sergio Sánchez](https://github.com/sergio11) <sub>&#64;sergio11</sub> | **176** | 104 | <sub>Spain</sub> |
+| 657 | [Javier Sánchez - Marín](https://github.com/vieron) <sub>&#64;vieron</sub> | **176** | 96 | <sub>Barcelona, Spain</sub> |
+| 658 | [Yamila Moreno](https://github.com/yamila-moreno) <sub>&#64;yamila-moreno</sub> | **176** | 82 | <sub>Madrid, Spain</sub> |
+| 659 | [Jaime Huerta-Cepas](https://github.com/jhcepas) <sub>&#64;jhcepas</sub> | **176** | 34 | <sub>Madrid - Spain</sub> |
+| 660 | [miguelmtz](https://github.com/miguelmtzinf) <sub>&#64;miguelmtzinf</sub> | **176** | 25 | <sub>Spain</sub> |
+| 661 | [Borja Paz Rodríguez](https://github.com/borjapazr) <sub>&#64;borjapazr</sub> | **176** | 20 | <sub>Galicia, Spain</sub> |
 | 662 | [Pablo Garrido](https://github.com/pablogs9) <sub>&#64;pablogs9</sub> | **175** | 63 | <sub>Madrid</sub> |
 | 663 | [guillerp](https://github.com/guillerp8) <sub>&#64;guillerp8</sub> | **175** | 58 | <sub>Barcelona, Catalonia</sub> |
 | 664 | [Jimena Cambronero](https://github.com/JimenaCambronero) <sub>&#64;JimenaCambronero</sub> | **175** | 25 | <sub>Madrid</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

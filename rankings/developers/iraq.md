@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Azad77"><img src="https://avatars.githubusercontent.com/u/31017704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azad77"><b>Dr Azad Rasul</b></a><br><sub>&#64;Azad77</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">55</td>
 <td><sub>Soran, Kurdistan Region, Iraq</sub></td>
 </tr>
@@ -1593,9 +1593,9 @@
 | 935 | [Abdul Hadi Alaidi](https://github.com/alaidi) <sub>&#64;alaidi</sub> | **6** | 53 | <sub>Iraq, Wasit, Kut</sub> |
 | 936 | [Mohammed Tawfiq](https://github.com/mohamedtawfeq) <sub>&#64;mohamedtawfeq</sub> | **6** | 49 | <sub>iraq</sub> |
 | 937 | [Xonin](https://github.com/xonin-hush) <sub>&#64;xonin-hush</sub> | **6** | 42 | <sub>Iraq, Mosul</sub> |
-| 938 | [Hussein Ali](https://github.com/Hussein3li7) <sub>&#64;Hussein3li7</sub> | **6** | 40 | <sub>Al Khalis, Diyala, Iraq</sub> |
-| 939 | [Muqtada Jabbar](https://github.com/muq2002) <sub>&#64;muq2002</sub> | **6** | 40 | <sub>Iraq</sub> |
-| 940 | [Zahraa](https://github.com/zahrra55) <sub>&#64;zahrra55</sub> | **6** | 40 | <sub>Iraq</sub> |
+| 938 | [Zahraa](https://github.com/zahrra55) <sub>&#64;zahrra55</sub> | **6** | 42 | <sub>Iraq</sub> |
+| 939 | [Hussein Ali](https://github.com/Hussein3li7) <sub>&#64;Hussein3li7</sub> | **6** | 40 | <sub>Al Khalis, Diyala, Iraq</sub> |
+| 940 | [Muqtada Jabbar](https://github.com/muq2002) <sub>&#64;muq2002</sub> | **6** | 40 | <sub>Iraq</sub> |
 | 941 | [Mohammed Taher](https://github.com/Mohammed-Taher) <sub>&#64;Mohammed-Taher</sub> | **6** | 33 | <sub>Iraq</sub> |
 | 942 | [Barez Zuber Ali](https://github.com/barezzali2) <sub>&#64;barezzali2</sub> | **6** | 32 | <sub>Iraq</sub> |
 | 943 | [Dhurgham Faris](https://github.com/DRGCODER) <sub>&#64;DRGCODER</sub> | **6** | 32 | <sub>Iraq</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,203 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,202 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 18 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

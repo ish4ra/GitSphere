@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1527,7 +1527,7 @@
 | 869 | [Osama El-Hariri](https://github.com/OsamaElHariri) <sub>&#64;OsamaElHariri</sub> | **5** | 34 | <sub>Lebanon</sub> |
 | 870 | [Khaled Baghdadi](https://github.com/khaledbaghdadii) <sub>&#64;khaledbaghdadii</sub> | **5** | 32 | <sub>Beirut, Lebanon</sub> |
 | 871 | [Mohammad Ali Charanek](https://github.com/mohammadcharanek) <sub>&#64;mohammadcharanek</sub> | **5** | 32 | <sub>lebanon</sub> |
-| 872 | [Omar Raad](https://github.com/oraad) <sub>&#64;oraad</sub> | **5** | 31 | <sub>Lebanon</sub> |
+| 872 | [Omar Raad](https://github.com/oraad) <sub>&#64;oraad</sub> | **5** | 32 | <sub>Lebanon</sub> |
 | 873 | [mostafamarji](https://github.com/mostafamarji) <sub>&#64;mostafamarji</sub> | **5** | 27 | <sub>Lebanon</sub> |
 | 874 | [Fady Bark](https://github.com/Bark-fa) <sub>&#64;Bark-fa</sub> | **5** | 25 | <sub>Byblos, Lebanon</sub> |
 | 875 | [fatima](https://github.com/fatimammash) <sub>&#64;fatimammash</sub> | **5** | 23 | <sub>Beirut, Lebanon</sub> |

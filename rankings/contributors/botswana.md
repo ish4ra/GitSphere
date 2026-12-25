@@ -215,20 +215,20 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Sephatodi"><img src="https://avatars.githubusercontent.com/u/182411831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sephatodi"><b>Aobakwe Ramoleko</b></a><br><sub>&#64;Sephatodi · 0 followers</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">310</td>
+<td align="right">81</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/NjabuloJf"><img src="https://avatars.githubusercontent.com/u/244965870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NjabuloJf"><b>Njabulo Jb</b></a><br><sub>&#64;NjabuloJf · 6 followers</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">386</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/Sephatodi"><img src="https://avatars.githubusercontent.com/u/182411831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sephatodi"><b>Aobakwe Ramoleko</b></a><br><sub>&#64;Sephatodi · 0 followers</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">306</td>
-<td align="right">79</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -243,14 +243,23 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/EmekaOlaraonye"><img src="https://avatars.githubusercontent.com/u/98522311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmekaOlaraonye"><b>Chukwuemeka Olaraonye</b></a><br><sub>&#64;EmekaOlaraonye · 2 followers</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">363</td>
-<td align="right">2</td>
+<td align="right"><b>381</b></td>
+<td align="right">374</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg · 11 followers</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">283</td>
+<td align="right">57</td>
+<td align="right">6</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WyvernPirate"><b>Phemelo Moloi</b></a><br><sub>&#64;WyvernPirate · 35 followers</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">336</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/WhereIsBaron"><img src="https://avatars.githubusercontent.com/u/64274975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhereIsBaron"><b>WhereIsAndrew</b></a><br><sub>&#64;WhereIsBaron · 0 followers</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">329</td>
@@ -268,16 +277,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/the-dezeray"><img src="https://avatars.githubusercontent.com/u/146452474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-dezeray"><b>Desiree Chingwaru</b></a><br><sub>&#64;the-dezeray · 33 followers</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">253</td>
+<td align="right"><b>313</b></td>
+<td align="right">261</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
+<td><a href="https://github.com/shaundotdev"><img src="https://avatars.githubusercontent.com/u/121893758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaundotdev"><b>Shaun Lefika</b></a><br><sub>&#64;shaundotdev · 2 followers</sub></td>
+<td align="right"><b>299</b></td>
+<td align="right">227</td>
+<td align="right">36</td>
+<td align="right">27</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/ggbw"><img src="https://avatars.githubusercontent.com/u/52834722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggbw"><b>Automate Africa</b></a><br><sub>&#64;ggbw · 0 followers</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">270</td>
@@ -286,34 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><a href="https://github.com/mulaxprime"><img src="https://avatars.githubusercontent.com/u/161124347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulaxprime"><b>Mulax Prime</b></a><br><sub>&#64;mulaxprime · 60 followers</sub></td>
-<td align="right"><b>278</b></td>
-<td align="right">254</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/shaundotdev"><img src="https://avatars.githubusercontent.com/u/121893758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaundotdev"><b>Shaun Lefika</b></a><br><sub>&#64;shaundotdev · 2 followers</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">205</td>
-<td align="right">35</td>
-<td align="right">24</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">32</td>
-<td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg · 9 followers</sub></td>
-<td align="right"><b>266</b></td>
-<td align="right">192</td>
-<td align="right">40</td>
-<td align="right">4</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan · 83 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">256</td>
@@ -322,11 +313,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/TheoMKgosi"><img src="https://avatars.githubusercontent.com/u/98807776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheoMKgosi"><b>TheoMKgosi</b></a><br><sub>&#64;TheoMKgosi · 6 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">218</td>
 <td align="right">40</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/mulaxprime"><img src="https://avatars.githubusercontent.com/u/161124347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulaxprime"><b>Mulax Prime</b></a><br><sub>&#64;mulaxprime · 59 followers</sub></td>
+<td align="right"><b>258</b></td>
+<td align="right">235</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1475,7 +1475,7 @@
 | 4 | [Mooketsi Vincent Magwaza](https://github.com/MooketsiMagwaza) <sub>&#64;MooketsiMagwaza</sub> | **164** | #6 |
 | 5 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **115** | #4 |
 | 6 | [Mopati Ramaologa](https://github.com/Mopati123) <sub>&#64;Mopati123</sub> | **94** | #12 |
-| 7 | [Aobakwe Ramoleko](https://github.com/Sephatodi) <sub>&#64;Sephatodi</sub> | **79** | #23 |
+| 7 | [Aobakwe Ramoleko](https://github.com/Sephatodi) <sub>&#64;Sephatodi</sub> | **81** | #22 |
 | 8 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **65** | #20 |
 | 9 | [Oarabile Koore](https://github.com/oarabilekoore) <sub>&#64;oarabilekoore</sub> | **64** | #9 |
 | 10 | [Jesutomiwo Ogundare](https://github.com/Stormmzyy) <sub>&#64;Stormmzyy</sub> | **62** | #14 |
@@ -1487,10 +1487,10 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Shaun Lefika](https://github.com/shaundotdev) <sub>&#64;shaundotdev</sub> | **24** | #31 |
-| 🥈 | [Phemelo Moloi](https://github.com/WyvernPirate) <sub>&#64;WyvernPirate</sub> | **5** | #26 |
-| 🥉 | [Olebogeng Mbedzi](https://github.com/darula-hpp) <sub>&#64;darula-hpp</sub> | **4** | #5 |
-| 4 | [Kagiso Lesley Setilo](https://github.com/lesley-cyborg) <sub>&#64;lesley-cyborg</sub> | **4** | #32 |
+| 🥇 | [Shaun Lefika](https://github.com/shaundotdev) <sub>&#64;shaundotdev</sub> | **27** | #30 |
+| 🥈 | [Kagiso Lesley Setilo](https://github.com/lesley-cyborg) <sub>&#64;lesley-cyborg</sub> | **6** | #26 |
+| 🥉 | [Phemelo Moloi](https://github.com/WyvernPirate) <sub>&#64;WyvernPirate</sub> | **5** | #27 |
+| 4 | [Olebogeng Mbedzi](https://github.com/darula-hpp) <sub>&#64;darula-hpp</sub> | **4** | #5 |
 | 5 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **3** | #20 |
 | 6 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **3** | #186 |
 | 7 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **2** | #47 |

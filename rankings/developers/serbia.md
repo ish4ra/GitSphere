@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/fiftin"><img src="https://avatars.githubusercontent.com/u/914224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiftin"><b>Denis Gukov</b></a><br><sub>&#64;fiftin</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">90</td>
+<td align="right"><b>185</b></td>
+<td align="right">91</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/majkinetor"><img src="https://avatars.githubusercontent.com/u/85767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majkinetor"><b>Miodrag Milić</b></a><br><sub>&#64;majkinetor</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">49</td>
 <td><sub>Serbia, Belgrade</sub></td>
 </tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">63</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/kutovoys"><img src="https://avatars.githubusercontent.com/u/10119698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kutovoys"><b>Sergey Kutovoy</b></a><br><sub>&#64;kutovoys</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">32</td>
 <td><sub>Novi Sad, Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">63</td>
-<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

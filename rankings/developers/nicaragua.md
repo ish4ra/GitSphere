@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Aleejandro26"><img src="https://avatars.githubusercontent.com/u/108318535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aleejandro26"><b>Aleejandro Lagu.</b></a><br><sub>&#64;Aleejandro26</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">50</td>
 <td><sub>&#91;Rivas, Nicaragua&#93;</sub></td>
 </tr>

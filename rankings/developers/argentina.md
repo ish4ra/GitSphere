@@ -857,14 +857,14 @@
 | 223 | [Javier Verón](https://github.com/JavierVeron) <sub>&#64;JavierVeron</sub> | **189** | 105 | <sub>Buenos Aires, Argentina</sub> |
 | 224 | [Ariel](https://github.com/VintaBytes) <sub>&#64;VintaBytes</sub> | **187** | 46 | <sub>Argentina</sub> |
 | 225 | [Ignacio Alvarez](https://github.com/nachoalvarez) <sub>&#64;nachoalvarez</sub> | **187** | 29 | <sub>Argentina</sub> |
-| 226 | [Claudio Ledesma](https://github.com/ale687) <sub>&#64;ale687</sub> | **187** | 21 | <sub>buenos aires, Argentina</sub> |
-| 227 | [Emiliano Gioia](https://github.com/emilianog94) <sub>&#64;emilianog94</sub> | **187** | 12 | <sub>Buenos Aires, Argentina</sub> |
+| 226 | [Emiliano Gioia](https://github.com/emilianog94) <sub>&#64;emilianog94</sub> | **187** | 12 | <sub>Buenos Aires, Argentina</sub> |
+| 227 | [Claudio Ledesma](https://github.com/ale687) <sub>&#64;ale687</sub> | **186** | 21 | <sub>buenos aires, Argentina</sub> |
 | 228 | [Lisa Bauer](https://github.com/Lisbauer) <sub>&#64;Lisbauer</sub> | **185** | 43 | <sub>CABA, Argentina</sub> |
 | 229 | [Gaspar](https://github.com/G4sp4rCS) <sub>&#64;G4sp4rCS</sub> | **184** | 128 | <sub>Ciudad Autónoma de Buenos Aires</sub> |
 | 230 | [Gustavo A. Bastian](https://github.com/gustavobastian) <sub>&#64;gustavobastian</sub> | **184** | 91 | <sub>Santo Tomé, Santa Fe, Argentina</sub> |
 | 231 | [Ramiro Morales](https://github.com/ramiro) <sub>&#64;ramiro</sub> | **183** | 115 | <sub>Argentina</sub> |
-| 232 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **182** | 133 | <sub>Argentina, Buenos Aires</sub> |
-| 233 | [Karina Bartolomé](https://github.com/karbartolome) <sub>&#64;karbartolome</sub> | **180** | 41 | <sub>Argentina</sub> |
+| 232 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **181** | 133 | <sub>Argentina, Buenos Aires</sub> |
+| 233 | [Karina Bartolomé](https://github.com/karbartolome) <sub>&#64;karbartolome</sub> | **180** | 40 | <sub>Argentina</sub> |
 | 234 | [Lucas Ontivero](https://github.com/lontivero) <sub>&#64;lontivero</sub> | **179** | 124 | <sub>Córdoba, Argentina</sub> |
 | 235 | [Anibal](https://github.com/anaibol) <sub>&#64;anaibol</sub> | **179** | 60 | <sub>Buenos Aires</sub> |
 | 236 | [Humberto Rivero](https://github.com/humbertodrc) <sub>&#64;humbertodrc</sub> | **178** | 268 | <sub>Argentina</sub> |
@@ -1215,15 +1215,15 @@
 | 565 | [Esteban Marcelo Quiroz](https://github.com/EmqDev) <sub>&#64;EmqDev</sub> | **89** | 25 | <sub>Buenos Aires, Argentina</sub> |
 | 566 | [Cristian Hourcade](https://github.com/CristianHourcade) <sub>&#64;CristianHourcade</sub> | **89** | 23 | <sub>Buenos Aires, Argentina</sub> |
 | 567 | [Lucas Molas](https://github.com/schomatis) <sub>&#64;schomatis</sub> | **89** | 2 | <sub>Buenos Aires, Argentina</sub> |
-| 568 | [Lucas Barrena](https://github.com/LuKks) <sub>&#64;LuKks</sub> | **88** | 146 | <sub>Argentina</sub> |
-| 569 | [DamCipolat](https://github.com/damiancipolat) <sub>&#64;damiancipolat</sub> | **88** | 115 | <sub>CABA, Argentina</sub> |
-| 570 | [Jonatan Céspedes](https://github.com/JonatanCespedes) <sub>&#64;JonatanCespedes</sub> | **88** | 70 | <sub>Argentina</sub> |
-| 571 | [Jose Luis Diaz](https://github.com/joseluisdiaz) <sub>&#64;joseluisdiaz</sub> | **88** | 45 | <sub>Rosario, Argentina</sub> |
-| 572 | [Adrian Alonso](https://github.com/adalon) <sub>&#64;adalon</sub> | **88** | 43 | <sub>Buenos Aires, Argentina</sub> |
-| 573 | [Lulox](https://github.com/luloxi) <sub>&#64;luloxi</sub> | **88** | 41 | <sub>Argentina</sub> |
-| 574 | [Lucas](https://github.com/lucas-janon) <sub>&#64;lucas-janon</sub> | **88** | 31 | <sub>Argentina</sub> |
-| 575 | [Augusto Saldivar](https://github.com/augusto-sb) <sub>&#64;augusto-sb</sub> | **88** | 22 | <sub>Argentina</sub> |
-| 576 | [SNOW](https://github.com/MartinNievas) <sub>&#64;MartinNievas</sub> | **87** | 172 | <sub>Córdoba, Argentina</sub> |
+| 568 | [DamCipolat](https://github.com/damiancipolat) <sub>&#64;damiancipolat</sub> | **88** | 115 | <sub>CABA, Argentina</sub> |
+| 569 | [Jonatan Céspedes](https://github.com/JonatanCespedes) <sub>&#64;JonatanCespedes</sub> | **88** | 70 | <sub>Argentina</sub> |
+| 570 | [Jose Luis Diaz](https://github.com/joseluisdiaz) <sub>&#64;joseluisdiaz</sub> | **88** | 45 | <sub>Rosario, Argentina</sub> |
+| 571 | [Adrian Alonso](https://github.com/adalon) <sub>&#64;adalon</sub> | **88** | 43 | <sub>Buenos Aires, Argentina</sub> |
+| 572 | [Lulox](https://github.com/luloxi) <sub>&#64;luloxi</sub> | **88** | 41 | <sub>Argentina</sub> |
+| 573 | [Lucas](https://github.com/lucas-janon) <sub>&#64;lucas-janon</sub> | **88** | 31 | <sub>Argentina</sub> |
+| 574 | [Augusto Saldivar](https://github.com/augusto-sb) <sub>&#64;augusto-sb</sub> | **88** | 22 | <sub>Argentina</sub> |
+| 575 | [SNOW](https://github.com/MartinNievas) <sub>&#64;MartinNievas</sub> | **87** | 172 | <sub>Córdoba, Argentina</sub> |
+| 576 | [Lucas Barrena](https://github.com/LuKks) <sub>&#64;LuKks</sub> | **87** | 146 | <sub>Argentina</sub> |
 | 577 | [Patricia A. Loto](https://github.com/PatriLoto) <sub>&#64;PatriLoto</sub> | **87** | 112 | <sub>Chaco, Argentina</sub> |
 | 578 | [Pablo Ariel Mayobre](https://github.com/pablomayobre) <sub>&#64;pablomayobre</sub> | **87** | 106 | <sub>Mendoza, Argentina</sub> |
 | 579 | [José Ignacio Orlando](https://github.com/ignaciorlando) <sub>&#64;ignaciorlando</sub> | **87** | 37 | <sub>Tandil, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

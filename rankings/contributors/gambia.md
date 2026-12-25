@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/kTron-beep"><img src="https://avatars.githubusercontent.com/u/244265345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kTron-beep"><b>Abubacarr Keita</b></a><br><sub>&#64;kTron-beep · 0 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">46</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/Sannabs"><img src="https://avatars.githubusercontent.com/u/141773105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sannabs"><b>Sanna BS Jammeh</b></a><br><sub>&#64;Sannabs · 33 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">42</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/tallup"><img src="https://avatars.githubusercontent.com/u/29674534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tallup"><b>Bubacarr Touray</b></a><br><sub>&#64;tallup · 2 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">50</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Bajanko"><img src="https://avatars.githubusercontent.com/u/64536027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bajanko"><b>Bajanko</b></a><br><sub>&#64;Bajanko · 1 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">50</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/modoulamin-dev"><img src="https://avatars.githubusercontent.com/u/282178097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modoulamin-dev"><b>Modou Lamin O Cham</b></a><br><sub>&#64;modoulamin-dev · 1 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">28</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Dev-Minteh"><img src="https://avatars.githubusercontent.com/u/121567783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev-Minteh"><b>modou lamin minteh</b></a><br><sub>&#64;Dev-Minteh · 0 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">41</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/yusjeng21"><img src="https://avatars.githubusercontent.com/u/170952851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusjeng21"><b>Yusupha Jeng</b></a><br><sub>&#64;yusjeng21 · 3 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">38</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Amel-saidy"><img src="https://avatars.githubusercontent.com/u/122944303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amel-saidy"><b>Muhammed lamin Saidykhan</b></a><br><sub>&#64;Amel-saidy · 0 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">38</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Sirhino"><img src="https://avatars.githubusercontent.com/u/129794175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sirhino"><b>Imwealthman</b></a><br><sub>&#64;Sirhino · 9 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">39</td>
@@ -592,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/molaminJabbi"><img src="https://avatars.githubusercontent.com/u/178023784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molaminJabbi"><b>Muhammed Lamin Jabbi</b></a><br><sub>&#64;molaminJabbi · 7 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">40</td>
@@ -601,19 +610,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/yusuf22-u"><img src="https://avatars.githubusercontent.com/u/114133033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusuf22-u"><b>Yusupha Darboe</b></a><br><sub>&#64;yusuf22-u · 0 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/kTron-beep"><img src="https://avatars.githubusercontent.com/u/244265345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kTron-beep"><b>Abubacarr Keita</b></a><br><sub>&#64;kTron-beep · 0 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

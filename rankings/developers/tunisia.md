@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,16 +535,16 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haythemgalelem"><b>HAGTIC</b></a><br><sub>&#64;haythemgalelem</sub></td>
+<td><a href="https://github.com/ayalamouchi"><img src="https://avatars.githubusercontent.com/u/151852115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayalamouchi"><b>Aya Lamouchi</b></a><br><sub>&#64;ayalamouchi</sub></td>
 <td align="right"><b>184</b></td>
-<td align="right">64</td>
+<td align="right">23</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ayalamouchi"><img src="https://avatars.githubusercontent.com/u/151852115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayalamouchi"><b>Aya Lamouchi</b></a><br><sub>&#64;ayalamouchi</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">23</td>
+<td><a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haythemgalelem"><b>HAGTIC</b></a><br><sub>&#64;haythemgalelem</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">64</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -570,16 +570,16 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/aychaall"><img src="https://avatars.githubusercontent.com/u/116449689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aychaall"><b>aicha allagui</b></a><br><sub>&#64;aychaall</sub></td>
+<td><a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzyzHm"><b>Mohammed Aziz Hammemi</b></a><br><sub>&#64;AzyzHm</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">21</td>
+<td align="right">51</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzyzHm"><b>Mohammed Aziz Hammemi</b></a><br><sub>&#64;AzyzHm</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">51</td>
+<td><a href="https://github.com/aychaall"><img src="https://avatars.githubusercontent.com/u/116449689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aychaall"><b>aicha allagui</b></a><br><sub>&#64;aychaall</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">21</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>

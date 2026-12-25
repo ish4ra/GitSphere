@@ -938,20 +938,20 @@
 | 102 | [kazukifujimoto-max](https://github.com/kazukifujimoto-max) <sub>&#64;kazukifujimoto-max</sub> | **18** | 17 | 0 | 0 | 0 |
 | 103 | [Webclass](https://github.com/njitclass) <sub>&#64;njitclass</sub> | **18** | 7 | 0 | 0 | 0 |
 | 104 | [Sammy](https://github.com/leeyuanzhang) <sub>&#64;leeyuanzhang</sub> | **18** | 5 | 7 | 0 | 0 |
-| 105 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **18** | 0 | 18 | 0 | 0 |
-| 106 | [Abhishek Swamy](https://github.com/Amanimal) <sub>&#64;Amanimal</sub> | **17** | 15 | 1 | 0 | 0 |
-| 107 | [Solo Tuilagivou](https://github.com/Solo-Tuilagivou) <sub>&#64;Solo-Tuilagivou</sub> | **17** | 14 | 1 | 0 | 0 |
-| 108 | [SBulewa](https://github.com/sleweniqila) <sub>&#64;sleweniqila</sub> | **17** | 13 | 0 | 0 | 0 |
-| 109 | [Wang Xiaopang](https://github.com/Wang-xiaopang) <sub>&#64;Wang-xiaopang</sub> | **17** | 13 | 0 | 0 | 0 |
-| 110 | [Raashi kapadia](https://github.com/raashikapadia) <sub>&#64;raashikapadia</sub> | **16** | 15 | 0 | 0 | 0 |
-| 111 | [puts &quot;nickjoonies do jin&quot;](https://github.com/nickjoonies) <sub>&#64;nickjoonies</sub> | **16** | 14 | 0 | 0 | 0 |
-| 112 | [Xevin](https://github.com/justirycn) <sub>&#64;justirycn</sub> | **16** | 12 | 3 | 0 | 0 |
-| 113 | [soozakoo](https://github.com/soozakoo) <sub>&#64;soozakoo</sub> | **16** | 12 | 0 | 0 | 0 |
-| 114 | [Shujie Chan](https://github.com/chenshujiechan) <sub>&#64;chenshujiechan</sub> | **15** | 13 | 0 | 0 | 0 |
-| 115 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **15** | 12 | 0 | 0 | 0 |
-| 116 | [yangstar](https://github.com/hxtsg) <sub>&#64;hxtsg</sub> | **15** | 11 | 0 | 0 | 0 |
-| 117 | [Veil](https://github.com/black-coffee-mix) <sub>&#64;black-coffee-mix</sub> | **15** | 6 | 3 | 0 | 1 |
-| 118 | [Jason](https://github.com/cxc1357) <sub>&#64;cxc1357</sub> | **15** | 5 | 2 | 0 | 2 |
+| 105 | [Abhishek Swamy](https://github.com/Amanimal) <sub>&#64;Amanimal</sub> | **17** | 15 | 1 | 0 | 0 |
+| 106 | [Solo Tuilagivou](https://github.com/Solo-Tuilagivou) <sub>&#64;Solo-Tuilagivou</sub> | **17** | 14 | 1 | 0 | 0 |
+| 107 | [SBulewa](https://github.com/sleweniqila) <sub>&#64;sleweniqila</sub> | **17** | 13 | 0 | 0 | 0 |
+| 108 | [Wang Xiaopang](https://github.com/Wang-xiaopang) <sub>&#64;Wang-xiaopang</sub> | **17** | 13 | 0 | 0 | 0 |
+| 109 | [Raashi kapadia](https://github.com/raashikapadia) <sub>&#64;raashikapadia</sub> | **16** | 15 | 0 | 0 | 0 |
+| 110 | [puts &quot;nickjoonies do jin&quot;](https://github.com/nickjoonies) <sub>&#64;nickjoonies</sub> | **16** | 14 | 0 | 0 | 0 |
+| 111 | [Xevin](https://github.com/justirycn) <sub>&#64;justirycn</sub> | **16** | 12 | 3 | 0 | 0 |
+| 112 | [soozakoo](https://github.com/soozakoo) <sub>&#64;soozakoo</sub> | **16** | 12 | 0 | 0 | 0 |
+| 113 | [Jason](https://github.com/cxc1357) <sub>&#64;cxc1357</sub> | **16** | 5 | 2 | 0 | 2 |
+| 114 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **16** | 0 | 16 | 0 | 0 |
+| 115 | [Shujie Chan](https://github.com/chenshujiechan) <sub>&#64;chenshujiechan</sub> | **15** | 13 | 0 | 0 | 0 |
+| 116 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **15** | 12 | 0 | 0 | 0 |
+| 117 | [yangstar](https://github.com/hxtsg) <sub>&#64;hxtsg</sub> | **15** | 11 | 0 | 0 | 0 |
+| 118 | [Veil](https://github.com/black-coffee-mix) <sub>&#64;black-coffee-mix</sub> | **15** | 6 | 3 | 0 | 1 |
 | 119 | [Calem Adrian](https://github.com/codekaylem) <sub>&#64;codekaylem</sub> | **14** | 13 | 0 | 0 | 0 |
 | 120 | [Chance&#95;MiaoX](https://github.com/chaneyyu) <sub>&#64;chaneyyu</sub> | **14** | 13 | 0 | 0 | 0 |
 | 121 | [Steven Gauna](https://github.com/SteeGauna) <sub>&#64;SteeGauna</sub> | **14** | 13 | 0 | 0 | 0 |

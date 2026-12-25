@@ -789,10 +789,10 @@
 | 155 | [Leo Zhang](https://github.com/WindZZzzZZzz) <sub>&#64;WindZZzzZZzz</sub> | **181** | 28 | <sub>Auckland, New Zealand</sub> |
 | 156 | [Ben](https://github.com/bscottnz) <sub>&#64;bscottnz</sub> | **181** | 22 | <sub>New Zealand</sub> |
 | 157 | [Hack the Clown](https://github.com/hacktheclown) <sub>&#64;hacktheclown</sub> | **181** | 4 | <sub>New Zealand</sub> |
-| 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **180** | 262 | <sub>Wellington, New Zealand</sub> |
+| 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **180** | 263 | <sub>Wellington, New Zealand</sub> |
 | 159 | [Brendon J. Brewer](https://github.com/eggplantbren) <sub>&#64;eggplantbren</sub> | **179** | 165 | <sub>Auckland, New Zealand</sub> |
 | 160 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **177** | 103 | <sub>Palmerston North, New Zealand</sub> |
-| 161 | [Ivan Vanderbyl](https://github.com/ivanvanderbyl) <sub>&#64;ivanvanderbyl</sub> | **176** | 272 | <sub>Queenstown, New Zealand</sub> |
+| 161 | [Ivan Vanderbyl](https://github.com/ivanvanderbyl) <sub>&#64;ivanvanderbyl</sub> | **175** | 272 | <sub>Queenstown, New Zealand</sub> |
 | 162 | [Aaron Pearce](https://github.com/aaronpearce) <sub>&#64;aaronpearce</sub> | **175** | 36 | <sub>Rotorua, New Zealand</sub> |
 | 163 | [Will Rossiter](https://github.com/wilr) <sub>&#64;wilr</sub> | **175** | 34 | <sub>New Zealand</sub> |
 | 164 | [iforce2d](https://github.com/iforce2d) <sub>&#64;iforce2d</sub> | **175** | 24 | <sub>New Zealand</sub> |

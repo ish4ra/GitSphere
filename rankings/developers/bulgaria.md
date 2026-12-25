@@ -735,7 +735,7 @@
 | 101 | [Ivo Stratev](https://github.com/NoHomey) <sub>&#64;NoHomey</sub> | **181** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 102 | [Ayat AKINCI](https://github.com/ayatakinci) <sub>&#64;ayatakinci</sub> | **181** | 67 | <sub>Sofia, Bulgaria</sub> |
 | 103 | [Timothy Z.](https://github.com/kKaskak) <sub>&#64;kKaskak</sub> | **179** | 59 | <sub>Bulgaria</sub> |
-| 104 | [Svetlozar Trifonov](https://github.com/Svetlozarko) <sub>&#64;Svetlozarko</sub> | **179** | 4 | <sub>Bulgaria</sub> |
+| 104 | [Svetlozar Trifonov](https://github.com/Svetlozarko) <sub>&#64;Svetlozarko</sub> | **178** | 4 | <sub>Bulgaria</sub> |
 | 105 | [Slavi Dimitrov](https://github.com/sldimitrov) <sub>&#64;sldimitrov</sub> | **177** | 68 | <sub>Bulgaria</sub> |
 | 106 | [Dimitar Dimitrov](https://github.com/MitkoVtori) <sub>&#64;MitkoVtori</sub> | **176** | 45 | <sub>Sofia, Bulgaria</sub> |
 | 107 | [Georgi Angelov](https://github.com/Wiz-IO) <sub>&#64;Wiz-IO</sub> | **174** | 62 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,459 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

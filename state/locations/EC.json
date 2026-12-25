@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:03:38.478Z",
 "terms": {"count":117,"fingerprint":"117:4d58728e"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Ecuador","kind":"users","queue":[{"metric":[0,0],"created":["2012-07-14T05:30:55Z","2014-12-05T08:16:22Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T05:30:54Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:03:38.478Z","stats":{"splits":41,"leaves":40,"pages":295}},
+"specIndex": 1,
+"active": {"term":"Ecuador","kind":"organizations","queue":[{"metric":[25000001,50000000],"created":null,"cursor":null,"page":1},{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T04:48:13.937Z","stats":{"splits":2,"leaves":1,"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":336,"pages":295,"accounts":13403},
-"updatedAt": "2026-11-22T22:03:38.478Z"
+"stats": {"requests":342,"pages":299,"accounts":13481},
+"updatedAt": "2026-12-25T04:48:13.937Z"
 }

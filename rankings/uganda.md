@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UG.json">JSON</a>
 
 </div>
 
@@ -269,458 +269,458 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/HeisJeremiah1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeisJeremiah1/NeuzBlox-MultiRunner"><b>HeisJeremiah1/NeuzBlox-MultiRunner</b></a><br><sub>NeuzBlox Multi-Account Roblox Launcher 2026: Run Side-by-Side Instances Easily</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><img src="https://github.com/jokamjohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jokamjohn/bucket_api_heroku"><b>jokamjohn/bucket&#95;api&#95;heroku</b></a></td>
 <td align="right"><b>67</b></td>
 <td align="right">66</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><img src="https://github.com/afrog33k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afrog33k/SharpNative"><b>afrog33k/SharpNative</b></a><br><sub>A C# to Native Code (D, C++ etc...) Transpiler based on Microsoft Roslyn</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">12</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Genza999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Genza999/SolanaArbitrageBot_Py"><b>Genza999/SolanaArbitrageBot&#95;Py</b></a><br><sub>Script to perform Triangular arbitrage on Solana using Python</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-node"><b>sparkplug/momoapi-node</b></a><br><sub>MTN MoMo API Client for Node</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Samuelhimika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samuelhimika/Aur-X"><b>Samuelhimika/Aur-X</b></a></td>
 <td align="right"><b>64</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Build-a-fastapi-and-postgreSQL-API-with-SQLAlchemy"><b>jod35/Build-a-fastapi-and-postgreSQL-API-with-SQLAlchemy</b></a> <sub>archived</sub><br><sub>This is code for a video about creating REST API with FastAPI, SQLAlchemy and PostgreSQL.</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/CryceTruly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryceTruly/truly-contacts-youtube"><b>CryceTruly/truly-contacts-youtube</b></a><br><sub>Source Code for the Context API state mgt Contact List application</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Tinitto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tinitto/compose-postgres-metabase"><b>Tinitto/compose-postgres-metabase</b></a><br><sub>A metabase application that runs on postgreSQL and docker compose</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">32</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Pizza-Delivery-API"><b>jod35/Pizza-Delivery-API</b></a> <sub>archived</sub><br><sub>This is a REST API for a Pizza Delivery service built with FastAPI. Full playlist on Youtube</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/paulasiimwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulasiimwe/Android-Multiple-file-Selector-Dialog"><b>paulasiimwe/Android-Multiple-file-Selector-Dialog</b></a><br><sub>Android File chooser dialog that enables passing multiple files</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/hnryjsph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnryjsph/alx-low_level_programming"><b>hnryjsph/alx-low&#95;level&#95;programming</b></a><br><sub>alx-low-level-programming</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Flask-React-Recipes"><b>jod35/Flask-React-Recipes</b></a> <sub>archived</sub><br><sub>This is code for a series of videos where I build a full-stack web application with ReactJS and the Flask framework.</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/PatrickCmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PatrickCmd/mlops-project"><b>PatrickCmd/mlops-project</b></a><br><sub>An end-to-end machine learning (mlops) project</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-python"><b>sparkplug/momoapi-python</b></a><br><sub>MTN MoMo API Client Library for Python</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><img src="https://github.com/sumaiyanalukwago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumaiyanalukwago/Tech-Events-in-Uganda"><b>sumaiyanalukwago/Tech-Events-in-Uganda</b></a><br><sub>This repository is a community-driven directory of upcoming conferences, meetups, hackathons, and workshops across the…</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/scikit-misc"><b>has2k1/scikit-misc</b></a><br><sub>Miscellaneous tools for data analysis and scientific computing</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">11</td>
 <td>Fortran</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/godanaemiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godanaemiru/receipes-app"><b>godanaemiru/receipes-app</b></a></td>
 <td align="right"><b>48</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/writter-desktop"><b>Hussseinkizz/writter-desktop</b></a><br><sub>The fully offline-first minimal desktop markdown editor for notes and thoughts!</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Building-APIS-with-DRF"><b>jod35/Building-APIS-with-DRF</b></a><br><sub>This is source code for a series of videos in which I cover the Django REST Framework.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/jessybiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jessybiru/biostatistics-health-research-resources"><b>jessybiru/biostatistics-health-research-resources</b></a><br><sub>A curated collection of free resources for biostatistics, epidemiology, statistical programming and health research.</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/SCI-BU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCI-BU/Open-Mid"><b>SCI-BU/Open-Mid</b></a><br><sub>A repo used for the Mid Semester Assessment.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">71</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Introduction-to-SQLAlchemy"><b>jod35/Introduction-to-SQLAlchemy</b></a><br><sub>This is code I wrote in a video where I was teaching SQLAlchemy</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/fastapi-beyond-crud-docs"><b>jod35/fastapi-beyond-crud-docs</b></a><br><sub>This is the course website for FastAPI Beyond CRUD</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/pymomo"><b>wkambale/pymomo</b></a><br><sub>Strictly typed Python SDK for MTN Mobile Money, Airtel Money, Wave, Safaricom M-Pesa, Paystack, Flutterwave, and Orange…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/paulasiimwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulasiimwe/Android-ImageMagick"><b>paulasiimwe/Android-ImageMagick</b></a><br><sub>Android port for ImageMagick-6.7.3-0</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/jjmutumi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jjmutumi/tus_client"><b>jjmutumi/tus&#95;client</b></a><br><sub>A tus client for dart</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">51</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/liveup_web"><b>KNehe/liveup&#95;web</b></a><br><sub>A web application that enables doctors to track patient prescriptions, avoid redundancy and manual processes.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/emmayusufu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmayusufu/tessera"><b>emmayusufu/tessera</b></a><br><sub>Consent-gated remote access broker. One person asks, the host taps Approve, a scoped tunnel opens.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/ringPHP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ringPHP/php-mrloop"><b>ringPHP/php-mrloop</b></a><br><sub>A PHP port of the mrloop eventware designed to harness the powers of io&#95;uring.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/amoprocedures.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amoprocedures/fastapi-with-google-oauth"><b>amoprocedures/fastapi-with-google-oauth</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Abayima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abayima/OpenSIMKit"><b>Abayima/OpenSIMKit</b></a><br><sub>Open Sim Kit (OSK) is FOSS software for editing the content and functions of SIM cards.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/chwezi-dev-engine"><b>peterbamuhigire/chwezi-dev-engine</b></a><br><sub>Software Dev&#39;t Engine for coding. Production-grade skills system for web apps &amp; mobile architecture, APIs, databases, w…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/ogwok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ogwok/mtn-momo"><b>ogwok/mtn-momo</b></a><br><sub>The MTN-Momo-API is an npm package that provides a convenient and simplified way to interact with the MoMo (Mobile Mone…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ace411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ace411/asyncify"><b>ace411/asyncify</b></a><br><sub>A simple library with which to run blocking I/O in a non-blocking fashion.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Pizza-delivery-API-Django"><b>jod35/Pizza-delivery-API-Django</b></a><br><sub>This is a REST API for a Pizza delivery service implemented with Django.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Noted-FastAPI"><b>jod35/Noted-FastAPI</b></a><br><sub>This is a REST API for a note taking service</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/MartinKalema.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinKalema/horizontal-scaling-convex"><b>MartinKalema/horizontal-scaling-convex</b></a><br><sub>Experimental Convex backend fork aiming to scale Convex horizontally while preserving its core semantics: reactive subs…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Kye256.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kye256/tara-transport-assessment"><b>Kye256/tara-transport-assessment</b></a><br><sub>A tool to automate transport assessments</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/emmayusufu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmayusufu/mediasoup-learning-demo"><b>emmayusufu/mediasoup-learning-demo</b></a><br><sub>This is a learning demo for the mediasoup which is demonstrated using a demo project</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/airqo-platform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/airqo-platform/AirQo-api"><b>airqo-platform/AirQo-api</b></a><br><sub>This repo contains API definitions for the AirQo platform</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/aero_bound_ventures-public"><b>KNehe/aero&#95;bound&#95;ventures-public</b></a><br><sub>The code for the flight booking engine project being built on youtube</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/NatumanyaGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NatumanyaGuy/ug-locations"><b>NatumanyaGuy/ug-locations</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/liveup_api"><b>KNehe/liveup&#95;api</b></a><br><sub>An API that powers a web application that enables doctors to track patient prescriptions, avoid redundancy and manual p…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/FastAPI-SQLModel-crash-course"><b>jod35/FastAPI-SQLModel-crash-course</b></a> <sub>archived</sub><br><sub>This is code for a video for a crash course on FastAPI and SQLModel.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/vibekit"><b>MUKE-coder/vibekit</b></a><br><sub>A structured framework for building production Next.js SaaS apps with AI tools like Lovable &amp; V0 — without burning $200…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/linux-skills"><b>peterbamuhigire/linux-skills</b></a><br><sub>A two-family Linux server management engine — 25 specialist skills, cross-distro shell library, and interactive sk-&#42; sc…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2026"><b>Ronlin1/2026</b></a><br><sub>2026 Opportunities</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/missingpersons"><b>wkambale/missingpersons</b></a><br><sub>This is a possible list of Ugandans who might get arrested, detained, kidnapped, or go missing following the planned #M…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">36</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/airqo-platform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/airqo-platform/AirQo-frontend"><b>airqo-platform/AirQo-frontend</b></a><br><sub>This repository contains the frontend applications for the AirQo platform.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/YTTechiePress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YTTechiePress/woocommerce-snippets"><b>YTTechiePress/woocommerce-snippets</b></a><br><sub>Collection of WooCommerce and ClassicCommerce Customization Snippets on YouTube</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">39</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/jim-junior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jim-junior/reactjs-media"><b>jim-junior/reactjs-media</b></a><br><sub>Interactive media in React.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ojaynico.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native"><b>ojaynico/ojaynico-kotlin-react-native</b></a><br><sub>Kotlin Wrapper for React Native Components and APIs</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Alidon256.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alidon256/Hau"><b>Alidon256/Hau</b></a><br><sub>Hau is a Kotlin Multiplatform UI toolkit for building chat applications with elegance and simplicity.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Chemistry2i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemistry2i/agribuddy-uganda"><b>Chemistry2i/agribuddy-uganda</b></a><br><sub>Tired of juggling spreadsheets and paperwork? Agribuddy-Uganda simplifies the complexities of running a modern farm. Ou…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/mango_app"><b>wkambale/mango&#95;app</b></a><br><sub>This is a web application that detects damages on mangoes using a TensorFlow model with Django as the frontend framewor…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-php"><b>sparkplug/momoapi-php</b></a><br><sub>MTN MoMo API Library for PHP</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">18</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2025"><b>Ronlin1/2025</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/regist"><b>Hussseinkizz/regist</b></a><br><sub>A declarative, human readable and friendly syntax sugar for regex.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/josh45-source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josh45-source/glyph"><b>josh45-source/glyph</b></a><br><sub>A next-generation grammar of interactive graphics for R</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/FREDVUNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FREDVUNI/tailwind-react-landing"><b>FREDVUNI/tailwind-react-landing</b></a><br><sub>A react tailwind landing page for an education site</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/MichaelKasingye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelKasingye/Jumia-clone"><b>MichaelKasingye/Jumia-clone</b></a><br><sub>Online shop web application Jumia clone (Front-end React-context API)</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/lib-api"><b>jod35/lib-api</b></a><br><sub>A simple book REST API for a Book management service built for a video on FastAPI, PostgreSQL and SQLModel.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/NuChwezi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NuChwezi/KIZINA"><b>NuChwezi/KIZINA</b></a><br><sub>This is the world&#39;s first ever self-executable, fully interactive music album! Think of a music album that doesn&#39;t ask…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/isaacpitwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacpitwa/flutter_google_maps"><b>isaacpitwa/flutter&#95;google&#95;maps</b></a><br><sub>Flutter google maps Example</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Build-And-Deploy-A-REST-API-With-Flask"><b>jod35/Build-And-Deploy-A-REST-API-With-Flask</b></a><br><sub>This is a repository for a playlist of videos where I teach building RESTful API with Flask and Flask extensions.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">9</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by Python (32 repositories)</summary>
+<summary><b>17 languages</b> — led by Python (33 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 32 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
-| JavaScript | 14 | ███▌ | 819 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
-| PHP | 11 | ██▊ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
-| TypeScript | 9 | ██▎ | 326 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
-| HTML | 5 | █▎ | 299 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
+| Python | 33 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
+| JavaScript | 14 | ███▍ | 819 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
+| PHP | 11 | ██▋ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
+| TypeScript | 9 | ██▏ | 326 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | C | 4 | █ | 306 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
-| No language detected | 4 | █ | 178 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
+| HTML | 4 | █ | 231 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
+| No language detected | 4 | █ | 178 | #40 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | Go | 3 | ▊ | 326 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C# | 3 | ▊ | 241 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Shell | 3 | ▊ | 213 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | Java | 3 | ▊ | 147 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
 | Jupyter Notebook | 2 | ▌ | 190 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
-| Dart | 2 | ▌ | 53 | #62 <a href="https://github.com/jjmutumi/tus_client">jjmutumi/tus&#95;client</a> |
-| Kotlin | 2 | ▌ | 44 | #88 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
-| Fortran | 1 | ▎ | 50 | #52 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
-| Rust | 1 | ▎ | 29 | #73 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
-| R | 1 | ▎ | 21 | #95 <a href="https://github.com/josh45-source/glyph">josh45-source/glyph</a> |
+| Dart | 2 | ▌ | 53 | #61 <a href="https://github.com/jjmutumi/tus_client">jjmutumi/tus&#95;client</a> |
+| Kotlin | 2 | ▌ | 44 | #87 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
+| Fortran | 1 | ▎ | 50 | #51 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
+| Rust | 1 | ▎ | 29 | #72 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
+| R | 1 | ▎ | 21 | #94 <a href="https://github.com/josh45-source/glyph">josh45-source/glyph</a> |
 
 </details>
 
@@ -757,7 +757,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 19 stars; 149 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -848,14 +848,14 @@
 | 214 | [Fernando Braz](https://github.com/feremabraz) <sub>&#64;feremabraz</sub> | **191** | 30 | <sub>Portugal</sub> |
 | 215 | [Alex Southgate](https://github.com/southgate) <sub>&#64;southgate</sub> | **190** | 57 | <sub>Lisbon, PT</sub> |
 | 216 | [João Paulo Leite Nascimento](https://github.com/joaopaulolndev) <sub>&#64;joaopaulolndev</sub> | **190** | 37 | <sub>Lisbon - Portugal</sub> |
-| 217 | [Luís Ferreira](https://github.com/ljmf00) <sub>&#64;ljmf00</sub> | **189** | 182 | <sub>Leiria, Portugal</sub> |
-| 218 | [Luís Couto](https://github.com/couto) <sub>&#64;couto</sub> | **189** | 138 | <sub>Aveiro, Portugal</sub> |
-| 219 | [DaOfficialWizard](https://github.com/ZanzyTHEbar) <sub>&#64;ZanzyTHEbar</sub> | **188** | 223 | <sub>Portugal</sub> |
+| 217 | [DaOfficialWizard](https://github.com/ZanzyTHEbar) <sub>&#64;ZanzyTHEbar</sub> | **189** | 223 | <sub>Portugal</sub> |
+| 218 | [Luís Ferreira](https://github.com/ljmf00) <sub>&#64;ljmf00</sub> | **189** | 182 | <sub>Leiria, Portugal</sub> |
+| 219 | [Luís Couto](https://github.com/couto) <sub>&#64;couto</sub> | **189** | 138 | <sub>Aveiro, Portugal</sub> |
 | 220 | [Daniel Gomes](https://github.com/dcsg) <sub>&#64;dcsg</sub> | **188** | 104 | <sub>Lisbon, Portugal</sub> |
 | 221 | [Luís Bastião Silva](https://github.com/bastiao) <sub>&#64;bastiao</sub> | **188** | 76 | <sub>Aveiro, Portugal</sub> |
 | 222 | [Tiago Conceição](https://github.com/sn4k3) <sub>&#64;sn4k3</sub> | **188** | 54 | <sub>Portugal</sub> |
-| 223 | [Diogo Resende](https://github.com/dresende) <sub>&#64;dresende</sub> | **186** | 91 | <sub>Aveiro, PT</sub> |
-| 224 | [Iury Figueredo](https://github.com/IuryFigueredo) <sub>&#64;IuryFigueredo</sub> | **186** | 1 | <sub>Ovar, Portugal</sub> |
+| 223 | [Iury Figueredo](https://github.com/IuryFigueredo) <sub>&#64;IuryFigueredo</sub> | **187** | 1 | <sub>Ovar, Portugal</sub> |
+| 224 | [Diogo Resende](https://github.com/dresende) <sub>&#64;dresende</sub> | **186** | 91 | <sub>Aveiro, PT</sub> |
 | 225 | [Lucas Vilas-Bôas](https://github.com/lucoiso) <sub>&#64;lucoiso</sub> | **185** | 32 | <sub>Porto, Portugal</sub> |
 | 226 | [Gonçalo Mendes Cabrita](https://github.com/gmcabrita) <sub>&#64;gmcabrita</sub> | **184** | 59 | <sub>Portugal</sub> |
 | 227 | [Nuno Lopes](https://github.com/nunoplopes) <sub>&#64;nunoplopes</sub> | **184** | 11 | <sub>Lisbon, Portugal</sub> |
@@ -864,13 +864,13 @@
 | 230 | [spm81](https://github.com/spm81) <sub>&#64;spm81</sub> | **182** | 37 | <sub>Portugal</sub> |
 | 231 | [Anton Biliaiev](https://github.com/amdj15) <sub>&#64;amdj15</sub> | **182** | 16 | <sub>Lisbon, Portugal</sub> |
 | 232 | [Marttins](https://github.com/Marttins011) <sub>&#64;Marttins011</sub> | **182** | 9 | <sub>Portugal</sub> |
-| 233 | [Alexandro Castro](https://github.com/alexcastrodev) <sub>&#64;alexcastrodev</sub> | **181** | 263 | <sub>Portugal</sub> |
+| 233 | [Rafael Caetano](https://github.com/rafaelvcaetano) <sub>&#64;rafaelvcaetano</sub> | **182** | 6 | <sub>Portugal</sub> |
 | 234 | [Fellyph Cintra](https://github.com/fellyph) <sub>&#64;fellyph</sub> | **181** | 158 | <sub>Lagos, Portugal</sub> |
 | 235 | [Bruno Paz](https://github.com/brpaz) <sub>&#64;brpaz</sub> | **181** | 103 | <sub>Portugal</sub> |
 | 236 | [ulucasfraga](https://github.com/uLucasFraga) <sub>&#64;uLucasFraga</sub> | **181** | 59 | <sub>Lisbon - PT</sub> |
-| 237 | [roll](https://github.com/roll) <sub>&#64;roll</sub> | **180** | 104 | <sub>Loulé, Faro, Portugal</sub> |
-| 238 | [Rafael Marmelo](https://github.com/marmelo) <sub>&#64;marmelo</sub> | **180** | 21 | <sub>Lisbon, Portugal</sub> |
-| 239 | [Rafael Caetano](https://github.com/rafaelvcaetano) <sub>&#64;rafaelvcaetano</sub> | **180** | 6 | <sub>Portugal</sub> |
+| 237 | [Alexandro Castro](https://github.com/alexcastrodev) <sub>&#64;alexcastrodev</sub> | **180** | 263 | <sub>Portugal</sub> |
+| 238 | [roll](https://github.com/roll) <sub>&#64;roll</sub> | **180** | 104 | <sub>Loulé, Faro, Portugal</sub> |
+| 239 | [Rafael Marmelo](https://github.com/marmelo) <sub>&#64;marmelo</sub> | **180** | 21 | <sub>Lisbon, Portugal</sub> |
 | 240 | [Tiago M](https://github.com/ttiagojm) <sub>&#64;ttiagojm</sub> | **177** | 13 | <sub>Portugal</sub> |
 | 241 | [Prem Rose](https://github.com/premasagar) <sub>&#64;premasagar</sub> | **176** | 46 | <sub>Serra do Açor, Portugal</sub> |
 | 242 | [Andre Pimenta](https://github.com/andrepimenta) <sub>&#64;andrepimenta</sub> | **176** | 12 | <sub>Lisbon, Portugal</sub> |
@@ -1446,8 +1446,8 @@
 | 788 | [Cadu de Castro Alves](https://github.com/castroalves) <sub>&#64;castroalves</sub> | **74** | 95 | <sub>Lisbon, Portugal</sub> |
 | 789 | [Pablo (Tomas) Fernandez](https://github.com/TomFern) <sub>&#64;TomFern</sub> | **74** | 85 | <sub>🇵🇹 Portugal</sub> |
 | 790 | [André Santos](https://github.com/andrerfcsantos) <sub>&#64;andrerfcsantos</sub> | **74** | 76 | <sub>Portugal</sub> |
-| 791 | [Nuno Fachada](https://github.com/nunofachada) <sub>&#64;nunofachada</sub> | **74** | 55 | <sub>Portugal</sub> |
-| 792 | [André Cirne](https://github.com/MrSuicideParrot) <sub>&#64;MrSuicideParrot</sub> | **74** | 54 | <sub>Porto, Portugal</sub> |
+| 791 | [André Cirne](https://github.com/MrSuicideParrot) <sub>&#64;MrSuicideParrot</sub> | **74** | 55 | <sub>Porto, Portugal</sub> |
+| 792 | [Nuno Fachada](https://github.com/nunofachada) <sub>&#64;nunofachada</sub> | **74** | 55 | <sub>Portugal</sub> |
 | 793 | [Vasco António Lopes Ramos](https://github.com/vascoalramos) <sub>&#64;vascoalramos</sub> | **74** | 47 | <sub>Porto, Portugal</sub> |
 | 794 | [Daniel](https://github.com/SupSuper) <sub>&#64;SupSuper</sub> | **74** | 38 | <sub>Portugal</sub> |
 | 795 | [Tiago Severino](https://github.com/TiagoSeverino) <sub>&#64;TiagoSeverino</sub> | **74** | 1 | <sub>Portugal</sub> |
@@ -1630,7 +1630,7 @@
 | 972 | [Dale McDiarmid](https://github.com/gingerwizard) <sub>&#64;gingerwizard</sub> | **64** | 75 | <sub>Lisboa, Portugal</sub> |
 | 973 | [José Varela](https://github.com/joselcvarela) <sub>&#64;joselcvarela</sub> | **64** | 61 | <sub>Braga, Portugal</sub> |
 | 974 | [Ricardo Cruz](https://github.com/rpmcruz) <sub>&#64;rpmcruz</sub> | **64** | 60 | <sub>Portugal</sub> |
-| 975 | [Mário Carneiro](https://github.com/ticklemynausea) <sub>&#64;ticklemynausea</sub> | **64** | 54 | <sub>Porto, Portugal</sub> |
+| 975 | [Mário Carneiro](https://github.com/ticklemynausea) <sub>&#64;ticklemynausea</sub> | **64** | 55 | <sub>Porto, Portugal</sub> |
 | 976 | [Iury Krieger](https://github.com/iurykrieger) <sub>&#64;iurykrieger</sub> | **64** | 51 | <sub>Porto, PT</sub> |
 | 977 | [Rui Saraiva](https://github.com/ruisaraiva19) <sub>&#64;ruisaraiva19</sub> | **64** | 46 | <sub>Ponte de Lima, Portugal</sub> |
 | 978 | [&#64;pfac](https://github.com/pfac) <sub>&#64;pfac</sub> | **64** | 44 | <sub>Vila Nova de Famalicão, Portugal</sub> |

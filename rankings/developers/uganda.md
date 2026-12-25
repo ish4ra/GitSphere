@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/KATUMBA-ANDREW-FELIX"><img src="https://avatars.githubusercontent.com/u/217988961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KATUMBA-ANDREW-FELIX"><b>KATUMBA-ANDREW-FELIX</b></a><br><sub>&#64;KATUMBA-ANDREW-FELIX</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">23</td>
 <td><sub>UGANDA</sub></td>
 </tr>
@@ -806,14 +806,14 @@
 | 172 | [Ronnie Lutaro](https://github.com/ronnielutaro) <sub>&#64;ronnielutaro</sub> | **48** | 10 | <sub>Kampala, Uganda</sub> |
 | 173 | [aenkya](https://github.com/aenkya) <sub>&#64;aenkya</sub> | **47** | 40 | <sub>Kampala, Uganda</sub> |
 | 174 | [salym](https://github.com/lym) <sub>&#64;lym</sub> | **47** | 40 | <sub>kampala, Uganda</sub> |
-| 175 | [ishabarundo](https://github.com/JORO-NIMO) <sub>&#64;JORO-NIMO</sub> | **46** | 78 | <sub>Uganda</sub> |
-| 176 | [Elijah Rwothoromo](https://github.com/Rwothoromo) <sub>&#64;Rwothoromo</sub> | **46** | 57 | <sub>Kampala, Uganda</sub> |
-| 177 | [Banobe Pascal](https://github.com/banobepascal) <sub>&#64;banobepascal</sub> | **46** | 43 | <sub>Kampala, Uganda</sub> |
-| 178 | [colinmarklubembe](https://github.com/colinmarklubembe) <sub>&#64;colinmarklubembe</sub> | **46** | 39 | <sub>Kampala, Uganda</sub> |
-| 179 | [Kayiira Edward](https://github.com/edkaydev) <sub>&#64;edkaydev</sub> | **46** | 27 | <sub>Uganda</sub> |
-| 180 | [Vien Bamanyisa](https://github.com/bamanyisa) <sub>&#64;bamanyisa</sub> | **46** | 0 | <sub>Kampala, Uganda</sub> |
-| 181 | [Muhwezi Deo](https://github.com/MuhweziDeo) <sub>&#64;MuhweziDeo</sub> | **45** | 150 | <sub>Uganda</sub> |
-| 182 | [Phemia Ampaire](https://github.com/ampaire) <sub>&#64;ampaire</sub> | **45** | 93 | <sub>Uganda</sub> |
+| 175 | [Elijah Rwothoromo](https://github.com/Rwothoromo) <sub>&#64;Rwothoromo</sub> | **46** | 57 | <sub>Kampala, Uganda</sub> |
+| 176 | [Banobe Pascal](https://github.com/banobepascal) <sub>&#64;banobepascal</sub> | **46** | 43 | <sub>Kampala, Uganda</sub> |
+| 177 | [colinmarklubembe](https://github.com/colinmarklubembe) <sub>&#64;colinmarklubembe</sub> | **46** | 39 | <sub>Kampala, Uganda</sub> |
+| 178 | [Kayiira Edward](https://github.com/edkaydev) <sub>&#64;edkaydev</sub> | **46** | 27 | <sub>Uganda</sub> |
+| 179 | [Vien Bamanyisa](https://github.com/bamanyisa) <sub>&#64;bamanyisa</sub> | **46** | 0 | <sub>Kampala, Uganda</sub> |
+| 180 | [Muhwezi Deo](https://github.com/MuhweziDeo) <sub>&#64;MuhweziDeo</sub> | **45** | 150 | <sub>Uganda</sub> |
+| 181 | [Phemia Ampaire](https://github.com/ampaire) <sub>&#64;ampaire</sub> | **45** | 93 | <sub>Uganda</sub> |
+| 182 | [ishabarundo](https://github.com/JORO-NIMO) <sub>&#64;JORO-NIMO</sub> | **45** | 79 | <sub>Uganda</sub> |
 | 183 | [Victoria Tumwebaze](https://github.com/Victoria129) <sub>&#64;Victoria129</sub> | **45** | 41 | <sub>Kampala - Uganda</sub> |
 | 184 | [Nanyonjo Irene](https://github.com/mbabaliiryn) <sub>&#64;mbabaliiryn</sub> | **45** | 20 | <sub>Kampala, Uganda</sub> |
 | 185 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **44** | 153 | <sub>Wakiso, uganda</sub> |

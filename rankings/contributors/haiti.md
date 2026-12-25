@@ -899,6 +899,15 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/samyy121104"><img src="https://avatars.githubusercontent.com/u/342664095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samyy121104"><b>Samuel JULES</b></a><br><sub>&#64;samyy121104 · 0 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">28</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/ednor"><img src="https://avatars.githubusercontent.com/u/21211929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ednor"><b>Ednor</b></a><br><sub>&#64;ednor · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">24</td>
@@ -907,19 +916,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/alcindorlosthelven"><img src="https://avatars.githubusercontent.com/u/30092169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcindorlosthelven"><b>alcindor losthelven</b></a><br><sub>&#64;alcindorlosthelven · 6 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/charlmeharly22-ux"><img src="https://avatars.githubusercontent.com/u/233180104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlmeharly22-ux"><b>Charlme Harly</b></a><br><sub>&#64;charlmeharly22-ux · 1 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Idens Méranvil](https://github.com/Idy509) <sub>&#64;Idy509</sub> | **29** | 27 | 0 | 0 | 0 |
-| 102 | [Samuel JULES](https://github.com/samyy121104) <sub>&#64;samyy121104</sub> | **29** | 26 | 0 | 0 | 0 |
+| 101 | [Charlme Harly](https://github.com/charlmeharly22-ux) <sub>&#64;charlmeharly22-ux</sub> | **30** | 27 | 0 | 0 | 0 |
+| 102 | [Idens Méranvil](https://github.com/Idy509) <sub>&#64;Idy509</sub> | **29** | 27 | 0 | 0 | 0 |
 | 103 | [Jean Walner Alexis](https://github.com/AlexisJW) <sub>&#64;AlexisJW</sub> | **29** | 20 | 8 | 0 | 0 |
 | 104 | [Kouzen](https://github.com/kouzen-sikse) <sub>&#64;kouzen-sikse</sub> | **28** | 26 | 0 | 0 | 0 |
 | 105 | [Christine Ceant](https://github.com/Christinecdev) <sub>&#64;Christinecdev</sub> | **28** | 24 | 0 | 0 | 0 |

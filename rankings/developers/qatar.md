@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,37 +633,37 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/osamabck"><img src="https://avatars.githubusercontent.com/u/20742254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osamabck"><b>Osama</b></a><br><sub>&#64;osamabck</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">18</td>
-<td><sub>Doha, Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/RaheemBux"><img src="https://avatars.githubusercontent.com/u/33452863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaheemBux"><b>Rahim Bux</b></a><br><sub>&#64;RaheemBux</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">43</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/MohammadhUmair"><img src="https://avatars.githubusercontent.com/u/120825989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadhUmair"><b>Mohammadh Umair</b></a><br><sub>&#64;MohammadhUmair</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">26</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jestintab"><img src="https://avatars.githubusercontent.com/u/2256948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestintab"><b>Jestin</b></a><br><sub>&#64;jestintab</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">24</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/adeanggins"><img src="https://avatars.githubusercontent.com/u/60999742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adeanggins"><b>Ade Anggi Naluriawan Santoso</b></a><br><sub>&#64;adeanggins</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">23</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/osamabck"><img src="https://avatars.githubusercontent.com/u/20742254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osamabck"><b>Osama</b></a><br><sub>&#64;osamabck</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">20</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>

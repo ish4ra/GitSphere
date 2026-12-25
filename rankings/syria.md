@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -626,24 +626,24 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/KaraBala10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaraBala10/whatsapp-audio-stickers"><b>KaraBala10/whatsapp-audio-stickers</b></a><br><sub>🔊 Make WhatsApp stickers that talk! Turn any video, image or GIF into a sticker with sound and send it straight from W…</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/maher-alndiwee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maher-alndiwee/WSN-NSGA-III"><b>maher-alndiwee/WSN-NSGA-III</b></a><br><sub>Wireless sensors network deployment using Non-Dominated Sorting Genetic Algorithm.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/omar-mahfouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven"><b>omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven</b></a><br><sub>A 3d Unity simulation for self car driven by Evolution Deep Neural Network Using Genetic Algorithm to train the neural…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">11</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/KaraBala10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaraBala10/whatsapp-audio-stickers"><b>KaraBala10/whatsapp-audio-stickers</b></a><br><sub>🔊 Make WhatsApp stickers that talk! Turn any video, image or GIF into a sticker with sound and send it straight from W…</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
-| JavaScript | 13 | █████▌ | 986 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
+| JavaScript | 13 | █████▌ | 987 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
 | TypeScript | 8 | ███▍ | 590 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
@@ -743,14 +743,14 @@
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
 | Shell | 4 | █▋ | 357 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
 | NetLogo | 2 | ▉ | 66 | #72 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
-| C# | 2 | ▉ | 55 | #88 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
+| C# | 2 | ▉ | 55 | #89 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Swift | 1 | ▍ | 173 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
 | Kotlin | 1 | ▍ | 106 | #14 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
 | Nim | 1 | ▍ | 35 | #54 <a href="https://github.com/glaucuslinux/rad">glaucuslinux/rad</a> |
 | Go | 1 | ▍ | 32 | #84 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
 | Tcl | 1 | ▍ | 32 | #78 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
-| MATLAB | 1 | ▍ | 30 | #87 <a href="https://github.com/maher-alndiwee/WSN-NSGA-III">maher-alndiwee/WSN-NSGA-III</a> |
+| MATLAB | 1 | ▍ | 30 | #88 <a href="https://github.com/maher-alndiwee/WSN-NSGA-III">maher-alndiwee/WSN-NSGA-III</a> |
 | Java | 1 | ▍ | 26 | #95 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
 | Makefile | 1 | ▍ | 25 | #98 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
 

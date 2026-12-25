@@ -876,7 +876,7 @@
 | 242 | [Mary Olawoyin](https://github.com/Mariaberyl) <sub>&#64;Mariaberyl</sub> | **180** | 16 | <sub>Nigeria, Ibadan</sub> |
 | 243 | [Isaac John](https://github.com/InvesturOlusegun) <sub>&#64;InvesturOlusegun</sub> | **179** | 17 | <sub>Nigeria</sub> |
 | 244 | [Ajanaku Segbeyon Moses](https://github.com/Ajanaku1-2) <sub>&#64;Ajanaku1-2</sub> | **179** | 5 | <sub>Lagos state.Nigeria</sub> |
-| 245 | [Kingsley Victor](https://github.com/kingsley-einstein) <sub>&#64;kingsley-einstein</sub> | **177** | 205 | <sub>Lagos, Nigeria</sub> |
+| 245 | [Kingsley Victor](https://github.com/kingsley-einstein) <sub>&#64;kingsley-einstein</sub> | **178** | 205 | <sub>Lagos, Nigeria</sub> |
 | 246 | [Favour](https://github.com/lilpolymath) <sub>&#64;lilpolymath</sub> | **177** | 147 | <sub>Nigeria</sub> |
 | 247 | [Bami Ogunfemi](https://github.com/bamiogunfemi) <sub>&#64;bamiogunfemi</sub> | **177** | 81 | <sub>Lagos, Nigeria</sub> |
 | 248 | [Okubanjo Oluwafunsho](https://github.com/devfunsho) <sub>&#64;devfunsho</sub> | **176** | 1 | <sub>Lagos, Nigeria</sub> |
@@ -894,9 +894,9 @@
 | 252 | [Olorunda Samuel](https://github.com/sammyalwayscode) <sub>&#64;sammyalwayscode</sub> | **174** | 288 | <sub>13 Idewu Street Olodi Apapa Lag…</sub> |
 | 253 | [Tioluwani Kolawole](https://github.com/tioluwani94) <sub>&#64;tioluwani94</sub> | **174** | 1 | <sub>Lagos, Nigeria</sub> |
 | 254 | [MUHAMMAD MANNIR AHMAD](https://github.com/manniru) <sub>&#64;manniru</sub> | **173** | 1,952 | <sub>Nigeria</sub> |
-| 255 | [Usman Suleiman Babakolo](https://github.com/usmansbk) <sub>&#64;usmansbk</sub> | **173** | 78 | <sub>Kaduna, Nigeria</sub> |
-| 256 | [Abdulkadir Usman](https://github.com/softClaws) <sub>&#64;softClaws</sub> | **173** | 35 | <sub>Jos, Nigeria</sub> |
-| 257 | [Babatunde Onasanya](https://github.com/rammyblog) <sub>&#64;rammyblog</sub> | **172** | 116 | <sub>Nigeria</sub> |
+| 255 | [Babatunde Onasanya](https://github.com/rammyblog) <sub>&#64;rammyblog</sub> | **173** | 116 | <sub>Nigeria</sub> |
+| 256 | [Usman Suleiman Babakolo](https://github.com/usmansbk) <sub>&#64;usmansbk</sub> | **173** | 78 | <sub>Kaduna, Nigeria</sub> |
+| 257 | [Abdulkadir Usman](https://github.com/softClaws) <sub>&#64;softClaws</sub> | **173** | 35 | <sub>Jos, Nigeria</sub> |
 | 258 | [Perfection Loveday](https://github.com/opensaucerer) <sub>&#64;opensaucerer</sub> | **172** | 85 | <sub>Nigeria</sub> |
 | 259 | [Asuwe Richard Wuese](https://github.com/AsuweRich) <sub>&#64;AsuweRich</sub> | **172** | 37 | <sub>Nigeria</sub> |
 | 260 | [Yazeed Lawal](https://github.com/morikee) <sub>&#64;morikee</sub> | **172** | 1 | <sub>Kaduna</sub> |

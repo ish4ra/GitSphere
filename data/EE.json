@@ -5,7 +5,7 @@
 "country": {"code":"EE","name":"Estonia","slug":"estonia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":505,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":142,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":505,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":142,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDk2NDQ3NQ==","name":"Avalonia","nameWithOwner":"AvaloniaUI/Avalonia","url":"https://github.com/AvaloniaUI/Avalonia","description":"Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI","stars":31971,"forks":2945,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2013-12-05T20:13:21Z","pushedAt":"2026-12-22T18:41:34Z","archived":false,"owner":{"login":"AvaloniaUI","name":"Avalonia UI","type":"Organization","url":"https://github.com/AvaloniaUI","location":"Estonia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOVmZZOQ","name":"phonebox","nameWithOwner":"ersinkoc/phonebox","url":"https://github.com/ersinkoc/phonebox","description":"Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quot…","stars":19245,"forks":1843,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-11-07T16:45:16Z","pushedAt":"2026-12-23T00:35:12Z","archived":false,"owner":{"login":"ersinkoc","name":"Ersin KOÇ","type":"User","url":"https://github.com/ersinkoc","location":"Tallinn","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxOTI4NzMzOA==","name":"gitflow-maven-plugin","nameWithOwner":"aleksandr-m/gitflow-maven-plugin","url":"https://github.com/aleksandr-m/gitflow-maven-plugin","description":"The Git-Flow Maven Plugin supports various Git workflows, including GitFlow and GitHub Flow. This plugin runs Git and Maven commands from the command line.","stars":506,"forks":184,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-04-29T18:35:29Z","pushedAt":"2026-03-27T22:51:47Z","archived":false,"owner":{"login":"aleksandr-m","name":"Aleksandr Mashchenko","type":"User","url":"https://github.com/aleksandr-m","location":"Tallinn, Estonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-22"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMzkyNzE1OTc=","name":"dom","nameWithOwner":"dennwc/dom","url":"https://github.com/dennwc/dom","description":"DOM library for Go and WASM","stars":505,"forks":57,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2018-06-30T18:37:35Z","pushedAt":"2019-09-26T14:33:41Z","archived":false,"owner":{"login":"dennwc","name":"Denys Smirnov","type":"User","url":"https://github.com/dennwc","location":"Tallinn","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "cc3951fd36128ebb",
-"updatedAt": "2026-12-23T11:55:53.555Z",
+"contentHash": "6f9b77744ca731e4",
+"updatedAt": "2026-12-25T05:06:59.470Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-23T11:55:53.555Z"
+"generatedAt": "2026-12-25T05:06:59.470Z"
 }

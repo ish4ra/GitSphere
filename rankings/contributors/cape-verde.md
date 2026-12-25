@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -938,22 +938,22 @@
 | 102 | [Ângelo Vaz](https://github.com/NightNightmare) <sub>&#64;NightNightmare</sub> | **19** | 17 | 0 | 0 | 0 |
 | 103 | [William Monteiro](https://github.com/william-monteiro08) <sub>&#64;william-monteiro08</sub> | **19** | 15 | 0 | 0 | 0 |
 | 104 | [Ruben Brito](https://github.com/R4ben) <sub>&#64;R4ben</sub> | **19** | 12 | 0 | 0 | 0 |
-| 105 | [Stiven Fortes](https://github.com/Stivifortes) <sub>&#64;Stivifortes</sub> | **18** | 16 | 0 | 0 | 0 |
-| 106 | [Carlos Fortes](https://github.com/cdfortes) <sub>&#64;cdfortes</sub> | **18** | 14 | 0 | 0 | 0 |
-| 107 | [Garrett Plasky](https://github.com/gplasky) <sub>&#64;gplasky</sub> | **18** | 0 | 11 | 0 | 4 |
-| 108 | [Tina Chi](https://github.com/tinabyte) <sub>&#64;tinabyte</sub> | **17** | 15 | 2 | 0 | 0 |
-| 109 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **17** | 9 | 1 | 4 | 0 |
-| 110 | [Elves Garcia (14)](https://github.com/Elves14) <sub>&#64;Elves14</sub> | **16** | 13 | 2 | 0 | 0 |
-| 111 | [Juary Lima](https://github.com/Juary22) <sub>&#64;Juary22</sub> | **16** | 8 | 6 | 1 | 0 |
-| 112 | [Helton Ribeiro](https://github.com/Heltonrib) <sub>&#64;Heltonrib</sub> | **15** | 12 | 0 | 0 | 0 |
-| 113 | [Danildo Silva](https://github.com/Homexoe) <sub>&#64;Homexoe</sub> | **15** | 4 | 0 | 0 | 0 |
-| 114 | [Mauro Lucio Lopes Furtado](https://github.com/MauroFurtado) <sub>&#64;MauroFurtado</sub> | **14** | 13 | 0 | 0 | 0 |
-| 115 | [Yannick Martins](https://github.com/Yannick463) <sub>&#64;Yannick463</sub> | **14** | 13 | 0 | 0 | 0 |
-| 116 | [Enoch Adeyemi](https://github.com/enochayomide717-oss) <sub>&#64;enochayomide717-oss</sub> | **14** | 12 | 0 | 0 | 0 |
-| 117 | [Rony78K](https://github.com/RonyGomesK78) <sub>&#64;RonyGomesK78</sub> | **14** | 11 | 0 | 0 | 1 |
-| 118 | [Paulo Brito](https://github.com/psnbrito-ops) <sub>&#64;psnbrito-ops</sub> | **13** | 12 | 0 | 0 | 0 |
-| 119 | [Jose Rodrigues](https://github.com/ZTIC) <sub>&#64;ZTIC</sub> | **13** | 11 | 0 | 0 | 0 |
-| 120 | [Keven Andrade](https://github.com/KevenAndrade) <sub>&#64;KevenAndrade</sub> | **12** | 11 | 0 | 0 | 1 |
+| 105 | [Keven Andrade](https://github.com/KevenAndrade) <sub>&#64;KevenAndrade</sub> | **18** | 17 | 0 | 0 | 1 |
+| 106 | [Stiven Fortes](https://github.com/Stivifortes) <sub>&#64;Stivifortes</sub> | **18** | 16 | 0 | 0 | 0 |
+| 107 | [Carlos Fortes](https://github.com/cdfortes) <sub>&#64;cdfortes</sub> | **18** | 14 | 0 | 0 | 0 |
+| 108 | [Garrett Plasky](https://github.com/gplasky) <sub>&#64;gplasky</sub> | **18** | 0 | 11 | 0 | 4 |
+| 109 | [Tina Chi](https://github.com/tinabyte) <sub>&#64;tinabyte</sub> | **17** | 15 | 2 | 0 | 0 |
+| 110 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **17** | 9 | 1 | 4 | 0 |
+| 111 | [Elves Garcia (14)](https://github.com/Elves14) <sub>&#64;Elves14</sub> | **16** | 13 | 2 | 0 | 0 |
+| 112 | [Juary Lima](https://github.com/Juary22) <sub>&#64;Juary22</sub> | **16** | 8 | 6 | 1 | 0 |
+| 113 | [Helton Ribeiro](https://github.com/Heltonrib) <sub>&#64;Heltonrib</sub> | **15** | 12 | 0 | 0 | 0 |
+| 114 | [Danildo Silva](https://github.com/Homexoe) <sub>&#64;Homexoe</sub> | **15** | 4 | 0 | 0 | 0 |
+| 115 | [Mauro Lucio Lopes Furtado](https://github.com/MauroFurtado) <sub>&#64;MauroFurtado</sub> | **14** | 13 | 0 | 0 | 0 |
+| 116 | [Yannick Martins](https://github.com/Yannick463) <sub>&#64;Yannick463</sub> | **14** | 13 | 0 | 0 | 0 |
+| 117 | [Enoch Adeyemi](https://github.com/enochayomide717-oss) <sub>&#64;enochayomide717-oss</sub> | **14** | 12 | 0 | 0 | 0 |
+| 118 | [Rony78K](https://github.com/RonyGomesK78) <sub>&#64;RonyGomesK78</sub> | **14** | 11 | 0 | 0 | 1 |
+| 119 | [Paulo Brito](https://github.com/psnbrito-ops) <sub>&#64;psnbrito-ops</sub> | **13** | 12 | 0 | 0 | 0 |
+| 120 | [Jose Rodrigues](https://github.com/ZTIC) <sub>&#64;ZTIC</sub> | **13** | 11 | 0 | 0 | 0 |
 | 121 | [Kevin Andrade](https://github.com/mindelo-code) <sub>&#64;mindelo-code</sub> | **12** | 10 | 0 | 0 | 0 |
 | 122 | [Edson Lopes](https://github.com/edsonlopes-dev) <sub>&#64;edsonlopes-dev</sub> | **12** | 9 | 0 | 0 | 0 |
 | 123 | [IBS - Ilhas Business Software](https://github.com/IBScv) <sub>&#64;IBScv</sub> | **12** | 9 | 0 | 0 | 0 |
@@ -961,10 +961,10 @@
 | 125 | [Edmilson](https://github.com/Edmilson-999) <sub>&#64;Edmilson-999</sub> | **10** | 10 | 0 | 0 | 0 |
 | 126 | [Elton Moreno](https://github.com/SilvaMoreno) <sub>&#64;SilvaMoreno</sub> | **10** | 8 | 0 | 0 | 0 |
 | 127 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **10** | 8 | 0 | 0 | 0 |
-| 128 | [Adilson Fernandes Monteiro](https://github.com/AdilsonRTB) <sub>&#64;AdilsonRTB</sub> | **10** | 6 | 2 | 0 | 0 |
-| 129 | [Esmael Cardoso](https://github.com/esmaelcardoso) <sub>&#64;esmaelcardoso</sub> | **10** | 6 | 0 | 0 | 1 |
-| 130 | [tequ8](https://github.com/tequ8) <sub>&#64;tequ8</sub> | **9** | 8 | 0 | 0 | 0 |
-| 131 | [Ricardo Rodrigues](https://github.com/ricardoNCrodrigues) <sub>&#64;ricardoNCrodrigues</sub> | **9** | 6 | 0 | 0 | 0 |
+| 128 | [Esmael Cardoso](https://github.com/esmaelcardoso) <sub>&#64;esmaelcardoso</sub> | **10** | 6 | 0 | 0 | 1 |
+| 129 | [tequ8](https://github.com/tequ8) <sub>&#64;tequ8</sub> | **9** | 8 | 0 | 0 | 0 |
+| 130 | [Ricardo Rodrigues](https://github.com/ricardoNCrodrigues) <sub>&#64;ricardoNCrodrigues</sub> | **9** | 6 | 0 | 0 | 0 |
+| 131 | [Adilson Fernandes Monteiro](https://github.com/AdilsonRTB) <sub>&#64;AdilsonRTB</sub> | **9** | 5 | 2 | 0 | 0 |
 | 132 | [Marvin Chantre](https://github.com/MarvinChantre) <sub>&#64;MarvinChantre</sub> | **9** | 5 | 0 | 0 | 0 |
 | 133 | [Lauro Silva](https://github.com/lauro-silva44) <sub>&#64;lauro-silva44</sub> | **9** | 4 | 1 | 0 | 0 |
 | 134 | [Scott Clasen](https://github.com/sclasen) <sub>&#64;sclasen</sub> | **8** | 7 | 0 | 0 | 0 |
@@ -1081,7 +1081,7 @@
 | 6 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **8** | #30 |
 | 7 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **6** | #2 |
 | 8 | [Liedson Delgado](https://github.com/LiedsonDelgado) <sub>&#64;LiedsonDelgado</sub> | **4** | #43 |
-| 9 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **4** | #109 |
+| 9 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **4** | #110 |
 | 10 | [Kevin Granger](https://github.com/Shipow) <sub>&#64;Shipow</sub> | **3** | #99 |
 
 </details>

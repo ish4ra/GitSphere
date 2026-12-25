@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/sweetprecision"><img src="https://avatars.githubusercontent.com/u/244347206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetprecision"><b>&#42; yuko 🐇 ︶ ludwig</b></a><br><sub>&#64;sweetprecision</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">1</td>
 <td><sub>: usually at DOCKS , anywhere alone/with friend…</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/theemotionalside"><img src="https://avatars.githubusercontent.com/u/287839155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theemotionalside"><b>◞ THE HEART . ♡</b></a><br><sub>&#64;theemotionalside</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">2</td>
 <td><sub>safe server &#64; docks / rps / comics area / baker…</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,857 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,849 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 79 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -761,8 +761,8 @@
 | 127 | [Didar](https://github.com/Gayypow) <sub>&#64;Gayypow</sub> | **12** | 18 | <sub>Turkmenistan</sub> |
 | 128 | [Azamat Jorayev](https://github.com/azamatos) <sub>&#64;azamatos</sub> | **12** | 6 | <sub>Ashgabat, Turkmenistan</sub> |
 | 129 | [Orazmammet](https://github.com/annayevv) <sub>&#64;annayevv</sub> | **12** | 5 | <sub>Turkmenistan, Ashgabat</sub> |
-| 130 | [Ilgeldi](https://github.com/Atash03) <sub>&#64;Atash03</sub> | **12** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
-| 131 | [Enza](https://github.com/enzadevs) <sub>&#64;enzadevs</sub> | **12** | 3 | <sub>Ashgabat</sub> |
+| 130 | [Enza](https://github.com/enzadevs) <sub>&#64;enzadevs</sub> | **12** | 5 | <sub>Ashgabat</sub> |
+| 131 | [Ilgeldi](https://github.com/Atash03) <sub>&#64;Atash03</sub> | **12** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
 | 132 | [Karina](https://github.com/kbeshimova) <sub>&#64;kbeshimova</sub> | **12** | 1 | <sub>Turkmenistan</sub> |
 | 133 | [Extraordinary](https://github.com/Extraordinary01) <sub>&#64;Extraordinary01</sub> | **11** | 22 | <sub>Ashgabat, Turkmenistan</sub> |
 | 134 | [Aylar Bayramdurdyyeva](https://github.com/aylar23) <sub>&#64;aylar23</sub> | **11** | 14 | <sub>Turkmenistan</sub> |

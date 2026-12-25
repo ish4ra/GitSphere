@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 918</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,23 +591,23 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/alexsoft"><img src="https://avatars.githubusercontent.com/u/1451894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsoft"><b>Alex Plekhanov</b></a><br><sub>&#64;alexsoft</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">32</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/diogoscf"><img src="https://avatars.githubusercontent.com/u/26374538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogoscf"><b>Diogo S.C. Fernandes</b></a><br><sub>&#64;diogoscf</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">22</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/bredah"><img src="https://avatars.githubusercontent.com/u/12446750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bredah"><b>Henrique Breda</b></a><br><sub>&#64;bredah</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">67</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/alexsoft"><img src="https://avatars.githubusercontent.com/u/1451894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsoft"><b>Alex Plekhanov</b></a><br><sub>&#64;alexsoft</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">32</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 | 132 | [Roman Kalyakin](https://github.com/theorm) <sub>&#64;theorm</sub> | **43** | 114 | <sub>Luxembourg</sub> |
 | 133 | [Guilherme Donato](https://github.com/guilhermednt) <sub>&#64;guilhermednt</sub> | **43** | 39 | <sub>Luxembourg</sub> |
 | 134 | [Deus-Ex](https://github.com/koosoli) <sub>&#64;koosoli</sub> | **43** | 37 | <sub>Luxembourg</sub> |
-| 135 | [Soumia Zohra El Mestari](https://github.com/ZSoumia) <sub>&#64;ZSoumia</sub> | **42** | 32 | <sub>Luxembourg</sub> |
+| 135 | [Soumia Zohra El Mestari](https://github.com/ZSoumia) <sub>&#64;ZSoumia</sub> | **42** | 31 | <sub>Luxembourg</sub> |
 | 136 | [Joker2a](https://github.com/joker2a) <sub>&#64;joker2a</sub> | **42** | 17 | <sub>Luxembourg</sub> |
 | 137 | [Moustapha Cheikh](https://github.com/moustaphacheikh) <sub>&#64;moustaphacheikh</sub> | **41** | 139 | <sub>Luxembourg</sub> |
 | 138 | [Illya Kysil](https://github.com/ikysil) <sub>&#64;ikysil</sub> | **41** | 91 | <sub>Luxembourg</sub> |

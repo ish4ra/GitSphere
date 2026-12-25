@@ -843,10 +843,10 @@
 | 209 | [Leo Lahti](https://github.com/antagomir) <sub>&#64;antagomir</sub> | **181** | 23 | <sub>Finland</sub> |
 | 210 | [Ha-Duong Nguyen](https://github.com/cmpitg) <sub>&#64;cmpitg</sub> | **180** | 58 | <sub>Finland</sub> |
 | 211 | [Petter Holmström](https://github.com/peholmst) <sub>&#64;peholmst</sub> | **178** | 33 | <sub>Turku / Pargas, Finland</sub> |
-| 212 | [Jesse Luoto](https://github.com/jehna) <sub>&#64;jehna</sub> | **177** | 122 | <sub>Finland</sub> |
+| 212 | [Jesse Luoto](https://github.com/jehna) <sub>&#64;jehna</sub> | **177** | 123 | <sub>Finland</sub> |
 | 213 | [Samuel Husso](https://github.com/shusso) <sub>&#64;shusso</sub> | **177** | 34 | <sub>Finland</sub> |
-| 214 | [Vladyslav Moiseiev](https://github.com/vladduucckk) <sub>&#64;vladduucckk</sub> | **175** | 17 | <sub>Helsinki</sub> |
-| 215 | [Ilmari Vacklin](https://github.com/wolverian) <sub>&#64;wolverian</sub> | **174** | 109 | <sub>Helsinki, Finland</sub> |
+| 214 | [Ilmari Vacklin](https://github.com/wolverian) <sub>&#64;wolverian</sub> | **175** | 109 | <sub>Helsinki, Finland</sub> |
+| 215 | [Vladyslav Moiseiev](https://github.com/vladduucckk) <sub>&#64;vladduucckk</sub> | **175** | 17 | <sub>Helsinki</sub> |
 | 216 | [Timo Westkämper](https://github.com/timowest) <sub>&#64;timowest</sub> | **174** | 16 | <sub>Helsinki, Finland</sub> |
 | 217 | [Adi](https://github.com/adiov) <sub>&#64;adiov</sub> | **173** | 2 | <sub>Finland</sub> |
 | 218 | [Niklas Rämö](https://github.com/niklasramo) <sub>&#64;niklasramo</sub> | **172** | 10 | <sub>Tampere, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

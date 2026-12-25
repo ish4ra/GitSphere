@@ -465,22 +465,22 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/ihatezlp"><img src="https://avatars.githubusercontent.com/u/298579201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihatezlp"><b>ZLP</b></a><br><sub>&#64;ihatezlp</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">19</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/hamzahjamad"><img src="https://avatars.githubusercontent.com/u/16928309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzahjamad"><b>Hamzah Jamad</b></a><br><sub>&#64;hamzahjamad</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">40</td>
 <td><sub>Kota Kinabalu, Sabah</sub></td>
 </tr>
 <tr>
+<td align="right">65</td>
+<td><a href="https://github.com/ihatezlp"><img src="https://avatars.githubusercontent.com/u/298579201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihatezlp"><b>ZLP</b></a><br><sub>&#64;ihatezlp</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">19</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
 <td align="right">66</td>
 <td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">17</td>
 <td><sub>Mompracem, Malaysia</sub></td>
 </tr>
@@ -1674,7 +1674,7 @@
 | Johor | 10 | ▎ | #115 <a href="https://github.com/mrhery">&#64;mrhery</a> |
 | Shah Alam | 9 | ▎ | #4 <a href="https://github.com/rc-chuah">&#64;rc-chuah</a> |
 | Petaling Jaya | 7 | ▎ | #54 <a href="https://github.com/Darkguyaiman">&#64;Darkguyaiman</a> |
-| Kota Kinabalu | 7 | ▎ | #65 <a href="https://github.com/hamzahjamad">&#64;hamzahjamad</a> |
+| Kota Kinabalu | 7 | ▎ | #64 <a href="https://github.com/hamzahjamad">&#64;hamzahjamad</a> |
 | Putrajaya | 6 | ▏ | #14 <a href="https://github.com/MoH-Malaysia">&#64;MoH-Malaysia</a> |
 | Kuching | 4 | ▏ | #5 <a href="https://github.com/bluwy">&#64;bluwy</a> |
 | Kedah | 3 | ▏ | #2 <a href="https://github.com/huseinzol05">&#64;huseinzol05</a> |

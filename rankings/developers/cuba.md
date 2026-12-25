@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 946</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -458,31 +458,31 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/nikofabelo"><img src="https://avatars.githubusercontent.com/u/91634882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikofabelo"><b>Yoel N. Fabelo González</b></a><br><sub>&#64;nikofabelo</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">14</td>
+<td><sub>Los Palacios, Pinar del Río, Cuba.</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/pfrito"><img src="https://avatars.githubusercontent.com/u/109175632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfrito"><b>Carlos Morell</b></a><br><sub>&#64;pfrito</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td><sub>Santa Clara, Villa Clara, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/towelie-towel"><img src="https://avatars.githubusercontent.com/u/100803609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/towelie-towel"><b>Julio López</b></a><br><sub>&#64;towelie-towel</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">51</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/arnelglez"><img src="https://avatars.githubusercontent.com/u/110951872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnelglez"><b>Arnel González Rodríguez</b></a><br><sub>&#64;arnelglez</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/nikofabelo"><img src="https://avatars.githubusercontent.com/u/91634882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikofabelo"><b>Yoel N. Fabelo González</b></a><br><sub>&#64;nikofabelo</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">14</td>
-<td><sub>Los Palacios, Pinar del Río, Cuba.</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -521,59 +521,59 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/wizzeart"><img src="https://avatars.githubusercontent.com/u/90879777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizzeart"><b>Pedro Manduley</b></a><br><sub>&#64;wizzeart</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">14</td>
-<td><sub>La Habana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/arielgg46"><img src="https://avatars.githubusercontent.com/u/113463836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielgg46"><b>Ariel González Gómez</b></a><br><sub>&#64;arielgg46</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/alejandroiruela"><img src="https://avatars.githubusercontent.com/u/64697956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandroiruela"><b>Alejandro Iruela</b></a><br><sub>&#64;alejandroiruela</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td><sub>Mayabeque, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/danro-dev"><img src="https://avatars.githubusercontent.com/u/105675604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danro-dev"><b>Daniel Rojas Grass</b></a><br><sub>&#64;danro-dev</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">80</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/MiguelAntonioRS"><img src="https://avatars.githubusercontent.com/u/159189630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelAntonioRS"><b>Miguel</b></a><br><sub>&#64;MiguelAntonioRS</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">46</td>
 <td><sub>Cuba, Holguin</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/brianpl990227"><img src="https://avatars.githubusercontent.com/u/42151736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianpl990227"><b>Brian Pérez López</b></a><br><sub>&#64;brianpl990227</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/iocodz"><img src="https://avatars.githubusercontent.com/u/32805147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iocodz"><b>Raúl C. Rivero</b></a><br><sub>&#64;iocodz</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">17</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/adrianrp1988"><img src="https://avatars.githubusercontent.com/u/677320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianrp1988"><b>Adrian Rodriguez</b></a><br><sub>&#64;adrianrp1988</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">16</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/wizzeart"><img src="https://avatars.githubusercontent.com/u/90879777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizzeart"><b>Pedro Manduley</b></a><br><sub>&#64;wizzeart</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">14</td>
+<td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,578 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,570 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

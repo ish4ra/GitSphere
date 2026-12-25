@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">1</td>
+<td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/omg-xtao"><img src="https://avatars.githubusercontent.com/u/100690902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omg-xtao"><b>omg-xtao</b></a><br><sub>&#64;omg-xtao</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">77</td>
 <td><sub>Island</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">1</td>
-<td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1670,7 +1670,7 @@
 | Reykjavik | 72 | ████▋ | #23 <a href="https://github.com/thormagnusson">&#64;thormagnusson</a> |
 | Null Island | 34 | ██▏ | #2 <a href="https://github.com/jh3y">&#64;jh3y</a> |
 | Vancouver Island | 19 | █▎ | #33 <a href="https://github.com/AdamWhitcroft">&#64;AdamWhitcroft</a> |
-| Island | 11 | ▊ | #48 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
+| Island | 11 | ▊ | #49 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
 | Dynamic Island | 10 | ▋ | #4 <a href="https://github.com/mecid">&#64;mecid</a> |
 | Akureyri | 9 | ▋ | #295 <a href="https://github.com/juanre">&#64;juanre</a> |
 | Whidbey Island | 7 | ▌ | #61 <a href="https://github.com/schmmd">&#64;schmmd</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,361 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,355 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

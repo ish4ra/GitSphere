@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/JamShukrikhudo"><img src="https://avatars.githubusercontent.com/u/189622953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamShukrikhudo"><b>Jam</b></a><br><sub>&#64;JamShukrikhudo · 3 followers</sub></td>
+<td><a href="https://github.com/JamShukrikhudo"><img src="https://avatars.githubusercontent.com/u/189622953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamShukrikhudo"><b>Jam</b></a><br><sub>&#64;JamShukrikhudo · 4 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">261</td>
 <td align="right">2</td>
@@ -1581,7 +1581,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,211 of 1,312 discovered developers (101 awaiting measurement).
+- **Measured:** 1,219 of 1,312 discovered developers (93 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

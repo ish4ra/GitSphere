@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/MG-PIANO"><img src="https://avatars.githubusercontent.com/u/245819127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MG-PIANO"><b>MG-PIANO</b></a><br><sub>&#64;MG-PIANO · 0 followers</sub></td>
+<td><a href="https://github.com/MG-PIANO"><img src="https://avatars.githubusercontent.com/u/245819127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MG-PIANO"><b>MG-PIANO</b></a><br><sub>&#64;MG-PIANO · 1 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">111</td>
 <td align="right">0</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Richnia"><img src="https://avatars.githubusercontent.com/u/219032732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richnia"><b>Richnia DEKOUBOU</b></a><br><sub>&#64;Richnia · 0 followers</sub></td>
+<td><a href="https://github.com/Richnia"><img src="https://avatars.githubusercontent.com/u/219032732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richnia"><b>Richnia DEKOUBOU</b></a><br><sub>&#64;Richnia · 1 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">89</td>
 <td align="right">0</td>

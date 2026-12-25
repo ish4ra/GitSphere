@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -774,18 +774,18 @@
 | 140 | [Joaquin Beceiro](https://github.com/JoaquinBeceiro) <sub>&#64;JoaquinBeceiro</sub> | **51** | 34 | <sub>Montevideo, Uruguay</sub> |
 | 141 | [Diego Ernst](https://github.com/dernster) <sub>&#64;dernster</sub> | **51** | 29 | <sub>Uruguay</sub> |
 | 142 | [Francisco Kurucz](https://github.com/JuanFKurucz) <sub>&#64;JuanFKurucz</sub> | **50** | 73 | <sub>Uruguay</sub> |
-| 143 | [Eugenia Pais](https://github.com/EugeniaPais) <sub>&#64;EugeniaPais</sub> | **50** | 22 | <sub>Uruguay</sub> |
-| 144 | [Martín Fernández](https://github.com/bilby91) <sub>&#64;bilby91</sub> | **49** | 95 | <sub>Montevideo, Uruguay</sub> |
-| 145 | [Agu Rodríguez](https://github.com/agurod42) <sub>&#64;agurod42</sub> | **49** | 46 | <sub>Montevideo, Uruguay, Earth</sub> |
-| 146 | [Federico Brubacher](https://github.com/fbrubacher) <sub>&#64;fbrubacher</sub> | **49** | 39 | <sub>Montevideo, Uruguay</sub> |
-| 147 | [Nicolás Schmidt](https://github.com/Nicolas-Schmidt) <sub>&#64;Nicolas-Schmidt</sub> | **49** | 23 | <sub>Montevideo, Uruguay</sub> |
-| 148 | [Rafael Xavier](https://github.com/rxavier) <sub>&#64;rxavier</sub> | **49** | 22 | <sub>Montevideo, Uruguay</sub> |
-| 149 | [Diego Stratta](https://github.com/dbstratta) <sub>&#64;dbstratta</sub> | **49** | 15 | <sub>Montevideo, Uruguay</sub> |
-| 150 | [Agustín Tornielli](https://github.com/agustints) <sub>&#64;agustints</sub> | **49** | 10 | <sub>Uruguay</sub> |
-| 151 | [Alexander Lubovenko](https://github.com/typedev) <sub>&#64;typedev</sub> | **48** | 71 | <sub>Montevideo, Uruguay</sub> |
-| 152 | [Roger Gonzalez](https://github.com/rogsme) <sub>&#64;rogsme</sub> | **48** | 36 | <sub>Montevideo, Uruguay</sub> |
-| 153 | [Martín](https://github.com/iSnakeBuzz) <sub>&#64;iSnakeBuzz</sub> | **48** | 34 | <sub>Uruguay</sub> |
-| 154 | [Facundo Diaz](https://github.com/facu2279) <sub>&#64;facu2279</sub> | **48** | 25 | <sub>Uruguay</sub> |
+| 143 | [Martín Fernández](https://github.com/bilby91) <sub>&#64;bilby91</sub> | **49** | 95 | <sub>Montevideo, Uruguay</sub> |
+| 144 | [Agu Rodríguez](https://github.com/agurod42) <sub>&#64;agurod42</sub> | **49** | 46 | <sub>Montevideo, Uruguay, Earth</sub> |
+| 145 | [Federico Brubacher](https://github.com/fbrubacher) <sub>&#64;fbrubacher</sub> | **49** | 39 | <sub>Montevideo, Uruguay</sub> |
+| 146 | [Nicolás Schmidt](https://github.com/Nicolas-Schmidt) <sub>&#64;Nicolas-Schmidt</sub> | **49** | 23 | <sub>Montevideo, Uruguay</sub> |
+| 147 | [Rafael Xavier](https://github.com/rxavier) <sub>&#64;rxavier</sub> | **49** | 22 | <sub>Montevideo, Uruguay</sub> |
+| 148 | [Diego Stratta](https://github.com/dbstratta) <sub>&#64;dbstratta</sub> | **49** | 15 | <sub>Montevideo, Uruguay</sub> |
+| 149 | [Agustín Tornielli](https://github.com/agustints) <sub>&#64;agustints</sub> | **49** | 10 | <sub>Uruguay</sub> |
+| 150 | [Alexander Lubovenko](https://github.com/typedev) <sub>&#64;typedev</sub> | **48** | 71 | <sub>Montevideo, Uruguay</sub> |
+| 151 | [Roger Gonzalez](https://github.com/rogsme) <sub>&#64;rogsme</sub> | **48** | 36 | <sub>Montevideo, Uruguay</sub> |
+| 152 | [Martín](https://github.com/iSnakeBuzz) <sub>&#64;iSnakeBuzz</sub> | **48** | 34 | <sub>Uruguay</sub> |
+| 153 | [Facundo Diaz](https://github.com/facu2279) <sub>&#64;facu2279</sub> | **48** | 25 | <sub>Uruguay</sub> |
+| 154 | [Eugenia Pais](https://github.com/EugeniaPais) <sub>&#64;EugeniaPais</sub> | **48** | 22 | <sub>Uruguay</sub> |
 | 155 | [Emily Schinca](https://github.com/emmilydev) <sub>&#64;emmilydev</sub> | **48** | 15 | <sub>Uruguay</sub> |
 | 156 | [Leandro Ubilla Gonzalez](https://github.com/leanug) <sub>&#64;leanug</sub> | **48** | 13 | <sub>Montevideo, Uruguay</sub> |
 | 157 | [Nicolás Bentancor](https://github.com/bentanic-0) <sub>&#64;bentanic-0</sub> | **48** | 10 | <sub>Uruguay</sub> |

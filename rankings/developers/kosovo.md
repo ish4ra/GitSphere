@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/floriankunushevci"><img src="https://avatars.githubusercontent.com/u/23293861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floriankunushevci"><b>Florian Kunushevci</b></a><br><sub>&#64;floriankunushevci</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td><sub>Prishtina</sub></td>
 </tr>
 <tr>

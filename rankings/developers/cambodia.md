@@ -793,7 +793,7 @@
 | 159 | [Vathanak Sol](https://github.com/VathanakSol) <sub>&#64;VathanakSol</sub> | **28** | 97 | <sub>Phnom Penh, Cambodia</sub> |
 | 160 | [Chamrouen](https://github.com/RouenPro) <sub>&#64;RouenPro</sub> | **28** | 40 | <sub>Cambodia</sub> |
 | 161 | [ស៊ា ហ៊ុយទី](https://github.com/SeaHuyty) <sub>&#64;SeaHuyty</sub> | **28** | 10 | <sub>Phnom Penh, Cambodia</sub> |
-| 162 | [ឃុន សុផាវិស្នុកា](https://github.com/Sophavisnuka) <sub>&#64;Sophavisnuka</sub> | **27** | 52 | <sub>Cambodia, Krong-ta-khmau.</sub> |
+| 162 | [ឃុន សុផាវិស្នុកា](https://github.com/Sophavisnuka) <sub>&#64;Sophavisnuka</sub> | **27** | 53 | <sub>Cambodia, Krong-ta-khmau.</sub> |
 | 163 | [Veha Veha](https://github.com/Veha0001) <sub>&#64;Veha0001</sub> | **27** | 34 | <sub>Cambodia(Phnom Penh)</sub> |
 | 164 | [Chan Nath](https://github.com/nathchan) <sub>&#64;nathchan</sub> | **27** | 32 | <sub>Cambodia</sub> |
 | 165 | [lawrence.hok](https://github.com/Layheng-Hok) <sub>&#64;Layheng-Hok</sub> | **27** | 17 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,188 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,180 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

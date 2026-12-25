@@ -798,8 +798,8 @@
 | 164 | [Pavel Stehule](https://github.com/okbob) <sub>&#64;okbob</sub> | **192** | 42 | <sub>Benesov, Czech Republic</sub> |
 | 165 | [Martin Cohen](https://github.com/martincohen) <sub>&#64;martincohen</sub> | **192** | 13 | <sub>Prague, Czech republic</sub> |
 | 166 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **188** | 153 | <sub>Prague</sub> |
-| 167 | [Fabiano Fidêncio](https://github.com/fidencio) <sub>&#64;fidencio</sub> | **187** | 145 | <sub>Brno, Czech Republic</sub> |
-| 168 | [Marek Posolda](https://github.com/mposolda) <sub>&#64;mposolda</sub> | **187** | 92 | <sub>Brno, Czech republic</sub> |
+| 167 | [Marek Posolda](https://github.com/mposolda) <sub>&#64;mposolda</sub> | **188** | 92 | <sub>Brno, Czech republic</sub> |
+| 168 | [Fabiano Fidêncio](https://github.com/fidencio) <sub>&#64;fidencio</sub> | **187** | 146 | <sub>Brno, Czech Republic</sub> |
 | 169 | [Jakub Kadlčík](https://github.com/FrostyX) <sub>&#64;FrostyX</sub> | **185** | 143 | <sub>Czech Republic</sub> |
 | 170 | [Juraj Michálek](https://github.com/georgik) <sub>&#64;georgik</sub> | **184** | 244 | <sub>Czech republic, Brno</sub> |
 | 171 | [Michal Altair Valášek](https://github.com/ridercz) <sub>&#64;ridercz</sub> | **184** | 85 | <sub>Prague</sub> |
@@ -1256,20 +1256,20 @@
 | 606 | [1D3D4RY](https://github.com/IDEDARY) <sub>&#64;IDEDARY</sub> | **63** | 20 | <sub>Czech Republic</sub> |
 | 607 | [Jakub Melka](https://github.com/JakubMelka) <sub>&#64;JakubMelka</sub> | **63** | 15 | <sub>Prague, Czech Republic</sub> |
 | 608 | [Dominik Chrástecký](https://github.com/RikudouSage) <sub>&#64;RikudouSage</sub> | **62** | 150 | <sub>Prague, CZ</sub> |
-| 609 | [Marian Schubert](https://github.com/maio) <sub>&#64;maio</sub> | **62** | 128 | <sub>Prague</sub> |
-| 610 | [Artem Prokop](https://github.com/ExposedCat) <sub>&#64;ExposedCat</sub> | **62** | 124 | <sub>Czech Republic</sub> |
-| 611 | [Tomáš Konrády](https://github.com/tommmyy) <sub>&#64;tommmyy</sub> | **62** | 106 | <sub>Czech republic</sub> |
-| 612 | [Patrik Majer](https://github.com/czhujer) <sub>&#64;czhujer</sub> | **62** | 87 | <sub>Prague, Czech Republic</sub> |
-| 613 | [Vladimir Iacob](https://github.com/heh9) <sub>&#64;heh9</sub> | **62** | 64 | <sub>Prague, Czech Republic</sub> |
-| 614 | [Pavel Snajdr](https://github.com/snajpa) <sub>&#64;snajpa</sub> | **62** | 57 | <sub>Brno, Czech Republic</sub> |
-| 615 | [Tomáš Diblík](https://github.com/TDiblik) <sub>&#64;TDiblik</sub> | **62** | 40 | <sub>Prague, Czech Republic</sub> |
-| 616 | [Jiří Krblich](https://github.com/JiriKrblich) <sub>&#64;JiriKrblich</sub> | **62** | 19 | <sub>Prague, Czech Republic</sub> |
-| 617 | [Selen Gora](https://github.com/SelenGora) <sub>&#64;SelenGora</sub> | **62** | 16 | <sub>Prague</sub> |
-| 618 | [Ondrej Rehacek](https://github.com/oliexe) <sub>&#64;oliexe</sub> | **62** | 13 | <sub>Ostrava, Czech Republic</sub> |
-| 619 | [Petr Dlouhý](https://github.com/PetrDlouhy) <sub>&#64;PetrDlouhy</sub> | **62** | 0 | <sub>prague</sub> |
-| 620 | [Pavel Dostál](https://github.com/pdostal) <sub>&#64;pdostal</sub> | **61** | 170 | <sub>Prague, Czech Republic</sub> |
-| 621 | [Jiří Vrba](https://github.com/jirkavrba) <sub>&#64;jirkavrba</sub> | **61** | 165 | <sub>Bílý Potok, Czech Republic</sub> |
-| 622 | [M0N7Y5](https://github.com/M0n7y5) <sub>&#64;M0n7y5</sub> | **61** | 150 | <sub>Czech Republic</sub> |
+| 609 | [Artem Prokop](https://github.com/ExposedCat) <sub>&#64;ExposedCat</sub> | **62** | 124 | <sub>Czech Republic</sub> |
+| 610 | [Tomáš Konrády](https://github.com/tommmyy) <sub>&#64;tommmyy</sub> | **62** | 106 | <sub>Czech republic</sub> |
+| 611 | [Patrik Majer](https://github.com/czhujer) <sub>&#64;czhujer</sub> | **62** | 87 | <sub>Prague, Czech Republic</sub> |
+| 612 | [Vladimir Iacob](https://github.com/heh9) <sub>&#64;heh9</sub> | **62** | 64 | <sub>Prague, Czech Republic</sub> |
+| 613 | [Pavel Snajdr](https://github.com/snajpa) <sub>&#64;snajpa</sub> | **62** | 57 | <sub>Brno, Czech Republic</sub> |
+| 614 | [Tomáš Diblík](https://github.com/TDiblik) <sub>&#64;TDiblik</sub> | **62** | 40 | <sub>Prague, Czech Republic</sub> |
+| 615 | [Jiří Krblich](https://github.com/JiriKrblich) <sub>&#64;JiriKrblich</sub> | **62** | 19 | <sub>Prague, Czech Republic</sub> |
+| 616 | [Selen Gora](https://github.com/SelenGora) <sub>&#64;SelenGora</sub> | **62** | 16 | <sub>Prague</sub> |
+| 617 | [Ondrej Rehacek](https://github.com/oliexe) <sub>&#64;oliexe</sub> | **62** | 13 | <sub>Ostrava, Czech Republic</sub> |
+| 618 | [Petr Dlouhý](https://github.com/PetrDlouhy) <sub>&#64;PetrDlouhy</sub> | **62** | 0 | <sub>prague</sub> |
+| 619 | [Pavel Dostál](https://github.com/pdostal) <sub>&#64;pdostal</sub> | **61** | 170 | <sub>Prague, Czech Republic</sub> |
+| 620 | [Jiří Vrba](https://github.com/jirkavrba) <sub>&#64;jirkavrba</sub> | **61** | 165 | <sub>Bílý Potok, Czech Republic</sub> |
+| 621 | [M0N7Y5](https://github.com/M0n7y5) <sub>&#64;M0n7y5</sub> | **61** | 150 | <sub>Czech Republic</sub> |
+| 622 | [Marian Schubert](https://github.com/maio) <sub>&#64;maio</sub> | **61** | 128 | <sub>Prague</sub> |
 | 623 | [Matej Focko](https://github.com/mfocko) <sub>&#64;mfocko</sub> | **61** | 89 | <sub>Brno, Czech Republic</sub> |
 | 624 | [Josef Kříž](https://github.com/pepakriz) <sub>&#64;pepakriz</sub> | **61** | 89 | <sub>Czech Republic</sub> |
 | 625 | [Martin Chodur](https://github.com/FUSAKLA) <sub>&#64;FUSAKLA</sub> | **61** | 64 | <sub>Brno, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

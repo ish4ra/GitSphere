@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1387,15 +1387,15 @@
 | 737 | [A. Santana](https://github.com/SantanaAndres) <sub>&#64;SantanaAndres</sub> | **1** | 18 | <sub>Panama</sub> |
 | 738 | [anilysRodriguez](https://github.com/anilysRodriguez) <sub>&#64;anilysRodriguez</sub> | **1** | 17 | <sub>Panama</sub> |
 | 739 | [Daniel Maestre](https://github.com/DanielMes888) <sub>&#64;DanielMes888</sub> | **1** | 17 | <sub>Panama</sub> |
-| 740 | [Ariel Batista](https://github.com/aebb27) <sub>&#64;aebb27</sub> | **1** | 16 | <sub>Panama City, Panama</sub> |
-| 741 | [Yoseph Araúz](https://github.com/Calcifer1331) <sub>&#64;Calcifer1331</sub> | **1** | 16 | <sub>Bocas del Toro, Panamá</sub> |
-| 742 | [Fidel de J. Miranda Gallego](https://github.com/fjmg84) <sub>&#64;fjmg84</sub> | **1** | 16 | <sub>Panama City, Panama</sub> |
-| 743 | [Ivan Argote](https://github.com/iargotes) <sub>&#64;iargotes</sub> | **1** | 16 | <sub>Panama</sub> |
-| 744 | [Jey Lofton](https://github.com/jeylofton) <sub>&#64;jeylofton</sub> | **1** | 16 | <sub>Panama</sub> |
-| 745 | [Jarold Escribano](https://github.com/jjescri2019) <sub>&#64;jjescri2019</sub> | **1** | 16 | <sub>Los Santos, Panama</sub> |
-| 746 | [José A. López](https://github.com/jlopez0591) <sub>&#64;jlopez0591</sub> | **1** | 16 | <sub>Panama</sub> |
-| 747 | [Luis Jimenez](https://github.com/luisenriquejimenez) <sub>&#64;luisenriquejimenez</sub> | **1** | 16 | <sub>Panama</sub> |
-| 748 | [Pablo Meniño](https://github.com/pablomenino) <sub>&#64;pablomenino</sub> | **1** | 16 | <sub>Panama</sub> |
+| 740 | [Pablo Meniño](https://github.com/pablomenino) <sub>&#64;pablomenino</sub> | **1** | 17 | <sub>Panama</sub> |
+| 741 | [Ariel Batista](https://github.com/aebb27) <sub>&#64;aebb27</sub> | **1** | 16 | <sub>Panama City, Panama</sub> |
+| 742 | [Yoseph Araúz](https://github.com/Calcifer1331) <sub>&#64;Calcifer1331</sub> | **1** | 16 | <sub>Bocas del Toro, Panamá</sub> |
+| 743 | [Fidel de J. Miranda Gallego](https://github.com/fjmg84) <sub>&#64;fjmg84</sub> | **1** | 16 | <sub>Panama City, Panama</sub> |
+| 744 | [Ivan Argote](https://github.com/iargotes) <sub>&#64;iargotes</sub> | **1** | 16 | <sub>Panama</sub> |
+| 745 | [Jey Lofton](https://github.com/jeylofton) <sub>&#64;jeylofton</sub> | **1** | 16 | <sub>Panama</sub> |
+| 746 | [Jarold Escribano](https://github.com/jjescri2019) <sub>&#64;jjescri2019</sub> | **1** | 16 | <sub>Los Santos, Panama</sub> |
+| 747 | [José A. López](https://github.com/jlopez0591) <sub>&#64;jlopez0591</sub> | **1** | 16 | <sub>Panama</sub> |
+| 748 | [Luis Jimenez](https://github.com/luisenriquejimenez) <sub>&#64;luisenriquejimenez</sub> | **1** | 16 | <sub>Panama</sub> |
 | 749 | [José Rodríguez Sosa](https://github.com/rodriguez-sosa) <sub>&#64;rodriguez-sosa</sub> | **1** | 16 | <sub>Panama</sub> |
 | 750 | [Valerie Ortega](https://github.com/valiuuu) <sub>&#64;valiuuu</sub> | **1** | 16 | <sub>Panama</sub> |
 

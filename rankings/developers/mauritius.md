@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 633</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,80 +339,80 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/arvesh155"><img src="https://avatars.githubusercontent.com/u/38677805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arvesh155"><b>Mahavir Rajdeo Bucktowar</b></a><br><sub>&#64;arvesh155</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">0</td>
+<td><sub>mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/BalatiBalati"><img src="https://avatars.githubusercontent.com/u/183988921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BalatiBalati"><b>Balati Balati</b></a><br><sub>&#64;BalatiBalati</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">14</td>
 <td><sub>Mauritius, Port Louis</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/kikislater"><img src="https://avatars.githubusercontent.com/u/13238064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikislater"><b>Sylvain POULAIN</b></a><br><sub>&#64;kikislater</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">122</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/jeshwan"><img src="https://avatars.githubusercontent.com/u/78091708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeshwan"><b>Jeshwan Khoodeeram</b></a><br><sub>&#64;jeshwan</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/George7h"><img src="https://avatars.githubusercontent.com/u/101390796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/George7h"><b>George</b></a><br><sub>&#64;George7h</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">38</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/HoneyHauwa"><img src="https://avatars.githubusercontent.com/u/153628929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoneyHauwa"><b>Hauwa Abubakar</b></a><br><sub>&#64;HoneyHauwa</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td><sub>mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/poshan-p"><img src="https://avatars.githubusercontent.com/u/75898715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poshan-p"><b>Poshan Peeroo</b></a><br><sub>&#64;poshan-p</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">15</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Virgo-Alpha"><img src="https://avatars.githubusercontent.com/u/79147634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Virgo-Alpha"><b>Benson King&#39;ori</b></a><br><sub>&#64;Virgo-Alpha</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">90</td>
 <td><sub>Vacoas, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/rrikesh"><img src="https://avatars.githubusercontent.com/u/3250906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rrikesh"><b>Rikesh Ramlochund</b></a><br><sub>&#64;rrikesh</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">56</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/mgjules"><img src="https://avatars.githubusercontent.com/u/38979769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgjules"><b>Michaël Giovanni Jules</b></a><br><sub>&#64;mgjules</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">51</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asvinb"><b>Asvin Balloo</b></a><br><sub>&#64;asvinb</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">21</td>
 <td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/arvesh155"><img src="https://avatars.githubusercontent.com/u/38677805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arvesh155"><b>Mahavir Rajdeo Bucktowar</b></a><br><sub>&#64;arvesh155</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1675,7 +1675,7 @@
 | Flic en Flac | 6 | ███▎ | #65 <a href="https://github.com/Dilane-Kamga">&#64;Dilane-Kamga</a> |
 | Ebene | 6 | ███▎ | #272 <a href="https://github.com/Aurazor">&#64;Aurazor</a> |
 | Quatre-Bornes | 5 | ██▋ | #435 <a href="https://github.com/nashvinxtn">&#64;nashvinxtn</a> |
-| Vacoas | 4 | ██▏ | #52 <a href="https://github.com/Virgo-Alpha">&#64;Virgo-Alpha</a> |
+| Vacoas | 4 | ██▏ | #53 <a href="https://github.com/Virgo-Alpha">&#64;Virgo-Alpha</a> |
 | Port-Louis | 4 | ██▏ | #93 <a href="https://github.com/rc0j">&#64;rc0j</a> |
 | Quatre Bornes | 4 | ██▏ | #102 <a href="https://github.com/KingshukChatterjee007">&#64;KingshukChatterjee007</a> |
 | Moka | 4 | ██▏ | #218 <a href="https://github.com/DONALDBZR">&#64;DONALDBZR</a> |

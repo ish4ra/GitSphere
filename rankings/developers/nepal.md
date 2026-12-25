@@ -598,23 +598,23 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Bibekdhkl"><img src="https://avatars.githubusercontent.com/u/48583944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bibekdhkl"><b>Bibek Dhakal</b></a><br><sub>&#64;Bibekdhkl</sub></td>
+<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
 <td align="right"><b>183</b></td>
-<td align="right">56</td>
+<td align="right">67</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">66</td>
+<td><a href="https://github.com/hridayarajbanshi"><img src="https://avatars.githubusercontent.com/u/35860420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridayarajbanshi"><b>Hridaya Rajbanshi</b></a><br><sub>&#64;hridayarajbanshi</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">24</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/hridayarajbanshi"><img src="https://avatars.githubusercontent.com/u/35860420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridayarajbanshi"><b>Hridaya Rajbanshi</b></a><br><sub>&#64;hridayarajbanshi</sub></td>
+<td><a href="https://github.com/Bibekdhkl"><img src="https://avatars.githubusercontent.com/u/48583944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bibekdhkl"><b>Bibek Dhakal</b></a><br><sub>&#64;Bibekdhkl</sub></td>
 <td align="right"><b>181</b></td>
-<td align="right">24</td>
+<td align="right">56</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
@@ -1151,24 +1151,24 @@
 | 501 | [Saurav Adhikari](https://github.com/n3rdkid) <sub>&#64;n3rdkid</sub> | **50** | 88 | <sub>Kathmandu, Nepal</sub> |
 | 502 | [Pushpa Raj Dangi](https://github.com/pushpa-raj-dangi) <sub>&#64;pushpa-raj-dangi</sub> | **50** | 61 | <sub>Kathmandu, Nepal</sub> |
 | 503 | [DRH2SO4](https://github.com/pratiksh404) <sub>&#64;pratiksh404</sub> | **50** | 60 | <sub>Nepal</sub> |
-| 504 | [Sagar Thapa Chhetri](https://github.com/R3yz0n) <sub>&#64;R3yz0n</sub> | **50** | 41 | <sub>Nepal</sub> |
-| 505 | [igaurab](https://github.com/igaurab) <sub>&#64;igaurab</sub> | **50** | 40 | <sub>Kathmandu, Nepal</sub> |
-| 506 | [Shubham Gupta](https://github.com/Shubhamg111) <sub>&#64;Shubhamg111</sub> | **50** | 34 | <sub>Kathmandu ,Nepal</sub> |
-| 507 | [Sameer Dahal](https://github.com/dahsameer) <sub>&#64;dahsameer</sub> | **50** | 33 | <sub>Nepal</sub> |
-| 508 | [Mukul Aryal](https://github.com/mukulboro) <sub>&#64;mukulboro</sub> | **50** | 31 | <sub>Kathmandu, Nepal</sub> |
-| 509 | [1lastBr3ath](https://github.com/1lastBr3ath) <sub>&#64;1lastBr3ath</sub> | **50** | 27 | <sub>Kathmandu, Nepal</sub> |
-| 510 | [callbackcat](https://github.com/chamanbravo) <sub>&#64;chamanbravo</sub> | **50** | 22 | <sub>Nepal, Kathmandu</sub> |
-| 511 | [Sidhant Acharya](https://github.com/cdhant7) <sub>&#64;cdhant7</sub> | **50** | 16 | <sub>Kathmandu,Nepal</sub> |
-| 512 | [Anjil Bishowkarma](https://github.com/anzeal) <sub>&#64;anzeal</sub> | **50** | 13 | <sub>Kathmandu, Nepal</sub> |
-| 513 | [Er. Nirajan Acharya](https://github.com/nirajanacharya) <sub>&#64;nirajanacharya</sub> | **49** | 122 | <sub>Nepal</sub> |
-| 514 | [Kritish Dhaubanjar](https://github.com/kritish-dhaubanjar) <sub>&#64;kritish-dhaubanjar</sub> | **49** | 113 | <sub>Nepal</sub> |
-| 515 | [Bikram Gyawali](https://github.com/Bikram-Gyawali) <sub>&#64;Bikram-Gyawali</sub> | **49** | 73 | <sub>Kathmandu,Nepal</sub> |
-| 516 | [Prarup Gurung](https://github.com/grgprarup) <sub>&#64;grgprarup</sub> | **49** | 71 | <sub>Pokhara, Gandaki Province, Nepal</sub> |
-| 517 | [Nabin Khair](https://github.com/nabinkhair42) <sub>&#64;nabinkhair42</sub> | **49** | 69 | <sub>Nepal</sub> |
-| 518 | [Sudan Khadka](https://github.com/sudankdk) <sub>&#64;sudankdk</sub> | **49** | 67 | <sub>Itahari,Sunsari,Nepal</sub> |
-| 519 | [Sameer Pokharel](https://github.com/samirpokharel) <sub>&#64;samirpokharel</sub> | **49** | 65 | <sub>Kathmandu nepal</sub> |
-| 520 | [Prakash Gautam](https://github.com/pranphy) <sub>&#64;pranphy</sub> | **49** | 61 | <sub>Nepal</sub> |
-| 521 | [Diwash Bhattarai](https://github.com/diwashbhattarai999) <sub>&#64;diwashbhattarai999</sub> | **49** | 53 | <sub>Kathmandu, Nepal</sub> |
+| 504 | [Diwash Bhattarai](https://github.com/diwashbhattarai999) <sub>&#64;diwashbhattarai999</sub> | **50** | 53 | <sub>Kathmandu, Nepal</sub> |
+| 505 | [Sagar Thapa Chhetri](https://github.com/R3yz0n) <sub>&#64;R3yz0n</sub> | **50** | 41 | <sub>Nepal</sub> |
+| 506 | [igaurab](https://github.com/igaurab) <sub>&#64;igaurab</sub> | **50** | 40 | <sub>Kathmandu, Nepal</sub> |
+| 507 | [Shubham Gupta](https://github.com/Shubhamg111) <sub>&#64;Shubhamg111</sub> | **50** | 34 | <sub>Kathmandu ,Nepal</sub> |
+| 508 | [Sameer Dahal](https://github.com/dahsameer) <sub>&#64;dahsameer</sub> | **50** | 33 | <sub>Nepal</sub> |
+| 509 | [Mukul Aryal](https://github.com/mukulboro) <sub>&#64;mukulboro</sub> | **50** | 31 | <sub>Kathmandu, Nepal</sub> |
+| 510 | [1lastBr3ath](https://github.com/1lastBr3ath) <sub>&#64;1lastBr3ath</sub> | **50** | 27 | <sub>Kathmandu, Nepal</sub> |
+| 511 | [callbackcat](https://github.com/chamanbravo) <sub>&#64;chamanbravo</sub> | **50** | 22 | <sub>Nepal, Kathmandu</sub> |
+| 512 | [Sidhant Acharya](https://github.com/cdhant7) <sub>&#64;cdhant7</sub> | **50** | 16 | <sub>Kathmandu,Nepal</sub> |
+| 513 | [Anjil Bishowkarma](https://github.com/anzeal) <sub>&#64;anzeal</sub> | **50** | 13 | <sub>Kathmandu, Nepal</sub> |
+| 514 | [Er. Nirajan Acharya](https://github.com/nirajanacharya) <sub>&#64;nirajanacharya</sub> | **49** | 122 | <sub>Nepal</sub> |
+| 515 | [Kritish Dhaubanjar](https://github.com/kritish-dhaubanjar) <sub>&#64;kritish-dhaubanjar</sub> | **49** | 113 | <sub>Nepal</sub> |
+| 516 | [Bikram Gyawali](https://github.com/Bikram-Gyawali) <sub>&#64;Bikram-Gyawali</sub> | **49** | 73 | <sub>Kathmandu,Nepal</sub> |
+| 517 | [Prarup Gurung](https://github.com/grgprarup) <sub>&#64;grgprarup</sub> | **49** | 71 | <sub>Pokhara, Gandaki Province, Nepal</sub> |
+| 518 | [Nabin Khair](https://github.com/nabinkhair42) <sub>&#64;nabinkhair42</sub> | **49** | 69 | <sub>Nepal</sub> |
+| 519 | [Sudan Khadka](https://github.com/sudankdk) <sub>&#64;sudankdk</sub> | **49** | 67 | <sub>Itahari,Sunsari,Nepal</sub> |
+| 520 | [Sameer Pokharel](https://github.com/samirpokharel) <sub>&#64;samirpokharel</sub> | **49** | 65 | <sub>Kathmandu nepal</sub> |
+| 521 | [Prakash Gautam](https://github.com/pranphy) <sub>&#64;pranphy</sub> | **49** | 61 | <sub>Nepal</sub> |
 | 522 | [Santosh Giri](https://github.com/santosh2345) <sub>&#64;santosh2345</sub> | **49** | 49 | <sub>Haldibari-2, Jhapa, Nepal</sub> |
 | 523 | [Samir Paudel](https://github.com/paudelsamir) <sub>&#64;paudelsamir</sub> | **49** | 43 | <sub>Kathmandu, Nepal</sub> |
 | 524 | [Er. Season Maharjan](https://github.com/snmn) <sub>&#64;snmn</sub> | **49** | 42 | <sub>lalitpur ,nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":123,"fingerprint":"123:985f2af0"},
 "termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Sarajevo","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T21:20:21Z","2026-12-22T12:27:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T06:13:34Z","2022-03-02T21:20:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T06:13:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T12:27:07.136Z","stats":{"splits":29,"leaves":27,"pages":52}},
+"active": {"term":"Sarajevo","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T21:20:21Z","2026-12-22T12:27:07Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2017-05-12T06:13:34Z","2022-03-02T21:20:20Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T06:13:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T12:27:07.136Z","stats":{"splits":29,"leaves":27,"pages":58}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":336,"pages":251,"accounts":7294},
+"stats": {"requests":342,"pages":257,"accounts":7594},
 "updatedAt": "2026-12-22T12:27:07.136Z"
 }

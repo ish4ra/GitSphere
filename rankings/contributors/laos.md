@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Tawom"><img src="https://avatars.githubusercontent.com/u/105100970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tawom"><b>Thavone</b></a><br><sub>&#64;Tawom · 2 followers</sub></td>
+<td><a href="https://github.com/Tawom"><img src="https://avatars.githubusercontent.com/u/105100970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tawom"><b>Thavone</b></a><br><sub>&#64;Tawom · 1 followers</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">126</td>
 <td align="right">0</td>
