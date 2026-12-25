@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:8302be46"},
 "termIndex": 0,
 "specIndex": 1,
-"active": null,
+"active": {"term":"Kazakhstan","kind":"organizations","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T05:25:42.288Z","stats":{"splits":3,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":294,"pages":256,"accounts":11283},
+"stats": {"requests":300,"pages":259,"accounts":11283},
 "updatedAt": "2026-12-25T03:28:10.095Z"
 }

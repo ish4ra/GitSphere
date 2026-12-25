@@ -9,9 +9,9 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,253** developers ranked
+**250** countries and territories · **168,262** developers ranked
 
-<sub>🟢 147 published · 🟡 103 provisional</sub>
+<sub>🟢 148 published · 🟡 102 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -90,7 +90,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟢 1,000 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
 | 38 | 🇲🇱 [Mali](./mali.md) | 🟢 777 | 2.0k | <sub>&#64;ibrahimkelly · 203</sub> |
 | 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
-| 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 157</sub> |
+| 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 159</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 469</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 443 | 1.6k | <sub>&#64;pquentin · 191</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 361 | 1.4k | <sub>&#64;yvan-ngoahitsi · 126</sub> |
@@ -171,7 +171,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌍 Europe
 
-<sub>52 countries and territories · 52 with results · 🟢 18 published · 🟡 34 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>52 countries and territories · 52 with results · 🟢 19 published · 🟡 33 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -208,7 +208,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 31 | 🇸🇰 [Slovakia](./slovakia.md) | 🟡 1,000 | 22k | <sub>&#64;tibbi · 1.4k</sub> |
 | 32 | 🇱🇹 [Lithuania](./lithuania.md) | 🟡 1,000 | 21k | <sub>&#64;PovilasKorop · 2.8k</sub> |
 | 33 | 🇦🇱 [Albania](./albania.md) | 🟡 1,000 | 16k | <sub>&#64;vasilirigels · 3.8k</sub> |
-| 34 | 🇲🇹 [Malta](./malta.md) | 🟡 1,000 | 15k | <sub>&#64;ripienaar · 4.1k</sub> |
+| 34 | 🇲🇹 [Malta](./malta.md) | 🟢 1,000 | 15k | <sub>&#64;ripienaar · 4.1k</sub> |
 | 35 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 861</sub> |
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
@@ -217,7 +217,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟢 1,000 | 7.6k | <sub>&#64;therustmonk · 799</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 498 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |
 | 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 365 | 4.3k | <sub>&#64;jackmoore · 1.9k</sub> |
-| 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 629 | 3.4k | <sub>&#64;digitalbuddha · 790</sub> |
+| 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 638 | 3.4k | <sub>&#64;digitalbuddha · 790</sub> |
 | 44 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟢 287 | 1.4k | <sub>&#64;mrmotchy · 334</sub> |
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 273 | 1.3k | <sub>&#64;miohtama · 571</sub> |
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |

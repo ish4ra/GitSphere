@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/barq-al-layl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barq-al-layl/Burkan"><b>barq-al-layl/Burkan</b></a><br><sub>Keeps the Vulkan renderer active on Samsung Galaxy S23 phones after every restart, without a computer or root.</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 20 | ████████ | 654 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
 | No language detected | 14 | █████▋ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
-| Kotlin | 8 | ███▎ | 535 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
+| Kotlin | 8 | ███▎ | 536 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | Dart | 8 | ███▎ | 136 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
 | JavaScript | 7 | ██▊ | 153 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
 | PHP | 7 | ██▊ | 137 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/oicrruf"><img src="https://avatars.githubusercontent.com/u/15336350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oicrruf"><b>Víctor M. Reyes</b></a><br><sub>&#64;oicrruf</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>San Salvador, El Salvador</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,960 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,952 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

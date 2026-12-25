@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/WhereIsBaron"><img src="https://avatars.githubusercontent.com/u/64274975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhereIsBaron"><b>WhereIsAndrew</b></a><br><sub>&#64;WhereIsBaron · 0 followers</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">329</td>
+<td align="right"><b>335</b></td>
+<td align="right">331</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan · 83 followers</sub></td>
+<td><a href="https://github.com/Raymacmillan"><img src="https://avatars.githubusercontent.com/u/102867482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymacmillan"><b>Ryodevv</b></a><br><sub>&#64;Raymacmillan · 81 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">256</td>
 <td align="right">0</td>
@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/mrselemogo777-gif"><img src="https://avatars.githubusercontent.com/u/233279635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrselemogo777-gif"><b>LEGAKWA SELEMOGO</b></a><br><sub>&#64;mrselemogo777-gif · 2 followers</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">233</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/thamisohaneul"><img src="https://avatars.githubusercontent.com/u/265271820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thamisohaneul"><b>Tebogo Thamiso Seroke</b></a><br><sub>&#64;thamisohaneul · 0 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">249</td>
@@ -340,20 +349,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><a href="https://github.com/mrselemogo777-gif"><img src="https://avatars.githubusercontent.com/u/233279635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrselemogo777-gif"><b>LEGAKWA SELEMOGO</b></a><br><sub>&#64;mrselemogo777-gif · 2 followers</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">224</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">37</td>
 <td><a href="https://github.com/cse21-077"><img src="https://avatars.githubusercontent.com/u/102771883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cse21-077"><b>Topo Lefika Rapula</b></a><br><sub>&#64;cse21-077 · 9 followers</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">224</td>
-<td align="right">3</td>
+<td align="right"><b>239</b></td>
+<td align="right">228</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -369,7 +369,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/AllenGMeti"><img src="https://avatars.githubusercontent.com/u/261495749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenGMeti"><b>Allen G Meti</b></a><br><sub>&#64;AllenGMeti · 6 followers</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">194</td>
 <td align="right">10</td>
 <td align="right">0</td>

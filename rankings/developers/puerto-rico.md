@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1029,8 +1029,8 @@
 | 387 | [Yahsai Santana](https://github.com/Yahsai) <sub>&#64;Yahsai</sub> | **6** | 27 | <sub>Caguas, Puerto Rico</sub> |
 | 388 | [Micael Velez Rodriguez](https://github.com/MicaelVR04) <sub>&#64;MicaelVR04</sub> | **6** | 25 | <sub>Puerto Rico</sub> |
 | 389 | [Sergio Santiago](https://github.com/PolopTechnology) <sub>&#64;PolopTechnology</sub> | **6** | 25 | <sub>Puerto Rico</sub> |
-| 390 | [Ojani](https://github.com/Ojani) <sub>&#64;Ojani</sub> | **6** | 22 | <sub>Puerto Rico</sub> |
-| 391 | [Edyan Antonio Cruz](https://github.com/JuanDelPueblo) <sub>&#64;JuanDelPueblo</sub> | **6** | 20 | <sub>Puerto Rico</sub> |
+| 390 | [Edyan Antonio Cruz](https://github.com/JuanDelPueblo) <sub>&#64;JuanDelPueblo</sub> | **6** | 22 | <sub>Puerto Rico</sub> |
+| 391 | [Ojani](https://github.com/Ojani) <sub>&#64;Ojani</sub> | **6** | 22 | <sub>Puerto Rico</sub> |
 | 392 | [Antonio Santos](https://github.com/Otolock) <sub>&#64;Otolock</sub> | **6** | 20 | <sub>Puerto Rico</sub> |
 | 393 | [Jvstinoo](https://github.com/Jvstinoo) <sub>&#64;Jvstinoo</sub> | **6** | 19 | <sub>Puerto Rico</sub> |
 | 394 | [Reynold Figueroa](https://github.com/rfig081) <sub>&#64;rfig081</sub> | **6** | 19 | <sub>Puerto Rico</sub> |

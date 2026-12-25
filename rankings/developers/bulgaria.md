@@ -743,7 +743,7 @@
 | 109 | [Dobromir Hristov](https://github.com/dobromir-hristov) <sub>&#64;dobromir-hristov</sub> | **171** | 67 | <sub>Bulgaria</sub> |
 | 110 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **170** | 126 | <sub>Bulgaria</sub> |
 | 111 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **169** | 124 | <sub>Sofia, Bulgaria</sub> |
-| 112 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **169** | 85 | <sub>Bulgaria</sub> |
+| 112 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **169** | 84 | <sub>Bulgaria</sub> |
 | 113 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 114 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **162** | 61 | <sub>Sofia, Bulgaria</sub> |
 | 115 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **161** | 26 | <sub>Plovdiv, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,459 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

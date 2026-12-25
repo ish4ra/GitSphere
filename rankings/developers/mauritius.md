@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 633</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 634</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,13 +740,13 @@
 | 106 | [Mahima Ramgolam](https://github.com/mahima98) <sub>&#64;mahima98</sub> | **18** | 49 | <sub>Mauritius</sub> |
 | 107 | [Dereck Lam Hon Wah](https://github.com/derecklhw) <sub>&#64;derecklhw</sub> | **18** | 32 | <sub>Mauritius</sub> |
 | 108 | [Cédric Thonney](https://github.com/cedgeek) <sub>&#64;cedgeek</sub> | **18** | 11 | <sub>Mauritius</sub> |
-| 109 | [Alexandre Anseline](https://github.com/Xlander11) <sub>&#64;Xlander11</sub> | **18** | 11 | <sub>Mauritius</sub> |
-| 110 | [Dubs](https://github.com/masterdubs) <sub>&#64;masterdubs</sub> | **17** | 148 | <sub>Mauritius</sub> |
-| 111 | [YourFavouriteOreo](https://github.com/YourFavouriteOreo) <sub>&#64;YourFavouriteOreo</sub> | **17** | 38 | <sub>Mauritius</sub> |
-| 112 | [Fei](https://github.com/argonemyth) <sub>&#64;argonemyth</sub> | **17** | 37 | <sub>Mauritius</sub> |
-| 113 | [Nytiennzo Madooray](https://github.com/Nythiennzo) <sub>&#64;Nythiennzo</sub> | **17** | 29 | <sub>Mauritius</sub> |
-| 114 | [Raza Pirbhai](https://github.com/lazyrayza) <sub>&#64;lazyrayza</sub> | **17** | 22 | <sub>Mauritius, Dubai, London &amp; Dar-…</sub> |
-| 115 | [Hyder B](https://github.com/youhackme) <sub>&#64;youhackme</sub> | **17** | 21 | <sub>Mauritius</sub> |
+| 109 | [Dubs](https://github.com/masterdubs) <sub>&#64;masterdubs</sub> | **17** | 148 | <sub>Mauritius</sub> |
+| 110 | [YourFavouriteOreo](https://github.com/YourFavouriteOreo) <sub>&#64;YourFavouriteOreo</sub> | **17** | 38 | <sub>Mauritius</sub> |
+| 111 | [Fei](https://github.com/argonemyth) <sub>&#64;argonemyth</sub> | **17** | 37 | <sub>Mauritius</sub> |
+| 112 | [Nytiennzo Madooray](https://github.com/Nythiennzo) <sub>&#64;Nythiennzo</sub> | **17** | 29 | <sub>Mauritius</sub> |
+| 113 | [Raza Pirbhai](https://github.com/lazyrayza) <sub>&#64;lazyrayza</sub> | **17** | 22 | <sub>Mauritius, Dubai, London &amp; Dar-…</sub> |
+| 114 | [Hyder B](https://github.com/youhackme) <sub>&#64;youhackme</sub> | **17** | 21 | <sub>Mauritius</sub> |
+| 115 | [Alexandre Anseline](https://github.com/Xlander11) <sub>&#64;Xlander11</sub> | **17** | 11 | <sub>Mauritius</sub> |
 | 116 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **16** | 186 | <sub>Mauritius</sub> |
 | 117 | [Francis Kikulwe](https://github.com/Franc15) <sub>&#64;Franc15</sub> | **16** | 116 | <sub>Pamplemousses, Mauritius</sub> |
 | 118 | [Anubhavsingh Sawdagur](https://github.com/Anu-bhav) <sub>&#64;Anu-bhav</sub> | **16** | 59 | <sub>Mauritius</sub> |

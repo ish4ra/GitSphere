@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafintosh"><b>Mathias Buus</b></a><br><sub>&#64;mafintosh</sub></td>
-<td align="right"><b>6,399</b></td>
+<td align="right"><b>6,400</b></td>
 <td align="right">935</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -1157,10 +1157,10 @@
 | 507 | [Moritz Firsching](https://github.com/mo271) <sub>&#64;mo271</sub> | **165** | 109 | <sub>Basel, CH</sub> |
 | 508 | [DataComputerSecurity](https://github.com/DataComputerSecurity) <sub>&#64;DataComputerSecurity</sub> | **165** | 106 | <sub>🇨🇭 Swiss 🇨🇭</sub> |
 | 509 | [Antoine Bosselut](https://github.com/atcbosselut) <sub>&#64;atcbosselut</sub> | **165** | 34 | <sub>Lausanne</sub> |
-| 510 | [Simon Appel](https://github.com/appinho) <sub>&#64;appinho</sub> | **163** | 60 | <sub>Zurich, Switzerland</sub> |
-| 511 | [Marco Sero](https://github.com/MarcoSero) <sub>&#64;MarcoSero</sub> | **163** | 44 | <sub>Zürich, Switzerland</sub> |
-| 512 | [Jan Hug](https://github.com/dulnan) <sub>&#64;dulnan</sub> | **163** | 40 | <sub>Zürich, Switzerland</sub> |
-| 513 | [Kelson](https://github.com/kelson42) <sub>&#64;kelson42</sub> | **163** | 17 | <sub>St. Gallen</sub> |
+| 510 | [Kelson](https://github.com/kelson42) <sub>&#64;kelson42</sub> | **164** | 17 | <sub>St. Gallen</sub> |
+| 511 | [Simon Appel](https://github.com/appinho) <sub>&#64;appinho</sub> | **163** | 60 | <sub>Zurich, Switzerland</sub> |
+| 512 | [Marco Sero](https://github.com/MarcoSero) <sub>&#64;MarcoSero</sub> | **163** | 44 | <sub>Zürich, Switzerland</sub> |
+| 513 | [Jan Hug](https://github.com/dulnan) <sub>&#64;dulnan</sub> | **163** | 40 | <sub>Zürich, Switzerland</sub> |
 | 514 | [Alexis Jackson.](https://github.com/Laurel-el-los-Angeles) <sub>&#64;Laurel-el-los-Angeles</sub> | **163** | 0 | <sub>Europe, Switzerland.</sub> |
 | 515 | [Daniel Gasienica](https://github.com/gasi) <sub>&#64;gasi</sub> | **162** | 119 | <sub>Zürich, Switzerland</sub> |
 | 516 | [Andreas Schempp](https://github.com/aschempp) <sub>&#64;aschempp</sub> | **162** | 117 | <sub>Lyss, Switzerland</sub> |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spiritLHLS"><b>spiritlhl</b></a><br><sub>&#64;spiritLHLS</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">65</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -479,65 +479,65 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/LunchBox"><img src="https://avatars.githubusercontent.com/u/37430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LunchBox"><b>Daniel</b></a><br><sub>&#64;LunchBox</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/K4Lok"><img src="https://avatars.githubusercontent.com/u/82365010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K4Lok"><b>KaLok Sam</b></a><br><sub>&#64;K4Lok</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">46</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/KIN-002"><img src="https://avatars.githubusercontent.com/u/67863453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KIN-002"><b>KIN</b></a><br><sub>&#64;KIN-002</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">14</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/WeirongChen"><img src="https://avatars.githubusercontent.com/u/25228432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WeirongChen"><b>WEI-RONG CHEN</b></a><br><sub>&#64;WeirongChen</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">12</td>
 <td><sub>Macao SAR</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/LostClue"><img src="https://avatars.githubusercontent.com/u/16970090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LostClue"><b>Kan Ni</b></a><br><sub>&#64;LostClue</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">76</td>
 <td><sub>Macao</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Abner199"><img src="https://avatars.githubusercontent.com/u/16055614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abner199"><b>NIE WEI</b></a><br><sub>&#64;Abner199</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">54</td>
 <td><sub>University of Macau</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/onp-china"><img src="https://avatars.githubusercontent.com/u/144190790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onp-china"><b>Kiki0721</b></a><br><sub>&#64;onp-china</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">18</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/amangkim"><img src="https://avatars.githubusercontent.com/u/46288213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amangkim"><b>Amang Kim</b></a><br><sub>&#64;amangkim</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">13</td>
 <td><sub>Macau, SAR</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/igarashikenshin"><img src="https://avatars.githubusercontent.com/u/22168953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igarashikenshin"><b>yanlau</b></a><br><sub>&#64;igarashikenshin</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/LunchBox"><img src="https://avatars.githubusercontent.com/u/37430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LunchBox"><b>Daniel</b></a><br><sub>&#64;LunchBox</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">4</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
@@ -736,12 +736,12 @@
 | 102 | [550W&#95;Plus](https://github.com/XilinGuo) <sub>&#64;XilinGuo</sub> | **13** | 26 | <sub>Macao</sub> |
 | 103 | [Ron](https://github.com/zerong7777-boop) <sub>&#64;zerong7777-boop</sub> | **13** | 24 | <sub>Macau</sub> |
 | 104 | [Shanwen Wang](https://github.com/wangshanwen001) <sub>&#64;wangshanwen001</sub> | **13** | 22 | <sub>Macau</sub> |
-| 105 | [Victor Wong](https://github.com/victorwkm) <sub>&#64;victorwkm</sub> | **13** | 4 | <sub>Macau</sub> |
-| 106 | [Patrick Lai](https://github.com/PatrickLai7528) <sub>&#64;PatrickLai7528</sub> | **12** | 61 | <sub>Macau</sub> |
-| 107 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **12** | 29 | <sub>Macau</sub> |
-| 108 | [Xiao](https://github.com/scooorpion) <sub>&#64;scooorpion</sub> | **12** | 17 | <sub>Macau</sub> |
-| 109 | [Franklin Yeung](https://github.com/FrayeY) <sub>&#64;FrayeY</sub> | **12** | 4 | <sub>Macao SAR</sub> |
-| 110 | [TAO WEI](https://github.com/UM-Tao) <sub>&#64;UM-Tao</sub> | **12** | 4 | <sub>Macau</sub> |
+| 105 | [Patrick Lai](https://github.com/PatrickLai7528) <sub>&#64;PatrickLai7528</sub> | **12** | 61 | <sub>Macau</sub> |
+| 106 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **12** | 29 | <sub>Macau</sub> |
+| 107 | [Xiao](https://github.com/scooorpion) <sub>&#64;scooorpion</sub> | **12** | 17 | <sub>Macau</sub> |
+| 108 | [Franklin Yeung](https://github.com/FrayeY) <sub>&#64;FrayeY</sub> | **12** | 4 | <sub>Macao SAR</sub> |
+| 109 | [TAO WEI](https://github.com/UM-Tao) <sub>&#64;UM-Tao</sub> | **12** | 4 | <sub>Macau</sub> |
+| 110 | [Victor Wong](https://github.com/victorwkm) <sub>&#64;victorwkm</sub> | **12** | 4 | <sub>Macau</sub> |
 | 111 | [Jason Hoi](https://github.com/jasonhoi) <sub>&#64;jasonhoi</sub> | **11** | 37 | <sub>Macau</sub> |
 | 112 | [Max Chong](https://github.com/maxium0526) <sub>&#64;maxium0526</sub> | **11** | 23 | <sub>Macau</sub> |
 | 113 | [JiangXiaoYu](https://github.com/NetherXiaoYu) <sub>&#64;NetherXiaoYu</sub> | **11** | 14 | <sub>Macau</sub> |
@@ -776,23 +776,23 @@
 | 142 | [徐则灵](https://github.com/xuzel) <sub>&#64;xuzel</sub> | **8** | 18 | <sub>Macau</sub> |
 | 143 | [Yutong LI](https://github.com/Yu-Tong-LI) <sub>&#64;Yu-Tong-LI</sub> | **8** | 17 | <sub>Macau, Guangzhou, and Shanghai</sub> |
 | 144 | [DONGKUN WANG](https://github.com/Dongkun-Wang) <sub>&#64;Dongkun-Wang</sub> | **8** | 13 | <sub>Macau</sub> |
-| 145 | [Yh1sam](https://github.com/Yh1sam) <sub>&#64;Yh1sam</sub> | **8** | 13 | <sub>Macau</sub> |
-| 146 | [Joshua](https://github.com/joshuaLei) <sub>&#64;joshuaLei</sub> | **8** | 11 | <sub>Macao</sub> |
-| 147 | [Emily Chan](https://github.com/emilyykchan) <sub>&#64;emilyykchan</sub> | **8** | 7 | <sub>London &#124; Macau</sub> |
-| 148 | [Skynee](https://github.com/skynee) <sub>&#64;skynee</sub> | **8** | 6 | <sub>Macau</sub> |
-| 149 | [yoyoong](https://github.com/yoyoong) <sub>&#64;yoyoong</sub> | **8** | 6 | <sub>Macao</sub> |
-| 150 | [Runqi Su](https://github.com/surun7) <sub>&#64;surun7</sub> | **8** | 5 | <sub>Macao</sub> |
-| 151 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **8** | 4 | <sub>Macao</sub> |
-| 152 | [Chon Lam &#91;email&#93;](https://github.com/DominguitoLamo) <sub>&#64;DominguitoLamo</sub> | **7** | 78 | <sub>Macau</sub> |
-| 153 | [Dannis Cheang](https://github.com/kaikaisd) <sub>&#64;kaikaisd</sub> | **7** | 56 | <sub>Macau</sub> |
-| 154 | [CAIPEIJUN](https://github.com/3cpj) <sub>&#64;3cpj</sub> | **7** | 42 | <sub>MACAU</sub> |
-| 155 | [brokencuph](https://github.com/brokencuph) <sub>&#64;brokencuph</sub> | **7** | 28 | <sub>Macao</sub> |
-| 156 | [Dennis](https://github.com/dennischang928) <sub>&#64;dennischang928</sub> | **7** | 28 | <sub>Macau</sub> |
-| 157 | [Magne Dina Neves](https://github.com/KRYPTON0078) <sub>&#64;KRYPTON0078</sub> | **7** | 24 | <sub>Macao SAR</sub> |
-| 158 | [Chung-Yeung Chan](https://github.com/Young-Chan2020) <sub>&#64;Young-Chan2020</sub> | **7** | 22 | <sub>Macau SAR</sub> |
-| 159 | [Samson Hoi](https://github.com/samsonhoi) <sub>&#64;samsonhoi</sub> | **7** | 18 | <sub>Macau</sub> |
-| 160 | [LTG coin](https://github.com/LTGcoin) <sub>&#64;LTGcoin</sub> | **7** | 17 | <sub>Senado Square Macau</sub> |
-| 161 | [Liu Xingchen](https://github.com/Carsonn-Liu) <sub>&#64;Carsonn-Liu</sub> | **7** | 14 | <sub>Macau</sub> |
+| 145 | [Joshua](https://github.com/joshuaLei) <sub>&#64;joshuaLei</sub> | **8** | 11 | <sub>Macao</sub> |
+| 146 | [Emily Chan](https://github.com/emilyykchan) <sub>&#64;emilyykchan</sub> | **8** | 7 | <sub>London &#124; Macau</sub> |
+| 147 | [Skynee](https://github.com/skynee) <sub>&#64;skynee</sub> | **8** | 6 | <sub>Macau</sub> |
+| 148 | [yoyoong](https://github.com/yoyoong) <sub>&#64;yoyoong</sub> | **8** | 6 | <sub>Macao</sub> |
+| 149 | [Runqi Su](https://github.com/surun7) <sub>&#64;surun7</sub> | **8** | 5 | <sub>Macao</sub> |
+| 150 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **8** | 4 | <sub>Macao</sub> |
+| 151 | [Chon Lam &#91;email&#93;](https://github.com/DominguitoLamo) <sub>&#64;DominguitoLamo</sub> | **7** | 78 | <sub>Macau</sub> |
+| 152 | [Dannis Cheang](https://github.com/kaikaisd) <sub>&#64;kaikaisd</sub> | **7** | 56 | <sub>Macau</sub> |
+| 153 | [CAIPEIJUN](https://github.com/3cpj) <sub>&#64;3cpj</sub> | **7** | 42 | <sub>MACAU</sub> |
+| 154 | [brokencuph](https://github.com/brokencuph) <sub>&#64;brokencuph</sub> | **7** | 28 | <sub>Macao</sub> |
+| 155 | [Dennis](https://github.com/dennischang928) <sub>&#64;dennischang928</sub> | **7** | 28 | <sub>Macau</sub> |
+| 156 | [Magne Dina Neves](https://github.com/KRYPTON0078) <sub>&#64;KRYPTON0078</sub> | **7** | 24 | <sub>Macao SAR</sub> |
+| 157 | [Chung-Yeung Chan](https://github.com/Young-Chan2020) <sub>&#64;Young-Chan2020</sub> | **7** | 22 | <sub>Macau SAR</sub> |
+| 158 | [Samson Hoi](https://github.com/samsonhoi) <sub>&#64;samsonhoi</sub> | **7** | 18 | <sub>Macau</sub> |
+| 159 | [LTG coin](https://github.com/LTGcoin) <sub>&#64;LTGcoin</sub> | **7** | 17 | <sub>Senado Square Macau</sub> |
+| 160 | [Liu Xingchen](https://github.com/Carsonn-Liu) <sub>&#64;Carsonn-Liu</sub> | **7** | 14 | <sub>Macau</sub> |
+| 161 | [Yh1sam](https://github.com/Yh1sam) <sub>&#64;Yh1sam</sub> | **7** | 13 | <sub>Macau</sub> |
 | 162 | [Jason Sek](https://github.com/ycsek) <sub>&#64;ycsek</sub> | **7** | 12 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
 | 163 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **7** | 12 | <sub>Coloane, Macau SAR</sub> |
 | 164 | [UFeather&#95;Serpent](https://github.com/UFeatherSerpent) <sub>&#64;UFeatherSerpent</sub> | **7** | 11 | <sub>Macau</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| University of Macau | 19 | ████████ | #71 <a href="https://github.com/Abner199">&#64;Abner199</a> |
+| University of Macau | 19 | ████████ | #70 <a href="https://github.com/Abner199">&#64;Abner199</a> |
 | 中国澳门特别行政区 | 16 | ██████▊ | #364 <a href="https://github.com/xxxxxray">&#64;xxxxxray</a> |
 | Taipa | 10 | ████▎ | #5 <a href="https://github.com/DoongLi">&#64;DoongLi</a> |
 | 中国澳门 | 8 | ███▍ | #436 <a href="https://github.com/bossyufeng">&#64;bossyufeng</a> |

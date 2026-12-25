@@ -5,7 +5,7 @@
 "country": {"code":"JE","name":"Jersey","slug":"jersey"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":629,"measuredAccounts":629,"measurementBacklog":0,"window":{"from":"2025-12-21T19:00:00Z","to":"2026-12-21T19:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":638,"measuredAccounts":637,"measurementBacklog":1,"window":{"from":"2025-12-21T19:00:00Z","to":"2026-12-21T19:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOD641Lw","login":"kuro-claw","name":"Kuro (クロ)","url":"https://github.com/kuro-claw","avatarUrl":"https://avatars.githubusercontent.com/u/263075119?s=80&v=4","followers":0,"publicRepos":3,"location":"an iMac in New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21","contributions":{"public":20118,"commits":20114,"pullRequests":0,"reviews":0,"issues":0,"repositories":3,"windowFrom":"2025-12-21T19:00:00Z","windowTo":"2026-12-21T19:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":2,"id":"MDQ6VXNlcjkxNTMxMA==","login":"frankieramirez","name":"Frankie Ramirez","url":"https://github.com/frankieramirez","avatarUrl":"https://avatars.githubusercontent.com/u/915310?s=80&v=4","followers":7,"publicRepos":11,"location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":4687,"commits":2226,"pullRequests":1313,"reviews":39,"issues":1098,"repositories":10,"windowFrom":"2025-12-23T11:00:00Z","windowTo":"2026-12-23T11:00:00Z","measuredOn":"2026-12-23"}},
@@ -238,8 +238,8 @@
   {"rank":229,"id":"U_kgDODw6XiQ","login":"tcflaw01-gif","name":"TCF Law","url":"https://github.com/tcflaw01-gif","avatarUrl":"https://avatars.githubusercontent.com/u/252614537?s=80&v=4","followers":0,"publicRepos":0,"location":"16000 Commerce Parkway , Suite C Mount Laurel New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-21T23:00:00Z","windowTo":"2026-12-21T23:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":230,"id":"U_kgDOEB7bng","login":"TopPenguinABA","name":"Top Penguin ABA","url":"https://github.com/TopPenguinABA","avatarUrl":"https://avatars.githubusercontent.com/u/270457758?s=80&v=4","followers":0,"publicRepos":0,"location":"Central New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-21T23:00:00Z","windowTo":"2026-12-21T23:00:00Z","measuredOn":"2026-12-21"}}
 ],
-"contentHash": "edf6eaf96f51a327",
-"updatedAt": "2026-12-25T05:06:59.470Z",
+"contentHash": "70abb84124fe2e50",
+"updatedAt": "2026-12-25T05:46:43.549Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T05:06:59.470Z"
+"generatedAt": "2026-12-25T05:46:43.549Z"
 }

@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,612</b></td>
+<td align="right"><b>8,618</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/posva"><b>Eduardo San Martin Morote</b></a><br><sub>&#64;posva</sub></td>
-<td align="right"><b>6,614</b></td>
+<td align="right"><b>6,615</b></td>
 <td align="right">367</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -759,7 +759,7 @@
 | 125 | [makermoekoe](https://github.com/makermoekoe) <sub>&#64;makermoekoe</sub> | **1,756** | 18 | <sub>Dortmund, Germany</sub> |
 | 126 | [Elbay Malik](https://github.com/elbay-malik) <sub>&#64;elbay-malik</sub> | **1,754** | 6 | <sub>Berlin</sub> |
 | 127 | [Vas Ber](https://github.com/laurindoisaac) <sub>&#64;laurindoisaac</sub> | **1,752** | 329 | <sub>Berlin</sub> |
-| 128 | [Julian Gruber](https://github.com/juliangruber) <sub>&#64;juliangruber</sub> | **1,749** | 820 | <sub>Kaufbeuren, Germany</sub> |
+| 128 | [Julian Gruber](https://github.com/juliangruber) <sub>&#64;juliangruber</sub> | **1,750** | 820 | <sub>Kaufbeuren, Germany</sub> |
 | 129 | [Leo Lamprecht](https://github.com/leo) <sub>&#64;leo</sub> | **1,748** | 60 | <sub>Berlin</sub> |
 | 130 | [Jonas Staudenmeir](https://github.com/staudenmeir) <sub>&#64;staudenmeir</sub> | **1,737** | 35 | <sub>Munich, Germany</sub> |
 | 131 | [Gerd](https://github.com/hagezi) <sub>&#64;hagezi</sub> | **1,737** | 10 | <sub>Germany</sub> |

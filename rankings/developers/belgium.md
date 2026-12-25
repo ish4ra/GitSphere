@@ -874,7 +874,7 @@
 | 240 | [Sam Debruyn](https://github.com/sdebruyn) <sub>&#64;sdebruyn</sub> | **172** | 100 | <sub>Belgium</sub> |
 | 241 | [Tijl Deneut](https://github.com/tijldeneut) <sub>&#64;tijldeneut</sub> | **172** | 32 | <sub>Bruges, Kortrijk</sub> |
 | 242 | [Colin Duquesnoy](https://github.com/ColinDuquesnoy) <sub>&#64;ColinDuquesnoy</sub> | **171** | 15 | <sub>Liège, Belgium</sub> |
-| 243 | [Bram Vanroy](https://github.com/BramVanroy) <sub>&#64;BramVanroy</sub> | **170** | 34 | <sub>Belgium</sub> |
+| 243 | [Bram Vanroy](https://github.com/BramVanroy) <sub>&#64;BramVanroy</sub> | **170** | 35 | <sub>Belgium</sub> |
 | 244 | [Christophe Simonis](https://github.com/KangOl) <sub>&#64;KangOl</sub> | **170** | 22 | <sub>Belgium</sub> |
 | 245 | [Daan De Meyer](https://github.com/daandemeyer) <sub>&#64;daandemeyer</sub> | **169** | 114 | <sub>Belgium</sub> |
 | 246 | [Bart Vandewoestyne](https://github.com/BartVandewoestyne) <sub>&#64;BartVandewoestyne</sub> | **169** | 66 | <sub>Kortrijk, Belgium</sub> |
@@ -893,12 +893,12 @@
 | 251 | [Jeroen Beckers](https://github.com/TheDauntless) <sub>&#64;TheDauntless</sub> | **166** | 26 | <sub>Belgium</sub> |
 | 252 | [Alexandre Plennevaux](https://github.com/pixeline) <sub>&#64;pixeline</sub> | **165** | 131 | <sub>Brussels</sub> |
 | 253 | [Patrick Tshibanda](https://github.com/techwithpat) <sub>&#64;techwithpat</sub> | **165** | 38 | <sub>Belgium</sub> |
-| 254 | [Frans de Jonge](https://github.com/Frenzie) <sub>&#64;Frenzie</sub> | **164** | 133 | <sub>Belgium</sub> |
-| 255 | [Peter Dawyndt](https://github.com/pdawyndt) <sub>&#64;pdawyndt</sub> | **164** | 5 | <sub>Ghent, Belgium</sub> |
-| 256 | [Joris Schellekens](https://github.com/jorisschellekens) <sub>&#64;jorisschellekens</sub> | **164** | 2 | <sub>Ghent, Belgium</sub> |
-| 257 | [Joni Van Roost](https://github.com/JoniVR) <sub>&#64;JoniVR</sub> | **163** | 29 | <sub>Antwerp, Belgium</sub> |
-| 258 | [Ali Bougarne](https://github.com/alibougarne) <sub>&#64;alibougarne</sub> | **163** | 27 | <sub>Belgium</sub> |
-| 259 | [Xander Warszawski](https://github.com/xdoubleu) <sub>&#64;xdoubleu</sub> | **163** | 11 | <sub>Belgium</sub> |
+| 254 | [Frans de Jonge](https://github.com/Frenzie) <sub>&#64;Frenzie</sub> | **164** | 134 | <sub>Belgium</sub> |
+| 255 | [Xander Warszawski](https://github.com/xdoubleu) <sub>&#64;xdoubleu</sub> | **164** | 11 | <sub>Belgium</sub> |
+| 256 | [Peter Dawyndt](https://github.com/pdawyndt) <sub>&#64;pdawyndt</sub> | **164** | 5 | <sub>Ghent, Belgium</sub> |
+| 257 | [Joris Schellekens](https://github.com/jorisschellekens) <sub>&#64;jorisschellekens</sub> | **164** | 3 | <sub>Ghent, Belgium</sub> |
+| 258 | [Joni Van Roost](https://github.com/JoniVR) <sub>&#64;JoniVR</sub> | **163** | 29 | <sub>Antwerp, Belgium</sub> |
+| 259 | [Ali Bougarne](https://github.com/alibougarne) <sub>&#64;alibougarne</sub> | **163** | 27 | <sub>Belgium</sub> |
 | 260 | [Michiel Derhaeg](https://github.com/MichielDerhaeg) <sub>&#64;MichielDerhaeg</sub> | **162** | 33 | <sub>Belgium</sub> |
 | 261 | [Stéphane Moureau](https://github.com/TraderStf) <sub>&#64;TraderStf</sub> | **162** | 4 | <sub>Belgium</sub> |
 | 262 | [Elias Meire](https://github.com/elsmr) <sub>&#64;elsmr</sub> | **160** | 99 | <sub>Ghent, Belgium</sub> |
@@ -1467,7 +1467,7 @@
 | 809 | [Simon Depelchin](https://github.com/depsimon) <sub>&#64;depsimon</sub> | **58** | 12 | <sub>Belgium</sub> |
 | 810 | [Lode Vanhove](https://github.com/bitcrumb) <sub>&#64;bitcrumb</sub> | **58** | 3 | <sub>Deinze, Belgium</sub> |
 | 811 | [Fabian Arrotin](https://github.com/arrfab) <sub>&#64;arrfab</sub> | **57** | 54 | <sub>Belgium</sub> |
-| 812 | [Seppe vanden Broucke](https://github.com/Macuyiko) <sub>&#64;Macuyiko</sub> | **57** | 47 | <sub>Belgium</sub> |
+| 812 | [Seppe vanden Broucke](https://github.com/Macuyiko) <sub>&#64;Macuyiko</sub> | **57** | 48 | <sub>Belgium</sub> |
 | 813 | [Sam Moustafa](https://github.com/sammou00) <sub>&#64;sammou00</sub> | **57** | 44 | <sub>Belgium</sub> |
 | 814 | [Wouter Willaert](https://github.com/wouterw) <sub>&#64;wouterw</sub> | **57** | 36 | <sub>Bruges, Belgium</sub> |
 | 815 | [Maxime Cannoodt](https://github.com/mcndt) <sub>&#64;mcndt</sub> | **57** | 23 | <sub>Ghent, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

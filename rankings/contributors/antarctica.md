@@ -1065,25 +1065,25 @@
 | 229 | [MrUserguy15](https://github.com/MrUserguy) <sub>&#64;MrUserguy</sub> | **19** | 19 | 0 | 0 | 0 |
 | 230 | [Révai Marcell](https://github.com/RMarciUmszki) <sub>&#64;RMarciUmszki</sub> | **19** | 16 | 0 | 0 | 0 |
 | 231 | [Bill ente terus](https://github.com/BillSijaspren) <sub>&#64;BillSijaspren</sub> | **19** | 15 | 0 | 0 | 0 |
-| 232 | [ANUP KOIRALA](https://github.com/AnupKoirala0) <sub>&#64;AnupKoirala0</sub> | **19** | 12 | 0 | 0 | 0 |
-| 233 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **19** | 12 | 1 | 0 | 0 |
-| 234 | [arzo](https://github.com/arzolinux) <sub>&#64;arzolinux</sub> | **19** | 11 | 0 | 0 | 0 |
-| 235 | [wislsJr](https://github.com/wislswithwolvesJr) <sub>&#64;wislswithwolvesJr</sub> | **19** | 11 | 2 | 0 | 4 |
-| 236 | [ИOƧAႱ•U⅃◄](https://github.com/lujason01) <sub>&#64;lujason01</sub> | **18** | 17 | 0 | 0 | 0 |
-| 237 | [JahonCao](https://github.com/caojiahaocode) <sub>&#64;caojiahaocode</sub> | **18** | 17 | 0 | 0 | 0 |
-| 238 | [Spaghetti Sauce](https://github.com/spaghettisauxe) <sub>&#64;spaghettisauxe</sub> | **18** | 15 | 0 | 0 | 0 |
-| 239 | [nefemnin](https://github.com/sovmeyingo) <sub>&#64;sovmeyingo</sub> | **18** | 15 | 0 | 0 | 0 |
-| 240 | [Brokk](https://github.com/statecouncil) <sub>&#64;statecouncil</sub> | **17** | 17 | 0 | 0 | 0 |
-| 241 | [Zander Felder](https://github.com/Feishankai) <sub>&#64;Feishankai</sub> | **17** | 14 | 0 | 0 | 0 |
-| 242 | [Anita Max Wynn](https://github.com/anita-maxwynn) <sub>&#64;anita-maxwynn</sub> | **17** | 13 | 3 | 0 | 0 |
-| 243 | [deadcafebabe](https://github.com/deadcafebabe) <sub>&#64;deadcafebabe</sub> | **17** | 13 | 0 | 0 | 0 |
-| 244 | [June](https://github.com/lycssa) <sub>&#64;lycssa</sub> | **17** | 13 | 0 | 0 | 0 |
-| 245 | [Vincent Deloupy](https://github.com/vdeloupy) <sub>&#64;vdeloupy</sub> | **17** | 10 | 4 | 2 | 0 |
-| 246 | [253153](https://github.com/253153) <sub>&#64;253153</sub> | **17** | 6 | 2 | 0 | 2 |
-| 247 | [Zerostats](https://github.com/Zerostats) <sub>&#64;Zerostats</sub> | **16** | 14 | 1 | 0 | 0 |
-| 248 | [AgurkHansen](https://github.com/MeqValiant) <sub>&#64;MeqValiant</sub> | **16** | 14 | 0 | 0 | 0 |
-| 249 | [abcdefghijklmnopqrstuval](https://github.com/abcdefghijklmnopqrstuval) <sub>&#64;abcdefghijklmnopqrstuval</sub> | **16** | 12 | 0 | 0 | 1 |
-| 250 | [Ego Experiments](https://github.com/EgoExperiments) <sub>&#64;EgoExperiments</sub> | **15** | 15 | 0 | 0 | 0 |
+| 232 | [Christian Nordahl](https://github.com/SugeWorks) <sub>&#64;SugeWorks</sub> | **19** | 13 | 0 | 0 | 0 |
+| 233 | [ANUP KOIRALA](https://github.com/AnupKoirala0) <sub>&#64;AnupKoirala0</sub> | **19** | 12 | 0 | 0 | 0 |
+| 234 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **19** | 12 | 1 | 0 | 0 |
+| 235 | [arzo](https://github.com/arzolinux) <sub>&#64;arzolinux</sub> | **19** | 11 | 0 | 0 | 0 |
+| 236 | [wislsJr](https://github.com/wislswithwolvesJr) <sub>&#64;wislswithwolvesJr</sub> | **19** | 11 | 2 | 0 | 4 |
+| 237 | [ИOƧAႱ•U⅃◄](https://github.com/lujason01) <sub>&#64;lujason01</sub> | **18** | 17 | 0 | 0 | 0 |
+| 238 | [JahonCao](https://github.com/caojiahaocode) <sub>&#64;caojiahaocode</sub> | **18** | 17 | 0 | 0 | 0 |
+| 239 | [Spaghetti Sauce](https://github.com/spaghettisauxe) <sub>&#64;spaghettisauxe</sub> | **18** | 15 | 0 | 0 | 0 |
+| 240 | [nefemnin](https://github.com/sovmeyingo) <sub>&#64;sovmeyingo</sub> | **18** | 15 | 0 | 0 | 0 |
+| 241 | [Brokk](https://github.com/statecouncil) <sub>&#64;statecouncil</sub> | **17** | 17 | 0 | 0 | 0 |
+| 242 | [Zander Felder](https://github.com/Feishankai) <sub>&#64;Feishankai</sub> | **17** | 14 | 0 | 0 | 0 |
+| 243 | [Anita Max Wynn](https://github.com/anita-maxwynn) <sub>&#64;anita-maxwynn</sub> | **17** | 13 | 3 | 0 | 0 |
+| 244 | [deadcafebabe](https://github.com/deadcafebabe) <sub>&#64;deadcafebabe</sub> | **17** | 13 | 0 | 0 | 0 |
+| 245 | [June](https://github.com/lycssa) <sub>&#64;lycssa</sub> | **17** | 13 | 0 | 0 | 0 |
+| 246 | [Vincent Deloupy](https://github.com/vdeloupy) <sub>&#64;vdeloupy</sub> | **17** | 10 | 4 | 2 | 0 |
+| 247 | [253153](https://github.com/253153) <sub>&#64;253153</sub> | **17** | 6 | 2 | 0 | 2 |
+| 248 | [Zerostats](https://github.com/Zerostats) <sub>&#64;Zerostats</sub> | **16** | 14 | 1 | 0 | 0 |
+| 249 | [AgurkHansen](https://github.com/MeqValiant) <sub>&#64;MeqValiant</sub> | **16** | 14 | 0 | 0 | 0 |
+| 250 | [abcdefghijklmnopqrstuval](https://github.com/abcdefghijklmnopqrstuval) <sub>&#64;abcdefghijklmnopqrstuval</sub> | **16** | 12 | 0 | 0 | 1 |
 
 </details>
 
@@ -1092,12 +1092,12 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Said Asim](https://github.com/saidasim) <sub>&#64;saidasim</sub> | **15** | 13 | 0 | 0 | 0 |
-| 252 | [wisp](https://github.com/jp-co-wisp) <sub>&#64;jp-co-wisp</sub> | **15** | 13 | 0 | 0 | 1 |
-| 253 | [PuLiFy](https://github.com/PuLiFy-sus) <sub>&#64;PuLiFy-sus</sub> | **15** | 12 | 2 | 0 | 0 |
-| 254 | [pngwn.org](https://github.com/pngwn-zero) <sub>&#64;pngwn-zero</sub> | **15** | 12 | 0 | 0 | 0 |
-| 255 | [official&#95;SM](https://github.com/nyxxty) <sub>&#64;nyxxty</sub> | **15** | 11 | 1 | 0 | 0 |
-| 256 | [Christian Nordahl](https://github.com/SugeWorks) <sub>&#64;SugeWorks</sub> | **15** | 11 | 0 | 0 | 0 |
+| 251 | [Ego Experiments](https://github.com/EgoExperiments) <sub>&#64;EgoExperiments</sub> | **15** | 15 | 0 | 0 | 0 |
+| 252 | [Said Asim](https://github.com/saidasim) <sub>&#64;saidasim</sub> | **15** | 13 | 0 | 0 | 0 |
+| 253 | [wisp](https://github.com/jp-co-wisp) <sub>&#64;jp-co-wisp</sub> | **15** | 13 | 0 | 0 | 1 |
+| 254 | [PuLiFy](https://github.com/PuLiFy-sus) <sub>&#64;PuLiFy-sus</sub> | **15** | 12 | 2 | 0 | 0 |
+| 255 | [pngwn.org](https://github.com/pngwn-zero) <sub>&#64;pngwn-zero</sub> | **15** | 12 | 0 | 0 | 0 |
+| 256 | [official&#95;SM](https://github.com/nyxxty) <sub>&#64;nyxxty</sub> | **15** | 11 | 1 | 0 | 0 |
 | 257 | [Gabe Fernando](https://github.com/Campones76) <sub>&#64;Campones76</sub> | **15** | 10 | 0 | 0 | 0 |
 | 258 | [BlurBisht](https://github.com/blurbisht) <sub>&#64;blurbisht</sub> | **15** | 10 | 0 | 0 | 0 |
 | 259 | [Tony Huang](https://github.com/th1056-edu) <sub>&#64;th1056-edu</sub> | **15** | 9 | 0 | 0 | 0 |

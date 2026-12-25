@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic</sub></td>
-<td align="right"><b>34,746</b></td>
+<td align="right"><b>34,747</b></td>
 <td align="right">24,872</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -979,9 +979,9 @@
 | 337 | [David S. Rosenberg](https://github.com/davidrosenberg) <sub>&#64;davidrosenberg</sub> | **639** | 17 | <sub>Toronto, ON</sub> |
 | 338 | [Tim Beiko](https://github.com/timbeiko) <sub>&#64;timbeiko</sub> | **638** | 78 | <sub>Montreal</sub> |
 | 339 | [Dave Conroy](https://github.com/tiredofit) <sub>&#64;tiredofit</sub> | **637** | 84 | <sub>British Columbia, Canada</sub> |
-| 340 | [Paul Tarjan](https://github.com/ptarjan) <sub>&#64;ptarjan</sub> | **634** | 166 | <sub>Calgary Canada</sub> |
-| 341 | [Adnan Ahmed](https://github.com/Idnan) <sub>&#64;Idnan</sub> | **634** | 39 | <sub>Canada</sub> |
-| 342 | [Sam Hewitt](https://github.com/snwh) <sub>&#64;snwh</sub> | **634** | 13 | <sub>Canada</sub> |
+| 340 | [Adnan Ahmed](https://github.com/Idnan) <sub>&#64;Idnan</sub> | **634** | 39 | <sub>Canada</sub> |
+| 341 | [Sam Hewitt](https://github.com/snwh) <sub>&#64;snwh</sub> | **634** | 13 | <sub>Canada</sub> |
+| 342 | [Paul Tarjan](https://github.com/ptarjan) <sub>&#64;ptarjan</sub> | **633** | 166 | <sub>Calgary Canada</sub> |
 | 343 | [Robin Ward](https://github.com/eviltrout) <sub>&#64;eviltrout</sub> | **632** | 129 | <sub>Toronto</sub> |
 | 344 | [Fantix King](https://github.com/fantix) <sub>&#64;fantix</sub> | **632** | 120 | <sub>Toronto, ON</sub> |
 | 345 | [Josh Beckwith](https://github.com/positlabs) <sub>&#64;positlabs</sub> | **628** | 175 | <sub>Montreal, QC</sub> |

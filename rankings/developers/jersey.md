@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 629</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 638</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 230</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>629</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>638</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–629
+### Ranks 101–638
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -970,313 +970,322 @@
 | 328 | [Abigail Mwaura](https://github.com/AbigailMwaura) <sub>&#64;AbigailMwaura</sub> | **0** | 20 | <sub>New York and New Jersey</sub> |
 | 329 | [Stephen J. Gallo](https://github.com/stephengallo1977) <sub>&#64;stephengallo1977</sub> | **0** | 20 | <sub>North Brunswick New Jersey</sub> |
 | 330 | [Maria-Jose Villacreses](https://github.com/mjvillacresesn) <sub>&#64;mjvillacresesn</sub> | **0** | 19 | <sub>Central New Jersey</sub> |
-| 331 | [Jack Pallot](https://github.com/jack-pallot) <sub>&#64;jack-pallot</sub> | **0** | 17 | <sub>Jersey, Channel Islands</sub> |
-| 332 | [bnjces](https://github.com/bnjces) <sub>&#64;bnjces</sub> | **0** | 15 | <sub>South Jersey</sub> |
-| 333 | [Katlyn McDonald](https://github.com/katsby13) <sub>&#64;katsby13</sub> | **0** | 14 | <sub>South Jersey</sub> |
-| 334 | [Chris Remolado](https://github.com/ChrisRemolado) <sub>&#64;ChrisRemolado</sub> | **0** | 12 | <sub>Central New Jersey</sub> |
-| 335 | [Jose Lugo](https://github.com/jlugo32) <sub>&#64;jlugo32</sub> | **0** | 12 | <sub>Philadelphia / South Jersey</sub> |
-| 336 | [Ranjithkumar](https://github.com/gedaranjith) <sub>&#64;gedaranjith</sub> | **0** | 11 | <sub>jersey</sub> |
-| 337 | [Kent Schellinger](https://github.com/Kent-SJTPO) <sub>&#64;Kent-SJTPO</sub> | **0** | 11 | <sub>Vineland New Jersey</sub> |
-| 338 | [sebby](https://github.com/xsebby) <sub>&#64;xsebby</sub> | **0** | 11 | <sub>jersey</sub> |
-| 339 | [Kristen](https://github.com/kmjnkns) <sub>&#64;kmjnkns</sub> | **0** | 10 | <sub>South Jersey</sub> |
-| 340 | [Manny](https://github.com/mannyrobles) <sub>&#64;mannyrobles</sub> | **0** | 10 | <sub>South Jersey</sub> |
-| 341 | [Rich](https://github.com/rdfk) <sub>&#64;rdfk</sub> | **0** | 10 | <sub>South Jersey</sub> |
-| 342 | [Tay](https://github.com/Taybroski) <sub>&#64;Taybroski</sub> | **0** | 10 | <sub>Jersey</sub> |
-| 343 | [SEZER CARPAN](https://github.com/grafiktasarim) <sub>&#64;grafiktasarim</sub> | **0** | 9 | <sub>Rockaway New Jersey</sub> |
-| 344 | [Jason Flores](https://github.com/jason-devslopes) <sub>&#64;jason-devslopes</sub> | **0** | 9 | <sub>Newark New Jersey</sub> |
-| 345 | [Jess Kustra](https://github.com/jkustra92) <sub>&#64;jkustra92</sub> | **0** | 9 | <sub>jersey</sub> |
-| 346 | [Victor Sindean](https://github.com/victorsindean) <sub>&#64;victorsindean</sub> | **0** | 9 | <sub>Jersey, CI</sub> |
-| 347 | [John](https://github.com/ArrestedMango) <sub>&#64;ArrestedMango</sub> | **0** | 8 | <sub>South Jersey</sub> |
-| 348 | [David Lindblad](https://github.com/DavidLindblad) <sub>&#64;DavidLindblad</sub> | **0** | 8 | <sub>Jersey</sub> |
-| 349 | [DerekH158](https://github.com/DerekH158) <sub>&#64;DerekH158</sub> | **0** | 8 | <sub>South Jersey</sub> |
-| 350 | [Sonfo-Maika Diomande](https://github.com/maikasort) <sub>&#64;maikasort</sub> | **0** | 7 | <sub>Northern New Jersey</sub> |
-| 351 | [Matthew DiGirolamo](https://github.com/MattDege) <sub>&#64;MattDege</sub> | **0** | 7 | <sub>Dumont New Jersey</sub> |
-| 352 | [PSP Health - Synergy](https://github.com/PSP-Health) <sub>&#64;PSP-Health</sub> | **0** | 7 | <sub>Jersey, BVI</sub> |
-| 353 | [Zaid The Admin](https://github.com/Zaid609) <sub>&#64;Zaid609</sub> | **0** | 7 | <sub>South Jersey</sub> |
-| 354 | [Andy](https://github.com/AndyAtUnur) <sub>&#64;AndyAtUnur</sub> | **0** | 6 | <sub>Jersey</sub> |
-| 355 | [Gautsch](https://github.com/GrandExchanges) <sub>&#64;GrandExchanges</sub> | **0** | 6 | <sub>South Jersey</sub> |
-| 356 | [Jeffreii](https://github.com/Jeffreii) <sub>&#64;Jeffreii</sub> | **0** | 6 | <sub>Jersey</sub> |
-| 357 | [Josh Buck](https://github.com/Josh-Buck) <sub>&#64;Josh-Buck</sub> | **0** | 6 | <sub>South Jersey</sub> |
-| 358 | [Maryemmaterron](https://github.com/Maryemmaterron) <sub>&#64;Maryemmaterron</sub> | **0** | 6 | <sub>Central New Jersey</sub> |
-| 359 | [Sahya Patel](https://github.com/Patels711) <sub>&#64;Patels711</sub> | **0** | 6 | <sub>Central Jersey, New Jersey</sub> |
-| 360 | [Paul S Ngessah](https://github.com/paultopaul) <sub>&#64;paultopaul</sub> | **0** | 6 | <sub>Newark New Jersey</sub> |
-| 361 | [Rahim](https://github.com/rahimali786) <sub>&#64;rahimali786</sub> | **0** | 6 | <sub>4b Cedar Brook DRIVE Cranberry…</sub> |
-| 362 | [Thy.Bretin](https://github.com/ThyBretin) <sub>&#64;ThyBretin</sub> | **0** | 6 | <sub>Jersey</sub> |
-| 363 | [ZEKARIAS WONDMAGEGENHU](https://github.com/Zero10965) <sub>&#64;Zero10965</sub> | **0** | 6 | <sub>jersey</sub> |
-| 364 | [bratalexander](https://github.com/bratalexander) <sub>&#64;bratalexander</sub> | **0** | 5 | <sub>Jersey (JE)</sub> |
-| 365 | [Zaharoula Morfogen](https://github.com/cipherSchema) <sub>&#64;cipherSchema</sub> | **0** | 5 | <sub>jersey &lt;-&gt; nyc</sub> |
-| 366 | [Colin Lubout](https://github.com/ColinLubout) <sub>&#64;ColinLubout</sub> | **0** | 5 | <sub>Jersey (Channel Islands)</sub> |
-| 367 | [Deon van Vuuren](https://github.com/devv-guru) <sub>&#64;devv-guru</sub> | **0** | 5 | <sub>Jersey, Channel Islands</sub> |
-| 368 | [Guy Holvey-Clark](https://github.com/GuyHolvey-Clark) <sub>&#64;GuyHolvey-Clark</sub> | **0** | 5 | <sub>Jersey, Channel Islands</sub> |
-| 369 | [Magnus Olsson](https://github.com/JerseyMagnus) <sub>&#64;JerseyMagnus</sub> | **0** | 5 | <sub>Jersey</sub> |
-| 370 | [lumlumsoblivion](https://github.com/lumlumsoblivion) <sub>&#64;lumlumsoblivion</sub> | **0** | 5 | <sub>Jersey (JE)</sub> |
-| 371 | [Jiajie Lu](https://github.com/ranpo0908) <sub>&#64;ranpo0908</sub> | **0** | 5 | <sub>Hoboken New Jersey</sub> |
-| 372 | [Richard Sims](https://github.com/Richard-Sims) <sub>&#64;Richard-Sims</sub> | **0** | 5 | <sub>St Martin, Jersey</sub> |
-| 373 | [Riddhi Shah](https://github.com/riddhishah1989) <sub>&#64;riddhishah1989</sub> | **0** | 5 | <sub>Westfield New Jersey</sub> |
-| 374 | [SADANAND GOUD KARRE](https://github.com/Sadanandgoud) <sub>&#64;Sadanandgoud</sub> | **0** | 5 | <sub>Atlantic city New jersey</sub> |
-| 375 | [Daniel T](https://github.com/tackied) <sub>&#64;tackied</sub> | **0** | 5 | <sub>South Jersey</sub> |
-| 376 | [Abhishek Kumar](https://github.com/abhishek-automate) <sub>&#64;abhishek-automate</sub> | **0** | 4 | <sub>Piscataway New Jersey</sub> |
-| 377 | [Andrew Blanco](https://github.com/ablanco24) <sub>&#64;ablanco24</sub> | **0** | 4 | <sub>North New Jersey</sub> |
-| 378 | [Agon Dika](https://github.com/agondika) <sub>&#64;agondika</sub> | **0** | 4 | <sub>Totowa New Jersey</sub> |
-| 379 | [Alex Riley](https://github.com/alexriley) <sub>&#64;alexriley</sub> | **0** | 4 | <sub>South Jersey (Greater Philadelp…</sub> |
-| 380 | [Carla &quot;C.POpe&quot; Carlisle](https://github.com/CApope77) <sub>&#64;CApope77</sub> | **0** | 4 | <sub>Straight Outta Jersey</sub> |
-| 381 | [Joshua Klein](https://github.com/champ98nyy) <sub>&#64;champ98nyy</sub> | **0** | 4 | <sub>Northern New Jersey/NYC</sub> |
-| 382 | [Demetrius Couillard](https://github.com/Demetrius32) <sub>&#64;Demetrius32</sub> | **0** | 4 | <sub>South Jersey / Philadelphia</sub> |
-| 383 | [Dominic Turner](https://github.com/DominicTurn) <sub>&#64;DominicTurn</sub> | **0** | 4 | <sub>South Jersey</sub> |
-| 384 | [GH03T](https://github.com/GH03T) <sub>&#64;GH03T</sub> | **0** | 4 | <sub>South Jersey</sub> |
-| 385 | [FUNSHO HABEEB ISSA](https://github.com/issahabeeb1284) <sub>&#64;issahabeeb1284</sub> | **0** | 4 | <sub>NEWARK NEW JERSEY</sub> |
-| 386 | [JamesShuteDev](https://github.com/JamesShuteDev) <sub>&#64;JamesShuteDev</sub> | **0** | 4 | <sub>St Brelade, Jersey, Channel Isl…</sub> |
-| 387 | [Joe Cettina](https://github.com/jcettina) <sub>&#64;jcettina</sub> | **0** | 4 | <sub>Paramus New Jersey</sub> |
-| 388 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **0** | 4 | <sub>Jersey</sub> |
-| 389 | [John Schunk](https://github.com/Jschunk13) <sub>&#64;Jschunk13</sub> | **0** | 4 | <sub>Central New Jersey</sub> |
-| 390 | [Krish Tarkar](https://github.com/krishtarkar-spec) <sub>&#64;krishtarkar-spec</sub> | **0** | 4 | <sub>Jersey City New Jersey</sub> |
-| 391 | [Mark Meyer](https://github.com/meyer4t4-commits) <sub>&#64;meyer4t4-commits</sub> | **0** | 4 | <sub>South Jersey / NYC Metro</sub> |
-| 392 | [NanaEdusahJr](https://github.com/nanaedusah) <sub>&#64;nanaedusah</sub> | **0** | 4 | <sub>Bloomfield New Jersey</sub> |
-| 393 | [Nigel Coxshall](https://github.com/nigelcoxshall) <sub>&#64;nigelcoxshall</sub> | **0** | 4 | <sub>Jersey</sub> |
-| 394 | [Philip Nevill](https://github.com/pznevill) <sub>&#64;pznevill</sub> | **0** | 4 | <sub>North Jersey, New Jersey</sub> |
-| 395 | [ranjithspandana](https://github.com/ranjithspandana) <sub>&#64;ranjithspandana</sub> | **0** | 4 | <sub>West New York New Jersey</sub> |
-| 396 | [Siva Kaushik Yanamandra](https://github.com/SivaKaushik) <sub>&#64;SivaKaushik</sub> | **0** | 4 | <sub>Princeton New Jersey</sub> |
-| 397 | [stepickarafeed](https://github.com/stepickarafeed) <sub>&#64;stepickarafeed</sub> | **0** | 4 | <sub>Jersey (JE)</sub> |
-| 398 | [Alexander Ilam](https://github.com/zander07-a11y) <sub>&#64;zander07-a11y</sub> | **0** | 4 | <sub>Newark New jersey</sub> |
-| 399 | [Joe](https://github.com/89jgoldberg) <sub>&#64;89jgoldberg</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
-| 400 | [Sunny](https://github.com/AeD0G) <sub>&#64;AeD0G</sub> | **0** | 3 | <sub>Bayville New Jersey</sub> |
-| 401 | [Tony](https://github.com/AManteneri) <sub>&#64;AManteneri</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
-| 402 | [Axel](https://github.com/Axel1991) <sub>&#64;Axel1991</sub> | **0** | 3 | <sub>Jersey, Channel Islands</sub> |
-| 403 | [Beelzebot](https://github.com/BeelzebotTheRobotDevil) <sub>&#64;BeelzebotTheRobotDevil</sub> | **0** | 3 | <sub>New New Jersey</sub> |
-| 404 | [Toni Cardoso](https://github.com/camamacheiro) <sub>&#64;camamacheiro</sub> | **0** | 3 | <sub>Jersey</sub> |
-| 405 | [flynewerscoolcold](https://github.com/flynewerscoolcold) <sub>&#64;flynewerscoolcold</sub> | **0** | 3 | <sub>Jersey (JE)</sub> |
-| 406 | [Franz Christian Gonzales](https://github.com/Franz2332) <sub>&#64;Franz2332</sub> | **0** | 3 | <sub>Middlesex New Jersey</sub> |
-| 407 | [Kuro (クロ)](https://github.com/kuro-claw) <sub>&#64;kuro-claw</sub> | **0** | 3 | <sub>an iMac in New Jersey</sub> |
-| 408 | [Lou Jacoby](https://github.com/ljacoby27) <sub>&#64;ljacoby27</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
-| 409 | [Maria M P](https://github.com/maria-madalyna) <sub>&#64;maria-madalyna</sub> | **0** | 3 | <sub>Jersey</sub> |
-| 410 | [Ren Barons](https://github.com/MattCouthon) <sub>&#64;MattCouthon</sub> | **0** | 3 | <sub>Jersey</sub> |
-| 411 | [Renee Biggs](https://github.com/Naybiggs) <sub>&#64;Naybiggs</sub> | **0** | 3 | <sub>South Jersey</sub> |
-| 412 | [Raluca Dumitru](https://github.com/RaluCris) <sub>&#64;RaluCris</sub> | **0** | 3 | <sub>Jersey</sub> |
-| 413 | [randando](https://github.com/randando) <sub>&#64;randando</sub> | **0** | 3 | <sub>South Jersey</sub> |
-| 414 | [rolf gunther thumann](https://github.com/rgthumann) <sub>&#64;rgthumann</sub> | **0** | 3 | <sub>jersey (CI)</sub> |
-| 415 | [Sarvajit Karanth](https://github.com/SarvajitKaranth) <sub>&#64;SarvajitKaranth</sub> | **0** | 3 | <sub>North New Jersey</sub> |
-| 416 | [Sdwssa](https://github.com/sdwssa) <sub>&#64;sdwssa</sub> | **0** | 3 | <sub>Jersey</sub> |
-| 417 | [shadrianbull](https://github.com/shadrianbull) <sub>&#64;shadrianbull</sub> | **0** | 3 | <sub>Jersey (JE)</sub> |
-| 418 | [Stephen Diehl](https://github.com/SPedroD) <sub>&#64;SPedroD</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
-| 419 | [Doggie](https://github.com/264wtsrtv6-eng) <sub>&#64;264wtsrtv6-eng</sub> | **0** | 2 | <sub>old jersey</sub> |
-| 420 | [acewave](https://github.com/acewave) <sub>&#64;acewave</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 421 | [Aidan Tomes](https://github.com/aidantomes) <sub>&#64;aidantomes</sub> | **0** | 2 | <sub>Jersey,CI</sub> |
-| 422 | [Arbazsandhu](https://github.com/Arbazsandhu) <sub>&#64;Arbazsandhu</sub> | **0** | 2 | <sub>bayonne. New Jersey</sub> |
-| 423 | [Brayant Benitez](https://github.com/brayantB) <sub>&#64;brayantB</sub> | **0** | 2 | <sub>Parsippany New Jersey</sub> |
-| 424 | [Lavar](https://github.com/buzzinezz) <sub>&#64;buzzinezz</sub> | **0** | 2 | <sub>south jersey</sub> |
-| 425 | [Colin Hardwick](https://github.com/Colin-Hardwick) <sub>&#64;Colin-Hardwick</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 426 | [Gregg Gibson](https://github.com/ggibson2371) <sub>&#64;ggibson2371</sub> | **0** | 2 | <sub>North Jersey</sub> |
-| 427 | [vasavisrilekha gaddam](https://github.com/Gvasavisrilekha) <sub>&#64;Gvasavisrilekha</sub> | **0** | 2 | <sub>glassboro new jersey</sub> |
-| 428 | [Isabelle](https://github.com/Igelay) <sub>&#64;Igelay</sub> | **0** | 2 | <sub>Central Jersey</sub> |
-| 429 | [Joshua Raslowksy](https://github.com/joshraslowsky) <sub>&#64;joshraslowsky</sub> | **0** | 2 | <sub>Central Jersey</sub> |
-| 430 | [Jason Thompson](https://github.com/JThomps1986) <sub>&#64;JThomps1986</sub> | **0** | 2 | <sub>Jersey, Channel Islands</sub> |
-| 431 | [Justin Clay](https://github.com/justin-clay) <sub>&#64;justin-clay</sub> | **0** | 2 | <sub>Philadelphia / South Jersey Area</sub> |
-| 432 | [Kevin Ackerman](https://github.com/kevinackerman7) <sub>&#64;kevinackerman7</sub> | **0** | 2 | <sub>The College of New Jersey</sub> |
-| 433 | [Kyle Heng](https://github.com/kheng51) <sub>&#64;kheng51</sub> | **0** | 2 | <sub>New York City Metropolitan Area…</sub> |
-| 434 | [Leandro J. Gomes Baroca](https://github.com/LenardDaVinche) <sub>&#64;LenardDaVinche</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 435 | [LikableTester82](https://github.com/LikableTester82) <sub>&#64;LikableTester82</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 436 | [Liz](https://github.com/Liz-bat) <sub>&#64;Liz-bat</sub> | **0** | 2 | <sub>Jersey, Channel Islands</sub> |
-| 437 | [lzhu06](https://github.com/lzhu06) <sub>&#64;lzhu06</sub> | **0** | 2 | <sub>North Jersey</sub> |
-| 438 | [majoritytask](https://github.com/majotiytaskk) <sub>&#64;majotiytaskk</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 439 | [Mayur H Chauhan](https://github.com/MayurHChauhan) <sub>&#64;MayurHChauhan</sub> | **0** | 2 | <sub>Edison New Jersey</sub> |
-| 440 | [Michael Curley](https://github.com/mcurley32) <sub>&#64;mcurley32</sub> | **0** | 2 | <sub>Northern New Jersey</sub> |
-| 441 | [Amjad Hasnain](https://github.com/mjfocus19) <sub>&#64;mjfocus19</sub> | **0** | 2 | <sub>Basking Ridge New Jersey</sub> |
-| 442 | [Paul Young](https://github.com/Paul-v-young) <sub>&#64;Paul-v-young</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 443 | [pollycreative](https://github.com/polly-creative) <sub>&#64;polly-creative</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 444 | [rafiyusufdo](https://github.com/rafiyusufdo) <sub>&#64;rafiyusufdo</sub> | **0** | 2 | <sub>Queens, Manhattan, Jersey, Long…</sub> |
-| 445 | [Erik Vasquez](https://github.com/redragon1) <sub>&#64;redragon1</sub> | **0** | 2 | <sub>South Jersey</sub> |
-| 446 | [Frank Lee](https://github.com/rockdev1130) <sub>&#64;rockdev1130</sub> | **0** | 2 | <sub>East Hanover New Jersey</sub> |
-| 447 | [Sandhiya Shree](https://github.com/sandhiya-shree) <sub>&#64;sandhiya-shree</sub> | **0** | 2 | <sub>Jersey, Channel Islands</sub> |
-| 448 | [Shane Blazovic](https://github.com/SBlaze47) <sub>&#64;SBlaze47</sub> | **0** | 2 | <sub>Branchburg New Jersey</sub> |
-| 449 | [Taresh Mehra](https://github.com/taresh26) <sub>&#64;taresh26</sub> | **0** | 2 | <sub>Edison New Jersey</sub> |
-| 450 | [Levi Adoptante](https://github.com/theleviathan75) <sub>&#64;theleviathan75</sub> | **0** | 2 | <sub>Central Jersey, New Jersey</sub> |
-| 451 | [wcorvino](https://github.com/wcorvino) <sub>&#64;wcorvino</sub> | **0** | 2 | <sub>USA-New Jersey</sub> |
-| 452 | [Andrew](https://github.com/Weatherba0) <sub>&#64;Weatherba0</sub> | **0** | 2 | <sub>Jersey</sub> |
-| 453 | [Lateef Alabi](https://github.com/alabing2014) <sub>&#64;alabing2014</sub> | **0** | 1 | <sub>Secaucus New Jersey</sub> |
-| 454 | [Alpha Sigma Phi](https://github.com/AlphaSigmaPhiNJIT) <sub>&#64;AlphaSigmaPhiNJIT</sub> | **0** | 1 | <sub>New Jersey Institute of Technol…</sub> |
-| 455 | [Andy Jarvis](https://github.com/andyqbix) <sub>&#64;andyqbix</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 456 | [arsdesigns](https://github.com/arsdesigns) <sub>&#64;arsdesigns</sub> | **0** | 1 | <sub>North Jersey</sub> |
-| 457 | [Axyl Brosseau](https://github.com/axylb) <sub>&#64;axylb</sub> | **0** | 1 | <sub>South Jersey</sub> |
-| 458 | [Jeha Lee](https://github.com/bayside1260) <sub>&#64;bayside1260</sub> | **0** | 1 | <sub>Seoul and New Jersey</sub> |
-| 459 | [Bernadette.Araea](https://github.com/BernadetteAraea97) <sub>&#64;BernadetteAraea97</sub> | **0** | 1 | <sub>US New Jersey</sub> |
-| 460 | [Bluedolphinc](https://github.com/Bluedolphinc) <sub>&#64;Bluedolphinc</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 461 | [BruceJAllen](https://github.com/BruceJAllen) <sub>&#64;BruceJAllen</sub> | **0** | 1 | <sub>Princeton New Jersey</sub> |
-| 462 | [Christopher Beynon](https://github.com/ChrisBeynon) <sub>&#64;ChrisBeynon</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 463 | [Clare Jouanny](https://github.com/ClareJouanny) <sub>&#64;ClareJouanny</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 464 | [Steve Daignault](https://github.com/denorien) <sub>&#64;denorien</sub> | **0** | 1 | <sub>South Jersey</sub> |
-| 465 | [Dov Zabrowsky](https://github.com/dovzabrowsky) <sub>&#64;dovzabrowsky</sub> | **0** | 1 | <sub>Lakewood New Jersey</sub> |
-| 466 | [Drew Swenhaugen](https://github.com/drewswenhaugen) <sub>&#64;drewswenhaugen</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 467 | [Eric M Goldstein](https://github.com/EricMGoldstein) <sub>&#64;EricMGoldstein</sub> | **0** | 1 | <sub>Southern New Jersey</sub> |
-| 468 | [Holly](https://github.com/FelineAlpha) <sub>&#64;FelineAlpha</sub> | **0** | 1 | <sub>South Jersey</sub> |
-| 469 | [Fin-Dev](https://github.com/Finxly-Dev) <sub>&#64;Finxly-Dev</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 470 | [Fritzi](https://github.com/fwalshak) <sub>&#64;fwalshak</sub> | **0** | 1 | <sub>Jersey Pines</sub> |
-| 471 | [Glenn Ginest](https://github.com/glennjcesg8) <sub>&#64;glennjcesg8</sub> | **0** | 1 | <sub>Central New Jersey</sub> |
-| 472 | [hollowmangiggs](https://github.com/hollowmangiggs) <sub>&#64;hollowmangiggs</sub> | **0** | 1 | <sub>north new jersey</sub> |
-| 473 | [Jamal W Smith](https://github.com/JamalWin3) <sub>&#64;JamalWin3</sub> | **0** | 1 | <sub>BELLVILLE NEW, JERSEY</sub> |
-| 474 | [James E. Scharf Sr.](https://github.com/jescharf2019) <sub>&#64;jescharf2019</sub> | **0** | 1 | <sub>NorthWest New Jersey</sub> |
-| 475 | [Jimi Josevski](https://github.com/jimi-j) <sub>&#64;jimi-j</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
-| 476 | [John](https://github.com/KandyCodes) <sub>&#64;KandyCodes</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 477 | [KrazyKat77](https://github.com/KrazyKat77) <sub>&#64;KrazyKat77</sub> | **0** | 1 | <sub>Phillipsburg New Jersey</sub> |
-| 478 | [KriDarp Partners Ltd.](https://github.com/kridarppartners) <sub>&#64;kridarppartners</sub> | **0** | 1 | <sub>Jersey, BVI</sub> |
-| 479 | [kshail](https://github.com/kshail) <sub>&#64;kshail</sub> | **0** | 1 | <sub>North New Jersey</sub> |
-| 480 | [Jorge Ivan Ramírez Laredo](https://github.com/laredo115) <sub>&#64;laredo115</sub> | **0** | 1 | <sub>Union City New Jersey</sub> |
-| 481 | [Kent Laserberg](https://github.com/Laserberg) <sub>&#64;Laserberg</sub> | **0** | 1 | <sub>South Jersey</sub> |
-| 482 | [Leonardo Merino](https://github.com/leoemerino) <sub>&#64;leoemerino</sub> | **0** | 1 | <sub>In the land of Shaq: New Jersey</sub> |
-| 483 | [Lex](https://github.com/Lexbree) <sub>&#64;Lexbree</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 484 | [linkby](https://github.com/LinkbytechG) <sub>&#64;LinkbytechG</sub> | **0** | 1 | <sub>4629 Northwest Boulevard Kearny…</sub> |
-| 485 | [Luke Hopton](https://github.com/LukeH-Vaiie) <sub>&#64;LukeH-Vaiie</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 486 | [Matthew Graham](https://github.com/mattg-imprint) <sub>&#64;mattg-imprint</sub> | **0** | 1 | <sub>Union City New Jersey</sub> |
-| 487 | [Matt Dickie](https://github.com/MattsMarketLab) <sub>&#64;MattsMarketLab</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 488 | [mcthorpe](https://github.com/mcthorpe) <sub>&#64;mcthorpe</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 489 | [Medera-P2S Partners Ltd.](https://github.com/med-p2spartners) <sub>&#64;med-p2spartners</sub> | **0** | 1 | <sub>Jersey, BVI</sub> |
-| 490 | [mfbrady1](https://github.com/mfbrady1) <sub>&#64;mfbrady1</sub> | **0** | 1 | <sub>Hamilton New Jersey</sub> |
-| 491 | [Michael Molnar](https://github.com/michaelmolnar) <sub>&#64;michaelmolnar</sub> | **0** | 1 | <sub>The Swamps of Jersey</sub> |
-| 492 | [Mick Brennan](https://github.com/Mick66) <sub>&#64;Mick66</sub> | **0** | 1 | <sub>Jersey, Channel Islands</sub> |
-| 493 | [miniqhaijackson-commits](https://github.com/miniqhaijackson-commits) <sub>&#64;miniqhaijackson-commits</sub> | **0** | 1 | <sub>Bordentown New Jersey</sub> |
-| 494 | [Nahum Augustin](https://github.com/naugustin90) <sub>&#64;naugustin90</sub> | **0** | 1 | <sub>Central Jersey/ New York City A…</sub> |
-| 495 | [Nick DeChristopher](https://github.com/nickdechristopher) <sub>&#64;nickdechristopher</sub> | **0** | 1 | <sub>Princeton New Jersey</sub> |
-| 496 | [Justin](https://github.com/obanazzy) <sub>&#64;obanazzy</sub> | **0** | 1 | <sub>Newark New jersey</sub> |
-| 497 | [Vincent Pecoreno](https://github.com/pecorenv) <sub>&#64;pecorenv</sub> | **0** | 1 | <sub>South Jersey</sub> |
-| 498 | [Phil Imbesi](https://github.com/philimbesi) <sub>&#64;philimbesi</sub> | **0** | 1 | <sub>Southern New Jersey</sub> |
-| 499 | [Carol-Ann](https://github.com/pinkflame1001) <sub>&#64;pinkflame1001</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 500 | [Rush Ptl](https://github.com/PTL-Family) <sub>&#64;PTL-Family</sub> | **0** | 1 | <sub>Morristown New Jersey</sub> |
+| 331 | [ThomasRitchie](https://github.com/METALMAN01) <sub>&#64;METALMAN01</sub> | **0** | 18 | <sub>JERSEY</sub> |
+| 332 | [Jack Pallot](https://github.com/jack-pallot) <sub>&#64;jack-pallot</sub> | **0** | 17 | <sub>Jersey, Channel Islands</sub> |
+| 333 | [bnjces](https://github.com/bnjces) <sub>&#64;bnjces</sub> | **0** | 15 | <sub>South Jersey</sub> |
+| 334 | [Katlyn McDonald](https://github.com/katsby13) <sub>&#64;katsby13</sub> | **0** | 14 | <sub>South Jersey</sub> |
+| 335 | [Chris Remolado](https://github.com/ChrisRemolado) <sub>&#64;ChrisRemolado</sub> | **0** | 12 | <sub>Central New Jersey</sub> |
+| 336 | [Jose Lugo](https://github.com/jlugo32) <sub>&#64;jlugo32</sub> | **0** | 12 | <sub>Philadelphia / South Jersey</sub> |
+| 337 | [Veeramani Ganesan](https://github.com/veerkrithu) <sub>&#64;veerkrithu</sub> | **0** | 12 | <sub>Edison New Jersey</sub> |
+| 338 | [Ranjithkumar](https://github.com/gedaranjith) <sub>&#64;gedaranjith</sub> | **0** | 11 | <sub>jersey</sub> |
+| 339 | [Kent Schellinger](https://github.com/Kent-SJTPO) <sub>&#64;Kent-SJTPO</sub> | **0** | 11 | <sub>Vineland New Jersey</sub> |
+| 340 | [sebby](https://github.com/xsebby) <sub>&#64;xsebby</sub> | **0** | 11 | <sub>jersey</sub> |
+| 341 | [Kristen](https://github.com/kmjnkns) <sub>&#64;kmjnkns</sub> | **0** | 10 | <sub>South Jersey</sub> |
+| 342 | [Manny](https://github.com/mannyrobles) <sub>&#64;mannyrobles</sub> | **0** | 10 | <sub>South Jersey</sub> |
+| 343 | [Rich](https://github.com/rdfk) <sub>&#64;rdfk</sub> | **0** | 10 | <sub>South Jersey</sub> |
+| 344 | [Russell](https://github.com/russischeap) <sub>&#64;russischeap</sub> | **0** | 10 | <sub>Jersey</sub> |
+| 345 | [Tay](https://github.com/Taybroski) <sub>&#64;Taybroski</sub> | **0** | 10 | <sub>Jersey</sub> |
+| 346 | [SEZER CARPAN](https://github.com/grafiktasarim) <sub>&#64;grafiktasarim</sub> | **0** | 9 | <sub>Rockaway New Jersey</sub> |
+| 347 | [Jason Flores](https://github.com/jason-devslopes) <sub>&#64;jason-devslopes</sub> | **0** | 9 | <sub>Newark New Jersey</sub> |
+| 348 | [Jess Kustra](https://github.com/jkustra92) <sub>&#64;jkustra92</sub> | **0** | 9 | <sub>jersey</sub> |
+| 349 | [Victor Sindean](https://github.com/victorsindean) <sub>&#64;victorsindean</sub> | **0** | 9 | <sub>Jersey, CI</sub> |
+| 350 | [John](https://github.com/ArrestedMango) <sub>&#64;ArrestedMango</sub> | **0** | 8 | <sub>South Jersey</sub> |
+| 351 | [David Lindblad](https://github.com/DavidLindblad) <sub>&#64;DavidLindblad</sub> | **0** | 8 | <sub>Jersey</sub> |
+| 352 | [DerekH158](https://github.com/DerekH158) <sub>&#64;DerekH158</sub> | **0** | 8 | <sub>South Jersey</sub> |
+| 353 | [Joseph L Sowers](https://github.com/jsowers34) <sub>&#64;jsowers34</sub> | **0** | 8 | <sub>At RoyalFallsFarm, somewhere in…</sub> |
+| 354 | [Sonfo-Maika Diomande](https://github.com/maikasort) <sub>&#64;maikasort</sub> | **0** | 7 | <sub>Northern New Jersey</sub> |
+| 355 | [Matthew DiGirolamo](https://github.com/MattDege) <sub>&#64;MattDege</sub> | **0** | 7 | <sub>Dumont New Jersey</sub> |
+| 356 | [PSP Health - Synergy](https://github.com/PSP-Health) <sub>&#64;PSP-Health</sub> | **0** | 7 | <sub>Jersey, BVI</sub> |
+| 357 | [Zaid The Admin](https://github.com/Zaid609) <sub>&#64;Zaid609</sub> | **0** | 7 | <sub>South Jersey</sub> |
+| 358 | [Andy](https://github.com/AndyAtUnur) <sub>&#64;AndyAtUnur</sub> | **0** | 6 | <sub>Jersey</sub> |
+| 359 | [Gautsch](https://github.com/GrandExchanges) <sub>&#64;GrandExchanges</sub> | **0** | 6 | <sub>South Jersey</sub> |
+| 360 | [Jeffreii](https://github.com/Jeffreii) <sub>&#64;Jeffreii</sub> | **0** | 6 | <sub>Jersey</sub> |
+| 361 | [Josh Buck](https://github.com/Josh-Buck) <sub>&#64;Josh-Buck</sub> | **0** | 6 | <sub>South Jersey</sub> |
+| 362 | [Maryemmaterron](https://github.com/Maryemmaterron) <sub>&#64;Maryemmaterron</sub> | **0** | 6 | <sub>Central New Jersey</sub> |
+| 363 | [Sahya Patel](https://github.com/Patels711) <sub>&#64;Patels711</sub> | **0** | 6 | <sub>Central Jersey, New Jersey</sub> |
+| 364 | [Paul S Ngessah](https://github.com/paultopaul) <sub>&#64;paultopaul</sub> | **0** | 6 | <sub>Newark New Jersey</sub> |
+| 365 | [Rahim](https://github.com/rahimali786) <sub>&#64;rahimali786</sub> | **0** | 6 | <sub>4b Cedar Brook DRIVE Cranberry…</sub> |
+| 366 | [Thy.Bretin](https://github.com/ThyBretin) <sub>&#64;ThyBretin</sub> | **0** | 6 | <sub>Jersey</sub> |
+| 367 | [ZEKARIAS WONDMAGEGENHU](https://github.com/Zero10965) <sub>&#64;Zero10965</sub> | **0** | 6 | <sub>jersey</sub> |
+| 368 | [bratalexander](https://github.com/bratalexander) <sub>&#64;bratalexander</sub> | **0** | 5 | <sub>Jersey (JE)</sub> |
+| 369 | [Zaharoula Morfogen](https://github.com/cipherSchema) <sub>&#64;cipherSchema</sub> | **0** | 5 | <sub>jersey &lt;-&gt; nyc</sub> |
+| 370 | [Colin Lubout](https://github.com/ColinLubout) <sub>&#64;ColinLubout</sub> | **0** | 5 | <sub>Jersey (Channel Islands)</sub> |
+| 371 | [Deon van Vuuren](https://github.com/devv-guru) <sub>&#64;devv-guru</sub> | **0** | 5 | <sub>Jersey, Channel Islands</sub> |
+| 372 | [Guy Holvey-Clark](https://github.com/GuyHolvey-Clark) <sub>&#64;GuyHolvey-Clark</sub> | **0** | 5 | <sub>Jersey, Channel Islands</sub> |
+| 373 | [Magnus Olsson](https://github.com/JerseyMagnus) <sub>&#64;JerseyMagnus</sub> | **0** | 5 | <sub>Jersey</sub> |
+| 374 | [lumlumsoblivion](https://github.com/lumlumsoblivion) <sub>&#64;lumlumsoblivion</sub> | **0** | 5 | <sub>Jersey (JE)</sub> |
+| 375 | [Jiajie Lu](https://github.com/ranpo0908) <sub>&#64;ranpo0908</sub> | **0** | 5 | <sub>Hoboken New Jersey</sub> |
+| 376 | [Richard Sims](https://github.com/Richard-Sims) <sub>&#64;Richard-Sims</sub> | **0** | 5 | <sub>St Martin, Jersey</sub> |
+| 377 | [Riddhi Shah](https://github.com/riddhishah1989) <sub>&#64;riddhishah1989</sub> | **0** | 5 | <sub>Westfield New Jersey</sub> |
+| 378 | [SADANAND GOUD KARRE](https://github.com/Sadanandgoud) <sub>&#64;Sadanandgoud</sub> | **0** | 5 | <sub>Atlantic city New jersey</sub> |
+| 379 | [Daniel T](https://github.com/tackied) <sub>&#64;tackied</sub> | **0** | 5 | <sub>South Jersey</sub> |
+| 380 | [Abhishek Kumar](https://github.com/abhishek-automate) <sub>&#64;abhishek-automate</sub> | **0** | 4 | <sub>Piscataway New Jersey</sub> |
+| 381 | [Andrew Blanco](https://github.com/ablanco24) <sub>&#64;ablanco24</sub> | **0** | 4 | <sub>North New Jersey</sub> |
+| 382 | [Agon Dika](https://github.com/agondika) <sub>&#64;agondika</sub> | **0** | 4 | <sub>Totowa New Jersey</sub> |
+| 383 | [Alex Riley](https://github.com/alexriley) <sub>&#64;alexriley</sub> | **0** | 4 | <sub>South Jersey (Greater Philadelp…</sub> |
+| 384 | [Carla &quot;C.POpe&quot; Carlisle](https://github.com/CApope77) <sub>&#64;CApope77</sub> | **0** | 4 | <sub>Straight Outta Jersey</sub> |
+| 385 | [Joshua Klein](https://github.com/champ98nyy) <sub>&#64;champ98nyy</sub> | **0** | 4 | <sub>Northern New Jersey/NYC</sub> |
+| 386 | [Demetrius Couillard](https://github.com/Demetrius32) <sub>&#64;Demetrius32</sub> | **0** | 4 | <sub>South Jersey / Philadelphia</sub> |
+| 387 | [Dominic Turner](https://github.com/DominicTurn) <sub>&#64;DominicTurn</sub> | **0** | 4 | <sub>South Jersey</sub> |
+| 388 | [GH03T](https://github.com/GH03T) <sub>&#64;GH03T</sub> | **0** | 4 | <sub>South Jersey</sub> |
+| 389 | [FUNSHO HABEEB ISSA](https://github.com/issahabeeb1284) <sub>&#64;issahabeeb1284</sub> | **0** | 4 | <sub>NEWARK NEW JERSEY</sub> |
+| 390 | [JamesShuteDev](https://github.com/JamesShuteDev) <sub>&#64;JamesShuteDev</sub> | **0** | 4 | <sub>St Brelade, Jersey, Channel Isl…</sub> |
+| 391 | [Joe Cettina](https://github.com/jcettina) <sub>&#64;jcettina</sub> | **0** | 4 | <sub>Paramus New Jersey</sub> |
+| 392 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **0** | 4 | <sub>Jersey</sub> |
+| 393 | [John Schunk](https://github.com/Jschunk13) <sub>&#64;Jschunk13</sub> | **0** | 4 | <sub>Central New Jersey</sub> |
+| 394 | [Krish Tarkar](https://github.com/krishtarkar-spec) <sub>&#64;krishtarkar-spec</sub> | **0** | 4 | <sub>Jersey City New Jersey</sub> |
+| 395 | [Mark Meyer](https://github.com/meyer4t4-commits) <sub>&#64;meyer4t4-commits</sub> | **0** | 4 | <sub>South Jersey / NYC Metro</sub> |
+| 396 | [NanaEdusahJr](https://github.com/nanaedusah) <sub>&#64;nanaedusah</sub> | **0** | 4 | <sub>Bloomfield New Jersey</sub> |
+| 397 | [Nigel Coxshall](https://github.com/nigelcoxshall) <sub>&#64;nigelcoxshall</sub> | **0** | 4 | <sub>Jersey</sub> |
+| 398 | [Philip Nevill](https://github.com/pznevill) <sub>&#64;pznevill</sub> | **0** | 4 | <sub>North Jersey, New Jersey</sub> |
+| 399 | [ranjithspandana](https://github.com/ranjithspandana) <sub>&#64;ranjithspandana</sub> | **0** | 4 | <sub>West New York New Jersey</sub> |
+| 400 | [Siva Kaushik Yanamandra](https://github.com/SivaKaushik) <sub>&#64;SivaKaushik</sub> | **0** | 4 | <sub>Princeton New Jersey</sub> |
+| 401 | [stepickarafeed](https://github.com/stepickarafeed) <sub>&#64;stepickarafeed</sub> | **0** | 4 | <sub>Jersey (JE)</sub> |
+| 402 | [Alexander Ilam](https://github.com/zander07-a11y) <sub>&#64;zander07-a11y</sub> | **0** | 4 | <sub>Newark New jersey</sub> |
+| 403 | [Joe](https://github.com/89jgoldberg) <sub>&#64;89jgoldberg</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
+| 404 | [Sunny](https://github.com/AeD0G) <sub>&#64;AeD0G</sub> | **0** | 3 | <sub>Bayville New Jersey</sub> |
+| 405 | [Tony](https://github.com/AManteneri) <sub>&#64;AManteneri</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
+| 406 | [Axel](https://github.com/Axel1991) <sub>&#64;Axel1991</sub> | **0** | 3 | <sub>Jersey, Channel Islands</sub> |
+| 407 | [Beelzebot](https://github.com/BeelzebotTheRobotDevil) <sub>&#64;BeelzebotTheRobotDevil</sub> | **0** | 3 | <sub>New New Jersey</sub> |
+| 408 | [Toni Cardoso](https://github.com/camamacheiro) <sub>&#64;camamacheiro</sub> | **0** | 3 | <sub>Jersey</sub> |
+| 409 | [flynewerscoolcold](https://github.com/flynewerscoolcold) <sub>&#64;flynewerscoolcold</sub> | **0** | 3 | <sub>Jersey (JE)</sub> |
+| 410 | [Franz Christian Gonzales](https://github.com/Franz2332) <sub>&#64;Franz2332</sub> | **0** | 3 | <sub>Middlesex New Jersey</sub> |
+| 411 | [Kuro (クロ)](https://github.com/kuro-claw) <sub>&#64;kuro-claw</sub> | **0** | 3 | <sub>an iMac in New Jersey</sub> |
+| 412 | [Lou Jacoby](https://github.com/ljacoby27) <sub>&#64;ljacoby27</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
+| 413 | [Maria M P](https://github.com/maria-madalyna) <sub>&#64;maria-madalyna</sub> | **0** | 3 | <sub>Jersey</sub> |
+| 414 | [Ren Barons](https://github.com/MattCouthon) <sub>&#64;MattCouthon</sub> | **0** | 3 | <sub>Jersey</sub> |
+| 415 | [Renee Biggs](https://github.com/Naybiggs) <sub>&#64;Naybiggs</sub> | **0** | 3 | <sub>South Jersey</sub> |
+| 416 | [Raluca Dumitru](https://github.com/RaluCris) <sub>&#64;RaluCris</sub> | **0** | 3 | <sub>Jersey</sub> |
+| 417 | [randando](https://github.com/randando) <sub>&#64;randando</sub> | **0** | 3 | <sub>South Jersey</sub> |
+| 418 | [rolf gunther thumann](https://github.com/rgthumann) <sub>&#64;rgthumann</sub> | **0** | 3 | <sub>jersey (CI)</sub> |
+| 419 | [Sarvajit Karanth](https://github.com/SarvajitKaranth) <sub>&#64;SarvajitKaranth</sub> | **0** | 3 | <sub>North New Jersey</sub> |
+| 420 | [Sdwssa](https://github.com/sdwssa) <sub>&#64;sdwssa</sub> | **0** | 3 | <sub>Jersey</sub> |
+| 421 | [shadrianbull](https://github.com/shadrianbull) <sub>&#64;shadrianbull</sub> | **0** | 3 | <sub>Jersey (JE)</sub> |
+| 422 | [Stephen Diehl](https://github.com/SPedroD) <sub>&#64;SPedroD</sub> | **0** | 3 | <sub>Central New Jersey</sub> |
+| 423 | [Doggie](https://github.com/264wtsrtv6-eng) <sub>&#64;264wtsrtv6-eng</sub> | **0** | 2 | <sub>old jersey</sub> |
+| 424 | [acewave](https://github.com/acewave) <sub>&#64;acewave</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 425 | [Aidan Tomes](https://github.com/aidantomes) <sub>&#64;aidantomes</sub> | **0** | 2 | <sub>Jersey,CI</sub> |
+| 426 | [Arbazsandhu](https://github.com/Arbazsandhu) <sub>&#64;Arbazsandhu</sub> | **0** | 2 | <sub>bayonne. New Jersey</sub> |
+| 427 | [Brayant Benitez](https://github.com/brayantB) <sub>&#64;brayantB</sub> | **0** | 2 | <sub>Parsippany New Jersey</sub> |
+| 428 | [Lavar](https://github.com/buzzinezz) <sub>&#64;buzzinezz</sub> | **0** | 2 | <sub>south jersey</sub> |
+| 429 | [Colin Hardwick](https://github.com/Colin-Hardwick) <sub>&#64;Colin-Hardwick</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 430 | [Gregg Gibson](https://github.com/ggibson2371) <sub>&#64;ggibson2371</sub> | **0** | 2 | <sub>North Jersey</sub> |
+| 431 | [vasavisrilekha gaddam](https://github.com/Gvasavisrilekha) <sub>&#64;Gvasavisrilekha</sub> | **0** | 2 | <sub>glassboro new jersey</sub> |
+| 432 | [Isabelle](https://github.com/Igelay) <sub>&#64;Igelay</sub> | **0** | 2 | <sub>Central Jersey</sub> |
+| 433 | [Joshua Raslowksy](https://github.com/joshraslowsky) <sub>&#64;joshraslowsky</sub> | **0** | 2 | <sub>Central Jersey</sub> |
+| 434 | [Jason Thompson](https://github.com/JThomps1986) <sub>&#64;JThomps1986</sub> | **0** | 2 | <sub>Jersey, Channel Islands</sub> |
+| 435 | [Justin Clay](https://github.com/justin-clay) <sub>&#64;justin-clay</sub> | **0** | 2 | <sub>Philadelphia / South Jersey Area</sub> |
+| 436 | [Kevin Ackerman](https://github.com/kevinackerman7) <sub>&#64;kevinackerman7</sub> | **0** | 2 | <sub>The College of New Jersey</sub> |
+| 437 | [Kyle Heng](https://github.com/kheng51) <sub>&#64;kheng51</sub> | **0** | 2 | <sub>New York City Metropolitan Area…</sub> |
+| 438 | [Leandro J. Gomes Baroca](https://github.com/LenardDaVinche) <sub>&#64;LenardDaVinche</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 439 | [LikableTester82](https://github.com/LikableTester82) <sub>&#64;LikableTester82</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 440 | [Liz](https://github.com/Liz-bat) <sub>&#64;Liz-bat</sub> | **0** | 2 | <sub>Jersey, Channel Islands</sub> |
+| 441 | [lzhu06](https://github.com/lzhu06) <sub>&#64;lzhu06</sub> | **0** | 2 | <sub>North Jersey</sub> |
+| 442 | [majoritytask](https://github.com/majotiytaskk) <sub>&#64;majotiytaskk</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 443 | [Mayur H Chauhan](https://github.com/MayurHChauhan) <sub>&#64;MayurHChauhan</sub> | **0** | 2 | <sub>Edison New Jersey</sub> |
+| 444 | [Michael Curley](https://github.com/mcurley32) <sub>&#64;mcurley32</sub> | **0** | 2 | <sub>Northern New Jersey</sub> |
+| 445 | [Amjad Hasnain](https://github.com/mjfocus19) <sub>&#64;mjfocus19</sub> | **0** | 2 | <sub>Basking Ridge New Jersey</sub> |
+| 446 | [Paul Young](https://github.com/Paul-v-young) <sub>&#64;Paul-v-young</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 447 | [pollycreative](https://github.com/polly-creative) <sub>&#64;polly-creative</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 448 | [rafiyusufdo](https://github.com/rafiyusufdo) <sub>&#64;rafiyusufdo</sub> | **0** | 2 | <sub>Queens, Manhattan, Jersey, Long…</sub> |
+| 449 | [Erik Vasquez](https://github.com/redragon1) <sub>&#64;redragon1</sub> | **0** | 2 | <sub>South Jersey</sub> |
+| 450 | [Frank Lee](https://github.com/rockdev1130) <sub>&#64;rockdev1130</sub> | **0** | 2 | <sub>East Hanover New Jersey</sub> |
+| 451 | [Sandhiya Shree](https://github.com/sandhiya-shree) <sub>&#64;sandhiya-shree</sub> | **0** | 2 | <sub>Jersey, Channel Islands</sub> |
+| 452 | [Shane Blazovic](https://github.com/SBlaze47) <sub>&#64;SBlaze47</sub> | **0** | 2 | <sub>Branchburg New Jersey</sub> |
+| 453 | [Taresh Mehra](https://github.com/taresh26) <sub>&#64;taresh26</sub> | **0** | 2 | <sub>Edison New Jersey</sub> |
+| 454 | [Levi Adoptante](https://github.com/theleviathan75) <sub>&#64;theleviathan75</sub> | **0** | 2 | <sub>Central Jersey, New Jersey</sub> |
+| 455 | [wcorvino](https://github.com/wcorvino) <sub>&#64;wcorvino</sub> | **0** | 2 | <sub>USA-New Jersey</sub> |
+| 456 | [Andrew](https://github.com/Weatherba0) <sub>&#64;Weatherba0</sub> | **0** | 2 | <sub>Jersey</sub> |
+| 457 | [Lateef Alabi](https://github.com/alabing2014) <sub>&#64;alabing2014</sub> | **0** | 1 | <sub>Secaucus New Jersey</sub> |
+| 458 | [Alpha Sigma Phi](https://github.com/AlphaSigmaPhiNJIT) <sub>&#64;AlphaSigmaPhiNJIT</sub> | **0** | 1 | <sub>New Jersey Institute of Technol…</sub> |
+| 459 | [Andy Jarvis](https://github.com/andyqbix) <sub>&#64;andyqbix</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 460 | [arsdesigns](https://github.com/arsdesigns) <sub>&#64;arsdesigns</sub> | **0** | 1 | <sub>North Jersey</sub> |
+| 461 | [Axyl Brosseau](https://github.com/axylb) <sub>&#64;axylb</sub> | **0** | 1 | <sub>South Jersey</sub> |
+| 462 | [Jeha Lee](https://github.com/bayside1260) <sub>&#64;bayside1260</sub> | **0** | 1 | <sub>Seoul and New Jersey</sub> |
+| 463 | [Bernadette.Araea](https://github.com/BernadetteAraea97) <sub>&#64;BernadetteAraea97</sub> | **0** | 1 | <sub>US New Jersey</sub> |
+| 464 | [Bluedolphinc](https://github.com/Bluedolphinc) <sub>&#64;Bluedolphinc</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 465 | [BruceJAllen](https://github.com/BruceJAllen) <sub>&#64;BruceJAllen</sub> | **0** | 1 | <sub>Princeton New Jersey</sub> |
+| 466 | [Christopher Beynon](https://github.com/ChrisBeynon) <sub>&#64;ChrisBeynon</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 467 | [Clare Jouanny](https://github.com/ClareJouanny) <sub>&#64;ClareJouanny</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 468 | [Steve Daignault](https://github.com/denorien) <sub>&#64;denorien</sub> | **0** | 1 | <sub>South Jersey</sub> |
+| 469 | [Dov Zabrowsky](https://github.com/dovzabrowsky) <sub>&#64;dovzabrowsky</sub> | **0** | 1 | <sub>Lakewood New Jersey</sub> |
+| 470 | [Drew Swenhaugen](https://github.com/drewswenhaugen) <sub>&#64;drewswenhaugen</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 471 | [Eric M Goldstein](https://github.com/EricMGoldstein) <sub>&#64;EricMGoldstein</sub> | **0** | 1 | <sub>Southern New Jersey</sub> |
+| 472 | [Holly](https://github.com/FelineAlpha) <sub>&#64;FelineAlpha</sub> | **0** | 1 | <sub>South Jersey</sub> |
+| 473 | [Fin-Dev](https://github.com/Finxly-Dev) <sub>&#64;Finxly-Dev</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 474 | [Fritzi](https://github.com/fwalshak) <sub>&#64;fwalshak</sub> | **0** | 1 | <sub>Jersey Pines</sub> |
+| 475 | [Glenn Ginest](https://github.com/glennjcesg8) <sub>&#64;glennjcesg8</sub> | **0** | 1 | <sub>Central New Jersey</sub> |
+| 476 | [hollowmangiggs](https://github.com/hollowmangiggs) <sub>&#64;hollowmangiggs</sub> | **0** | 1 | <sub>north new jersey</sub> |
+| 477 | [Jamal W Smith](https://github.com/JamalWin3) <sub>&#64;JamalWin3</sub> | **0** | 1 | <sub>BELLVILLE NEW, JERSEY</sub> |
+| 478 | [James E. Scharf Sr.](https://github.com/jescharf2019) <sub>&#64;jescharf2019</sub> | **0** | 1 | <sub>NorthWest New Jersey</sub> |
+| 479 | [Jimi Josevski](https://github.com/jimi-j) <sub>&#64;jimi-j</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
+| 480 | [John](https://github.com/KandyCodes) <sub>&#64;KandyCodes</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 481 | [KrazyKat77](https://github.com/KrazyKat77) <sub>&#64;KrazyKat77</sub> | **0** | 1 | <sub>Phillipsburg New Jersey</sub> |
+| 482 | [KriDarp Partners Ltd.](https://github.com/kridarppartners) <sub>&#64;kridarppartners</sub> | **0** | 1 | <sub>Jersey, BVI</sub> |
+| 483 | [kshail](https://github.com/kshail) <sub>&#64;kshail</sub> | **0** | 1 | <sub>North New Jersey</sub> |
+| 484 | [Jorge Ivan Ramírez Laredo](https://github.com/laredo115) <sub>&#64;laredo115</sub> | **0** | 1 | <sub>Union City New Jersey</sub> |
+| 485 | [Kent Laserberg](https://github.com/Laserberg) <sub>&#64;Laserberg</sub> | **0** | 1 | <sub>South Jersey</sub> |
+| 486 | [Leonardo Merino](https://github.com/leoemerino) <sub>&#64;leoemerino</sub> | **0** | 1 | <sub>In the land of Shaq: New Jersey</sub> |
+| 487 | [Lex](https://github.com/Lexbree) <sub>&#64;Lexbree</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 488 | [linkby](https://github.com/LinkbytechG) <sub>&#64;LinkbytechG</sub> | **0** | 1 | <sub>4629 Northwest Boulevard Kearny…</sub> |
+| 489 | [Luke Hopton](https://github.com/LukeH-Vaiie) <sub>&#64;LukeH-Vaiie</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 490 | [Matthew Graham](https://github.com/mattg-imprint) <sub>&#64;mattg-imprint</sub> | **0** | 1 | <sub>Union City New Jersey</sub> |
+| 491 | [Matt Dickie](https://github.com/MattsMarketLab) <sub>&#64;MattsMarketLab</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 492 | [mcthorpe](https://github.com/mcthorpe) <sub>&#64;mcthorpe</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 493 | [Medera-P2S Partners Ltd.](https://github.com/med-p2spartners) <sub>&#64;med-p2spartners</sub> | **0** | 1 | <sub>Jersey, BVI</sub> |
+| 494 | [mfbrady1](https://github.com/mfbrady1) <sub>&#64;mfbrady1</sub> | **0** | 1 | <sub>Hamilton New Jersey</sub> |
+| 495 | [Michael Molnar](https://github.com/michaelmolnar) <sub>&#64;michaelmolnar</sub> | **0** | 1 | <sub>The Swamps of Jersey</sub> |
+| 496 | [Mick Brennan](https://github.com/Mick66) <sub>&#64;Mick66</sub> | **0** | 1 | <sub>Jersey, Channel Islands</sub> |
+| 497 | [miniqhaijackson-commits](https://github.com/miniqhaijackson-commits) <sub>&#64;miniqhaijackson-commits</sub> | **0** | 1 | <sub>Bordentown New Jersey</sub> |
+| 498 | [Nahum Augustin](https://github.com/naugustin90) <sub>&#64;naugustin90</sub> | **0** | 1 | <sub>Central Jersey/ New York City A…</sub> |
+| 499 | [Nick DeChristopher](https://github.com/nickdechristopher) <sub>&#64;nickdechristopher</sub> | **0** | 1 | <sub>Princeton New Jersey</sub> |
+| 500 | [Justin](https://github.com/obanazzy) <sub>&#64;obanazzy</sub> | **0** | 1 | <sub>Newark New jersey</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–629</b></summary>
+<summary><b>Ranks 501–638</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Ruth-Esthel Campiz](https://github.com/rcampizCreates) <sub>&#64;rcampizCreates</sub> | **0** | 1 | <sub>Central New Jersey</sub> |
-| 502 | [RmkJersey](https://github.com/RmkJersey) <sub>&#64;RmkJersey</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 503 | [rpm61](https://github.com/rpm61) <sub>&#64;rpm61</sub> | **0** | 1 | <sub>The swamps of Jersey</sub> |
-| 504 | [Ryan Campbell](https://github.com/Ryan5629) <sub>&#64;Ryan5629</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
-| 505 | [Shmuel Tessler](https://github.com/Samtee-1) <sub>&#64;Samtee-1</sub> | **0** | 1 | <sub>Lakewood New Jersey</sub> |
-| 506 | [Mike](https://github.com/SeriesXM) <sub>&#64;SeriesXM</sub> | **0** | 1 | <sub>North Jersey</sub> |
-| 507 | [Jigar Joshi](https://github.com/sf-jigar) <sub>&#64;sf-jigar</sub> | **0** | 1 | <sub>Jersey, Channel Islands</sub> |
-| 508 | [shotkin](https://github.com/shotkin) <sub>&#64;shotkin</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
-| 509 | [Siwagorn Soper](https://github.com/siwagornsoper) <sub>&#64;siwagornsoper</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
-| 510 | [SkunknBonez](https://github.com/SkunknBones) <sub>&#64;SkunknBones</sub> | **0** | 1 | <sub>All over the Metta World live f…</sub> |
-| 511 | [Steven Kerstein](https://github.com/smkerstein) <sub>&#64;smkerstein</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
-| 512 | [Simon Ropert](https://github.com/sropert) <sub>&#64;sropert</sub> | **0** | 1 | <sub>Jersey, Channel Islands</sub> |
-| 513 | [Tim Harris](https://github.com/TimHarrisGW) <sub>&#64;TimHarrisGW</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 514 | [Toni Molina](https://github.com/tonimolinamontes) <sub>&#64;tonimolinamontes</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 515 | [Yan](https://github.com/yannicks2) <sub>&#64;yannicks2</sub> | **0** | 1 | <sub>Jersey</sub> |
-| 516 | [1-800-ITECHEDTHAT](https://github.com/1-800-ITECHEDTHAT) <sub>&#64;1-800-ITECHEDTHAT</sub> | **0** | 0 | <sub>JERSEY</sub> |
-| 517 | [Jacob Hofmann](https://github.com/1712Yh568) <sub>&#64;1712Yh568</sub> | **0** | 0 | <sub>Lakewood New Jersey</sub> |
-| 518 | [Ana Mariely Rojas](https://github.com/6707432) <sub>&#64;6707432</sub> | **0** | 0 | <sub>Lodi New Jersey</sub> |
-| 519 | [750Royals](https://github.com/750Royals) <sub>&#64;750Royals</sub> | **0** | 0 | <sub>South Brunswick New Jersey</sub> |
-| 520 | [Drew G](https://github.com/Agartner79) <sub>&#64;Agartner79</sub> | **0** | 0 | <sub>Dirty Jersey</sub> |
-| 521 | [Andrew Harris](https://github.com/aharris9904) <sub>&#64;aharris9904</sub> | **0** | 0 | <sub>29 King George Road, Green Broo…</sub> |
-| 522 | [Aitken Industries](https://github.com/Aitken-Industries) <sub>&#64;Aitken-Industries</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 523 | [Robert Davey](https://github.com/AlistairsTowing) <sub>&#64;AlistairsTowing</sub> | **0** | 0 | <sub>Irvington New Jersey</sub> |
-| 524 | [Amar](https://github.com/amar-14) <sub>&#64;amar-14</sub> | **0** | 0 | <sub>Hillsborough New Jersey</sub> |
-| 525 | [Andrea Waddell](https://github.com/andreawaddell1990-MD) <sub>&#64;andreawaddell1990-MD</sub> | **0** | 0 | <sub>street: 8301 Atlantic Ave city:…</sub> |
-| 526 | [Anirban (Ani) Ganguly](https://github.com/anirbanganguly-boop) <sub>&#64;anirbanganguly-boop</sub> | **0** | 0 | <sub>Central Jersey</sub> |
-| 527 | [Freddie DG](https://github.com/asksimplyrg) <sub>&#64;asksimplyrg</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 528 | [Lu-Lion](https://github.com/avilaexit105avila-blip) <sub>&#64;avilaexit105avila-blip</sub> | **0** | 0 | <sub>Long Branch New Jersey</sub> |
-| 529 | [Brandon Outlaw](https://github.com/Baoutlaw) <sub>&#64;Baoutlaw</sub> | **0** | 0 | <sub>South Jersey</sub> |
-| 530 | [EdytaBuard](https://github.com/BMF-Design) <sub>&#64;BMF-Design</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 531 | [Brand New MD](https://github.com/BrandNewMD) <sub>&#64;BrandNewMD</sub> | **0** | 0 | <sub>25 Wexford Dr Mendham Borough N…</sub> |
-| 532 | [Cayman](https://github.com/caymankos) <sub>&#64;caymankos</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 533 | [Chris DiStasio](https://github.com/chrisdistasio) <sub>&#64;chrisdistasio</sub> | **0** | 0 | <sub>US-New Jersey</sub> |
-| 534 | [The Clarity Project](https://github.com/ClarityProject) <sub>&#64;ClarityProject</sub> | **0** | 0 | <sub>Jersey - Channel Islands</sub> |
-| 535 | [Craig Marett](https://github.com/craigmarett) <sub>&#64;craigmarett</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 536 | [Creative Windows](https://github.com/creativewindows) <sub>&#64;creativewindows</sub> | **0** | 0 | <sub>Les Quennevais Park, St. Brelad…</sub> |
-| 537 | [Matthew Springer](https://github.com/ctx-mspringer-mtrspringer) <sub>&#64;ctx-mspringer-mtrspringer</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 538 | [Eamonn](https://github.com/Curtisboooy) <sub>&#64;Curtisboooy</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 539 | [Dampan.](https://github.com/dampan85a) <sub>&#64;dampan85a</sub> | **0** | 0 | <sub>South Jersey.</sub> |
-| 540 | [Dhihan Ahmed](https://github.com/Dhihan-A) <sub>&#64;Dhihan-A</sub> | **0** | 0 | <sub>30 Hudson Street, Jersey Street</sub> |
-| 541 | [Skelly](https://github.com/Epicslith) <sub>&#64;Epicslith</sub> | **0** | 0 | <sub>Jersey (Channel Islands)</sub> |
-| 542 | [Ray C](https://github.com/ERA818) <sub>&#64;ERA818</sub> | **0** | 0 | <sub>North Jersey</sub> |
-| 543 | [EVie](https://github.com/evieondemand) <sub>&#64;evieondemand</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 544 | [Extramillions](https://github.com/Extramillions) <sub>&#64;Extramillions</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 545 | [Faiz Elahi](https://github.com/fecoh) <sub>&#64;fecoh</sub> | **0** | 0 | <sub>Princeton New Jersey</sub> |
-| 546 | [Foram H Upala](https://github.com/ForamUpala) <sub>&#64;ForamUpala</sub> | **0** | 0 | <sub>jersey</sub> |
-| 547 | [:Sean- Guy; .Gibson:](https://github.com/gibsonsean633-code) <sub>&#64;gibsonsean633-code</sub> | **0** | 0 | <sub>Somerset County New Jersey</sub> |
-| 548 | [Grzegorz](https://github.com/gkordowski) <sub>&#64;gkordowski</sub> | **0** | 0 | <sub>JERSEY</sub> |
-| 549 | [Graham Single](https://github.com/grahamsingle) <sub>&#64;grahamsingle</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
-| 550 | [Grzegorz Kordowski](https://github.com/Gregster1978Jersey) <sub>&#64;Gregster1978Jersey</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 551 | [Ghasan Abdallah](https://github.com/Gus1989woda1985) <sub>&#64;Gus1989woda1985</sub> | **0** | 0 | <sub>Pattison New Jersey</sub> |
-| 552 | [Joe Harvey](https://github.com/HARVS1789UK-FINDER) <sub>&#64;HARVS1789UK-FINDER</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 553 | [Joe Harvey](https://github.com/HARVS1789UK-VAIIE) <sub>&#64;HARVS1789UK-VAIIE</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
-| 554 | [Hibachi Panda](https://github.com/Hibachipanda38) <sub>&#64;Hibachipanda38</sub> | **0** | 0 | <sub>Miami California New York New J…</sub> |
-| 555 | [Maria Alvarez](https://github.com/IC-Maria) <sub>&#64;IC-Maria</sub> | **0** | 0 | <sub>Central New Jersey (yes, that i…</sub> |
-| 556 | [Alex Watson](https://github.com/imalexwatson) <sub>&#64;imalexwatson</sub> | **0** | 0 | <sub>St Helier, Jersey</sub> |
-| 557 | [Kylian](https://github.com/imksnv) <sub>&#64;imksnv</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 558 | [James Lyons](https://github.com/jameslyonsiv) <sub>&#64;jameslyonsiv</sub> | **0** | 0 | <sub>New York New Jersey</sub> |
-| 559 | [jamiepottingshed](https://github.com/jamiepottingshed) <sub>&#64;jamiepottingshed</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 560 | [Jeirok](https://github.com/Jeirok) <sub>&#64;Jeirok</sub> | **0** | 0 | <sub>Dirty Jersey</sub> |
-| 561 | [Jersey Drainage - Blocked Drains](https://github.com/jerseydrainage) <sub>&#64;jerseydrainage</sub> | **0** | 0 | <sub>La Rue Hilgrove Jersey, JE3 9EZ</sub> |
-| 562 | [Jersey Gryphon](https://github.com/JerseyGryphon) <sub>&#64;JerseyGryphon</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 563 | [Justin Guiliano](https://github.com/jguiliano-hdr) <sub>&#64;jguiliano-hdr</sub> | **0** | 0 | <sub>South Jersey</sub> |
-| 564 | [jlabje](https://github.com/jlabje) <sub>&#64;jlabje</sub> | **0** | 0 | <sub>JERSEY</sub> |
-| 565 | [Cole](https://github.com/Jnycole76) <sub>&#64;Jnycole76</sub> | **0** | 0 | <sub>Jersey/New York</sub> |
-| 566 | [Jose Ferreira](https://github.com/joeferreira-wq) <sub>&#64;joeferreira-wq</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 567 | [Jonny Flanagan](https://github.com/JonnyFlanoEWG) <sub>&#64;JonnyFlanoEWG</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 568 | [Joseph D&#39;Agostino](https://github.com/Joseph-DAgostino) <sub>&#64;Joseph-DAgostino</sub> | **0** | 0 | <sub>Northern New Jersey</sub> |
-| 569 | [☆Alexstar☆](https://github.com/jungle24) <sub>&#64;jungle24</sub> | **0** | 0 | <sub>Hackensack New Jersey</sub> |
-| 570 | [Mr. Brown](https://github.com/KBrown5895) <sub>&#64;KBrown5895</sub> | **0** | 0 | <sub>Jersey, Hightstown</sub> |
-| 571 | [Dr. Pulin Patel](https://github.com/kespramedical) <sub>&#64;kespramedical</sub> | **0** | 0 | <sub>Edison New Jersey</sub> |
-| 572 | [Kent Laserberg](https://github.com/KomputerKoder) <sub>&#64;KomputerKoder</sub> | **0** | 0 | <sub>South Jersey</sub> |
-| 573 | [lock.je](https://github.com/lockyeziktech) <sub>&#64;lockyeziktech</sub> | **0** | 0 | <sub>jersey</sub> |
-| 574 | [Lucca Interiors - Software](https://github.com/lucca-intranet-admin) <sub>&#64;lucca-intranet-admin</sub> | **0** | 0 | <sub>Englewood New Jersey</sub> |
-| 575 | [Old Timer](https://github.com/LZMF1) <sub>&#64;LZMF1</sub> | **0** | 0 | <sub>Dirty Jersey</sub> |
-| 576 | [Sebastian Mahecha](https://github.com/mahechs1-blip) <sub>&#64;mahechs1-blip</sub> | **0** | 0 | <sub>Ewing New Jersey</sub> |
-| 577 | [MajoranaPH](https://github.com/MajoranaPH) <sub>&#64;MajoranaPH</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 578 | [Mark Cadby](https://github.com/Mark-Cadby) <sub>&#64;Mark-Cadby</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 579 | [Mark Bisson](https://github.com/markbisson) <sub>&#64;markbisson</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 580 | [Psychic Tarot card reader](https://github.com/MarkChaires142312) <sub>&#64;MarkChaires142312</sub> | **0** | 0 | <sub>119 van Winkle ave jersy City n…</sub> |
-| 581 | [Maryann Laurence](https://github.com/maryannlaurence25) <sub>&#64;maryannlaurence25</sub> | **0** | 0 | <sub>Trenton New Jersey</sub> |
-| 582 | [UDAHEMUKA MBANZAMIHIGO KELVIN](https://github.com/Mbanzamihigo-Kelvin) <sub>&#64;Mbanzamihigo-Kelvin</sub> | **0** | 0 | <sub>PALISADES PARK NEW JERSEY</sub> |
-| 583 | [Michael](https://github.com/Mcardona81) <sub>&#64;Mcardona81</sub> | **0** | 0 | <sub>North New Jersey</sub> |
-| 584 | [Mounir Elmously](https://github.com/melmously-microsoft) <sub>&#64;melmously-microsoft</sub> | **0** | 0 | <sub>Ne Jersey</sub> |
-| 585 | [Metin Agar](https://github.com/Metehanma) <sub>&#64;Metehanma</sub> | **0** | 0 | <sub>Chatham New Jersey</sub> |
-| 586 | [Murali Talanayar](https://github.com/mtalanay) <sub>&#64;mtalanay</sub> | **0** | 0 | <sub>Rahway New Jersey</sub> |
-| 587 | [Star Morin](https://github.com/N114068) <sub>&#64;N114068</sub> | **0** | 0 | <sub>Central New Jersey</sub> |
-| 588 | [Rafal Niezabitowski](https://github.com/nzbtx) <sub>&#64;nzbtx</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 589 | [Oliver Buterbaugh](https://github.com/obuterbaugh42) <sub>&#64;obuterbaugh42</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
-| 590 | [Monica Opris](https://github.com/oprim-dot) <sub>&#64;oprim-dot</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 591 | [Warghoul](https://github.com/OrdoMonstrum) <sub>&#64;OrdoMonstrum</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 592 | [Jersey Cyber Security Centre](https://github.com/Paul-Dutot) <sub>&#64;Paul-Dutot</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 593 | [Paul Bratch](https://github.com/paulbratch) <sub>&#64;paulbratch</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 594 | [peterwuniversa-dotcom](https://github.com/peterwuniversa-dotcom) <sub>&#64;peterwuniversa-dotcom</sub> | **0** | 0 | <sub>NJew Jersey, New York, Las Vega…</sub> |
-| 595 | [prabob](https://github.com/prachad29-maker) <sub>&#64;prachad29-maker</sub> | **0** | 0 | <sub>rutherford new jersey</sub> |
-| 596 | [Project Accountants](https://github.com/ProjectAccountants) <sub>&#64;ProjectAccountants</sub> | **0** | 0 | <sub>Ground Floor Office 33 Gloucest…</sub> |
-| 597 | [23](https://github.com/quandorondo23) <sub>&#64;quandorondo23</sub> | **0** | 0 | <sub>Nova Jersey</sub> |
-| 598 | [Nieli](https://github.com/redhandhigh) <sub>&#64;redhandhigh</sub> | **0** | 0 | <sub>south jersey/philadelphia</sub> |
-| 599 | [Reelxia](https://github.com/Reelxia-micro-drama) <sub>&#64;Reelxia-micro-drama</sub> | **0** | 0 | <sub>53 Frontage Rd Clinton NJ 08827…</sub> |
-| 600 | [Richard Procter](https://github.com/richardprocter) <sub>&#64;richardprocter</sub> | **0** | 0 | <sub>St Helier, Jersey</sub> |
-| 601 | [RichJSY](https://github.com/RichJSY) <sub>&#64;RichJSY</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 602 | [The S3 Agency](https://github.com/s3agency) <sub>&#64;s3agency</sub> | **0** | 0 | <sub>Boonton New Jersey</sub> |
-| 603 | [sakriso](https://github.com/sakriso) <sub>&#64;sakriso</sub> | **0** | 0 | <sub>Northern New Jersey</sub> |
-| 604 | [Sam Drayson Le Tissier](https://github.com/SamTheMonkeyBoy) <sub>&#64;SamTheMonkeyBoy</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
-| 605 | [SchedBe](https://github.com/schedbe) <sub>&#64;schedbe</sub> | **0** | 0 | <sub>South Orange New Jersey</sub> |
-| 606 | [Mike Key](https://github.com/sgjsy-mjk) <sub>&#64;sgjsy-mjk</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 607 | [Sharena Harrold](https://github.com/smharrold) <sub>&#64;smharrold</sub> | **0** | 0 | <sub>South Jersey</sub> |
-| 608 | [Michael S.](https://github.com/SmRdmVrbl) <sub>&#64;SmRdmVrbl</sub> | **0** | 0 | <sub>North New Jersey</sub> |
-| 609 | [Chris Le Moeligou](https://github.com/sojpchrislem) <sub>&#64;sojpchrislem</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 610 | [Son&#95;of&#95;Ottie](https://github.com/SonOfOttie) <sub>&#64;SonOfOttie</sub> | **0** | 0 | <sub>Northern New Jersey</sub> |
-| 611 | [Saptarshi Ray](https://github.com/sray-tps) <sub>&#64;sray-tps</sub> | **0** | 0 | <sub>Edison-New Jersey</sub> |
-| 612 | [Steven Milsom](https://github.com/steven-milsom) <sub>&#64;steven-milsom</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 613 | [SuperVictoria](https://github.com/supervictoria) <sub>&#64;supervictoria</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 614 | [Leigh](https://github.com/SurfSeller) <sub>&#64;SurfSeller</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 615 | [Taylor Le Fustec](https://github.com/taylor-jc) <sub>&#64;taylor-jc</sub> | **0** | 0 | <sub>Jersey, CI</sub> |
-| 616 | [TCF Law](https://github.com/tcflaw01-gif) <sub>&#64;tcflaw01-gif</sub> | **0** | 0 | <sub>16000 Commerce Parkway , Suite…</sub> |
-| 617 | [Tom Hackett](https://github.com/tfhackett-git) <sub>&#64;tfhackett-git</sub> | **0** | 0 | <sub>Upstate New Jersey</sub> |
-| 618 | [The Property Association](https://github.com/ThePropertyAssociation) <sub>&#64;ThePropertyAssociation</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 619 | [John Starn](https://github.com/TitleDoc1) <sub>&#64;TitleDoc1</sub> | **0** | 0 | <sub>Red Bank New Jersey</sub> |
-| 620 | [tomjim23inc](https://github.com/tomjim23inc) <sub>&#64;tomjim23inc</sub> | **0** | 0 | <sub>evesham new jersey</sub> |
-| 621 | [Top Penguin ABA](https://github.com/TopPenguinABA) <sub>&#64;TopPenguinABA</sub> | **0** | 0 | <sub>Central New Jersey</sub> |
-| 622 | [Edmund](https://github.com/VAIIE-ED) <sub>&#64;VAIIE-ED</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 623 | [vrrigs](https://github.com/vrrigs) <sub>&#64;vrrigs</sub> | **0** | 0 | <sub>Princeton New Jersey</sub> |
-| 624 | [Vignesh Iyer](https://github.com/vvi230714) <sub>&#64;vvi230714</sub> | **0** | 0 | <sub>South Jersey</sub> |
-| 625 | [wearejustherealone](https://github.com/wearejustherealone) <sub>&#64;wearejustherealone</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 626 | [Wondrfly](https://github.com/Wondrfly21) <sub>&#64;Wondrfly21</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 627 | [Jonathan Storey](https://github.com/xb0s0n) <sub>&#64;xb0s0n</sub> | **0** | 0 | <sub>Jersey</sub> |
-| 628 | [Yuliza Jewels](https://github.com/yulizaJewels) <sub>&#64;yulizaJewels</sub> | **0** | 0 | <sub>newark new jersey</sub> |
-| 629 | [Zach Mirsky](https://github.com/ZMirsky) <sub>&#64;ZMirsky</sub> | **0** | 0 | <sub>South Jersey</sub> |
+| 501 | [Vincent Pecoreno](https://github.com/pecorenv) <sub>&#64;pecorenv</sub> | **0** | 1 | <sub>South Jersey</sub> |
+| 502 | [Phil Imbesi](https://github.com/philimbesi) <sub>&#64;philimbesi</sub> | **0** | 1 | <sub>Southern New Jersey</sub> |
+| 503 | [Carol-Ann](https://github.com/pinkflame1001) <sub>&#64;pinkflame1001</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 504 | [Rush Ptl](https://github.com/PTL-Family) <sub>&#64;PTL-Family</sub> | **0** | 1 | <sub>Morristown New Jersey</sub> |
+| 505 | [Ruth-Esthel Campiz](https://github.com/rcampizCreates) <sub>&#64;rcampizCreates</sub> | **0** | 1 | <sub>Central New Jersey</sub> |
+| 506 | [RmkJersey](https://github.com/RmkJersey) <sub>&#64;RmkJersey</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 507 | [rpm61](https://github.com/rpm61) <sub>&#64;rpm61</sub> | **0** | 1 | <sub>The swamps of Jersey</sub> |
+| 508 | [Ryan Campbell](https://github.com/Ryan5629) <sub>&#64;Ryan5629</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
+| 509 | [Shmuel Tessler](https://github.com/Samtee-1) <sub>&#64;Samtee-1</sub> | **0** | 1 | <sub>Lakewood New Jersey</sub> |
+| 510 | [Mike](https://github.com/SeriesXM) <sub>&#64;SeriesXM</sub> | **0** | 1 | <sub>North Jersey</sub> |
+| 511 | [Jigar Joshi](https://github.com/sf-jigar) <sub>&#64;sf-jigar</sub> | **0** | 1 | <sub>Jersey, Channel Islands</sub> |
+| 512 | [shotkin](https://github.com/shotkin) <sub>&#64;shotkin</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
+| 513 | [Siwagorn Soper](https://github.com/siwagornsoper) <sub>&#64;siwagornsoper</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
+| 514 | [SkunknBonez](https://github.com/SkunknBones) <sub>&#64;SkunknBones</sub> | **0** | 1 | <sub>All over the Metta World live f…</sub> |
+| 515 | [Steven Kerstein](https://github.com/smkerstein) <sub>&#64;smkerstein</sub> | **0** | 1 | <sub>Northern New Jersey</sub> |
+| 516 | [Simon Ropert](https://github.com/sropert) <sub>&#64;sropert</sub> | **0** | 1 | <sub>Jersey, Channel Islands</sub> |
+| 517 | [Tim Harris](https://github.com/TimHarrisGW) <sub>&#64;TimHarrisGW</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 518 | [Toni Molina](https://github.com/tonimolinamontes) <sub>&#64;tonimolinamontes</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 519 | [Yan](https://github.com/yannicks2) <sub>&#64;yannicks2</sub> | **0** | 1 | <sub>Jersey</sub> |
+| 520 | [1-800-ITECHEDTHAT](https://github.com/1-800-ITECHEDTHAT) <sub>&#64;1-800-ITECHEDTHAT</sub> | **0** | 0 | <sub>JERSEY</sub> |
+| 521 | [Jacob Hofmann](https://github.com/1712Yh568) <sub>&#64;1712Yh568</sub> | **0** | 0 | <sub>Lakewood New Jersey</sub> |
+| 522 | [Ana Mariely Rojas](https://github.com/6707432) <sub>&#64;6707432</sub> | **0** | 0 | <sub>Lodi New Jersey</sub> |
+| 523 | [750Royals](https://github.com/750Royals) <sub>&#64;750Royals</sub> | **0** | 0 | <sub>South Brunswick New Jersey</sub> |
+| 524 | [Drew G](https://github.com/Agartner79) <sub>&#64;Agartner79</sub> | **0** | 0 | <sub>Dirty Jersey</sub> |
+| 525 | [Andrew Harris](https://github.com/aharris9904) <sub>&#64;aharris9904</sub> | **0** | 0 | <sub>29 King George Road, Green Broo…</sub> |
+| 526 | [Aitken Industries](https://github.com/Aitken-Industries) <sub>&#64;Aitken-Industries</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 527 | [Robert Davey](https://github.com/AlistairsTowing) <sub>&#64;AlistairsTowing</sub> | **0** | 0 | <sub>Irvington New Jersey</sub> |
+| 528 | [Amar](https://github.com/amar-14) <sub>&#64;amar-14</sub> | **0** | 0 | <sub>Hillsborough New Jersey</sub> |
+| 529 | [Andrea Waddell](https://github.com/andreawaddell1990-MD) <sub>&#64;andreawaddell1990-MD</sub> | **0** | 0 | <sub>street: 8301 Atlantic Ave city:…</sub> |
+| 530 | [Anirban (Ani) Ganguly](https://github.com/anirbanganguly-boop) <sub>&#64;anirbanganguly-boop</sub> | **0** | 0 | <sub>Central Jersey</sub> |
+| 531 | [Archie](https://github.com/ArchiGo51) <sub>&#64;ArchiGo51</sub> | **0** | 0 | <sub>South Jersey</sub> |
+| 532 | [Freddie DG](https://github.com/asksimplyrg) <sub>&#64;asksimplyrg</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 533 | [Lu-Lion](https://github.com/avilaexit105avila-blip) <sub>&#64;avilaexit105avila-blip</sub> | **0** | 0 | <sub>Long Branch New Jersey</sub> |
+| 534 | [Brandon Outlaw](https://github.com/Baoutlaw) <sub>&#64;Baoutlaw</sub> | **0** | 0 | <sub>South Jersey</sub> |
+| 535 | [Bill Bloom](https://github.com/billbloomgithub) <sub>&#64;billbloomgithub</sub> | **0** | 0 | <sub>Montclair New Jersey</sub> |
+| 536 | [EdytaBuard](https://github.com/BMF-Design) <sub>&#64;BMF-Design</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 537 | [Brand New MD](https://github.com/BrandNewMD) <sub>&#64;BrandNewMD</sub> | **0** | 0 | <sub>25 Wexford Dr Mendham Borough N…</sub> |
+| 538 | [Cayman](https://github.com/caymankos) <sub>&#64;caymankos</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 539 | [Chris DiStasio](https://github.com/chrisdistasio) <sub>&#64;chrisdistasio</sub> | **0** | 0 | <sub>US-New Jersey</sub> |
+| 540 | [The Clarity Project](https://github.com/ClarityProject) <sub>&#64;ClarityProject</sub> | **0** | 0 | <sub>Jersey - Channel Islands</sub> |
+| 541 | [Craig Marett](https://github.com/craigmarett) <sub>&#64;craigmarett</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 542 | [Creative Windows](https://github.com/creativewindows) <sub>&#64;creativewindows</sub> | **0** | 0 | <sub>Les Quennevais Park, St. Brelad…</sub> |
+| 543 | [Matthew Springer](https://github.com/ctx-mspringer-mtrspringer) <sub>&#64;ctx-mspringer-mtrspringer</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 544 | [Eamonn](https://github.com/Curtisboooy) <sub>&#64;Curtisboooy</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 545 | [Dampan.](https://github.com/dampan85a) <sub>&#64;dampan85a</sub> | **0** | 0 | <sub>South Jersey.</sub> |
+| 546 | [Dhihan Ahmed](https://github.com/Dhihan-A) <sub>&#64;Dhihan-A</sub> | **0** | 0 | <sub>30 Hudson Street, Jersey Street</sub> |
+| 547 | [Skelly](https://github.com/Epicslith) <sub>&#64;Epicslith</sub> | **0** | 0 | <sub>Jersey (Channel Islands)</sub> |
+| 548 | [Ray C](https://github.com/ERA818) <sub>&#64;ERA818</sub> | **0** | 0 | <sub>North Jersey</sub> |
+| 549 | [EVie](https://github.com/evieondemand) <sub>&#64;evieondemand</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 550 | [Extramillions](https://github.com/Extramillions) <sub>&#64;Extramillions</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 551 | [Faiz Elahi](https://github.com/fecoh) <sub>&#64;fecoh</sub> | **0** | 0 | <sub>Princeton New Jersey</sub> |
+| 552 | [Foram H Upala](https://github.com/ForamUpala) <sub>&#64;ForamUpala</sub> | **0** | 0 | <sub>jersey</sub> |
+| 553 | [:Sean- Guy; .Gibson:](https://github.com/gibsonsean633-code) <sub>&#64;gibsonsean633-code</sub> | **0** | 0 | <sub>Somerset County New Jersey</sub> |
+| 554 | [Grzegorz](https://github.com/gkordowski) <sub>&#64;gkordowski</sub> | **0** | 0 | <sub>JERSEY</sub> |
+| 555 | [Graham Single](https://github.com/grahamsingle) <sub>&#64;grahamsingle</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
+| 556 | [Grzegorz Kordowski](https://github.com/Gregster1978Jersey) <sub>&#64;Gregster1978Jersey</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 557 | [Ghasan Abdallah](https://github.com/Gus1989woda1985) <sub>&#64;Gus1989woda1985</sub> | **0** | 0 | <sub>Pattison New Jersey</sub> |
+| 558 | [Joe Harvey](https://github.com/HARVS1789UK-FINDER) <sub>&#64;HARVS1789UK-FINDER</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 559 | [Joe Harvey](https://github.com/HARVS1789UK-VAIIE) <sub>&#64;HARVS1789UK-VAIIE</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
+| 560 | [Hibachi Panda](https://github.com/Hibachipanda38) <sub>&#64;Hibachipanda38</sub> | **0** | 0 | <sub>Miami California New York New J…</sub> |
+| 561 | [Maria Alvarez](https://github.com/IC-Maria) <sub>&#64;IC-Maria</sub> | **0** | 0 | <sub>Central New Jersey (yes, that i…</sub> |
+| 562 | [Alex Watson](https://github.com/imalexwatson) <sub>&#64;imalexwatson</sub> | **0** | 0 | <sub>St Helier, Jersey</sub> |
+| 563 | [Kylian](https://github.com/imksnv) <sub>&#64;imksnv</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 564 | [James Lyons](https://github.com/jameslyonsiv) <sub>&#64;jameslyonsiv</sub> | **0** | 0 | <sub>New York New Jersey</sub> |
+| 565 | [jamiepottingshed](https://github.com/jamiepottingshed) <sub>&#64;jamiepottingshed</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 566 | [Jeirok](https://github.com/Jeirok) <sub>&#64;Jeirok</sub> | **0** | 0 | <sub>Dirty Jersey</sub> |
+| 567 | [Jersey Drainage - Blocked Drains](https://github.com/jerseydrainage) <sub>&#64;jerseydrainage</sub> | **0** | 0 | <sub>La Rue Hilgrove Jersey, JE3 9EZ</sub> |
+| 568 | [Jersey Gryphon](https://github.com/JerseyGryphon) <sub>&#64;JerseyGryphon</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 569 | [Justin Guiliano](https://github.com/jguiliano-hdr) <sub>&#64;jguiliano-hdr</sub> | **0** | 0 | <sub>South Jersey</sub> |
+| 570 | [jlabje](https://github.com/jlabje) <sub>&#64;jlabje</sub> | **0** | 0 | <sub>JERSEY</sub> |
+| 571 | [Cole](https://github.com/Jnycole76) <sub>&#64;Jnycole76</sub> | **0** | 0 | <sub>Jersey/New York</sub> |
+| 572 | [Jose Ferreira](https://github.com/joeferreira-wq) <sub>&#64;joeferreira-wq</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 573 | [Jonny Flanagan](https://github.com/JonnyFlanoEWG) <sub>&#64;JonnyFlanoEWG</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 574 | [Joseph D&#39;Agostino](https://github.com/Joseph-DAgostino) <sub>&#64;Joseph-DAgostino</sub> | **0** | 0 | <sub>Northern New Jersey</sub> |
+| 575 | [☆Alexstar☆](https://github.com/jungle24) <sub>&#64;jungle24</sub> | **0** | 0 | <sub>Hackensack New Jersey</sub> |
+| 576 | [Mr. Brown](https://github.com/KBrown5895) <sub>&#64;KBrown5895</sub> | **0** | 0 | <sub>Jersey, Hightstown</sub> |
+| 577 | [Dr. Pulin Patel](https://github.com/kespramedical) <sub>&#64;kespramedical</sub> | **0** | 0 | <sub>Edison New Jersey</sub> |
+| 578 | [Kent Laserberg](https://github.com/KomputerKoder) <sub>&#64;KomputerKoder</sub> | **0** | 0 | <sub>South Jersey</sub> |
+| 579 | [Leigh](https://github.com/Leigh420) <sub>&#64;Leigh420</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 580 | [lock.je](https://github.com/lockyeziktech) <sub>&#64;lockyeziktech</sub> | **0** | 0 | <sub>jersey</sub> |
+| 581 | [Lucca Interiors - Software](https://github.com/lucca-intranet-admin) <sub>&#64;lucca-intranet-admin</sub> | **0** | 0 | <sub>Englewood New Jersey</sub> |
+| 582 | [Old Timer](https://github.com/LZMF1) <sub>&#64;LZMF1</sub> | **0** | 0 | <sub>Dirty Jersey</sub> |
+| 583 | [Sebastian Mahecha](https://github.com/mahechs1-blip) <sub>&#64;mahechs1-blip</sub> | **0** | 0 | <sub>Ewing New Jersey</sub> |
+| 584 | [MajoranaPH](https://github.com/MajoranaPH) <sub>&#64;MajoranaPH</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 585 | [Mark Cadby](https://github.com/Mark-Cadby) <sub>&#64;Mark-Cadby</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 586 | [Mark Bisson](https://github.com/markbisson) <sub>&#64;markbisson</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 587 | [Psychic Tarot card reader](https://github.com/MarkChaires142312) <sub>&#64;MarkChaires142312</sub> | **0** | 0 | <sub>119 van Winkle ave jersy City n…</sub> |
+| 588 | [Maryann Laurence](https://github.com/maryannlaurence25) <sub>&#64;maryannlaurence25</sub> | **0** | 0 | <sub>Trenton New Jersey</sub> |
+| 589 | [UDAHEMUKA MBANZAMIHIGO KELVIN](https://github.com/Mbanzamihigo-Kelvin) <sub>&#64;Mbanzamihigo-Kelvin</sub> | **0** | 0 | <sub>PALISADES PARK NEW JERSEY</sub> |
+| 590 | [Michael](https://github.com/Mcardona81) <sub>&#64;Mcardona81</sub> | **0** | 0 | <sub>North New Jersey</sub> |
+| 591 | [Mounir Elmously](https://github.com/melmously-microsoft) <sub>&#64;melmously-microsoft</sub> | **0** | 0 | <sub>Ne Jersey</sub> |
+| 592 | [Metin Agar](https://github.com/Metehanma) <sub>&#64;Metehanma</sub> | **0** | 0 | <sub>Chatham New Jersey</sub> |
+| 593 | [Murali Talanayar](https://github.com/mtalanay) <sub>&#64;mtalanay</sub> | **0** | 0 | <sub>Rahway New Jersey</sub> |
+| 594 | [Star Morin](https://github.com/N114068) <sub>&#64;N114068</sub> | **0** | 0 | <sub>Central New Jersey</sub> |
+| 595 | [Rafal Niezabitowski](https://github.com/nzbtx) <sub>&#64;nzbtx</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 596 | [Oliver Buterbaugh](https://github.com/obuterbaugh42) <sub>&#64;obuterbaugh42</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
+| 597 | [Monica Opris](https://github.com/oprim-dot) <sub>&#64;oprim-dot</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 598 | [Warghoul](https://github.com/OrdoMonstrum) <sub>&#64;OrdoMonstrum</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 599 | [Jersey Cyber Security Centre](https://github.com/Paul-Dutot) <sub>&#64;Paul-Dutot</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 600 | [Paul Bratch](https://github.com/paulbratch) <sub>&#64;paulbratch</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 601 | [Peter Colback](https://github.com/PeterJSY) <sub>&#64;PeterJSY</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 602 | [peterwuniversa-dotcom](https://github.com/peterwuniversa-dotcom) <sub>&#64;peterwuniversa-dotcom</sub> | **0** | 0 | <sub>NJew Jersey, New York, Las Vega…</sub> |
+| 603 | [prabob](https://github.com/prachad29-maker) <sub>&#64;prachad29-maker</sub> | **0** | 0 | <sub>rutherford new jersey</sub> |
+| 604 | [Ed Brown](https://github.com/ProgrammerDude) <sub>&#64;ProgrammerDude</sub> | **0** | 0 | <sub>Florida and New Jersey</sub> |
+| 605 | [Project Accountants](https://github.com/ProjectAccountants) <sub>&#64;ProjectAccountants</sub> | **0** | 0 | <sub>Ground Floor Office 33 Gloucest…</sub> |
+| 606 | [23](https://github.com/quandorondo23) <sub>&#64;quandorondo23</sub> | **0** | 0 | <sub>Nova Jersey</sub> |
+| 607 | [Nieli](https://github.com/redhandhigh) <sub>&#64;redhandhigh</sub> | **0** | 0 | <sub>south jersey/philadelphia</sub> |
+| 608 | [Reelxia](https://github.com/Reelxia-micro-drama) <sub>&#64;Reelxia-micro-drama</sub> | **0** | 0 | <sub>53 Frontage Rd Clinton NJ 08827…</sub> |
+| 609 | [Richard Procter](https://github.com/richardprocter) <sub>&#64;richardprocter</sub> | **0** | 0 | <sub>St Helier, Jersey</sub> |
+| 610 | [RichJSY](https://github.com/RichJSY) <sub>&#64;RichJSY</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 611 | [The S3 Agency](https://github.com/s3agency) <sub>&#64;s3agency</sub> | **0** | 0 | <sub>Boonton New Jersey</sub> |
+| 612 | [sakriso](https://github.com/sakriso) <sub>&#64;sakriso</sub> | **0** | 0 | <sub>Northern New Jersey</sub> |
+| 613 | [Sam Drayson Le Tissier](https://github.com/SamTheMonkeyBoy) <sub>&#64;SamTheMonkeyBoy</sub> | **0** | 0 | <sub>Jersey, Channel Islands</sub> |
+| 614 | [SchedBe](https://github.com/schedbe) <sub>&#64;schedbe</sub> | **0** | 0 | <sub>South Orange New Jersey</sub> |
+| 615 | [Mike Key](https://github.com/sgjsy-mjk) <sub>&#64;sgjsy-mjk</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 616 | [Sharena Harrold](https://github.com/smharrold) <sub>&#64;smharrold</sub> | **0** | 0 | <sub>South Jersey</sub> |
+| 617 | [Michael S.](https://github.com/SmRdmVrbl) <sub>&#64;SmRdmVrbl</sub> | **0** | 0 | <sub>North New Jersey</sub> |
+| 618 | [Chris Le Moeligou](https://github.com/sojpchrislem) <sub>&#64;sojpchrislem</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 619 | [Son&#95;of&#95;Ottie](https://github.com/SonOfOttie) <sub>&#64;SonOfOttie</sub> | **0** | 0 | <sub>Northern New Jersey</sub> |
+| 620 | [Saptarshi Ray](https://github.com/sray-tps) <sub>&#64;sray-tps</sub> | **0** | 0 | <sub>Edison-New Jersey</sub> |
+| 621 | [Steven Milsom](https://github.com/steven-milsom) <sub>&#64;steven-milsom</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 622 | [SuperVictoria](https://github.com/supervictoria) <sub>&#64;supervictoria</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 623 | [Leigh](https://github.com/SurfSeller) <sub>&#64;SurfSeller</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 624 | [Taylor Le Fustec](https://github.com/taylor-jc) <sub>&#64;taylor-jc</sub> | **0** | 0 | <sub>Jersey, CI</sub> |
+| 625 | [TCF Law](https://github.com/tcflaw01-gif) <sub>&#64;tcflaw01-gif</sub> | **0** | 0 | <sub>16000 Commerce Parkway , Suite…</sub> |
+| 626 | [Tom Hackett](https://github.com/tfhackett-git) <sub>&#64;tfhackett-git</sub> | **0** | 0 | <sub>Upstate New Jersey</sub> |
+| 627 | [The Property Association](https://github.com/ThePropertyAssociation) <sub>&#64;ThePropertyAssociation</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 628 | [John Starn](https://github.com/TitleDoc1) <sub>&#64;TitleDoc1</sub> | **0** | 0 | <sub>Red Bank New Jersey</sub> |
+| 629 | [tomjim23inc](https://github.com/tomjim23inc) <sub>&#64;tomjim23inc</sub> | **0** | 0 | <sub>evesham new jersey</sub> |
+| 630 | [Top Penguin ABA](https://github.com/TopPenguinABA) <sub>&#64;TopPenguinABA</sub> | **0** | 0 | <sub>Central New Jersey</sub> |
+| 631 | [Edmund](https://github.com/VAIIE-ED) <sub>&#64;VAIIE-ED</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 632 | [vrrigs](https://github.com/vrrigs) <sub>&#64;vrrigs</sub> | **0** | 0 | <sub>Princeton New Jersey</sub> |
+| 633 | [Vignesh Iyer](https://github.com/vvi230714) <sub>&#64;vvi230714</sub> | **0** | 0 | <sub>South Jersey</sub> |
+| 634 | [wearejustherealone](https://github.com/wearejustherealone) <sub>&#64;wearejustherealone</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 635 | [Wondrfly](https://github.com/Wondrfly21) <sub>&#64;Wondrfly21</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 636 | [Jonathan Storey](https://github.com/xb0s0n) <sub>&#64;xb0s0n</sub> | **0** | 0 | <sub>Jersey</sub> |
+| 637 | [Yuliza Jewels](https://github.com/yulizaJewels) <sub>&#64;yulizaJewels</sub> | **0** | 0 | <sub>newark new jersey</sub> |
+| 638 | [Zach Mirsky](https://github.com/ZMirsky) <sub>&#64;ZMirsky</sub> | **0** | 0 | <sub>South Jersey</sub> |
 
 </details>
 
@@ -1287,19 +1296,19 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| South Jersey | 62 | ████████ | #7 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
-| Northern New Jersey | 28 | ███▋ | #24 <a href="https://github.com/Monkman06">&#64;Monkman06</a> |
-| Central New Jersey | 26 | ███▍ | #12 <a href="https://github.com/dmnapolitano">&#64;dmnapolitano</a> |
-| North Jersey | 20 | ██▋ | #41 <a href="https://github.com/papapitufo">&#64;papapitufo</a> |
+| South Jersey | 63 | ████████ | #7 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
+| Northern New Jersey | 28 | ███▌ | #24 <a href="https://github.com/Monkman06">&#64;Monkman06</a> |
+| Central New Jersey | 26 | ███▎ | #12 <a href="https://github.com/dmnapolitano">&#64;dmnapolitano</a> |
+| North Jersey | 20 | ██▌ | #41 <a href="https://github.com/papapitufo">&#64;papapitufo</a> |
 | Central Jersey | 14 | █▊ | #3 <a href="https://github.com/acjay">&#64;acjay</a> |
 | Princeton New Jersey | 8 | █ | #72 <a href="https://github.com/Tim-gubski">&#64;Tim-gubski</a> |
 | North New Jersey | 8 | █ | #273 <a href="https://github.com/Condecker">&#64;Condecker</a> |
 | Southern New Jersey | 7 | ▉ | #27 <a href="https://github.com/cliftonbaldwin">&#64;cliftonbaldwin</a> |
+| Edison New Jersey | 7 | ▉ | #132 <a href="https://github.com/AswathyMohan89">&#64;AswathyMohan89</a> |
 | The College of New Jersey | 6 | ▊ | #109 <a href="https://github.com/kingm8">&#64;kingm8</a> |
-| Edison New Jersey | 6 | ▊ | #132 <a href="https://github.com/AswathyMohan89">&#64;AswathyMohan89</a> |
-| Newark New jersey | 6 | ▊ | #344 <a href="https://github.com/jason-devslopes">&#64;jason-devslopes</a> |
+| Newark New jersey | 6 | ▊ | #347 <a href="https://github.com/jason-devslopes">&#64;jason-devslopes</a> |
 | St Helier | 5 | ▋ | #65 <a href="https://github.com/jordanwright">&#64;jordanwright</a> |
-| Jersey (JE) | 5 | ▋ | #364 <a href="https://github.com/bratalexander">&#64;bratalexander</a> |
+| Jersey (JE) | 5 | ▋ | #368 <a href="https://github.com/bratalexander">&#64;bratalexander</a> |
 | Dirty Jersey | 4 | ▌ | #10 <a href="https://github.com/Sun-Wukong">&#64;Sun-Wukong</a> |
 | Philadelphia | 4 | ▌ | #37 <a href="https://github.com/jeffMullen">&#64;jeffMullen</a> |
 
@@ -1312,7 +1321,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 629 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 638 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

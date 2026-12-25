@@ -965,18 +965,18 @@
 | 129 | [VanTuZ0987](https://github.com/VanTuZ0987) <sub>&#64;VanTuZ0987</sub> | **13** | 9 | 2 | 0 | 0 |
 | 130 | [Caleb Shiffer](https://github.com/liuzhiquan123) <sub>&#64;liuzhiquan123</sub> | **13** | 9 | 0 | 0 | 0 |
 | 131 | [Bill Zhan](https://github.com/Nshcn) <sub>&#64;Nshcn</sub> | **13** | 7 | 0 | 0 | 0 |
-| 132 | [kite](https://github.com/zhustya) <sub>&#64;zhustya</sub> | **13** | 1 | 0 | 0 | 1 |
-| 133 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **13** | 0 | 1 | 0 | 5 |
-| 134 | [Kush](https://github.com/Kushal5) <sub>&#64;Kushal5</sub> | **12** | 11 | 0 | 0 | 0 |
-| 135 | [Marvin](https://github.com/MHao008) <sub>&#64;MHao008</sub> | **12** | 5 | 0 | 0 | 1 |
-| 136 | [James Pang](https://github.com/pzypxh) <sub>&#64;pzypxh</sub> | **12** | 0 | 0 | 0 | 0 |
-| 137 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **12** | 0 | 0 | 0 | 0 |
-| 138 | [PTSdeveloper007](https://github.com/PTSdeveloper007) <sub>&#64;PTSdeveloper007</sub> | **11** | 9 | 0 | 0 | 0 |
-| 139 | [Naweed Zain Ali](https://github.com/29Zain) <sub>&#64;29Zain</sub> | **11** | 7 | 1 | 0 | 0 |
-| 140 | [Liu Chang](https://github.com/2016geek) <sub>&#64;2016geek</sub> | **11** | 6 | 0 | 0 | 0 |
-| 141 | [Junior Navuda](https://github.com/westjux0084) <sub>&#64;westjux0084</sub> | **11** | 6 | 0 | 0 | 0 |
-| 142 | [mi yang](https://github.com/yangmigh) <sub>&#64;yangmigh</sub> | **11** | 3 | 0 | 0 | 0 |
-| 143 | [Lilias](https://github.com/liliagrisina) <sub>&#64;liliagrisina</sub> | **11** | 0 | 1 | 0 | 0 |
+| 132 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **13** | 0 | 1 | 0 | 5 |
+| 133 | [Kush](https://github.com/Kushal5) <sub>&#64;Kushal5</sub> | **12** | 11 | 0 | 0 | 0 |
+| 134 | [Marvin](https://github.com/MHao008) <sub>&#64;MHao008</sub> | **12** | 5 | 0 | 0 | 1 |
+| 135 | [James Pang](https://github.com/pzypxh) <sub>&#64;pzypxh</sub> | **12** | 0 | 0 | 0 | 0 |
+| 136 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **12** | 0 | 0 | 0 | 0 |
+| 137 | [PTSdeveloper007](https://github.com/PTSdeveloper007) <sub>&#64;PTSdeveloper007</sub> | **11** | 9 | 0 | 0 | 0 |
+| 138 | [Naweed Zain Ali](https://github.com/29Zain) <sub>&#64;29Zain</sub> | **11** | 7 | 1 | 0 | 0 |
+| 139 | [Liu Chang](https://github.com/2016geek) <sub>&#64;2016geek</sub> | **11** | 6 | 0 | 0 | 0 |
+| 140 | [Junior Navuda](https://github.com/westjux0084) <sub>&#64;westjux0084</sub> | **11** | 6 | 0 | 0 | 0 |
+| 141 | [mi yang](https://github.com/yangmigh) <sub>&#64;yangmigh</sub> | **11** | 3 | 0 | 0 | 0 |
+| 142 | [Lilias](https://github.com/liliagrisina) <sub>&#64;liliagrisina</sub> | **11** | 0 | 1 | 0 | 0 |
+| 143 | [kite](https://github.com/zhustya) <sub>&#64;zhustya</sub> | **11** | 0 | 0 | 0 | 1 |
 | 144 | [LitaoLi](https://github.com/lilitao0517) <sub>&#64;lilitao0517</sub> | **10** | 9 | 0 | 0 | 0 |
 | 145 | [Shiva Prakash](https://github.com/shivneel-prakash) <sub>&#64;shivneel-prakash</sub> | **10** | 9 | 0 | 0 | 1 |
 | 146 | [lvhongjie](https://github.com/2602lim) <sub>&#64;2602lim</sub> | **10** | 6 | 0 | 0 | 0 |
@@ -1286,7 +1286,7 @@
 | 7 | [Cooper](https://github.com/Amdeo) <sub>&#64;Amdeo</sub> | **6** | #1 |
 | 8 | [Colorlaris](https://github.com/Colorlaris) <sub>&#64;Colorlaris</sub> | **6** | #193 |
 | 9 | [yangyeqin](https://github.com/Neikumata) <sub>&#64;Neikumata</sub> | **5** | #23 |
-| 10 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **5** | #133 |
+| 10 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **5** | #132 |
 
 </details>
 

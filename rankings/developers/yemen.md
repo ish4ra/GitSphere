@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 902</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1457,7 +1457,7 @@
 | 799 | [Abdullah Saeed](https://github.com/Abdullah-Saeed-BB) <sub>&#64;Abdullah-Saeed-BB</sub> | **3** | 29 | <sub>Al Mukalla, Hadhramaut, Yemen</sub> |
 | 800 | [Mohammed abdulhakim Alzubairi](https://github.com/MohZubiri) <sub>&#64;MohZubiri</sub> | **3** | 28 | <sub>Yemen</sub> |
 | 801 | [Al-Hamza Antar](https://github.com/Al-HamzaAntar) <sub>&#64;Al-HamzaAntar</sub> | **3** | 25 | <sub>Sana&#39;a, Yemen</sub> |
-| 802 | [Ameer Alkholany](https://github.com/AmeerAlkholany) <sub>&#64;AmeerAlkholany</sub> | **3** | 23 | <sub>Yemen</sub> |
+| 802 | [Ameer Alkholany](https://github.com/AmeerAlkholany) <sub>&#64;AmeerAlkholany</sub> | **3** | 25 | <sub>Yemen</sub> |
 | 803 | [Salem Baqatyan](https://github.com/salem-baqatyan) <sub>&#64;salem-baqatyan</sub> | **3** | 23 | <sub>Yemen/Hadhramaut/Mukalla</sub> |
 | 804 | [Faisal Mohsen](https://github.com/faisal2n) <sub>&#64;faisal2n</sub> | **3** | 22 | <sub>Yemen</sub> |
 | 805 | [Ghamdan Nosari](https://github.com/ghamdannosary) <sub>&#64;ghamdannosary</sub> | **3** | 22 | <sub>Sana&#39;a, Yemen</sub> |

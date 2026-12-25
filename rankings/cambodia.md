@@ -654,72 +654,72 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/ThyrithSor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThyrithSor/momentkh"><b>ThyrithSor/momentkh</b></a><br><sub>Khmer calendar</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">22</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/EKYCSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EKYCSolutions/khmer-ocr-benchmark-dataset"><b>EKYCSolutions/khmer-ocr-benchmark-dataset</b></a><br><sub>A standardized benchmark dataset for Khmer Optical Character Recognition (OCR) engine.</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/island"><b>Chensokheng/island</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Sovichea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sovichea/avr-i2c-library"><b>Sovichea/avr-i2c-library</b></a><br><sub>This library is the implementation of TWI on AVR microcontrollers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">9</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mrrtmob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrtmob/kiri-ocr"><b>mrrtmob/kiri-ocr</b></a><br><sub>Kiri OCR is a lightweight, OCR library for English and Khmer documents.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/rin-yato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rin-yato/opencode-simulator"><b>rin-yato/opencode-simulator</b></a><br><sub>An OpenCode Desktop plugin that embeds a live iOS Simulator and gives agents tools to drive it.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/VannetNang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VannetNang/pos-mini-mart-system"><b>VannetNang/pos-mini-mart-system</b></a><br><sub>A modern Point of Sale (POS) system built with Laravel 12 and NEXT JS. This system supports seamless payment processing…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/next-firebase-boilerplate"><b>Chensokheng/next-firebase-boilerplate</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/react-tailwind-calendar"><b>Chensokheng/react-tailwind-calendar</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/vocal"><b>seanghay/vocal</b></a><br><sub>A vocal source separation</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">5</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/back-kh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/back-kh/PALM-LAY-Multi-Script-Cross-Regional-Dataset-for-Layout-Analysis"><b>back-kh/PALM-LAY-Multi-Script-Cross-Regional-Dataset-for-Layout-Analysis</b></a><br><sub>&#91;ICDAR-2025&#93; PALM-LAY is the first unified, cross-regional annotated dataset specifically designed for layout analysis…</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">3</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 21 | ████████ | 1.5k | #14 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
-| Python | 16 | ██████▏ | 2.1k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
-| JavaScript | 13 | █████ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
+| Python | 15 | █████▊ | 2.1k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
+| JavaScript | 14 | █████▍ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
 | Java | 13 | █████ | 1.2k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
 | Dart | 7 | ██▋ | 1.6k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
 | Ruby | 4 | █▌ | 1.2k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
@@ -758,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

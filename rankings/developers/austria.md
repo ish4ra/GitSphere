@@ -940,7 +940,7 @@
 | 298 | [Markus Ecker](https://github.com/mme) <sub>&#64;mme</sub> | **161** | 70 | <sub>Austria</sub> |
 | 299 | [Chris L.](https://github.com/stylesuxx) <sub>&#64;stylesuxx</sub> | **160** | 152 | <sub>Vienna</sub> |
 | 300 | [Stefan](https://github.com/stefan2904) <sub>&#64;stefan2904</sub> | **160** | 105 | <sub>Graz, Vienna &amp; Koroška, Europe,…</sub> |
-| 301 | [Daniel Huppmann](https://github.com/danielhuppmann) <sub>&#64;danielhuppmann</sub> | **159** | 72 | <sub>Vienna (Laxenburg), Austria</sub> |
+| 301 | [Daniel Huppmann](https://github.com/danielhuppmann) <sub>&#64;danielhuppmann</sub> | **160** | 72 | <sub>Vienna (Laxenburg), Austria</sub> |
 | 302 | [Christian Mayer](https://github.com/TheFox) <sub>&#64;TheFox</sub> | **158** | 66 | <sub>Vienna, Austria, Europe</sub> |
 | 303 | [mikex86](https://github.com/mikex86) <sub>&#64;mikex86</sub> | **157** | 38 | <sub>Austria</sub> |
 | 304 | [Martin Mandl](https://github.com/m2mtech) <sub>&#64;m2mtech</sub> | **156** | 65 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 900</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/lwinmoepaing"><img src="https://avatars.githubusercontent.com/u/49163775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lwinmoepaing"><b>Lwin Moe Paing</b></a><br><sub>&#64;lwinmoepaing</sub></td>
-<td align="right"><b>692</b></td>
+<td align="right"><b>693</b></td>
 <td align="right">14</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -1354,9 +1354,9 @@
 | 704 | [Nyan Min Htet](https://github.com/NyanMinHtet) <sub>&#64;NyanMinHtet</sub> | **10** | 35 | <sub>Myanmar</sub> |
 | 705 | [Htet Oo Ko](https://github.com/HtetO2Ko) <sub>&#64;HtetO2Ko</sub> | **10** | 34 | <sub>Mandalay, Myanmar</sub> |
 | 706 | [WannaMinPaing](https://github.com/WannaMinPaing) <sub>&#64;WannaMinPaing</sub> | **10** | 33 | <sub>Myanmar</sub> |
-| 707 | [Myat Thiha Soe](https://github.com/myatthihasoe) <sub>&#64;myatthihasoe</sub> | **10** | 32 | <sub>Myanmar</sub> |
-| 708 | [Zin Ko Win](https://github.com/ZinKoWinn) <sub>&#64;ZinKoWinn</sub> | **10** | 32 | <sub>TaNyaung, Magway, Myanmar</sub> |
-| 709 | [Saw Lwin Oo](https://github.com/Duskwrath) <sub>&#64;Duskwrath</sub> | **10** | 31 | <sub>Yangon</sub> |
+| 707 | [Saw Lwin Oo](https://github.com/Duskwrath) <sub>&#64;Duskwrath</sub> | **10** | 32 | <sub>Yangon</sub> |
+| 708 | [Myat Thiha Soe](https://github.com/myatthihasoe) <sub>&#64;myatthihasoe</sub> | **10** | 32 | <sub>Myanmar</sub> |
+| 709 | [Zin Ko Win](https://github.com/ZinKoWinn) <sub>&#64;ZinKoWinn</sub> | **10** | 32 | <sub>TaNyaung, Magway, Myanmar</sub> |
 | 710 | [Htoo Myat](https://github.com/Htoomyat99) <sub>&#64;Htoomyat99</sub> | **10** | 31 | <sub>Yangon , Myanmar</sub> |
 | 711 | [Khant Hmue](https://github.com/Kh125) <sub>&#64;Kh125</sub> | **10** | 31 | <sub>Yangon, Myanmar</sub> |
 | 712 | [Dev MK](https://github.com/DEV-Sithu) <sub>&#64;DEV-Sithu</sub> | **10** | 29 | <sub>Yangon</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 27 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

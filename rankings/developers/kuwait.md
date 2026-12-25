@@ -1267,12 +1267,12 @@
 | 617 | [Awadh Obaid](https://github.com/AwadhObaid) <sub>&#64;AwadhObaid</sub> | **1** | 15 | <sub>Kuwait</sub> |
 | 618 | [Ben](https://github.com/bentech4u) <sub>&#64;bentech4u</sub> | **1** | 15 | <sub>Kuwait</sub> |
 | 619 | [Mariam Kinawi](https://github.com/mmkinawi) <sub>&#64;mmkinawi</sub> | **1** | 15 | <sub>Kuwait</sub> |
-| 620 | [Nizaaf Dabir](https://github.com/NizaafDabir) <sub>&#64;NizaafDabir</sub> | **1** | 15 | <sub>Kuwait</sub> |
-| 621 | [beshr](https://github.com/beshrismael) <sub>&#64;beshrismael</sub> | **1** | 14 | <sub>kuwait</sub> |
-| 622 | [Marc Esso](https://github.com/e55o) <sub>&#64;e55o</sub> | **1** | 14 | <sub>Kuwait</sub> |
-| 623 | [Fakhruddin Tahery](https://github.com/ftahery) <sub>&#64;ftahery</sub> | **1** | 14 | <sub>Kuwait</sub> |
-| 624 | [Kunal Jawalkar](https://github.com/kunaljawalkar) <sub>&#64;kunaljawalkar</sub> | **1** | 14 | <sub>Kuwait</sub> |
-| 625 | [Mohamed Nabel Abdeldayem](https://github.com/mohamednabel91) <sub>&#64;mohamednabel91</sub> | **1** | 14 | <sub>Kuwait</sub> |
+| 620 | [Mohamed Nabel Abdeldayem](https://github.com/mohamednabel91) <sub>&#64;mohamednabel91</sub> | **1** | 15 | <sub>Kuwait</sub> |
+| 621 | [Nizaaf Dabir](https://github.com/NizaafDabir) <sub>&#64;NizaafDabir</sub> | **1** | 15 | <sub>Kuwait</sub> |
+| 622 | [beshr](https://github.com/beshrismael) <sub>&#64;beshrismael</sub> | **1** | 14 | <sub>kuwait</sub> |
+| 623 | [Marc Esso](https://github.com/e55o) <sub>&#64;e55o</sub> | **1** | 14 | <sub>Kuwait</sub> |
+| 624 | [Fakhruddin Tahery](https://github.com/ftahery) <sub>&#64;ftahery</sub> | **1** | 14 | <sub>Kuwait</sub> |
+| 625 | [Kunal Jawalkar](https://github.com/kunaljawalkar) <sub>&#64;kunaljawalkar</sub> | **1** | 14 | <sub>Kuwait</sub> |
 | 626 | [vijinsvijay](https://github.com/v1j1n) <sub>&#64;v1j1n</sub> | **1** | 14 | <sub>Kuwait</sub> |
 | 627 | [Alaoy24](https://github.com/ALALOY24) <sub>&#64;ALALOY24</sub> | **1** | 13 | <sub>Kuwait</sub> |
 | 628 | [wassim](https://github.com/wmoukhaiber) <sub>&#64;wmoukhaiber</sub> | **1** | 13 | <sub>kuwait</sub> |

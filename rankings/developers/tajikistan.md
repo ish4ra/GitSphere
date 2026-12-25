@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/AzamBayzaev"><img src="https://avatars.githubusercontent.com/u/201711708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzamBayzaev"><b>Azam</b></a><br><sub>&#64;AzamBayzaev</sub></td>
 <td align="right"><b>166</b></td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>
 <tr>
@@ -1487,10 +1487,10 @@
 | 829 | [BP08](https://github.com/bahrom0) <sub>&#64;bahrom0</sub> | **0** | 12 | <sub>Tajikistan</sub> |
 | 830 | [Kolado](https://github.com/kolado112) <sub>&#64;kolado112</sub> | **0** | 12 | <sub>Tajikistan</sub> |
 | 831 | [Muhammadali](https://github.com/kurbanovmuhammadali) <sub>&#64;kurbanovmuhammadali</sub> | **0** | 12 | <sub>Tajikistan</sub> |
-| 832 | [Isfandiyor Ashurov](https://github.com/ashurovCode) <sub>&#64;ashurovCode</sub> | **0** | 11 | <sub>Tajikistan</sub> |
-| 833 | [HEXA](https://github.com/faridunshakarbekov001-dev) <sub>&#64;faridunshakarbekov001-dev</sub> | **0** | 11 | <sub>Dushanbe/Tajikistan</sub> |
-| 834 | [Farrukh](https://github.com/FarrukhSh) <sub>&#64;FarrukhSh</sub> | **0** | 11 | <sub>Dushanbe, Tajikistan</sub> |
-| 835 | [Parviz](https://github.com/MkGold-Programmist) <sub>&#64;MkGold-Programmist</sub> | **0** | 11 | <sub>Tajikistan</sub> |
+| 832 | [Parviz](https://github.com/MkGold-Programmist) <sub>&#64;MkGold-Programmist</sub> | **0** | 12 | <sub>Tajikistan</sub> |
+| 833 | [Isfandiyor Ashurov](https://github.com/ashurovCode) <sub>&#64;ashurovCode</sub> | **0** | 11 | <sub>Tajikistan</sub> |
+| 834 | [HEXA](https://github.com/faridunshakarbekov001-dev) <sub>&#64;faridunshakarbekov001-dev</sub> | **0** | 11 | <sub>Dushanbe/Tajikistan</sub> |
+| 835 | [Farrukh](https://github.com/FarrukhSh) <sub>&#64;FarrukhSh</sub> | **0** | 11 | <sub>Dushanbe, Tajikistan</sub> |
 | 836 | [Suhrob Azimov](https://github.com/MrSuhrob) <sub>&#64;MrSuhrob</sub> | **0** | 11 | <sub>Tajikistan, Khujand, Sharq stre…</sub> |
 | 837 | [nazriev farrukhjon](https://github.com/nazrievfarrukhjon) <sub>&#64;nazrievfarrukhjon</sub> | **0** | 11 | <sub>tajikistan dushanbe</sub> |
 | 838 | [natalya](https://github.com/nota999999999-max) <sub>&#64;nota999999999-max</sub> | **0** | 11 | <sub>Dushanbe</sub> |

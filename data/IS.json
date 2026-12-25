@@ -5,7 +5,7 @@
 "country": {"code":"IS","name":"Iceland","slug":"iceland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":201,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":107,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":201,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":107,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOjqi0Q","name":"system_prompts_leaks","nameWithOwner":"asgeirtj/system_prompts_leaks","url":"https://github.com/asgeirtj/system_prompts_leaks","description":"Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthr…","stars":75058,"forks":12216,"primaryLanguage":"Python","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-05-03T02:43:56Z","pushedAt":"2026-12-23T00:02:42Z","archived":false,"owner":{"login":"asgeirtj","name":"Ásgeir Thor Johnson","type":"User","url":"https://github.com/asgeirtj","location":"Iceland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTM1MDM4","name":"Sloth","nameWithOwner":"sveinbjornt/Sloth","url":"https://github.com/sveinbjornt/Sloth","description":"Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI for lsof.","stars":9018,"forks":177,"primaryLanguage":"Objective-C","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2011-03-28T02:47:23Z","pushedAt":"2026-12-18T09:10:58Z","archived":false,"owner":{"login":"sveinbjornt","name":"Sveinbjorn Thordarson","type":"User","url":"https://github.com/sveinbjornt","location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUutLsw","name":"gauge-ui","nameWithOwner":"doddiskula/gauge-ui","url":"https://github.com/doddiskula/gauge-ui","description":"Composable SVG gauges for React, distributed as a shadcn registry.","stars":203,"forks":10,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-09-27T16:44:33Z","pushedAt":"2026-12-11T16:05:31Z","archived":false,"owner":{"login":"doddiskula","name":"Doddi","type":"User","url":"https://github.com/doddiskula","location":"Iceland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOGbOL1Q","name":"backend-next","nameWithOwner":"penguin-statistics/backend-next","url":"https://github.com/penguin-statistics/backend-next","description":"The refactored Penguin Statistics v3 Backend. Built with Go, fiber, bun and go.uber.org/fx. Uses NATS as MQ and Redis as state synchronization.","stars":201,"forks":20,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-11-23T17:39:44Z","pushedAt":"2026-12-22T00:05:05Z","archived":false,"owner":{"login":"penguin-statistics","name":"Penguin Statistics","type":"Organization","url":"https://github.com/penguin-statistics","location":"Rhodes Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "6b771308b8fce61f",
-"updatedAt": "2026-12-25T03:50:12.638Z",
+"contentHash": "186239634e3c649b",
+"updatedAt": "2026-12-25T05:46:43.549Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-25T03:50:12.638Z"
+"generatedAt": "2026-12-25T05:46:43.549Z"
 }

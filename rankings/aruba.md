@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;392 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AW.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ahwanulm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahwanulm/cctv-nvr"><b>ahwanulm/cctv-nvr</b></a><br><sub>Ezviz H6C CCTV NVR on a cheap Amlogic S905X STB: low-latency MSE live view, HDD recording, PTZ, motion detection, Cloud…</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">19</td>
+<td align="right"><b>67</b></td>
+<td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 26 | ████████ | 27 | #8 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
-| Python | 14 | ████▎ | 156 | #2 <a href="https://github.com/ahwanulm/cctv-nvr">ahwanulm/cctv-nvr</a> |
+| Python | 14 | ████▎ | 157 | #2 <a href="https://github.com/ahwanulm/cctv-nvr">ahwanulm/cctv-nvr</a> |
 | HTML | 13 | ████ | 136 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
 | JavaScript | 13 | ████ | 5 | #21 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
 | CSS | 9 | ██▊ | 12 | #9 <a href="https://github.com/awsaruba/awsaruba.github.io">awsaruba/awsaruba.github.io</a> |

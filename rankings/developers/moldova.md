@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -854,19 +854,19 @@
 | 220 | [Liviu Cernei](https://github.com/LCernei) <sub>&#64;LCernei</sub> | **14** | 35 | <sub>Moldova, Chisinau</sub> |
 | 221 | [Dmitriy](https://github.com/mirrerror) <sub>&#64;mirrerror</sub> | **14** | 34 | <sub>Moldova, Chișinău</sub> |
 | 222 | [Aleksandr Malina](https://github.com/ef1rspb) <sub>&#64;ef1rspb</sub> | **14** | 33 | <sub>Chisinau, Moldova</sub> |
-| 223 | [Dinu](https://github.com/Grena30) <sub>&#64;Grena30</sub> | **14** | 30 | <sub>Chisinau, Moldova</sub> |
-| 224 | [Iuliana Turcanu](https://github.com/iulianaturcan) <sub>&#64;iulianaturcan</sub> | **14** | 15 | <sub>Chisinau, Moldova</sub> |
-| 225 | [Ilya Pokidov](https://github.com/microRozetka) <sub>&#64;microRozetka</sub> | **14** | 14 | <sub>Moldova, Tiraspol</sub> |
-| 226 | [Dmitrii Cadea](https://github.com/dcadea) <sub>&#64;dcadea</sub> | **14** | 4 | <sub>Chisinau, Republic of Moldova</sub> |
-| 227 | [Nicolai Slovineanu](https://github.com/rockalife) <sub>&#64;rockalife</sub> | **14** | 3 | <sub>Chisinau, Republic of Moldova</sub> |
-| 228 | [Iurie Nistor](https://github.com/iurienistor) <sub>&#64;iurienistor</sub> | **14** | 0 | <sub>Chisinau, Moldova</sub> |
-| 229 | [Uzun Demir](https://github.com/UzunDemir) <sub>&#64;UzunDemir</sub> | **13** | 151 | <sub>Chisinau, Moldova</sub> |
-| 230 | [Dumitru Railean](https://github.com/raidum) <sub>&#64;raidum</sub> | **13** | 71 | <sub>Moldova</sub> |
-| 231 | [Constantin Stamate](https://github.com/Constantin-Stamate) <sub>&#64;Constantin-Stamate</sub> | **13** | 44 | <sub>Chișinău, Republica Moldova</sub> |
-| 232 | [Victor Maleca](https://github.com/powersemmi) <sub>&#64;powersemmi</sub> | **13** | 44 | <sub>Chișinău</sub> |
-| 233 | [veet](https://github.com/g0ddest) <sub>&#64;g0ddest</sub> | **13** | 40 | <sub>Bendery, Moldova</sub> |
-| 234 | [Stas Beccev](https://github.com/markneh) <sub>&#64;markneh</sub> | **13** | 36 | <sub>Chishinau, Moldova</sub> |
-| 235 | [Vuzzy](https://github.com/VuzzyM) <sub>&#64;VuzzyM</sub> | **13** | 31 | <sub>Moldova</sub> |
+| 223 | [Vuzzy](https://github.com/VuzzyM) <sub>&#64;VuzzyM</sub> | **14** | 31 | <sub>Moldova</sub> |
+| 224 | [Dinu](https://github.com/Grena30) <sub>&#64;Grena30</sub> | **14** | 30 | <sub>Chisinau, Moldova</sub> |
+| 225 | [Iuliana Turcanu](https://github.com/iulianaturcan) <sub>&#64;iulianaturcan</sub> | **14** | 15 | <sub>Chisinau, Moldova</sub> |
+| 226 | [Ilya Pokidov](https://github.com/microRozetka) <sub>&#64;microRozetka</sub> | **14** | 14 | <sub>Moldova, Tiraspol</sub> |
+| 227 | [Dmitrii Cadea](https://github.com/dcadea) <sub>&#64;dcadea</sub> | **14** | 4 | <sub>Chisinau, Republic of Moldova</sub> |
+| 228 | [Nicolai Slovineanu](https://github.com/rockalife) <sub>&#64;rockalife</sub> | **14** | 3 | <sub>Chisinau, Republic of Moldova</sub> |
+| 229 | [Iurie Nistor](https://github.com/iurienistor) <sub>&#64;iurienistor</sub> | **14** | 0 | <sub>Chisinau, Moldova</sub> |
+| 230 | [Uzun Demir](https://github.com/UzunDemir) <sub>&#64;UzunDemir</sub> | **13** | 151 | <sub>Chisinau, Moldova</sub> |
+| 231 | [Dumitru Railean](https://github.com/raidum) <sub>&#64;raidum</sub> | **13** | 71 | <sub>Moldova</sub> |
+| 232 | [Constantin Stamate](https://github.com/Constantin-Stamate) <sub>&#64;Constantin-Stamate</sub> | **13** | 44 | <sub>Chișinău, Republica Moldova</sub> |
+| 233 | [Victor Maleca](https://github.com/powersemmi) <sub>&#64;powersemmi</sub> | **13** | 44 | <sub>Chișinău</sub> |
+| 234 | [veet](https://github.com/g0ddest) <sub>&#64;g0ddest</sub> | **13** | 40 | <sub>Bendery, Moldova</sub> |
+| 235 | [Stas Beccev](https://github.com/markneh) <sub>&#64;markneh</sub> | **13** | 36 | <sub>Chishinau, Moldova</sub> |
 | 236 | [Pavel Bugaian](https://github.com/PavelBugaian) <sub>&#64;PavelBugaian</sub> | **13** | 29 | <sub>Chisinau, Moldova</sub> |
 | 237 | [Anton Zhuchkov](https://github.com/fireton) <sub>&#64;fireton</sub> | **13** | 26 | <sub>Chișinau, MOLDOVA</sub> |
 | 238 | [Nico](https://github.com/NikSays) <sub>&#64;NikSays</sub> | **13** | 20 | <sub>Moldova</sub> |
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,962 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 72 of 126 in round 2.
+- **Location discovery:** term 75 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

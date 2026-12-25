@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -836,16 +836,16 @@
 | 202 | [Mohamed Albosifi](https://github.com/mo-albosifi) <sub>&#64;mo-albosifi</sub> | **12** | 9 | <sub>Triloy , Libya</sub> |
 | 203 | [Hamed Ezzu](https://github.com/HamedEzzu) <sub>&#64;HamedEzzu</sub> | **12** | 6 | <sub>Tripoli, Libya</sub> |
 | 204 | [Mohammed Alojile](https://github.com/mohammednAlogly) <sub>&#64;mohammednAlogly</sub> | **12** | 6 | <sub>Libya</sub> |
-| 205 | [verse](https://github.com/ayakablan) <sub>&#64;ayakablan</sub> | **12** | 3 | <sub>Benghazi / Libya</sub> |
-| 206 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **11** | 86 | <sub>Libya</sub> |
-| 207 | [lujaiiin](https://github.com/lujaiiin) <sub>&#64;lujaiiin</sub> | **11** | 40 | <sub>Libya</sub> |
-| 208 | [Mamon M. Aburawi](https://github.com/mamon-aburawi) <sub>&#64;mamon-aburawi</sub> | **11** | 21 | <sub>Libya</sub> |
-| 209 | [Omar](https://github.com/omarjson) <sub>&#64;omarjson</sub> | **11** | 15 | <sub>Libya</sub> |
-| 210 | [So](https://github.com/Sokanon) <sub>&#64;Sokanon</sub> | **11** | 15 | <sub>Libya</sub> |
-| 211 | [Musab Benjadi](https://github.com/Musab-BenJadi) <sub>&#64;Musab-BenJadi</sub> | **11** | 12 | <sub>Tripoli-Libya</sub> |
-| 212 | [Abdullah Nori Shlgoom](https://github.com/Abdullah-Shalgam) <sub>&#64;Abdullah-Shalgam</sub> | **11** | 10 | <sub>Libya 🇱🇾</sub> |
-| 213 | [Sand Kshnbh](https://github.com/sandkshnbh) <sub>&#64;sandkshnbh</sub> | **11** | 7 | <sub>Libya</sub> |
-| 214 | [Tasneem](https://github.com/tasneemaldernawi-oss) <sub>&#64;tasneemaldernawi-oss</sub> | **11** | 7 | <sub>Benghazi</sub> |
+| 205 | [Tasneem](https://github.com/tasneemaldernawi-oss) <sub>&#64;tasneemaldernawi-oss</sub> | **12** | 6 | <sub>Benghazi</sub> |
+| 206 | [verse](https://github.com/ayakablan) <sub>&#64;ayakablan</sub> | **12** | 3 | <sub>Benghazi / Libya</sub> |
+| 207 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **11** | 86 | <sub>Libya</sub> |
+| 208 | [lujaiiin](https://github.com/lujaiiin) <sub>&#64;lujaiiin</sub> | **11** | 40 | <sub>Libya</sub> |
+| 209 | [Mamon M. Aburawi](https://github.com/mamon-aburawi) <sub>&#64;mamon-aburawi</sub> | **11** | 21 | <sub>Libya</sub> |
+| 210 | [Omar](https://github.com/omarjson) <sub>&#64;omarjson</sub> | **11** | 15 | <sub>Libya</sub> |
+| 211 | [So](https://github.com/Sokanon) <sub>&#64;Sokanon</sub> | **11** | 15 | <sub>Libya</sub> |
+| 212 | [Musab Benjadi](https://github.com/Musab-BenJadi) <sub>&#64;Musab-BenJadi</sub> | **11** | 12 | <sub>Tripoli-Libya</sub> |
+| 213 | [Abdullah Nori Shlgoom](https://github.com/Abdullah-Shalgam) <sub>&#64;Abdullah-Shalgam</sub> | **11** | 10 | <sub>Libya 🇱🇾</sub> |
+| 214 | [Sand Kshnbh](https://github.com/sandkshnbh) <sub>&#64;sandkshnbh</sub> | **11** | 7 | <sub>Libya</sub> |
 | 215 | [Mohammed Barq AL Layl](https://github.com/barq-al-layl) <sub>&#64;barq-al-layl</sub> | **11** | 6 | <sub>Misurata, Libya</sub> |
 | 216 | [Omar](https://github.com/Dev0mar) <sub>&#64;Dev0mar</sub> | **11** | 6 | <sub>Libya</sub> |
 | 217 | [Mohamed](https://github.com/MOASH1) <sub>&#64;MOASH1</sub> | **11** | 5 | <sub>libya</sub> |

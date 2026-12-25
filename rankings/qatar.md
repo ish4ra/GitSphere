@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/jnh12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnh12/doomer-agent"><b>jnh12/doomer-agent</b></a><br><sub>Let your agent enjoy scrolling some reels too</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/evalf22.classes.andrewheiss.com"><b>andrewheiss/evalf22.classes.andrewheiss.com</b></a><br><sub>📊 🌐 🧑🏫 Website for graduate-level course on program evaluation and causal inference using R, built with Quarto</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">24</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/jnh12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnh12/doomer-agent"><b>jnh12/doomer-agent</b></a><br><sub>Let your agent enjoy scrolling some reels too</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -738,7 +738,7 @@
 | Jupyter Notebook | 8 | ██▋ | 739 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
 | JavaScript | 6 | ██ | 617 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
 | HTML | 6 | ██ | 536 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
-| No language detected | 6 | ██ | 354 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
+| No language detected | 6 | ██ | 356 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
 | R | 5 | █▋ | 398 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
 | Java | 5 | █▋ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
 | C# | 4 | █▍ | 184 | #59 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |

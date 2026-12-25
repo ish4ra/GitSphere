@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/andrewSarr"><img src="https://avatars.githubusercontent.com/u/109352018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewSarr"><b>Andre Sarr</b></a><br><sub>&#64;andrewSarr</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
@@ -1515,12 +1515,12 @@
 | 857 | [VLM Tech](https://github.com/amadoulaminembengue2014) <sub>&#64;amadoulaminembengue2014</sub> | **3** | 13 | <sub>Dakar, Senegal</sub> |
 | 858 | [Idrissa&#95;le&#95;missionnaire&#95;dev221](https://github.com/le-missionnaire221) <sub>&#64;le-missionnaire221</sub> | **3** | 12 | <sub>Senegal</sub> |
 | 859 | [Massiré DIA](https://github.com/massire1) <sub>&#64;massire1</sub> | **3** | 12 | <sub>Sénégal, Dakar</sub> |
-| 860 | [Ndioba MBACKE](https://github.com/Ndiobambacke) <sub>&#64;Ndiobambacke</sub> | **3** | 12 | <sub>DAKAR</sub> |
-| 861 | [Rasool Camara](https://github.com/rasoolcamara) <sub>&#64;rasoolcamara</sub> | **3** | 12 | <sub>Nord Foire, Dakar, Sénégal</sub> |
-| 862 | [Bilal DIOP](https://github.com/Houdini16) <sub>&#64;Houdini16</sub> | **3** | 11 | <sub>Senegal</sub> |
-| 863 | [Ibrahima BAH](https://github.com/ibbah962) <sub>&#64;ibbah962</sub> | **3** | 11 | <sub>Dakar</sub> |
-| 864 | [igueye](https://github.com/igux) <sub>&#64;igux</sub> | **3** | 11 | <sub>Dakar, Senegal</sub> |
-| 865 | [Ndaraw Fall](https://github.com/NdarawFall) <sub>&#64;NdarawFall</sub> | **3** | 11 | <sub>Dakar</sub> |
+| 860 | [Ndaraw Fall](https://github.com/NdarawFall) <sub>&#64;NdarawFall</sub> | **3** | 12 | <sub>Dakar</sub> |
+| 861 | [Ndioba MBACKE](https://github.com/Ndiobambacke) <sub>&#64;Ndiobambacke</sub> | **3** | 12 | <sub>DAKAR</sub> |
+| 862 | [Rasool Camara](https://github.com/rasoolcamara) <sub>&#64;rasoolcamara</sub> | **3** | 12 | <sub>Nord Foire, Dakar, Sénégal</sub> |
+| 863 | [Bilal DIOP](https://github.com/Houdini16) <sub>&#64;Houdini16</sub> | **3** | 11 | <sub>Senegal</sub> |
+| 864 | [Ibrahima BAH](https://github.com/ibbah962) <sub>&#64;ibbah962</sub> | **3** | 11 | <sub>Dakar</sub> |
+| 865 | [igueye](https://github.com/igux) <sub>&#64;igux</sub> | **3** | 11 | <sub>Dakar, Senegal</sub> |
 | 866 | [✨MegasterPro✨](https://github.com/MegasterPro) <sub>&#64;MegasterPro</sub> | **3** | 10 | <sub>senegal</sub> |
 | 867 | [Ndiaga Thiongane](https://github.com/thiongane-ndiaga) <sub>&#64;thiongane-ndiaga</sub> | **3** | 10 | <sub>Dakar, Senegal</sub> |
 | 868 | [tugnodev](https://github.com/tugnodev) <sub>&#64;tugnodev</sub> | **3** | 10 | <sub>senegal</sub> |

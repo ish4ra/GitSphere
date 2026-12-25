@@ -820,7 +820,7 @@
 | 186 | [Alexandre Vicenzi](https://github.com/alexandrevicenzi) <sub>&#64;alexandrevicenzi</sub> | **173** | 77 | <sub>Prague, CZ</sub> |
 | 187 | [Tomáš Sláma](https://github.com/xiaoxiae) <sub>&#64;xiaoxiae</sub> | **172** | 69 | <sub>Prague, Czech Republic</sub> |
 | 188 | [Josef Strzibny](https://github.com/strzibny) <sub>&#64;strzibny</sub> | **171** | 125 | <sub>Prague</sub> |
-| 189 | [Milan Straka](https://github.com/foxik) <sub>&#64;foxik</sub> | **169** | 27 | <sub>Czech Republic</sub> |
+| 189 | [Milan Straka](https://github.com/foxik) <sub>&#64;foxik</sub> | **170** | 27 | <sub>Czech Republic</sub> |
 | 190 | [Petr Ruzicka](https://github.com/ruzickap) <sub>&#64;ruzickap</sub> | **168** | 76 | <sub>Czech Republic</sub> |
 | 191 | [Dana Janoskova](https://github.com/DJanoskova) <sub>&#64;DJanoskova</sub> | **168** | 46 | <sub>Czech Republic</sub> |
 | 192 | [Jaromír](https://github.com/jaromiru) <sub>&#64;jaromiru</sub> | **167** | 20 | <sub>Czech Republic</sub> |
@@ -1415,21 +1415,21 @@
 | 757 | [Legi](https://github.com/LegiSam) <sub>&#64;LegiSam</sub> | **49** | 77 | <sub>Czech Republic</sub> |
 | 758 | [Nathan Cutler](https://github.com/smithfarm) <sub>&#64;smithfarm</sub> | **49** | 63 | <sub>Prague, Czech Republic</sub> |
 | 759 | [Maria Matějka](https://github.com/marenamat) <sub>&#64;marenamat</sub> | **49** | 56 | <sub>Kladno, Czech Republic</sub> |
-| 760 | [Milan Svoboda](https://github.com/tex) <sub>&#64;tex</sub> | **49** | 56 | <sub>Czech Republic</sub> |
-| 761 | [Lukáš Jech](https://github.com/klukule) <sub>&#64;klukule</sub> | **49** | 53 | <sub>Prague, Czech Republic</sub> |
-| 762 | [Vojta Bartoš](https://github.com/VojtechBartos) <sub>&#64;VojtechBartos</sub> | **49** | 42 | <sub>In the mountains, Czech republic</sub> |
-| 763 | [Roman Krejčík](https://github.com/farin) <sub>&#64;farin</sub> | **49** | 33 | <sub>Prague</sub> |
-| 764 | [Josef Kahoun](https://github.com/kahy9) <sub>&#64;kahy9</sub> | **49** | 31 | <sub>Czech Republic</sub> |
-| 765 | [Josef Malý](https://github.com/cisc0disco) <sub>&#64;cisc0disco</sub> | **49** | 28 | <sub>Prague, Czech Republic</sub> |
-| 766 | [Ondřej Brejla](https://github.com/obrejla) <sub>&#64;obrejla</sub> | **49** | 20 | <sub>Prague, Czech Republic</sub> |
-| 767 | [boi1216](https://github.com/boi1216) <sub>&#64;boi1216</sub> | **49** | 11 | <sub>Czech Republic</sub> |
-| 768 | [Matěj DenOwq Cajthaml](https://github.com/cajthamlmatej) <sub>&#64;cajthamlmatej</sub> | **49** | 3 | <sub>Prague, Czech Republic</sub> |
-| 769 | [Michael Musil](https://github.com/infi-pc) <sub>&#64;infi-pc</sub> | **49** | 0 | <sub>Brno</sub> |
-| 770 | [Alexey Gladkov](https://github.com/legionus) <sub>&#64;legionus</sub> | **48** | 116 | <sub>Brno, Czech Republic</sub> |
-| 771 | [Tomáš Nožička](https://github.com/tnozicka) <sub>&#64;tnozicka</sub> | **48** | 108 | <sub>Czech Republic</sub> |
-| 772 | [Petr Jašek](https://github.com/petrjasek) <sub>&#64;petrjasek</sub> | **48** | 98 | <sub>Prague, Czech Republic</sub> |
-| 773 | [Denys Datsko](https://github.com/ddatsko) <sub>&#64;ddatsko</sub> | **48** | 65 | <sub>Prague, Czech Republic</sub> |
-| 774 | [Matej Černý](https://github.com/cernymatej) <sub>&#64;cernymatej</sub> | **48** | 57 | <sub>Prague, Czech Republic</sub> |
+| 760 | [Lukáš Jech](https://github.com/klukule) <sub>&#64;klukule</sub> | **49** | 53 | <sub>Prague, Czech Republic</sub> |
+| 761 | [Vojta Bartoš](https://github.com/VojtechBartos) <sub>&#64;VojtechBartos</sub> | **49** | 42 | <sub>In the mountains, Czech republic</sub> |
+| 762 | [Roman Krejčík](https://github.com/farin) <sub>&#64;farin</sub> | **49** | 33 | <sub>Prague</sub> |
+| 763 | [Josef Kahoun](https://github.com/kahy9) <sub>&#64;kahy9</sub> | **49** | 31 | <sub>Czech Republic</sub> |
+| 764 | [Josef Malý](https://github.com/cisc0disco) <sub>&#64;cisc0disco</sub> | **49** | 28 | <sub>Prague, Czech Republic</sub> |
+| 765 | [Ondřej Brejla](https://github.com/obrejla) <sub>&#64;obrejla</sub> | **49** | 20 | <sub>Prague, Czech Republic</sub> |
+| 766 | [boi1216](https://github.com/boi1216) <sub>&#64;boi1216</sub> | **49** | 11 | <sub>Czech Republic</sub> |
+| 767 | [Matěj DenOwq Cajthaml](https://github.com/cajthamlmatej) <sub>&#64;cajthamlmatej</sub> | **49** | 3 | <sub>Prague, Czech Republic</sub> |
+| 768 | [Michael Musil](https://github.com/infi-pc) <sub>&#64;infi-pc</sub> | **49** | 0 | <sub>Brno</sub> |
+| 769 | [Alexey Gladkov](https://github.com/legionus) <sub>&#64;legionus</sub> | **48** | 116 | <sub>Brno, Czech Republic</sub> |
+| 770 | [Tomáš Nožička](https://github.com/tnozicka) <sub>&#64;tnozicka</sub> | **48** | 108 | <sub>Czech Republic</sub> |
+| 771 | [Petr Jašek](https://github.com/petrjasek) <sub>&#64;petrjasek</sub> | **48** | 98 | <sub>Prague, Czech Republic</sub> |
+| 772 | [Denys Datsko](https://github.com/ddatsko) <sub>&#64;ddatsko</sub> | **48** | 65 | <sub>Prague, Czech Republic</sub> |
+| 773 | [Matej Černý](https://github.com/cernymatej) <sub>&#64;cernymatej</sub> | **48** | 57 | <sub>Prague, Czech Republic</sub> |
+| 774 | [Milan Svoboda](https://github.com/tex) <sub>&#64;tex</sub> | **48** | 56 | <sub>Czech Republic</sub> |
 | 775 | [Lukáš Unger](https://github.com/lookyman) <sub>&#64;lookyman</sub> | **48** | 55 | <sub>Prague, Czech Republic</sub> |
 | 776 | [Lubos Kosco](https://github.com/tarzanek) <sub>&#64;tarzanek</sub> | **48** | 55 | <sub>Prague</sub> |
 | 777 | [Martin Štekl](https://github.com/stekycz) <sub>&#64;stekycz</sub> | **48** | 50 | <sub>Prague, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:02:20.848Z",
 "terms": {"count":107,"fingerprint":"107:727d5b93"},
-"termIndex": 2,
+"termIndex": 4,
 "specIndex": 1,
-"active": {"term":"Island","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-25T03:25:53.618Z","stats":{"pages":5}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":336,"pages":276,"accounts":11264},
-"updatedAt": "2026-12-25T03:25:53.618Z"
+"stats": {"requests":342,"pages":282,"accounts":11372},
+"updatedAt": "2026-12-25T05:23:42.275Z"
 }

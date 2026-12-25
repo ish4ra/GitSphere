@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1525,8 +1525,8 @@
 | 867 | [It developer 😎](https://github.com/Nukesul) <sub>&#64;Nukesul</sub> | **6** | 40 | <sub>Kyrgyzstan, Osh</sub> |
 | 868 | [Baiel Bekenov](https://github.com/baielbekenov) <sub>&#64;baielbekenov</sub> | **6** | 35 | <sub>Bishkek/Kyrgyzstan</sub> |
 | 869 | [Erzhigit Mamarasulov](https://github.com/erjigit12) <sub>&#64;erjigit12</sub> | **6** | 34 | <sub>BISHKEK, KYRGYZSTAN</sub> |
-| 870 | [Tilekdevv](https://github.com/Tilekdevv) <sub>&#64;Tilekdevv</sub> | **6** | 34 | <sub>Bishkek</sub> |
-| 871 | [Nursultan](https://github.com/erkinbaev) <sub>&#64;erkinbaev</sub> | **6** | 33 | <sub>Kyrgyzstan</sub> |
+| 870 | [Nursultan](https://github.com/erkinbaev) <sub>&#64;erkinbaev</sub> | **6** | 34 | <sub>Kyrgyzstan</sub> |
+| 871 | [Tilekdevv](https://github.com/Tilekdevv) <sub>&#64;Tilekdevv</sub> | **6** | 34 | <sub>Bishkek</sub> |
 | 872 | [Aza](https://github.com/Azamzhon) <sub>&#64;Azamzhon</sub> | **6** | 31 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 873 | [Michael G.](https://github.com/idalgo-2021) <sub>&#64;idalgo-2021</sub> | **6** | 29 | <sub>Bishkek</sub> |
 | 874 | [Kayrat Abdyldaev](https://github.com/kairatabdyldaev) <sub>&#64;kairatabdyldaev</sub> | **6** | 29 | <sub>Bishkek</sub> |
@@ -1684,7 +1684,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,301 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 49 of 89 in round 1.
+- **Location discovery:** term 52 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

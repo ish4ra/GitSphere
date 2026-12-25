@@ -750,11 +750,11 @@
 | 116 | [Robin Cussol](https://github.com/RobinCsl) <sub>&#64;RobinCsl</sub> | **70** | 63 | <sub>Trenčín, Slovakia</sub> |
 | 117 | [Tomáš Jašek](https://github.com/tomsik68) <sub>&#64;tomsik68</sub> | **69** | 100 | <sub>Bratislava, Slovakia</sub> |
 | 118 | [Jan Margeta](https://github.com/jmargeta) <sub>&#64;jmargeta</sub> | **68** | 107 | <sub>Trencianska Tepla, Slovakia</sub> |
-| 119 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
-| 120 | [Marek Jakub](https://github.com/marek-jakub) <sub>&#64;marek-jakub</sub> | **68** | 16 | <sub>Slovakia</sub> |
-| 121 | [Mykyta S.](https://github.com/MykytaSalykin) <sub>&#64;MykytaSalykin</sub> | **68** | 8 | <sub>Slovakia</sub> |
-| 122 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **67** | 93 | <sub>Bratislava, Slovakia</sub> |
-| 123 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **67** | 41 | <sub>Bratislava, Slovakia</sub> |
+| 119 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **68** | 42 | <sub>Bratislava, Slovakia</sub> |
+| 120 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
+| 121 | [Marek Jakub](https://github.com/marek-jakub) <sub>&#64;marek-jakub</sub> | **68** | 16 | <sub>Slovakia</sub> |
+| 122 | [Mykyta S.](https://github.com/MykytaSalykin) <sub>&#64;MykytaSalykin</sub> | **68** | 8 | <sub>Slovakia</sub> |
+| 123 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **67** | 93 | <sub>Bratislava, Slovakia</sub> |
 | 124 | [Peter Oravec](https://github.com/peteroravec) <sub>&#64;peteroravec</sub> | **67** | 3 | <sub>Slovakia</sub> |
 | 125 | [Stanislav](https://github.com/sv222) <sub>&#64;sv222</sub> | **65** | 0 | <sub>Bratislava</sub> |
 | 126 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **63** | 110 | <sub>Slovakia</sub> |

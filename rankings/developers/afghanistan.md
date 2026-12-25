@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -906,22 +906,22 @@
 | 264 | [neda sediqi](https://github.com/nedasediqi) <sub>&#64;nedasediqi</sub> | **18** | 13 | <sub>Afghanistan</sub> |
 | 265 | [hassanullahusmani45](https://github.com/hassanullahusmani45) <sub>&#64;hassanullahusmani45</sub> | **18** | 9 | <sub>kabul,afghanistan</sub> |
 | 266 | [Sajjad Ahmadi](https://github.com/sajjadahmadi4) <sub>&#64;sajjadahmadi4</sub> | **18** | 8 | <sub>Kabul, Afghanistan</sub> |
-| 267 | [Bilal Omari](https://github.com/omari333) <sub>&#64;omari333</sub> | **18** | 6 | <sub>Afghanistan</sub> |
-| 268 | [Elyas Afghan](https://github.com/afghanelyas) <sub>&#64;afghanelyas</sub> | **18** | 4 | <sub>Kabul Afghanistan</sub> |
-| 269 | [ElyHack00](https://github.com/ElyHack7) <sub>&#64;ElyHack7</sub> | **18** | 2 | <sub>Afghanistan</sub> |
-| 270 | [Akram Mal](https://github.com/akram-mal) <sub>&#64;akram-mal</sub> | **18** | 1 | <sub>Kabul Afghanistan</sub> |
-| 271 | [Gul Nosh Attai](https://github.com/GNA2025) <sub>&#64;GNA2025</sub> | **18** | 1 | <sub>Herat, Afghanistan</sub> |
-| 272 | [Safiullah Ahmadzai](https://github.com/SafiAhmadzai) <sub>&#64;SafiAhmadzai</sub> | **18** | 0 | <sub>Kabul, Afghanistan</sub> |
-| 273 | [Rahmanrezaee](https://github.com/rahmanrezaee) <sub>&#64;rahmanrezaee</sub> | **17** | 87 | <sub>Herat</sub> |
-| 274 | [Samiullah Bhadur](https://github.com/samiullahbahadur) <sub>&#64;samiullahbahadur</sub> | **17** | 61 | <sub>Kabul, Afghanistan</sub> |
-| 275 | [Kabiru Nuhu](https://github.com/kabiru-js) <sub>&#64;kabiru-js</sub> | **17** | 57 | <sub>Remote mountains of afghanistan.</sub> |
-| 276 | [Hikmatullah Mohammadi](https://github.com/hikmatullah-mohammadi) <sub>&#64;hikmatullah-mohammadi</sub> | **17** | 53 | <sub>Afghanistan</sub> |
-| 277 | [Kamranullah Hakimi](https://github.com/hakimiomari) <sub>&#64;hakimiomari</sub> | **17** | 37 | <sub>Kabul Afghanistan</sub> |
-| 278 | [Mirwais Sanaie](https://github.com/mirwais-sanaie) <sub>&#64;mirwais-sanaie</sub> | **17** | 35 | <sub>Afghanistan</sub> |
-| 279 | [Muneer Hadi](https://github.com/muneerhadi) <sub>&#64;muneerhadi</sub> | **17** | 18 | <sub>Kabul, Afghanistan</sub> |
-| 280 | [Wahab Adil](https://github.com/Wahab-Adil) <sub>&#64;Wahab-Adil</sub> | **17** | 17 | <sub>Kabul,Afghanistan</sub> |
-| 281 | [Abdul&#95;Khalil](https://github.com/Abdulkhalil99) <sub>&#64;Abdulkhalil99</sub> | **17** | 13 | <sub>Afghanistan</sub> |
-| 282 | [Nasir Rahimi](https://github.com/mnrafg) <sub>&#64;mnrafg</sub> | **17** | 10 | <sub>Kabul, Afghanistan</sub> |
+| 267 | [Elyas Afghan](https://github.com/afghanelyas) <sub>&#64;afghanelyas</sub> | **18** | 4 | <sub>Kabul Afghanistan</sub> |
+| 268 | [ElyHack00](https://github.com/ElyHack7) <sub>&#64;ElyHack7</sub> | **18** | 2 | <sub>Afghanistan</sub> |
+| 269 | [Akram Mal](https://github.com/akram-mal) <sub>&#64;akram-mal</sub> | **18** | 1 | <sub>Kabul Afghanistan</sub> |
+| 270 | [Gul Nosh Attai](https://github.com/GNA2025) <sub>&#64;GNA2025</sub> | **18** | 1 | <sub>Herat, Afghanistan</sub> |
+| 271 | [Safiullah Ahmadzai](https://github.com/SafiAhmadzai) <sub>&#64;SafiAhmadzai</sub> | **18** | 0 | <sub>Kabul, Afghanistan</sub> |
+| 272 | [Rahmanrezaee](https://github.com/rahmanrezaee) <sub>&#64;rahmanrezaee</sub> | **17** | 87 | <sub>Herat</sub> |
+| 273 | [Samiullah Bhadur](https://github.com/samiullahbahadur) <sub>&#64;samiullahbahadur</sub> | **17** | 61 | <sub>Kabul, Afghanistan</sub> |
+| 274 | [Kabiru Nuhu](https://github.com/kabiru-js) <sub>&#64;kabiru-js</sub> | **17** | 57 | <sub>Remote mountains of afghanistan.</sub> |
+| 275 | [Hikmatullah Mohammadi](https://github.com/hikmatullah-mohammadi) <sub>&#64;hikmatullah-mohammadi</sub> | **17** | 53 | <sub>Afghanistan</sub> |
+| 276 | [Kamranullah Hakimi](https://github.com/hakimiomari) <sub>&#64;hakimiomari</sub> | **17** | 37 | <sub>Kabul Afghanistan</sub> |
+| 277 | [Mirwais Sanaie](https://github.com/mirwais-sanaie) <sub>&#64;mirwais-sanaie</sub> | **17** | 35 | <sub>Afghanistan</sub> |
+| 278 | [Muneer Hadi](https://github.com/muneerhadi) <sub>&#64;muneerhadi</sub> | **17** | 18 | <sub>Kabul, Afghanistan</sub> |
+| 279 | [Wahab Adil](https://github.com/Wahab-Adil) <sub>&#64;Wahab-Adil</sub> | **17** | 17 | <sub>Kabul,Afghanistan</sub> |
+| 280 | [Abdul&#95;Khalil](https://github.com/Abdulkhalil99) <sub>&#64;Abdulkhalil99</sub> | **17** | 13 | <sub>Afghanistan</sub> |
+| 281 | [Nasir Rahimi](https://github.com/mnrafg) <sub>&#64;mnrafg</sub> | **17** | 10 | <sub>Kabul, Afghanistan</sub> |
+| 282 | [Bilal Omari](https://github.com/omari333) <sub>&#64;omari333</sub> | **17** | 6 | <sub>Afghanistan</sub> |
 | 283 | [𝚂𝚑𝚎𝚔𝚘𝚑𝚖𝚊𝚗𝚍&#95;𝙸𝚂𝙴](https://github.com/HAMAYOON0101) <sub>&#64;HAMAYOON0101</sub> | **17** | 4 | <sub>Afghanistan</sub> |
 | 284 | [MustafaFayazi](https://github.com/Mustafa20041383) <sub>&#64;Mustafa20041383</sub> | **17** | 0 | <sub>Kabul</sub> |
 | 285 | [Hasibullah Aman](https://github.com/HasibullahAman) <sub>&#64;HasibullahAman</sub> | **16** | 68 | <sub>Kabul Afghanistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,211 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,202 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 42 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
