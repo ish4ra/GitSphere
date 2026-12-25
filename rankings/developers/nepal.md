@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/immortal71"><img src="https://avatars.githubusercontent.com/u/222581772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/immortal71"><b>Aashish kharel</b></a><br><sub>&#64;immortal71</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">57</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/SuprimOjha"><img src="https://avatars.githubusercontent.com/u/219619277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuprimOjha"><b>Suprim Ojha</b></a><br><sub>&#64;SuprimOjha</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">22</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,437 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

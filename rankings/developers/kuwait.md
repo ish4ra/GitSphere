@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1018,11 +1018,11 @@
 | 376 | [Ahmed El-ashry](https://github.com/AAshry10) <sub>&#64;AAshry10</sub> | **3** | 13 | <sub>Salmiya,Kuwait</sub> |
 | 377 | [Amal Yosri](https://github.com/amalyosri) <sub>&#64;amalyosri</sub> | **3** | 12 | <sub>Kuwait</sub> |
 | 378 | [Manthan](https://github.com/manthan108) <sub>&#64;manthan108</sub> | **3** | 12 | <sub>Kuwait</sub> |
-| 379 | [Jawad Bin Azhar](https://github.com/jawadbinazhar) <sub>&#64;jawadbinazhar</sub> | **3** | 11 | <sub>Kuwait</sub> |
-| 380 | [Khaled Muhammed Sharaf Eldin](https://github.com/khaled-sharaf) <sub>&#64;khaled-sharaf</sub> | **3** | 11 | <sub>Kuwait</sub> |
-| 381 | [Erfan Veisi](https://github.com/erfanveisi2) <sub>&#64;erfanveisi2</sub> | **3** | 10 | <sub>Kuwait</sub> |
-| 382 | [Bader](https://github.com/justbader05) <sub>&#64;justbader05</sub> | **3** | 10 | <sub>Kuwait</sub> |
-| 383 | [Naser Salamat](https://github.com/1NaserQ8) <sub>&#64;1NaserQ8</sub> | **3** | 8 | <sub>kuwait</sub> |
+| 379 | [Naser Salamat](https://github.com/1NaserQ8) <sub>&#64;1NaserQ8</sub> | **3** | 11 | <sub>kuwait</sub> |
+| 380 | [Jawad Bin Azhar](https://github.com/jawadbinazhar) <sub>&#64;jawadbinazhar</sub> | **3** | 11 | <sub>Kuwait</sub> |
+| 381 | [Khaled Muhammed Sharaf Eldin](https://github.com/khaled-sharaf) <sub>&#64;khaled-sharaf</sub> | **3** | 11 | <sub>Kuwait</sub> |
+| 382 | [Erfan Veisi](https://github.com/erfanveisi2) <sub>&#64;erfanveisi2</sub> | **3** | 10 | <sub>Kuwait</sub> |
+| 383 | [Bader](https://github.com/justbader05) <sub>&#64;justbader05</sub> | **3** | 10 | <sub>Kuwait</sub> |
 | 384 | [Aamir Tauqeer](https://github.com/aamir-tauqeer) <sub>&#64;aamir-tauqeer</sub> | **3** | 8 | <sub>Kuwait</sub> |
 | 385 | [Agathodaemon](https://github.com/agatho-daemon) <sub>&#64;agatho-daemon</sub> | **3** | 8 | <sub>Kuwait</sub> |
 | 386 | [Ali Haydar Demircan](https://github.com/alidmrcn) <sub>&#64;alidmrcn</sub> | **3** | 8 | <sub>Kuwait</sub> |
@@ -1678,7 +1678,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,424 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,421 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 20 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

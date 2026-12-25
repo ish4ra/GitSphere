@@ -68,13 +68,13 @@
 <td align="right">7</td>
 <td><a href="https://github.com/invisal"><img src="https://avatars.githubusercontent.com/u/4539653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invisal"><b>Visal .In</b></a><br><sub>&#64;invisal</sub></td>
 <td align="right"><b>374</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Parameow3"><img src="https://avatars.githubusercontent.com/u/87403363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parameow3"><b>Tan Bunchhay</b></a><br><sub>&#64;Parameow3</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">62</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,341 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

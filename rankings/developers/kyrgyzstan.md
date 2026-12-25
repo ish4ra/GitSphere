@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Maksbicoin"><img src="https://avatars.githubusercontent.com/u/55776817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maksbicoin"><b>Cryptopunk13(soon1)</b></a><br><sub>&#64;Maksbicoin</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">16</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
@@ -402,73 +402,73 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">24</td>
-<td><sub>Bishkek, Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/paradigmajs"><img src="https://avatars.githubusercontent.com/u/39859826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradigmajs"><b>paradigma&#95;js</b></a><br><sub>&#64;paradigmajs</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">80</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soffokl"><b>Dmitry Shihovtsev</b></a><br><sub>&#64;soffokl</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">34</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/MuhammedToichubai"><img src="https://avatars.githubusercontent.com/u/98472046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammedToichubai"><b>Mukhammed Toichubai uulu</b></a><br><sub>&#64;MuhammedToichubai</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">27</td>
 <td><sub>Bishkek</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/kadishmal"><img src="https://avatars.githubusercontent.com/u/978004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadishmal"><b>Esen Sagynov</b></a><br><sub>&#64;kadishmal</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">18</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/hellohelldar"><img src="https://avatars.githubusercontent.com/u/61784200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellohelldar"><b>Eldar Azamatov</b></a><br><sub>&#64;hellohelldar</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">17</td>
 <td><sub>Kyrgyzstan, Bishkek</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/esen"><img src="https://avatars.githubusercontent.com/u/150481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esen"><b>Esenbek Kydyr uulu</b></a><br><sub>&#64;esen</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">21</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/zhumabek"><img src="https://avatars.githubusercontent.com/u/30982372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhumabek"><b>zhumabek</b></a><br><sub>&#64;zhumabek</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">13</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/aiscodes"><img src="https://avatars.githubusercontent.com/u/80562876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiscodes"><b>Aigerim Temirova</b></a><br><sub>&#64;aiscodes</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">40</td>
 <td><sub>Bishkek/Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/SyimykRavshanbekov"><img src="https://avatars.githubusercontent.com/u/110243092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SyimykRavshanbekov"><b>Ravshanbekov Syimyk</b></a><br><sub>&#64;SyimykRavshanbekov</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">7</td>
 <td><sub>Bishkek</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/raimbekovm"><img src="https://avatars.githubusercontent.com/u/144048515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raimbekovm"><b>Murat Raimbekov</b></a><br><sub>&#64;raimbekovm</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">24</td>
+<td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,214 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 61 of 89 in round 1.
+- Organizations are excluded. 2,205 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 64 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/stojanovic"><img src="https://avatars.githubusercontent.com/u/613478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stojanovic"><b>Slobodan Stojanović</b></a><br><sub>&#64;stojanovic</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">89</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
@@ -1016,14 +1016,14 @@
 | 374 | [Dmitrii Malakhov](https://github.com/malakhov-dmitrii) <sub>&#64;malakhov-dmitrii</sub> | **47** | 233 | <sub>Belgrade, Serbia</sub> |
 | 375 | [Anton Lebedev](https://github.com/thelebster) <sub>&#64;thelebster</sub> | **47** | 123 | <sub>Belgrade, Serbia</sub> |
 | 376 | [Ignat Loskutov](https://github.com/loskutov) <sub>&#64;loskutov</sub> | **47** | 93 | <sub>Belgrade, Serbia</sub> |
-| 377 | [Alex Sh](https://github.com/Hermesiss) <sub>&#64;Hermesiss</sub> | **47** | 48 | <sub>Belgrade, Serbia</sub> |
-| 378 | [Nika Krasnova](https://github.com/nikableh) <sub>&#64;nikableh</sub> | **47** | 32 | <sub>Novi Sad, Serbia</sub> |
-| 379 | [Aleksandr Sulimov](https://github.com/aleksul) <sub>&#64;aleksul</sub> | **47** | 26 | <sub>Belgrade, Serbia</sub> |
-| 380 | [Suad Suljovic](https://github.com/suadsuljovic) <sub>&#64;suadsuljovic</sub> | **47** | 26 | <sub>Serbia</sub> |
-| 381 | [Erik Bershel](https://github.com/erik-bershel) <sub>&#64;erik-bershel</sub> | **47** | 11 | <sub>Serbia, Novi Sad</sub> |
-| 382 | [Slađan Kantar](https://github.com/SKantar) <sub>&#64;SKantar</sub> | **47** | 0 | <sub>Belgrade</sub> |
-| 383 | [Veniamin Shitikov](https://github.com/behuamuh) <sub>&#64;behuamuh</sub> | **46** | 92 | <sub>Serbia</sub> |
-| 384 | [Aleksandr Kovalko](https://github.com/gistrec) <sub>&#64;gistrec</sub> | **46** | 54 | <sub>Belgrade, Serbia</sub> |
+| 377 | [Aleksandr Kovalko](https://github.com/gistrec) <sub>&#64;gistrec</sub> | **47** | 54 | <sub>Belgrade, Serbia</sub> |
+| 378 | [Alex Sh](https://github.com/Hermesiss) <sub>&#64;Hermesiss</sub> | **47** | 48 | <sub>Belgrade, Serbia</sub> |
+| 379 | [Nika Krasnova](https://github.com/nikableh) <sub>&#64;nikableh</sub> | **47** | 32 | <sub>Novi Sad, Serbia</sub> |
+| 380 | [Aleksandr Sulimov](https://github.com/aleksul) <sub>&#64;aleksul</sub> | **47** | 26 | <sub>Belgrade, Serbia</sub> |
+| 381 | [Suad Suljovic](https://github.com/suadsuljovic) <sub>&#64;suadsuljovic</sub> | **47** | 26 | <sub>Serbia</sub> |
+| 382 | [Erik Bershel](https://github.com/erik-bershel) <sub>&#64;erik-bershel</sub> | **47** | 11 | <sub>Serbia, Novi Sad</sub> |
+| 383 | [Slađan Kantar](https://github.com/SKantar) <sub>&#64;SKantar</sub> | **47** | 0 | <sub>Belgrade</sub> |
+| 384 | [Veniamin Shitikov](https://github.com/behuamuh) <sub>&#64;behuamuh</sub> | **46** | 92 | <sub>Serbia</sub> |
 | 385 | [aleksandar](https://github.com/oakenknight) <sub>&#64;oakenknight</sub> | **46** | 46 | <sub>Serbia</sub> |
 | 386 | [Pavel Savinov](https://github.com/getjump) <sub>&#64;getjump</sub> | **46** | 45 | <sub>Belgrade</sub> |
 | 387 | [Milos Nikolic](https://github.com/Milos5611) <sub>&#64;Milos5611</sub> | **46** | 44 | <sub>Belgrade / Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

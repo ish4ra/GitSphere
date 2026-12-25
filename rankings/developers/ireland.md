@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/mdibaiee"><img src="https://avatars.githubusercontent.com/u/2807772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdibaiee"><b>Mahdi Dibaiee</b></a><br><sub>&#64;mdibaiee</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">169</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -778,9 +778,9 @@
 | 144 | [Ashteya Biharisingh](https://github.com/ashteya) <sub>&#64;ashteya</sub> | **225** | 19 | <sub>Cork, Ireland</sub> |
 | 145 | [Ian Duffy](https://github.com/imduffy15) <sub>&#64;imduffy15</sub> | **219** | 245 | <sub>Ireland</sub> |
 | 146 | [Ranga Vadhineni](https://github.com/rangav) <sub>&#64;rangav</sub> | **219** | 58 | <sub>Dublin, Ireland</sub> |
-| 147 | [Shish](https://github.com/shish) <sub>&#64;shish</sub> | **217** | 172 | <sub>Dublin, Ireland</sub> |
-| 148 | [Adrian Cooney](https://github.com/adriancooney) <sub>&#64;adriancooney</sub> | **216** | 137 | <sub>Ireland</sub> |
-| 149 | [David Álvarez Rosa](https://github.com/david-alvarez-rosa) <sub>&#64;david-alvarez-rosa</sub> | **216** | 32 | <sub>Dublin, Ireland</sub> |
+| 147 | [Shish](https://github.com/shish) <sub>&#64;shish</sub> | **216** | 172 | <sub>Dublin, Ireland</sub> |
+| 148 | [David Álvarez Rosa](https://github.com/david-alvarez-rosa) <sub>&#64;david-alvarez-rosa</sub> | **216** | 32 | <sub>Dublin, Ireland</sub> |
+| 149 | [Adrian Cooney](https://github.com/adriancooney) <sub>&#64;adriancooney</sub> | **215** | 137 | <sub>Ireland</sub> |
 | 150 | [Alexsandro Souza](https://github.com/apssouza22) <sub>&#64;apssouza22</sub> | **215** | 85 | <sub>Dublin - Ireland</sub> |
 | 151 | [Fabio Cerqueira](https://github.com/fabiocerqueira) <sub>&#64;fabiocerqueira</sub> | **209** | 41 | <sub>Ireland</sub> |
 | 152 | [Anton Whalley](https://github.com/No9) <sub>&#64;No9</sub> | **207** | 398 | <sub>Dublin</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

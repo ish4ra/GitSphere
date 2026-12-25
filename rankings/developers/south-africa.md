@@ -290,38 +290,38 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/xXxTheDarkprogramerxXx"><img src="https://avatars.githubusercontent.com/u/12253240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xXxTheDarkprogramerxXx"><b>xXxTheDarkprogramerxXx</b></a><br><sub>&#64;xXxTheDarkprogramerxXx</sub></td>
+<td align="right"><b>386</b></td>
+<td align="right">98</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/jasonsaayman"><img src="https://avatars.githubusercontent.com/u/4814473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonsaayman"><b>Jay</b></a><br><sub>&#64;jasonsaayman</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">1</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><a href="https://github.com/xXxTheDarkprogramerxXx"><img src="https://avatars.githubusercontent.com/u/12253240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xXxTheDarkprogramerxXx"><b>xXxTheDarkprogramerxXx</b></a><br><sub>&#64;xXxTheDarkprogramerxXx</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">98</td>
-<td><sub>South Africa</sub></td>
+<td align="right">41</td>
+<td><a href="https://github.com/KodEx-SA"><img src="https://avatars.githubusercontent.com/u/156515533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KodEx-SA"><b>Ashley K Motsie</b></a><br><sub>&#64;KodEx-SA</sub></td>
+<td align="right"><b>374</b></td>
+<td align="right">114</td>
+<td><sub>South Africa, Rustenburg</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Linf0rd"><img src="https://avatars.githubusercontent.com/u/122806756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linf0rd"><b>𝕷𝖎𝖓𝖋𝖔𝖗𝖉 💾</b></a><br><sub>&#64;Linf0rd</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">31</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Khumo-Mathe"><img src="https://avatars.githubusercontent.com/u/92854875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khumo-Mathe"><b>Khumo Mathe</b></a><br><sub>&#64;Khumo-Mathe</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">12</td>
 <td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/KodEx-SA"><img src="https://avatars.githubusercontent.com/u/156515533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KodEx-SA"><b>Ashley K Motsie</b></a><br><sub>&#64;KodEx-SA</sub></td>
-<td align="right"><b>373</b></td>
-<td align="right">114</td>
-<td><sub>South Africa, Rustenburg</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkosinathi-dev1"><b>Nkosinathi Ngele</b></a><br><sub>&#64;Nkosinathi-dev1</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">52</td>
 <td><sub>South Africa, Gauteng, Johannesburg, Midrand</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

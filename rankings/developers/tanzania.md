@@ -500,38 +500,38 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/LucasJohnNyamhanga"><img src="https://avatars.githubusercontent.com/u/59226592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucasJohnNyamhanga"><b>Lucas John</b></a><br><sub>&#64;LucasJohnNyamhanga</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">17</td>
+<td><sub>Mwanza, Tanzania.</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/mRanonyMousTZ"><img src="https://avatars.githubusercontent.com/u/38766899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mRanonyMousTZ"><b>mRanonyMousTZ</b></a><br><sub>&#64;mRanonyMousTZ</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">13</td>
 <td><sub>TANZANIA</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/adamwreuben"><img src="https://avatars.githubusercontent.com/u/41506074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamwreuben"><b>Adam Reuben</b></a><br><sub>&#64;adamwreuben</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">71</td>
 <td><sub>Dar es salaam , Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/ErickWDaniel"><img src="https://avatars.githubusercontent.com/u/67169390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWDaniel"><b>Erick W Daniel</b></a><br><sub>&#64;ErickWDaniel</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">41</td>
 <td><sub>Dar es Salaam,Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/BenMaruchu"><img src="https://avatars.githubusercontent.com/u/7030859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenMaruchu"><b>Benson Maruchu</b></a><br><sub>&#64;BenMaruchu</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">25</td>
 <td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/LucasJohnNyamhanga"><img src="https://avatars.githubusercontent.com/u/59226592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucasJohnNyamhanga"><b>Lucas John</b></a><br><sub>&#64;LucasJohnNyamhanga</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">17</td>
-<td><sub>Mwanza, Tanzania.</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,369 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,361 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 14 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

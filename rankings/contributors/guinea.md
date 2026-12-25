@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/mkd555"><img src="https://avatars.githubusercontent.com/u/192968458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkd555"><b>Mamadou korka DIALLO</b></a><br><sub>&#64;mkd555 · 4 followers</sub></td>
+<td><a href="https://github.com/mkd555"><img src="https://avatars.githubusercontent.com/u/192968458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkd555"><b>Mamadou korka DIALLO</b></a><br><sub>&#64;mkd555 · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
@@ -791,15 +791,6 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/innovsolution-global"><img src="https://avatars.githubusercontent.com/u/221346416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innovsolution-global"><b>Alphonse N&#39;wocé Loua</b></a><br><sub>&#64;innovsolution-global · 3 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/NDONGANDEME"><img src="https://avatars.githubusercontent.com/u/51475300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NDONGANDEME"><b>DANA</b></a><br><sub>&#64;NDONGANDEME · 2 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
@@ -808,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/yvtraore"><img src="https://avatars.githubusercontent.com/u/60517401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvtraore"><b>Youssouf vessou TRAORE</b></a><br><sub>&#64;yvtraore · 1 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
@@ -817,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/morymara7-collab"><img src="https://avatars.githubusercontent.com/u/332650166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morymara7-collab"><b>Mory Mara</b></a><br><sub>&#64;morymara7-collab · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
@@ -826,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/daniel65684"><img src="https://avatars.githubusercontent.com/u/116072482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel65684"><b>Daniel Lelano</b></a><br><sub>&#64;daniel65684 · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
@@ -835,8 +826,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">90</td>
+<td><a href="https://github.com/innovsolution-global"><img src="https://avatars.githubusercontent.com/u/221346416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innovsolution-global"><b>Alphonse N&#39;wocé Loua</b></a><br><sub>&#64;innovsolution-global · 2 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">91</td>
-<td><a href="https://github.com/ismaelbalde009"><img src="https://avatars.githubusercontent.com/u/179065456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaelbalde009"><b>Ismael09</b></a><br><sub>&#64;ismaelbalde009 · 2 followers</sub></td>
+<td><a href="https://github.com/ismaelbalde009"><img src="https://avatars.githubusercontent.com/u/179065456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaelbalde009"><b>Ismael09</b></a><br><sub>&#64;ismaelbalde009 · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">13</td>
 <td align="right">0</td>

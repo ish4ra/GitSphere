@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 873</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/inno-waluza"><img src="https://avatars.githubusercontent.com/u/86979309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inno-waluza"><b>Innocent Waluza</b></a><br><sub>&#64;inno-waluza</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">8</td>
 <td><sub>Blantrye, Malawi</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/soyapi"><img src="https://avatars.githubusercontent.com/u/13475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soyapi"><b>Soyapi Mumba</b></a><br><sub>&#64;soyapi</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">8</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
@@ -1459,14 +1459,14 @@
 | 801 | [Hopeson Kashoti](https://github.com/Kashoti) <sub>&#64;Kashoti</sub> | **1** | 10 | <sub>Blantyre, Malawi</sub> |
 | 802 | [Qualix Digital](https://github.com/qualixdigital) <sub>&#64;qualixdigital</sub> | **1** | 10 | <sub>Malawi</sub> |
 | 803 | [Mirriam Yambeni](https://github.com/yambenimirriam) <sub>&#64;yambenimirriam</sub> | **1** | 10 | <sub>Malawi</sub> |
-| 804 | [JAMES P DICKSON](https://github.com/Indelible-cpu) <sub>&#64;Indelible-cpu</sub> | **1** | 9 | <sub>MANGOCHI</sub> |
-| 805 | [Kennedy Nkhata](https://github.com/K503) <sub>&#64;K503</sub> | **1** | 9 | <sub>Lilongwe, Malawi</sub> |
-| 806 | [Redson Ngwira](https://github.com/RedsonNgwira) <sub>&#64;RedsonNgwira</sub> | **1** | 9 | <sub>Malawi</sub> |
-| 807 | [Rodrick Kabango](https://github.com/Rodart265) <sub>&#64;Rodart265</sub> | **1** | 9 | <sub>Lilongwe, Malawi</sub> |
-| 808 | [Samuel Kanjira](https://github.com/Samxxxi) <sub>&#64;Samxxxi</sub> | **1** | 9 | <sub>Malawi</sub> |
-| 809 | [Zweli Carmichael Golowa](https://github.com/Zweli96) <sub>&#64;Zweli96</sub> | **1** | 9 | <sub>Blantyre, Malawi</sub> |
-| 810 | [Bright Fungula](https://github.com/Brighttroops) <sub>&#64;Brighttroops</sub> | **1** | 8 | <sub>Malawi</sub> |
-| 811 | [Bright Chagara](https://github.com/chagz13) <sub>&#64;chagz13</sub> | **1** | 8 | <sub>Malawi</sub> |
+| 804 | [Kennedy Nkhata](https://github.com/K503) <sub>&#64;K503</sub> | **1** | 9 | <sub>Lilongwe, Malawi</sub> |
+| 805 | [Redson Ngwira](https://github.com/RedsonNgwira) <sub>&#64;RedsonNgwira</sub> | **1** | 9 | <sub>Malawi</sub> |
+| 806 | [Rodrick Kabango](https://github.com/Rodart265) <sub>&#64;Rodart265</sub> | **1** | 9 | <sub>Lilongwe, Malawi</sub> |
+| 807 | [Samuel Kanjira](https://github.com/Samxxxi) <sub>&#64;Samxxxi</sub> | **1** | 9 | <sub>Malawi</sub> |
+| 808 | [Zweli Carmichael Golowa](https://github.com/Zweli96) <sub>&#64;Zweli96</sub> | **1** | 9 | <sub>Blantyre, Malawi</sub> |
+| 809 | [Bright Fungula](https://github.com/Brighttroops) <sub>&#64;Brighttroops</sub> | **1** | 8 | <sub>Malawi</sub> |
+| 810 | [Bright Chagara](https://github.com/chagz13) <sub>&#64;chagz13</sub> | **1** | 8 | <sub>Malawi</sub> |
+| 811 | [JAMES P DICKSON](https://github.com/Indelible-cpu) <sub>&#64;Indelible-cpu</sub> | **1** | 8 | <sub>MANGOCHI</sub> |
 | 812 | [Joseph M](https://github.com/jmdumuka) <sub>&#64;jmdumuka</sub> | **1** | 8 | <sub>Malawi</sub> |
 | 813 | [Goodhope Kalengo](https://github.com/Stranger-ghope) <sub>&#64;Stranger-ghope</sub> | **1** | 8 | <sub>Lilongwe</sub> |
 | 814 | [SkyGuard systems](https://github.com/Fortunek265) <sub>&#64;Fortunek265</sub> | **1** | 7 | <sub>Malawi, Lilongwe</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,536 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,532 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

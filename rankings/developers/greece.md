@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/SpySioutis"><img src="https://avatars.githubusercontent.com/u/92426132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpySioutis"><b>Spyridon Sioutis</b></a><br><sub>&#64;SpySioutis</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">17</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -437,22 +437,22 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">12</td>
+<td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/davidoster"><img src="https://avatars.githubusercontent.com/u/457547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidoster"><b>David Oster aka George Pasparakis</b></a><br><sub>&#64;davidoster</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">812</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">12</td>
-<td><sub>Athens, Greece</sub></td>
-</tr>
-<tr>
 <td align="right">62</td>
 <td><a href="https://github.com/Trinityyi"><img src="https://avatars.githubusercontent.com/u/13429517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trinityyi"><b>Isabelle Viktoria Maciohsek</b></a><br><sub>&#64;Trinityyi</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">14</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,434 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

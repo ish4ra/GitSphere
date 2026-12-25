@@ -1082,27 +1082,27 @@
 | 440 | [Wise-Advantage](https://github.com/WiseDistiled) <sub>&#64;WiseDistiled</sub> | **1** | 4 | <sub>Ouagadougou</sub> |
 | 441 | [Aboudramane Diarra](https://github.com/aboudramanediarra) <sub>&#64;aboudramanediarra</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
 | 442 | [KIENOU BÈZO FRANCK DAREL SALOMON](https://github.com/BFranckDarelSK) <sub>&#64;BFranckDarelSK</sub> | **1** | 3 | <sub>Ouagadougou, BURKINA FASO</sub> |
-| 443 | [COMPAORE Franck Alain](https://github.com/COMPAOREfranck) <sub>&#64;COMPAOREfranck</sub> | **1** | 3 | <sub>Ouagadougou</sub> |
-| 444 | [dezmonde](https://github.com/dezmonde) <sub>&#64;dezmonde</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 445 | [Faïçal Kabore](https://github.com/Faical-226) <sub>&#64;Faical-226</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 446 | [FilwendeO530](https://github.com/FilwendeO) <sub>&#64;FilwendeO</sub> | **1** | 3 | <sub>Burkina Faso/Ouahigouya</sub> |
-| 447 | [Hyacinte Ouédraogo](https://github.com/hyacinte-dev) <sub>&#64;hyacinte-dev</sub> | **1** | 3 | <sub>Kaya - Burkina Faso</sub> |
-| 448 | [Inkuba](https://github.com/InkubaHub) <sub>&#64;InkubaHub</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
-| 449 | [Valentin](https://github.com/iogov) <sub>&#64;iogov</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 450 | [jean yves yameogo](https://github.com/JHONYVESS) <sub>&#64;JHONYVESS</sub> | **1** | 3 | <sub>ouagadougou</sub> |
-| 451 | [Aminata KONATE](https://github.com/kodebyamina) <sub>&#64;kodebyamina</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
-| 452 | [KONOMBO](https://github.com/Konombo) <sub>&#64;Konombo</sub> | **1** | 3 | <sub>Ouagadougou</sub> |
-| 453 | [MANOYempani](https://github.com/MANOYempani) <sub>&#64;MANOYempani</sub> | **1** | 3 | <sub>Ouagadougou/Wayalghin secteur 42</sub> |
-| 454 | [Ouettéré Nicolas MILLOGO](https://github.com/MILLOGO-cell) <sub>&#64;MILLOGO-cell</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
-| 455 | [Noaga Nadieba](https://github.com/noaganadieba94-pixel) <sub>&#64;noaganadieba94-pixel</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
-| 456 | [Abdoul latif Adama](https://github.com/Orionservice) <sub>&#64;Orionservice</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
-| 457 | [Nuredhine Adolphe Eric Dehounou OUEDRAO…](https://github.com/Sensei1998) <sub>&#64;Sensei1998</sub> | **1** | 3 | <sub>Ouagadougou - Burkina Faso</sub> |
-| 458 | [Edmond TIENDREBEOGO](https://github.com/tiendrebeogo) <sub>&#64;tiendrebeogo</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 459 | [ADAM SANGARE](https://github.com/adamsangare668-max) <sub>&#64;adamsangare668-max</sub> | **1** | 2 | <sub>Burkina Faso</sub> |
-| 460 | [Badjibassa AKOUNDA](https://github.com/AKOUNDA) <sub>&#64;AKOUNDA</sub> | **1** | 2 | <sub>Koudougou, Burkina Faso</sub> |
-| 461 | [DIALLO Aboubacar](https://github.com/alpha6666-tech) <sub>&#64;alpha6666-tech</sub> | **1** | 2 | <sub>Burkina Faso</sub> |
-| 462 | [Roland ZONGO](https://github.com/barakadev) <sub>&#64;barakadev</sub> | **1** | 2 | <sub>Laye, Burkina Faso</sub> |
-| 463 | [Gael Cheriff Conseiga](https://github.com/cheriff-art-code) <sub>&#64;cheriff-art-code</sub> | **1** | 2 | <sub>Burkina Faso</sub> |
+| 443 | [Gael Cheriff Conseiga](https://github.com/cheriff-art-code) <sub>&#64;cheriff-art-code</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
+| 444 | [COMPAORE Franck Alain](https://github.com/COMPAOREfranck) <sub>&#64;COMPAOREfranck</sub> | **1** | 3 | <sub>Ouagadougou</sub> |
+| 445 | [dezmonde](https://github.com/dezmonde) <sub>&#64;dezmonde</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 446 | [Faïçal Kabore](https://github.com/Faical-226) <sub>&#64;Faical-226</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 447 | [FilwendeO530](https://github.com/FilwendeO) <sub>&#64;FilwendeO</sub> | **1** | 3 | <sub>Burkina Faso/Ouahigouya</sub> |
+| 448 | [Hyacinte Ouédraogo](https://github.com/hyacinte-dev) <sub>&#64;hyacinte-dev</sub> | **1** | 3 | <sub>Kaya - Burkina Faso</sub> |
+| 449 | [Inkuba](https://github.com/InkubaHub) <sub>&#64;InkubaHub</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
+| 450 | [Valentin](https://github.com/iogov) <sub>&#64;iogov</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 451 | [jean yves yameogo](https://github.com/JHONYVESS) <sub>&#64;JHONYVESS</sub> | **1** | 3 | <sub>ouagadougou</sub> |
+| 452 | [Aminata KONATE](https://github.com/kodebyamina) <sub>&#64;kodebyamina</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
+| 453 | [KONOMBO](https://github.com/Konombo) <sub>&#64;Konombo</sub> | **1** | 3 | <sub>Ouagadougou</sub> |
+| 454 | [MANOYempani](https://github.com/MANOYempani) <sub>&#64;MANOYempani</sub> | **1** | 3 | <sub>Ouagadougou/Wayalghin secteur 42</sub> |
+| 455 | [Ouettéré Nicolas MILLOGO](https://github.com/MILLOGO-cell) <sub>&#64;MILLOGO-cell</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
+| 456 | [Noaga Nadieba](https://github.com/noaganadieba94-pixel) <sub>&#64;noaganadieba94-pixel</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
+| 457 | [Abdoul latif Adama](https://github.com/Orionservice) <sub>&#64;Orionservice</sub> | **1** | 3 | <sub>Burkina Faso</sub> |
+| 458 | [Nuredhine Adolphe Eric Dehounou OUEDRAO…](https://github.com/Sensei1998) <sub>&#64;Sensei1998</sub> | **1** | 3 | <sub>Ouagadougou - Burkina Faso</sub> |
+| 459 | [Edmond TIENDREBEOGO](https://github.com/tiendrebeogo) <sub>&#64;tiendrebeogo</sub> | **1** | 3 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 460 | [ADAM SANGARE](https://github.com/adamsangare668-max) <sub>&#64;adamsangare668-max</sub> | **1** | 2 | <sub>Burkina Faso</sub> |
+| 461 | [Badjibassa AKOUNDA](https://github.com/AKOUNDA) <sub>&#64;AKOUNDA</sub> | **1** | 2 | <sub>Koudougou, Burkina Faso</sub> |
+| 462 | [DIALLO Aboubacar](https://github.com/alpha6666-tech) <sub>&#64;alpha6666-tech</sub> | **1** | 2 | <sub>Burkina Faso</sub> |
+| 463 | [Roland ZONGO](https://github.com/barakadev) <sub>&#64;barakadev</sub> | **1** | 2 | <sub>Laye, Burkina Faso</sub> |
 | 464 | [namwinwelbere dabire](https://github.com/DABIRE1) <sub>&#64;DABIRE1</sub> | **1** | 2 | <sub>BURKINA FASO</sub> |
 | 465 | [Golmem Camille TOLOUM](https://github.com/golmemprog) <sub>&#64;golmemprog</sub> | **1** | 2 | <sub>Burkina faso</sub> |
 | 466 | [Barry Shop](https://github.com/HAMADOU131) <sub>&#64;HAMADOU131</sub> | **1** | 2 | <sub>Ouagadougou</sub> |

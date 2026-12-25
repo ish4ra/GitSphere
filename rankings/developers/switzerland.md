@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoSaverioZuppichini"><b>Francesco Saverio Zuppichini</b></a><br><sub>&#64;FrancescoSaverioZuppichini</sub></td>
-<td align="right"><b>1,314</b></td>
+<td align="right"><b>1,315</b></td>
 <td align="right">384</td>
 <td><sub>Lugano, Switzerland</sub></td>
 </tr>
@@ -825,11 +825,11 @@
 | 191 | [Reyk Floeter](https://github.com/reyk) <sub>&#64;reyk</sub> | **388** | 45 | <sub>Zurich, Switzerland</sub> |
 | 192 | [Houjing Huang](https://github.com/huanghoujing) <sub>&#64;huanghoujing</sub> | **386** | 22 | <sub>Zurich, Switzerland</sub> |
 | 193 | [Rochus Keller](https://github.com/rochus-keller) <sub>&#64;rochus-keller</sub> | **385** | 88 | <sub>Switzerland</sub> |
-| 194 | [Mihai Alisie](https://github.com/MihaiAlisie) <sub>&#64;MihaiAlisie</sub> | **384** | 4 | <sub>Switzerland</sub> |
-| 195 | [Vassilis Choutas](https://github.com/vchoutas) <sub>&#64;vchoutas</sub> | **383** | 11 | <sub>Zurich, CH</sub> |
+| 194 | [Vassilis Choutas](https://github.com/vchoutas) <sub>&#64;vchoutas</sub> | **383** | 11 | <sub>Zurich, CH</sub> |
+| 195 | [Mihai Alisie](https://github.com/MihaiAlisie) <sub>&#64;MihaiAlisie</sub> | **383** | 4 | <sub>Switzerland</sub> |
 | 196 | [David Dal Busco](https://github.com/peterpeterparker) <sub>&#64;peterpeterparker</sub> | **382** | 78 | <sub>Zürich, Switzerland</sub> |
-| 197 | [Clément Pit-Claudel](https://github.com/cpitclaudel) <sub>&#64;cpitclaudel</sub> | **381** | 86 | <sub>Lausanne, Switzerland</sub> |
-| 198 | [Vitor Fernandez](https://github.com/Castruu) <sub>&#64;Castruu</sub> | **381** | 47 | <sub>Zurich, Switzerland</sub> |
+| 197 | [Vitor Fernandez](https://github.com/Castruu) <sub>&#64;Castruu</sub> | **382** | 47 | <sub>Zurich, Switzerland</sub> |
+| 198 | [Clément Pit-Claudel](https://github.com/cpitclaudel) <sub>&#64;cpitclaudel</sub> | **381** | 86 | <sub>Lausanne, Switzerland</sub> |
 | 199 | [Alina Yurenko](https://github.com/alina-yur) <sub>&#64;alina-yur</sub> | **380** | 56 | <sub>Zurich, Switzerland</sub> |
 | 200 | [Nico Constantin](https://github.com/NicoConstantin) <sub>&#64;NicoConstantin</sub> | **380** | 9 | <sub>Martigny - Switzerland</sub> |
 | 201 | [Marcel Stör](https://github.com/marcelstoer) <sub>&#64;marcelstoer</sub> | **379** | 56 | <sub>Switzerland</sub> |
@@ -852,20 +852,20 @@
 | 218 | [Jessica Palero](https://github.com/JessiPal) <sub>&#64;JessiPal</sub> | **344** | 5 | <sub>Switzerland</sub> |
 | 219 | [Christoph Kolbicz](https://github.com/kolbicz) <sub>&#64;kolbicz</sub> | **343** | 32 | <sub>Switzerland</sub> |
 | 220 | [Jan](https://github.com/jankrepl) <sub>&#64;jankrepl</sub> | **341** | 35 | <sub>Geneva, Switzerland</sub> |
-| 221 | [Samuel Furter](https://github.com/nivida) <sub>&#64;nivida</sub> | **341** | 16 | <sub>Switzerland</sub> |
+| 221 | [Samuel Furter](https://github.com/nivida) <sub>&#64;nivida</sub> | **340** | 16 | <sub>Switzerland</sub> |
 | 222 | [Roger Meier](https://github.com/bufferoverflow) <sub>&#64;bufferoverflow</sub> | **339** | 82 | <sub>Greifensee, Zürich, Switzerland</sub> |
 | 223 | [Raphael](https://github.com/rphlr) <sub>&#64;rphlr</sub> | **339** | 4 | <sub>switzerland</sub> |
 | 224 | [Lukas Dürrenberger](https://github.com/eXpl0it3r) <sub>&#64;eXpl0it3r</sub> | **338** | 85 | <sub>Switzerland</sub> |
 | 225 | [swincacoin](https://github.com/swincacoin) <sub>&#64;swincacoin</sub> | **334** | 8 | <sub>SWITZERLAND, Bahnhofstrasse 10,…</sub> |
 | 226 | [Maximilian Schiller](https://github.com/BetaHuhn) <sub>&#64;BetaHuhn</sub> | **333** | 75 | <sub>Switzerland</sub> |
 | 227 | [Zixiang Zhao](https://github.com/Zhaozixiang1228) <sub>&#64;Zhaozixiang1228</sub> | **333** | 14 | <sub>Zurich, Switzerland</sub> |
-| 228 | [Artur Sepp](https://github.com/ArturSepp) <sub>&#64;ArturSepp</sub> | **332** | 13 | <sub>Switzerland</sub> |
+| 228 | [Artur Sepp](https://github.com/ArturSepp) <sub>&#64;ArturSepp</sub> | **333** | 13 | <sub>Switzerland</sub> |
 | 229 | [Kevin Mader](https://github.com/kmader) <sub>&#64;kmader</sub> | **330** | 190 | <sub>Zurich, Switzerland</sub> |
 | 230 | [Denys Shabalin](https://github.com/densh) <sub>&#64;densh</sub> | **329** | 20 | <sub>Zurich, Switzerland</sub> |
 | 231 | [David Mignot](https://github.com/idflood) <sub>&#64;idflood</sub> | **328** | 77 | <sub>Fribourg</sub> |
 | 232 | [Pierre-Yves Ritschard](https://github.com/pyr) <sub>&#64;pyr</sub> | **328** | 58 | <sub>Lausanne, Switzerland</sub> |
-| 233 | [C Forster](https://github.com/cfo) <sub>&#64;cfo</sub> | **327** | 20 | <sub>Switzerland</sub> |
-| 234 | [Eric Alcaide](https://github.com/hypnopump) <sub>&#64;hypnopump</sub> | **326** | 107 | <sub>Switzerland</sub> |
+| 233 | [Eric Alcaide](https://github.com/hypnopump) <sub>&#64;hypnopump</sub> | **327** | 107 | <sub>Switzerland</sub> |
+| 234 | [C Forster](https://github.com/cfo) <sub>&#64;cfo</sub> | **327** | 20 | <sub>Switzerland</sub> |
 | 235 | [Shaohui Liu](https://github.com/B1ueber2y) <sub>&#64;B1ueber2y</sub> | **326** | 49 | <sub>Zurich, Switzerland</sub> |
 | 236 | [Raphaël Pinson](https://github.com/raphink) <sub>&#64;raphink</sub> | **324** | 138 | <sub>Lausanne, Switzerland</sub> |
 | 237 | [Thomas Wuerthinger](https://github.com/thomaswue) <sub>&#64;thomaswue</sub> | **323** | 18 | <sub>Zurich, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

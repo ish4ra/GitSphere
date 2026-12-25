@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Mirandaaca"><img src="https://avatars.githubusercontent.com/u/113213195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirandaaca"><b>Cristopher Miranda Aramayo</b></a><br><sub>&#64;Mirandaaca</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">42</td>
-<td><sub>Santa Cruz, Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/hcvcastro"><img src="https://avatars.githubusercontent.com/u/6153911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hcvcastro"><b>Henry Castro</b></a><br><sub>&#64;hcvcastro</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">18</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/ENez7"><img src="https://avatars.githubusercontent.com/u/27792588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENez7"><b>Enrique Núñez</b></a><br><sub>&#64;ENez7</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">15</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/tokidev-ai"><img src="https://avatars.githubusercontent.com/u/11529293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokidev-ai"><b>Rodrigo Torrico Del Castillo</b></a><br><sub>&#64;tokidev-ai</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">63</td>
 <td><sub>Bolivia, Cochabamba</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/Mirandaaca"><img src="https://avatars.githubusercontent.com/u/113213195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirandaaca"><b>Cristopher Miranda Aramayo</b></a><br><sub>&#64;Mirandaaca</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">43</td>
+<td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -934,11 +934,11 @@
 | 292 | [Delsy Noelia Cuellar Chung](https://github.com/delsycuellarchung) <sub>&#64;delsycuellarchung</sub> | **14** | 30 | <sub>Bolivia</sub> |
 | 293 | [Carlos Enrique Mamani Torrez](https://github.com/Grillo26) <sub>&#64;Grillo26</sub> | **14** | 30 | <sub>Santa Cruz de la Sierra</sub> |
 | 294 | [Richard Parra Zegarra](https://github.com/richardparra99) <sub>&#64;richardparra99</sub> | **14** | 30 | <sub>Santa Cruz de la Sierra (Bolivi…</sub> |
-| 295 | [kurenai-ryu](https://github.com/kurenai-ryu) <sub>&#64;kurenai-ryu</sub> | **14** | 23 | <sub>La Paz, Bolivia</sub> |
-| 296 | [elroir](https://github.com/elroir) <sub>&#64;elroir</sub> | **14** | 22 | <sub>Santa cruz Bolivia</sub> |
-| 297 | [Juan Barahona](https://github.com/uabarahona) <sub>&#64;uabarahona</sub> | **14** | 22 | <sub>Bolivia</sub> |
-| 298 | [Leopoldo Crhistian Riverin Gomez](https://github.com/ozzyoss77) <sub>&#64;ozzyoss77</sub> | **14** | 21 | <sub>Bolivia, La Paz</sub> |
-| 299 | [Rossmel](https://github.com/rossmelabasto) <sub>&#64;rossmelabasto</sub> | **14** | 20 | <sub>Cochabamba, Bolivia</sub> |
+| 295 | [Rossmel](https://github.com/rossmelabasto) <sub>&#64;rossmelabasto</sub> | **14** | 26 | <sub>Cochabamba, Bolivia</sub> |
+| 296 | [kurenai-ryu](https://github.com/kurenai-ryu) <sub>&#64;kurenai-ryu</sub> | **14** | 23 | <sub>La Paz, Bolivia</sub> |
+| 297 | [elroir](https://github.com/elroir) <sub>&#64;elroir</sub> | **14** | 22 | <sub>Santa cruz Bolivia</sub> |
+| 298 | [Juan Barahona](https://github.com/uabarahona) <sub>&#64;uabarahona</sub> | **14** | 22 | <sub>Bolivia</sub> |
+| 299 | [Leopoldo Crhistian Riverin Gomez](https://github.com/ozzyoss77) <sub>&#64;ozzyoss77</sub> | **14** | 21 | <sub>Bolivia, La Paz</sub> |
 | 300 | [Leonardo Durán Cuenca](https://github.com/Duranishhh) <sub>&#64;Duranishhh</sub> | **14** | 17 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 301 | [Winsor](https://github.com/Wimpi18) <sub>&#64;Wimpi18</sub> | **14** | 17 | <sub>Bolivia</sub> |
 | 302 | [Sebastian Zambrana](https://github.com/cesarszv) <sub>&#64;cesarszv</sub> | **14** | 13 | <sub>Santa Cruz, Bolivia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,270 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,261 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 42 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

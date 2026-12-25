@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/eversinc33"><img src="https://avatars.githubusercontent.com/u/51821028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversinc33"><b>eversinc33</b></a><br><sub>&#64;eversinc33</sub></td>
-<td align="right"><b>916</b></td>
+<td align="right"><b>917</b></td>
 <td align="right">79</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -742,17 +742,17 @@
 | 108 | [Classic298](https://github.com/Classic298) <sub>&#64;Classic298</sub> | **355** | 17 | <sub>Austria</sub> |
 | 109 | [Patrizio Bekerle](https://github.com/pbek) <sub>&#64;pbek</sub> | **354** | 175 | <sub>Graz, Austria</sub> |
 | 110 | [Rinat Abdullin](https://github.com/abdullin) <sub>&#64;abdullin</sub> | **354** | 110 | <sub>Austria, Vienna · Worldwide</sub> |
-| 111 | [Cahya Wirawan](https://github.com/cahya-wirawan) <sub>&#64;cahya-wirawan</sub> | **352** | 215 | <sub>Vienna, Austria</sub> |
+| 111 | [Cahya Wirawan](https://github.com/cahya-wirawan) <sub>&#64;cahya-wirawan</sub> | **352** | 216 | <sub>Vienna, Austria</sub> |
 | 112 | [Lukas Lechner](https://github.com/LukasLechnerDev) <sub>&#64;LukasLechnerDev</sub> | **347** | 22 | <sub>Vienna</sub> |
 | 113 | [Peter Prettenhofer](https://github.com/pprett) <sub>&#64;pprett</sub> | **345** | 47 | <sub>Vienna, Austria</sub> |
 | 114 | [Markus Hintersteiner](https://github.com/markushi) <sub>&#64;markushi</sub> | **344** | 30 | <sub>Austria</sub> |
 | 115 | [Aram Hăvărneanu](https://github.com/4ad) <sub>&#64;4ad</sub> | **343** | 20 | <sub>Vienna, Austria</sub> |
 | 116 | [Werner Robitza](https://github.com/slhck) <sub>&#64;slhck</sub> | **341** | 190 | <sub>Vienna, Austria</sub> |
 | 117 | [Thomas Wiesner](https://github.com/tomw1808) <sub>&#64;tomw1808</sub> | **338** | 76 | <sub>Vienna</sub> |
-| 118 | [ori](https://github.com/r4zzled) <sub>&#64;r4zzled</sub> | **337** | 1 | <sub>gaming</sub> |
+| 118 | [ori](https://github.com/r4zzled) <sub>&#64;r4zzled</sub> | **338** | 1 | <sub>gaming</sub> |
 | 119 | [David Rutten](https://github.com/DavidRutten) <sub>&#64;DavidRutten</sub> | **332** | 7 | <sub>Tyrol, Austria</sub> |
-| 120 | [Nenad](https://github.com/nenadmarinkovic) <sub>&#64;nenadmarinkovic</sub> | **329** | 23 | <sub>Vienna, Austria</sub> |
-| 121 | [TannerGabriel](https://github.com/TannerGabriel) <sub>&#64;TannerGabriel</sub> | **329** | 23 | <sub>Austria</sub> |
+| 120 | [TannerGabriel](https://github.com/TannerGabriel) <sub>&#64;TannerGabriel</sub> | **329** | 23 | <sub>Austria</sub> |
+| 121 | [Nenad](https://github.com/nenadmarinkovic) <sub>&#64;nenadmarinkovic</sub> | **328** | 23 | <sub>Vienna, Austria</sub> |
 | 122 | [Alexander Tong](https://github.com/atong01) <sub>&#64;atong01</sub> | **326** | 112 | <sub>Vienna, Austria</sub> |
 | 123 | [Raphael Luba](https://github.com/rluba) <sub>&#64;rluba</sub> | **326** | 90 | <sub>Vienna, Austria</sub> |
 | 124 | [Martin Kaltenbrunner](https://github.com/mkalten) <sub>&#64;mkalten</sub> | **326** | 30 | <sub>Linz, Austria</sub> |
@@ -765,7 +765,7 @@
 | 131 | [Heinrich Fenkart](https://github.com/hnrch02) <sub>&#64;hnrch02</sub> | **317** | 23 | <sub>Vienna, Austria</sub> |
 | 132 | [Mario Zupan](https://github.com/zupzup) <sub>&#64;zupzup</sub> | **316** | 157 | <sub>Vienna, Austria</sub> |
 | 133 | [Laurenz Stampfl](https://github.com/LaurenzV) <sub>&#64;LaurenzV</sub> | **315** | 27 | <sub>Vienna, Austria</sub> |
-| 134 | [Stefan Stokic](https://github.com/sstokic-tgm) <sub>&#64;sstokic-tgm</sub> | **313** | 32 | <sub>Vienna</sub> |
+| 134 | [Stefan Stokic](https://github.com/sstokic-tgm) <sub>&#64;sstokic-tgm</sub> | **314** | 32 | <sub>Vienna</sub> |
 | 135 | [Rene Schallner](https://github.com/renerocksai) <sub>&#64;renerocksai</sub> | **309** | 87 | <sub>Vienna</sub> |
 | 136 | [Tino Hager](https://github.com/tinohager) <sub>&#64;tinohager</sub> | **309** | 48 | <sub>Austria</sub> |
 | 137 | [Ahmed](https://github.com/ahyield) <sub>&#64;ahyield</sub> | **308** | 122 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

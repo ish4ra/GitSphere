@@ -507,38 +507,38 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/Battler08"><img src="https://avatars.githubusercontent.com/u/32271719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Battler08"><b>Battler08</b></a><br><sub>&#64;Battler08</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">1</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/Brandonbr1"><img src="https://avatars.githubusercontent.com/u/74426342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonbr1"><b>Java sauce</b></a><br><sub>&#64;Brandonbr1</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">173</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/A-Hazzard"><img src="https://avatars.githubusercontent.com/u/62683196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Hazzard"><b>Aaron Hazzard</b></a><br><sub>&#64;A-Hazzard</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">40</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/JanBCodes"><img src="https://avatars.githubusercontent.com/u/60527939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanBCodes"><b>Janielle</b></a><br><sub>&#64;JanBCodes</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">30</td>
 <td><sub>Canada &amp;&amp; Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/peteryeungtt"><img src="https://avatars.githubusercontent.com/u/66895564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peteryeungtt"><b>Peter Yeung</b></a><br><sub>&#64;peteryeungtt</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">28</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/Battler08"><img src="https://avatars.githubusercontent.com/u/32271719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Battler08"><b>Battler08</b></a><br><sub>&#64;Battler08</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">1</td>
+<td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

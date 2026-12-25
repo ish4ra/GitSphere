@@ -5,7 +5,7 @@
 "country": {"code":"AF","name":"Afghanistan","slug":"afghanistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":2132,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":171,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":2123,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":171,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3MjkzNDIy","login":"afgprogrammer","name":"Mohammad Rahmani","url":"https://github.com/afgprogrammer","avatarUrl":"https://avatars.githubusercontent.com/u/17293422?s=80&v=4","followers":3457,"publicRepos":70,"location":"Kabul, Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOFJy9nA","login":"sghr-sdqi","name":"Saghar Sadeqi","url":"https://github.com/sghr-sdqi","avatarUrl":"https://avatars.githubusercontent.com/u/345816476?s=80&v=4","followers":801,"publicRepos":4,"location":"Afghanistan-Herat","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEzMjY5NTkx","login":"afaisalsahar","name":"Ahmad Faisal Sahar","url":"https://github.com/afaisalsahar","avatarUrl":"https://avatars.githubusercontent.com/u/13269591?s=80&v=4","followers":3,"publicRepos":11,"location":"Kabul, Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDODM-smg","login":"mahdidevil8","name":"Mahdidevil","url":"https://github.com/mahdidevil8","avatarUrl":"https://avatars.githubusercontent.com/u/214936730?s=80&v=4","followers":3,"publicRepos":11,"location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "2fbae04861d47a20",
-"updatedAt": "2026-12-25T18:59:44.613Z",
+"contentHash": "b1d39f76cb6940c5",
+"updatedAt": "2026-12-25T19:39:22.727Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T18:59:44.613Z"
+"generatedAt": "2026-12-25T19:39:22.727Z"
 }

@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/gpeipman"><img src="https://avatars.githubusercontent.com/u/147714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpeipman"><b>Gunnar Peipman</b></a><br><sub>&#64;gpeipman</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,071 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,062 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 14 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

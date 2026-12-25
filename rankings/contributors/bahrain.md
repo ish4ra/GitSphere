@@ -1113,9 +1113,9 @@
 | 269 | [Maryam Abdulkarim](https://github.com/marmahdi) <sub>&#64;marmahdi</sub> | **41** | 29 | 0 | 0 | 0 |
 | 270 | [Yusuf Mohamed](https://github.com/SilentYsf) <sub>&#64;SilentYsf</sub> | **41** | 21 | 17 | 0 | 0 |
 | 271 | [Shais](https://github.com/imminent-byte) <sub>&#64;imminent-byte</sub> | **40** | 39 | 0 | 0 | 0 |
-| 272 | [Ashad Akram](https://github.com/Ashad-001) <sub>&#64;Ashad-001</sub> | **40** | 33 | 0 | 0 | 0 |
-| 273 | [Abdul Hadi](https://github.com/therealhadii) <sub>&#64;therealhadii</sub> | **40** | 23 | 8 | 0 | 5 |
-| 274 | [Ebrahim Tawfeeq Abdulla](https://github.com/ebrahimtaw) <sub>&#64;ebrahimtaw</sub> | **39** | 36 | 0 | 0 | 0 |
+| 272 | [Ebrahim Tawfeeq Abdulla](https://github.com/ebrahimtaw) <sub>&#64;ebrahimtaw</sub> | **40** | 37 | 0 | 0 | 0 |
+| 273 | [Ashad Akram](https://github.com/Ashad-001) <sub>&#64;Ashad-001</sub> | **40** | 33 | 0 | 0 | 0 |
+| 274 | [Abdul Hadi](https://github.com/therealhadii) <sub>&#64;therealhadii</sub> | **40** | 23 | 8 | 0 | 5 |
 | 275 | [Hussain](https://github.com/hussoda) <sub>&#64;hussoda</sub> | **39** | 29 | 10 | 0 | 0 |
 | 276 | [MOHAMED ABDELRASOUL](https://github.com/MH70A) <sub>&#64;MH70A</sub> | **38** | 36 | 0 | 0 | 0 |
 | 277 | [Daniyaal Haroon](https://github.com/dharooncodes) <sub>&#64;dharooncodes</sub> | **38** | 34 | 2 | 0 | 0 |

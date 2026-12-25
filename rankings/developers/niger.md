@@ -785,12 +785,12 @@
 | 151 | [Badou](https://github.com/trankilito) <sub>&#64;trankilito</sub> | **1** | 8 | <sub>Niamey</sub> |
 | 152 | [Boubacar Chamsoudine](https://github.com/Chamhasi50) <sub>&#64;Chamhasi50</sub> | **1** | 7 | <sub>Niger</sub> |
 | 153 | [NIGER actually](https://github.com/sphinx69752) <sub>&#64;sphinx69752</sub> | **1** | 7 | <sub>Niger</sub> |
-| 154 | [AbdoulRachid-Mz](https://github.com/AbdoulRachid-Mz) <sub>&#64;AbdoulRachid-Mz</sub> | **1** | 6 | <sub>Niger</sub> |
-| 155 | [Baban-Guida](https://github.com/abusadick) <sub>&#64;abusadick</sub> | **1** | 6 | <sub>Niger</sub> |
-| 156 | [diallo beidi](https://github.com/diallobeidi) <sub>&#64;diallobeidi</sub> | **1** | 6 | <sub>Niamey Niger</sub> |
-| 157 | [Luc Nicod](https://github.com/lucnicod) <sub>&#64;lucnicod</sub> | **1** | 6 | <sub>Niamey, Niger</sub> |
-| 158 | [Mohamed](https://github.com/Moudysolutions) <sub>&#64;Moudysolutions</sub> | **1** | 6 | <sub>Niamey</sub> |
-| 159 | [DevNas](https://github.com/Rootman-hub) <sub>&#64;Rootman-hub</sub> | **1** | 6 | <sub>Niamey</sub> |
+| 154 | [Baban-Guida](https://github.com/abusadick) <sub>&#64;abusadick</sub> | **1** | 6 | <sub>Niger</sub> |
+| 155 | [diallo beidi](https://github.com/diallobeidi) <sub>&#64;diallobeidi</sub> | **1** | 6 | <sub>Niamey Niger</sub> |
+| 156 | [Luc Nicod](https://github.com/lucnicod) <sub>&#64;lucnicod</sub> | **1** | 6 | <sub>Niamey, Niger</sub> |
+| 157 | [Mohamed](https://github.com/Moudysolutions) <sub>&#64;Moudysolutions</sub> | **1** | 6 | <sub>Niamey</sub> |
+| 158 | [DevNas](https://github.com/Rootman-hub) <sub>&#64;Rootman-hub</sub> | **1** | 6 | <sub>Niamey</sub> |
+| 159 | [AbdoulRachid-Mz](https://github.com/AbdoulRachid-Mz) <sub>&#64;AbdoulRachid-Mz</sub> | **1** | 5 | <sub>Niger</sub> |
 | 160 | [Dodzi AHNERT](https://github.com/dodziahnert) <sub>&#64;dodziahnert</sub> | **1** | 5 | <sub>Maradi</sub> |
 | 161 | [Zaneidou Liman Abdoul Razak](https://github.com/Danliman12) <sub>&#64;Danliman12</sub> | **1** | 4 | <sub>niger</sub> |
 | 162 | [Ibrahim Adamou](https://github.com/ibradam) <sub>&#64;ibradam</sub> | **1** | 4 | <sub>Maradi, NIGER</sub> |

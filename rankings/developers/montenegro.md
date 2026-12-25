@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/kostafey"><img src="https://avatars.githubusercontent.com/u/1282079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostafey"><b>kostafey</b></a><br><sub>&#64;kostafey</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">237</td>
+<td align="right">239</td>
 <td><sub>Podgorica, Montenegro</sub></td>
 </tr>
 <tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/mantyr"><img src="https://avatars.githubusercontent.com/u/2830338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mantyr"><b>Oleg Shevelev</b></a><br><sub>&#64;mantyr</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">396</td>
-<td><sub>Tivat</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/annavilnid"><img src="https://avatars.githubusercontent.com/u/94680152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annavilnid"><b>Anna Vilnid</b></a><br><sub>&#64;annavilnid</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">33</td>
 <td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/mantyr"><img src="https://avatars.githubusercontent.com/u/2830338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mantyr"><b>Oleg Shevelev</b></a><br><sub>&#64;mantyr</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">396</td>
+<td><sub>Tivat</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

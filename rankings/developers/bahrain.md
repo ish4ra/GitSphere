@@ -1089,13 +1089,13 @@
 | 447 | [Daen Antule](https://github.com/daenawesome) <sub>&#64;daenawesome</sub> | **2** | 7 | <sub>Bahrain</sub> |
 | 448 | [Madhan](https://github.com/madhusaran) <sub>&#64;madhusaran</sub> | **2** | 7 | <sub>Bahrain</sub> |
 | 449 | [Mahmood Sharif](https://github.com/Mahmood-Sharif) <sub>&#64;Mahmood-Sharif</sub> | **2** | 7 | <sub>Manama, Bahrain</sub> |
-| 450 | [Rusty Rojo](https://github.com/rustywebguy) <sub>&#64;rustywebguy</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 451 | [Salman](https://github.com/salman2k5) <sub>&#64;salman2k5</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 452 | [Ajit Abraham](https://github.com/Ajitweb) <sub>&#64;Ajitweb</sub> | **2** | 6 | <sub>Kingdom of Bahrain</sub> |
-| 453 | [alialboosi](https://github.com/alialboosi) <sub>&#64;alialboosi</sub> | **2** | 6 | <sub>Bahrain</sub> |
-| 454 | [Arham Ali Qureshi](https://github.com/ArhamAliQureshi) <sub>&#64;ArhamAliQureshi</sub> | **2** | 6 | <sub>Bahrain</sub> |
-| 455 | [Ashad Akram](https://github.com/Ashad-001) <sub>&#64;Ashad-001</sub> | **2** | 6 | <sub>Bahrain</sub> |
-| 456 | [Yaseen A. Naser](https://github.com/Rajallah) <sub>&#64;Rajallah</sub> | **2** | 6 | <sub>Bahrain</sub> |
+| 450 | [Yaseen A. Naser](https://github.com/Rajallah) <sub>&#64;Rajallah</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 451 | [Rusty Rojo](https://github.com/rustywebguy) <sub>&#64;rustywebguy</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 452 | [Salman](https://github.com/salman2k5) <sub>&#64;salman2k5</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 453 | [Ajit Abraham](https://github.com/Ajitweb) <sub>&#64;Ajitweb</sub> | **2** | 6 | <sub>Kingdom of Bahrain</sub> |
+| 454 | [alialboosi](https://github.com/alialboosi) <sub>&#64;alialboosi</sub> | **2** | 6 | <sub>Bahrain</sub> |
+| 455 | [Arham Ali Qureshi](https://github.com/ArhamAliQureshi) <sub>&#64;ArhamAliQureshi</sub> | **2** | 6 | <sub>Bahrain</sub> |
+| 456 | [Ashad Akram](https://github.com/Ashad-001) <sub>&#64;Ashad-001</sub> | **2** | 6 | <sub>Bahrain</sub> |
 | 457 | [Hussain Sabt](https://github.com/sabt-dev) <sub>&#64;sabt-dev</sub> | **2** | 6 | <sub>Bahrain</sub> |
 | 458 | [Abhinav S](https://github.com/A18BHI) <sub>&#64;A18BHI</sub> | **2** | 5 | <sub>Bahrain</sub> |
 | 459 | [Sayed Husain Alawi](https://github.com/bigguysayedhusain) <sub>&#64;bigguysayedhusain</sub> | **2** | 5 | <sub>Bahrain</sub> |

@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">78</td>
+<td><sub>Yaoundé, CM</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">64</td>
 <td><sub>Cameroon, Bangangte</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">78</td>
-<td><sub>Yaoundé, CM</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1669,7 +1669,7 @@
 | Douala | 168 | ████████ | #22 <a href="https://github.com/yunweneric">&#64;yunweneric</a> |
 | Buea | 81 | ███▉ | #12 <a href="https://github.com/wisdom2608">&#64;wisdom2608</a> |
 | Yaounde | 79 | ███▊ | #31 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
-| Yaoundé | 51 | ██▍ | #10 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
+| Yaoundé | 51 | ██▍ | #9 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
 | Cameroun | 43 | ██ | #70 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
 | Bamenda | 32 | █▌ | #11 <a href="https://github.com/donaldte">&#64;donaldte</a> |
 | Yaounde Cameroon | 16 | ▊ | #24 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,283 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 16 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 694</sub> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 696</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>694</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>696</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MubiZero"><img src="https://avatars.githubusercontent.com/u/46155247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MubiZero"><b>Mubinjon Mukhamedov</b></a><br><sub>&#64;MubiZero · 2 followers</sub></td>
-<td align="right"><b>4,747</b></td>
-<td align="right">3,954</td>
-<td align="right">775</td>
+<td align="right"><b>4,791</b></td>
+<td align="right">3,982</td>
+<td align="right">791</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -45,17 +45,17 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/kanischev"><img src="https://avatars.githubusercontent.com/u/931977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kanischev"><b>Albert Kanischev</b></a><br><sub>&#64;kanischev · 6 followers</sub></td>
-<td align="right"><b>4,118</b></td>
-<td align="right">4,082</td>
-<td align="right">32</td>
+<td align="right"><b>4,332</b></td>
+<td align="right">4,291</td>
+<td align="right">37</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/neyron357-boop"><img src="https://avatars.githubusercontent.com/u/258934758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neyron357-boop"><b>Fakhridin Ibragimov</b></a><br><sub>&#64;neyron357-boop · 0 followers</sub></td>
-<td align="right"><b>2,713</b></td>
-<td align="right">2,005</td>
+<td align="right"><b>2,757</b></td>
+<td align="right">2,049</td>
 <td align="right">692</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/meetmeonlinefree"><img src="https://avatars.githubusercontent.com/u/183965426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meetmeonlinefree"><b>Nekruz</b></a><br><sub>&#64;meetmeonlinefree · 1 followers</sub></td>
-<td align="right"><b>2,382</b></td>
-<td align="right">2,352</td>
+<td align="right"><b>2,373</b></td>
+<td align="right">2,345</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–694
+### Ranks 101–696
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–694</b></summary>
+<summary><b>Ranks 501–696</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1539,11 +1539,13 @@
 | 687 | [Шахноза Мирзоева](https://github.com/mirzoevasahnoza601-cpu) <sub>&#64;mirzoevasahnoza601-cpu</sub> | **1** | 0 | 0 | 0 | 0 |
 | 688 | [Mhsn](https://github.com/Mmhsn) <sub>&#64;Mmhsn</sub> | **1** | 0 | 0 | 0 | 0 |
 | 689 | [Nafisa](https://github.com/nafisa336) <sub>&#64;nafisa336</sub> | **1** | 0 | 0 | 0 | 0 |
-| 690 | [Orash](https://github.com/OrashZafari) <sub>&#64;OrashZafari</sub> | **1** | 0 | 0 | 0 | 0 |
-| 691 | [ARRAU](https://github.com/roma2782) <sub>&#64;roma2782</sub> | **1** | 0 | 0 | 0 | 0 |
-| 692 | [Shahboz Loikov](https://github.com/shahbozloikov) <sub>&#64;shahbozloikov</sub> | **1** | 0 | 0 | 0 | 0 |
-| 693 | [Shahboz](https://github.com/shakhboboev) <sub>&#64;shakhboboev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 694 | [VICTUS CODE](https://github.com/victus-code) <sub>&#64;victus-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 690 | [Nuriddin Murodov](https://github.com/nuriddin2026) <sub>&#64;nuriddin2026</sub> | **1** | 0 | 0 | 0 | 0 |
+| 691 | [Orash](https://github.com/OrashZafari) <sub>&#64;OrashZafari</sub> | **1** | 0 | 0 | 0 | 0 |
+| 692 | [Parvizjon Hasanov](https://github.com/parvizjon-medidrive) <sub>&#64;parvizjon-medidrive</sub> | **1** | 0 | 0 | 0 | 0 |
+| 693 | [ARRAU](https://github.com/roma2782) <sub>&#64;roma2782</sub> | **1** | 0 | 0 | 0 | 0 |
+| 694 | [Shahboz Loikov](https://github.com/shahbozloikov) <sub>&#64;shahbozloikov</sub> | **1** | 0 | 0 | 0 | 0 |
+| 695 | [Shahboz](https://github.com/shakhboboev) <sub>&#64;shakhboboev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 696 | [VICTUS CODE](https://github.com/victus-code) <sub>&#64;victus-code</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1554,7 +1556,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mubinjon Mukhamedov](https://github.com/MubiZero) <sub>&#64;MubiZero</sub> | **775** | #1 |
+| 🥇 | [Mubinjon Mukhamedov](https://github.com/MubiZero) <sub>&#64;MubiZero</sub> | **791** | #1 |
 | 🥈 | [Fakhridin Ibragimov](https://github.com/neyron357-boop) <sub>&#64;neyron357-boop</sub> | **692** | #4 |
 | 🥉 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **521** | #2 |
 | 4 | [Jamoliddin](https://github.com/beginwebdev2002) <sub>&#64;beginwebdev2002</sub> | **485** | #9 |
@@ -1606,8 +1608,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,309 of 1,312 discovered developers (3 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,312 of 1,312 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

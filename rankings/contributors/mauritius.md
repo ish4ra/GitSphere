@@ -6,38 +6,38 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 644</sub> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 644</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>644</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>644</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;86k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEldy"><b>EDGAR MUHAMYANGABO</b></a><br><sub>&#64;EdgarEldy · 80 followers</sub></td>
-<td align="right"><b>12,835</b></td>
-<td align="right">12,344</td>
-<td align="right">460</td>
+<td><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEldy"><b>EDGAR MUHAMYANGABO</b></a><br><sub>&#64;EdgarEldy · 78 followers</sub></td>
+<td align="right"><b>13,587</b></td>
+<td align="right">13,094</td>
+<td align="right">463</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/wyxos"><img src="https://avatars.githubusercontent.com/u/23614232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wyxos"><b>Wyxos</b></a><br><sub>&#64;wyxos · 3 followers</sub></td>
-<td align="right"><b>2,569</b></td>
-<td align="right">2,548</td>
+<td align="right"><b>2,584</b></td>
+<td align="right">2,563</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Redstoneinvente"><img src="https://avatars.githubusercontent.com/u/45894815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redstoneinvente"><b>Doshagyasing Gowardun</b></a><br><sub>&#64;Redstoneinvente · 8 followers</sub></td>
-<td align="right"><b>2,260</b></td>
-<td align="right">2,196</td>
+<td align="right"><b>2,250</b></td>
+<td align="right">2,188</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Nadia-Odame"><img src="https://avatars.githubusercontent.com/u/221729107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadia-Odame"><b>Nadia Akua Nsiah Odame</b></a><br><sub>&#64;Nadia-Odame · 0 followers</sub></td>
-<td align="right"><b>2,146</b></td>
-<td align="right">2,120</td>
+<td align="right"><b>2,140</b></td>
+<td align="right">2,118</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -72,29 +72,29 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/asvinb"><img src="https://avatars.githubusercontent.com/u/31818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asvinb"><b>Asvin Balloo</b></a><br><sub>&#64;asvinb · 31 followers</sub></td>
-<td align="right"><b>2,003</b></td>
-<td align="right">1,516</td>
-<td align="right">126</td>
-<td align="right">360</td>
+<td align="right"><b>2,030</b></td>
+<td align="right">1,538</td>
+<td align="right">127</td>
+<td align="right">364</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSunshyne"><b>Sandeep Ramgolam</b></a><br><sub>&#64;MrSunshyne · 112 followers</sub></td>
-<td align="right"><b>1,700</b></td>
-<td align="right">1,386</td>
-<td align="right">273</td>
-<td align="right">7</td>
-<td align="right">11</td>
+<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 728 followers</sub></td>
+<td align="right"><b>1,759</b></td>
+<td align="right">1,478</td>
+<td align="right">238</td>
+<td align="right">9</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 728 followers</sub></td>
-<td align="right"><b>1,663</b></td>
-<td align="right">1,392</td>
-<td align="right">230</td>
-<td align="right">8</td>
-<td align="right">19</td>
+<td><a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSunshyne"><b>Sandeep Ramgolam</b></a><br><sub>&#64;MrSunshyne · 112 followers</sub></td>
+<td align="right"><b>1,656</b></td>
+<td align="right">1,344</td>
+<td align="right">270</td>
+<td align="right">7</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/nadimattari"><img src="https://avatars.githubusercontent.com/u/1199419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimattari"><b>Bundhoo Mohammad Nadim</b></a><br><sub>&#64;nadimattari · 21 followers</sub></td>
+<td><a href="https://github.com/nadimattari"><img src="https://avatars.githubusercontent.com/u/1199419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimattari"><b>Bundhoo Mohammad Nadim</b></a><br><sub>&#64;nadimattari · 20 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">289</td>
 <td align="right">2</td>
@@ -1505,9 +1505,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **522** | #5 |
-| 🥈 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **460** | #1 |
-| 🥉 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **273** | #7 |
-| 4 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **230** | #8 |
+| 🥈 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **463** | #1 |
+| 🥉 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **270** | #8 |
+| 4 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **238** | #7 |
 | 5 | [hitesh](https://github.com/thhsie) <sub>&#64;thhsie</sub> | **229** | #39 |
 | 6 | [Loganaden Velvindron](https://github.com/loganaden) <sub>&#64;loganaden</sub> | **215** | #55 |
 | 7 | [Dubs](https://github.com/masterdubs) <sub>&#64;masterdubs</sub> | **199** | #29 |
@@ -1522,7 +1522,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Asvin Balloo](https://github.com/asvinb) <sub>&#64;asvinb</sub> | **360** | #6 |
+| 🥇 | [Asvin Balloo](https://github.com/asvinb) <sub>&#64;asvinb</sub> | **364** | #6 |
 | 🥈 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **176** | #44 |
 | 🥉 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **77** | #16 |
 | 4 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **55** | #5 |
@@ -1556,8 +1556,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,363 of 1,365 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,363 of 1,363 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

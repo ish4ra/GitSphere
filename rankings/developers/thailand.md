@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
-<td align="right"><b>1,329</b></td>
+<td align="right"><b>1,330</b></td>
 <td align="right">368</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/wannaphong"><img src="https://avatars.githubusercontent.com/u/8536487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wannaphong"><b>Wannaphong Phatthiyaphaibun</b></a><br><sub>&#64;wannaphong</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">695</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/B12Plan"><img src="https://avatars.githubusercontent.com/u/161447350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B12Plan"><b>Krungtep</b></a><br><sub>&#64;B12Plan</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">16</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><b>Khaled</b></a><br><sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub></td>
 <td align="right"><b>337</b></td>
-<td align="right">205</td>
+<td align="right">204</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -1040,16 +1040,16 @@
 | 398 | [Robin](https://github.com/robinclart) <sub>&#64;robinclart</sub> | **79** | 32 | <sub>Bangkok, Thailand</sub> |
 | 399 | [NB](https://github.com/imkk000) <sub>&#64;imkk000</sub> | **78** | 314 | <sub>Thailand</sub> |
 | 400 | [Voratham.Siri](https://github.com/voratham) <sub>&#64;voratham</sub> | **78** | 276 | <sub>Thailand, Bangkok</sub> |
-| 401 | [Ye Thiha](https://github.com/DevYeThiha) <sub>&#64;DevYeThiha</sub> | **78** | 99 | <sub>Bangkok, Thailand</sub> |
-| 402 | [Tulakan Ruangrong](https://github.com/bluenex) <sub>&#64;bluenex</sub> | **78** | 97 | <sub>Bangkok, Thailand</sub> |
-| 403 | [Naomi Lin](https://github.com/wdrdres3qew5ts21) <sub>&#64;wdrdres3qew5ts21</sub> | **78** | 89 | <sub>Bangkok, Thailand</sub> |
-| 404 | [Nut Pinyo](https://github.com/bombnp) <sub>&#64;bombnp</sub> | **78** | 36 | <sub>Bangkok, Thailand</sub> |
-| 405 | [CODESTAR](https://github.com/codestar-work) <sub>&#64;codestar-work</sub> | **78** | 35 | <sub>Thailand</sub> |
-| 406 | [Porrapat Petchdamrongskul](https://github.com/Porrapat) <sub>&#64;Porrapat</sub> | **78** | 23 | <sub>Bangkok, Thailand</sub> |
-| 407 | [Jed B](https://github.com/jedbrnth-eng) <sub>&#64;jedbrnth-eng</sub> | **78** | 17 | <sub>Bangkok, Thailand</sub> |
-| 408 | [Jonathan Winger-Lang](https://github.com/jontelang) <sub>&#64;jontelang</sub> | **78** | 0 | <sub>Bangkok</sub> |
-| 409 | [Ja Nakh](https://github.com/janakhpon) <sub>&#64;janakhpon</sub> | **77** | 457 | <sub>Thailand</sub> |
-| 410 | [Nattaphoom Chaipreecha](https://github.com/attomos) <sub>&#64;attomos</sub> | **77** | 184 | <sub>Bangkok, Thailand</sub> |
+| 401 | [Tulakan Ruangrong](https://github.com/bluenex) <sub>&#64;bluenex</sub> | **78** | 97 | <sub>Bangkok, Thailand</sub> |
+| 402 | [Naomi Lin](https://github.com/wdrdres3qew5ts21) <sub>&#64;wdrdres3qew5ts21</sub> | **78** | 89 | <sub>Bangkok, Thailand</sub> |
+| 403 | [Nut Pinyo](https://github.com/bombnp) <sub>&#64;bombnp</sub> | **78** | 36 | <sub>Bangkok, Thailand</sub> |
+| 404 | [CODESTAR](https://github.com/codestar-work) <sub>&#64;codestar-work</sub> | **78** | 35 | <sub>Thailand</sub> |
+| 405 | [Porrapat Petchdamrongskul](https://github.com/Porrapat) <sub>&#64;Porrapat</sub> | **78** | 23 | <sub>Bangkok, Thailand</sub> |
+| 406 | [Jed B](https://github.com/jedbrnth-eng) <sub>&#64;jedbrnth-eng</sub> | **78** | 17 | <sub>Bangkok, Thailand</sub> |
+| 407 | [Jonathan Winger-Lang](https://github.com/jontelang) <sub>&#64;jontelang</sub> | **78** | 0 | <sub>Bangkok</sub> |
+| 408 | [Ja Nakh](https://github.com/janakhpon) <sub>&#64;janakhpon</sub> | **77** | 457 | <sub>Thailand</sub> |
+| 409 | [Nattaphoom Chaipreecha](https://github.com/attomos) <sub>&#64;attomos</sub> | **77** | 184 | <sub>Bangkok, Thailand</sub> |
+| 410 | [Ye Thiha](https://github.com/DevYeThiha) <sub>&#64;DevYeThiha</sub> | **77** | 99 | <sub>Bangkok, Thailand</sub> |
 | 411 | [Umaporn Supasitthimethee](https://github.com/umaporn-sup) <sub>&#64;umaporn-sup</sub> | **77** | 84 | <sub>126 Pracha Uthit Rd., Bang Mod,…</sub> |
 | 412 | [Nishchal Gautam](https://github.com/cyberhck) <sub>&#64;cyberhck</sub> | **77** | 72 | <sub>Thailand</sub> |
 | 413 | [Pawitchaya C.](https://github.com/GToidZ) <sub>&#64;GToidZ</sub> | **77** | 67 | <sub>Bangkok, Thailand</sub> |
@@ -1454,7 +1454,7 @@
 | 796 | [Khongchai Greesuradej](https://github.com/Khongchai) <sub>&#64;Khongchai</sub> | **43** | 214 | <sub>Thailand</sub> |
 | 797 | [s.dim](https://github.com/vernomcrp) <sub>&#64;vernomcrp</sub> | **43** | 162 | <sub>Thailand</sub> |
 | 798 | [Shane Liesegang](https://github.com/sjml) <sub>&#64;sjml</sub> | **43** | 105 | <sub>Bangkok, Thailand</sub> |
-| 799 | [Krit Kasemtewin](https://github.com/Fakepng) <sub>&#64;Fakepng</sub> | **43** | 99 | <sub>Bangkok, Thailand</sub> |
+| 799 | [Krit Kasemtewin](https://github.com/Fakepng) <sub>&#64;Fakepng</sub> | **43** | 100 | <sub>Bangkok, Thailand</sub> |
 | 800 | [Phawin Khongkhasawan](https://github.com/lifez) <sub>&#64;lifez</sub> | **43** | 81 | <sub>Thailand</sub> |
 | 801 | [pp3times](https://github.com/pp3times) <sub>&#64;pp3times</sub> | **43** | 70 | <sub>Thailand</sub> |
 | 802 | [Phuwit Puthipairoj](https://github.com/phuwit) <sub>&#64;phuwit</sub> | **43** | 68 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/natheerne-hub"><img src="https://avatars.githubusercontent.com/u/302452906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natheerne-hub"><b>Dr. Nather Yunis Suliaman</b></a><br><sub>&#64;natheerne-hub</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">10</td>
 <td><sub>libya</sub></td>
 </tr>
@@ -1030,10 +1030,10 @@
 | 388 | [Omar Assadi](https://github.com/Assadi02) <sub>&#64;Assadi02</sub> | **4** | 8 | <sub>Libya</sub> |
 | 389 | [Abdusalam Naas](https://github.com/abdusalam-naas) <sub>&#64;abdusalam-naas</sub> | **4** | 6 | <sub>Zliten, Libya</sub> |
 | 390 | [ashrief2003](https://github.com/ashrief2003) <sub>&#64;ashrief2003</sub> | **4** | 6 | <sub>Libya</sub> |
-| 391 | [Mahmoud Eddwaily](https://github.com/Eddwaily) <sub>&#64;Eddwaily</sub> | **4** | 6 | <sub>Albyda, Jabal Al-Akhdar - Libya</sub> |
-| 392 | [Asraa](https://github.com/esrajaidi) <sub>&#64;esrajaidi</sub> | **4** | 6 | <sub>Libya -Tripoli</sub> |
-| 393 | [Abdulraheem kshinba](https://github.com/abdalraheemKshinba) <sub>&#64;abdalraheemKshinba</sub> | **4** | 5 | <sub>Libya</sub> |
-| 394 | [Dakhil Saleh](https://github.com/dev-dakhil) <sub>&#64;dev-dakhil</sub> | **4** | 5 | <sub>libya</sub> |
+| 391 | [Dakhil Saleh](https://github.com/dev-dakhil) <sub>&#64;dev-dakhil</sub> | **4** | 6 | <sub>libya</sub> |
+| 392 | [Mahmoud Eddwaily](https://github.com/Eddwaily) <sub>&#64;Eddwaily</sub> | **4** | 6 | <sub>Albyda, Jabal Al-Akhdar - Libya</sub> |
+| 393 | [Asraa](https://github.com/esrajaidi) <sub>&#64;esrajaidi</sub> | **4** | 6 | <sub>Libya -Tripoli</sub> |
+| 394 | [Abdulraheem kshinba](https://github.com/abdalraheemKshinba) <sub>&#64;abdalraheemKshinba</sub> | **4** | 5 | <sub>Libya</sub> |
 | 395 | [Mohammed Gritli](https://github.com/mjgritli) <sub>&#64;mjgritli</sub> | **4** | 5 | <sub>Tripoli, Libya</sub> |
 | 396 | [Mohammed Alshaari](https://github.com/Malshaari97) <sub>&#64;Malshaari97</sub> | **4** | 4 | <sub>Libya</sub> |
 | 397 | [Abu Bakr](https://github.com/abubakriz) <sub>&#64;abubakriz</sub> | **4** | 2 | <sub>Tripoli, Libya</sub> |

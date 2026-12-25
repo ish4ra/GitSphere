@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1295,7 +1295,7 @@
 | 645 | [Marufjon Niyazov](https://github.com/niyazovmaruf0820) <sub>&#64;niyazovmaruf0820</sub> | **1** | 70 | <sub>Tajikistan, Dushanbe</sub> |
 | 646 | [Muslihiddin](https://github.com/Muslihiddin01) <sub>&#64;Muslihiddin01</sub> | **1** | 59 | <sub>Dushanbe</sub> |
 | 647 | [Mukhtorov Ibrohim](https://github.com/ibrohim-mukhtorov) <sub>&#64;ibrohim-mukhtorov</sub> | **1** | 55 | <sub>Dushanbe, Tajikistan</sub> |
-| 648 | [Nekruz](https://github.com/meetmeonlinefree) <sub>&#64;meetmeonlinefree</sub> | **1** | 50 | <sub>Tajikistan</sub> |
+| 648 | [Nekruz](https://github.com/meetmeonlinefree) <sub>&#64;meetmeonlinefree</sub> | **1** | 51 | <sub>Tajikistan</sub> |
 | 649 | [Muhammadmustafa](https://github.com/MuslimIT-dev) <sub>&#64;MuslimIT-dev</sub> | **1** | 46 | <sub>Tajikistan</sub> |
 | 650 | [Khushbakht Shukurov](https://github.com/khush-byte) <sub>&#64;khush-byte</sub> | **1** | 44 | <sub>Dushanbe</sub> |
 | 651 | [Komil Guliev](https://github.com/komilguliev99) <sub>&#64;komilguliev99</sub> | **1** | 44 | <sub>Tajikistan</sub> |

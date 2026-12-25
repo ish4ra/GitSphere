@@ -71,7 +71,7 @@
   {"rank":62,"id":"MDQ6VXNlcjczODY1NzI4","login":"aryashah2k","name":"Arya Shah","url":"https://github.com/aryashah2k","avatarUrl":"https://avatars.githubusercontent.com/u/73865728?s=80&v=4","followers":2781,"publicRepos":110,"location":"Mumbai, India","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":63,"id":"MDQ6VXNlcjQ1NTg4Nzcy","login":"ni5arga","name":"Nisarga Adhikary","url":"https://github.com/ni5arga","avatarUrl":"https://avatars.githubusercontent.com/u/45588772?s=80&v=4","followers":2759,"publicRepos":40,"location":"New Delhi, India","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":64,"id":"U_kgDOB2fEwA","login":"Ayushi0214","name":"Ayushi Jain","url":"https://github.com/Ayushi0214","avatarUrl":"https://avatars.githubusercontent.com/u/124241088?s=80&v=4","followers":2748,"publicRepos":53,"location":"Jaipur","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-25"},
-  {"rank":65,"id":"MDQ6VXNlcjE0OTI0MjEx","login":"anil-sidhu","name":"anil sidhu","url":"https://github.com/anil-sidhu","avatarUrl":"https://avatars.githubusercontent.com/u/14924211?s=80&v=4","followers":2744,"publicRepos":114,"location":"Noida","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
+  {"rank":65,"id":"MDQ6VXNlcjE0OTI0MjEx","login":"anil-sidhu","name":"anil sidhu","url":"https://github.com/anil-sidhu","avatarUrl":"https://avatars.githubusercontent.com/u/14924211?s=80&v=4","followers":2745,"publicRepos":114,"location":"Noida","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":66,"id":"MDQ6VXNlcjI2NDA2Mjc5","login":"rahuldkjain","name":"Rahul Jain","url":"https://github.com/rahuldkjain","avatarUrl":"https://avatars.githubusercontent.com/u/26406279?s=80&v=4","followers":2743,"publicRepos":99,"location":"Bangalore, India","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":67,"id":"MDQ6VXNlcjEwMTA3NTQz","login":"learning-zone","name":"Pradeep Kumar","url":"https://github.com/learning-zone","avatarUrl":"https://avatars.githubusercontent.com/u/10107543?s=80&v=4","followers":2667,"publicRepos":45,"location":"India","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":68,"id":"U_kgDOCLV8nw","login":"codewithdhruba01","name":"Dhrubaraj Pati","url":"https://github.com/codewithdhruba01","avatarUrl":"https://avatars.githubusercontent.com/u/146111647?s=80&v=4","followers":2658,"publicRepos":78,"location":"india","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc2MjM0NjYw","login":"developer-krushna","name":"Krushna Chandra","url":"https://github.com/developer-krushna","avatarUrl":"https://avatars.githubusercontent.com/u/76234660?s=80&v=4","followers":405,"publicRepos":35,"location":"Odisha (Balasore)","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjQ1NTk3Mzk0","login":"mdsaban","name":"Md Saban","url":"https://github.com/mdsaban","avatarUrl":"https://avatars.githubusercontent.com/u/45597394?s=80&v=4","followers":405,"publicRepos":17,"location":"Bengaluru, India","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "5cc69d6ee61fec3e",
-"updatedAt": "2026-12-25T18:59:44.613Z",
+"contentHash": "a9ac771ea0251aaa",
+"updatedAt": "2026-12-25T19:39:22.727Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-25T18:59:44.613Z"
+"generatedAt": "2026-12-25T19:39:22.727Z"
 }

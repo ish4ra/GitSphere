@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/c4arl0s"><img src="https://avatars.githubusercontent.com/u/24994818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4arl0s"><b>Santiago</b></a><br><sub>&#64;c4arl0s</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">228</td>
 <td><sub>México City</sub></td>
 </tr>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/David-Lazaro-Fernandez"><img src="https://avatars.githubusercontent.com/u/57787993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Lazaro-Fernandez"><b>David Lázaro Fernández</b></a><br><sub>&#64;David-Lazaro-Fernandez</sub></td>
+<td align="right"><b>332</b></td>
+<td align="right">161</td>
+<td><sub>Cuauhtemoc, Mexico City</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/YouDevs"><img src="https://avatars.githubusercontent.com/u/20060274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YouDevs"><b>Carlos Hernández</b></a><br><sub>&#64;YouDevs</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">41</td>
 <td><sub>Guadalajara Jalisco, México.</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/David-Lazaro-Fernandez"><img src="https://avatars.githubusercontent.com/u/57787993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Lazaro-Fernandez"><b>David Lázaro Fernández</b></a><br><sub>&#64;David-Lazaro-Fernandez</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">161</td>
-<td><sub>Cuauhtemoc, Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

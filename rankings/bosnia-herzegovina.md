@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 830</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/amarsahinovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amarsahinovic/django-zurb-foundation"><b>amarsahinovic/django-zurb-foundation</b></a><br><sub>Django Zurb Foundation 5 package</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">20</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/klikaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klikaba/klika-os"><b>klikaba/klika-os</b></a><br><sub>Hobbyist and educational operating system written in C</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/vernes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernes/PHPReport"><b>vernes/PHPReport</b></a><br><sub>Library for generating reports from PHP</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">47</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/emchooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emchooo/mailness"><b>emchooo/mailness</b></a><br><sub>Mailness - self hosted email marketing platform</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">23</td>
 <td>PHP</td>
 </tr>
 </tbody>
@@ -738,14 +738,14 @@
 | Java | 9 | ███▋ | 2.0k | #23 <a href="https://github.com/xiprox/WaniKani-for-Android">xiprox/WaniKani-for-Android</a> |
 | C# | 8 | ███▎ | 9.1k | #3 <a href="https://github.com/borisdj/EFCore.BulkExtensions">borisdj/EFCore.BulkExtensions</a> |
 | Shell | 7 | ██▊ | 2.7k | #17 <a href="https://github.com/MS-WEB-BN/h4rpy">MS-WEB-BN/h4rpy</a> |
-| PHP | 5 | ██ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
+| PHP | 6 | ██▍ | 1.8k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
 | Dart | 5 | ██ | 588 | #51 <a href="https://github.com/BenjaminMahmic/collapsible_drawer">BenjaminMahmic/collapsible&#95;drawer</a> |
 | No language detected | 3 | █▎ | 9.2k | #2 <a href="https://github.com/inputsh/awesome-linux">inputsh/awesome-linux</a> |
 | Python | 3 | █▎ | 389 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
-| HTML | 3 | █▎ | 352 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Lua | 2 | ▊ | 1.8k | #10 <a href="https://github.com/marko-cerovac/material.nvim">marko-cerovac/material.nvim</a> |
 | Rust | 2 | ▊ | 916 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
 | Swift | 2 | ▊ | 571 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
+| HTML | 2 | ▊ | 281 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Scala | 2 | ▊ | 190 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
@@ -753,7 +753,7 @@
 | C++ | 1 | ▍ | 267 | #40 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
 | Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |
 | Ruby | 1 | ▍ | 82 | #84 <a href="https://github.com/komljen/ceph-salt">komljen/ceph-salt</a> |
-| C | 1 | ▍ | 71 | #99 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
+| C | 1 | ▍ | 71 | #98 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
 
 </details>
 

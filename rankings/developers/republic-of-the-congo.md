@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/herilion"><img src="https://avatars.githubusercontent.com/u/98969695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herilion"><b>Heritier Lionge</b></a><br><sub>&#64;herilion</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">45</td>
 <td><sub>Goma, Congo</sub></td>
 </tr>

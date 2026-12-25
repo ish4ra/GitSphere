@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟢 644</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEldy"><b>EDGAR MUHAMYANGABO</b></a><br><sub>&#64;EdgarEldy</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">87</td>
+<td align="right"><b>78</b></td>
+<td align="right">88</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -633,52 +633,52 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/nadimattari"><img src="https://avatars.githubusercontent.com/u/1199419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimattari"><b>Bundhoo Mohammad Nadim</b></a><br><sub>&#64;nadimattari</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">21</td>
-<td><sub>Triolet, Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/CaffeinatedStud"><img src="https://avatars.githubusercontent.com/u/18511437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaffeinatedStud"><b>Yash Paupiah</b></a><br><sub>&#64;CaffeinatedStud</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">9</td>
 <td><sub>Republic of Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/FarzeenKist"><img src="https://avatars.githubusercontent.com/u/90398313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarzeenKist"><b>Farzeen Kistnareddy</b></a><br><sub>&#64;FarzeenKist</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">555</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jp-nullpod"><img src="https://avatars.githubusercontent.com/u/64223993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp-nullpod"><b>Jean Paul Fortuno</b></a><br><sub>&#64;jp-nullpod</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">81</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/christopher-adolphe"><img src="https://avatars.githubusercontent.com/u/25394589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christopher-adolphe"><b>Christopher Adolphe</b></a><br><sub>&#64;christopher-adolphe</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">31</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/rc0j"><img src="https://avatars.githubusercontent.com/u/30076491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc0j"><b>Raif COONJAH</b></a><br><sub>&#64;rc0j</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">31</td>
 <td><sub>Port-Louis, Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Tanesh1701"><img src="https://avatars.githubusercontent.com/u/33745731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tanesh1701"><b>Tanesh Chuckowree</b></a><br><sub>&#64;Tanesh1701</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">24</td>
 <td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/nadimattari"><img src="https://avatars.githubusercontent.com/u/1199419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadimattari"><b>Bundhoo Mohammad Nadim</b></a><br><sub>&#64;nadimattari</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">21</td>
+<td><sub>Triolet, Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1676,7 +1676,7 @@
 | Ebene | 6 | ███▎ | #272 <a href="https://github.com/Aurazor">&#64;Aurazor</a> |
 | Quatre-Bornes | 5 | ██▋ | #435 <a href="https://github.com/nashvinxtn">&#64;nashvinxtn</a> |
 | Vacoas | 4 | ██▏ | #53 <a href="https://github.com/Virgo-Alpha">&#64;Virgo-Alpha</a> |
-| Port-Louis | 4 | ██▏ | #93 <a href="https://github.com/rc0j">&#64;rc0j</a> |
+| Port-Louis | 4 | ██▏ | #92 <a href="https://github.com/rc0j">&#64;rc0j</a> |
 | Quatre Bornes | 4 | ██▏ | #102 <a href="https://github.com/KingshukChatterjee007">&#64;KingshukChatterjee007</a> |
 | Moka | 4 | ██▏ | #218 <a href="https://github.com/DONALDBZR">&#64;DONALDBZR</a> |
 | Port Louis Mauritius | 3 | █▋ | #27 <a href="https://github.com/percymamedy">&#64;percymamedy</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,365 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,363 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
