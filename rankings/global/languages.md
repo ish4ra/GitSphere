@@ -28,8 +28,8 @@ Every ranked repository grouped by its primary language.
 | 7 | **Go** | 824 | ██ | 3.6M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
 | 8 | **C#** | 814 | █▉ | 1.3M | 199 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
 | 9 | **C++** | 771 | █▉ | 2.1M | 205 | <a href="https://github.com/electron/electron">electron/electron</a> |
-| 10 | **Rust** | 692 | █▋ | 3.1M | 184 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
-| 11 | **Shell** | 623 | █▌ | 1.9M | 212 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
+| 10 | **Rust** | 691 | █▋ | 3.1M | 184 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
+| 11 | **Shell** | 624 | █▌ | 1.9M | 213 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 12 | **C** | 606 | █▌ | 1.7M | 198 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
 | 13 | **Dart** | 601 | █▍ | 398k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
 | 14 | **CSS** | 473 | █▏ | 493k | 181 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
@@ -217,7 +217,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Rust</b> — 692 repositories · ★ 3.1M</summary>
+<summary><b>Rust</b> — 691 repositories · ★ 3.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -235,7 +235,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Shell</b> — 623 repositories · ★ 1.9M</summary>
+<summary><b>Shell</b> — 624 repositories · ★ 1.9M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

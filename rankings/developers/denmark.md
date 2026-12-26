@@ -907,10 +907,10 @@
 | 265 | [Nicholas Krämer](https://github.com/pnkraemer) <sub>&#64;pnkraemer</sub> | **145** | 29 | <sub>Copenhagen</sub> |
 | 266 | [Michael Bisbjerg](https://github.com/LordMike) <sub>&#64;LordMike</sub> | **144** | 128 | <sub>Denmark</sub> |
 | 267 | [Adám Brudzewsky](https://github.com/abrudz) <sub>&#64;abrudz</sub> | **144** | 107 | <sub>Denmark</sub> |
-| 268 | [Frederik Wessberg](https://github.com/wessberg) <sub>&#64;wessberg</sub> | **142** | 54 | <sub>Denmark</sub> |
-| 269 | [Martin Juhl](https://github.com/MrMEEE) <sub>&#64;MrMEEE</sub> | **140** | 248 | <sub>Denmark</sub> |
-| 270 | [Luke W. Johnston](https://github.com/lwjohnst86) <sub>&#64;lwjohnst86</sub> | **140** | 109 | <sub>Copenhagen, Denmark</sub> |
-| 271 | [Alexandre Alapetite](https://github.com/Alkarex) <sub>&#64;Alkarex</sub> | **140** | 62 | <sub>Copenhagen, Denmark</sub> |
+| 268 | [Alexandre Alapetite](https://github.com/Alkarex) <sub>&#64;Alkarex</sub> | **142** | 62 | <sub>Copenhagen, Denmark</sub> |
+| 269 | [Frederik Wessberg](https://github.com/wessberg) <sub>&#64;wessberg</sub> | **142** | 54 | <sub>Denmark</sub> |
+| 270 | [Martin Juhl](https://github.com/MrMEEE) <sub>&#64;MrMEEE</sub> | **140** | 248 | <sub>Denmark</sub> |
+| 271 | [Luke W. Johnston](https://github.com/lwjohnst86) <sub>&#64;lwjohnst86</sub> | **140** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 272 | [Juha Hellén](https://github.com/jshellen) <sub>&#64;jshellen</sub> | **140** | 8 | <sub>Copenhagen</sub> |
 | 273 | [Martin Høst Normark](https://github.com/martinnormark) <sub>&#64;martinnormark</sub> | **139** | 121 | <sub>Denmark</sub> |
 | 274 | [Jonas Drewsen](https://github.com/jcd) <sub>&#64;jcd</sub> | **139** | 43 | <sub>Copenhagen, Denmark</sub> |
@@ -972,11 +972,11 @@
 | 330 | [Mikkel Krautz](https://github.com/mkrautz) <sub>&#64;mkrautz</sub> | **122** | 76 | <sub>Denmark</sub> |
 | 331 | [Nick Papior](https://github.com/zerothi) <sub>&#64;zerothi</sub> | **122** | 65 | <sub>Kgs. Lyngby, Denmark</sub> |
 | 332 | [Marius Constantinescu](https://github.com/mariusc) <sub>&#64;mariusc</sub> | **121** | 53 | <sub>Copenhagen</sub> |
-| 333 | [Mads Albertsen](https://github.com/MadsAlbertsen) <sub>&#64;MadsAlbertsen</sub> | **121** | 13 | <sub>Aalborg, Denmark</sub> |
-| 334 | [Brian Juul Andersen](https://github.com/Brianmanden) <sub>&#64;Brianmanden</sub> | **120** | 143 | <sub>Denmark</sub> |
-| 335 | [Cyril Pernet](https://github.com/CPernet) <sub>&#64;CPernet</sub> | **120** | 77 | <sub>Copenhagen, DK</sub> |
-| 336 | [Mads Hougesen](https://github.com/hougesen) <sub>&#64;hougesen</sub> | **120** | 77 | <sub>Odense, Denmark</sub> |
-| 337 | [Rasmus Høhndorf Hummelmose](https://github.com/rhummelmose) <sub>&#64;rhummelmose</sub> | **120** | 47 | <sub>Aarhus, Denmark</sub> |
+| 333 | [Rasmus Høhndorf Hummelmose](https://github.com/rhummelmose) <sub>&#64;rhummelmose</sub> | **121** | 47 | <sub>Aarhus, Denmark</sub> |
+| 334 | [Mads Albertsen](https://github.com/MadsAlbertsen) <sub>&#64;MadsAlbertsen</sub> | **121** | 13 | <sub>Aalborg, Denmark</sub> |
+| 335 | [Brian Juul Andersen](https://github.com/Brianmanden) <sub>&#64;Brianmanden</sub> | **120** | 143 | <sub>Denmark</sub> |
+| 336 | [Cyril Pernet](https://github.com/CPernet) <sub>&#64;CPernet</sub> | **120** | 77 | <sub>Copenhagen, DK</sub> |
+| 337 | [Mads Hougesen](https://github.com/hougesen) <sub>&#64;hougesen</sub> | **120** | 77 | <sub>Odense, Denmark</sub> |
 | 338 | [Peter Mortensen](https://github.com/PeterMortensen) <sub>&#64;PeterMortensen</sub> | **119** | 173 | <sub>Gråsten</sub> |
 | 339 | [Simon Winther](https://github.com/simonwinther) <sub>&#64;simonwinther</sub> | **119** | 64 | <sub>Denmark</sub> |
 | 340 | [Mira wa Neko](https://github.com/MiraWaNeko) <sub>&#64;MiraWaNeko</sub> | **119** | 28 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/soul-taker-55"><img src="https://avatars.githubusercontent.com/u/203336057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soul-taker-55"><b>Ahmad Shaaban</b></a><br><sub>&#64;soul-taker-55</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">8</td>
-<td><sub>Aleppo, SY</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/JaafarRezk"><img src="https://avatars.githubusercontent.com/u/112689012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaafarRezk"><b>Jaafar Yousef Rezk</b></a><br><sub>&#64;JaafarRezk</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">19</td>
 <td><sub>Syria-Damascus</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/soul-taker-55"><img src="https://avatars.githubusercontent.com/u/203336057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soul-taker-55"><b>Ahmad Shaaban</b></a><br><sub>&#64;soul-taker-55</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">8</td>
+<td><sub>Aleppo, SY</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1680,7 +1680,7 @@
 | سوريا | 8 | ▎ | #410 <a href="https://github.com/hamza12-12">&#64;hamza12-12</a> |
 | Damascus Syria | 7 | ▎ | #1 <a href="https://github.com/meory101">&#64;meory101</a> |
 | Aleppo - Syria | 6 | ▎ | #21 <a href="https://github.com/Eng-Hasan-Hajjar">&#64;Eng-Hasan-Hajjar</a> |
-| Syria-Damascus | 6 | ▎ | #37 <a href="https://github.com/JaafarRezk">&#64;JaafarRezk</a> |
+| Syria-Damascus | 6 | ▎ | #36 <a href="https://github.com/JaafarRezk">&#64;JaafarRezk</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,035 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 2,026 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 72 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

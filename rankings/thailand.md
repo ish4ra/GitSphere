@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
-<td align="right"><b>2,951</b></td>
-<td align="right">315</td>
+<td align="right"><b>2,952</b></td>
+<td align="right">316</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -116,15 +116,15 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,895</b></td>
-<td align="right">415</td>
+<td align="right"><b>2,897</b></td>
+<td align="right">417</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
-<td align="right"><b>2,758</b></td>
-<td align="right">311</td>
+<td align="right"><b>2,757</b></td>
+<td align="right">314</td>
 <td>—</td>
 </tr>
 <tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nospeaker"><b>os6/nospeaker</b></a><br><sub>make your macbook&#39;s trackpad talk using its haptic motor</sub></td>
-<td align="right"><b>2,568</b></td>
+<td align="right"><b>2,579</b></td>
 <td align="right">157</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/IlyaRice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaRice/RAG-Challenge-2"><b>IlyaRice/RAG-Challenge-2</b></a><br><sub>Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2</sub></td>
-<td align="right"><b>2,484</b></td>
+<td align="right"><b>2,483</b></td>
 <td align="right">498</td>
 <td>Python</td>
 </tr>
@@ -173,14 +173,14 @@
 <td align="right">22</td>
 <td><img src="https://github.com/kittinan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kittinan/spotify-github-profile"><b>kittinan/spotify-github-profile</b></a><br><sub>Show your Spotify playing on your Github profile</sub></td>
 <td align="right"><b>2,305</b></td>
-<td align="right">896</td>
+<td align="right">897</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/MS17-010"><b>worawit/MS17-010</b></a><br><sub>MS17-010</sub></td>
 <td align="right"><b>2,264</b></td>
-<td align="right">1,070</td>
+<td align="right">1,069</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/reverse-shell"><b>lukechilds/reverse-shell</b></a><br><sub>Reverse Shell as a Service</sub></td>
-<td align="right"><b>2,082</b></td>
+<td align="right"><b>2,083</b></td>
 <td align="right">249</td>
 <td>Go</td>
 </tr>

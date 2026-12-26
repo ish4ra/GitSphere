@@ -741,22 +741,22 @@
 | 107 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **149** | 23 | <sub>Santiago, Chile</sub> |
 | 108 | [Álvaro Somoza](https://github.com/asomoza) <sub>&#64;asomoza</sub> | **149** | 21 | <sub>Santiago, Chile.</sub> |
 | 109 | [Israel Vera Barrientos](https://github.com/isravera) <sub>&#64;isravera</sub> | **148** | 4 | <sub>Puerto Montt, Chile</sub> |
-| 110 | [Nelson Jiménez](https://github.com/njimenez-deuna) <sub>&#64;njimenez-deuna</sub> | **146** | 440 | <sub>Santiago, Chile</sub> |
-| 111 | [Natalia Godoy](https://github.com/NataliaGodoy28) <sub>&#64;NataliaGodoy28</sub> | **146** | 9 | <sub>Chile</sub> |
+| 110 | [Natalia Godoy](https://github.com/NataliaGodoy28) <sub>&#64;NataliaGodoy28</sub> | **146** | 9 | <sub>Chile</sub> |
+| 111 | [Nelson Jiménez](https://github.com/njimenez-deuna) <sub>&#64;njimenez-deuna</sub> | **144** | 440 | <sub>Santiago, Chile</sub> |
 | 112 | [Esteban Miño](https://github.com/estebanmino) <sub>&#64;estebanmino</sub> | **144** | 54 | <sub>Chile</sub> |
 | 113 | [Felipe Alfonso](https://github.com/bitnenfer) <sub>&#64;bitnenfer</sub> | **144** | 44 | <sub>Chile</sub> |
 | 114 | [Alvaro Carril](https://github.com/acarril) <sub>&#64;acarril</sub> | **141** | 71 | <sub>Chile</sub> |
 | 115 | [Jaime Rehbein](https://github.com/jaimerehbein) <sub>&#64;jaimerehbein</sub> | **138** | 174 | <sub>aysen</sub> |
-| 116 | [Matias Bensan](https://github.com/mbensan) <sub>&#64;mbensan</sub> | **137** | 116 | <sub>Viña del Mar, Chile</sub> |
-| 117 | [Fabian Alexis Bravo Abarca](https://github.com/FabianBravoA) <sub>&#64;FabianBravoA</sub> | **136** | 60 | <sub>Santiago, Chile</sub> |
-| 118 | [Nicolás Gómez](https://github.com/muZk) <sub>&#64;muZk</sub> | **135** | 56 | <sub>Chile</sub> |
-| 119 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **135** | 50 | <sub>Santiago, Chile</sub> |
-| 120 | [Felipe Barrios](https://github.com/fbarriosCL) <sub>&#64;fbarriosCL</sub> | **135** | 22 | <sub>Santiago - Chile</sub> |
-| 121 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **134** | 157 | <sub>Chile</sub> |
-| 122 | [CronUp](https://github.com/CronUp) <sub>&#64;CronUp</sub> | **134** | 42 | <sub>Chile</sub> |
-| 123 | [Sebas Contreras](https://github.com/sebascode) <sub>&#64;sebascode</sub> | **134** | 10 | <sub>Santiago de Chile</sub> |
-| 124 | [Sebastian Lara Menares](https://github.com/slara) <sub>&#64;slara</sub> | **133** | 45 | <sub>Santiago, Chile</sub> |
-| 125 | [Francisco Guíñez](https://github.com/fguinez) <sub>&#64;fguinez</sub> | **133** | 40 | <sub>Chile</sub> |
+| 116 | [Francisco Guíñez](https://github.com/fguinez) <sub>&#64;fguinez</sub> | **138** | 40 | <sub>Chile</sub> |
+| 117 | [Matias Bensan](https://github.com/mbensan) <sub>&#64;mbensan</sub> | **137** | 116 | <sub>Viña del Mar, Chile</sub> |
+| 118 | [Fabian Alexis Bravo Abarca](https://github.com/FabianBravoA) <sub>&#64;FabianBravoA</sub> | **136** | 60 | <sub>Santiago, Chile</sub> |
+| 119 | [Nicolás Gómez](https://github.com/muZk) <sub>&#64;muZk</sub> | **135** | 56 | <sub>Chile</sub> |
+| 120 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **135** | 50 | <sub>Santiago, Chile</sub> |
+| 121 | [Felipe Barrios](https://github.com/fbarriosCL) <sub>&#64;fbarriosCL</sub> | **135** | 22 | <sub>Santiago - Chile</sub> |
+| 122 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **134** | 157 | <sub>Chile</sub> |
+| 123 | [CronUp](https://github.com/CronUp) <sub>&#64;CronUp</sub> | **134** | 42 | <sub>Chile</sub> |
+| 124 | [Sebas Contreras](https://github.com/sebascode) <sub>&#64;sebascode</sub> | **134** | 10 | <sub>Santiago de Chile</sub> |
+| 125 | [Sebastian Lara Menares](https://github.com/slara) <sub>&#64;slara</sub> | **133** | 45 | <sub>Santiago, Chile</sub> |
 | 126 | [Patricio Rojas](https://github.com/appwebd) <sub>&#64;appwebd</sub> | **133** | 15 | <sub>Chile</sub> |
 | 127 | [Miguel Ramos](https://github.com/MiguelAngelRamos) <sub>&#64;MiguelAngelRamos</sub> | **132** | 607 | <sub>Chile</sub> |
 | 128 | [Sebastián Vidal Aedo](https://github.com/sebavidal10) <sub>&#64;sebavidal10</sub> | **132** | 58 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

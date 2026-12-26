@@ -5,7 +5,7 @@
 "country": {"code":"SO","name":"Somalia","slug":"somalia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1704,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":99,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1699,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":99,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC1i0XA","login":"CanoGel","name":"Ahmad Isse Farah","url":"https://github.com/CanoGel","avatarUrl":"https://avatars.githubusercontent.com/u/190362716?s=80&v=4","followers":780,"publicRepos":22,"location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOCAwxKg","login":"rihhanna","name":"Rehana Hassan Muhumed","url":"https://github.com/rihhanna","avatarUrl":"https://avatars.githubusercontent.com/u/135016746?s=80&v=4","followers":677,"publicRepos":58,"location":"Hargeisa/Somaliland","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
@@ -24,7 +24,7 @@
   {"rank":15,"id":"U_kgDOCBLJkA","login":"ugaazka","name":"UgaaskaInTech","url":"https://github.com/ugaazka","avatarUrl":"https://avatars.githubusercontent.com/u/135448976?s=80&v=4","followers":172,"publicRepos":13,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":16,"id":"MDQ6VXNlcjU5NTM1NTky","login":"baabale","name":"Abdirahman Baabale","url":"https://github.com/baabale","avatarUrl":"https://avatars.githubusercontent.com/u/59535592?s=80&v=4","followers":167,"publicRepos":70,"location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":17,"id":"U_kgDOBt8J1A","login":"abdinasir-Tman","name":"Abdinasir Mursal","url":"https://github.com/abdinasir-Tman","avatarUrl":"https://avatars.githubusercontent.com/u/115280340?s=80&v=4","followers":154,"publicRepos":36,"location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
-  {"rank":18,"id":"U_kgDOClgcFQ","login":"engabdullah-2024","name":"Abdullah Ali","url":"https://github.com/engabdullah-2024","avatarUrl":"https://avatars.githubusercontent.com/u/173546517?s=80&v=4","followers":138,"publicRepos":172,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":18,"id":"U_kgDOClgcFQ","login":"engabdullah-2024","name":"Abdullah Ali","url":"https://github.com/engabdullah-2024","avatarUrl":"https://avatars.githubusercontent.com/u/173546517?s=80&v=4","followers":138,"publicRepos":174,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":19,"id":"MDQ6VXNlcjc3Mjg3Nzc1","login":"hanad124","name":"Hanad Mohamed Dahir","url":"https://github.com/hanad124","avatarUrl":"https://avatars.githubusercontent.com/u/77287775?s=80&v=4","followers":117,"publicRepos":68,"location":"Mogadishu | Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":20,"id":"MDQ6VXNlcjc3MDkzODM4","login":"saiid20k","name":"سعيد عبدالله","url":"https://github.com/saiid20k","avatarUrl":"https://avatars.githubusercontent.com/u/77093838?s=80&v=4","followers":117,"publicRepos":48,"location":"somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":21,"id":"U_kgDOBro9hg","login":"Manka-Mohamet","name":"عبد الرحمان محمد","url":"https://github.com/Manka-Mohamet","avatarUrl":"https://avatars.githubusercontent.com/u/112868742?s=80&v=4","followers":115,"publicRepos":7,"location":"Somalia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCCqIow","login":"xiddigcafe-com","name":"xiddigcafe.com","url":"https://github.com/xiddigcafe-com","avatarUrl":"https://avatars.githubusercontent.com/u/137005219?s=80&v=4","followers":1,"publicRepos":2,"location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":1000,"id":"MDQ6VXNlcjE5OTMyMTQ4","login":"abdallawebdesigner","name":"abdalla Muse","url":"https://github.com/abdallawebdesigner","avatarUrl":"https://avatars.githubusercontent.com/u/19932148?s=80&v=4","followers":1,"publicRepos":1,"location":"mogadishu - somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "2a234cbe07ee4b3f",
-"updatedAt": "2026-12-26T02:03:51.183Z",
+"contentHash": "7c606a485884829e",
+"updatedAt": "2026-12-26T02:41:37.581Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T02:03:51.183Z"
+"generatedAt": "2026-12-26T02:41:37.581Z"
 }

@@ -793,7 +793,7 @@
 | 159 | [Nicu FLORICA (niq&#95;ro)](https://github.com/tehniq3) <sub>&#64;tehniq3</sub> | **136** | 349 | <sub>Craiova / Romania</sub> |
 | 160 | [Bogdan Iancu](https://github.com/BogdanIancu) <sub>&#64;BogdanIancu</sub> | **136** | 31 | <sub>Bucharest, Romania</sub> |
 | 161 | [Canciu Costin](https://github.com/CanciuCostin) <sub>&#64;CanciuCostin</sub> | **136** | 15 | <sub>Bucharest</sub> |
-| 162 | [Anton Kulaga](https://github.com/antonkulaga) <sub>&#64;antonkulaga</sub> | **134** | 251 | <sub>Bucharest, Romania</sub> |
+| 162 | [Anton Kulaga](https://github.com/antonkulaga) <sub>&#64;antonkulaga</sub> | **135** | 251 | <sub>Bucharest, Romania</sub> |
 | 163 | [Ajero Franklin](https://github.com/Franklindot04) <sub>&#64;Franklindot04</sub> | **132** | 33 | <sub>Bucharest</sub> |
 | 164 | [Florin C](https://github.com/voltlog) <sub>&#64;voltlog</sub> | **129** | 26 | <sub>Constanta, Romania</sub> |
 | 165 | [Stefan Cosma](https://github.com/stefanbc) <sub>&#64;stefanbc</sub> | **129** | 21 | <sub>Sibiu, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

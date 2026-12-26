@@ -1318,13 +1318,13 @@
 | 668 | [Oskar Sigvardsson](https://github.com/OskarSigvardsson) <sub>&#64;OskarSigvardsson</sub> | **141** | 30 | <sub>Stockholm</sub> |
 | 669 | [Joha Salinas](https://github.com/johasalinas) <sub>&#64;johasalinas</sub> | **141** | 16 | <sub>Sweden</sub> |
 | 670 | [Ingela Andin](https://github.com/IngelaAndin) <sub>&#64;IngelaAndin</sub> | **141** | 4 | <sub>Sverige</sub> |
-| 671 | [Andreas Sjödin](https://github.com/druvus) <sub>&#64;druvus</sub> | **140** | 108 | <sub>Sweden</sub> |
-| 672 | [Nikita Galaiko](https://github.com/ngalaiko) <sub>&#64;ngalaiko</sub> | **140** | 65 | <sub>Göteborg, Sweden</sub> |
-| 673 | [pmaingi](https://github.com/pmaingi) <sub>&#64;pmaingi</sub> | **140** | 55 | <sub>Gothenburg, Sweden</sub> |
-| 674 | [Tobias Waldekranz](https://github.com/wkz) <sub>&#64;wkz</sub> | **140** | 46 | <sub>Sweden</sub> |
-| 675 | [Tobias Sjösten](https://github.com/tobiassjosten) <sub>&#64;tobiassjosten</sub> | **140** | 38 | <sub>Stockholm, Sweden</sub> |
-| 676 | [Jonas Karlman](https://github.com/Kwiboo) <sub>&#64;Kwiboo</sub> | **140** | 36 | <sub>Sweden</sub> |
-| 677 | [Martin Lindhe](https://github.com/martinlindhe) <sub>&#64;martinlindhe</sub> | **139** | 171 | <sub>Sweden</sub> |
+| 671 | [Nikita Galaiko](https://github.com/ngalaiko) <sub>&#64;ngalaiko</sub> | **140** | 65 | <sub>Göteborg, Sweden</sub> |
+| 672 | [pmaingi](https://github.com/pmaingi) <sub>&#64;pmaingi</sub> | **140** | 55 | <sub>Gothenburg, Sweden</sub> |
+| 673 | [Tobias Waldekranz](https://github.com/wkz) <sub>&#64;wkz</sub> | **140** | 46 | <sub>Sweden</sub> |
+| 674 | [Tobias Sjösten](https://github.com/tobiassjosten) <sub>&#64;tobiassjosten</sub> | **140** | 38 | <sub>Stockholm, Sweden</sub> |
+| 675 | [Jonas Karlman](https://github.com/Kwiboo) <sub>&#64;Kwiboo</sub> | **140** | 36 | <sub>Sweden</sub> |
+| 676 | [Martin Lindhe](https://github.com/martinlindhe) <sub>&#64;martinlindhe</sub> | **139** | 171 | <sub>Sweden</sub> |
+| 677 | [Andreas Sjödin](https://github.com/druvus) <sub>&#64;druvus</sub> | **139** | 108 | <sub>Sweden</sub> |
 | 678 | [Adrian Papari](https://github.com/junkdog) <sub>&#64;junkdog</sub> | **139** | 68 | <sub>Stockholm</sub> |
 | 679 | [Hadrien Gourlé](https://github.com/HadrienG) <sub>&#64;HadrienG</sub> | **139** | 48 | <sub>Sweden</sub> |
 | 680 | [Henrik Lindberg](https://github.com/halhen) <sub>&#64;halhen</sub> | **139** | 30 | <sub>Gothenburg, Sweden</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

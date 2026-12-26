@@ -749,10 +749,10 @@
 | 115 | [Mr Hery](https://github.com/mrhery) <sub>&#64;mrhery</sub> | **139** | 61 | <sub>Johor, Malaysia</sub> |
 | 116 | [Zulh](https://github.com/zulh-civo) <sub>&#64;zulh-civo</sub> | **139** | 17 | <sub>Kuala Lumpur</sub> |
 | 117 | [TM Lee](https://github.com/tmlee) <sub>&#64;tmlee</sub> | **138** | 81 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 118 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **138** | 10 | <sub>Malaysia</sub> |
-| 119 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **138** | 2 | <sub>Malaysia</sub> |
-| 120 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 121 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **137** | 41 | <sub>Malaysia</sub> |
+| 118 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **138** | 41 | <sub>Malaysia</sub> |
+| 119 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **138** | 10 | <sub>Malaysia</sub> |
+| 120 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **138** | 2 | <sub>Malaysia</sub> |
+| 121 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 122 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
 | 123 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **135** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 124 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **135** | 7 | <sub>malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,318 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

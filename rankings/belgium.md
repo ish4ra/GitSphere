@@ -361,36 +361,36 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/IgnaceMaes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IgnaceMaes/MaterialSkin"><b>IgnaceMaes/MaterialSkin</b></a><br><sub>Theming .NET WinForms, C# or VB.Net, to Google&#39;s Material Design Principles.</sub></td>
-<td align="right"><b>3,039</b></td>
+<td align="right"><b>3,041</b></td>
 <td align="right">856</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/image-optimizer"><b>spatie/image-optimizer</b></a><br><sub>Easily optimize images using PHP</sub></td>
-<td align="right"><b>2,883</b></td>
-<td align="right">224</td>
+<td align="right"><b>2,884</b></td>
+<td align="right">223</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/sidekick.nvim"><b>folke/sidekick.nvim</b></a><br><sub>Your Neovim AI sidekick</sub></td>
-<td align="right"><b>2,849</b></td>
-<td align="right">185</td>
+<td align="right"><b>2,850</b></td>
+<td align="right">187</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-responsecache"><b>spatie/laravel-responsecache</b></a><br><sub>Speed up a Laravel app by caching the entire response</sub></td>
-<td align="right"><b>2,829</b></td>
-<td align="right">250</td>
+<td align="right"><b>2,830</b></td>
+<td align="right">251</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/crawler"><b>spatie/crawler</b></a><br><sub>https://spatie.be/docs/crawler</sub></td>
 <td align="right"><b>2,825</b></td>
-<td align="right">368</td>
+<td align="right">367</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -403,49 +403,49 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/driesvints.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driesvints/dotfiles"><b>driesvints/dotfiles</b></a><br><sub>Get started with your own dotfiles.</sub></td>
-<td align="right"><b>2,742</b></td>
+<td align="right"><b>2,743</b></td>
 <td align="right">671</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kikipoulet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kikipoulet/SukiUI"><b>kikipoulet/SukiUI</b></a><br><sub>UI Theme for AvaloniaUI</sub></td>
-<td align="right"><b>2,726</b></td>
-<td align="right">285</td>
+<td align="right"><b>2,727</b></td>
+<td align="right">286</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-sitemap"><b>spatie/laravel-sitemap</b></a><br><sub>Create and generate sitemaps with ease</sub></td>
-<td align="right"><b>2,620</b></td>
-<td align="right">292</td>
+<td align="right"><b>2,622</b></td>
+<td align="right">291</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/estruyf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/estruyf/vscode-front-matter"><b>estruyf/vscode-front-matter</b></a><br><sub>Front Matter is a CMS running straight in Visual Studio Code. Can be used with static site generators like Hugo, Jekyll…</sub></td>
 <td align="right"><b>2,556</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/AssistoLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AssistoLab/DropDown"><b>AssistoLab/DropDown</b></a><br><sub>A Material Design drop down for iOS</sub></td>
 <td align="right"><b>2,552</b></td>
-<td align="right">648</td>
+<td align="right">647</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/driesvints.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driesvints/blade-icons"><b>driesvints/blade-icons</b></a><br><sub>A package to easily make use of SVG icons in your Laravel Blade views.</sub></td>
-<td align="right"><b>2,483</b></td>
+<td align="right"><b>2,484</b></td>
 <td align="right">160</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/sodadata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodadata/soda-core"><b>sodadata/soda-core</b></a><br><sub>Data Contracts engine for the modern data stack. https://www.soda.io</sub></td>
-<td align="right"><b>2,476</b></td>
+<td align="right"><b>2,477</b></td>
 <td align="right">307</td>
 <td>Python</td>
 </tr>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/package-skeleton-laravel"><b>spatie/package-skeleton-laravel</b></a><br><sub>A skeleton repository for Spatie&#39;s Laravel Packages</sub></td>
 <td align="right"><b>2,429</b></td>
-<td align="right">649</td>
+<td align="right">648</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -472,22 +472,22 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/RemiFM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9"><b>RemiFM/USB-LiDAR-VL53L9</b></a><br><sub>USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) &amp; 6-axis IMU</sub></td>
+<td align="right"><b>2,364</b></td>
+<td align="right">187</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/anthdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthdm/hollywood"><b>anthdm/hollywood</b></a><br><sub>Blazingly fast and light-weight Actor engine written in Golang</sub></td>
-<td align="right"><b>2,352</b></td>
+<td align="right"><b>2,353</b></td>
 <td align="right">182</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/RemiFM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9"><b>RemiFM/USB-LiDAR-VL53L9</b></a><br><sub>USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) &amp; 6-axis IMU</sub></td>
-<td align="right"><b>2,329</b></td>
-<td align="right">184</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">67</td>
 <td><img src="https://github.com/fniessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fniessen/org-html-themes"><b>fniessen/org-html-themes</b></a><br><sub>Transform your Org mode files into stunning HTML documents in minutes with our Org mode HTML theme. Elevate your produc…</sub></td>
-<td align="right"><b>2,319</b></td>
+<td align="right"><b>2,318</b></td>
 <td align="right">441</td>
 <td>CSS</td>
 </tr>
@@ -508,8 +508,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/dreeveapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreeveapp/dreeve"><b>dreeveapp/dreeve</b></a><br><sub>Dreeve is a self-hosted, open-source dashboard for your sports and fitness data</sub></td>
-<td align="right"><b>2,258</b></td>
-<td align="right">157</td>
+<td align="right"><b>2,264</b></td>
+<td align="right">159</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -522,21 +522,21 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/scambier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scambier/obsidian-omnisearch"><b>scambier/obsidian-omnisearch</b></a><br><sub>A search engine that &quot;just works&quot; for Obsidian.</sub></td>
-<td align="right"><b>2,221</b></td>
+<td align="right"><b>2,223</b></td>
 <td align="right">129</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/data-transfer-object"><b>spatie/data-transfer-object</b></a> <sub>archived</sub><br><sub>Data transfer objects with batteries included</sub></td>
-<td align="right"><b>2,216</b></td>
+<td align="right"><b>2,215</b></td>
 <td align="right">187</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/JorenSix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JorenSix/TarsosDSP"><b>JorenSix/TarsosDSP</b></a><br><sub>A Real-Time Audio Processing Framework in Java</sub></td>
-<td align="right"><b>2,194</b></td>
+<td align="right"><b>2,195</b></td>
 <td align="right">495</td>
 <td>Java</td>
 </tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/probberechts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probberechts/soccerdata"><b>probberechts/soccerdata</b></a><br><sub>⛏⚽ Scrape soccer data from Club Elo, ESPN, FBref, Football-Data.co.uk, Sofascore, SoFIFA, Understat and WhoScored.</sub></td>
-<td align="right"><b>2,162</b></td>
+<td align="right"><b>2,164</b></td>
 <td align="right">337</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/nicoverbruggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoverbruggen/libron"><b>nicoverbruggen/libron</b></a><br><sub>A manually tuned font revision of Readerly, with reduced and altered serifs, optimized for digital reading and e-reader…</sub></td>
-<td align="right"><b>2,155</b></td>
+<td align="right"><b>2,160</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
@@ -565,14 +565,14 @@
 <td align="right">78</td>
 <td><img src="https://github.com/francoismassart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francoismassart/eslint-plugin-tailwindcss"><b>francoismassart/eslint-plugin-tailwindcss</b></a><br><sub>ESLint plugin for Tailwind CSS usage</sub></td>
 <td align="right"><b>2,067</b></td>
-<td align="right">117</td>
+<td align="right">118</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/imagehash"><b>jenssegers/imagehash</b></a><br><sub>🌄 Perceptual image hashing for PHP</sub></td>
-<td align="right"><b>2,058</b></td>
-<td align="right">172</td>
+<td align="right"><b>2,057</b></td>
+<td align="right">171</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
-<td align="right"><b>1,998</b></td>
-<td align="right">141</td>
+<td align="right"><b>2,000</b></td>
+<td align="right">150</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -620,14 +620,14 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-dotnet"><b>itext/itext-dotnet</b></a><br><sub>iText for .NET is the .NET version of the iText library, formerly known as iTextSharp, which it replaces. iText represe…</sub></td>
-<td align="right"><b>1,939</b></td>
+<td align="right"><b>1,940</b></td>
 <td align="right">345</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/sleeyax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sleeyax/burp-awesome-tls"><b>sleeyax/burp-awesome-tls</b></a><br><sub>Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser.</sub></td>
-<td align="right"><b>1,929</b></td>
+<td align="right"><b>1,935</b></td>
 <td align="right">122</td>
 <td>Go</td>
 </tr>
@@ -743,7 +743,7 @@
 | Shell | 3 | ▉ | 12k | #23 <a href="https://github.com/MichielDerhaeg/build-linux">MichielDerhaeg/build-linux</a> |
 | C# | 3 | ▉ | 7.7k | #49 <a href="https://github.com/IgnaceMaes/MaterialSkin">IgnaceMaes/MaterialSkin</a> |
 | Swift | 2 | ▋ | 5.8k | #44 <a href="https://github.com/nicoverbruggen/phpmon">nicoverbruggen/phpmon</a> |
-| C | 2 | ▋ | 4.2k | #66 <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9">RemiFM/USB-LiDAR-VL53L9</a> |
+| C | 2 | ▋ | 4.2k | #65 <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9">RemiFM/USB-LiDAR-VL53L9</a> |
 | Jupyter Notebook | 1 | ▎ | 12k | #6 <a href="https://github.com/NielsRogge/Transformers-Tutorials">NielsRogge/Transformers-Tutorials</a> |
 | PowerShell | 1 | ▎ | 5.2k | #22 <a href="https://github.com/JanDeDobbeleer/oh-my-posh2">JanDeDobbeleer/oh-my-posh2</a> |
 | Kotlin | 1 | ▎ | 4.3k | #27 <a href="https://github.com/jarnedemeulemeester/findroid">jarnedemeulemeester/findroid</a> |

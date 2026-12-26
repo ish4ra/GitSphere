@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/mjebrahimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjebrahimi/Awesome-Microservices-DotNet"><b>mjebrahimi/Awesome-Microservices-DotNet</b></a><br><sub>💎 A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservi…</sub></td>
-<td align="right"><b>3,095</b></td>
+<td align="right"><b>3,098</b></td>
 <td align="right">388</td>
 <td>—</td>
 </tr>
@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Graphics"><b>Unity-Technologies/Graphics</b></a><br><sub>Unity Graphics - Including Scriptable Render Pipeline</sub></td>
-<td align="right"><b>3,048</b></td>
-<td align="right">886</td>
+<td align="right"><b>3,049</b></td>
+<td align="right">887</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/watson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watson/awesome-computer-history"><b>watson/awesome-computer-history</b></a><br><sub>An Awesome List of computer history videos, documentaries and related folklore</sub></td>
-<td align="right"><b>2,987</b></td>
+<td align="right"><b>2,989</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
@@ -362,14 +362,14 @@
 <td align="right">49</td>
 <td><img src="https://github.com/keleshev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keleshev/schema"><b>keleshev/schema</b></a><br><sub>Schema validation just got Pythonic</sub></td>
 <td align="right"><b>2,938</b></td>
-<td align="right">246</td>
+<td align="right">248</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/syv-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syv-ai/HyperQwen"><b>syv-ai/HyperQwen</b></a><br><sub>Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s sing…</sub></td>
-<td align="right"><b>2,901</b></td>
-<td align="right">370</td>
+<td align="right"><b>2,900</b></td>
+<td align="right">371</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/diku-dk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diku-dk/futhark"><b>diku-dk/futhark</b></a><br><sub>:boom::computer::boom: A data-parallel functional programming language</sub></td>
-<td align="right"><b>2,827</b></td>
-<td align="right">219</td>
+<td align="right"><b>2,840</b></td>
+<td align="right">220</td>
 <td>Haskell</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/BoatAttack"><b>Unity-Technologies/BoatAttack</b></a><br><sub>Demo Project using the Universal RP from Unity3D</sub></td>
-<td align="right"><b>2,813</b></td>
+<td align="right"><b>2,814</b></td>
 <td align="right">1,011</td>
 <td>C#</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/esbenp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esbenp/pdf-bot"><b>esbenp/pdf-bot</b></a><br><sub>🤖 A Node queue API for generating PDFs using headless Chrome. Comes with a CLI, S3 storage and webhooks for notifying…</sub></td>
-<td align="right"><b>2,631</b></td>
+<td align="right"><b>2,632</b></td>
 <td align="right">148</td>
 <td>JavaScript</td>
 </tr>
@@ -425,20 +425,20 @@
 <td align="right">58</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Unity-Robotics-Hub"><b>Unity-Technologies/Unity-Robotics-Hub</b></a><br><sub>Central repository for tools, tutorials, resources, and documentation for robotics simulation in Unity.</sub></td>
 <td align="right"><b>2,628</b></td>
-<td align="right">474</td>
+<td align="right">473</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/thomasp85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasp85/patchwork"><b>thomasp85/patchwork</b></a><br><sub>The Composer of ggplots</sub></td>
-<td align="right"><b>2,624</b></td>
+<td align="right"><b>2,625</b></td>
 <td align="right">169</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/eventflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eventflow/EventFlow"><b>eventflow/EventFlow</b></a><br><sub>Async/await first CQRS+ES and DDD framework for .NET</sub></td>
-<td align="right"><b>2,565</b></td>
+<td align="right"><b>2,566</b></td>
 <td align="right">464</td>
 <td>C#</td>
 </tr>
@@ -453,34 +453,34 @@
 <td align="right">62</td>
 <td><img src="https://github.com/sepandhaghighi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepandhaghighi/art"><b>sepandhaghighi/art</b></a><br><sub>🎨 ASCII art library for Python</sub></td>
 <td align="right"><b>2,539</b></td>
-<td align="right">179</td>
+<td align="right">180</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/jozefg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jozefg/learn-tt"><b>jozefg/learn-tt</b></a><br><sub>A collection of resources for learning type theory and type theory adjacent fields.</sub></td>
-<td align="right"><b>2,519</b></td>
+<td align="right"><b>2,520</b></td>
 <td align="right">139</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/ErikEJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErikEJ/EFCorePowerTools"><b>ErikEJ/EFCorePowerTools</b></a><br><sub>Entity Framework Core Power Tools - reverse engineering, migrations and model visualization in Visual Studio &amp; CLI</sub></td>
-<td align="right"><b>2,512</b></td>
+<td align="right"><b>2,511</b></td>
 <td align="right">337</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/chhoumann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chhoumann/quickadd"><b>chhoumann/quickadd</b></a><br><sub>QuickAdd for Obsidian</sub></td>
-<td align="right"><b>2,426</b></td>
+<td align="right"><b>2,431</b></td>
 <td align="right">201</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/AssetBundles-Browser"><b>Unity-Technologies/AssetBundles-Browser</b></a><br><sub>Editor tool for viewing and debugging asset bundle contents before and after builds</sub></td>
-<td align="right"><b>2,413</b></td>
+<td align="right"><b>2,415</b></td>
 <td align="right">548</td>
 <td>C#</td>
 </tr>
@@ -488,20 +488,20 @@
 <td align="right">67</td>
 <td><img src="https://github.com/casper-hansen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casper-hansen/AutoAWQ"><b>casper-hansen/AutoAWQ</b></a> <sub>archived</sub><br><sub>AutoAWQ implements the AWQ algorithm for 4-bit quantization with a 2x speedup during inference. Documentation:</sub></td>
 <td align="right"><b>2,341</b></td>
-<td align="right">309</td>
+<td align="right">310</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.netcode.gameobjects"><b>Unity-Technologies/com.unity.netcode.gameobjects</b></a><br><sub>Netcode for GameObjects is a high-level netcode SDK that provides networking capabilities to GameObject/MonoBehaviour w…</sub></td>
-<td align="right"><b>2,336</b></td>
+<td align="right"><b>2,337</b></td>
 <td align="right">465</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Bottelet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bottelet/DaybydayCRM"><b>Bottelet/DaybydayCRM</b></a><br><sub>DaybydayCRM an open-source CRM, to help you keep track of your daily workflow.</sub></td>
-<td align="right"><b>2,331</b></td>
+<td align="right"><b>2,333</b></td>
 <td align="right">763</td>
 <td>JavaScript</td>
 </tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/mikker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikker/LeaderKey"><b>mikker/LeaderKey</b></a><br><sub>The &#42;faster than your launcher&#42; launcher</sub></td>
-<td align="right"><b>2,322</b></td>
-<td align="right">103</td>
+<td align="right"><b>2,321</b></td>
+<td align="right">104</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/VisualEffectGraph-Samples"><b>Unity-Technologies/VisualEffectGraph-Samples</b></a><br><sub>Visual Effect Graph - Samples Project</sub></td>
-<td align="right"><b>2,153</b></td>
+<td align="right"><b>2,155</b></td>
 <td align="right">435</td>
 <td>C#</td>
 </tr>
@@ -578,21 +578,21 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/tyilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyilo/insert_dylib"><b>tyilo/insert&#95;dylib</b></a><br><sub>Command line utility for inserting a dylib load command into a Mach-O binary</sub></td>
-<td align="right"><b>2,113</b></td>
-<td align="right">379</td>
+<td align="right"><b>2,114</b></td>
+<td align="right">380</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/rosenbjerg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosenbjerg/FFMpegCore"><b>rosenbjerg/FFMpegCore</b></a><br><sub>A .NET FFMpeg/FFProbe wrapper for easily integrating media analysis and conversion into your C# applications</sub></td>
 <td align="right"><b>2,113</b></td>
-<td align="right">347</td>
+<td align="right">346</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/mountebank-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mountebank-testing/mountebank"><b>mountebank-testing/mountebank</b></a><br><sub>Over the wire test doubles</sub></td>
-<td align="right"><b>2,108</b></td>
+<td align="right"><b>2,109</b></td>
 <td align="right">297</td>
 <td>JavaScript</td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Path-Creator"><b>SebLague/Path-Creator</b></a><br><sub>Path creation asset for Unity game development</sub></td>
 <td align="right"><b>2,105</b></td>
-<td align="right">332</td>
+<td align="right">330</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/AutoLOD"><b>Unity-Technologies/AutoLOD</b></a><br><sub>Automatic LOD generation + scene optimization</sub></td>
-<td align="right"><b>2,060</b></td>
-<td align="right">224</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/Muddz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muddz/StyleableToast"><b>Muddz/StyleableToast</b></a><br><sub>Android library that takes the standard toast to the next level with many styling options. Works on all Android version…</sub></td>
 <td align="right"><b>2,059</b></td>
 <td align="right">260</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/AutoLOD"><b>Unity-Technologies/AutoLOD</b></a><br><sub>Automatic LOD generation + scene optimization</sub></td>
+<td align="right"><b>2,059</b></td>
+<td align="right">224</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -635,27 +635,27 @@
 <td align="right">88</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop"><b>Unity-Technologies/com.unity.multiplayer.samples.coop</b></a><br><sub>A small-scale cooperative game sample built on the new, Unity networking framework to teach developers about creating a…</sub></td>
 <td align="right"><b>2,018</b></td>
-<td align="right">608</td>
+<td align="right">607</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/thomasp85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasp85/gganimate"><b>thomasp85/gganimate</b></a><br><sub>A Grammar of Animated Graphics</sub></td>
-<td align="right"><b>1,984</b></td>
+<td align="right"><b>1,985</b></td>
 <td align="right">315</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/DanielLavrushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielLavrushin/b4"><b>DanielLavrushin/b4</b></a><br><sub>Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.</sub></td>
-<td align="right"><b>1,966</b></td>
-<td align="right">89</td>
+<td align="right"><b>1,971</b></td>
+<td align="right">93</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/TKJElectronics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKJElectronics/KalmanFilter"><b>TKJElectronics/KalmanFilter</b></a><br><sub>This is a Kalman filter used to calculate the angle, rate and bias from from the input of an accelerometer/magnetometer…</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,954</b></td>
 <td align="right">736</td>
 <td>C++</td>
 </tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Inochi2D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Inochi2D/inochi2d"><b>Inochi2D/inochi2d</b></a><br><sub>Inochi2D SDK - Bring your characters to life</sub></td>
+<td align="right"><b>1,941</b></td>
+<td align="right">86</td>
+<td>D</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/maragudk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maragudk/gomponents"><b>maragudk/gomponents</b></a><br><sub>HTML components in pure Go.</sub></td>
 <td align="right"><b>1,932</b></td>
 <td align="right">63</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Inochi2D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Inochi2D/inochi2d"><b>Inochi2D/inochi2d</b></a><br><sub>Inochi2D SDK - Bring your characters to life</sub></td>
-<td align="right"><b>1,926</b></td>
-<td align="right">84</td>
-<td>D</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -753,7 +753,7 @@
 | SCSS | 1 | ▎ | 3.6k | #36 <a href="https://github.com/emilbaehr/automatic-app-landing-page">emilbaehr/automatic-app-landing-page</a> |
 | Assembly | 1 | ▎ | 2.1k | #84 <a href="https://github.com/klauspost/reedsolomon">klauspost/reedsolomon</a> |
 | Rust | 1 | ▎ | 2.0k | #92 <a href="https://github.com/PhilipK/BoilR">PhilipK/BoilR</a> |
-| D | 1 | ▎ | 1.9k | #94 <a href="https://github.com/Inochi2D/inochi2d">Inochi2D/inochi2d</a> |
+| D | 1 | ▎ | 1.9k | #93 <a href="https://github.com/Inochi2D/inochi2d">Inochi2D/inochi2d</a> |
 
 </details>
 

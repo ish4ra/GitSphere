@@ -932,7 +932,7 @@
 | 290 | [Sebastien Sanfilippo](https://github.com/sebsan) <sub>&#64;sebsan</sub> | **146** | 7 | <sub>Belgium</sub> |
 | 291 | [Tivisse](https://github.com/tivisse) <sub>&#64;tivisse</sub> | **146** | 6 | <sub>Belgium</sub> |
 | 292 | [Jérôme Coupé](https://github.com/jeromecoupe) <sub>&#64;jeromecoupe</sub> | **145** | 70 | <sub>Bruxelles</sub> |
-| 293 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **145** | 1 | <sub>Brussel</sub> |
+| 293 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **144** | 1 | <sub>Brussel</sub> |
 | 294 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **143** | 191 | <sub>Belgium</sub> |
 | 295 | [ERDesigns - Ernst Reidinga](https://github.com/erdesigns-eu) <sub>&#64;erdesigns-eu</sub> | **143** | 39 | <sub>Belgium</sub> |
 | 296 | [Nedjima Belgacem](https://github.com/NEDJIMAbelgacem) <sub>&#64;NEDJIMAbelgacem</sub> | **143** | 32 | <sub>Belgium</sub> |
@@ -944,7 +944,7 @@
 | 302 | [Gammasoft](https://github.com/gammasoft71) <sub>&#64;gammasoft71</sub> | **141** | 43 | <sub>Liège, Belgium</sub> |
 | 303 | [Charles Moulliard](https://github.com/cmoulliard) <sub>&#64;cmoulliard</sub> | **141** | 17 | <sub>Belgium</sub> |
 | 304 | [Peter Desmet](https://github.com/peterdesmet) <sub>&#64;peterdesmet</sub> | **141** | 12 | <sub>Ghent, Belgium</sub> |
-| 305 | [Christophe Troestler](https://github.com/Chris00) <sub>&#64;Chris00</sub> | **140** | 157 | <sub>Belgium</sub> |
+| 305 | [Christophe Troestler](https://github.com/Chris00) <sub>&#64;Chris00</sub> | **140** | 158 | <sub>Belgium</sub> |
 | 306 | [Patrick Allaert](https://github.com/patrickallaert) <sub>&#64;patrickallaert</sub> | **140** | 62 | <sub>Brussels</sub> |
 | 307 | [Michiel De Mey](https://github.com/MichielDeMey) <sub>&#64;MichielDeMey</sub> | **139** | 157 | <sub>Ghent, Belgium</sub> |
 | 308 | [David Delabassée](https://github.com/delabassee) <sub>&#64;delabassee</sub> | **139** | 97 | <sub>Tournai Belgium</sub> |
@@ -954,11 +954,11 @@
 | 312 | [Mattias Buelens](https://github.com/MattiasBuelens) <sub>&#64;MattiasBuelens</sub> | **138** | 135 | <sub>Belgium</sub> |
 | 313 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 124 | <sub>Belgium</sub> |
 | 314 | [Devoxx4Kids](https://github.com/devoxx4kids) <sub>&#64;devoxx4kids</sub> | **138** | 2 | <sub>Belgium</sub> |
-| 315 | [Alyx](https://github.com/ephys) <sub>&#64;ephys</sub> | **137** | 94 | <sub>Remote, Belgium</sub> |
-| 316 | [Ridan Vandenbergh](https://github.com/zeroeightysix) <sub>&#64;zeroeightysix</sub> | **137** | 55 | <sub>Holsbeek, Belgium</sub> |
-| 317 | [Thierry Michel](https://github.com/thierrymichel) <sub>&#64;thierrymichel</sub> | **137** | 53 | <sub>Liège, Belgium</sub> |
-| 318 | [Nick Janssen](https://github.com/nickjanssen) <sub>&#64;nickjanssen</sub> | **137** | 50 | <sub>Antwerp, Belgium</sub> |
-| 319 | [setyamickala](https://github.com/setyamickala) <sub>&#64;setyamickala</sub> | **137** | 34 | <sub>Belgia</sub> |
+| 315 | [Ridan Vandenbergh](https://github.com/zeroeightysix) <sub>&#64;zeroeightysix</sub> | **137** | 55 | <sub>Holsbeek, Belgium</sub> |
+| 316 | [Thierry Michel](https://github.com/thierrymichel) <sub>&#64;thierrymichel</sub> | **137** | 53 | <sub>Liège, Belgium</sub> |
+| 317 | [Nick Janssen](https://github.com/nickjanssen) <sub>&#64;nickjanssen</sub> | **137** | 50 | <sub>Antwerp, Belgium</sub> |
+| 318 | [setyamickala](https://github.com/setyamickala) <sub>&#64;setyamickala</sub> | **137** | 34 | <sub>Belgia</sub> |
+| 319 | [Alyx](https://github.com/ephys) <sub>&#64;ephys</sub> | **136** | 94 | <sub>Remote, Belgium</sub> |
 | 320 | [Linux Fish](https://github.com/m0h4x) <sub>&#64;m0h4x</sub> | **136** | 79 | <sub>Belgium</sub> |
 | 321 | [Woomyrtille](https://github.com/Woomymy) <sub>&#64;Woomymy</sub> | **135** | 60 | <sub>Belgium</sub> |
 | 322 | [Sam Vloeberghs](https://github.com/samvloeberghs) <sub>&#64;samvloeberghs</sub> | **135** | 54 | <sub>Belgium</sub> |
@@ -990,9 +990,9 @@
 | 348 | [Jérome Eertmans](https://github.com/jeertmans) <sub>&#64;jeertmans</sub> | **123** | 125 | <sub>Belgium</sub> |
 | 349 | [Irakoze Darlo](https://github.com/massirr) <sub>&#64;massirr</sub> | **123** | 38 | <sub>Brussels</sub> |
 | 350 | [CodeDead](https://github.com/CodeDead) <sub>&#64;CodeDead</sub> | **123** | 33 | <sub>Belgium</sub> |
-| 351 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **122** | 124 | <sub>Ghent, Belgium</sub> |
-| 352 | [Jos Polfliet](https://github.com/JosPolfliet) <sub>&#64;JosPolfliet</sub> | **122** | 21 | <sub>Antwerp, Belgium</sub> |
-| 353 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **122** | 5 | <sub>Brussels</sub> |
+| 351 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **123** | 5 | <sub>Brussels</sub> |
+| 352 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **122** | 124 | <sub>Ghent, Belgium</sub> |
+| 353 | [Jos Polfliet](https://github.com/JosPolfliet) <sub>&#64;JosPolfliet</sub> | **122** | 21 | <sub>Antwerp, Belgium</sub> |
 | 354 | [Matthieu Baerts](https://github.com/matttbe) <sub>&#64;matttbe</sub> | **121** | 127 | <sub>Belgium</sub> |
 | 355 | [Bart Janssens](https://github.com/barche) <sub>&#64;barche</sub> | **120** | 154 | <sub>Brussels</sub> |
 | 356 | [Jean van Kasteel](https://github.com/vankasteelj) <sub>&#64;vankasteelj</sub> | **120** | 46 | <sub>Belgium</sub> |
@@ -1645,17 +1645,17 @@
 | 987 | [Thiago Alves](https://github.com/avsthiago) <sub>&#64;avsthiago</sub> | **47** | 49 | <sub>Belgium</sub> |
 | 988 | [Hendrik Eeckhaut](https://github.com/heeckhau) <sub>&#64;heeckhau</sub> | **47** | 47 | <sub>Gent, Belgium</sub> |
 | 989 | [Aurélien Malisart](https://github.com/aurels) <sub>&#64;aurels</sub> | **47** | 44 | <sub>Belgium</sub> |
-| 990 | [Panagiotis H.M. Issaris](https://github.com/takis) <sub>&#64;takis</sub> | **47** | 44 | <sub>Belgium</sub> |
-| 991 | [Tim Simon](https://github.com/xorob0) <sub>&#64;xorob0</sub> | **47** | 44 | <sub>Nivelles, Belgium</sub> |
-| 992 | [Alexander Vanhee](https://github.com/AlexanderVanhee) <sub>&#64;AlexanderVanhee</sub> | **47** | 31 | <sub>Belgium</sub> |
-| 993 | [Kristof Michiels](https://github.com/admkrm) <sub>&#64;admkrm</sub> | **47** | 28 | <sub>Belgium</sub> |
-| 994 | [Taiyou](https://github.com/Taiyou06) <sub>&#64;Taiyou06</sub> | **47** | 22 | <sub>Belgium, Antwerp</sub> |
-| 995 | [Anthony Heukmes](https://github.com/ahe) <sub>&#64;ahe</sub> | **47** | 17 | <sub>Belgium</sub> |
-| 996 | [Simone Precicchiani](https://github.com/simprecicchiani) <sub>&#64;simprecicchiani</sub> | **47** | 13 | <sub>Antwerp, BE</sub> |
-| 997 | [Daan Wijns](https://github.com/WDaan) <sub>&#64;WDaan</sub> | **47** | 12 | <sub>Belgium</sub> |
-| 998 | [Navaron Bracke](https://github.com/navaronbracke) <sub>&#64;navaronbracke</sub> | **47** | 11 | <sub>Ghent, Belgium</sub> |
-| 999 | [Jeffrey Verreckt](https://github.com/JeffreyVerreckt) <sub>&#64;JeffreyVerreckt</sub> | **47** | 10 | <sub>Belgium</sub> |
-| 1000 | [Loubna El Amouri](https://github.com/LoubnaEA) <sub>&#64;LoubnaEA</sub> | **47** | 9 | <sub>Brussels, Belgium</sub> |
+| 990 | [Alexander Vanhee](https://github.com/AlexanderVanhee) <sub>&#64;AlexanderVanhee</sub> | **47** | 31 | <sub>Belgium</sub> |
+| 991 | [Kristof Michiels](https://github.com/admkrm) <sub>&#64;admkrm</sub> | **47** | 28 | <sub>Belgium</sub> |
+| 992 | [Taiyou](https://github.com/Taiyou06) <sub>&#64;Taiyou06</sub> | **47** | 22 | <sub>Belgium, Antwerp</sub> |
+| 993 | [Anthony Heukmes](https://github.com/ahe) <sub>&#64;ahe</sub> | **47** | 17 | <sub>Belgium</sub> |
+| 994 | [Simone Precicchiani](https://github.com/simprecicchiani) <sub>&#64;simprecicchiani</sub> | **47** | 13 | <sub>Antwerp, BE</sub> |
+| 995 | [Daan Wijns](https://github.com/WDaan) <sub>&#64;WDaan</sub> | **47** | 12 | <sub>Belgium</sub> |
+| 996 | [Navaron Bracke](https://github.com/navaronbracke) <sub>&#64;navaronbracke</sub> | **47** | 11 | <sub>Ghent, Belgium</sub> |
+| 997 | [Jeffrey Verreckt](https://github.com/JeffreyVerreckt) <sub>&#64;JeffreyVerreckt</sub> | **47** | 10 | <sub>Belgium</sub> |
+| 998 | [Loubna El Amouri](https://github.com/LoubnaEA) <sub>&#64;LoubnaEA</sub> | **47** | 9 | <sub>Brussels, Belgium</sub> |
+| 999 | [Telraam](https://github.com/Telraam) <sub>&#64;Telraam</sub> | **47** | 7 | <sub>Leuven, Belgium</sub> |
+| 1000 | [Jan Tobias Muehlberg](https://github.com/muehlber) <sub>&#64;muehlber</sub> | **47** | 5 | <sub>Brussels, Belgium</sub> |
 
 </details>
 
@@ -1666,10 +1666,10 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Brussels | 122 | ████████ | #17 <a href="https://github.com/hintjens">&#64;hintjens</a> |
+| Brussels | 123 | ████████ | #17 <a href="https://github.com/hintjens">&#64;hintjens</a> |
 | Ghent | 63 | ████▏ | #1 <a href="https://github.com/folke">&#64;folke</a> |
 | Antwerp | 40 | ██▋ | #4 <a href="https://github.com/freekmurze">&#64;freekmurze</a> |
-| Leuven | 32 | ██▏ | #49 <a href="https://github.com/AndrewRadev">&#64;AndrewRadev</a> |
+| Leuven | 33 | ██▏ | #49 <a href="https://github.com/AndrewRadev">&#64;AndrewRadev</a> |
 | Liège | 16 | █ | #8 <a href="https://github.com/snicoll">&#64;snicoll</a> |
 | Gent | 10 | ▋ | #30 <a href="https://github.com/JiaoXianjun">&#64;JiaoXianjun</a> |
 | Bruxelles | 9 | ▋ | #127 <a href="https://github.com/apexdevweb">&#64;apexdevweb</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

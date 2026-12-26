@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 868</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024</sub></td>
 <td align="right"><b>138</b></td>
-<td align="right">172</td>
+<td align="right">174</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,704 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,699 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

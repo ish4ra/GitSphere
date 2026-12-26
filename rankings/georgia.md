@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 996</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;76k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;77k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
 
 </div>
 
@@ -53,22 +53,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/samgozman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samgozman/YoptaScript"><b>samgozman/YoptaScript</b></a><br><sub>Joke programming language for &#39;gopniks&#39; in Russia. Back from 2016!</sub></td>
-<td align="right"><b>2,259</b></td>
+<td align="right"><b>2,258</b></td>
 <td align="right">104</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>2,015</b></td>
-<td align="right">93</td>
+<td align="right"><b>2,023</b></td>
+<td align="right">94</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Stichoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stichoza/google-translate-php"><b>Stichoza/google-translate-php</b></a><br><sub>🔤 Free Google Translate API PHP Package. Translates totally free of charge.</sub></td>
 <td align="right"><b>1,940</b></td>
-<td align="right">381</td>
+<td align="right">380</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 198 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 38 of 166 in round 2.
+- **Location discovery:** term 41 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

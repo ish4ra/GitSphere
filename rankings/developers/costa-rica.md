@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">10</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

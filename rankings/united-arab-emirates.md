@@ -159,14 +159,14 @@
 <td align="right">20</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/wink"><b>themsaid/wink</b></a><br><sub>A Laravel-based publishing platform</sub></td>
 <td align="right"><b>2,921</b></td>
-<td align="right">395</td>
+<td align="right">394</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,768</b></td>
-<td align="right">1,077</td>
+<td align="right"><b>2,772</b></td>
+<td align="right">1,078</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/fityanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fityanos/awesome-quality-assurance-roadmap"><b>fityanos/awesome-quality-assurance-roadmap</b></a><br><sub>:books: The starting point of your career as a Software Quality Assurance Engineer &#124; Quality Automation Engineer :books:</sub></td>
-<td align="right"><b>2,221</b></td>
+<td align="right"><b>2,223</b></td>
 <td align="right">363</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/themsaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themsaid/ibis"><b>themsaid/ibis</b></a><br><sub>A PHP tool that helps you write eBooks in markdown and convert to PDF.</sub></td>
-<td align="right"><b>2,005</b></td>
-<td align="right">159</td>
+<td align="right"><b>2,006</b></td>
+<td align="right">158</td>
 <td>PHP</td>
 </tr>
 <tr>

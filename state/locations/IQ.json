@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:18:44.445Z",
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
-"termIndex": 19,
-"specIndex": 0,
-"active": {"term":"Basra","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T01:01:13.484Z","stats":{"pages":2}},
+"termIndex": 21,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":336,"pages":276,"accounts":9756},
-"updatedAt": "2026-12-26T01:01:13.484Z"
+"stats": {"requests":342,"pages":282,"accounts":9884},
+"updatedAt": "2026-12-26T02:26:13.462Z"
 }

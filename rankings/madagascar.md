@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MG.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/leaf"><b>RivoLink/leaf</b></a><br><sub>Terminal Markdown previewer — GUI-like experience.</sub></td>
-<td align="right"><b>2,604</b></td>
-<td align="right">133</td>
+<td align="right"><b>2,614</b></td>
+<td align="right">136</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 21 | ████████ | 1.2k | #5 <a href="https://github.com/fetrarij/ngx-daterangepicker-material">fetrarij/ngx-daterangepicker-material</a> |
 | Python | 16 | ██████▏ | 682 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
-| Rust | 13 | █████ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
+| Rust | 13 | █████ | 3.8k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
 | No language detected | 12 | ████▋ | 383 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
 | PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | C | 5 | █▉ | 125 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |

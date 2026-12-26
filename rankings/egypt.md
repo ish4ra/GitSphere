@@ -116,21 +116,21 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/w4po.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w4po/ExplorerTabUtility"><b>w4po/ExplorerTabUtility</b></a><br><sub>🚀 Supercharge Windows 11&#39;s File Explorer: Auto-convert windows to tabs, duplicate tabs, reopen closed ones, and more!</sub></td>
-<td align="right"><b>3,095</b></td>
-<td align="right">115</td>
+<td align="right"><b>3,096</b></td>
+<td align="right">116</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/delegate-skills"><b>amElnagdy/delegate-skills</b></a><br><sub>Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.</sub></td>
-<td align="right"><b>2,929</b></td>
-<td align="right">240</td>
+<td align="right"><b>2,941</b></td>
+<td align="right">241</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/chemprop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chemprop/chemprop"><b>chemprop/chemprop</b></a><br><sub>Message Passing Neural Networks for Molecule Property Prediction</sub></td>
-<td align="right"><b>2,554</b></td>
+<td align="right"><b>2,555</b></td>
 <td align="right">769</td>
 <td>Python</td>
 </tr>
@@ -151,29 +151,29 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mhss1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhss1/MyBrain"><b>mhss1/MyBrain</b></a><br><sub>All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.</sub></td>
-<td align="right"><b>2,268</b></td>
+<td align="right"><b>2,270</b></td>
 <td align="right">202</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/abanoub-asaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abanoub-asaad/Java-Backend"><b>abanoub-asaad/Java-Backend</b></a><br><sub>These are resources, roadmaps, links to learn Java Backend :)</sub></td>
-<td align="right"><b>2,243</b></td>
+<td align="right"><b>2,250</b></td>
 <td align="right">320</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/temporal-shift-module"><b>mit-han-lab/temporal-shift-module</b></a><br><sub>&#91;ICCV 2019&#93; TSM: Temporal Shift Module for Efficient Video Understanding</sub></td>
-<td align="right"><b>2,228</b></td>
+<td align="right"><b>2,229</b></td>
 <td align="right">422</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Cr3dOv3r"><b>D4Vinci/Cr3dOv3r</b></a><br><sub>Know the dangers of credential reuse attacks.</sub></td>
-<td align="right"><b>2,173</b></td>
-<td align="right">410</td>
+<td align="right"><b>2,174</b></td>
+<td align="right">411</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/gaitco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaitco/quran-database"><b>gaitco/quran-database</b></a><br><sub>A complete, structured Quran database — verses, translations and metadata, free for any project.</sub></td>
-<td align="right"><b>1,964</b></td>
+<td align="right"><b>1,963</b></td>
 <td align="right">337</td>
 <td>Python</td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/ahegazy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahegazy0/linux-basics-for-hackers-notes"><b>ahegazy0/linux-basics-for-hackers-notes</b></a><br><sub>A structured course built from personal study notes of the book Linux Basics for Hackers by OccupyTheWeb.</sub></td>
-<td align="right"><b>1,950</b></td>
+<td align="right"><b>1,952</b></td>
 <td align="right">164</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Abdelrhman-AK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelrhman-AK/WinPaletter"><b>Abdelrhman-AK/WinPaletter</b></a><br><sub>Advanced Windows Appearance Editor</sub></td>
-<td align="right"><b>1,937</b></td>
+<td align="right"><b>1,939</b></td>
 <td align="right">71</td>
 <td>C#</td>
 </tr>

@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/erengy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erengy/taiga"><b>erengy/taiga</b></a><br><sub>A lightweight anime tracker for Windows</sub></td>
 <td align="right"><b>2,351</b></td>
-<td align="right">269</td>
+<td align="right">268</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Wirasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wirasm/prp"><b>Wirasm/prp</b></a><br><sub>Prompts, workflows and more for agentic engineering</sub></td>
-<td align="right"><b>2,279</b></td>
+<td align="right"><b>2,278</b></td>
 <td align="right">595</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Headless email client</sub></td>
-<td align="right"><b>2,261</b></td>
+<td align="right"><b>2,263</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
 </tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,136</b></td>
-<td align="right">62</td>
+<td align="right"><b>2,138</b></td>
+<td align="right">61</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 505 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 142 in round 1.
+- **Location discovery:** term 23 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:398facee"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Hungary","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T13:30:22Z","2018-07-08T15:11:39Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:43.942Z","stats":{"splits":44,"leaves":43,"pages":328}},
+"active": {"term":"Hungary","kind":"users","queue":[{"metric":[0,0],"created":["2012-07-14T06:45:11Z","2017-04-27T13:30:21Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:45:10Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:43.942Z","stats":{"splits":45,"leaves":44,"pages":333}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":372,"pages":328,"accounts":14836},
+"stats": {"requests":378,"pages":333,"accounts":15056},
 "updatedAt": "2026-11-23T03:00:43.942Z"
 }

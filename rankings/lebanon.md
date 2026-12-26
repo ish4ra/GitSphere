@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
-<td align="right"><b>2,048</b></td>
-<td align="right">187</td>
+<td align="right"><b>2,051</b></td>
+<td align="right">188</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/awesome-resources"><b>shahednasser/awesome-resources</b></a><br><sub>:sunglasses: List of helpful resources added by the community for the community!</sub></td>
-<td align="right"><b>1,974</b></td>
-<td align="right">618</td>
+<td align="right"><b>1,976</b></td>
+<td align="right">617</td>
 <td>HTML</td>
 </tr>
 <tr>

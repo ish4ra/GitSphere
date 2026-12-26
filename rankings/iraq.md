@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 982</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/chatify"><b>munafio/chatify</b></a><br><sub>Laravel’s #1 real-time chat package. Direct messages, groups, voice notes, and much more, with a full messenger UI — pl…</sub></td>
-<td align="right"><b>2,465</b></td>
-<td align="right">480</td>
+<td align="right"><b>2,466</b></td>
+<td align="right">479</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 149 in round 2.
+- **Location discovery:** term 21 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

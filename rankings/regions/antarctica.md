@@ -29,10 +29,10 @@
 | 4 | <img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a> | <b>6,723</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 5 | <img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub> | <b>6,139</b> | Rust | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 6 | <img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a> | <b>4,052</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 7 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a> | <b>2,765</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 8 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a> | <b>2,661</b> | Shell | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 9 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a> | <b>2,296</b> | C | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 10 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a> | <b>2,141</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 7 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a> | <b>2,764</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 8 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a> | <b>2,664</b> | Shell | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 9 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a> | <b>2,298</b> | C | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 10 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a> | <b>2,139</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 
 ### 👥 Top developers in Antarctica
 

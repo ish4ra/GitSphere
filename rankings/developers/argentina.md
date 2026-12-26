@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/FiammaMuscari"><img src="https://avatars.githubusercontent.com/u/75777030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FiammaMuscari"><b>Fiamy</b></a><br><sub>&#64;FiammaMuscari</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">99</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/anonystick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anonystick/anonystick"><b>anonystick/anonystick</b></a><br><sub>FullStack</sub></td>
 <td align="right"><b>2,829</b></td>
-<td align="right">864</td>
+<td align="right">862</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -235,44 +235,44 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vietnam-devs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietnam-devs/coolstore-microservices"><b>vietnam-devs/coolstore-microservices</b></a><br><sub>A full-stack .NET microservices build on Dapr and Tye</sub></td>
-<td align="right"><b>2,530</b></td>
+<td align="right"><b>2,529</b></td>
 <td align="right">571</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/hungps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungps/flutter_pokedex"><b>hungps/flutter&#95;pokedex</b></a><br><sub>Pokedex app built with Flutter (with lots of animations) using Clean Architecture</sub></td>
-<td align="right"><b>2,529</b></td>
-<td align="right">563</td>
+<td align="right"><b>2,526</b></td>
+<td align="right">562</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khang-nd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khang-nd/7.css"><b>khang-nd/7.css</b></a><br><sub>A JS-independent, tree-shakeable CSS framework for building faithful recreations of the Windows 7 UI.</sub></td>
-<td align="right"><b>2,509</b></td>
-<td align="right">127</td>
+<td align="right"><b>2,512</b></td>
+<td align="right">126</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/phongnguyend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phongnguyend/Practical.CleanArchitecture"><b>phongnguyend/Practical.CleanArchitecture</b></a><br><sub>Full-stack .Net 11 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 22, React 19, Vue 3.…</sub></td>
-<td align="right"><b>2,462</b></td>
-<td align="right">607</td>
-<td>C#</td>
+<td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
+<td align="right"><b>2,471</b></td>
+<td align="right">333</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ncdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncdai/chanhdai.com"><b>ncdai/chanhdai.com</b></a><br><sub>A pixel-perfect dev portfolio and shadcn registry.</sub></td>
-<td align="right"><b>2,462</b></td>
-<td align="right">334</td>
+<td align="right"><b>2,466</b></td>
+<td align="right">333</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
-<td align="right"><b>2,458</b></td>
-<td align="right">329</td>
-<td>C</td>
+<td><img src="https://github.com/phongnguyend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phongnguyend/Practical.CleanArchitecture"><b>phongnguyend/Practical.CleanArchitecture</b></a><br><sub>Full-stack .Net 11 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 22, React 19, Vue 3.…</sub></td>
+<td align="right"><b>2,463</b></td>
+<td align="right">606</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
-<td align="right"><b>2,265</b></td>
-<td align="right">418</td>
+<td align="right"><b>2,263</b></td>
+<td align="right">416</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -305,42 +305,42 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-ts-autotag"><b>windwp/nvim-ts-autotag</b></a><br><sub>Use treesitter to auto close and auto rename html tag</sub></td>
-<td align="right"><b>2,134</b></td>
-<td align="right">114</td>
+<td align="right"><b>2,136</b></td>
+<td align="right">115</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/loda-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loda-kun/spring-boot-learning"><b>loda-kun/spring-boot-learning</b></a><br><sub>🍀 Hướng dẫn tất tần tật về Spring Boot, Spring Cloud ☘️ Code mẫu tiếng việt, có bài viết hướng dẫn đi kèm hình ảnh dễ…</sub></td>
+<td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
+<td align="right"><b>2,076</b></td>
+<td align="right">429</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
 <td align="right"><b>2,073</b></td>
+<td align="right">113</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/loda-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loda-kun/spring-boot-learning"><b>loda-kun/spring-boot-learning</b></a><br><sub>🍀 Hướng dẫn tất tần tật về Spring Boot, Spring Cloud ☘️ Code mẫu tiếng việt, có bài viết hướng dẫn đi kèm hình ảnh dễ…</sub></td>
+<td align="right"><b>2,072</b></td>
 <td align="right">1,212</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
-<td align="right"><b>2,071</b></td>
-<td align="right">426</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
-<td align="right"><b>2,051</b></td>
-<td align="right">111</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><img src="https://github.com/mezonai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mezonai/mezon"><b>mezonai/mezon</b></a><br><sub>Mezon is a new way to communicate with your team. It&#39;s faster, better organized, better for WFH.</sub></td>
-<td align="right"><b>2,049</b></td>
+<td align="right"><b>2,048</b></td>
 <td align="right">64</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/nashtech-garage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashtech-garage/yas"><b>nashtech-garage/yas</b></a><br><sub>YAS: Yet Another Shop, a sample microservices project in Java</sub></td>
-<td align="right"><b>1,990</b></td>
+<td align="right"><b>1,989</b></td>
 <td align="right">744</td>
 <td>Java</td>
 </tr>
@@ -739,7 +739,7 @@
 | JavaScript | 8 | ███▌ | 19k | #7 <a href="https://github.com/evolus/pencil">evolus/pencil</a> |
 | Dart | 7 | ███▏ | 11k | #32 <a href="https://github.com/hungps/flutter_pokedex">hungps/flutter&#95;pokedex</a> |
 | Go | 5 | ██▎ | 14k | #19 <a href="https://github.com/thangchung/go-coffeeshop">thangchung/go-coffeeshop</a> |
-| Kotlin | 4 | █▊ | 21k | #4 <a href="https://github.com/maxrave-dev/SimpMusic">maxrave-dev/SimpMusic</a> |
+| Kotlin | 4 | █▊ | 22k | #4 <a href="https://github.com/maxrave-dev/SimpMusic">maxrave-dev/SimpMusic</a> |
 | Java | 4 | █▊ | 11k | #14 <a href="https://github.com/rey5137/material">rey5137/material</a> |
 | C | 3 | █▍ | 11k | #12 <a href="https://github.com/hathach/tinyusb">hathach/tinyusb</a> |
 | HTML | 3 | █▍ | 5.7k | #29 <a href="https://github.com/anonystick/anonystick">anonystick/anonystick</a> |

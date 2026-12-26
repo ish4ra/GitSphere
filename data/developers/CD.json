@@ -5,7 +5,7 @@
 "country": {"code":"CD","name":"DR Congo","slug":"dr-congo"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1831,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1826,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC4utpQ","login":"Mardo-k12","name":"Mardo","url":"https://github.com/Mardo-k12","avatarUrl":"https://avatars.githubusercontent.com/u/193703333?s=80&v=4","followers":701,"publicRepos":10,"location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOEQXD-A","login":"geniruphin-junior","name":"Ruphin Developer","url":"https://github.com/geniruphin-junior","avatarUrl":"https://avatars.githubusercontent.com/u/285590520?s=80&v=4","followers":520,"publicRepos":22,"location":"DRC,goma","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY5ODQ4MTU5","login":"MerdiMOKE028","name":null,"url":"https://github.com/MerdiMOKE028","avatarUrl":"https://avatars.githubusercontent.com/u/69848159?s=80&v=4","followers":1,"publicRepos":4,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOBsAFqg","login":"mwanaya243","name":"Ya Mukulu","url":"https://github.com/mwanaya243","avatarUrl":"https://avatars.githubusercontent.com/u/113247658?s=80&v=4","followers":1,"publicRepos":4,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "407407bf19a7b7ab",
-"updatedAt": "2026-12-26T02:03:51.183Z",
+"contentHash": "2141aad6765d077e",
+"updatedAt": "2026-12-26T02:41:37.581Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T02:03:51.183Z"
+"generatedAt": "2026-12-26T02:41:37.581Z"
 }

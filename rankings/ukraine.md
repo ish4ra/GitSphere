@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;601k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;601k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UA.json">JSON</a>
 
 </div>
 
@@ -424,15 +424,15 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/rashevskyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rashevskyv/dbi"><b>rashevskyv/dbi</b></a><br><sub>Author is duckbill</sub></td>
-<td align="right"><b>3,029</b></td>
+<td align="right"><b>3,035</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/kozakdenys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozakdenys/qr-code-styling"><b>kozakdenys/qr-code-styling</b></a><br><sub>Automaticly generate your styled QR code in your web app.</sub></td>
-<td align="right"><b>3,006</b></td>
-<td align="right">698</td>
+<td align="right"><b>3,008</b></td>
+<td align="right">697</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/cawa-93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cawa-93/vite-electron-builder"><b>cawa-93/vite-electron-builder</b></a><br><sub>Secure boilerplate for Electron app based on Vite. TypeScript + Vue/React/Angular/Svelte/Vanilla</sub></td>
-<td align="right"><b>2,991</b></td>
+<td align="right"><b>2,992</b></td>
 <td align="right">297</td>
 <td>TypeScript</td>
 </tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/LimerBoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LimerBoy/Impulse"><b>LimerBoy/Impulse</b></a><br><sub>:bomb: Impulse Denial-of-service ToolKit</sub></td>
-<td align="right"><b>2,898</b></td>
-<td align="right">540</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><img src="https://github.com/ApplikeySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApplikeySolutions/VegaScroll"><b>ApplikeySolutions/VegaScroll</b></a><br><sub>↕️ VegaScroll is a lightweight animation flowlayout for UICollectionView completely written in Swift 4, compatible with…</sub></td>
 <td align="right"><b>2,898</b></td>
 <td align="right">175</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/LimerBoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LimerBoy/Impulse"><b>LimerBoy/Impulse</b></a><br><sub>:bomb: Impulse Denial-of-service ToolKit</sub></td>
+<td align="right"><b>2,897</b></td>
+<td align="right">540</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -480,29 +480,29 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/LightBulb"><b>Tyrrrz/LightBulb</b></a><br><sub>Reduces eye strain by adjusting screen gamma based on the current time</sub></td>
-<td align="right"><b>2,857</b></td>
+<td align="right"><b>2,863</b></td>
 <td align="right">180</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/rbush"><b>mourner/rbush</b></a><br><sub>RBush — a high-performance JavaScript R-tree-based 2D spatial index for points and rectangles</sub></td>
-<td align="right"><b>2,797</b></td>
+<td align="right"><b>2,798</b></td>
 <td align="right">256</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RazrFalcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RazrFalcon/cargo-bloat"><b>RazrFalcon/cargo-bloat</b></a><br><sub>Find out what takes most of the space in your executable.</sub></td>
-<td align="right"><b>2,784</b></td>
+<td align="right"><b>2,786</b></td>
 <td align="right">60</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/le0pard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/le0pard/pgtune"><b>le0pard/pgtune</b></a><br><sub>Pgtune - tuning PostgreSQL config by your hardware</sub></td>
-<td align="right"><b>2,762</b></td>
-<td align="right">248</td>
+<td align="right"><b>2,764</b></td>
+<td align="right">249</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/esvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esvit/ng-table"><b>esvit/ng-table</b></a><br><sub>Simple table with sorting and filtering on AngularJS</sub></td>
-<td align="right"><b>2,733</b></td>
+<td align="right"><b>2,732</b></td>
 <td align="right">826</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/denji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denji/nginx-tuning"><b>denji/nginx-tuning</b></a><br><sub>NGINX tuning for best performance</sub></td>
-<td align="right"><b>2,710</b></td>
+<td align="right"><b>2,711</b></td>
 <td align="right">395</td>
 <td>—</td>
 </tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-faker"><b>APIs-guru/graphql-faker</b></a><br><sub>🎲 Mock or extend your GraphQL API with faked data. No coding required.</sub></td>
 <td align="right"><b>2,704</b></td>
-<td align="right">228</td>
+<td align="right">227</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -550,22 +550,22 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/SnosMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SnosMe/awakened-poe-trade"><b>SnosMe/awakened-poe-trade</b></a><br><sub>:heavy&#95;dollar&#95;sign: :hammer: Path of Exile app for price checking</sub></td>
-<td align="right"><b>2,652</b></td>
-<td align="right">859</td>
+<td align="right"><b>2,651</b></td>
+<td align="right">871</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dkrivoruchko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkrivoruchko/ScreenStream"><b>dkrivoruchko/ScreenStream</b></a><br><sub>ScreenStream Android App</sub></td>
-<td align="right"><b>2,629</b></td>
+<td align="right"><b>2,631</b></td>
 <td align="right">523</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/nortikin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nortikin/sverchok"><b>nortikin/sverchok</b></a><br><sub>Node-based visual programming for parametric 3D modeling and computational geometry in Blender</sub></td>
-<td align="right"><b>2,616</b></td>
-<td align="right">256</td>
+<td align="right"><b>2,619</b></td>
+<td align="right">255</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/pastel"><b>vadimdemedes/pastel</b></a><br><sub>🎨 Next.js-like framework for CLIs made with Ink</sub></td>
-<td align="right"><b>2,413</b></td>
+<td align="right"><b>2,412</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
+<td align="right"><b>2,335</b></td>
+<td align="right">152</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/samoshkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samoshkin/tmux-config"><b>samoshkin/tmux-config</b></a><br><sub>Tmux configuration, that supercharges your tmux to build cozy and cool terminal environment</sub></td>
 <td align="right"><b>2,311</b></td>
 <td align="right">515</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
-<td align="right"><b>2,304</b></td>
-<td align="right">146</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -649,13 +649,13 @@
 <td align="right">90</td>
 <td><img src="https://github.com/dedoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dedoc/scramble"><b>dedoc/scramble</b></a><br><sub>Modern Laravel OpenAPI (Swagger) documentation generator. No PHPDoc annotations required.</sub></td>
 <td align="right"><b>2,244</b></td>
-<td align="right">228</td>
+<td align="right">233</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/vshymanskyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshymanskyy/TinyGSM"><b>vshymanskyy/TinyGSM</b></a><br><sub>A small Arduino library for GSM modules, that just works</sub></td>
-<td align="right"><b>2,238</b></td>
+<td align="right"><b>2,239</b></td>
 <td align="right">793</td>
 <td>C++</td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/MasterDevX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MasterDevX/Termux-ADB"><b>MasterDevX/Termux-ADB</b></a><br><sub>Install ADB &amp; FastBoot Tools in Termux!</sub></td>
-<td align="right"><b>2,206</b></td>
+<td align="right"><b>2,207</b></td>
 <td align="right">336</td>
 <td>Shell</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
-<td align="right"><b>2,200</b></td>
+<td align="right"><b>2,203</b></td>
 <td align="right">287</td>
 <td>Swift</td>
 </tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/VolodymyrBaydalka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VolodymyrBaydalka/docxjs"><b>VolodymyrBaydalka/docxjs</b></a><br><sub>Docx rendering library</sub></td>
-<td align="right"><b>2,174</b></td>
-<td align="right">308</td>
+<td align="right"><b>2,176</b></td>
+<td align="right">310</td>
 <td>TypeScript</td>
 </tr>
 <tr>

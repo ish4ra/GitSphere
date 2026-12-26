@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openvid"><b>CristianOlivera1/openvid</b></a><br><sub>Create professional demos and 3D mockups in seconds, directly in your browser</sub></td>
-<td align="right"><b>3,095</b></td>
+<td align="right"><b>3,101</b></td>
 <td align="right">433</td>
 <td>TypeScript</td>
 </tr>
@@ -81,15 +81,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/blanket"><b>rafaelmardojai/blanket</b></a><br><sub>Listen to different sounds</sub></td>
-<td align="right"><b>2,270</b></td>
+<td align="right"><b>2,274</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,234</b></td>
-<td align="right">300</td>
+<td align="right"><b>2,242</b></td>
+<td align="right">301</td>
 <td>Python</td>
 </tr>
 <tr>

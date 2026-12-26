@@ -74,22 +74,22 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/calistus-igwilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship"><b>calistus-igwilo/nitda-blockchain-scholarship</b></a><br><sub>Course materials for the NITDA Blockchain Scholarship</sub></td>
-<td align="right"><b>3,085</b></td>
+<td align="right"><b>3,086</b></td>
 <td align="right">2,763</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ayoisaiah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoisaiah/f2"><b>ayoisaiah/f2</b></a><br><sub>F2 is a cross-platform command-line tool for batch renaming files and directories quickly and safely. Written in Go!</sub></td>
-<td align="right"><b>2,467</b></td>
-<td align="right">73</td>
+<td align="right"><b>2,468</b></td>
+<td align="right">74</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/BolajiAyodeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BolajiAyodeji/awesome-technical-writing"><b>BolajiAyodeji/awesome-technical-writing</b></a><br><sub>:books: A curated list of awesome resources: articles, books, videos, tools, podcasts about technical writing.</sub></td>
-<td align="right"><b>2,344</b></td>
-<td align="right">423</td>
+<td align="right"><b>2,348</b></td>
+<td align="right">427</td>
 <td>—</td>
 </tr>
 <tr>

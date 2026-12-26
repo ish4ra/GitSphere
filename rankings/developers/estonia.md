@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/EricMujjona"><img src="https://avatars.githubusercontent.com/u/130629472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricMujjona"><b>Eric Mujjona</b></a><br><sub>&#64;EricMujjona</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">11</td>
 <td><sub>Tallinn, Estonia.</sub></td>
 </tr>
@@ -1272,7 +1272,7 @@
 | 622 | [Hurby](https://github.com/hurby24) <sub>&#64;hurby24</sub> | **19** | 13 | <sub>Estonia</sub> |
 | 623 | [Jonas El Gammal](https://github.com/jonaselgammal) <sub>&#64;jonaselgammal</sub> | **19** | 13 | <sub>Tallinn, Estonia</sub> |
 | 624 | [Andrii Rozumnyi](https://github.com/andreyrozumnyi) <sub>&#64;andreyrozumnyi</sub> | **19** | 10 | <sub>Estonia</sub> |
-| 625 | [Damir Abdulin](https://github.com/damir-abdulin) <sub>&#64;damir-abdulin</sub> | **19** | 8 | <sub>Tallinn, Harjumaa, Estonia</sub> |
+| 625 | [Damir Abdulin](https://github.com/damir-abdulin) <sub>&#64;damir-abdulin</sub> | **19** | 9 | <sub>Tallinn, Harjumaa, Estonia</sub> |
 | 626 | [Martin Tonusoo](https://github.com/tonusoo) <sub>&#64;tonusoo</sub> | **19** | 8 | <sub>Tallinn, Estonia</sub> |
 | 627 | [cemsam](https://github.com/cemsam) <sub>&#64;cemsam</sub> | **19** | 7 | <sub>Tallinn, Estonia</sub> |
 | 628 | [Maryam](https://github.com/maryam9494) <sub>&#64;maryam9494</sub> | **19** | 6 | <sub>Tallinn, Estonia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,046 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 20 of 142 in round 1.
+- Organizations are excluded. 2,050 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 23 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

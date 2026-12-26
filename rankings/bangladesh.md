@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/DDoS-Ripper"><b>palahsu/DDoS-Ripper</b></a><br><sub>DDos Ripper a Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure…</sub></td>
-<td align="right"><b>3,069</b></td>
-<td align="right">704</td>
+<td align="right"><b>3,070</b></td>
+<td align="right">705</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/changeweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changeweb/Unifiedtransform"><b>changeweb/Unifiedtransform</b></a><br><sub>A school management Software</sub></td>
-<td align="right"><b>3,014</b></td>
+<td align="right"><b>3,015</b></td>
 <td align="right">1,292</td>
 <td>PHP</td>
 </tr>
@@ -123,22 +123,22 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/ColorBlendr"><b>Mahmud0808/ColorBlendr</b></a><br><sub>An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, backgr…</sub></td>
-<td align="right"><b>2,730</b></td>
-<td align="right">70</td>
+<td align="right"><b>2,735</b></td>
+<td align="right">71</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/arifszn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifszn/gitprofile"><b>arifszn/gitprofile</b></a><br><sub>🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.</sub></td>
-<td align="right"><b>2,335</b></td>
-<td align="right">2,148</td>
+<td align="right"><b>2,334</b></td>
+<td align="right">2,149</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/neurobin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neurobin/shc"><b>neurobin/shc</b></a><br><sub>Shell script compiler</sub></td>
 <td align="right"><b>2,264</b></td>
-<td align="right">372</td>
+<td align="right">371</td>
 <td>C</td>
 </tr>
 <tr>
@@ -158,23 +158,23 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/MunifTanjim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunifTanjim/nui.nvim"><b>MunifTanjim/nui.nvim</b></a><br><sub>UI Component Library for Neovim.</sub></td>
-<td align="right"><b>2,138</b></td>
+<td align="right"><b>2,139</b></td>
 <td align="right">85</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.</sub></td>
+<td align="right"><b>2,023</b></td>
+<td align="right">89</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/bangla-programming-resources"><b>me-shaon/bangla-programming-resources</b></a><br><sub>Bangla tutorial, reference and resource list on programming topics</sub></td>
 <td align="right"><b>2,022</b></td>
 <td align="right">1,539</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.</sub></td>
-<td align="right"><b>1,954</b></td>
-<td align="right">82</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -743,7 +743,7 @@
 | CSS | 4 | █▋ | 4.2k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
 | Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
-| Dart | 3 | █▎ | 3.5k | #22 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
+| Dart | 3 | █▎ | 3.6k | #21 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
 | C | 2 | ▊ | 7.6k | #4 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
 | Lua | 2 | ▊ | 3.2k | #20 <a href="https://github.com/MunifTanjim/nui.nvim">MunifTanjim/nui.nvim</a> |
 | Jupyter Notebook | 1 | ▍ | 3.2k | #11 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |

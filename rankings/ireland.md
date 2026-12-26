@@ -249,29 +249,29 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/joestump.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joestump/python-oauth2"><b>joestump/python-oauth2</b></a><br><sub>A fully tested, abstract interface to creating OAuth clients and servers.</sub></td>
-<td align="right"><b>3,002</b></td>
+<td align="right"><b>3,003</b></td>
 <td align="right">900</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/Fido"><b>pbatard/Fido</b></a><br><sub>A PowerShell script to download Windows or UEFI Shell ISOs</sub></td>
-<td align="right"><b>2,944</b></td>
-<td align="right">255</td>
+<td align="right"><b>2,946</b></td>
+<td align="right">256</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
-<td align="right"><b>2,838</b></td>
-<td align="right">262</td>
+<td align="right"><b>2,839</b></td>
+<td align="right">263</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/vechain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechain/grant-program"><b>vechain/grant-program</b></a> <sub>archived</sub><br><sub>VeChain Foundation General Grant Program</sub></td>
 <td align="right"><b>2,783</b></td>
-<td align="right">188</td>
+<td align="right">187</td>
 <td>—</td>
 </tr>
 <tr>
@@ -298,21 +298,21 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
-<td align="right"><b>2,691</b></td>
-<td align="right">190</td>
+<td align="right"><b>2,695</b></td>
+<td align="right">191</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mongoose-os"><b>cesanta/mongoose-os</b></a><br><sub>Mongoose OS - an IoT Firmware Development Framework. Supported microcontrollers: ESP32, ESP8266, CC3220, CC3200, STM32F…</sub></td>
 <td align="right"><b>2,671</b></td>
-<td align="right">434</td>
+<td align="right">435</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/markdregan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python"><b>markdregan/Bayesian-Modelling-in-Python</b></a><br><sub>A python tutorial on bayesian modeling techniques (PyMC3)</sub></td>
-<td align="right"><b>2,499</b></td>
+<td align="right"><b>2,498</b></td>
 <td align="right">400</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
 <td align="right"><b>2,404</b></td>
-<td align="right">532</td>
+<td align="right">533</td>
 <td>C</td>
 </tr>
 <tr>
@@ -354,23 +354,23 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneymanagerex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneymanagerex/moneymanagerex"><b>moneymanagerex/moneymanagerex</b></a><br><sub>Money Manager Ex is an easy to use, money management application built with wxWidgets</sub></td>
-<td align="right"><b>2,307</b></td>
-<td align="right">360</td>
+<td align="right"><b>2,311</b></td>
+<td align="right">361</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/plattysoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plattysoft/Leonids"><b>plattysoft/Leonids</b></a><br><sub>A Particle System for standard Android UI: http://plattysoft.github.io/Leonids/</sub></td>
-<td align="right"><b>2,278</b></td>
-<td align="right">395</td>
-<td>Java</td>
+<td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
+<td align="right"><b>2,288</b></td>
+<td align="right">121</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,265</b></td>
-<td align="right">118</td>
-<td>Swift</td>
+<td><img src="https://github.com/plattysoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plattysoft/Leonids"><b>plattysoft/Leonids</b></a><br><sub>A Particle System for standard Android UI: http://plattysoft.github.io/Leonids/</sub></td>
+<td align="right"><b>2,277</b></td>
+<td align="right">395</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -382,21 +382,21 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
-<td align="right"><b>2,178</b></td>
-<td align="right">126</td>
+<td align="right"><b>2,181</b></td>
+<td align="right">127</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,159</b></td>
-<td align="right">122</td>
+<td align="right"><b>2,164</b></td>
+<td align="right">125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/microdot"><b>miguelgrinberg/microdot</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/microdot</sub></td>
-<td align="right"><b>2,157</b></td>
+<td align="right"><b>2,158</b></td>
 <td align="right">156</td>
 <td>Python</td>
 </tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/mjs"><b>cesanta/mjs</b></a><br><sub>Embedded JavaScript engine for C/C++</sub></td>
 <td align="right"><b>2,075</b></td>
-<td align="right">187</td>
+<td align="right">188</td>
 <td>C</td>
 </tr>
 <tr>
@@ -431,15 +431,15 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Keyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keyang/node-csvtojson"><b>Keyang/node-csvtojson</b></a><br><sub>Blazing fast and Comprehensive CSV Parser for Node.JS / Browser / Command Line.</sub></td>
-<td align="right"><b>2,028</b></td>
-<td align="right">267</td>
+<td align="right"><b>2,027</b></td>
+<td align="right">266</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/rbanffy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbanffy/3270font"><b>rbanffy/3270font</b></a><br><sub>A 3270 font in a modern format</sub></td>
 <td align="right"><b>2,026</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -717,7 +717,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/ppamorim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppamorim/Dragger"><b>ppamorim/Dragger</b></a><br><sub>Animate your activity!</sub></td>
+<td><img src="https://github.com/ppamorim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppamorim/Dragger"><b>ppamorim/Dragger</b></a> <sub>archived</sub><br><sub>Animate your activity!</sub></td>
 <td align="right"><b>1,288</b></td>
 <td align="right">159</td>
 <td>Java</td>
@@ -763,8 +763,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,288 stars; 149 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1,288 stars; 150 attributed candidates are tracked.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

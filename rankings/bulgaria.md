@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/tonytomov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonytomov/jqGrid"><b>tonytomov/jqGrid</b></a><br><sub>jQuery grid plugin</sub></td>
 <td align="right"><b>2,832</b></td>
-<td align="right">1,176</td>
+<td align="right">1,175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/kendo-ui-core"><b>telerik/kendo-ui-core</b></a><br><sub>An HTML5, jQuery-based widget library for building modern web apps.</sub></td>
-<td align="right"><b>2,580</b></td>
+<td align="right"><b>2,581</b></td>
 <td align="right">1,869</td>
 <td>JavaScript</td>
 </tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/i6mi6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i6mi6/react-native-parallax-scroll-view"><b>i6mi6/react-native-parallax-scroll-view</b></a><br><sub>A ScrollView-like component with parallax and sticky header support.</sub></td>
 <td align="right"><b>2,327</b></td>
-<td align="right">364</td>
+<td align="right">363</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -242,15 +242,15 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/radi-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radi-cho/awesome-gpt4"><b>radi-cho/awesome-gpt4</b></a><br><sub>A curated list of prompts, tools, and resources regarding the GPT-4 language model.</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,233</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Tavris1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tavris1/ComfyUI-Easy-Install"><b>Tavris1/ComfyUI-Easy-Install</b></a><br><sub>One-click Portable ComfyUI with EZi Desktop - install, manage and customize ComfyUI in one place. 🔹 Nvidia GPU support…</sub></td>
-<td align="right"><b>2,202</b></td>
-<td align="right">193</td>
+<td align="right"><b>2,207</b></td>
+<td align="right">194</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gsamokovarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamokovarov/jump"><b>gsamokovarov/jump</b></a><br><sub>Jump helps you navigate faster by learning your habits. ✌️</sub></td>
-<td align="right"><b>1,955</b></td>
+<td align="right"><b>1,957</b></td>
 <td align="right">66</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/programming-math-science"><b>bobeff/programming-math-science</b></a><br><sub>This is a list of links to different freely available learning resources about computer programming, math, and science.</sub></td>
-<td align="right"><b>1,931</b></td>
+<td align="right"><b>1,930</b></td>
 <td align="right">146</td>
 <td>—</td>
 </tr>

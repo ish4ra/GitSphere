@@ -124,21 +124,21 @@
 <td align="right">15</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/ProgressHUD"><b>relatedcode/ProgressHUD</b></a><br><sub>ProgressHUD is a lightweight and easy-to-use HUD for iOS. Over 5000+ animations.</sub></td>
 <td align="right"><b>2,967</b></td>
-<td align="right">505</td>
+<td align="right">504</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/vue-express-mongo-boilerplate"><b>icebob/vue-express-mongo-boilerplate</b></a> <sub>archived</sub><br><sub>:star: MEVN Full stack JS web app boilerplate with NodeJS, Express, Mongo and VueJS</sub></td>
-<td align="right"><b>2,817</b></td>
-<td align="right">715</td>
+<td align="right"><b>2,816</b></td>
+<td align="right">714</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Sun-Valley-ttk-theme"><b>rdbende/Sun-Valley-ttk-theme</b></a><br><sub>A gorgeous theme for Tkinter/ttk, based on the Sun Valley visual style ✨</sub></td>
-<td align="right"><b>2,580</b></td>
-<td align="right">128</td>
+<td align="right"><b>2,579</b></td>
+<td align="right">127</td>
 <td>Tcl</td>
 </tr>
 <tr>
@@ -152,14 +152,14 @@
 <td align="right">19</td>
 <td><img src="https://github.com/syslog-ng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syslog-ng/syslog-ng"><b>syslog-ng/syslog-ng</b></a><br><sub>syslog-ng is an enhanced log daemon, supporting a wide range of input and output methods: syslog, unstructured text, qu…</sub></td>
 <td align="right"><b>2,387</b></td>
-<td align="right">513</td>
+<td align="right">515</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/onenote"><b>patrikx3/onenote</b></a><br><sub>📚 Linux Electron Onenote - A Linux compatible version of OneNote</sub></td>
-<td align="right"><b>2,081</b></td>
-<td align="right">113</td>
+<td align="right"><b>2,082</b></td>
+<td align="right">112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,958</b></td>
+<td align="right"><b>1,959</b></td>
 <td align="right">184</td>
 <td>C++</td>
 </tr>

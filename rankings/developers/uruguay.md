@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 965</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -981,22 +981,22 @@
 | 339 | [Gustavo Sequeira](https://github.com/tavofigse) <sub>&#64;tavofigse</sub> | **27** | 29 | <sub>Montevideo, Uruguay</sub> |
 | 340 | [Wilmer Blanco](https://github.com/wilmer2000) <sub>&#64;wilmer2000</sub> | **27** | 24 | <sub>Montevideo, Uruguay</sub> |
 | 341 | [Lautaro Illa](https://github.com/Lautaro1387) <sub>&#64;Lautaro1387</sub> | **27** | 22 | <sub>Canelones, Uruguay</sub> |
-| 342 | [Eduardo Veiga](https://github.com/cinemascop89) <sub>&#64;cinemascop89</sub> | **27** | 20 | <sub>montevideo, Uruguay</sub> |
-| 343 | [Iván Baldo](https://github.com/ivanbaldo) <sub>&#64;ivanbaldo</sub> | **27** | 11 | <sub>Montevideo, Uruguay</sub> |
-| 344 | [Richard Pias](https://github.com/rpias) <sub>&#64;rpias</sub> | **27** | 11 | <sub>Montevideo - Uruguay</sub> |
-| 345 | [Mauricio](https://github.com/MauriMiguez) <sub>&#64;MauriMiguez</sub> | **27** | 9 | <sub>Uruguay</sub> |
-| 346 | [Nicolas Orefice](https://github.com/norefice) <sub>&#64;norefice</sub> | **27** | 9 | <sub>Montevideo, Uruguay</sub> |
-| 347 | [Pablo Soto](https://github.com/psoto) <sub>&#64;psoto</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 348 | [Santiago Góngora](https://github.com/sgongora27) <sub>&#64;sgongora27</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 349 | [Alejandro Fernández](https://github.com/fernandez-alejandro) <sub>&#64;fernandez-alejandro</sub> | **27** | 1 | <sub>Montevideo, Uruguay</sub> |
-| 350 | [Dayan Perez](https://github.com/drbarzaga) <sub>&#64;drbarzaga</sub> | **26** | 54 | <sub>Montevideo, Uruguay 🇺🇾</sub> |
-| 351 | [Alejamdro](https://github.com/devstromo) <sub>&#64;devstromo</sub> | **26** | 45 | <sub>Montevideo, Uruguay</sub> |
-| 352 | [Berna Gonzalez](https://github.com/bernabe9) <sub>&#64;bernabe9</sub> | **26** | 44 | <sub>Montevideo, Uruguay</sub> |
-| 353 | [Ismael Ambrosi](https://github.com/iambrosi) <sub>&#64;iambrosi</sub> | **26** | 43 | <sub>Montevideo, Uruguay</sub> |
-| 354 | [Mauricio Cousillas](https://github.com/mcousillas6) <sub>&#64;mcousillas6</sub> | **26** | 35 | <sub>Uruguay</sub> |
-| 355 | [Pablo Vilas](https://github.com/pablovilas) <sub>&#64;pablovilas</sub> | **26** | 33 | <sub>Montevideo, Uruguay</sub> |
-| 356 | [Martin](https://github.com/martinrios-dev) <sub>&#64;martinrios-dev</sub> | **26** | 23 | <sub>Montevideo, Uruguay</sub> |
-| 357 | [Victor Stone](https://github.com/victor-stone) <sub>&#64;victor-stone</sub> | **26** | 21 | <sub>Uruguay</sub> |
+| 342 | [Iván Baldo](https://github.com/ivanbaldo) <sub>&#64;ivanbaldo</sub> | **27** | 11 | <sub>Montevideo, Uruguay</sub> |
+| 343 | [Richard Pias](https://github.com/rpias) <sub>&#64;rpias</sub> | **27** | 11 | <sub>Montevideo - Uruguay</sub> |
+| 344 | [Mauricio](https://github.com/MauriMiguez) <sub>&#64;MauriMiguez</sub> | **27** | 9 | <sub>Uruguay</sub> |
+| 345 | [Nicolas Orefice](https://github.com/norefice) <sub>&#64;norefice</sub> | **27** | 9 | <sub>Montevideo, Uruguay</sub> |
+| 346 | [Pablo Soto](https://github.com/psoto) <sub>&#64;psoto</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 347 | [Santiago Góngora](https://github.com/sgongora27) <sub>&#64;sgongora27</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 348 | [Alejandro Fernández](https://github.com/fernandez-alejandro) <sub>&#64;fernandez-alejandro</sub> | **27** | 1 | <sub>Montevideo, Uruguay</sub> |
+| 349 | [Dayan Perez](https://github.com/drbarzaga) <sub>&#64;drbarzaga</sub> | **26** | 54 | <sub>Montevideo, Uruguay 🇺🇾</sub> |
+| 350 | [Alejamdro](https://github.com/devstromo) <sub>&#64;devstromo</sub> | **26** | 45 | <sub>Montevideo, Uruguay</sub> |
+| 351 | [Berna Gonzalez](https://github.com/bernabe9) <sub>&#64;bernabe9</sub> | **26** | 44 | <sub>Montevideo, Uruguay</sub> |
+| 352 | [Ismael Ambrosi](https://github.com/iambrosi) <sub>&#64;iambrosi</sub> | **26** | 43 | <sub>Montevideo, Uruguay</sub> |
+| 353 | [Mauricio Cousillas](https://github.com/mcousillas6) <sub>&#64;mcousillas6</sub> | **26** | 35 | <sub>Uruguay</sub> |
+| 354 | [Pablo Vilas](https://github.com/pablovilas) <sub>&#64;pablovilas</sub> | **26** | 33 | <sub>Montevideo, Uruguay</sub> |
+| 355 | [Martin](https://github.com/martinrios-dev) <sub>&#64;martinrios-dev</sub> | **26** | 23 | <sub>Montevideo, Uruguay</sub> |
+| 356 | [Victor Stone](https://github.com/victor-stone) <sub>&#64;victor-stone</sub> | **26** | 21 | <sub>Uruguay</sub> |
+| 357 | [Eduardo Veiga](https://github.com/cinemascop89) <sub>&#64;cinemascop89</sub> | **26** | 20 | <sub>montevideo, Uruguay</sub> |
 | 358 | [Mati](https://github.com/matieme) <sub>&#64;matieme</sub> | **26** | 20 | <sub>Uruguay, Montevideo</sub> |
 | 359 | [Tomas Amado](https://github.com/tomasamado97) <sub>&#64;tomasamado97</sub> | **26** | 8 | <sub>Uruguay, Montevideo</sub> |
 | 360 | [F121Live](https://github.com/F121Live) <sub>&#64;F121Live</sub> | **26** | 7 | <sub>Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,254 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 9 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

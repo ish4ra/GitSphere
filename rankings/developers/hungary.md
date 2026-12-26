@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagikazarmark"><b>Márk Sági-Kazár</b></a><br><sub>&#64;sagikazarmark</sub></td>
-<td align="right"><b>1,405</b></td>
+<td align="right"><b>1,406</b></td>
 <td align="right">392</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">106</td>
+<td><sub>Budapest</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">144</td>
 <td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">106</td>
-<td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -954,13 +954,13 @@
 | 312 | [Péter Major](https://github.com/axodox) <sub>&#64;axodox</sub> | **51** | 0 | <sub>Budapest</sub> |
 | 313 | [Zalan Toth](https://github.com/zlaval) <sub>&#64;zlaval</sub> | **50** | 102 | <sub>Taksony, Hungary</sub> |
 | 314 | [László Nemes](https://github.com/NemesLaszlo) <sub>&#64;NemesLaszlo</sub> | **50** | 101 | <sub>Budapest, Hungary</sub> |
-| 315 | [Timot Tarjani](https://github.com/ttimot24) <sub>&#64;ttimot24</sub> | **50** | 37 | <sub>Budapest, Hungary</sub> |
-| 316 | [João Sequeira](https://github.com/iquasere) <sub>&#64;iquasere</sub> | **50** | 26 | <sub>Szeged, Hungary</sub> |
-| 317 | [Adam Bender](https://github.com/bendera) <sub>&#64;bendera</sub> | **50** | 25 | <sub>Budapest, Hungary</sub> |
-| 318 | [Ármin Csutorás](https://github.com/csutorasa) <sub>&#64;csutorasa</sub> | **50** | 17 | <sub>Hungary</sub> |
-| 319 | [6nz](https://github.com/6nz) <sub>&#64;6nz</sub> | **50** | 15 | <sub>Hungary</sub> |
-| 320 | [Tivadar György Nagy](https://github.com/Benedicht) <sub>&#64;Benedicht</sub> | **50** | 14 | <sub>Hungary</sub> |
-| 321 | [Rózsa Zoltán](https://github.com/rozsazoltan) <sub>&#64;rozsazoltan</sub> | **49** | 41 | <sub>Hungary</sub> |
+| 315 | [João Sequeira](https://github.com/iquasere) <sub>&#64;iquasere</sub> | **50** | 26 | <sub>Szeged, Hungary</sub> |
+| 316 | [Adam Bender](https://github.com/bendera) <sub>&#64;bendera</sub> | **50** | 25 | <sub>Budapest, Hungary</sub> |
+| 317 | [Ármin Csutorás](https://github.com/csutorasa) <sub>&#64;csutorasa</sub> | **50** | 17 | <sub>Hungary</sub> |
+| 318 | [6nz](https://github.com/6nz) <sub>&#64;6nz</sub> | **50** | 15 | <sub>Hungary</sub> |
+| 319 | [Tivadar György Nagy](https://github.com/Benedicht) <sub>&#64;Benedicht</sub> | **50** | 14 | <sub>Hungary</sub> |
+| 320 | [Rózsa Zoltán](https://github.com/rozsazoltan) <sub>&#64;rozsazoltan</sub> | **49** | 41 | <sub>Hungary</sub> |
+| 321 | [Timot Tarjani](https://github.com/ttimot24) <sub>&#64;ttimot24</sub> | **49** | 37 | <sub>Budapest, Hungary</sub> |
 | 322 | [Ahmed Harmouche](https://github.com/wpmed92) <sub>&#64;wpmed92</sub> | **49** | 21 | <sub>Pécs, Hungary</sub> |
 | 323 | [Bence Szász](https://github.com/benceszasz) <sub>&#64;benceszasz</sub> | **49** | 16 | <sub>Hungary</sub> |
 | 324 | [Balázs Hidasi](https://github.com/hidasib) <sub>&#64;hidasib</sub> | **49** | 7 | <sub>Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/msgpack"><b>vmihailenco/msgpack</b></a><br><sub>msgpack.org&#91;Go&#93; MessagePack encoding for Golang</sub></td>
-<td align="right"><b>2,675</b></td>
+<td align="right"><b>2,674</b></td>
 <td align="right">270</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Rudolf-Barbu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rudolf-Barbu/Ward"><b>Rudolf-Barbu/Ward</b></a><br><sub>Server dashboard that enables you to monitor and track the status of your server.</sub></td>
-<td align="right"><b>2,306</b></td>
+<td align="right"><b>2,305</b></td>
 <td align="right">218</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/griddycode"><b>face-hh/griddycode</b></a><br><sub>A code editor made with Godot. Code has never been more lit!</sub></td>
-<td align="right"><b>2,215</b></td>
+<td align="right"><b>2,216</b></td>
 <td align="right">133</td>
 <td>Lua</td>
 </tr>

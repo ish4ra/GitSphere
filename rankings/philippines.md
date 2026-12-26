@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/eromatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eromatiya/the-glorious-dotfiles"><b>eromatiya/the-glorious-dotfiles</b></a><br><sub>A glorified personal dot files</sub></td>
-<td align="right"><b>2,697</b></td>
+<td align="right"><b>2,698</b></td>
 <td align="right">144</td>
 <td>Lua</td>
 </tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,362</b></td>
-<td align="right">469</td>
+<td align="right"><b>2,380</b></td>
+<td align="right">472</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/lodev09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodev09/react-native-true-sheet"><b>lodev09/react-native-true-sheet</b></a><br><sub>The true native bottom sheet experience 💩</sub></td>
-<td align="right"><b>2,125</b></td>
-<td align="right">147</td>
+<td align="right"><b>2,123</b></td>
+<td align="right">149</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/sauron"><b>ivanceras/sauron</b></a><br><sub>A versatile web framework and library for building client-side and server-side web applications</sub></td>
-<td align="right"><b>2,063</b></td>
+<td align="right"><b>2,062</b></td>
 <td align="right">61</td>
 <td>Rust</td>
 </tr>

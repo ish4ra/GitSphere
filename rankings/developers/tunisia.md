@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/jaafar-harabi"><img src="https://avatars.githubusercontent.com/u/112388036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaafar-harabi"><b>Jaafar Harabi</b></a><br><sub>&#64;jaafar-harabi</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">54</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/AhmedBenaissa-Work"><img src="https://avatars.githubusercontent.com/u/176442154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedBenaissa-Work"><b>AhmedBenaissa-Work</b></a><br><sub>&#64;AhmedBenaissa-Work</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">11</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">157</td>
 <td><sub>Tunis, Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/jaafar-harabi"><img src="https://avatars.githubusercontent.com/u/112388036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaafar-harabi"><b>Jaafar Harabi</b></a><br><sub>&#64;jaafar-harabi</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">54</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,343 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,334 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

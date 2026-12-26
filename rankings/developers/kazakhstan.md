@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/sanxzhar"><img src="https://avatars.githubusercontent.com/u/58833843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanxzhar"><b>Sanzhar Abduraimov</b></a><br><sub>&#64;sanxzhar</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">19</td>
-<td><sub>Astana, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/zborodayev1"><img src="https://avatars.githubusercontent.com/u/177352028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zborodayev1"><b>Zakhar Borodayev</b></a><br><sub>&#64;zborodayev1</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">3</td>
 <td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/sanxzhar"><img src="https://avatars.githubusercontent.com/u/58833843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanxzhar"><b>Sanzhar Abduraimov</b></a><br><sub>&#64;sanxzhar</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">19</td>
+<td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,415 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,405 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

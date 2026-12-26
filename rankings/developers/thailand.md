@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/kittinan"><img src="https://avatars.githubusercontent.com/u/144775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kittinan"><b>Kittinan</b></a><br><sub>&#64;kittinan</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">111</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -823,11 +823,11 @@
 | 189 | [Norapat Buppodom](https://github.com/new5558) <sub>&#64;new5558</sub> | **141** | 71 | <sub>Bangkok, Thailand</sub> |
 | 190 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **139** | 117 | <sub>Rayong, Thailand</sub> |
 | 191 | [LongCat](https://github.com/pich4ya) <sub>&#64;pich4ya</sub> | **139** | 51 | <sub>Bangkok, Thailand</sub> |
-| 192 | [Theeraphol Wattanavekin](https://github.com/parnurzeal) <sub>&#64;parnurzeal</sub> | **137** | 126 | <sub>Bangkok</sub> |
-| 193 | [Kitpipat Jaritwong](https://github.com/Gusb3ll) <sub>&#64;Gusb3ll</sub> | **136** | 82 | <sub>Thailand</sub> |
-| 194 | [Parinthapat Pengpun](https://github.com/parinzee) <sub>&#64;parinzee</sub> | **136** | 54 | <sub>Thailand</sub> |
-| 195 | [Whaletrucker Reef](https://github.com/scutuatua-crypto) <sub>&#64;scutuatua-crypto</sub> | **136** | 39 | <sub>Koh tao Thailand</sub> |
-| 196 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **136** | 4 | <sub>bangkok</sub> |
+| 192 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **138** | 4 | <sub>bangkok</sub> |
+| 193 | [Theeraphol Wattanavekin](https://github.com/parnurzeal) <sub>&#64;parnurzeal</sub> | **137** | 126 | <sub>Bangkok</sub> |
+| 194 | [Kitpipat Jaritwong](https://github.com/Gusb3ll) <sub>&#64;Gusb3ll</sub> | **136** | 82 | <sub>Thailand</sub> |
+| 195 | [Parinthapat Pengpun](https://github.com/parinzee) <sub>&#64;parinzee</sub> | **136** | 54 | <sub>Thailand</sub> |
+| 196 | [Whaletrucker Reef](https://github.com/scutuatua-crypto) <sub>&#64;scutuatua-crypto</sub> | **136** | 39 | <sub>Koh tao Thailand</sub> |
 | 197 | [Watchakorn Buddeewong](https://github.com/watchakorn-18k) <sub>&#64;watchakorn-18k</sub> | **135** | 169 | <sub>Pak Chong, Nakhon Ratchasima, T…</sub> |
 | 198 | [WORXKiT](https://github.com/WORXKiT) <sub>&#64;WORXKiT</sub> | **135** | 95 | <sub>Thailand</sub> |
 | 199 | [Khris Bharmmano](https://github.com/khris-xp) <sub>&#64;khris-xp</sub> | **135** | 93 | <sub>Bangkok, Thailand</sub> |
@@ -998,7 +998,7 @@
 | 356 | [mylnikova.alisa](https://github.com/f3dm76) <sub>&#64;f3dm76</sub> | **88** | 13 | <sub>Thailand</sub> |
 | 357 | [Akshay Ram Vignesh](https://github.com/akshay5995) <sub>&#64;akshay5995</sub> | **88** | 0 | <sub>Bangkok</sub> |
 | 358 | [Osman Mesut OZCAN](https://github.com/osmanmesutozcan) <sub>&#64;osmanmesutozcan</sub> | **87** | 88 | <sub>Bangkok, Thailand</sub> |
-| 359 | [Anthony Beaumont](https://github.com/xan105) <sub>&#64;xan105</sub> | **87** | 58 | <sub>Thailand</sub> |
+| 359 | [Anthony Beaumont](https://github.com/xan105) <sub>&#64;xan105</sub> | **87** | 59 | <sub>Thailand</sub> |
 | 360 | [Ismail El Moudni](https://github.com/ismailCodes) <sub>&#64;ismailCodes</sub> | **87** | 31 | <sub>Bangkok, Thailand</sub> |
 | 361 | [KingOfDevil](https://github.com/lerlar) <sub>&#64;lerlar</sub> | **86** | 315 | <sub>Thailand</sub> |
 | 362 | [JOEYMAN13](https://github.com/JOEYMAN13) <sub>&#64;JOEYMAN13</sub> | **86** | 1 | <sub>THAILAND</sub> |
@@ -1029,12 +1029,12 @@
 | 387 | [Maxim Syabro](https://github.com/syabro) <sub>&#64;syabro</sub> | **81** | 34 | <sub>Bangkok, Thailand</sub> |
 | 388 | [Dmitrii Derepko](https://github.com/xepozz) <sub>&#64;xepozz</sub> | **80** | 248 | <sub>Thailand, Phuket</sub> |
 | 389 | [n0nz](https://github.com/n0nz) <sub>&#64;n0nz</sub> | **80** | 112 | <sub>Bangkok, Thailand</sub> |
-| 390 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **80** | 58 | <sub>Thailand</sub> |
-| 391 | [Yo](https://github.com/yuttasakcom) <sub>&#64;yuttasakcom</sub> | **79** | 1,316 | <sub>Bangkok, Thailand</sub> |
-| 392 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **79** | 132 | <sub>Bangkok, Thailand</sub> |
-| 393 | [Kirill Korolyov](https://github.com/Dremora) <sub>&#64;Dremora</sub> | **79** | 129 | <sub>Bangkok, Thailand</sub> |
-| 394 | [Suthep Sangvirotjanaphat](https://github.com/surrealist) <sub>&#64;surrealist</sub> | **79** | 124 | <sub>Bangkok Thailand</sub> |
-| 395 | [Oäk Kingkaew](https://github.com/oakabc) <sub>&#64;oakabc</sub> | **79** | 113 | <sub>Nonthaburi, Thailand</sub> |
+| 390 | [Yo](https://github.com/yuttasakcom) <sub>&#64;yuttasakcom</sub> | **79** | 1,316 | <sub>Bangkok, Thailand</sub> |
+| 391 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **79** | 132 | <sub>Bangkok, Thailand</sub> |
+| 392 | [Kirill Korolyov](https://github.com/Dremora) <sub>&#64;Dremora</sub> | **79** | 129 | <sub>Bangkok, Thailand</sub> |
+| 393 | [Suthep Sangvirotjanaphat](https://github.com/surrealist) <sub>&#64;surrealist</sub> | **79** | 124 | <sub>Bangkok Thailand</sub> |
+| 394 | [Oäk Kingkaew](https://github.com/oakabc) <sub>&#64;oakabc</sub> | **79** | 113 | <sub>Nonthaburi, Thailand</sub> |
+| 395 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **79** | 58 | <sub>Thailand</sub> |
 | 396 | [Kaung Myat Kyaw (Barry)](https://github.com/Rhaegar121) <sub>&#64;Rhaegar121</sub> | **79** | 58 | <sub>Bangkok, Thailand</sub> |
 | 397 | [devbanban.com](https://github.com/devbanban) <sub>&#64;devbanban</sub> | **79** | 36 | <sub>Bangkok Thailand</sub> |
 | 398 | [Robin](https://github.com/robinclart) <sub>&#64;robinclart</sub> | **79** | 32 | <sub>Bangkok, Thailand</sub> |
@@ -1614,10 +1614,10 @@
 | 956 | [Napat](https://github.com/SuperCipher) <sub>&#64;SuperCipher</sub> | **36** | 127 | <sub>Thailand</sub> |
 | 957 | [Jade](https://github.com/0xKoios) <sub>&#64;0xKoios</sub> | **36** | 82 | <sub>Bangkok, Thailand</sub> |
 | 958 | [Vladimir Gamalyan](https://github.com/vladimirgamalyan) <sub>&#64;vladimirgamalyan</sub> | **36** | 82 | <sub>Thailand · Remote (GMT+7)</sub> |
-| 959 | [Tawan Boonma](https://github.com/tboonma) <sub>&#64;tboonma</sub> | **36** | 62 | <sub>Bangkok, Thailand</sub> |
-| 960 | [kxma-blazi](https://github.com/kxma-blazi) <sub>&#64;kxma-blazi</sub> | **36** | 59 | <sub>Thailand &#124; BKK &#124; Dusit</sub> |
-| 961 | [KyawZayya](https://github.com/mgkyawzayya) <sub>&#64;mgkyawzayya</sub> | **36** | 59 | <sub>Thailand</sub> |
-| 962 | [Mo Krisada Vivek](https://github.com/3lVv0w) <sub>&#64;3lVv0w</sub> | **36** | 58 | <sub>Bangkok, Thailand</sub> |
+| 959 | [Mo Krisada Vivek](https://github.com/3lVv0w) <sub>&#64;3lVv0w</sub> | **36** | 64 | <sub>Bangkok, Thailand</sub> |
+| 960 | [Tawan Boonma](https://github.com/tboonma) <sub>&#64;tboonma</sub> | **36** | 62 | <sub>Bangkok, Thailand</sub> |
+| 961 | [kxma-blazi](https://github.com/kxma-blazi) <sub>&#64;kxma-blazi</sub> | **36** | 59 | <sub>Thailand &#124; BKK &#124; Dusit</sub> |
+| 962 | [KyawZayya](https://github.com/mgkyawzayya) <sub>&#64;mgkyawzayya</sub> | **36** | 59 | <sub>Thailand</sub> |
 | 963 | [Methuz](https://github.com/methuz) <sub>&#64;methuz</sub> | **36** | 55 | <sub>Thailand</sub> |
 | 964 | [Neutron Soutmun](https://github.com/neutronth) <sub>&#64;neutronth</sub> | **36** | 49 | <sub>Bangkok, Thailand</sub> |
 | 965 | [Sopanat Suradach](https://github.com/sopanatx) <sub>&#64;sopanatx</sub> | **36** | 46 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,427 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

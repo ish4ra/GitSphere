@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/anastaciopaulino"><img src="https://avatars.githubusercontent.com/u/53993371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anastaciopaulino"><b>Anastácio Paulino</b></a><br><sub>&#64;anastaciopaulino</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
@@ -841,7 +841,7 @@
 | 207 | [Luyandra Branco](https://github.com/LuyandraBranco) <sub>&#64;LuyandraBranco</sub> | **30** | 23 | <sub>Angola, Luanda</sub> |
 | 208 | [Gelson Ganga](https://github.com/gelsonganga1) <sub>&#64;gelsonganga1</sub> | **30** | 15 | <sub>Luanda/Angola</sub> |
 | 209 | [aboycalledgarcia](https://github.com/Garcia-Sebastiao) <sub>&#64;Garcia-Sebastiao</sub> | **30** | 12 | <sub>Luanda, Angola</sub> |
-| 210 | [Hélder Maneco](https://github.com/Helder-Maneco) <sub>&#64;Helder-Maneco</sub> | **30** | 9 | <sub>Angola-Luanda</sub> |
+| 210 | [Hélder Maneco](https://github.com/Helder-Maneco) <sub>&#64;Helder-Maneco</sub> | **30** | 10 | <sub>Angola-Luanda</sub> |
 | 211 | [Slandio Soares](https://github.com/Lizandro12) <sub>&#64;Lizandro12</sub> | **30** | 7 | <sub>Angola - Luanda</sub> |
 | 212 | [Isaías Joaquim](https://github.com/IsaiasJoaquim) <sub>&#64;IsaiasJoaquim</sub> | **30** | 6 | <sub>Angola, Luanda</sub> |
 | 213 | [Augusto Tomás Cavimbi](https://github.com/Thomas-30) <sub>&#64;Thomas-30</sub> | **30** | 0 | <sub>Luanda, Angola</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,284 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,283 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 33 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

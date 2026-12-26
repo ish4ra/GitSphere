@@ -775,8 +775,8 @@
 | 141 | [Martin Nikolov](https://github.com/martin-nikolov) <sub>&#64;martin-nikolov</sub> | **140** | 4 | <sub>Sofia, Bulgaria</sub> |
 | 142 | [BuddyBoyVilla](https://github.com/BuddyNotFound) <sub>&#64;BuddyNotFound</sub> | **138** | 64 | <sub>Bulgaria</sub> |
 | 143 | [Yordan](https://github.com/ysanatomic) <sub>&#64;ysanatomic</sub> | **138** | 15 | <sub>Bulgaria</sub> |
-| 144 | [Evlogi](https://github.com/evlogihr) <sub>&#64;evlogihr</sub> | **137** | 20 | <sub>Sofia, Bulgaria</sub> |
-| 145 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **136** | 47 | <sub>Sofia, Bulgaria</sub> |
+| 144 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **137** | 48 | <sub>Sofia, Bulgaria</sub> |
+| 145 | [Evlogi](https://github.com/evlogihr) <sub>&#64;evlogihr</sub> | **137** | 20 | <sub>Sofia, Bulgaria</sub> |
 | 146 | [Atanas Korchev](https://github.com/akorchev) <sub>&#64;akorchev</sub> | **136** | 7 | <sub>Sofia, Bulgaria</sub> |
 | 147 | [Tsvetilian Yankov](https://github.com/tsvetilian-ty) <sub>&#64;tsvetilian-ty</sub> | **135** | 24 | <sub>Sofia, Bulgaria</sub> |
 | 148 | [Vasil Arnaudov](https://github.com/npocmaka) <sub>&#64;npocmaka</sub> | **135** | 11 | <sub>Sofia,Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

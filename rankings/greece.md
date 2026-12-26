@@ -172,21 +172,21 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/trickster0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trickster0/OffensiveRust"><b>trickster0/OffensiveRust</b></a><br><sub>Rust Weaponization for Red Team Engagements.</sub></td>
-<td align="right"><b>3,045</b></td>
-<td align="right">338</td>
+<td align="right"><b>3,044</b></td>
+<td align="right">339</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/mini.css"><b>Chalarangelo/mini.css</b></a> <sub>archived</sub><br><sub>A minimal, responsive, style-agnostic CSS framework!</sub></td>
 <td align="right"><b>2,942</b></td>
-<td align="right">195</td>
+<td align="right">194</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
-<td align="right"><b>2,890</b></td>
+<td align="right"><b>2,894</b></td>
 <td align="right">1,260</td>
 <td>Python</td>
 </tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vorillaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vorillaz/devicons"><b>vorillaz/devicons</b></a><br><sub>devicons - Crisp and clear logos &amp; icons for developers.</sub></td>
-<td align="right"><b>2,809</b></td>
-<td align="right">209</td>
+<td align="right"><b>2,813</b></td>
+<td align="right">210</td>
 <td>MDX</td>
 </tr>
 <tr>
@@ -222,14 +222,14 @@
 <td align="right">29</td>
 <td><img src="https://github.com/chrisk44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisk44/Hijacker"><b>chrisk44/Hijacker</b></a> <sub>archived</sub><br><sub>Aircrack, Airodump, Aireplay, MDK3 and Reaver GUI Application for Android</sub></td>
 <td align="right"><b>2,599</b></td>
-<td align="right">464</td>
+<td align="right">463</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sfikas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfikas/medical-imaging-datasets"><b>sfikas/medical-imaging-datasets</b></a><br><sub>A list of Medical imaging datasets.</sub></td>
-<td align="right"><b>2,584</b></td>
-<td align="right">445</td>
+<td align="right"><b>2,587</b></td>
+<td align="right">444</td>
 <td>—</td>
 </tr>
 <tr>
@@ -243,55 +243,55 @@
 <td align="right">32</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-php"><b>Chalarangelo/30-seconds-of-php</b></a> <sub>archived</sub><br><sub>Short PHP code snippets for all your development needs</sub></td>
 <td align="right"><b>2,473</b></td>
-<td align="right">296</td>
+<td align="right">294</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ggozad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggozad/oterm"><b>ggozad/oterm</b></a><br><sub>the terminal client for LLMs</sub></td>
-<td align="right"><b>2,452</b></td>
+<td align="right"><b>2,454</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Achno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Achno/gowall"><b>Achno/gowall</b></a><br><sub>A tool to convert a Wallpaper&#39;s color scheme / palette, OCR with VLM&#39;s Traditional &amp; Hybrid, Image Compression ,color p…</sub></td>
-<td align="right"><b>2,347</b></td>
+<td align="right"><b>2,352</b></td>
 <td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,295</b></td>
+<td align="right"><b>2,298</b></td>
 <td align="right">157</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
+<td align="right"><b>2,255</b></td>
+<td align="right">252</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/jiawanlong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiawanlong/Cesium-Examples"><b>jiawanlong/Cesium-Examples</b></a><br><sub>CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达…</sub></td>
 <td align="right"><b>2,250</b></td>
 <td align="right">497</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
-<td align="right"><b>2,248</b></td>
-<td align="right">252</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">38</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/shortuuid"><b>skorokithakis/shortuuid</b></a><br><sub>A generator library for concise, unambiguous and URL-safe UUIDs.</sub></td>
-<td align="right"><b>2,199</b></td>
+<td align="right"><b>2,198</b></td>
 <td align="right">125</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/MFDGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MFDGaming/ubuntu-in-termux"><b>MFDGaming/ubuntu-in-termux</b></a><br><sub>This is a script by which you can install Ubuntu in your termux application without a rooted device</sub></td>
-<td align="right"><b>1,966</b></td>
+<td align="right"><b>1,968</b></td>
 <td align="right">426</td>
 <td>Shell</td>
 </tr>

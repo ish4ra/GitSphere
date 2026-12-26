@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <b>🌎 North America</b> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./north-america.md#-top-repositories-in-north-america">⭐<br><sub>Repositories</sub><br><sub>3,878 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-developers-in-north-america">👥<br><sub>Developers</sub><br><sub>19,051 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-contributors-in-north-america">🔥<br><sub>Contributors</sub><br><sub>14,191 ranked · 41 countries</sub></a> |
+| <a href="./north-america.md#-top-repositories-in-north-america">⭐<br><sub>Repositories</sub><br><sub>3,878 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-developers-in-north-america">👥<br><sub>Developers</sub><br><sub>19,051 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-contributors-in-north-america">🔥<br><sub>Contributors</sub><br><sub>14,210 ranked · 41 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -72,7 +72,7 @@ Every country of North America side by side. Select a count to open that ranking
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇺🇸 <a href="../united-states.md">United States</a> | 🟢 <a href="../united-states.md">100</a> | 12M | 🟢 <a href="../developers/united-states.md">1,000</a> | 🟡 <a href="../contributors/united-states.md">806</a> |
+| 🇺🇸 <a href="../united-states.md">United States</a> | 🟢 <a href="../united-states.md">100</a> | 12M | 🟢 <a href="../developers/united-states.md">1,000</a> | 🟡 <a href="../contributors/united-states.md">814</a> |
 | 🇨🇦 <a href="../canada.md">Canada</a> | 🟢 <a href="../canada.md">100</a> | 2.1M | 🟢 <a href="../developers/canada.md">1,000</a> | 🟡 <a href="../contributors/canada.md">1,000</a> |
 | 🇧🇲 <a href="../bermuda.md">Bermuda</a> | 🟡 <a href="../bermuda.md">100</a> | 8.5k | 🟢 <a href="../developers/bermuda.md">275</a> | 🟢 <a href="../contributors/bermuda.md">86</a> |
 | 🇬🇱 <a href="../greenland.md">Greenland</a> | 🟡 <a href="../greenland.md">100</a> | 3.9k | 🟢 <a href="../developers/greenland.md">173</a> | 🟢 <a href="../contributors/greenland.md">52</a> |
@@ -86,9 +86,9 @@ Every country of North America side by side. Select a count to open that ranking
 | 🇸🇻 <a href="../el-salvador.md">El Salvador</a> | 🟢 <a href="../el-salvador.md">100</a> | 92k | 🟢 <a href="../developers/el-salvador.md">1,000</a> | 🟡 <a href="../contributors/el-salvador.md">1,000</a> |
 | 🇨🇷 <a href="../costa-rica.md">Costa Rica</a> | 🟢 <a href="../costa-rica.md">100</a> | 22k | 🟡 <a href="../developers/costa-rica.md">1,000</a> | 🟡 <a href="../contributors/costa-rica.md">1,000</a> |
 | 🇬🇹 <a href="../guatemala.md">Guatemala</a> | 🟡 <a href="../guatemala.md">100</a> | 15k | 🟡 <a href="../developers/guatemala.md">1,000</a> | 🟡 <a href="../contributors/guatemala.md">1,000</a> |
-| 🇵🇦 <a href="../panama.md">Panama</a> | 🟡 <a href="../panama.md">100</a> | 13k | 🟢 <a href="../developers/panama.md">1,000</a> | 🟡 <a href="../contributors/panama.md">812</a> |
-| 🇭🇳 <a href="../honduras.md">Honduras</a> | 🟡 <a href="../honduras.md">100</a> | 4.7k | 🟢 <a href="../developers/honduras.md">1,000</a> | 🟡 <a href="../contributors/honduras.md">873</a> |
-| 🇳🇮 <a href="../nicaragua.md">Nicaragua</a> | 🟡 <a href="../nicaragua.md">100</a> | 4.5k | 🟢 <a href="../developers/nicaragua.md">1,000</a> | 🟡 <a href="../contributors/nicaragua.md">921</a> |
+| 🇵🇦 <a href="../panama.md">Panama</a> | 🟡 <a href="../panama.md">100</a> | 13k | 🟢 <a href="../developers/panama.md">1,000</a> | 🟡 <a href="../contributors/panama.md">814</a> |
+| 🇭🇳 <a href="../honduras.md">Honduras</a> | 🟡 <a href="../honduras.md">100</a> | 4.7k | 🟢 <a href="../developers/honduras.md">1,000</a> | 🟡 <a href="../contributors/honduras.md">875</a> |
+| 🇳🇮 <a href="../nicaragua.md">Nicaragua</a> | 🟡 <a href="../nicaragua.md">100</a> | 4.5k | 🟢 <a href="../developers/nicaragua.md">1,000</a> | 🟡 <a href="../contributors/nicaragua.md">926</a> |
 | 🇧🇿 <a href="../belize.md">Belize</a> | 🟡 <a href="../belize.md">100</a> | 800 | 🟢 <a href="../developers/belize.md">373</a> | 🟢 <a href="../contributors/belize.md">130</a> |
 
 ### Caribbean
@@ -96,7 +96,7 @@ Every country of North America side by side. Select a count to open that ranking
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
 | 🇹🇹 <a href="../trinidad-tobago.md">Trinidad &amp; Tobago</a> | 🟡 <a href="../trinidad-tobago.md">100</a> | 64k | 🟢 <a href="../developers/trinidad-tobago.md">854</a> | 🟢 <a href="../contributors/trinidad-tobago.md">325</a> |
-| 🇵🇷 <a href="../puerto-rico.md">Puerto Rico</a> | 🟡 <a href="../puerto-rico.md">100</a> | 50k | 🟢 <a href="../developers/puerto-rico.md">1,000</a> | 🟡 <a href="../contributors/puerto-rico.md">729</a> |
+| 🇵🇷 <a href="../puerto-rico.md">Puerto Rico</a> | 🟡 <a href="../puerto-rico.md">100</a> | 50k | 🟢 <a href="../developers/puerto-rico.md">1,000</a> | 🟡 <a href="../contributors/puerto-rico.md">731</a> |
 | 🇯🇲 <a href="../jamaica.md">Jamaica</a> | 🟡 <a href="../jamaica.md">100</a> | 21k | 🟢 <a href="../developers/jamaica.md">1,000</a> | 🟢 <a href="../contributors/jamaica.md">597</a> |
 | 🇩🇴 <a href="../dominican-republic.md">Dominican Republic</a> | 🟢 <a href="../dominican-republic.md">100</a> | 20k | 🟡 <a href="../developers/dominican-republic.md">1,000</a> | 🟡 <a href="../contributors/dominican-republic.md">1,000</a> |
 | 🇬🇩 <a href="../grenada.md">Grenada</a> | 🟡 <a href="../grenada.md">100</a> | 18k | 🟢 <a href="../developers/grenada.md">1,000</a> | 🟡 <a href="../contributors/grenada.md">673</a> |

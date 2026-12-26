@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/100-redteam-projects"><b>kurogai/100-redteam-projects</b></a><br><sub>Projects for security students</sub></td>
-<td align="right"><b>2,948</b></td>
+<td align="right"><b>2,950</b></td>
 <td align="right">419</td>
 <td>Python</td>
 </tr>

@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/ustreamer"><b>pikvm/ustreamer</b></a><br><sub>µStreamer - Lightweight and fast MJPEG-HTTP streamer</sub></td>
-<td align="right"><b>2,050</b></td>
-<td align="right">290</td>
+<td align="right"><b>2,051</b></td>
+<td align="right">291</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>1,995</b></td>
+<td align="right"><b>1,998</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/stachenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stachenov/quazip"><b>stachenov/quazip</b></a><br><sub>Qt/C++ wrapper over minizip</sub></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>701</b></td>
 <td align="right">252</td>
 <td>C++</td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/chromealex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chromealex/ecs"><b>chromealex/ecs</b></a><br><sub>ECS for Unity with full game state automatic rollbacks</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 105 in round 1.
+- **Location discovery:** term 30 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

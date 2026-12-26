@@ -39,15 +39,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX"><b>Dark-Xploit/CypherX</b></a><br><sub>𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.</sub></td>
-<td align="right"><b>2,979</b></td>
-<td align="right">7,839</td>
+<td align="right"><b>2,980</b></td>
+<td align="right">7,843</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
-<td align="right"><b>2,643</b></td>
-<td align="right">339</td>
+<td align="right"><b>2,648</b></td>
+<td align="right">342</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
-<td align="right"><b>2,006</b></td>
+<td align="right"><b>2,005</b></td>
 <td align="right">279</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/JohnTroony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnTroony/php-webshells"><b>JohnTroony/php-webshells</b></a><br><sub>Common PHP webshells you might need for your Penetration Testing assignments or CTF challenges. Do not host the file(s)…</sub></td>
-<td align="right"><b>1,962</b></td>
-<td align="right">747</td>
+<td align="right"><b>1,963</b></td>
+<td align="right">745</td>
 <td>PHP</td>
 </tr>
 <tr>

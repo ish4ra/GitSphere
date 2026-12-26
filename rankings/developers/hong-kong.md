@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>10,830</b></td>
+<td align="right"><b>10,831</b></td>
 <td align="right">153</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/edmundhung"><img src="https://avatars.githubusercontent.com/u/8258047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edmundhung"><b>Edmund Hung</b></a><br><sub>&#64;edmundhung</sub></td>
-<td align="right"><b>446</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">66</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -934,11 +934,11 @@
 | 292 | [Jacky Kong](https://github.com/jackykongfz) <sub>&#64;jackykongfz</sub> | **144** | 24 | <sub>Hong Kong</sub> |
 | 293 | [Gauthier](https://github.com/gotson) <sub>&#64;gotson</sub> | **144** | 19 | <sub>Hong Kong</sub> |
 | 294 | [Siyan Dong](https://github.com/siyandong) <sub>&#64;siyandong</sub> | **143** | 55 | <sub>HKSAR</sub> |
-| 295 | [Eric Long](https://github.com/hack3ric) <sub>&#64;hack3ric</sub> | **142** | 153 | <sub>Hong Kong</sub> |
-| 296 | [Raghu Saxena](https://github.com/ckcr4lyf) <sub>&#64;ckcr4lyf</sub> | **142** | 121 | <sub>Hong Kong</sub> |
-| 297 | [Deen](https://github.com/caibirdme) <sub>&#64;caibirdme</sub> | **142** | 65 | <sub>HongKong</sub> |
-| 298 | [Jas](https://github.com/jin-s13) <sub>&#64;jin-s13</sub> | **142** | 38 | <sub>Hong Kong</sub> |
-| 299 | [Yi Ma](https://github.com/yimaeecs) <sub>&#64;yimaeecs</sub> | **142** | 1 | <sub>Hong Kong</sub> |
+| 295 | [Raghu Saxena](https://github.com/ckcr4lyf) <sub>&#64;ckcr4lyf</sub> | **142** | 121 | <sub>Hong Kong</sub> |
+| 296 | [Deen](https://github.com/caibirdme) <sub>&#64;caibirdme</sub> | **142** | 65 | <sub>HongKong</sub> |
+| 297 | [Jas](https://github.com/jin-s13) <sub>&#64;jin-s13</sub> | **142** | 38 | <sub>Hong Kong</sub> |
+| 298 | [Yi Ma](https://github.com/yimaeecs) <sub>&#64;yimaeecs</sub> | **142** | 1 | <sub>Hong Kong</sub> |
+| 299 | [Eric Long](https://github.com/hack3ric) <sub>&#64;hack3ric</sub> | **141** | 153 | <sub>Hong Kong</sub> |
 | 300 | [ChenxinAn](https://github.com/ChenxinAn-fdu) <sub>&#64;ChenxinAn-fdu</sub> | **141** | 17 | <sub>Hong Kong</sub> |
 | 301 | [Daisy Gao](https://github.com/daisygao) <sub>&#64;daisygao</sub> | **141** | 5 | <sub>Hong Kong</sub> |
 | 302 | [MilkSU](https://github.com/MilkSU-Official) <sub>&#64;MilkSU-Official</sub> | **140** | 38 | <sub>Hong Kong</sub> |
@@ -951,15 +951,15 @@
 | 309 | [Tianhe Wu](https://github.com/TianheWu) <sub>&#64;TianheWu</sub> | **138** | 51 | <sub>Hong Kong</sub> |
 | 310 | [Zj-BinXia](https://github.com/Zj-BinXia) <sub>&#64;Zj-BinXia</sub> | **137** | 19 | <sub>Hong Kong</sub> |
 | 311 | [Kevin Leung](https://github.com/kevinresol) <sub>&#64;kevinresol</sub> | **136** | 393 | <sub>Sydney / Hong Kong</sub> |
-| 312 | [0x0E](https://github.com/WayneTimer) <sub>&#64;WayneTimer</sub> | **136** | 48 | <sub>Hong Kong</sub> |
-| 313 | [Li Hao](https://github.com/cpsxhao) <sub>&#64;cpsxhao</sub> | **136** | 21 | <sub>Hong Kong / Beijing</sub> |
-| 314 | [Wei Ma](https://github.com/Lemma1) <sub>&#64;Lemma1</sub> | **136** | 15 | <sub>Hong Kong</sub> |
-| 315 | [Sansa Gong](https://github.com/summmeer) <sub>&#64;summmeer</sub> | **136** | 15 | <sub>Hong Kong</sub> |
-| 316 | [Runsen Xu](https://github.com/RunsenXu) <sub>&#64;RunsenXu</sub> | **135** | 4 | <sub>Hong Kong</sub> |
-| 317 | [Chun](https://github.com/chunlaw) <sub>&#64;chunlaw</sub> | **134** | 73 | <sub>Hong Kong</sub> |
-| 318 | [graphemecluster](https://github.com/graphemecluster) <sub>&#64;graphemecluster</sub> | **134** | 71 | <sub>Hong Kong</sub> |
-| 319 | [Quanxiang Liu](https://github.com/Immortalqx) <sub>&#64;Immortalqx</sub> | **134** | 53 | <sub>Hong Kong</sub> |
-| 320 | [Miaoqian Lin](https://github.com/Yuuoniy) <sub>&#64;Yuuoniy</sub> | **134** | 50 | <sub>HongKong</sub> |
+| 312 | [Li Hao](https://github.com/cpsxhao) <sub>&#64;cpsxhao</sub> | **136** | 21 | <sub>Hong Kong / Beijing</sub> |
+| 313 | [Wei Ma](https://github.com/Lemma1) <sub>&#64;Lemma1</sub> | **136** | 15 | <sub>Hong Kong</sub> |
+| 314 | [Sansa Gong](https://github.com/summmeer) <sub>&#64;summmeer</sub> | **136** | 15 | <sub>Hong Kong</sub> |
+| 315 | [Runsen Xu](https://github.com/RunsenXu) <sub>&#64;RunsenXu</sub> | **135** | 4 | <sub>Hong Kong</sub> |
+| 316 | [Chun](https://github.com/chunlaw) <sub>&#64;chunlaw</sub> | **134** | 73 | <sub>Hong Kong</sub> |
+| 317 | [graphemecluster](https://github.com/graphemecluster) <sub>&#64;graphemecluster</sub> | **134** | 71 | <sub>Hong Kong</sub> |
+| 318 | [Quanxiang Liu](https://github.com/Immortalqx) <sub>&#64;Immortalqx</sub> | **134** | 53 | <sub>Hong Kong</sub> |
+| 319 | [Miaoqian Lin](https://github.com/Yuuoniy) <sub>&#64;Yuuoniy</sub> | **134** | 50 | <sub>HongKong</sub> |
+| 320 | [0x0E](https://github.com/WayneTimer) <sub>&#64;WayneTimer</sub> | **134** | 48 | <sub>Hong Kong</sub> |
 | 321 | [Xiangtao Kong](https://github.com/Xiangtaokong) <sub>&#64;Xiangtaokong</sub> | **134** | 26 | <sub>HongKong</sub> |
 | 322 | [Andrew Byrd](https://github.com/abyrd) <sub>&#64;abyrd</sub> | **133** | 33 | <sub>Hong Kong</sub> |
 | 323 | [Alex Young](https://github.com/foray1010) <sub>&#64;foray1010</sub> | **133** | 23 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,362 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,379 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

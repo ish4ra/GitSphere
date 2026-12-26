@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r</sub></td>
 <td align="right"><b>134</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,360 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,351 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 18 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

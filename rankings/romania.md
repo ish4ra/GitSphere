@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-vue-spa"><b>cretueusebiu/laravel-vue-spa</b></a><br><sub>A Laravel-Vue SPA starter kit.</sub></td>
-<td align="right"><b>3,013</b></td>
+<td align="right"><b>3,012</b></td>
 <td align="right">920</td>
 <td>PHP</td>
 </tr>
@@ -236,13 +236,13 @@
 <td align="right">31</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/hypersistence-utils"><b>vladmihalcea/hypersistence-utils</b></a><br><sub>The Hypersistence Utils library (previously known as Hibernate Types) gives you Spring and Hibernate utilities that can…</sub></td>
 <td align="right"><b>2,676</b></td>
-<td align="right">398</td>
+<td align="right">399</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/presslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presslabs/gitfs"><b>presslabs/gitfs</b></a><br><sub>Version controlled file system</sub></td>
-<td align="right"><b>2,608</b></td>
+<td align="right"><b>2,610</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
@@ -256,15 +256,15 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,326</b></td>
-<td align="right">164</td>
+<td align="right"><b>2,328</b></td>
+<td align="right">165</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/cthackers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cthackers/adm-zip"><b>cthackers/adm-zip</b></a><br><sub>A Javascript implementation of zip for nodejs. Allows user to create or extract zip files both in memory or to/from disk</sub></td>
 <td align="right"><b>2,188</b></td>
-<td align="right">447</td>
+<td align="right">448</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -277,29 +277,29 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,067</b></td>
-<td align="right">153</td>
+<td align="right"><b>2,071</b></td>
+<td align="right">154</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/rdragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdragos/awesome-mpc"><b>rdragos/awesome-mpc</b></a><br><sub>A curated list of multi party computation resources and links.</sub></td>
-<td align="right"><b>1,998</b></td>
-<td align="right">285</td>
+<td align="right"><b>1,996</b></td>
+<td align="right">286</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/filipdutescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipdutescu/modern-cpp-template"><b>filipdutescu/modern-cpp-template</b></a><br><sub>A template for modern C++ projects using CMake, Clang-Format, CI, unit testing and more, with support for downstream in…</sub></td>
-<td align="right"><b>1,924</b></td>
+<td align="right"><b>1,925</b></td>
 <td align="right">222</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
-<td align="right"><b>1,920</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,924</b></td>
+<td align="right">87</td>
 <td>Swift</td>
 </tr>
 <tr>

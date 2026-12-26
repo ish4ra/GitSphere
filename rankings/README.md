@@ -67,8 +67,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 14 | 🇺🇬 [Uganda](./uganda.md) | 🟡 100 | 12k | <sub>has2k1/plotnine · ★ 4.8k</sub> |
 | 15 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟡 100 | 11k | <sub>samccone/bundle-buddy · ★ 2.9k</sub> |
 | 16 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 100 | 10k | <sub>rahul-thakoor/balena-rpiplay · ★ 1.4k</sub> |
-| 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.7k | <sub>kurogai/100-redteam-projects · ★ 2.9k</sub> |
-| 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.6k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
+| 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.7k | <sub>kurogai/100-redteam-projects · ★ 3.0k</sub> |
+| 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.7k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
 | 19 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.4k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
 | 20 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 8.1k | <sub>DivinPrince/quickinbox · ★ 447</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.7k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
@@ -125,7 +125,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 6 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 100 | 981k | <sub>code-yeongyu/oh-my-openagent · ★ 72k</sub> |
 | 7 | 🇹🇼 [Taiwan](./taiwan.md) | 🟢 100 | 892k | <sub>vinta/awesome-python · ★ 342k</sub> |
 | 8 | 🇮🇱 [Israel](./israel.md) | 🟢 100 | 824k | <sub>goldbergyoni/nodebestpractices · ★ 106k</sub> |
-| 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 686k | <sub>f/prompts.chat · ★ 182k</sub> |
+| 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 685k | <sub>f/prompts.chat · ★ 182k</sub> |
 | 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 503k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 172k</sub> |
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 395k | <sub>shanraisshan/claude-code-best-pract… · ★ 76k</sub> |
 | 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 287k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
@@ -139,8 +139,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 111k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
 | 21 | 🇦🇲 [Armenia](./armenia.md) | 🟢 100 | 94k | <sub>nopSolutions/nopCommerce · ★ 10k</sub> |
 | 22 | 🇱🇰 [Sri Lanka](./sri-lanka.md) | 🟢 100 | 90k | <sub>neutralinojs/neutralinojs · ★ 8.7k</sub> |
-| 23 | 🇬🇪 [Georgia](./georgia.md) | 🟢 100 | 76k | <sub>databasus/databasus · ★ 9.5k</sub> |
-| 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 59k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
+| 23 | 🇬🇪 [Georgia](./georgia.md) | 🟢 100 | 77k | <sub>databasus/databasus · ★ 9.5k</sub> |
+| 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 60k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
 | 25 | 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟢 100 | 44k | <sub>orangci/walls-catppuccin-mocha · ★ 3.0k</sub> |
 | 26 | 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟢 100 | 35k | <sub>keylase/nvidia-patch · ★ 4.9k</sub> |
 | 27 | 🇴🇲 [Oman](./oman.md) | 🟡 100 | 27k | <sub>shihabal3amri/DiPlay · ★ 15k</sub> |

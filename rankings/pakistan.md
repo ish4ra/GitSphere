@@ -312,36 +312,36 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/botui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botui/botui"><b>botui/botui</b></a><br><sub>🤖 A JavaScript framework for building conversational UIs</sub></td>
-<td align="right"><b>2,897</b></td>
-<td align="right">368</td>
+<td align="right"><b>2,896</b></td>
+<td align="right">367</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/ScrollToPrompt"><b>AhmadHassan-BTed/ScrollToPrompt</b></a><br><sub>Navigation minimap extension for modern AI chat interfaces, injecting responsive scrollbar indicators via Shadow DOM is…</sub></td>
-<td align="right"><b>2,740</b></td>
+<td align="right"><b>2,737</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/GardenPulse"><b>AhmadHassan-BTed/GardenPulse</b></a><br><sub>Method-agnostic smart garden companion built with React Native, Expo, and TypeScript. Adapts to soil, hydro, container,…</sub></td>
-<td align="right"><b>2,729</b></td>
+<td align="right"><b>2,726</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/AuraEconomy"><b>AhmadHassan-BTed/AuraEconomy</b></a><br><sub>Interactive Twitch gamification engine combining C# Streamer.bot pipelines, WAL-mode SQLite, and visual WebSockets over…</sub></td>
-<td align="right"><b>2,716</b></td>
+<td align="right"><b>2,713</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/saifyxpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saifyxpro/HeadlessX"><b>saifyxpro/HeadlessX</b></a><br><sub>The undetected self-hosted browser automation platform. Powered by Camoufox (Firefox) for 0% detection rates. Built for…</sub></td>
-<td align="right"><b>2,380</b></td>
-<td align="right">286</td>
+<td align="right"><b>2,384</b></td>
+<td align="right">285</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mrsaeeddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsaeeddev/free-ai-resources"><b>mrsaeeddev/free-ai-resources</b></a><br><sub>🚀 FREE AI Resources - 🎓 Courses, 👷 Jobs, 📝 Blogs, 🔬 AI Research, and many more - for everyone!</sub></td>
-<td align="right"><b>2,046</b></td>
+<td align="right"><b>2,048</b></td>
 <td align="right">334</td>
 <td>—</td>
 </tr>
@@ -368,8 +368,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/instahack"><b>evildevill/instahack</b></a><br><sub>instahack is a bash &amp; python based script which is officially made to test password strength of Instagram account from…</sub></td>
-<td align="right"><b>1,977</b></td>
-<td align="right">383</td>
+<td align="right"><b>1,981</b></td>
+<td align="right">384</td>
 <td>Shell</td>
 </tr>
 <tr>

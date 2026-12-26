@@ -47,13 +47,13 @@
 <td align="right">4</td>
 <td><img src="https://github.com/UN-GCPDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UN-GCPDS/qt-material"><b>UN-GCPDS/qt-material</b></a><br><sub>Material inspired stylesheet for PySide2, PySide6, PyQt5 and PyQt6</sub></td>
 <td align="right"><b>2,861</b></td>
-<td align="right">285</td>
+<td align="right">284</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/santigarcor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santigarcor/laratrust"><b>santigarcor/laratrust</b></a><br><sub>Handle roles and permissions in your Laravel application</sub></td>
-<td align="right"><b>2,275</b></td>
+<td align="right"><b>2,276</b></td>
 <td align="right">379</td>
 <td>PHP</td>
 </tr>

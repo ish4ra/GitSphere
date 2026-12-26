@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay · 138 followers</sub></td>
+<td><a href="https://github.com/kinleyrabgay"><img src="https://avatars.githubusercontent.com/u/128965756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinleyrabgay"><b>Kinley Rabgay</b></a><br><sub>&#64;kinleyrabgay · 140 followers</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">403</td>
 <td align="right">3</td>

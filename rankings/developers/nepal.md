@@ -746,16 +746,16 @@
 | 112 | [Pratish Shrestha](https://github.com/pratishshr) <sub>&#64;pratishshr</sub> | **145** | 59 | <sub>Kathmandu, Nepal</sub> |
 | 113 | [Akash Adhikari](https://github.com/akashadhikari) <sub>&#64;akashadhikari</sub> | **143** | 114 | <sub>Nepal</sub> |
 | 114 | [Aashish Karki](https://github.com/Aashish079) <sub>&#64;Aashish079</sub> | **143** | 80 | <sub>Lalitpur, Kathmandu</sub> |
-| 115 | [Er. Shiva K. Shrestha](https://github.com/ErSKS) <sub>&#64;ErSKS</sub> | **142** | 115 | <sub>Libali, Bhaktapur, Nepal</sub> |
-| 116 | [Pawan Paudel](https://github.com/pawanpaudel93) <sub>&#64;pawanpaudel93</sub> | **141** | 203 | <sub>Nepal</sub> |
-| 117 | [Dev Gautam Kumar (Nikhil Anand)](https://github.com/devsdenepal) <sub>&#64;devsdenepal</sub> | **141** | 187 | <sub>Nepal</sub> |
-| 118 | [akasky](https://github.com/akasrai) <sub>&#64;akasrai</sub> | **140** | 59 | <sub>Kathmandu, Nepal</sub> |
-| 119 | [Bipin Thapa](https://github.com/bipin0x01) <sub>&#64;bipin0x01</sub> | **139** | 130 | <sub>Nepal</sub> |
+| 115 | [Pawan Paudel](https://github.com/pawanpaudel93) <sub>&#64;pawanpaudel93</sub> | **141** | 203 | <sub>Nepal</sub> |
+| 116 | [Dev Gautam Kumar (Nikhil Anand)](https://github.com/devsdenepal) <sub>&#64;devsdenepal</sub> | **141** | 187 | <sub>Nepal</sub> |
+| 117 | [Er. Shiva K. Shrestha](https://github.com/ErSKS) <sub>&#64;ErSKS</sub> | **141** | 115 | <sub>Libali, Bhaktapur, Nepal</sub> |
+| 118 | [Bipin Thapa](https://github.com/bipin0x01) <sub>&#64;bipin0x01</sub> | **140** | 130 | <sub>Nepal</sub> |
+| 119 | [akasky](https://github.com/akasrai) <sub>&#64;akasrai</sub> | **140** | 59 | <sub>Kathmandu, Nepal</sub> |
 | 120 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **138** | 155 | <sub>Bharatpur 5, Nepal</sub> |
 | 121 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **138** | 58 | <sub>Gauradaha - jhapa</sub> |
-| 122 | [Rujal Acharya](https://github.com/RujalAcharya) <sub>&#64;RujalAcharya</sub> | **138** | 53 | <sub>Kathmandu, Nepal</sub> |
+| 122 | [Rujal Acharya](https://github.com/RujalAcharya) <sub>&#64;RujalAcharya</sub> | **138** | 54 | <sub>Kathmandu, Nepal</sub> |
 | 123 | [NIranjan Lamichhane](https://github.com/NiranjanNlc) <sub>&#64;NiranjanNlc</sub> | **137** | 120 | <sub>Kathmandu, Nepal</sub> |
-| 124 | [Shankar Acharya](https://github.com/ShankarXD) <sub>&#64;ShankarXD</sub> | **136** | 21 | <sub>Nepal</sub> |
+| 124 | [Shankar Acharya](https://github.com/ShankarXD) <sub>&#64;ShankarXD</sub> | **136** | 23 | <sub>Nepal</sub> |
 | 125 | [Roshan Chaudhary](https://github.com/Roshanchau) <sub>&#64;Roshanchau</sub> | **135** | 66 | <sub>Kathmandu/Nepal</sub> |
 | 126 | [Sudarshan Dhakal](https://github.com/realsudarshan) <sub>&#64;realsudarshan</sub> | **135** | 64 | <sub>Kathmandu,Nepal</sub> |
 | 127 | [Sagar Tamang](https://github.com/mi5t4n) <sub>&#64;mi5t4n</sub> | **135** | 58 | <sub>Biratnagar, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,392 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,390 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

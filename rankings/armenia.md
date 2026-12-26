@@ -68,20 +68,20 @@
 <td align="right">7</td>
 <td><img src="https://github.com/modularcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modularcode/modular-admin-html"><b>modularcode/modular-admin-html</b></a><br><sub>ModularAdmin - Free Dashboard Theme Built On Bootstrap 4 &#124; HTML Version</sub></td>
 <td align="right"><b>2,967</b></td>
-<td align="right">792</td>
+<td align="right">791</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/NarHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarHakobyan/awesome-nest-boilerplate"><b>NarHakobyan/awesome-nest-boilerplate</b></a><br><sub>Awesome NestJS Boilerplate 😍, Typescript 💪, Postgres 🎉, TypeORM 🥳</sub></td>
-<td align="right"><b>2,823</b></td>
+<td align="right"><b>2,822</b></td>
 <td align="right">520</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky-2"><b>ai-forever/Kandinsky-2</b></a><br><sub>Kandinsky 2 — multilingual text2image latent diffusion model</sub></td>
-<td align="right"><b>2,814</b></td>
+<td align="right"><b>2,815</b></td>
 <td align="right">318</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ru-gpts"><b>ai-forever/ru-gpts</b></a><br><sub>Russian GPT3 models.</sub></td>
-<td align="right"><b>2,091</b></td>
+<td align="right"><b>2,090</b></td>
 <td align="right">430</td>
 <td>Python</td>
 </tr>

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:28.920Z",
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
-"termIndex": 1,
+"termIndex": 4,
 "specIndex": 0,
-"active": {"term":"Algérie","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-25T20:37:06.006Z","stats":{"pages":10}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":373,"pages":311,"accounts":13017},
-"updatedAt": "2026-12-25T20:37:06.006Z"
+"stats": {"requests":379,"pages":317,"accounts":13068},
+"updatedAt": "2026-12-26T02:22:22.016Z"
 }

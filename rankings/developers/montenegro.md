@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/gornostay25"><img src="https://avatars.githubusercontent.com/u/36516130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gornostay25"><b>Volodymyr Palamar</b></a><br><sub>&#64;gornostay25</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
@@ -940,8 +940,8 @@
 | 298 | [Danila Sklovskii](https://github.com/sklit-dsk) <sub>&#64;sklit-dsk</sub> | **5** | 28 | <sub>Podgorica, Montenegro</sub> |
 | 299 | [Roman Andreev](https://github.com/voodooism) <sub>&#64;voodooism</sub> | **5** | 25 | <sub>Montenegro</sub> |
 | 300 | [Aleksei](https://github.com/zenalex) <sub>&#64;zenalex</sub> | **5** | 25 | <sub>Budva, Montenegro</sub> |
-| 301 | [Milos Odalovic](https://github.com/milosodalovic) <sub>&#64;milosodalovic</sub> | **5** | 22 | <sub>Montenegro</sub> |
-| 302 | [Stanislav Obrazcoff](https://github.com/Obrazcoff) <sub>&#64;Obrazcoff</sub> | **5** | 22 | <sub>Montenegro</sub> |
+| 301 | [Stanislav Obrazcoff](https://github.com/Obrazcoff) <sub>&#64;Obrazcoff</sub> | **5** | 23 | <sub>Montenegro</sub> |
+| 302 | [Milos Odalovic](https://github.com/milosodalovic) <sub>&#64;milosodalovic</sub> | **5** | 22 | <sub>Montenegro</sub> |
 | 303 | [Anton Larionov](https://github.com/anlar) <sub>&#64;anlar</sub> | **5** | 21 | <sub>Montenegro</sub> |
 | 304 | [Andrey Skuratovsky](https://github.com/askuratovsky) <sub>&#64;askuratovsky</sub> | **5** | 21 | <sub>Podgorica, Montenegro</sub> |
 | 305 | [Schrammel](https://github.com/Schrammel) <sub>&#64;Schrammel</sub> | **5** | 21 | <sub>Montenegro</sub> |

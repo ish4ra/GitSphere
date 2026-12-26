@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/dresende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dresende/node-orm2"><b>dresende/node-orm2</b></a><br><sub>Object Relational Mapping</sub></td>
-<td align="right"><b>3,041</b></td>
+<td align="right"><b>3,042</b></td>
 <td align="right">363</td>
 <td>JavaScript</td>
 </tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
-<td align="right"><b>2,972</b></td>
-<td align="right">761</td>
+<td align="right"><b>2,968</b></td>
+<td align="right">762</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -305,21 +305,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/joaocarvalhoopen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaocarvalhoopen/How_to_learn_modern_Rust"><b>joaocarvalhoopen/How&#95;to&#95;learn&#95;modern&#95;Rust</b></a><br><sub>A guide to the adventurer.</sub></td>
-<td align="right"><b>2,697</b></td>
+<td align="right"><b>2,696</b></td>
 <td align="right">79</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/satazor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satazor/js-spark-md5"><b>satazor/js-spark-md5</b></a><br><sub>Lightning fast normal and incremental md5 for javascript</sub></td>
-<td align="right"><b>2,607</b></td>
+<td align="right"><b>2,606</b></td>
 <td align="right">449</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/eglot"><b>joaotavora/eglot</b></a><br><sub>A client for Language Server Protocol servers</sub></td>
-<td align="right"><b>2,578</b></td>
+<td align="right"><b>2,577</b></td>
 <td align="right">212</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -333,21 +333,21 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/termwind"><b>nunomaduro/termwind</b></a><br><sub>🍃 In short, it&#39;s like Tailwind CSS, but for the PHP command-line applications.</sub></td>
-<td align="right"><b>2,504</b></td>
+<td align="right"><b>2,507</b></td>
 <td align="right">94</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/pakerwreah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakerwreah/Calendr"><b>pakerwreah/Calendr</b></a><br><sub>Menu bar calendar for macOS - MVVM &#124; RxSwift &#124; AppKit &#124; SwiftUI</sub></td>
-<td align="right"><b>2,494</b></td>
-<td align="right">110</td>
+<td align="right"><b>2,493</b></td>
+<td align="right">109</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,476</b></td>
+<td align="right"><b>2,480</b></td>
 <td align="right">168</td>
 <td>Python</td>
 </tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/justdjango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justdjango/django-ecommerce"><b>justdjango/django-ecommerce</b></a><br><sub>An e-commerce website built with Django</sub></td>
-<td align="right"><b>2,366</b></td>
-<td align="right">1,718</td>
+<td align="right"><b>2,365</b></td>
+<td align="right">1,719</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/auto-subtitle"><b>m1guelpf/auto-subtitle</b></a><br><sub>Automatically generate and overlay subtitles for any video.</sub></td>
-<td align="right"><b>2,303</b></td>
-<td align="right">371</td>
+<td align="right"><b>2,305</b></td>
+<td align="right">370</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -395,29 +395,29 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
+<td align="right"><b>2,188</b></td>
+<td align="right">431</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
 <td align="right"><b>2,186</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,167</b></td>
-<td align="right">420</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">56</td>
 <td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/py2rs"><b>rochacbruno/py2rs</b></a><br><sub>A quick reference guide for the Pythonista in the process of becoming a Rustacean</sub></td>
-<td align="right"><b>2,093</b></td>
+<td align="right"><b>2,092</b></td>
 <td align="right">75</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/r00t-3xp10it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r00t-3xp10it/venom"><b>r00t-3xp10it/venom</b></a><br><sub>venom - C2 shellcode generator/compiler/handler</sub></td>
-<td align="right"><b>1,974</b></td>
+<td align="right"><b>1,975</b></td>
 <td align="right">598</td>
 <td>Shell</td>
 </tr>

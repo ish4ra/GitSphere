@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
-<td align="right"><b>2,104</b></td>
-<td align="right">180</td>
+<td align="right"><b>2,106</b></td>
+<td align="right">181</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/michalmalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalmalik/linux-re-101"><b>michalmalik/linux-re-101</b></a><br><sub>A collection of resources for linux reverse engineering</sub></td>
-<td align="right"><b>2,087</b></td>
+<td align="right"><b>2,088</b></td>
 <td align="right">366</td>
 <td>—</td>
 </tr>

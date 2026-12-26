@@ -151,15 +151,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_next_14_ai_prompt_sharing"><b>adrianhajdin/project&#95;next&#95;14&#95;ai&#95;prompt&#95;sharing</b></a><br><sub>Next.js recently became the official React framework as outlined in React docs. In this course, you&#39;ll learn the most i…</sub></td>
-<td align="right"><b>2,952</b></td>
+<td align="right"><b>2,951</b></td>
 <td align="right">432</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/healthcare"><b>adrianhajdin/healthcare</b></a><br><sub>Build a healthcare platform that streamlines patient registration, appointment scheduling, and medical records, and lea…</sub></td>
-<td align="right"><b>2,712</b></td>
-<td align="right">766</td>
+<td align="right"><b>2,711</b></td>
+<td align="right">765</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/ipsum"><b>stamparm/ipsum</b></a><br><sub>Daily feed of bad IPs (with blacklist hit scores)</sub></td>
-<td align="right"><b>2,462</b></td>
+<td align="right"><b>2,471</b></td>
 <td align="right">182</td>
 <td>—</td>
 </tr>
@@ -186,15 +186,15 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ecommerce_sanity_stripe"><b>adrianhajdin/ecommerce&#95;sanity&#95;stripe</b></a><br><sub>Modern Full Stack ECommerce Application with Stripe</sub></td>
-<td align="right"><b>2,320</b></td>
+<td align="right"><b>2,321</b></td>
 <td align="right">691</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/uber"><b>adrianhajdin/uber</b></a><br><sub>Build a full-stack Uber Clone Application with Expo’s latest features and lightning-fast edge-ready Postgres database i…</sub></td>
-<td align="right"><b>2,217</b></td>
-<td align="right">763</td>
+<td align="right"><b>2,219</b></td>
+<td align="right">761</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 775 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 145 in round 1.
+- **Location discovery:** term 26 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

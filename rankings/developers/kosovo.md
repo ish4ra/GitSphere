@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/naimsulejmani"><img src="https://avatars.githubusercontent.com/u/12331526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naimsulejmani"><b>Naim Sulejmani</b></a><br><sub>&#64;naimsulejmani</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">163</td>
+<td align="right">169</td>
 <td><sub>Fushë Kosovë, Republic of Kosovo</sub></td>
 </tr>
 <tr>

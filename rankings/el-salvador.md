@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,915</b></td>
-<td align="right">269</td>
+<td align="right"><b>2,918</b></td>
+<td align="right">270</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/MotionPlanning"><b>zhm-real/MotionPlanning</b></a><br><sub>Motion planning algorithms commonly used on autonomous vehicles. (path planning + path tracking)</sub></td>
-<td align="right"><b>2,768</b></td>
+<td align="right"><b>2,767</b></td>
 <td align="right">637</td>
 <td>Python</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/gokceneraslan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokceneraslan/awesome-deepbio"><b>gokceneraslan/awesome-deepbio</b></a><br><sub>A curated list of awesome deep learning applications in the field of computational biology</sub></td>
-<td align="right"><b>1,993</b></td>
+<td align="right"><b>1,995</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>

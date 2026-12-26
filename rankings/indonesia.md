@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
-<td align="right"><b>2,982</b></td>
-<td align="right">574</td>
+<td align="right"><b>2,983</b></td>
+<td align="right">573</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mubeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubeng/mubeng"><b>mubeng/mubeng</b></a><br><sub>An incredibly fast proxy checker &amp; IP rotator with ease.</sub></td>
-<td align="right"><b>2,823</b></td>
+<td align="right"><b>2,825</b></td>
 <td align="right">282</td>
 <td>Go</td>
 </tr>
@@ -228,58 +228,58 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/subosito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subosito/flutter-action"><b>subosito/flutter-action</b></a><br><sub>Flutter environment for use in GitHub Actions. It works on Linux, Windows, and macOS.</sub></td>
-<td align="right"><b>2,627</b></td>
+<td align="right"><b>2,628</b></td>
 <td align="right">275</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,386</b></td>
-<td align="right">326</td>
+<td align="right"><b>2,403</b></td>
+<td align="right">328</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Ranginang67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ranginang67/DarkFly-Tool"><b>Ranginang67/DarkFly-Tool</b></a><br><sub>DarkFly tool V.4.0</sub></td>
-<td align="right"><b>2,039</b></td>
+<td align="right"><b>2,043</b></td>
 <td align="right">417</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/mgilangjanuar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgilangjanuar/teledrive"><b>mgilangjanuar/teledrive</b></a> <sub>archived</sub><br><sub>The Google Drive/OneDrive/etc alternative using Telegram API</sub></td>
-<td align="right"><b>2,037</b></td>
-<td align="right">894</td>
+<td align="right"><b>2,036</b></td>
+<td align="right">893</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
-<td align="right"><b>1,985</b></td>
-<td align="right">1,428</td>
+<td align="right"><b>1,987</b></td>
+<td align="right">1,435</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/laravolt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laravolt/avatar"><b>laravolt/avatar</b></a><br><sub>Plug n play avatar, turn name, email, and any other string into beautiful avatar (or gravatar), effortless.</sub></td>
 <td align="right"><b>1,980</b></td>
-<td align="right">187</td>
+<td align="right">188</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
+<td align="right"><b>1,975</b></td>
+<td align="right">222</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/refactory-id.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refactory-id/bootstrap-markdown"><b>refactory-id/bootstrap-markdown</b></a><br><sub>Bootstrap plugin for markdown editing</sub></td>
 <td align="right"><b>1,969</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,967</b></td>
-<td align="right">218</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/null2264.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/null2264/yokai"><b>null2264/yokai</b></a><br><sub>Free and open source manga reader for Android</sub></td>
 <td align="right"><b>1,940</b></td>
-<td align="right">152</td>
+<td align="right">154</td>
 <td>Kotlin</td>
 </tr>
 <tr>

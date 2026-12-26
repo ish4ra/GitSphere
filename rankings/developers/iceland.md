@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/sayapakailinuxpak"><img src="https://avatars.githubusercontent.com/u/55786451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayapakailinuxpak"><b>Eldis Simone</b></a><br><sub>&#64;sayapakailinuxpak</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">21</td>
-<td><sub>Tanjungpinang, Riau Island</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/sinistereagle"><img src="https://avatars.githubusercontent.com/u/220268209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinistereagle"><b>ℜ𝔢𝔫 ݁ᛪ༙</b></a><br><sub>&#64;sinistereagle</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">1</td>
 <td><sub>bsd , jjk or island</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/sayapakailinuxpak"><img src="https://avatars.githubusercontent.com/u/55786451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayapakailinuxpak"><b>Eldis Simone</b></a><br><sub>&#64;sayapakailinuxpak</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">21</td>
+<td><sub>Tanjungpinang, Riau Island</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,185 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 22 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

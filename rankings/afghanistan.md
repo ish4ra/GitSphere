@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcrtc"><b>openlibrecommunity/olcrtc</b></a> <sub>archived</sub><br><sub>using meet services to access web</sub></td>
-<td align="right"><b>2,001</b></td>
-<td align="right">179</td>
+<td align="right"><b>1,999</b></td>
+<td align="right">178</td>
 <td>—</td>
 </tr>
 <tr>

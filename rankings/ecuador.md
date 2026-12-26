@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/Carlos487.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carlos487/awesome-wpf"><b>Carlos487/awesome-wpf</b></a><br><sub>A collection of awesome WPF resources, libraries and UI controls.</sub></td>
 <td align="right"><b>2,173</b></td>
-<td align="right">209</td>
+<td align="right">210</td>
 <td>C#</td>
 </tr>
 <tr>

@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Bohirjon"><img src="https://avatars.githubusercontent.com/u/17494227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bohirjon"><b>Bohirjon Akhmedov</b></a><br><sub>&#64;Bohirjon</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">37</td>
-<td><sub>Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/MirolimMajidov"><img src="https://avatars.githubusercontent.com/u/30924837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MirolimMajidov"><b>Mirolim Majidov</b></a><br><sub>&#64;MirolimMajidov</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">17</td>
 <td><sub>Dushunbe, Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/Bohirjon"><img src="https://avatars.githubusercontent.com/u/17494227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bohirjon"><b>Bohirjon Akhmedov</b></a><br><sub>&#64;Bohirjon</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">37</td>
+<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>

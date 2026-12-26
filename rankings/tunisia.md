@@ -46,21 +46,21 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/anouarbensaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anouarbensaad/vulnx"><b>anouarbensaad/vulnx</b></a><br><sub>vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabiliti…</sub></td>
-<td align="right"><b>2,178</b></td>
+<td align="right"><b>2,179</b></td>
 <td align="right">367</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/SocialBox"><b>Cyb0r9/SocialBox</b></a><br><sub>SocialBox is a Bruteforce Attack Framework &#91; Facebook , Gmail , Instagram ,Twitter &#93; , Coded By Belahsan Ouerghi</sub></td>
-<td align="right"><b>2,119</b></td>
+<td align="right"><b>2,120</b></td>
 <td align="right">544</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Fakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fakerr/git-recall"><b>Fakerr/git-recall</b></a><br><sub>An interactive way to peruse your git history from the terminal</sub></td>
-<td align="right"><b>2,105</b></td>
+<td align="right"><b>2,104</b></td>
 <td align="right">45</td>
 <td>Shell</td>
 </tr>

@@ -67,29 +67,29 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/laravel-migrations-generator"><b>kitloong/laravel-migrations-generator</b></a><br><sub>Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.</sub></td>
-<td align="right"><b>2,865</b></td>
+<td align="right"><b>2,866</b></td>
 <td align="right">288</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fathulfahmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fathulfahmy/aio-usb-drive"><b>fathulfahmy/aio-usb-drive</b></a><br><sub>Curated collection of diagnostic, rescue, and installer tools for building an all-in-one multiboot USB drive.</sub></td>
-<td align="right"><b>2,818</b></td>
+<td align="right"><b>2,820</b></td>
 <td align="right">172</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,686</b></td>
-<td align="right">428</td>
+<td align="right"><b>2,691</b></td>
+<td align="right">429</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-App"><b>EXALAB/AnLinux-App</b></a><br><sub>AnLinux allow you to run Linux on Android without root access.</sub></td>
-<td align="right"><b>2,383</b></td>
-<td align="right">355</td>
+<td align="right"><b>2,384</b></td>
+<td align="right">356</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
 <td align="right"><b>2,020</b></td>
-<td align="right">254</td>
+<td align="right">255</td>
 <td>Java</td>
 </tr>
 <tr>

@@ -368,8 +368,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/awesome-nodejs-security"><b>lirantal/awesome-nodejs-security</b></a><br><sub>Awesome Node.js Security resources</sub></td>
-<td align="right"><b>3,070</b></td>
-<td align="right">345</td>
+<td align="right"><b>3,071</b></td>
+<td align="right">348</td>
 <td>—</td>
 </tr>
 <tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/sagiegurari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagiegurari/cargo-make"><b>sagiegurari/cargo-make</b></a><br><sub>Rust task runner and build tool.</sub></td>
-<td align="right"><b>2,967</b></td>
+<td align="right"><b>2,969</b></td>
 <td align="right">149</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/graphene"><b>jondot/graphene</b></a><br><sub>Graphene is a realtime dashboard &amp; graphing toolkit based on D3 and Backbone.</sub></td>
-<td align="right"><b>2,842</b></td>
+<td align="right"><b>2,841</b></td>
 <td align="right">225</td>
 <td>CSS</td>
 </tr>
@@ -403,35 +403,35 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/assafdori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assafdori/bypass-mdm"><b>assafdori/bypass-mdm</b></a><br><sub>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</sub></td>
-<td align="right"><b>2,766</b></td>
-<td align="right">638</td>
+<td align="right"><b>2,780</b></td>
+<td align="right">639</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/liiight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liiight/notifiers"><b>liiight/notifiers</b></a><br><sub>The easy way to send notifications</sub></td>
 <td align="right"><b>2,737</b></td>
-<td align="right">114</td>
+<td align="right">115</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/kuchin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuchin/awesome-ceo"><b>kuchin/awesome-ceo</b></a><br><sub>A curated and opinionated list of resources for startup founders and leaders of high-growth companies</sub></td>
-<td align="right"><b>2,698</b></td>
+<td align="right"><b>2,699</b></td>
 <td align="right">302</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/oxsecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxsecurity/megalinter"><b>oxsecurity/megalinter</b></a><br><sub>🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and secur…</sub></td>
-<td align="right"><b>2,683</b></td>
-<td align="right">334</td>
+<td align="right"><b>2,685</b></td>
+<td align="right">335</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/vest"><b>ealush/vest</b></a><br><sub>Vest ✅ Declarative validations framework</sub></td>
-<td align="right"><b>2,670</b></td>
+<td align="right"><b>2,672</b></td>
 <td align="right">98</td>
 <td>TypeScript</td>
 </tr>
@@ -452,21 +452,21 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Desktop"><b>Lightricks/LTX-Desktop</b></a><br><sub>An open-source desktop app for generating videos with LTX models</sub></td>
-<td align="right"><b>2,561</b></td>
-<td align="right">494</td>
+<td align="right"><b>2,581</b></td>
+<td align="right">495</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nirsky/react-native-size-matters"><b>nirsky/react-native-size-matters</b></a><br><sub>A lightweight, zero-dependencies, React-Native utility belt for scaling the size of your apps UI across different sized…</sub></td>
 <td align="right"><b>2,517</b></td>
-<td align="right">154</td>
+<td align="right">153</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/sk3pp3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sk3pp3r/cheat-sheet-pdf"><b>sk3pp3r/cheat-sheet-pdf</b></a><br><sub>📜 A Cheat-Sheet Collection from the WWW</sub></td>
-<td align="right"><b>2,465</b></td>
+<td align="right"><b>2,466</b></td>
 <td align="right">769</td>
 <td>HTML</td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/elai950.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elai950/AlertToast"><b>elai950/AlertToast</b></a><br><sub>Create Apple-like alerts &amp; toasts using SwiftUI</sub></td>
 <td align="right"><b>2,444</b></td>
-<td align="right">225</td>
+<td align="right">224</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/NoamB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoamB/sorcery"><b>NoamB/sorcery</b></a><br><sub>Magical authentication for Rails 3 &amp; 4</sub></td>
 <td align="right"><b>2,292</b></td>
-<td align="right">369</td>
+<td align="right">368</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -500,29 +500,29 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/wusimpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wusimpl/AntigravityQuotaWatcher"><b>wusimpl/AntigravityQuotaWatcher</b></a><br><sub>Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)</sub></td>
-<td align="right"><b>2,272</b></td>
-<td align="right">108</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/LIJI32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LIJI32/SameBoy"><b>LIJI32/SameBoy</b></a><br><sub>Game Boy and Game Boy Color emulator written in C</sub></td>
+<td align="right"><b>2,270</b></td>
+<td align="right">308</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/LIJI32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LIJI32/SameBoy"><b>LIJI32/SameBoy</b></a><br><sub>Game Boy and Game Boy Color emulator written in C</sub></td>
-<td align="right"><b>2,269</b></td>
-<td align="right">305</td>
-<td>C</td>
+<td><img src="https://github.com/wusimpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wusimpl/AntigravityQuotaWatcher"><b>wusimpl/AntigravityQuotaWatcher</b></a><br><sub>Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)</sub></td>
+<td align="right"><b>2,270</b></td>
+<td align="right">108</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/adirh3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adirh3/Fluent-Search"><b>adirh3/Fluent-Search</b></a><br><sub>Official repository for Fluent Search, use to report issues or ask for a new feature</sub></td>
 <td align="right"><b>2,247</b></td>
-<td align="right">53</td>
+<td align="right">52</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/livecycle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livecycle/preevy"><b>livecycle/preevy</b></a><br><sub>Quickly deploy preview environments to the cloud!</sub></td>
-<td align="right"><b>2,241</b></td>
+<td align="right"><b>2,242</b></td>
 <td align="right">91</td>
 <td>TypeScript</td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/itaysk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaysk/kubectl-neat"><b>itaysk/kubectl-neat</b></a><br><sub>Clean up Kubernetes yaml and json output to make it readable</sub></td>
-<td align="right"><b>2,116</b></td>
+<td align="right"><b>2,115</b></td>
 <td align="right">135</td>
 <td>Go</td>
 </tr>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/szabgab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabgab/awesome-for-non-programmers"><b>szabgab/awesome-for-non-programmers</b></a></td>
-<td align="right"><b>2,061</b></td>
-<td align="right">193</td>
+<td align="right"><b>2,064</b></td>
+<td align="right">194</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/is-website-vulnerable"><b>lirantal/is-website-vulnerable</b></a><br><sub>finds publicly known security vulnerabilities in a website&#39;s frontend JavaScript libraries</sub></td>
-<td align="right"><b>2,043</b></td>
+<td align="right"><b>2,046</b></td>
 <td align="right">126</td>
 <td>JavaScript</td>
 </tr>
@@ -578,21 +578,21 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/MorDavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MorDavid/BruteForceAI"><b>MorDavid/BruteForceAI</b></a><br><sub>Advanced LLM-powered brute-force tool combining AI intelligence with automated login attacks</sub></td>
-<td align="right"><b>1,959</b></td>
-<td align="right">392</td>
+<td align="right"><b>1,961</b></td>
+<td align="right">391</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/amantinband.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amantinband/clean-architecture"><b>amantinband/clean-architecture</b></a><br><sub>The ultimate clean architecture template for .NET applications 💪</sub></td>
-<td align="right"><b>1,932</b></td>
-<td align="right">329</td>
+<td align="right"><b>1,931</b></td>
+<td align="right">328</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/alexpusch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexpusch/rust-magic-patterns"><b>alexpusch/rust-magic-patterns</b></a><br><sub>Magical Rust patterns laid out and simplified</sub></td>
-<td align="right"><b>1,926</b></td>
+<td align="right"><b>1,925</b></td>
 <td align="right">55</td>
 <td>Rust</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 18 | ████████ | 160k | #3 <a href="https://github.com/gitroomhq/postiz-app">gitroomhq/postiz-app</a> |
-| Python | 18 | ████████ | 122k | #11 <a href="https://github.com/cool-RR/PySnooper">cool-RR/PySnooper</a> |
+| Python | 18 | ████████ | 123k | #11 <a href="https://github.com/cool-RR/PySnooper">cool-RR/PySnooper</a> |
 | JavaScript | 15 | ██████▋ | 74k | #8 <a href="https://github.com/goldbergyoni/javascript-testing-best-practices">goldbergyoni/javascript-testing-best-pr…</a> |
 | No language detected | 12 | █████▍ | 184k | #2 <a href="https://github.com/DovAmir/awesome-design-patterns">DovAmir/awesome-design-patterns</a> |
 | Go | 9 | ████ | 25k | #33 <a href="https://github.com/omriharel/deej">omriharel/deej</a> |
@@ -749,7 +749,7 @@
 | CSS | 1 | ▌ | 2.8k | #53 <a href="https://github.com/jondot/graphene">jondot/graphene</a> |
 | HTML | 1 | ▌ | 2.5k | #64 <a href="https://github.com/sk3pp3r/cheat-sheet-pdf">sk3pp3r/cheat-sheet-pdf</a> |
 | Swift | 1 | ▌ | 2.4k | #65 <a href="https://github.com/elai950/AlertToast">elai950/AlertToast</a> |
-| C | 1 | ▌ | 2.3k | #70 <a href="https://github.com/LIJI32/SameBoy">LIJI32/SameBoy</a> |
+| C | 1 | ▌ | 2.3k | #69 <a href="https://github.com/LIJI32/SameBoy">LIJI32/SameBoy</a> |
 | Jupyter Notebook | 1 | ▌ | 1.7k | #88 <a href="https://github.com/cyberark/FuzzyAI">cyberark/FuzzyAI</a> |
 | Assembly | 1 | ▌ | 1.4k | #100 <a href="https://github.com/donno2048/snake">donno2048/snake</a> |
 

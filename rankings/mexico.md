@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Nordic"><b>EliverLara/Nordic</b></a><br><sub>:snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.</sub></td>
-<td align="right"><b>2,753</b></td>
+<td align="right"><b>2,756</b></td>
 <td align="right">133</td>
 <td>CSS</td>
 </tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/bootOS"><b>nanochess/bootOS</b></a><br><sub>bootOS is a monolithic operating system in 512 bytes of x86 machine code.</sub></td>
-<td align="right"><b>2,177</b></td>
+<td align="right"><b>2,178</b></td>
 <td align="right">121</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/alfonsobries.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alfonsobries/vue-tailwind"><b>alfonsobries/vue-tailwind</b></a><br><sub>Vue UI components with configurable classes ready for TailwindCSS</sub></td>
-<td align="right"><b>2,153</b></td>
+<td align="right"><b>2,152</b></td>
 <td align="right">131</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/AdrMXR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrMXR/KitHack"><b>AdrMXR/KitHack</b></a><br><sub>Hacking tools pack &amp; backdoors generator.</sub></td>
-<td align="right"><b>2,119</b></td>
+<td align="right"><b>2,120</b></td>
 <td align="right">266</td>
 <td>Python</td>
 </tr>
