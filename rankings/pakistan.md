@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;395k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;395k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
 
 </div>
 
@@ -704,22 +704,22 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/umarz317.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umarz317/WatchPointer"><b>umarz317/WatchPointer</b></a><br><sub>Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>617</b></td>
 <td align="right">51</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Razee4315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razee4315/Paperling"><b>Razee4315/Paperling</b></a><br><sub>A minimal, distraction-free markdown editor built with Tauri, React, and TypeScript</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">44</td>
+<td align="right"><b>614</b></td>
+<td align="right">45</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Shahrayar123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shahrayar123/Python-Projects"><b>Shahrayar123/Python-Projects</b></a><br><sub>A comprehensive list of Python projects</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">449</td>
+<td align="right"><b>599</b></td>
+<td align="right">448</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 597 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
 - 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

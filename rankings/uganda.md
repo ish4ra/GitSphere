@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/linux-skills"><b>peterbamuhigire/linux-skills</b></a><br><sub>A two-family Linux server management engine — 25 specialist skills, cross-distro shell library, and interactive sk-&#42; sc…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">3</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/vibekit"><b>MUKE-coder/vibekit</b></a><br><sub>A structured framework for building production Next.js SaaS apps with AI tools like Lovable &amp; V0 — without burning $200…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/linux-skills"><b>peterbamuhigire/linux-skills</b></a><br><sub>A two-family Linux server management engine — 25 specialist skills, cross-distro shell library, and interactive sk-&#42; sc…</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">3</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -741,7 +741,7 @@
 | No language detected | 4 | █ | 178 | #40 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | Go | 3 | ▊ | 326 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C# | 3 | ▊ | 241 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
-| Shell | 3 | ▊ | 213 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
+| Shell | 3 | ▊ | 214 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | Java | 3 | ▊ | 147 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
 | Jupyter Notebook | 2 | ▌ | 190 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Dart | 2 | ▌ | 53 | #61 <a href="https://github.com/jjmutumi/tus_client">jjmutumi/tus&#95;client</a> |

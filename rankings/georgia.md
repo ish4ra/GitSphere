@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/themidnightgospel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themidnightgospel/Imposter"><b>themidnightgospel/Imposter</b></a><br><sub>Mocking library with the perfect balance of Performance and Intuitive API</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>652</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/watscho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watscho/express-mongodb-rest-api-boilerplate"><b>watscho/express-mongodb-rest-api-boilerplate</b></a><br><sub>A boilerplate for Node.js apps / Rest API / Authentication from scratch - express, mongodb (mongoose). Typescript</sub></td>
 <td align="right"><b>649</b></td>
-<td align="right">86</td>
+<td align="right">85</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/Talkify"><b>tornikegomareli/Talkify</b></a><br><sub>Lightning-fast, free, local first voice dictation for macOS with on-device transcription</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">41</td>
+<td align="right"><b>608</b></td>
+<td align="right">42</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -243,14 +243,14 @@
 <td align="right">32</td>
 <td><img src="https://github.com/awarebayes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarebayes/RecNN"><b>awarebayes/RecNN</b></a><br><sub>Reinforced Recommendation toolkit built around pytorch 1.7</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">110</td>
+<td align="right">109</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
-<td align="right"><b>583</b></td>
-<td align="right">275</td>
+<td align="right"><b>588</b></td>
+<td align="right">274</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -742,8 +742,8 @@
 | Shell | 3 | █▍ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | HTML | 2 | ▉ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Java | 2 | ▉ | 966 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
-| Swift | 2 | ▉ | 908 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
+| Java | 2 | ▉ | 971 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Swift | 2 | ▉ | 910 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #79 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▌ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 198 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 41 of 166 in round 2.
+- **Location discovery:** term 44 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

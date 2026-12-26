@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/andreogle"><img src="https://avatars.githubusercontent.com/u/4114009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreogle"><b>André Ogle</b></a><br><sub>&#64;andreogle</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">20</td>
 <td><sub>🇰🇾 Cayman Islands</sub></td>
 </tr>

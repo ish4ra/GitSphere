@@ -395,66 +395,66 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">52</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/lingani"><img src="https://avatars.githubusercontent.com/u/5211712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lingani"><b>Malick Lingani</b></a><br><sub>&#64;lingani</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">47</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/rikudosama"><img src="https://avatars.githubusercontent.com/u/20500592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikudosama"><b>Lengam jean bonaventure</b></a><br><sub>&#64;rikudosama</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">46</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/ouedyan"><img src="https://avatars.githubusercontent.com/u/61683979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedyan"><b>Yan Ouedraogo</b></a><br><sub>&#64;ouedyan</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/BoukaryDiallo"><img src="https://avatars.githubusercontent.com/u/163854543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoukaryDiallo"><b>Boukary DIALLO</b></a><br><sub>&#64;BoukaryDiallo</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">48</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/adamsoro0321"><img src="https://avatars.githubusercontent.com/u/88541758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamsoro0321"><b>Asbrain</b></a><br><sub>&#64;adamsoro0321</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">44</td>
 <td><sub>BURKINA FASO , Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/c3d-r1c"><img src="https://avatars.githubusercontent.com/u/53544671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c3d-r1c"><b>Wendemi Cedric Tertuis Tapsoba</b></a><br><sub>&#64;c3d-r1c</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Burkina Faso, Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/issadicko"><img src="https://avatars.githubusercontent.com/u/28827272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issadicko"><b>ISSA HAMADOU DICKO</b></a><br><sub>&#64;issadicko</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Demahrix"><img src="https://avatars.githubusercontent.com/u/28694956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demahrix"><b>Zougouri Ahmed</b></a><br><sub>&#64;Demahrix</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">52</td>
+<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

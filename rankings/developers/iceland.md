@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">1</td>
-<td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/gunnargestsson"><img src="https://avatars.githubusercontent.com/u/23558797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gunnargestsson"><b>Gunnar Thor Gestsson</b></a><br><sub>&#64;gunnargestsson</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">30</td>
 <td><sub>Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">1</td>
+<td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1036,14 +1036,14 @@
 | 394 | [Renée Fonseca](https://github.com/reneemf) <sub>&#64;reneemf</sub> | **22** | 22 | <sub>Turtle Island</sub> |
 | 395 | [Sherzod Akhmedov](https://github.com/akhmedovgg) <sub>&#64;akhmedovgg</sub> | **22** | 14 | <sub>Dynamic Island</sub> |
 | 396 | [Tryggvi Farestveit](https://github.com/tryggvi) <sub>&#64;tryggvi</sub> | **22** | 14 | <sub>Iceland</sub> |
-| 397 | [⌣💡﹒ Lightbulb !! // C+H PLEASEE!!!](https://github.com/Lightbulb-bun) <sub>&#64;Lightbulb-bun</sub> | **22** | 1 | <sub>OSC ZONE !! (safe #1) // Inanim…</sub> |
-| 398 | [☆ Omen / Pony Name ﹒](https://github.com/TheHeartAcousticCCCC) <sub>&#64;TheHeartAcousticCCCC</sub> | **22** | 0 | <sub>📍 . # RBLX Area/s , OSC Area ,…</sub> |
-| 399 | [soida](https://github.com/soidaken) <sub>&#64;soidaken</sub> | **21** | 98 | <sub>Nemo Island</sub> |
-| 400 | [Baldur Helgason](https://github.com/baldurh) <sub>&#64;baldurh</sub> | **21** | 47 | <sub>Reykjavík, Iceland</sub> |
-| 401 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **21** | 43 | <sub>Canary Island</sub> |
-| 402 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **21** | 30 | <sub>Reykjavík, Iceland</sub> |
-| 403 | [Hrafn Eiríksson](https://github.com/krummi) <sub>&#64;krummi</sub> | **21** | 15 | <sub>Reykjavik, Iceland</sub> |
-| 404 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **21** | 9 | <sub>Iceland</sub> |
+| 397 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **22** | 9 | <sub>Iceland</sub> |
+| 398 | [⌣💡﹒ Lightbulb !! // C+H PLEASEE!!!](https://github.com/Lightbulb-bun) <sub>&#64;Lightbulb-bun</sub> | **22** | 1 | <sub>OSC ZONE !! (safe #1) // Inanim…</sub> |
+| 399 | [☆ Omen / Pony Name ﹒](https://github.com/TheHeartAcousticCCCC) <sub>&#64;TheHeartAcousticCCCC</sub> | **22** | 0 | <sub>📍 . # RBLX Area/s , OSC Area ,…</sub> |
+| 400 | [soida](https://github.com/soidaken) <sub>&#64;soidaken</sub> | **21** | 98 | <sub>Nemo Island</sub> |
+| 401 | [Baldur Helgason](https://github.com/baldurh) <sub>&#64;baldurh</sub> | **21** | 47 | <sub>Reykjavík, Iceland</sub> |
+| 402 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **21** | 43 | <sub>Canary Island</sub> |
+| 403 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **21** | 30 | <sub>Reykjavík, Iceland</sub> |
+| 404 | [Hrafn Eiríksson](https://github.com/krummi) <sub>&#64;krummi</sub> | **21** | 15 | <sub>Reykjavik, Iceland</sub> |
 | 405 | [The better Chamrouern](https://github.com/MatthiasGSM) <sub>&#64;MatthiasGSM</sub> | **21** | 7 | <sub>LAPD ISLAND</sub> |
 | 406 | [Tom Winder](https://github.com/TomWinder) <sub>&#64;TomWinder</sub> | **21** | 5 | <sub>Reykjavík, Iceland</sub> |
 | 407 | [Bæring Gunnar Steinþórsson](https://github.com/baering) <sub>&#64;baering</sub> | **21** | 4 | <sub>Iceland</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,177 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 25 of 107 in round 1.
+- Organizations are excluded. 2,185 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 28 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Dinil-Thilakarathne"><img src="https://avatars.githubusercontent.com/u/126305123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dinil-Thilakarathne"><b>Dinil Thilakarathne</b></a><br><sub>&#64;Dinil-Thilakarathne</sub></td>
-<td align="right"><b>949</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">64</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -830,15 +830,15 @@
 | 196 | [Dumindu Induwara Gamage](https://github.com/dumiya123) <sub>&#64;dumiya123</sub> | **118** | 23 | <sub>Colombo, Sri Lanka</sub> |
 | 197 | [Yasas Banuka Gunasena](https://github.com/yasasbanukaofficial) <sub>&#64;yasasbanukaofficial</sub> | **117** | 67 | <sub>Colombo, Sri Lanka</sub> |
 | 198 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **117** | 54 | <sub>Nuwara-Eliya, Sri Lanka</sub> |
-| 199 | [G.C.S RANATHUNGA](https://github.com/ChiRanathunga) <sub>&#64;ChiRanathunga</sub> | **117** | 8 | <sub>Sri Lanka</sub> |
-| 200 | [Adhishtanaka Kulasooriya](https://github.com/Adhishtanaka) <sub>&#64;Adhishtanaka</sub> | **116** | 48 | <sub>Sri Lanka</sub> |
-| 201 | [Hashan Shalitha](https://github.com/shalithadev) <sub>&#64;shalithadev</sub> | **116** | 47 | <sub>Galle, Sri Lanka</sub> |
-| 202 | [Tharindu Jayawardhana](https://github.com/TheTharz) <sub>&#64;TheTharz</sub> | **115** | 140 | <sub>Horana,Kalutara,Sri Lanka</sub> |
-| 203 | [Sumedhe Dissanayake](https://github.com/sumedhe) <sub>&#64;sumedhe</sub> | **115** | 134 | <sub>Colombo, Sri Lanka</sub> |
-| 204 | [Lakshan Chamoditha Perera](https://github.com/Lakshan-Chamoditha-Perera) <sub>&#64;Lakshan-Chamoditha-Perera</sub> | **115** | 57 | <sub>Panadura</sub> |
-| 205 | [Nethmi Himashi Fernando Pulle](https://github.com/nethmihfernando) <sub>&#64;nethmihfernando</sub> | **115** | 23 | <sub>Sri Lanka</sub> |
-| 206 | [nipuna&#95;piyumal](https://github.com/PiyumalNipuna60) <sub>&#64;PiyumalNipuna60</sub> | **114** | 123 | <sub>galle,sri lanka</sub> |
-| 207 | [Kushan Gayantha](https://github.com/Kushan2k) <sub>&#64;Kushan2k</sub> | **114** | 79 | <sub>Kurunegala</sub> |
+| 199 | [Hashan Shalitha](https://github.com/shalithadev) <sub>&#64;shalithadev</sub> | **117** | 47 | <sub>Galle, Sri Lanka</sub> |
+| 200 | [G.C.S RANATHUNGA](https://github.com/ChiRanathunga) <sub>&#64;ChiRanathunga</sub> | **117** | 8 | <sub>Sri Lanka</sub> |
+| 201 | [Adhishtanaka Kulasooriya](https://github.com/Adhishtanaka) <sub>&#64;Adhishtanaka</sub> | **116** | 50 | <sub>Sri Lanka</sub> |
+| 202 | [Nethmi Himashi Fernando Pulle](https://github.com/nethmihfernando) <sub>&#64;nethmihfernando</sub> | **116** | 23 | <sub>Sri Lanka</sub> |
+| 203 | [Tharindu Jayawardhana](https://github.com/TheTharz) <sub>&#64;TheTharz</sub> | **115** | 140 | <sub>Horana,Kalutara,Sri Lanka</sub> |
+| 204 | [Sumedhe Dissanayake](https://github.com/sumedhe) <sub>&#64;sumedhe</sub> | **115** | 134 | <sub>Colombo, Sri Lanka</sub> |
+| 205 | [Kushan Gayantha](https://github.com/Kushan2k) <sub>&#64;Kushan2k</sub> | **115** | 79 | <sub>Kurunegala</sub> |
+| 206 | [Lakshan Chamoditha Perera](https://github.com/Lakshan-Chamoditha-Perera) <sub>&#64;Lakshan-Chamoditha-Perera</sub> | **115** | 57 | <sub>Panadura</sub> |
+| 207 | [nipuna&#95;piyumal](https://github.com/PiyumalNipuna60) <sub>&#64;PiyumalNipuna60</sub> | **114** | 123 | <sub>galle,sri lanka</sub> |
 | 208 | [Tiroshan Madushanka](https://github.com/tiroshanm) <sub>&#64;tiroshanm</sub> | **114** | 50 | <sub>Colombo, Sri Lanka</sub> |
 | 209 | [Prasath](https://github.com/prasath95) <sub>&#64;prasath95</sub> | **114** | 47 | <sub>Jaffna</sub> |
 | 210 | [Chandima Mahela](https://github.com/mahela98) <sub>&#64;mahela98</sub> | **114** | 30 | <sub>Sri Lanka</sub> |

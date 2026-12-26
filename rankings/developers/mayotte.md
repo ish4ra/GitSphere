@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;97 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ssrb"><img src="https://avatars.githubusercontent.com/u/1386579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssrb"><b>Sebastian</b></a><br><sub>&#64;ssrb</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">16</td>
 <td><sub>Mayotte</sub></td>
 </tr>

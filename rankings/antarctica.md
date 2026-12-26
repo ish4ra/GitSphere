@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">269</td>
+<td align="right"><b>578</b></td>
+<td align="right">271</td>
 <td>JavaScript</td>
 </tr>
 <tr>

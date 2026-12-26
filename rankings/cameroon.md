@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/dekusms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekusms/DekuSMS-Android"><b>dekusms/DekuSMS-Android</b></a><br><sub>Android SMS app ~ Featuring E2EE, Cloud Forwarding, RMQ integrations</sub></td>
-<td align="right"><b>611</b></td>
+<td align="right"><b>610</b></td>
 <td align="right">42</td>
 <td>Kotlin</td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/djantche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djantche/site-du-zero-old-pdf"><b>djantche/site-du-zero-old-pdf</b></a><br><sub>La bibliothèque du Site du Zéro : les 431 anciens tutoriels PDF (OpenClassrooms), à rechercher et télécharger en ligne.</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">197</td>
 <td>CSS</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/psycho237-prog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/psycho237-prog/Psychobot"><b>psycho237-prog/Psychobot</b></a></td>
 <td align="right"><b>53</b></td>
-<td align="right">465</td>
+<td align="right">466</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -742,10 +742,10 @@
 | C# | 3 | █▏ | 145 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
 | No language detected | 3 | █▏ | 131 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |
 | Swift | 2 | ▊ | 929 | #4 <a href="https://github.com/elliottminns/blackfire">elliottminns/blackfire</a> |
-| Kotlin | 2 | ▊ | 788 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
+| Kotlin | 2 | ▊ | 787 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
 | C++ | 2 | ▊ | 549 | #8 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
-| CSS | 1 | ▍ | 372 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
+| CSS | 1 | ▍ | 377 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 247 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
 | HCL | 1 | ▍ | 167 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
 | MQL5 | 1 | ▍ | 149 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
@@ -764,8 +764,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 115 in round 1.
+- 91 multi-repository owners are queued for expansion.
+- **Location discovery:** term 17 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

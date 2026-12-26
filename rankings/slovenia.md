@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;217k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;217k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
 
 </div>
 
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/alekseykulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekseykulikov/storage"><b>alekseykulikov/storage</b></a><br><sub>Asynchronous browser storage with multiple back-ends (IndexedDB, WebSQL, localStorage)</sub></td>
-<td align="right"><b>594</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/RedPitaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedPitaya/RedPitaya"><b>RedPitaya/RedPitaya</b></a><br><sub>Red Pitaya Ecosystem and Applications</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>573</b></td>
 <td align="right">651</td>
 <td>C++</td>
 </tr>

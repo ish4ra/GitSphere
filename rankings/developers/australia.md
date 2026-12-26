@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rstacruz"><img src="https://avatars.githubusercontent.com/u/74385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a><br><sub>&#64;rstacruz</sub></td>
-<td align="right"><b>6,743</b></td>
+<td align="right"><b>6,742</b></td>
 <td align="right">605</td>
 <td><sub>Melbourne, AU</sub></td>
 </tr>
@@ -736,7 +736,7 @@
 | 102 | [Tim &#39;mithro&#39; Ansell](https://github.com/mithro) <sub>&#64;mithro</sub> | **1,017** | 709 | <sub>Adelaide, Australia</sub> |
 | 103 | [Kitson Kelly](https://github.com/kitsonk) <sub>&#64;kitsonk</sub> | **1,007** | 182 | <sub>Melbourne, Australia</sub> |
 | 104 | [Daniel Martinez Formoso](https://github.com/dformoso) <sub>&#64;dformoso</sub> | **1,006** | 8 | <sub>Sydney, Australia</sub> |
-| 105 | [Pixegami](https://github.com/pixegami) <sub>&#64;pixegami</sub> | **990** | 69 | <sub>Sydney, Australia</sub> |
+| 105 | [Pixegami](https://github.com/pixegami) <sub>&#64;pixegami</sub> | **991** | 69 | <sub>Sydney, Australia</sub> |
 | 106 | [Ian Mckay](https://github.com/iann0036) <sub>&#64;iann0036</sub> | **988** | 180 | <sub>Sydney, NSW</sub> |
 | 107 | [iancoleman](https://github.com/iancoleman) <sub>&#64;iancoleman</sub> | **987** | 88 | <sub>Melbourne</sub> |
 | 108 | [Leah Nguyen](https://github.com/ndleah) <sub>&#64;ndleah</sub> | **987** | 40 | <sub>Sydney NSW, Australia</sub> |
@@ -873,7 +873,7 @@
 | 239 | [MewX](https://github.com/MewX) <sub>&#64;MewX</sub> | **510** | 66 | <sub>Sydney, NSW</sub> |
 | 240 | [Ben Rogerson](https://github.com/ben-rogerson) <sub>&#64;ben-rogerson</sub> | **509** | 42 | <sub>Australia</sub> |
 | 241 | [Josh Hanley](https://github.com/joshhanley) <sub>&#64;joshhanley</sub> | **508** | 41 | <sub>Brisbane QLD, Australia</sub> |
-| 242 | [Tim Lucas](https://github.com/toolmantim) <sub>&#64;toolmantim</sub> | **507** | 107 | <sub>Melbourne, Australia</sub> |
+| 242 | [Tim Lucas](https://github.com/toolmantim) <sub>&#64;toolmantim</sub> | **506** | 107 | <sub>Melbourne, Australia</sub> |
 | 243 | [oznu](https://github.com/oznu) <sub>&#64;oznu</sub> | **505** | 36 | <sub>Australia</sub> |
 | 244 | [Dr Zekrifa Djabeur Mohamed Seifeddine](https://github.com/GHOST-IKARUS) <sub>&#64;GHOST-IKARUS</sub> | **504** | 16 | <sub>Australia</sub> |
 | 245 | [Unexpected Maker](https://github.com/UnexpectedMaker) <sub>&#64;UnexpectedMaker</sub> | **503** | 68 | <sub>Melbourne, Australia</sub> |
@@ -1084,7 +1084,7 @@
 | 442 | [NeatGuyCoding](https://github.com/NeatGuyCoding) <sub>&#64;NeatGuyCoding</sub> | **319** | 220 | <sub>Australia</sub> |
 | 443 | [Aravind Nair](https://github.com/aravindvnair99) <sub>&#64;aravindvnair99</sub> | **319** | 73 | <sub>Sydney, New South Wales, Austra…</sub> |
 | 444 | [Keith Pitt](https://github.com/keithpitt) <sub>&#64;keithpitt</sub> | **318** | 150 | <sub>Perth, Australia</sub> |
-| 445 | [Michael Hall](https://github.com/mbhall88) <sub>&#64;mbhall88</sub> | **317** | 136 | <sub>Sunshine Coast, Australia</sub> |
+| 445 | [Michael Hall](https://github.com/mbhall88) <sub>&#64;mbhall88</sub> | **318** | 136 | <sub>Sunshine Coast, Australia</sub> |
 | 446 | [Ryan Kelly](https://github.com/rfk) <sub>&#64;rfk</sub> | **317** | 73 | <sub>near Melbourne, Australia</sub> |
 | 447 | [Steven Bird](https://github.com/stevenbird) <sub>&#64;stevenbird</sub> | **317** | 7 | <sub>Darwin, Australia</sub> |
 | 448 | [Joseph Chiang](https://github.com/josephj) <sub>&#64;josephj</sub> | **315** | 142 | <sub>Sydney</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junhoyeo"><b>Junho Yeo</b></a><br><sub>&#64;junhoyeo</sub></td>
-<td align="right"><b>1,688</b></td>
+<td align="right"><b>1,687</b></td>
 <td align="right">412</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/chrisryugj"><img src="https://avatars.githubusercontent.com/u/212630997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisryugj"><b>딴짓하는 류주임</b></a><br><sub>&#64;chrisryugj</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>969</b></td>
 <td align="right">58</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/hmmhmmhm"><img src="https://avatars.githubusercontent.com/u/38493722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmmhmmhm"><b>&lt;hmmhmmhm/&gt;</b></a><br><sub>&#64;hmmhmmhm</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">142</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

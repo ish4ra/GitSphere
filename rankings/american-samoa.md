@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/sockrockets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sockrockets/sockrocket"><b>sockrockets/sockrocket</b></a><br><sub>Cross-platform Rust proxy client with native GUI, CLI, and AsusWRT-Merlin plugin. Supports Shadowsocks, VMess, VLess, T…</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
@@ -738,7 +738,7 @@
 | JavaScript | 8 | █▉ | 642 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | No language detected | 8 | █▉ | 48 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
 | Go | 4 | ▉ | 889 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
-| Rust | 4 | ▉ | 83 | #47 <a href="https://github.com/sockrockets/sockrocket">sockrockets/sockrocket</a> |
+| Rust | 4 | ▉ | 84 | #47 <a href="https://github.com/sockrockets/sockrocket">sockrockets/sockrocket</a> |
 | C | 3 | ▋ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
 | PHP | 3 | ▋ | 11 | #67 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
 | C++ | 2 | ▌ | 467 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |

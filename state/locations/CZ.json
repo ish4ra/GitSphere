@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:21bebcf3"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Czech Republic","kind":"users","queue":[{"metric":[0,0],"created":["2026-05-12T13:23:31Z","2026-12-17T20:47:29Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2025-10-05T05:59:32Z","2026-05-12T13:23:30Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-23T15:11:34Z","2025-10-05T05:59:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-27T09:35:38Z","2024-07-23T15:11:33Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-09T22:23:45Z","2022-02-27T09:35:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T22:23:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:47:29.735Z","stats":{"splits":40,"leaves":35,"pages":223}},
+"active": {"term":"Czech Republic","kind":"users","queue":[{"metric":[0,0],"created":["2026-05-12T13:23:31Z","2026-12-17T20:47:29Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":["2025-10-05T05:59:32Z","2026-05-12T13:23:30Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-23T15:11:34Z","2025-10-05T05:59:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-27T09:35:38Z","2024-07-23T15:11:33Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-09T22:23:45Z","2022-02-27T09:35:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T22:23:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:47:29.735Z","stats":{"splits":40,"leaves":35,"pages":229}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":384,"pages":315,"accounts":13138},
+"stats": {"requests":390,"pages":321,"accounts":13438},
 "updatedAt": "2026-12-17T20:47:29.735Z"
 }

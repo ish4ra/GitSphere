@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/andreogle"><img src="https://avatars.githubusercontent.com/u/4114009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreogle"><b>André Ogle</b></a><br><sub>&#64;andreogle · 77 followers</sub></td>
+<td><a href="https://github.com/andreogle"><img src="https://avatars.githubusercontent.com/u/4114009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreogle"><b>André Ogle</b></a><br><sub>&#64;andreogle · 75 followers</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">343</td>
 <td align="right">14</td>

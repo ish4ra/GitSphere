@@ -106,7 +106,7 @@
   {"rank":97,"id":"MDQ6VXNlcjczMjgxMjAx","login":"ThaboBot","name":"Thabo ليكوبي","url":"https://github.com/ThaboBot","avatarUrl":"https://avatars.githubusercontent.com/u/73281201?s=80&v=4","followers":2,"publicRepos":8,"location":"Maseru","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":98,"id":"U_kgDOBaNw0g","login":"kananelotseisa","name":"Kananelo Ts'eisa","url":"https://github.com/kananelotseisa","avatarUrl":"https://avatars.githubusercontent.com/u/94597330?s=80&v=4","followers":2,"publicRepos":6,"location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":99,"id":"U_kgDOB_vVRw","login":"Machakela-mopeli","name":"Machakela Mopeli","url":"https://github.com/Machakela-mopeli","avatarUrl":"https://avatars.githubusercontent.com/u/133944647?s=80&v=4","followers":2,"publicRepos":6,"location":"Hlotse, Leribe, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":100,"id":"MDQ6VXNlcjEwNDk5MTAx","login":"ramoletane","name":"Ramoletane Lekhanya","url":"https://github.com/ramoletane","avatarUrl":"https://avatars.githubusercontent.com/u/10499101?s=80&v=4","followers":2,"publicRepos":5,"location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":100,"id":"MDQ6VXNlcjEwNDk5MTAx","login":"ramoletane","name":"Ramoletane Lekhanya","url":"https://github.com/ramoletane","avatarUrl":"https://avatars.githubusercontent.com/u/10499101?s=80&v=4","followers":2,"publicRepos":5,"location":"Maseru, Lesotho","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":101,"id":"U_kgDOBwSWaw","login":"S87E21","name":"Senate","url":"https://github.com/S87E21","avatarUrl":"https://avatars.githubusercontent.com/u/117741163?s=80&v=4","followers":2,"publicRepos":4,"location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":102,"id":"MDQ6VXNlcjY1MDgzOTM2","login":"Techmo29","name":"Mufarowashe Muringani","url":"https://github.com/Techmo29","avatarUrl":"https://avatars.githubusercontent.com/u/65083936?s=80&v=4","followers":2,"publicRepos":4,"location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":103,"id":"MDQ6VXNlcjM4MTMxNzUy","login":"MontsoMatlaletsa","name":"MontsoMatlaletsa","url":"https://github.com/MontsoMatlaletsa","avatarUrl":"https://avatars.githubusercontent.com/u/38131752?s=80&v=4","followers":2,"publicRepos":2,"location":"Maseru","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-24"},
@@ -575,8 +575,8 @@
   {"rank":566,"id":"U_kgDODXmyjg","login":"tshepo-lang","name":"Tsepo Leponesa","url":"https://github.com/tshepo-lang","avatarUrl":"https://avatars.githubusercontent.com/u/226079374?s=80&v=4","followers":0,"publicRepos":0,"location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":567,"id":"MDQ6VXNlcjgxOTY1OTM0","login":"Yvonne563","name":"Yvonne","url":"https://github.com/Yvonne563","avatarUrl":"https://avatars.githubusercontent.com/u/81965934?s=80&v=4","followers":0,"publicRepos":0,"location":"Lesotho","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "4565c787d8b1326c",
-"updatedAt": "2026-12-26T10:31:17.298Z",
+"contentHash": "f9c9ad7634615539",
+"updatedAt": "2026-12-26T11:05:40.573Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T10:31:17.298Z"
+"generatedAt": "2026-12-26T11:05:40.573Z"
 }

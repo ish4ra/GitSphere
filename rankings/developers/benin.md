@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/david15tonon"><img src="https://avatars.githubusercontent.com/u/82893290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david15tonon"><b>David Tonon &#124; AI engineering</b></a><br><sub>&#64;david15tonon</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">166</td>
-<td><sub>Benin, Bénin</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/Baroka-wp"><img src="https://avatars.githubusercontent.com/u/67879818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baroka-wp"><b>Baroka</b></a><br><sub>&#64;Baroka-wp</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">117</td>
 <td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/david15tonon"><img src="https://avatars.githubusercontent.com/u/82893290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david15tonon"><b>David Tonon &#124; AI engineering</b></a><br><sub>&#64;david15tonon</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">166</td>
+<td><sub>Benin, Bénin</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,581 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,580 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

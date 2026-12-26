@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:00:46.505Z",
 "terms": {"count":115,"fingerprint":"115:624078a2"},
-"termIndex": 16,
-"specIndex": 1,
-"active": {"term":"Douala","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T02:20:33.098Z","stats":{"pages":1}},
+"termIndex": 17,
+"specIndex": 0,
+"active": {"term":"Yaoundé","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T10:47:05.661Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":381,"pages":294,"accounts":9595},
-"updatedAt": "2026-12-26T02:20:33.098Z"
+"stats": {"requests":387,"pages":300,"accounts":9850},
+"updatedAt": "2026-12-26T10:47:05.661Z"
 }

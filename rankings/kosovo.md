@@ -339,38 +339,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/omermaksutii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omermaksutii/Vue-Mazer-Dashboard"><b>omermaksutii/Vue-Mazer-Dashboard</b></a><br><sub>This is Mazer Dashboard in Vue</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">7</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/vjanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vjanz/vjanz"><b>vjanz/vjanz</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ledjon-behluli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledjon-behluli/BlazorWasmPOC"><b>ledjon-behluli/BlazorWasmPOC</b></a><br><sub>Containerizing a complex system composed from multiple Blazor WASM apps, ASPNET Core Web Api, NGINX &amp; Let&#39;s Encrypt SSL…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/majlindavdylaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majlindavdylaj/NotificationMusicPlayer"><b>majlindavdylaj/NotificationMusicPlayer</b></a></td>
 <td align="right"><b>30</b></td>
 <td align="right">7</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/EmirXK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmirXK/bad_apple"><b>EmirXK/bad&#95;apple</b></a><br><sub>Bad Apple but it&#39;s rendered in ASCII</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/edongashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edongashi/CommandlineChildVerbs"><b>edongashi/CommandlineChildVerbs</b></a><br><sub>Command parsing and IoC pattern for CLI apps</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/UvejsGj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UvejsGj/Windfall"><b>UvejsGj/Windfall</b></a><br><sub>An AirDrop implementation for Windows, built from scratch by reverse-engineering the protocol. Interoperates with opend…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/EnisHalimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EnisHalimi/BrainTeaser"><b>EnisHalimi/BrainTeaser</b></a><br><sub>Brain Games for Android</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/durimkryeziu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/durimkryeziu/jersey-2.x-webapp-for-servlet-container"><b>durimkryeziu/jersey-2.x-webapp-for-servlet-container</b></a><br><sub>:sparkles: Sample Jersey 2.x RESTful Web Application that can be deployed in a Servlet 3.0 Container</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/hylianfin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hylianfin/dental-clinic"><b>hylianfin/dental-clinic</b></a><br><sub>Luxury dental clinic website featuring elegant design with Next.js, TailwindCSS, and seamless appointment booking syste…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/arberiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arberiii/Bloom-clock"><b>arberiii/Bloom-clock</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/BlendArifaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlendArifaj/POO-26-27"><b>BlendArifaj/POO-26-27</b></a></td>
-<td align="right"><b>13</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -735,15 +735,15 @@
 | Python | 19 | ████████ | 1.3k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
 | TypeScript | 11 | ████▋ | 583 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
 | PHP | 9 | ███▊ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
-| JavaScript | 8 | ███▍ | 481 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| JavaScript | 9 | ███▊ | 495 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 7 | ███ | 283 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
-| Java | 6 | ██▌ | 242 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | Swift | 6 | ██▌ | 195 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | CSS | 6 | ██▌ | 150 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |
 | Go | 5 | ██▏ | 984 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
+| Java | 5 | ██▏ | 229 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | No language detected | 4 | █▋ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
 | Vue | 4 | █▋ | 286 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
-| C++ | 3 | █▎ | 74 | #50 <a href="https://github.com/amiraliuks/silent-hill-3-enhanced">amiraliuks/silent-hill-3-enhanced</a> |
+| C++ | 3 | █▎ | 76 | #46 <a href="https://github.com/amiraliuks/silent-hill-3-enhanced">amiraliuks/silent-hill-3-enhanced</a> |
 | HTML | 2 | ▉ | 68 | #43 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | Dart | 2 | ▉ | 39 | #65 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | C | 2 | ▉ | 36 | #71 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |

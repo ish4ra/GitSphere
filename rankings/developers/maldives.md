@@ -143,24 +143,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/muhannad0"><img src="https://avatars.githubusercontent.com/u/7235837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhannad0"><b>Monde</b></a><br><sub>&#64;muhannad0</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">20</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/mohamed-azhar"><img src="https://avatars.githubusercontent.com/u/17266828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-azhar"><b>Mohamed Azhar</b></a><br><sub>&#64;mohamed-azhar</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">13</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/ameer1234567890"><img src="https://avatars.githubusercontent.com/u/160157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer1234567890"><b>Ameer Dawood</b></a><br><sub>&#64;ameer1234567890</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">73</td>
 <td><sub>Thulhaadhoo, Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/muhannad0"><img src="https://avatars.githubusercontent.com/u/7235837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhannad0"><b>Monde</b></a><br><sub>&#64;muhannad0</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">20</td>
+<td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/roris"><img src="https://avatars.githubusercontent.com/u/3112235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roris"><b>Thoail Ahmed</b></a><br><sub>&#64;roris</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">17</td>
 <td><sub>Maldives</sub></td>
 </tr>

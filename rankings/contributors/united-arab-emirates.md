@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/danielsobrado"><img src="https://avatars.githubusercontent.com/u/35833752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielsobrado"><b>Daniel Sobrado</b></a><br><sub>&#64;danielsobrado · 73 followers</sub></td>
+<td><a href="https://github.com/danielsobrado"><img src="https://avatars.githubusercontent.com/u/35833752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielsobrado"><b>Daniel Sobrado</b></a><br><sub>&#64;danielsobrado · 71 followers</sub></td>
 <td align="right"><b>17,880</b></td>
 <td align="right">17,456</td>
 <td align="right">386</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,001 discovered developers (701 awaiting measurement).
+- **Measured:** 1,300 of 2,003 discovered developers (703 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 98 in round 1.

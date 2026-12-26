@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/go-fitz"><b>gen2brain/go-fitz</b></a><br><sub>Golang wrapper for the MuPDF Fitz library</sub></td>
 <td align="right"><b>648</b></td>
-<td align="right">137</td>
+<td align="right">136</td>
 <td>C</td>
 </tr>
 <tr>
@@ -544,22 +544,22 @@
 <td align="right">75</td>
 <td><img src="https://github.com/bojanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bojanz/currency"><b>bojanz/currency</b></a><br><sub>Currency handling for Go.</sub></td>
 <td align="right"><b>644</b></td>
-<td align="right">61</td>
+<td align="right">65</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/regex"><b>slevithan/regex</b></a><br><sub>JS regexes ➕ future. A template tag for readable, high-performance, native JS regexes with extended syntax, context-awa…</sub></td>
+<td align="right"><b>637</b></td>
+<td align="right">17</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/mohamed-taman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamed-taman/Springy-Store-Microservices"><b>mohamed-taman/Springy-Store-Microservices</b></a><br><sub>Springy Store is a conceptual simple μServices-based project using the latest cutting-edge technologies, to demonstrate…</sub></td>
 <td align="right"><b>636</b></td>
 <td align="right">197</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/regex"><b>slevithan/regex</b></a><br><sub>JS regexes ➕ future. A template tag for readable, high-performance, native JS regexes with extended syntax, context-awa…</sub></td>
-<td align="right"><b>635</b></td>
-<td align="right">17</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Tenderly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tenderly/tenderly-cli"><b>Tenderly/tenderly-cli</b></a><br><sub>CLI tool for Smart Contract error tracking, monitoring and alerting.</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">188</td>
 <td>Go</td>
 </tr>

@@ -264,13 +264,13 @@
 <td align="right">35</td>
 <td><img src="https://github.com/nerdyslacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nerdyslacker/desktop-web-browsers"><b>nerdyslacker/desktop-web-browsers</b></a><br><sub>Almost full list of all desktop web browsers</sub></td>
 <td align="right"><b>646</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/dannote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannote/figma-use"><b>dannote/figma-use</b></a><br><sub>Control Figma from the command line. Full read/write access for AI agents — create shapes, text, components, set styles…</sub></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
 </tr>

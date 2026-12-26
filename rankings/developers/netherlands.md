@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/wooorm"><img src="https://avatars.githubusercontent.com/u/944406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wooorm"><b>Titus</b></a><br><sub>&#64;wooorm</sub></td>
-<td align="right"><b>3,586</b></td>
+<td align="right"><b>3,587</b></td>
 <td align="right">183</td>
 <td><sub>Amsterdam, The Netherlands</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/AvdLee"><img src="https://avatars.githubusercontent.com/u/4329185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AvdLee"><b>Antoine van der Lee</b></a><br><sub>&#64;AvdLee</sub></td>
-<td align="right"><b>3,259</b></td>
+<td align="right"><b>3,260</b></td>
 <td align="right">107</td>
 <td><sub>Amsterdam, the Netherlands</sub></td>
 </tr>

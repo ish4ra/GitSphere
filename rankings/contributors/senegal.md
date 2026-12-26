@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofbi"><b>dofbi.eth</b></a><br><sub>&#64;dofbi · 188 followers</sub></td>
+<td><a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofbi"><b>dofbi.eth</b></a><br><sub>&#64;dofbi · 189 followers</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">414</td>
 <td align="right">109</td>

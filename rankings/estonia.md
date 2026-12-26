@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
+<td align="right"><b>652</b></td>
+<td align="right">76</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/daniilrobnikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniilrobnikov/vits2"><b>daniilrobnikov/vits2</b></a><br><sub>VITS2: Improving Quality and Efficiency of Single-Stage Text-to-Speech with Adversarial Learning and Architecture Design</sub></td>
 <td align="right"><b>645</b></td>
 <td align="right">74</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>642</b></td>
-<td align="right">75</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ali-zahedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-zahedi/az-iranian-bank-gateways"><b>ali-zahedi/az-iranian-bank-gateways</b></a><br><sub>درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با است…</sub></td>
-<td align="right"><b>624</b></td>
+<td align="right"><b>626</b></td>
 <td align="right">114</td>
 <td>Python</td>
 </tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/imapflow"><b>postalsys/imapflow</b></a><br><sub>IMAP Client library for EmailEngine Email API (https://emailengine.app)</sub></td>
 <td align="right"><b>591</b></td>
-<td align="right">87</td>
+<td align="right">86</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
-<td align="right"><b>579</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">51</td>
 <td>TypeScript</td>
 </tr>
@@ -741,11 +741,11 @@
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
 | C++ | 5 | ██ | 23k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
-| Rust | 3 | █▎ | 2.7k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
+| Rust | 3 | █▎ | 2.8k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
 | Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
-| Jupyter Notebook | 2 | ▊ | 1.2k | #79 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
+| Jupyter Notebook | 2 | ▊ | 1.2k | #80 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
 | Objective-C | 1 | ▍ | 3.9k | #11 <a href="https://github.com/2ndalpha/gasmask">2ndalpha/gasmask</a> |
 | PHP | 1 | ▍ | 2.2k | #19 <a href="https://github.com/rebing/graphql-laravel">rebing/graphql-laravel</a> |
 | Kotlin | 1 | ▍ | 1.9k | #24 <a href="https://github.com/carlrobertoh/ProxyAI">carlrobertoh/ProxyAI</a> |
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 505 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 142 in round 1.
+- **Location discovery:** term 26 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

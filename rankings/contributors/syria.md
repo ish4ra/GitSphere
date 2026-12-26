@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken · 112 followers</sub></td>
+<td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken · 113 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">531</td>
 <td align="right">16</td>

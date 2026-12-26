@@ -370,7 +370,7 @@
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Portfolio"><b>Nojaid-Ad/Portfolio</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
-<td>CSS</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -430,94 +430,94 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/K4PS3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker"><b>K4PS3/ps4-dlc-unlocker-maker</b></a><br><sub>Create PS4 dlc unlocker fpkg</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td>Batchfile</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Library-Managements-System"><b>Nojaid-Ad/Library-Managements-System</b></a><br><sub>IDE Netbeans 24 (Java) + Sqlite</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Nojaid-Ad"><b>Nojaid-Ad/Nojaid-Ad</b></a><br><sub>Welcome to my GitHub profile. Take your time exploring my work and projects.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Nojaid-Ad.github.io"><b>Nojaid-Ad/Nojaid-Ad.github.io</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Nojaid-Ad.QuickChat.io"><b>Nojaid-Ad/Nojaid-Ad.QuickChat.io</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day"><b>Nojaid-Ad/Perfect-Day</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day-Informtaion-Technology-Aljmeel"><b>Nojaid-Ad/Perfect-Day-Informtaion-Technology-Aljmeel</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day-WebSite"><b>Nojaid-Ad/Perfect-Day-WebSite</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day.github.io"><b>Nojaid-Ad/Perfect-Day.github.io</b></a><br><sub>This web site created by Information Technology of ajmeel students.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Taskly"><b>Nojaid-Ad/Taskly</b></a><br><sub>Taskly app source code developed by Nojaid-Ad</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/TypingSpeedTest_ZIP"><b>Nojaid-Ad/TypingSpeedTest&#95;ZIP</b></a><br><sub>in NetBeans press file on tool bar and chose import From ZIP and chose TypingSpeedText&#95;ZIP.zip</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/CVE-2024-44000-LiteSpeed-Cache"><b>absholi7ly/CVE-2024-44000-LiteSpeed-Cache</b></a><br><sub>CVE-2024-44000 is a vulnerability in the LiteSpeed Cache plugin, a popular WordPress plugin. This vulnerability affects…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/Apache-OFBiz-Directory-Traversal-exploit"><b>absholi7ly/Apache-OFBiz-Directory-Traversal-exploit</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/K4PS3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker"><b>K4PS3/ps4-dlc-unlocker-maker</b></a><br><sub>Create PS4 dlc unlocker fpkg</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -542,59 +542,59 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/swe-sanad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swe-sanad/LibreOffice-MCP"><b>swe-sanad/LibreOffice-MCP</b></a><br><sub>LibreOffice .oxt extension + MCPB and a +210 tool MCP server that lets agents drive LibreOffice.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/BllurryDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BllurryDev/Unity-Player-Scale-Changer"><b>BllurryDev/Unity-Player-Scale-Changer</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ehabyahia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning"><b>ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning</b></a><br><sub>This is a complete FOREX trading system that uses martingale strategy with deep Q learning to set the best action as ea…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>MQL4</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/salemaljebaly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salemaljebaly/EnvSeeder"><b>salemaljebaly/EnvSeeder</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/Elementor-Pro-Unauthenticated-Arbitrary-File-Upload-to-RCE"><b>absholi7ly/Elementor-Pro-Unauthenticated-Arbitrary-File-Upload-to-RCE</b></a><br><sub>CVE-2026-32475 The Elementor Pro Forms File Upload field handles validation and file processing in two separate loops w…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/sandkshnbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandkshnbh/Ordo"><b>sandkshnbh/Ordo</b></a><br><sub>A premium chat-based notes &amp; tasks app built with Flutter — Material 3 Expressive multi-language ad-free</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">80</td>
-<td><img src="https://github.com/swe-sanad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swe-sanad/LibreOffice-MCP"><b>swe-sanad/LibreOffice-MCP</b></a><br><sub>LibreOffice .oxt extension + MCPB and a +210 tool MCP server that lets agents drive LibreOffice.</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><img src="https://github.com/Monther-bug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Monther-bug/web_project"><b>Monther-bug/web&#95;project</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/MetaInjector"><b>absholi7ly/MetaInjector</b></a><br><sub>MetaInjector is a tool designed to test security by injecting malicious payloads (such as XSS, SQL Injection, remote co…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/sandkshnbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandkshnbh/Ordo"><b>sandkshnbh/Ordo</b></a><br><sub>A premium chat-based notes &amp; tasks app built with Flutter — Material 3 Expressive multi-language ad-free</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">1</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -732,11 +732,11 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 643 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
+| Python | 19 | ████████ | 644 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
 | No language detected | 14 | █████▉ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
 | Kotlin | 8 | ███▍ | 536 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
-| Dart | 8 | ███▍ | 136 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
-| JavaScript | 7 | ███ | 153 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
+| JavaScript | 8 | ███▍ | 171 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
+| Dart | 8 | ███▍ | 135 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
 | PHP | 7 | ███ | 138 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██▏ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
 | HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
@@ -745,15 +745,15 @@
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
 | Rust | 3 | █▎ | 89 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |
 | C++ | 2 | ▉ | 31 | #58 <a href="https://github.com/FaisalFaraj/screentasia">FaisalFaraj/screentasia</a> |
-| CSS | 2 | ▉ | 30 | #50 <a href="https://github.com/Nojaid-Ad/Portfolio">Nojaid-Ad/Portfolio</a> |
 | Jupyter Notebook | 2 | ▉ | 23 | #87 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
 | Swift | 1 | ▍ | 667 | #1 <a href="https://github.com/mohn93/AdvancedPageControl">mohn93/AdvancedPageControl</a> |
 | GLSL | 1 | ▍ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
 | Go | 1 | ▍ | 46 | #17 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
 | Dockerfile | 1 | ▍ | 22 | #35 <a href="https://github.com/sdekna/sveltekit-dockerfiles">sdekna/sveltekit-dockerfiles</a> |
 | Objective-C | 1 | ▍ | 19 | #45 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
-| Batchfile | 1 | ▍ | 16 | #71 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
-| MQL4 | 1 | ▍ | 14 | #76 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
+| Batchfile | 1 | ▍ | 17 | #59 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
+| MQL4 | 1 | ▍ | 14 | #77 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
+| CSS | 1 | ▍ | 12 | #89 <a href="https://github.com/CODE-NAME-IN-B/FRP_MOBILE">CODE-NAME-IN-B/FRP&#95;MOBILE</a> |
 | GDScript | 1 | ▍ | 11 | #95 <a href="https://github.com/ibrahimelaradi/Neural-Network-demo">ibrahimelaradi/Neural-Network-demo</a> |
 | TSQL | 1 | ▍ | 11 | #98 <a href="https://github.com/Nojaid-Ad/Software_Engineer_Department">Nojaid-Ad/Software&#95;Engineer&#95;Department</a> |
 

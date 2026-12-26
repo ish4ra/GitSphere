@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbtale"><b>Carlos Bolívar</b></a><br><sub>&#64;kbtale · 77 followers</sub></td>
+<td><a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbtale"><b>Carlos Bolívar</b></a><br><sub>&#64;kbtale · 78 followers</sub></td>
 <td align="right"><b>5,183</b></td>
 <td align="right">4,050</td>
 <td align="right">906</td>

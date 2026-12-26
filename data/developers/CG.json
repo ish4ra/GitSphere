@@ -152,7 +152,7 @@
   {"rank":143,"id":"MDQ6VXNlcjIzMzExMzU3","login":"Stevencibambo","name":"Steven CIBAMBO","url":"https://github.com/Stevencibambo","avatarUrl":"https://avatars.githubusercontent.com/u/23311357?s=80&v=4","followers":4,"publicRepos":21,"location":"Kinshasa - D.R.Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":144,"id":"U_kgDOCq25qw","login":"liephee266","name":"Orphée Lié","url":"https://github.com/liephee266","avatarUrl":"https://avatars.githubusercontent.com/u/179157419?s=80&v=4","followers":4,"publicRepos":19,"location":"Brazzaville","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"},
   {"rank":145,"id":"U_kgDOCDrgNQ","login":"ADHULE","name":"SYSTEME","url":"https://github.com/ADHULE","avatarUrl":"https://avatars.githubusercontent.com/u/138076213?s=80&v=4","followers":4,"publicRepos":16,"location":"Democratic Republic of Congo, province of North Kivu, city of Butembo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":146,"id":"MDQ6VXNlcjY2ODY3MjM=","login":"enoren5","name":"Rafael Aggos","url":"https://github.com/enoren5","avatarUrl":"https://avatars.githubusercontent.com/u/6686723?s=80&v=4","followers":4,"publicRepos":16,"location":"The Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":146,"id":"MDQ6VXNlcjY2ODY3MjM=","login":"enoren5","name":"Rafael Aggos","url":"https://github.com/enoren5","avatarUrl":"https://avatars.githubusercontent.com/u/6686723?s=80&v=4","followers":4,"publicRepos":16,"location":"The Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":147,"id":"U_kgDOCIYJpA","login":"holalt3","name":"Tony Clark","url":"https://github.com/holalt3","avatarUrl":"https://avatars.githubusercontent.com/u/143002020?s=80&v=4","followers":4,"publicRepos":15,"location":"Davisside, Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":148,"id":"U_kgDOBraIvQ","login":"gabybriel","name":"Gaby Briel","url":"https://github.com/gabybriel","avatarUrl":"https://avatars.githubusercontent.com/u/112625853?s=80&v=4","followers":4,"publicRepos":11,"location":"Pointe-Noire Congo Brazzaville","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":149,"id":"MDQ6VXNlcjMwNTU4Mjc1","login":"Rukamakama","name":"Rukamakama","url":"https://github.com/Rukamakama","avatarUrl":"https://avatars.githubusercontent.com/u/30558275?s=80&v=4","followers":4,"publicRepos":11,"location":"Goma, D. R. Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOC30DKw","login":"takisone","name":"Ntech Development","url":"https://github.com/takisone","avatarUrl":"https://avatars.githubusercontent.com/u/192742187?s=80&v=4","followers":0,"publicRepos":0,"location":"République du Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOExyd5g","login":"tchikodibm-dotcom","name":"TCHI-BOU Ing","url":"https://github.com/tchikodibm-dotcom","avatarUrl":"https://avatars.githubusercontent.com/u/320642534?s=80&v=4","followers":0,"publicRepos":0,"location":"Pointe-Noire","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "2cc8619cda61475a",
-"updatedAt": "2026-12-26T10:31:17.298Z",
+"contentHash": "49b9009ff89f0575",
+"updatedAt": "2026-12-26T11:05:40.573Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T10:31:17.298Z"
+"generatedAt": "2026-12-26T11:05:40.573Z"
 }

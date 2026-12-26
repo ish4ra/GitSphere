@@ -110,8 +110,8 @@
 <td align="right">13</td>
 <td><img src="https://github.com/jattanjie21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jattanjie21/awesome-tools"><b>jattanjie21/awesome-tools</b></a><br><sub>Essential open source software and AI tools for building faster. No fluff, just tools that solve real problems.</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">13</td>
-<td>—</td>
+<td align="right">19</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -733,10 +733,10 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 22 | ████████ | 74 | #3 <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap">PaAmatJow/awwwards-landing-page-next-fr…</a> |
-| JavaScript | 16 | █████▉ | 44 | #25 <a href="https://github.com/thanos14million605/FoodyDrop">thanos14million605/FoodyDrop</a> |
+| JavaScript | 17 | ██████▏ | 50 | #13 <a href="https://github.com/jattanjie21/awesome-tools">jattanjie21/awesome-tools</a> |
 | HTML | 15 | █████▌ | 63 | #8 <a href="https://github.com/Integify/pr-playground">Integify/pr-playground</a> |
 | Python | 10 | ███▋ | 40 | #9 <a href="https://github.com/Michael-Jalloh/ipwebcam">Michael-Jalloh/ipwebcam</a> |
-| No language detected | 8 | ██▉ | 29 | #13 <a href="https://github.com/jattanjie21/awesome-tools">jattanjie21/awesome-tools</a> |
+| No language detected | 7 | ██▌ | 23 | #15 <a href="https://github.com/touraye/under-doz">touraye/under-doz</a> |
 | Java | 5 | █▉ | 17 | #20 <a href="https://github.com/Michael-Jalloh/Vibrate">Michael-Jalloh/Vibrate</a> |
 | CSS | 4 | █▌ | 9 | #37 <a href="https://github.com/jassehomar/phonebook-app">jassehomar/phonebook-app</a> |
 | PHP | 3 | █▏ | 23 | #4 <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System">mathewharb/SCHOOL-MANAGEMENT-System</a> |

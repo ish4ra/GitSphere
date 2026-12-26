@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
 
 </div>
 
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
-<td align="right"><b>626</b></td>
-<td align="right">88</td>
+<td align="right"><b>634</b></td>
+<td align="right">89</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Java | 15 | ████████ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
+| Java | 15 | ████████ | 3.2k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
 | JavaScript | 15 | ████████ | 1.4k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
 | Python | 13 | ██████▉ | 366 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
 | TypeScript | 8 | ████▎ | 217 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |

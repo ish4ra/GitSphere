@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/nisalgunawardhana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisalgunawardhana/Github-for-beginners"><b>nisalgunawardhana/Github-for-beginners</b></a><br><sub>Welcome to the GitHub for Beginners practice repository! This repo is designed to help you learn and practice essential…</sub></td>
-<td align="right"><b>609</b></td>
-<td align="right">1,058</td>
+<td align="right"><b>608</b></td>
+<td align="right">1,059</td>
 <td>—</td>
 </tr>
 <tr>

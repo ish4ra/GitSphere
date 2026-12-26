@@ -1007,9 +1007,9 @@
 | 365 | [Per Søderlind](https://github.com/soderlind) <sub>&#64;soderlind</sub> | **115** | 237 | <sub>Risør / Oslo, Norway</sub> |
 | 366 | [Frode Solheim](https://github.com/FrodeSolheim) <sub>&#64;FrodeSolheim</sub> | **115** | 48 | <sub>Førde, Norway</sub> |
 | 367 | [Aleksander Heintz](https://github.com/Alxandr) <sub>&#64;Alxandr</sub> | **114** | 149 | <sub>Oslo, Norway</sub> |
-| 368 | [Andrey Parfenov](https://github.com/Andrey1994) <sub>&#64;Andrey1994</sub> | **114** | 6 | <sub>Trondheim,Norway</sub> |
-| 369 | [Christer Lien](https://github.com/pompel123) <sub>&#64;pompel123</sub> | **113** | 98 | <sub>Norway</sub> |
-| 370 | [Ole A. Sjo Fasting](https://github.com/olefasting) <sub>&#64;olefasting</sub> | **113** | 45 | <sub>Sandnes, Norway</sub> |
+| 368 | [Ole A. Sjo Fasting](https://github.com/olefasting) <sub>&#64;olefasting</sub> | **114** | 45 | <sub>Sandnes, Norway</sub> |
+| 369 | [Andrey Parfenov](https://github.com/Andrey1994) <sub>&#64;Andrey1994</sub> | **114** | 6 | <sub>Trondheim,Norway</sub> |
+| 370 | [Christer Lien](https://github.com/pompel123) <sub>&#64;pompel123</sub> | **113** | 98 | <sub>Norway</sub> |
 | 371 | [Thomas Evensen](https://github.com/rsyncOSX) <sub>&#64;rsyncOSX</sub> | **113** | 36 | <sub>Norway</sub> |
 | 372 | [Daniil Belyakov](https://github.com/dnl-blkv) <sub>&#64;dnl-blkv</sub> | **113** | 17 | <sub>Oslo</sub> |
 | 373 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **112** | 447 | <sub>Trondheim, Norway</sub> |

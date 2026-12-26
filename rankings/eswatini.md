@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;277 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;278 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SZ.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Njabulo240.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njabulo240/IdentityHub"><b>Njabulo240/IdentityHub</b></a><br><sub>ASP.NET and Angular secure and scalable solution for handling user accounts, authentication, and authorization.</sub></td>
-<td align="right"><b>9</b></td>
+<td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
@@ -737,7 +737,7 @@
 | HTML | 11 | ████▍ | 22 | #18 <a href="https://github.com/SiveMdluli/Survey">SiveMdluli/Survey</a> |
 | Python | 9 | ███▋ | 24 | #4 <a href="https://github.com/crypto-jobs-fyi/crawler">crypto-jobs-fyi/crawler</a> |
 | TypeScript | 8 | ███▎ | 10 | #23 <a href="https://github.com/rapthar/sync">rapthar/sync</a> |
-| C# | 6 | ██▍ | 78 | #1 <a href="https://github.com/Njabulo240/InventorySystem">Njabulo240/InventorySystem</a> |
+| C# | 6 | ██▍ | 79 | #1 <a href="https://github.com/Njabulo240/InventorySystem">Njabulo240/InventorySystem</a> |
 | CSS | 6 | ██▍ | 18 | #6 <a href="https://github.com/SiveMdluli/My-Portfolio">SiveMdluli/My-Portfolio</a> |
 | Jupyter Notebook | 6 | ██▍ | 11 | #9 <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration">Mtsetfosisekelo/Variance-Gamma-Model-Ca…</a> |
 | Java | 5 | ██ | 12 | #13 <a href="https://github.com/Njabulo240/AffableBean">Njabulo240/AffableBean</a> |

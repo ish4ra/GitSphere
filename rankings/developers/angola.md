@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tavaresevaristo"><img src="https://avatars.githubusercontent.com/u/118382424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavaresevaristo"><b>Tavares Evaristo</b></a><br><sub>&#64;tavaresevaristo</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">3</td>
 <td><sub>Angola - Luanda</sub></td>
 </tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/AldairAvelino"><img src="https://avatars.githubusercontent.com/u/71715517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldairAvelino"><b>Aldair Avelino</b></a><br><sub>&#64;AldairAvelino</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">4</td>
+<td><sub>Angola</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Antoniopedromuteka"><img src="https://avatars.githubusercontent.com/u/90418160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antoniopedromuteka"><b>Pedro Muteka</b></a><br><sub>&#64;Antoniopedromuteka</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">74</td>
 <td><sub>Luanda/Angola</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/AldairAvelino"><img src="https://avatars.githubusercontent.com/u/71715517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldairAvelino"><b>Aldair Avelino</b></a><br><sub>&#64;AldairAvelino</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">4</td>
-<td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
 <td align="right"><b>622</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td>—</td>
 </tr>
 <tr>

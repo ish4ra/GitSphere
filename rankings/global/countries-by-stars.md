@@ -146,7 +146,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 125 | 🇰🇵 <a href="../north-korea.md">North Korea</a> | ▏ | **11k** | 1.8k | 18k |
 | 126 | 🇲🇺 <a href="../mauritius.md">Mauritius</a> | ▏ | **10k** | 6.8k | 72k |
 | 127 | 🇶🇦 <a href="../qatar.md">Qatar</a> | ▏ | **10k** | 13k | 109k |
-| 128 | 🇲🇳 <a href="../mongolia.md">Mongolia</a> | ▏ | **10k** | 7.6k | 71k |
+| 128 | 🇲🇳 <a href="../mongolia.md">Mongolia</a> | ▏ | **10k** | 7.5k | 71k |
 | 129 | 🇭🇹 <a href="../haiti.md">Haiti</a> | ▏ | **9.5k** | 3.0k | 21k |
 | 130 | 🇰🇬 <a href="../kyrgyzstan.md">Kyrgyzstan</a> | ▏ | **9.4k** | 10k | 97k |
 | 131 | 🇦🇴 <a href="../angola.md">Angola</a> | ▏ | **8.7k** | 12k | 80k |
@@ -160,7 +160,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 139 | 🇿🇼 <a href="../zimbabwe.md">Zimbabwe</a> | ▏ | **7.5k** | 11k | 119k |
 | 140 | 🇽🇰 <a href="../kosovo.md">Kosovo</a> | ▏ | **7.4k** | 14k | 49k |
 | 141 | 🇵🇸 <a href="../palestine.md">Palestine</a> | ▏ | **6.9k** | 13k | 89k |
-| 142 | 🇯🇪 <a href="../jersey.md">Jersey</a> | ▏ | **6.6k** | 3.4k | 43k |
+| 142 | 🇯🇪 <a href="../jersey.md">Jersey</a> | ▏ | **6.7k** | 3.4k | 43k |
 | 143 | 🇰🇳 <a href="../st-kitts-nevis.md">St. Kitts &amp; Nevis</a> | ▏ | **5.9k** | 294 | 1.8k |
 | 144 | 🇲🇿 <a href="../mozambique.md">Mozambique</a> | ▏ | **5.7k** | 8.3k | 64k |
 | 145 | 🇾🇪 <a href="../yemen.md">Yemen</a> | ▏ | **5.3k** | 20k | 144k |
@@ -177,7 +177,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 156 | 🇬🇫 <a href="../french-guiana.md">French Guiana</a> | ▏ | **3.4k** | 1.0k | 1.9k |
 | 157 | 🇧🇧 <a href="../barbados.md">Barbados</a> | ▏ | **3.3k** | 2.9k | 20k |
 | 158 | 🇬🇬 <a href="../guernsey.md">Guernsey</a> | ▏ | **3.2k** | 1.0k | 6.9k |
-| 159 | 🇨🇽 <a href="../christmas-island.md">Christmas Island</a> | ▏ | **3.0k** | 257 | 3.7k |
+| 159 | 🇨🇽 <a href="../christmas-island.md">Christmas Island</a> | ▏ | **3.0k** | 258 | 3.7k |
 | 160 | 🇸🇩 <a href="../sudan.md">Sudan</a> | ▏ | **2.9k** | 5.8k | 29k |
 | 161 | 🇻🇬 <a href="../british-virgin-islands.md">British Virgin Islands</a> | ▏ | **2.8k** | 733 | 6.8k |
 | 162 | 🇦🇽 <a href="../aland-islands.md">Åland Islands</a> | ▏ | **2.8k** | 1.3k | 15k |
@@ -212,13 +212,13 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 191 | 🇦🇬 <a href="../antigua-barbuda.md">Antigua &amp; Barbuda</a> | ▏ | **816** | 283 | 1.1k |
 | 192 | 🇧🇸 <a href="../bahamas.md">Bahamas</a> | ▏ | **810** | 1.6k | 7.9k |
 | 193 | 🇧🇿 <a href="../belize.md">Belize</a> | ▏ | **800** | 632 | 13k |
-| 194 | 🇳🇪 <a href="../niger.md">Niger</a> | ▏ | **758** | 3.2k | 21k |
+| 194 | 🇳🇪 <a href="../niger.md">Niger</a> | ▏ | **759** | 3.2k | 21k |
 | 195 | 🇬🇶 <a href="../equatorial-guinea.md">Equatorial Guinea</a> | ▏ | **670** | 143 | 1.5k |
 | 196 | 🇧🇹 <a href="../bhutan.md">Bhutan</a> | ▏ | **661** | 1.7k | 26k |
 | 197 | 🇬🇳 <a href="../guinea.md">Guinea</a> | ▏ | **627** | 1.8k | 18k |
 | 198 | 🇱🇸 <a href="../lesotho.md">Lesotho</a> | ▏ | **584** | 1.4k | 9.0k |
 | 199 | 🇧🇮 <a href="../burundi.md">Burundi</a> | ▏ | **512** | 3.3k | 19k |
-| 200 | 🇲🇱 <a href="../mali.md">Mali</a> | ▏ | **506** | 2.0k | 29k |
+| 200 | 🇲🇱 <a href="../mali.md">Mali</a> | ▏ | **507** | 2.0k | 29k |
 | 201 | 🇹🇱 <a href="../timor-leste.md">Timor-Leste</a> | ▏ | **493** | 393 | 12k |
 | 202 | 🇸🇧 <a href="../solomon-islands.md">Solomon Islands</a> | ▏ | **490** | 134 | 1.3k |
 | 203 | 🇧🇶 <a href="../caribbean-netherlands.md">Caribbean Netherlands</a> | ▏ | **457** | 215 | 687 |
@@ -230,7 +230,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 209 | 🇵🇬 <a href="../papua-new-guinea.md">Papua New Guinea</a> | ▏ | **304** | 1.7k | 22k |
 | 210 | 🇭🇲 <a href="../heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> | ▏ | **295** | 19 | 573 |
 | 211 | 🇬🇦 <a href="../gabon.md">Gabon</a> | ▏ | **292** | 1.4k | 16k |
-| 212 | 🇸🇿 <a href="../eswatini.md">Eswatini</a> | ▏ | **277** | 824 | 10k |
+| 212 | 🇸🇿 <a href="../eswatini.md">Eswatini</a> | ▏ | **278** | 824 | 10k |
 | 213 | 🇹🇰 <a href="../tokelau.md">Tokelau</a> | ▏ | **249** | 752 | 5 |
 | 214 | 🇲🇸 <a href="../montserrat.md">Montserrat</a> | ▏ | **214** | 48 | 88 |
 | 215 | 🇻🇨 <a href="../st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> | ▏ | **190** | 190 | 850 |
@@ -249,7 +249,7 @@ Every country compared on the combined metric of its top 100 entries in each ran
 | 228 | 🇦🇮 <a href="../anguilla.md">Anguilla</a> | ▏ | **67** | 32 | 701 |
 | 229 | 🇸🇹 <a href="../sao-tome-principe.md">São Tomé &amp; Príncipe</a> | ▏ | **66** | 132 | 73 |
 | 230 | 🇨🇰 <a href="../cook-islands.md">Cook Islands</a> | ▏ | **62** | 41 | 126 |
-| 231 | 🇾🇹 <a href="../mayotte.md">Mayotte</a> | ▏ | **59** | 98 | 1.4k |
+| 231 | 🇾🇹 <a href="../mayotte.md">Mayotte</a> | ▏ | **59** | 97 | 1.4k |
 | 232 | 🇹🇻 <a href="../tuvalu.md">Tuvalu</a> | ▏ | **56** | 57 | 113 |
 | 233 | 🇻🇺 <a href="../vanuatu.md">Vanuatu</a> | ▏ | **54** | 66 | 1.0k |
 | 234 | 🇬🇼 <a href="../guinea-bissau.md">Guinea-Bissau</a> | ▏ | **42** | 146 | 1.5k |

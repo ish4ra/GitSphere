@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/YT-Navigator"><b>wassim249/YT-Navigator</b></a><br><sub>YT Navigator: AI-powered YouTube content explorer that lets you search and chat with channel videos using AI agents. Ex…</sub></td>
-<td align="right"><b>609</b></td>
-<td align="right">78</td>
-<td>Python</td>
+<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>607</b></td>
-<td align="right">11</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/wassim249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassim249/YT-Navigator"><b>wassim249/YT-Navigator</b></a><br><sub>YT Navigator: AI-powered YouTube content explorer that lets you search and chat with channel videos using AI agents. Ex…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">79</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -749,7 +749,7 @@
 | Dart | 2 | █▏ | 974 | #32 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | C | 2 | █▏ | 693 | #42 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
-| Kotlin | 1 | ▌ | 607 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| Kotlin | 1 | ▌ | 611 | #34 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▌ | 510 | #37 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | Swift | 1 | ▌ | 383 | #54 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▌ | 363 | #60 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |

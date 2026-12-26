@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/inket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inket/Autoclick"><b>inket/Autoclick</b></a> <sub>archived</sub><br><sub>A simple Mac app that simulates mouse clicks</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">361</td>
 <td>Objective-C</td>
 </tr>
@@ -748,7 +748,7 @@
 | Elm | 2 | █ | 81 | #69 <a href="https://github.com/dwayne/elm-conduit">dwayne/elm-conduit</a> |
 | Ruby | 1 | ▌ | 1.2k | #6 <a href="https://github.com/inket/update_xcode_plugins">inket/update&#95;xcode&#95;plugins</a> |
 | YAML | 1 | ▌ | 907 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
-| Objective-C | 1 | ▌ | 619 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
+| Objective-C | 1 | ▌ | 618 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
 | Markdown | 1 | ▌ | 520 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
 | MDX | 1 | ▌ | 438 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |
 | Haskell | 1 | ▌ | 93 | #34 <a href="https://github.com/dwayne/haskell-programming">dwayne/haskell-programming</a> |

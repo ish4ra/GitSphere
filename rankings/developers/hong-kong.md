@@ -1007,15 +1007,15 @@
 | 365 | [Wong Lok](https://github.com/wonglok) <sub>&#64;wonglok</sub> | **120** | 343 | <sub>Hong Kong</sub> |
 | 366 | [Wenbo Lyu](https://github.com/SpatLyu) <sub>&#64;SpatLyu</sub> | **120** | 99 | <sub>Hong Kong</sub> |
 | 367 | [LOOHP](https://github.com/LOOHP) <sub>&#64;LOOHP</sub> | **120** | 57 | <sub>Hong Kong</sub> |
-| 368 | [Han YANG](https://github.com/yang-han) <sub>&#64;yang-han</sub> | **120** | 49 | <sub>Hong Kong</sub> |
-| 369 | [Rui Zhao](https://github.com/Robert0812) <sub>&#64;Robert0812</sub> | **120** | 30 | <sub>Hong Kong</sub> |
-| 370 | [Cao Junjia](https://github.com/Cjj040721) <sub>&#64;Cjj040721</sub> | **120** | 25 | <sub>Hong Kong</sub> |
-| 371 | [Ondrej Martinsky](https://github.com/omartinsky) <sub>&#64;omartinsky</sub> | **120** | 11 | <sub>Hong Kong</sub> |
-| 372 | [Eden Wang](https://github.com/DrEden33773) <sub>&#64;DrEden33773</sub> | **119** | 287 | <sub>Hong Kong</sub> |
-| 373 | [Jimmy Chu](https://github.com/jimmychu0807) <sub>&#64;jimmychu0807</sub> | **119** | 41 | <sub>Hong Kong SAR</sub> |
-| 374 | [You Zhiyuan](https://github.com/zhiyuanyou) <sub>&#64;zhiyuanyou</sub> | **119** | 25 | <sub>Hong Kong</sub> |
-| 375 | [darkcl](https://github.com/darkcl) <sub>&#64;darkcl</sub> | **118** | 243 | <sub>Hong Kong</sub> |
-| 376 | [Tianlin Zhang](https://github.com/skywoodsz) <sub>&#64;skywoodsz</sub> | **118** | 69 | <sub>Hong Kong</sub> |
+| 368 | [Rui Zhao](https://github.com/Robert0812) <sub>&#64;Robert0812</sub> | **120** | 30 | <sub>Hong Kong</sub> |
+| 369 | [Cao Junjia](https://github.com/Cjj040721) <sub>&#64;Cjj040721</sub> | **120** | 25 | <sub>Hong Kong</sub> |
+| 370 | [Ondrej Martinsky](https://github.com/omartinsky) <sub>&#64;omartinsky</sub> | **120** | 11 | <sub>Hong Kong</sub> |
+| 371 | [Eden Wang](https://github.com/DrEden33773) <sub>&#64;DrEden33773</sub> | **119** | 287 | <sub>Hong Kong</sub> |
+| 372 | [Jimmy Chu](https://github.com/jimmychu0807) <sub>&#64;jimmychu0807</sub> | **119** | 41 | <sub>Hong Kong SAR</sub> |
+| 373 | [You Zhiyuan](https://github.com/zhiyuanyou) <sub>&#64;zhiyuanyou</sub> | **119** | 25 | <sub>Hong Kong</sub> |
+| 374 | [darkcl](https://github.com/darkcl) <sub>&#64;darkcl</sub> | **118** | 243 | <sub>Hong Kong</sub> |
+| 375 | [Tianlin Zhang](https://github.com/skywoodsz) <sub>&#64;skywoodsz</sub> | **118** | 69 | <sub>Hong Kong</sub> |
+| 376 | [Han YANG](https://github.com/yang-han) <sub>&#64;yang-han</sub> | **118** | 49 | <sub>Hong Kong</sub> |
 | 377 | [Jintao Lin](https://github.com/dreamerlin) <sub>&#64;dreamerlin</sub> | **118** | 38 | <sub>Hong Kong</sub> |
 | 378 | [cchen-cc](https://github.com/cchen-cc) <sub>&#64;cchen-cc</sub> | **118** | 19 | <sub>Hong Kong</sub> |
 | 379 | [Mengzhao Chen](https://github.com/ChenMnZ) <sub>&#64;ChenMnZ</sub> | **118** | 9 | <sub>Hong Kong</sub> |
@@ -1031,9 +1031,9 @@
 | 389 | [KaKa](https://github.com/climba03003) <sub>&#64;climba03003</sub> | **114** | 38 | <sub>Hong Kong</sub> |
 | 390 | [Wei Huang](https://github.com/Aaronhuang-778) <sub>&#64;Aaronhuang-778</sub> | **114** | 28 | <sub>Hong Kong</sub> |
 | 391 | [Bin Liang (梁 斌)](https://github.com/BinLiang-NLP) <sub>&#64;BinLiang-NLP</sub> | **113** | 192 | <sub>Hong Kong</sub> |
-| 392 | [Philip Paeps](https://github.com/ppaeps) <sub>&#64;ppaeps</sub> | **113** | 13 | <sub>Hong Kong</sub> |
-| 393 | [Yazhou Xing](https://github.com/yzxing87) <sub>&#64;yzxing87</sub> | **113** | 10 | <sub>Hong Kong</sub> |
-| 394 | [Leo Wu](https://github.com/leokwsw) <sub>&#64;leokwsw</sub> | **112** | 82 | <sub>Hong Kong</sub> |
+| 392 | [Leo Wu](https://github.com/leokwsw) <sub>&#64;leokwsw</sub> | **113** | 82 | <sub>Hong Kong</sub> |
+| 393 | [Philip Paeps](https://github.com/ppaeps) <sub>&#64;ppaeps</sub> | **113** | 13 | <sub>Hong Kong</sub> |
+| 394 | [Yazhou Xing](https://github.com/yzxing87) <sub>&#64;yzxing87</sub> | **113** | 10 | <sub>Hong Kong</sub> |
 | 395 | [Kaiziron](https://github.com/Kaiziron) <sub>&#64;Kaiziron</sub> | **112** | 47 | <sub>Hong Kong</sub> |
 | 396 | [cYd1αtεr](https://github.com/Cydiater) <sub>&#64;Cydiater</sub> | **112** | 39 | <sub>Hong Kong</sub> |
 | 397 | [Kongduino](https://github.com/Kongduino) <sub>&#64;Kongduino</sub> | **111** | 251 | <sub>Hong Kong</sub> |
@@ -1320,13 +1320,13 @@
 | 670 | [Andrew Pantyukhin](https://github.com/pandrewhk) <sub>&#64;pandrewhk</sub> | **68** | 28 | <sub>Saigon · Hong Kong</sub> |
 | 671 | [ZHENG, Su](https://github.com/shelljane) <sub>&#64;shelljane</sub> | **68** | 16 | <sub>Hong Kong SAR</sub> |
 | 672 | [Lingwei Meng](https://github.com/LingweiMeng) <sub>&#64;LingweiMeng</sub> | **68** | 12 | <sub>Hong Kong</sub> |
-| 673 | [Jaaron Kot](https://github.com/jaaronkot) <sub>&#64;jaaronkot</sub> | **67** | 156 | <sub>Hong Kong</sub> |
-| 674 | [Larry](https://github.com/larrykoo711) <sub>&#64;larrykoo711</sub> | **67** | 105 | <sub>HongKong</sub> |
-| 675 | [Evsio0n](https://github.com/Evsio0n) <sub>&#64;Evsio0n</sub> | **67** | 96 | <sub>Hong Kong</sub> |
-| 676 | [Chris Yuen](https://github.com/kizzx2) <sub>&#64;kizzx2</sub> | **67** | 91 | <sub>Hong Kong</sub> |
-| 677 | [SHANG Jiayu](https://github.com/KennthShang) <sub>&#64;KennthShang</sub> | **67** | 74 | <sub>Hong Kong</sub> |
-| 678 | [SuperChen](https://github.com/SuperChenSSS) <sub>&#64;SuperChenSSS</sub> | **67** | 69 | <sub>Hong Kong</sub> |
-| 679 | [sebastian-heinz](https://github.com/sebastian-heinz) <sub>&#64;sebastian-heinz</sub> | **67** | 25 | <sub>Hong Kong</sub> |
+| 673 | [Larry](https://github.com/larrykoo711) <sub>&#64;larrykoo711</sub> | **67** | 105 | <sub>HongKong</sub> |
+| 674 | [Evsio0n](https://github.com/Evsio0n) <sub>&#64;Evsio0n</sub> | **67** | 96 | <sub>Hong Kong</sub> |
+| 675 | [Chris Yuen](https://github.com/kizzx2) <sub>&#64;kizzx2</sub> | **67** | 91 | <sub>Hong Kong</sub> |
+| 676 | [SHANG Jiayu](https://github.com/KennthShang) <sub>&#64;KennthShang</sub> | **67** | 74 | <sub>Hong Kong</sub> |
+| 677 | [SuperChen](https://github.com/SuperChenSSS) <sub>&#64;SuperChenSSS</sub> | **67** | 69 | <sub>Hong Kong</sub> |
+| 678 | [sebastian-heinz](https://github.com/sebastian-heinz) <sub>&#64;sebastian-heinz</sub> | **67** | 25 | <sub>Hong Kong</sub> |
+| 679 | [Jaaron Kot](https://github.com/jaaronkot) <sub>&#64;jaaronkot</sub> | **66** | 156 | <sub>Hong Kong</sub> |
 | 680 | [Philip Yu](https://github.com/Seitk) <sub>&#64;Seitk</sub> | **66** | 63 | <sub>Hong Kong</sub> |
 | 681 | [Leonhard Weese](https://github.com/Liongrass) <sub>&#64;Liongrass</sub> | **66** | 52 | <sub>Hong Kong</sub> |
 | 682 | [Nop](https://github.com/Nop3z) <sub>&#64;Nop3z</sub> | **66** | 48 | <sub>HongKong</sub> |
@@ -1353,17 +1353,17 @@
 | 703 | [Jinsong Li](https://github.com/Li-Jinsong) <sub>&#64;Li-Jinsong</sub> | **65** | 8 | <sub>Hong Kong</sub> |
 | 704 | [Chenguang Zheng](https://github.com/fake0fan) <sub>&#64;fake0fan</sub> | **65** | 6 | <sub>Hong Kong</sub> |
 | 705 | [Chen Xinyi](https://github.com/xchencq) <sub>&#64;xchencq</sub> | **65** | 5 | <sub>Hong Kong</sub> |
-| 706 | [Zeyu Jiang](https://github.com/baojudezeze) <sub>&#64;baojudezeze</sub> | **65** | 0 | <sub>HongKong</sub> |
-| 707 | [Huayi Wang](https://github.com/why618188) <sub>&#64;why618188</sub> | **65** | 0 | <sub>Hong Kong</sub> |
-| 708 | [jojo](https://github.com/Zo3i) <sub>&#64;Zo3i</sub> | **64** | 42 | <sub>Hong Kong</sub> |
-| 709 | [Chen Liu](https://github.com/liuchen11) <sub>&#64;liuchen11</sub> | **64** | 26 | <sub>Hong Kong</sub> |
-| 710 | [wangshaonan](https://github.com/wangshaonan) <sub>&#64;wangshaonan</sub> | **64** | 19 | <sub>Hong Kong</sub> |
-| 711 | [Jiadong XIE](https://github.com/Xiejiadong) <sub>&#64;Xiejiadong</sub> | **64** | 17 | <sub>Shatin, Hong Kong</sub> |
-| 712 | [Raymond Lai](https://github.com/TranceLove) <sub>&#64;TranceLove</sub> | **64** | 16 | <sub>Hong Kong</sub> |
-| 713 | [Hou Lu](https://github.com/houlu369) <sub>&#64;houlu369</sub> | **64** | 15 | <sub>Hong Kong</sub> |
-| 714 | [Javis](https://github.com/Javis603) <sub>&#64;Javis603</sub> | **64** | 11 | <sub>Hong Kong</sub> |
-| 715 | [Lin Zheng](https://github.com/LZhengisme) <sub>&#64;LZhengisme</sub> | **64** | 9 | <sub>Hong Kong</sub> |
-| 716 | [Zonghao Feng](https://github.com/unisolate) <sub>&#64;unisolate</sub> | **64** | 2 | <sub>Hong Kong</sub> |
+| 706 | [Huayi Wang](https://github.com/why618188) <sub>&#64;why618188</sub> | **65** | 0 | <sub>Hong Kong</sub> |
+| 707 | [jojo](https://github.com/Zo3i) <sub>&#64;Zo3i</sub> | **64** | 42 | <sub>Hong Kong</sub> |
+| 708 | [Chen Liu](https://github.com/liuchen11) <sub>&#64;liuchen11</sub> | **64** | 26 | <sub>Hong Kong</sub> |
+| 709 | [wangshaonan](https://github.com/wangshaonan) <sub>&#64;wangshaonan</sub> | **64** | 19 | <sub>Hong Kong</sub> |
+| 710 | [Jiadong XIE](https://github.com/Xiejiadong) <sub>&#64;Xiejiadong</sub> | **64** | 17 | <sub>Shatin, Hong Kong</sub> |
+| 711 | [Raymond Lai](https://github.com/TranceLove) <sub>&#64;TranceLove</sub> | **64** | 16 | <sub>Hong Kong</sub> |
+| 712 | [Hou Lu](https://github.com/houlu369) <sub>&#64;houlu369</sub> | **64** | 15 | <sub>Hong Kong</sub> |
+| 713 | [Javis](https://github.com/Javis603) <sub>&#64;Javis603</sub> | **64** | 11 | <sub>Hong Kong</sub> |
+| 714 | [Lin Zheng](https://github.com/LZhengisme) <sub>&#64;LZhengisme</sub> | **64** | 9 | <sub>Hong Kong</sub> |
+| 715 | [Zonghao Feng](https://github.com/unisolate) <sub>&#64;unisolate</sub> | **64** | 2 | <sub>Hong Kong</sub> |
+| 716 | [Zeyu Jiang](https://github.com/baojudezeze) <sub>&#64;baojudezeze</sub> | **64** | 0 | <sub>HongKong</sub> |
 | 717 | [Utkarsh Goel](https://github.com/utkarsh867) <sub>&#64;utkarsh867</sub> | **63** | 77 | <sub>Hong Kong</sub> |
 | 718 | [Sam Ng](https://github.com/naizhao) <sub>&#64;naizhao</sub> | **63** | 49 | <sub>Hong Kong</sub> |
 | 719 | [Benson.O](https://github.com/superobk) <sub>&#64;superobk</sub> | **63** | 28 | <sub>Hong Kong</sub> |
@@ -1556,78 +1556,78 @@
 | 898 | [WU Yingshi](https://github.com/wish1776) <sub>&#64;wish1776</sub> | **51** | 4 | <sub>Hong Kong</sub> |
 | 899 | [Jinrui Han](https://github.com/bwrooney82) <sub>&#64;bwrooney82</sub> | **51** | 2 | <sub>Hong Kong SAR</sub> |
 | 900 | [Gordon Mak](https://github.com/gordonmhy) <sub>&#64;gordonmhy</sub> | **51** | 2 | <sub>Hong Kong</sub> |
-| 901 | [Jacky Tang](https://github.com/jackytck) <sub>&#64;jackytck</sub> | **50** | 105 | <sub>Hong Kong</sub> |
-| 902 | [Clark Cui](https://github.com/clark-cui) <sub>&#64;clark-cui</sub> | **50** | 59 | <sub>HongKong</sub> |
-| 903 | [SaneBow](https://github.com/SaneBow) <sub>&#64;SaneBow</sub> | **50** | 49 | <sub>Hong Kong</sub> |
-| 904 | [Tatiana Jin](https://github.com/TatianaJin) <sub>&#64;TatianaJin</sub> | **50** | 42 | <sub>Hong Kong</sub> |
-| 905 | [Tianzhe Chu](https://github.com/LeslieTrue) <sub>&#64;LeslieTrue</sub> | **50** | 37 | <sub>Hong Kong SAR</sub> |
-| 906 | [Kenneth Wong](https://github.com/KHwong12) <sub>&#64;KHwong12</sub> | **50** | 36 | <sub>Hong Kong</sub> |
-| 907 | [Wei Chen](https://github.com/harperchen) <sub>&#64;harperchen</sub> | **50** | 28 | <sub>Hong Kong</sub> |
-| 908 | [Wayne Wen](https://github.com/csqiangwen) <sub>&#64;csqiangwen</sub> | **50** | 27 | <sub>Hong Kong</sub> |
-| 909 | [Zealer Chan](https://github.com/xinxin8816) <sub>&#64;xinxin8816</sub> | **50** | 21 | <sub>Hong Kong SAR</sub> |
-| 910 | [peiwenyang](https://github.com/RoboticsPolyu) <sub>&#64;RoboticsPolyu</sub> | **50** | 17 | <sub>hongkong</sub> |
-| 911 | [XinyuanLiao](https://github.com/XinyuanLiao) <sub>&#64;XinyuanLiao</sub> | **50** | 15 | <sub>Hong Kong</sub> |
-| 912 | [Yin Shuo](https://github.com/SawyDust1228) <sub>&#64;SawyDust1228</sub> | **50** | 13 | <sub>Hong Kong</sub> |
-| 913 | [Yuhang Lai](https://github.com/halfrot) <sub>&#64;halfrot</sub> | **50** | 9 | <sub>Hong Kong, SAR</sub> |
-| 914 | [Kaiwei LIU](https://github.com/KAIWEILIUCC) <sub>&#64;KAIWEILIUCC</sub> | **50** | 9 | <sub>Hong Kong</sub> |
-| 915 | [Ruofan Lu](https://github.com/lurf21) <sub>&#64;lurf21</sub> | **50** | 8 | <sub>Hong Kong</sub> |
-| 916 | [Patrick P. C. Lee](https://github.com/patrickpclee) <sub>&#64;patrickpclee</sub> | **50** | 7 | <sub>Hong Kong</sub> |
-| 917 | [ChillHackLab](https://github.com/ChillHackLab) <sub>&#64;ChillHackLab</sub> | **50** | 2 | <sub>Hong Kong</sub> |
-| 918 | [X5tar](https://github.com/X5tar) <sub>&#64;X5tar</sub> | **50** | 0 | <sub>Hong Kong</sub> |
-| 919 | [Stanley Ng](https://github.com/stanleyhlng) <sub>&#64;stanleyhlng</sub> | **49** | 199 | <sub>Hong Kong</sub> |
-| 920 | [Ying LI](https://github.com/MRYingLEE) <sub>&#64;MRYingLEE</sub> | **49** | 136 | <sub>Hong Kong</sub> |
-| 921 | [Jiaxin&#95;Bai](https://github.com/marcos0318) <sub>&#64;marcos0318</sub> | **49** | 110 | <sub>Hong Kong</sub> |
-| 922 | [Sunny Deng](https://github.com/sunnyden) <sub>&#64;sunnyden</sub> | **49** | 105 | <sub>Hong Kong</sub> |
-| 923 | [zhenxian](https://github.com/zhengzhenxian) <sub>&#64;zhengzhenxian</sub> | **49** | 34 | <sub>Hong Kong</sub> |
-| 924 | [Weizhi Song](https://github.com/songweizhi) <sub>&#64;songweizhi</sub> | **49** | 31 | <sub>Hong Kong</sub> |
-| 925 | [STAKEME](https://github.com/stakemepro) <sub>&#64;stakemepro</sub> | **49** | 27 | <sub>Hong Kong</sub> |
-| 926 | [Petter8D](https://github.com/gdxz123) <sub>&#64;gdxz123</sub> | **49** | 22 | <sub>HongKong</sub> |
-| 927 | [hst](https://github.com/zsq259) <sub>&#64;zsq259</sub> | **49** | 19 | <sub>Hong Kong</sub> |
-| 928 | [SageCao1125](https://github.com/SageCao1125) <sub>&#64;SageCao1125</sub> | **49** | 17 | <sub>Hong Kong SAR</sub> |
-| 929 | [Jiashuo WANG](https://github.com/wangjs9) <sub>&#64;wangjs9</sub> | **49** | 16 | <sub>Hong Kong</sub> |
-| 930 | [Max Zhu](https://github.com/maxcellent) <sub>&#64;maxcellent</sub> | **49** | 9 | <sub>Hong Kong</sub> |
-| 931 | [Zhuofan Zong](https://github.com/TempleX98) <sub>&#64;TempleX98</sub> | **49** | 6 | <sub>Hong Kong</sub> |
-| 932 | [Fangyuan](https://github.com/nicehiro) <sub>&#64;nicehiro</sub> | **49** | 0 | <sub>HongKong</sub> |
-| 933 | [0x73 Hex](https://github.com/Carolusian) <sub>&#64;Carolusian</sub> | **48** | 142 | <sub>Hong Kong</sub> |
-| 934 | [Jason Field](https://github.com/xorima) <sub>&#64;xorima</sub> | **48** | 86 | <sub>Hong Kong</sub> |
-| 935 | [Qihua Zhou](https://github.com/kimihe) <sub>&#64;kimihe</sub> | **48** | 68 | <sub>Hong Kong</sub> |
-| 936 | [Austin Chang](https://github.com/ac5tin) <sub>&#64;ac5tin</sub> | **48** | 64 | <sub>Hong Kong</sub> |
-| 937 | [Jiawei Tang](https://github.com/Garyandtang) <sub>&#64;Garyandtang</sub> | **48** | 55 | <sub>Hong Kong</sub> |
-| 938 | [Anson Lau](https://github.com/ansonla3) <sub>&#64;ansonla3</sub> | **48** | 40 | <sub>Hong Kong</sub> |
-| 939 | [Sandra Kuipers](https://github.com/SKuipers) <sub>&#64;SKuipers</sub> | **48** | 30 | <sub>Hong Kong</sub> |
-| 940 | [Aadit Olkar](https://github.com/aadito123) <sub>&#64;aadito123</sub> | **48** | 28 | <sub>Hong Kong</sub> |
-| 941 | [Jiawei](https://github.com/jzhoubu) <sub>&#64;jzhoubu</sub> | **48** | 23 | <sub>Hong Kong</sub> |
-| 942 | [Ray Carter](https://github.com/ruicore) <sub>&#64;ruicore</sub> | **48** | 23 | <sub>Hong Kong</sub> |
-| 943 | [Qi Sun](https://github.com/qiisun) <sub>&#64;qiisun</sub> | **48** | 17 | <sub>Hong Kong</sub> |
-| 944 | [Bo Yang](https://github.com/BorisYang326) <sub>&#64;BorisYang326</sub> | **48** | 15 | <sub>Kowloon, Hong Kong</sub> |
-| 945 | [Grace Yuen](https://github.com/gracetyy) <sub>&#64;gracetyy</sub> | **48** | 15 | <sub>Hong Kong</sub> |
-| 946 | [Min Liu](https://github.com/MinLiu19) <sub>&#64;MinLiu19</sub> | **48** | 10 | <sub>Hong Kong</sub> |
-| 947 | [CHEN Du](https://github.com/ChrisDud0257) <sub>&#64;ChrisDud0257</sub> | **48** | 5 | <sub>Hong Kong</sub> |
-| 948 | [HELPMEEADICE](https://github.com/HELPMEEADICE) <sub>&#64;HELPMEEADICE</sub> | **47** | 117 | <sub>HongKong</sub> |
-| 949 | [Fang Huangqiang](https://github.com/vzxxbacq) <sub>&#64;vzxxbacq</sub> | **47** | 64 | <sub>Hong Kong</sub> |
-| 950 | [disturbing](https://github.com/disturbing) <sub>&#64;disturbing</sub> | **47** | 57 | <sub>Hong Kong, Los Angeles</sub> |
-| 951 | [AmberFrost](https://github.com/AmberIsFrozen) <sub>&#64;AmberIsFrozen</sub> | **47** | 55 | <sub>Hong Kong</sub> |
-| 952 | [Chen Miao](https://github.com/ChenMiaoi) <sub>&#64;ChenMiaoi</sub> | **47** | 54 | <sub>Kowloon, Hong Kong</sub> |
-| 953 | [20chase](https://github.com/20chase) <sub>&#64;20chase</sub> | **47** | 50 | <sub>Hong Kong</sub> |
-| 954 | [Ethan](https://github.com/YongzeYang) <sub>&#64;YongzeYang</sub> | **47** | 50 | <sub>Hong Kong</sub> |
-| 955 | [AMZ](https://github.com/ChiuMungZitAlexander) <sub>&#64;ChiuMungZitAlexander</sub> | **47** | 49 | <sub>Hong Kong</sub> |
-| 956 | [Chentao Cao](https://github.com/Aboriginer) <sub>&#64;Aboriginer</sub> | **47** | 34 | <sub>Hong Kong</sub> |
-| 957 | [LIU Ruilun](https://github.com/AlanConstantine) <sub>&#64;AlanConstantine</sub> | **47** | 26 | <sub>Hong Kong</sub> |
-| 958 | [Jian Wang](https://github.com/elan2wang) <sub>&#64;elan2wang</sub> | **47** | 25 | <sub>Hong Kong</sub> |
-| 959 | [LIU HAICHAO](https://github.com/henryhcliu) <sub>&#64;henryhcliu</sub> | **47** | 22 | <sub>Hong Kong SAR</sub> |
-| 960 | [Ziheng LU](https://github.com/luzihen) <sub>&#64;luzihen</sub> | **47** | 21 | <sub>Hong Kong</sub> |
-| 961 | [Boran Sun](https://github.com/BryantSuen) <sub>&#64;BryantSuen</sub> | **47** | 18 | <sub>Hong Kong</sub> |
-| 962 | [Charles Siu](https://github.com/chunheisiu) <sub>&#64;chunheisiu</sub> | **47** | 16 | <sub>Hong Kong</sub> |
-| 963 | [Weidong Chen](https://github.com/HappyColor) <sub>&#64;HappyColor</sub> | **47** | 15 | <sub>Hong Kong</sub> |
-| 964 | [Kinni MEW](https://github.com/kinni) <sub>&#64;kinni</sub> | **47** | 14 | <sub>Hong Kong</sub> |
-| 965 | [Haohao QU](https://github.com/Quhaoh233) <sub>&#64;Quhaoh233</sub> | **47** | 14 | <sub>Hong Kong</sub> |
-| 966 | [hanwei](https://github.com/h4nwei) <sub>&#64;h4nwei</sub> | **47** | 13 | <sub>Hong Kong</sub> |
-| 967 | [Wenling Chan](https://github.com/wenlingchan) <sub>&#64;wenlingchan</sub> | **47** | 10 | <sub>Hong Kong</sub> |
-| 968 | [Andrew Cooke](https://github.com/andrewcooke89) <sub>&#64;andrewcooke89</sub> | **47** | 8 | <sub>Hong Kong</sub> |
-| 969 | [Zuming Jiang](https://github.com/JZuming) <sub>&#64;JZuming</sub> | **47** | 3 | <sub>Hong Kong</sub> |
-| 970 | [COOLSTAR](https://github.com/0neday) <sub>&#64;0neday</sub> | **47** | 0 | <sub>HongKong</sub> |
-| 971 | [Iain MacDonald](https://github.com/IJMacD) <sub>&#64;IJMacD</sub> | **46** | 214 | <sub>Hong Kong</sub> |
-| 972 | [Orlando Liu](https://github.com/yushui2022) <sub>&#64;yushui2022</sub> | **46** | 116 | <sub>Hong Kong</sub> |
+| 901 | [Orlando Liu](https://github.com/yushui2022) <sub>&#64;yushui2022</sub> | **50** | 116 | <sub>Hong Kong</sub> |
+| 902 | [Jacky Tang](https://github.com/jackytck) <sub>&#64;jackytck</sub> | **50** | 105 | <sub>Hong Kong</sub> |
+| 903 | [Clark Cui](https://github.com/clark-cui) <sub>&#64;clark-cui</sub> | **50** | 59 | <sub>HongKong</sub> |
+| 904 | [SaneBow](https://github.com/SaneBow) <sub>&#64;SaneBow</sub> | **50** | 49 | <sub>Hong Kong</sub> |
+| 905 | [Tatiana Jin](https://github.com/TatianaJin) <sub>&#64;TatianaJin</sub> | **50** | 42 | <sub>Hong Kong</sub> |
+| 906 | [Tianzhe Chu](https://github.com/LeslieTrue) <sub>&#64;LeslieTrue</sub> | **50** | 37 | <sub>Hong Kong SAR</sub> |
+| 907 | [Kenneth Wong](https://github.com/KHwong12) <sub>&#64;KHwong12</sub> | **50** | 36 | <sub>Hong Kong</sub> |
+| 908 | [Wei Chen](https://github.com/harperchen) <sub>&#64;harperchen</sub> | **50** | 28 | <sub>Hong Kong</sub> |
+| 909 | [Wayne Wen](https://github.com/csqiangwen) <sub>&#64;csqiangwen</sub> | **50** | 27 | <sub>Hong Kong</sub> |
+| 910 | [Zealer Chan](https://github.com/xinxin8816) <sub>&#64;xinxin8816</sub> | **50** | 21 | <sub>Hong Kong SAR</sub> |
+| 911 | [peiwenyang](https://github.com/RoboticsPolyu) <sub>&#64;RoboticsPolyu</sub> | **50** | 17 | <sub>hongkong</sub> |
+| 912 | [XinyuanLiao](https://github.com/XinyuanLiao) <sub>&#64;XinyuanLiao</sub> | **50** | 15 | <sub>Hong Kong</sub> |
+| 913 | [Yin Shuo](https://github.com/SawyDust1228) <sub>&#64;SawyDust1228</sub> | **50** | 13 | <sub>Hong Kong</sub> |
+| 914 | [Yuhang Lai](https://github.com/halfrot) <sub>&#64;halfrot</sub> | **50** | 9 | <sub>Hong Kong, SAR</sub> |
+| 915 | [Kaiwei LIU](https://github.com/KAIWEILIUCC) <sub>&#64;KAIWEILIUCC</sub> | **50** | 9 | <sub>Hong Kong</sub> |
+| 916 | [Ruofan Lu](https://github.com/lurf21) <sub>&#64;lurf21</sub> | **50** | 8 | <sub>Hong Kong</sub> |
+| 917 | [Patrick P. C. Lee](https://github.com/patrickpclee) <sub>&#64;patrickpclee</sub> | **50** | 7 | <sub>Hong Kong</sub> |
+| 918 | [ChillHackLab](https://github.com/ChillHackLab) <sub>&#64;ChillHackLab</sub> | **50** | 2 | <sub>Hong Kong</sub> |
+| 919 | [X5tar](https://github.com/X5tar) <sub>&#64;X5tar</sub> | **50** | 0 | <sub>Hong Kong</sub> |
+| 920 | [Stanley Ng](https://github.com/stanleyhlng) <sub>&#64;stanleyhlng</sub> | **49** | 199 | <sub>Hong Kong</sub> |
+| 921 | [Ying LI](https://github.com/MRYingLEE) <sub>&#64;MRYingLEE</sub> | **49** | 136 | <sub>Hong Kong</sub> |
+| 922 | [Jiaxin&#95;Bai](https://github.com/marcos0318) <sub>&#64;marcos0318</sub> | **49** | 110 | <sub>Hong Kong</sub> |
+| 923 | [Sunny Deng](https://github.com/sunnyden) <sub>&#64;sunnyden</sub> | **49** | 105 | <sub>Hong Kong</sub> |
+| 924 | [zhenxian](https://github.com/zhengzhenxian) <sub>&#64;zhengzhenxian</sub> | **49** | 34 | <sub>Hong Kong</sub> |
+| 925 | [Weizhi Song](https://github.com/songweizhi) <sub>&#64;songweizhi</sub> | **49** | 31 | <sub>Hong Kong</sub> |
+| 926 | [STAKEME](https://github.com/stakemepro) <sub>&#64;stakemepro</sub> | **49** | 27 | <sub>Hong Kong</sub> |
+| 927 | [Petter8D](https://github.com/gdxz123) <sub>&#64;gdxz123</sub> | **49** | 22 | <sub>HongKong</sub> |
+| 928 | [hst](https://github.com/zsq259) <sub>&#64;zsq259</sub> | **49** | 19 | <sub>Hong Kong</sub> |
+| 929 | [SageCao1125](https://github.com/SageCao1125) <sub>&#64;SageCao1125</sub> | **49** | 17 | <sub>Hong Kong SAR</sub> |
+| 930 | [Jiashuo WANG](https://github.com/wangjs9) <sub>&#64;wangjs9</sub> | **49** | 16 | <sub>Hong Kong</sub> |
+| 931 | [Max Zhu](https://github.com/maxcellent) <sub>&#64;maxcellent</sub> | **49** | 9 | <sub>Hong Kong</sub> |
+| 932 | [Zhuofan Zong](https://github.com/TempleX98) <sub>&#64;TempleX98</sub> | **49** | 6 | <sub>Hong Kong</sub> |
+| 933 | [Fangyuan](https://github.com/nicehiro) <sub>&#64;nicehiro</sub> | **49** | 0 | <sub>HongKong</sub> |
+| 934 | [0x73 Hex](https://github.com/Carolusian) <sub>&#64;Carolusian</sub> | **48** | 142 | <sub>Hong Kong</sub> |
+| 935 | [Jason Field](https://github.com/xorima) <sub>&#64;xorima</sub> | **48** | 86 | <sub>Hong Kong</sub> |
+| 936 | [Qihua Zhou](https://github.com/kimihe) <sub>&#64;kimihe</sub> | **48** | 68 | <sub>Hong Kong</sub> |
+| 937 | [Austin Chang](https://github.com/ac5tin) <sub>&#64;ac5tin</sub> | **48** | 64 | <sub>Hong Kong</sub> |
+| 938 | [Jiawei Tang](https://github.com/Garyandtang) <sub>&#64;Garyandtang</sub> | **48** | 55 | <sub>Hong Kong</sub> |
+| 939 | [Anson Lau](https://github.com/ansonla3) <sub>&#64;ansonla3</sub> | **48** | 40 | <sub>Hong Kong</sub> |
+| 940 | [Sandra Kuipers](https://github.com/SKuipers) <sub>&#64;SKuipers</sub> | **48** | 30 | <sub>Hong Kong</sub> |
+| 941 | [Aadit Olkar](https://github.com/aadito123) <sub>&#64;aadito123</sub> | **48** | 28 | <sub>Hong Kong</sub> |
+| 942 | [Jiawei](https://github.com/jzhoubu) <sub>&#64;jzhoubu</sub> | **48** | 23 | <sub>Hong Kong</sub> |
+| 943 | [Ray Carter](https://github.com/ruicore) <sub>&#64;ruicore</sub> | **48** | 23 | <sub>Hong Kong</sub> |
+| 944 | [Qi Sun](https://github.com/qiisun) <sub>&#64;qiisun</sub> | **48** | 17 | <sub>Hong Kong</sub> |
+| 945 | [Bo Yang](https://github.com/BorisYang326) <sub>&#64;BorisYang326</sub> | **48** | 15 | <sub>Kowloon, Hong Kong</sub> |
+| 946 | [Grace Yuen](https://github.com/gracetyy) <sub>&#64;gracetyy</sub> | **48** | 15 | <sub>Hong Kong</sub> |
+| 947 | [Min Liu](https://github.com/MinLiu19) <sub>&#64;MinLiu19</sub> | **48** | 10 | <sub>Hong Kong</sub> |
+| 948 | [CHEN Du](https://github.com/ChrisDud0257) <sub>&#64;ChrisDud0257</sub> | **48** | 5 | <sub>Hong Kong</sub> |
+| 949 | [HELPMEEADICE](https://github.com/HELPMEEADICE) <sub>&#64;HELPMEEADICE</sub> | **47** | 117 | <sub>HongKong</sub> |
+| 950 | [Fang Huangqiang](https://github.com/vzxxbacq) <sub>&#64;vzxxbacq</sub> | **47** | 64 | <sub>Hong Kong</sub> |
+| 951 | [disturbing](https://github.com/disturbing) <sub>&#64;disturbing</sub> | **47** | 57 | <sub>Hong Kong, Los Angeles</sub> |
+| 952 | [AmberFrost](https://github.com/AmberIsFrozen) <sub>&#64;AmberIsFrozen</sub> | **47** | 55 | <sub>Hong Kong</sub> |
+| 953 | [Chen Miao](https://github.com/ChenMiaoi) <sub>&#64;ChenMiaoi</sub> | **47** | 54 | <sub>Kowloon, Hong Kong</sub> |
+| 954 | [20chase](https://github.com/20chase) <sub>&#64;20chase</sub> | **47** | 50 | <sub>Hong Kong</sub> |
+| 955 | [Ethan](https://github.com/YongzeYang) <sub>&#64;YongzeYang</sub> | **47** | 50 | <sub>Hong Kong</sub> |
+| 956 | [AMZ](https://github.com/ChiuMungZitAlexander) <sub>&#64;ChiuMungZitAlexander</sub> | **47** | 49 | <sub>Hong Kong</sub> |
+| 957 | [Chentao Cao](https://github.com/Aboriginer) <sub>&#64;Aboriginer</sub> | **47** | 34 | <sub>Hong Kong</sub> |
+| 958 | [LIU Ruilun](https://github.com/AlanConstantine) <sub>&#64;AlanConstantine</sub> | **47** | 26 | <sub>Hong Kong</sub> |
+| 959 | [Jian Wang](https://github.com/elan2wang) <sub>&#64;elan2wang</sub> | **47** | 25 | <sub>Hong Kong</sub> |
+| 960 | [LIU HAICHAO](https://github.com/henryhcliu) <sub>&#64;henryhcliu</sub> | **47** | 22 | <sub>Hong Kong SAR</sub> |
+| 961 | [Ziheng LU](https://github.com/luzihen) <sub>&#64;luzihen</sub> | **47** | 21 | <sub>Hong Kong</sub> |
+| 962 | [Boran Sun](https://github.com/BryantSuen) <sub>&#64;BryantSuen</sub> | **47** | 18 | <sub>Hong Kong</sub> |
+| 963 | [Charles Siu](https://github.com/chunheisiu) <sub>&#64;chunheisiu</sub> | **47** | 16 | <sub>Hong Kong</sub> |
+| 964 | [Weidong Chen](https://github.com/HappyColor) <sub>&#64;HappyColor</sub> | **47** | 15 | <sub>Hong Kong</sub> |
+| 965 | [Kinni MEW](https://github.com/kinni) <sub>&#64;kinni</sub> | **47** | 14 | <sub>Hong Kong</sub> |
+| 966 | [Haohao QU](https://github.com/Quhaoh233) <sub>&#64;Quhaoh233</sub> | **47** | 14 | <sub>Hong Kong</sub> |
+| 967 | [hanwei](https://github.com/h4nwei) <sub>&#64;h4nwei</sub> | **47** | 13 | <sub>Hong Kong</sub> |
+| 968 | [Wenling Chan](https://github.com/wenlingchan) <sub>&#64;wenlingchan</sub> | **47** | 10 | <sub>Hong Kong</sub> |
+| 969 | [Andrew Cooke](https://github.com/andrewcooke89) <sub>&#64;andrewcooke89</sub> | **47** | 8 | <sub>Hong Kong</sub> |
+| 970 | [Zuming Jiang](https://github.com/JZuming) <sub>&#64;JZuming</sub> | **47** | 3 | <sub>Hong Kong</sub> |
+| 971 | [COOLSTAR](https://github.com/0neday) <sub>&#64;0neday</sub> | **47** | 0 | <sub>HongKong</sub> |
+| 972 | [Iain MacDonald](https://github.com/IJMacD) <sub>&#64;IJMacD</sub> | **46** | 214 | <sub>Hong Kong</sub> |
 | 973 | [Sze Ka Wai Raymond](https://github.com/raymondsze) <sub>&#64;raymondsze</sub> | **46** | 85 | <sub>Hong Kong</sub> |
 | 974 | [方川](https://github.com/fangchuan) <sub>&#64;fangchuan</sub> | **46** | 84 | <sub>Hong Kong</sub> |
 | 975 | [Richard Fan](https://github.com/richardfan1126) <sub>&#64;richardfan1126</sub> | **46** | 81 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,377 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,392 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

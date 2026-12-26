@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/AngelSanchezT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelSanchezT/books-1"><b>AngelSanchezT/books-1</b></a><br><sub>Books about Nodejs, Angular2, Agile, Clean Code, Docker, Golang, Microservices, REST, TDD, BDD, and Startups.</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>632</b></td>
 <td align="right">235</td>
 <td>—</td>
 </tr>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/zarfadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarfadev/Navicat_Patch_v18"><b>zarfadev/Navicat&#95;Patch&#95;v18</b></a><br><sub>This repository provides a simple and effective solution to unlock all premium features of Navicat Premium v18. Follow…</sub></td>
-<td align="right"><b>608</b></td>
-<td align="right">110</td>
-<td>—</td>
+<td><img src="https://github.com/DevCop95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCop95/bugbounty-lab101"><b>DevCop95/bugbounty-lab101</b></a><br><sub>A complete bug bounty workspace for HackerOne researchers. Includes scope enforcement, automated recon/vuln pipeline (4…</sub></td>
+<td align="right"><b>624</b></td>
+<td align="right">101</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/DevCop95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCop95/bugbounty-lab101"><b>DevCop95/bugbounty-lab101</b></a><br><sub>A complete bug bounty workspace for HackerOne researchers. Includes scope enforcement, automated recon/vuln pipeline (4…</sub></td>
-<td align="right"><b>608</b></td>
-<td align="right">95</td>
-<td>Shell</td>
+<td><img src="https://github.com/zarfadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarfadev/Navicat_Patch_v18"><b>zarfadev/Navicat&#95;Patch&#95;v18</b></a><br><sub>This repository provides a simple and effective solution to unlock all premium features of Navicat Premium v18. Follow…</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">111</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 12k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
 | Rust | 13 | ████████ | 5.7k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
-| No language detected | 12 | ███████▍ | 8.3k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
+| No language detected | 12 | ███████▍ | 8.4k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
 | JavaScript | 10 | ██████▏ | 6.6k | #11 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | TypeScript | 9 | █████▌ | 4.7k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
 | Java | 8 | ████▉ | 5.5k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |

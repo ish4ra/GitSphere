@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Eul45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eul45/omni-search"><b>Eul45/omni-search</b></a><br><sub>High-performance Windows file search + duplicate finder using NTFS USN/MFT, with Android LAN sync. Built with Tauri, Ru…</sub></td>
-<td align="right"><b>625</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">50</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/noahabe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noahabe/database_system_concepts_answers"><b>noahabe/database&#95;system&#95;concepts&#95;answers</b></a><br><sub>🗄️ Solutions to Database System Concepts Seventh Edition</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
@@ -741,7 +741,7 @@
 | No language detected | 8 | ████▎ | 740 | #18 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 316 | #74 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 369 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
-| Kotlin | 2 | █▏ | 945 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
+| Kotlin | 2 | █▏ | 948 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #38 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
 | Java | 1 | ▌ | 240 | #15 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
@@ -761,7 +761,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 58 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 142 in round 1.
+- **Location discovery:** term 3 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

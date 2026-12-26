@@ -1038,15 +1038,15 @@
 | 396 | [Solar](https://github.com/Solaree) <sub>&#64;Solaree</sub> | **116** | 17 | <sub>Ukraine</sub> |
 | 397 | [Roman Zhuravlev](https://github.com/zhuravljov) <sub>&#64;zhuravljov</sub> | **116** | 10 | <sub>Kharkiv, Ukraine</sub> |
 | 398 | [Vyacheslav](https://github.com/Voronenko) <sub>&#64;Voronenko</sub> | **115** | 150 | <sub>Ukraine, Europe</sub> |
-| 399 | [Dima](https://github.com/diminDDL) <sub>&#64;diminDDL</sub> | **115** | 51 | <sub>Ukraine</sub> |
-| 400 | [Serhii](https://github.com/ssleptsov) <sub>&#64;ssleptsov</sub> | **115** | 34 | <sub>Kyiv, Ukraine</sub> |
-| 401 | [DiFors](https://github.com/DiMetelnyi) <sub>&#64;DiMetelnyi</sub> | **115** | 24 | <sub>31.129.249.18 Ukraine, Vinnytsya</sub> |
-| 402 | [Dmytro Danevskyi](https://github.com/ex4sperans) <sub>&#64;ex4sperans</sub> | **115** | 12 | <sub>Kyiv</sub> |
-| 403 | [Alex](https://github.com/Mitis1984) <sub>&#64;Mitis1984</sub> | **115** | 1 | <sub>Ukraine</sub> |
-| 404 | [Nikita](https://github.com/MrOnlineCoder) <sub>&#64;MrOnlineCoder</sub> | **114** | 78 | <sub>Ukraine</sub> |
-| 405 | [Fedir Tsapana](https://github.com/truefedex) <sub>&#64;truefedex</sub> | **114** | 14 | <sub>Ukraine</sub> |
-| 406 | [Ivan Martynov](https://github.com/johnmart19) <sub>&#64;johnmart19</sub> | **114** | 8 | <sub>Kyiv, Ukraine</sub> |
-| 407 | [Dennis Yurichev](https://github.com/DennisYurichev) <sub>&#64;DennisYurichev</sub> | **114** | 3 | <sub>Kyiv/Kiev, Odesa/Odessa, Ukraine</sub> |
+| 399 | [Nikita](https://github.com/MrOnlineCoder) <sub>&#64;MrOnlineCoder</sub> | **115** | 78 | <sub>Ukraine</sub> |
+| 400 | [Dima](https://github.com/diminDDL) <sub>&#64;diminDDL</sub> | **115** | 51 | <sub>Ukraine</sub> |
+| 401 | [Serhii](https://github.com/ssleptsov) <sub>&#64;ssleptsov</sub> | **115** | 34 | <sub>Kyiv, Ukraine</sub> |
+| 402 | [DiFors](https://github.com/DiMetelnyi) <sub>&#64;DiMetelnyi</sub> | **115** | 24 | <sub>31.129.249.18 Ukraine, Vinnytsya</sub> |
+| 403 | [Dmytro Danevskyi](https://github.com/ex4sperans) <sub>&#64;ex4sperans</sub> | **115** | 12 | <sub>Kyiv</sub> |
+| 404 | [Dennis Yurichev](https://github.com/DennisYurichev) <sub>&#64;DennisYurichev</sub> | **115** | 3 | <sub>Kyiv/Kiev, Odesa/Odessa, Ukraine</sub> |
+| 405 | [Alex](https://github.com/Mitis1984) <sub>&#64;Mitis1984</sub> | **115** | 1 | <sub>Ukraine</sub> |
+| 406 | [Fedir Tsapana](https://github.com/truefedex) <sub>&#64;truefedex</sub> | **114** | 14 | <sub>Ukraine</sub> |
+| 407 | [Ivan Martynov](https://github.com/johnmart19) <sub>&#64;johnmart19</sub> | **114** | 8 | <sub>Kyiv, Ukraine</sub> |
 | 408 | [Oleksiy Syvokon](https://github.com/osyvokon) <sub>&#64;osyvokon</sub> | **113** | 45 | <sub>Kyiv, Ukraine</sub> |
 | 409 | [Oleg Kutkov](https://github.com/olegkutkov) <sub>&#64;olegkutkov</sub> | **113** | 31 | <sub>Kyiv</sub> |
 | 410 | [Bohdan Triapitsyn](https://github.com/btriapitsyn) <sub>&#64;btriapitsyn</sub> | **113** | 16 | <sub>Ukraine</sub> |

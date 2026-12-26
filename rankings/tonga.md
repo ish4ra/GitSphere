@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources"><b>Cartus/Automated-Fact-Checking-Resources</b></a><br><sub>Links to conference/journal publications in automated fact-checking (resources for the TACL22/EMNLP23 paper).</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">63</td>
 <td>—</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 21 | ████████ | 584 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
+| No language detected | 21 | ████████ | 585 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
 | JavaScript | 17 | ██████▌ | 24 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
 | Python | 14 | █████▍ | 560 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
 | HTML | 12 | ████▋ | 8 | #23 <a href="https://github.com/Tonspay/Tonscard-website">Tonspay/Tonscard-website</a> |

@@ -979,8 +979,8 @@
 | 337 | [Daniel Feng](https://github.com/danielxfeng) <sub>&#64;danielxfeng</sub> | **116** | 32 | <sub>Finland</sub> |
 | 338 | [Aleksei Tiulpin](https://github.com/lext) <sub>&#64;lext</sub> | **116** | 26 | <sub>Finland</sub> |
 | 339 | [Fırat Salgür](https://github.com/neuro-sys) <sub>&#64;neuro-sys</sub> | **116** | 26 | <sub>Helsinki, Finland</sub> |
-| 340 | [Simon](https://github.com/SimonMolinsky) <sub>&#64;SimonMolinsky</sub> | **115** | 53 | <sub>Helsinki, Finland</sub> |
-| 341 | [Niklas Laxström](https://github.com/Nikerabbit) <sub>&#64;Nikerabbit</sub> | **115** | 52 | <sub>Helsinki, Finland</sub> |
+| 340 | [Niklas Laxström](https://github.com/Nikerabbit) <sub>&#64;Nikerabbit</sub> | **115** | 53 | <sub>Helsinki, Finland</sub> |
+| 341 | [Simon](https://github.com/SimonMolinsky) <sub>&#64;SimonMolinsky</sub> | **115** | 53 | <sub>Helsinki, Finland</sub> |
 | 342 | [Laura Kokkarinen](https://github.com/LauraKokkarinen) <sub>&#64;LauraKokkarinen</sub> | **115** | 6 | <sub>Finland</sub> |
 | 343 | [Juha Kukkonen](https://github.com/juhaku) <sub>&#64;juhaku</sub> | **114** | 13 | <sub>Finland</sub> |
 | 344 | [Markus Ottela](https://github.com/maqp) <sub>&#64;maqp</sub> | **114** | 4 | <sub>Helsinki, Finland</sub> |
@@ -1086,9 +1086,9 @@
 | 444 | [David Díaz-Guerra Aparicio](https://github.com/DavidDiazGuerra) <sub>&#64;DavidDiazGuerra</sub> | **91** | 12 | <sub>Tampere, Finland</sub> |
 | 445 | [Mohammed Hamza Malik](https://github.com/MohammedHamzaMalik) <sub>&#64;MohammedHamzaMalik</sub> | **90** | 101 | <sub>Finland</sub> |
 | 446 | [Tomi Toivio (ψ/acc)](https://github.com/TomiToivio) <sub>&#64;TomiToivio</sub> | **90** | 88 | <sub>Finland</sub> |
-| 447 | [Armin Kuburas](https://github.com/ArminKuburas) <sub>&#64;ArminKuburas</sub> | **90** | 28 | <sub>Helsinki Finland</sub> |
-| 448 | [dark&#95;k3y](https://github.com/Darkkey) <sub>&#64;Darkkey</sub> | **90** | 13 | <sub>Espoo, Finland</sub> |
-| 449 | [Tomi Turtiainen](https://github.com/tomi) <sub>&#64;tomi</sub> | **89** | 70 | <sub>Tampere, Finland</sub> |
+| 447 | [Tomi Turtiainen](https://github.com/tomi) <sub>&#64;tomi</sub> | **90** | 70 | <sub>Tampere, Finland</sub> |
+| 448 | [Armin Kuburas](https://github.com/ArminKuburas) <sub>&#64;ArminKuburas</sub> | **90** | 28 | <sub>Helsinki Finland</sub> |
+| 449 | [dark&#95;k3y](https://github.com/Darkkey) <sub>&#64;Darkkey</sub> | **90** | 13 | <sub>Espoo, Finland</sub> |
 | 450 | [Mark Gillard](https://github.com/marzer) <sub>&#64;marzer</sub> | **89** | 34 | <sub>Helsinki, Finland</sub> |
 | 451 | [Aamnah](https://github.com/aamnah) <sub>&#64;aamnah</sub> | **89** | 32 | <sub>Jyväskylä, Finland</sub> |
 | 452 | [Rasmus Lövegren](https://github.com/FruitieX) <sub>&#64;FruitieX</sub> | **88** | 251 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

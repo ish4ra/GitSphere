@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/c10udburst-discord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/c10udburst-discord/aliucord-plugins"><b>c10udburst-discord/aliucord-plugins</b></a></td>
 <td align="right"><b>27</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>

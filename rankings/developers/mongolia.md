@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/doljko"><img src="https://avatars.githubusercontent.com/u/12738721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doljko"><b>Enkhbayar Doljinsuren</b></a><br><sub>&#64;doljko</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">10</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Ankhbayar"><img src="https://avatars.githubusercontent.com/u/54924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ankhbayar"><b>Ankhbayar</b></a><br><sub>&#64;Ankhbayar</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">13</td>
 <td><sub>Mongolia</sub></td>
 </tr>

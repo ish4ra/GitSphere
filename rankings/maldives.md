@@ -150,16 +150,16 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/raftalks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raftalks/Form"><b>raftalks/Form</b></a><br><sub>Easily build Forms with PHP</sub></td>
+<td><img src="https://github.com/aharen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aharen/Pay"><b>aharen/Pay</b></a><br><sub>Process payments with Maldives Banking Gateways. Currently Supports Maldives Payment Gateway (MPG) by Bank of Maldives,…</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">6</td>
+<td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/aharen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aharen/Pay"><b>aharen/Pay</b></a><br><sub>Process payments with Maldives Banking Gateways. Currently Supports Maldives Payment Gateway (MPG) by Bank of Maldives,…</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">10</td>
+<td><img src="https://github.com/raftalks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raftalks/Form"><b>raftalks/Form</b></a><br><sub>Easily build Forms with PHP</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -213,31 +213,31 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/hadithmv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadithmv/hadithmv.github.io"><b>hadithmv/hadithmv.github.io</b></a><br><sub>The Maldivian Platform for Translations of the Sunnah &#124; ސުންނަތުގެ ތަރުޖަމާ މަންސަ</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/eyaadh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyaadh/mveargasmdj"><b>eyaadh/mveargasmdj</b></a><br><sub>Telegram Radio - A User-bot who continuously play random audio files (from the famous telegram music channel &#64;mveargasm…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/ayarse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayarse/popkorn"><b>ayarse/popkorn</b></a><br><sub>CSS Animations on steroids.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/fauzaanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fauzaanu/telegram-bot-starter"><b>fauzaanu/telegram-bot-starter</b></a><br><sub>Telegram Bot starter using python-telegram-bot</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">49</td>
+<td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -736,10 +736,10 @@
 | PHP | 21 | █████▋ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
 | TypeScript | 11 | ██▉ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
 | JavaScript | 7 | █▉ | 329 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
-| No language detected | 7 | █▉ | 126 | #24 <a href="https://github.com/MaldivianDevelopers/awesome-maldives">MaldivianDevelopers/awesome-maldives</a> |
+| No language detected | 7 | █▉ | 127 | #24 <a href="https://github.com/MaldivianDevelopers/awesome-maldives">MaldivianDevelopers/awesome-maldives</a> |
 | C++ | 4 | █▏ | 1.1k | #2 <a href="https://github.com/Raais/ImStudio">Raais/ImStudio</a> |
 | Shell | 4 | █▏ | 172 | #9 <a href="https://github.com/ameer1234567890/OnlineNandroid">ameer1234567890/OnlineNandroid</a> |
-| HTML | 3 | ▊ | 57 | #28 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |
+| HTML | 3 | ▊ | 57 | #29 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |
 | CSS | 2 | ▌ | 30 | #36 <a href="https://github.com/fallenbagel/Hint-of-Colors">fallenbagel/Hint-of-Colors</a> |
 | Dart | 2 | ▌ | 30 | #35 <a href="https://github.com/dunkerbunker/Ecom-flutter">dunkerbunker/Ecom-flutter</a> |
 | C | 2 | ▌ | 24 | #57 <a href="https://github.com/roris/mqueue">roris/mqueue</a> |

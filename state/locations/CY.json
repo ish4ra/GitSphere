@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:02:09.817Z",
 "terms": {"count":105,"fingerprint":"105:a2074f74"},
-"termIndex": 30,
-"specIndex": 0,
-"active": {"term":"Paphos","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T02:21:19.603Z","stats":{"pages":4}},
+"termIndex": 32,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":384,"pages":303,"accounts":8948},
-"updatedAt": "2026-12-26T02:21:19.603Z"
+"stats": {"requests":390,"pages":309,"accounts":9055},
+"updatedAt": "2026-12-26T10:48:19.238Z"
 }

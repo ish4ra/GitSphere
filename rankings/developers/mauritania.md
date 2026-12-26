@@ -199,16 +199,16 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/HousseinSA"><img src="https://avatars.githubusercontent.com/u/96076240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HousseinSA"><b>Hussein Sedoum</b></a><br><sub>&#64;HousseinSA</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">55</td>
+<td><a href="https://github.com/bechir"><img src="https://avatars.githubusercontent.com/u/13308700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bechir"><b>Bechir Ba</b></a><br><sub>&#64;bechir</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">40</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/bechir"><img src="https://avatars.githubusercontent.com/u/13308700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bechir"><b>Bechir Ba</b></a><br><sub>&#64;bechir</sub></td>
+<td><a href="https://github.com/HousseinSA"><img src="https://avatars.githubusercontent.com/u/96076240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HousseinSA"><b>Hussein Sedoum</b></a><br><sub>&#64;HousseinSA</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">40</td>
+<td align="right">55</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>

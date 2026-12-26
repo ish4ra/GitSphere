@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/plp13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plp13/qman"><b>plp13/qman</b></a><br><sub>A more modern man page viewer for our terminals</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">23</td>
 <td>C</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/ef-themes"><b>protesilaos/ef-themes</b></a><br><sub>Colourful and legible themes for GNU Emacs</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">34</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/opencobra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencobra/cobrapy"><b>opencobra/cobrapy</b></a><br><sub>COBRApy is a package for constraint-based modeling of metabolic networks.</sub></td>
 <td align="right"><b>604</b></td>
-<td align="right">254</td>
+<td align="right">256</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver.org"><b>semver/semver.org</b></a><br><sub>Semantic Versioning spec and website</sub></td>
 <td align="right"><b>579</b></td>
-<td align="right">318</td>
+<td align="right">319</td>
 <td>SCSS</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 30 of 105 in round 1.
+- **Location discovery:** term 32 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

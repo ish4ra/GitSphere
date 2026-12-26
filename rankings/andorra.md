@@ -542,38 +542,38 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/AdrianMastronardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrianMastronardi/bookwright"><b>AdrianMastronardi/bookwright</b></a><br><sub>A six-phase pipeline for long-form nonfiction writing, packaged as a Claude Code skill</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">2</td>
+<td>TeX</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/djorm-ext-core"><b>niwinz/djorm-ext-core</b></a><br><sub>Core module of django orm extensions package. (Collection of third party plugins build in one unified package)</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/loixlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loixlab/google-datastore-blog-app"><b>loixlab/google-datastore-blog-app</b></a><br><sub>Google Datastore Blog Application (demo)</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/2stable.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2stable/Meow"><b>2stable/Meow</b></a> <sub>archived</sub><br><sub>A tiny app that will check your recent subscriptions on RevenueCat and will &quot;Meow&quot; when someone new has subscribed.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/alexcastano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcastano/fluid"><b>alexcastano/fluid</b></a><br><sub>Fluid is a library to create meaningful IDs easily in Elixir</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Elixir</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/AdrianMastronardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrianMastronardi/bookwright"><b>AdrianMastronardi/bookwright</b></a><br><sub>A six-phase pipeline for long-form nonfiction writing, packaged as a Claude Code skill</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">2</td>
-<td>TeX</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -755,8 +755,8 @@
 | Lua | 1 | ▍ | 92 | #31 <a href="https://github.com/solso/api-aggregator">solso/api-aggregator</a> |
 | C# | 1 | ▍ | 44 | #55 <a href="https://github.com/alpine-sec/SPECTR3">alpine-sec/SPECTR3</a> |
 | Astro | 1 | ▍ | 36 | #64 <a href="https://github.com/ericrisco/astro-cloudinary-image">ericrisco/astro-cloudinary-image</a> |
-| Swift | 1 | ▍ | 27 | #77 <a href="https://github.com/2stable/Meow">2stable/Meow</a> |
-| TeX | 1 | ▍ | 27 | #79 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
+| TeX | 1 | ▍ | 28 | #75 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
+| Swift | 1 | ▍ | 27 | #78 <a href="https://github.com/2stable/Meow">2stable/Meow</a> |
 | Smarty | 1 | ▍ | 20 | #96 <a href="https://github.com/madeden/charts">madeden/charts</a> |
 
 </details>

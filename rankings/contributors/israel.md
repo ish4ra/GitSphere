@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/kdroidFilter"><img src="https://avatars.githubusercontent.com/u/144903939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdroidFilter"><b>Elie Gambache</b></a><br><sub>&#64;kdroidFilter · 162 followers</sub></td>
+<td><a href="https://github.com/kdroidFilter"><img src="https://avatars.githubusercontent.com/u/144903939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdroidFilter"><b>Elie Gambache</b></a><br><sub>&#64;kdroidFilter · 163 followers</sub></td>
 <td align="right"><b>11,375</b></td>
 <td align="right">9,777</td>
 <td align="right">1,442</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Michaelliv"><img src="https://avatars.githubusercontent.com/u/13676242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michaelliv"><b>Michael</b></a><br><sub>&#64;Michaelliv · 313 followers</sub></td>
+<td><a href="https://github.com/Michaelliv"><img src="https://avatars.githubusercontent.com/u/13676242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michaelliv"><b>Michael</b></a><br><sub>&#64;Michaelliv · 312 followers</sub></td>
 <td align="right"><b>3,465</b></td>
 <td align="right">3,020</td>
 <td align="right">138</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/eelgaev"><img src="https://avatars.githubusercontent.com/u/3100771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eelgaev"><b>Eli Elgaev</b></a><br><sub>&#64;eelgaev · 17 followers</sub></td>
+<td><a href="https://github.com/eelgaev"><img src="https://avatars.githubusercontent.com/u/3100771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eelgaev"><b>Eli Elgaev</b></a><br><sub>&#64;eelgaev · 18 followers</sub></td>
 <td align="right"><b>1,881</b></td>
 <td align="right">1,010</td>
 <td align="right">705</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,319 of 2,383 discovered developers (1,064 awaiting measurement).
+- **Measured:** 1,319 of 2,410 discovered developers (1,091 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

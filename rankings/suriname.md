@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/nerkarso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nerkarso/self-order-kiosk"><b>nerkarso/self-order-kiosk</b></a><br><sub>📮 A self-checkout experience where customers can quickly place an order</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -276,45 +276,45 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/NebulaPOS"><b>shayant98/NebulaPOS</b></a><br><sub>A POS(Point of Sale) system with some extra features</sub></td>
+<td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/lifi-cross-chain-swap"><b>pawiromitchel/lifi-cross-chain-swap</b></a><br><sub>Cross chain swap with the LiFi SDK</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/NebulaPOS"><b>shayant98/NebulaPOS</b></a><br><sub>A POS(Point of Sale) system with some extra features</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/Arnvvch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnvvch/HTMLSourceProtector"><b>Arnvvch/HTMLSourceProtector</b></a><br><sub>A way to protect your website&#39;s source code from being stolen.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/RecyclePointLocator"><b>shayant98/RecyclePointLocator</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/ftx-dca-script"><b>pawiromitchel/ftx-dca-script</b></a> <sub>archived</sub><br><sub>A DCA script for FTX</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/easy-tools"><b>shayant98/easy-tools</b></a><br><sub>Tools unmissable for any developer...or maybe just me</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/lifi-cross-chain-swap"><b>pawiromitchel/lifi-cross-chain-swap</b></a><br><sub>Cross chain swap with the LiFi SDK</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -732,14 +732,14 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 31 | ████████ | 236 | #3 <a href="https://github.com/extensionsapp/translatte">extensionsapp/translatte</a> |
+| JavaScript | 31 | ████████ | 237 | #3 <a href="https://github.com/extensionsapp/translatte">extensionsapp/translatte</a> |
 | TypeScript | 12 | ███▏ | 96 | #11 <a href="https://github.com/nerkarso/directus-extensions">nerkarso/directus-extensions</a> |
 | Python | 9 | ██▍ | 96 | #7 <a href="https://github.com/lheijst/weewx-rtldavis">lheijst/weewx-rtldavis</a> |
 | PHP | 9 | ██▍ | 57 | #6 <a href="https://github.com/divengine/div">divengine/div</a> |
 | No language detected | 7 | █▊ | 48 | #9 <a href="https://github.com/CreativeYudai/yudai-h-twitter-threads">CreativeYudai/yudai-h-twitter-threads</a> |
 | Shell | 6 | █▌ | 86 | #5 <a href="https://github.com/extensionsapp/progre.sh">extensionsapp/progre.sh</a> |
 | HTML | 5 | █▎ | 16 | #36 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
-| Dart | 4 | █ | 17 | #39 <a href="https://github.com/shayant98/RecyclePointLocator">shayant98/RecyclePointLocator</a> |
+| Dart | 4 | █ | 17 | #40 <a href="https://github.com/shayant98/RecyclePointLocator">shayant98/RecyclePointLocator</a> |
 | Vue | 3 | ▊ | 8 | #71 <a href="https://github.com/divergentvisiontechnologies/swarv">divergentvisiontechnologies/swarv</a> |
 | C++ | 2 | ▌ | 189 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
 | Lua | 2 | ▌ | 26 | #10 <a href="https://github.com/ragnarok22/whereami.nvim">ragnarok22/whereami.nvim</a> |

@@ -290,16 +290,16 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17</sub></td>
+<td><a href="https://github.com/Moltivie"><img src="https://avatars.githubusercontent.com/u/14014692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moltivie"><b>Moltivie</b></a><br><sub>&#64;Moltivie</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">125</td>
+<td align="right">38</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Moltivie"><img src="https://avatars.githubusercontent.com/u/14014692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moltivie"><b>Moltivie</b></a><br><sub>&#64;Moltivie</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">38</td>
+<td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">128</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>

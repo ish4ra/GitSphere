@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/atinux"><img src="https://avatars.githubusercontent.com/u/904724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atinux"><b>Sébastien Chopin</b></a><br><sub>&#64;atinux</sub></td>
-<td align="right"><b>5,545</b></td>
+<td align="right"><b>5,544</b></td>
 <td align="right">329</td>
 <td><sub>France</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/p0dalirius"><img src="https://avatars.githubusercontent.com/u/79218792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p0dalirius"><b>Rémi GASCOU (Podalirius)</b></a><br><sub>&#64;p0dalirius</sub></td>
-<td align="right"><b>2,348</b></td>
+<td align="right"><b>2,349</b></td>
 <td align="right">126</td>
 <td><sub>France</sub></td>
 </tr>
@@ -824,7 +824,7 @@
 | 190 | [David Gageot](https://github.com/dgageot) <sub>&#64;dgageot</sub> | **864** | 293 | <sub>Paris, France</sub> |
 | 191 | [Guillaume Plique](https://github.com/Yomguithereal) <sub>&#64;Yomguithereal</sub> | **864** | 115 | <sub>France</sub> |
 | 192 | [Even Rouault](https://github.com/rouault) <sub>&#64;rouault</sub> | **859** | 218 | <sub>France</sub> |
-| 193 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **858** | 72 | <sub>Paris</sub> |
+| 193 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **859** | 72 | <sub>Paris</sub> |
 | 194 | [Tetref](https://github.com/tetref) <sub>&#64;tetref</sub> | **856** | 52 | <sub>Paris</sub> |
 | 195 | [Guillaume Meyer (The Opinionated Man)](https://github.com/guillaumemeyer) <sub>&#64;guillaumemeyer</sub> | **855** | 40 | <sub>Paris, FR</sub> |
 | 196 | [Patrick HENG](https://github.com/patrickheng) <sub>&#64;patrickheng</sub> | **852** | 19 | <sub>Paris</sub> |

@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/pmietlicki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmietlicki/docker-rustdesk-web-client"><b>pmietlicki/docker-rustdesk-web-client</b></a><br><sub>An Ubuntu-based Docker image for running rustdesk web client. Includes all dependencies and configurations.</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">10</td>
+<td align="right">9</td>
 <td>Shell</td>
 </tr>
 <tr>

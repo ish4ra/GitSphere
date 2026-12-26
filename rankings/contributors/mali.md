@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoping01"><b>sed</b></a><br><sub>&#64;sudoping01 · 41 followers</sub></td>
+<td><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoping01"><b>sed</b></a><br><sub>&#64;sudoping01 · 42 followers</sub></td>
 <td align="right"><b>1,238</b></td>
 <td align="right">1,096</td>
 <td align="right">69</td>

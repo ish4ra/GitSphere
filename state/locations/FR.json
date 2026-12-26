@@ -6,9 +6,9 @@
 "terms": {"count":195,"fingerprint":"195:a27fcb05"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"France","kind":"users","queue":[{"metric":[15,15],"created":null,"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0},{"metric":[12,14],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:05:28.154Z","stats":{"splits":42,"leaves":40,"pages":342}},
+"active": {"term":"France","kind":"users","queue":[{"metric":[14,14],"created":["2017-04-27T11:02:45Z","2026-11-22T22:05:28Z"],"cursor":null,"page":1},{"metric":[14,14],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:44Z"],"cursor":null,"page":1},{"metric":[12,13],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:05:28.154Z","stats":{"splits":44,"leaves":41,"pages":346}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":384,"pages":342,"accounts":15677},
+"stats": {"requests":390,"pages":346,"accounts":15862},
 "updatedAt": "2026-11-22T22:05:28.154Z"
 }

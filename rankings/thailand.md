@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/zdk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zdk/lowfat"><b>zdk/lowfat</b></a><br><sub>lowfat - slim your command output. strips noise, saves tokens.</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
@@ -669,8 +669,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/bun-http-framework-benchmark"><b>SaltyAom/bun-http-framework-benchmark</b></a><br><sub>Compare throughput benchmark from various Bun HTTP framework</sub></td>
-<td align="right"><b>578</b></td>
-<td align="right">66</td>
+<td align="right"><b>580</b></td>
+<td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>

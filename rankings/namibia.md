@@ -486,171 +486,171 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/naga-control"><b>Rainexn0b/naga-control</b></a><br><sub>Best-effort personal control panel for the Razer Naga V3 Pro on Linux (remapping + hardware settings via OpenRazer, evd…</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/bun-crash-course"><b>Eckhardt-D/bun-crash-course</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/ios-push-notification-fcm-nuxt-example"><b>Eckhardt-D/ios-push-notification-fcm-nuxt-example</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/BookFlix-Frontend"><b>Lucas-Erkana/BookFlix-Frontend</b></a><br><sub>Movie is a platform where users can book tickets to movie premieres, cancel a booking, see the details of a premiere, a…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/TDD"><b>Lucas-Erkana/TDD</b></a><br><sub>In this project you will implement a class with some methods, but you will do it by doing test-driven development (TDD)…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Algorithms"><b>Lucas-Erkana/Algorithms</b></a><br><sub>This is just a repo for practicing coding challenges</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/RegistrationForm"><b>Lucas-Erkana/RegistrationForm</b></a><br><sub>You can use HTML forms to collect information from people who visit your webpage. In this course, you&#39;ll learn HTML for…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/Selma-Hamutenya-Portfolio"><b>SelmaNdapanda/Selma-Hamutenya-Portfolio</b></a><br><sub>For the first milestone in the process of creating my portfolio website, I used the design template from Figma. In this…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/WilhelmK109.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WilhelmK109/awesome-books"><b>WilhelmK109/awesome-books</b></a><br><sub>Awesome books is a book store application that store users&#39; favorite books. The user can add and remove books to or fro…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/BookFlix-Backend"><b>Lucas-Erkana/BookFlix-Backend</b></a><br><sub>Movie is a platform where users can book tickets to movie premieres, cancel a booking, see the details of a premiere, a…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/bun-htmx-example"><b>Eckhardt-D/bun-htmx-example</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/wiesnerbernard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiesnerbernard/fragmen"><b>wiesnerbernard/fragmen</b></a><br><sub>ShadCN like helper function for TS</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Capstone3-World-Atlas"><b>Lucas-Erkana/Capstone3-World-Atlas</b></a><br><sub>World Atlas is a project that utilizes an API to retrieve information about countries and continents, which is then dis…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/booisbrendon31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/booisbrendon31/pentest-toolkit"><b>booisbrendon31/pentest-toolkit</b></a><br><sub>A curated collection of custom security scripts and automation utilities developed for penetration testing, internal re…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Lucas-Portfolio-Prototype"><b>Lucas-Erkana/Lucas-Portfolio-Prototype</b></a><br><sub>This is a simple portfolio template website which is designed using bootstrap.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/School-Library"><b>Lucas-Erkana/School-Library</b></a><br><sub>School Library is a Ruby-based command-line application. It enables the addition of new students, teachers, and books,…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/SpeakEasyBot"><b>Lucas-Erkana/SpeakEasyBot</b></a><br><sub>A React Native project that leverages the power of Google Text-to-Speech API and OpenAI&#39;s advanced models to generate s…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/AwesomeBooks"><b>SelmaNdapanda/AwesomeBooks</b></a><br><sub>This is a project that add, stores and deletes current book in the library</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/Covid-19-Tracking-App"><b>SelmaNdapanda/Covid-19-Tracking-App</b></a><br><sub>A mobile web application that collects information from an API to provide comprehensive data for the novel coronavirus…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/SelmaNdapanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelmaNdapanda/SelmaNdapanda"><b>SelmaNdapanda/SelmaNdapanda</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/WilhelmK109.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WilhelmK109/capstone-project"><b>WilhelmK109/capstone-project</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/WilhelmK109.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WilhelmK109/portfolio"><b>WilhelmK109/portfolio</b></a><br><sub>My Portfolio Website is a web page application that show case my skills and experiences. It provides insight on what I…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/yxbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yxbh/Project-Forecast"><b>yxbh/Project-Forecast</b></a><br><sub>Experimental Risk of Rain clone.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/python-namibia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python-namibia/python-namibia.github.io-2016"><b>python-namibia/python-namibia.github.io-2016</b></a> <sub>archived</sub><br><sub>The website for the Namibian pycon.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">29</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/naga-control"><b>Rainexn0b/naga-control</b></a><br><sub>Best-effort personal control panel for the Razer Naga V3 Pro on Linux (remapping + hardware settings via OpenRazer, evd…</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 244 | #19 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
 | TypeScript | 16 | ███████▏ | 228 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 12 | █████▍ | 615 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Python | 12 | █████▍ | 617 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 10 | ████▌ | 81 | #45 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 8 | ███▌ | 245 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███▌ | 102 | #14 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |

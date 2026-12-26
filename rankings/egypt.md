@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;284k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;284k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EG.json">JSON</a>
 
 </div>
 
@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/Davenchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davenchy/live-torrent"><b>Davenchy/live-torrent</b></a> <sub>archived</sub><br><sub>Torrent Web Client</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">202</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/ywmaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot"><b>ywmaa/Advanced-Movement-System-Godot</b></a><br><sub>This project is a template for creating advanced Third/First Person movement in GODOT</sub></td>
+<td align="right"><b>632</b></td>
+<td align="right">50</td>
+<td>GDScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/ywmaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot"><b>ywmaa/Advanced-Movement-System-Godot</b></a><br><sub>This project is a template for creating advanced Third/First Person movement in GODOT</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">50</td>
-<td>GDScript</td>
+<td><img src="https://github.com/Davenchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davenchy/live-torrent"><b>Davenchy/live-torrent</b></a> <sub>archived</sub><br><sub>Torrent Web Client</sub></td>
+<td align="right"><b>630</b></td>
+<td align="right">202</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/donn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donn/nudelta"><b>donn/nudelta</b></a><br><sub>Open source NuPhy Console alternative</sub></td>
 <td align="right"><b>613</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/mkassm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkassm/References_Books"><b>mkassm/References&#95;Books</b></a><br><sub>My awseome reference books library</sub></td>
-<td align="right"><b>592</b></td>
-<td align="right">28</td>
-<td>HTML</td>
+<td><img src="https://github.com/YahiaAngelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahiaAngelo/vphone-linux"><b>YahiaAngelo/vphone-linux</b></a><br><sub>Run vphone-cli&#39;s virtual iPhone (iOS on Apple&#39;s vresearch101 platform) on Linux with QEMU, reims-vgpu and metal2vulkan</sub></td>
+<td align="right"><b>595</b></td>
+<td align="right">91</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/a7medev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7medev/react-native-ml-kit"><b>a7medev/react-native-ml-kit</b></a><br><sub>React Native On-Device Machine Learning w/ Google ML Kit</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">87</td>
-<td>Java</td>
+<td><img src="https://github.com/mkassm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkassm/References_Books"><b>mkassm/References&#95;Books</b></a><br><sub>My awseome reference books library</sub></td>
+<td align="right"><b>593</b></td>
+<td align="right">29</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (37 repositories)</summary>
+<summary><b>19 languages</b> — led by Python (37 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -740,7 +740,7 @@
 | Jupyter Notebook | 6 | █▎ | 6.4k | #32 <a href="https://github.com/mit-han-lab/torchquantum">mit-han-lab/torchquantum</a> |
 | C# | 5 | █▏ | 17k | #3 <a href="https://github.com/dodyg/practical-aspnetcore">dodyg/practical-aspnetcore</a> |
 | HTML | 4 | ▉ | 8.6k | #6 <a href="https://github.com/AhmadIbrahiim/Website-downloader">AhmadIbrahiim/Website-downloader</a> |
-| Java | 4 | ▉ | 5.5k | #18 <a href="https://github.com/AhmadElsagheer/Competitive-programming-library">AhmadElsagheer/Competitive-programming-…</a> |
+| Java | 3 | ▋ | 4.9k | #18 <a href="https://github.com/AhmadElsagheer/Competitive-programming-library">AhmadElsagheer/Competitive-programming-…</a> |
 | Go | 3 | ▋ | 4.1k | #23 <a href="https://github.com/alash3al/sqler">alash3al/sqler</a> |
 | Rust | 2 | ▍ | 1.5k | #62 <a href="https://github.com/mixooo/Soranix">mixooo/Soranix</a> |
 | Kotlin | 1 | ▎ | 2.3k | #19 <a href="https://github.com/mhss1/MyBrain">mhss1/MyBrain</a> |
@@ -749,7 +749,8 @@
 | PHP | 1 | ▎ | 945 | #58 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
 | Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | ShaderLab | 1 | ▎ | 655 | #88 <a href="https://github.com/marcozakaria/URP-LWRP-Shaders">marcozakaria/URP-LWRP-Shaders</a> |
-| GDScript | 1 | ▎ | 631 | #91 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |
+| GDScript | 1 | ▎ | 632 | #90 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |
+| Swift | 1 | ▎ | 595 | #99 <a href="https://github.com/YahiaAngelo/vphone-linux">YahiaAngelo/vphone-linux</a> |
 
 </details>
 
@@ -758,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 588 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 593 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

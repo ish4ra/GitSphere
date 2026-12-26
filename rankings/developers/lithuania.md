@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>

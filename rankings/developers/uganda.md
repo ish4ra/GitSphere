@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/Lindex54"><img src="https://avatars.githubusercontent.com/u/139346961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lindex54"><b>Godwin Malinde</b></a><br><sub>&#64;Lindex54</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">26</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Degifx"><img src="https://avatars.githubusercontent.com/u/136020298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Degifx"><b>Degi&#95;fx 23</b></a><br><sub>&#64;Degifx</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">65</td>
 <td><sub>Kampala</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/Lindex54"><img src="https://avatars.githubusercontent.com/u/139346961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lindex54"><b>Godwin Malinde</b></a><br><sub>&#64;Lindex54</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">26</td>
-<td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -734,13 +734,13 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Nathaniel Anzo Mugenyi](https://github.com/anzonathan) <sub>&#64;anzonathan</sub> | **69** | 140 | <sub>Uganda</sub> |
 | 102 | [Roy Ntaate](https://github.com/RNtaate) <sub>&#64;RNtaate</sub> | **69** | 61 | <sub>Kampala, Uganda</sub> |
-| 103 | [Joash Joshua Ayo](https://github.com/josh45-source) <sub>&#64;josh45-source</sub> | **67** | 64 | <sub>Kampala, Uganda</sub> |
-| 104 | [TAMUKEDDE JACOB](https://github.com/Tamujacob) <sub>&#64;Tamujacob</sub> | **67** | 13 | <sub>Kampala Uganda</sub> |
-| 105 | [Dhieu David](https://github.com/Dhie-boop) <sub>&#64;Dhie-boop</sub> | **66** | 71 | <sub>Kampala, Uganda</sub> |
-| 106 | [Timothy D Meadows II](https://github.com/TimothyMeadows) <sub>&#64;TimothyMeadows</sub> | **66** | 0 | <sub>a Tree</sub> |
-| 107 | [Catherine K](https://github.com/kemigabocatherine) <sub>&#64;kemigabocatherine</sub> | **65** | 22 | <sub>Uganda</sub> |
-| 108 | [Isaac Newton](https://github.com/Wobomba) <sub>&#64;Wobomba</sub> | **64** | 127 | <sub>Kampala, Uganda</sub> |
-| 109 | [Segayi Andrew](https://github.com/CodeNinjaUG) <sub>&#64;CodeNinjaUG</sub> | **64** | 83 | <sub>Uganda</sub> |
+| 103 | [TAMUKEDDE JACOB](https://github.com/Tamujacob) <sub>&#64;Tamujacob</sub> | **67** | 13 | <sub>Kampala Uganda</sub> |
+| 104 | [Dhieu David](https://github.com/Dhie-boop) <sub>&#64;Dhie-boop</sub> | **66** | 71 | <sub>Kampala, Uganda</sub> |
+| 105 | [Timothy D Meadows II](https://github.com/TimothyMeadows) <sub>&#64;TimothyMeadows</sub> | **66** | 0 | <sub>a Tree</sub> |
+| 106 | [Catherine K](https://github.com/kemigabocatherine) <sub>&#64;kemigabocatherine</sub> | **65** | 22 | <sub>Uganda</sub> |
+| 107 | [Isaac Newton](https://github.com/Wobomba) <sub>&#64;Wobomba</sub> | **64** | 127 | <sub>Kampala, Uganda</sub> |
+| 108 | [Segayi Andrew](https://github.com/CodeNinjaUG) <sub>&#64;CodeNinjaUG</sub> | **64** | 83 | <sub>Uganda</sub> |
+| 109 | [Joash Joshua Ayo](https://github.com/josh45-source) <sub>&#64;josh45-source</sub> | **64** | 64 | <sub>Kampala, Uganda</sub> |
 | 110 | [G-kirira](https://github.com/GaspardKirira) <sub>&#64;GaspardKirira</sub> | **63** | 128 | <sub>Africa / Uganda / Kampala</sub> |
 | 111 | [Moses Mugisha](https://github.com/mossplix) <sub>&#64;mossplix</sub> | **63** | 86 | <sub>Kampala Uganda</sub> |
 | 112 | [Simon Fred Lubambo](https://github.com/slubambo) <sub>&#64;slubambo</sub> | **63** | 49 | <sub>Uganda</sub> |

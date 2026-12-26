@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation</sub></td>
 <td align="right"><b>117</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>DODOMA -TANZANIA</sub></td>
 </tr>
 <tr>
@@ -986,18 +986,18 @@
 | 344 | [Sydney Kibanga](https://github.com/skibanga) <sub>&#64;skibanga</sub> | **25** | 49 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 345 | [Elisha](https://github.com/elkd) <sub>&#64;elkd</sub> | **25** | 48 | <sub>Dar es Salaam, TZ</sub> |
 | 346 | [Emmanuel Mtali](https://github.com/mtali) <sub>&#64;mtali</sub> | **25** | 43 | <sub>Tanzania</sub> |
-| 347 | [Ayubu Kayange](https://github.com/Kayange123) <sub>&#64;Kayange123</sub> | **25** | 42 | <sub>Dar Es Salaam , Tanzania</sub> |
-| 348 | [Ebrahim Tayabali](https://github.com/ebrahimHakimuddin) <sub>&#64;ebrahimHakimuddin</sub> | **25** | 35 | <sub>Dar es salaam</sub> |
-| 349 | [kaso](https://github.com/kasongoyo) <sub>&#64;kasongoyo</sub> | **25** | 35 | <sub>Dar es Salaam, Tanzania</sub> |
-| 350 | [Eric Maro](https://github.com/ericmaro) <sub>&#64;ericmaro</sub> | **25** | 33 | <sub>Tanzania</sub> |
-| 351 | [Brian Ceasar](https://github.com/Brianceasar) <sub>&#64;Brianceasar</sub> | **25** | 31 | <sub>dar es salaam, Tanzania</sub> |
-| 352 | [YESSER TECH](https://github.com/Yassin994) <sub>&#64;Yassin994</sub> | **25** | 30 | <sub>Dar es salaam, Tanzania</sub> |
-| 353 | [Don](https://github.com/DonBoscoMushi) <sub>&#64;DonBoscoMushi</sub> | **25** | 18 | <sub>Dar es Salaam, Tanzania</sub> |
-| 354 | [Fredi Ai](https://github.com/mr-X-force) <sub>&#64;mr-X-force</sub> | **25** | 17 | <sub>Arusha</sub> |
-| 355 | [intisaar](https://github.com/intisaar-xx) <sub>&#64;intisaar-xx</sub> | **25** | 12 | <sub>Dar es Salaam, Tanzania</sub> |
-| 356 | [erasto chenya](https://github.com/erasto-coder) <sub>&#64;erasto-coder</sub> | **25** | 4 | <sub>mzumbe university. Morogoroi Ta…</sub> |
-| 357 | [fred muju](https://github.com/rexy09) <sub>&#64;rexy09</sub> | **24** | 44 | <sub>Dar es salaam, Tanzania</sub> |
-| 358 | [Victor&#95;io](https://github.com/Veenbreeze) <sub>&#64;Veenbreeze</sub> | **24** | 44 | <sub>Dar es salaam</sub> |
+| 347 | [Ebrahim Tayabali](https://github.com/ebrahimHakimuddin) <sub>&#64;ebrahimHakimuddin</sub> | **25** | 35 | <sub>Dar es salaam</sub> |
+| 348 | [kaso](https://github.com/kasongoyo) <sub>&#64;kasongoyo</sub> | **25** | 35 | <sub>Dar es Salaam, Tanzania</sub> |
+| 349 | [Eric Maro](https://github.com/ericmaro) <sub>&#64;ericmaro</sub> | **25** | 33 | <sub>Tanzania</sub> |
+| 350 | [Brian Ceasar](https://github.com/Brianceasar) <sub>&#64;Brianceasar</sub> | **25** | 31 | <sub>dar es salaam, Tanzania</sub> |
+| 351 | [YESSER TECH](https://github.com/Yassin994) <sub>&#64;Yassin994</sub> | **25** | 30 | <sub>Dar es salaam, Tanzania</sub> |
+| 352 | [Don](https://github.com/DonBoscoMushi) <sub>&#64;DonBoscoMushi</sub> | **25** | 18 | <sub>Dar es Salaam, Tanzania</sub> |
+| 353 | [Fredi Ai](https://github.com/mr-X-force) <sub>&#64;mr-X-force</sub> | **25** | 17 | <sub>Arusha</sub> |
+| 354 | [intisaar](https://github.com/intisaar-xx) <sub>&#64;intisaar-xx</sub> | **25** | 12 | <sub>Dar es Salaam, Tanzania</sub> |
+| 355 | [erasto chenya](https://github.com/erasto-coder) <sub>&#64;erasto-coder</sub> | **25** | 4 | <sub>mzumbe university. Morogoroi Ta…</sub> |
+| 356 | [fred muju](https://github.com/rexy09) <sub>&#64;rexy09</sub> | **24** | 44 | <sub>Dar es salaam, Tanzania</sub> |
+| 357 | [Victor&#95;io](https://github.com/Veenbreeze) <sub>&#64;Veenbreeze</sub> | **24** | 44 | <sub>Dar es salaam</sub> |
+| 358 | [Ayubu Kayange](https://github.com/Kayange123) <sub>&#64;Kayange123</sub> | **24** | 42 | <sub>Dar Es Salaam , Tanzania</sub> |
 | 359 | [Jonas G Mwambimbi (Sm&#64;rtM!nd)](https://github.com/Jonas1015) <sub>&#64;Jonas1015</sub> | **24** | 41 | <sub>Dar es Salaam</sub> |
 | 360 | [Billy](https://github.com/dev-billy) <sub>&#64;dev-billy</sub> | **24** | 35 | <sub>Tanzania</sub> |
 | 361 | [swaibu](https://github.com/Swa-ibu) <sub>&#64;Swa-ibu</sub> | **24** | 33 | <sub>Tanga- Tanzania</sub> |

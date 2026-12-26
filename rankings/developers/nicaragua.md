@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz</sub></td>
-<td align="right"><b>2,047</b></td>
+<td align="right"><b>2,045</b></td>
 <td align="right">18</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -150,16 +150,16 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/neydroid"><img src="https://avatars.githubusercontent.com/u/3151129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neydroid"><b>José Ney Guerrero</b></a><br><sub>&#64;neydroid</sub></td>
+<td><a href="https://github.com/luismejiadev"><img src="https://avatars.githubusercontent.com/u/1053662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luismejiadev"><b>Luis Mejia</b></a><br><sub>&#64;luismejiadev</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">4</td>
+<td align="right">37</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/luismejiadev"><img src="https://avatars.githubusercontent.com/u/1053662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luismejiadev"><b>Luis Mejia</b></a><br><sub>&#64;luismejiadev</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">37</td>
+<td><a href="https://github.com/neydroid"><img src="https://avatars.githubusercontent.com/u/3151129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neydroid"><b>José Ney Guerrero</b></a><br><sub>&#64;neydroid</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">4</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>

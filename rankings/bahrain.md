@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/juandl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juandl/react-native-credit-card-input-plus"><b>juandl/react-native-credit-card-input-plus</b></a><br><sub>Easy, cross-platform credit-card input for your React Native Project! Start accepting payment 💰 in your app today!</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>

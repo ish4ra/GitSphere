@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/antonygiomarxdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonygiomarxdev/angular-doctor"><b>antonygiomarxdev/angular-doctor</b></a><br><sub>Scan your Angular codebase for performance, architecture, and dead code issues — outputs a 0–100 health score with acti…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/DeybisMelendez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeybisMelendez/game-tools"><b>DeybisMelendez/game-tools</b></a><br><sub>Tools for Love2D</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/antonygiomarxdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonygiomarxdev/angular-doctor"><b>antonygiomarxdev/angular-doctor</b></a><br><sub>Scan your Angular codebase for performance, architecture, and dead code issues — outputs a 0–100 health score with acti…</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -346,59 +346,59 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/rubone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubone/password_field_validator"><b>rubone/password&#95;field&#95;validator</b></a><br><sub>Password Field Validator help you to validate a passwords with your rules.</sub></td>
+<td><img src="https://github.com/BryamContreras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BryamContreras/BStream-Music"><b>BryamContreras/BStream-Music</b></a><br><sub>Cross-platform music player and manager built with Flutter for Android, Windows, Linux, and macOS.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/rubone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubone/password_field_validator"><b>rubone/password&#95;field&#95;validator</b></a><br><sub>Password Field Validator help you to validate a passwords with your rules.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">5</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/devjair006.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devjair006/editorgrafico-C"><b>devjair006/editorgrafico-C</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/eliabjselvacruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliabjselvacruz/mexican-food"><b>eliabjselvacruz/mexican-food</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/eliabjselvacruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliabjselvacruz/pagina2021"><b>eliabjselvacruz/pagina2021</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/eliabjselvacruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliabjselvacruz/practice"><b>eliabjselvacruz/practice</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/eliabjselvacruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliabjselvacruz/Prueba-Repositorio"><b>eliabjselvacruz/Prueba-Repositorio</b></a><br><sub>Ejercicio de prueba para la Git-GitHub</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/SaulBurgos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaulBurgos/easyLocator"><b>SaulBurgos/easyLocator</b></a><br><sub>Jquery plugin that load locations on google maps, using a google spreadsheet.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/BryamContreras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BryamContreras/BStream-Music"><b>BryamContreras/BStream-Music</b></a><br><sub>Cross-platform music player and manager built with Flutter for Android, Windows, Linux, and macOS.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">5</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -735,10 +735,10 @@
 | HTML | 16 | ████████ | 648 | #4 <a href="https://github.com/gdgmanagua/jekyll-mdl">gdgmanagua/jekyll-mdl</a> |
 | JavaScript | 13 | ██████▌ | 332 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
-| TypeScript | 10 | █████ | 558 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
+| TypeScript | 10 | █████ | 559 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
 | No language detected | 9 | ████▌ | 167 | #18 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
 | GDScript | 7 | ███▌ | 380 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
-| Dart | 4 | ██ | 143 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
+| Dart | 4 | ██ | 144 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | Lua | 3 | █▌ | 99 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |
 | C++ | 3 | █▌ | 79 | #24 <a href="https://github.com/Crdzbird/flowder">Crdzbird/flowder</a> |

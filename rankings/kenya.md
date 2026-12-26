@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/youngflysky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youngflysky/KaoYanZhenTi-PDF"><b>youngflysky/KaoYanZhenTi-PDF</b></a><br><sub>408真题 六级真题 考研数学 考研英语 计算机考研 考研真题</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>631</b></td>
 <td align="right">57</td>
 <td>—</td>
 </tr>

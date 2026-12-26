@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/tonderaikawere"><img src="https://avatars.githubusercontent.com/u/176799652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonderaikawere"><b>Tonderai Kawere</b></a><br><sub>&#64;tonderaikawere · 39 followers</sub></td>
+<td><a href="https://github.com/tonderaikawere"><img src="https://avatars.githubusercontent.com/u/176799652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonderaikawere"><b>Tonderai Kawere</b></a><br><sub>&#64;tonderaikawere · 40 followers</sub></td>
 <td align="right"><b>2,046</b></td>
 <td align="right">1,995</td>
 <td align="right">3</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/digreatbrian"><img src="https://avatars.githubusercontent.com/u/119015367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digreatbrian"><b>Brian Musakwa</b></a><br><sub>&#64;digreatbrian · 25 followers</sub></td>
+<td><a href="https://github.com/digreatbrian"><img src="https://avatars.githubusercontent.com/u/119015367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digreatbrian"><b>Brian Musakwa</b></a><br><sub>&#64;digreatbrian · 24 followers</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">464</td>
 <td align="right">4</td>

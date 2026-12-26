@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
 <td align="right"><b>587</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>

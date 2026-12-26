@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Michaelliv"><img src="https://avatars.githubusercontent.com/u/13676242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michaelliv"><b>Michael</b></a><br><sub>&#64;Michaelliv</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">73</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -772,8 +772,8 @@
 | 138 | [Omri Baso](https://github.com/OmriBaso) <sub>&#64;OmriBaso</sub> | **166** | 27 | <sub>Israel</sub> |
 | 139 | [Tally Barak](https://github.com/Tallyb) <sub>&#64;Tallyb</sub> | **164** | 131 | <sub>Israel</sub> |
 | 140 | [Mark Veltzer](https://github.com/veltzer) <sub>&#64;veltzer</sub> | **163** | 224 | <sub>Holon, Israel</sub> |
-| 141 | [Sagie Gur-Ari](https://github.com/sagiegurari) <sub>&#64;sagiegurari</sub> | **163** | 54 | <sub>Israel</sub> |
-| 142 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **162** | 96 | <sub>Jerusalem Israel</sub> |
+| 141 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **163** | 96 | <sub>Jerusalem Israel</sub> |
+| 142 | [Sagie Gur-Ari](https://github.com/sagiegurari) <sub>&#64;sagiegurari</sub> | **163** | 54 | <sub>Israel</sub> |
 | 143 | [Alon Valadji](https://github.com/alonronin) <sub>&#64;alonronin</sub> | **161** | 135 | <sub>Israel</sub> |
 | 144 | [Emmanuel Ferdman](https://github.com/emmanuel-ferdman) <sub>&#64;emmanuel-ferdman</sub> | **161** | 28 | <sub>Israel</sub> |
 | 145 | [Shay Ronen](https://github.com/TheSnowGuru) <sub>&#64;TheSnowGuru</sub> | **160** | 89 | <sub>Israel</sub> |
@@ -853,11 +853,11 @@
 | 219 | [Eyal Z](https://github.com/eyalz800) <sub>&#64;eyalz800</sub> | **117** | 211 | <sub>Israel</sub> |
 | 220 | [Alexander Gherschon](https://github.com/galex) <sub>&#64;galex</sub> | **117** | 37 | <sub>Tel Aviv, Israel</sub> |
 | 221 | [Korznikov Alexander](https://github.com/nopernik) <sub>&#64;nopernik</sub> | **117** | 37 | <sub>Israel</sub> |
-| 222 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **116** | 16 | <sub>Israel</sub> |
-| 223 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
-| 224 | [Eyal Lotem](https://github.com/Peaker) <sub>&#64;Peaker</sub> | **115** | 129 | <sub>Israel</sub> |
-| 225 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **115** | 100 | <sub>Israel</sub> |
-| 226 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
+| 222 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
+| 223 | [Eyal Lotem](https://github.com/Peaker) <sub>&#64;Peaker</sub> | **115** | 129 | <sub>Israel</sub> |
+| 224 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **115** | 100 | <sub>Israel</sub> |
+| 225 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
+| 226 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
 | 227 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
 | 228 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **112** | 169 | <sub>Israel</sub> |
 | 229 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **112** | 154 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,383 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

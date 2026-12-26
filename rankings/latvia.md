@@ -341,14 +341,14 @@
 <td align="right">46</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/quick-portfolio"><b>evanca/quick-portfolio</b></a><br><sub>&#91;DISCONTINUED&#93; Use this template if you need a quick developer / data science portfolio! Based on a Minimal Jekyll them…</sub></td>
 <td align="right"><b>598</b></td>
-<td align="right">5,683</td>
+<td align="right">5,679</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/finchalyzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finchalyzer/slinky"><b>finchalyzer/slinky</b></a><br><sub>Export your Sketch designs as HTML email templates</sub></td>
 <td align="right"><b>592</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -311,16 +311,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/veegishx"><img src="https://avatars.githubusercontent.com/u/8150534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veegishx"><b>Veegish Ramdani</b></a><br><sub>&#64;veegishx</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">44</td>
+<td><a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k3ii"><b>Jain Ramchurn</b></a><br><sub>&#64;k3ii</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">38</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k3ii"><b>Jain Ramchurn</b></a><br><sub>&#64;k3ii</sub></td>
+<td><a href="https://github.com/veegishx"><img src="https://avatars.githubusercontent.com/u/8150534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veegishx"><b>Veegish Ramdani</b></a><br><sub>&#64;veegishx</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">38</td>
+<td align="right">44</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

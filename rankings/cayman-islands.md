@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/tensor-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensor-foundation/tensorswap-sdk"><b>tensor-foundation/tensorswap-sdk</b></a></td>
 <td align="right"><b>40</b></td>
-<td align="right">16</td>
+<td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/0xaander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows"><b>0xaander/iphone-usb-reverse-tethering-windows</b></a><br><sub>Share your Windows PC&#39;s internet with an iPhone over a USB cable (reverse tethering). No hotspot, no extra hardware: th…</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">2</td>
 <td>PowerShell</td>
 </tr>
@@ -747,8 +747,8 @@
 | Makefile | 1 | ▍ | 36 | #52 <a href="https://github.com/berachain/swe-guidelines">berachain/swe-guidelines</a> |
 | MDX | 1 | ▍ | 32 | #60 <a href="https://github.com/Abstract-Foundation/abstract-docs">Abstract-Foundation/abstract-docs</a> |
 | Go Template | 1 | ▍ | 30 | #64 <a href="https://github.com/Abstract-Foundation/abstract-node">Abstract-Foundation/abstract-node</a> |
+| PowerShell | 1 | ▍ | 24 | #89 <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows">0xaander/iphone-usb-reverse-tethering-w…</a> |
 | Swift | 1 | ▍ | 24 | #86 <a href="https://github.com/gitcoinco/ios">gitcoinco/ios</a> |
-| PowerShell | 1 | ▍ | 23 | #89 <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows">0xaander/iphone-usb-reverse-tethering-w…</a> |
 
 </details>
 

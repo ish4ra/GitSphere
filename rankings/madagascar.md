@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/luckasRanarison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckasRanarison/tailwind-tools.nvim"><b>luckasRanarison/tailwind-tools.nvim</b></a> <sub>archived</sub><br><sub>An unofficial Tailwind CSS integration and tooling for Neovim</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">56</td>
+<td align="right"><b>585</b></td>
+<td align="right">55</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | No language detected | 12 | ████▋ | 383 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
 | PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | C | 5 | █▉ | 125 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
-| Lua | 4 | █▌ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
+| Lua | 4 | █▌ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | JavaScript | 4 | █▌ | 171 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 2 | ▊ | 144 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |

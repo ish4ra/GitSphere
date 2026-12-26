@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Nojaid-Ad"><img src="https://avatars.githubusercontent.com/u/181542183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nojaid-Ad"><b>Nojaid-Ad</b></a><br><sub>&#64;Nojaid-Ad · 78 followers</sub></td>
+<td><a href="https://github.com/Nojaid-Ad"><img src="https://avatars.githubusercontent.com/u/181542183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nojaid-Ad"><b>Nojaid-Ad</b></a><br><sub>&#64;Nojaid-Ad · 76 followers</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">212</td>
 <td align="right">0</td>

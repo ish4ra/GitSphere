@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MGeovany"><b>Marlon Geovany Castro</b></a><br><sub>&#64;MGeovany</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">94</td>
+<td><sub>Honduras, Cortes</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/escalonc"><img src="https://avatars.githubusercontent.com/u/5721978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/escalonc"><b>Christopher Escalon</b></a><br><sub>&#64;escalonc</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">17</td>
 <td><sub>El Progreso, Yoro, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MGeovany"><b>Marlon Geovany Castro</b></a><br><sub>&#64;MGeovany</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">94</td>
-<td><sub>Honduras, Cortes</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1677,7 +1677,7 @@
 | Choluteca | 4 | ▏ | #166 <a href="https://github.com/jdoavila">&#64;jdoavila</a> |
 | 🇭🇳 Honduras | 3 | ▏ | #16 <a href="https://github.com/aalvrz">&#64;aalvrz</a> |
 | Puerto Cortés | 3 | ▏ | #27 <a href="https://github.com/ab22">&#64;ab22</a> |
-| El Progreso | 3 | ▏ | #42 <a href="https://github.com/escalonc">&#64;escalonc</a> |
+| El Progreso | 3 | ▏ | #43 <a href="https://github.com/escalonc">&#64;escalonc</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

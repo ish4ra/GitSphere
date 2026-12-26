@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/huseynovvusal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseynovvusal/blamebot"><b>huseynovvusal/blamebot</b></a><br><sub>AI on-call agent that detects deploy failures explains what broke pages the responsible team and rolls back automatical…</sub></td>
+<td><img src="https://github.com/1mirabbas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mirabbas/Telegram-Premium-Patcher"><b>1mirabbas/Telegram-Premium-Patcher</b></a><br><sub>Telegram premium patcher is a program that unlock Telegram premium features.</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
+<td align="right">11</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Python (24 repositories)</summary>
+<summary><b>19 languages</b> — led by Python (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 24 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| TypeScript | 9 | ███ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
-| Rust | 9 | ███ | 2.1k | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
-| No language detected | 8 | ██▋ | 872 | #17 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
-| Dart | 8 | ██▋ | 817 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
-| JavaScript | 8 | ██▋ | 413 | #54 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| C# | 7 | ██▍ | 807 | #14 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| Python | 25 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
+| Rust | 9 | ██▉ | 2.1k | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
+| TypeScript | 8 | ██▌ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
+| No language detected | 8 | ██▌ | 872 | #17 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
+| Dart | 8 | ██▌ | 817 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| JavaScript | 8 | ██▌ | 413 | #54 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
+| C# | 7 | ██▎ | 807 | #14 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Swift | 5 | █▋ | 431 | #36 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
-| Go | 4 | █▍ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
+| Go | 4 | █▎ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Kotlin | 3 | █ | 478 | #16 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Java | 3 | █ | 319 | #18 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |

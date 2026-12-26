@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>518</b></td>
 <td align="right">22</td>
 <td><sub>DRC,goma</sub></td>
 </tr>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/kalemadaniel"><img src="https://avatars.githubusercontent.com/u/51014164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalemadaniel"><b>Kalema Daniel Jonathan</b></a><br><sub>&#64;kalemadaniel</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">32</td>
-<td><sub>Democratic Republic of the Congo, Goma</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/rosairekota"><img src="https://avatars.githubusercontent.com/u/48548004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rosairekota"><b>rkota</b></a><br><sub>&#64;rosairekota</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">110</td>
 <td><sub>RDC/Kinshasa</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/kalemadaniel"><img src="https://avatars.githubusercontent.com/u/51014164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalemadaniel"><b>Kalema Daniel Jonathan</b></a><br><sub>&#64;kalemadaniel</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">32</td>
+<td><sub>Democratic Republic of the Congo, Goma</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,825 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,824 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><img src="https://github.com/frus-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frus-rs/frus"><b>frus-rs/frus</b></a><br><sub>Frus — a Rust-native, mobile-first and declarative UI framework</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/relais"><b>Paskod121/relais</b></a><br><sub>Checks npm packages before you, or your AI agent, install them: invented names, fresh releases, known malware, lookalik…</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ██████▏ | 217 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 13 | ██████▏ | 177 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 294 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
-| TypeScript | 6 | ██▉ | 126 | #16 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
+| TypeScript | 6 | ██▉ | 125 | #16 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
 | C++ | 6 | ██▉ | 77 | #28 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
 | Java | 4 | █▉ | 110 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
 | HTML | 4 | █▉ | 99 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |

@@ -898,7 +898,7 @@
 | 256 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **113** | 87 | <sub>Bangkok, Thailand</sub> |
 | 257 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
 | 258 | [Thapakon Niwongsa](https://github.com/Thapakon-thai) <sub>&#64;Thapakon-thai</sub> | **113** | 7 | <sub>Thailand</sub> |
-| 259 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **112** | 219 | <sub>Bangkok, Thailand</sub> |
+| 259 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **112** | 220 | <sub>Bangkok, Thailand</sub> |
 | 260 | [Jose Barbosa](https://github.com/kidchenko) <sub>&#64;kidchenko</sub> | **112** | 120 | <sub>Bangkok</sub> |
 | 261 | [Atten/HS5TQA](https://github.com/nakhonthai) <sub>&#64;nakhonthai</sub> | **112** | 83 | <sub>Bangkok Thailand.</sub> |
 | 262 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **112** | 62 | <sub>Bangkok Thailand</sub> |
@@ -1034,13 +1034,13 @@
 | 392 | [Kirill Korolyov](https://github.com/Dremora) <sub>&#64;Dremora</sub> | **79** | 129 | <sub>Bangkok, Thailand</sub> |
 | 393 | [Suthep Sangvirotjanaphat](https://github.com/surrealist) <sub>&#64;surrealist</sub> | **79** | 124 | <sub>Bangkok Thailand</sub> |
 | 394 | [Oäk Kingkaew](https://github.com/oakabc) <sub>&#64;oakabc</sub> | **79** | 113 | <sub>Nonthaburi, Thailand</sub> |
-| 395 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **79** | 58 | <sub>Thailand</sub> |
-| 396 | [Kaung Myat Kyaw (Barry)](https://github.com/Rhaegar121) <sub>&#64;Rhaegar121</sub> | **79** | 58 | <sub>Bangkok, Thailand</sub> |
-| 397 | [devbanban.com](https://github.com/devbanban) <sub>&#64;devbanban</sub> | **79** | 36 | <sub>Bangkok Thailand</sub> |
-| 398 | [Robin](https://github.com/robinclart) <sub>&#64;robinclart</sub> | **79** | 32 | <sub>Bangkok, Thailand</sub> |
-| 399 | [NB](https://github.com/imkk000) <sub>&#64;imkk000</sub> | **78** | 314 | <sub>Thailand</sub> |
-| 400 | [Voratham.Siri](https://github.com/voratham) <sub>&#64;voratham</sub> | **78** | 276 | <sub>Thailand, Bangkok</sub> |
-| 401 | [Tulakan Ruangrong](https://github.com/bluenex) <sub>&#64;bluenex</sub> | **78** | 97 | <sub>Bangkok, Thailand</sub> |
+| 395 | [Tulakan Ruangrong](https://github.com/bluenex) <sub>&#64;bluenex</sub> | **79** | 97 | <sub>Bangkok, Thailand</sub> |
+| 396 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **79** | 58 | <sub>Thailand</sub> |
+| 397 | [Kaung Myat Kyaw (Barry)](https://github.com/Rhaegar121) <sub>&#64;Rhaegar121</sub> | **79** | 58 | <sub>Bangkok, Thailand</sub> |
+| 398 | [devbanban.com](https://github.com/devbanban) <sub>&#64;devbanban</sub> | **79** | 36 | <sub>Bangkok Thailand</sub> |
+| 399 | [Robin](https://github.com/robinclart) <sub>&#64;robinclart</sub> | **79** | 32 | <sub>Bangkok, Thailand</sub> |
+| 400 | [NB](https://github.com/imkk000) <sub>&#64;imkk000</sub> | **78** | 314 | <sub>Thailand</sub> |
+| 401 | [Voratham.Siri](https://github.com/voratham) <sub>&#64;voratham</sub> | **78** | 276 | <sub>Thailand, Bangkok</sub> |
 | 402 | [Naomi Lin](https://github.com/wdrdres3qew5ts21) <sub>&#64;wdrdres3qew5ts21</sub> | **78** | 89 | <sub>Bangkok, Thailand</sub> |
 | 403 | [Nut Pinyo](https://github.com/bombnp) <sub>&#64;bombnp</sub> | **78** | 36 | <sub>Bangkok, Thailand</sub> |
 | 404 | [CODESTAR](https://github.com/codestar-work) <sub>&#64;codestar-work</sub> | **78** | 35 | <sub>Thailand</sub> |

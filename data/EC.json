@@ -5,7 +5,7 @@
 "country": {"code":"EC","name":"Ecuador","slug":"ecuador"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":74,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":97,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":117,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":74,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":117,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOLTetxw","name":"Seelen-UI","nameWithOwner":"eythaann/Seelen-UI","url":"https://github.com/eythaann/Seelen-UI","description":"The Fully Customizable Desktop Environment for Windows 10/11.","stars":19205,"forks":734,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2024-02-16T18:03:35Z","pushedAt":"2026-12-23T22:53:14Z","archived":false,"owner":{"login":"eythaann","name":"Eythan David","type":"User","url":"https://github.com/eythaann","location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOTY6V2Q","name":"kiosk-satellite","nameWithOwner":"jxlarrea/kiosk-satellite","url":"https://github.com/jxlarrea/kiosk-satellite","description":"Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.","stars":3574,"forks":117,"primaryLanguage":"Dart","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-07-15T04:19:12Z","pushedAt":"2026-12-25T21:20:15Z","archived":false,"owner":{"login":"jxlarrea","name":"Xavier Larrea","type":"User","url":"https://github.com/jxlarrea","location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOVQf_Zg","name":"Apple-Neural-Engine","nameWithOwner":"123-code/Apple-Neural-Engine","url":"https://github.com/123-code/Apple-Neural-Engine","description":"replicating the apple neural engine on a tang nano 20k FPGA","stars":76,"forks":12,"primaryLanguage":"Python","license":null,"createdAt":"2026-10-20T06:17:13Z","pushedAt":"2026-12-01T22:07:27Z","archived":false,"owner":{"login":"123-code","name":"Jose Ignacio Naranjo","type":"User","url":"https://github.com/123-code","location":"Quito","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-25"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxODcwMTYwMzM=","name":"SparkAR","nameWithOwner":"Jaywrkr/SparkAR","url":"https://github.com/Jaywrkr/SparkAR","description":"Information about SparkAR","stars":74,"forks":2,"primaryLanguage":null,"license":null,"createdAt":"2019-05-16T11:40:40Z","pushedAt":"2019-06-19T19:50:07Z","archived":false,"owner":{"login":"Jaywrkr","name":"Jay Jaramillo","type":"User","url":"https://github.com/Jaywrkr","location":"Cuenca, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "fd5e51fe47d248a1",
-"updatedAt": "2026-12-26T10:31:17.298Z",
+"contentHash": "933d171bfb6ec155",
+"updatedAt": "2026-12-26T11:05:40.573Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-26T10:31:17.298Z"
+"generatedAt": "2026-12-26T11:05:40.573Z"
 }

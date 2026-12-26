@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:04:32.750Z",
 "terms": {"count":142,"fingerprint":"142:d539c29e"},
-"termIndex": 0,
+"termIndex": 3,
 "specIndex": 1,
-"active": {"term":"Ethiopia","kind":"organizations","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjk1MA==","page":20,"retrieved":950,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-24T09:47:49.126Z","stats":{"splits":24,"leaves":24,"pages":43}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":384,"pages":319,"accounts":13520},
-"updatedAt": "2026-12-24T09:47:49.126Z"
+"stats": {"requests":390,"pages":325,"accounts":13563},
+"updatedAt": "2026-12-26T10:50:03.841Z"
 }

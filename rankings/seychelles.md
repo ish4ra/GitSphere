@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/bchat-android"><b>Beldex-Coin/bchat-android</b></a><br><sub>Decentralized and confidential peer-to-peer messaging app for Android, built on the Beldex network with privacy and use…</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -143,24 +143,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-browser"><b>Beldex-Coin/beldex-browser</b></a><br><sub>An ad-free browser with a in-built dVPN service. You can browse confidentially with the Beldex browser as it is a decen…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">6</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/mirailovers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirailovers/exploits"><b>mirailovers/exploits</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/myriadsocial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myriadsocial/myriad-node"><b>myriadsocial/myriad-node</b></a><br><sub>Myriad Node</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/beldex-browser"><b>Beldex-Coin/beldex-browser</b></a><br><sub>An ad-free browser with a in-built dVPN service. You can browse confidentially with the Beldex browser as it is a decen…</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">6</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -738,9 +738,9 @@
 | JavaScript | 6 | ██▍ | 30 | #15 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
 | PHP | 6 | ██▍ | 20 | #14 <a href="https://github.com/messor-network/messor-opencart">messor-network/messor-opencart</a> |
 | C++ | 5 | ██ | 918 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
-| Dart | 4 | █▋ | 57 | #7 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
+| Dart | 4 | █▋ | 58 | #7 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
 | C | 4 | █▋ | 38 | #9 <a href="https://github.com/proxysh/Safejumper-for-Android">proxysh/Safejumper-for-Android</a> |
-| Rust | 4 | █▋ | 18 | #19 <a href="https://github.com/myriadsocial/myriad-node">myriadsocial/myriad-node</a> |
+| Rust | 4 | █▋ | 18 | #20 <a href="https://github.com/myriadsocial/myriad-node">myriadsocial/myriad-node</a> |
 | Solidity | 4 | █▋ | 5 | #66 <a href="https://github.com/Red-Pill-Dev/traincraft">Red-Pill-Dev/traincraft</a> |
 | HTML | 3 | █▎ | 11 | #23 <a href="https://github.com/Beldex-Coin/beldex-explorer">Beldex-Coin/beldex-explorer</a> |
 | Shell | 3 | █▎ | 6 | #42 <a href="https://github.com/Beldex-Coin/beldex-multi-mn">Beldex-Coin/beldex-multi-mn</a> |

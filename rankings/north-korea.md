@@ -458,66 +458,66 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/v2board-admin"><b>sunyuchentrx/v2board-admin</b></a></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/The-Red-Serpent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet"><b>The-Red-Serpent/Restricted-Shell-Escape-Cheatsheet</b></a><br><sub>Just a restricted-shell-escape-cheatsheet</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/APT37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APT37/catbox"><b>APT37/catbox</b></a> <sub>archived</sub><br><sub>Rust wrapper for the Catbox.moe API</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/GunZ-The-Duel-Items"><b>Duzopy/GunZ-The-Duel-Items</b></a><br><sub>GunZ The Duel Items</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/OrangePi-Zero-3"><b>aMiscreant/OrangePi-Zero-3</b></a><br><sub>Orange Pi Zero 3, including peripherals like TFT screens, sensors, and other essential hardware. It provides a collecti…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/dddqmmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dddqmmx/uvr5-cli"><b>dddqmmx/uvr5-cli</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/nmapscan"><b>norksec/nmapscan</b></a><br><sub>Simple python nmap scanner</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/CoVaL"><b>VisionVerse/CoVaL</b></a><br><sub>Commonality–Variation Learning for Remote Sensing Change Detection</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Cuda</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/PIIscout"><b>0x4f53/PIIscout</b></a><br><sub>Continuous PII classification and reporting on the internet, powered by AI!</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/v2board-admin"><b>sunyuchentrx/v2board-admin</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -740,7 +740,7 @@
 | C | 4 | █▎ | 18 | #61 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
 | Kotlin | 3 | ▉ | 268 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
 | Rust | 3 | ▉ | 138 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
-| TypeScript | 3 | ▉ | 85 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
+| TypeScript | 3 | ▉ | 86 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | HTML | 3 | ▉ | 15 | #57 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
 | Objective-C | 2 | ▋ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
 | C++ | 2 | ▋ | 97 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |
@@ -753,7 +753,7 @@
 | GDScript | 1 | ▎ | 11 | #43 <a href="https://github.com/l0ji/hwtycoon">l0ji/hwtycoon</a> |
 | Inno Setup | 1 | ▎ | 10 | #46 <a href="https://github.com/DespairParadise/DCP-BuildScript">DespairParadise/DCP-BuildScript</a> |
 | Batchfile | 1 | ▎ | 7 | #52 <a href="https://github.com/SleekZ/Fortnite-EAC-Forcer">SleekZ/Fortnite-EAC-Forcer</a> |
-| Cuda | 1 | ▎ | 6 | #69 <a href="https://github.com/VisionVerse/CoVaL">VisionVerse/CoVaL</a> |
+| Cuda | 1 | ▎ | 6 | #70 <a href="https://github.com/VisionVerse/CoVaL">VisionVerse/CoVaL</a> |
 | Groovy | 1 | ▎ | 3 | #86 <a href="https://github.com/chihongze/restgaga">chihongze/restgaga</a> |
 | Perl | 1 | ▎ | 3 | #99 <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI">mche/Mojolicious-Plugin-RoutesAuthDBI</a> |
 | Zig | 1 | ▎ | 3 | #93 <a href="https://github.com/blurryrect/zig-editor">blurryrect/zig-editor</a> |

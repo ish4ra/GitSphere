@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;506 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;507 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
 
 </div>
 
@@ -269,129 +269,129 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/sudoping01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudoping01/temple-os-dockerised"><b>sudoping01/temple-os-dockerised</b></a><br><sub>TempleOs Terry A Davis Public-domain OS dockerised version</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/user0000111222sey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/user0000111222sey/Morse_translator-TERMUX"><b>user0000111222sey/Morse&#95;translator-TERMUX</b></a><br><sub>Translate message into morse code and output via flashlight</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/0xInDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInDev/OpenASK"><b>0xInDev/OpenASK</b></a><br><sub>OpenASK est une solution open-source pour créer et gérer des sondages, évaluations et enquêtes avec un backend solide e…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Dayifour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayifour/smartSchool"><b>Dayifour/smartSchool</b></a><br><sub>Web platform for managing educational resources and tools, facilitating interaction between students, teachers, and adm…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/mlsftwrs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlsftwrs/sebeni"><b>mlsftwrs/sebeni</b></a><br><sub>Self-aware morphotactics generation for extremely low-resource Manding languages</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/yeleman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeleman/nosmsd"><b>yeleman/nosmsd</b></a><br><sub>A Python wrapper around Gammu-smsd Database</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/BalloIbrahima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BalloIbrahima/tikODC"><b>BalloIbrahima/tikODC</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Abbv75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abbv75/younouss"><b>Abbv75/younouss</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/BalloIbrahima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BalloIbrahima/flutterFashion"><b>BalloIbrahima/flutterFashion</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Barou93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barou93/OumarMAURET_3_14032021"><b>Barou93/OumarMAURET&#95;3&#95;14032021</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Dayifour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayifour/fileTidy"><b>Dayifour/fileTidy</b></a><br><sub>Download Sort Bot is a Node.js script that automatically organizes downloaded files into specific folders based on thei…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/IvinoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IvinoDev/GestionRegionsAPI"><b>IvinoDev/GestionRegionsAPI</b></a><br><sub>Une api permettant de gérer les regions d&#39;un pays &#124; An API that enables the management of regions within a country.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/Lecteur-de-texte"><b>Lex-corp-crypto/Lecteur-de-texte</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Lex-corp-crypto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lex-corp-crypto/Nebulab-Os-"><b>Lex-corp-crypto/Nebulab-Os-</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Lonytech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lonytech/kounafoni-app"><b>Lonytech/kounafoni-app</b></a><br><sub>Mali local news summary web app</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/mohdiop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohdiop/finkup-rest-api"><b>mohdiop/finkup-rest-api</b></a><br><sub>FinkUp (RESTful API)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/SEPTA-DEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEPTA-DEV/FlashForge"><b>SEPTA-DEV/FlashForge</b></a><br><sub>FlashForge is a fast, cross-platform desktop utility designed to flash ISO images, manage partitions, and download Linu…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/stidiovip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stidiovip/ng-contacts"><b>stidiovip/ng-contacts</b></a><br><sub>A simple contacts manager with Angular 2</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/sudoping01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudoping01/temple-os-dockerised"><b>sudoping01/temple-os-dockerised</b></a><br><sub>TempleOs Terry A Davis Public-domain OS dockerised version</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -737,18 +737,18 @@
 | TypeScript | 10 | ███▍ | 49 | #11 <a href="https://github.com/Dayifour/nexus">Dayifour/nexus</a> |
 | JavaScript | 9 | ███ | 74 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
 | HTML | 8 | ██▋ | 32 | #8 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
-| Java | 7 | ██▍ | 21 | #46 <a href="https://github.com/IvinoDev/GestionRegionsAPI">IvinoDev/GestionRegionsAPI</a> |
+| Java | 7 | ██▍ | 21 | #47 <a href="https://github.com/IvinoDev/GestionRegionsAPI">IvinoDev/GestionRegionsAPI</a> |
 | PHP | 6 | ██ | 27 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
 | No language detected | 4 | █▍ | 18 | #19 <a href="https://github.com/sudoping01/sudoping01">sudoping01/sudoping01</a> |
 | C | 3 | █ | 16 | #6 <a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">sudoping01/aws-kvs-webrtc-stream-docker…</a> |
-| Shell | 3 | █ | 11 | #31 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
+| Shell | 3 | █ | 12 | #31 <a href="https://github.com/IbrahimCodeur/saas-blind-security">IbrahimCodeur/saas-blind-security</a> |
 | Jupyter Notebook | 2 | ▋ | 8 | #32 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
 | Ruby | 2 | ▋ | 8 | #33 <a href="https://github.com/lilpacy/auto_align_app">lilpacy/auto&#95;align&#95;app</a> |
 | CSS | 2 | ▋ | 6 | #65 <a href="https://github.com/touredri/Portfolio">touredri/Portfolio</a> |
 | C# | 1 | ▍ | 26 | #1 <a href="https://github.com/mkantem/tikzedt">mkantem/tikzedt</a> |
 | Rust | 1 | ▍ | 9 | #9 <a href="https://github.com/Ifiboys/rust-envsafe-cli">Ifiboys/rust-envsafe-cli</a> |
 | MATLAB | 1 | ▍ | 5 | #26 <a href="https://github.com/esch3r/Matlab-Proj">esch3r/Matlab-Proj</a> |
-| Kotlin | 1 | ▍ | 4 | #50 <a href="https://github.com/mohdiop/finkup-rest-api">mohdiop/finkup-rest-api</a> |
+| Kotlin | 1 | ▍ | 4 | #51 <a href="https://github.com/mohdiop/finkup-rest-api">mohdiop/finkup-rest-api</a> |
 | SCSS | 1 | ▍ | 3 | #73 <a href="https://github.com/BalloIbrahima/MaliTouristFront">BalloIbrahima/MaliTouristFront</a> |
 
 </details>

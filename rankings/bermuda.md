@@ -465,45 +465,45 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-js"><b>PirateTok/live-js</b></a><br><sub>TikTok Live WebSocket connector for JavaScript — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/DaedalusLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaedalusLabs/Fuente"><b>DaedalusLabs/Fuente</b></a><br><sub>The Source for Everything</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/dotnet-args"><b>augustoproiete/dotnet-args</b></a><br><sub>Cross-platform .NET CLI Tool that prints the command-line arguments it receives, to help debug scripts and apps.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/colinbate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colinbate/for-sale"><b>colinbate/for-sale</b></a><br><sub>Static site template for selling items in a Airtable base.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a><br><sub>A command line interface to generate universes. Based on Conway&#39;s Game of Life and implemented in Python.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-js"><b>PirateTok/live-js</b></a><br><sub>TikTok Live WebSocket connector for JavaScript — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -747,7 +747,7 @@
 | Rust | 2 | █▎ | 2.0k | #1 <a href="https://github.com/OwshenNetwork/owshen">OwshenNetwork/owshen</a> |
 | Svelte | 2 | █▎ | 78 | #21 <a href="https://github.com/colinbate/svelte-ts-tailwind-template">colinbate/svelte-ts-tailwind-template</a> |
 | PowerShell | 2 | █▎ | 57 | #27 <a href="https://github.com/augustoproiete/DevExpress-NuGet">augustoproiete/DevExpress-NuGet</a> |
-| TypeScript | 2 | █▎ | 49 | #31 <a href="https://github.com/colinbate/ng2-brunch">colinbate/ng2-brunch</a> |
+| TypeScript | 2 | █▎ | 50 | #31 <a href="https://github.com/colinbate/ng2-brunch">colinbate/ng2-brunch</a> |
 | Go | 2 | █▎ | 22 | #55 <a href="https://github.com/404name/bilibili-terminal">404name/bilibili-terminal</a> |
 | Squirrel | 1 | ▋ | 80 | #18 <a href="https://github.com/Tsuey/L4D2-Community-Update">Tsuey/L4D2-Community-Update</a> |
 | Swift | 1 | ▋ | 40 | #32 <a href="https://github.com/gabriel-jones/iOS-Animated-Waveform-in-Swift">gabriel-jones/iOS-Animated-Waveform-in-…</a> |

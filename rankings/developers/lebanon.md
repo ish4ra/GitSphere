@@ -402,24 +402,24 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/callmephil"><img src="https://avatars.githubusercontent.com/u/2213079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callmephil"><b>Phil</b></a><br><sub>&#64;callmephil</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">107</td>
+<td><sub>Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/mhdbouk"><img src="https://avatars.githubusercontent.com/u/114245392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdbouk"><b>Mohamad Dbouk</b></a><br><sub>&#64;mhdbouk</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">27</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/abdallahalsamman"><img src="https://avatars.githubusercontent.com/u/12014839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahalsamman"><b>Abdallah Alsamman</b></a><br><sub>&#64;abdallahalsamman</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td><sub>Tripoli, Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/callmephil"><img src="https://avatars.githubusercontent.com/u/2213079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callmephil"><b>Phil</b></a><br><sub>&#64;callmephil</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">107</td>
-<td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

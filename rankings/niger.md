@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;758 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;759 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NE.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ab3masta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ab3masta/oppo_color_os_launcher"><b>ab3masta/oppo&#95;color&#95;os&#95;launcher</b></a><br><sub>📱🎨 A customizable launcher for Oppo devices, featuring advanced search and gesture controls.</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 79 | #32 <a href="https://github.com/Mahamadou-Nouridine/leaderboard">Mahamadou-Nouridine/leaderboard</a> |
 | PHP | 17 | ███████▏ | 121 | #5 <a href="https://github.com/petrozavodsky/ImageProxy">petrozavodsky/ImageProxy</a> |
-| Dart | 13 | █████▌ | 234 | #1 <a href="https://github.com/kodjodevf/d4rt">kodjodevf/d4rt</a> |
+| Dart | 13 | █████▌ | 235 | #1 <a href="https://github.com/kodjodevf/d4rt">kodjodevf/d4rt</a> |
 | HTML | 8 | ███▍ | 44 | #14 <a href="https://github.com/Richouf95/QueryIQ">Richouf95/QueryIQ</a> |
 | Python | 7 | ███ | 67 | #2 <a href="https://github.com/dpnspn/aiomax">dpnspn/aiomax</a> |
 | No language detected | 7 | ███ | 33 | #20 <a href="https://github.com/Mahamadou-Nouridine/Mahamadou-Nouridine">Mahamadou-Nouridine/Mahamadou-Nouridine</a> |

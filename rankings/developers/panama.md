@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">42</td>
+<td><sub>Panama City, Panama</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/AkaAnto"><img src="https://avatars.githubusercontent.com/u/1725416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkaAnto"><b>Antonio Rodriguez</b></a><br><sub>&#64;AkaAnto</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">13</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Roeefl"><img src="https://avatars.githubusercontent.com/u/10502198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roeefl"><b>Glanduin</b></a><br><sub>&#64;Roeefl</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">61</td>
 <td><sub>Calle Winterfell, Puerto Armuelles, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">42</td>
-<td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

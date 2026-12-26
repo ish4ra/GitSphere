@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ShadowDumper"><b>Offensive-Panda/ShadowDumper</b></a><br><sub>Shadow Dumper is a powerful tool used to dump LSASS memory, often needed in penetration testing and red teaming. It use…</sub></td>
-<td align="right"><b>595</b></td>
+<td align="right"><b>596</b></td>
 <td align="right">90</td>
 <td>C++</td>
 </tr>
@@ -654,24 +654,24 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/noxvix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noxvix/Xss-Exploitation"><b>noxvix/Xss-Exploitation</b></a><br><sub>A PHP script demonstrating cookie stealing by capturing and logging request information, including the victim&#39;s cookie,…</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">5</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><img src="https://github.com/nirzaf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nirzaf/Online-Blood-Donation-management-System"><b>nirzaf/Online-Blood-Donation-management-System</b></a> <sub>archived</sub><br><sub>Web Application to Maintain the Details of Blood Donors Online</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">1</td>
 <td>ASP.NET</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/TarikKaanKoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarikKaanKoc/Java-React-Bootcamp"><b>TarikKaanKoc/Java-React-Bootcamp</b></a><br><sub>Education from zero to advanced</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/noxvix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noxvix/Xss-Exploitation"><b>noxvix/Xss-Exploitation</b></a><br><sub>A PHP script demonstrating cookie stealing by capturing and logging request information, including the victim&#39;s cookie,…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">5</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -743,7 +743,7 @@
 | Java | 5 | █▋ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
 | C# | 4 | █▍ | 184 | #59 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
 | Kotlin | 3 | █ | 604 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
-| PHP | 3 | █ | 147 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
+| PHP | 3 | █ | 146 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 310 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
 | PowerShell | 1 | ▍ | 114 | #25 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
@@ -751,7 +751,7 @@
 | CSS | 1 | ▍ | 65 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
 | TeX | 1 | ▍ | 64 | #49 <a href="https://github.com/andrewheiss/portable-pandoc-magic">andrewheiss/portable-pandoc-magic</a> |
 | C | 1 | ▍ | 39 | #87 <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota">kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</a> |
-| ASP.NET | 1 | ▍ | 38 | #92 <a href="https://github.com/nirzaf/Online-Blood-Donation-management-System">nirzaf/Online-Blood-Donation-management…</a> |
+| ASP.NET | 1 | ▍ | 38 | #91 <a href="https://github.com/nirzaf/Online-Blood-Donation-management-System">nirzaf/Online-Blood-Donation-management…</a> |
 | HCL | 1 | ▍ | 38 | #89 <a href="https://github.com/elorm116/devsecops-pipeline">elorm116/devsecops-pipeline</a> |
 
 </details>

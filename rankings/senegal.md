@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/dofbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dofbi/astro-simple-blog-theme"><b>dofbi/astro-simple-blog-theme</b></a><br><sub>Porting simple-blog a simple blog theme for Hugo to Astro theme</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>Astro</td>
 </tr>
 <tr>

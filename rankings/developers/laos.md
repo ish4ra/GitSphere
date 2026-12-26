@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/tinbotu"><img src="https://avatars.githubusercontent.com/u/666730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinbotu"><b>Akira KUMAGAI</b></a><br><sub>&#64;tinbotu</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">17</td>
-<td><sub>ວຽງຈັນ, Laos</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/barluscuda"><img src="https://avatars.githubusercontent.com/u/146638751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barluscuda"><b>BarlusCuda</b></a><br><sub>&#64;barluscuda</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
 <td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/tinbotu"><img src="https://avatars.githubusercontent.com/u/666730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinbotu"><b>Akira KUMAGAI</b></a><br><sub>&#64;tinbotu</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">17</td>
+<td><sub>ວຽງຈັນ, Laos</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/os555"><img src="https://avatars.githubusercontent.com/u/4261168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/os555"><b>Outhai SAIOUDOM</b></a><br><sub>&#64;os555</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">111</td>
 <td><sub>Laos</sub></td>
 </tr>

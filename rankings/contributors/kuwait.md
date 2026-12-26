@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/AbdullahMaqbool22"><img src="https://avatars.githubusercontent.com/u/128978350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahMaqbool22"><b>Abdullah Maqbool</b></a><br><sub>&#64;AbdullahMaqbool22 · 35 followers</sub></td>
+<td><a href="https://github.com/AbdullahMaqbool22"><img src="https://avatars.githubusercontent.com/u/128978350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahMaqbool22"><b>Abdullah Maqbool</b></a><br><sub>&#64;AbdullahMaqbool22 · 36 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">141</td>
 <td align="right">0</td>

@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/bytevictor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytevictor/AnimeFLV-API"><b>bytevictor/AnimeFLV-API</b></a><br><sub>API Para interactuar con el sitio web AnimeFLV</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
@@ -738,7 +738,7 @@
 | C++ | 7 | ██▋ | 126 | #29 <a href="https://github.com/dmolina/cec2013lsgo">dmolina/cec2013lsgo</a> |
 | JavaScript | 6 | ██▎ | 183 | #20 <a href="https://github.com/bukosabino/truffle-voting-dapp">bukosabino/truffle-voting-dapp</a> |
 | No language detected | 5 | █▉ | 494 | #6 <a href="https://github.com/voghDev/git-pushdemont">voghDev/git-pushdemont</a> |
-| TypeScript | 4 | █▌ | 202 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
+| TypeScript | 4 | █▌ | 203 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
 | Swift | 4 | █▌ | 145 | #15 <a href="https://github.com/toupper/Wyler">toupper/Wyler</a> |
 | PHP | 4 | █▌ | 90 | #23 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |
 | C# | 3 | █▏ | 800 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dee-dee-catorce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dee-dee-catorce/desksaw"><b>dee-dee-catorce/desksaw</b></a><br><sub>An interactable desktop pet based on the Expie from Casualties Unknown, a neat little game by Orsoniks/Moffee.</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">34</td>
 <td>GDScript</td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/celtrix-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celtrix-os/Celtrix"><b>celtrix-os/Celtrix</b></a><br><sub>Set up your web app first. Then build it with AI.</sub></td>
 <td align="right"><b>176</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -87,31 +87,31 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/BiteTheDDDDt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiteTheDDDDt/LysBot"><b>BiteTheDDDDt/LysBot</b></a></td>
+<td align="right"><b>14</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/ElectronicWave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicWave/Elemental"><b>ElectronicWave/Elemental</b></a><br><sub>Elemental is a Modern Minecraft Launcher SDK⚛</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/j0nk0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j0nk0/Google_Dorks-list"><b>j0nk0/Google&#95;Dorks-list</b></a><br><sub>Google dorks for SQL injection, Local File Inclusion, open CCTV cams and sensitive information.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/MateriiApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MateriiApps/partial-kt"><b>MateriiApps/partial-kt</b></a><br><sub>A Kotlin KSP plugin for generating partial variants of classes.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/BiteTheDDDDt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiteTheDDDDt/LysBot"><b>BiteTheDDDDt/LysBot</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -535,7 +535,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/xcyOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xcyOS/kernel"><b>xcyOS/kernel</b></a><br><sub>a custom highly tuned and optimized void linux kernel for zen4/zen5 cpus</sub></td>
+<td><img src="https://github.com/xcyOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xcyOS/kernel"><b>xcyOS/kernel</b></a><br><sub>tuned and optimized void linux kernel for zen4/zen5 cpus</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -738,15 +738,15 @@
 | Java | 9 | ████ | 21 | #15 <a href="https://github.com/SleekCC/leaked-builds">SleekCC/leaked-builds</a> |
 | C++ | 9 | ████ | 14 | #19 <a href="https://github.com/Altidias/reforger-internal-hook-example">Altidias/reforger-internal-hook-example</a> |
 | Kotlin | 8 | ███▌ | 2.3k | #1 <a href="https://github.com/MateriiApps/OpenCord">MateriiApps/OpenCord</a> |
-| Python | 7 | ███▏ | 17 | #13 <a href="https://github.com/BiteTheDDDDt/LysBot">BiteTheDDDDt/LysBot</a> |
-| Rust | 6 | ██▋ | 19 | #10 <a href="https://github.com/ElectronicWave/Elemental">ElectronicWave/Elemental</a> |
+| Python | 7 | ███▏ | 20 | #10 <a href="https://github.com/BiteTheDDDDt/LysBot">BiteTheDDDDt/LysBot</a> |
+| Rust | 6 | ██▋ | 19 | #11 <a href="https://github.com/ElectronicWave/Elemental">ElectronicWave/Elemental</a> |
 | Shell | 4 | █▊ | 114 | #5 <a href="https://github.com/j0nk0/GetRoot-Android-DirtyCow">j0nk0/GetRoot-Android-DirtyCow</a> |
 | CSS | 2 | ▉ | 6 | #16 <a href="https://github.com/noramp/noramp-kit">noramp/noramp-kit</a> |
 | Solidity | 2 | ▉ | 5 | #23 <a href="https://github.com/noramp/ERC721N">noramp/ERC721N</a> |
 | C# | 2 | ▉ | 3 | #34 <a href="https://github.com/BiteTheDDDDt/Putransfer">BiteTheDDDDt/Putransfer</a> |
 | Astro | 2 | ▉ | 2 | #36 <a href="https://github.com/IFREADLI/Astro-Ownio-blogs">IFREADLI/Astro-Ownio-blogs</a> |
 | HTML | 2 | ▉ | 2 | #41 <a href="https://github.com/teamhackme/teamhackme.github.io">teamhackme/teamhackme.github.io</a> |
-| GDScript | 1 | ▌ | 269 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
+| GDScript | 1 | ▌ | 276 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
 | C | 1 | ▌ | 4 | #22 <a href="https://github.com/Tango-Club/Sometime">Tango-Club/Sometime</a> |
 | Dart | 1 | ▌ | 1 | #55 <a href="https://github.com/ECE-366-Final-Project/front_end">ECE-366-Final-Project/front&#95;end</a> |
 | PLpgSQL | 1 | ▌ | 1 | #68 <a href="https://github.com/ScriptKitKat/inci-database">ScriptKitKat/inci-database</a> |

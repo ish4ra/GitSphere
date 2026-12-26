@@ -255,108 +255,108 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-boot-starter-auth"><b>tky0065/spring-boot-starter-auth</b></a><br><sub>dependance d&#39;authentication et d&#39;autorisation dependance spring boot</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/pascal-exercises"><b>Yonaba/pascal-exercises</b></a><br><sub>Collection of maths problems implemented in pascal programming language for learning purposes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/character-physics-demo"><b>Yonaba/character-physics-demo</b></a><br><sub>A technical demo (made with Löve2D) implementing physics-based movement and jump with various time integration methods</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/spwoodcock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spwoodcock/maplibre-ui-translations"><b>spwoodcock/maplibre-ui-translations</b></a><br><sub>🌍 Community translations for the default MapLibre UI.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/MF-Open-Space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MF-Open-Space/7SWE-TF"><b>MF-Open-Space/7SWE-TF</b></a><br><sub>A practical framework for building correct software and developing engineering judgment, with or without AI.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Java-samples"><b>Yonaba/Java-samples</b></a><br><sub>Collection of Java snippets implemented for learning purposes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Uvatis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uvatis/mikrotik-captive-portal"><b>Uvatis/mikrotik-captive-portal</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/yonaba.github.com"><b>Yonaba/yonaba.github.com</b></a><br><sub>Personal DevBlog Pages</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/kadi"><b>faso-dev/kadi</b></a><br><sub>Kadi is a command line tool for managing Python packages. It allows you to easily add, update, upgrade, and remove pack…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/hono-mvc"><b>faso-dev/hono-mvc</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/smfony-orange-money-custom-serveur-api"><b>faso-dev/smfony-orange-money-custom-serveur-api</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/somkietacode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somkietacode/Artificial_Neural_Network"><b>somkietacode/Artificial&#95;Neural&#95;Network</b></a><br><sub>An artificial neural network, or artificial neural network, is a system whose design was originally schematically inspi…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Xcept-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xcept-Health/EyeTrace"><b>Xcept-Health/EyeTrace</b></a><br><sub>An open-source toolkit extracting physiological and behavioral metrics from facial videos to assess fatigue, drowsiness…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/uplink-psp"><b>Yonaba/uplink-psp</b></a><br><sub>A small clone of Uplink Hacker Elite written in Lua for PSP</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/tbanogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tbanogo/Docker-avec-spring-boot-angular-et-mysql"><b>tbanogo/Docker-avec-spring-boot-angular-et-mysql</b></a><br><sub>Environnement de développement avec Spring Boot en Backend, Angular en Frontend et MySQL comme Base de données</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-boot-starter-auth"><b>tky0065/spring-boot-starter-auth</b></a><br><sub>dependance d&#39;authentication et d&#39;autorisation dependance spring boot</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -742,11 +742,11 @@
 | Dart | 5 | █▋ | 71 | #9 <a href="https://github.com/ouedyan/flutter-mobile-app-template">ouedyan/flutter-mobile-app-template</a> |
 | Go | 3 | █ | 25 | #22 <a href="https://github.com/bsrodrigue/dreamproxy">bsrodrigue/dreamproxy</a> |
 | Rust | 2 | ▋ | 30 | #15 <a href="https://github.com/jomvick/komet">jomvick/komet</a> |
-| Java | 2 | ▋ | 13 | #38 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
+| Java | 2 | ▋ | 16 | #34 <a href="https://github.com/tky0065/spring-boot-starter-auth">tky0065/spring-boot-starter-auth</a> |
 | C++ | 2 | ▋ | 9 | #70 <a href="https://github.com/ouedraogojudicael227-blip/StockFlow">ouedraogojudicael227-blip/StockFlow</a> |
-| Pascal | 1 | ▍ | 9 | #34 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
-| CSS | 1 | ▍ | 7 | #40 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |
-| Shell | 1 | ▍ | 7 | #41 <a href="https://github.com/faso-dev/kadi">faso-dev/kadi</a> |
+| Pascal | 1 | ▍ | 9 | #35 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
+| CSS | 1 | ▍ | 7 | #41 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |
+| Shell | 1 | ▍ | 7 | #42 <a href="https://github.com/faso-dev/kadi">faso-dev/kadi</a> |
 | DIGITAL Command Language | 1 | ▍ | 5 | #62 <a href="https://github.com/somkietacode/Free-Mail-list">somkietacode/Free-Mail-list</a> |
 | C | 1 | ▍ | 4 | #77 <a href="https://github.com/amonmoce/ChatRoom">amonmoce/ChatRoom</a> |
 | Move | 1 | ▍ | 4 | #84 <a href="https://github.com/ibonon/Sigui">ibonon/Sigui</a> |

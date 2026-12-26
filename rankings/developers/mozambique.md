@@ -66,16 +66,16 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
+<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
 <td align="right"><b>197</b></td>
-<td align="right">6</td>
+<td align="right">137</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/arnaldo-tomo"><img src="https://avatars.githubusercontent.com/u/73796385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnaldo-tomo"><b>Arnaldo tomo</b></a><br><sub>&#64;arnaldo-tomo</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">137</td>
+<td><a href="https://github.com/eltonlaice"><img src="https://avatars.githubusercontent.com/u/8969075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eltonlaice"><b>Elton</b></a><br><sub>&#64;eltonlaice</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">6</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
@@ -542,30 +542,30 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/edilson258"><img src="https://avatars.githubusercontent.com/u/101186072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edilson258"><b>Edilson Pateguana</b></a><br><sub>&#64;edilson258</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">87</td>
-<td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/Unesio-Severino"><img src="https://avatars.githubusercontent.com/u/31408474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unesio-Severino"><b>Unesio Severino</b></a><br><sub>&#64;Unesio-Severino</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">79</td>
 <td><sub>Mozambique,Beira</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Diucla"><img src="https://avatars.githubusercontent.com/u/11987675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diucla"><b>Cláudio Sumburane</b></a><br><sub>&#64;Diucla</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Cardoso-Matine"><img src="https://avatars.githubusercontent.com/u/174153132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cardoso-Matine"><b>Cardoso Matine</b></a><br><sub>&#64;Cardoso-Matine</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
+<td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/edilson258"><img src="https://avatars.githubusercontent.com/u/101186072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edilson258"><b>Edilson Pateguana</b></a><br><sub>&#64;edilson258</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">87</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>

@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/BetterViewer"><b>Ademking/BetterViewer</b></a><br><sub>A fast image viewer and editor for your browser and desktop</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">32</td>
+<td align="right"><b>594</b></td>
+<td align="right">33</td>
 <td>TypeScript</td>
 </tr>
 <tr>
