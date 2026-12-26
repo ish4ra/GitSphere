@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GL.json">JSON</a>
 
 </div>
 
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Jiiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiiks/BetterDiscordApp"><b>Jiiks/BetterDiscordApp</b></a> <sub>archived</sub><br><sub>Better Discord App enhances Discord desktop app with new features.</sub></td>
-<td align="right"><b>1,265</b></td>
+<td align="right"><b>1,264</b></td>
 <td align="right">697</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Naxela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naxela/The_Lightmapper"><b>Naxela/The&#95;Lightmapper</b></a><br><sub>Fast and easy baked GI Lightmaps for Blender and Cycles</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>828</b></td>
 <td align="right">67</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
-<td align="right"><b>793</b></td>
-<td align="right">101</td>
+<td align="right"><b>794</b></td>
+<td align="right">102</td>
 <td>C</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Rust | 5 | █▉ | 36 | #31 <a href="https://github.com/aantoooon/BinanceConnector">aantoooon/BinanceConnector</a> |
 | TeX | 3 | █▏ | 132 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
 | No language detected | 3 | █▏ | 22 | #21 <a href="https://github.com/Naxela/Armory_Digest">Naxela/Armory&#95;Digest</a> |
-| C | 2 | ▊ | 816 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
+| C | 2 | ▊ | 817 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
 | HTML | 2 | ▊ | 11 | #43 <a href="https://github.com/pragmaticpapers/pragmaticpapers.github.io">pragmaticpapers/pragmaticpapers.github.…</a> |
 | C++ | 2 | ▊ | 7 | #61 <a href="https://github.com/WingWR/A-ZeldaGame-Based-On-Awaken">WingWR/A-ZeldaGame-Based-On-Awaken</a> |
 | Shell | 2 | ▊ | 7 | #60 <a href="https://github.com/Oqaasileriffik/lt-course">Oqaasileriffik/lt-course</a> |

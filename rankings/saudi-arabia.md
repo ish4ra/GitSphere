@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>A customizable community-made Stremio desktop client with embedded libmpv, built-in plugin &amp; theme marketplace, upscali…</sub></td>
-<td align="right"><b>928</b></td>
-<td align="right">54</td>
+<td align="right"><b>935</b></td>
+<td align="right">55</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/abarrak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abarrak/linux-sysops-handbook"><b>abarrak/linux-sysops-handbook</b></a><br><sub>Essentials of Linux system administration.</sub></td>
-<td align="right"><b>839</b></td>
+<td align="right"><b>841</b></td>
 <td align="right">93</td>
 <td>—</td>
 </tr>

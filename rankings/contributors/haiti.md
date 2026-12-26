@@ -958,13 +958,13 @@
 | 122 | [TchenleySD06](https://github.com/TchenleySD06) <sub>&#64;TchenleySD06</sub> | **21** | 18 | 0 | 0 | 0 |
 | 123 | [Clivens Renevil](https://github.com/clivensrenevil-cell) <sub>&#64;clivensrenevil-cell</sub> | **21** | 14 | 2 | 0 | 0 |
 | 124 | [JW Apple Store](https://github.com/JW-250-Cell) <sub>&#64;JW-250-Cell</sub> | **20** | 18 | 0 | 0 | 0 |
-| 125 | [&#64;kervens](https://github.com/kervensorima) <sub>&#64;kervensorima</sub> | **19** | 16 | 2 | 0 | 0 |
-| 126 | [MPKenley](https://github.com/MPKenley) <sub>&#64;MPKenley</sub> | **19** | 16 | 0 | 0 | 0 |
-| 127 | [Dwency Dorsen&#39;N RENÉ](https://github.com/Dwency) <sub>&#64;Dwency</sub> | **18** | 17 | 0 | 0 | 0 |
-| 128 | [Dorelien Ernsley](https://github.com/Nei-D1) <sub>&#64;Nei-D1</sub> | **18** | 17 | 0 | 0 | 0 |
-| 129 | [Andy Mrlit](https://github.com/mr-Colab) <sub>&#64;mr-Colab</sub> | **18** | 13 | 0 | 0 | 0 |
-| 130 | [Theo Shadley Valembrun](https://github.com/Theo-Valembrun) <sub>&#64;Theo-Valembrun</sub> | **18** | 12 | 1 | 0 | 0 |
-| 131 | [William Boamson BRUMAIRE](https://github.com/williamboamsonbrumaire) <sub>&#64;williamboamsonbrumaire</sub> | **17** | 15 | 2 | 0 | 0 |
+| 125 | [William Boamson BRUMAIRE](https://github.com/williamboamsonbrumaire) <sub>&#64;williamboamsonbrumaire</sub> | **20** | 17 | 3 | 0 | 0 |
+| 126 | [&#64;kervens](https://github.com/kervensorima) <sub>&#64;kervensorima</sub> | **19** | 16 | 2 | 0 | 0 |
+| 127 | [MPKenley](https://github.com/MPKenley) <sub>&#64;MPKenley</sub> | **19** | 16 | 0 | 0 | 0 |
+| 128 | [Dwency Dorsen&#39;N RENÉ](https://github.com/Dwency) <sub>&#64;Dwency</sub> | **18** | 17 | 0 | 0 | 0 |
+| 129 | [Dorelien Ernsley](https://github.com/Nei-D1) <sub>&#64;Nei-D1</sub> | **18** | 17 | 0 | 0 | 0 |
+| 130 | [Andy Mrlit](https://github.com/mr-Colab) <sub>&#64;mr-Colab</sub> | **18** | 13 | 0 | 0 | 0 |
+| 131 | [Theo Shadley Valembrun](https://github.com/Theo-Valembrun) <sub>&#64;Theo-Valembrun</sub> | **18** | 12 | 1 | 0 | 0 |
 | 132 | [Guinther](https://github.com/Guinther96) <sub>&#64;Guinther96</sub> | **17** | 10 | 0 | 0 | 0 |
 | 133 | [Kendy Elisca](https://github.com/Kendyelisca) <sub>&#64;Kendyelisca</sub> | **16** | 15 | 0 | 0 | 0 |
 | 134 | [John Geraldo FRANCOIS](https://github.com/John713966) <sub>&#64;John713966</sub> | **16** | 15 | 0 | 0 | 0 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;170k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;170k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BD.json">JSON</a>
 
 </div>
 
@@ -270,36 +270,36 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,368</b></td>
-<td align="right">98</td>
+<td align="right"><b>1,390</b></td>
+<td align="right">108</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/seraui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seraui/seraui"><b>seraui/seraui</b></a><br><sub>UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful…</sub></td>
-<td align="right"><b>1,344</b></td>
-<td align="right">94</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
+<td align="right"><b>1,383</b></td>
+<td align="right">155</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/thedevsaddam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedevsaddam/govalidator"><b>thedevsaddam/govalidator</b></a><br><sub>Validate Golang request data with simple rules. Highly inspired by Laravel&#39;s request validation.</sub></td>
-<td align="right"><b>1,343</b></td>
-<td align="right">121</td>
-<td>Go</td>
+<td><img src="https://github.com/seraui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seraui/seraui"><b>seraui/seraui</b></a><br><sub>UI component library for React, Next.js, and other JSX frameworks. Built with Tailwind CSS, it makes creating beautiful…</sub></td>
+<td align="right"><b>1,346</b></td>
+<td align="right">95</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
-<td align="right"><b>1,309</b></td>
-<td align="right">139</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/thedevsaddam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedevsaddam/govalidator"><b>thedevsaddam/govalidator</b></a><br><sub>Validate Golang request data with simple rules. Highly inspired by Laravel&#39;s request validation.</sub></td>
+<td align="right"><b>1,342</b></td>
+<td align="right">121</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tmdh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmdh/laravel-kit"><b>tmdh/laravel-kit</b></a><br><sub>A desktop Laravel admin panel app</sub></td>
 <td align="right"><b>1,309</b></td>
-<td align="right">133</td>
+<td align="right">134</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/modded-ubuntu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modded-ubuntu/modded-ubuntu"><b>modded-ubuntu/modded-ubuntu</b></a><br><sub>Run Ubuntu GUI on your termux with much features.</sub></td>
-<td align="right"><b>1,260</b></td>
+<td align="right"><b>1,261</b></td>
 <td align="right">179</td>
 <td>Shell</td>
 </tr>
@@ -327,28 +327,28 @@
 <td align="right">44</td>
 <td><img src="https://github.com/hugo-themes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo-themes/toha"><b>hugo-themes/toha</b></a><br><sub>A Hugo theme for personal portfolio</sub></td>
 <td align="right"><b>1,247</b></td>
-<td align="right">718</td>
+<td align="right">717</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/sjsakib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjsakib/cfviz"><b>sjsakib/cfviz</b></a><br><sub>Visualizes user data from codeforces.com using the official API</sub></td>
 <td align="right"><b>1,193</b></td>
-<td align="right">67</td>
+<td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
-<td align="right"><b>1,163</b></td>
+<td align="right"><b>1,165</b></td>
 <td align="right">1,005</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
-<td align="right"><b>1,163</b></td>
-<td align="right">248</td>
+<td align="right"><b>1,165</b></td>
+<td align="right">252</td>
 <td>—</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Tarikul-Islam-Anik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis"><b>Tarikul-Islam-Anik/Animated-Fluent-Emojis</b></a><br><sub>All the Microsoft animated fluent emojis are available in one place and ready to use in your next project or README fil…</sub></td>
-<td align="right"><b>1,107</b></td>
+<td align="right"><b>1,108</b></td>
 <td align="right">120</td>
 <td>TypeScript</td>
 </tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/famiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/famiu/feline.nvim"><b>famiu/feline.nvim</b></a> <sub>archived</sub><br><sub>A minimal, stylish and customizable statusline for Neovim written in Lua</sub></td>
 <td align="right"><b>1,044</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/cracker911181.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cracker911181/Cracker-Tool"><b>cracker911181/Cracker-Tool</b></a><br><sub>All in One CRACKER911181&#39;s Tool. This Tool For Hacking and Pentesting. 🎭</sub></td>
-<td align="right"><b>984</b></td>
-<td align="right">131</td>
+<td align="right"><b>986</b></td>
+<td align="right">132</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/shovoalways.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shovoalways/CSS-Course"><b>shovoalways/CSS-Course</b></a><br><sub>এই Modern CSS3 Tutorial Bangla প্লেলিস্ট ফলো করলে আমি আশা করি আপনার আর কোথাও থেকে CSS শিখতে হবে না। আমি এই একটা প্লে-লি…</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">40</td>
 <td>HTML</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/FahimAnzamDip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FahimAnzamDip/triangle-pos"><b>FahimAnzamDip/triangle-pos</b></a><br><sub>Triangle POS is an open source Inventory Management with POS System. Developed with Laravel 10, Bootstrap 4 &amp; Livewire…</sub></td>
 <td align="right"><b>877</b></td>
-<td align="right">296</td>
+<td align="right">295</td>
 <td>Blade</td>
 </tr>
 <tr>
@@ -467,29 +467,29 @@
 <td align="right">64</td>
 <td><img src="https://github.com/shahedbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahedbd/awesome-project-management"><b>shahedbd/awesome-project-management</b></a><br><sub>Awesome lists about Project Management interesting and useful topics.</sub></td>
 <td align="right"><b>826</b></td>
-<td align="right">173</td>
+<td align="right">176</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/track-ip"><b>htr-tech/track-ip</b></a> <sub>archived</sub><br><sub>Advanced Ip Tracker Tool</sub></td>
-<td align="right"><b>809</b></td>
+<td align="right"><b>811</b></td>
 <td align="right">127</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
+<td align="right"><b>795</b></td>
+<td align="right">239</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/adar2378.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adar2378/pin_code_fields"><b>adar2378/pin&#95;code&#95;fields</b></a><br><sub>A flutter package which will help you to generate pin code fields with beautiful design and animations. Can be useful f…</sub></td>
 <td align="right"><b>794</b></td>
 <td align="right">385</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
-<td align="right"><b>793</b></td>
-<td align="right">231</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -508,21 +508,21 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/rajucs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajucs/shiporix-ai-engineering-toolkit"><b>rajucs/shiporix-ai-engineering-toolkit</b></a><br><sub>Shiporix: an open-source AI engineering toolkit with verified AI coding tool data, reusable prompts, agentic workflows,…</sub></td>
-<td align="right"><b>757</b></td>
+<td align="right"><b>758</b></td>
 <td align="right">207</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/MBomb"><b>palahsu/MBomb</b></a><br><sub>MBomb(Gmail To Gmail) Mail Bombing! Send Unlimited Bombing!</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">69</td>
+<td align="right"><b>752</b></td>
+<td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/anbuinfosec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anbuinfosec/wipwn"><b>anbuinfosec/wipwn</b></a><br><sub>A powerful, lightweight Wi-Fi penetration testing and security auditing toolkit designed for rooted Android devices run…</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/farukalamai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farukalamai/advanced-machine-learning-engineer-roadmap-2024"><b>farukalamai/advanced-machine-learning-engineer-roadmap-2024</b></a><br><sub>A Full Stack ML (Machine Learning) Roadmap involves learning the necessary skills and technologies to become proficient…</sub></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/shams-imran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shams-imran/books"><b>shams-imran/books</b></a></td>
 <td align="right"><b>699</b></td>
-<td align="right">326</td>
+<td align="right">327</td>
 <td>—</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/nadimtuhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadimtuhin/claude-token-optimizer"><b>nadimtuhin/claude-token-optimizer</b></a><br><sub>Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures sta…</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>694</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
@@ -592,8 +592,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/PixelLauncherEnhanced"><b>Mahmud0808/PixelLauncherEnhanced</b></a><br><sub>An Xposed module to unleash the full potential of your launcher!</sub></td>
-<td align="right"><b>668</b></td>
-<td align="right">52</td>
+<td align="right"><b>672</b></td>
+<td align="right">54</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -605,37 +605,37 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 45 endpoints across 20 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
+<td align="right"><b>663</b></td>
+<td align="right">72</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/MahdiMashrur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MahdiMashrur/Awesome-Application-Security-Checklist"><b>MahdiMashrur/Awesome-Application-Security-Checklist</b></a><br><sub>Checklist of the most important security countermeasures when designing, creating, testing your web/mobile application</sub></td>
 <td align="right"><b>661</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/host"><b>htr-tech/host</b></a><br><sub>Expose your LocalHost with this tool</sub></td>
 <td align="right"><b>660</b></td>
 <td align="right">77</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 45 endpoints across 20 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
-<td align="right"><b>655</b></td>
-<td align="right">71</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">87</td>
 <td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
-<td align="right"><b>654</b></td>
-<td align="right">56</td>
+<td align="right"><b>655</b></td>
+<td align="right">57</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/mrhm-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrhm-dev/full-stack-army"><b>mrhm-dev/full-stack-army</b></a></td>
 <td align="right"><b>652</b></td>
-<td align="right">353</td>
+<td align="right">352</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | Python | 12 | ████▊ | 18k | #7 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
 | TypeScript | 10 | ████ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
 | PHP | 9 | ███▋ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
-| JavaScript | 9 | ███▋ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
+| JavaScript | 9 | ███▋ | 9.0k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 8 | ███▎ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
 | Kotlin | 7 | ██▊ | 15k | #6 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Shell | 4 | █▋ | 6.8k | #9 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |

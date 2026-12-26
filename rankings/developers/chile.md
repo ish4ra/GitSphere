@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maria-rcks"><b>maria</b></a><br><sub>&#64;maria-rcks</sub></td>
-<td align="right"><b>939</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">52</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -766,10 +766,10 @@
 | 132 | [Ender Bonnet](https://github.com/enBonnet) <sub>&#64;enBonnet</sub> | **130** | 45 | <sub>Chile</sub> |
 | 133 | [Alvaro Maurelia](https://github.com/amaurelia) <sub>&#64;amaurelia</sub> | **129** | 23 | <sub>Chile</sub> |
 | 134 | [Blanca Pérez](https://github.com/iamblancaperez) <sub>&#64;iamblancaperez</sub> | **127** | 39 | <sub>Santiago, Chile</sub> |
-| 135 | [José Cañete](https://github.com/josecannete) <sub>&#64;josecannete</sub> | **126** | 31 | <sub>Santiago, Chile</sub> |
-| 136 | [Darkonnen](https://github.com/darkonnen-10101) <sub>&#64;darkonnen-10101</sub> | **123** | 179 | <sub>Chile</sub> |
-| 137 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **123** | 149 | <sub>Santiago, Chile</sub> |
-| 138 | [Jose Antonio Castro](https://github.com/Baelfire18) <sub>&#64;Baelfire18</sub> | **123** | 44 | <sub>Santiago, Chile</sub> |
+| 135 | [José Cañete](https://github.com/josecannete) <sub>&#64;josecannete</sub> | **125** | 31 | <sub>Santiago, Chile</sub> |
+| 136 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **123** | 149 | <sub>Santiago, Chile</sub> |
+| 137 | [Jose Antonio Castro](https://github.com/Baelfire18) <sub>&#64;Baelfire18</sub> | **123** | 44 | <sub>Santiago, Chile</sub> |
+| 138 | [Darkonnen](https://github.com/darkonnen-10101) <sub>&#64;darkonnen-10101</sub> | **122** | 179 | <sub>Chile</sub> |
 | 139 | [Benjamín Vicente](https://github.com/benjavicente) <sub>&#64;benjavicente</sub> | **122** | 164 | <sub>Chile</sub> |
 | 140 | [Antonio Ossa-Guerra](https://github.com/aaossa) <sub>&#64;aaossa</sub> | **122** | 31 | <sub>Santiago, Chile</sub> |
 | 141 | [Hugo Araya Carrasco](https://github.com/hugo-araya) <sub>&#64;hugo-araya</sub> | **120** | 62 | <sub>Chile</sub> |
@@ -826,10 +826,10 @@
 | 192 | [Erasmo Hernández](https://github.com/erasmoh) <sub>&#64;erasmoh</sub> | **95** | 71 | <sub>Chile</sub> |
 | 193 | [John Serrano](https://github.com/PodssilDev) <sub>&#64;PodssilDev</sub> | **95** | 37 | <sub>Santiago, Chile</sub> |
 | 194 | [Alfonsina Lizardo](https://github.com/Alais29) <sub>&#64;Alais29</sub> | **94** | 92 | <sub>Chile</sub> |
-| 195 | [🇨🇱](https://github.com/WilldiazRaM) <sub>&#64;WilldiazRaM</sub> | **94** | 17 | <sub>Santiago, Chile</sub> |
-| 196 | [Esteban Ortega](https://github.com/EstebanKiito) <sub>&#64;EstebanKiito</sub> | **94** | 15 | <sub>Chile, Santiago</sub> |
-| 197 | [Sebastian Antonio Jimenez Olguin](https://github.com/sbstn-jmnz) <sub>&#64;sbstn-jmnz</sub> | **93** | 222 | <sub>Santiago, Chile</sub> |
-| 198 | [z411](https://github.com/z411) <sub>&#64;z411</sub> | **93** | 30 | <sub>Chile</sub> |
+| 195 | [z411](https://github.com/z411) <sub>&#64;z411</sub> | **94** | 30 | <sub>Chile</sub> |
+| 196 | [🇨🇱](https://github.com/WilldiazRaM) <sub>&#64;WilldiazRaM</sub> | **94** | 17 | <sub>Santiago, Chile</sub> |
+| 197 | [Esteban Ortega](https://github.com/EstebanKiito) <sub>&#64;EstebanKiito</sub> | **94** | 15 | <sub>Chile, Santiago</sub> |
+| 198 | [Sebastian Antonio Jimenez Olguin](https://github.com/sbstn-jmnz) <sub>&#64;sbstn-jmnz</sub> | **93** | 222 | <sub>Santiago, Chile</sub> |
 | 199 | [Ignacio Castro](https://github.com/ignaciocastro) <sub>&#64;ignaciocastro</sub> | **93** | 13 | <sub>Chile</sub> |
 | 200 | [Gustavo Antunes](https://github.com/gantunesr) <sub>&#64;gantunesr</sub> | **93** | 8 | <sub>Stgo - Chile</sub> |
 | 201 | [Eduardo](https://github.com/eriverosr) <sub>&#64;eriverosr</sub> | **92** | 23 | <sub>Chile</sub> |
@@ -937,27 +937,27 @@
 | 295 | [Carlos Navarrete](https://github.com/cnavarreteliz) <sub>&#64;cnavarreteliz</sub> | **69** | 19 | <sub>Concepción, Chile</sub> |
 | 296 | [Nicole-lq](https://github.com/Nicole-lq) <sub>&#64;Nicole-lq</sub> | **69** | 13 | <sub>Chile</sub> |
 | 297 | [Hector Vergara](https://github.com/hvergara) <sub>&#64;hvergara</sub> | **69** | 0 | <sub>Caulín, Chiloé</sub> |
-| 298 | [Juan Vargas](https://github.com/v4rgas) <sub>&#64;v4rgas</sub> | **68** | 77 | <sub>Chile</sub> |
-| 299 | [Cristian Valdivia](https://github.com/TesslaRay) <sub>&#64;TesslaRay</sub> | **68** | 45 | <sub>Chile</sub> |
-| 300 | [Jose Lezama](https://github.com/joseglego) <sub>&#64;joseglego</sub> | **68** | 43 | <sub>Santiago, Chile</sub> |
-| 301 | [Camilo Acuña Godoy](https://github.com/cagodoy) <sub>&#64;cagodoy</sub> | **68** | 30 | <sub>Santiago de Chile</sub> |
-| 302 | [Sebastian](https://github.com/asystat) <sub>&#64;asystat</sub> | **68** | 27 | <sub>Chile</sub> |
-| 303 | [Matheus (Equal) Albino](https://github.com/is-equal) <sub>&#64;is-equal</sub> | **68** | 26 | <sub>Santiago, Chile</sub> |
-| 304 | [Mauricio Salinas](https://github.com/MauriDev94) <sub>&#64;MauriDev94</sub> | **68** | 12 | <sub>Santiago, Chile</sub> |
-| 305 | [Guillermo Moreno](https://github.com/gmq) <sub>&#64;gmq</sub> | **68** | 11 | <sub>Chile</sub> |
-| 306 | [Héctor Palma Téllez](https://github.com/hectorpalmatellez) <sub>&#64;hectorpalmatellez</sub> | **67** | 36 | <sub>Santiago, Chile</sub> |
-| 307 | [César Godoy Delaigue](https://github.com/Godoca2) <sub>&#64;Godoca2</sub> | **67** | 32 | <sub>Región Metropolitana Santiago d…</sub> |
-| 308 | [Jonathan](https://github.com/jsavargas) <sub>&#64;jsavargas</sub> | **67** | 25 | <sub>chile</sub> |
-| 309 | [Rodrigo Peña](https://github.com/rodrigopv) <sub>&#64;rodrigopv</sub> | **67** | 18 | <sub>Santiago, Chile</sub> |
-| 310 | [Apuromafo](https://github.com/apuromafo) <sub>&#64;apuromafo</sub> | **67** | 14 | <sub>Chile</sub> |
-| 311 | [Vijay Khemlani](https://github.com/vkhemlan) <sub>&#64;vkhemlan</sub> | **67** | 4 | <sub>Santiago, Chile</sub> |
-| 312 | [David Leal](https://github.com/davidlealo) <sub>&#64;davidlealo</sub> | **66** | 563 | <sub>Chile</sub> |
-| 313 | [Daniel Blanco](https://github.com/Danisan) <sub>&#64;Danisan</sub> | **66** | 104 | <sub>Santiago, Chile</sub> |
-| 314 | [Hector Oliveros](https://github.com/Eitol) <sub>&#64;Eitol</sub> | **66** | 93 | <sub>Chile</sub> |
-| 315 | [Amaru Fernández Durán](https://github.com/amarufd) <sub>&#64;amarufd</sub> | **66** | 37 | <sub>Chile</sub> |
-| 316 | [Nelson Ramírez](https://github.com/nelsonramirezs) <sub>&#64;nelsonramirezs</sub> | **66** | 35 | <sub>Santiago - Chile</sub> |
-| 317 | [Matías Espinoza](https://github.com/KrozT) <sub>&#64;KrozT</sub> | **66** | 3 | <sub>Santiago, Chile</sub> |
-| 318 | [marcelodevops](https://github.com/marcelodevops) <sub>&#64;marcelodevops</sub> | **65** | 268 | <sub>Chile</sub> |
+| 298 | [marcelodevops](https://github.com/marcelodevops) <sub>&#64;marcelodevops</sub> | **68** | 268 | <sub>Chile</sub> |
+| 299 | [Juan Vargas](https://github.com/v4rgas) <sub>&#64;v4rgas</sub> | **68** | 77 | <sub>Chile</sub> |
+| 300 | [Cristian Valdivia](https://github.com/TesslaRay) <sub>&#64;TesslaRay</sub> | **68** | 45 | <sub>Chile</sub> |
+| 301 | [Jose Lezama](https://github.com/joseglego) <sub>&#64;joseglego</sub> | **68** | 43 | <sub>Santiago, Chile</sub> |
+| 302 | [Camilo Acuña Godoy](https://github.com/cagodoy) <sub>&#64;cagodoy</sub> | **68** | 30 | <sub>Santiago de Chile</sub> |
+| 303 | [Sebastian](https://github.com/asystat) <sub>&#64;asystat</sub> | **68** | 27 | <sub>Chile</sub> |
+| 304 | [Matheus (Equal) Albino](https://github.com/is-equal) <sub>&#64;is-equal</sub> | **68** | 26 | <sub>Santiago, Chile</sub> |
+| 305 | [Mauricio Salinas](https://github.com/MauriDev94) <sub>&#64;MauriDev94</sub> | **68** | 12 | <sub>Santiago, Chile</sub> |
+| 306 | [Guillermo Moreno](https://github.com/gmq) <sub>&#64;gmq</sub> | **68** | 11 | <sub>Chile</sub> |
+| 307 | [Héctor Palma Téllez](https://github.com/hectorpalmatellez) <sub>&#64;hectorpalmatellez</sub> | **67** | 36 | <sub>Santiago, Chile</sub> |
+| 308 | [César Godoy Delaigue](https://github.com/Godoca2) <sub>&#64;Godoca2</sub> | **67** | 32 | <sub>Región Metropolitana Santiago d…</sub> |
+| 309 | [Jonathan](https://github.com/jsavargas) <sub>&#64;jsavargas</sub> | **67** | 25 | <sub>chile</sub> |
+| 310 | [Rodrigo Peña](https://github.com/rodrigopv) <sub>&#64;rodrigopv</sub> | **67** | 18 | <sub>Santiago, Chile</sub> |
+| 311 | [Apuromafo](https://github.com/apuromafo) <sub>&#64;apuromafo</sub> | **67** | 14 | <sub>Chile</sub> |
+| 312 | [Vijay Khemlani](https://github.com/vkhemlan) <sub>&#64;vkhemlan</sub> | **67** | 4 | <sub>Santiago, Chile</sub> |
+| 313 | [David Leal](https://github.com/davidlealo) <sub>&#64;davidlealo</sub> | **66** | 563 | <sub>Chile</sub> |
+| 314 | [Daniel Blanco](https://github.com/Danisan) <sub>&#64;Danisan</sub> | **66** | 104 | <sub>Santiago, Chile</sub> |
+| 315 | [Hector Oliveros](https://github.com/Eitol) <sub>&#64;Eitol</sub> | **66** | 93 | <sub>Chile</sub> |
+| 316 | [Amaru Fernández Durán](https://github.com/amarufd) <sub>&#64;amarufd</sub> | **66** | 37 | <sub>Chile</sub> |
+| 317 | [Nelson Ramírez](https://github.com/nelsonramirezs) <sub>&#64;nelsonramirezs</sub> | **66** | 35 | <sub>Santiago - Chile</sub> |
+| 318 | [Matías Espinoza](https://github.com/KrozT) <sub>&#64;KrozT</sub> | **66** | 3 | <sub>Santiago, Chile</sub> |
 | 319 | [Oleh Burkhay](https://github.com/atma) <sub>&#64;atma</sub> | **65** | 49 | <sub>Santiago, Chile</sub> |
 | 320 | [Raimundo Herrera](https://github.com/rjherrera) <sub>&#64;rjherrera</sub> | **65** | 49 | <sub>Santiago, Chile</sub> |
 | 321 | [Drak](https://github.com/cyber-drak) <sub>&#64;cyber-drak</sub> | **65** | 45 | <sub>Chile</sub> |
@@ -1175,33 +1175,33 @@
 | 525 | [droblesr](https://github.com/diegoroblesrivera) <sub>&#64;diegoroblesrivera</sub> | **47** | 59 | <sub>Santiago Chile</sub> |
 | 526 | [Carol Pirela - Front End Developer](https://github.com/caropi30) <sub>&#64;caropi30</sub> | **47** | 57 | <sub>Santiago de Chile</sub> |
 | 527 | [Nicolás Gebauer](https://github.com/negebauer) <sub>&#64;negebauer</sub> | **47** | 43 | <sub>Chile</sub> |
-| 528 | [Adler Oliveira](https://github.com/adleroliveira) <sub>&#64;adleroliveira</sub> | **47** | 39 | <sub>Chile</sub> |
-| 529 | [Jorge Alvarado](https://github.com/jalvaradosegura) <sub>&#64;jalvaradosegura</sub> | **47** | 36 | <sub>Chile</sub> |
-| 530 | [Giovanni Ahumada](https://github.com/gioahumada) <sub>&#64;gioahumada</sub> | **47** | 35 | <sub>Chile</sub> |
-| 531 | [Víctor Quiñones](https://github.com/Vctorqui) <sub>&#64;Vctorqui</sub> | **47** | 33 | <sub>Antofagasta, Chile</sub> |
-| 532 | [Florencia](https://github.com/flouMicaza) <sub>&#64;flouMicaza</sub> | **47** | 31 | <sub>Chile</sub> |
-| 533 | [Matthieu Vernier](https://github.com/matthieuvernier) <sub>&#64;matthieuvernier</sub> | **47** | 31 | <sub>Valdvia, Chile</sub> |
-| 534 | [Andres Gallo Parra](https://github.com/Atelijudesign) <sub>&#64;Atelijudesign</sub> | **47** | 29 | <sub>Santiago - Chile</sub> |
-| 535 | [ezra](https://github.com/EzraLopez) <sub>&#64;EzraLopez</sub> | **47** | 29 | <sub>Antártica</sub> |
-| 536 | [Lloyka Pérez](https://github.com/lloykaperez) <sub>&#64;lloykaperez</sub> | **47** | 23 | <sub>Chile</sub> |
-| 537 | [Nicolas Straub](https://github.com/nstraub) <sub>&#64;nstraub</sub> | **47** | 23 | <sub>Chile</sub> |
-| 538 | [Francisco Ceruti](https://github.com/fceruti) <sub>&#64;fceruti</sub> | **47** | 22 | <sub>Santiago, Chile</sub> |
-| 539 | [Pablo Montoya](https://github.com/PabloIMG) <sub>&#64;PabloIMG</sub> | **47** | 17 | <sub>Concepción, Chile</sub> |
-| 540 | [Mitchel Rojas](https://github.com/michifeli) <sub>&#64;michifeli</sub> | **47** | 16 | <sub>Chile</sub> |
-| 541 | [Van](https://github.com/VanessaPellegrini) <sub>&#64;VanessaPellegrini</sub> | **47** | 14 | <sub>Santiago Chile</sub> |
-| 542 | [Bárbara Pérez de Arce](https://github.com/bperezdearce) <sub>&#64;bperezdearce</sub> | **47** | 10 | <sub>Santiago, Chile</sub> |
-| 543 | [Matias Menafra](https://github.com/mmenafra) <sub>&#64;mmenafra</sub> | **47** | 9 | <sub>Santiago, Chile</sub> |
-| 544 | [Lucky](https://github.com/hxcCoder) <sub>&#64;hxcCoder</sub> | **47** | 8 | <sub>Puerto montt, Chile</sub> |
-| 545 | [Germán Leandro Contreras Sagredo](https://github.com/Geeermy) <sub>&#64;Geeermy</sub> | **47** | 3 | <sub>Chile</sub> |
-| 546 | [Hacking chile](https://github.com/hackingcl) <sub>&#64;hackingcl</sub> | **47** | 2 | <sub>Chile</sub> |
-| 547 | [Feer](https://github.com/FxxMorgan) <sub>&#64;FxxMorgan</sub> | **46** | 80 | <sub>Chile</sub> |
-| 548 | [Roberto Bonvallet](https://github.com/rbonvall) <sub>&#64;rbonvall</sub> | **46** | 79 | <sub>Viña del Mar, Chile</sub> |
-| 549 | [Sebastian Morales](https://github.com/soyelseba) <sub>&#64;soyelseba</sub> | **46** | 73 | <sub>Chile</sub> |
-| 550 | [Roberto Arce](https://github.com/rarce) <sub>&#64;rarce</sub> | **46** | 64 | <sub>Santiago, Chile</sub> |
-| 551 | [Miguel Cárcamo](https://github.com/miguelcarcamov) <sub>&#64;miguelcarcamov</sub> | **46** | 58 | <sub>Santiago, Chile</sub> |
-| 552 | [Juan](https://github.com/PotterSys) <sub>&#64;PotterSys</sub> | **46** | 52 | <sub>Santiago, Chile</sub> |
-| 553 | [Andrés](https://github.com/a-chacon) <sub>&#64;a-chacon</sub> | **46** | 45 | <sub>Chile</sub> |
-| 554 | [Hans Schiess](https://github.com/schiesscl) <sub>&#64;schiesscl</sub> | **46** | 44 | <sub>Temuco, Chile</sub> |
+| 528 | [Jorge Alvarado](https://github.com/jalvaradosegura) <sub>&#64;jalvaradosegura</sub> | **47** | 36 | <sub>Chile</sub> |
+| 529 | [Giovanni Ahumada](https://github.com/gioahumada) <sub>&#64;gioahumada</sub> | **47** | 35 | <sub>Chile</sub> |
+| 530 | [Víctor Quiñones](https://github.com/Vctorqui) <sub>&#64;Vctorqui</sub> | **47** | 33 | <sub>Antofagasta, Chile</sub> |
+| 531 | [Florencia](https://github.com/flouMicaza) <sub>&#64;flouMicaza</sub> | **47** | 31 | <sub>Chile</sub> |
+| 532 | [Matthieu Vernier](https://github.com/matthieuvernier) <sub>&#64;matthieuvernier</sub> | **47** | 31 | <sub>Valdvia, Chile</sub> |
+| 533 | [Andres Gallo Parra](https://github.com/Atelijudesign) <sub>&#64;Atelijudesign</sub> | **47** | 29 | <sub>Santiago - Chile</sub> |
+| 534 | [ezra](https://github.com/EzraLopez) <sub>&#64;EzraLopez</sub> | **47** | 29 | <sub>Antártica</sub> |
+| 535 | [Lloyka Pérez](https://github.com/lloykaperez) <sub>&#64;lloykaperez</sub> | **47** | 23 | <sub>Chile</sub> |
+| 536 | [Nicolas Straub](https://github.com/nstraub) <sub>&#64;nstraub</sub> | **47** | 23 | <sub>Chile</sub> |
+| 537 | [Francisco Ceruti](https://github.com/fceruti) <sub>&#64;fceruti</sub> | **47** | 22 | <sub>Santiago, Chile</sub> |
+| 538 | [Pablo Montoya](https://github.com/PabloIMG) <sub>&#64;PabloIMG</sub> | **47** | 17 | <sub>Concepción, Chile</sub> |
+| 539 | [Mitchel Rojas](https://github.com/michifeli) <sub>&#64;michifeli</sub> | **47** | 16 | <sub>Chile</sub> |
+| 540 | [Van](https://github.com/VanessaPellegrini) <sub>&#64;VanessaPellegrini</sub> | **47** | 14 | <sub>Santiago Chile</sub> |
+| 541 | [Bárbara Pérez de Arce](https://github.com/bperezdearce) <sub>&#64;bperezdearce</sub> | **47** | 10 | <sub>Santiago, Chile</sub> |
+| 542 | [Matias Menafra](https://github.com/mmenafra) <sub>&#64;mmenafra</sub> | **47** | 9 | <sub>Santiago, Chile</sub> |
+| 543 | [Lucky](https://github.com/hxcCoder) <sub>&#64;hxcCoder</sub> | **47** | 8 | <sub>Puerto montt, Chile</sub> |
+| 544 | [Germán Leandro Contreras Sagredo](https://github.com/Geeermy) <sub>&#64;Geeermy</sub> | **47** | 3 | <sub>Chile</sub> |
+| 545 | [Hacking chile](https://github.com/hackingcl) <sub>&#64;hackingcl</sub> | **47** | 2 | <sub>Chile</sub> |
+| 546 | [Feer](https://github.com/FxxMorgan) <sub>&#64;FxxMorgan</sub> | **46** | 80 | <sub>Chile</sub> |
+| 547 | [Roberto Bonvallet](https://github.com/rbonvall) <sub>&#64;rbonvall</sub> | **46** | 79 | <sub>Viña del Mar, Chile</sub> |
+| 548 | [Sebastian Morales](https://github.com/soyelseba) <sub>&#64;soyelseba</sub> | **46** | 73 | <sub>Chile</sub> |
+| 549 | [Roberto Arce](https://github.com/rarce) <sub>&#64;rarce</sub> | **46** | 64 | <sub>Santiago, Chile</sub> |
+| 550 | [Miguel Cárcamo](https://github.com/miguelcarcamov) <sub>&#64;miguelcarcamov</sub> | **46** | 58 | <sub>Santiago, Chile</sub> |
+| 551 | [Juan](https://github.com/PotterSys) <sub>&#64;PotterSys</sub> | **46** | 52 | <sub>Santiago, Chile</sub> |
+| 552 | [Andrés](https://github.com/a-chacon) <sub>&#64;a-chacon</sub> | **46** | 45 | <sub>Chile</sub> |
+| 553 | [Hans Schiess](https://github.com/schiesscl) <sub>&#64;schiesscl</sub> | **46** | 44 | <sub>Temuco, Chile</sub> |
+| 554 | [Adler Oliveira](https://github.com/adleroliveira) <sub>&#64;adleroliveira</sub> | **46** | 39 | <sub>Chile</sub> |
 | 555 | [Felipe González](https://github.com/kaosb) <sub>&#64;kaosb</sub> | **46** | 38 | <sub>Viña del Mar, Chile</sub> |
 | 556 | [Gonzalo Suez](https://github.com/gsuez) <sub>&#64;gsuez</sub> | **46** | 31 | <sub>Viña del Mar, Chile</sub> |
 | 557 | [Jorge Villalon](https://github.com/villalon) <sub>&#64;villalon</sub> | **46** | 30 | <sub>Santiago, Chile</sub> |
@@ -1561,47 +1561,47 @@
 | 903 | [TranceCode](https://github.com/TranceDevCode) <sub>&#64;TranceDevCode</sub> | **32** | 80 | <sub>Chile</sub> |
 | 904 | [Ricardo Martínez](https://github.com/bohaz) <sub>&#64;bohaz</sub> | **32** | 68 | <sub>Chile</sub> |
 | 905 | [Jorge Parra](https://github.com/jorgemparrah) <sub>&#64;jorgemparrah</sub> | **32** | 68 | <sub>Santiago, Chile</sub> |
-| 906 | [David Barrientos](https://github.com/dbarrientos) <sub>&#64;dbarrientos</sub> | **32** | 59 | <sub>Santiago, Chile</sub> |
-| 907 | [Bastian Novoa](https://github.com/Theblood) <sub>&#64;Theblood</sub> | **32** | 57 | <sub>Santiago,Chile</sub> |
-| 908 | [Francisco Carmona](https://github.com/TheNefelin) <sub>&#64;TheNefelin</sub> | **32** | 50 | <sub>Chile</sub> |
-| 909 | [Fabian Andres](https://github.com/F4bian-pacheco) <sub>&#64;F4bian-pacheco</sub> | **32** | 47 | <sub>Talca, Chile</sub> |
-| 910 | [Brayan Yévenes](https://github.com/Byevenes) <sub>&#64;Byevenes</sub> | **32** | 43 | <sub>Concepción, Chile</sub> |
-| 911 | [Mathias](https://github.com/mathiasdonoso) <sub>&#64;mathiasdonoso</sub> | **32** | 43 | <sub>Santiago, Chile.</sub> |
-| 912 | [Bárbara Sagredo](https://github.com/barbarasagredo) <sub>&#64;barbarasagredo</sub> | **32** | 40 | <sub>Santiago de Chile</sub> |
-| 913 | [francis](https://github.com/f13o) <sub>&#64;f13o</sub> | **32** | 38 | <sub>Santiago, Chile</sub> |
-| 914 | [Carlos Hidalgo](https://github.com/carlhidalgo) <sub>&#64;carlhidalgo</sub> | **32** | 30 | <sub>chile</sub> |
-| 915 | [Franco Tapia Cabañas](https://github.com/francotapiac) <sub>&#64;francotapiac</sub> | **32** | 27 | <sub>Santiago, Chile</sub> |
-| 916 | [Daniela Aedo](https://github.com/daedov) <sub>&#64;daedov</sub> | **32** | 23 | <sub>Chile</sub> |
-| 917 | [Edu Carrasco](https://github.com/educarrascov) <sub>&#64;educarrascov</sub> | **32** | 21 | <sub>Valparaíso, Chile</sub> |
-| 918 | [Michel Calisto](https://github.com/michelcalisto) <sub>&#64;michelcalisto</sub> | **32** | 21 | <sub>Ancud, Chile</sub> |
-| 919 | [Natalia Aspee](https://github.com/Natnatnada) <sub>&#64;Natnatnada</sub> | **32** | 21 | <sub>Chile</sub> |
-| 920 | [Alexei Humeniy](https://github.com/ahumeniy) <sub>&#64;ahumeniy</sub> | **32** | 18 | <sub>Chile</sub> |
-| 921 | [Gaby Hernandez](https://github.com/gabyh7922) <sub>&#64;gabyh7922</sub> | **32** | 18 | <sub>santiago de chile</sub> |
-| 922 | [alangajardomedina](https://github.com/alangajardomedina) <sub>&#64;alangajardomedina</sub> | **32** | 17 | <sub>Chile</sub> |
-| 923 | [Jean Paul Fuentes Tognarelli](https://github.com/profesorJeanPaul) <sub>&#64;profesorJeanPaul</sub> | **32** | 14 | <sub>Chile</sub> |
-| 924 | [Cristobal](https://github.com/crinavar) <sub>&#64;crinavar</sub> | **32** | 13 | <sub>Chile</sub> |
-| 925 | [Mati](https://github.com/mselmank) <sub>&#64;mselmank</sub> | **32** | 13 | <sub>Chile</sub> |
-| 926 | [Sebastián Araos](https://github.com/xhebyz) <sub>&#64;xhebyz</sub> | **32** | 11 | <sub>Santiago, Chile</sub> |
-| 927 | [juampa biron](https://github.com/JuampaBiron) <sub>&#64;JuampaBiron</sub> | **32** | 9 | <sub>Chile</sub> |
-| 928 | [Paz Varela](https://github.com/pazvarela) <sub>&#64;pazvarela</sub> | **32** | 8 | <sub>Chile</sub> |
-| 929 | [Aleksei Volodin](https://github.com/alexeyw) <sub>&#64;alexeyw</sub> | **32** | 7 | <sub>Santiago, Chile</sub> |
-| 930 | [CharlieFuu69](https://github.com/CharlieFuu69) <sub>&#64;CharlieFuu69</sub> | **32** | 7 | <sub>Chile</sub> |
-| 931 | [Jonathan Mardones](https://github.com/jmardones94) <sub>&#64;jmardones94</sub> | **32** | 7 | <sub>Concepción, Chile</sub> |
-| 932 | [Éric Tanter](https://github.com/etanter) <sub>&#64;etanter</sub> | **32** | 6 | <sub>Santiago, Chile</sub> |
-| 933 | [AmbrosioV](https://github.com/AmbrosioV) <sub>&#64;AmbrosioV</sub> | **32** | 5 | <sub>Chile</sub> |
-| 934 | [Daniela Concha](https://github.com/lily416) <sub>&#64;lily416</sub> | **32** | 4 | <sub>Santiago, Chile</sub> |
-| 935 | [Nicolás Guridi](https://github.com/nicolasguridi) <sub>&#64;nicolasguridi</sub> | **32** | 3 | <sub>Chile</sub> |
-| 936 | [José L. Gallardo P.](https://github.com/JoseLGP) <sub>&#64;JoseLGP</sub> | **32** | 1 | <sub>Santiago, Chile</sub> |
-| 937 | [Maggie Muñoz](https://github.com/maggiemunoz) <sub>&#64;maggiemunoz</sub> | **32** | 1 | <sub>Santiago, Chile</sub> |
-| 938 | [Victor Juan Jimenez Flores](https://github.com/ViktorJJF) <sub>&#64;ViktorJJF</sub> | **31** | 170 | <sub>Santiago de Chile</sub> |
-| 939 | [Mario Canedo](https://github.com/Mariocanedo) <sub>&#64;Mariocanedo</sub> | **31** | 106 | <sub>CHILE</sub> |
-| 940 | [Marcelo Diaz](https://github.com/diazarm) <sub>&#64;diazarm</sub> | **31** | 97 | <sub>Chile</sub> |
-| 941 | [Cristian Rivera Acevedo](https://github.com/FragmentosTemporales) <sub>&#64;FragmentosTemporales</sub> | **31** | 95 | <sub>Santiago, Chile.</sub> |
-| 942 | [Francisco Videla Mardones](https://github.com/Franvidela) <sub>&#64;Franvidela</sub> | **31** | 81 | <sub>Chile</sub> |
-| 943 | [Cristian Navarrete](https://github.com/cristiancs) <sub>&#64;cristiancs</sub> | **31** | 79 | <sub>Santiago, Chile</sub> |
-| 944 | [Paulo Maldonado Llanos](https://github.com/Paulomllanos) <sub>&#64;Paulomllanos</sub> | **31** | 78 | <sub>Santiago, Chile</sub> |
-| 945 | [Gonzalo Huerta-Canepa](https://github.com/gfhuertac) <sub>&#64;gfhuertac</sub> | **31** | 76 | <sub>Viña del Mar, Chile</sub> |
-| 946 | [Mauro Contreras](https://github.com/maurobytes) <sub>&#64;maurobytes</sub> | **31** | 68 | <sub>Santiago de Chile</sub> |
+| 906 | [Mauro Contreras](https://github.com/maurobytes) <sub>&#64;maurobytes</sub> | **32** | 68 | <sub>Santiago de Chile</sub> |
+| 907 | [David Barrientos](https://github.com/dbarrientos) <sub>&#64;dbarrientos</sub> | **32** | 59 | <sub>Santiago, Chile</sub> |
+| 908 | [Bastian Novoa](https://github.com/Theblood) <sub>&#64;Theblood</sub> | **32** | 57 | <sub>Santiago,Chile</sub> |
+| 909 | [Francisco Carmona](https://github.com/TheNefelin) <sub>&#64;TheNefelin</sub> | **32** | 50 | <sub>Chile</sub> |
+| 910 | [Fabian Andres](https://github.com/F4bian-pacheco) <sub>&#64;F4bian-pacheco</sub> | **32** | 47 | <sub>Talca, Chile</sub> |
+| 911 | [Brayan Yévenes](https://github.com/Byevenes) <sub>&#64;Byevenes</sub> | **32** | 43 | <sub>Concepción, Chile</sub> |
+| 912 | [Mathias](https://github.com/mathiasdonoso) <sub>&#64;mathiasdonoso</sub> | **32** | 43 | <sub>Santiago, Chile.</sub> |
+| 913 | [Bárbara Sagredo](https://github.com/barbarasagredo) <sub>&#64;barbarasagredo</sub> | **32** | 40 | <sub>Santiago de Chile</sub> |
+| 914 | [francis](https://github.com/f13o) <sub>&#64;f13o</sub> | **32** | 38 | <sub>Santiago, Chile</sub> |
+| 915 | [Carlos Hidalgo](https://github.com/carlhidalgo) <sub>&#64;carlhidalgo</sub> | **32** | 30 | <sub>chile</sub> |
+| 916 | [Franco Tapia Cabañas](https://github.com/francotapiac) <sub>&#64;francotapiac</sub> | **32** | 27 | <sub>Santiago, Chile</sub> |
+| 917 | [Daniela Aedo](https://github.com/daedov) <sub>&#64;daedov</sub> | **32** | 23 | <sub>Chile</sub> |
+| 918 | [Edu Carrasco](https://github.com/educarrascov) <sub>&#64;educarrascov</sub> | **32** | 21 | <sub>Valparaíso, Chile</sub> |
+| 919 | [Michel Calisto](https://github.com/michelcalisto) <sub>&#64;michelcalisto</sub> | **32** | 21 | <sub>Ancud, Chile</sub> |
+| 920 | [Natalia Aspee](https://github.com/Natnatnada) <sub>&#64;Natnatnada</sub> | **32** | 21 | <sub>Chile</sub> |
+| 921 | [Alexei Humeniy](https://github.com/ahumeniy) <sub>&#64;ahumeniy</sub> | **32** | 18 | <sub>Chile</sub> |
+| 922 | [Gaby Hernandez](https://github.com/gabyh7922) <sub>&#64;gabyh7922</sub> | **32** | 18 | <sub>santiago de chile</sub> |
+| 923 | [alangajardomedina](https://github.com/alangajardomedina) <sub>&#64;alangajardomedina</sub> | **32** | 17 | <sub>Chile</sub> |
+| 924 | [Jean Paul Fuentes Tognarelli](https://github.com/profesorJeanPaul) <sub>&#64;profesorJeanPaul</sub> | **32** | 14 | <sub>Chile</sub> |
+| 925 | [Cristobal](https://github.com/crinavar) <sub>&#64;crinavar</sub> | **32** | 13 | <sub>Chile</sub> |
+| 926 | [Mati](https://github.com/mselmank) <sub>&#64;mselmank</sub> | **32** | 13 | <sub>Chile</sub> |
+| 927 | [Sebastián Araos](https://github.com/xhebyz) <sub>&#64;xhebyz</sub> | **32** | 11 | <sub>Santiago, Chile</sub> |
+| 928 | [juampa biron](https://github.com/JuampaBiron) <sub>&#64;JuampaBiron</sub> | **32** | 9 | <sub>Chile</sub> |
+| 929 | [Paz Varela](https://github.com/pazvarela) <sub>&#64;pazvarela</sub> | **32** | 8 | <sub>Chile</sub> |
+| 930 | [Aleksei Volodin](https://github.com/alexeyw) <sub>&#64;alexeyw</sub> | **32** | 7 | <sub>Santiago, Chile</sub> |
+| 931 | [CharlieFuu69](https://github.com/CharlieFuu69) <sub>&#64;CharlieFuu69</sub> | **32** | 7 | <sub>Chile</sub> |
+| 932 | [Jonathan Mardones](https://github.com/jmardones94) <sub>&#64;jmardones94</sub> | **32** | 7 | <sub>Concepción, Chile</sub> |
+| 933 | [Éric Tanter](https://github.com/etanter) <sub>&#64;etanter</sub> | **32** | 6 | <sub>Santiago, Chile</sub> |
+| 934 | [AmbrosioV](https://github.com/AmbrosioV) <sub>&#64;AmbrosioV</sub> | **32** | 5 | <sub>Chile</sub> |
+| 935 | [Daniela Concha](https://github.com/lily416) <sub>&#64;lily416</sub> | **32** | 4 | <sub>Santiago, Chile</sub> |
+| 936 | [Nicolás Guridi](https://github.com/nicolasguridi) <sub>&#64;nicolasguridi</sub> | **32** | 3 | <sub>Chile</sub> |
+| 937 | [José L. Gallardo P.](https://github.com/JoseLGP) <sub>&#64;JoseLGP</sub> | **32** | 1 | <sub>Santiago, Chile</sub> |
+| 938 | [Maggie Muñoz](https://github.com/maggiemunoz) <sub>&#64;maggiemunoz</sub> | **32** | 1 | <sub>Santiago, Chile</sub> |
+| 939 | [Victor Juan Jimenez Flores](https://github.com/ViktorJJF) <sub>&#64;ViktorJJF</sub> | **31** | 170 | <sub>Santiago de Chile</sub> |
+| 940 | [Mario Canedo](https://github.com/Mariocanedo) <sub>&#64;Mariocanedo</sub> | **31** | 106 | <sub>CHILE</sub> |
+| 941 | [Marcelo Diaz](https://github.com/diazarm) <sub>&#64;diazarm</sub> | **31** | 97 | <sub>Chile</sub> |
+| 942 | [Cristian Rivera Acevedo](https://github.com/FragmentosTemporales) <sub>&#64;FragmentosTemporales</sub> | **31** | 95 | <sub>Santiago, Chile.</sub> |
+| 943 | [Francisco Videla Mardones](https://github.com/Franvidela) <sub>&#64;Franvidela</sub> | **31** | 81 | <sub>Chile</sub> |
+| 944 | [Cristian Navarrete](https://github.com/cristiancs) <sub>&#64;cristiancs</sub> | **31** | 79 | <sub>Santiago, Chile</sub> |
+| 945 | [Paulo Maldonado Llanos](https://github.com/Paulomllanos) <sub>&#64;Paulomllanos</sub> | **31** | 78 | <sub>Santiago, Chile</sub> |
+| 946 | [Gonzalo Huerta-Canepa](https://github.com/gfhuertac) <sub>&#64;gfhuertac</sub> | **31** | 76 | <sub>Viña del Mar, Chile</sub> |
 | 947 | [José Fredes](https://github.com/JoseFredes) <sub>&#64;JoseFredes</sub> | **31** | 66 | <sub>Santiago, Chile</sub> |
 | 948 | [Alexander Manriquez](https://github.com/AlexanderManriquez) <sub>&#64;AlexanderManriquez</sub> | **31** | 63 | <sub>Santiago, Chile</sub> |
 | 949 | [Andrés Martin Mena](https://github.com/AndresMartinM) <sub>&#64;AndresMartinM</sub> | **31** | 59 | <sub>Santiago de Chile</sub> |
@@ -1645,17 +1645,17 @@
 | 987 | [Pablo Dawson](https://github.com/pablodawson) <sub>&#64;pablodawson</sub> | **30** | 77 | <sub>Chile</sub> |
 | 988 | [Joao Nuñez](https://github.com/joaonunez) <sub>&#64;joaonunez</sub> | **30** | 76 | <sub>Santiago, Chile</sub> |
 | 989 | [Lorgio Trinidad](https://github.com/lorgiorepo) <sub>&#64;lorgiorepo</sub> | **30** | 71 | <sub>Chile</sub> |
-| 990 | [Walter](https://github.com/1toe) <sub>&#64;1toe</sub> | **30** | 68 | <sub>Chile</sub> |
-| 991 | [Fabián Díaz](https://github.com/fabaindaiz) <sub>&#64;fabaindaiz</sub> | **30** | 67 | <sub>Chile</sub> |
-| 992 | [Luis Fuentes](https://github.com/luis-fuentes) <sub>&#64;luis-fuentes</sub> | **30** | 63 | <sub>Valdivia, Chile</sub> |
-| 993 | [Sebastian Barrenechea](https://github.com/barrenechea) <sub>&#64;barrenechea</sub> | **30** | 62 | <sub>Santiago, Chile</sub> |
-| 994 | [Cristopher Castro González](https://github.com/cristopher) <sub>&#64;cristopher</sub> | **30** | 59 | <sub>Temuco, Chile</sub> |
-| 995 | [Fernando Mejía](https://github.com/feranto) <sub>&#64;feranto</sub> | **30** | 59 | <sub>Chile</sub> |
-| 996 | [Dario Espinoza Muñoz](https://github.com/daesdev) <sub>&#64;daesdev</sub> | **30** | 44 | <sub>Rancagua, Chile</sub> |
-| 997 | [Joaquin Gumucio L.](https://github.com/jjgumucio) <sub>&#64;jjgumucio</sub> | **30** | 41 | <sub>Rancagua, Chile</sub> |
-| 998 | [Pablo Araya](https://github.com/pabloaraya) <sub>&#64;pabloaraya</sub> | **30** | 35 | <sub>Santiago, Chile</sub> |
-| 999 | [Felipe Rubio](https://github.com/piperubio) <sub>&#64;piperubio</sub> | **30** | 35 | <sub>Chile</sub> |
-| 1000 | [Miguel Angel Zapata](https://github.com/MaikCL) <sub>&#64;MaikCL</sub> | **30** | 34 | <sub>Santiago - Chile</sub> |
+| 990 | [Luis Fuentes](https://github.com/luis-fuentes) <sub>&#64;luis-fuentes</sub> | **30** | 63 | <sub>Valdivia, Chile</sub> |
+| 991 | [Sebastian Barrenechea](https://github.com/barrenechea) <sub>&#64;barrenechea</sub> | **30** | 62 | <sub>Santiago, Chile</sub> |
+| 992 | [Cristopher Castro González](https://github.com/cristopher) <sub>&#64;cristopher</sub> | **30** | 59 | <sub>Temuco, Chile</sub> |
+| 993 | [Fernando Mejía](https://github.com/feranto) <sub>&#64;feranto</sub> | **30** | 59 | <sub>Chile</sub> |
+| 994 | [Dario Espinoza Muñoz](https://github.com/daesdev) <sub>&#64;daesdev</sub> | **30** | 44 | <sub>Rancagua, Chile</sub> |
+| 995 | [Joaquin Gumucio L.](https://github.com/jjgumucio) <sub>&#64;jjgumucio</sub> | **30** | 41 | <sub>Rancagua, Chile</sub> |
+| 996 | [Pablo Araya](https://github.com/pabloaraya) <sub>&#64;pabloaraya</sub> | **30** | 35 | <sub>Santiago, Chile</sub> |
+| 997 | [Felipe Rubio](https://github.com/piperubio) <sub>&#64;piperubio</sub> | **30** | 35 | <sub>Chile</sub> |
+| 998 | [Miguel Angel Zapata](https://github.com/MaikCL) <sub>&#64;MaikCL</sub> | **30** | 34 | <sub>Santiago - Chile</sub> |
+| 999 | [Nicolás Peña](https://github.com/RyuZeNK-Ai) <sub>&#64;RyuZeNK-Ai</sub> | **30** | 34 | <sub>Peñaflor, Chile</sub> |
+| 1000 | [Kerri Rapes](https://github.com/krapes) <sub>&#64;krapes</sub> | **30** | 31 | <sub>Chile</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

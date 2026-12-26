@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,287</b></td>
+<td align="right"><b>3,288</b></td>
 <td align="right">97</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,325 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

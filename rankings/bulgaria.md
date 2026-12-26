@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;252k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;252k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BG.json">JSON</a>
 
 </div>
 
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/kiwitcms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiwitcms/kiwitcms"><b>kiwitcms/kiwitcms</b></a><br><sub>open source test management system with over 2 million downloads!</sub></td>
-<td align="right"><b>1,317</b></td>
+<td align="right"><b>1,318</b></td>
 <td align="right">381</td>
 <td>Python</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Get-Things-Done-with-Prompt-Engineering-and-LangChain"><b>curiousily/Get-Things-Done-with-Prompt-Engineering-and-LangChain</b></a><br><sub>LangChain &amp; Prompt Engineering tutorials on Large Language Models (LLMs) such as ChatGPT with custom data. Jupyter note…</sub></td>
-<td align="right"><b>1,259</b></td>
+<td align="right"><b>1,260</b></td>
 <td align="right">373</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -431,8 +431,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,235</b></td>
-<td align="right">155</td>
+<td align="right"><b>1,237</b></td>
+<td align="right">156</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/UI-For-UWP"><b>telerik/UI-For-UWP</b></a> <sub>archived</sub><br><sub>Telerik UI for Universal Windows Platform (UWP) is no longer supported.</sub></td>
 <td align="right"><b>1,136</b></td>
-<td align="right">225</td>
+<td align="right">224</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-git-and-github-ebook"><b>bobbyiliev/introduction-to-git-and-github-ebook</b></a><br><sub>Free Introduction to Git and GitHub eBook</sub></td>
-<td align="right"><b>1,132</b></td>
+<td align="right"><b>1,134</b></td>
 <td align="right">201</td>
 <td>HTML</td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Deep-Learning-For-Hackers"><b>curiousily/Deep-Learning-For-Hackers</b></a><br><sub>Machine Learning tutorials with TensorFlow 2 and Keras in Python (Jupyter notebooks included) - (LSTMs, Hyperameter tun…</sub></td>
 <td align="right"><b>1,081</b></td>
-<td align="right">430</td>
+<td align="right">429</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -521,37 +521,37 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
+<td align="right"><b>1,050</b></td>
+<td align="right">66</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/crux"><b>bbatsov/crux</b></a><br><sub>A Collection of Ridiculously Useful eXtensions for Emacs</sub></td>
 <td align="right"><b>1,050</b></td>
 <td align="right">51</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
-<td align="right"><b>1,048</b></td>
-<td align="right">66</td>
-<td>GDScript</td>
-</tr>
-<tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ivandokov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivandokov/phockup"><b>ivandokov/phockup</b></a><br><sub>Media sorting tool to organize photos and videos from your camera in folders by year, month and day.</sub></td>
 <td align="right"><b>1,017</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/itay-grudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itay-grudev/SingleApplication"><b>itay-grudev/SingleApplication</b></a><br><sub>Replacement of QtSingleApplication for Qt 5 and Qt 6 with support for inter-instance communication.</sub></td>
 <td align="right"><b>1,012</b></td>
-<td align="right">247</td>
+<td align="right">246</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, Brave, and Firefox.</sub></td>
-<td align="right"><b>1,005</b></td>
-<td align="right">324</td>
+<td align="right"><b>1,007</b></td>
+<td align="right">323</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -564,42 +564,42 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/Unity-WaterBuoyancy"><b>dbrizov/Unity-WaterBuoyancy</b></a><br><sub>Water Buoyancy Simulation for Unity</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">123</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide-Example"><b>HackSoftware/Django-Styleguide-Example</b></a><br><sub>Repository for example styleguide project</sub></td>
+<td align="right"><b>961</b></td>
+<td align="right">146</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/AI-Bootcamp"><b>curiousily/AI-Bootcamp</b></a><br><sub>Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuni…</sub></td>
 <td align="right"><b>960</b></td>
 <td align="right">301</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide-Example"><b>HackSoftware/Django-Styleguide-Example</b></a><br><sub>Repository for example styleguide project</sub></td>
-<td align="right"><b>960</b></td>
-<td align="right">147</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">81</td>
 <td><img src="https://github.com/dvmarinoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvmarinoff/Auuki"><b>dvmarinoff/Auuki</b></a><br><sub>Indoor Cycling App for Structured Training</sub></td>
 <td align="right"><b>940</b></td>
-<td align="right">183</td>
+<td align="right">185</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/Erudika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erudika/scoold"><b>Erudika/scoold</b></a><br><sub>The Stack Overflow clone for your team (self-hosted or hosted)</sub></td>
 <td align="right"><b>919</b></td>
-<td align="right">226</td>
+<td align="right">227</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/djlastnight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djlastnight/KeyboardSplitterXbox"><b>djlastnight/KeyboardSplitterXbox</b></a><br><sub>Creates up to 4 virtual xbox 360 controllers and feeds them via one or more keyboards.</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">73</td>
 <td>C#</td>
 </tr>
@@ -607,20 +607,20 @@
 <td align="right">84</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/solarized-emacs"><b>bbatsov/solarized-emacs</b></a><br><sub>The Solarized colour theme, ported to Emacs.</sub></td>
 <td align="right"><b>864</b></td>
-<td align="right">175</td>
+<td align="right">176</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/eNMS-automation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eNMS-automation/eNMS"><b>eNMS-automation/eNMS</b></a><br><sub>An enterprise-grade vendor-agnostic network automation platform.</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>848</b></td>
 <td align="right">160</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/erusev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erusev/parsedown-extra"><b>erusev/parsedown-extra</b></a><br><sub>Markdown Extra Extension for Parsedown</sub></td>
-<td align="right"><b>844</b></td>
+<td align="right"><b>845</b></td>
 <td align="right">130</td>
 <td>PHP</td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/irusanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irusanov/ZenTimings"><b>irusanov/ZenTimings</b></a></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
@@ -670,22 +670,22 @@
 <td align="right">93</td>
 <td><img src="https://github.com/skaslev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skaslev/gl3w"><b>skaslev/gl3w</b></a><br><sub>Simple OpenGL core profile loading</sub></td>
 <td align="right"><b>750</b></td>
-<td align="right">164</td>
+<td align="right">163</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
+<td align="right"><b>750</b></td>
+<td align="right">61</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.WebApi"><b>ivaylokenov/MyTested.WebApi</b></a><br><sub>Fluent testing framework for ASP.NET Web API 2.</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">81</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
-<td align="right"><b>746</b></td>
-<td align="right">60</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -752,7 +752,7 @@
 | C | 1 | ▌ | 1.5k | #44 <a href="https://github.com/OLIMEX/OLINUXINO">OLIMEX/OLINUXINO</a> |
 | Nim | 1 | ▌ | 1.3k | #54 <a href="https://github.com/metacraft-labs/codetracer">metacraft-labs/codetracer</a> |
 | Batchfile | 1 | ▌ | 1.1k | #66 <a href="https://github.com/npocmaka/batch.scripts">npocmaka/batch.scripts</a> |
-| GDScript | 1 | ▌ | 1.0k | #73 <a href="https://github.com/Whimfoome/godot-FirstPersonStarter">Whimfoome/godot-FirstPersonStarter</a> |
+| GDScript | 1 | ▌ | 1.1k | #72 <a href="https://github.com/Whimfoome/godot-FirstPersonStarter">Whimfoome/godot-FirstPersonStarter</a> |
 | Shell | 1 | ▌ | 818 | #87 <a href="https://github.com/hkdobrev/cleanmac">hkdobrev/cleanmac</a> |
 
 </details>

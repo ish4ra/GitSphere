@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp · 87 followers</sub></td>
+<td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp · 86 followers</sub></td>
 <td align="right"><b>1,126</b></td>
 <td align="right">846</td>
 <td align="right">265</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Lonebaithei"><img src="https://avatars.githubusercontent.com/u/198259597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lonebaithei"><b>Lone Baithei</b></a><br><sub>&#64;Lonebaithei · 2 followers</sub></td>
+<td><a href="https://github.com/Lonebaithei"><img src="https://avatars.githubusercontent.com/u/198259597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lonebaithei"><b>Lone Baithei</b></a><br><sub>&#64;Lonebaithei · 3 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">104</td>
 <td align="right">0</td>

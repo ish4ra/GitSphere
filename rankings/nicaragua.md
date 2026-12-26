@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Omar-Obando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar-Obando/Youtube-Livestream-bot"><b>Omar-Obando/Youtube-Livestream-bot</b></a><br><sub>YouTube Livestream Bot – Phoenix Edition: Boosts livestream viewership by simulating visits with proxies while bypassin…</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>

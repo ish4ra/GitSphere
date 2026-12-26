@@ -910,11 +910,11 @@
 | 268 | [M. Tumėnas](https://github.com/apuokenas) <sub>&#64;apuokenas</sub> | **4** | 37 | <sub>Cavitas-dendri-başy, Turkmenist…</sub> |
 | 269 | [Ata Gurban](https://github.com/AtaGurban) <sub>&#64;AtaGurban</sub> | **4** | 24 | <sub>Mary, Turkmenistan</sub> |
 | 270 | [SOBER ACTIVE](https://github.com/BeyondSofter) <sub>&#64;BeyondSofter</sub> | **4** | 22 | <sub>Mary, Turkmenistan</sub> |
-| 271 | [Mansurbek Telemuratov](https://github.com/mnsrbk) <sub>&#64;mnsrbk</sub> | **4** | 21 | <sub>Ashgabat, TURKMENISTAN</sub> |
-| 272 | [Penguin](https://github.com/Didar99) <sub>&#64;Didar99</sub> | **4** | 20 | <sub>Balkan, Turkmenbashi</sub> |
-| 273 | [Ata](https://github.com/Rozyyev23) <sub>&#64;Rozyyev23</sub> | **4** | 20 | <sub>Turkmenistan, Ashgabat</sub> |
-| 274 | [Eziz](https://github.com/bayramgeldiyevichh) <sub>&#64;bayramgeldiyevichh</sub> | **4** | 19 | <sub>Mary</sub> |
-| 275 | [Orazgeldi Charymyradov](https://github.com/cyberoraz) <sub>&#64;cyberoraz</sub> | **4** | 19 | <sub>Ashgabat,Turkmenistan</sub> |
+| 271 | [Orazgeldi Charymyradov](https://github.com/cyberoraz) <sub>&#64;cyberoraz</sub> | **4** | 22 | <sub>Ashgabat,Turkmenistan</sub> |
+| 272 | [Mansurbek Telemuratov](https://github.com/mnsrbk) <sub>&#64;mnsrbk</sub> | **4** | 21 | <sub>Ashgabat, TURKMENISTAN</sub> |
+| 273 | [Penguin](https://github.com/Didar99) <sub>&#64;Didar99</sub> | **4** | 20 | <sub>Balkan, Turkmenbashi</sub> |
+| 274 | [Ata](https://github.com/Rozyyev23) <sub>&#64;Rozyyev23</sub> | **4** | 20 | <sub>Turkmenistan, Ashgabat</sub> |
+| 275 | [Eziz](https://github.com/bayramgeldiyevichh) <sub>&#64;bayramgeldiyevichh</sub> | **4** | 19 | <sub>Mary</sub> |
 | 276 | [Serdar Mutirov](https://github.com/mutirov) <sub>&#64;mutirov</sub> | **4** | 16 | <sub>Ashkabat, Turkmenistan</sub> |
 | 277 | [Bezziboi](https://github.com/Bezziboi) <sub>&#64;Bezziboi</sub> | **4** | 15 | <sub>Universe / Laniakea Supercluste…</sub> |
 | 278 | [Almaz](https://github.com/AlmazHB) <sub>&#64;AlmazHB</sub> | **4** | 13 | <sub>Turkmenistan</sub> |
@@ -1048,12 +1048,12 @@
 | 406 | [Aman Amanov](https://github.com/amanov-git) <sub>&#64;amanov-git</sub> | **2** | 3 | <sub>Turkmenistan, Ashgabat</sub> |
 | 407 | [Jbashimov](https://github.com/Jbashimov) <sub>&#64;Jbashimov</sub> | **2** | 3 | <sub>Turkmenistan</sub> |
 | 408 | [nurikGG](https://github.com/Nurikgg77) <sub>&#64;Nurikgg77</sub> | **2** | 3 | <sub>Ashgabat</sub> |
-| 409 | [Serdar S](https://github.com/serdars84) <sub>&#64;serdars84</sub> | **2** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
-| 410 | [ruthless](https://github.com/WelmyratDev) <sub>&#64;WelmyratDev</sub> | **2** | 3 | <sub>Ashgabat</sub> |
-| 411 | [Esen Meredow](https://github.com/Esca6585dev) <sub>&#64;Esca6585dev</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
-| 412 | [juniper-scent](https://github.com/juniper-scent) <sub>&#64;juniper-scent</sub> | **2** | 2 | <sub>Ashgabat</sub> |
-| 413 | [Nurgozel Ovezova](https://github.com/Nurgozel005) <sub>&#64;Nurgozel005</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
-| 414 | [Orazgeldiyew](https://github.com/Orazgeldiyew) <sub>&#64;Orazgeldiyew</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
+| 409 | [Orazgeldiyew](https://github.com/Orazgeldiyew) <sub>&#64;Orazgeldiyew</sub> | **2** | 3 | <sub>Turkmenistan</sub> |
+| 410 | [Serdar S](https://github.com/serdars84) <sub>&#64;serdars84</sub> | **2** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
+| 411 | [ruthless](https://github.com/WelmyratDev) <sub>&#64;WelmyratDev</sub> | **2** | 3 | <sub>Ashgabat</sub> |
+| 412 | [Esen Meredow](https://github.com/Esca6585dev) <sub>&#64;Esca6585dev</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
+| 413 | [juniper-scent](https://github.com/juniper-scent) <sub>&#64;juniper-scent</sub> | **2** | 2 | <sub>Ashgabat</sub> |
+| 414 | [Nurgozel Ovezova](https://github.com/Nurgozel005) <sub>&#64;Nurgozel005</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
 | 415 | [Roman Ursulov](https://github.com/roman-ur) <sub>&#64;roman-ur</sub> | **2** | 2 | <sub>Turkmenistan</sub> |
 | 416 | [Saparmat Myradov](https://github.com/saparmat) <sub>&#64;saparmat</sub> | **2** | 2 | <sub>Ashgabat, Turkmenistan</sub> |
 | 417 | [sn1kw](https://github.com/ylhamshadyew) <sub>&#64;ylhamshadyew</sub> | **2** | 2 | <sub>Ashgabat, Turkmenistan</sub> |

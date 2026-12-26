@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
 
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,349</b></td>
+<td align="right"><b>1,353</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>
@@ -243,20 +243,20 @@
 <td align="right">32</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/cam2ip"><b>gen2brain/cam2ip</b></a><br><sub>Turn any webcam into an IP camera</sub></td>
 <td align="right"><b>1,181</b></td>
-<td align="right">119</td>
+<td align="right">118</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/claude-motion"><b>whaleyxbt/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,169</b></td>
-<td align="right">152</td>
+<td align="right"><b>1,180</b></td>
+<td align="right">153</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
-<td align="right"><b>1,092</b></td>
+<td align="right"><b>1,094</b></td>
 <td align="right">72</td>
 <td>C</td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/filiparag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filiparag/wikiman"><b>filiparag/wikiman</b></a><br><sub>Wikiman is a universal offline documentation search engine for manual pages, tldr-pages, ArchWiki, Gentoo Wiki, DevDocs…</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/tadija.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tadija/AEXML"><b>tadija/AEXML</b></a><br><sub>Swift minion for simple and lightweight XML parsing</sub></td>
 <td align="right"><b>1,038</b></td>
-<td align="right">202</td>
+<td align="right">204</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/StefanTheCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanTheCode/dotnet_interview_questions"><b>StefanTheCode/dotnet&#95;interview&#95;questions</b></a></td>
-<td align="right"><b>961</b></td>
+<td align="right"><b>962</b></td>
 <td align="right">277</td>
 <td>C#</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/namishh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namishh/crystal"><b>namishh/crystal</b></a><br><sub>nix dotfiles for chilly people</sub></td>
-<td align="right"><b>896</b></td>
+<td align="right"><b>895</b></td>
 <td align="right">21</td>
 <td>Nix</td>
 </tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>849</b></td>
-<td align="right">44</td>
+<td align="right"><b>850</b></td>
+<td align="right">45</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/SD-CN-Animation"><b>volotat/SD-CN-Animation</b></a><br><sub>This script allows to automate video stylization task using StableDiffusion and ControlNet.</sub></td>
-<td align="right"><b>821</b></td>
+<td align="right"><b>820</b></td>
 <td align="right">64</td>
 <td>Python</td>
 </tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>801</b></td>
-<td align="right">121</td>
+<td align="right"><b>807</b></td>
+<td align="right">122</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/nemanja-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemanja-m/gaps"><b>nemanja-m/gaps</b></a><br><sub>A Genetic Algorithm-Based Solver for Jigsaw Puzzles :cyclone:</sub></td>
-<td align="right"><b>768</b></td>
+<td align="right"><b>769</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
@@ -508,15 +508,15 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections in…</sub></td>
-<td align="right"><b>669</b></td>
-<td align="right">98</td>
+<td align="right"><b>674</b></td>
+<td align="right">99</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">159</td>
+<td align="right"><b>669</b></td>
+<td align="right">158</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -752,8 +752,8 @@
 | Common Lisp | 1 | ▌ | 1.5k | #27 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
 | Ruby | 1 | ▌ | 1.1k | #36 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
-| Nix | 1 | ▌ | 896 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
-| GDScript | 1 | ▌ | 849 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
+| Nix | 1 | ▌ | 895 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
+| GDScript | 1 | ▌ | 850 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 574 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
 | Lua | 1 | ▌ | 475 | #98 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |

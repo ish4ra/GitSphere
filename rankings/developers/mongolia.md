@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 792</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1077,11 +1077,11 @@
 | 435 | [gant](https://github.com/gantushig) <sub>&#64;gantushig</sub> | **4** | 2 | <sub>ulaanbaatar, mongolia</sub> |
 | 436 | [Lkhagva-Ochir](https://github.com/Lkhagvaa77) <sub>&#64;Lkhagvaa77</sub> | **4** | 2 | <sub>mongolia</sub> |
 | 437 | [Odko](https://github.com/odkoking) <sub>&#64;odkoking</sub> | **4** | 2 | <sub>Mongolia</sub> |
-| 438 | [Samand](https://github.com/samandenkhtur-cloud) <sub>&#64;samandenkhtur-cloud</sub> | **4** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 439 | [Ч.Уламбаяр](https://github.com/ulmbr) <sub>&#64;ulmbr</sub> | **4** | 2 | <sub>ULAANBAATAR</sub> |
-| 440 | [bchuuk](https://github.com/bchuuk) <sub>&#64;bchuuk</sub> | **4** | 1 | <sub>Mongolia</sub> |
-| 441 | [chimgee](https://github.com/chimgee) <sub>&#64;chimgee</sub> | **4** | 1 | <sub>UB, Mongolia</sub> |
-| 442 | [Berjan B](https://github.com/rebjan) <sub>&#64;rebjan</sub> | **4** | 1 | <sub>Mongolia</sub> |
+| 438 | [Berjan B](https://github.com/rebjan) <sub>&#64;rebjan</sub> | **4** | 2 | <sub>Mongolia</sub> |
+| 439 | [Samand](https://github.com/samandenkhtur-cloud) <sub>&#64;samandenkhtur-cloud</sub> | **4** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 440 | [Ч.Уламбаяр](https://github.com/ulmbr) <sub>&#64;ulmbr</sub> | **4** | 2 | <sub>ULAANBAATAR</sub> |
+| 441 | [bchuuk](https://github.com/bchuuk) <sub>&#64;bchuuk</sub> | **4** | 1 | <sub>Mongolia</sub> |
+| 442 | [chimgee](https://github.com/chimgee) <sub>&#64;chimgee</sub> | **4** | 1 | <sub>UB, Mongolia</sub> |
 | 443 | [Samdan Dansranbavuu](https://github.com/samdan-d) <sub>&#64;samdan-d</sub> | **4** | 1 | <sub>Ulaanbaatar</sub> |
 | 444 | [Erdenebayar Erdenebileg](https://github.com/smartdatamn) <sub>&#64;smartdatamn</sub> | **4** | 1 | <sub>Mongolia</sub> |
 | 445 | [Munkhuu](https://github.com/Zaroboyat) <sub>&#64;Zaroboyat</sub> | **4** | 1 | <sub>Ulaanbaatar</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,837 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,833 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 99 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

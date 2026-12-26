@@ -283,23 +283,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
+<td align="right"><b>1,386</b></td>
+<td align="right">81</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/reiniscimurs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiniscimurs/DRL-robot-navigation"><b>reiniscimurs/DRL-robot-navigation</b></a><br><sub>Deep Reinforcement Learning for mobile robot navigation in ROS Gazebo simulator. Using Twin Delayed Deep Deterministic…</sub></td>
 <td align="right"><b>1,384</b></td>
 <td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
-<td align="right"><b>1,381</b></td>
-<td align="right">81</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">40</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,364</b></td>
-<td align="right">195</td>
+<td align="right"><b>1,380</b></td>
+<td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -319,36 +319,36 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/hugeicons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugeicons/hugeicons"><b>hugeicons/hugeicons</b></a><br><sub>Beautiful, consistent, pixel-perfect icons for every framework. 66,000+ icons (6,000+ free) for React, Vue, Svelte, Ang…</sub></td>
-<td align="right"><b>1,254</b></td>
+<td align="right"><b>1,259</b></td>
 <td align="right">52</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">67</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/responsive-elements"><b>kumailht/responsive-elements</b></a><br><sub>Responsive elements makes it possible for any element to adapt and respond to the area they occupy. It&#39;s a tiny javascr…</sub></td>
 <td align="right"><b>1,252</b></td>
 <td align="right">100</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">45</td>
+<td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
+<td align="right"><b>1,252</b></td>
+<td align="right">67</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">46</td>
 <td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/AdvisoryGuard"><b>zuhairhalawa/AdvisoryGuard</b></a><br><sub>Catch accidental data loss and risky metadata changes in security advisories before publication.</sub></td>
-<td align="right"><b>1,224</b></td>
+<td align="right"><b>1,226</b></td>
 <td align="right">230</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Massad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massad/gin-boilerplate"><b>Massad/gin-boilerplate</b></a><br><sub>The fastest way to deploy a RESTful API with Gin Framework — PostgreSQL, JWT auth, Redis, PDF generation, and Swagger d…</sub></td>
-<td align="right"><b>1,217</b></td>
-<td align="right">225</td>
+<td align="right"><b>1,216</b></td>
+<td align="right">224</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
-<td align="right"><b>1,204</b></td>
+<td align="right"><b>1,205</b></td>
 <td align="right">204</td>
 <td>C#</td>
 </tr>
@@ -466,15 +466,15 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/gitim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitim/react-native-sortable-list"><b>gitim/react-native-sortable-list</b></a><br><sub>React Native Sortable List component</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>925</b></td>
 <td align="right">280</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/finom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finom/matreshka"><b>finom/matreshka</b></a><br><sub>An old-school framework, maintained since 2013: two-way data binding for the HTML you already have.</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">66</td>
+<td align="right"><b>897</b></td>
+<td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -494,23 +494,23 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
-<td align="right"><b>856</b></td>
-<td align="right">78</td>
+<td align="right"><b>857</b></td>
+<td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/idorbite"><b>zuhairhalawa/idorbite</b></a><br><sub>Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backen…</sub></td>
-<td align="right"><b>856</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><img src="https://github.com/creativeaura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativeaura/threesixty-slider"><b>creativeaura/threesixty-slider</b></a><br><sub>jQuery 360 image slider plugin</sub></td>
 <td align="right"><b>850</b></td>
 <td align="right">224</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/idorbite"><b>zuhairhalawa/idorbite</b></a><br><sub>Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backen…</sub></td>
+<td align="right"><b>850</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/mythxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mythxn/designcode-swiftui"><b>mythxn/designcode-swiftui</b></a><br><sub>📱 an app fully written in swiftui showcasing beautiful design and animations</sub></td>
-<td align="right"><b>826</b></td>
+<td align="right"><b>827</b></td>
 <td align="right">96</td>
 <td>Swift</td>
 </tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/ematvey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ematvey/pybacktest"><b>ematvey/pybacktest</b></a><br><sub>Vectorized backtesting framework in Python / pandas, designed to make your backtesting easier — compact, simple and fast</sub></td>
 <td align="right"><b>824</b></td>
-<td align="right">238</td>
+<td align="right">239</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/tiiuae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiiuae/Falcon-Perception"><b>tiiuae/Falcon-Perception</b></a><br><sub>Inference repo for Falcon-Perception and Falcon-OCR model, early-fusion, natively multimodal, dense Autoregressive Tran…</sub></td>
+<td align="right"><b>816</b></td>
+<td align="right">81</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/JBZoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JBZoo/Utils"><b>JBZoo/Utils</b></a><br><sub>Collection of useful PHP functions, mini-classes, and snippets for every day.</sub></td>
 <td align="right"><b>811</b></td>
 <td align="right">71</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/tiiuae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiiuae/Falcon-Perception"><b>tiiuae/Falcon-Perception</b></a><br><sub>Inference repo for Falcon-Perception and Falcon-OCR model, early-fusion, natively multimodal, dense Autoregressive Tran…</sub></td>
-<td align="right"><b>806</b></td>
-<td align="right">81</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -607,14 +607,14 @@
 <td align="right">84</td>
 <td><img src="https://github.com/mathusiast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathusiast/jquery.hotkeys"><b>mathusiast/jquery.hotkeys</b></a><br><sub>jquery.hotkeys plugin lets you easily add and remove handlers for keyboard events anywhere in your code supporting almo…</sub></td>
 <td align="right"><b>784</b></td>
-<td align="right">624</td>
+<td align="right">623</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/HavenDV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HavenDV/H.NotifyIcon"><b>HavenDV/H.NotifyIcon</b></a><br><sub>TrayIcon for WPF/WinUI/Uno/MAUI</sub></td>
-<td align="right"><b>772</b></td>
-<td align="right">57</td>
+<td align="right"><b>773</b></td>
+<td align="right">58</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/echo724.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echo724/notion2md"><b>echo724/notion2md</b></a><br><sub>Notion Markdown Exporter with Python Cli</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
@@ -662,14 +662,14 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/ironcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ironcev/awesome-roslyn"><b>ironcev/awesome-roslyn</b></a><br><sub>Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source…</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>731</b></td>
 <td align="right">62</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/anup-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anup-a/svgwave"><b>anup-a/svgwave</b></a><br><sub>SVG Wave is a tiny, free and beautiful SVG gradient waves generator for your next design.</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">72</td>
 <td>JavaScript</td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/DenizParlak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DenizParlak/Zeus"><b>DenizParlak/Zeus</b></a><br><sub>AWS Auditing &amp; Hardening Tool</sub></td>
-<td align="right"><b>715</b></td>
+<td align="right"><b>716</b></td>
 <td align="right">93</td>
 <td>Shell</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/anmol098"><b>anmol098/anmol098</b></a><br><sub>If you are forking please do not forget to star the repo</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>695</b></td>
 <td align="right">812</td>
 <td>—</td>
 </tr>

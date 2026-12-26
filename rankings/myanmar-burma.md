@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ADB-OTG"><b>KhunHtetzNaing/ADB-OTG</b></a><br><sub>Android Debug Bridge On The Go.</sub></td>
-<td align="right"><b>1,013</b></td>
-<td align="right">434</td>
+<td align="right"><b>1,015</b></td>
+<td align="right">435</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/basic-course"><b>sannlynnhtun-coding/basic-course</b></a><br><sub>General Knowledge လေးတွေ စုစည်းဖို့အတွက် လုပ်ထားတဲ့ Repository ပါ</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/trhura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trhura/paytan"><b>trhura/paytan</b></a><br><sub>Collections of algorithms for Myanmar language processing</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/phyohtetarkar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phyohtetarkar/hope-elearning-web"><b>phyohtetarkar/hope-elearning-web</b></a><br><sub>E-learning frontend project using micro-frontend architecture</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/knwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knwin/OpenTopography-DEM-Downloader-qgis-plugin"><b>knwin/OpenTopography-DEM-Downloader-qgis-plugin</b></a><br><sub>QGIS plugin to dwonload DEMs from OpenTopography.org</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">14</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by No language detected (17 repositories)</summary>
+<summary><b>23 languages</b> — led by No language detected (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 17 | ████████ | 1.4k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
-| TypeScript | 13 | ██████▏ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
-| Python | 11 | █████▏ | 771 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
-| JavaScript | 10 | ████▊ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
-| C | 7 | ███▎ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
-| Java | 5 | ██▍ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
-| C++ | 5 | ██▍ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
-| PHP | 5 | ██▍ | 662 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
-| Dart | 4 | █▉ | 226 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
-| Kotlin | 3 | █▍ | 244 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
-| HTML | 3 | █▍ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
-| Shell | 3 | █▍ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
+| No language detected | 16 | ████████ | 1.3k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
+| TypeScript | 13 | ██████▌ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
+| Python | 12 | ██████ | 804 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| JavaScript | 10 | █████ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
+| C | 7 | ███▌ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
+| Java | 5 | ██▌ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
+| C++ | 5 | ██▌ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
+| PHP | 5 | ██▌ | 662 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
+| Dart | 4 | ██ | 226 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
+| Kotlin | 3 | █▌ | 244 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| HTML | 3 | █▌ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
+| Shell | 3 | █▌ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
 | PowerShell | 2 | █ | 306 | #18 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
 | Jupyter Notebook | 2 | █ | 107 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
 | Rust | 2 | █ | 77 | #76 <a href="https://github.com/arkarmin-gg/curlio">arkarmin-gg/curlio</a> |

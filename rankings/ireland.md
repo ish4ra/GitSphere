@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/cdpierse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdpierse/transformers-interpret"><b>cdpierse/transformers-interpret</b></a><br><sub>Model explainability that works seamlessly with 🤗 transformers. Explain your transformers model in just 2 lines of cod…</sub></td>
 <td align="right"><b>1,418</b></td>
-<td align="right">99</td>
+<td align="right">98</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -677,50 +677,50 @@
 <td align="right">94</td>
 <td><img src="https://github.com/maK-.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maK-/parameth"><b>maK-/parameth</b></a> <sub>archived</sub><br><sub>This tool can be used to brute discover GET and POST parameters</sub></td>
 <td align="right"><b>1,394</b></td>
-<td align="right">193</td>
+<td align="right">192</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
+<td align="right"><b>1,377</b></td>
+<td align="right">109</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/docker_auth"><b>cesanta/docker&#95;auth</b></a><br><sub>Authentication server for Docker Registry 2</sub></td>
 <td align="right"><b>1,373</b></td>
 <td align="right">309</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
-<td align="right"><b>1,371</b></td>
-<td align="right">107</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Arnklit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnklit/Waterways"><b>Arnklit/Waterways</b></a><br><sub>A tool to generate river meshes with flow and foam maps based on bezier curves.</sub></td>
-<td align="right"><b>1,366</b></td>
+<td align="right"><b>1,368</b></td>
 <td align="right">97</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/adriancooney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriancooney/puppeteer-heap-snapshot"><b>adriancooney/puppeteer-heap-snapshot</b></a><br><sub>API and CLI tool to fetch and query Chome DevTools heap snapshots.</sub></td>
-<td align="right"><b>1,346</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-HTTPAuth"><b>miguelgrinberg/Flask-HTTPAuth</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-httpauth</sub></td>
+<td align="right"><b>1,288</b></td>
+<td align="right">238</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/ppamorim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppamorim/Dragger"><b>ppamorim/Dragger</b></a> <sub>archived</sub><br><sub>Animate your activity!</sub></td>
 <td align="right"><b>1,288</b></td>
 <td align="right">159</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-HTTPAuth"><b>miguelgrinberg/Flask-HTTPAuth</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-httpauth</sub></td>
-<td align="right"><b>1,287</b></td>
-<td align="right">238</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,287 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,288 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

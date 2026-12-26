@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/fallenbagel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fallenbagel/seerr-route"><b>fallenbagel/seerr-route</b></a><br><sub>Automatically change the rootFolder of a requested item depending on whether it is an anime-movie, cartoon, documentary…</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">4</td>
+<td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>

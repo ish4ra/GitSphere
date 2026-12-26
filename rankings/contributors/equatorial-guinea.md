@@ -13,19 +13,28 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>26 Dec 2025</b> to <b>26 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba Ncogo Andeme</b></a><br><sub>&#64;Tranquilino1 · 0 followers</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">320</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/lajay-faith"><img src="https://avatars.githubusercontent.com/u/275560238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lajay-faith"><b>Lajay Faith</b></a><br><sub>&#64;lajay-faith · 0 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">88</td>
@@ -34,20 +43,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/DavidBatton"><img src="https://avatars.githubusercontent.com/u/189167234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidBatton"><b>Francisco Ngua IWANGOU AYINGONO</b></a><br><sub>&#64;DavidBatton · 0 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">138</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">🥉</td>
-<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba Ncogo Andeme</b></a><br><sub>&#64;Tranquilino1 · 0 followers</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">106</td>
-<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -412,8 +412,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **91** | #1 |
-| 🥈 | [Tranquilino Mba Ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **16** | #3 |
+| 🥇 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **91** | #2 |
+| 🥈 | [Tranquilino Mba Ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **18** | #1 |
 | 🥉 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **7** | #4 |
 | 4 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
 | 5 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #5 |
@@ -438,7 +438,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **24** | #4 |
-| 🥈 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **1** | #1 |
+| 🥈 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **1** | #2 |
 | 🥉 | [Santiago Gabriel Micha Ndong Obiang](https://github.com/sersobrenatural) <sub>&#64;sersobrenatural</sub> | **1** | #15 |
 | 4 | [Pedro Fabian Owono](https://github.com/Owono2001) <sub>&#64;Owono2001</sub> | **1** | #16 |
 | 5 | [Meliton Pablo Mangue Mañana](https://github.com/melitonio) <sub>&#64;melitonio</sub> | **1** | #33 |

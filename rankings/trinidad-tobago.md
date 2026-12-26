@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt"><b>trinib/AdGuard-WireGuard-Unbound-DNScrypt</b></a><br><sub>Linux ultimate self-hosted network security guide ║ Linux 终极自托管网络安全指南 ║ Guía definitiva de seguridad de red autohospeda…</sub></td>
 <td align="right"><b>907</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>YAML</td>
 </tr>
 <tr>

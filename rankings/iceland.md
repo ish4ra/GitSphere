@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/gunnartorfis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gunnartorfis/sonner-native-toasts"><b>gunnartorfis/sonner-native-toasts</b></a><br><sub>An opinionated toast component for React Native. A port of &#64;emilkowalski&#39;s sonner.</sub></td>
-<td align="right"><b>1,371</b></td>
+<td align="right"><b>1,372</b></td>
 <td align="right">66</td>
 <td>TypeScript</td>
 </tr>
@@ -138,13 +138,13 @@
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
 <td align="right"><b>1,302</b></td>
-<td align="right">124</td>
+<td align="right">125</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Nolovenodie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nolovenodie/emby-crx"><b>Nolovenodie/emby-crx</b></a><br><sub>Emby 增强/美化 插件 (适用于 Chrome 内核浏览器 / EmbyServer)</sub></td>
-<td align="right"><b>1,253</b></td>
+<td align="right"><b>1,252</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/phayes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phayes/geoPHP"><b>phayes/geoPHP</b></a><br><sub>Advanced geometry operations in PHP</sub></td>
 <td align="right"><b>871</b></td>
-<td align="right">268</td>
+<td align="right">267</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/hear"><b>sveinbjornt/hear</b></a><br><sub>Command line interface for the built-in speech recognition and transcription capabilities in macOS.</sub></td>
-<td align="right"><b>671</b></td>
-<td align="right">35</td>
+<td align="right"><b>673</b></td>
+<td align="right">36</td>
 <td>Objective-C</td>
 </tr>
 <tr>

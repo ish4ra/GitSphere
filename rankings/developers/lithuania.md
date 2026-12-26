@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/keith-hall"><img src="https://avatars.githubusercontent.com/u/11882719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keith-hall"><b>Keith Hall</b></a><br><sub>&#64;keith-hall</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">26</td>
 <td><sub>Lithuania</sub></td>
 </tr>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/bring-shrubbery"><img src="https://avatars.githubusercontent.com/u/29360707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bring-shrubbery"><b>Antoni Silvestrovič</b></a><br><sub>&#64;bring-shrubbery</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">70</td>
-<td><sub>Vilnius, Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">165</td>
 <td><sub>Vilnius</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/bring-shrubbery"><img src="https://avatars.githubusercontent.com/u/29360707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bring-shrubbery"><b>Antoni Silvestrovič</b></a><br><sub>&#64;bring-shrubbery</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">70</td>
+<td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -865,7 +865,7 @@
 | 231 | [Simas](https://github.com/simasj) <sub>&#64;simasj</sub> | **37** | 1 | <sub>Vilnius, Lithuania</sub> |
 | 232 | [Alex Yashkin](https://github.com/alexantr) <sub>&#64;alexantr</sub> | **36** | 36 | <sub>Lithuania</sub> |
 | 233 | [Greta](https://github.com/GretaGri) <sub>&#64;GretaGri</sub> | **36** | 36 | <sub>Vilnius, Lithuania</sub> |
-| 234 | [Nikita Fediuchin](https://github.com/cfnptr) <sub>&#64;cfnptr</sub> | **36** | 34 | <sub>Vilnius, Lithuania</sub> |
+| 234 | [Nikita Fediuchin](https://github.com/cfnptr) <sub>&#64;cfnptr</sub> | **36** | 35 | <sub>Vilnius, Lithuania</sub> |
 | 235 | [zxyz](https://github.com/x-t) <sub>&#64;x-t</sub> | **36** | 33 | <sub>Lithuania</sub> |
 | 236 | [Rokas Šleinius](https://github.com/raveren) <sub>&#64;raveren</sub> | **36** | 22 | <sub>Lithuania</sub> |
 | 237 | [Andrius Baruckis](https://github.com/baruckis) <sub>&#64;baruckis</sub> | **36** | 17 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,171 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,168 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 26 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

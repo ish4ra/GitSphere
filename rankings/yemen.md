@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YE.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/AhmedSaadi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSaadi0/NibrasShell"><b>AhmedSaadi0/NibrasShell</b></a><br><sub>AI‑integrated shell.</sub></td>
-<td align="right"><b>789</b></td>
+<td align="right"><b>790</b></td>
 <td align="right">44</td>
 <td>QML</td>
 </tr>
@@ -743,7 +743,7 @@
 | Kotlin | 2 | ▋ | 187 | #8 <a href="https://github.com/arduia/ProExpense">arduia/ProExpense</a> |
 | Blade | 2 | ▋ | 90 | #23 <a href="https://github.com/YemenOpenSource/blade-realtime-input">YemenOpenSource/blade-realtime-input</a> |
 | CSS | 2 | ▋ | 54 | #53 <a href="https://github.com/Al-shwaib/OSENT-Search">Al-shwaib/OSENT-Search</a> |
-| QML | 1 | ▍ | 789 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
+| QML | 1 | ▍ | 790 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
 | Vue | 1 | ▍ | 141 | #5 <a href="https://github.com/hetari/portfolio">hetari/portfolio</a> |
 | Lua | 1 | ▍ | 49 | #27 <a href="https://github.com/AhmedSaadi0/MyAwesomeConfig">AhmedSaadi0/MyAwesomeConfig</a> |
 | Shell | 1 | ▍ | 39 | #42 <a href="https://github.com/hnjm/WhatsApp-Noob-Hackers-Help">hnjm/WhatsApp-Noob-Hackers-Help</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 20 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 112 of 131 in round 1.
+- **Location discovery:** term 115 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PE.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/leviarista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leviarista/github-profile-header-generator"><b>leviarista/github-profile-header-generator</b></a><br><sub>A header image generator for your Github profile Readme</sub></td>
-<td align="right"><b>1,382</b></td>
+<td align="right"><b>1,383</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/DataScienceResearchPeru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience"><b>DataScienceResearchPeru/OpenSource-RoadMap-DataScience</b></a><br><sub>¡Camino a una educación autodidacta en Ciencia de Datos!</sub></td>
-<td align="right"><b>806</b></td>
+<td align="right"><b>805</b></td>
 <td align="right">208</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/PieroCastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PieroCastillo/Aura.UI"><b>PieroCastillo/Aura.UI</b></a><br><sub>A Library with a lot of Controls for AvaloniaUI</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>

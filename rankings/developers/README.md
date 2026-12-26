@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,333** developers ranked
+**250** countries and territories · **168,334** developers ranked
 
 <sub>🟢 153 published · 🟡 97 provisional</sub>
 
@@ -93,10 +93,10 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 160</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 468</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 442 | 1.6k | <sub>&#64;pquentin · 191</sub> |
-| 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 362 | 1.4k | <sub>&#64;yvan-ngoahitsi · 126</sub> |
+| 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 362 | 1.4k | <sub>&#64;yvan-ngoahitsi · 125</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 256</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 89</sub> |
-| 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 941 | <sub>&#64;Helionux · 224</sub> |
+| 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 942 | <sub>&#64;Helionux · 224</sub> |
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 369 | 824 | <sub>&#64;wandilemawelela · 198</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 195 | 470 | <sub>&#64;PandaVPN · 129</sub> |
 | 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 302 | <sub>&#64;bassim18ramad · 37</sub> |
@@ -130,7 +130,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟡 1,000 | 113k | <sub>&#64;AhmadHassan-BTed · 11k</sub> |
 | 12 | 🇭🇰 [Hong Kong](./hong-kong.md) | 🟡 1,000 | 101k | <sub>&#64;tiann · 11k</sub> |
 | 13 | 🇻🇳 [Vietnam](./vietnam.md) | 🟡 1,000 | 93k | <sub>&#64;trinhminhtriet · 7.5k</sub> |
-| 14 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟡 1,000 | 92k | <sub>&#64;techwithtim · 25k</sub> |
+| 14 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟡 1,000 | 93k | <sub>&#64;techwithtim · 25k</sub> |
 | 15 | 🇳🇵 [Nepal](./nepal.md) | 🟡 1,000 | 88k | <sub>&#64;OracleBrain · 16k</sub> |
 | 16 | 🇮🇱 [Israel](./israel.md) | 🟡 1,000 | 68k | <sub>&#64;goldbergyoni · 5.0k</sub> |
 | 17 | 🇵🇭 [Philippines](./philippines.md) | 🟡 1,000 | 63k | <sub>&#64;zshaian · 5.3k</sub> |
@@ -208,7 +208,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 31 | 🇸🇰 [Slovakia](./slovakia.md) | 🟡 1,000 | 22k | <sub>&#64;tibbi · 1.4k</sub> |
 | 32 | 🇱🇹 [Lithuania](./lithuania.md) | 🟡 1,000 | 21k | <sub>&#64;PovilasKorop · 2.8k</sub> |
 | 33 | 🇦🇱 [Albania](./albania.md) | 🟡 1,000 | 16k | <sub>&#64;vasilirigels · 3.8k</sub> |
-| 34 | 🇲🇹 [Malta](./malta.md) | 🟢 1,000 | 15k | <sub>&#64;ripienaar · 4.1k</sub> |
+| 34 | 🇲🇹 [Malta](./malta.md) | 🟢 1,000 | 15k | <sub>&#64;ripienaar · 4.2k</sub> |
 | 35 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 861</sub> |
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
@@ -252,10 +252,10 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 16 | 🇬🇱 [Greenland](./greenland.md) | 🟢 173 | 3.9k | <sub>&#64;aantoooon · 1.5k</sub> |
 | 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 275 | 3.1k | <sub>&#64;raggi · 911</sub> |
 | 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 780 | 3.0k | <sub>&#64;DEVPRIMIS · 319</sub> |
-| 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 368 | 2.8k | <sub>&#64;daley-mottley · 541</sub> |
+| 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 369 | 2.9k | <sub>&#64;daley-mottley · 541</sub> |
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 416 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
 | 21 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟢 307 | 1.3k | <sub>&#64;nodersteam · 154</sub> |
-| 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 85 | 888 | <sub>&#64;BalusC · 447</sub> |
+| 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 85 | 887 | <sub>&#64;BalusC · 447</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 273 | 779 | <sub>&#64;iamcryptoki · 142</sub> |
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 84 | 733 | <sub>&#64;justmoon · 558</sub> |
 | 25 | 🇧🇿 [Belize](./belize.md) | 🟢 373 | 632 | <sub>&#64;AlexDev404 · 107</sub> |

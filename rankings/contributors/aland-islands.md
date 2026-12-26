@@ -36,17 +36,17 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/DanielssonThomas"><img src="https://avatars.githubusercontent.com/u/69715206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielssonThomas"><b>Thomas Danielsson</b></a><br><sub>&#64;DanielssonThomas · 6 followers</sub></td>
-<td align="right"><b>2,000</b></td>
-<td align="right">1,096</td>
-<td align="right">436</td>
+<td align="right"><b>2,636</b></td>
+<td align="right">1,510</td>
+<td align="right">550</td>
 <td align="right">21</td>
-<td align="right">442</td>
+<td align="right">549</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray · 16 followers</sub></td>
-<td align="right"><b>1,184</b></td>
-<td align="right">1,033</td>
+<td align="right"><b>1,174</b></td>
+<td align="right">1,024</td>
 <td align="right">126</td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/hosynS"><img src="https://avatars.githubusercontent.com/u/66473521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hosynS"><b>S.Hussain</b></a><br><sub>&#64;hosynS · 14 followers</sub></td>
-<td align="right"><b>881</b></td>
-<td align="right">852</td>
+<td align="right"><b>846</b></td>
+<td align="right">817</td>
 <td align="right">2</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -583,7 +583,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **436** | #2 |
+| 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **550** | #2 |
 | 🥈 | [Mayuree Reunsati](https://github.com/mareerray) <sub>&#64;mareerray</sub> | **126** | #3 |
 | 🥉 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **95** | #5 |
 | 4 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **95** | #10 |
@@ -619,7 +619,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **442** | #2 |
+| 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **549** | #2 |
 | 🥈 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **134** | #5 |
 | 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **32** | #9 |
 | 4 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **22** | #6 |

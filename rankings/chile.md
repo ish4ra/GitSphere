@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
 
 </div>
 
@@ -74,22 +74,22 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/adleroliveira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adleroliveira/dreamjs"><b>adleroliveira/dreamjs</b></a><br><sub>A lightweight json data generator.</sub></td>
-<td align="right"><b>1,361</b></td>
+<td align="right"><b>1,360</b></td>
 <td align="right">50</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/OpenCV-Face-Recognition"><b>Mjrovai/OpenCV-Face-Recognition</b></a><br><sub>Real-time face recognition project with OpenCV and Python</sub></td>
-<td align="right"><b>1,350</b></td>
-<td align="right">1,009</td>
+<td align="right"><b>1,351</b></td>
+<td align="right">1,008</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/alexeyw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeyw/lot-map"><b>alexeyw/lot-map</b></a><br><sub>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks,…</sub></td>
-<td align="right"><b>1,315</b></td>
-<td align="right">141</td>
+<td align="right"><b>1,319</b></td>
+<td align="right">139</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
-<td align="right"><b>1,042</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">92</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
-<td align="right"><b>1,038</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">195</td>
 <td>—</td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/Pyto"><b>ColdGrub1384/Pyto</b></a><br><sub>Python IDE for iOS with NumPy, Matplotlib, Pandas, SciPy and SciKit-Learn</sub></td>
 <td align="right"><b>1,030</b></td>
-<td align="right">186</td>
+<td align="right">187</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/ramaureirac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramaureirac/godot-tactical-rpg"><b>ramaureirac/godot-tactical-rpg</b></a><br><sub>A tactical role-playing game demo for the Godot Engine</sub></td>
 <td align="right"><b>993</b></td>
-<td align="right">121</td>
+<td align="right">120</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/rvera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvera/image-picker"><b>rvera/image-picker</b></a><br><sub>Image Picker is a simple jQuery plugin that transforms a select element into a more user friendly graphical interface.</sub></td>
 <td align="right"><b>897</b></td>
-<td align="right">208</td>
+<td align="right">206</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -208,14 +208,14 @@
 <td align="right">27</td>
 <td><img src="https://github.com/hollowstrawberry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hollowstrawberry/kohya-colab"><b>hollowstrawberry/kohya-colab</b></a><br><sub>Accessible Google Colab notebooks for Stable Diffusion Lora training, based on the work of kohya-ss and Linaqruf</sub></td>
 <td align="right"><b>824</b></td>
-<td align="right">140</td>
+<td align="right">139</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>816</b></td>
-<td align="right">77</td>
+<td align="right"><b>818</b></td>
+<td align="right">76</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/delphi-ide-theme-editor"><b>RRUZ/delphi-ide-theme-editor</b></a><br><sub>Custom color highlighting for Object Pascal IDE&#39;s</sub></td>
-<td align="right"><b>698</b></td>
-<td align="right">90</td>
+<td align="right"><b>699</b></td>
+<td align="right">91</td>
 <td>Pascal</td>
 </tr>
 <tr>

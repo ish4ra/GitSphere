@@ -235,23 +235,23 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/dockovpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockovpn/dockovpn"><b>dockovpn/dockovpn</b></a><br><sub>🔐 Out of the box stateless openvpn-server docker image which starts in less than 2 seconds</sub></td>
-<td align="right"><b>1,428</b></td>
+<td align="right"><b>1,429</b></td>
 <td align="right">283</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
+<td align="right"><b>1,417</b></td>
+<td align="right">115</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/vvscode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vvscode/js--interview-questions"><b>vvscode/js--interview-questions</b></a><br><sub>:grey&#95;question::question::grey&#95;question: Notes from technical (javascript) interviews. Tasks and quiz for different top…</sub></td>
 <td align="right"><b>1,415</b></td>
 <td align="right">269</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,410</b></td>
-<td align="right">114</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -284,29 +284,29 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-creator"><b>surveyjs/survey-creator</b></a><br><sub>Embeddable JSON form builder for React, Angular, Vue, and plain JavaScript. Drag-and-drop UI, your backend.</sub></td>
-<td align="right"><b>1,288</b></td>
+<td align="right"><b>1,289</b></td>
 <td align="right">462</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Samples"><b>AvaloniaUI/Avalonia.Samples</b></a><br><sub>Avalonia.Samples aims to provide some minimal samples focusing on a particular issue at a time. This should help gettin…</sub></td>
-<td align="right"><b>1,180</b></td>
+<td align="right"><b>1,181</b></td>
 <td align="right">221</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaEdit"><b>AvaloniaUI/AvaloniaEdit</b></a><br><sub>Avalonia-based text editor (port of AvalonEdit)</sub></td>
-<td align="right"><b>1,154</b></td>
-<td align="right">245</td>
+<td align="right"><b>1,155</b></td>
+<td align="right">247</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/toggl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl/track-extension"><b>toggl/track-extension</b></a><br><sub>Toggl Track browser extension for Chrome and Firefox</sub></td>
 <td align="right"><b>1,153</b></td>
-<td align="right">558</td>
+<td align="right">559</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/sirWest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirWest/AudioSwitch"><b>sirWest/AudioSwitch</b></a><br><sub>Switch between default audio input or output + change volume</sub></td>
-<td align="right"><b>1,124</b></td>
+<td align="right"><b>1,126</b></td>
 <td align="right">93</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,106</b></td>
+<td align="right"><b>1,107</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinpaljak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinpaljak/GlobalPlatformPro"><b>martinpaljak/GlobalPlatformPro</b></a><br><sub>Manage applets and keys on JavaCard-s like a pro 🌐 🔐</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">254</td>
 <td>Java</td>
 </tr>
@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
+<td align="right"><b>894</b></td>
+<td align="right">142</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/maciejczyzewski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejczyzewski/hyhyhy"><b>maciejczyzewski/hyhyhy</b></a><br><sub>A tool for creating nice looking HTML5 presentations. :trollface:</sub></td>
 <td align="right"><b>893</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
 <td align="right"><b>887</b></td>
 <td align="right">281</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>886</b></td>
-<td align="right">139</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
-<td align="right"><b>687</b></td>
-<td align="right">116</td>
+<td align="right"><b>701</b></td>
+<td align="right">119</td>
 <td>—</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
 | C++ | 5 | ██ | 23k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
-| Rust | 3 | █▎ | 2.7k | #33 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
+| Rust | 3 | █▎ | 2.7k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
 | Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |

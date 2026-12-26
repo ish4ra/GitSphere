@@ -1474,8 +1474,8 @@
 | 816 | [SAEED BAAIDHAN](https://github.com/SSB2002S) <sub>&#64;SSB2002S</sub> | **3** | 20 | <sub>Yemen / Hadhramaut / Mukalla</sub> |
 | 817 | [Hussein Abdullah Mahdi](https://github.com/HosainAbdullah) <sub>&#64;HosainAbdullah</sub> | **3** | 19 | <sub>Yemen - Taiz</sub> |
 | 818 | [Mohamed Abass](https://github.com/mohamedabass1) <sub>&#64;mohamedabass1</sub> | **3** | 19 | <sub>Yemen</sub> |
-| 819 | [Katheri Saleh](https://github.com/katheri0) <sub>&#64;katheri0</sub> | **3** | 18 | <sub>Yemen, Aden</sub> |
-| 820 | [Fares](https://github.com/fmoed) <sub>&#64;fmoed</sub> | **3** | 17 | <sub>Sanaa ,Yemen</sub> |
+| 819 | [Fares](https://github.com/fmoed) <sub>&#64;fmoed</sub> | **3** | 18 | <sub>Sanaa ,Yemen</sub> |
+| 820 | [Katheri Saleh](https://github.com/katheri0) <sub>&#64;katheri0</sub> | **3** | 18 | <sub>Yemen, Aden</sub> |
 | 821 | [Khalid Waleed Saeed Badhawi](https://github.com/Khalid-Re-Dev) <sub>&#64;Khalid-Re-Dev</sub> | **3** | 17 | <sub>Yemen - Hadramout - AL-Mukalla</sub> |
 | 822 | [Salimi-Tech](https://github.com/malsalimi) <sub>&#64;malsalimi</sub> | **3** | 17 | <sub>Yemen</sub> |
 | 823 | [khalid](https://github.com/khalidropid) <sub>&#64;khalidropid</sub> | **3** | 16 | <sub>Yemen</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,778 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 112 of 131 in round 1.
+- Organizations are excluded. 1,775 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 115 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

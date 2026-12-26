@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 868</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
 
 </div>
 
@@ -39,15 +39,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Zerx0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zerx0r/Kage"><b>Zerx0r/Kage</b></a> <sub>archived</sub><br><sub>Kage is Graphical User Interface for Metasploit Meterpreter and Session Handler</sub></td>
-<td align="right"><b>1,235</b></td>
+<td align="right"><b>1,236</b></td>
 <td align="right">284</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/AhmedBafkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedBafkir/DLiPA"><b>AhmedBafkir/DLiPA</b></a><br><sub>An iOS app inspired by the ipatool project. It allows users to download, install, and share App Store applications usin…</sub></td>
-<td align="right"><b>1,075</b></td>
-<td align="right">60</td>
+<td align="right"><b>1,078</b></td>
+<td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/ned"><b>foxoman/ned</b></a><br><sub>A fast, safe code editor and Nim IDE for Termux and Linux</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">8</td>
+<td>Nim</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/sweelam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweelam/api-design-and-management-talk"><b>sweelam/api-design-and-management-talk</b></a><br><sub>Youtube talks about APIs in the context of microservices and distributed systems</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">5</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/ned"><b>foxoman/ned</b></a><br><sub>A fast, safe code editor and Nim IDE for Termux and Linux</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">7</td>
-<td>Nim</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -325,45 +325,45 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/retroui"><b>foxoman/retroui</b></a><br><sub>Windows 3.1 style UI toolkit for Nim</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">3</td>
+<td>Nim</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/sweelam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweelam/msweelam-portfolio"><b>sweelam/msweelam-portfolio</b></a><br><sub>Mentorship Program Details</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/samyakrajbayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samyakrajbayar/FormulaGuess"><b>samyakrajbayar/FormulaGuess</b></a><br><sub>A terminal-based Formula 1 Wordle-inspired guessing game built entirely in Python.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/AhmedBafkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedBafkir/Localizable"><b>AhmedBafkir/Localizable</b></a><br><sub>Support Languages For DLEasy Tweak.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Astroa7m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Astroa7m/collapsible-app-bar"><b>Astroa7m/collapsible-app-bar</b></a><br><sub>Collapsible App bar made with Jetpack Compose &amp; Motion Compose</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/HPouyanmehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HPouyanmehr/theBag"><b>HPouyanmehr/theBag</b></a><br><sub>Multipurpose template made by Nextjs and MUI v5.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/retroui"><b>foxoman/retroui</b></a><br><sub>Windows 3.1 style UI toolkit for Nim</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">3</td>
-<td>Nim</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -741,8 +741,8 @@
 | C# | 3 | █ | 98 | #30 <a href="https://github.com/tourist7r/Unity-Cube-Simulator-3x3x3">tourist7r/Unity-Cube-Simulator-3x3x3</a> |
 | TeX | 3 | █ | 81 | #34 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
 | Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
+| Nim | 2 | ▋ | 68 | #38 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
 | HTML | 2 | ▋ | 67 | #40 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
-| Nim | 2 | ▋ | 65 | #39 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
 | Rust | 2 | ▋ | 53 | #43 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | Lua | 2 | ▋ | 52 | #56 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
 | PHP | 2 | ▋ | 50 | #41 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
@@ -752,7 +752,7 @@
 | Svelte | 1 | ▍ | 76 | #22 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
 | QML | 1 | ▍ | 59 | #28 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
 | Tree-sitter Query | 1 | ▍ | 53 | #29 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |
-| Java | 1 | ▍ | 36 | #38 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
+| Java | 1 | ▍ | 36 | #39 <a href="https://github.com/sweelam/api-design-and-management-talk">sweelam/api-design-and-management-talk</a> |
 | Shell | 1 | ▍ | 24 | #62 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
 | PLpgSQL | 1 | ▍ | 21 | #71 <a href="https://github.com/heydardsm/topn">heydardsm/topn</a> |
 | Dart | 1 | ▍ | 16 | #96 <a href="https://github.com/abom-me/Lockit">abom-me/Lockit</a> |

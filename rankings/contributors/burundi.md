@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>19 Dec 2025</b> to <b>19 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>26 Dec 2025</b> to <b>26 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Advaxe"><img src="https://avatars.githubusercontent.com/u/105533385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Advaxe"><b>Advaxe Ndayisenga</b></a><br><sub>&#64;Advaxe · 18 followers</sub></td>
-<td align="right"><b>3,176</b></td>
-<td align="right">3,165</td>
+<td align="right"><b>3,178</b></td>
+<td align="right">3,167</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -135,7 +135,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdanzo"><b>Francis Ndayubaha</b></a><br><sub>&#64;francisdanzo · 14 followers</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">305</td>
 <td align="right">0</td>
 <td align="right">3</td>

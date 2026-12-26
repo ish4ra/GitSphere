@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;53k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;53k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
 
 </div>
 
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,317</b></td>
-<td align="right">132</td>
+<td align="right"><b>1,323</b></td>
+<td align="right">131</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-integration"><b>jxlarrea/voice-satellite-card-integration</b></a><br><sub>Voice Satellite turns any tablet, phone, or browser into a hands-free voice assistant for Home Assistant</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>968</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>848</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/lavat"><b>AngelJumbo/lavat</b></a><br><sub>Lava lamp simulation using metaballs in the terminal</sub></td>
-<td align="right"><b>655</b></td>
+<td align="right"><b>654</b></td>
 <td align="right">16</td>
 <td>C</td>
 </tr>

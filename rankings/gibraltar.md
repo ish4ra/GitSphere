@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/MultiSigWallet"><b>gnosis/MultiSigWallet</b></a> <sub>archived</sub><br><sub>Allows multiple parties to agree on transactions before execution.</sub></td>
-<td align="right"><b>1,097</b></td>
-<td align="right">748</td>
+<td align="right"><b>1,095</b></td>
+<td align="right">747</td>
 <td>JavaScript</td>
 </tr>
 <tr>

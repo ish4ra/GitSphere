@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/sfoulad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfoulad/midad-by-foulad"><b>sfoulad/midad-by-foulad</b></a><br><sub>Midad by Foulad — Arabic-first e-reader firmware for Xteink X4/X3. Fork of CrossPoint Reader with full Arabic UI, RTL,…</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
@@ -199,31 +199,31 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/kentprince13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kentprince13/BaraakuMiniBanking"><b>kentprince13/BaraakuMiniBanking</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/meshahid973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meshahid973/localtify"><b>meshahid973/localtify</b></a><br><sub>Spotify style local music player with playlists, downloads, Discord RPC, custom themes, and pixel-art covers.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/fairbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fairbird/NCam"><b>fairbird/NCam</b></a><br><sub>NCam: Open Source</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">22</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">5</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -423,52 +423,52 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/ahmadrzaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadrzaa/Tally-clone"><b>ahmadrzaa/Tally-clone</b></a><br><sub>📘 Tally Clone – Accounting Software (React + SQLite Local Setup) This is a Tally-inspired accounting application, buil…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/eslam-allam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eslam-allam/spring-initializer-go"><b>eslam-allam/spring-initializer-go</b></a><br><sub>Create new SpringBoot projects from the comfort of your terminal!</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/yousefelsonbaty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yousefelsonbaty/emobrace"><b>yousefelsonbaty/emobrace</b></a><br><sub>EmoBrace: A mobile application that was developed using Flutter &amp; Firebase to detect and display user&#39;s emotions.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/express-pokedex"><b>WDI-SEA/express-pokedex</b></a><br><sub>Create a Pokedex using the PokeAPI + Express &#91;express, node, sql&#93;</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">509</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/fairbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fairbird/openpli-dreambox-oe-core"><b>fairbird/openpli-dreambox-oe-core</b></a><br><sub>Build-environment for DreamBox Only with Python 3</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">17</td>
 <td>BitBake</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/dashboard"><b>FnrDev/dashboard</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td>EJS</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -741,19 +741,19 @@
 | HTML | 4 | █▋ | 49 | #44 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
 | Shell | 3 | █▎ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
 | C++ | 3 | █▎ | 241 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
-| C | 3 | █▎ | 93 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
+| C | 3 | █▎ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
 | Objective-C | 3 | █▎ | 83 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
 | Swift | 3 | █▎ | 30 | #52 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
-| TypeScript | 2 | ▊ | 18 | #64 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
+| TypeScript | 2 | ▊ | 19 | #58 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
 | Java | 1 | ▍ | 47 | #22 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
-| Rust | 1 | ▍ | 31 | #29 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Rust | 1 | ▍ | 40 | #26 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
 | Solidity | 1 | ▍ | 22 | #33 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
 | Perl | 1 | ▍ | 16 | #42 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
-| Go | 1 | ▍ | 12 | #59 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
-| BitBake | 1 | ▍ | 11 | #62 <a href="https://github.com/fairbird/openpli-dreambox-oe-core">fairbird/openpli-dreambox-oe-core</a> |
+| Go | 1 | ▍ | 12 | #60 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
+| BitBake | 1 | ▍ | 11 | #63 <a href="https://github.com/fairbird/openpli-dreambox-oe-core">fairbird/openpli-dreambox-oe-core</a> |
 | Dockerfile | 1 | ▍ | 11 | #69 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
-| EJS | 1 | ▍ | 11 | #63 <a href="https://github.com/FnrDev/dashboard">FnrDev/dashboard</a> |
+| EJS | 1 | ▍ | 11 | #64 <a href="https://github.com/FnrDev/dashboard">FnrDev/dashboard</a> |
 | Kotlin | 1 | ▍ | 10 | #71 <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android">sayed3li97/Chat-Gemini-Native-Android</a> |
 | AutoHotkey | 1 | ▍ | 8 | #88 <a href="https://github.com/a7md0/InstagramDMCleaner">a7md0/InstagramDMCleaner</a> |
 | Vue | 1 | ▍ | 7 | #95 <a href="https://github.com/alinoaimi/v-minusplusinput">alinoaimi/v-minusplusinput</a> |

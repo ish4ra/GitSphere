@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">45</td>
+<td><sub>Ljubljana</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/sbelak"><img src="https://avatars.githubusercontent.com/u/178038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbelak"><b>Simon Belak</b></a><br><sub>&#64;sbelak</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">25</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Lunatrius"><img src="https://avatars.githubusercontent.com/u/864627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lunatrius"><b>Jadran Kotnik</b></a><br><sub>&#64;Lunatrius</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">19</td>
 <td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/lynxlynxlynx"><img src="https://avatars.githubusercontent.com/u/121515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynxlynxlynx"><b>Jaka Kranjc</b></a><br><sub>&#64;lynxlynxlynx</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">45</td>
-<td><sub>Ljubljana</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunderee"><b>Peter Aleksander Bizjak</b></a><br><sub>&#64;sunderee</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">8</td>
 <td><sub>Piran, Slovenia</sub></td>
 </tr>
@@ -811,12 +811,12 @@
 | 177 | [Ziga Besal](https://github.com/ekranac) <sub>&#64;ekranac</sub> | **41** | 39 | <sub>Ljubljana, Slovenia</sub> |
 | 178 | [Jure Sotosek](https://github.com/JureSotosek) <sub>&#64;JureSotosek</sub> | **41** | 29 | <sub>Ljubljana, Slovenia</sub> |
 | 179 | [Zoran Tica](https://github.com/zorantica) <sub>&#64;zorantica</sub> | **41** | 7 | <sub>Ljubljana, Slovenia</sub> |
-| 180 | [Jakob Maležič](https://github.com/Blarc) <sub>&#64;Blarc</sub> | **40** | 74 | <sub>Ljubljana, Slovenia</sub> |
-| 181 | [Radovan Lozej](https://github.com/xrado) <sub>&#64;xrado</sub> | **40** | 28 | <sub>Slovenia</sub> |
-| 182 | [Rok Žitko](https://github.com/rokzitko) <sub>&#64;rokzitko</sub> | **40** | 26 | <sub>Ljubljana, Slovenia</sub> |
-| 183 | [Tomaž Kovačič](https://github.com/tomazk) <sub>&#64;tomazk</sub> | **40** | 21 | <sub>Slovenia, EU</sub> |
-| 184 | [Matevž Jekovec](https://github.com/matevz) <sub>&#64;matevz</sub> | **40** | 20 | <sub>Kranj, Slovenia</sub> |
-| 185 | [Jan Guth](https://github.com/fentas) <sub>&#64;fentas</sub> | **39** | 141 | <sub>Slovenia</sub> |
+| 180 | [Radovan Lozej](https://github.com/xrado) <sub>&#64;xrado</sub> | **40** | 28 | <sub>Slovenia</sub> |
+| 181 | [Rok Žitko](https://github.com/rokzitko) <sub>&#64;rokzitko</sub> | **40** | 26 | <sub>Ljubljana, Slovenia</sub> |
+| 182 | [Tomaž Kovačič](https://github.com/tomazk) <sub>&#64;tomazk</sub> | **40** | 21 | <sub>Slovenia, EU</sub> |
+| 183 | [Matevž Jekovec](https://github.com/matevz) <sub>&#64;matevz</sub> | **40** | 20 | <sub>Kranj, Slovenia</sub> |
+| 184 | [Jan Guth](https://github.com/fentas) <sub>&#64;fentas</sub> | **39** | 141 | <sub>Slovenia</sub> |
+| 185 | [Jakob Maležič](https://github.com/Blarc) <sub>&#64;Blarc</sub> | **39** | 74 | <sub>Ljubljana, Slovenia</sub> |
 | 186 | [Miha Zidar](https://github.com/zidarsk8) <sub>&#64;zidarsk8</sub> | **39** | 63 | <sub>Slovenia</sub> |
 | 187 | [Yalchin403](https://github.com/Yalchin403) <sub>&#64;Yalchin403</sub> | **39** | 59 | <sub>Slovenia, Slovenske Konjice</sub> |
 | 188 | [Marcello Pontes](https://github.com/marpontes) <sub>&#64;marpontes</sub> | **39** | 57 | <sub>Visoko, Slovenia</sub> |
@@ -1335,10 +1335,10 @@
 | 685 | [Darko Janković](https://github.com/trulex) <sub>&#64;trulex</sub> | **11** | 37 | <sub>Slovenia</sub> |
 | 686 | [Leonardo](https://github.com/LeonardoTononi) <sub>&#64;LeonardoTononi</sub> | **11** | 34 | <sub>Slovenia</sub> |
 | 687 | [Luka Kljun](https://github.com/LukaKljun) <sub>&#64;LukaKljun</sub> | **11** | 34 | <sub>Slovenia</sub> |
-| 688 | [Jernej](https://github.com/jernejc) <sub>&#64;jernejc</sub> | **11** | 30 | <sub>Slovenia</sub> |
-| 689 | [Jernej Fijačko](https://github.com/mikrohard) <sub>&#64;mikrohard</sub> | **11** | 30 | <sub>Slovenia</sub> |
-| 690 | [Žiga Slatnar Štagar](https://github.com/Privatech38) <sub>&#64;Privatech38</sub> | **11** | 30 | <sub>Slovenia</sub> |
-| 691 | [Sven Ahac](https://github.com/svenahac) <sub>&#64;svenahac</sub> | **11** | 30 | <sub>Slovenia</sub> |
+| 688 | [Sven Ahac](https://github.com/svenahac) <sub>&#64;svenahac</sub> | **11** | 31 | <sub>Slovenia</sub> |
+| 689 | [Jernej](https://github.com/jernejc) <sub>&#64;jernejc</sub> | **11** | 30 | <sub>Slovenia</sub> |
+| 690 | [Jernej Fijačko](https://github.com/mikrohard) <sub>&#64;mikrohard</sub> | **11** | 30 | <sub>Slovenia</sub> |
+| 691 | [Žiga Slatnar Štagar](https://github.com/Privatech38) <sub>&#64;Privatech38</sub> | **11** | 30 | <sub>Slovenia</sub> |
 | 692 | [Primož Verdnik](https://github.com/drye) <sub>&#64;drye</sub> | **11** | 27 | <sub>Slovenia, EU</sub> |
 | 693 | [Luka Domitrovič](https://github.com/luxxi) <sub>&#64;luxxi</sub> | **11** | 27 | <sub>Slovenia</sub> |
 | 694 | [Jernej](https://github.com/Baveni) <sub>&#64;Baveni</sub> | **11** | 24 | <sub>Slovenia</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,926 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 74 of 220 in round 1.
+- Organizations are excluded. 1,962 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 77 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

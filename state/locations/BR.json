@@ -6,9 +6,9 @@
 "terms": {"count":156,"fingerprint":"156:dde5fd46"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Brazil","kind":"users","queue":[{"metric":[30,30],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[24,29],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:52:31.588Z","stats":{"splits":42,"leaves":40,"pages":342}},
+"active": {"term":"Brazil","kind":"users","queue":[{"metric":[29,29],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[27,28],"created":null,"cursor":null,"page":1},{"metric":[24,26],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:52:31.588Z","stats":{"splits":44,"leaves":41,"pages":346}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":384,"pages":342,"accounts":15753},
+"stats": {"requests":390,"pages":346,"accounts":15952},
 "updatedAt": "2026-11-22T10:52:31.588Z"
 }

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LY.json">JSON</a>
 
 </div>
 
@@ -332,38 +332,38 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/AldeabAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldeabAhmed/Filza-27"><b>AldeabAhmed/Filza-27</b></a><br><sub>Modified Filza Jailed for iOS 27.x using the hotd0g / blobswap sandbox escape for mobile-owned /private/var access with…</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">7</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/CVE-2025-6218-WinRAR-Directory-Traversal-RCE"><b>absholi7ly/CVE-2025-6218-WinRAR-Directory-Traversal-RCE</b></a><br><sub>CVE-2025-6218 is a directory traversal vulnerability in WinRAR that allows an attacker to place files outside the inten…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/KhawlahElshah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhawlahElshah/laravel-validation-html-attributes"><b>KhawlahElshah/laravel-validation-html-attributes</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Location-Distance-Calculater"><b>Nojaid-Ad/Location-Distance-Calculater</b></a><br><sub>This repository is for home work in my IT Collage</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Note_it_application"><b>Nojaid-Ad/Note&#95;it&#95;application</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/AldeabAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldeabAhmed/Filza-27"><b>AldeabAhmed/Filza-27</b></a><br><sub>Modified Filza Jailed for iOS 27.x using the hotd0g / blobswap sandbox escape for mobile-owned /private/var access with…</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">7</td>
-<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -751,7 +751,7 @@
 | GLSL | 1 | ▍ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
 | Go | 1 | ▍ | 46 | #17 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
 | Dockerfile | 1 | ▍ | 22 | #35 <a href="https://github.com/sdekna/sveltekit-dockerfiles">sdekna/sveltekit-dockerfiles</a> |
-| Objective-C | 1 | ▍ | 18 | #49 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
+| Objective-C | 1 | ▍ | 19 | #45 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
 | Batchfile | 1 | ▍ | 16 | #71 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
 | MQL4 | 1 | ▍ | 14 | #76 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
 | GDScript | 1 | ▍ | 11 | #95 <a href="https://github.com/ibrahimelaradi/Neural-Network-demo">ibrahimelaradi/Neural-Network-demo</a> |

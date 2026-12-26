@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msoedov"><b>Alexander Myasoedov</b></a><br><sub>&#64;msoedov</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">65</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1001,9 +1001,9 @@
 | 359 | [Vitalii Pokrivchak](https://github.com/backendsamurai) <sub>&#64;backendsamurai</sub> | **126** | 3 | <sub>Ukraine</sub> |
 | 360 | [Vadym](https://github.com/VadymU) <sub>&#64;VadymU</sub> | **125** | 50 | <sub>Ukraine</sub> |
 | 361 | [v-atamanenko](https://github.com/v-atamanenko) <sub>&#64;v-atamanenko</sub> | **125** | 29 | <sub>Ukraine</sub> |
-| 362 | [Andrii](https://github.com/andru-kun) <sub>&#64;andru-kun</sub> | **125** | 3 | <sub>Ukraine</sub> |
-| 363 | [Yevhenii Huselietov](https://github.com/cursedcoder) <sub>&#64;cursedcoder</sub> | **124** | 36 | <sub>Ukraine</sub> |
-| 364 | [Dmytro Kabanets](https://github.com/dmytrokabanets318) <sub>&#64;dmytrokabanets318</sub> | **124** | 14 | <sub>Bar, Ukraine</sub> |
+| 362 | [Yevhenii Huselietov](https://github.com/cursedcoder) <sub>&#64;cursedcoder</sub> | **124** | 36 | <sub>Ukraine</sub> |
+| 363 | [Dmytro Kabanets](https://github.com/dmytrokabanets318) <sub>&#64;dmytrokabanets318</sub> | **124** | 14 | <sub>Bar, Ukraine</sub> |
+| 364 | [Andrii](https://github.com/andru-kun) <sub>&#64;andru-kun</sub> | **124** | 3 | <sub>Ukraine</sub> |
 | 365 | [Dmytro Zarezenko](https://github.com/dzarezenko) <sub>&#64;dzarezenko</sub> | **123** | 120 | <sub>Vinnitsya, Ukraine</sub> |
 | 366 | [Max Makhrov](https://github.com/Max-Makhrov) <sub>&#64;Max-Makhrov</sub> | **123** | 59 | <sub>Ukraine, Odessa</sub> |
 | 367 | [Anton Rusinov](https://github.com/RusinovAnton) <sub>&#64;RusinovAnton</sub> | **122** | 124 | <sub>Kyiv, Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":57,"fingerprint":"57:175ed6dd"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2012-07-14T14:48:33Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":43,"leaves":42,"pages":335}},
+"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[1,1],"created":["2024-07-03T03:49:59Z","2026-11-24T11:14:15Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[1,1],"created":["2022-02-09T20:25:42Z","2024-07-03T03:49:58Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2017-04-28T05:37:08Z","2022-02-09T20:25:41Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:07Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":47,"leaves":43,"pages":337}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":378,"pages":335,"accounts":15315},
+"stats": {"requests":384,"pages":337,"accounts":15415},
 "updatedAt": "2026-11-24T11:14:15.540Z"
 }

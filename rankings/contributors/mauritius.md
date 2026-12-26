@@ -946,11 +946,11 @@
 | 110 | [Guillaume Juste](https://github.com/GuiPro0408) <sub>&#64;GuiPro0408</sub> | **133** | 126 | 6 | 0 | 0 |
 | 111 | [Dilane](https://github.com/Dilane-Kamga) <sub>&#64;Dilane-Kamga</sub> | **131** | 115 | 4 | 3 | 5 |
 | 112 | [Misbah Ally](https://github.com/misbahally) <sub>&#64;misbahally</sub> | **128** | 115 | 1 | 0 | 8 |
-| 113 | [serialcoder-io](https://github.com/serialcoder-io) <sub>&#64;serialcoder-io</sub> | **126** | 116 | 3 | 0 | 0 |
-| 114 | [Suhail Wohedally](https://github.com/wxsbysuhail) <sub>&#64;wxsbysuhail</sub> | **125** | 118 | 0 | 0 | 0 |
-| 115 | [Burvin Sashivarnam Sandapen](https://github.com/forsor13) <sub>&#64;forsor13</sub> | **122** | 119 | 0 | 0 | 0 |
-| 116 | [Jules Mevaa](https://github.com/jules2m1998) <sub>&#64;jules2m1998</sub> | **121** | 105 | 4 | 0 | 0 |
-| 117 | [Chibuzor Moses Uzowuru](https://github.com/uzowurumauritius-rgb) <sub>&#64;uzowurumauritius-rgb</sub> | **121** | 96 | 0 | 0 | 0 |
+| 113 | [Suhail Wohedally](https://github.com/wxsbysuhail) <sub>&#64;wxsbysuhail</sub> | **125** | 118 | 0 | 0 | 0 |
+| 114 | [serialcoder-io](https://github.com/serialcoder-io) <sub>&#64;serialcoder-io</sub> | **124** | 114 | 3 | 0 | 0 |
+| 115 | [Jules Mevaa](https://github.com/jules2m1998) <sub>&#64;jules2m1998</sub> | **124** | 108 | 4 | 0 | 1 |
+| 116 | [Burvin Sashivarnam Sandapen](https://github.com/forsor13) <sub>&#64;forsor13</sub> | **122** | 119 | 0 | 0 | 0 |
+| 117 | [Chibuzor Moses Uzowuru](https://github.com/uzowurumauritius-rgb) <sub>&#64;uzowurumauritius-rgb</sub> | **122** | 97 | 0 | 0 | 0 |
 | 118 | [Deevesh Beegun](https://github.com/DeeveshBeegun) <sub>&#64;DeeveshBeegun</sub> | **119** | 109 | 0 | 0 | 0 |
 | 119 | [Fy Manoa Andrianavalona ROBEL](https://github.com/RobelMcci) <sub>&#64;RobelMcci</sub> | **118** | 69 | 45 | 0 | 0 |
 | 120 | [Warren LELACK](https://github.com/lelackwarren-ui) <sub>&#64;lelackwarren-ui</sub> | **113** | 93 | 7 | 0 | 0 |

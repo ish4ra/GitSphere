@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate"><b>jorge07/symfony-7-es-cqrs-boilerplate</b></a><br><sub>Symfony 7 DDD ES CQRS backend boilerplate.</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">185</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">107</td>
 <td>JavaScript</td>
 </tr>

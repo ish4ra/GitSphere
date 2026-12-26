@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;413k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;413k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GR.json">JSON</a>
 
 </div>
 
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
-<td align="right"><b>1,213</b></td>
+<td align="right"><b>1,212</b></td>
 <td align="right">112</td>
 <td>C++</td>
 </tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/anestisb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anestisb/vdexExtractor"><b>anestisb/vdexExtractor</b></a><br><sub>Tool to decompile &amp; extract Android Dex bytecode from Vdex files</sub></td>
-<td align="right"><b>1,150</b></td>
+<td align="right"><b>1,151</b></td>
 <td align="right">244</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/S1ckB0y1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1ckB0y1337/Cobalt-Strike-CheatSheet"><b>S1ckB0y1337/Cobalt-Strike-CheatSheet</b></a><br><sub>Some notes and examples for cobalt strike&#39;s functionality</sub></td>
-<td align="right"><b>1,140</b></td>
+<td align="right"><b>1,141</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>
@@ -397,13 +397,13 @@
 <td align="right">54</td>
 <td><img src="https://github.com/skmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmp/reicast-emulator"><b>skmp/reicast-emulator</b></a> <sub>archived</sub><br><sub>Reicast was a multiplatform Sega Dreamcast emulator</sub></td>
 <td align="right"><b>1,132</b></td>
-<td align="right">351</td>
+<td align="right">352</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/hardpixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardpixel/unite-shell"><b>hardpixel/unite-shell</b></a><br><sub>Unite is an extension that makes GNOME Shell look like Ubuntu Unity Shell.</sub></td>
-<td align="right"><b>1,092</b></td>
+<td align="right"><b>1,093</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
@@ -417,21 +417,21 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,091</b></td>
 <td align="right">86</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
-<td align="right"><b>1,083</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,084</b></td>
+<td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ggeop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggeop/Python-ai-assistant"><b>ggeop/Python-ai-assistant</b></a><br><sub>Python AI assistant 🧠</sub></td>
-<td align="right"><b>1,018</b></td>
+<td align="right"><b>1,019</b></td>
 <td align="right">246</td>
 <td>Python</td>
 </tr>
@@ -452,8 +452,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/EmailHarvester"><b>maldevel/EmailHarvester</b></a><br><sub>Email addresses harvester</sub></td>
-<td align="right"><b>1,002</b></td>
-<td align="right">196</td>
+<td align="right"><b>1,003</b></td>
+<td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -465,43 +465,43 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-fgng"><b>Swordpdf/ps5-fgng</b></a><br><sub>FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game…</sub></td>
+<td align="right"><b>977</b></td>
+<td align="right">83</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/FORTH-ModelBasedTracker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FORTH-ModelBasedTracker/MocapNET"><b>FORTH-ModelBasedTracker/MocapNET</b></a><br><sub>A real-time method that estimates the 3D human pose directly in the popular Bio Vision Hierarchy (BVH) format, given es…</sub></td>
 <td align="right"><b>957</b></td>
 <td align="right">144</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/phaistos-networks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phaistos-networks/TANK"><b>phaistos-networks/TANK</b></a><br><sub>A very high performance distributed log service</sub></td>
 <td align="right"><b>939</b></td>
 <td align="right">70</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ConduitPlatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ConduitPlatform/Conduit"><b>ConduitPlatform/Conduit</b></a><br><sub>Batteries-included backend that works with any stack.</sub></td>
 <td align="right"><b>928</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/django-annoying"><b>skorokithakis/django-annoying</b></a><br><sub>A django application that tries to eliminate annoying things in the Django framework. ⛺</sub></td>
 <td align="right"><b>923</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-fgng"><b>Swordpdf/ps5-fgng</b></a><br><sub>FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game…</sub></td>
-<td align="right"><b>920</b></td>
-<td align="right">78</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">69</td>
 <td><img src="https://github.com/iridakos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iridakos/goto"><b>iridakos/goto</b></a><br><sub>Alias and navigate to directories with tab completion in Linux</sub></td>
-<td align="right"><b>900</b></td>
+<td align="right"><b>901</b></td>
 <td align="right">63</td>
 <td>Shell</td>
 </tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
-<td align="right"><b>897</b></td>
-<td align="right">106</td>
+<td align="right"><b>898</b></td>
+<td align="right">105</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/dimtpap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimtpap/obs-pipewire-audio-capture"><b>dimtpap/obs-pipewire-audio-capture</b></a><br><sub>Audio device and application capture for OBS Studio using PipeWire</sub></td>
-<td align="right"><b>871</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/manoss96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manoss96/pregex"><b>manoss96/pregex</b></a><br><sub>PRegEx - Programmable Regular Expressions</sub></td>
-<td align="right"><b>858</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
 <td align="right"><b>834</b></td>
-<td align="right">80</td>
+<td align="right">79</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/cyb3rmik3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyb3rmik3/KQL-threat-hunting-queries"><b>cyb3rmik3/KQL-threat-hunting-queries</b></a><br><sub>A repository of KQL queries focused on threat hunting and threat detecting for Microsoft Sentinel &amp; Microsoft XDR (Form…</sub></td>
-<td align="right"><b>811</b></td>
+<td align="right"><b>810</b></td>
 <td align="right">97</td>
 <td>—</td>
 </tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/ThanosFisherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThanosFisherman/WifiUtils"><b>ThanosFisherman/WifiUtils</b></a> <sub>archived</sub><br><sub>Easily Connect to WiFi Networks</sub></td>
 <td align="right"><b>800</b></td>
-<td align="right">207</td>
+<td align="right">206</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -641,29 +641,29 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Lovely-Sim-Racing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lovely-Sim-Racing/lovely-dashboard"><b>Lovely-Sim-Racing/lovely-dashboard</b></a><br><sub>A multifunctional feature packed SimHub Dashboard (DDU) and a matching Stream Overlay.</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>761</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
+<td align="right"><b>758</b></td>
+<td align="right">105</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/d3vilh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d3vilh/openvpn-ui"><b>d3vilh/openvpn-ui</b></a><br><sub>Web User Interface for OpenVPN</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">169</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>756</b></td>
-<td align="right">104</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">92</td>
 <td><img src="https://github.com/malwarepad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malwarepad/cavOS"><b>malwarepad/cavOS</b></a><br><sub>💾 Amd64 operating system in C. Trying to make a full OS, with a simple and readable codebase!</sub></td>
-<td align="right"><b>742</b></td>
-<td align="right">54</td>
+<td align="right"><b>743</b></td>
+<td align="right">55</td>
 <td>C</td>
 </tr>
 <tr>
@@ -675,23 +675,23 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
-<td align="right"><b>729</b></td>
-<td align="right">102</td>
-<td>C++</td>
+<td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/onioff"><b>k4m4/onioff</b></a><br><sub>🌰 An onion url inspector for inspecting deep web links.</sub></td>
+<td align="right"><b>728</b></td>
+<td align="right">129</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/onioff"><b>k4m4/onioff</b></a><br><sub>🌰 An onion url inspector for inspecting deep web links.</sub></td>
-<td align="right"><b>727</b></td>
-<td align="right">129</td>
-<td>Python</td>
+<td><img src="https://github.com/AmmarkoV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarkoV/SAM3DBody-cpp"><b>AmmarkoV/SAM3DBody-cpp</b></a><br><sub>Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-j…</sub></td>
+<td align="right"><b>728</b></td>
+<td align="right">102</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/iris-contrib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iris-contrib/examples"><b>iris-contrib/examples</b></a><br><sub>This repository contains small and practical examples for the Iris Web Framework.</sub></td>
 <td align="right"><b>712</b></td>
-<td align="right">169</td>
+<td align="right">168</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/klipitkas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klipitkas/tunnl.gg"><b>klipitkas/tunnl.gg</b></a><br><sub>A minimal SSH tunneling service. Expose your local apps to the internet with a single command.</sub></td>
 <td align="right"><b>703</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td>Go</td>
 </tr>
 <tr>

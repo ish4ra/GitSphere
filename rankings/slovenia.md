@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/nicolasbeauvais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolasbeauvais/vue-social-sharing"><b>nicolasbeauvais/vue-social-sharing</b></a> <sub>archived</sub><br><sub>A renderless Vue.js component for sharing links to social networks, compatible with SSR</sub></td>
 <td align="right"><b>1,367</b></td>
-<td align="right">190</td>
+<td align="right">189</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/rdvojmoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdvojmoc/DinkToPdf"><b>rdvojmoc/DinkToPdf</b></a><br><sub>C# .NET Core wrapper for wkhtmltopdf library that uses Webkit engine to convert HTML pages to PDF.</sub></td>
-<td align="right"><b>1,188</b></td>
+<td align="right"><b>1,187</b></td>
 <td align="right">432</td>
 <td>C#</td>
 </tr>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Blarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blarc/ai-commits-intellij-plugin"><b>Blarc/ai-commits-intellij-plugin</b></a><br><sub>AI Commits for IntelliJ based IDEs/Android Studio.</sub></td>
-<td align="right"><b>873</b></td>
+<td align="right"><b>874</b></td>
 <td align="right">69</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action-2nd-edition"><b>luksa/kubernetes-in-action-2nd-edition</b></a><br><sub>Code from the Kubernetes in Action 2nd Edition book</sub></td>
-<td align="right"><b>858</b></td>
+<td align="right"><b>859</b></td>
 <td align="right">398</td>
 <td>JavaScript</td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/bokysan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokysan/docker-postfix"><b>bokysan/docker-postfix</b></a><br><sub>Multi architecture simple SMTP server (postfix null relay) host for your Docker and Kubernetes containers. Based on Deb…</sub></td>
 <td align="right"><b>839</b></td>
-<td align="right">179</td>
+<td align="right">180</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Hardware.Info"><b>Jinjinov/Hardware.Info</b></a><br><sub>Battery, BIOS, CPU - processor, storage drive, keyboard, RAM - memory, monitor, motherboard, mouse, NIC - network adapt…</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">104</td>
+<td align="right"><b>708</b></td>
+<td align="right">103</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/metayeti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metayeti/mINI"><b>metayeti/mINI</b></a><br><sub>INI file reader and writer</sub></td>
-<td align="right"><b>665</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">120</td>
 <td>C++</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/GregaVrbancic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GregaVrbancic/fastapi-celery"><b>GregaVrbancic/fastapi-celery</b></a> <sub>archived</sub><br><sub>Minimal example utilizing fastapi and celery with RabbitMQ for task queue, Redis for celery backend and flower for moni…</sub></td>
 <td align="right"><b>663</b></td>
-<td align="right">112</td>
+<td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | OCaml | 2 | ▊ | 1.9k | #18 <a href="https://github.com/andrejbauer/plzoo">andrejbauer/plzoo</a> |
 | Java | 2 | ▊ | 1.4k | #32 <a href="https://github.com/blazsolar/FlowLayout">blazsolar/FlowLayout</a> |
 | Erlang | 1 | ▍ | 1.9k | #16 <a href="https://github.com/biokoda/actordb">biokoda/actordb</a> |
-| Kotlin | 1 | ▍ | 873 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
+| Kotlin | 1 | ▍ | 874 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
 | Cuda | 1 | ▍ | 729 | #34 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
 | CoffeeScript | 1 | ▍ | 712 | #38 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
 | Pascal | 1 | ▍ | 516 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 74 of 220 in round 1.
+- **Location discovery:** term 77 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

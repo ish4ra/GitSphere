@@ -979,7 +979,7 @@
 | 337 | [Frank Pepermans](https://github.com/frankpepermans) <sub>&#64;frankpepermans</sub> | **129** | 39 | <sub>Antwerp, Belgium</sub> |
 | 338 | [Konstantin](https://github.com/kkostov) <sub>&#64;kkostov</sub> | **128** | 68 | <sub>Belgium</sub> |
 | 339 | [Sven Van Caekenberghe](https://github.com/svenvc) <sub>&#64;svenvc</sub> | **127** | 79 | <sub>Hasselt, Belgium</sub> |
-| 340 | [John Slegers](https://github.com/jslegers) <sub>&#64;jslegers</sub> | **125** | 174 | <sub>Belgium</sub> |
+| 340 | [John Slegers](https://github.com/jslegers) <sub>&#64;jslegers</sub> | **125** | 175 | <sub>Belgium</sub> |
 | 341 | [Frederik Carlier](https://github.com/qmfrederik) <sub>&#64;qmfrederik</sub> | **125** | 53 | <sub>Brussels, Belgium</sub> |
 | 342 | [Weihong Wang](https://github.com/podiumdesu) <sub>&#64;podiumdesu</sub> | **125** | 44 | <sub>Belgium</sub> |
 | 343 | [Aryan](https://github.com/aryxenv) <sub>&#64;aryxenv</sub> | **124** | 61 | <sub>Antwerp, Belgium</sub> |
@@ -988,10 +988,10 @@
 | 346 | [Martin André](https://github.com/Martichou) <sub>&#64;Martichou</sub> | **124** | 30 | <sub>Belgium</sub> |
 | 347 | [Willy De Keyser](https://github.com/wdkeyser02) <sub>&#64;wdkeyser02</sub> | **123** | 139 | <sub>Belgium</sub> |
 | 348 | [Jérome Eertmans](https://github.com/jeertmans) <sub>&#64;jeertmans</sub> | **123** | 125 | <sub>Belgium</sub> |
-| 349 | [Irakoze Darlo](https://github.com/massirr) <sub>&#64;massirr</sub> | **123** | 38 | <sub>Brussels</sub> |
-| 350 | [CodeDead](https://github.com/CodeDead) <sub>&#64;CodeDead</sub> | **123** | 33 | <sub>Belgium</sub> |
-| 351 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **123** | 5 | <sub>Brussels</sub> |
-| 352 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **122** | 124 | <sub>Ghent, Belgium</sub> |
+| 349 | [CodeDead](https://github.com/CodeDead) <sub>&#64;CodeDead</sub> | **123** | 33 | <sub>Belgium</sub> |
+| 350 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **123** | 5 | <sub>Brussels</sub> |
+| 351 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **122** | 127 | <sub>Ghent, Belgium</sub> |
+| 352 | [Irakoze Darlo](https://github.com/massirr) <sub>&#64;massirr</sub> | **122** | 38 | <sub>Brussels</sub> |
 | 353 | [Jos Polfliet](https://github.com/JosPolfliet) <sub>&#64;JosPolfliet</sub> | **122** | 21 | <sub>Antwerp, Belgium</sub> |
 | 354 | [Matthieu Baerts](https://github.com/matttbe) <sub>&#64;matttbe</sub> | **121** | 127 | <sub>Belgium</sub> |
 | 355 | [Bart Janssens](https://github.com/barche) <sub>&#64;barche</sub> | **120** | 154 | <sub>Brussels</sub> |
@@ -1120,7 +1120,7 @@
 | 478 | [ghuysmans](https://github.com/ghuysmans) <sub>&#64;ghuysmans</sub> | **91** | 202 | <sub>Belgium</sub> |
 | 479 | [Geoffrey De Belie](https://github.com/Smile4ever) <sub>&#64;Smile4ever</sub> | **91** | 60 | <sub>Melsele, Belgium</sub> |
 | 480 | [Pieter Provoost](https://github.com/pieterprovoost) <sub>&#64;pieterprovoost</sub> | **90** | 176 | <sub>Belgium</sub> |
-| 481 | [Tim Broddin](https://github.com/TimBroddin) <sub>&#64;TimBroddin</sub> | **90** | 162 | <sub>Antwerp - Belgium</sub> |
+| 481 | [Tim Broddin](https://github.com/TimBroddin) <sub>&#64;TimBroddin</sub> | **90** | 164 | <sub>Antwerp - Belgium</sub> |
 | 482 | [Fabian Vilers](https://github.com/fvilers) <sub>&#64;fvilers</sub> | **90** | 151 | <sub>Belgium</sub> |
 | 483 | [Antoine Pairet](https://github.com/antoinepairet) <sub>&#64;antoinepairet</sub> | **90** | 65 | <sub>Belgium</sub> |
 | 484 | [Steve Chaloner](https://github.com/schaloner) <sub>&#64;schaloner</sub> | **90** | 32 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

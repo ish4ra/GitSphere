@@ -1526,7 +1526,7 @@
 | 868 | [Pepin Rose](https://github.com/explura) <sub>&#64;explura</sub> | **27** | 1 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 869 | [Fikri Mastor](https://github.com/fikrimastor) <sub>&#64;fikrimastor</sub> | **26** | 151 | <sub>Malaysia</sub> |
 | 870 | [player 1](https://github.com/marwanbukhori) <sub>&#64;marwanbukhori</sub> | **26** | 69 | <sub>Malaysia</sub> |
-| 871 | [Sathish Lella](https://github.com/sathishlella) <sub>&#64;sathishlella</sub> | **26** | 65 | <sub>Selangor, Malaysia</sub> |
+| 871 | [Sathish Lella](https://github.com/sathishlella) <sub>&#64;sathishlella</sub> | **26** | 66 | <sub>Selangor, Malaysia</sub> |
 | 872 | [Candy Ying](https://github.com/codingkatty) <sub>&#64;codingkatty</sub> | **26** | 50 | <sub>Malaysia</sub> |
 | 873 | [Tovarisch Dawe](https://github.com/admiralkuznetsov45) <sub>&#64;admiralkuznetsov45</sub> | **26** | 49 | <sub>Selangor , Malaysia</sub> |
 | 874 | [Yendroid77](https://github.com/ahyenz) <sub>&#64;ahyenz</sub> | **26** | 49 | <sub>Ipoh perak, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,326 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,322 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

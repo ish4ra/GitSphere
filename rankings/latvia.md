@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;185k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;185k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
 
 </div>
 
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/martinsbalodis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsbalodis/web-scraper-chrome-extension"><b>martinsbalodis/web-scraper-chrome-extension</b></a><br><sub>Web data extraction tool implemented as chrome extension</sub></td>
 <td align="right"><b>1,362</b></td>
-<td align="right">433</td>
+<td align="right">432</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,28 +158,28 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/email-templates"><b>ColorlibHQ/email-templates</b></a><br><sub>Free HTML email templates for Mailchimp and other emails services</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,254</b></td>
 <td align="right">2,673</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/PKRoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PKRoma/ProcessHacker"><b>PKRoma/ProcessHacker</b></a><br><sub>A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware—mirror…</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,220</b></td>
 <td align="right">201</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/CVE-2021-4034"><b>arthepsy/CVE-2021-4034</b></a><br><sub>PoC for PwnKit: Local Privilege Escalation Vulnerability in polkit’s pkexec (CVE-2021-4034)</sub></td>
-<td align="right"><b>1,181</b></td>
+<td align="right"><b>1,182</b></td>
 <td align="right">312</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/CoolAdmin"><b>puikinsh/CoolAdmin</b></a><br><sub>Free Bootstrap 5 based admin dashboard template - open source and licensed under MIT license</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,142</b></td>
 <td align="right">655</td>
 <td>HTML</td>
 </tr>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/wp-update-server"><b>YahnisElsts/wp-update-server</b></a><br><sub>A custom update API for WordPress plugins and themes. Intended to be used in conjunction with my plugin-update-checker…</sub></td>
 <td align="right"><b>884</b></td>
-<td align="right">177</td>
+<td align="right">176</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -263,8 +263,8 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-nextcloud"><b>ONLYOFFICE/onlyoffice-nextcloud</b></a><br><sub>The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multip…</sub></td>
-<td align="right"><b>764</b></td>
-<td align="right">205</td>
+<td align="right"><b>766</b></td>
+<td align="right">206</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/flutter-ai-rules"><b>evanca/flutter-ai-rules</b></a><br><sub>Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>687</b></td>
 <td align="right">68</td>
 <td>Shell</td>
 </tr>

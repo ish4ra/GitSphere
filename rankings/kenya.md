@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/awesome-mobile-CTF"><b>xtiankisutsa/awesome-mobile-CTF</b></a><br><sub>This is a curated list of mobile based CTFs, write-ups and vulnerable apps. Most of them are android based due to the p…</sub></td>
-<td align="right"><b>1,171</b></td>
+<td align="right"><b>1,170</b></td>
 <td align="right">225</td>
 <td>—</td>
 </tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/su-sid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/su-sid/Microsoft-Office-2021"><b>su-sid/Microsoft-Office-2021</b></a><br><sub>Download and Activate Microsoft Office 2021 (Latest) for free. (Legal)</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">414</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/merlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merlos/iOS-Open-GPX-Tracker"><b>merlos/iOS-Open-GPX-Tracker</b></a><br><sub>GPS Tracker app for iOS + WatchOS. Log your tracks without limits and share them; Open source GPX tracker app written i…</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>728</b></td>
 <td align="right">162</td>
 <td>Swift</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/xtiankisutsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtiankisutsa/MARA_Framework"><b>xtiankisutsa/MARA&#95;Framework</b></a><br><sub>MARA is a Mobile Application Reverse engineering and Analysis Framework. It is a toolkit that puts together commonly us…</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | Jupyter Notebook | 1 | ▋ | 2.6k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
 | PowerShell | 1 | ▋ | 799 | #15 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
-| Swift | 1 | ▋ | 727 | #17 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
+| Swift | 1 | ▋ | 728 | #17 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
 | C | 1 | ▋ | 564 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▋ | 449 | #29 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
 | Go | 1 | ▋ | 273 | #64 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |

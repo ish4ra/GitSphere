@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MK.json">JSON</a>
 
 </div>
 
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/kalevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalevski/rivalis"><b>kalevski/rivalis</b></a><br><sub>🔗 NodeJS library for building real-time applications</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/novasy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novasy/url-spammer"><b>novasy/url-spammer</b></a><br><sub>Güncellemelerle birlikte çalışmayı durdurdu.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/darko55s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darko55s/DSSwipableFilterView"><b>darko55s/DSSwipableFilterView</b></a><br><sub>Snapchat like swipeable filter view in pure swift</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">3</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/kalevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalevski/rivalis"><b>kalevski/rivalis</b></a><br><sub>🔗 NodeJS library for building real-time applications</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>

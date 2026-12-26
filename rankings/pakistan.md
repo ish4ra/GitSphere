@@ -424,21 +424,21 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Fractal-PrivacyPolicy"><b>byted-technologies/Fractal-PrivacyPolicy</b></a></td>
-<td align="right"><b>1,408</b></td>
+<td align="right"><b>1,407</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/htmujahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmujahid/shadcn-editor"><b>htmujahid/shadcn-editor</b></a><br><sub>Lexical base rich text editor using shadcn/ui components</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,398</b></td>
 <td align="right">96</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic"><b>AhmadHassan-BTed/MyAgentIsSchizophrenic</b></a><br><sub>Therapy for AI agents that forget your rules, invent functions and fake &#39;all tests pass&#39;. A Claude Code skill built on…</sub></td>
-<td align="right"><b>1,386</b></td>
+<td align="right"><b>1,385</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -460,14 +460,14 @@
 <td align="right">63</td>
 <td><img src="https://github.com/ossamamehmood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossamamehmood/Hacktoberfest"><b>ossamamehmood/Hacktoberfest</b></a><br><sub>Hacktoberfest OPEN FIRST Pull Request 🎉</sub></td>
 <td align="right"><b>1,342</b></td>
-<td align="right">4,936</td>
+<td align="right">4,934</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">409</td>
+<td align="right"><b>1,298</b></td>
+<td align="right">421</td>
 <td>—</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/hash3liZer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hash3liZer/WiFiBroot"><b>hash3liZer/WiFiBroot</b></a><br><sub>A Wireless (WPA/WPA2) Pentest/Cracking tool. Captures &amp; Crack 4-way handshake and PMKID key. Also, supports a deauthent…</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,143</b></td>
 <td align="right">187</td>
 <td>Python</td>
 </tr>
@@ -495,28 +495,28 @@
 <td align="right">68</td>
 <td><img src="https://github.com/mzeeshanid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mzeeshanid/MZDownloadManager"><b>mzeeshanid/MZDownloadManager</b></a><br><sub>This download manager uses NSURLSession api to download files. It can download multiple files at a time. It can downloa…</sub></td>
 <td align="right"><b>1,116</b></td>
-<td align="right">233</td>
+<td align="right">232</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
+<td align="right"><b>1,093</b></td>
+<td align="right">275</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/MHaroonBaig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MHaroonBaig/MotionKit"><b>MHaroonBaig/MotionKit</b></a><br><sub>Get the data from Accelerometer, Gyroscope and Magnetometer in only Two or a few lines of code. CoreMotion now made ins…</sub></td>
 <td align="right"><b>1,081</b></td>
 <td align="right">130</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,073</b></td>
+<td align="right"><b>1,075</b></td>
 <td align="right">71</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
-<td align="right"><b>1,072</b></td>
-<td align="right">270</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -536,28 +536,28 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ranahaani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranahaani/GNews"><b>ranahaani/GNews</b></a><br><sub>A Happy and lightweight Python Package that Provides an API to search for articles on Google News and returns a JSON re…</sub></td>
-<td align="right"><b>1,020</b></td>
+<td align="right"><b>1,021</b></td>
 <td align="right">150</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/Golem"><b>Rykode/Golem</b></a><br><sub>GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
-<td align="right"><b>1,014</b></td>
-<td align="right">45</td>
+<td align="right"><b>1,017</b></td>
+<td align="right">46</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/Devil"><b>evildevill/Devil</b></a><br><sub>Devil is a tool that is basically made for facebook to Hack target accounts , BruteForce Attack , grab friendlist accou…</sub></td>
-<td align="right"><b>990</b></td>
+<td align="right"><b>991</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook-sync-server"><b>streetwriters/notesnook-sync-server</b></a><br><sub>Sync server for Notesnook (self-hosting in alpha)</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>973</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
@@ -571,15 +571,15 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/bc160201983.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port"><b>bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port</b></a><br><sub>Uncharted: The Nathan Drake Collection PC port (no game files)</sub></td>
-<td align="right"><b>930</b></td>
-<td align="right">32</td>
+<td align="right"><b>934</b></td>
+<td align="right">31</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/ahmad9059.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmad9059/HyprFlux"><b>ahmad9059/HyprFlux</b></a><br><sub>HyprFlux : Minimal, productive, elegant, and fast</sub></td>
-<td align="right"><b>908</b></td>
-<td align="right">61</td>
+<td><img src="https://github.com/ahmad9059.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmad9059/HyprFlux"><b>ahmad9059/HyprFlux</b></a><br><sub>A complete, themed Hyprland desktop on Arch Linux</sub></td>
+<td align="right"><b>909</b></td>
+<td align="right">60</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -599,14 +599,14 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
-<td align="right"><b>845</b></td>
+<td align="right"><b>853</b></td>
 <td align="right">34</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/quantumcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quantumcore/paradoxiaRAT"><b>quantumcore/paradoxiaRAT</b></a><br><sub>ParadoxiaRat : Native Windows Remote access Tool.</sub></td>
-<td align="right"><b>836</b></td>
+<td align="right"><b>838</b></td>
 <td align="right">156</td>
 <td>C</td>
 </tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/wajahatkarim3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wajahatkarim3/EasyFlipViewPager"><b>wajahatkarim3/EasyFlipViewPager</b></a><br><sub>📖 The library for creating book and card flip animations in ViewPager in Android</sub></td>
 <td align="right"><b>819</b></td>
-<td align="right">98</td>
+<td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/1hanzla100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1hanzla100/developer-portfolio"><b>1hanzla100/developer-portfolio</b></a> <sub>archived</sub><br><sub>Software Developer Portfolio Template built with react.js and next.js bootstrap that helps you showcase your work and s…</sub></td>
 <td align="right"><b>809</b></td>
-<td align="right">482</td>
+<td align="right">481</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -641,28 +641,28 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/msrbuilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msrbuilds/elementor-mcp"><b>msrbuilds/elementor-mcp</b></a><br><sub>WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating you…</sub></td>
-<td align="right"><b>784</b></td>
-<td align="right">169</td>
+<td align="right"><b>786</b></td>
+<td align="right">170</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/github_"><b>byted-technologies/github&#95;</b></a><br><sub>Official Fractal Compute Orchestrations ecosystem hub (v3.1 non-commercial source-available): FractalWorkspace, Fractal…</sub></td>
-<td align="right"><b>767</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/rehmatworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rehmatworks/gplaydl"><b>rehmatworks/gplaydl</b></a><br><sub>Command Line Google Play APK downloader. Download APK files to your PC directly from Google Play Store.</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>727</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/WaEnhancerX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaEnhancerX/WaEnhancer"><b>WaEnhancerX/WaEnhancer</b></a><br><sub>WhatsApp tools for Android</sub></td>
-<td align="right"><b>693</b></td>
+<td align="right"><b>701</b></td>
 <td align="right">27</td>
 <td>Kotlin</td>
 </tr>

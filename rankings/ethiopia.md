@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Esubaalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Esubaalew/run"><b>Esubaalew/run</b></a><br><sub>Universal multi-language runner and smart REPL written in Rust.</sub></td>
-<td align="right"><b>938</b></td>
+<td align="right"><b>939</b></td>
 <td align="right">30</td>
 <td>Rust</td>
 </tr>
@@ -47,14 +47,14 @@
 <td align="right">4</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pglite-fusion"><b>frectonz/pglite-fusion</b></a><br><sub>Embed an SQLite database in your PostgreSQL table. AKA multitenancy has been solved.</sub></td>
 <td align="right"><b>836</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>Nix</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilmohak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilmohak/django-lms"><b>adilmohak/django-lms</b></a> <sub>archived</sub><br><sub>A learning management system using django web framework. Course add and drop, grade and assessment result management, o…</sub></td>
 <td align="right"><b>734</b></td>
-<td align="right">309</td>
+<td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>

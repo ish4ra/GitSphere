@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Ashelycole1"><img src="https://avatars.githubusercontent.com/u/209755059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashelycole1"><b>NIWASIIMA ASHELYCOLE</b></a><br><sub>&#64;Ashelycole1 · 41 followers</sub></td>
+<td><a href="https://github.com/Ashelycole1"><img src="https://avatars.githubusercontent.com/u/209755059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashelycole1"><b>NIWASIIMA ASHELYCOLE</b></a><br><sub>&#64;Ashelycole1 · 42 followers</sub></td>
 <td align="right"><b>1,753</b></td>
 <td align="right">1,657</td>
 <td align="right">31</td>
@@ -1324,8 +1324,8 @@
 | 480 | [vuni](https://github.com/FREDVUNI) <sub>&#64;FREDVUNI</sub> | **75** | 70 | 4 | 0 | 0 |
 | 481 | [Simon Peter Ojok](https://github.com/simonpojok) <sub>&#64;simonpojok</sub> | **75** | 64 | 8 | 0 | 0 |
 | 482 | [Mugisha Gordon](https://github.com/mugisha-gordon) <sub>&#64;mugisha-gordon</sub> | **75** | 63 | 2 | 0 | 0 |
-| 483 | [Charles Kasasira](https://github.com/CharlesKasasira) <sub>&#64;CharlesKasasira</sub> | **75** | 30 | 27 | 0 | 0 |
-| 484 | [Aaron Peter Ocen](https://github.com/AaronPeterOcen) <sub>&#64;AaronPeterOcen</sub> | **74** | 64 | 0 | 0 | 0 |
+| 483 | [Aaron Peter Ocen](https://github.com/AaronPeterOcen) <sub>&#64;AaronPeterOcen</sub> | **74** | 64 | 0 | 0 | 0 |
+| 484 | [Charles Kasasira](https://github.com/CharlesKasasira) <sub>&#64;CharlesKasasira</sub> | **74** | 30 | 27 | 0 | 0 |
 | 485 | [Florence Namukisa](https://github.com/florenceNamukisa) <sub>&#64;florenceNamukisa</sub> | **73** | 67 | 0 | 0 | 0 |
 | 486 | [Junior Musasizi](https://github.com/juniormusasizi61) <sub>&#64;juniormusasizi61</sub> | **73** | 57 | 6 | 0 | 0 |
 | 487 | [Wanfadger](https://github.com/Wanfadger) <sub>&#64;Wanfadger</sub> | **72** | 72 | 0 | 0 | 0 |
@@ -1849,15 +1849,15 @@
 | 989 | [Timothy Kasasa Beloved](https://github.com/ekastimo) <sub>&#64;ekastimo</sub> | **2** | 0 | 0 | 0 | 0 |
 | 990 | [Kenneth Kisakye](https://github.com/kisakyekenneth) <sub>&#64;kisakyekenneth</sub> | **2** | 0 | 0 | 0 | 0 |
 | 991 | [Katusiime Conrad](https://github.com/katusiimeconrad) <sub>&#64;katusiimeconrad</sub> | **2** | 0 | 0 | 0 | 0 |
-| 992 | [Mydhe](https://github.com/Dlu6) <sub>&#64;Dlu6</sub> | **2** | 0 | 0 | 0 | 0 |
-| 993 | [Abel Oboth](https://github.com/ObothA) <sub>&#64;ObothA</sub> | **2** | 0 | 0 | 0 | 0 |
-| 994 | [Ethan Sempa](https://github.com/1ethansempa) <sub>&#64;1ethansempa</sub> | **2** | 0 | 0 | 0 | 0 |
-| 995 | [Fredrick Wampamba](https://github.com/fredrickwampamba) <sub>&#64;fredrickwampamba</sub> | **2** | 0 | 0 | 0 | 0 |
-| 996 | [McCarthy](https://github.com/mccarthyaaron) <sub>&#64;mccarthyaaron</sub> | **2** | 0 | 0 | 0 | 0 |
-| 997 | [Michael Kibuuka](https://github.com/mycok) <sub>&#64;mycok</sub> | **2** | 0 | 0 | 0 | 0 |
-| 998 | [DHARREN PIUS MAKOHA](https://github.com/Dharren09) <sub>&#64;Dharren09</sub> | **2** | 0 | 0 | 0 | 0 |
-| 999 | [Munduru joana](https://github.com/Mundurujoana) <sub>&#64;Mundurujoana</sub> | **2** | 0 | 0 | 0 | 0 |
-| 1000 | [BlackFogg](https://github.com/JrZirin) <sub>&#64;JrZirin</sub> | **2** | 0 | 0 | 0 | 0 |
+| 992 | [judith Omega](https://github.com/omegajudith) <sub>&#64;omegajudith</sub> | **2** | 0 | 0 | 0 | 0 |
+| 993 | [Mydhe](https://github.com/Dlu6) <sub>&#64;Dlu6</sub> | **2** | 0 | 0 | 0 | 0 |
+| 994 | [Abel Oboth](https://github.com/ObothA) <sub>&#64;ObothA</sub> | **2** | 0 | 0 | 0 | 0 |
+| 995 | [Ethan Sempa](https://github.com/1ethansempa) <sub>&#64;1ethansempa</sub> | **2** | 0 | 0 | 0 | 0 |
+| 996 | [Fredrick Wampamba](https://github.com/fredrickwampamba) <sub>&#64;fredrickwampamba</sub> | **2** | 0 | 0 | 0 | 0 |
+| 997 | [McCarthy](https://github.com/mccarthyaaron) <sub>&#64;mccarthyaaron</sub> | **2** | 0 | 0 | 0 | 0 |
+| 998 | [Michael Kibuuka](https://github.com/mycok) <sub>&#64;mycok</sub> | **2** | 0 | 0 | 0 | 0 |
+| 999 | [DHARREN PIUS MAKOHA](https://github.com/Dharren09) <sub>&#64;Dharren09</sub> | **2** | 0 | 0 | 0 | 0 |
+| 1000 | [Munduru joana](https://github.com/Mundurujoana) <sub>&#64;Mundurujoana</sub> | **2** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 1,902 discovered developers (602 awaiting measurement).
+- **Measured:** 1,300 of 1,901 discovered developers (601 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 26 of 169 in round 1.

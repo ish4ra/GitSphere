@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
 
 </div>
 
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardExtra"><b>AdguardTeam/AdGuardExtra</b></a><br><sub>AdGuard Extra is designed to solve complicated cases when regular ad blocking rules aren&#39;t enough.</sub></td>
-<td align="right"><b>1,435</b></td>
-<td align="right">35</td>
+<td align="right"><b>1,439</b></td>
+<td align="right">36</td>
 <td>—</td>
 </tr>
 <tr>
@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/polterguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polterguy/magic"><b>polterguy/magic</b></a><br><sub>Instant SECURE Full Stack Apps and AI Agents</sub></td>
-<td align="right"><b>1,265</b></td>
+<td align="right"><b>1,266</b></td>
 <td align="right">184</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardMiniForMac"><b>AdguardTeam/AdGuardMiniForMac</b></a><br><sub>AdGuard Mini for macOS</sub></td>
-<td align="right"><b>1,198</b></td>
+<td align="right"><b>1,197</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
@@ -207,21 +207,21 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardDNS"><b>AdguardTeam/AdGuardDNS</b></a><br><sub>Public DNS resolver that protects you from ad trackers</sub></td>
-<td align="right"><b>978</b></td>
+<td align="right"><b>979</b></td>
 <td align="right">85</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForWindows"><b>AdguardTeam/AdguardForWindows</b></a><br><sub>AdGuard for Windows open bug tracker</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>926</b></td>
 <td align="right">87</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/modus-themes"><b>protesilaos/modus-themes</b></a><br><sub>Highly accessible themes for GNU Emacs, conforming with the highest standard for colour contrast between background and…</sub></td>
-<td align="right"><b>921</b></td>
+<td align="right"><b>922</b></td>
 <td align="right">78</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/denote"><b>protesilaos/denote</b></a><br><sub>Efficient file-naming scheme to organise files and write notes with Emacs</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">98</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -263,28 +263,28 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/ContentBlocker"><b>AdguardTeam/ContentBlocker</b></a><br><sub>Content blocking extension for Samsung Internet and Yandex Browser</sub></td>
-<td align="right"><b>780</b></td>
-<td align="right">159</td>
+<td align="right"><b>782</b></td>
+<td align="right">160</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/dmsl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmsl/anyplace"><b>dmsl/anyplace</b></a><br><sub>A free and open Indoor Navigation Service with superb accuracy!</sub></td>
 <td align="right"><b>753</b></td>
-<td align="right">317</td>
+<td align="right">316</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/silentsokolov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silentsokolov/django-admin-rangefilter"><b>silentsokolov/django-admin-rangefilter</b></a><br><sub>A Django app that lets you filter data by date range and numeric range in the admin UI</sub></td>
-<td align="right"><b>745</b></td>
-<td align="right">110</td>
+<td align="right"><b>744</b></td>
+<td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/blitzarx1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blitzarx1/egui_graphs"><b>blitzarx1/egui&#95;graphs</b></a><br><sub>Interactive graph visualization widget for rust powered by egui and petgraph</sub></td>
-<td align="right"><b>720</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">76</td>
 <td>Rust</td>
 </tr>

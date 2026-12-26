@@ -1205,8 +1205,8 @@
 | 555 | [kimsang-mok](https://github.com/kimsang-mok) <sub>&#64;kimsang-mok</sub> | **10** | 47 | <sub>Cambodia</sub> |
 | 556 | [Rostislav Nagimov](https://github.com/rostislavnagimov) <sub>&#64;rostislavnagimov</sub> | **10** | 45 | <sub>Phnom Penh</sub> |
 | 557 | [Antony](https://github.com/aintantony) <sub>&#64;aintantony</sub> | **10** | 39 | <sub>Phnom Penh, Cambodia</sub> |
-| 558 | [Hiem Sreynit](https://github.com/hiemsreynit) <sub>&#64;hiemsreynit</sub> | **10** | 38 | <sub>Phnom Penh, Cambodia</sub> |
-| 559 | [In Mean](https://github.com/inmean) <sub>&#64;inmean</sub> | **10** | 38 | <sub>Cambodia</sub> |
+| 558 | [In Mean](https://github.com/inmean) <sub>&#64;inmean</sub> | **10** | 39 | <sub>Cambodia</sub> |
+| 559 | [Hiem Sreynit](https://github.com/hiemsreynit) <sub>&#64;hiemsreynit</sub> | **10** | 38 | <sub>Phnom Penh, Cambodia</sub> |
 | 560 | [Nam Tola](https://github.com/it-tola) <sub>&#64;it-tola</sub> | **10** | 38 | <sub>Phnom Penh</sub> |
 | 561 | [Suoy Sovichea](https://github.com/sovichea99) <sub>&#64;sovichea99</sub> | **10** | 36 | <sub>Phnom Penh, Cambodia</sub> |
 | 562 | [Reginald Sourn](https://github.com/ReginaldSourn) <sub>&#64;ReginaldSourn</sub> | **10** | 31 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,459 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

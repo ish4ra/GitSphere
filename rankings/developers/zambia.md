@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">60</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -283,24 +283,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engineervix"><b>Victor Miti</b></a><br><sub>&#64;engineervix</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">128</td>
-<td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/chandachewe10"><img src="https://avatars.githubusercontent.com/u/82529756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chandachewe10"><b>Chanda Chewe</b></a><br><sub>&#64;chandachewe10</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">105</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Mutalenic"><img src="https://avatars.githubusercontent.com/u/19844175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutalenic"><b>Nicholas Mutale</b></a><br><sub>&#64;Mutalenic</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">84</td>
 <td><sub>Livingstone, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/engineervix"><img src="https://avatars.githubusercontent.com/u/7713776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engineervix"><b>Victor Miti</b></a><br><sub>&#64;engineervix</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">128</td>
+<td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1674,7 +1674,7 @@
 | Copperbelt | 4 | ▏ | #330 <a href="https://github.com/malama996">&#64;malama996</a> |
 | Solwezi | 4 | ▏ | #494 <a href="https://github.com/DanielC34">&#64;DanielC34</a> |
 | Kitwe Zambia | 4 | ▏ | #501 <a href="https://github.com/KMusonda">&#64;KMusonda</a> |
-| Livingstone | 3 | ▏ | #40 <a href="https://github.com/Mutalenic">&#64;Mutalenic</a> |
+| Livingstone | 3 | ▏ | #39 <a href="https://github.com/Mutalenic">&#64;Mutalenic</a> |
 | Africa | 3 | ▏ | #108 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |
 | Kabwe | 3 | ▏ | #253 <a href="https://github.com/mumbichishimba">&#64;mumbichishimba</a> |
 | Chingola | 3 | ▏ | #365 <a href="https://github.com/David3D-AndweM">&#64;David3D-AndweM</a> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,907 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 73 of 83 in round 1.
+- Organizations are excluded. 1,904 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 76 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

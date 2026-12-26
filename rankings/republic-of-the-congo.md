@@ -605,59 +605,59 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/persona"><b>Osiris-Balonga/persona</b></a><br><sub>API for coherent fictional people and synthetic portraits</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/Shadow8021.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shadow8021/darkwaves"><b>Shadow8021/darkwaves</b></a><br><sub>This is a minimal, proof-of-concept (PoC) ransomware and decryption tool designed for educational and research purposes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/hkfmz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hkfmz/monopoly_jeu"><b>hkfmz/monopoly&#95;jeu</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/DeepWaterStudios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeepWaterStudios/hack-recovery"><b>DeepWaterStudios/hack-recovery</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Astar-visualization-python"><b>Josephbakulikira/Astar-visualization-python</b></a><br><sub>Astar Visualization with pygame python</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/GoldHen"><b>chronoss09/GoldHen</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Flocking-Boid---Quadtree-Space-Partitioning"><b>Josephbakulikira/Flocking-Boid---Quadtree-Space-Partitioning</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Trimui-Smart-Pro-Themes"><b>chronoss09/Trimui-Smart-Pro-Themes</b></a><br><sub>Compilation des thèmes pour les consoles Trimui Smart Pro et Trimui Brick et à utilisé avec le Custom Firmware NextUI</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/persona"><b>Osiris-Balonga/persona</b></a><br><sub>API for coherent fictional people and synthetic portraits</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -737,13 +737,13 @@
 | No language detected | 11 | ██▍ | 364 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | HTML | 10 | ██▏ | 99 | #51 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
-| TypeScript | 5 | █ | 59 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
+| TypeScript | 5 | █ | 60 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
 | Go | 4 | ▉ | 94 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
 | PHP | 4 | ▉ | 65 | #19 <a href="https://github.com/hkfmz/monoShop">hkfmz/monoShop</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
 | Dart | 1 | ▎ | 10 | #56 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
 | C# | 1 | ▎ | 9 | #76 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
-| Java | 1 | ▎ | 8 | #85 <a href="https://github.com/hkfmz/monopoly_jeu">hkfmz/monopoly&#95;jeu</a> |
+| Java | 1 | ▎ | 8 | #86 <a href="https://github.com/hkfmz/monopoly_jeu">hkfmz/monopoly&#95;jeu</a> |
 | Ruby | 1 | ▎ | 7 | #92 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |
 
 </details>

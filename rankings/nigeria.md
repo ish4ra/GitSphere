@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;136k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;136k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
 
 </div>
 
@@ -144,15 +144,15 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/fuzzdb"><b>tennc/fuzzdb</b></a><br><sub>Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.</sub></td>
-<td align="right"><b>1,392</b></td>
+<td align="right"><b>1,391</b></td>
 <td align="right">615</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/FeezyHendrix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator"><b>FeezyHendrix/Insta-mass-account-creator</b></a> <sub>archived</sub><br><sub>Instagram Account Creator 2024 - Not Maintained</sub></td>
-<td align="right"><b>1,198</b></td>
-<td align="right">366</td>
+<td align="right"><b>1,199</b></td>
+<td align="right">365</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/OpesanyaAdebayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpesanyaAdebayo/systems-design"><b>OpesanyaAdebayo/systems-design</b></a><br><sub>All things systems design. Resources, Interview questions, e.t.c</sub></td>
 <td align="right"><b>1,065</b></td>
-<td align="right">221</td>
+<td align="right">220</td>
 <td>—</td>
 </tr>
 <tr>
@@ -179,15 +179,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
-<td align="right"><b>968</b></td>
-<td align="right">200</td>
+<td align="right"><b>970</b></td>
+<td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>955</b></td>
-<td align="right">163</td>
+<td align="right"><b>960</b></td>
+<td align="right">162</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/davidakpele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidakpele/wifi-densepose"><b>davidakpele/wifi-densepose</b></a><br><sub>Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enabl…</sub></td>
-<td align="right"><b>744</b></td>
+<td align="right"><b>748</b></td>
 <td align="right">218</td>
 <td>Python</td>
 </tr>

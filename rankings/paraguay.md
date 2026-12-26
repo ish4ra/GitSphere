@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Super-Blur"><b>PavelDoGreat/Super-Blur</b></a><br><sub>Screen and UI gaussian blur for Unity</sub></td>
-<td align="right"><b>1,075</b></td>
+<td align="right"><b>1,074</b></td>
 <td align="right">109</td>
 <td>HLSL</td>
 </tr>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/pwh-pwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwh-pwh/aiwechat-vercel"><b>pwh-pwh/aiwechat-vercel</b></a><br><sub>使用vercel的functions，将ai功能加入微信公众号</sub></td>
 <td align="right"><b>800</b></td>
-<td align="right">432</td>
+<td align="right">431</td>
 <td>Go</td>
 </tr>
 <tr>

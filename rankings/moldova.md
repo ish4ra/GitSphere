@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sighook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sighook/pixload"><b>sighook/pixload</b></a><br><sub>Image Payload Creating/Injecting tools</sub></td>
-<td align="right"><b>1,309</b></td>
+<td align="right"><b>1,308</b></td>
 <td align="right">251</td>
 <td>Perl</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/AddictedCS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddictedCS/soundfingerprinting"><b>AddictedCS/soundfingerprinting</b></a><br><sub>Open source audio fingerprinting in .NET. An efficient algorithm for acoustic fingerprinting written purely in C#.</sub></td>
-<td align="right"><b>1,047</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">203</td>
 <td>C#</td>
 </tr>
@@ -738,7 +738,7 @@
 | TypeScript | 8 | ███▊ | 1.7k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
 | D | 7 | ███▎ | 2.5k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
 | PHP | 7 | ███▎ | 1.1k | #22 <a href="https://github.com/matiaspub/bxApiDocs">matiaspub/bxApiDocs</a> |
-| C# | 5 | ██▍ | 2.4k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
+| C# | 5 | ██▍ | 2.3k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
 | Rust | 4 | █▉ | 2.4k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
 | Swift | 3 | █▍ | 448 | #40 <a href="https://github.com/andrei-zgirvaci/expo-stable-diffusion">andrei-zgirvaci/expo-stable-diffusion</a> |
 | Ruby | 2 | █ | 389 | #19 <a href="https://github.com/alisnic/nyny">alisnic/nyny</a> |

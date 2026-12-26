@@ -797,8 +797,8 @@
 | 163 | [Zuma](https://github.com/zymrytekabashi) <sub>&#64;zymrytekabashi</sub> | **12** | 26 | <sub>Kosovo</sub> |
 | 164 | [Enis Halimi](https://github.com/EnisHalimi) <sub>&#64;EnisHalimi</sub> | **12** | 19 | <sub>Kosovo</sub> |
 | 165 | [EltonPajaziti](https://github.com/EltonPajaziti) <sub>&#64;EltonPajaziti</sub> | **12** | 18 | <sub>Mitrovica, Kosovo</sub> |
-| 166 | [Ylljetë Kicaj](https://github.com/ylljetakicaj) <sub>&#64;ylljetakicaj</sub> | **12** | 15 | <sub>Kosovo</sub> |
-| 167 | [Arbnor Tasholli](https://github.com/arbnortasholli) <sub>&#64;arbnortasholli</sub> | **12** | 14 | <sub>Kosovo</sub> |
+| 166 | [Arbnor Tasholli](https://github.com/arbnortasholli) <sub>&#64;arbnortasholli</sub> | **12** | 15 | <sub>Kosovo</sub> |
+| 167 | [Ylljetë Kicaj](https://github.com/ylljetakicaj) <sub>&#64;ylljetakicaj</sub> | **12** | 15 | <sub>Kosovo</sub> |
 | 168 | [Bonin Ferizi](https://github.com/bonin1) <sub>&#64;bonin1</sub> | **12** | 12 | <sub>Kosovo</sub> |
 | 169 | [Esma Krasniqi](https://github.com/esmakrasniqi) <sub>&#64;esmakrasniqi</sub> | **12** | 12 | <sub>Pristina</sub> |
 | 170 | [Rigon](https://github.com/rigongr) <sub>&#64;rigongr</sub> | **12** | 11 | <sub>Kosova</sub> |

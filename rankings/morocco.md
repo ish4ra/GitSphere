@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
 
 </div>
 
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/project-management"><b>devaslanphp/project-management</b></a><br><sub>An open source Project management tool based on Laravel and Filament</sub></td>
-<td align="right"><b>1,095</b></td>
+<td align="right"><b>1,096</b></td>
 <td align="right">335</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Akramz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"><b>Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow</b></a><br><sub>Notes &amp; exercise solutions of Part I from the book: &quot;Hands-On ML with Scikit-Learn, Keras &amp; TensorFlow: Concepts, Tools…</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">423</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/meel-hd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meel-hd/lofi-engine"><b>meel-hd/lofi-engine</b></a><br><sub>Generate LoFi music on the go, offline and locally.</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">93</td>
 <td>Svelte</td>
 </tr>
@@ -173,21 +173,21 @@
 <td align="right">22</td>
 <td><img src="https://github.com/amranidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amranidev/scaffold-interface"><b>amranidev/scaffold-interface</b></a><br><sub>:rocket: A Smart CRUD Generator For Laravel</sub></td>
 <td align="right"><b>909</b></td>
-<td align="right">129</td>
+<td align="right">128</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/yassinebridi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassinebridi/serpl"><b>yassinebridi/serpl</b></a><br><sub>A simple terminal UI for search and replace, ala VS Code.</sub></td>
-<td align="right"><b>866</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/chadi0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadi0x/TheBigBrother"><b>chadi0x/TheBigBrother</b></a><br><sub>The Big Brother is a weaponized OSINT platform featuring username enumeration (473+ platforms), quad-vector visual inte…</sub></td>
-<td align="right"><b>803</b></td>
-<td align="right">120</td>
+<td align="right"><b>806</b></td>
+<td align="right">121</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/SilentGhostX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilentGhostX/HT-WPS-Breaker"><b>SilentGhostX/HT-WPS-Breaker</b></a><br><sub>HT-WPS Breaker (High Touch WPS Breaker)</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>733</b></td>
 <td align="right">361</td>
 <td>Shell</td>
 </tr>
@@ -227,24 +227,24 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
+<td align="right"><b>711</b></td>
+<td align="right">159</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Amsi-Killer"><b>ZeroMemoryEx/Amsi-Killer</b></a><br><sub>Lifetime AMSI bypass</sub></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">91</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/anasfik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasfik/openai"><b>anasfik/openai</b></a><br><sub>A typed OpenAI SDK for Dart and Flutter, with streaming and support for OpenAI-compatible providers.</sub></td>
-<td align="right"><b>666</b></td>
-<td align="right">226</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">32</td>
-<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
-<td align="right"><b>655</b></td>
-<td align="right">144</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/anasfik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasfik/openai"><b>anasfik/openai</b></a><br><sub>Unofficial typed Dart and Flutter SDK for the OpenAI API, with streaming, tool calling, multimodal features and OpenAI-…</sub></td>
+<td align="right"><b>666</b></td>
+<td align="right">227</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -746,7 +746,7 @@
 | Jupyter Notebook | 2 | █▏ | 1.4k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
 | Vue | 2 | █▏ | 1.4k | #21 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
 | Ruby | 2 | █▏ | 1.2k | #33 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
-| Dart | 2 | █▏ | 974 | #31 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
+| Dart | 2 | █▏ | 974 | #32 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | C | 2 | █▏ | 693 | #42 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
 | Kotlin | 1 | ▌ | 607 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |

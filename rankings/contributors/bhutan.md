@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi · 130 followers</sub></td>
+<td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi · 131 followers</sub></td>
 <td align="right"><b>2,215</b></td>
 <td align="right">1,716</td>
 <td align="right">271</td>
@@ -450,7 +450,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/Ravigiri2022"><img src="https://avatars.githubusercontent.com/u/100563783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ravigiri2022"><b>Ravi Giri</b></a><br><sub>&#64;Ravigiri2022 · 3 followers</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">60</td>
 <td align="right">2</td>
 <td align="right">1</td>

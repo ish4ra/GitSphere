@@ -122,23 +122,23 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
+<td align="right"><b>1,360</b></td>
+<td align="right">182</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-resources"><b>icerockdev/moko-resources</b></a><br><sub>Resources access for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
 <td align="right"><b>1,354</b></td>
 <td align="right">137</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">180</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">17</td>
 <td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>1,258</b></td>
-<td align="right">49</td>
+<td align="right"><b>1,283</b></td>
+<td align="right">51</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>991</b></td>
+<td align="right"><b>993</b></td>
 <td align="right">75</td>
 <td>Rust</td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/kmmbvnr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmmbvnr/django-jenkins"><b>kmmbvnr/django-jenkins</b></a><br><sub>Plug and play continuous integration with django and jenkins</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">273</td>
 <td>Python</td>
 </tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/desktop"><b>raindropio/desktop</b></a><br><sub>Official Raindrop.io Desktop App</sub></td>
-<td align="right"><b>715</b></td>
-<td align="right">79</td>
+<td align="right"><b>717</b></td>
+<td align="right">80</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/android"><b>raindropio/android</b></a><br><sub>Official Raindrop.io mobile app for Android</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>672</b></td>
 <td align="right">100</td>
 <td>JavaScript</td>
 </tr>
@@ -740,7 +740,7 @@
 | Shell | 6 | ███ | 8.2k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
 | Swift | 4 | ██ | 4.3k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | Go | 4 | ██ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
-| Rust | 4 | ██ | 2.0k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
+| Rust | 4 | ██ | 2.1k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | Java | 4 | ██ | 1.6k | #36 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | PHP | 4 | ██ | 1.1k | #45 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |

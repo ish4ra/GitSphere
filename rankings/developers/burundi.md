@@ -1034,7 +1034,7 @@
 | 392 | [Muco Tresor](https://github.com/Muco-Tresor) <sub>&#64;Muco-Tresor</sub> | **0** | 25 | <sub>Bujumbura</sub> |
 | 393 | [Dobingar Vincent](https://github.com/VincentDobingar) <sub>&#64;VincentDobingar</sub> | **0** | 23 | <sub>Burundi</sub> |
 | 394 | [Irankunda Steve](https://github.com/irankunda-Steve) <sub>&#64;irankunda-Steve</sub> | **0** | 21 | <sub>Burundi</sub> |
-| 395 | [NDIHOKUBWAYO Eric](https://github.com/CodeLearner2024) <sub>&#64;CodeLearner2024</sub> | **0** | 19 | <sub>Bujumbura, Burundi</sub> |
+| 395 | [NDIHOKUBWAYO Eric](https://github.com/CodeLearner2024) <sub>&#64;CodeLearner2024</sub> | **0** | 20 | <sub>Bujumbura, Burundi</sub> |
 | 396 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **0** | 18 | <sub>Burundi</sub> |
 | 397 | [Willy Niyuru](https://github.com/Willy-Dev239) <sub>&#64;Willy-Dev239</sub> | **0** | 17 | <sub>Bujumbura, Burundi</sub> |
 | 398 | [Ndayikeze Apollinaire](https://github.com/Ndayike) <sub>&#64;Ndayike</sub> | **0** | 15 | <sub>Burundi</sub> |

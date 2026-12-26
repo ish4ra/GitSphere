@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Nehal-Bhautoo"><img src="https://avatars.githubusercontent.com/u/66138528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nehal-Bhautoo"><b>Nehal Bhautoo</b></a><br><sub>&#64;Nehal-Bhautoo</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">18</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -814,7 +814,7 @@
 | 180 | [Bhovanen Murday](https://github.com/jevin31) <sub>&#64;jevin31</sub> | **11** | 6 | <sub>Mauritius</sub> |
 | 181 | [Zakiyyah Doomun Khan](https://github.com/zakizkhan) <sub>&#64;zakizkhan</sub> | **11** | 1 | <sub>Mauritius</sub> |
 | 182 | [Noel S Jacob](https://github.com/noelsj007) <sub>&#64;noelsj007</sub> | **10** | 46 | <sub>Curepipe Mauritius</sub> |
-| 183 | [Jordan Bienvenue](https://github.com/JordanBienvenue) <sub>&#64;JordanBienvenue</sub> | **10** | 37 | <sub>Trou D&#39;eau Douce , Mauritius</sub> |
+| 183 | [Jordan Bienvenue](https://github.com/JordanBienvenue) <sub>&#64;JordanBienvenue</sub> | **10** | 38 | <sub>Trou D&#39;eau Douce , Mauritius</sub> |
 | 184 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **10** | 29 | <sub>Mauritius</sub> |
 | 185 | [tangy.](https://github.com/mrugtangy) <sub>&#64;mrugtangy</sub> | **10** | 27 | <sub>Mauritius</sub> |
 | 186 | [Clement Kerneur](https://github.com/ClementKerneur) <sub>&#64;ClementKerneur</sub> | **10** | 26 | <sub>Mauritius</sub> |
@@ -989,10 +989,10 @@
 | 347 | [Rajin](https://github.com/rajin) <sub>&#64;rajin</sub> | **4** | 11 | <sub>Mauritius</sub> |
 | 348 | [Couderc](https://github.com/Judapriest) <sub>&#64;Judapriest</sub> | **4** | 10 | <sub>Mauritius</sub> |
 | 349 | [Geervesh Peenith](https://github.com/Geervesh) <sub>&#64;Geervesh</sub> | **4** | 9 | <sub>Mauritius</sub> |
-| 350 | [Reean](https://github.com/reeantencamah) <sub>&#64;reeantencamah</sub> | **4** | 9 | <sub>Mauritius</sub> |
-| 351 | [SALLAH Jean-Paul](https://github.com/SALLAH-JP) <sub>&#64;SALLAH-JP</sub> | **4** | 9 | <sub>Maurice, Bean-Bassin</sub> |
-| 352 | [Atimbang Nkanu](https://github.com/atimbang) <sub>&#64;atimbang</sub> | **4** | 8 | <sub>Mauritius</sub> |
-| 353 | [Harsh Bachun](https://github.com/harshbachun) <sub>&#64;harshbachun</sub> | **4** | 8 | <sub>Mauritius</sub> |
+| 350 | [Harsh Bachun](https://github.com/harshbachun) <sub>&#64;harshbachun</sub> | **4** | 9 | <sub>Mauritius</sub> |
+| 351 | [Reean](https://github.com/reeantencamah) <sub>&#64;reeantencamah</sub> | **4** | 9 | <sub>Mauritius</sub> |
+| 352 | [SALLAH Jean-Paul](https://github.com/SALLAH-JP) <sub>&#64;SALLAH-JP</sub> | **4** | 9 | <sub>Maurice, Bean-Bassin</sub> |
+| 353 | [Atimbang Nkanu](https://github.com/atimbang) <sub>&#64;atimbang</sub> | **4** | 8 | <sub>Mauritius</sub> |
 | 354 | [Leon Vismer](https://github.com/lvismer) <sub>&#64;lvismer</sub> | **4** | 8 | <sub>Mauritius</sub> |
 | 355 | [Pareeksheet Dumree](https://github.com/shubhamdumree) <sub>&#64;shubhamdumree</sub> | **4** | 8 | <sub>Port-Louis, Mauritius</sub> |
 | 356 | [Tegarassen](https://github.com/Tegarassen) <sub>&#64;Tegarassen</sub> | **4** | 8 | <sub>Mauritius</sub> |
@@ -1016,7 +1016,7 @@
 | 374 | [Wafi](https://github.com/Wafix) <sub>&#64;Wafix</sub> | **4** | 0 | <sub>Mauritius</sub> |
 | 375 | [Girish Gopaul](https://github.com/giriss) <sub>&#64;giriss</sub> | **3** | 111 | <sub>Mauritius</sub> |
 | 376 | [Joseph Jonathan COLLET](https://github.com/Dykel) <sub>&#64;Dykel</sub> | **3** | 102 | <sub>R1308, Cascade Jean Louis, Maur…</sub> |
-| 377 | [Jules Mevaa](https://github.com/jules2m1998) <sub>&#64;jules2m1998</sub> | **3** | 98 | <sub>Quatre borne, Mauritius</sub> |
+| 377 | [Jules Mevaa](https://github.com/jules2m1998) <sub>&#64;jules2m1998</sub> | **3** | 99 | <sub>Quatre borne, Mauritius</sub> |
 | 378 | [Daniel Githiomi](https://github.com/danielgithiomi) <sub>&#64;danielgithiomi</sub> | **3** | 55 | <sub>Grand Baie, Mauritius</sub> |
 | 379 | [FANHATCHA](https://github.com/FANHATCHA) <sub>&#64;FANHATCHA</sub> | **3** | 51 | <sub>Albion, Mauritius</sub> |
 | 380 | [Amin Al-Ali Al-Darwish](https://github.com/aminalali8) <sub>&#64;aminalali8</sub> | **3** | 47 | <sub>Mauritius</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
 
 </div>
 
@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/onthespot"><b>casualsnek/onthespot</b></a><br><sub>qt based music downloader written in python</sub></td>
-<td align="right"><b>1,253</b></td>
+<td align="right"><b>1,252</b></td>
 <td align="right">223</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bishwaghimire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bishwaghimire/ai-learning-roadmaps"><b>bishwaghimire/ai-learning-roadmaps</b></a><br><sub>A complete, structured hub for learning Artificial Intelligence — covering AI, Machine Learning, Deep Learning, and Dat…</sub></td>
-<td align="right"><b>1,241</b></td>
+<td align="right"><b>1,244</b></td>
 <td align="right">142</td>
 <td>—</td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/antigem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antigem/antigem"><b>antigem/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding…</sub></td>
-<td align="right"><b>1,045</b></td>
-<td align="right">309</td>
+<td align="right"><b>1,114</b></td>
+<td align="right">337</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Prajwal100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10"><b>Prajwal100/Complete-Ecommerce-in-laravel-10</b></a><br><sub>Complete E-commerce Website in Laravel 10 - Full-featured eCommerce solution with modern UI, admin panel, PayPal integr…</sub></td>
-<td align="right"><b>1,024</b></td>
+<td align="right"><b>1,025</b></td>
 <td align="right">562</td>
 <td>PHP</td>
 </tr>
@@ -117,34 +117,34 @@
 <td align="right">14</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/Top-AI-Tools"><b>ghimiresunil/Top-AI-Tools</b></a><br><sub>Curated list of AI Tools</sub></td>
 <td align="right"><b>966</b></td>
-<td align="right">807</td>
+<td align="right">835</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/dondai1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dondai1234/master-fetch"><b>dondai1234/master-fetch</b></a><br><sub>MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no AP…</sub></td>
-<td align="right"><b>911</b></td>
-<td align="right">80</td>
+<td align="right"><b>912</b></td>
+<td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/youtube_player_flutter"><b>sarbagyastha/youtube&#95;player&#95;flutter</b></a><br><sub>A Flutter plugin for inline playback or streaming of YouTube videos using the official iFrame Player API.</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">1,007</td>
+<td align="right">1,005</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>Receipt OCR: turn receipt photos into structured JSON with vision LLMs. CLI, library and API for any OpenAI-compatible…</sub></td>
-<td align="right"><b>776</b></td>
-<td align="right">92</td>
+<td align="right"><b>777</b></td>
+<td align="right">93</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing"><b>ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing</b></a><br><sub>LLM-PowerHouse: Unleash LLMs&#39; potential through curated tutorials, best practices, and ready-to-use code for custom tra…</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">125</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -738,13 +738,13 @@
 | Rust | 11 | ████▉ | 2.7k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
 | No language detected | 10 | ████▌ | 4.9k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
 | TypeScript | 8 | ███▌ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
-| Kotlin | 4 | █▊ | 3.9k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
+| Kotlin | 4 | █▊ | 4.0k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | PHP | 4 | █▊ | 1.8k | #13 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
 | HTML | 4 | █▊ | 1.4k | #25 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▍ | 1.1k | #32 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
 | Go | 2 | ▉ | 966 | #24 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
 | Shell | 1 | ▌ | 1.1k | #11 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
-| Jupyter Notebook | 1 | ▌ | 734 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
+| Jupyter Notebook | 1 | ▌ | 735 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | PowerShell | 1 | ▌ | 451 | #26 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
 | Svelte | 1 | ▌ | 434 | #30 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
 | CSS | 1 | ▌ | 218 | #74 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |

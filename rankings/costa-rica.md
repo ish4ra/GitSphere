@@ -39,15 +39,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/crsolver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crsolver/claude-pxl"><b>crsolver/claude-pxl</b></a></td>
-<td align="right"><b>791</b></td>
-<td align="right">101</td>
+<td align="right"><b>794</b></td>
+<td align="right">102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/mas-talento"><b>Klerith/mas-talento</b></a><br><sub>Repositorio con las hojas de atajo y presentaciones de mis cursos</sub></td>
 <td align="right"><b>758</b></td>
-<td align="right">207</td>
+<td align="right">208</td>
 <td>JavaScript</td>
 </tr>
 <tr>

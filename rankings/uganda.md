@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/godanaemiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godanaemiru/receipes-app"><b>godanaemiru/receipes-app</b></a></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
@@ -633,45 +633,45 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/regist"><b>Hussseinkizz/regist</b></a><br><sub>A declarative, human readable and friendly syntax sugar for regex.</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Alidon256.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alidon256/Hau"><b>Alidon256/Hau</b></a><br><sub>Hau is a Kotlin Multiplatform UI toolkit for building chat applications with elegance and simplicity.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Chemistry2i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemistry2i/agribuddy-uganda"><b>Chemistry2i/agribuddy-uganda</b></a><br><sub>Tired of juggling spreadsheets and paperwork? Agribuddy-Uganda simplifies the complexities of running a modern farm. Ou…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/mango_app"><b>wkambale/mango&#95;app</b></a><br><sub>This is a web application that detects damages on mangoes using a TensorFlow model with Django as the frontend framewor…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-php"><b>sparkplug/momoapi-php</b></a><br><sub>MTN MoMo API Library for PHP</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">18</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2025"><b>Ronlin1/2025</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/regist"><b>Hussseinkizz/regist</b></a><br><sub>A declarative, human readable and friendly syntax sugar for regex.</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 33 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
-| JavaScript | 14 | ███▍ | 819 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
+| JavaScript | 14 | ███▍ | 820 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | PHP | 11 | ██▋ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
-| TypeScript | 9 | ██▏ | 326 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
+| TypeScript | 9 | ██▏ | 327 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | C | 4 | █ | 306 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | HTML | 4 | █ | 231 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | No language detected | 4 | █ | 178 | #40 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |

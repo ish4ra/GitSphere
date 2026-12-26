@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/dankadr"><img src="https://avatars.githubusercontent.com/u/24355711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankadr"><b>dankadr</b></a><br><sub>&#64;dankadr · 1 followers</sub></td>
-<td align="right"><b>827</b></td>
-<td align="right">624</td>
-<td align="right">193</td>
+<td align="right"><b>841</b></td>
+<td align="right">634</td>
+<td align="right">197</td>
 <td align="right">5</td>
 <td align="right">0</td>
 </tr>
@@ -306,7 +306,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **529** | #1 |
 | 🥈 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **242** | #3 |
-| 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **193** | #2 |
+| 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **197** | #2 |
 | 4 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **15** | #7 |
 | 5 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **10** | #4 |
 | 6 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;123k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;123k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/oneHamidreza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneHamidreza/MeowBottomNavigation"><b>oneHamidreza/MeowBottomNavigation</b></a><br><sub>Android Meow Bottm Navigation</sub></td>
-<td align="right"><b>1,436</b></td>
+<td align="right"><b>1,435</b></td>
 <td align="right">210</td>
 <td>Kotlin</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/seramo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seramo/v2ray-config-modifier"><b>seramo/v2ray-config-modifier</b></a><br><sub>A web-based tool to generate V2Ray configurations for multiple IP addresses or ranges, supporting VMESS, VLESS, WireGua…</sub></td>
-<td align="right"><b>1,347</b></td>
+<td align="right"><b>1,349</b></td>
 <td align="right">74</td>
 <td>JavaScript</td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/barnamenevisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnamenevisi/free-resources"><b>barnamenevisi/free-resources</b></a><br><sub>آرشیو منابع رایگان آموزش برنامه نویسی به زبان فارسی ( هر کسی باید بتونه برنامه نویسی رو یاد بگیره، مهم نیست پول داره یا…</sub></td>
-<td align="right"><b>1,313</b></td>
-<td align="right">118</td>
+<td align="right"><b>1,315</b></td>
+<td align="right">119</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/f4rih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f4rih/websploit"><b>f4rih/websploit</b></a><br><sub>Websploit is a high level MITM framework</sub></td>
-<td align="right"><b>1,260</b></td>
+<td align="right"><b>1,262</b></td>
 <td align="right">296</td>
 <td>Python</td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller"><b>HirbodBehnam/MTProtoProxyInstaller</b></a><br><sub>One-click script to install MTProto Proxy server on CentOS, Ubuntu and Debian</sub></td>
 <td align="right"><b>1,213</b></td>
-<td align="right">220</td>
+<td align="right">219</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>1,025</b></td>
-<td align="right">74</td>
+<td align="right"><b>1,042</b></td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/shetabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shetabit/payment"><b>shetabit/payment</b></a><br><sub>simple laravel payment package , supports multiple drivers</sub></td>
-<td align="right"><b>961</b></td>
+<td align="right"><b>962</b></td>
 <td align="right">155</td>
 <td>PHP</td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/niyumard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niyumard/Doom-Emacs-Cheat-Sheet"><b>niyumard/Doom-Emacs-Cheat-Sheet</b></a><br><sub>This is a cheat sheet for doom emacs, mostly from the guides I see online.</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">71</td>
 <td>—</td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/MatinGhanbari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatinGhanbari/v2ray-configs"><b>MatinGhanbari/v2ray-configs</b></a><br><sub>♾️ Free V2ray Configs, Updating Every 15 minutes.</sub></td>
 <td align="right"><b>734</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -263,15 +263,15 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/VahidN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VahidN/iTextSharp.LGPLv2.Core"><b>VahidN/iTextSharp.LGPLv2.Core</b></a><br><sub>iTextSharp.LGPLv2.Core is an unofficial port of the last LGPL version of the iTextSharp (V4.1.6) to .NET Core</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>677</b></td>
 <td align="right">167</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/JalaliDatePicker"><b>majidh1/JalaliDatePicker</b></a><br><sub>A lightweight and simple jalali datepicker. powerful javascript datepicker with no dependencies</sub></td>
-<td align="right"><b>671</b></td>
-<td align="right">90</td>
+<td align="right"><b>670</b></td>
+<td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>

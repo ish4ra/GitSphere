@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/entsoereng"><img src="https://avatars.githubusercontent.com/u/147482786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/entsoereng"><b>Mokonyana Ntsoereng</b></a><br><sub>&#64;entsoereng</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>Lesotho</sub></td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
 
 </div>
 
@@ -159,14 +159,14 @@
 <td align="right">20</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/OpenFBX"><b>nem0/OpenFBX</b></a> <sub>archived</sub><br><sub>Lightweight open source FBX importer</sub></td>
 <td align="right"><b>1,356</b></td>
-<td align="right">154</td>
+<td align="right">153</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mauron85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauron85/react-native-background-geolocation"><b>mauron85/react-native-background-geolocation</b></a><br><sub>Background and foreground geolocation plugin for React Native. Tracks user when app is running in background.</sub></td>
-<td align="right"><b>1,350</b></td>
-<td align="right">555</td>
+<td align="right"><b>1,349</b></td>
+<td align="right">553</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -179,28 +179,28 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
-<td align="right"><b>1,186</b></td>
-<td align="right">321</td>
+<td align="right"><b>1,188</b></td>
+<td align="right">324</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,118</b></td>
+<td align="right"><b>1,120</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/mkottman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkottman/AndroLua"><b>mkottman/AndroLua</b></a><br><sub>Lua and LuaJava ported to Android</sub></td>
-<td align="right"><b>1,116</b></td>
+<td align="right"><b>1,115</b></td>
 <td align="right">302</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/EasyNotes"><b>Kin69/EasyNotes</b></a><br><sub>EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.</sub></td>
-<td align="right"><b>1,115</b></td>
+<td align="right"><b>1,113</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/polodarb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polodarb/GMS-Flags"><b>polodarb/GMS-Flags</b></a> <sub>archived</sub><br><sub>GMS Flags is a tool for changing parameters in Google services to activate or deactivate certain functionality in Googl…</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>965</b></td>
 <td align="right">26</td>
 <td>Kotlin</td>
 </tr>
@@ -243,13 +243,13 @@
 <td align="right">32</td>
 <td><img src="https://github.com/adrianmihalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianmihalko/raspberrypiwireguard"><b>adrianmihalko/raspberrypiwireguard</b></a><br><sub>Install and configure WireGuard on Raspberry Pi (and others)</sub></td>
 <td align="right"><b>854</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/slatinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slatinsky/DiscordChatExporter-frontend"><b>slatinsky/DiscordChatExporter-frontend</b></a><br><sub>Browse json files exported by Tyrrrz/DiscordChatExporter in familiar discord like user interface</sub></td>
-<td align="right"><b>845</b></td>
+<td align="right"><b>847</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
 </tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lalinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalinsky/zio"><b>lalinsky/zio</b></a><br><sub>Async I/O framework for Zig</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">59</td>
+<td align="right"><b>728</b></td>
+<td align="right">60</td>
 <td>Zig</td>
 </tr>
 <tr>
@@ -313,27 +313,27 @@
 <td align="right">42</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
 <td align="right"><b>689</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/henrichg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrichg/PhoneProfilesPlus"><b>henrichg/PhoneProfilesPlus</b></a><br><sub>Profile manager for Android - event triggered</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-SMS-Messenger"><b>SimpleMobileTools/Simple-SMS-Messenger</b></a><br><sub>An easy and quick way of managing SMS and MMS messages without ads.</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">227</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/kinetics"><b>ckissi/kinetics</b></a><br><sub>A library of interface animations built on spring physics instead of fixed-duration easing.</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>658</b></td>
 <td align="right">63</td>
 <td>HTML</td>
 </tr>
@@ -749,7 +749,7 @@
 | CSS | 2 | ▊ | 808 | #86 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
 | Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
-| Zig | 1 | ▍ | 723 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
+| Zig | 1 | ▍ | 728 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
 | Shell | 1 | ▍ | 553 | #55 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
 | Assembly | 1 | ▍ | 475 | #72 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
 | Objective-C | 1 | ▍ | 396 | #89 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |

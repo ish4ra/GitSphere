@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,52 +388,52 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/kinetiframe"><b>DonnC/kinetiframe</b></a><br><sub>Free, open-source 2D animation studio for Android: frame-by-frame drawing, rigged actors, recorded performances and cam…</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">11</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-rte-extensions"><b>Ju99ernaut/grapesjs-rte-extensions</b></a><br><sub>Extends the grapesjs built-in rich text editor</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ivanov660.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanov660/SimpleDataManager"><b>ivanov660/SimpleDataManager</b></a><br><sub>Простой менеджер данных</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/raczw"><b>tonderaikawere/raczw</b></a><br><sub>Redemption Apostolic Church (RAC) Website is a modern church website built with Next.js App Router, React, TailwindCSS,…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/nketabaptistchurch"><b>tonderaikawere/nketabaptistchurch</b></a><br><sub>Nketa 8 Baptist Church Community Hub is a modern, responsive church website for Nketa 8 Baptist Church that is located…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/tonderaikawere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonderaikawere/whitelionslegacies"><b>tonderaikawere/whitelionslegacies</b></a><br><sub>React website for White Lions Legacies: car listings, blog, cart &amp; checkout.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-script-editor"><b>Ju99ernaut/grapesjs-script-editor</b></a><br><sub>Edit or attach script to selected component</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/kinetiframe"><b>DonnC/kinetiframe</b></a><br><sub>Free, open-source 2D animation studio for Android: frame-by-frame drawing, rigged actors, recorded performances and cam…</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/awesome-crewai"><b>zinyando/awesome-crewai</b></a><br><sub>A list of CrewAI resources</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">22</td>
+<td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
@@ -742,9 +742,9 @@
 | 1C Enterprise | 1 | ▎ | 117 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 61 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #32 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
-| Kotlin | 1 | ▎ | 28 | #53 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | CSS | 1 | ▎ | 27 | #69 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
 | Jupyter Notebook | 1 | ▎ | 27 | #61 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
+| Kotlin | 1 | ▎ | 27 | #59 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | Java | 1 | ▎ | 23 | #94 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
 
 </details>
@@ -756,7 +756,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 110 multi-repository owners are queued for expansion.
-- **Location discovery:** term 50 of 66 in round 1.
+- **Location discovery:** term 53 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/IOS-DIAG-FILES-OPEN-SOURCES"><b>gsmadjaa05/IOS-DIAG-FILES-OPEN-SOURCES</b></a><br><sub>HOW TO USE THESE FILES TO ENTER PURPLE MODE COMMANDS ARE IN HELP.txt file thanks subscribe me :</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>—</td>
 </tr>
 <tr>

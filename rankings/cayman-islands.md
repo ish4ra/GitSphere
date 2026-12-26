@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/paean-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paean-ai/deeptide"><b>paean-ai/deeptide</b></a><br><sub>Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent</sub></td>
 <td align="right"><b>1,112</b></td>
-<td align="right">142</td>
+<td align="right">140</td>
 <td>Rust</td>
 </tr>
 <tr>

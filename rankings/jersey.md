@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/papapitufo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/papapitufo/atlas"><b>papapitufo/atlas</b></a><br><sub>Claude Code plugin: see a codebase as nested boxes, and what changed</sub></td>
-<td align="right"><b>966</b></td>
-<td align="right">71</td>
+<td align="right"><b>997</b></td>
+<td align="right">78</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/meta-ads-designer"><b>aievolutionpl/meta-ads-designer</b></a><br><sub>AI agent skill for agency-grade Meta &amp; social media ads — precision typography, 3D lettering, floating depth, product &amp;…</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Java | 15 | ████████ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
 | JavaScript | 15 | ████████ | 1.4k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
-| Python | 13 | ██████▉ | 365 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| Python | 13 | ██████▉ | 366 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
 | TypeScript | 8 | ████▎ | 217 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
 | PHP | 8 | ████▎ | 68 | #39 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
 | No language detected | 7 | ███▊ | 132 | #19 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |

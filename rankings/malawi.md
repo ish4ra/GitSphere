@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool"><b>Iankulani/Accurate-Cyber-Defense-Assembly-Tool</b></a><br><sub>Accurate-Cyber-Defense-Assembly-Tool is a lightweight, high-performance cybersecurity utility developed using Assembly…</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">7</td>
 <td>Assembly</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Iankulani"><b>Iankulani/Iankulani</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>41</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
@@ -108,22 +108,22 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Box-Beta-Version"><b>Iankulani/Accurate-Cyber-Box-Beta-Version</b></a><br><sub>Accurate-Cyber-Box – Beta Version is an advanced cybersecurity readiness platform designed to strengthen defensive capa…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/baobab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baobab/mateme"><b>baobab/mateme</b></a><br><sub>Patient registration and outpatient diagnosis system to be used with OpenMRS</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">20</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Accurate-Cyber-Box-Beta-Version"><b>Iankulani/Accurate-Cyber-Box-Beta-Version</b></a><br><sub>Accurate-Cyber-Box – Beta Version is an advanced cybersecurity readiness platform designed to strengthen defensive capa…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/Iankulani-Iankulani"><b>Iankulani/Iankulani-Iankulani</b></a><br><sub>Hello, World! I&#39;m &#64;Iankulani</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
@@ -732,9 +732,9 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 29 | ████████ | 441 | #5 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
+| Python | 29 | ████████ | 442 | #5 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
 | JavaScript | 11 | ███ | 287 | #1 <a href="https://github.com/ngomile/anigrab">ngomile/anigrab</a> |
-| No language detected | 10 | ██▊ | 199 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
+| No language detected | 10 | ██▊ | 202 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
 | Go | 7 | █▉ | 210 | #3 <a href="https://github.com/zikani03/groupby">zikani03/groupby</a> |
 | Rust | 6 | █▋ | 134 | #4 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
 | PHP | 6 | █▋ | 85 | #16 <a href="https://github.com/tnmdevs/ussd">tnmdevs/ussd</a> |
@@ -745,7 +745,7 @@
 | C++ | 3 | ▉ | 43 | #23 <a href="https://github.com/StevenKamwaza/weather-staion-iot">StevenKamwaza/weather-staion-iot</a> |
 | C# | 3 | ▉ | 37 | #40 <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo">StevenKamwaza/RoleBaseAuthAPI&#95;Demo</a> |
 | Ruby | 2 | ▌ | 78 | #10 <a href="https://github.com/baobab/bart">baobab/bart</a> |
-| Assembly | 1 | ▎ | 45 | #9 <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool">Iankulani/Accurate-Cyber-Defense-Assemb…</a> |
+| Assembly | 1 | ▎ | 47 | #9 <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool">Iankulani/Accurate-Cyber-Defense-Assemb…</a> |
 | Lua | 1 | ▎ | 26 | #20 <a href="https://github.com/mitosisX/Limer-Limekit">mitosisX/Limer-Limekit</a> |
 | Vue | 1 | ▎ | 15 | #34 <a href="https://github.com/zikani03/papermaker">zikani03/papermaker</a> |
 | Jupyter Notebook | 1 | ▎ | 13 | #43 <a href="https://github.com/michsethowusu/kasanoma">michsethowusu/kasanoma</a> |

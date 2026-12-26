@@ -984,8 +984,8 @@
 | 342 | [Vegard Stenhjem Hagen](https://github.com/vehagn) <sub>&#64;vehagn</sub> | **121** | 62 | <sub>Oslo</sub> |
 | 343 | [Nichlas Wærnes Andersen](https://github.com/itsnwa) <sub>&#64;itsnwa</sub> | **121** | 45 | <sub>Oslo, Norway</sub> |
 | 344 | [Jan Ketil Skanke &#91;MVP&#93;](https://github.com/JankeSkanke) <sub>&#64;JankeSkanke</sub> | **121** | 26 | <sub>Oslo, Norway</sub> |
-| 345 | [Alexander Refsum Jensenius](https://github.com/alexarje) <sub>&#64;alexarje</sub> | **120** | 73 | <sub>Oslo</sub> |
-| 346 | [Rodolfo Oliveira](https://github.com/roliveira) <sub>&#64;roliveira</sub> | **120** | 5 | <sub>Bergen, Norway</sub> |
+| 345 | [Rodolfo Oliveira](https://github.com/roliveira) <sub>&#64;roliveira</sub> | **121** | 5 | <sub>Bergen, Norway</sub> |
+| 346 | [Alexander Refsum Jensenius](https://github.com/alexarje) <sub>&#64;alexarje</sub> | **120** | 73 | <sub>Oslo</sub> |
 | 347 | [Mats Jun Larsen](https://github.com/junlarsen) <sub>&#64;junlarsen</sub> | **119** | 26 | <sub>Norway</sub> |
 | 348 | [Dan Quintana](https://github.com/dsquintana) <sub>&#64;dsquintana</sub> | **119** | 17 | <sub>Oslo, Norway</sub> |
 | 349 | [Konstantin Stadler](https://github.com/konstantinstadler) <sub>&#64;konstantinstadler</sub> | **119** | 9 | <sub>Trondheim, Norway</sub> |

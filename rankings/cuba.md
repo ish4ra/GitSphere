@@ -433,7 +433,7 @@
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/hulk"><b>matcom/hulk</b></a><br><sub>Reference definition for the HULK language.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">4</td>
-<td>HTML</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -736,13 +736,13 @@
 | Shell | 8 | ██▌ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
 | TypeScript | 7 | ██▏ | 200 | #22 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
+| Rust | 6 | █▉ | 603 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
 | No language detected | 6 | █▉ | 427 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Dart | 6 | █▉ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
 | C++ | 5 | █▌ | 790 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
-| Rust | 5 | █▌ | 580 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
 | C# | 5 | █▌ | 183 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Java | 5 | █▌ | 139 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
-| HTML | 4 | █▎ | 412 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
+| HTML | 3 | ▉ | 389 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | PHP | 3 | ▉ | 104 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
 | CSS | 3 | ▉ | 82 | #26 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
 | TeX | 2 | ▋ | 80 | #23 <a href="https://github.com/matcom/dm">matcom/dm</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;54k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;54k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
 
 </div>
 
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,336</b></td>
-<td align="right">93</td>
+<td align="right"><b>1,338</b></td>
+<td align="right">94</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/Leaked-Credentials"><b>h4x0r-dz/Leaked-Credentials</b></a><br><sub>how to look for Leaked Credentials !</sub></td>
-<td align="right"><b>1,175</b></td>
+<td align="right"><b>1,174</b></td>
 <td align="right">153</td>
 <td>—</td>
 </tr>
@@ -82,20 +82,20 @@
 <td align="right">9</td>
 <td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/Evil-Droid"><b>M4sc3r4n0/Evil-Droid</b></a></td>
 <td align="right"><b>1,101</b></td>
-<td align="right">457</td>
+<td align="right">459</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/aissat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aissat/easy_localization"><b>aissat/easy&#95;localization</b></a><br><sub>Easy and Fast internationalizing your Flutter Apps</sub></td>
-<td align="right"><b>1,052</b></td>
-<td align="right">378</td>
+<td align="right"><b>1,050</b></td>
+<td align="right">377</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/pro-sidebar-template"><b>azouaoui-med/pro-sidebar-template</b></a><br><sub>Responsive layout with advanced sidebar menu built with SCSS and vanilla Javascript</sub></td>
-<td align="right"><b>1,012</b></td>
+<td align="right"><b>1,013</b></td>
 <td align="right">440</td>
 <td>HTML</td>
 </tr>
@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/SamBelkacem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamBelkacem/AI-ML-cheatsheets"><b>SamBelkacem/AI-ML-cheatsheets</b></a><br><sub>Cheatsheets for AI and Machine Learning</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>746</b></td>
 <td align="right">245</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
-<td align="right"><b>689</b></td>
-<td align="right">111</td>
+<td align="right"><b>702</b></td>
+<td align="right">116</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/emotion-recognition-using-speech"><b>x4nth055/emotion-recognition-using-speech</b></a><br><sub>Building and training Speech Emotion Recognizer that predicts human emotions using Python, Sci-kit learn and Keras</sub></td>
-<td align="right"><b>688</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">250</td>
 <td>Python</td>
 </tr>

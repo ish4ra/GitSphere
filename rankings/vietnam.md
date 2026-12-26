@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;504k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;504k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
 
 </div>
 
@@ -502,35 +502,35 @@
 <td align="right">69</td>
 <td><img src="https://github.com/hoang8f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoang8f/android-flat-button"><b>hoang8f/android-flat-button</b></a><br><sub>FButton - a flat button library for Android</sub></td>
 <td align="right"><b>1,388</b></td>
-<td align="right">315</td>
+<td align="right">314</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/chnirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chnirt/nestjs-graphql-best-practice"><b>chnirt/nestjs-graphql-best-practice</b></a> <sub>archived</sub><br><sub>NestJS (Express + TypeORM + GraphQL + MongoDB) codebase containing real world examples (CRUD, auth, advanced patterns,…</sub></td>
-<td align="right"><b>1,369</b></td>
+<td align="right"><b>1,368</b></td>
 <td align="right">238</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
+<td align="right"><b>1,362</b></td>
+<td align="right">302</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/clean-architecture-dotnet"><b>thangchung/clean-architecture-dotnet</b></a><br><sub>🕸 Yet Another .NET Clean Architecture, but for Microservices project. It uses Minimal Clean Architecture with DDD-lite…</sub></td>
 <td align="right"><b>1,362</b></td>
 <td align="right">289</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
-<td align="right"><b>1,353</b></td>
-<td align="right">299</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">73</td>
 <td><img src="https://github.com/versenilvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/versenilvis/IRIS"><b>versenilvis/IRIS</b></a><br><sub>A shell auto-completion tool for your terminal</sub></td>
-<td align="right"><b>1,346</b></td>
-<td align="right">58</td>
+<td align="right"><b>1,345</b></td>
+<td align="right">57</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -550,35 +550,35 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/wpmetabox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wpmetabox/meta-box"><b>wpmetabox/meta-box</b></a><br><sub>The best plugin for WordPress custom fields and custom meta boxes</sub></td>
-<td align="right"><b>1,248</b></td>
+<td align="right"><b>1,249</b></td>
 <td align="right">406</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/dungngminh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungngminh/simutil"><b>dungngminh/simutil</b></a><br><sub>Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them fro…</sub></td>
-<td align="right"><b>1,246</b></td>
-<td align="right">143</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>Open WebGL2/WebGPU 3D engine and MCP server for AI agents</sub></td>
-<td align="right"><b>1,238</b></td>
+<td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>An open optimized 3D engine you run in your own pages</sub></td>
+<td align="right"><b>1,249</b></td>
 <td align="right">127</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">78</td>
+<td><img src="https://github.com/dungngminh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungngminh/simutil"><b>dungngminh/simutil</b></a><br><sub>Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them fro…</sub></td>
+<td align="right"><b>1,248</b></td>
+<td align="right">143</td>
+<td>Dart</td>
+</tr>
+<tr>
 <td align="right">79</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/discord.js-selfbot-v13"><b>aiko-chan-ai/discord.js-selfbot-v13</b></a> <sub>archived</sub><br><sub>An unofficial discord.js fork for creating selfbots</sub></td>
-<td align="right"><b>1,228</b></td>
-<td align="right">288</td>
+<td align="right"><b>1,226</b></td>
+<td align="right">289</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/KhoaSuperman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhoaSuperman/findseat"><b>KhoaSuperman/findseat</b></a><br><sub>A Completed Functional Flutter App - FindSeat (BLoC + Json API + Unit Test + Firebase Auth)</sub></td>
-<td align="right"><b>1,212</b></td>
+<td align="right"><b>1,211</b></td>
 <td align="right">353</td>
 <td>Dart</td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
-<td align="right"><b>1,201</b></td>
+<td align="right"><b>1,200</b></td>
 <td align="right">222</td>
 <td>TypeScript</td>
 </tr>
@@ -605,23 +605,23 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
-<td align="right"><b>1,157</b></td>
-<td align="right">111</td>
+<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
+<td align="right"><b>1,169</b></td>
+<td align="right">345</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/tuan3w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuan3w/obsidian-template"><b>tuan3w/obsidian-template</b></a><br><sub>Starter templates for Obsidian</sub></td>
-<td align="right"><b>1,150</b></td>
-<td align="right">149</td>
+<td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
+<td align="right"><b>1,160</b></td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>1,142</b></td>
-<td align="right">342</td>
+<td><img src="https://github.com/tuan3w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuan3w/obsidian-template"><b>tuan3w/obsidian-template</b></a><br><sub>Starter templates for Obsidian</sub></td>
+<td align="right"><b>1,150</b></td>
+<td align="right">149</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -648,28 +648,28 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/toidicode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toidicode/template"><b>toidicode/template</b></a><br><sub>Share 100 templates HTML5 CSS3 for developer or beginner</sub></td>
-<td align="right"><b>1,065</b></td>
-<td align="right">454</td>
+<td align="right"><b>1,067</b></td>
+<td align="right">453</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
-<td align="right"><b>1,065</b></td>
-<td align="right">235</td>
+<td align="right"><b>1,067</b></td>
+<td align="right">234</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/bluzky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluzky/salad_ui"><b>bluzky/salad&#95;ui</b></a><br><sub>Phoenix Liveview component library inspired by shadcn UI</sub></td>
-<td align="right"><b>1,058</b></td>
+<td align="right"><b>1,059</b></td>
 <td align="right">73</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_image_cropper"><b>hnvn/flutter&#95;image&#95;cropper</b></a><br><sub>A Flutter plugin for Android and iOS supports cropping images</sub></td>
-<td align="right"><b>1,057</b></td>
+<td align="right"><b>1,056</b></td>
 <td align="right">479</td>
 <td>Dart</td>
 </tr>
@@ -691,36 +691,36 @@
 <td align="right">96</td>
 <td><img src="https://github.com/vnphanquang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vnphanquang/svelte-put"><b>vnphanquang/svelte-put</b></a><br><sub>Useful svelte stuff to put in your projects</sub></td>
 <td align="right"><b>1,044</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>Svelte</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/fromhgbwithluv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fromhgbwithluv/WSA-Script"><b>fromhgbwithluv/WSA-Script</b></a> <sub>archived</sub><br><sub>Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android) with GitHub Actions</sub></td>
 <td align="right"><b>1,030</b></td>
-<td align="right">202</td>
+<td align="right">203</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/lumtekvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lumtekvn/lumreels"><b>lumtekvn/lumreels</b></a><br><sub>Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/…</sub></td>
+<td align="right"><b>1,011</b></td>
+<td align="right">303</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/iamvucms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamvucms/react-native-instagram-clone"><b>iamvucms/react-native-instagram-clone</b></a><br><sub>A React Native app - Clone Instagram mobile app</sub></td>
 <td align="right"><b>1,005</b></td>
 <td align="right">309</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
-<td align="right"><b>990</b></td>
-<td align="right">400</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/lumtekvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lumtekvn/lumreels"><b>lumtekvn/lumreels</b></a><br><sub>Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/…</sub></td>
-<td align="right"><b>984</b></td>
-<td align="right">294</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
+<td align="right"><b>993</b></td>
+<td align="right">404</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -736,7 +736,7 @@
 | TypeScript | 13 | █████▊ | 22k | #30 <a href="https://github.com/hudy9x/namviek">hudy9x/namviek</a> |
 | C# | 9 | ████ | 63k | #3 <a href="https://github.com/thangchung/awesome-dotnet-core">thangchung/awesome-dotnet-core</a> |
 | No language detected | 8 | ███▌ | 56k | #2 <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers">ZuzooVn/machine-learning-for-software-e…</a> |
-| JavaScript | 8 | ███▌ | 19k | #7 <a href="https://github.com/evolus/pencil">evolus/pencil</a> |
+| JavaScript | 8 | ███▌ | 20k | #7 <a href="https://github.com/evolus/pencil">evolus/pencil</a> |
 | Dart | 7 | ███▏ | 11k | #32 <a href="https://github.com/hungps/flutter_pokedex">hungps/flutter&#95;pokedex</a> |
 | Go | 5 | ██▎ | 14k | #19 <a href="https://github.com/thangchung/go-coffeeshop">thangchung/go-coffeeshop</a> |
 | Kotlin | 4 | █▊ | 22k | #4 <a href="https://github.com/maxrave-dev/SimpMusic">maxrave-dev/SimpMusic</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 984 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 993 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

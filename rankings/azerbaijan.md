@@ -40,20 +40,20 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mail"><b>sabuhish/fastapi-mail</b></a><br><sub>Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk)</sub></td>
 <td align="right"><b>1,017</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Theyka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theyka/Turnstile-Solver"><b>Theyka/Turnstile-Solver</b></a><br><sub>Python-based turnstile solver using the patchright library, featuring multi-threaded execution, API integration, and su…</sub></td>
-<td align="right"><b>1,005</b></td>
-<td align="right">241</td>
+<td align="right"><b>1,007</b></td>
+<td align="right">243</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/slash"><b>theahmadov/slash</b></a><br><sub>The Slash OSINT Tool</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>770</b></td>
 <td align="right">121</td>
 <td>Python</td>
 </tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/devilkinplusplus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devilkinplusplus/Csharp_Interview_Questions"><b>devilkinplusplus/Csharp&#95;Interview&#95;Questions</b></a></td>
 <td align="right"><b>47</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 84 of 185 in round 1.
+- **Location discovery:** term 87 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

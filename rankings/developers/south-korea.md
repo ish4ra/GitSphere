@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/shiftpsh"><img src="https://avatars.githubusercontent.com/u/4417431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiftpsh"><b>Suhyun Park</b></a><br><sub>&#64;shiftpsh</sub></td>
-<td align="right"><b>825</b></td>
-<td align="right">52</td>
-<td><sub>Seoul, Republic of Korea</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/noonmaru"><img src="https://avatars.githubusercontent.com/u/58920942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noonmaru"><b>noonmaru</b></a><br><sub>&#64;noonmaru</sub></td>
 <td align="right"><b>825</b></td>
 <td align="right">32</td>
 <td><sub>Seoul</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/shiftpsh"><img src="https://avatars.githubusercontent.com/u/4417431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiftpsh"><b>Suhyun Park</b></a><br><sub>&#64;shiftpsh</sub></td>
+<td align="right"><b>824</b></td>
+<td align="right">52</td>
+<td><sub>Seoul, Republic of Korea</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1126,10 +1126,10 @@
 | 484 | [HoJeong Go](https://github.com/seia-soto) <sub>&#64;seia-soto</sub> | **227** | 140 | <sub>Suwon, South Korea</sub> |
 | 485 | [kiwiyou](https://github.com/kiwiyou) <sub>&#64;kiwiyou</sub> | **227** | 104 | <sub>South Korea</sub> |
 | 486 | [Sungmin Han](https://github.com/KennethanCeyer) <sub>&#64;KennethanCeyer</sub> | **227** | 95 | <sub>Seoul, Republic of Korea</sub> |
-| 487 | [jseo](https://github.com/bigpel66) <sub>&#64;bigpel66</sub> | **227** | 20 | <sub>Seoul, South Korea</sub> |
-| 488 | [Andrew](https://github.com/skh6075) <sub>&#64;skh6075</sub> | **227** | 8 | <sub>Republic of Korea, Seoul</sub> |
-| 489 | [이오형](https://github.com/LeeOhHyung) <sub>&#64;LeeOhHyung</sub> | **227** | 5 | <sub>Seoul, South Korea</sub> |
-| 490 | [Yakhyokhuja Valikhujaev](https://github.com/yakhyo) <sub>&#64;yakhyo</sub> | **226** | 77 | <sub>Seoul, South Korea</sub> |
+| 487 | [Yakhyokhuja Valikhujaev](https://github.com/yakhyo) <sub>&#64;yakhyo</sub> | **227** | 77 | <sub>Seoul, South Korea</sub> |
+| 488 | [jseo](https://github.com/bigpel66) <sub>&#64;bigpel66</sub> | **227** | 20 | <sub>Seoul, South Korea</sub> |
+| 489 | [Andrew](https://github.com/skh6075) <sub>&#64;skh6075</sub> | **227** | 8 | <sub>Republic of Korea, Seoul</sub> |
+| 490 | [이오형](https://github.com/LeeOhHyung) <sub>&#64;LeeOhHyung</sub> | **227** | 5 | <sub>Seoul, South Korea</sub> |
 | 491 | [kyounghwan Noh](https://github.com/Kyounghwan01) <sub>&#64;Kyounghwan01</sub> | **226** | 72 | <sub>Seoul,Korea</sub> |
 | 492 | [x&#95;0o0](https://github.com/x-0o0) <sub>&#64;x-0o0</sub> | **226** | 49 | <sub>Seoul, South Korea</sub> |
 | 493 | [Ando Ki](https://github.com/adki) <sub>&#64;adki</sub> | **226** | 18 | <sub>Daejeon, Korea</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

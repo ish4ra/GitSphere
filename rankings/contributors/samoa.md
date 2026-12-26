@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>19 Dec 2025</b> to <b>19 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>26 Dec 2025</b> to <b>26 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/genebarker"><img src="https://avatars.githubusercontent.com/u/2686687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genebarker"><b>Eugene F. Barker</b></a><br><sub>&#64;genebarker · 9 followers</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">273</td>
+<td align="right"><b>292</b></td>
+<td align="right">285</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">4</td>

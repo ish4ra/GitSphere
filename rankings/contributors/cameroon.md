@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Ngha-Boris"><img src="https://avatars.githubusercontent.com/u/148923719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngha-Boris"><b>Ngha Boris</b></a><br><sub>&#64;Ngha-Boris · 28 followers</sub></td>
+<td><a href="https://github.com/Ngha-Boris"><img src="https://avatars.githubusercontent.com/u/148923719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngha-Boris"><b>Ngha Boris</b></a><br><sub>&#64;Ngha-Boris · 26 followers</sub></td>
 <td align="right"><b>1,387</b></td>
 <td align="right">786</td>
 <td align="right">197</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 120 followers</sub></td>
+<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 119 followers</sub></td>
 <td align="right"><b>1,225</b></td>
 <td align="right">647</td>
 <td align="right">222</td>
@@ -1843,21 +1843,21 @@
 | 983 | [Kevin Mbitkebeyo](https://github.com/kevinmbitkebeyo) <sub>&#64;kevinmbitkebeyo</sub> | **11** | 7 | 0 | 0 | 0 |
 | 984 | [momo](https://github.com/Kell-Momo) <sub>&#64;Kell-Momo</sub> | **11** | 6 | 1 | 0 | 0 |
 | 985 | [ZEBS HAUPUR](https://github.com/codeurzebs) <sub>&#64;codeurzebs</sub> | **11** | 5 | 0 | 0 | 1 |
-| 986 | [Mua Rachmann](https://github.com/muarachmann) <sub>&#64;muarachmann</sub> | **11** | 2 | 0 | 0 | 9 |
-| 987 | [Akam Godlove](https://github.com/akamgodlovetabit) <sub>&#64;akamgodlovetabit</sub> | **10** | 9 | 0 | 0 | 0 |
-| 988 | [Ntui Etta](https://github.com/Big-Zaza) <sub>&#64;Big-Zaza</sub> | **10** | 9 | 0 | 0 | 0 |
-| 989 | [Tanyi Delfun Tanyi](https://github.com/delfun1) <sub>&#64;delfun1</sub> | **10** | 9 | 0 | 0 | 0 |
-| 990 | [Mouliom Pagna](https://github.com/PagnaMMA) <sub>&#64;PagnaMMA</sub> | **10** | 9 | 0 | 0 | 0 |
-| 991 | [Azonkeu Ornela](https://github.com/Azonkeu) <sub>&#64;Azonkeu</sub> | **10** | 8 | 1 | 0 | 0 |
-| 992 | [TCHINDA FOTIO BRISTOL DELAURE](https://github.com/Delaure237) <sub>&#64;Delaure237</sub> | **10** | 8 | 0 | 0 | 0 |
-| 993 | [Sopra](https://github.com/Sopra047) <sub>&#64;Sopra047</sub> | **10** | 8 | 0 | 0 | 0 |
-| 994 | [PREDATOR](https://github.com/wepdesigner) <sub>&#64;wepdesigner</sub> | **10** | 8 | 0 | 0 | 0 |
-| 995 | [Hidetora](https://github.com/SlowedWalk) <sub>&#64;SlowedWalk</sub> | **10** | 6 | 0 | 0 | 0 |
-| 996 | [Adeline matho](https://github.com/nkaffoadeline) <sub>&#64;nkaffoadeline</sub> | **10** | 6 | 0 | 0 | 0 |
-| 997 | [Yannik Kadjie](https://github.com/main-c) <sub>&#64;main-c</sub> | **10** | 5 | 1 | 0 | 0 |
-| 998 | [Tyron Mbiachare](https://github.com/mbiacharetyron) <sub>&#64;mbiacharetyron</sub> | **10** | 5 | 0 | 0 | 0 |
-| 999 | [Ngwa Clement Chi](https://github.com/Ngwa005) <sub>&#64;Ngwa005</sub> | **10** | 5 | 1 | 0 | 0 |
-| 1000 | [Amir Toukour](https://github.com/amirtechnoide) <sub>&#64;amirtechnoide</sub> | **10** | 4 | 3 | 0 | 0 |
+| 986 | [Akam Godlove](https://github.com/akamgodlovetabit) <sub>&#64;akamgodlovetabit</sub> | **10** | 9 | 0 | 0 | 0 |
+| 987 | [Ntui Etta](https://github.com/Big-Zaza) <sub>&#64;Big-Zaza</sub> | **10** | 9 | 0 | 0 | 0 |
+| 988 | [Tanyi Delfun Tanyi](https://github.com/delfun1) <sub>&#64;delfun1</sub> | **10** | 9 | 0 | 0 | 0 |
+| 989 | [Mouliom Pagna](https://github.com/PagnaMMA) <sub>&#64;PagnaMMA</sub> | **10** | 9 | 0 | 0 | 0 |
+| 990 | [Azonkeu Ornela](https://github.com/Azonkeu) <sub>&#64;Azonkeu</sub> | **10** | 8 | 1 | 0 | 0 |
+| 991 | [TCHINDA FOTIO BRISTOL DELAURE](https://github.com/Delaure237) <sub>&#64;Delaure237</sub> | **10** | 8 | 0 | 0 | 0 |
+| 992 | [Sopra](https://github.com/Sopra047) <sub>&#64;Sopra047</sub> | **10** | 8 | 0 | 0 | 0 |
+| 993 | [PREDATOR](https://github.com/wepdesigner) <sub>&#64;wepdesigner</sub> | **10** | 8 | 0 | 0 | 0 |
+| 994 | [Hidetora](https://github.com/SlowedWalk) <sub>&#64;SlowedWalk</sub> | **10** | 6 | 0 | 0 | 0 |
+| 995 | [Adeline matho](https://github.com/nkaffoadeline) <sub>&#64;nkaffoadeline</sub> | **10** | 6 | 0 | 0 | 0 |
+| 996 | [Yannik Kadjie](https://github.com/main-c) <sub>&#64;main-c</sub> | **10** | 5 | 1 | 0 | 0 |
+| 997 | [Tyron Mbiachare](https://github.com/mbiacharetyron) <sub>&#64;mbiacharetyron</sub> | **10** | 5 | 0 | 0 | 0 |
+| 998 | [Ngwa Clement Chi](https://github.com/Ngwa005) <sub>&#64;Ngwa005</sub> | **10** | 5 | 1 | 0 | 0 |
+| 999 | [Amir Toukour](https://github.com/amirtechnoide) <sub>&#64;amirtechnoide</sub> | **10** | 4 | 3 | 0 | 0 |
+| 1000 | [Patrick Sile](https://github.com/patricksile) <sub>&#64;patricksile</sub> | **10** | 3 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,391 of 2,377 discovered developers (986 awaiting measurement).
+- **Measured:** 1,393 of 2,375 discovered developers (982 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 16 of 115 in round 1.

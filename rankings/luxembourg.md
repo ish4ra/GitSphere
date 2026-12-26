@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/CIRCL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CIRCL/AIL-framework"><b>CIRCL/AIL-framework</b></a><br><sub>AIL framework - Analysis Information Leak framework. Project moved to https://github.com/ail-project</sub></td>
-<td align="right"><b>1,389</b></td>
+<td align="right"><b>1,390</b></td>
 <td align="right">285</td>
 <td>Python</td>
 </tr>
@@ -103,27 +103,27 @@
 <td align="right">12</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/gluetun-wiki"><b>qdm12/gluetun-wiki</b></a><br><sub>Home to the Markdown Wiki page for Gluetun</sub></td>
 <td align="right"><b>1,217</b></td>
-<td align="right">112</td>
+<td align="right">114</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/koosoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koosoli/ESPHomeDesigner"><b>koosoli/ESPHomeDesigner</b></a><br><sub>A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration o…</sub></td>
-<td align="right"><b>1,180</b></td>
+<td align="right"><b>1,183</b></td>
 <td align="right">87</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primesieve"><b>kimwalisch/primesieve</b></a><br><sub>🚀 Fast prime number generator</sub></td>
-<td align="right"><b>1,133</b></td>
+<td align="right"><b>1,136</b></td>
 <td align="right">147</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/kunai-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kunai-project/kunai"><b>kunai-project/kunai</b></a><br><sub>Threat-hunting tool for Linux</sub></td>
-<td align="right"><b>1,123</b></td>
+<td align="right"><b>1,125</b></td>
 <td align="right">84</td>
 <td>Rust</td>
 </tr>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/jobtoday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobtoday/react-native-image-viewing"><b>jobtoday/react-native-image-viewing</b></a><br><sub>Tiny, purely TS, modal component for viewing images 🏙</sub></td>
+<td align="right"><b>945</b></td>
+<td align="right">305</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/morteza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morteza/bootstrap-rtl"><b>morteza/bootstrap-rtl</b></a><br><sub>RTL Theme for Bootstrap v3.x</sub></td>
 <td align="right"><b>944</b></td>
 <td align="right">401</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/jobtoday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobtoday/react-native-image-viewing"><b>jobtoday/react-native-image-viewing</b></a><br><sub>Tiny, purely TS, modal component for viewing images 🏙</sub></td>
-<td align="right"><b>944</b></td>
-<td align="right">305</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -746,7 +746,7 @@
 | Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
 | HTML | 3 | █▏ | 650 | #60 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
-| CSS | 2 | ▊ | 1.3k | #17 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
+| CSS | 2 | ▊ | 1.3k | #18 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
 | Pascal | 2 | ▊ | 634 | #43 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
 | Dockerfile | 2 | ▊ | 515 | #53 <a href="https://github.com/qdm12/godevcontainer">qdm12/godevcontainer</a> |
 | PowerShell | 1 | ▍ | 593 | #24 <a href="https://github.com/kmkz/Pentesting">kmkz/Pentesting</a> |

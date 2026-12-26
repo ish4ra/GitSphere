@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani</sub></td>
-<td align="right"><b>2,886</b></td>
+<td align="right"><b>2,887</b></td>
 <td align="right">727</td>
 <td><sub>Mzimba, Malawi</sub></td>
 </tr>
@@ -934,8 +934,8 @@
 | 292 | [Chrispine Mndala](https://github.com/Chrispine-1210) <sub>&#64;Chrispine-1210</sub> | **10** | 4 | <sub>Lilongwe, Malawi</sub> |
 | 293 | [Noel Magulu](https://github.com/Kieddah) <sub>&#64;Kieddah</sub> | **10** | 1 | <sub>Lilongwe, Malawi</sub> |
 | 294 | [alipompita](https://github.com/alipompita) <sub>&#64;alipompita</sub> | **9** | 29 | <sub>Lilongwe, Malawi</sub> |
-| 295 | [Mathews](https://github.com/Twapa) <sub>&#64;Twapa</sub> | **9** | 27 | <sub>malawi,Zomba</sub> |
-| 296 | [Kelvin KAY Katoya](https://github.com/2KAY-kat) <sub>&#64;2KAY-kat</sub> | **9** | 26 | <sub>Blantyre, Malawi</sub> |
+| 295 | [Kelvin KAY Katoya](https://github.com/2KAY-kat) <sub>&#64;2KAY-kat</sub> | **9** | 27 | <sub>Blantyre, Malawi</sub> |
+| 296 | [Mathews](https://github.com/Twapa) <sub>&#64;Twapa</sub> | **9** | 27 | <sub>malawi,Zomba</sub> |
 | 297 | [Hastings Chitenje](https://github.com/Hastings2004) <sub>&#64;Hastings2004</sub> | **9** | 21 | <sub>Lilongwe</sub> |
 | 298 | [Ramsey Njema](https://github.com/rnjema-unima) <sub>&#64;rnjema-unima</sub> | **9** | 21 | <sub>Zomba, Malawi</sub> |
 | 299 | [Solomon Tchaya](https://github.com/solomontchaya) <sub>&#64;solomontchaya</sub> | **9** | 19 | <sub>Lilongwe, Malawi</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,483 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,479 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

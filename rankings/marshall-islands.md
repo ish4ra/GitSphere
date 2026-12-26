@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
 
 </div>
 
@@ -31,23 +31,23 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
+<td align="right"><b>1,341</b></td>
+<td align="right">1,639</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk"><b>hashgraph-online/standards-sdk</b></a><br><sub>The official HOL Standards SDK, implementing the standards found in https://hol.org/docs/standards</sub></td>
 <td align="right"><b>1,288</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,274</b></td>
-<td align="right">1,580</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: b…</sub></td>
-<td align="right"><b>1,170</b></td>
-<td align="right">338</td>
+<td align="right"><b>1,187</b></td>
+<td align="right">346</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 40 | ████████ | 3.7k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
-| TypeScript | 16 | ███▎ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
+| TypeScript | 16 | ███▎ | 1.8k | #3 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
 | No language detected | 12 | ██▍ | 671 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
 | JavaScript | 9 | █▊ | 211 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
 | C++ | 6 | █▎ | 306 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |

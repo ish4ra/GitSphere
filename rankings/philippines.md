@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;118k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;118k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
 
 </div>
 
@@ -152,14 +152,14 @@
 <td align="right">19</td>
 <td><img src="https://github.com/mugnavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugnavo/cove"><b>mugnavo/cove</b></a><br><sub>The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui</sub></td>
 <td align="right"><b>1,411</b></td>
-<td align="right">90</td>
+<td align="right">89</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/darryldecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darryldecode/laravelshoppingcart"><b>darryldecode/laravelshoppingcart</b></a><br><sub>Shopping Cart Implementation for Laravel Framework</sub></td>
 <td align="right"><b>1,400</b></td>
-<td align="right">492</td>
+<td align="right">491</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/jgudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgudo/ecommerce-react"><b>jgudo/ecommerce-react</b></a><br><sub>eCommerce web application using React, Redux, Redux-Saga, Firebase and SASS.</sub></td>
 <td align="right"><b>1,345</b></td>
-<td align="right">711</td>
+<td align="right">710</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Mousai"><b>SeaDve/Mousai</b></a><br><sub>Identify songs in seconds</sub></td>
-<td align="right"><b>1,226</b></td>
+<td align="right"><b>1,227</b></td>
 <td align="right">57</td>
 <td>Rust</td>
 </tr>
@@ -200,36 +200,36 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Lameguy64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lameguy64/PSn00bSDK"><b>Lameguy64/PSn00bSDK</b></a><br><sub>The most powerful open source SDK for the PS1 (as far as open source PS1 SDKs go). Not recommended for beginner use.</sub></td>
-<td align="right"><b>1,159</b></td>
+<td align="right"><b>1,161</b></td>
 <td align="right">88</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32"><b>smoochiee/Bluetooth-jammer-esp32</b></a> <sub>archived</sub><br><sub>Bluetooth jamming esp32 with nrf24l01</sub></td>
-<td align="right"><b>1,144</b></td>
-<td align="right">239</td>
+<td align="right"><b>1,146</b></td>
+<td align="right">241</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/vue-stripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vue-stripe/vue-stripe"><b>vue-stripe/vue-stripe</b></a><br><sub>Stripe Elements and Checkout as Vue components</sub></td>
-<td align="right"><b>1,128</b></td>
+<td align="right"><b>1,127</b></td>
 <td align="right">143</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/adonespitogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonespitogo/AdoBot"><b>adonespitogo/AdoBot</b></a><br><sub>Open-source android spyware</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">329</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">103</td>
+<td align="right"><b>1,068</b></td>
+<td align="right">104</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -276,45 +276,45 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Noisy-boy-esp32-Bluetooth-jammer"><b>smoochiee/Noisy-boy-esp32-Bluetooth-jammer</b></a><br><sub>Bluetooth jammer using esp32 with webserver</sub></td>
+<td align="right"><b>866</b></td>
+<td align="right">95</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/kosinix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosinix/grafika"><b>kosinix/grafika</b></a><br><sub>An image processing library for PHP</sub></td>
 <td align="right"><b>866</b></td>
 <td align="right">93</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Noisy-boy-esp32-Bluetooth-jammer"><b>smoochiee/Noisy-boy-esp32-Bluetooth-jammer</b></a><br><sub>Bluetooth jammer using esp32 with webserver</sub></td>
-<td align="right"><b>862</b></td>
-<td align="right">94</td>
-<td>HTML</td>
+<td align="right">39</td>
+<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
+<td align="right"><b>806</b></td>
+<td align="right">62</td>
+<td>QML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/angelofallars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angelofallars/htmx-go"><b>angelofallars/htmx-go</b></a><br><sub>&lt;/&gt; Build awesome HTMX + Go projects faster.</sub></td>
 <td align="right"><b>806</b></td>
 <td align="right">22</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>803</b></td>
-<td align="right">61</td>
-<td>QML</td>
-</tr>
-<tr>
 <td align="right">41</td>
-<td><img src="https://github.com/jantinnerezo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jantinnerezo/livewire-alert"><b>jantinnerezo/livewire-alert</b></a><br><sub>SweetAlert2 integration for Livewire</sub></td>
-<td align="right"><b>802</b></td>
-<td align="right">89</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><img src="https://github.com/qxb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qxb3/conf"><b>qxb3/conf</b></a><br><sub>My hyprland configurations</sub></td>
 <td align="right"><b>802</b></td>
 <td align="right">16</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/jantinnerezo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jantinnerezo/livewire-alert"><b>jantinnerezo/livewire-alert</b></a><br><sub>SweetAlert2 integration for Livewire</sub></td>
+<td align="right"><b>801</b></td>
+<td align="right">89</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
-<td align="right"><b>753</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/search-light"><b>icedman/search-light</b></a><br><sub>Gnome Extension to bring macOS&#39;s Spotlight functionality</sub></td>
 <td align="right"><b>694</b></td>
-<td align="right">93</td>
+<td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/paulopmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulopmx/Flexigrid"><b>paulopmx/Flexigrid</b></a><br><sub>Lightweight but rich data grid with resizable columns and a scrolling data to match the headers, plus an ability to con…</sub></td>
 <td align="right"><b>681</b></td>
-<td align="right">519</td>
+<td align="right">518</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/dlsucomet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlsucomet/MLResources"><b>dlsucomet/MLResources</b></a><br><sub>Repository for Machine Learning resources, frameworks, and projects. Managed by the DLSU Machine Learning Group.</sub></td>
 <td align="right"><b>658</b></td>
-<td align="right">271</td>
+<td align="right">272</td>
 <td>—</td>
 </tr>
 <tr>
@@ -746,13 +746,13 @@
 | Lua | 2 | ▉ | 3.1k | #10 <a href="https://github.com/eromatiya/the-glorious-dotfiles">eromatiya/the-glorious-dotfiles</a> |
 | C++ | 2 | ▉ | 1.7k | #27 <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32">smoochiee/Bluetooth-jammer-esp32</a> |
 | Java | 2 | ▉ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
-| Go | 2 | ▉ | 1.2k | #39 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
+| Go | 2 | ▉ | 1.2k | #40 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
 | Ruby | 2 | ▉ | 1.1k | #62 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
 | Kotlin | 1 | ▌ | 2.4k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
-| QML | 1 | ▌ | 803 | #40 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
+| QML | 1 | ▌ | 806 | #39 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 631 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 518 | #70 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |

@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/xhit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhit/go-simple-mail"><b>xhit/go-simple-mail</b></a><br><sub>Golang package for send email. Support keep alive connection, TLS and SSL. Easy for bulk SMTP.</sub></td>
 <td align="right"><b>700</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>Go</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FJ.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/ppt-agent-workflow-san"><b>mucsbr/ppt-agent-workflow-san</b></a><br><sub>渐进交互式ppt生成skill</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">68</td>
+<td align="right"><b>662</b></td>
+<td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | TypeScript | 9 | ███▏ | 82 | #22 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
 | No language detected | 9 | ███▏ | 65 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
 | Java | 7 | ██▍ | 201 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
-| JavaScript | 6 | ██▏ | 690 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
+| JavaScript | 6 | ██▏ | 689 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
 | C | 3 | █ | 270 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |
 | HTML | 3 | █ | 78 | #8 <a href="https://github.com/mucsbr/aliyun-captcha-fake">mucsbr/aliyun-captcha-fake</a> |
 | Rust | 3 | █ | 69 | #11 <a href="https://github.com/open-source-force/dyrah">open-source-force/dyrah</a> |

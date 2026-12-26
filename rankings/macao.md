@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-Handbook"><b>sou350121/VLA-Handbook</b></a><br><sub>本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战</sub></td>
-<td align="right"><b>827</b></td>
+<td align="right"><b>830</b></td>
 <td align="right">52</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Nature-Paper-Skills"><b>Boom5426/Nature-Paper-Skills</b></a><br><sub>An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style…</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
@@ -549,178 +549,178 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/yuzhang-zhong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuzhang-zhong/roblox-style-video"><b>yuzhang-zhong/roblox-style-video</b></a><br><sub>Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI…</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/ChickenD233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChickenD233/midikey-player"><b>ChickenD233/midikey-player</b></a><br><sub>Windows MIDI 转按键播放器。把 MIDI 文件转成键盘与鼠标输入，发送到前台窗口。内置卷帘编辑器、自定义键位方案、MIDI 设备实时演奏。</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/HaoDot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaoDot/Video2BEV-Open"><b>HaoDot/Video2BEV-Open</b></a><br><sub>Official Repo for ICCV25-Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-websocket-example"><b>wahengchang/nodejs-websocket-example</b></a><br><sub>it is an example of implementing websocket(ws) on both server and client side</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">53</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-expert-skill"><b>sou350121/VLA-expert-skill</b></a><br><sub>VLA領域知識技能：按需讀取已發布Handbook、來源分級與可證偽分析；DeepSeek每日維護來源索引，歷史信念分開標示。</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/disanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disanda/Deep-GAN-Encoders"><b>disanda/Deep-GAN-Encoders</b></a><br><sub>GAN encoders in PyTorch that could match PGGAN, StyleGAN v1/v2, and BigGAN. Code also integrates the implementation of…</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/yczhou001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yczhou001/Awesome-Medical-LLM-Agent"><b>yczhou001/Awesome-Medical-LLM-Agent</b></a><br><sub>Reasoning as the Engine: The Evolution from Medical LLMs to Versatile Medical Agents</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ChickenD233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChickenD233/harmonica-auto-player"><b>ChickenD233/harmonica-auto-player</b></a><br><sub>《三角洲行动》口琴自动演奏器：导入 MIDI 并自动按键/鼠标吹奏（含钢琴测试页）</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/Reproducible-Research-DL-OFDM-WCL17"><b>ken0225/Reproducible-Research-DL-OFDM-WCL17</b></a><br><sub>Reproducible research on the paper &#39;Power of Deep Learning for Channel Estimation and Signal Detection in OFDM Systems&#39;.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/zhiyzuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiyzuo/python-modularity-maximization"><b>zhiyzuo/python-modularity-maximization</b></a><br><sub>Python implementation of Newman&#39;s spectral methods to maximize modularity.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-security-must-know"><b>wahengchang/nodejs-security-must-know</b></a><br><sub>It is a note about security on nodejs</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/hominsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hominsu/freegpt35"><b>hominsu/freegpt35</b></a> <sub>archived</sub><br><sub>Unlimited free GPT-3.5 turbo API service.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-firebase-example"><b>wahengchang/nodejs-firebase-example</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/Spatial-Intelligence-Handbook"><b>sou350121/Spatial-Intelligence-Handbook</b></a><br><sub>空間智能的跨 embodiment 手冊 —— 把 SLAM / VIO / 3D 表徵 / 感測器堆疊 / 部署坑 在 機械臂 / 無人機 / 自駕 / 人形 / 水下 之間橫向比較，底層共用 3DGS / VGGT / depth f…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/Awesome-Search-RL"><b>Ruiyang-061X/Awesome-Search-RL</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
+<td><img src="https://github.com/bolt-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolt-research/popgym-arcade"><b>bolt-research/popgym-arcade</b></a><br><sub>Atari-style POMDPs</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Phenotypic-Drug-Discovery"><b>Boom5426/Awesome-Phenotypic-Drug-Discovery</b></a><br><sub>PDD: Awesome Phenotypic Drug Discovery</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/UM-Tao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UM-Tao/ADFCNN-MI"><b>UM-Tao/ADFCNN-MI</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/UMAD"><b>IMRL/UMAD</b></a><br><sub>&#91;IROS 2024&#93; UMAD: University of Macau Anomaly Detection Benchmark Dataset</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-cron-job-must-know"><b>wahengchang/nodejs-cron-job-must-know</b></a><br><sub>it is an example of running node.js script with every certain period(cron job)</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/DeepSA"><b>Shihang-Wang-58/DeepSA</b></a><br><sub>A Deep-learning Driven Predictor of Compound Synthesis Accessibility</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/MOCSCTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MOCSCTF/CTF-Write-UP"><b>MOCSCTF/CTF-Write-UP</b></a><br><sub>澳門網絡安全暨奪旗競賽協會(Macau Cyber Security and Capture The Flag Association)MOCSCTF/MOCTF</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/bolt-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolt-research/popgym-arcade"><b>bolt-research/popgym-arcade</b></a><br><sub>Atari-style POMDPs</sub></td>
+<td align="right">98</td>
+<td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/papers_for_molecular_representation"><b>Shihang-Wang-58/papers&#95;for&#95;molecular&#95;representation</b></a><br><sub>Collection of papers for Molecular Representation using AI</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">6</td>
-<td>Python</td>
+<td align="right">7</td>
+<td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-FMCW-LiDAR"><b>DoongLi/awesome-FMCW-LiDAR</b></a><br><sub>A curated list of FMCW-LiDAR papers and resources.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/DigitalVox3"><b>yangfengzzz/DigitalVox3</b></a> <sub>archived</sub><br><sub>Entity-Component Based Graphics Engine rendered by Metal</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">5</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/yangfengzzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yangfengzzz/fluid-engine-Swift"><b>yangfengzzz/fluid-engine-Swift</b></a><br><sub>fluid engine developed by using Swift and Metal which is fully speeding up by using Metal Compute Shader and Grand Cent…</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">5</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/LiSe"><b>Ruiyang-061X/LiSe</b></a><br><sub>&#91;ECCV&#39;24&#93; Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">4</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (24 repositories)</summary>
+<summary><b>17 languages</b> — led by No language detected (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 24 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| Python | 24 | ████████ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| JavaScript | 13 | ████▍ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| Jupyter Notebook | 4 | █▍ | 329 | #24 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
+| No language detected | 25 | ████████ | 4.9k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| Python | 24 | ███████▋ | 2.8k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| JavaScript | 14 | ████▌ | 1.5k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| Shell | 8 | ██▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| C++ | 8 | ██▌ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
 | HTML | 3 | █ | 1.8k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 328 | #25 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
+| Jupyter Notebook | 3 | █ | 289 | #24 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | C# | 3 | █ | 163 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #22 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |
@@ -749,7 +749,6 @@
 | Kotlin | 1 | ▍ | 71 | #56 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
 | R | 1 | ▍ | 63 | #64 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
 | PHP | 1 | ▍ | 55 | #75 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
-| Swift | 1 | ▍ | 40 | #99 <a href="https://github.com/yangfengzzz/fluid-engine-Swift">yangfengzzz/fluid-engine-Swift</a> |
 
 </details>
 

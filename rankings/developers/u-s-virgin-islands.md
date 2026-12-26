@@ -213,23 +213,23 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/BadBoyBettingClub"><img src="https://avatars.githubusercontent.com/u/199379766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BadBoyBettingClub"><b>Bad Boy Betting Club</b></a><br><sub>&#64;BadBoyBettingClub</sub></td>
+<td><a href="https://github.com/ASN219412"><img src="https://avatars.githubusercontent.com/u/302217131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASN219412"><b>AS219412</b></a><br><sub>&#64;ASN219412</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>U.S. Virgin Islands</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/florenciachiappero"><img src="https://avatars.githubusercontent.com/u/107152763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florenciachiappero"><b>Florencia Chiappero Gibney</b></a><br><sub>&#64;florenciachiappero</sub></td>
+<td><a href="https://github.com/BadBoyBettingClub"><img src="https://avatars.githubusercontent.com/u/199379766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BadBoyBettingClub"><b>Bad Boy Betting Club</b></a><br><sub>&#64;BadBoyBettingClub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>U.S. Virgin Islands</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/ASN219412"><img src="https://avatars.githubusercontent.com/u/302217131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASN219412"><b>AS219412</b></a><br><sub>&#64;ASN219412</sub></td>
+<td><a href="https://github.com/florenciachiappero"><img src="https://avatars.githubusercontent.com/u/107152763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florenciachiappero"><b>Florencia Chiappero Gibney</b></a><br><sub>&#64;florenciachiappero</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td><sub>U.S. Virgin Islands</sub></td>
 </tr>
 <tr>

@@ -255,31 +255,31 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
+<td align="right"><b>47</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/Toukoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toukoms/anime-dl"><b>Toukoms/anime-dl</b></a><br><sub>Download animes from voiranime</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/netZoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netZoo/netbooks"><b>netZoo/netbooks</b></a><br><sub>Netbooks is a JupyterHub catalog of use cases in gene regulatory network inference using netZoo methods..</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/RivoLink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivoLink/Aruco-Android"><b>RivoLink/Aruco-Android</b></a><br><sub>OpenCV Aruco for Android</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">26</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
-<td align="right"><b>45</b></td>
-<td align="right">10</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -739,10 +739,10 @@
 | PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | C | 5 | █▉ | 125 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | Lua | 4 | █▌ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
-| JavaScript | 4 | █▌ | 169 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
+| JavaScript | 4 | █▌ | 171 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 2 | ▊ | 144 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
-| Java | 2 | ▊ | 78 | #36 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
+| Java | 2 | ▊ | 78 | #37 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
 | Dart | 2 | ▊ | 41 | #84 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
 | Shell | 1 | ▍ | 158 | #7 <a href="https://github.com/Ublimjo/Termux-login">Ublimjo/Termux-login</a> |
 | R | 1 | ▍ | 120 | #9 <a href="https://github.com/netZoo/netZooR">netZoo/netZooR</a> |

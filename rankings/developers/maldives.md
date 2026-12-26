@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/OTonGitHub"><img src="https://avatars.githubusercontent.com/u/81725875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OTonGitHub"><b>OT</b></a><br><sub>&#64;OTonGitHub</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">23</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/imadeous"><img src="https://avatars.githubusercontent.com/u/20029603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imadeous"><b>Mohamed Imad</b></a><br><sub>&#64;imadeous</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">18</td>
 <td><sub>Funadhoo</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/abbu"><img src="https://avatars.githubusercontent.com/u/878223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbu"><b>Abbu Ali</b></a><br><sub>&#64;abbu</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/NiyaliTravel"><img src="https://avatars.githubusercontent.com/u/225065969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiyaliTravel"><b>Neo Transcend</b></a><br><sub>&#64;NiyaliTravel</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Male, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/ibrahimhuycn"><img src="https://avatars.githubusercontent.com/u/25236192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimhuycn"><b>Ibrahim Hussain</b></a><br><sub>&#64;ibrahimhuycn</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">51</td>
-<td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mohamed Mafaaz](https://github.com/mafuth) <sub>&#64;mafuth</sub> | **10** | 50 | <sub>Maldives</sub> |
-| 102 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **10** | 38 | <sub>Malé, Maldives</sub> |
-| 103 | [Nauf](https://github.com/alinauf) <sub>&#64;alinauf</sub> | **10** | 23 | <sub>Maldives</sub> |
-| 104 | [OT](https://github.com/OTonGitHub) <sub>&#64;OTonGitHub</sub> | **10** | 23 | <sub>Maldives</sub> |
+| 101 | [Ibrahim Hussain](https://github.com/ibrahimhuycn) <sub>&#64;ibrahimhuycn</sub> | **10** | 51 | <sub>Male&#39;, Maldives</sub> |
+| 102 | [Mohamed Mafaaz](https://github.com/mafuth) <sub>&#64;mafuth</sub> | **10** | 50 | <sub>Maldives</sub> |
+| 103 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **10** | 38 | <sub>Malé, Maldives</sub> |
+| 104 | [Nauf](https://github.com/alinauf) <sub>&#64;alinauf</sub> | **10** | 23 | <sub>Maldives</sub> |
 | 105 | [Nauf](https://github.com/naufudge) <sub>&#64;naufudge</sub> | **10** | 22 | <sub>Maldives</sub> |
 | 106 | [avon](https://github.com/avonrylew) <sub>&#64;avonrylew</sub> | **10** | 7 | <sub>Maldives</sub> |
 | 107 | [estk](https://github.com/estkk) <sub>&#64;estkk</sub> | **10** | 3 | <sub>Maldives</sub> |

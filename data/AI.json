@@ -5,7 +5,7 @@
 "country": {"code":"AI","name":"Anguilla","slug":"anguilla"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":89,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":89,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":21,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNTgzODkwNjE=","name":"epp-python-client","nameWithOwner":"datahaven-net/epp-python-client","url":"https://github.com/datahaven-net/epp-python-client","description":"Python-based Extensible Provisioning Protocol (EPP) client","stars":20,"forks":17,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-04-15T20:49:29Z","pushedAt":"2026-12-13T13:59:04Z","archived":false,"owner":{"login":"datahaven-net","name":"DataHaven.NET","type":"Organization","url":"https://github.com/datahaven-net","location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzkzMzI5MTk=","name":"eos-karma-tokens","nameWithOwner":"KarmaApp/eos-karma-tokens","url":"https://github.com/KarmaApp/eos-karma-tokens","description":"eosio.token for KARMA","stars":7,"forks":3,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2018-07-01T13:49:07Z","pushedAt":"2018-12-17T09:09:05Z","archived":false,"owner":{"login":"KarmaApp","name":"KARMA","type":"Organization","url":"https://github.com/KarmaApp","location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
@@ -97,8 +97,8 @@
   {"rank":88,"id":"R_kgDOR3xMBg","name":"presentation","nameWithOwner":"ttalkkag/presentation","url":"https://github.com/ttalkkag/presentation","description":"\"ChatGPT는 실수를 할 수 있습니다. 중요한 정보는 재차 확인하세요.\"","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-04-02T08:43:10Z","pushedAt":"2026-05-27T15:44:22Z","archived":false,"owner":{"login":"ttalkkag","name":"딸깍","type":"Organization","url":"https://github.com/ttalkkag","location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":89,"id":"R_kgDOSteeKQ","name":"question-bank","nameWithOwner":"ttalkkag/question-bank","url":"https://github.com/ttalkkag/question-bank","description":"학생은 바라는 것이 참 많네요... 공부나 하는 것이 좋아보입니다.","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-06-01T03:32:28Z","pushedAt":"2026-08-01T11:16:24Z","archived":false,"owner":{"login":"ttalkkag","name":"딸깍","type":"Organization","url":"https://github.com/ttalkkag","location":"Anguilla","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "a867755d31d87e72",
-"updatedAt": "2026-12-26T02:03:51.183Z",
+"contentHash": "269d1e5ff1731847",
+"updatedAt": "2026-12-26T10:31:17.298Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-26T02:03:51.183Z"
+"generatedAt": "2026-12-26T10:31:17.298Z"
 }

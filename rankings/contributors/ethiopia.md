@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/habte-selassie27"><img src="https://avatars.githubusercontent.com/u/107303282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habte-selassie27"><b>Habte Selassie Fitsum</b></a><br><sub>&#64;habte-selassie27 · 46 followers</sub></td>
+<td align="right"><b>2,171</b></td>
+<td align="right">2,121</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/marituMegersa"><img src="https://avatars.githubusercontent.com/u/322699456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marituMegersa"><b>Maritu Megersa</b></a><br><sub>&#64;marituMegersa · 0 followers</sub></td>
 <td align="right"><b>2,154</b></td>
 <td align="right">2,073</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/LeulTew"><img src="https://avatars.githubusercontent.com/u/107800362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeulTew"><b>Leul Tewodros Agonafer</b></a><br><sub>&#64;LeulTew · 8 followers</sub></td>
 <td align="right"><b>2,104</b></td>
 <td align="right">1,992</td>
@@ -295,7 +304,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Hayredin950"><img src="https://avatars.githubusercontent.com/u/176379219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hayredin950"><b>Hayredin</b></a><br><sub>&#64;Hayredin950 · 4 followers</sub></td>
 <td align="right"><b>2,089</b></td>
 <td align="right">1,952</td>
@@ -304,7 +313,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/FitsumMehari"><img src="https://avatars.githubusercontent.com/u/64842640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitsumMehari"><b>Fitsum</b></a><br><sub>&#64;FitsumMehari · 7 followers</sub></td>
 <td align="right"><b>2,074</b></td>
 <td align="right">2,057</td>
@@ -313,20 +322,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/yopeman"><img src="https://avatars.githubusercontent.com/u/143340798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yopeman"><b>Yohanes Debebe</b></a><br><sub>&#64;yopeman · 4 followers</sub></td>
 <td align="right"><b>2,061</b></td>
 <td align="right">1,922</td>
 <td align="right">101</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/habte-selassie27"><img src="https://avatars.githubusercontent.com/u/107303282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habte-selassie27"><b>Habte Selassie Fitsum</b></a><br><sub>&#64;habte-selassie27 · 46 followers</sub></td>
-<td align="right"><b>2,005</b></td>
-<td align="right">1,955</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,388 of 2,247 discovered developers (859 awaiting measurement).
+- **Measured:** 1,390 of 2,247 discovered developers (857 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

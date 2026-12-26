@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd · 36 followers</sub></td>
+<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd · 34 followers</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">405</td>
 <td align="right">4</td>

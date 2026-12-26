@@ -164,16 +164,16 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/ZizouHuweidi"><img src="https://avatars.githubusercontent.com/u/74718685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZizouHuweidi"><b>El Zubeir Huweidi</b></a><br><sub>&#64;ZizouHuweidi</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/Islam-alshiki"><img src="https://avatars.githubusercontent.com/u/25686803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-alshiki"><b>Islam alshiki</b></a><br><sub>&#64;Islam-alshiki</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">78</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Islam-alshiki"><img src="https://avatars.githubusercontent.com/u/25686803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-alshiki"><b>Islam alshiki</b></a><br><sub>&#64;Islam-alshiki</sub></td>
+<td><a href="https://github.com/ZizouHuweidi"><img src="https://avatars.githubusercontent.com/u/74718685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZizouHuweidi"><b>El Zubeir Huweidi</b></a><br><sub>&#64;ZizouHuweidi</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">78</td>
+<td align="right">24</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>
@@ -905,8 +905,8 @@
 | 263 | [Fahmi Elfituri](https://github.com/fahmifitu) <sub>&#64;fahmifitu</sub> | **8** | 8 | <sub>Tripoli, Libya</sub> |
 | 264 | [Fares Younis](https://github.com/FaresAlmajbri) <sub>&#64;FaresAlmajbri</sub> | **8** | 7 | <sub>LIBYA</sub> |
 | 265 | [Sulieman](https://github.com/SuliemanMansouri) <sub>&#64;SuliemanMansouri</sub> | **8** | 7 | <sub>Benghazi, Libya</sub> |
-| 266 | [Abdulrahman M. Alwerfali](https://github.com/DevNetGuy) <sub>&#64;DevNetGuy</sub> | **8** | 4 | <sub>Benghazi,Libya</sub> |
-| 267 | [T.N](https://github.com/Tareg-Nwesri) <sub>&#64;Tareg-Nwesri</sub> | **8** | 4 | <sub>Libya</sub> |
+| 266 | [T.N](https://github.com/Tareg-Nwesri) <sub>&#64;Tareg-Nwesri</sub> | **8** | 6 | <sub>Libya</sub> |
+| 267 | [Abdulrahman M. Alwerfali](https://github.com/DevNetGuy) <sub>&#64;DevNetGuy</sub> | **8** | 4 | <sub>Benghazi,Libya</sub> |
 | 268 | [Marwa Elfetouri](https://github.com/MarwaElfetouri) <sub>&#64;MarwaElfetouri</sub> | **8** | 3 | <sub>Libya - Tripoli</sub> |
 | 269 | [Abdalaziz Naji](https://github.com/abdalaziz-naji) <sub>&#64;abdalaziz-naji</sub> | **8** | 2 | <sub>Libya</sub> |
 | 270 | [Abdulbaqi Alshareef](https://github.com/Abdulbaqi-Alshareef) <sub>&#64;Abdulbaqi-Alshareef</sub> | **8** | 2 | <sub>Libya</sub> |

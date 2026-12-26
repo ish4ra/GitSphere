@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/anita-maxwynn"><img src="https://avatars.githubusercontent.com/u/211796184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anita-maxwynn"><b>Anita Max Wynn</b></a><br><sub>&#64;anita-maxwynn</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">23</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/nicccce"><img src="https://avatars.githubusercontent.com/u/152240432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicccce"><b>Nick</b></a><br><sub>&#64;nicccce</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -451,37 +451,37 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/lildengzi"><img src="https://avatars.githubusercontent.com/u/115568350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lildengzi"><b>lil&#95;dengzi</b></a><br><sub>&#64;lildengzi</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">23</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/Zerostats"><img src="https://avatars.githubusercontent.com/u/43150869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zerostats"><b>Zerostats</b></a><br><sub>&#64;Zerostats</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/NeoDoggy"><img src="https://avatars.githubusercontent.com/u/60221051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoDoggy"><b>NeoDoggy</b></a><br><sub>&#64;NeoDoggy</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">15</td>
 <td><sub>南極</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/BoBeR182"><img src="https://avatars.githubusercontent.com/u/525433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoBeR182"><b>BoBeR182</b></a><br><sub>&#64;BoBeR182</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">8</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/roprice"><img src="https://avatars.githubusercontent.com/u/19863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roprice"><b>Rowan</b></a><br><sub>&#64;roprice</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">2</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/lildengzi"><img src="https://avatars.githubusercontent.com/u/115568350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lildengzi"><b>lil&#95;dengzi</b></a><br><sub>&#64;lildengzi</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">23</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

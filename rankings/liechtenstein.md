@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LI.json">JSON</a>
 
 </div>
 
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/msanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanft/CVE-2025-55182"><b>msanft/CVE-2025-55182</b></a><br><sub>Explanation and full RCE PoC for CVE-2025-55182</sub></td>
-<td align="right"><b>1,437</b></td>
+<td align="right"><b>1,436</b></td>
 <td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aeternity"><b>aeternity/aeternity</b></a><br><sub>æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens</sub></td>
-<td align="right"><b>1,088</b></td>
-<td align="right">240</td>
+<td align="right"><b>1,087</b></td>
+<td align="right">241</td>
 <td>Erlang</td>
 </tr>
 <tr>
@@ -612,45 +612,45 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/robot-learning-book"><b>oscardvs/robot-learning-book</b></a><br><sub>Unofficial textbook compiled from ETH Zurich 263-5911-00L, Robot Learning: From Fundamentals to Foundation Models (Spri…</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>MDX</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/odex-frontend"><b>byteball/odex-frontend</b></a><br><sub>Frontend for ODEX decentralized exchange https://odex.ooo</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/counterstake-sdk"><b>byteball/counterstake-sdk</b></a><br><sub>Counterstake SDK for integrating cross-chain transactions in your dapps https://counterstake.org</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/danheron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danheron/Heron.MudTotalCalendar"><b>danheron/Heron.MudTotalCalendar</b></a><br><sub>Calendar component for MudBlazor that shows week/month totals</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aepp-contracts"><b>aeternity/aepp-contracts</b></a><br><sub>æternity contracts editor</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/TOLDOTECHNIK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TOLDOTECHNIK/Raspberry-Pi-Video-Looper"><b>TOLDOTECHNIK/Raspberry-Pi-Video-Looper</b></a><br><sub>Simple, fast and small video looper for the Raspberry Pi.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/robot-learning-book"><b>oscardvs/robot-learning-book</b></a><br><sub>Unofficial textbook compiled from ETH Zurich 263-5911-00L, Robot Learning: From Fundamentals to Foundation Models (Spri…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>MDX</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -752,8 +752,8 @@
 | F# | 1 | ▍ | 30 | #37 <a href="https://github.com/OwnMarket/OwnBlockchain">OwnMarket/OwnBlockchain</a> |
 | TeX | 1 | ▍ | 27 | #42 <a href="https://github.com/aeternity/whitepaper">aeternity/whitepaper</a> |
 | Go Template | 1 | ▍ | 12 | #82 <a href="https://github.com/niklasfrick/zeroclaw-helm">niklasfrick/zeroclaw-helm</a> |
-| HTML | 1 | ▍ | 11 | #87 <a href="https://github.com/danheron/Heron.MudTotalCalendar">danheron/Heron.MudTotalCalendar</a> |
-| MDX | 1 | ▍ | 11 | #90 <a href="https://github.com/oscardvs/robot-learning-book">oscardvs/robot-learning-book</a> |
+| MDX | 1 | ▍ | 12 | #85 <a href="https://github.com/oscardvs/robot-learning-book">oscardvs/robot-learning-book</a> |
+| HTML | 1 | ▍ | 11 | #88 <a href="https://github.com/danheron/Heron.MudTotalCalendar">danheron/Heron.MudTotalCalendar</a> |
 | PHP | 1 | ▍ | 10 | #96 <a href="https://github.com/teamniteo/spiderblocker">teamniteo/spiderblocker</a> |
 
 </details>

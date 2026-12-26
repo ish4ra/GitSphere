@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/olegos76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegos76/nimble_kbdhid_example"><b>olegos76/nimble&#95;kbdhid&#95;example</b></a><br><sub>Bluetooth Low Energy (BLE) HID keyboard and mouse example for ESP32 using Apache NimBLE stack on ESP-IDF framework.</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>

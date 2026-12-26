@@ -1009,7 +1009,7 @@
 | 367 | [Junior Full Stack Web Developer :](https://github.com/waleed-nemer) <sub>&#64;waleed-nemer</sub> | **3** | 36 | <sub>Sudan</sub> |
 | 368 | [Elmahdi Abdallh](https://github.com/almhdy24) <sub>&#64;almhdy24</sub> | **3** | 33 | <sub>Sudan</sub> |
 | 369 | [El zubair](https://github.com/Elzubair-Dev) <sub>&#64;Elzubair-Dev</sub> | **3** | 31 | <sub>Sudan</sub> |
-| 370 | [Ali Adam yajoub](https://github.com/ali418) <sub>&#64;ali418</sub> | **3** | 27 | <sub>Sudan</sub> |
+| 370 | [Ali Adam yajoub](https://github.com/ali418) <sub>&#64;ali418</sub> | **3** | 28 | <sub>Sudan</sub> |
 | 371 | [Mohammed El-Bushari](https://github.com/MBushari77) <sub>&#64;MBushari77</sub> | **3** | 27 | <sub>Sudan</sub> |
 | 372 | [Almuez&#95;Abd&#95;Allah](https://github.com/Almuez-Azrg) <sub>&#64;Almuez-Azrg</sub> | **3** | 23 | <sub>Sudan</sub> |
 | 373 | [Mustfa](https://github.com/moas-20) <sub>&#64;moas-20</sub> | **3** | 23 | <sub>Sudan</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,488 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,485 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

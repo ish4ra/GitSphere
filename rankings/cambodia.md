@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/firebase-auth-express.js"><b>Chensokheng/firebase-auth-express.js</b></a></td>
 <td align="right"><b>49</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>

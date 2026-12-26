@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>19 Dec 2025</b> to <b>19 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>26 Dec 2025</b> to <b>26 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/lininn"><img src="https://avatars.githubusercontent.com/u/22441187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lininn"><b>Emerson Towne</b></a><br><sub>&#64;lininn · 2 followers</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">284</td>
+<td align="right"><b>353</b></td>
+<td align="right">297</td>
 <td align="right">28</td>
 <td align="right">0</td>
 <td align="right">5</td>

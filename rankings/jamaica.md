@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/njbrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njbrown/texturelab"><b>njbrown/texturelab</b></a><br><sub>Free, Cross-Platform, GPU-Accelerated Procedural Texture Generator</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/IceDragon200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IceDragon200/kuddle"><b>IceDragon200/kuddle</b></a><br><sub>A KDL 1 and KDL 2 encoder/decoder</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">2</td>
+<td>Elixir</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/JavonDavis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavonDavis/Android-View-Controller"><b>JavonDavis/Android-View-Controller</b></a><br><sub>An Android library for changing views through animations.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/IceDragon200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IceDragon200/kuddle"><b>IceDragon200/kuddle</b></a><br><sub>A KDL 1 and KDL 2 encoder/decoder</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">2</td>
-<td>Elixir</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -753,7 +753,7 @@
 | TSQL | 1 | ▍ | 73 | #58 <a href="https://github.com/CodeYourFuture/syllabus-archive">CodeYourFuture/syllabus-archive</a> |
 | Dockerfile | 1 | ▍ | 51 | #80 <a href="https://github.com/Enalean/docker-tuleap-aio">Enalean/docker-tuleap-aio</a> |
 | Kotlin | 1 | ▍ | 49 | #82 <a href="https://github.com/baaahs/sparklemotion">baaahs/sparklemotion</a> |
-| Elixir | 1 | ▍ | 41 | #89 <a href="https://github.com/IceDragon200/kuddle">IceDragon200/kuddle</a> |
+| Elixir | 1 | ▍ | 42 | #88 <a href="https://github.com/IceDragon200/kuddle">IceDragon200/kuddle</a> |
 
 </details>
 

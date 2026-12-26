@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/AmmarMohanna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarMohanna/oreilly-agentic-graphrag"><b>AmmarMohanna/oreilly-agentic-graphrag</b></a></td>
+<td align="right"><b>50</b></td>
+<td align="right">26</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/duprule"><b>mhasbini/duprule</b></a><br><sub>Detect &amp; filter duplicate hashcat rules</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">10</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/AmmarMohanna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarMohanna/oreilly-agentic-graphrag"><b>AmmarMohanna/oreilly-agentic-graphrag</b></a></td>
-<td align="right"><b>49</b></td>
-<td align="right">26</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -743,7 +743,7 @@
 | Rust | 4 | ██▏ | 415 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Swift | 3 | █▋ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
-| Jupyter Notebook | 3 | █▋ | 176 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
+| Jupyter Notebook | 3 | █▋ | 177 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
 | PowerShell | 2 | █▏ | 462 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
 | Java | 2 | █▏ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
 | Objective-C | 2 | █▏ | 291 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |

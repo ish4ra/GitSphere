@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;824k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;824k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IL.json">JSON</a>
 
 </div>
 
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/donno2048.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donno2048/snake"><b>donno2048/snake</b></a><br><sub>A 54 bytes snake game in x86 assembly</sub></td>
+<td align="right"><b>1,433</b></td>
+<td align="right">45</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/creotip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creotip/vue-particles"><b>creotip/vue-particles</b></a><br><sub>Vue.js component for particles backgrounds ✨</sub></td>
 <td align="right"><b>1,431</b></td>
 <td align="right">189</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/donno2048.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donno2048/snake"><b>donno2048/snake</b></a><br><sub>A 54 bytes snake game in x86 assembly</sub></td>
-<td align="right"><b>1,431</b></td>
-<td align="right">45</td>
-<td>Assembly</td>
 </tr>
 </tbody>
 </table>
@@ -751,7 +751,7 @@
 | Swift | 1 | ▌ | 2.4k | #65 <a href="https://github.com/elai950/AlertToast">elai950/AlertToast</a> |
 | C | 1 | ▌ | 2.3k | #69 <a href="https://github.com/LIJI32/SameBoy">LIJI32/SameBoy</a> |
 | Jupyter Notebook | 1 | ▌ | 1.7k | #89 <a href="https://github.com/cyberark/FuzzyAI">cyberark/FuzzyAI</a> |
-| Assembly | 1 | ▌ | 1.4k | #100 <a href="https://github.com/donno2048/snake">donno2048/snake</a> |
+| Assembly | 1 | ▌ | 1.4k | #99 <a href="https://github.com/donno2048/snake">donno2048/snake</a> |
 
 </details>
 

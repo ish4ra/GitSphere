@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/orca"><b>DimiMikadze/orca</b></a><br><sub>AI agent for deep LinkedIn profile analysis.</sub></td>
-<td align="right"><b>1,333</b></td>
+<td align="right"><b>1,336</b></td>
 <td align="right">299</td>
 <td>TypeScript</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/shalva97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shalva97/kde-configuration-files"><b>shalva97/kde-configuration-files</b></a><br><sub>KDE plasma configuration files</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">66</td>
 <td>Shell</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/akalongman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akalongman/sublimetext-codeformatter"><b>akalongman/sublimetext-codeformatter</b></a><br><sub>Code Formatter plugin for ST2/ST3</sub></td>
-<td align="right"><b>768</b></td>
+<td align="right"><b>767</b></td>
 <td align="right">125</td>
 <td>Python</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
 <td align="right"><b>743</b></td>
-<td align="right">103</td>
+<td align="right">105</td>
 <td>C#</td>
 </tr>
 <tr>

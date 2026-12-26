@@ -59,23 +59,23 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
+<td align="right"><b>891</b></td>
+<td align="right">110</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Cloudflare Turnstile integration for React.</sub></td>
 <td align="right"><b>881</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>876</b></td>
-<td align="right">108</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
-<td align="right"><b>658</b></td>
-<td align="right">68</td>
+<td align="right"><b>661</b></td>
+<td align="right">69</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -735,16 +735,16 @@
 | Python | 14 | ████████ | 1.4k | #28 <a href="https://github.com/gforcada/flake8-isort">gforcada/flake8-isort</a> |
 | No language detected | 10 | █████▊ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
 | Lua | 9 | █████▏ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
-| TypeScript | 9 | █████▏ | 1.6k | #6 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
+| TypeScript | 9 | █████▏ | 1.6k | #7 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
 | C++ | 8 | ████▋ | 1.2k | #15 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
 | PHP | 7 | ████ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
 | JavaScript | 7 | ████ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
-| C | 5 | ██▉ | 1.5k | #7 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
+| C | 5 | ██▉ | 1.5k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Shell | 5 | ██▉ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
 | Java | 5 | ██▉ | 479 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
-| Kotlin | 2 | █▏ | 801 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 804 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 317 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |

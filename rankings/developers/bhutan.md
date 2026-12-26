@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Joi"><img src="https://avatars.githubusercontent.com/u/19930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joi"><b>Joi Ito</b></a><br><sub>&#64;Joi</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">49</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
@@ -764,9 +764,9 @@
 | 130 | [Suraj Sunar](https://github.com/SurajSunar) <sub>&#64;SurajSunar</sub> | **3** | 22 | <sub>Thimphu, Bhutan</sub> |
 | 131 | [Govinda Ghimeray](https://github.com/govindaghr) <sub>&#64;govindaghr</sub> | **3** | 20 | <sub>Bhutan</sub> |
 | 132 | [Kencho Wangdi](https://github.com/Aekaay123) <sub>&#64;Aekaay123</sub> | **3** | 17 | <sub>Thimphu</sub> |
-| 133 | [Budhi Man Gurung](https://github.com/budhi2698) <sub>&#64;budhi2698</sub> | **3** | 15 | <sub>Thimphu, Bhutan</sub> |
-| 134 | [Namgay Tobden](https://github.com/namgaytobden) <sub>&#64;namgaytobden</sub> | **3** | 15 | <sub>Thimphu</sub> |
-| 135 | [Ravi Giri](https://github.com/Ravigiri2022) <sub>&#64;Ravigiri2022</sub> | **3** | 15 | <sub>Bhutan</sub> |
+| 133 | [Ravi Giri](https://github.com/Ravigiri2022) <sub>&#64;Ravigiri2022</sub> | **3** | 16 | <sub>Bhutan</sub> |
+| 134 | [Budhi Man Gurung](https://github.com/budhi2698) <sub>&#64;budhi2698</sub> | **3** | 15 | <sub>Thimphu, Bhutan</sub> |
+| 135 | [Namgay Tobden](https://github.com/namgaytobden) <sub>&#64;namgaytobden</sub> | **3** | 15 | <sub>Thimphu</sub> |
 | 136 | [Pema&#95;Gyalpo](https://github.com/PemaGyalpo97) <sub>&#64;PemaGyalpo97</sub> | **3** | 14 | <sub>Thimphu, Bhutan</sub> |
 | 137 | [Tashi Dawa](https://github.com/TDawa17) <sub>&#64;TDawa17</sub> | **3** | 11 | <sub>Thimphu</sub> |
 | 138 | [Yeshi Dema](https://github.com/Yeshidema) <sub>&#64;Yeshidema</sub> | **3** | 11 | <sub>Bhutan</sub> |

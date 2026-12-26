@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/havok-v5.1.0r1-b2007.09.19"><b>sigmaco/havok-v5.1.0r1-b2007.09.19</b></a><br><sub>Havok SDK v5.1.0r1 (Public Release, 2007&#39;09&#39;19) — PC-Windows</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">7</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/xiloss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiloss/harbor-workshop"><b>xiloss/harbor-workshop</b></a><br><sub>A workshop with Harbor registry</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/milesss-v9.3b"><b>sigmaco/milesss-v9.3b</b></a><br><sub>Miles Sound System SDK 9.3b (2012&#39;12&#39;12)</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/shogoki-vnz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages"><b>shogoki-vnz/SynthRiders-CustomStages</b></a><br><sub>Unity project template for the making of SynthRiders Custom Stages</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/agent-leakcheck"><b>globalmpc/agent-leakcheck</b></a><br><sub>See what your coding agents (Claude Code, Codex, Cursor, Gemini CLI) can reach on your machine, then fix it in one comm…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Commandtechno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Commandtechno/Scarbon"><b>Commandtechno/Scarbon</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Jcanotorr06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jcanotorr06/solid-marquee"><b>Jcanotorr06/solid-marquee</b></a><br><sub>A lightweight Solid component that utilizes the power of CSS animations to create silky smooth marquees.</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 21 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
-| TypeScript | 14 | █████▍ | 7.5k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
+| TypeScript | 13 | █████ | 7.5k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
 | No language detected | 9 | ███▍ | 703 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
-| C++ | 8 | ███ | 251 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
+| C++ | 9 | ███▍ | 266 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | Java | 8 | ███ | 218 | #29 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | PHP | 7 | ██▋ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
 | C | 6 | ██▎ | 303 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
@@ -756,8 +756,8 @@
 | PLSQL | 1 | ▍ | 20 | #76 <a href="https://github.com/aldocano29/AmandaDocxPrinter">aldocano29/AmandaDocxPrinter</a> |
 | CSS | 1 | ▍ | 18 | #87 <a href="https://github.com/globalmpc/MPC">globalmpc/MPC</a> |
 | TeX | 1 | ▍ | 16 | #94 <a href="https://github.com/linkmoises/dnd-oneshots">linkmoises/dnd-oneshots</a> |
-| C# | 1 | ▍ | 15 | #97 <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages">shogoki-vnz/SynthRiders-CustomStages</a> |
-| Shell | 1 | ▍ | 15 | #95 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
+| C# | 1 | ▍ | 15 | #98 <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages">shogoki-vnz/SynthRiders-CustomStages</a> |
+| Shell | 1 | ▍ | 15 | #96 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
 
 </details>
 

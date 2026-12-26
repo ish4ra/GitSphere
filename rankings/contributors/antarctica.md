@@ -81,10 +81,10 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/shangyian"><img src="https://avatars.githubusercontent.com/u/9524628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shangyian"><b>Yian</b></a><br><sub>&#64;shangyian · 8 followers</sub></td>
-<td align="right"><b>2,358</b></td>
-<td align="right">1,227</td>
-<td align="right">965</td>
-<td align="right">91</td>
+<td align="right"><b>2,349</b></td>
+<td align="right">1,221</td>
+<td align="right">963</td>
+<td align="right">90</td>
 <td align="right">73</td>
 </tr>
 <tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/nileshsawant"><img src="https://avatars.githubusercontent.com/u/4525870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nileshsawant"><b>Nilesh</b></a><br><sub>&#64;nileshsawant · 2 followers</sub></td>
-<td align="right"><b>570</b></td>
-<td align="right">522</td>
+<td align="right"><b>576</b></td>
+<td align="right">528</td>
 <td align="right">33</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/nicccce"><img src="https://avatars.githubusercontent.com/u/152240432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicccce"><b>Nick</b></a><br><sub>&#64;nicccce · 35 followers</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">483</td>
+<td align="right"><b>498</b></td>
+<td align="right">485</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/lildengzi"><img src="https://avatars.githubusercontent.com/u/115568350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lildengzi"><b>lil&#95;dengzi</b></a><br><sub>&#64;lildengzi · 25 followers</sub></td>
+<td><a href="https://github.com/lildengzi"><img src="https://avatars.githubusercontent.com/u/115568350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lildengzi"><b>lil&#95;dengzi</b></a><br><sub>&#64;lildengzi · 23 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">330</td>
 <td align="right">11</td>
@@ -1369,7 +1369,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **1,135** | #5 |
-| 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **965** | #7 |
+| 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **963** | #7 |
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **727** | #8 |
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **516** | #1 |
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
@@ -1388,7 +1388,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **172** | #6 |
 | 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **122** | #1 |
-| 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **91** | #7 |
+| 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **90** | #7 |
 | 4 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #23 |
 | 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #18 |
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |

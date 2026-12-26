@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/clarkhawk"><img src="https://avatars.githubusercontent.com/u/208855188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkhawk"><b>Clark Hawk</b></a><br><sub>&#64;clarkhawk</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
@@ -877,7 +877,7 @@
 | 243 | [nintche-san](https://github.com/Latif-Tg) <sub>&#64;Latif-Tg</sub> | **7** | 2 | <sub>Lomé</sub> |
 | 244 | [Thershold](https://github.com/alikizang) <sub>&#64;alikizang</sub> | **6** | 92 | <sub>Lomé-Togo</sub> |
 | 245 | [Modson Tande](https://github.com/Modsontech45) <sub>&#64;Modsontech45</sub> | **6** | 70 | <sub>Togo, Lome</sub> |
-| 246 | [FulbertDev-AI](https://github.com/FulbertDev-AI) <sub>&#64;FulbertDev-AI</sub> | **6** | 60 | <sub>Lomé,Togo</sub> |
+| 246 | [FulbertDev-AI](https://github.com/FulbertDev-AI) <sub>&#64;FulbertDev-AI</sub> | **6** | 58 | <sub>Lomé,Togo</sub> |
 | 247 | [Jean-Christ BODJONA](https://github.com/jean-chr) <sub>&#64;jean-chr</sub> | **6** | 50 | <sub>Togo</sub> |
 | 248 | [Michel&#95;DJREKE](https://github.com/Michel-DJREKE) <sub>&#64;Michel-DJREKE</sub> | **6** | 50 | <sub>Togo &#124; GMT+0</sub> |
 | 249 | [ditoma KEGDIGOMA](https://github.com/rigo1999) <sub>&#64;rigo1999</sub> | **6** | 50 | <sub>Lomé Togo</sub> |
@@ -1269,14 +1269,14 @@
 | 619 | [ANADI jacqueline](https://github.com/Abi-anadi) <sub>&#64;Abi-anadi</sub> | **1** | 11 | <sub>Lomé-TOGO</sub> |
 | 620 | [EKLOU KOSSI](https://github.com/eklou-kossi) <sub>&#64;eklou-kossi</sub> | **1** | 11 | <sub>Lomé, Togo</sub> |
 | 621 | [Victor Sogoyou](https://github.com/Svictor07) <sub>&#64;Svictor07</sub> | **1** | 11 | <sub>Lomé - Togo</sub> |
-| 622 | [yoanchrist](https://github.com/yoanchrist) <sub>&#64;yoanchrist</sub> | **1** | 11 | <sub>Lome,Togo</sub> |
-| 623 | [raphael koudite](https://github.com/balystiq) <sub>&#64;balystiq</sub> | **1** | 10 | <sub>Togo</sub> |
-| 624 | [Emmanuel YOVO](https://github.com/emmanuel-yovo) <sub>&#64;emmanuel-yovo</sub> | **1** | 10 | <sub>Togo</sub> |
-| 625 | [Mr Georges Washington](https://github.com/GeorgesProgrammer) <sub>&#64;GeorgesProgrammer</sub> | **1** | 10 | <sub>Lome-Togo</sub> |
-| 626 | [Komlan Nouwokpo SAMATI](https://github.com/ksamati) <sub>&#64;ksamati</sub> | **1** | 10 | <sub>Lomé-Togo</sub> |
-| 627 | [Moses&#95;MG](https://github.com/MosesMG) <sub>&#64;MosesMG</sub> | **1** | 10 | <sub>Togo</sub> |
-| 628 | [ServicesPro](https://github.com/ServicesPro) <sub>&#64;ServicesPro</sub> | **1** | 10 | <sub>Lomé, TOGO</sub> |
-| 629 | [𝕾𝕸𝕶](https://github.com/sylvioSMK) <sub>&#64;sylvioSMK</sub> | **1** | 10 | <sub>Togo/Lomé</sub> |
+| 622 | [𝕾𝕸𝕶](https://github.com/sylvioSMK) <sub>&#64;sylvioSMK</sub> | **1** | 11 | <sub>Togo/Lomé</sub> |
+| 623 | [yoanchrist](https://github.com/yoanchrist) <sub>&#64;yoanchrist</sub> | **1** | 11 | <sub>Lome,Togo</sub> |
+| 624 | [raphael koudite](https://github.com/balystiq) <sub>&#64;balystiq</sub> | **1** | 10 | <sub>Togo</sub> |
+| 625 | [Emmanuel YOVO](https://github.com/emmanuel-yovo) <sub>&#64;emmanuel-yovo</sub> | **1** | 10 | <sub>Togo</sub> |
+| 626 | [Mr Georges Washington](https://github.com/GeorgesProgrammer) <sub>&#64;GeorgesProgrammer</sub> | **1** | 10 | <sub>Lome-Togo</sub> |
+| 627 | [Komlan Nouwokpo SAMATI](https://github.com/ksamati) <sub>&#64;ksamati</sub> | **1** | 10 | <sub>Lomé-Togo</sub> |
+| 628 | [Moses&#95;MG](https://github.com/MosesMG) <sub>&#64;MosesMG</sub> | **1** | 10 | <sub>Togo</sub> |
+| 629 | [ServicesPro](https://github.com/ServicesPro) <sub>&#64;ServicesPro</sub> | **1** | 10 | <sub>Lomé, TOGO</sub> |
 | 630 | [Bertrand K. ALATEVI](https://github.com/bertrandalatevi5) <sub>&#64;bertrandalatevi5</sub> | **1** | 9 | <sub>Lomé-Togo</sub> |
 | 631 | [Elom Atsou AGBOKA](https://github.com/elomagboka) <sub>&#64;elomagboka</sub> | **1** | 9 | <sub>Togo</sub> |
 | 632 | [Abigaël Elie](https://github.com/Lili08-Ab) <sub>&#64;Lili08-Ab</sub> | **1** | 9 | <sub>Lomé-TOGO</sub> |

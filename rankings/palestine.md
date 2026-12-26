@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/skmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmail/responsive-viewer"><b>skmail/responsive-viewer</b></a><br><sub>Responsive Viewer - chrome extension to show multiple screens in one view.</sub></td>
-<td align="right"><b>848</b></td>
+<td align="right"><b>849</b></td>
 <td align="right">94</td>
 <td>TypeScript</td>
 </tr>
@@ -598,129 +598,129 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/Nedal-Esrar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nedal-Esrar/LMS-Backend"><b>Nedal-Esrar/LMS-Backend</b></a><br><sub>An API built for advanced Leaning Management Implemented with ASP.NET Core</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">2</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/sondosaabed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sondosaabed/Predicting-Diabetes-with-Decision-Trees"><b>sondosaabed/Predicting-Diabetes-with-Decision-Trees</b></a><br><sub>💉🤒 The project was built using maven project utilized WEKA in building the decision tree model and JavaFX in building…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Bamieh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bamieh/jupyterlab-clipboard"><b>Bamieh/jupyterlab-clipboard</b></a><br><sub>jupyterlab clipboard extension</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/FreePalestine1948.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreePalestine1948/Boycott"><b>FreePalestine1948/Boycott</b></a><br><sub>Your go-to source for information and resources on companies that support Israel, and how to effectively boycott them.…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/sondosaabed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sondosaabed/Image-Modeling-with-Keras"><b>sondosaabed/Image-Modeling-with-Keras</b></a><br><sub>Understanding images as data, training CNNs, and optimizing their performance, gained the skills to apply deep learning…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/DoaaOsamaK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoaaOsamaK/DoaaOsamaK"><b>DoaaOsamaK/DoaaOsamaK</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/hashimsaffarini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashimsaffarini/Data-Structures-Course-Round3"><b>hashimsaffarini/Data-Structures-Course-Round3</b></a><br><sub>Complete Java Data Structures course with custom implementations, problem-solving, and clean examples. Perfect for stud…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/abedkhooli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abedkhooli/ds2"><b>abedkhooli/ds2</b></a><br><sub>Applied Data Science training course (for updates and resources, read the ReadMe file below)</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/eslamalbaik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eslamalbaik/web-server"><b>eslamalbaik/web-server</b></a><br><sub>simple web server Internet database refers to a network connection server built on a physical server, always waiting fo…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/md-alramlawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/md-alramlawi/Pokemon"><b>md-alramlawi/Pokemon</b></a><br><sub>The Pokemon KMP Demo App is a Kotlin Multiplatform (KMP) project designed to showcase the capabilities of modern cross-…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Foo-Manroot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foo-Manroot/tweet-feed"><b>Foo-Manroot/tweet-feed</b></a><br><sub>Tool to stay updated with the latest tweets, without needing a Twitter account</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Mohammad-Nayef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohammad-Nayef/Hotel-Booking"><b>Mohammad-Nayef/Hotel-Booking</b></a><br><sub>ASP.Net web API Project for booking hotels using EF Core, it applies Clean Architecture and clean coding principles.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/tariqodeh0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects"><b>tariqodeh0/Birzeit-University-Courses-Projects</b></a><br><sub>Repository For My University Projects and Assignments At Birzeit University</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/AbualiYousef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbualiYousef/ToDoList-MVC-.NET"><b>AbualiYousef/ToDoList-MVC-.NET</b></a><br><sub>A simple To-Do List web application with CRUD operations built using .NET Core and ASP.NET 8</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/ASammour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ASammour/DidYouMeanJS"><b>ASammour/DidYouMeanJS</b></a><br><sub>سكربت بسيط يقوم باستبدال الأحرف العربية إلى الإنجليزية أو العكس في حالة استخدام لوحة مفاتيح عربية-إنجليزية.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ibrahimhajjaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimhajjaj/wa-agent"><b>ibrahimhajjaj/wa-agent</b></a><br><sub>Framework for building autonomous AI agents on WhatsApp</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/msafadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msafadi/elancer"><b>msafadi/elancer</b></a><br><sub>eLancer</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Mo7ammadAbuSafat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mo7ammadAbuSafat/ChatSystem-FullStack"><b>Mo7ammadAbuSafat/ChatSystem-FullStack</b></a><br><sub>Chat System is a modern chat application that allows users to have real-time conversations with each other. The project…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/AhmadShubita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadShubita/MoviesApp"><b>AhmadShubita/MoviesApp</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">0</td>
+<td>Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -737,19 +737,19 @@
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | █████▏ | 408 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 474 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
+| Kotlin | 7 | ████ | 197 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | Jupyter Notebook | 6 | ███▍ | 309 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
-| Kotlin | 6 | ███▍ | 182 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | PHP | 5 | ██▉ | 303 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | Java | 5 | ██▉ | 138 | #38 <a href="https://github.com/AhmadShubita/MVVM-with-RXJava-and-Retrofit-Users-Generated-Example-">AhmadShubita/MVVM-with-RXJava-and-Retro…</a> |
-| C# | 4 | ██▎ | 64 | #83 <a href="https://github.com/Nedal-Esrar/LMS-Backend">Nedal-Esrar/LMS-Backend</a> |
 | Shell | 3 | █▊ | 338 | #3 <a href="https://github.com/AbedAlqaderSwedan1/ASWCrypter">AbedAlqaderSwedan1/ASWCrypter</a> |
 | Vue | 3 | █▊ | 298 | #10 <a href="https://github.com/skmail/vue-free-transform">skmail/vue-free-transform</a> |
 | CSS | 3 | █▊ | 185 | #20 <a href="https://github.com/shadeed/underliner">shadeed/underliner</a> |
 | Swift | 3 | █▊ | 133 | #22 <a href="https://github.com/suzanalamassi/ParallaxEffect">suzanalamassi/ParallaxEffect</a> |
+| C# | 3 | █▊ | 46 | #93 <a href="https://github.com/Mohammad-Nayef/Hotel-Booking">Mohammad-Nayef/Hotel-Booking</a> |
 | Ruby | 2 | █▏ | 186 | #12 <a href="https://github.com/ammar/regexp_parser">ammar/regexp&#95;parser</a> |
 | HTML | 1 | ▋ | 518 | #2 <a href="https://github.com/shadeed/headers-css">shadeed/headers-css</a> |
 | Dockerfile | 1 | ▋ | 24 | #61 <a href="https://github.com/mhmdio/iac-taskfile-framework">mhmdio/iac-taskfile-framework</a> |
-| C | 1 | ▋ | 16 | #95 <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects">tariqodeh0/Birzeit-University-Courses-P…</a> |
+| C | 1 | ▋ | 16 | #94 <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects">tariqodeh0/Birzeit-University-Courses-P…</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 15 stars; 149 attributed candidates are tracked.
 - 73 multi-repository owners are queued for expansion.
 - **Location discovery:** term 98 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

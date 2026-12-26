@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Open-Source-Kigali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Open-Source-Kigali/osk-frontend"><b>Open-Source-Kigali/osk-frontend</b></a><br><sub>The official website of Open Source Kigali, designed to showcase community events, onboard members and partners, and en…</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td>TypeScript</td>
 </tr>
 <tr>

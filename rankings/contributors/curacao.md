@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/anibalojeda"><img src="https://avatars.githubusercontent.com/u/19951027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anibalojeda"><b>Anibal Ojeda</b></a><br><sub>&#64;anibalojeda · 2 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">53</td>
+<td align="right"><b>77</b></td>
+<td align="right">64</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur · 13 followers</sub></td>
+<td><a href="https://github.com/rscoopcur"><img src="https://avatars.githubusercontent.com/u/65142924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rscoopcur"><b>Richard Scoop</b></a><br><sub>&#64;rscoopcur · 12 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td align="right">4</td>

@@ -1631,11 +1631,11 @@
 | 973 | [Mohammed Barakat](https://github.com/MohammedAbdBarakat) <sub>&#64;MohammedAbdBarakat</sub> | **2** | 21 | <sub>Syria</sub> |
 | 974 | [mohammedhfhgcm5](https://github.com/mohammedhfhgcm5) <sub>&#64;mohammedhfhgcm5</sub> | **2** | 21 | <sub>syria aleppo</sub> |
 | 975 | [Ahmad Al-Habal](https://github.com/AhmadAl-Habal) <sub>&#64;AhmadAl-Habal</sub> | **2** | 20 | <sub>Damascus, Syria / Remote</sub> |
-| 976 | [Mohammad alhunes](https://github.com/mohahones) <sub>&#64;mohahones</sub> | **2** | 20 | <sub>Damascus, Syria</sub> |
-| 977 | [Zeinab Salman](https://github.com/zeinab-salman) <sub>&#64;zeinab-salman</sub> | **2** | 20 | <sub>Syria</sub> |
-| 978 | [Abdullah AL-Kabbani](https://github.com/Abdullah-AlKabbani) <sub>&#64;Abdullah-AlKabbani</sub> | **2** | 19 | <sub>Syria, Damascus</sub> |
-| 979 | [Alghieth Melhem](https://github.com/alghieth) <sub>&#64;alghieth</sub> | **2** | 19 | <sub>Syria, Homs</sub> |
-| 980 | [Khalil Mohammad Khalil](https://github.com/Khalil-M-Khalil) <sub>&#64;Khalil-M-Khalil</sub> | **2** | 19 | <sub>Syria</sub> |
+| 976 | [Khalil Mohammad Khalil](https://github.com/Khalil-M-Khalil) <sub>&#64;Khalil-M-Khalil</sub> | **2** | 20 | <sub>Syria</sub> |
+| 977 | [Mohammad alhunes](https://github.com/mohahones) <sub>&#64;mohahones</sub> | **2** | 20 | <sub>Damascus, Syria</sub> |
+| 978 | [Zeinab Salman](https://github.com/zeinab-salman) <sub>&#64;zeinab-salman</sub> | **2** | 20 | <sub>Syria</sub> |
+| 979 | [Abdullah AL-Kabbani](https://github.com/Abdullah-AlKabbani) <sub>&#64;Abdullah-AlKabbani</sub> | **2** | 19 | <sub>Syria, Damascus</sub> |
+| 980 | [Alghieth Melhem](https://github.com/alghieth) <sub>&#64;alghieth</sub> | **2** | 19 | <sub>Syria, Homs</sub> |
 | 981 | [Sa&#39;er Hamzeh](https://github.com/SaaerHamzeh) <sub>&#64;SaaerHamzeh</sub> | **2** | 19 | <sub>Damascus - Jaramana</sub> |
 | 982 | [Sallyghosn](https://github.com/sallyghosn) <sub>&#64;sallyghosn</sub> | **2** | 19 | <sub>Syria</sub> |
 | 983 | [Sammy](https://github.com/SammyNashed) <sub>&#64;SammyNashed</sub> | **2** | 19 | <sub>Aleppo, Syria</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,020 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 72 of 136 in round 1.
+- Organizations are excluded. 2,017 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 75 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

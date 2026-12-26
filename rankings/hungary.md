@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
 
 </div>
 
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
 <td align="right"><b>1,394</b></td>
-<td align="right">152</td>
+<td align="right">153</td>
 <td>—</td>
 </tr>
 <tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,336</b></td>
-<td align="right">185</td>
+<td align="right"><b>1,338</b></td>
+<td align="right">186</td>
 <td>C</td>
 </tr>
 <tr>
@@ -312,42 +312,42 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gimlet-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gimlet-io/capacitor"><b>gimlet-io/capacitor</b></a><br><sub>A general purpose UI for FluxCD.</sub></td>
-<td align="right"><b>1,203</b></td>
+<td align="right"><b>1,204</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/sequenceiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sequenceiq/hadoop-docker"><b>sequenceiq/hadoop-docker</b></a> <sub>archived</sub><br><sub>Hadoop docker image</sub></td>
-<td align="right"><b>1,196</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">543</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,178</b></td>
-<td align="right">161</td>
+<td align="right"><b>1,186</b></td>
+<td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,165</b></td>
+<td align="right"><b>1,166</b></td>
 <td align="right">103</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/hisorange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hisorange/browser-detect"><b>hisorange/browser-detect</b></a><br><sub>Browser Detection for Laravel by hisorange!</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,140</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/fsbolero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fsbolero/Bolero"><b>fsbolero/Bolero</b></a><br><sub>Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloade…</sub></td>
-<td align="right"><b>1,138</b></td>
+<td align="right"><b>1,137</b></td>
 <td align="right">58</td>
 <td>F#</td>
 </tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
 <td align="right"><b>971</b></td>
-<td align="right">55</td>
+<td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -395,29 +395,29 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/exrex"><b>asciimoo/exrex</b></a><br><sub>Irregular methods on regular expressions</sub></td>
-<td align="right"><b>961</b></td>
-<td align="right">103</td>
-<td>Python</td>
+<td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
+<td align="right"><b>962</b></td>
+<td align="right">43</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/exrex"><b>asciimoo/exrex</b></a><br><sub>Irregular methods on regular expressions</sub></td>
+<td align="right"><b>961</b></td>
+<td align="right">104</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/coderofsalvation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderofsalvation/kanban.bash"><b>coderofsalvation/kanban.bash</b></a><br><sub>commandline asciii kanban board for minimalist productivity hackers &amp; managers (csv-based) #scriptable #nestable #stati…</sub></td>
 <td align="right"><b>957</b></td>
 <td align="right">60</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>957</b></td>
-<td align="right">42</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">57</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/fitbit-grafana"><b>arpanghosh8453/fitbit-grafana</b></a><br><sub>A script to fetch data from Fitbit servers using their API and store the data in a local influxdb database and visualiz…</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>931</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
@@ -439,13 +439,13 @@
 <td align="right">60</td>
 <td><img src="https://github.com/bitrise-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitrise-io/bitrise"><b>bitrise-io/bitrise</b></a><br><sub>Bitrise runner CLI - run your automations on your Mac or Linux machine -</sub></td>
 <td align="right"><b>905</b></td>
-<td align="right">133</td>
+<td align="right">134</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/everit-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/everit-org/json-schema"><b>everit-org/json-schema</b></a><br><sub>JSON Schema validator for java, based on the org.json API</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">280</td>
 <td>Java</td>
 </tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Azure-ttk-theme"><b>rdbende/Azure-ttk-theme</b></a><br><sub>A stunning modern theme for ttk inspired by Fluent Design 💠</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">141</td>
+<td align="right"><b>851</b></td>
+<td align="right">140</td>
 <td>Tcl</td>
 </tr>
 <tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">179</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
-<td align="right"><b>777</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/sequenceiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sequenceiq/docker-spark"><b>sequenceiq/docker-spark</b></a></td>
 <td align="right"><b>757</b></td>
-<td align="right">276</td>
+<td align="right">275</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -556,31 +556,31 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/SwCrypt"><b>soyersoyer/SwCrypt</b></a><br><sub>RSA public/private key generation, RSA, AES encryption/decryption, RSA sign/verify in Swift with CommonCrypto in iOS an…</sub></td>
+<td align="right"><b>731</b></td>
+<td align="right">119</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
+<td align="right"><b>731</b></td>
+<td align="right">40</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/azazdeaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azazdeaz/react-gsap-enhancer"><b>azazdeaz/react-gsap-enhancer</b></a><br><sub>Use the full power of React and GSAP together</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/SwCrypt"><b>soyersoyer/SwCrypt</b></a><br><sub>RSA public/private key generation, RSA, AES encryption/decryption, RSA sign/verify in Swift with CommonCrypto in iOS an…</sub></td>
-<td align="right"><b>730</b></td>
-<td align="right">119</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Roverr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roverr/rtsp-stream"><b>Roverr/rtsp-stream</b></a> <sub>archived</sub><br><sub>Out of box solution for RTSP - HLS live stream transcoding. Makes RTSP easy to play in browsers.</sub></td>
 <td align="right"><b>721</b></td>
 <td align="right">167</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>720</b></td>
-<td align="right">40</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
+<td align="right"><b>699</b></td>
+<td align="right">179</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/vbence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbence/stream-m"><b>vbence/stream-m</b></a><br><sub>An HTML5-compatible live streaming server supporting the WebM and H.264 formats.</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">139</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
-<td align="right"><b>697</b></td>
-<td align="right">179</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/balintkissdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balintkissdev/awesome-dos"><b>balintkissdev/awesome-dos</b></a><br><sub>Curated list of references for development of DOS applications.</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>655</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
@@ -743,8 +743,8 @@
 | Swift | 5 | ██▍ | 17k | #4 <a href="https://github.com/milanvarady/Applite">milanvarady/Applite</a> |
 | C# | 3 | █▍ | 5.3k | #11 <a href="https://github.com/nxrighthere/UnrealCLR">nxrighthere/UnrealCLR</a> |
 | Tcl | 2 | █ | 3.4k | #17 <a href="https://github.com/rdbende/Sun-Valley-ttk-theme">rdbende/Sun-Valley-ttk-theme</a> |
-| PHP | 2 | █ | 1.8k | #46 <a href="https://github.com/hisorange/browser-detect">hisorange/browser-detect</a> |
-| Shell | 2 | █ | 1.7k | #55 <a href="https://github.com/coderofsalvation/kanban.bash">coderofsalvation/kanban.bash</a> |
+| PHP | 2 | █ | 1.7k | #46 <a href="https://github.com/hisorange/browser-detect">hisorange/browser-detect</a> |
+| Shell | 2 | █ | 1.7k | #56 <a href="https://github.com/coderofsalvation/kanban.bash">coderofsalvation/kanban.bash</a> |
 | Kotlin | 2 | █ | 1.5k | #69 <a href="https://github.com/Hexworks/zircon">Hexworks/zircon</a> |
 | CSS | 2 | █ | 1.5k | #73 <a href="https://github.com/asciimoo/cssplot">asciimoo/cssplot</a> |
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |

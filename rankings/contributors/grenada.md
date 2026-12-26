@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 673</sub> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 673</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>673</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>673</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;83k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>26 Dec 2025</b> to <b>26 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,17 +27,17 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianoggm"><img src="https://avatars.githubusercontent.com/u/72881543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianoggm"><b>Adriano García-Giralda Milena</b></a><br><sub>&#64;adrianoggm · 10 followers</sub></td>
-<td align="right"><b>5,333</b></td>
-<td align="right">4,679</td>
-<td align="right">234</td>
-<td align="right">15</td>
-<td align="right">401</td>
+<td align="right"><b>4,496</b></td>
+<td align="right">4,007</td>
+<td align="right">159</td>
+<td align="right">3</td>
+<td align="right">324</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/soniasalido"><img src="https://avatars.githubusercontent.com/u/82676028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soniasalido"><b>Sonia Salido</b></a><br><sub>&#64;soniasalido · 4 followers</sub></td>
-<td align="right"><b>4,273</b></td>
-<td align="right">4,270</td>
+<td align="right"><b>4,092</b></td>
+<td align="right">4,089</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1541,8 +1541,8 @@
 | 6 | [Juan Antonio](https://github.com/Mancuerna) <sub>&#64;Mancuerna</sub> | **263** | #29 |
 | 7 | [Álex Ruiz Becerra](https://github.com/AlexRuiz7) <sub>&#64;AlexRuiz7</sub> | **258** | #7 |
 | 8 | [albertogalvez-dev](https://github.com/albertogalvez-dev) <sub>&#64;albertogalvez-dev</sub> | **240** | #9 |
-| 9 | [Adriano García-Giralda Milena](https://github.com/adrianoggm) <sub>&#64;adrianoggm</sub> | **234** | #1 |
-| 10 | [Antonio Moles](https://github.com/elkangri23) <sub>&#64;elkangri23</sub> | **224** | #24 |
+| 9 | [Antonio Moles](https://github.com/elkangri23) <sub>&#64;elkangri23</sub> | **224** | #24 |
+| 10 | [Miguel Angel De la Vega Rodríguez](https://github.com/Miguevrgo) <sub>&#64;Miguevrgo</sub> | **206** | #5 |
 
 </details>
 
@@ -1570,8 +1570,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Víctor Rebollo Pérez](https://github.com/Rebits) <sub>&#64;Rebits</sub> | **623** | #25 |
-| 🥈 | [Adriano García-Giralda Milena](https://github.com/adrianoggm) <sub>&#64;adrianoggm</sub> | **401** | #1 |
-| 🥉 | [Hugo Vélez](https://github.com/hugovelez16) <sub>&#64;hugovelez16</sub> | **400** | #3 |
+| 🥈 | [Hugo Vélez](https://github.com/hugovelez16) <sub>&#64;hugovelez16</sub> | **400** | #3 |
+| 🥉 | [Adriano García-Giralda Milena](https://github.com/adrianoggm) <sub>&#64;adrianoggm</sub> | **324** | #1 |
 | 4 | [albertogalvez-dev](https://github.com/albertogalvez-dev) <sub>&#64;albertogalvez-dev</sub> | **291** | #9 |
 | 5 | [Álex Ruiz Becerra](https://github.com/AlexRuiz7) <sub>&#64;AlexRuiz7</sub> | **267** | #7 |
 | 6 | [Jhony Chaves](https://github.com/jh0ny2k2) <sub>&#64;jh0ny2k2</sub> | **241** | #45 |
@@ -1585,8 +1585,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,373 of 1,375 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,374 of 1,374 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

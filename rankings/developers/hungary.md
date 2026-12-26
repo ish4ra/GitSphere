@@ -754,11 +754,11 @@
 | 120 | [Gábor Vecsei](https://github.com/gaborvecsei) <sub>&#64;gaborvecsei</sub> | **111** | 81 | <sub>Budapest</sub> |
 | 121 | [Dávid Csákvári](https://github.com/dodie) <sub>&#64;dodie</sub> | **109** | 72 | <sub>Hungary</sub> |
 | 122 | [Milan Toth](https://github.com/milgra) <sub>&#64;milgra</sub> | **109** | 42 | <sub>Szeged, Hungary</sub> |
-| 123 | [Domonkos P. Tomcsanyi](https://github.com/domi007) <sub>&#64;domi007</sub> | **109** | 22 | <sub>Budapest, HU</sub> |
-| 124 | [Rudolf Hornig](https://github.com/rhornig) <sub>&#64;rhornig</sub> | **109** | 8 | <sub>Hungary</sub> |
-| 125 | [Daniel A. Nagy](https://github.com/nagydani) <sub>&#64;nagydani</sub> | **108** | 61 | <sub>Budapest, Hungary</sub> |
-| 126 | [Ramon Borges](https://github.com/StuxxNet) <sub>&#64;StuxxNet</sub> | **108** | 31 | <sub>Budapest</sub> |
-| 127 | [Anton Zinovyev](https://github.com/xobotyi) <sub>&#64;xobotyi</sub> | **108** | 29 | <sub>Budapest</sub> |
+| 123 | [Anton Zinovyev](https://github.com/xobotyi) <sub>&#64;xobotyi</sub> | **109** | 29 | <sub>Budapest</sub> |
+| 124 | [Domonkos P. Tomcsanyi](https://github.com/domi007) <sub>&#64;domi007</sub> | **109** | 22 | <sub>Budapest, HU</sub> |
+| 125 | [Rudolf Hornig](https://github.com/rhornig) <sub>&#64;rhornig</sub> | **109** | 8 | <sub>Hungary</sub> |
+| 126 | [Daniel A. Nagy](https://github.com/nagydani) <sub>&#64;nagydani</sub> | **108** | 61 | <sub>Budapest, Hungary</sub> |
+| 127 | [Ramon Borges](https://github.com/StuxxNet) <sub>&#64;StuxxNet</sub> | **108** | 31 | <sub>Budapest</sub> |
 | 128 | [Tibor Szász](https://github.com/tiborsaas) <sub>&#64;tiborsaas</sub> | **107** | 78 | <sub>Budapest, Hungary</sub> |
 | 129 | [József Vesza](https://github.com/jozsef-vesza) <sub>&#64;jozsef-vesza</sub> | **107** | 40 | <sub>Budapest</sub> |
 | 130 | [G. Szabi #Luckylukee](https://github.com/haaami01) <sub>&#64;haaami01</sub> | **106** | 253 | <sub>Hungary</sub> |
@@ -892,14 +892,14 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Peter Wilcsinszky](https://github.com/pepov) <sub>&#64;pepov</sub> | **59** | 87 | <sub>Budapest, Hungary</sub> |
 | 252 | [Adam Groszer](https://github.com/agroszer) <sub>&#64;agroszer</sub> | **59** | 66 | <sub>Hungary</sub> |
-| 253 | [Csaba Hoch](https://github.com/hcs42) <sub>&#64;hcs42</sub> | **59** | 49 | <sub>Budapest, Hungary</sub> |
-| 254 | [Andras Barthazi](https://github.com/boogie) <sub>&#64;boogie</sub> | **59** | 39 | <sub>Budapest, Hungary</sub> |
-| 255 | [SunStorm](https://github.com/MrExplode) <sub>&#64;MrExplode</sub> | **59** | 37 | <sub>Hungary</sub> |
-| 256 | [Viktor Lázár](https://github.com/lazarv) <sub>&#64;lazarv</sub> | **59** | 26 | <sub>Budapest, Hungary</sub> |
-| 257 | [vaperion](https://github.com/vaperion) <sub>&#64;vaperion</sub> | **59** | 4 | <sub>Hungary</sub> |
-| 258 | [SlejmUr](https://github.com/SlejmUr) <sub>&#64;SlejmUr</sub> | **58** | 63 | <sub>Hungary</sub> |
-| 259 | [PÁLI Gábor János](https://github.com/pgj) <sub>&#64;pgj</sub> | **58** | 55 | <sub>Hungary</sub> |
-| 260 | [Győző Horváth](https://github.com/horvathgyozo) <sub>&#64;horvathgyozo</sub> | **58** | 53 | <sub>Budapest, Hungary</sub> |
+| 253 | [Andras Barthazi](https://github.com/boogie) <sub>&#64;boogie</sub> | **59** | 39 | <sub>Budapest, Hungary</sub> |
+| 254 | [SunStorm](https://github.com/MrExplode) <sub>&#64;MrExplode</sub> | **59** | 37 | <sub>Hungary</sub> |
+| 255 | [Viktor Lázár](https://github.com/lazarv) <sub>&#64;lazarv</sub> | **59** | 26 | <sub>Budapest, Hungary</sub> |
+| 256 | [vaperion](https://github.com/vaperion) <sub>&#64;vaperion</sub> | **59** | 4 | <sub>Hungary</sub> |
+| 257 | [SlejmUr](https://github.com/SlejmUr) <sub>&#64;SlejmUr</sub> | **58** | 63 | <sub>Hungary</sub> |
+| 258 | [PÁLI Gábor János](https://github.com/pgj) <sub>&#64;pgj</sub> | **58** | 55 | <sub>Hungary</sub> |
+| 259 | [Győző Horváth](https://github.com/horvathgyozo) <sub>&#64;horvathgyozo</sub> | **58** | 53 | <sub>Budapest, Hungary</sub> |
+| 260 | [Csaba Hoch](https://github.com/hcs42) <sub>&#64;hcs42</sub> | **58** | 49 | <sub>Budapest, Hungary</sub> |
 | 261 | [Márton Sági](https://github.com/martonsagi) <sub>&#64;martonsagi</sub> | **58** | 30 | <sub>Hungary</sub> |
 | 262 | [Szilárd Pfeiffer](https://github.com/c0r0n3r) <sub>&#64;c0r0n3r</sub> | **58** | 27 | <sub>Budapest</sub> |
 | 263 | [Alexandra Leopold](https://github.com/Axidlopoel) <sub>&#64;Axidlopoel</sub> | **58** | 25 | <sub>Budapest, Hungary</sub> |
@@ -916,10 +916,10 @@
 | 274 | [Tamás Michelberger](https://github.com/tmichel) <sub>&#64;tmichel</sub> | **57** | 22 | <sub>Hungary</sub> |
 | 275 | [Antal K.](https://github.com/antal-k) <sub>&#64;antal-k</sub> | **57** | 21 | <sub>Hungary</sub> |
 | 276 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **57** | 19 | <sub>Hungary</sub> |
-| 277 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
-| 278 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **56** | 45 | <sub>Budapest, Hungary</sub> |
-| 279 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **56** | 19 | <sub>Szeged, Hungary</sub> |
-| 280 | [Gareth Manning](https://github.com/GarethManning) <sub>&#64;GarethManning</sub> | **56** | 7 | <sub>Budapest, Hungary</sub> |
+| 277 | [Gareth Manning](https://github.com/GarethManning) <sub>&#64;GarethManning</sub> | **57** | 7 | <sub>Budapest, Hungary</sub> |
+| 278 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
+| 279 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **56** | 45 | <sub>Budapest, Hungary</sub> |
+| 280 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **56** | 19 | <sub>Szeged, Hungary</sub> |
 | 281 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **56** | 3 | <sub>Budapest, Hungary</sub> |
 | 282 | [Artifex Maximus](https://github.com/artifexor) <sub>&#64;artifexor</sub> | **55** | 40 | <sub>Hungary</sub> |
 | 283 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **55** | 30 | <sub>Budapest, Hungary</sub> |

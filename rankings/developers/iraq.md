@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,091</b></td>
+<td align="right"><b>2,092</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/somarkn99"><img src="https://avatars.githubusercontent.com/u/44697004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somarkn99"><b>Somar Kesen</b></a><br><sub>&#64;somarkn99</sub></td>
 <td align="right"><b>119</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><sub>Iraq, Erbil</sub></td>
 </tr>
 <tr>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/alexcorvi"><img src="https://avatars.githubusercontent.com/u/12078588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcorvi"><b>Ali A. Saleem</b></a><br><sub>&#64;alexcorvi</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">0</td>
+<td><sub>Mosul</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/MouamleH"><img src="https://avatars.githubusercontent.com/u/31666226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MouamleH"><b>Mouamle</b></a><br><sub>&#64;MouamleH</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">25</td>
 <td><sub>Baghdad, Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/alexcorvi"><img src="https://avatars.githubusercontent.com/u/12078588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcorvi"><b>Ali A. Saleem</b></a><br><sub>&#64;alexcorvi</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">0</td>
-<td><sub>Mosul</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -761,10 +761,10 @@
 | 127 | [jalalcheff](https://github.com/jalalcheff) <sub>&#64;jalalcheff</sub> | **49** | 30 | <sub>Baghdad/Iraq</sub> |
 | 128 | [raman mhedin](https://github.com/ramanmhedin) <sub>&#64;ramanmhedin</sub> | **49** | 17 | <sub>Erbil,Iraq</sub> |
 | 129 | [Areyan](https://github.com/KUMachine) <sub>&#64;KUMachine</sub> | **49** | 4 | <sub>Sulaymaniyah, Iraq</sub> |
-| 130 | [Yara Alkassar](https://github.com/yaraalkassar) <sub>&#64;yaraalkassar</sub> | **48** | 91 | <sub>Erbil, Iraq</sub> |
-| 131 | [IoTLAB](https://github.com/IoTLAB-IQ) <sub>&#64;IoTLAB-IQ</sub> | **48** | 19 | <sub>IRAQ baghdad</sub> |
-| 132 | [Mustafa Asaad](https://github.com/MA24th) <sub>&#64;MA24th</sub> | **48** | 14 | <sub>Iraq, Diyala</sub> |
-| 133 | [Khoshbin Ali Ahmed](https://github.com/Xoshbin) <sub>&#64;Xoshbin</sub> | **48** | 0 | <sub>Slemani</sub> |
+| 130 | [Khoshbin Ali Ahmed](https://github.com/Xoshbin) <sub>&#64;Xoshbin</sub> | **49** | 0 | <sub>Slemani</sub> |
+| 131 | [Yara Alkassar](https://github.com/yaraalkassar) <sub>&#64;yaraalkassar</sub> | **48** | 91 | <sub>Erbil, Iraq</sub> |
+| 132 | [IoTLAB](https://github.com/IoTLAB-IQ) <sub>&#64;IoTLAB-IQ</sub> | **48** | 19 | <sub>IRAQ baghdad</sub> |
+| 133 | [Mustafa Asaad](https://github.com/MA24th) <sub>&#64;MA24th</sub> | **48** | 14 | <sub>Iraq, Diyala</sub> |
 | 134 | [Hussein Talal](https://github.com/husseinTalal2) <sub>&#64;husseinTalal2</sub> | **47** | 127 | <sub>Erbil,Iraq</sub> |
 | 135 | [Kawan Idrees](https://github.com/Kawan-edres) <sub>&#64;Kawan-edres</sub> | **47** | 61 | <sub>Kurdistan-Iraq</sub> |
 | 136 | [Muhammad Nawzad](https://github.com/muhammadnawzad) <sub>&#64;muhammadnawzad</sub> | **47** | 8 | <sub>Erbil, Iraq</sub> |
@@ -776,28 +776,28 @@
 | 142 | [Droxt](https://github.com/Droxt1) <sub>&#64;Droxt1</sub> | **46** | 13 | <sub>Iraq, Baghdad</sub> |
 | 143 | [Alex Graves](https://github.com/alexgraves) <sub>&#64;alexgraves</sub> | **46** | 2 | <sub>Babylon</sub> |
 | 144 | [Nooralden](https://github.com/nooraldenakel) <sub>&#64;nooraldenakel</sub> | **45** | 32 | <sub>Iraq</sub> |
-| 145 | [haie](https://github.com/doomed-neko) <sub>&#64;doomed-neko</sub> | **45** | 27 | <sub>Iraq</sub> |
-| 146 | [shad-abdulsamad](https://github.com/shad-abdulsamad) <sub>&#64;shad-abdulsamad</sub> | **45** | 16 | <sub>Kurdistan Region-Iraq</sub> |
-| 147 | [Nameer Haider](https://github.com/NAMEER242) <sub>&#64;NAMEER242</sub> | **45** | 10 | <sub>Iraq, Najaf</sub> |
-| 148 | [karim kurda](https://github.com/kkurdaaa) <sub>&#64;kkurdaaa</sub> | **44** | 29 | <sub>Iraq, Erbil</sub> |
-| 149 | [Salim Marwan](https://github.com/salim-mrw) <sub>&#64;salim-mrw</sub> | **44** | 19 | <sub>iraq</sub> |
-| 150 | [Omer Husni](https://github.com/omerHusni) <sub>&#64;omerHusni</sub> | **44** | 16 | <sub>Erbil - Iraq</sub> |
-| 151 | [Shakar Bakr](https://github.com/5h4k4r) <sub>&#64;5h4k4r</sub> | **44** | 8 | <sub>Erbil, Iraq</sub> |
-| 152 | [Meer Bahadin](https://github.com/meerbahadin) <sub>&#64;meerbahadin</sub> | **44** | 0 | <sub>Sulaymaniyah</sub> |
-| 153 | [OpenMOSE](https://github.com/OpenMOSE) <sub>&#64;OpenMOSE</sub> | **44** | 0 | <sub>Asian</sub> |
-| 154 | [Ibrahim Al-Obaide](https://github.com/micodev) <sub>&#64;micodev</sub> | **43** | 97 | <sub>Baghdad</sub> |
-| 155 | [Darya](https://github.com/daryanaji) <sub>&#64;daryanaji</sub> | **43** | 76 | <sub>Erbil, Iraq</sub> |
-| 156 | [Ahmed Falih Al-kraidi](https://github.com/z7pz) <sub>&#64;z7pz</sub> | **43** | 46 | <sub>Iraq, Baghdad</sub> |
-| 157 | [ismahel](https://github.com/ismahelZero) <sub>&#64;ismahelZero</sub> | **43** | 11 | <sub>Iraq - Kurdistan</sub> |
+| 145 | [shad-abdulsamad](https://github.com/shad-abdulsamad) <sub>&#64;shad-abdulsamad</sub> | **45** | 16 | <sub>Kurdistan Region-Iraq</sub> |
+| 146 | [Nameer Haider](https://github.com/NAMEER242) <sub>&#64;NAMEER242</sub> | **45** | 10 | <sub>Iraq, Najaf</sub> |
+| 147 | [karim kurda](https://github.com/kkurdaaa) <sub>&#64;kkurdaaa</sub> | **44** | 29 | <sub>Iraq, Erbil</sub> |
+| 148 | [Salim Marwan](https://github.com/salim-mrw) <sub>&#64;salim-mrw</sub> | **44** | 19 | <sub>iraq</sub> |
+| 149 | [Omer Husni](https://github.com/omerHusni) <sub>&#64;omerHusni</sub> | **44** | 16 | <sub>Erbil - Iraq</sub> |
+| 150 | [Shakar Bakr](https://github.com/5h4k4r) <sub>&#64;5h4k4r</sub> | **44** | 8 | <sub>Erbil, Iraq</sub> |
+| 151 | [Meer Bahadin](https://github.com/meerbahadin) <sub>&#64;meerbahadin</sub> | **44** | 0 | <sub>Sulaymaniyah</sub> |
+| 152 | [OpenMOSE](https://github.com/OpenMOSE) <sub>&#64;OpenMOSE</sub> | **44** | 0 | <sub>Asian</sub> |
+| 153 | [Ibrahim Al-Obaide](https://github.com/micodev) <sub>&#64;micodev</sub> | **43** | 97 | <sub>Baghdad</sub> |
+| 154 | [Darya](https://github.com/daryanaji) <sub>&#64;daryanaji</sub> | **43** | 76 | <sub>Erbil, Iraq</sub> |
+| 155 | [Ahmed Falih Al-kraidi](https://github.com/z7pz) <sub>&#64;z7pz</sub> | **43** | 46 | <sub>Iraq, Baghdad</sub> |
+| 156 | [ismahel](https://github.com/ismahelZero) <sub>&#64;ismahelZero</sub> | **43** | 11 | <sub>Iraq - Kurdistan</sub> |
+| 157 | [Sehind Hemzani](https://github.com/sa4hnd) <sub>&#64;sa4hnd</sub> | **43** | 9 | <sub>Iraq</sub> |
 | 158 | [Ali Jasim](https://github.com/stacxiq) <sub>&#64;stacxiq</sub> | **42** | 195 | <sub>Baghdad, Iraq</sub> |
 | 159 | [Hassan Tahseen](https://github.com/ht3aa) <sub>&#64;ht3aa</sub> | **42** | 85 | <sub>Baghdad</sub> |
 | 160 | [Omar Yosuif](https://github.com/omarYousifKamal) <sub>&#64;omarYousifKamal</sub> | **42** | 66 | <sub>Iraq</sub> |
 | 161 | [mr.Hussein Abdul-Ameer](https://github.com/Husseinabdulameer11) <sub>&#64;Husseinabdulameer11</sub> | **42** | 24 | <sub>Iraq</sub> |
 | 162 | [ahmed .](https://github.com/AhmedTools) <sub>&#64;AhmedTools</sub> | **42** | 11 | <sub>iraq</sub> |
-| 163 | [Sehind Hemzani](https://github.com/sa4hnd) <sub>&#64;sa4hnd</sub> | **42** | 10 | <sub>Iraq</sub> |
-| 164 | [Shelgir](https://github.com/Shelgir) <sub>&#64;Shelgir</sub> | **42** | 4 | <sub>Erbil, Iraq</sub> |
-| 165 | [RawezhCode](https://github.com/rawezhcode) <sub>&#64;rawezhcode</sub> | **41** | 35 | <sub>Iraq ,Sulaymany, Qalat Dizah</sub> |
-| 166 | [Sham](https://github.com/shammlo) <sub>&#64;shammlo</sub> | **41** | 31 | <sub>Erbil, Iraq</sub> |
+| 163 | [Shelgir](https://github.com/Shelgir) <sub>&#64;Shelgir</sub> | **42** | 4 | <sub>Erbil, Iraq</sub> |
+| 164 | [RawezhCode](https://github.com/rawezhcode) <sub>&#64;rawezhcode</sub> | **41** | 35 | <sub>Iraq ,Sulaymany, Qalat Dizah</sub> |
+| 165 | [Sham](https://github.com/shammlo) <sub>&#64;shammlo</sub> | **41** | 31 | <sub>Erbil, Iraq</sub> |
+| 166 | [haie](https://github.com/doomed-neko) <sub>&#64;doomed-neko</sub> | **41** | 27 | <sub>Iraq</sub> |
 | 167 | [Muhammad Esmael](https://github.com/Hamoi1) <sub>&#64;Hamoi1</sub> | **41** | 25 | <sub>Iraq, Sulaymaniyah, Ranya</sub> |
 | 168 | [Mohammeed](https://github.com/mo7AmMeD64) <sub>&#64;mo7AmMeD64</sub> | **41** | 22 | <sub>Iraq</sub> |
 | 169 | [abdallah alanbary](https://github.com/abdallah-hader) <sub>&#64;abdallah-hader</sub> | **41** | 19 | <sub>iraq</sub> |
@@ -1406,8 +1406,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Haider Bassem](https://github.com/HaiderBassem) <sub>&#64;HaiderBassem</sub> | **9** | 28 | <sub>Iraq</sub> |
-| 752 | [Ibrahim Haseeb](https://github.com/cloudyonthemic) <sub>&#64;cloudyonthemic</sub> | **9** | 27 | <sub>Iraq, Duhok</sub> |
+| 751 | [Ibrahim Haseeb](https://github.com/cloudyonthemic) <sub>&#64;cloudyonthemic</sub> | **9** | 28 | <sub>Iraq, Duhok</sub> |
+| 752 | [Haider Bassem](https://github.com/HaiderBassem) <sub>&#64;HaiderBassem</sub> | **9** | 28 | <sub>Iraq</sub> |
 | 753 | [Hamza Kareem](https://github.com/s1mpLyy) <sub>&#64;s1mpLyy</sub> | **9** | 27 | <sub>Baghdad, Iraq</sub> |
 | 754 | [Hayder Al-iessa](https://github.com/haydary1986) <sub>&#64;haydary1986</sub> | **9** | 24 | <sub>Iraq - Baghdad</sub> |
 | 755 | [Ali srwsht](https://github.com/ali-linux) <sub>&#64;ali-linux</sub> | **9** | 23 | <sub>Iraq Erbil</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,327 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,323 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 21 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

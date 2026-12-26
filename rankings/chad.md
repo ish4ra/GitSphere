@@ -122,31 +122,31 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/fundingrate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fundingrate/fundingrate-frontend"><b>fundingrate/fundingrate-frontend</b></a><br><sub>Fundingrate Provider Dashboard</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">9</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><img src="https://github.com/SwirlLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SwirlLang/Swirl"><b>SwirlLang/Swirl</b></a><br><sub>An LLVM-based systems programming language for learning and experimentation.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">9</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/intuition-beta-contracts"><b>0xIntuition/intuition-beta-contracts</b></a><br><sub>Solidity implementation of Intuition&#39;s on-chain smart contracts (Beta; WIP).</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/intuition-chrome-extension"><b>0xIntuition/intuition-chrome-extension</b></a><br><sub>Community Notes for the internet.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/fundingrate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fundingrate/fundingrate-frontend"><b>fundingrate/fundingrate-frontend</b></a><br><sub>Fundingrate Provider Dashboard</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -735,10 +735,10 @@
 | TypeScript | 24 | ████████ | 452 | #2 <a href="https://github.com/0xIntuition/chrome-extension">0xIntuition/chrome-extension</a> |
 | Rust | 17 | █████▋ | 322 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
 | No language detected | 13 | ████▍ | 121 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
-| JavaScript | 9 | ███ | 120 | #7 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
+| JavaScript | 9 | ███ | 119 | #7 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
 | Python | 6 | ██ | 130 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |
 | Java | 5 | █▋ | 18 | #43 <a href="https://github.com/Floppinqq/floppaHack-src-git">Floppinqq/floppaHack-src-git</a> |
-| Solidity | 4 | █▍ | 38 | #17 <a href="https://github.com/0xIntuition/intuition-beta-contracts">0xIntuition/intuition-beta-contracts</a> |
+| Solidity | 4 | █▍ | 38 | #16 <a href="https://github.com/0xIntuition/intuition-beta-contracts">0xIntuition/intuition-beta-contracts</a> |
 | HTML | 4 | █▍ | 13 | #49 <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website">ProdigyMathGameHacking/old-prodigypnp-w…</a> |
 | Dart | 3 | █ | 17 | #28 <a href="https://github.com/malachieborohoul/mbschool">malachieborohoul/mbschool</a> |
 | Shell | 2 | ▋ | 8 | #52 <a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops">adoumouangnamouemmanuel/alx-system&#95;engi…</a> |
@@ -746,7 +746,7 @@
 | Jupyter Notebook | 2 | ▋ | 7 | #72 <a href="https://github.com/Roukhaya/DeepGlobe-Land-Cover-Classification-with-DeepLabV3-">Roukhaya/DeepGlobe-Land-Cover-Classific…</a> |
 | Dockerfile | 1 | ▍ | 55 | #6 <a href="https://github.com/black-roland/hassio-addon-cloudpub">black-roland/hassio-addon-cloudpub</a> |
 | PLpgSQL | 1 | ▍ | 38 | #10 <a href="https://github.com/0xIntuition/intuition-rs">0xIntuition/intuition-rs</a> |
-| C++ | 1 | ▍ | 18 | #16 <a href="https://github.com/SwirlLang/Swirl">SwirlLang/Swirl</a> |
+| C++ | 1 | ▍ | 18 | #15 <a href="https://github.com/SwirlLang/Swirl">SwirlLang/Swirl</a> |
 | Astro | 1 | ▍ | 17 | #19 <a href="https://github.com/RustLangES/rustlings-web">RustLangES/rustlings-web</a> |
 | Vue | 1 | ▍ | 13 | #22 <a href="https://github.com/RustLangES/rustmap">RustLangES/rustmap</a> |
 | Pawn | 1 | ▍ | 9 | #30 <a href="https://github.com/leScythekill/samp-anti-airbreak">leScythekill/samp-anti-airbreak</a> |

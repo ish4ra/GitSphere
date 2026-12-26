@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/cuevhv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cuevhv/mamma"><b>cuevhv/mamma</b></a><br><sub>Official code for MAMMA: Markerless Accurate Multi-person Motion Acquisition.</sub></td>
-<td align="right"><b>938</b></td>
-<td align="right">90</td>
+<td align="right"><b>941</b></td>
+<td align="right">91</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/uabarahona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uabarahona/blazor-tailwindcss-template"><b>uabarahona/blazor-tailwindcss-template</b></a> <sub>archived</sub><br><sub>This template demostrates the integration of tailwindcss with blazor and covers important features like hot-reload and…</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">8</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><img src="https://github.com/lorddemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorddemon/CVE-2021-41773-PoC"><b>lorddemon/CVE-2021-41773-PoC</b></a></td>
 <td align="right"><b>39</b></td>
 <td align="right">21</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/uabarahona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uabarahona/blazor-tailwindcss-template"><b>uabarahona/blazor-tailwindcss-template</b></a> <sub>archived</sub><br><sub>This template demostrates the integration of tailwindcss with blazor and covers important features like hot-reload and…</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">8</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -444,38 +444,38 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/HackingTools"><b>Snifer/HackingTools</b></a><br><sub>Pentesting Hacking Tools, Scripts, Windows, Linux,</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">9</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/asosab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asosab/esp_verbos"><b>asosab/esp&#95;verbos</b></a><br><sub>Verbos en español con sus conjugaciones</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">4</td>
 <td>TSQL</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/JoseAndresHV-UPSA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseAndresHV-UPSA/progra-aplicada-si220"><b>JoseAndresHV-UPSA/progra-aplicada-si220</b></a><br><sub>Este repositorio contiene todos los proyectos necesarios para la materia Programación Aplicada (SI220). Aquí podrás enc…</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/edsonmgoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edsonmgoz/asignaciones"><b>edsonmgoz/asignaciones</b></a><br><sub>Proyecto de asignacion de tareas desarrollado durante el curso del framework Symfony 2</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">41</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/mauriciobarroso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauriciobarroso/mtcnn_esp32s3"><b>mauriciobarroso/mtcnn&#95;esp32s3</b></a><br><sub>Face detection with MTCNN, TensorFlow Lite Micro and ESP32-S3</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">9</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/HackingTools"><b>Snifer/HackingTools</b></a><br><sub>Pentesting Hacking Tools, Scripts, Windows, Linux,</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">9</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
-| No language detected | 9 | ███▏ | 850 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
+| No language detected | 9 | ███▏ | 849 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
 | Rust | 8 | ██▊ | 462 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██▏ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
@@ -748,7 +748,7 @@
 | Swift | 2 | ▊ | 116 | #26 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
 | Shell | 2 | ▊ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▊ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |
-| HTML | 2 | ▊ | 61 | #47 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
+| HTML | 2 | ▊ | 60 | #48 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
 | Java | 2 | ▊ | 60 | #49 <a href="https://github.com/fundacionjala/enforce-sonarqube-plugin">fundacionjala/enforce-sonarqube-plugin</a> |
 | Smali | 1 | ▍ | 155 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
 | Typst | 1 | ▍ | 54 | #33 <a href="https://github.com/jassielof/typst-templates">jassielof/typst-templates</a> |
@@ -756,7 +756,7 @@
 | TeX | 1 | ▍ | 41 | #45 <a href="https://github.com/cr0wg4n/plantilla-latex-tesis-proyecto-de-grado">cr0wg4n/plantilla-latex-tesis-proyecto-…</a> |
 | Haskell | 1 | ▍ | 38 | #53 <a href="https://github.com/carliros/Simple-San-Simon-Functional-Web-Browser">carliros/Simple-San-Simon-Functional-We…</a> |
 | Nix | 1 | ▍ | 38 | #52 <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme">SergioRibera/s4rchiso-plymouth-theme</a> |
-| TSQL | 1 | ▍ | 33 | #62 <a href="https://github.com/asosab/esp_verbos">asosab/esp&#95;verbos</a> |
+| TSQL | 1 | ▍ | 33 | #61 <a href="https://github.com/asosab/esp_verbos">asosab/esp&#95;verbos</a> |
 | Component Pascal | 1 | ▍ | 31 | #67 <a href="https://github.com/alphaonex86/Supercopier">alphaonex86/Supercopier</a> |
 | Kotlin | 1 | ▍ | 22 | #92 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
 
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 125 in round 1.
+- **Location discovery:** term 54 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

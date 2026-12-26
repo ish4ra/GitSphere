@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,134</b></td>
-<td align="right">181</td>
+<td align="right"><b>1,137</b></td>
+<td align="right">183</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -138,13 +138,13 @@
 <td align="right">17</td>
 <td><img src="https://github.com/deltaphc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltaphc/raylib-rs"><b>deltaphc/raylib-rs</b></a><br><sub>Rust bindings for raylib</sub></td>
 <td align="right"><b>942</b></td>
-<td align="right">181</td>
+<td align="right">180</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/AtlantaBot"><b>Androz2091/AtlantaBot</b></a><br><sub>🤖 Another powerful Discord Bot with a web-dashboard used by more than 130k users!</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">552</td>
 <td>Less</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-data-package-explorer"><b>Androz2091/discord-data-package-explorer</b></a><br><sub>🌀 What&#39;s really in your Discord Data package?</sub></td>
-<td align="right"><b>866</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">70</td>
 <td>Svelte</td>
 </tr>
@@ -748,8 +748,8 @@
 | Liquid | 2 | █▍ | 722 | #30 <a href="https://github.com/allejo/jekyll-toc">allejo/jekyll-toc</a> |
 | Vue | 2 | █▍ | 489 | #40 <a href="https://github.com/Androz2091/scratch-for-discord">Androz2091/scratch-for-discord</a> |
 | CSS | 2 | █▍ | 398 | #61 <a href="https://github.com/huytd/azeroth-js">huytd/azeroth-js</a> |
-| Less | 1 | ▋ | 920 | #18 <a href="https://github.com/Androz2091/AtlantaBot">Androz2091/AtlantaBot</a> |
-| Svelte | 1 | ▋ | 866 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
+| Less | 1 | ▋ | 921 | #18 <a href="https://github.com/Androz2091/AtlantaBot">Androz2091/AtlantaBot</a> |
+| Svelte | 1 | ▋ | 867 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
 | Vim Script | 1 | ▋ | 737 | #23 <a href="https://github.com/liangxianzhe/oh-my-vim">liangxianzhe/oh-my-vim</a> |
 | Elixir | 1 | ▋ | 459 | #33 <a href="https://github.com/grempe/ex_rated">grempe/ex&#95;rated</a> |
 | Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |

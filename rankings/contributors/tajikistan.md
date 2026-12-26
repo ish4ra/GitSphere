@@ -279,8 +279,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/GRUMM7506"><img src="https://avatars.githubusercontent.com/u/88513326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GRUMM7506"><b>Акбаров Акбар</b></a><br><sub>&#64;GRUMM7506 · 3 followers</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">522</td>
+<td align="right"><b>569</b></td>
+<td align="right">519</td>
 <td align="right">23</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -296,19 +296,19 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/shodruzhoshimzoda"><img src="https://avatars.githubusercontent.com/u/193041585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shodruzhoshimzoda"><b>Shodruz Hoshimzoda</b></a><br><sub>&#64;shodruzhoshimzoda · 2 followers</sub></td>
-<td align="right"><b>539</b></td>
-<td align="right">499</td>
-<td align="right">35</td>
+<td><a href="https://github.com/sh-sharifjonov"><img src="https://avatars.githubusercontent.com/u/156634706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sh-sharifjonov"><b>Shuhrat Sharifjonov</b></a><br><sub>&#64;sh-sharifjonov · 1 followers</sub></td>
+<td align="right"><b>556</b></td>
+<td align="right">433</td>
+<td align="right">119</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/sh-sharifjonov"><img src="https://avatars.githubusercontent.com/u/156634706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sh-sharifjonov"><b>Shuhrat Sharifjonov</b></a><br><sub>&#64;sh-sharifjonov · 1 followers</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">397</td>
-<td align="right">104</td>
+<td><a href="https://github.com/shodruzhoshimzoda"><img src="https://avatars.githubusercontent.com/u/193041585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shodruzhoshimzoda"><b>Shodruz Hoshimzoda</b></a><br><sub>&#64;shodruzhoshimzoda · 2 followers</sub></td>
+<td align="right"><b>539</b></td>
+<td align="right">499</td>
+<td align="right">35</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1045,7 +1045,7 @@
 | 209 | [Khujand](https://github.com/khujand-tj) <sub>&#64;khujand-tj</sub> | **51** | 47 | 0 | 0 | 0 |
 | 210 | [Faridun Eshonov](https://github.com/eshonovff) <sub>&#64;eshonovff</sub> | **51** | 45 | 1 | 0 | 0 |
 | 211 | [Ahliddin](https://github.com/DinHubb) <sub>&#64;DinHubb</sub> | **50** | 45 | 0 | 0 | 1 |
-| 212 | [Komron](https://github.com/Komr0n) <sub>&#64;Komr0n</sub> | **50** | 45 | 0 | 0 | 0 |
+| 212 | [Komron Juraev](https://github.com/Komr0n) <sub>&#64;Komr0n</sub> | **50** | 45 | 0 | 0 | 0 |
 | 213 | [Khairiddin Sakhiev](https://github.com/KhairiddinSakhiev) <sub>&#64;KhairiddinSakhiev</sub> | **50** | 34 | 5 | 0 | 0 |
 | 214 | [Asliddin](https://github.com/amuzafarov) <sub>&#64;amuzafarov</sub> | **49** | 38 | 8 | 0 | 0 |
 | 215 | [Daler Azimov](https://github.com/dalerazimov) <sub>&#64;dalerazimov</sub> | **49** | 24 | 19 | 0 | 2 |

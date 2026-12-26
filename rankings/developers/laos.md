@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">21</td>
-<td><sub>Vientiane, Laos</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/XIAN-NMTH"><img src="https://avatars.githubusercontent.com/u/98262037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XIAN-NMTH"><b>XIAN&#95;NMTH</b></a><br><sub>&#64;XIAN-NMTH</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">4</td>
 <td><sub>Vientiane, Lao</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">21</td>
+<td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -171,38 +171,38 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/jvongxay0308"><img src="https://avatars.githubusercontent.com/u/88074695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvongxay0308"><b>Jalana Vongxay</b></a><br><sub>&#64;jvongxay0308</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">19</td>
-<td><sub>Vientiane Capital 01010, Laos.</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/Sengkue"><img src="https://avatars.githubusercontent.com/u/82859778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sengkue"><b>SengKueVang</b></a><br><sub>&#64;Sengkue</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">143</td>
 <td><sub>Laos, Vientiane capital</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/JarnKet"><img src="https://avatars.githubusercontent.com/u/100824073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarnKet"><b>Ketsadaphone BOUTPANYDA</b></a><br><sub>&#64;JarnKet</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">77</td>
 <td><sub>Savannakhet, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/utechnext"><img src="https://avatars.githubusercontent.com/u/143824161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utechnext"><b>utechnext</b></a><br><sub>&#64;utechnext</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">59</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/xuemoua-dev"><img src="https://avatars.githubusercontent.com/u/70460701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuemoua-dev"><b>DAVID</b></a><br><sub>&#64;xuemoua-dev</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td><sub>Vientiane, Laos PDR</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/jvongxay0308"><img src="https://avatars.githubusercontent.com/u/88074695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvongxay0308"><b>Jalana Vongxay</b></a><br><sub>&#64;jvongxay0308</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">19</td>
+<td><sub>Vientiane Capital 01010, Laos.</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -542,184 +542,184 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/VickyYang22"><img src="https://avatars.githubusercontent.com/u/128838281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VickyYang22"><b>VickyYang22</b></a><br><sub>&#64;VickyYang22</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">18</td>
-<td><sub>laos</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/wungsai"><img src="https://avatars.githubusercontent.com/u/33681920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wungsai"><b>wungsai</b></a><br><sub>&#64;wungsai</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">13</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/BounkhongDev"><img src="https://avatars.githubusercontent.com/u/55630182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BounkhongDev"><b>BounkhongDev</b></a><br><sub>&#64;BounkhongDev</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td><sub>Vientiane, laos</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/jacklarmany"><img src="https://avatars.githubusercontent.com/u/68540185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacklarmany"><b>JACK LARMANY</b></a><br><sub>&#64;jacklarmany</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/kris-lx"><img src="https://avatars.githubusercontent.com/u/16919206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kris-lx"><b>kris</b></a><br><sub>&#64;kris-lx</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Vientiane Laos</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/k4izokage"><img src="https://avatars.githubusercontent.com/u/176498728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k4izokage"><b>Kaizokage</b></a><br><sub>&#64;k4izokage</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td><sub>Eastern Laos</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/ctechitdev"><img src="https://avatars.githubusercontent.com/u/100678557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctechitdev"><b>CTech</b></a><br><sub>&#64;ctechitdev</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>laos</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/JuleeSYX"><img src="https://avatars.githubusercontent.com/u/79554942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuleeSYX"><b>Julee SAYAXANG</b></a><br><sub>&#64;JuleeSYX</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td><sub>Vientiane</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Oummila"><img src="https://avatars.githubusercontent.com/u/7135806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oummila"><b>Lou Oummila</b></a><br><sub>&#64;Oummila</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td><sub>Vientiane</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/DAM-Philippon"><img src="https://avatars.githubusercontent.com/u/61393694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DAM-Philippon"><b>Damien Philippon</b></a><br><sub>&#64;DAM-Philippon</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Lao PDR</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/dsouksavatd"><img src="https://avatars.githubusercontent.com/u/2195503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsouksavatd"><b>Somwang Souksavatd</b></a><br><sub>&#64;dsouksavatd</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Vientiane,Laos</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/samuel173824"><img src="https://avatars.githubusercontent.com/u/193555014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuel173824"><b>Samuel</b></a><br><sub>&#64;samuel173824</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td><sub>I live in Laos</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/lanuxos"><img src="https://avatars.githubusercontent.com/u/32545740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lanuxos"><b>La</b></a><br><sub>&#64;lanuxos</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">75</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/vilasone455"><img src="https://avatars.githubusercontent.com/u/64119057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vilasone455"><b>vilasone455</b></a><br><sub>&#64;vilasone455</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">42</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/saiyasone"><img src="https://avatars.githubusercontent.com/u/44050824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiyasone"><b>saiyasone</b></a><br><sub>&#64;saiyasone</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">32</td>
 <td><sub>vientiane, laos</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/SitthiphoneDev"><img src="https://avatars.githubusercontent.com/u/108825240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SitthiphoneDev"><b>Sitthiphone</b></a><br><sub>&#64;SitthiphoneDev</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">30</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/khamlar123"><img src="https://avatars.githubusercontent.com/u/52391199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khamlar123"><b>Khamlar chanthavong</b></a><br><sub>&#64;khamlar123</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">29</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/silivanxay"><img src="https://avatars.githubusercontent.com/u/48118198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silivanxay"><b>Silivanxay.psv</b></a><br><sub>&#64;silivanxay</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">23</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/nokieng17"><img src="https://avatars.githubusercontent.com/u/6594699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nokieng17"><b>Kiewlamphone SOUVANLIT</b></a><br><sub>&#64;nokieng17</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">22</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><a href="https://github.com/ComradePashka"><img src="https://avatars.githubusercontent.com/u/15798005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ComradePashka"><b>Pavel Sokolov</b></a><br><sub>&#64;ComradePashka</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">18</td>
-<td><sub>Laos</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
+<td align="right">93</td>
 <td><a href="https://github.com/tibeemts"><img src="https://avatars.githubusercontent.com/u/72777657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibeemts"><b>Tibee Bouasavanh</b></a><br><sub>&#64;tibeemts</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">18</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">94</td>
+<td><a href="https://github.com/VickyYang22"><img src="https://avatars.githubusercontent.com/u/128838281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VickyYang22"><b>VickyYang22</b></a><br><sub>&#64;VickyYang22</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">18</td>
+<td><sub>laos</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/reneniehus"><img src="https://avatars.githubusercontent.com/u/20182312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneniehus"><b>Rene Niehus</b></a><br><sub>&#64;reneniehus</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">17</td>
 <td><sub>Vientiane, Laos PDR</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/ayaoVA01"><img src="https://avatars.githubusercontent.com/u/117720648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayaoVA01"><b>YAO</b></a><br><sub>&#64;ayaoVA01</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">15</td>
 <td><sub>Sisattanak, vientiane</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/thaypanyasak"><img src="https://avatars.githubusercontent.com/u/59501651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thaypanyasak"><b>Thay19</b></a><br><sub>&#64;thaypanyasak</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">15</td>
 <td><sub>Laos</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Thriple-T"><img src="https://avatars.githubusercontent.com/u/169518613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thriple-T"><b>Thant Thaw Tun</b></a><br><sub>&#64;Thriple-T</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">15</td>
 <td><sub>Vientiane, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/laodc"><img src="https://avatars.githubusercontent.com/u/16093837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laodc"><b>LaoDC</b></a><br><sub>&#64;laodc</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">14</td>
+<td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Anouwong"><img src="https://avatars.githubusercontent.com/u/51252090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anouwong"><b>Anouwong</b></a><br><sub>&#64;Anouwong</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">13</td>
 <td><sub>Laos</sub></td>
 </tr>
 </tbody>
@@ -732,27 +732,27 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Anouwong](https://github.com/Anouwong) <sub>&#64;Anouwong</sub> | **5** | 13 | <sub>Laos</sub> |
-| 102 | [Meng](https://github.com/mengvangdev) <sub>&#64;mengvangdev</sub> | **5** | 9 | <sub>Vientiane</sub> |
-| 103 | [Saikeo Kavhanxay](https://github.com/Saikeo) <sub>&#64;Saikeo</sub> | **5** | 9 | <sub>Vientiane, Laos</sub> |
-| 104 | [DAESEEK](https://github.com/DAESEEK) <sub>&#64;DAESEEK</sub> | **5** | 6 | <sub>vientiane</sub> |
-| 105 | [Anawin Symoukda](https://github.com/drquackky) <sub>&#64;drquackky</sub> | **5** | 6 | <sub>Laos</sub> |
-| 106 | [Sithixay Douangchak](https://github.com/joepyro17) <sub>&#64;joepyro17</sub> | **5** | 6 | <sub>Vientiane, Lao PDR</sub> |
-| 107 | [Bounheuang SENKHAM](https://github.com/bounnn) <sub>&#64;bounnn</sub> | **5** | 5 | <sub>Vientiane, Laos</sub> |
-| 108 | [Chang oudomsing](https://github.com/oudomou4-collab) <sub>&#64;oudomou4-collab</sub> | **5** | 5 | <sub>Laos</sub> |
-| 109 | [Tanveer Singh Dhawan](https://github.com/tanveertnk11) <sub>&#64;tanveertnk11</sub> | **5** | 4 | <sub>Vientiane, Laos</sub> |
-| 110 | [Z&#91;0&#93;NEN](https://github.com/Z0NEN) <sub>&#64;Z0NEN</sub> | **5** | 4 | <sub>Laos</sub> |
-| 111 | [AOY PHONGSAKOUN MR](https://github.com/aoypsk8) <sub>&#64;aoypsk8</sub> | **4** | 74 | <sub>Vientiane, Laos</sub> |
-| 112 | [Oudone Phengkhamlar](https://github.com/OudonePKL) <sub>&#64;OudonePKL</sub> | **4** | 73 | <sub>Vientiane, Laos</sub> |
-| 113 | [Nguyễn Ngọc Lãm](https://github.com/panasoniclam) <sub>&#64;panasoniclam</sub> | **4** | 71 | <sub>East Laos</sub> |
-| 114 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **4** | 64 | <sub>Laos</sub> |
-| 115 | [konglaodev](https://github.com/konglaodev) <sub>&#64;konglaodev</sub> | **4** | 44 | <sub>Vientiane, LAO ,PDR</sub> |
-| 116 | [DevSin](https://github.com/Stylezaa) <sub>&#64;Stylezaa</sub> | **4** | 30 | <sub>Vientiane , LAOS</sub> |
-| 117 | [VTBCREATIVE](https://github.com/rbeer789) <sub>&#64;rbeer789</sub> | **4** | 26 | <sub>16w, Phonthong district Champas…</sub> |
-| 118 | [lien teng](https://github.com/lienteng) <sub>&#64;lienteng</sub> | **4** | 25 | <sub>vientiane</sub> |
-| 119 | [BirdKeonavong](https://github.com/Bird9249) <sub>&#64;Bird9249</sub> | **4** | 24 | <sub>Laos, Vientiane</sub> |
-| 120 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **4** | 23 | <sub>Laos</sub> |
-| 121 | [Philaphonh Inthavongsa](https://github.com/philaphonh) <sub>&#64;philaphonh</sub> | **4** | 20 | <sub>Laos</sub> |
+| 101 | [Meng](https://github.com/mengvangdev) <sub>&#64;mengvangdev</sub> | **5** | 9 | <sub>Vientiane</sub> |
+| 102 | [Saikeo Kavhanxay](https://github.com/Saikeo) <sub>&#64;Saikeo</sub> | **5** | 9 | <sub>Vientiane, Laos</sub> |
+| 103 | [DAESEEK](https://github.com/DAESEEK) <sub>&#64;DAESEEK</sub> | **5** | 6 | <sub>vientiane</sub> |
+| 104 | [Anawin Symoukda](https://github.com/drquackky) <sub>&#64;drquackky</sub> | **5** | 6 | <sub>Laos</sub> |
+| 105 | [Sithixay Douangchak](https://github.com/joepyro17) <sub>&#64;joepyro17</sub> | **5** | 6 | <sub>Vientiane, Lao PDR</sub> |
+| 106 | [Bounheuang SENKHAM](https://github.com/bounnn) <sub>&#64;bounnn</sub> | **5** | 5 | <sub>Vientiane, Laos</sub> |
+| 107 | [Chang oudomsing](https://github.com/oudomou4-collab) <sub>&#64;oudomou4-collab</sub> | **5** | 5 | <sub>Laos</sub> |
+| 108 | [Tanveer Singh Dhawan](https://github.com/tanveertnk11) <sub>&#64;tanveertnk11</sub> | **5** | 4 | <sub>Vientiane, Laos</sub> |
+| 109 | [Z&#91;0&#93;NEN](https://github.com/Z0NEN) <sub>&#64;Z0NEN</sub> | **5** | 4 | <sub>Laos</sub> |
+| 110 | [AOY PHONGSAKOUN MR](https://github.com/aoypsk8) <sub>&#64;aoypsk8</sub> | **4** | 74 | <sub>Vientiane, Laos</sub> |
+| 111 | [Oudone Phengkhamlar](https://github.com/OudonePKL) <sub>&#64;OudonePKL</sub> | **4** | 73 | <sub>Vientiane, Laos</sub> |
+| 112 | [Nguyễn Ngọc Lãm](https://github.com/panasoniclam) <sub>&#64;panasoniclam</sub> | **4** | 71 | <sub>East Laos</sub> |
+| 113 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **4** | 64 | <sub>Laos</sub> |
+| 114 | [konglaodev](https://github.com/konglaodev) <sub>&#64;konglaodev</sub> | **4** | 44 | <sub>Vientiane, LAO ,PDR</sub> |
+| 115 | [DevSin](https://github.com/Stylezaa) <sub>&#64;Stylezaa</sub> | **4** | 30 | <sub>Vientiane , LAOS</sub> |
+| 116 | [VTBCREATIVE](https://github.com/rbeer789) <sub>&#64;rbeer789</sub> | **4** | 26 | <sub>16w, Phonthong district Champas…</sub> |
+| 117 | [lien teng](https://github.com/lienteng) <sub>&#64;lienteng</sub> | **4** | 25 | <sub>vientiane</sub> |
+| 118 | [BirdKeonavong](https://github.com/Bird9249) <sub>&#64;Bird9249</sub> | **4** | 24 | <sub>Laos, Vientiane</sub> |
+| 119 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **4** | 23 | <sub>Laos</sub> |
+| 120 | [Philaphonh Inthavongsa](https://github.com/philaphonh) <sub>&#64;philaphonh</sub> | **4** | 20 | <sub>Laos</sub> |
+| 121 | [Pavel Sokolov](https://github.com/ComradePashka) <sub>&#64;ComradePashka</sub> | **4** | 18 | <sub>Laos</sub> |
 | 122 | [Oddzero](https://github.com/oddycode-x) <sub>&#64;oddycode-x</sub> | **4** | 16 | <sub>laos</sub> |
 | 123 | [Douangtavanh Kongphaly](https://github.com/douangtavanh) <sub>&#64;douangtavanh</sub> | **4** | 15 | <sub>Vientiane, Laos</sub> |
 | 124 | [Mitsamay Keotheuankham](https://github.com/mitsamay) <sub>&#64;mitsamay</sub> | **4** | 15 | <sub>Vientiane, Laos</sub> |
@@ -1355,11 +1355,11 @@
 | :-- | --: | :-- | :-- |
 | Vientiane | 240 | ████████ | #3 <a href="https://github.com/TheBrown">&#64;TheBrown</a> |
 | Vientiane Capital | 14 | ▌ | #27 <a href="https://github.com/Chanthale">&#64;Chanthale</a> |
-| Vientiane Laos | 14 | ▌ | #79 <a href="https://github.com/kris-lx">&#64;kris-lx</a> |
+| Vientiane Laos | 14 | ▌ | #78 <a href="https://github.com/kris-lx">&#64;kris-lx</a> |
 | Luang Prabang | 7 | ▎ | #197 <a href="https://github.com/tommyvone">&#64;tommyvone</a> |
 | Vientaine | 6 | ▎ | #46 <a href="https://github.com/Yingyony0097">&#64;Yingyony0097</a> |
-| Savannakhet | 5 | ▏ | #24 <a href="https://github.com/JarnKet">&#64;JarnKet</a> |
-| East Laos | 4 | ▏ | #113 <a href="https://github.com/panasoniclam">&#64;panasoniclam</a> |
+| Savannakhet | 5 | ▏ | #23 <a href="https://github.com/JarnKet">&#64;JarnKet</a> |
+| East Laos | 4 | ▏ | #112 <a href="https://github.com/panasoniclam">&#64;panasoniclam</a> |
 | Champasak | 3 | ▏ | #29 <a href="https://github.com/MANEEDAENG5168">&#64;MANEEDAENG5168</a> |
 | Eastern Laos | 3 | ▏ | #61 <a href="https://github.com/minhars">&#64;minhars</a> |
 | Pakse | 3 | ▏ | #301 <a href="https://github.com/ThanapawnTony">&#64;ThanapawnTony</a> |

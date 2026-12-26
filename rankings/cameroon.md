@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Blair2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blair2004/NexoPOS"><b>Blair2004/NexoPOS</b></a><br><sub>Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, repor…</sub></td>
-<td align="right"><b>1,322</b></td>
+<td align="right"><b>1,324</b></td>
 <td align="right">592</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
-<td align="right"><b>1,248</b></td>
-<td align="right">267</td>
+<td align="right"><b>1,252</b></td>
+<td align="right">270</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/RMPR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RMPR/atbswp"><b>RMPR/atbswp</b></a><br><sub>A minimalist macro recorder</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 22 | ████████ | 8.5k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
+| TypeScript | 22 | ████████ | 8.6k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
 | JavaScript | 16 | █████▉ | 1.1k | #15 <a href="https://github.com/andrewcoelho/react-text-editor">andrewcoelho/react-text-editor</a> |
 | Python | 13 | ████▊ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
 | Dart | 10 | ███▋ | 652 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;80k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;80k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CO.json">JSON</a>
 
 </div>
 
@@ -80,80 +80,80 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>1,391</b></td>
+<td align="right">171</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/RestClient"><b>proyecto26/RestClient</b></a><br><sub>🦄 A Promise based REST and HTTP client for Unity 🎮</sub></td>
-<td align="right"><b>1,313</b></td>
+<td align="right"><b>1,314</b></td>
 <td align="right">173</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/sdkcarlos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdkcarlos/artyom.js"><b>sdkcarlos/artyom.js</b></a><br><sub>A voice control - voice commands - speech recognition and speech synthesis javascript library. Create your own siri,goo…</sub></td>
 <td align="right"><b>1,265</b></td>
 <td align="right">357</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/mauriciosantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauriciosantos/Buckets-JS"><b>mauriciosantos/Buckets-JS</b></a><br><sub>A complete, fully tested and documented data structure library written in pure JavaScript.</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,251</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/amro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amro/gibbon"><b>amro/gibbon</b></a><br><sub>Gibbon is an API wrapper for MailChimp&#39;s API</sub></td>
 <td align="right"><b>1,064</b></td>
 <td align="right">162</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
-<td align="right"><b>1,001</b></td>
-<td align="right">154</td>
+<td align="right"><b>1,014</b></td>
+<td align="right">159</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/melange-nvim"><b>savq/melange-nvim</b></a><br><sub>🗡️ Warm color scheme for Neovim and beyond</sub></td>
 <td align="right"><b>997</b></td>
 <td align="right">82</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>958</b></td>
 <td align="right">180</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>956</b></td>
 <td align="right">29</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
-<td align="right"><b>952</b></td>
-<td align="right">197</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">18</td>
-<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/proteinnet"><b>aqlaboratory/proteinnet</b></a><br><sub>Standardized data set for machine learning of protein structure</sub></td>
-<td align="right"><b>921</b></td>
-<td align="right">137</td>
+<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
+<td align="right"><b>951</b></td>
+<td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>905</b></td>
-<td align="right">123</td>
-<td>Java</td>
+<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/proteinnet"><b>aqlaboratory/proteinnet</b></a><br><sub>Standardized data set for machine learning of protein structure</sub></td>
+<td align="right"><b>921</b></td>
+<td align="right">137</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stivenhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stivenhacker/GhostStrike"><b>stivenhacker/GhostStrike</b></a><br><sub>Deploy stealthy reverse shells using advanced process hollowing with GhostStrike – a C++ tool for ethical hacking and R…</sub></td>
-<td align="right"><b>832</b></td>
-<td align="right">95</td>
+<td align="right"><b>833</b></td>
+<td align="right">96</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/paq-nvim"><b>savq/paq-nvim</b></a><br><sub>🌚 Neovim package manager</sub></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">45</td>
 <td>Lua</td>
 </tr>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/mario-andreschak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mario-andreschak/FLUJO"><b>mario-andreschak/FLUJO</b></a><br><sub>Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Agents. NextJs+React</sub></td>
-<td align="right"><b>677</b></td>
-<td align="right">90</td>
+<td align="right"><b>678</b></td>
+<td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/fguzman82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fguzman82/gateGPT"><b>fguzman82/gateGPT</b></a><br><sub>Full Transformer into a custom chip. microGPT in RTL, generating names on a Virtex-5 FPGA at ~56k tokens/second.</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">107</td>
 <td>Verilog</td>
 </tr>
@@ -733,23 +733,23 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 12k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
-| Rust | 13 | ████████ | 5.7k | #16 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
+| Rust | 13 | ████████ | 5.7k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | No language detected | 12 | ███████▍ | 8.3k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
-| JavaScript | 10 | ██████▏ | 6.6k | #10 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
+| JavaScript | 10 | ██████▏ | 6.6k | #11 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | TypeScript | 9 | █████▌ | 4.7k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
-| Java | 8 | ████▉ | 5.0k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
+| Java | 8 | ████▉ | 5.5k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
 | Shell | 6 | ███▊ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
-| C# | 5 | ███▏ | 3.1k | #9 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |
-| Kotlin | 5 | ███▏ | 2.9k | #15 <a href="https://github.com/jahirfiquitiva/Blueprint">jahirfiquitiva/Blueprint</a> |
+| C# | 5 | ███▏ | 3.1k | #10 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |
+| Kotlin | 5 | ███▏ | 2.9k | #16 <a href="https://github.com/jahirfiquitiva/Blueprint">jahirfiquitiva/Blueprint</a> |
 | PHP | 3 | █▉ | 2.9k | #5 <a href="https://github.com/santigarcor/laratrust">santigarcor/laratrust</a> |
-| Lua | 3 | █▉ | 2.3k | #14 <a href="https://github.com/savq/melange-nvim">savq/melange-nvim</a> |
+| Lua | 3 | █▉ | 2.3k | #15 <a href="https://github.com/savq/melange-nvim">savq/melange-nvim</a> |
 | C | 3 | █▉ | 1.1k | #53 <a href="https://github.com/sld-columbia/esp">sld-columbia/esp</a> |
 | Go | 3 | █▉ | 1.1k | #75 <a href="https://github.com/shixzie/nlp">shixzie/nlp</a> |
 | HTML | 2 | █▎ | 1.1k | #35 <a href="https://github.com/DiegoRBaquero/BTorrent">DiegoRBaquero/BTorrent</a> |
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
-| Ruby | 1 | ▋ | 1.1k | #12 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
-| C++ | 1 | ▋ | 832 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
-| Verilog | 1 | ▋ | 662 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
+| Ruby | 1 | ▋ | 1.1k | #13 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
+| C++ | 1 | ▋ | 833 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
+| Verilog | 1 | ▋ | 669 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
 | Squirrel | 1 | ▋ | 399 | #61 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 
 </details>

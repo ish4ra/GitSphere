@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/loathers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loathers/garbage-collector"><b>loathers/garbage-collector</b></a><br><sub>Script for farming meat (and garbage) in 2003 web RPG Kingdom of Loathing</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>

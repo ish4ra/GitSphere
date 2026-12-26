@@ -530,19 +530,19 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/upsidedly"><img src="https://avatars.githubusercontent.com/u/73066977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/upsidedly"><b>Matthew Williams</b></a><br><sub>&#64;upsidedly · 9 followers</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">183</td>
-<td align="right">4</td>
+<td><a href="https://github.com/JadanSpencer"><img src="https://avatars.githubusercontent.com/u/137662992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadanSpencer"><b>Jadan Spencer</b></a><br><sub>&#64;JadanSpencer · 0 followers</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">195</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/JadanSpencer"><img src="https://avatars.githubusercontent.com/u/137662992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadanSpencer"><b>Jadan Spencer</b></a><br><sub>&#64;JadanSpencer · 0 followers</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">193</td>
-<td align="right">6</td>
+<td><a href="https://github.com/upsidedly"><img src="https://avatars.githubusercontent.com/u/73066977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/upsidedly"><b>Matthew Williams</b></a><br><sub>&#64;upsidedly · 9 followers</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">183</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

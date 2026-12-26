@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:48:04.589Z",
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
-"termIndex": 33,
-"specIndex": 1,
-"active": null,
+"termIndex": 36,
+"specIndex": 0,
+"active": {"term":"Lobito","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T10:09:15.777Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":382,"pages":321,"accounts":10638},
-"updatedAt": "2026-12-26T01:45:47.969Z"
+"stats": {"requests":388,"pages":327,"accounts":10723},
+"updatedAt": "2026-12-26T10:09:15.777Z"
 }

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;200k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;200k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TH.json">JSON</a>
 
 </div>
 
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
-<td align="right"><b>1,287</b></td>
-<td align="right">196</td>
+<td align="right"><b>1,291</b></td>
+<td align="right">198</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/syabro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syabro/neat-annotations"><b>syabro/neat-annotations</b></a><br><sub>Hand-drawn CSS annotations for inline content</sub></td>
-<td align="right"><b>1,203</b></td>
+<td align="right"><b>1,210</b></td>
 <td align="right">28</td>
 <td>HTML</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/PyThaiNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyThaiNLP/pythainlp"><b>PyThaiNLP/pythainlp</b></a><br><sub>Thai natural language processing in Python</sub></td>
 <td align="right"><b>1,180</b></td>
-<td align="right">311</td>
+<td align="right">313</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -368,15 +368,15 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/offchan42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/offchan42/machine-learning-curriculum"><b>offchan42/machine-learning-curriculum</b></a><br><sub>:computer: Learn to make machines learn so that you don&#39;t have to struggle to program them; The ultimate list</sub></td>
-<td align="right"><b>1,136</b></td>
+<td align="right"><b>1,134</b></td>
 <td align="right">253</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/SubConverter-Extended"><b>Aethersailor/SubConverter-Extended</b></a><br><sub>A subconverter-based subscription conversion backend for multiple proxy clients, with support for Mihomo Proxy Provider…</sub></td>
-<td align="right"><b>1,120</b></td>
-<td align="right">138</td>
+<td align="right"><b>1,122</b></td>
+<td align="right">139</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/moggieuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moggieuk/Happy-Hare"><b>moggieuk/Happy-Hare</b></a><br><sub>MMU software driver for Klipper (ERCF, Tradrack, Box Turtle, Night Owl, QuattroBox, Angry Beaver, 3MS, VVD, KMS, EMU...)</sub></td>
-<td align="right"><b>1,091</b></td>
-<td align="right">266</td>
+<td align="right"><b>1,092</b></td>
+<td align="right">268</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/FlashRank"><b>PrithivirajDamodaran/FlashRank</b></a><br><sub>Lite &amp; Super-fast re-ranking for your search &amp; retrieval pipelines. Supports SoTA Listwise and Pairwise reranking based…</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">77</td>
 <td>Python</td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/katopz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katopz/best-practices"><b>katopz/best-practices</b></a><br><sub>Random best practice from internet belong here.</sub></td>
 <td align="right"><b>946</b></td>
-<td align="right">192</td>
+<td align="right">191</td>
 <td>—</td>
 </tr>
 <tr>
@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-cicd-security"><b>myugan/awesome-cicd-security</b></a><br><sub>:books: A curated list of awesome CI CD security resources</sub></td>
-<td align="right"><b>877</b></td>
-<td align="right">134</td>
+<td><img src="https://github.com/Saramagrean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saramagrean/CWCheat-Database-Plus-"><b>Saramagrean/CWCheat-Database-Plus-</b></a><br><sub>Cheat Database for PPSSPP/PSP</sub></td>
+<td align="right"><b>878</b></td>
+<td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/Saramagrean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saramagrean/CWCheat-Database-Plus-"><b>Saramagrean/CWCheat-Database-Plus-</b></a><br><sub>Cheat Database for PPSSPP/PSP</sub></td>
-<td align="right"><b>875</b></td>
-<td align="right">111</td>
+<td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-cicd-security"><b>myugan/awesome-cicd-security</b></a><br><sub>:books: A curated list of awesome CI CD security resources</sub></td>
+<td align="right"><b>876</b></td>
+<td align="right">137</td>
 <td>—</td>
 </tr>
 <tr>
@@ -507,38 +507,38 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
+<td align="right"><b>812</b></td>
+<td align="right">76</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/CVE-2021-3156"><b>worawit/CVE-2021-3156</b></a><br><sub>Sudo Baron Samedit Exploit</sub></td>
 <td align="right"><b>811</b></td>
 <td align="right">173</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
-<td align="right"><b>811</b></td>
-<td align="right">76</td>
-<td>—</td>
+<td align="right">72</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>772</b></td>
+<td align="right">90</td>
+<td>Zig</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ThibaultJanBeyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThibaultJanBeyer/DragSelect"><b>ThibaultJanBeyer/DragSelect</b></a><br><sub>An easy JavaScript library for selecting and moving elements. With no dependencies. Drag-Select &amp; Drag-And-Drop. – Exam…</sub></td>
 <td align="right"><b>766</b></td>
 <td align="right">81</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/technyon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technyon/nuki_hub"><b>technyon/nuki&#95;hub</b></a><br><sub>Use an ESP32 as a Hub between a NUKI Lock and your smarthome.</sub></td>
 <td align="right"><b>763</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">84</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -558,13 +558,13 @@
 <td align="right">77</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-docker-security"><b>myugan/awesome-docker-security</b></a><br><sub>📚 A curated list of awesome Docker security resources</sub></td>
 <td align="right"><b>726</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/DiffusionLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiffusionLight/DiffusionLight"><b>DiffusionLight/DiffusionLight</b></a><br><sub>&#91;CVPR 2024&#93; code release for &quot;DiffusionLight: Light Probes for Free by Painting a Chrome Ball&quot;</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>700</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/5argon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5argon/NotchSolution"><b>5argon/NotchSolution</b></a><br><sub>A set of components and tools to solve notched/cutout phones layout problems for Unity.</sub></td>
-<td align="right"><b>692</b></td>
+<td align="right"><b>691</b></td>
 <td align="right">94</td>
 <td>C#</td>
 </tr>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #38 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #49 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 750 | #74 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 772 | #72 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #86 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

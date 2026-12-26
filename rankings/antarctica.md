@@ -109,22 +109,22 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AsmResolver"><b>Washi1337/AsmResolver</b></a><br><sub>A library for creating, reading and editing PE files and .NET modules.</sub></td>
-<td align="right"><b>1,148</b></td>
+<td align="right"><b>1,150</b></td>
 <td align="right">160</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sedmelluq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sedmelluq/lavaplayer"><b>sedmelluq/lavaplayer</b></a><br><sub>Audio player library for Discord</sub></td>
-<td align="right"><b>1,002</b></td>
+<td align="right"><b>1,001</b></td>
 <td align="right">242</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/image-template"><b>ublue-os/image-template</b></a><br><sub>Build your own custom Universal Blue Image!</sub></td>
-<td align="right"><b>907</b></td>
-<td align="right">194</td>
+<td align="right"><b>908</b></td>
+<td align="right">195</td>
 <td>Just</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>865</b></td>
 <td align="right">75</td>
 <td>Shell</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
-<td align="right"><b>709</b></td>
+<td align="right"><b>710</b></td>
 <td align="right">64</td>
 <td>Shell</td>
 </tr>

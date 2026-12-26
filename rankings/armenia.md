@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AM.json">JSON</a>
 
 </div>
 
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,409</b></td>
+<td align="right"><b>1,410</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,281</b></td>
-<td align="right">92</td>
+<td align="right"><b>1,284</b></td>
+<td align="right">93</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UForm"><b>unum-cloud/UForm</b></a><br><sub>Distributed training &amp; inference for multimodal perception: shared embeddings across text, images, video, audio, code &amp;…</sub></td>
-<td align="right"><b>1,262</b></td>
+<td align="right"><b>1,263</b></td>
 <td align="right">77</td>
 <td>Cuda</td>
 </tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/xwtk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xwtk/hmg_nemesis"><b>xwtk/hmg&#95;nemesis</b></a><br><sub>Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with G…</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">95</td>
+<td align="right"><b>966</b></td>
+<td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/react-pwa"><b>suren-atoyan/react-pwa</b></a><br><sub>Starter kit for modern web applications</sub></td>
-<td align="right"><b>715</b></td>
+<td align="right"><b>714</b></td>
 <td align="right">154</td>
 <td>TypeScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | Kotlin | 11 | ██████▎ | 5.7k | #19 <a href="https://github.com/robertlevonyan/material-chip-view">robertlevonyan/material-chip-view</a> |
 | JavaScript | 10 | █████▊ | 7.3k | #5 <a href="https://github.com/screeps/screeps">screeps/screeps</a> |
 | TypeScript | 9 | █████▏ | 13k | #2 <a href="https://github.com/suren-atoyan/monaco-react">suren-atoyan/monaco-react</a> |
-| Java | 7 | ████ | 6.2k | #12 <a href="https://github.com/armcha/Space-Navigation-View">armcha/Space-Navigation-View</a> |
+| Java | 7 | ████ | 6.3k | #12 <a href="https://github.com/armcha/Space-Navigation-View">armcha/Space-Navigation-View</a> |
 | C# | 6 | ███▍ | 12k | #1 <a href="https://github.com/nopSolutions/nopCommerce">nopSolutions/nopCommerce</a> |
 | Jupyter Notebook | 6 | ███▍ | 5.7k | #9 <a href="https://github.com/ai-forever/Kandinsky-2">ai-forever/Kandinsky-2</a> |
 | Rust | 6 | ███▍ | 2.3k | #55 <a href="https://github.com/sotowei1991/redgiant-magic-bullet-denoiser-iii">sotowei1991/redgiant-magic-bullet-denoi…</a> |

@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_mediatek_4.19"><b>bengris32/android&#95;kernel&#95;mediatek&#95;4.19</b></a><br><sub>A star and a follow would be appreciated, you know?</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">25</td>
+<td align="right">27</td>
 <td>C</td>
 </tr>
 <tr>

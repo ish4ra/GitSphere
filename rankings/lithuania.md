@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/p12tic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/p12tic/libsimdpp"><b>p12tic/libsimdpp</b></a><br><sub>Portable header-only C++ low level SIMD library</sub></td>
-<td align="right"><b>1,304</b></td>
+<td align="right"><b>1,303</b></td>
 <td align="right">128</td>
 <td>C++</td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/palaima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palaima/DebugDrawer"><b>palaima/DebugDrawer</b></a><br><sub>Android Debug Drawer for faster development</sub></td>
-<td align="right"><b>1,191</b></td>
-<td align="right">120</td>
+<td align="right"><b>1,192</b></td>
+<td align="right">121</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Cigaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cigaras/IPTV.bundle"><b>Cigaras/IPTV.bundle</b></a><br><sub>Plex plug-in that plays live streams (like IPTV) from a M3U playlist</sub></td>
-<td align="right"><b>1,052</b></td>
-<td align="right">279</td>
+<td align="right"><b>1,051</b></td>
+<td align="right">278</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/razzmatazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razzmatazz/csharp-language-server"><b>razzmatazz/csharp-language-server</b></a><br><sub>Roslyn-based LSP server for C#</sub></td>
-<td align="right"><b>1,030</b></td>
-<td align="right">77</td>
+<td align="right"><b>1,032</b></td>
+<td align="right">78</td>
 <td>F#</td>
 </tr>
 <tr>

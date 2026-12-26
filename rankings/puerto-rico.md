@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/wallpapers"><b>FrenzyExists/wallpapers</b></a><br><sub>My personal Pick of wallpapers</sub></td>
-<td align="right"><b>783</b></td>
+<td align="right"><b>784</b></td>
 <td align="right">42</td>
 <td>Shell</td>
 </tr>
