@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/gloeyisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloeyisk/universal-gms-doze"><b>gloeyisk/universal-gms-doze</b></a><br><sub>Patches Google Play services app and certain processes/services to be able to use battery optimization</sub></td>
-<td align="right"><b>1,895</b></td>
+<td align="right"><b>1,896</b></td>
 <td align="right">42</td>
 <td>Shell</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/sumodirjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumodirjo/engineering-blogs"><b>sumodirjo/engineering-blogs</b></a><br><sub>A curated list of engineering blogs of startup and enterprise companies</sub></td>
 <td align="right"><b>1,674</b></td>
-<td align="right">242</td>
+<td align="right">244</td>
 <td>—</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/crlfuzz"><b>dwisiswant0/crlfuzz</b></a><br><sub>A fast tool to scan CRLF vulnerability written in Go</sub></td>
-<td align="right"><b>1,583</b></td>
+<td align="right"><b>1,584</b></td>
 <td align="right">143</td>
 <td>Go</td>
 </tr>
@@ -389,15 +389,15 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/MadeBaruna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadeBaruna/paimon-moe"><b>MadeBaruna/paimon-moe</b></a><br><sub>Your best Genshin Impact companion! Help you plan what to farm with ascension calculator and database. Also track your…</sub></td>
-<td align="right"><b>1,543</b></td>
-<td align="right">280</td>
+<td align="right"><b>1,546</b></td>
+<td align="right">281</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stegripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stegripe/rawon"><b>stegripe/rawon</b></a><br><sub>A simple powerful Discord music (multi-)bot built to fulfill your production desires. Easy to use, with no coding requi…</sub></td>
-<td align="right"><b>1,534</b></td>
-<td align="right">1,617</td>
+<td align="right"><b>1,536</b></td>
+<td align="right">1,615</td>
 <td>TypeScript</td>
 </tr>
 <tr>

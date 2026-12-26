@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock</sub></td>
-<td align="right"><b>61,687</b></td>
+<td align="right"><b>61,686</b></td>
 <td align="right">228</td>
 <td><sub>Oxfordshire</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/photonstorm"><img src="https://avatars.githubusercontent.com/u/164476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/photonstorm"><b>Richard Davey</b></a><br><sub>&#64;photonstorm</sub></td>
-<td align="right"><b>3,587</b></td>
+<td align="right"><b>3,586</b></td>
 <td align="right">40</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -986,7 +986,7 @@
 | 344 | [Matt Lewis](https://github.com/mattlewis92) <sub>&#64;mattlewis92</sub> | **945** | 233 | <sub>Warwick, UK</sub> |
 | 345 | [Rares Silviu Lazar](https://github.com/rr3s1) <sub>&#64;rr3s1</sub> | **944** | 52 | <sub>London</sub> |
 | 346 | [Nitin Tulswani](https://github.com/nitin42) <sub>&#64;nitin42</sub> | **942** | 285 | <sub>London, United Kingdom</sub> |
-| 347 | [Chidi Williams](https://github.com/chidiwilliams) <sub>&#64;chidiwilliams</sub> | **941** | 109 | <sub>London</sub> |
+| 347 | [Chidi Williams](https://github.com/chidiwilliams) <sub>&#64;chidiwilliams</sub> | **942** | 109 | <sub>London</sub> |
 | 348 | [Gleb Mazovetskiy](https://github.com/glebm) <sub>&#64;glebm</sub> | **938** | 346 | <sub>London</sub> |
 | 349 | [Andrew Fawcett](https://github.com/afawcett) <sub>&#64;afawcett</sub> | **931** | 58 | <sub>Harrogate, England</sub> |
 | 350 | [Edouard Leurent](https://github.com/eleurent) <sub>&#64;eleurent</sub> | **931** | 48 | <sub>London</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RU.json">JSON</a>
 
 </div>
 
@@ -528,136 +528,136 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/Check-Risk-WAF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Check-Risk-WAF/Check-Risk-WAF"><b>Check-Risk-WAF/Check-Risk-WAF</b></a><br><sub>Check Risk WAF is an all-in-one Web Application Firewall with Anti-Bot and Anti-DDoS protection at L3, L4, and L7. Avai…</sub></td>
+<td align="right"><b>2,124</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/milabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milabs/awesome-linux-rootkits"><b>milabs/awesome-linux-rootkits</b></a><br><sub>awesome-linux-rootkits</sub></td>
 <td align="right"><b>2,118</b></td>
 <td align="right">264</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/KEV0143.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KEV0143/Telegram-MedicalBot"><b>KEV0143/Telegram-MedicalBot</b></a><br><sub>Система поддержки пользователей в Telegram: обработка пользовательских вопросов через тикет-систему и генерация ответов…</sub></td>
 <td align="right"><b>2,109</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/VladislavEremeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladislavEremeev/QA_bible"><b>VladislavEremeev/QA&#95;bible</b></a><br><sub>“Библия QA” - это обновляемая база знаний объемом 560+ страниц</sub></td>
 <td align="right"><b>2,107</b></td>
 <td align="right">722</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/exteraSquad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exteraSquad/exteraGram"><b>exteraSquad/exteraGram</b></a><br><sub>Telegram client based on Android sources with new features</sub></td>
 <td align="right"><b>2,097</b></td>
 <td align="right">669</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mpeterv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpeterv/luacheck"><b>mpeterv/luacheck</b></a><br><sub>A tool for linting and static analysis of Lua code.</sub></td>
 <td align="right"><b>2,057</b></td>
 <td align="right">337</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/KEV0143.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KEV0143/Telegram-Software-SMM"><b>KEV0143/Telegram-Software-SMM</b></a><br><sub>Универсальная SMM-платформа для Telegram: сегментированные рассылки, интеллектуальная проверка пользователей, автоматиз…</sub></td>
 <td align="right"><b>2,044</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/pConst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pConst/basic_verilog"><b>pConst/basic&#95;verilog</b></a><br><sub>Must-have verilog systemverilog modules</sub></td>
 <td align="right"><b>2,041</b></td>
 <td align="right">424</td>
 <td>Verilog</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/tazjin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tazjin/nixery"><b>tazjin/nixery</b></a><br><sub>Container registry which transparently builds images using the Nix package manager. Canonical repository is https://cs.…</sub></td>
 <td align="right"><b>2,032</b></td>
 <td align="right">81</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/unlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unlight/tailwind-components"><b>unlight/tailwind-components</b></a><br><sub>Collection of components found on the internet</sub></td>
 <td align="right"><b>2,018</b></td>
 <td align="right">231</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/nsf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nsf/termbox"><b>nsf/termbox</b></a><br><sub>Library for writing text-based user interfaces</sub></td>
 <td align="right"><b>2,005</b></td>
 <td align="right">187</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/vshulcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshulcz/deja-vu"><b>vshulcz/deja-vu</b></a><br><sub>Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk,…</sub></td>
 <td align="right"><b>2,000</b></td>
 <td align="right">313</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mancj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mancj/MaterialSearchBar"><b>mancj/MaterialSearchBar</b></a><br><sub>Material Design Search Bar for Android</sub></td>
 <td align="right"><b>1,999</b></td>
 <td align="right">323</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/rekryt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rekryt/iplist"><b>rekryt/iplist</b></a><br><sub>IP Address Collection and Management Service with multiple output formats: mikrotik, json, text, ipset, nfset, clashx,…</sub></td>
 <td align="right"><b>1,997</b></td>
 <td align="right">63</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/KEV0143.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KEV0143/Parser-Chitai-Gorod"><b>KEV0143/Parser-Chitai-Gorod</b></a><br><sub>Интеллектуальный парсер для каталога «Читай-город». Высокоскоростной сбор и структурирование данных по любым заданным п…</sub></td>
 <td align="right"><b>1,979</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/m4dEngi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4dEngi/RemotePlayWhatever"><b>m4dEngi/RemotePlayWhatever</b></a><br><sub>Tiny application that lets you force remote play together any game you have in your steam library including non-steam o…</sub></td>
 <td align="right"><b>1,949</b></td>
 <td align="right">70</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/RD17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RD17/ambar"><b>RD17/ambar</b></a> <sub>archived</sub><br><sub>:mag: Ambar: Document Search Engine</sub></td>
 <td align="right"><b>1,941</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/massivemadness.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massivemadness/Squircle-CE"><b>massivemadness/Squircle-CE</b></a><br><sub>👨💻 Squircle CE is a fast and free multi-language code editor for Android</sub></td>
 <td align="right"><b>1,936</b></td>
 <td align="right">178</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/exyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exyte/Chat"><b>exyte/Chat</b></a><br><sub>A SwiftUI Chat UI framework with fully customizable message cells and a built-in media picker</sub></td>
 <td align="right"><b>1,924</b></td>
 <td align="right">346</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/Check-Risk-WAF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Check-Risk-WAF/Check-Risk-WAF"><b>Check-Risk-WAF/Check-Risk-WAF</b></a><br><sub>Check Risk WAF is an all-in-one Web Application Firewall with Anti-Bot and Anti-DDoS protection at L3, L4, and L7. Avai…</sub></td>
-<td align="right"><b>1,912</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
-<td align="right"><b>1,844</b></td>
-<td align="right">587</td>
-<td>Python</td>
+<td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
+<td align="right"><b>1,848</b></td>
+<td align="right">26</td>
+<td>Astro</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
-<td align="right"><b>1,843</b></td>
-<td align="right">26</td>
-<td>Astro</td>
+<td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
+<td align="right"><b>1,845</b></td>
+<td align="right">589</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/HoShiMin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoShiMin/Kernel-Bridge"><b>HoShiMin/Kernel-Bridge</b></a><br><sub>Windows kernel hacking framework, driver template, hypervisor and API written on C++</sub></td>
 <td align="right"><b>1,826</b></td>
-<td align="right">402</td>
+<td align="right">401</td>
 <td>C++</td>
 </tr>
 </tbody>
@@ -751,10 +751,10 @@
 | C# | 1 | ▋ | 3.4k | #39 <a href="https://github.com/AlexanderPro/SmartSystemMenu">AlexanderPro/SmartSystemMenu</a> |
 | Objective-C | 1 | ▋ | 2.8k | #43 <a href="https://github.com/kolyvan/kxmovie">kolyvan/kxmovie</a> |
 | TSQL | 1 | ▋ | 2.4k | #59 <a href="https://github.com/ktaranov/sqlserver-kit">ktaranov/sqlserver-kit</a> |
-| Lua | 1 | ▋ | 2.1k | #77 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |
-| Verilog | 1 | ▋ | 2.0k | #79 <a href="https://github.com/pConst/basic_verilog">pConst/basic&#95;verilog</a> |
-| HTML | 1 | ▋ | 2.0k | #85 <a href="https://github.com/rekryt/iplist">rekryt/iplist</a> |
-| Astro | 1 | ▋ | 1.8k | #98 <a href="https://github.com/mishamyrt/Lilex">mishamyrt/Lilex</a> |
+| Lua | 1 | ▋ | 2.1k | #78 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |
+| Verilog | 1 | ▋ | 2.0k | #80 <a href="https://github.com/pConst/basic_verilog">pConst/basic&#95;verilog</a> |
+| HTML | 1 | ▋ | 2.0k | #86 <a href="https://github.com/rekryt/iplist">rekryt/iplist</a> |
+| Astro | 1 | ▋ | 1.8k | #97 <a href="https://github.com/mishamyrt/Lilex">mishamyrt/Lilex</a> |
 
 </details>
 

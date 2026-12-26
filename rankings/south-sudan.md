@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/samccone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samccone/drool"><b>samccone/drool</b></a><br><sub>Automated memory leak detection and analysis</sub></td>
-<td align="right"><b>1,472</b></td>
+<td align="right"><b>1,471</b></td>
 <td align="right">53</td>
 <td>JavaScript</td>
 </tr>

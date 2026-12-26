@@ -831,9 +831,9 @@
 | 197 | [Rafael Mercado](https://github.com/M1Lr05) <sub>&#64;M1Lr05</sub> | **134** | 4 | <sub>Valledupar, Colombia</sub> |
 | 198 | [Carlos Andres Bolaños R.A.](https://github.com/cabol) <sub>&#64;cabol</sub> | **133** | 48 | <sub>Colombia</sub> |
 | 199 | [Andrés Marino Álvarez Meza](https://github.com/amalvarezme) <sub>&#64;amalvarezme</sub> | **133** | 45 | <sub>Manizales, Caldas - Colombia</sub> |
-| 200 | [Julian Amaya](https://github.com/julian-amaya) <sub>&#64;julian-amaya</sub> | **132** | 16 | <sub>Bogotá, Colombia</sub> |
-| 201 | [Oscar Cortez](https://github.com/oscarmcm) <sub>&#64;oscarmcm</sub> | **131** | 38 | <sub>Bogotá, Colombia</sub> |
-| 202 | [Jesus S](https://github.com/kur0bai) <sub>&#64;kur0bai</sub> | **131** | 21 | <sub>Colombia</sub> |
+| 200 | [Jesus S](https://github.com/kur0bai) <sub>&#64;kur0bai</sub> | **132** | 21 | <sub>Colombia</sub> |
+| 201 | [Julian Amaya](https://github.com/julian-amaya) <sub>&#64;julian-amaya</sub> | **132** | 16 | <sub>Bogotá, Colombia</sub> |
+| 202 | [Oscar Cortez](https://github.com/oscarmcm) <sub>&#64;oscarmcm</sub> | **131** | 38 | <sub>Bogotá, Colombia</sub> |
 | 203 | [Amro Mousa](https://github.com/amro) <sub>&#64;amro</sub> | **131** | 17 | <sub>ATL</sub> |
 | 204 | [Ricardo Lanziano](https://github.com/arpunk) <sub>&#64;arpunk</sub> | **129** | 74 | <sub>Colombia</sub> |
 | 205 | [César Daniel Meneses Guevara](https://github.com/cedaniel200) <sub>&#64;cedaniel200</sub> | **129** | 48 | <sub>Colombia</sub> |
@@ -1120,7 +1120,7 @@
 | 478 | [Julián](https://github.com/Julianty123) <sub>&#64;Julianty123</sub> | **68** | 25 | <sub>Colombia</sub> |
 | 479 | [David Salazar](https://github.com/David-Salazar) <sub>&#64;David-Salazar</sub> | **68** | 19 | <sub>Bogotá, Colombia</sub> |
 | 480 | [Juan Camilo Bages](https://github.com/jcbages) <sub>&#64;jcbages</sub> | **68** | 12 | <sub>Bogotá, Colombia</sub> |
-| 481 | [Jhonny Pong](https://github.com/jthan24) <sub>&#64;jthan24</sub> | **67** | 370 | <sub>Colombia</sub> |
+| 481 | [Jhonny Pong](https://github.com/jthan24) <sub>&#64;jthan24</sub> | **67** | 371 | <sub>Colombia</sub> |
 | 482 | [Beto Toro](https://github.com/betotorodev) <sub>&#64;betotorodev</sub> | **67** | 99 | <sub>Bogotá - Colombia</sub> |
 | 483 | [Niklauss Mauricio Quintero](https://github.com/alzheimeer) <sub>&#64;alzheimeer</sub> | **67** | 87 | <sub>colombia</sub> |
 | 484 | [Jhony Alexis Martínez](https://github.com/AlexisMartinez1913) <sub>&#64;AlexisMartinez1913</sub> | **67** | 78 | <sub>Medellín, Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

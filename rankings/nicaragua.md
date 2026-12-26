@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/Izanami1618.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Izanami1618/AdultChannels"><b>Izanami1618/AdultChannels</b></a><br><sub>Free IPTV</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>

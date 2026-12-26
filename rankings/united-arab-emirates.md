@@ -207,15 +207,15 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,916</b></td>
-<td align="right">160</td>
+<td align="right"><b>1,932</b></td>
+<td align="right">162</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mpatacchiola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpatacchiola/deepgaze"><b>mpatacchiola/deepgaze</b></a><br><sub>Computer Vision library for human-computer interaction. It implements Head Pose and Gaze Direction Estimation Using Con…</sub></td>
 <td align="right"><b>1,891</b></td>
-<td align="right">478</td>
+<td align="right">477</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/miromannino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miromannino/Justified-Gallery"><b>miromannino/Justified-Gallery</b></a><br><sub>Javascript library to help creating high quality justified galleries of images. Used by thousands of websites as well a…</sub></td>
-<td align="right"><b>1,748</b></td>
+<td align="right"><b>1,747</b></td>
 <td align="right">288</td>
 <td>TypeScript</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/onsails.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onsails/lspkind.nvim"><b>onsails/lspkind.nvim</b></a><br><sub>VS Code–style pictograms for Neovim completion items</sub></td>
-<td align="right"><b>1,694</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">42</td>
 <td>Lua</td>
 </tr>

@@ -845,6 +845,15 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/erosai"><img src="https://avatars.githubusercontent.com/u/13054564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erosai"><b>Eror Saini</b></a><br><sub>&#64;erosai · 2 followers</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">144</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/dritonjasiqi"><img src="https://avatars.githubusercontent.com/u/113119841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dritonjasiqi"><b>Driton Jasiqi</b></a><br><sub>&#64;dritonjasiqi · 13 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">141</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/AlbertBislimi"><img src="https://avatars.githubusercontent.com/u/51818408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbertBislimi"><b>Albert</b></a><br><sub>&#64;AlbertBislimi · 1 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">132</td>
@@ -862,22 +871,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><a href="https://github.com/gentritabazi"><img src="https://avatars.githubusercontent.com/u/35135482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gentritabazi"><b>Gentrit Abazi</b></a><br><sub>&#64;gentritabazi · 73 followers</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">109</td>
-<td align="right">25</td>
-<td align="right">5</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">95</td>
-<td><a href="https://github.com/erosai"><img src="https://avatars.githubusercontent.com/u/13054564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erosai"><b>Eror Saini</b></a><br><sub>&#64;erosai · 2 followers</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">139</td>
+<td><a href="https://github.com/adnit"><img src="https://avatars.githubusercontent.com/u/29920325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adnit"><b>Adnit Kamberi</b></a><br><sub>&#64;adnit · 38 followers</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">109</td>
+<td align="right">3</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -890,21 +890,21 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/gentritabazi"><img src="https://avatars.githubusercontent.com/u/35135482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gentritabazi"><b>Gentrit Abazi</b></a><br><sub>&#64;gentritabazi · 73 followers</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">107</td>
+<td align="right">25</td>
+<td align="right">5</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/afronorana"><img src="https://avatars.githubusercontent.com/u/19649126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afronorana"><b>Afron Orana</b></a><br><sub>&#64;afronorana · 15 followers</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">130</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/adnit"><img src="https://avatars.githubusercontent.com/u/29920325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adnit"><b>Adnit Kamberi</b></a><br><sub>&#64;adnit · 38 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">104</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">99</td>

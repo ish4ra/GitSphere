@@ -92,7 +92,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇲🇭 <a href="../marshall-islands.md">Marshall Islands</a> | 🟡 <a href="../marshall-islands.md">100</a> | 8.3k | 🟢 <a href="../developers/marshall-islands.md">45</a> | 🟢 <a href="../contributors/marshall-islands.md">11</a> |
+| 🇲🇭 <a href="../marshall-islands.md">Marshall Islands</a> | 🟡 <a href="../marshall-islands.md">100</a> | 8.4k | 🟢 <a href="../developers/marshall-islands.md">45</a> | 🟢 <a href="../contributors/marshall-islands.md">11</a> |
 | 🇫🇲 <a href="../micronesia.md">Micronesia</a> | 🟢 <a href="../micronesia.md">100</a> | 126 | 🟢 <a href="../developers/micronesia.md">26</a> | 🟢 <a href="../contributors/micronesia.md">5</a> |
 | 🇬🇺 <a href="../guam.md">Guam</a> | 🟢 <a href="../guam.md">100</a> | 122 | 🟢 <a href="../developers/guam.md">182</a> | 🟢 <a href="../contributors/guam.md">36</a> |
 | 🇺🇲 <a href="../u-s-outlying-islands.md">U.S. Outlying Islands</a> | 🟢 <a href="../u-s-outlying-islands.md">100</a> | 104 | 🟢 <a href="../developers/u-s-outlying-islands.md">16</a> | 🟢 <a href="../contributors/u-s-outlying-islands.md">3</a> |

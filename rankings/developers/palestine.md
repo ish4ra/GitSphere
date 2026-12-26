@@ -416,31 +416,31 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/Jacob11Q1"><img src="https://avatars.githubusercontent.com/u/38016471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacob11Q1"><b>Jacob Qumsiyeh</b></a><br><sub>&#64;Jacob11Q1</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">58</td>
+<td><sub>Palestine - West Bank - Beit Sahour</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/Eng-MaysQasem"><img src="https://avatars.githubusercontent.com/u/124937725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-MaysQasem"><b>Mays Qasem</b></a><br><sub>&#64;Eng-MaysQasem</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">49</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/ChristinaNSaba"><img src="https://avatars.githubusercontent.com/u/155658632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristinaNSaba"><b>Christina Saba</b></a><br><sub>&#64;ChristinaNSaba</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">21</td>
 <td><sub>Ramallah</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/MeqdadDev"><img src="https://avatars.githubusercontent.com/u/28983415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeqdadDev"><b>Meqdad Darwish</b></a><br><sub>&#64;MeqdadDev</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">55</td>
 <td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/Jacob11Q1"><img src="https://avatars.githubusercontent.com/u/38016471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacob11Q1"><b>Jacob Qumsiyeh</b></a><br><sub>&#64;Jacob11Q1</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">58</td>
-<td><sub>Palestine - West Bank - Beit Sahour</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/razannael"><img src="https://avatars.githubusercontent.com/u/127951072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razannael"><b>Razan Tohimer</b></a><br><sub>&#64;razannael</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,927 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 95 of 141 in round 1.
+- Organizations are excluded. 1,922 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 98 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

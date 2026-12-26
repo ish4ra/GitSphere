@@ -32,36 +32,36 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS"><b>AHEKOT/ComfyUI&#95;VNCCS</b></a><br><sub>Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allo…</sub></td>
-<td align="right"><b>1,851</b></td>
-<td align="right">123</td>
+<td align="right"><b>1,859</b></td>
+<td align="right">124</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/xlsx2csv"><b>dilshod/xlsx2csv</b></a><br><sub>Convert xslx to csv, it is fast, and works for huge xlsx files</sub></td>
 <td align="right"><b>1,782</b></td>
-<td align="right">321</td>
+<td align="right">323</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/abdiraimov-otabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill"><b>abdiraimov-otabek/dashboard-design-skill</b></a><br><sub>A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and…</sub></td>
-<td align="right"><b>1,647</b></td>
-<td align="right">128</td>
+<td align="right"><b>1,687</b></td>
+<td align="right">133</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/arsLan4k1390.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsLan4k1390/Cherrygram"><b>arsLan4k1390/Cherrygram</b></a></td>
-<td align="right"><b>1,551</b></td>
-<td align="right">121</td>
+<td align="right"><b>1,553</b></td>
+<td align="right">122</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/pohuy"><b>smixs/pohuy</b></a><br><sub>Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+</sub></td>
-<td align="right"><b>1,523</b></td>
-<td align="right">42</td>
+<td align="right"><b>1,524</b></td>
+<td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | CSS | 4 | █▏ | 444 | #64 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
 | Nix | 3 | ▉ | 799 | #23 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #34 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
-| Shell | 2 | ▋ | 1.8k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
+| Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 998 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
 | Go | 2 | ▋ | 580 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 318 | #33 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |

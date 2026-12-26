@@ -1041,13 +1041,13 @@
 | 205 | [MochaCoders](https://github.com/MochaCoders) <sub>&#64;MochaCoders</sub> | **37** | 36 | 0 | 0 | 0 |
 | 206 | [Mio](https://github.com/Nutrientlock) <sub>&#64;Nutrientlock</sub> | **37** | 31 | 1 | 0 | 0 |
 | 207 | [Joan Clarke](https://github.com/joanclarke) <sub>&#64;joanclarke</sub> | **36** | 32 | 0 | 0 | 0 |
-| 208 | [Matthew Wallace](https://github.com/matthewowallace) <sub>&#64;matthewowallace</sub> | **36** | 28 | 7 | 0 | 0 |
-| 209 | [Ougaba Gray 2405837](https://github.com/OugabaGray) <sub>&#64;OugabaGray</sub> | **35** | 34 | 0 | 0 | 0 |
-| 210 | [Tristan Thompson](https://github.com/Tristan-Thompson876) <sub>&#64;Tristan-Thompson876</sub> | **35** | 33 | 1 | 0 | 0 |
-| 211 | [ACR Group Ja](https://github.com/acrgroupja) <sub>&#64;acrgroupja</sub> | **35** | 33 | 0 | 0 | 0 |
-| 212 | [Rackeel Brooks](https://github.com/cout-Rackeel) <sub>&#64;cout-Rackeel</sub> | **35** | 32 | 0 | 0 | 0 |
-| 213 | [Dragon](https://github.com/camarly) <sub>&#64;camarly</sub> | **35** | 30 | 2 | 2 | 0 |
-| 214 | [Jayden Thompson](https://github.com/experience-coder1) <sub>&#64;experience-coder1</sub> | **35** | 29 | 0 | 0 | 0 |
+| 208 | [Jayden Thompson](https://github.com/experience-coder1) <sub>&#64;experience-coder1</sub> | **36** | 30 | 0 | 0 | 0 |
+| 209 | [Matthew Wallace](https://github.com/matthewowallace) <sub>&#64;matthewowallace</sub> | **36** | 28 | 7 | 0 | 0 |
+| 210 | [Ougaba Gray 2405837](https://github.com/OugabaGray) <sub>&#64;OugabaGray</sub> | **35** | 34 | 0 | 0 | 0 |
+| 211 | [Tristan Thompson](https://github.com/Tristan-Thompson876) <sub>&#64;Tristan-Thompson876</sub> | **35** | 33 | 1 | 0 | 0 |
+| 212 | [ACR Group Ja](https://github.com/acrgroupja) <sub>&#64;acrgroupja</sub> | **35** | 33 | 0 | 0 | 0 |
+| 213 | [Rackeel Brooks](https://github.com/cout-Rackeel) <sub>&#64;cout-Rackeel</sub> | **35** | 32 | 0 | 0 | 0 |
+| 214 | [Dragon](https://github.com/camarly) <sub>&#64;camarly</sub> | **35** | 30 | 2 | 2 | 0 |
 | 215 | [Nicholas Jumpp](https://github.com/lejumpp) <sub>&#64;lejumpp</sub> | **35** | 26 | 0 | 6 | 0 |
 | 216 | [Kemar O. Christie, BSc. (Hons.)](https://github.com/kemar-christie) <sub>&#64;kemar-christie</sub> | **35** | 25 | 5 | 0 | 5 |
 | 217 | [curiousfool](https://github.com/jamaicanyutie) <sub>&#64;jamaicanyutie</sub> | **35** | 18 | 9 | 0 | 1 |

@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/R0rt1z2"><img src="https://avatars.githubusercontent.com/u/39171306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R0rt1z2"><b>Roger Ortiz</b></a><br><sub>&#64;R0rt1z2</sub></td>
-<td align="right"><b>1,181</b></td>
+<td align="right"><b>1,182</b></td>
 <td align="right">101</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -1569,23 +1569,23 @@
 | 911 | [arodriala](https://github.com/aleixrodriala) <sub>&#64;aleixrodriala</sub> | **134** | 47 | <sub>Barcelona, Spain</sub> |
 | 912 | [Edu Torregrosa](https://github.com/aulaenlanube) <sub>&#64;aulaenlanube</sub> | **134** | 16 | <sub>Xàtiva</sub> |
 | 913 | [Andres Moreno](https://github.com/thegoodhackertv) <sub>&#64;thegoodhackertv</sub> | **134** | 10 | <sub>Madrid</sub> |
-| 914 | [Inma Gijón](https://github.com/igijon) <sub>&#64;igijon</sub> | **133** | 114 | <sub>Puertollano</sub> |
-| 915 | [gigaherz](https://github.com/gigaherz) <sub>&#64;gigaherz</sub> | **133** | 105 | <sub>Spain</sub> |
-| 916 | [Alejandro Vidal Domínguez](https://github.com/avidaldo) <sub>&#64;avidaldo</sub> | **133** | 94 | <sub>Vigo, Spain</sub> |
-| 917 | [Toni Villena](https://github.com/tonivj5) <sub>&#64;tonivj5</sub> | **133** | 64 | <sub>Málaga, Spain</sub> |
-| 918 | [Enzo Mediano](https://github.com/Eznone) <sub>&#64;Eznone</sub> | **133** | 59 | <sub>Madrid Spain</sub> |
-| 919 | [Roy Yali Samaniego](https://github.com/ryali93) <sub>&#64;ryali93</sub> | **133** | 44 | <sub>Avila - Spain</sub> |
-| 920 | [Daniel Salvatierra Sanchez](https://github.com/DanielSalvatierraSanchez) <sub>&#64;DanielSalvatierraSanchez</sub> | **133** | 32 | <sub>Spain</sub> |
-| 921 | [Almudena Rendón Fernández](https://github.com/Almudena-Rendon) <sub>&#64;Almudena-Rendon</sub> | **133** | 26 | <sub>Spain</sub> |
-| 922 | [Mariluz Congosto](https://github.com/congosto) <sub>&#64;congosto</sub> | **133** | 21 | <sub>Madrid, Spain</sub> |
-| 923 | [Jon Ander Peñalba](https://github.com/jonan) <sub>&#64;jonan</sub> | **133** | 13 | <sub>Bilbao, Spain</sub> |
-| 924 | [Jiri Kuncar](https://github.com/jirikuncar) <sub>&#64;jirikuncar</sub> | **132** | 259 | <sub>Bilbao, Spain</sub> |
-| 925 | [Luis Martinez](https://github.com/lasote) <sub>&#64;lasote</sub> | **132** | 200 | <sub>Madrid</sub> |
-| 926 | [Raphael D. Pinheiro](https://github.com/raphaklaus) <sub>&#64;raphaklaus</sub> | **132** | 185 | <sub>Spain</sub> |
-| 927 | [Thiago Justo](https://github.com/thiagocruzrj) <sub>&#64;thiagocruzrj</sub> | **132** | 112 | <sub>Madrid - Spain</sub> |
-| 928 | [Gabriel C](https://github.com/dokkillo) <sub>&#64;dokkillo</sub> | **132** | 99 | <sub>Madrid</sub> |
-| 929 | [Antonio Navarro Perez](https://github.com/ajnavarro) <sub>&#64;ajnavarro</sub> | **132** | 90 | <sub>Spain</sub> |
-| 930 | [Virgilio Gómez-Rubio](https://github.com/becarioprecario) <sub>&#64;becarioprecario</sub> | **132** | 41 | <sub>Albacete, Spain</sub> |
+| 914 | [Raphael D. Pinheiro](https://github.com/raphaklaus) <sub>&#64;raphaklaus</sub> | **133** | 185 | <sub>Spain</sub> |
+| 915 | [Inma Gijón](https://github.com/igijon) <sub>&#64;igijon</sub> | **133** | 114 | <sub>Puertollano</sub> |
+| 916 | [gigaherz](https://github.com/gigaherz) <sub>&#64;gigaherz</sub> | **133** | 105 | <sub>Spain</sub> |
+| 917 | [Alejandro Vidal Domínguez](https://github.com/avidaldo) <sub>&#64;avidaldo</sub> | **133** | 94 | <sub>Vigo, Spain</sub> |
+| 918 | [Toni Villena](https://github.com/tonivj5) <sub>&#64;tonivj5</sub> | **133** | 64 | <sub>Málaga, Spain</sub> |
+| 919 | [Enzo Mediano](https://github.com/Eznone) <sub>&#64;Eznone</sub> | **133** | 59 | <sub>Madrid Spain</sub> |
+| 920 | [Roy Yali Samaniego](https://github.com/ryali93) <sub>&#64;ryali93</sub> | **133** | 44 | <sub>Avila - Spain</sub> |
+| 921 | [Virgilio Gómez-Rubio](https://github.com/becarioprecario) <sub>&#64;becarioprecario</sub> | **133** | 41 | <sub>Albacete, Spain</sub> |
+| 922 | [Daniel Salvatierra Sanchez](https://github.com/DanielSalvatierraSanchez) <sub>&#64;DanielSalvatierraSanchez</sub> | **133** | 32 | <sub>Spain</sub> |
+| 923 | [Almudena Rendón Fernández](https://github.com/Almudena-Rendon) <sub>&#64;Almudena-Rendon</sub> | **133** | 26 | <sub>Spain</sub> |
+| 924 | [Mariluz Congosto](https://github.com/congosto) <sub>&#64;congosto</sub> | **133** | 21 | <sub>Madrid, Spain</sub> |
+| 925 | [Jon Ander Peñalba](https://github.com/jonan) <sub>&#64;jonan</sub> | **133** | 13 | <sub>Bilbao, Spain</sub> |
+| 926 | [Jiri Kuncar](https://github.com/jirikuncar) <sub>&#64;jirikuncar</sub> | **132** | 259 | <sub>Bilbao, Spain</sub> |
+| 927 | [Luis Martinez](https://github.com/lasote) <sub>&#64;lasote</sub> | **132** | 200 | <sub>Madrid</sub> |
+| 928 | [Thiago Justo](https://github.com/thiagocruzrj) <sub>&#64;thiagocruzrj</sub> | **132** | 112 | <sub>Madrid - Spain</sub> |
+| 929 | [Gabriel C](https://github.com/dokkillo) <sub>&#64;dokkillo</sub> | **132** | 99 | <sub>Madrid</sub> |
+| 930 | [Antonio Navarro Perez](https://github.com/ajnavarro) <sub>&#64;ajnavarro</sub> | **132** | 90 | <sub>Spain</sub> |
 | 931 | [Braulio Vargas López](https://github.com/BraulioV) <sub>&#64;BraulioV</sub> | **132** | 40 | <sub>Barcelona, Spain</sub> |
 | 932 | [Omari Sopromadze](https://github.com/osopromadze) <sub>&#64;osopromadze</sub> | **132** | 25 | <sub>Santander, Spain</sub> |
 | 933 | [Rachel Blasucci](https://github.com/rachelblasucci) <sub>&#64;rachelblasucci</sub> | **132** | 20 | <sub>Las Palmas de Gran Canaria, Esp…</sub> |
@@ -1612,36 +1612,36 @@
 | 954 | [Jorge Martín](https://github.com/jormaral) <sub>&#64;jormaral</sub> | **130** | 57 | <sub>(Badajoz), Spain</sub> |
 | 955 | [Lucas](https://github.com/lucasviola) <sub>&#64;lucasviola</sub> | **130** | 38 | <sub>Spain</sub> |
 | 956 | [Kristen Cabrera](https://github.com/kris10cabrera) <sub>&#64;kris10cabrera</sub> | **130** | 36 | <sub>Madrid</sub> |
-| 957 | [Eugene](https://github.com/eugene-panin) <sub>&#64;eugene-panin</sub> | **130** | 33 | <sub>Galicia, Spain</sub> |
-| 958 | [Errodringer](https://github.com/errodringer) <sub>&#64;errodringer</sub> | **130** | 22 | <sub>Seville, Spain</sub> |
-| 959 | [chenflux](https://github.com/chenflux) <sub>&#64;chenflux</sub> | **130** | 12 | <sub>sea</sub> |
-| 960 | [Andrés Leone Gámez](https://github.com/forestrf) <sub>&#64;forestrf</sub> | **129** | 301 | <sub>Spain</sub> |
-| 961 | [JESUS SANTANA](https://github.com/jesussantana) <sub>&#64;jesussantana</sub> | **129** | 249 | <sub>Girona</sub> |
-| 962 | [Ricardo Pérez](https://github.com/ricpelo) <sub>&#64;ricpelo</sub> | **129** | 181 | <sub>Sanlúcar de Barrameda (Cádiz)</sub> |
-| 963 | [Leonardo Micheloni](https://github.com/leomicheloni) <sub>&#64;leomicheloni</sub> | **129** | 123 | <sub>Madrid, Spain</sub> |
-| 964 | [Miguel Angel Fernández Carrillo](https://github.com/migferna42) <sub>&#64;migferna42</sub> | **129** | 120 | <sub>Jaén -&gt; Madrid -&gt; Urduliz</sub> |
-| 965 | [Nacho Cordón](https://github.com/ncordon) <sub>&#64;ncordon</sub> | **129** | 81 | <sub>Malaga, Spain</sub> |
-| 966 | [David Gonzalez](https://github.com/davidglezz) <sub>&#64;davidglezz</sub> | **129** | 66 | <sub>Spain</sub> |
-| 967 | [Carlos Garcia Prado](https://github.com/carlosgprado) <sub>&#64;carlosgprado</sub> | **129** | 64 | <sub>A Coruña, Spain</sub> |
-| 968 | [Miguel Angel Delgado](https://github.com/miguelex) <sub>&#64;miguelex</sub> | **129** | 59 | <sub>Huelva, Spain</sub> |
-| 969 | [Angel G. Olloqui](https://github.com/angelolloqui) <sub>&#64;angelolloqui</sub> | **129** | 50 | <sub>Madrid, Spain</sub> |
-| 970 | [Axel](https://github.com/axiel7) <sub>&#64;axiel7</sub> | **129** | 37 | <sub>Spain</sub> |
+| 957 | [Errodringer](https://github.com/errodringer) <sub>&#64;errodringer</sub> | **130** | 22 | <sub>Seville, Spain</sub> |
+| 958 | [chenflux](https://github.com/chenflux) <sub>&#64;chenflux</sub> | **130** | 12 | <sub>sea</sub> |
+| 959 | [Andrés Leone Gámez](https://github.com/forestrf) <sub>&#64;forestrf</sub> | **129** | 301 | <sub>Spain</sub> |
+| 960 | [JESUS SANTANA](https://github.com/jesussantana) <sub>&#64;jesussantana</sub> | **129** | 249 | <sub>Girona</sub> |
+| 961 | [Ricardo Pérez](https://github.com/ricpelo) <sub>&#64;ricpelo</sub> | **129** | 181 | <sub>Sanlúcar de Barrameda (Cádiz)</sub> |
+| 962 | [Leonardo Micheloni](https://github.com/leomicheloni) <sub>&#64;leomicheloni</sub> | **129** | 123 | <sub>Madrid, Spain</sub> |
+| 963 | [Miguel Angel Fernández Carrillo](https://github.com/migferna42) <sub>&#64;migferna42</sub> | **129** | 120 | <sub>Jaén -&gt; Madrid -&gt; Urduliz</sub> |
+| 964 | [Nacho Cordón](https://github.com/ncordon) <sub>&#64;ncordon</sub> | **129** | 81 | <sub>Malaga, Spain</sub> |
+| 965 | [David Gonzalez](https://github.com/davidglezz) <sub>&#64;davidglezz</sub> | **129** | 66 | <sub>Spain</sub> |
+| 966 | [Carlos Garcia Prado](https://github.com/carlosgprado) <sub>&#64;carlosgprado</sub> | **129** | 64 | <sub>A Coruña, Spain</sub> |
+| 967 | [Miguel Angel Delgado](https://github.com/miguelex) <sub>&#64;miguelex</sub> | **129** | 59 | <sub>Huelva, Spain</sub> |
+| 968 | [Angel G. Olloqui](https://github.com/angelolloqui) <sub>&#64;angelolloqui</sub> | **129** | 50 | <sub>Madrid, Spain</sub> |
+| 969 | [Axel](https://github.com/axiel7) <sub>&#64;axiel7</sub> | **129** | 37 | <sub>Spain</sub> |
+| 970 | [Eugene](https://github.com/eugene-panin) <sub>&#64;eugene-panin</sub> | **129** | 33 | <sub>Galicia, Spain</sub> |
 | 971 | [belane](https://github.com/belane) <sub>&#64;belane</sub> | **129** | 28 | <sub>Spain</sub> |
 | 972 | [Kevin Amín Ríos Fuentes](https://github.com/krios-fu) <sub>&#64;krios-fu</sub> | **129** | 23 | <sub>spain</sub> |
 | 973 | [Juan Miguel Contreras](https://github.com/juanmicl) <sub>&#64;juanmicl</sub> | **129** | 18 | <sub>Spain</sub> |
-| 974 | [Apple Coding Academy](https://github.com/applecodingacademy) <sub>&#64;applecodingacademy</sub> | **129** | 14 | <sub>Madrid, España</sub> |
-| 975 | [Victor Fresco](https://github.com/hacefresko) <sub>&#64;hacefresko</sub> | **129** | 10 | <sub>Madrid</sub> |
-| 976 | [3boll](https://github.com/jmingov) <sub>&#64;jmingov</sub> | **129** | 7 | <sub>Spain</sub> |
-| 977 | [MangelDev](https://github.com/MangelDeveloper) <sub>&#64;MangelDeveloper</sub> | **129** | 2 | <sub>Spain</sub> |
-| 978 | [Antonioya](https://github.com/Antonioya) <sub>&#64;Antonioya</sub> | **129** | 1 | <sub>Spain</sub> |
-| 979 | [Karim Boumedhel](https://github.com/karmab) <sub>&#64;karmab</sub> | **128** | 157 | <sub>Madrid</sub> |
-| 980 | [Ninoh-FOX](https://github.com/Ninoh-FOX) <sub>&#64;Ninoh-FOX</sub> | **128** | 143 | <sub>Spain</sub> |
-| 981 | [Eloy Lafuente](https://github.com/stronk7) <sub>&#64;stronk7</sub> | **128** | 126 | <sub>Navarrete, La Rioja, Spain</sub> |
-| 982 | [Daniel Martín](https://github.com/danielmartin) <sub>&#64;danielmartin</sub> | **128** | 108 | <sub>Madrid</sub> |
-| 983 | [David Rullán Díaz](https://github.com/drullandev) <sub>&#64;drullandev</sub> | **128** | 65 | <sub>Spain</sub> |
-| 984 | [Miguel de la Cruz](https://github.com/mgdelacroix) <sub>&#64;mgdelacroix</sub> | **128** | 53 | <sub>Spain</sub> |
-| 985 | [Saúl Díaz](https://github.com/Sefford) <sub>&#64;Sefford</sub> | **128** | 33 | <sub>Spain</sub> |
-| 986 | [Alba Cervera-Lierta](https://github.com/AlbaCL) <sub>&#64;AlbaCL</sub> | **128** | 14 | <sub>Barcelona, Spain</sub> |
+| 974 | [Alba Cervera-Lierta](https://github.com/AlbaCL) <sub>&#64;AlbaCL</sub> | **129** | 14 | <sub>Barcelona, Spain</sub> |
+| 975 | [Apple Coding Academy](https://github.com/applecodingacademy) <sub>&#64;applecodingacademy</sub> | **129** | 14 | <sub>Madrid, España</sub> |
+| 976 | [Victor Fresco](https://github.com/hacefresko) <sub>&#64;hacefresko</sub> | **129** | 10 | <sub>Madrid</sub> |
+| 977 | [3boll](https://github.com/jmingov) <sub>&#64;jmingov</sub> | **129** | 7 | <sub>Spain</sub> |
+| 978 | [MangelDev](https://github.com/MangelDeveloper) <sub>&#64;MangelDeveloper</sub> | **129** | 2 | <sub>Spain</sub> |
+| 979 | [Antonioya](https://github.com/Antonioya) <sub>&#64;Antonioya</sub> | **129** | 1 | <sub>Spain</sub> |
+| 980 | [Karim Boumedhel](https://github.com/karmab) <sub>&#64;karmab</sub> | **128** | 157 | <sub>Madrid</sub> |
+| 981 | [Ninoh-FOX](https://github.com/Ninoh-FOX) <sub>&#64;Ninoh-FOX</sub> | **128** | 143 | <sub>Spain</sub> |
+| 982 | [Eloy Lafuente](https://github.com/stronk7) <sub>&#64;stronk7</sub> | **128** | 126 | <sub>Navarrete, La Rioja, Spain</sub> |
+| 983 | [Daniel Martín](https://github.com/danielmartin) <sub>&#64;danielmartin</sub> | **128** | 108 | <sub>Madrid</sub> |
+| 984 | [David Rullán Díaz](https://github.com/drullandev) <sub>&#64;drullandev</sub> | **128** | 65 | <sub>Spain</sub> |
+| 985 | [Miguel de la Cruz](https://github.com/mgdelacroix) <sub>&#64;mgdelacroix</sub> | **128** | 53 | <sub>Spain</sub> |
+| 986 | [Saúl Díaz](https://github.com/Sefford) <sub>&#64;Sefford</sub> | **128** | 33 | <sub>Spain</sub> |
 | 987 | [Sergi Sergio](https://github.com/gurugray) <sub>&#64;gurugray</sub> | **128** | 11 | <sub>Barcelona, Spain</sub> |
 | 988 | [Manuel Masías](https://github.com/mmasias) <sub>&#64;mmasias</sub> | **127** | 212 | <sub>Santander, Cantabria</sub> |
 | 989 | [Jose](https://github.com/J-Rios) <sub>&#64;J-Rios</sub> | **127** | 130 | <sub>Málaga, Spain</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

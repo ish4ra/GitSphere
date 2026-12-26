@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,31 +430,31 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flakerimi"><b>Flakerim Ismani</b></a><br><sub>&#64;flakerimi</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">113</td>
-<td><sub>Tirane, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/okanerturan"><img src="https://avatars.githubusercontent.com/u/59735073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okanerturan"><b>Okan Erturan</b></a><br><sub>&#64;okanerturan</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">77</td>
 <td><sub>Tirana</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/kostandinang"><img src="https://avatars.githubusercontent.com/u/3462436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostandinang"><b>Kostandin Angjellari</b></a><br><sub>&#64;kostandinang</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">32</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/AlbanXhepi21"><img src="https://avatars.githubusercontent.com/u/77003884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbanXhepi21"><b>Alban Xhepi</b></a><br><sub>&#64;AlbanXhepi21</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">25</td>
 <td><sub>Tirana, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flakerimi"><b>Flakerim Ismani</b></a><br><sub>&#64;flakerimi</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">113</td>
+<td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

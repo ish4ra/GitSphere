@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/flutter_ecommerce_template"><b>robertodevs/flutter&#95;ecommerce&#95;template</b></a><br><sub>This is an eCommerce minimalist template with a clean and beautiful design for Flutter.</sub></td>
-<td align="right"><b>1,591</b></td>
+<td align="right"><b>1,590</b></td>
 <td align="right">712</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
-<td align="right"><b>1,466</b></td>
+<td align="right"><b>1,471</b></td>
 <td align="right">91</td>
 <td>Swift</td>
 </tr>

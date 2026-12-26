@@ -312,22 +312,22 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/PS5SX2"><b>Swordpdf/PS5SX2</b></a><br><sub>A port of PCSX2 for PS5</sub></td>
-<td align="right"><b>1,752</b></td>
+<td align="right"><b>1,770</b></td>
 <td align="right">157</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/iridakos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iridakos/duckrails"><b>iridakos/duckrails</b></a> <sub>archived</sub><br><sub>Development tool to mock API endpoints quickly and easily - NOT MAINTAINED</sub></td>
-<td align="right"><b>1,705</b></td>
+<td align="right"><b>1,704</b></td>
 <td align="right">104</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/gasmask"><b>twelvesec/gasmask</b></a><br><sub>Information gathering tool - OSINT</sub></td>
-<td align="right"><b>1,539</b></td>
-<td align="right">179</td>
+<td align="right"><b>1,538</b></td>
+<td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/bitloops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda"><b>bitloops/ddd-hexagonal-cqrs-es-eda</b></a><br><sub>Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event…</sub></td>
-<td align="right"><b>1,454</b></td>
+<td align="right"><b>1,455</b></td>
 <td align="right">126</td>
 <td>TypeScript</td>
 </tr>

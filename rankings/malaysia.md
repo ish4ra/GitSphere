@@ -109,37 +109,37 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,860</b></td>
+<td align="right"><b>1,865</b></td>
 <td align="right">867</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/efemkay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efemkay/obsidian-modular-css-layout"><b>efemkay/obsidian-modular-css-layout</b></a><br><sub>CSS Layout hack for Obsidian.md</sub></td>
-<td align="right"><b>1,841</b></td>
+<td align="right"><b>1,840</b></td>
 <td align="right">100</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/salimi-my.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimi-my/shadcn-ui-sidebar"><b>salimi-my/shadcn-ui-sidebar</b></a><br><sub>A stunning, functional and responsive retractable sidebar for Next.js built on top of shadcn/ui.</sub></td>
-<td align="right"><b>1,795</b></td>
+<td align="right"><b>1,794</b></td>
 <td align="right">208</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><sub>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…</sub></td>
+<td align="right"><b>1,788</b></td>
+<td align="right">209</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/mesolitica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesolitica/NLP-Models-Tensorflow"><b>mesolitica/NLP-Models-Tensorflow</b></a> <sub>archived</sub><br><sub>Gathers machine learning and Tensorflow deep learning models for NLP problems, 1.13 &lt; Tensorflow &lt; 2.0</sub></td>
 <td align="right"><b>1,776</b></td>
 <td align="right">709</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><sub>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…</sub></td>
-<td align="right"><b>1,477</b></td>
-<td align="right">167</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>

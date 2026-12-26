@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KY.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/web"><b>gitcoinco/web</b></a><br><sub>Grow Open Source</sub></td>
-<td align="right"><b>1,823</b></td>
-<td align="right">771</td>
+<td align="right"><b>1,824</b></td>
+<td align="right">770</td>
 <td>JavaScript</td>
 </tr>
 <tr>

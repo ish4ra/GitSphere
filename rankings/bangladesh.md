@@ -193,21 +193,21 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/MShawon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MShawon/YouTube-Viewer"><b>MShawon/YouTube-Viewer</b></a><br><sub>A multithreaded view bot for YouTube</sub></td>
-<td align="right"><b>1,688</b></td>
-<td align="right">796</td>
+<td align="right"><b>1,687</b></td>
+<td align="right">795</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Agontuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agontuk/react-native-geolocation-service"><b>Agontuk/react-native-geolocation-service</b></a><br><sub>React native geolocation service for iOS and android</sub></td>
 <td align="right"><b>1,665</b></td>
-<td align="right">294</td>
+<td align="right">293</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/anon-ecommerce-website"><b>codewithsadee/anon-ecommerce-website</b></a><br><sub>Fully responsive ecommerce website, built using HTML CSS and JavaScript.</sub></td>
-<td align="right"><b>1,641</b></td>
+<td align="right"><b>1,642</b></td>
 <td align="right">1,107</td>
 <td>HTML</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
-<td align="right"><b>1,567</b></td>
+<td align="right"><b>1,569</b></td>
 <td align="right">2,426</td>
 <td>JavaScript</td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/TryHackMe-Roadmap"><b>rng70/TryHackMe-Roadmap</b></a><br><sub>a list of 350+ Free TryHackMe rooms to start learning cybersecurity with THM</sub></td>
-<td align="right"><b>1,459</b></td>
-<td align="right">554</td>
+<td align="right"><b>1,461</b></td>
+<td align="right">553</td>
 <td>—</td>
 </tr>
 <tr>

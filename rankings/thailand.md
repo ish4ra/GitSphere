@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Famolus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Famolus/awesome-sass"><b>Famolus/awesome-sass</b></a><br><sub>🎨 Curated list of awesome Sass and SCSS frameworks, libraries, style guides, articles, and resources.</sub></td>
-<td align="right"><b>1,901</b></td>
+<td align="right"><b>1,900</b></td>
 <td align="right">132</td>
 <td>—</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/dtinth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtinth/superwhite"><b>dtinth/superwhite</b></a><br><sub>display a very bright white color on HDR-enabled displays</sub></td>
-<td align="right"><b>1,647</b></td>
+<td align="right"><b>1,646</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
@@ -257,14 +257,14 @@
 <td align="right">34</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unreal"><b>insthync/awesome-unreal</b></a><br><sub>A categorized collection of awesome opensource Unreal Engine 4 and 5 repos</sub></td>
 <td align="right"><b>1,644</b></td>
-<td align="right">151</td>
+<td align="right">152</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/Gramformer"><b>PrithivirajDamodaran/Gramformer</b></a><br><sub>A framework for detecting, highlighting and correcting grammatical errors on natural language text. Created by Prithivi…</sub></td>
 <td align="right"><b>1,580</b></td>
-<td align="right">172</td>
+<td align="right">171</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Ttanasart-pt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ttanasart-pt/Pixel-Composer"><b>Ttanasart-pt/Pixel-Composer</b></a><br><sub>Node base VFX editor for pixel art.</sub></td>
-<td align="right"><b>1,481</b></td>
-<td align="right">99</td>
+<td align="right"><b>1,482</b></td>
+<td align="right">98</td>
 <td>Game Maker Language</td>
 </tr>
 <tr>

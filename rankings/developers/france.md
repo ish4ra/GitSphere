@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/rom1v"><img src="https://avatars.githubusercontent.com/u/543275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rom1v"><b>Romain Vimont</b></a><br><sub>&#64;rom1v</sub></td>
-<td align="right"><b>1,938</b></td>
+<td align="right"><b>1,940</b></td>
 <td align="right">83</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -1578,12 +1578,12 @@
 | 920 | [Léo Pradel](https://github.com/pradel) <sub>&#64;pradel</sub> | **236** | 132 | <sub>Toulouse, France</sub> |
 | 921 | [Dirane TAFEN](https://github.com/diranetafen) <sub>&#64;diranetafen</sub> | **236** | 115 | <sub>france</sub> |
 | 922 | [Thomas Bonnet](https://github.com/thomasbnt) <sub>&#64;thomasbnt</sub> | **236** | 84 | <sub>Toulouse, France</sub> |
-| 923 | [Nicolas DEOUX](https://github.com/NDXDeveloper) <sub>&#64;NDXDeveloper</sub> | **236** | 68 | <sub>France</sub> |
-| 924 | [Urchade Zaratiana](https://github.com/urchade) <sub>&#64;urchade</sub> | **236** | 51 | <sub>Paris</sub> |
-| 925 | [Marc Bouchenoire](https://github.com/marcbouchenoire) <sub>&#64;marcbouchenoire</sub> | **236** | 23 | <sub>Nantes, France</sub> |
-| 926 | [Benjamin Morel](https://github.com/BenMorel) <sub>&#64;BenMorel</sub> | **235** | 128 | <sub>France</sub> |
-| 927 | [Filippo Vicentini](https://github.com/PhilipVinc) <sub>&#64;PhilipVinc</sub> | **235** | 103 | <sub>Paris</sub> |
-| 928 | [Sylvain Zimmer](https://github.com/sylvinus) <sub>&#64;sylvinus</sub> | **235** | 72 | <sub>Paris / Lyon, France</sub> |
+| 923 | [Sylvain Zimmer](https://github.com/sylvinus) <sub>&#64;sylvinus</sub> | **236** | 72 | <sub>Paris / Lyon, France</sub> |
+| 924 | [Nicolas DEOUX](https://github.com/NDXDeveloper) <sub>&#64;NDXDeveloper</sub> | **236** | 68 | <sub>France</sub> |
+| 925 | [Urchade Zaratiana](https://github.com/urchade) <sub>&#64;urchade</sub> | **236** | 51 | <sub>Paris</sub> |
+| 926 | [Marc Bouchenoire](https://github.com/marcbouchenoire) <sub>&#64;marcbouchenoire</sub> | **236** | 23 | <sub>Nantes, France</sub> |
+| 927 | [Benjamin Morel](https://github.com/BenMorel) <sub>&#64;BenMorel</sub> | **235** | 128 | <sub>France</sub> |
+| 928 | [Filippo Vicentini](https://github.com/PhilipVinc) <sub>&#64;PhilipVinc</sub> | **235** | 103 | <sub>Paris</sub> |
 | 929 | [Leo Smith](https://github.com/p4p1) <sub>&#64;p4p1</sub> | **235** | 44 | <sub>Cachan</sub> |
 | 930 | [Lionel RADISSON](https://github.com/MAKIO135) <sub>&#64;MAKIO135</sub> | **234** | 78 | <sub>Lyon, France</sub> |
 | 931 | [Clément DOUIN](https://github.com/soywod) <sub>&#64;soywod</sub> | **234** | 75 | <sub>France</sub> |

@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/mxhm11cr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxhm11cr/LinuxRunner"><b>mxhm11cr/LinuxRunner</b></a><br><sub>Run ARM64 Linux userspace and desktop applications on iPhone and iPad.</sub></td>
-<td align="right"><b>1,686</b></td>
-<td align="right">102</td>
+<td align="right"><b>1,698</b></td>
+<td align="right">107</td>
 <td>C</td>
 </tr>
 <tr>

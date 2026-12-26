@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 987</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/rodrigobranas"><img src="https://avatars.githubusercontent.com/u/7491283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobranas"><b>Rodrigo Branas</b></a><br><sub>&#64;rodrigobranas</sub></td>
-<td align="right"><b>7,063</b></td>
+<td align="right"><b>7,064</b></td>
 <td align="right">395</td>
 <td><sub>Florianópolis, Brazil</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/jakeliny"><img src="https://avatars.githubusercontent.com/u/17316392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakeliny"><b>Jakeliny Gracielly</b></a><br><sub>&#64;jakeliny</sub></td>
-<td align="right"><b>4,388</b></td>
+<td align="right"><b>4,389</b></td>
 <td align="right">12</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -1296,8 +1296,8 @@
 | 646 | [Jônatas Davi Paganini](https://github.com/jonatas) <sub>&#64;jonatas</sub> | **513** | 174 | <sub>Brazil</sub> |
 | 647 | [Vinicius Finger](https://github.com/viniciusfinger) <sub>&#64;viniciusfinger</sub> | **513** | 62 | <sub>Porto Alegre, Brazil</sub> |
 | 648 | [Cezar H.](https://github.com/usernein) <sub>&#64;usernein</sub> | **513** | 39 | <sub>Brazil</sub> |
-| 649 | [Carla Vieira](https://github.com/carlaprv) <sub>&#64;carlaprv</sub> | **513** | 21 | <sub>São Paulo</sub> |
-| 650 | [Hackers 2 Hackers Conference](https://github.com/h2hconference) <sub>&#64;h2hconference</sub> | **512** | 25 | <sub>Brazil</sub> |
+| 649 | [Hackers 2 Hackers Conference](https://github.com/h2hconference) <sub>&#64;h2hconference</sub> | **513** | 25 | <sub>Brazil</sub> |
+| 650 | [Carla Vieira](https://github.com/carlaprv) <sub>&#64;carlaprv</sub> | **513** | 21 | <sub>São Paulo</sub> |
 | 651 | [Vilson Blanco Dauinheimer (Bwolf)](https://github.com/Bwolfs2) <sub>&#64;Bwolfs2</sub> | **511** | 323 | <sub>Caxias do Sul , RS</sub> |
 | 652 | [Cleiton Leonel Creton](https://github.com/cleitonleonel) <sub>&#64;cleitonleonel</sub> | **511** | 224 | <sub>Cariacica-ES</sub> |
 | 653 | [Jefferson de Lima Gomes](https://github.com/Jeffersonlima578) <sub>&#64;Jeffersonlima578</sub> | **511** | 28 | <sub>São José dos Campos -SP</sub> |

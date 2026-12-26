@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/rampatra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rampatra/wedding-website"><b>rampatra/wedding-website</b></a><br><sub>Our Wedding Website 👫</sub></td>
-<td align="right"><b>1,858</b></td>
-<td align="right">1,092</td>
+<td align="right"><b>1,857</b></td>
+<td align="right">1,091</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
-<td align="right"><b>1,854</b></td>
+<td align="right"><b>1,857</b></td>
 <td align="right">82</td>
 <td>Shell</td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/jaksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaksi/sshesame"><b>jaksi/sshesame</b></a><br><sub>An easy to set up and use SSH honeypot, a fake SSH server that lets anyone in and logs their activity</sub></td>
-<td align="right"><b>1,783</b></td>
+<td align="right"><b>1,784</b></td>
 <td align="right">112</td>
 <td>Go</td>
 </tr>
@@ -522,205 +522,205 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/libxlsxwriter"><b>jmcnamara/libxlsxwriter</b></a><br><sub>A C library for creating Excel XLSX files.</sub></td>
-<td align="right"><b>1,769</b></td>
+<td align="right"><b>1,770</b></td>
 <td align="right">390</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/npgall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npgall/cqengine"><b>npgall/cqengine</b></a><br><sub>Ultra-fast SQL-like queries on Java collections</sub></td>
-<td align="right"><b>1,765</b></td>
-<td align="right">252</td>
+<td align="right"><b>1,766</b></td>
+<td align="right">251</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/samdenty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samdenty/Wi-PWN"><b>samdenty/Wi-PWN</b></a><br><sub>ESP8266 firmware for performing deauthentication attacks, with ease.</sub></td>
-<td align="right"><b>1,747</b></td>
-<td align="right">327</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><img src="https://github.com/vechain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechain/vechain-dapp-kit"><b>vechain/vechain-dapp-kit</b></a><br><sub>An SDK for vechain dApp development</sub></td>
 <td align="right"><b>1,713</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/boramalper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boramalper/himawaripy"><b>boramalper/himawaripy</b></a> <sub>archived</sub><br><sub>Set near-realtime picture of Earth as your desktop background</sub></td>
 <td align="right"><b>1,678</b></td>
 <td align="right">236</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/luizgrp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luizgrp/SectionedRecyclerViewAdapter"><b>luizgrp/SectionedRecyclerViewAdapter</b></a> <sub>archived</sub><br><sub>An Adapter that allows a RecyclerView to be split into Sections with headers and/or footers. Each Section can have its…</sub></td>
 <td align="right"><b>1,675</b></td>
 <td align="right">372</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/gchp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gchp/iota"><b>gchp/iota</b></a><br><sub>A terminal-based text editor written in Rust</sub></td>
-<td align="right"><b>1,659</b></td>
+<td align="right"><b>1,660</b></td>
 <td align="right">80</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/finnvoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finnvoor/yap"><b>finnvoor/yap</b></a><br><sub>🗣️ A CLI for on-device speech transcription using Speech.framework on macOS 26</sub></td>
 <td align="right"><b>1,646</b></td>
 <td align="right">69</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/cliphist"><b>sentriz/cliphist</b></a><br><sub>Wayland clipboard manager with support for multimedia</sub></td>
-<td align="right"><b>1,593</b></td>
+<td align="right"><b>1,594</b></td>
 <td align="right">48</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/lyuchenyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lyuchenyang/Macaw-LLM"><b>lyuchenyang/Macaw-LLM</b></a><br><sub>Macaw-LLM: Multi-Modal Language Modeling with Image, Video, Audio, and Text Integration</sub></td>
 <td align="right"><b>1,591</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/purcell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/purcell/exec-path-from-shell"><b>purcell/exec-path-from-shell</b></a><br><sub>Make Emacs use the $PATH set up by the user&#39;s shell</sub></td>
-<td align="right"><b>1,575</b></td>
+<td align="right"><b>1,577</b></td>
 <td align="right">85</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mdibaiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdibaiee/awesome-lite-websites"><b>mdibaiee/awesome-lite-websites</b></a><br><sub>A list of awesome lightweight websites without all the bloat</sub></td>
 <td align="right"><b>1,510</b></td>
-<td align="right">53</td>
+<td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,500</b></td>
-<td align="right">114</td>
+<td align="right"><b>1,503</b></td>
+<td align="right">115</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/fermoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fermoya/SwiftUIPager"><b>fermoya/SwiftUIPager</b></a><br><sub>Native Pager in SwiftUI</sub></td>
 <td align="right"><b>1,471</b></td>
 <td align="right">195</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/eoinfogarty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eoinfogarty/Onboarding"><b>eoinfogarty/Onboarding</b></a><br><sub>A beautiful way to introduce users to your app</sub></td>
 <td align="right"><b>1,466</b></td>
 <td align="right">137</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/0xnobody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xnobody/vmpdump"><b>0xnobody/vmpdump</b></a><br><sub>A dynamic VMP dumper and import fixer, powered by VTIL.</sub></td>
 <td align="right"><b>1,456</b></td>
 <td align="right">232</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/fandreuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fandreuz/TUI-ConsoleLauncher"><b>fandreuz/TUI-ConsoleLauncher</b></a><br><sub>Linux CLI Launcher for Android</sub></td>
 <td align="right"><b>1,452</b></td>
 <td align="right">336</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/v7"><b>cesanta/v7</b></a><br><sub>Embedded JavaScript engine for C/C++</sub></td>
 <td align="right"><b>1,450</b></td>
 <td align="right">180</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/urschrei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urschrei/pyzotero"><b>urschrei/pyzotero</b></a><br><sub>Pyzotero: a Python client for the Zotero API</sub></td>
 <td align="right"><b>1,446</b></td>
 <td align="right">133</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/redacted.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redacted/XKCD-password-generator"><b>redacted/XKCD-password-generator</b></a><br><sub>Generate secure multiword passwords/passphrases, inspired by XKCD</sub></td>
-<td align="right"><b>1,438</b></td>
+<td align="right"><b>1,439</b></td>
 <td align="right">191</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/cdpierse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdpierse/transformers-interpret"><b>cdpierse/transformers-interpret</b></a><br><sub>Model explainability that works seamlessly with 🤗 transformers. Explain your transformers model in just 2 lines of cod…</sub></td>
 <td align="right"><b>1,418</b></td>
 <td align="right">99</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flask-video-streaming"><b>miguelgrinberg/flask-video-streaming</b></a><br><sub>Supporting code for my article on video streaming with Flask.</sub></td>
 <td align="right"><b>1,417</b></td>
 <td align="right">512</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/kissui.scrollanim"><b>usablica/kissui.scrollanim</b></a><br><sub>CSS3 scroll animation library</sub></td>
 <td align="right"><b>1,401</b></td>
 <td align="right">123</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/maK-.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maK-/parameth"><b>maK-/parameth</b></a> <sub>archived</sub><br><sub>This tool can be used to brute discover GET and POST parameters</sub></td>
 <td align="right"><b>1,394</b></td>
 <td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/docker_auth"><b>cesanta/docker&#95;auth</b></a><br><sub>Authentication server for Docker Registry 2</sub></td>
 <td align="right"><b>1,373</b></td>
 <td align="right">309</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
 <td align="right"><b>1,371</b></td>
 <td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Arnklit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnklit/Waterways"><b>Arnklit/Waterways</b></a><br><sub>A tool to generate river meshes with flow and foam maps based on bezier curves.</sub></td>
 <td align="right"><b>1,366</b></td>
 <td align="right">97</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/adriancooney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriancooney/puppeteer-heap-snapshot"><b>adriancooney/puppeteer-heap-snapshot</b></a><br><sub>API and CLI tool to fetch and query Chome DevTools heap snapshots.</sub></td>
 <td align="right"><b>1,346</b></td>
 <td align="right">65</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ppamorim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppamorim/Dragger"><b>ppamorim/Dragger</b></a> <sub>archived</sub><br><sub>Animate your activity!</sub></td>
 <td align="right"><b>1,288</b></td>
 <td align="right">159</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-HTTPAuth"><b>miguelgrinberg/Flask-HTTPAuth</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-httpauth</sub></td>
+<td align="right"><b>1,287</b></td>
+<td align="right">238</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,33 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 58k | #8 <a href="https://github.com/miguelgrinberg/flasky">miguelgrinberg/flasky</a> |
-| TypeScript | 12 | █████ | 140k | #2 <a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a> |
-| C | 12 | █████ | 76k | #3 <a href="https://github.com/pbatard/rufus">pbatard/rufus</a> |
-| JavaScript | 7 | ███ | 21k | #12 <a href="https://github.com/techfort/LokiJS">techfort/LokiJS</a> |
-| Go | 7 | ███ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |
-| Java | 7 | ███ | 13k | #37 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
-| No language detected | 6 | ██▌ | 106k | #1 <a href="https://github.com/MunGell/awesome-for-beginners">MunGell/awesome-for-beginners</a> |
+| Python | 20 | ████████ | 60k | #8 <a href="https://github.com/miguelgrinberg/flasky">miguelgrinberg/flasky</a> |
+| TypeScript | 12 | ████▊ | 140k | #2 <a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a> |
+| C | 11 | ████▍ | 74k | #3 <a href="https://github.com/pbatard/rufus">pbatard/rufus</a> |
+| JavaScript | 7 | ██▊ | 21k | #12 <a href="https://github.com/techfort/LokiJS">techfort/LokiJS</a> |
+| Go | 7 | ██▊ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |
+| Java | 7 | ██▊ | 13k | #37 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
+| No language detected | 6 | ██▍ | 106k | #1 <a href="https://github.com/MunGell/awesome-for-beginners">MunGell/awesome-for-beginners</a> |
 | Swift | 4 | █▋ | 7.7k | #46 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
 | C++ | 3 | █▎ | 5.7k | #48 <a href="https://github.com/moneymanagerex/moneymanagerex">moneymanagerex/moneymanagerex</a> |
-| Kotlin | 2 | ▉ | 8.9k | #16 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
-| Emacs Lisp | 2 | ▉ | 8.7k | #11 <a href="https://github.com/purcell/emacs.d">purcell/emacs.d</a> |
-| Lua | 2 | ▉ | 7.0k | #26 <a href="https://github.com/rcarriga/nvim-notify">rcarriga/nvim-notify</a> |
-| Rust | 2 | ▉ | 6.4k | #20 <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display">witnessmenow/ESP32-Cheap-Yellow-Display</a> |
-| PowerShell | 2 | ▉ | 4.8k | #34 <a href="https://github.com/pbatard/Fido">pbatard/Fido</a> |
-| Shell | 2 | ▉ | 4.0k | #56 <a href="https://github.com/greymd/tmux-xpanes">greymd/tmux-xpanes</a> |
-| Jupyter Notebook | 2 | ▉ | 3.9k | #42 <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python">markdregan/Bayesian-Modelling-in-Python</a> |
-| Objective-C | 2 | ▉ | 3.9k | #55 <a href="https://github.com/nsomar/OAStackView">nsomar/OAStackView</a> |
-| HTML | 2 | ▉ | 3.7k | #65 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
+| Kotlin | 2 | ▊ | 8.9k | #16 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
+| Emacs Lisp | 2 | ▊ | 8.7k | #11 <a href="https://github.com/purcell/emacs.d">purcell/emacs.d</a> |
+| Lua | 2 | ▊ | 7.0k | #26 <a href="https://github.com/rcarriga/nvim-notify">rcarriga/nvim-notify</a> |
+| Rust | 2 | ▊ | 6.4k | #20 <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display">witnessmenow/ESP32-Cheap-Yellow-Display</a> |
+| PowerShell | 2 | ▊ | 4.8k | #34 <a href="https://github.com/pbatard/Fido">pbatard/Fido</a> |
+| Shell | 2 | ▊ | 4.0k | #56 <a href="https://github.com/greymd/tmux-xpanes">greymd/tmux-xpanes</a> |
+| Jupyter Notebook | 2 | ▊ | 3.9k | #42 <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python">markdregan/Bayesian-Modelling-in-Python</a> |
+| Objective-C | 2 | ▊ | 3.9k | #55 <a href="https://github.com/nsomar/OAStackView">nsomar/OAStackView</a> |
+| HTML | 2 | ▊ | 3.7k | #65 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
 | CMake | 1 | ▍ | 13k | #6 <a href="https://github.com/ttroy50/cmake-examples">ttroy50/cmake-examples</a> |
 | PHP | 1 | ▍ | 4.2k | #23 <a href="https://github.com/HiEventsDev/Hi.Events">HiEventsDev/Hi.Events</a> |
 | Ruby | 1 | ▍ | 2.2k | #52 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |
-| CSS | 1 | ▍ | 1.4k | #94 <a href="https://github.com/usablica/kissui.scrollanim">usablica/kissui.scrollanim</a> |
-| GDScript | 1 | ▍ | 1.4k | #98 <a href="https://github.com/Arnklit/Waterways">Arnklit/Waterways</a> |
+| CSS | 1 | ▍ | 1.4k | #93 <a href="https://github.com/usablica/kissui.scrollanim">usablica/kissui.scrollanim</a> |
+| GDScript | 1 | ▍ | 1.4k | #97 <a href="https://github.com/Arnklit/Waterways">Arnklit/Waterways</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,288 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,287 stars; 149 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

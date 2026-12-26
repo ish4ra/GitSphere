@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;508k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;508k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BE.json">JSON</a>
 
 </div>
 
@@ -641,14 +641,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/TimefoldAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimefoldAI/timefold-solver"><b>TimefoldAI/timefold-solver</b></a><br><sub>The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, em…</sub></td>
-<td align="right"><b>1,906</b></td>
+<td align="right"><b>1,908</b></td>
 <td align="right">250</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/corelan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corelan/mona"><b>corelan/mona</b></a> <sub>archived</sub><br><sub>Corelan Repository for mona.py</sub></td>
-<td align="right"><b>1,903</b></td>
+<td align="right"><b>1,904</b></td>
 <td align="right">601</td>
 <td>Python</td>
 </tr>
@@ -662,15 +662,15 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/kubb-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubb-labs/kubb"><b>kubb-labs/kubb</b></a><br><sub>🧡 Turn your API spec into type-safe code. Generate TypeScript types, API clients, hooks, validators and mocks from a s…</sub></td>
-<td align="right"><b>1,884</b></td>
+<td align="right"><b>1,886</b></td>
 <td align="right">153</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
-<td align="right"><b>1,872</b></td>
-<td align="right">103</td>
+<td align="right"><b>1,875</b></td>
+<td align="right">104</td>
 <td>—</td>
 </tr>
 <tr>
@@ -691,34 +691,34 @@
 <td align="right">96</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-data"><b>spatie/laravel-data</b></a><br><sub>Powerful data objects for Laravel</sub></td>
 <td align="right"><b>1,804</b></td>
-<td align="right">300</td>
+<td align="right">307</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/belgattitude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belgattitude/nextjs-monorepo-example"><b>belgattitude/nextjs-monorepo-example</b></a><br><sub>Collection of monorepo tips &amp; tricks</sub></td>
 <td align="right"><b>1,799</b></td>
-<td align="right">224</td>
+<td align="right">223</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/open-kitty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-kitty/spec-kitty"><b>open-kitty/spec-kitty</b></a><br><sub>Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge…</sub></td>
-<td align="right"><b>1,795</b></td>
-<td align="right">213</td>
+<td align="right"><b>1,797</b></td>
+<td align="right">214</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/date"><b>jenssegers/date</b></a><br><sub>🗓 A library to help you work with dates in multiple languages, based on Carbon.</sub></td>
 <td align="right"><b>1,793</b></td>
-<td align="right">248</td>
+<td align="right">247</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/intika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intika/Librefox"><b>intika/Librefox</b></a><br><sub>Librefox: Firefox with privacy enhancements</sub></td>
-<td align="right"><b>1,787</b></td>
+<td align="right"><b>1,788</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,787 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,788 stars; 150 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -229,14 +229,14 @@
 <td align="right">30</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/brainwave"><b>adrianhajdin/brainwave</b></a><br><sub>Learn to create modern websites with sleek parallax effects and bento box layouts. This course covers everything from s…</sub></td>
 <td align="right"><b>1,887</b></td>
-<td align="right">557</td>
+<td align="right">556</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_e_commerce"><b>adrianhajdin/project&#95;e&#95;commerce</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a fully functional…</sub></td>
 <td align="right"><b>1,881</b></td>
-<td align="right">489</td>
+<td align="right">488</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -250,14 +250,14 @@
 <td align="right">33</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/react-movies"><b>adrianhajdin/react-movies</b></a><br><sub>Dive straight into React—from basic JSX to advanced hooks—and build a real, modern app in this hands-on crash course!</sub></td>
 <td align="right"><b>1,847</b></td>
-<td align="right">177</td>
+<td align="right">176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/aerkalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerkalov/ebooklib"><b>aerkalov/ebooklib</b></a><br><sub>A versatile Python library for EPUB2/EPUB3 manipulation and processing.</sub></td>
-<td align="right"><b>1,826</b></td>
-<td align="right">286</td>
+<td align="right"><b>1,828</b></td>
+<td align="right">290</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -270,15 +270,15 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_shareme_social_media"><b>adrianhajdin/project&#95;shareme&#95;social&#95;media</b></a><br><sub>Image Sharing Social Media App</sub></td>
-<td align="right"><b>1,725</b></td>
+<td align="right"><b>1,724</b></td>
 <td align="right">427</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/iphone"><b>adrianhajdin/iphone</b></a><br><sub>Recreate the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects. From custom animations to…</sub></td>
-<td align="right"><b>1,672</b></td>
-<td align="right">315</td>
+<td align="right"><b>1,673</b></td>
+<td align="right">316</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threads"><b>adrianhajdin/threads</b></a><br><sub>Develop Threads, Next.js 13 app that skyrocketed to 100 million sign-ups in less than 5 days, and dethroned giants like…</sub></td>
 <td align="right"><b>1,597</b></td>
-<td align="right">288</td>
+<td align="right">287</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -327,21 +327,21 @@
 <td align="right">44</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/social_media_app"><b>adrianhajdin/social&#95;media&#95;app</b></a><br><sub>Build a modern social app with a stunning UI with a native mobile feel, a special tech stack, an infinite scroll featur…</sub></td>
 <td align="right"><b>1,492</b></td>
-<td align="right">456</td>
+<td align="right">454</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/nike_landing_page"><b>adrianhajdin/nike&#95;landing&#95;page</b></a><br><sub>Dive into the world of Tailwind CSS, build a Nike website, and join top-tier organizations like OpenAI, Shopify, and NA…</sub></td>
 <td align="right"><b>1,487</b></td>
-<td align="right">390</td>
+<td align="right">391</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_youtube_clone"><b>adrianhajdin/project&#95;youtube&#95;clone</b></a><br><sub>Build and Deploy a Modern YouTube Clone Application in React JS with Material UI 5</sub></td>
 <td align="right"><b>1,465</b></td>
-<td align="right">1,665</td>
+<td align="right">1,666</td>
 <td>JavaScript</td>
 </tr>
 <tr>

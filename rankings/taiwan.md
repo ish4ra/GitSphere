@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;892k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;892k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
 
 </div>
 
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/twtrubiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twtrubiks/docker-tutorial"><b>twtrubiks/docker-tutorial</b></a><br><sub>Docker 基本教學 - 從無到有 Docker-Beginners-Guide 教你用 Docker 建立 Django + PostgreSQL 📝</sub></td>
-<td align="right"><b>1,895</b></td>
+<td align="right"><b>1,894</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Naetw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naetw/CTF-pwn-tips"><b>Naetw/CTF-pwn-tips</b></a><br><sub>Here record some tips about pwn. Something is obsoleted and won&#39;t be updated. Sorry about that.</sub></td>
-<td align="right"><b>1,833</b></td>
+<td align="right"><b>1,835</b></td>
 <td align="right">232</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/CatxFish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CatxFish/obs-virtual-cam"><b>CatxFish/obs-virtual-cam</b></a> <sub>archived</sub><br><sub>obs-studio plugin to simulate a directshow webcam</sub></td>
-<td align="right"><b>1,827</b></td>
+<td align="right"><b>1,826</b></td>
 <td align="right">349</td>
 <td>C++</td>
 </tr>
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,827 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,826 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

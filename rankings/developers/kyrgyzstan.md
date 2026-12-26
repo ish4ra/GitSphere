@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songhee24"><b>Azamat</b></a><br><sub>&#64;songhee24</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,132 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 70 of 89 in round 1.
+- Organizations are excluded. 2,126 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 73 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

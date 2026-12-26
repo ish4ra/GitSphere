@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;685k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;685k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
 
 </div>
 
@@ -598,129 +598,129 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/ycd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ycd/manage-fastapi"><b>ycd/manage-fastapi</b></a><br><sub>:rocket: CLI tool for FastAPI. Generating new FastAPI projects &amp; boilerplates made easy.</sub></td>
-<td align="right"><b>1,906</b></td>
-<td align="right">102</td>
-<td>Python</td>
+<td><img src="https://github.com/aliumutidiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliumutidiz/frame-rust"><b>aliumutidiz/frame-rust</b></a><br><sub>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), vide…</sub></td>
+<td align="right"><b>1,909</b></td>
+<td align="right">87</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/ycd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ycd/manage-fastapi"><b>ycd/manage-fastapi</b></a><br><sub>:rocket: CLI tool for FastAPI. Generating new FastAPI projects &amp; boilerplates made easy.</sub></td>
+<td align="right"><b>1,906</b></td>
+<td align="right">101</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/mstrYoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstrYoda/kubernetes-kitap"><b>mstrYoda/kubernetes-kitap</b></a></td>
 <td align="right"><b>1,892</b></td>
 <td align="right">198</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/cyweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyweb/hammer"><b>cyweb/hammer</b></a><br><sub>Hammer DDos Script - Python 3</sub></td>
-<td align="right"><b>1,874</b></td>
-<td align="right">1,317</td>
+<td align="right"><b>1,872</b></td>
+<td align="right">1,318</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/revanced-builder"><b>reisxd/revanced-builder</b></a> <sub>archived</sub><br><sub>A NodeJS ReVanced builder</sub></td>
-<td align="right"><b>1,833</b></td>
+<td align="right"><b>1,832</b></td>
 <td align="right">176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/kutlugsahin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutlugsahin/vue-smooth-dnd"><b>kutlugsahin/vue-smooth-dnd</b></a><br><sub>Vue wrapper components for smooth-dnd</sub></td>
 <td align="right"><b>1,830</b></td>
 <td align="right">247</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenBrew"><b>reisxd/TizenBrew</b></a><br><sub>A way to experience modded websites and you can install newer apps without fighting with Tizen Studio</sub></td>
-<td align="right"><b>1,804</b></td>
-<td align="right">126</td>
+<td align="right"><b>1,809</b></td>
+<td align="right">127</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Milad-Akarie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Milad-Akarie/auto_route_library"><b>Milad-Akarie/auto&#95;route&#95;library</b></a><br><sub>Flutter route generator</sub></td>
 <td align="right"><b>1,760</b></td>
 <td align="right">481</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/sumerc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumerc/yappi"><b>sumerc/yappi</b></a><br><sub>Yet Another Python Profiler, but this time multithreading, asyncio and gevent aware.</sub></td>
 <td align="right"><b>1,732</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/saadeghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saadeghi/theme-change"><b>saadeghi/theme-change</b></a><br><sub>Change CSS theme with toggle, buttons or select using CSS custom properties and localStorage</sub></td>
-<td align="right"><b>1,716</b></td>
+<td align="right"><b>1,717</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kutlugsahin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutlugsahin/react-smooth-dnd"><b>kutlugsahin/react-smooth-dnd</b></a><br><sub>react wrapper components for smooth-dnd</sub></td>
 <td align="right"><b>1,714</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Cutta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cutta/GifView"><b>Cutta/GifView</b></a><br><sub>Library for playing gifs on Android</sub></td>
 <td align="right"><b>1,705</b></td>
 <td align="right">305</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/Sucrose"><b>Taiizor/Sucrose</b></a><br><sub>Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.</sub></td>
-<td align="right"><b>1,672</b></td>
+<td align="right"><b>1,676</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Xetera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xetera/ghost-cursor"><b>Xetera/ghost-cursor</b></a><br><sub>🖱️ Generate human-like mouse movements with puppeteer or on any 2D plane</sub></td>
-<td align="right"><b>1,650</b></td>
+<td align="right"><b>1,651</b></td>
 <td align="right">174</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/flyngmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flyngmt/Nookery"><b>flyngmt/Nookery</b></a><br><sub>Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube</sub></td>
-<td align="right"><b>1,648</b></td>
+<td align="right"><b>1,650</b></td>
 <td align="right">158</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ZFC-Digital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZFC-Digital/puppeteer-real-browser"><b>ZFC-Digital/puppeteer-real-browser</b></a><br><sub>This package is designed to bypass puppeteer&#39;s bot-detecting captchas such as Cloudflare. It acts like a real browser a…</sub></td>
-<td align="right"><b>1,643</b></td>
+<td align="right"><b>1,641</b></td>
 <td align="right">208</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/mcptools"><b>f/mcptools</b></a><br><sub>A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport.</sub></td>
 <td align="right"><b>1,639</b></td>
 <td align="right">136</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/pankod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pankod/next-boilerplate"><b>pankod/next-boilerplate</b></a><br><sub>A well-structured production ready Next.js boilerplate with Typescript, Redux, Jest, Enzyme, Express.js, Sass, Css, Env…</sub></td>
 <td align="right"><b>1,608</b></td>
-<td align="right">270</td>
+<td align="right">269</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/cancng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cancng/fonts"><b>cancng/fonts</b></a></td>
-<td align="right"><b>1,591</b></td>
-<td align="right">13</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by JavaScript (21 repositories)</summary>
+<summary><b>22 languages</b> — led by JavaScript (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -739,9 +739,9 @@
 | No language detected | 7 | ██▋ | 55k | #4 <a href="https://github.com/academic/awesome-datascience">academic/awesome-datascience</a> |
 | C# | 5 | █▉ | 17k | #18 <a href="https://github.com/sharpemu/sharpemu">sharpemu/sharpemu</a> |
 | Java | 5 | █▉ | 11k | #42 <a href="https://github.com/iammert/ScalingLayout">iammert/ScalingLayout</a> |
+| Rust | 4 | █▌ | 9.6k | #38 <a href="https://github.com/athasdev/athas">athasdev/athas</a> |
 | HTML | 3 | █▏ | 30k | #5 <a href="https://github.com/hasaneyldrm/exercises-dataset">hasaneyldrm/exercises-dataset</a> |
 | Kotlin | 3 | █▏ | 8.9k | #26 <a href="https://github.com/frknkrc44/HMA-OSS">frknkrc44/HMA-OSS</a> |
-| Rust | 3 | █▏ | 7.7k | #38 <a href="https://github.com/athasdev/athas">athasdev/athas</a> |
 | Vim Script | 2 | ▊ | 18k | #6 <a href="https://github.com/fatih/vim-go">fatih/vim-go</a> |
 | C++ | 2 | ▊ | 14k | #11 <a href="https://github.com/oguzhaninan/Stacer">oguzhaninan/Stacer</a> |
 | Jupyter Notebook | 2 | ▊ | 4.8k | #48 <a href="https://github.com/FurkanGozukara/Stable-Diffusion">FurkanGozukara/Stable-Diffusion</a> |
@@ -753,8 +753,7 @@
 | Swift | 1 | ▍ | 4.6k | #28 <a href="https://github.com/f/textream">f/textream</a> |
 | Ruby | 1 | ▍ | 4.5k | #29 <a href="https://github.com/seyhunak/twitter-bootstrap-rails">seyhunak/twitter-bootstrap-rails</a> |
 | GLSL | 1 | ▍ | 2.4k | #63 <a href="https://github.com/gokayfem/glsl-studies">gokayfem/glsl-studies</a> |
-| Dart | 1 | ▍ | 1.8k | #89 <a href="https://github.com/Milad-Akarie/auto_route_library">Milad-Akarie/auto&#95;route&#95;library</a> |
-| Shell | 1 | ▍ | 1.6k | #100 <a href="https://github.com/cancng/fonts">cancng/fonts</a> |
+| Dart | 1 | ▍ | 1.8k | #90 <a href="https://github.com/Milad-Akarie/auto_route_library">Milad-Akarie/auto&#95;route&#95;library</a> |
 
 </details>
 
@@ -763,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,591 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,608 stars; 150 attributed candidates are tracked.
 - 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

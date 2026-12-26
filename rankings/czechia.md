@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;394k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;394k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
 
 </div>
 
@@ -530,14 +530,14 @@
 <td align="right">73</td>
 <td><img src="https://github.com/Mimino666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mimino666/langdetect"><b>Mimino666/langdetect</b></a><br><sub>Port of Google&#39;s language-detection library to Python.</sub></td>
 <td align="right"><b>1,907</b></td>
-<td align="right">214</td>
+<td align="right">215</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/trezor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trezor/trezor-firmware"><b>trezor/trezor-firmware</b></a><br><sub>:lock: Trezor Firmware Monorepo</sub></td>
-<td align="right"><b>1,895</b></td>
-<td align="right">848</td>
+<td align="right"><b>1,899</b></td>
+<td align="right">849</td>
 <td>C</td>
 </tr>
 <tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/kvaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kvaps/kubectl-node-shell"><b>kvaps/kubectl-node-shell</b></a><br><sub>Exec into node via kubectl</sub></td>
-<td align="right"><b>1,834</b></td>
+<td align="right"><b>1,833</b></td>
 <td align="right">196</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/infi-pc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infi-pc/locatorjs"><b>infi-pc/locatorjs</b></a></td>
-<td align="right"><b>1,827</b></td>
+<td align="right"><b>1,826</b></td>
 <td align="right">99</td>
 <td>TypeScript</td>
 </tr>
@@ -565,14 +565,14 @@
 <td align="right">78</td>
 <td><img src="https://github.com/swift502.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swift502/Sketchbook"><b>swift502/Sketchbook</b></a> <sub>archived</sub><br><sub>3D playground built on three.js and cannon.js.</sub></td>
 <td align="right"><b>1,759</b></td>
-<td align="right">528</td>
+<td align="right">530</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/urbandroid-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbandroid-team/dont-kill-my-app"><b>urbandroid-team/dont-kill-my-app</b></a><br><sub>Android vendors, don&#39;t kill my app!</sub></td>
-<td align="right"><b>1,757</b></td>
-<td align="right">13,317</td>
+<td align="right"><b>1,758</b></td>
+<td align="right">13,403</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -586,41 +586,41 @@
 <td align="right">81</td>
 <td><img src="https://github.com/Brightify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brightify/Cuckoo"><b>Brightify/Cuckoo</b></a><br><sub>Boilerplate-free mocking framework for Swift!</sub></td>
 <td align="right"><b>1,743</b></td>
-<td align="right">202</td>
+<td align="right">203</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Original-Prusa-i3"><b>prusa3d/Original-Prusa-i3</b></a><br><sub>Original Prusa i3 MK2 3D printer printed parts</sub></td>
-<td align="right"><b>1,734</b></td>
+<td align="right"><b>1,735</b></td>
 <td align="right">838</td>
 <td>OpenSCAD</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/satoshilabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satoshilabs/slips"><b>satoshilabs/slips</b></a><br><sub>SatoshiLabs Improvement Proposals</sub></td>
-<td align="right"><b>1,699</b></td>
+<td align="right"><b>1,700</b></td>
 <td align="right">1,950</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Martz90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Martz90/vivify"><b>Martz90/vivify</b></a><br><sub>Vivify is free CSS animation library.</sub></td>
-<td align="right"><b>1,672</b></td>
+<td align="right"><b>1,673</b></td>
 <td align="right">150</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware-Buddy"><b>prusa3d/Prusa-Firmware-Buddy</b></a><br><sub>Firmware for the Original Prusa MINI, Original Prusa MK4, Original Prusa XL and Prusa CORE One 3D printers by Prusa Res…</sub></td>
-<td align="right"><b>1,660</b></td>
-<td align="right">438</td>
+<td align="right"><b>1,661</b></td>
+<td align="right">441</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ocetnik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocetnik/react-native-background-timer"><b>ocetnik/react-native-background-timer</b></a><br><sub>Emit event periodically (even when app is in the background)</sub></td>
-<td align="right"><b>1,647</b></td>
+<td align="right"><b>1,646</b></td>
 <td align="right">231</td>
 <td>Java</td>
 </tr>
@@ -641,15 +641,15 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/JakubMelka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubMelka/PDF4QT"><b>JakubMelka/PDF4QT</b></a><br><sub>PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools…</sub></td>
-<td align="right"><b>1,570</b></td>
-<td align="right">174</td>
+<td align="right"><b>1,568</b></td>
+<td align="right">175</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/dox"><b>agent0ai/dox</b></a><br><sub>Self-documenting AGENTS.md</sub></td>
-<td align="right"><b>1,562</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,565</b></td>
+<td align="right">207</td>
 <td>—</td>
 </tr>
 <tr>
@@ -662,15 +662,15 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpdoc-parser"><b>phpstan/phpdoc-parser</b></a><br><sub>Next-gen phpDoc parser with support for intersection types and generics</sub></td>
-<td align="right"><b>1,548</b></td>
+<td align="right"><b>1,549</b></td>
 <td align="right">86</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/mity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mity/md4c"><b>mity/md4c</b></a><br><sub>Fast, compact, dependency-free Markdown parser for C.</sub></td>
-<td align="right"><b>1,539</b></td>
-<td align="right">237</td>
+<td align="right"><b>1,546</b></td>
+<td align="right">240</td>
 <td>C</td>
 </tr>
 <tr>
@@ -683,15 +683,15 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-vulnerable-apps"><b>vavkamil/awesome-vulnerable-apps</b></a><br><sub>Awesome Vulnerable Applications</sub></td>
-<td align="right"><b>1,527</b></td>
-<td align="right">237</td>
+<td align="right"><b>1,528</b></td>
+<td align="right">239</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/salsita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salsita/node-pg-migrate"><b>salsita/node-pg-migrate</b></a><br><sub>Node.js database migration management for PostgreSQL</sub></td>
 <td align="right"><b>1,500</b></td>
-<td align="right">209</td>
+<td align="right">210</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/slevomat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevomat/coding-standard"><b>slevomat/coding-standard</b></a><br><sub>Slevomat Coding Standard for PHP&#95;CodeSniffer provides many useful sniffs</sub></td>
 <td align="right"><b>1,480</b></td>
-<td align="right">202</td>
+<td align="right">203</td>
 <td>PHP</td>
 </tr>
 <tr>

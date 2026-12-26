@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/Learn-by-projects"><b>ckissi/Learn-by-projects</b></a><br><sub>Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more</sub></td>
-<td align="right"><b>1,670</b></td>
-<td align="right">193</td>
+<td align="right"><b>1,671</b></td>
+<td align="right">192</td>
 <td>—</td>
 </tr>
 <tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,460</b></td>
-<td align="right">180</td>
+<td align="right"><b>1,462</b></td>
+<td align="right">182</td>
 <td>C++</td>
 </tr>
 <tr>

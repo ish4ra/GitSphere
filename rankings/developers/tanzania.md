@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuck30"><b>Shadrackovsky Takakura</b></a><br><sub>&#64;zuck30</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">141</td>
+<td><sub>Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/karimmuya"><img src="https://avatars.githubusercontent.com/u/51020952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimmuya"><b>Karim Muya</b></a><br><sub>&#64;karimmuya</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">13</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/dbrax"><img src="https://avatars.githubusercontent.com/u/8592847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbrax"><b>Emmanuel Paul Mnzava</b></a><br><sub>&#64;dbrax</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">85</td>
 <td><sub>Dar es Salaam Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Lazack28"><img src="https://avatars.githubusercontent.com/u/164275612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lazack28"><b>Lazack</b></a><br><sub>&#64;Lazack28</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">14</td>
 <td><sub>DODOMA</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/lizzy-shiejer"><img src="https://avatars.githubusercontent.com/u/65948882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizzy-shiejer"><b>Elizabeth Richard</b></a><br><sub>&#64;lizzy-shiejer</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">2</td>
 <td><sub>Dar es salaam- Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/mkumbobeaty"><img src="https://avatars.githubusercontent.com/u/20818269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkumbobeaty"><b>Beatrice Mkumbo</b></a><br><sub>&#64;mkumbobeaty</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">38</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Mloweedgar"><img src="https://avatars.githubusercontent.com/u/12539814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mloweedgar"><b>Edgar Vitus Mlowe</b></a><br><sub>&#64;Mloweedgar</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">114</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ericchingalo"><img src="https://avatars.githubusercontent.com/u/36584802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericchingalo"><b>Eric Chingalo</b></a><br><sub>&#64;ericchingalo</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">76</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/jarvisrwabu"><img src="https://avatars.githubusercontent.com/u/94532677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarvisrwabu"><b>Jarvis Rwabuyongo</b></a><br><sub>&#64;jarvisrwabu</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">18</td>
-<td><sub>Tanzania</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Stefano D. Mtangoo](https://github.com/mtangoo) <sub>&#64;mtangoo</sub> | **70** | 43 | <sub>Dar es Salaam, Tanzania</sub> |
-| 102 | [Emmanuel Ng&#39;wandu](https://github.com/immanewel) <sub>&#64;immanewel</sub> | **69** | 6 | <sub>Dodoma, Tanzania</sub> |
-| 103 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **68** | 139 | <sub>Tanzania</sub> |
+| 101 | [Jarvis Rwabuyongo](https://github.com/jarvisrwabu) <sub>&#64;jarvisrwabu</sub> | **71** | 18 | <sub>Tanzania</sub> |
+| 102 | [Stefano D. Mtangoo](https://github.com/mtangoo) <sub>&#64;mtangoo</sub> | **70** | 43 | <sub>Dar es Salaam, Tanzania</sub> |
+| 103 | [Emmanuel Ng&#39;wandu](https://github.com/immanewel) <sub>&#64;immanewel</sub> | **69** | 6 | <sub>Dodoma, Tanzania</sub> |
 | 104 | [Steven Simoni](https://github.com/Stedoh55) <sub>&#64;Stedoh55</sub> | **68** | 48 | <sub>Tanzania</sub> |
 | 105 | [Lupyana Mbembati](https://github.com/lupyana) <sub>&#64;lupyana</sub> | **68** | 34 | <sub>Tanzania</sub> |
 | 106 | [Gilton](https://github.com/giltwizy) <sub>&#64;giltwizy</sub> | **68** | 32 | <sub>Dar es Salaam, Tanzania</sub> |
@@ -1670,7 +1670,7 @@
 | Arusha | 31 | ▋ | #4 <a href="https://github.com/karimshaban01">&#64;karimshaban01</a> |
 | Dodoma | 30 | ▌ | #7 <a href="https://github.com/isaka-james">&#64;isaka-james</a> |
 | Dar-es-salaam | 29 | ▌ | #111 <a href="https://github.com/badger-99">&#64;badger-99</a> |
-| Dar es salaam Tanzania | 22 | ▍ | #94 <a href="https://github.com/dbrax">&#64;dbrax</a> |
+| Dar es salaam Tanzania | 22 | ▍ | #95 <a href="https://github.com/dbrax">&#64;dbrax</a> |
 | Dar es salaam - Tanzania | 14 | ▎ | #26 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
 | Mbeya | 12 | ▎ | #39 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
 | Arusha Tanzania | 10 | ▏ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,351 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,345 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 18 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

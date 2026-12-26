@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/siegfriedmaier"><img src="https://avatars.githubusercontent.com/u/301523390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siegfriedmaier"><b>Akwa</b></a><br><sub>&#64;siegfriedmaier</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">1</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/RealHope1"><img src="https://avatars.githubusercontent.com/u/93624676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RealHope1"><b>Gideon&#95;Opoku</b></a><br><sub>&#64;RealHope1</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">20</td>
 <td><sub>GHANA</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/siegfriedmaier"><img src="https://avatars.githubusercontent.com/u/301523390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siegfriedmaier"><b>Akwa</b></a><br><sub>&#64;siegfriedmaier</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">1</td>
+<td><sub>Accra, Ghana</sub></td>
 </tr>
 </tbody>
 </table>

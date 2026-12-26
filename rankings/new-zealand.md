@@ -438,35 +438,35 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/Zaneham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaneham/Booth"><b>Zaneham/Booth</b></a><br><sub>Open-source CUDA, Triton and HIP compiler targeting multiple GPU and CPU architectures.</sub></td>
-<td align="right"><b>1,761</b></td>
-<td align="right">113</td>
+<td align="right"><b>1,762</b></td>
+<td align="right">117</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/lukemurraynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukemurraynz/awesome-azure-architecture"><b>lukemurraynz/awesome-azure-architecture</b></a><br><sub>AWESOME-Azure-Architecture - https://aka.ms/AwesomeAzureArchitecture</sub></td>
-<td align="right"><b>1,739</b></td>
-<td align="right">367</td>
+<td align="right"><b>1,740</b></td>
+<td align="right">369</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/jesselau76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesselau76/ebook-GPT-translator"><b>jesselau76/ebook-GPT-translator</b></a><br><sub>Enjoy reading with your favorite style.</sub></td>
-<td align="right"><b>1,733</b></td>
+<td align="right"><b>1,734</b></td>
 <td align="right">202</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Windos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Windos/BurntToast"><b>Windos/BurntToast</b></a> <sub>archived</sub><br><sub>Module for creating and displaying Toast Notifications on Microsoft Windows 10.</sub></td>
-<td align="right"><b>1,727</b></td>
+<td align="right"><b>1,728</b></td>
 <td align="right">125</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/mikespook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikespook/gorbac"><b>mikespook/gorbac</b></a><br><sub>goRBAC provides a lightweight role-based access control (RBAC) implementation in Golang.</sub></td>
-<td align="right"><b>1,675</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">183</td>
 <td>Go</td>
 </tr>
@@ -481,13 +481,13 @@
 <td align="right">66</td>
 <td><img src="https://github.com/nathanpeck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathanpeck/clui"><b>nathanpeck/clui</b></a><br><sub>Command Line UI toolkit for Node.js</sub></td>
 <td align="right"><b>1,659</b></td>
-<td align="right">39</td>
+<td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,648</b></td>
+<td align="right"><b>1,650</b></td>
 <td align="right">165</td>
 <td>—</td>
 </tr>
@@ -495,14 +495,14 @@
 <td align="right">68</td>
 <td><img src="https://github.com/avkonst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avkonst/hookstate"><b>avkonst/hookstate</b></a><br><sub>The simple but very powerful and incredibly fast state management for React that is based on hooks</sub></td>
 <td align="right"><b>1,648</b></td>
-<td align="right">108</td>
+<td align="right">107</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
-<td align="right"><b>1,640</b></td>
-<td align="right">739</td>
+<td align="right"><b>1,642</b></td>
+<td align="right">748</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -536,8 +536,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/django-countries"><b>SmileyChris/django-countries</b></a><br><sub>A Django application that provides country choices for use with forms, flag icons static files, and a country field for…</sub></td>
-<td align="right"><b>1,529</b></td>
-<td align="right">296</td>
+<td align="right"><b>1,530</b></td>
+<td align="right">297</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
+<td align="right"><b>1,526</b></td>
+<td align="right">163</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/hellodigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellodigua/code996-web"><b>hellodigua/code996-web</b></a> <sub>archived</sub><br><sub>code996 web端实现</sub></td>
 <td align="right"><b>1,525</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
-<td align="right"><b>1,524</b></td>
-<td align="right">163</td>
-<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/denandz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denandz/sourcemapper"><b>denandz/sourcemapper</b></a><br><sub>Extract JavaScript source trees from Sourcemap files</sub></td>
-<td align="right"><b>1,477</b></td>
+<td align="right"><b>1,478</b></td>
 <td align="right">147</td>
 <td>Go</td>
 </tr>

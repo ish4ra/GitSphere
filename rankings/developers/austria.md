@@ -1020,19 +1020,19 @@
 | 378 | [Indermohan Singh](https://github.com/imsingh) <sub>&#64;imsingh</sub> | **135** | 91 | <sub>Vienna, Austria</sub> |
 | 379 | [Rohit Gupta](https://github.com/rohitt-gupta) <sub>&#64;rohitt-gupta</sub> | **135** | 89 | <sub>Vienna, Austria</sub> |
 | 380 | [Nikolaj Kuntner](https://github.com/Nikolaj-K) <sub>&#64;Nikolaj-K</sub> | **135** | 64 | <sub>Vienna</sub> |
-| 381 | [Dmytro Pashchenko](https://github.com/MrPaschenko) <sub>&#64;MrPaschenko</sub> | **135** | 57 | <sub>Vienna, Austria</sub> |
-| 382 | [Michael Schubert](https://github.com/mschubert) <sub>&#64;mschubert</sub> | **135** | 57 | <sub>Innsbruck, AT</sub> |
-| 383 | [Laura](https://github.com/alicetragedy) <sub>&#64;alicetragedy</sub> | **135** | 51 | <sub>Vienna, Austria</sub> |
-| 384 | [Andreas Vogler](https://github.com/vogler75) <sub>&#64;vogler75</sub> | **135** | 49 | <sub>Austria</sub> |
-| 385 | [flopetautschnig](https://github.com/floscodes) <sub>&#64;floscodes</sub> | **135** | 47 | <sub>Vienna, Austria</sub> |
-| 386 | [Susanna](https://github.com/suereact) <sub>&#64;suereact</sub> | **135** | 19 | <sub>Austria</sub> |
-| 387 | [Johannes Raggam](https://github.com/thet) <sub>&#64;thet</sub> | **134** | 108 | <sub>Graz, Austria</sub> |
-| 388 | [Erik Unger](https://github.com/ungerik) <sub>&#64;ungerik</sub> | **134** | 89 | <sub>Austria</sub> |
-| 389 | [Anton Pirker](https://github.com/antonpirker) <sub>&#64;antonpirker</sub> | **134** | 63 | <sub>Vienna</sub> |
-| 390 | [Soheil Alizadeh](https://github.com/soheilxor) <sub>&#64;soheilxor</sub> | **134** | 63 | <sub>Vienna, Austria</sub> |
-| 391 | [Markus Hennerbichler](https://github.com/HennerM) <sub>&#64;HennerM</sub> | **134** | 42 | <sub>Austria</sub> |
-| 392 | [Dario Sanfilippo](https://github.com/dariosanfilippo) <sub>&#64;dariosanfilippo</sub> | **134** | 28 | <sub>Vienna</sub> |
-| 393 | [Martin Jung](https://github.com/Martin-Jung) <sub>&#64;Martin-Jung</sub> | **133** | 57 | <sub>Vienna</sub> |
+| 381 | [Michael Schubert](https://github.com/mschubert) <sub>&#64;mschubert</sub> | **135** | 57 | <sub>Innsbruck, AT</sub> |
+| 382 | [Laura](https://github.com/alicetragedy) <sub>&#64;alicetragedy</sub> | **135** | 51 | <sub>Vienna, Austria</sub> |
+| 383 | [Andreas Vogler](https://github.com/vogler75) <sub>&#64;vogler75</sub> | **135** | 49 | <sub>Austria</sub> |
+| 384 | [flopetautschnig](https://github.com/floscodes) <sub>&#64;floscodes</sub> | **135** | 47 | <sub>Vienna, Austria</sub> |
+| 385 | [Susanna](https://github.com/suereact) <sub>&#64;suereact</sub> | **135** | 19 | <sub>Austria</sub> |
+| 386 | [Johannes Raggam](https://github.com/thet) <sub>&#64;thet</sub> | **134** | 108 | <sub>Graz, Austria</sub> |
+| 387 | [Erik Unger](https://github.com/ungerik) <sub>&#64;ungerik</sub> | **134** | 89 | <sub>Austria</sub> |
+| 388 | [Anton Pirker](https://github.com/antonpirker) <sub>&#64;antonpirker</sub> | **134** | 63 | <sub>Vienna</sub> |
+| 389 | [Soheil Alizadeh](https://github.com/soheilxor) <sub>&#64;soheilxor</sub> | **134** | 63 | <sub>Vienna, Austria</sub> |
+| 390 | [Markus Hennerbichler](https://github.com/HennerM) <sub>&#64;HennerM</sub> | **134** | 42 | <sub>Austria</sub> |
+| 391 | [Dario Sanfilippo](https://github.com/dariosanfilippo) <sub>&#64;dariosanfilippo</sub> | **134** | 28 | <sub>Vienna</sub> |
+| 392 | [Martin Jung](https://github.com/Martin-Jung) <sub>&#64;Martin-Jung</sub> | **133** | 57 | <sub>Vienna</sub> |
+| 393 | [Dmytro Pashchenko](https://github.com/MrPaschenko) <sub>&#64;MrPaschenko</sub> | **133** | 57 | <sub>Vienna, Austria</sub> |
 | 394 | [GameTec-live](https://github.com/GameTec-live) <sub>&#64;GameTec-live</sub> | **133** | 43 | <sub>Austria</sub> |
 | 395 | [Christof Ressi](https://github.com/Spacechild1) <sub>&#64;Spacechild1</sub> | **133** | 28 | <sub>Austria</sub> |
 | 396 | [Florian Beer](https://github.com/florianbeer) <sub>&#64;florianbeer</sub> | **133** | 16 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,242</b></td>
+<td align="right"><b>4,243</b></td>
 <td align="right">106</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -735,7 +735,7 @@
 | 101 | [Konstantin Haase](https://github.com/rkh) <sub>&#64;rkh</sub> | **2,060** | 216 | <sub>Berlin</sub> |
 | 102 | [Anna Henningsen](https://github.com/addaleax) <sub>&#64;addaleax</sub> | **2,040** | 245 | <sub>Germany</sub> |
 | 103 | [Justin M. Keyes](https://github.com/justinmk) <sub>&#64;justinmk</sub> | **2,035** | 32 | <sub>Berlin</sub> |
-| 104 | [Hynek Schlawack](https://github.com/hynek) <sub>&#64;hynek</sub> | **2,030** | 35 | <sub>Berlin</sub> |
+| 104 | [Hynek Schlawack](https://github.com/hynek) <sub>&#64;hynek</sub> | **2,032** | 35 | <sub>Berlin</sub> |
 | 105 | [Matthew Honnibal](https://github.com/honnibal) <sub>&#64;honnibal</sub> | **2,025** | 60 | <sub>Berlin</sub> |
 | 106 | [Nicole Wolf](https://github.com/joeel561) <sub>&#64;joeel561</sub> | **2,018** | 32 | <sub>Germany</sub> |
 | 107 | [Cédric Scherer](https://github.com/z3tt) <sub>&#64;z3tt</sub> | **2,002** | 55 | <sub>Berlin</sub> |
@@ -1107,8 +1107,8 @@
 | 465 | [cketti](https://github.com/cketti) <sub>&#64;cketti</sub> | **650** | 65 | <sub>Berlin, Germany</sub> |
 | 466 | [Murhaf Sousli](https://github.com/MurhafSousli) <sub>&#64;MurhafSousli</sub> | **648** | 37 | <sub>Mainz, Germany</sub> |
 | 467 | [Marc Philipp](https://github.com/marcphilipp) <sub>&#64;marcphilipp</sub> | **647** | 177 | <sub>Karlsruhe, Germany</sub> |
-| 468 | [Sebastian Riedel](https://github.com/kraih) <sub>&#64;kraih</sub> | **646** | 33 | <sub>Germany</sub> |
-| 469 | [nyk](https://github.com/0xNyk) <sub>&#64;0xNyk</sub> | **645** | 344 | <sub>Remote · Germany</sub> |
+| 468 | [nyk](https://github.com/0xNyk) <sub>&#64;0xNyk</sub> | **646** | 344 | <sub>Remote · Germany</sub> |
+| 469 | [Sebastian Riedel](https://github.com/kraih) <sub>&#64;kraih</sub> | **646** | 33 | <sub>Germany</sub> |
 | 470 | [Make Magazin](https://github.com/MakeMagazinDE) <sub>&#64;MakeMagazinDE</sub> | **644** | 407 | <sub>Hannover, Germany</sub> |
 | 471 | [Martin Thoma](https://github.com/MartinThoma) <sub>&#64;MartinThoma</sub> | **644** | 231 | <sub>Germany</sub> |
 | 472 | [Marcel Bischoff](https://github.com/herrbischoff) <sub>&#64;herrbischoff</sub> | **644** | 38 | <sub>Hamburg, Germany, Earth (Sol)</sub> |

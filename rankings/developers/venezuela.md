@@ -444,30 +444,30 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">230</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/0x4171341"><img src="https://avatars.githubusercontent.com/u/3232654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4171341"><b>0x4171341</b></a><br><sub>&#64;0x4171341</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">109</td>
 <td><sub>venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/corderogerardo"><img src="https://avatars.githubusercontent.com/u/8060450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corderogerardo"><b>Gerardo Cordero</b></a><br><sub>&#64;corderogerardo</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">58</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Pioxscorpio"><img src="https://avatars.githubusercontent.com/u/37488041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pioxscorpio"><b>José Valerio</b></a><br><sub>&#64;Pioxscorpio</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">9</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">228</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>

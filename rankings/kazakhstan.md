@@ -102,21 +102,21 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
-<td align="right"><b>1,727</b></td>
+<td align="right"><b>1,725</b></td>
 <td align="right">209</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,709</b></td>
-<td align="right">126</td>
+<td align="right"><b>1,720</b></td>
+<td align="right">130</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
-<td align="right"><b>1,653</b></td>
+<td align="right"><b>1,658</b></td>
 <td align="right">177</td>
 <td>JavaScript</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/cyrealtype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrealtype/Lora-Cyrillic"><b>cyrealtype/Lora-Cyrillic</b></a><br><sub>Lora – opensource Variable text typeface</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
@@ -367,45 +367,45 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE(FRVT) top-ranked. On-devic…</sub></td>
+<td align="right"><b>415</b></td>
+<td align="right">412</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/kekekeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kekekeks/XamlX"><b>kekekeks/XamlX</b></a><br><sub>General purpose pluggable XAML compiler with no runtime dependencies.</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">86</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/uWidgets"><b>creewick/uWidgets</b></a><br><sub>Standalone .NET application with a variety of customizable widgets</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">34</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Ayserogers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ayserogers/native-instruments-vintage-compressors"><b>Ayserogers/native-instruments-vintage-compressors</b></a><br><sub>Emulates three classic studio compressors with sidechain filtering and parallel mix control in the Windows plugin suite…</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/mixdesign.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixdesign/AAShareBubbles"><b>mixdesign/AAShareBubbles</b></a><br><sub>Animated Social share buttons control for iOS</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">79</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ViaAnthroposBenevolentia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViaAnthroposBenevolentia/gemini-2-live-api-demo"><b>ViaAnthroposBenevolentia/gemini-2-live-api-demo</b></a><br><sub>Vanilla JS web interface for Gemini 2.0 flash-exp Multimodal API with text, audio, camera, screen inputs and audio resp…</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">157</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE top-ranked. On-device and…</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">380</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -487,15 +487,15 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS"><b>QazSmartVision-AI/ALPR-SDK-Android-iOS</b></a><br><sub>Vehicle and License Plate Recognition(ALPR/ANPR) SDK for Android, iOS, Flutter, React-Native, .NET-MAUI, Ionic-Cordova</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">288</td>
+<td align="right"><b>291</b></td>
+<td align="right">286</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux"><b>QazSmartVision-AI/FaceSDK-Windows-Linux</b></a><br><sub>Face recognition SDK(CPU/GPU) for Windows and Linux with sample applications in C/C++, C# (.NET), and Web API. Top-rank…</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">282</td>
+<td align="right"><b>290</b></td>
+<td align="right">281</td>
 <td>—</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/roxy-wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roxy-wi/IncidentRelay"><b>roxy-wi/IncidentRelay</b></a><br><sub>Open-source self-hosted on-call scheduling, alert routing, escalation, and incident response platform for SRE and DevOp…</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | Dart | 3 | █▌ | 870 | #61 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
 | Rich Text Format | 1 | ▌ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
 | SCSS | 1 | ▌ | 438 | #49 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
-| Objective-C | 1 | ▌ | 390 | #53 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
+| Objective-C | 1 | ▌ | 390 | #54 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
 | CSS | 1 | ▌ | 368 | #57 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
 | Vue | 1 | ▌ | 220 | #92 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
 | MATLAB | 1 | ▌ | 216 | #93 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 198 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

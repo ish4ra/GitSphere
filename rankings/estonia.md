@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/mailparser"><b>nodemailer/mailparser</b></a><br><sub>Decode mime formatted e-mails</sub></td>
-<td align="right"><b>1,677</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">289</td>
 <td>TypeScript</td>
 </tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
-<td align="right"><b>1,500</b></td>
-<td align="right">197</td>
+<td align="right"><b>1,501</b></td>
+<td align="right">204</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/Top-Deep-Learning"><b>mbadry1/Top-Deep-Learning</b></a><br><sub>Top 200 deep learning Github repositories sorted by the number of stars.</sub></td>
-<td align="right"><b>1,776</b></td>
+<td align="right"><b>1,777</b></td>
 <td align="right">437</td>
 <td>Python</td>
 </tr>
@@ -229,13 +229,13 @@
 <td align="right">30</td>
 <td><img src="https://github.com/mit-cml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-cml/appinventor-sources"><b>mit-cml/appinventor-sources</b></a><br><sub>MIT App Inventor Public Open Source</sub></td>
 <td align="right"><b>1,770</b></td>
-<td align="right">2,382</td>
+<td align="right">2,385</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/smoothquant"><b>mit-han-lab/smoothquant</b></a><br><sub>&#91;ICML 2023&#93; SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models</sub></td>
-<td align="right"><b>1,705</b></td>
+<td align="right"><b>1,706</b></td>
 <td align="right">206</td>
 <td>Python</td>
 </tr>
@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Dr0p1t-Framework"><b>D4Vinci/Dr0p1t-Framework</b></a> <sub>archived</sub><br><sub>A framework that create an advanced stealthy dropper that bypass most AVs and have a lot of tricks</sub></td>
-<td align="right"><b>1,480</b></td>
-<td align="right">383</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
+<td align="right"><b>1,500</b></td>
+<td align="right">87</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchsparse"><b>mit-han-lab/torchsparse</b></a><br><sub>&#91;MICRO&#39;23, MLSys&#39;22&#93; TorchSparse: Efficient Training and Inference Framework for Sparse Convolution on GPUs.</sub></td>
-<td align="right"><b>1,476</b></td>
-<td align="right">191</td>
-<td>Cuda</td>
+<td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Dr0p1t-Framework"><b>D4Vinci/Dr0p1t-Framework</b></a> <sub>archived</sub><br><sub>A framework that create an advanced stealthy dropper that bypass most AVs and have a lot of tricks</sub></td>
+<td align="right"><b>1,477</b></td>
+<td align="right">383</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
-<td align="right"><b>1,466</b></td>
-<td align="right">87</td>
-<td>Python</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchsparse"><b>mit-han-lab/torchsparse</b></a><br><sub>&#91;MICRO&#39;23, MLSys&#39;22&#93; TorchSparse: Efficient Training and Inference Framework for Sparse Convolution on GPUs.</sub></td>
+<td align="right"><b>1,476</b></td>
+<td align="right">190</td>
+<td>Cuda</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -743,7 +743,7 @@
 | Java | 4 | ▉ | 5.5k | #18 <a href="https://github.com/AhmadElsagheer/Competitive-programming-library">AhmadElsagheer/Competitive-programming-…</a> |
 | Go | 3 | ▋ | 4.1k | #23 <a href="https://github.com/alash3al/sqler">alash3al/sqler</a> |
 | Kotlin | 1 | ▎ | 2.3k | #19 <a href="https://github.com/mhss1/MyBrain">mhss1/MyBrain</a> |
-| Cuda | 1 | ▎ | 1.5k | #35 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
+| Cuda | 1 | ▎ | 1.5k | #36 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
 | C | 1 | ▎ | 974 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
 | PHP | 1 | ▎ | 944 | #58 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
 | Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |

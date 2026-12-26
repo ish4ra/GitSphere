@@ -839,16 +839,16 @@
 | 205 | [Vaz](https://github.com/vazw) <sub>&#64;vazw</sub> | **133** | 87 | <sub>Northern, Thailand</sub> |
 | 206 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **132** | 173 | <sub>Bangkok, Thailand</sub> |
 | 207 | [Runyasak Chaengnaimuang](https://github.com/runyasak) <sub>&#64;runyasak</sub> | **130** | 268 | <sub>Thailand</sub> |
-| 208 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
-| 209 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
-| 210 | [Hazuki Onohara](https://github.com/Hazuki-san) <sub>&#64;Hazuki-san</sub> | **129** | 110 | <sub>Thailand</sub> |
-| 211 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **129** | 68 | <sub>Pathum Thani, Thailand</sub> |
-| 212 | [STAC/A](https://github.com/staciax) <sub>&#64;staciax</sub> | **129** | 51 | <sub>Bangkok, Thailand</sub> |
-| 213 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **129** | 34 | <sub>Bangkok, Thailand</sub> |
-| 214 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **128** | 231 | <sub>Thailand</sub> |
+| 208 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **130** | 231 | <sub>Thailand</sub> |
+| 209 | [Pulak Kanti Bhowmick](https://github.com/pkbhowmick) <sub>&#64;pkbhowmick</sub> | **130** | 97 | <sub>Bangkok, Thailand</sub> |
+| 210 | [Sorawit Suriyakarn](https://github.com/sorawit) <sub>&#64;sorawit</sub> | **130** | 49 | <sub>Bangkok, TH</sub> |
+| 211 | [Hazuki Onohara](https://github.com/Hazuki-san) <sub>&#64;Hazuki-san</sub> | **129** | 110 | <sub>Thailand</sub> |
+| 212 | [Chaiwat Suttipongsakul](https://github.com/cwt) <sub>&#64;cwt</sub> | **129** | 68 | <sub>Pathum Thani, Thailand</sub> |
+| 213 | [STAC/A](https://github.com/staciax) <sub>&#64;staciax</sub> | **129** | 51 | <sub>Bangkok, Thailand</sub> |
+| 214 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **129** | 34 | <sub>Bangkok, Thailand</sub> |
 | 215 | [Supanut Apikulvanich](https://github.com/zugarzeeker) <sub>&#64;zugarzeeker</sub> | **128** | 177 | <sub>Thailand</sub> |
 | 216 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **127** | 188 | <sub>Thailand</sub> |
-| 217 | [Jakkapan A](https://github.com/Jakkapan-a) <sub>&#64;Jakkapan-a</sub> | **126** | 105 | <sub>Thailand</sub> |
+| 217 | [Jakkapan A](https://github.com/Jakkapan-a) <sub>&#64;Jakkapan-a</sub> | **127** | 105 | <sub>Thailand</sub> |
 | 218 | [Withee Poositasai](https://github.com/Th1nkK1D) <sub>&#64;Th1nkK1D</sub> | **125** | 72 | <sub>Bangkok, TH</sub> |
 | 219 | [satanakorn](https://github.com/satanakorn) <sub>&#64;satanakorn</sub> | **125** | 55 | <sub>Bangkok , Thailand</sub> |
 | 220 | [Oliver Eidel](https://github.com/olieidel) <sub>&#64;olieidel</sub> | **125** | 41 | <sub>Bangkok</sub> |
@@ -1290,7 +1290,7 @@
 | 640 | [Thanapon Noraset](https://github.com/northanapon) <sub>&#64;northanapon</sub> | **54** | 20 | <sub>Nakhon Pathom, Thailand</sub> |
 | 641 | [Warodom Khamphanchai](https://github.com/kwarodom) <sub>&#64;kwarodom</sub> | **53** | 240 | <sub>Bangkok, Thailand</sub> |
 | 642 | [NiceKun](https://github.com/NotNiceKun) <sub>&#64;NotNiceKun</sub> | **53** | 121 | <sub>Thailand</sub> |
-| 643 | [Egor Kislitsyn](https://github.com/minibikini) <sub>&#64;minibikini</sub> | **53** | 96 | <sub>Chiang Mai, Thailand</sub> |
+| 643 | [Egor Kislitsyn](https://github.com/minibikini) <sub>&#64;minibikini</sub> | **53** | 98 | <sub>Chiang Mai, Thailand</sub> |
 | 644 | [Nati Namvong](https://github.com/n9ti) <sub>&#64;n9ti</sub> | **53** | 78 | <sub>Bangkok, Thailand</sub> |
 | 645 | [Preeti Yuankrathok](https://github.com/earthpyy) <sub>&#64;earthpyy</sub> | **53** | 67 | <sub>Bangkok, Thailand</sub> |
 | 646 | [Sajal Kayan](https://github.com/sajal) <sub>&#64;sajal</sub> | **53** | 67 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,427 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,421 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Calf"><b>MohamedRejeb/Calf</b></a><br><sub>Calf is a library that allows you to easily create adaptive UIs and access platform specific APIs with Compose Multipla…</sub></td>
-<td align="right"><b>1,789</b></td>
+<td align="right"><b>1,797</b></td>
 <td align="right">101</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/MD-This-Page"><b>Ademking/MD-This-Page</b></a><br><sub>Convert any web page to clean, readable Markdown with just one click.</sub></td>
-<td align="right"><b>1,680</b></td>
+<td align="right"><b>1,679</b></td>
 <td align="right">172</td>
 <td>TypeScript</td>
 </tr>

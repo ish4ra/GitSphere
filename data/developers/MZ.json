@@ -5,7 +5,7 @@
 "country": {"code":"MZ","name":"Mozambique","slug":"mozambique"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":2,"candidates":1759,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":92,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":2,"candidates":1753,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":92,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIyNzgwNjgz","login":"DandelionSprout","name":"Imre Eilertsen","url":"https://github.com/DandelionSprout","avatarUrl":"https://avatars.githubusercontent.com/u/22780683?s=80&v=4","followers":459,"publicRepos":224,"location":"A chair.","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDQ6VXNlcjQwMjI0NzYy","login":"JoneBulande","name":"Jone","url":"https://github.com/JoneBulande","avatarUrl":"https://avatars.githubusercontent.com/u/40224762?s=80&v=4","followers":448,"publicRepos":14,"location":"Maputo, Mozambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -387,7 +387,7 @@
   {"rank":378,"id":"U_kgDOBmFF6w","login":"JaymeManhica","name":"Jaime Manhiça","url":"https://github.com/JaymeManhica","avatarUrl":"https://avatars.githubusercontent.com/u/107038187?s=80&v=4","followers":8,"publicRepos":29,"location":"Maputo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":379,"id":"MDQ6VXNlcjE3OTg5NDc3","login":"IgorMaposse","name":"Igor Maposse","url":"https://github.com/IgorMaposse","avatarUrl":"https://avatars.githubusercontent.com/u/17989477?s=80&v=4","followers":8,"publicRepos":27,"location":"Mozambique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":380,"id":"MDQ6VXNlcjI0NzY1ODg3","login":"Emerjoin","name":"Emerjoin","url":"https://github.com/Emerjoin","avatarUrl":"https://avatars.githubusercontent.com/u/24765887?s=80&v=4","followers":8,"publicRepos":26,"location":"Mozambique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":381,"id":"U_kgDOBvKQeA","login":"IsaltinaPepete","name":"Isaltina Brizito José Francisco Pepete","url":"https://github.com/IsaltinaPepete","avatarUrl":"https://avatars.githubusercontent.com/u/116559992?s=80&v=4","followers":8,"publicRepos":26,"location":"Mozambique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":381,"id":"U_kgDOBvKQeA","login":"IsaltinaPepete","name":"Isaltina Brizito José Francisco Pepete","url":"https://github.com/IsaltinaPepete","avatarUrl":"https://avatars.githubusercontent.com/u/116559992?s=80&v=4","followers":8,"publicRepos":26,"location":"Mozambique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":382,"id":"MDQ6VXNlcjI0OTYxNjQ3","login":"d3Jesus","name":"Yuran Cumbane","url":"https://github.com/d3Jesus","avatarUrl":"https://avatars.githubusercontent.com/u/24961647?s=80&v=4","followers":8,"publicRepos":25,"location":"Maputo, Moçambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":383,"id":"U_kgDOBj7m2Q","login":"JoaquimManhoca","name":"Joaquim Manhoca","url":"https://github.com/JoaquimManhoca","avatarUrl":"https://avatars.githubusercontent.com/u/104785625?s=80&v=4","followers":8,"publicRepos":25,"location":"Mozambique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":384,"id":"U_kgDOBfIsPg","login":"manuujunior","name":"Manuel Dinis Júnior","url":"https://github.com/manuujunior","avatarUrl":"https://avatars.githubusercontent.com/u/99757118?s=80&v=4","followers":8,"publicRepos":23,"location":"Maputo,Moçambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB8D9wA","login":"lucasmonjane","name":"lucasmonjane","url":"https://github.com/lucasmonjane","avatarUrl":"https://avatars.githubusercontent.com/u/130088384?s=80&v=4","followers":2,"publicRepos":2,"location":"mozambique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQwNTkzNjkw","login":"MalemaTauas","name":"Edgar Paulo Cadir","url":"https://github.com/MalemaTauas","avatarUrl":"https://avatars.githubusercontent.com/u/40593690?s=80&v=4","followers":2,"publicRepos":2,"location":"Nampula, Mozambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "5065004b2c51449d",
-"updatedAt": "2026-12-26T02:41:37.581Z",
+"contentHash": "ce57a9d5c20ae942",
+"updatedAt": "2026-12-26T03:22:46.434Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T02:41:37.581Z"
+"generatedAt": "2026-12-26T03:22:46.434Z"
 }

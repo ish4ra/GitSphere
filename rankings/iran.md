@@ -67,15 +67,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/The404Hacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The404Hacking/AndroRAT"><b>The404Hacking/AndroRAT</b></a><br><sub>AndroRAT &#124; Remote Administrator Tool for Android OS Hacking</sub></td>
-<td align="right"><b>1,774</b></td>
-<td align="right">395</td>
+<td align="right"><b>1,775</b></td>
+<td align="right">397</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bezzad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bezzad/Downloader"><b>bezzad/Downloader</b></a><br><sub>Fast, cross-platform and reliable multipart downloader with asynchronous progress events for .NET applications.</sub></td>
-<td align="right"><b>1,739</b></td>
-<td align="right">254</td>
+<td align="right"><b>1,740</b></td>
+<td align="right">255</td>
 <td>C#</td>
 </tr>
 <tr>

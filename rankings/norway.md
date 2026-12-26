@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;607k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;608k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
 
 </div>
 
@@ -675,31 +675,31 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
+<td align="right"><b>1,869</b></td>
+<td align="right">112</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/domenicosolazzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domenicosolazzo/awesome-okr"><b>domenicosolazzo/awesome-okr</b></a><br><sub>A curated list about OKR (Objective - Key Results)</sub></td>
-<td align="right"><b>1,825</b></td>
+<td align="right"><b>1,827</b></td>
 <td align="right">187</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/vadymmarkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadymmarkov/Fakery"><b>vadymmarkov/Fakery</b></a><br><sub>:alien: Swift fake data generator</sub></td>
 <td align="right"><b>1,814</b></td>
 <td align="right">184</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jenslys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenslys/opencode-gemini-auth"><b>jenslys/opencode-gemini-auth</b></a><br><sub>Gemini auth plugin for opencode</sub></td>
-<td align="right"><b>1,780</b></td>
+<td align="right"><b>1,781</b></td>
 <td align="right">116</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
-<td align="right"><b>1,766</b></td>
-<td align="right">106</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/rtl8812au"><b>gnab/rtl8812au</b></a><br><sub>Realtek 802.11n WLAN Adapter Linux driver</sub></td>
-<td align="right"><b>1,746</b></td>
+<td align="right"><b>1,747</b></td>
 <td align="right">549</td>
 <td>C</td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/hyperoslo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperoslo/Lightbox"><b>hyperoslo/Lightbox</b></a><br><sub>:milky&#95;way: A convenient and easy to use image viewer for your iOS app</sub></td>
 <td align="right"><b>1,743</b></td>
-<td align="right">331</td>
+<td align="right">330</td>
 <td>Swift</td>
 </tr>
 </tbody>

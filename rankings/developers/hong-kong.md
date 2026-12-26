@@ -965,7 +965,7 @@
 | 323 | [Alex Young](https://github.com/foray1010) <sub>&#64;foray1010</sub> | **133** | 23 | <sub>Hong Kong</sub> |
 | 324 | [Yuchong Xie](https://github.com/Yu3H0) <sub>&#64;Yu3H0</sub> | **133** | 19 | <sub>Hong Kong</sub> |
 | 325 | [Hui Zeng](https://github.com/HuiZeng) <sub>&#64;HuiZeng</sub> | **133** | 7 | <sub>Hong Kong</sub> |
-| 326 | [IchHabeKeineNamen](https://github.com/Banyc) <sub>&#64;Banyc</sub> | **132** | 243 | <sub>Hong Kong</sub> |
+| 326 | [IchHabeKeineNamen](https://github.com/Banyc) <sub>&#64;Banyc</sub> | **132** | 244 | <sub>Hong Kong</sub> |
 | 327 | [Lingyun Yang](https://github.com/mental2008) <sub>&#64;mental2008</sub> | **132** | 48 | <sub>Hangzhou ⇌ Hong Kong</sub> |
 | 328 | [ozlinex](https://github.com/ozline) <sub>&#64;ozline</sub> | **131** | 33 | <sub>Hong Kong</sub> |
 | 329 | [Tavakkulzade](https://github.com/Tavakkulzade) <sub>&#64;Tavakkulzade</sub> | **131** | 0 | <sub>Hong Kong</sub> |
@@ -978,14 +978,14 @@
 | 336 | [Zeng Xi](https://github.com/whuhacker) <sub>&#64;whuhacker</sub> | **129** | 23 | <sub>Hong Kong</sub> |
 | 337 | [Kaiqiang Wang](https://github.com/kqwang) <sub>&#64;kqwang</sub> | **129** | 8 | <sub>Hong Kong</sub> |
 | 338 | [Zifan Shi](https://github.com/VivianSZF) <sub>&#64;VivianSZF</sub> | **129** | 5 | <sub>Hong Kong SAR</sub> |
-| 339 | [45gfg9](https://github.com/45gfg9) <sub>&#64;45gfg9</sub> | **128** | 18 | <sub>Hong Kong SAR</sub> |
-| 340 | [Jing Ma](https://github.com/majingCUHK) <sub>&#64;majingCUHK</sub> | **128** | 4 | <sub>Hong Kong</sub> |
-| 341 | [G &#124; T](https://github.com/Tyne-GW) <sub>&#64;Tyne-GW</sub> | **128** | 2 | <sub>Hong Kong</sub> |
-| 342 | [Leon LAM (UmmItKin)](https://github.com/UmmItKin) <sub>&#64;UmmItKin</sub> | **127** | 92 | <sub>Hong Kong</sub> |
-| 343 | [Ching Lam Choi](https://github.com/chinglamchoi) <sub>&#64;chinglamchoi</sub> | **127** | 74 | <sub>Hong Kong</sub> |
-| 344 | [Weilin Du](https://github.com/LamentXU123) <sub>&#64;LamentXU123</sub> | **127** | 39 | <sub>Hong Kong</sub> |
-| 345 | [DinoChen1983](https://github.com/dinochen1983) <sub>&#64;dinochen1983</sub> | **127** | 11 | <sub>Hong Kong</sub> |
-| 346 | [DaZuiZui](https://github.com/DaZuiZui) <sub>&#64;DaZuiZui</sub> | **126** | 136 | <sub>Hong Kong</sub> |
+| 339 | [DaZuiZui](https://github.com/DaZuiZui) <sub>&#64;DaZuiZui</sub> | **128** | 136 | <sub>Hong Kong</sub> |
+| 340 | [45gfg9](https://github.com/45gfg9) <sub>&#64;45gfg9</sub> | **128** | 18 | <sub>Hong Kong SAR</sub> |
+| 341 | [Jing Ma](https://github.com/majingCUHK) <sub>&#64;majingCUHK</sub> | **128** | 4 | <sub>Hong Kong</sub> |
+| 342 | [G &#124; T](https://github.com/Tyne-GW) <sub>&#64;Tyne-GW</sub> | **128** | 2 | <sub>Hong Kong</sub> |
+| 343 | [Leon LAM (UmmItKin)](https://github.com/UmmItKin) <sub>&#64;UmmItKin</sub> | **127** | 92 | <sub>Hong Kong</sub> |
+| 344 | [Ching Lam Choi](https://github.com/chinglamchoi) <sub>&#64;chinglamchoi</sub> | **127** | 74 | <sub>Hong Kong</sub> |
+| 345 | [Weilin Du](https://github.com/LamentXU123) <sub>&#64;LamentXU123</sub> | **127** | 39 | <sub>Hong Kong</sub> |
+| 346 | [DinoChen1983](https://github.com/dinochen1983) <sub>&#64;dinochen1983</sub> | **127** | 11 | <sub>Hong Kong</sub> |
 | 347 | [shawlyu](https://github.com/shawLyu) <sub>&#64;shawLyu</sub> | **126** | 9 | <sub>Hong Kong SAR</sub> |
 | 348 | [Zhenning Li](https://github.com/lzhenn) <sub>&#64;lzhenn</sub> | **125** | 73 | <sub>Hong Kong</sub> |
 | 349 | [Xiaojiu-z](https://github.com/Xiaojiu-z) <sub>&#64;Xiaojiu-z</sub> | **125** | 7 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,379 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

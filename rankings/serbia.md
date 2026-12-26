@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,755</b></td>
-<td align="right">144</td>
+<td align="right"><b>1,762</b></td>
+<td align="right">146</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/nnx0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnx0r/vidage"><b>nnx0r/vidage</b></a><br><sub>Your solution to full-screen background video &amp; image combined.</sub></td>
-<td align="right"><b>1,567</b></td>
+<td align="right"><b>1,566</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>

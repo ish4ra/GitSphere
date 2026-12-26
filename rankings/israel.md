@@ -599,14 +599,14 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/npq"><b>lirantal/npq</b></a><br><sub>safely install npm packages by auditing them pre-install stage</sub></td>
-<td align="right"><b>1,798</b></td>
-<td align="right">44</td>
+<td align="right"><b>1,800</b></td>
+<td align="right">45</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/1tayH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1tayH/noisy"><b>1tayH/noisy</b></a><br><sub>Simple random DNS, HTTP/S internet traffic noise generator</sub></td>
-<td align="right"><b>1,781</b></td>
+<td align="right"><b>1,780</b></td>
 <td align="right">248</td>
 <td>Python</td>
 </tr>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/cyberark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberark/FuzzyAI"><b>cyberark/FuzzyAI</b></a><br><sub>A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and miti…</sub></td>
-<td align="right"><b>1,653</b></td>
-<td align="right">228</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
+<td align="right"><b>1,676</b></td>
+<td align="right">273</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/kourgeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kourgeorge/arxiv-style"><b>kourgeorge/arxiv-style</b></a><br><sub>A Latex style and template for paper preprints (based on NIPS style)</sub></td>
-<td align="right"><b>1,642</b></td>
-<td align="right">382</td>
-<td>TeX</td>
+<td><img src="https://github.com/cyberark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberark/FuzzyAI"><b>cyberark/FuzzyAI</b></a><br><sub>A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and miti…</sub></td>
+<td align="right"><b>1,654</b></td>
+<td align="right">229</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,608</b></td>
-<td align="right">261</td>
-<td>Rust</td>
+<td><img src="https://github.com/kourgeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kourgeorge/arxiv-style"><b>kourgeorge/arxiv-style</b></a><br><sub>A Latex style and template for paper preprints (based on NIPS style)</sub></td>
+<td align="right"><b>1,645</b></td>
+<td align="right">381</td>
+<td>TeX</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -750,7 +750,7 @@
 | HTML | 1 | ▌ | 2.5k | #64 <a href="https://github.com/sk3pp3r/cheat-sheet-pdf">sk3pp3r/cheat-sheet-pdf</a> |
 | Swift | 1 | ▌ | 2.4k | #65 <a href="https://github.com/elai950/AlertToast">elai950/AlertToast</a> |
 | C | 1 | ▌ | 2.3k | #69 <a href="https://github.com/LIJI32/SameBoy">LIJI32/SameBoy</a> |
-| Jupyter Notebook | 1 | ▌ | 1.7k | #88 <a href="https://github.com/cyberark/FuzzyAI">cyberark/FuzzyAI</a> |
+| Jupyter Notebook | 1 | ▌ | 1.7k | #89 <a href="https://github.com/cyberark/FuzzyAI">cyberark/FuzzyAI</a> |
 | Assembly | 1 | ▌ | 1.4k | #100 <a href="https://github.com/donno2048/snake">donno2048/snake</a> |
 
 </details>

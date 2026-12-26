@@ -1075,15 +1075,15 @@
 | 239 | [Alejandro de la Plata Ramos](https://github.com/Superkorlas) <sub>&#64;Superkorlas</sub> | **59** | 51 | 6 | 0 | 0 |
 | 240 | [Wenceslao Arroyo-Machado](https://github.com/Wences91) <sub>&#64;Wences91</sub> | **59** | 50 | 0 | 0 | 0 |
 | 241 | [Pedro Vílchez Peña](https://github.com/NuMeRo-999) <sub>&#64;NuMeRo-999</sub> | **59** | 45 | 6 | 0 | 4 |
-| 242 | [luis jose sanchez carrasco](https://github.com/luissancar) <sub>&#64;luissancar</sub> | **59** | 43 | 0 | 0 | 0 |
-| 243 | [pablo moliz](https://github.com/pablomlz) <sub>&#64;pablomlz</sub> | **59** | 3 | 0 | 1 | 54 |
-| 244 | [Christian](https://github.com/christianjosue) <sub>&#64;christianjosue</sub> | **58** | 57 | 0 | 0 | 0 |
-| 245 | [Carlos Palanca](https://github.com/cpalanca) <sub>&#64;cpalanca</sub> | **58** | 46 | 0 | 5 | 0 |
-| 246 | [Tomás Serrano Borrego](https://github.com/tomaas05) <sub>&#64;tomaas05</sub> | **58** | 33 | 21 | 0 | 1 |
-| 247 | [David Galindo Páramo](https://github.com/davidglnd) <sub>&#64;davidglnd</sub> | **57** | 43 | 4 | 0 | 7 |
-| 248 | [Carlos López](https://github.com/carloslmo) <sub>&#64;carloslmo</sub> | **57** | 37 | 12 | 0 | 7 |
-| 249 | [amamedev](https://github.com/amamedev) <sub>&#64;amamedev</sub> | **56** | 52 | 0 | 0 | 0 |
-| 250 | [Enrique Merino](https://github.com/KiKeMerino) <sub>&#64;KiKeMerino</sub> | **56** | 52 | 1 | 0 | 0 |
+| 242 | [pablo moliz](https://github.com/pablomlz) <sub>&#64;pablomlz</sub> | **59** | 3 | 0 | 1 | 54 |
+| 243 | [Christian](https://github.com/christianjosue) <sub>&#64;christianjosue</sub> | **58** | 57 | 0 | 0 | 0 |
+| 244 | [Carlos Palanca](https://github.com/cpalanca) <sub>&#64;cpalanca</sub> | **58** | 46 | 0 | 5 | 0 |
+| 245 | [Tomás Serrano Borrego](https://github.com/tomaas05) <sub>&#64;tomaas05</sub> | **58** | 33 | 21 | 0 | 1 |
+| 246 | [David Galindo Páramo](https://github.com/davidglnd) <sub>&#64;davidglnd</sub> | **57** | 43 | 4 | 0 | 7 |
+| 247 | [Carlos López](https://github.com/carloslmo) <sub>&#64;carloslmo</sub> | **57** | 37 | 12 | 0 | 7 |
+| 248 | [amamedev](https://github.com/amamedev) <sub>&#64;amamedev</sub> | **56** | 52 | 0 | 0 | 0 |
+| 249 | [Enrique Merino](https://github.com/KiKeMerino) <sub>&#64;KiKeMerino</sub> | **56** | 52 | 1 | 0 | 0 |
+| 250 | [Adam](https://github.com/adamedrissi) <sub>&#64;adamedrissi</sub> | **56** | 49 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,14 +1092,14 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Adam](https://github.com/adamedrissi) <sub>&#64;adamedrissi</sub> | **56** | 49 | 0 | 0 | 0 |
-| 252 | [RDA](https://github.com/RDAJose) <sub>&#64;RDAJose</sub> | **55** | 46 | 0 | 0 | 0 |
-| 253 | [Raul Rodriguez Fernandez](https://github.com/RaulRF02) <sub>&#64;RaulRF02</sub> | **55** | 27 | 27 | 0 | 0 |
-| 254 | [Antonio Luzon](https://github.com/luzonventura) <sub>&#64;luzonventura</sub> | **54** | 50 | 2 | 0 | 0 |
-| 255 | [osegare](https://github.com/osegare) <sub>&#64;osegare</sub> | **54** | 43 | 9 | 0 | 0 |
-| 256 | [Laura Lopera](https://github.com/lloppac05-cyber) <sub>&#64;lloppac05-cyber</sub> | **54** | 43 | 3 | 1 | 0 |
-| 257 | [Andrea Morales Garzón](https://github.com/andreamorgar) <sub>&#64;andreamorgar</sub> | **53** | 51 | 0 | 0 | 0 |
-| 258 | [Diana](https://github.com/diana7373) <sub>&#64;diana7373</sub> | **53** | 47 | 0 | 0 | 0 |
+| 251 | [RDA](https://github.com/RDAJose) <sub>&#64;RDAJose</sub> | **55** | 46 | 0 | 0 | 0 |
+| 252 | [Raul Rodriguez Fernandez](https://github.com/RaulRF02) <sub>&#64;RaulRF02</sub> | **55** | 27 | 27 | 0 | 0 |
+| 253 | [Antonio Luzon](https://github.com/luzonventura) <sub>&#64;luzonventura</sub> | **54** | 50 | 2 | 0 | 0 |
+| 254 | [osegare](https://github.com/osegare) <sub>&#64;osegare</sub> | **54** | 43 | 9 | 0 | 0 |
+| 255 | [Laura Lopera](https://github.com/lloppac05-cyber) <sub>&#64;lloppac05-cyber</sub> | **54** | 43 | 3 | 1 | 0 |
+| 256 | [Andrea Morales Garzón](https://github.com/andreamorgar) <sub>&#64;andreamorgar</sub> | **53** | 51 | 0 | 0 | 0 |
+| 257 | [Diana](https://github.com/diana7373) <sub>&#64;diana7373</sub> | **53** | 47 | 0 | 0 | 0 |
+| 258 | [luis jose sanchez carrasco](https://github.com/luissancar) <sub>&#64;luissancar</sub> | **53** | 37 | 0 | 0 | 0 |
 | 259 | [Alfonso Maldonado Herrero](https://github.com/FonsoMH) <sub>&#64;FonsoMH</sub> | **52** | 46 | 3 | 0 | 0 |
 | 260 | [Michael Msacky](https://github.com/mmsacky) <sub>&#64;mmsacky</sub> | **52** | 45 | 0 | 0 | 0 |
 | 261 | [Álvaro Rodríguez Pulido](https://github.com/alvarorpulido) <sub>&#64;alvarorpulido</sub> | **52** | 36 | 0 | 0 | 13 |
@@ -1586,7 +1586,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,367 of 1,375 discovered developers (8 awaiting measurement).
+- **Measured:** 1,373 of 1,375 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

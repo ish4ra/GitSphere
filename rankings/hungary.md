@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/akosbalasko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akosbalasko/yarle"><b>akosbalasko/yarle</b></a><br><sub>Yarle - The ultimate converter of Evernote notes to Markdown</sub></td>
-<td align="right"><b>1,815</b></td>
+<td align="right"><b>1,816</b></td>
 <td align="right">110</td>
 <td>TypeScript</td>
 </tr>
@@ -215,21 +215,21 @@
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
 <td align="right"><b>1,763</b></td>
-<td align="right">212</td>
+<td align="right">213</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/gs00s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gs00s/awesome-vue-3"><b>gs00s/awesome-vue-3</b></a><br><sub>A curated list of awesome things related to Vue 3</sub></td>
-<td align="right"><b>1,644</b></td>
-<td align="right">198</td>
+<td align="right"><b>1,643</b></td>
+<td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,628</b></td>
-<td align="right">228</td>
+<td align="right"><b>1,631</b></td>
+<td align="right">231</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/fastest-validator"><b>icebob/fastest-validator</b></a><br><sub>:zap: The fastest JS validator library for NodeJS</sub></td>
 <td align="right"><b>1,459</b></td>
-<td align="right">99</td>
+<td align="right">98</td>
 <td>JavaScript</td>
 </tr>
 <tr>

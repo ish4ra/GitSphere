@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/seppo0010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seppo0010/rsedis"><b>seppo0010/rsedis</b></a><br><sub>Redis re-implemented in Rust.</sub></td>
-<td align="right"><b>1,807</b></td>
+<td align="right"><b>1,806</b></td>
 <td align="right">116</td>
 <td>Rust</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/cosme12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosme12/SimpleCoin"><b>cosme12/SimpleCoin</b></a><br><sub>Just a really simple, insecure and incomplete implementation of a blockchain for a cryptocurrency made in Python as edu…</sub></td>
 <td align="right"><b>1,777</b></td>
-<td align="right">387</td>
+<td align="right">386</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,721</b></td>
-<td align="right">34</td>
+<td align="right"><b>1,722</b></td>
+<td align="right">35</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/hyprland-dots"><b>linuxmobile/hyprland-dots</b></a> <sub>archived</sub><br><sub>A soft-spoken desktop environment. Harmonizing Hyprland’s logic with a gentle, minimalist aesthetic.</sub></td>
-<td align="right"><b>1,697</b></td>
+<td align="right"><b>1,698</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,646</b></td>
+<td align="right"><b>1,650</b></td>
 <td align="right">497</td>
 <td>Python</td>
 </tr>
@@ -264,20 +264,20 @@
 <td align="right">35</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/woofmark"><b>bevacqua/woofmark</b></a><br><sub>:dog2: Barking up the DOM tree. A modular, progressive, and beautiful Markdown and HTML editor</sub></td>
 <td align="right"><b>1,624</b></td>
-<td align="right">64</td>
+<td align="right">63</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Handlebars templates for the JVM</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">406</td>
+<td align="right">408</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ax-Shell"><b>Axenide/Ax-Shell</b></a> <sub>archived</sub><br><sub>A hackable shell for Hyprland, powered by Fabric.</sub></td>
-<td align="right"><b>1,557</b></td>
+<td align="right"><b>1,556</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/app-store-scraper"><b>facundoolano/app-store-scraper</b></a><br><sub>scrape data from the itunes app store</sub></td>
-<td align="right"><b>1,459</b></td>
+<td align="right"><b>1,460</b></td>
 <td align="right">303</td>
 <td>JavaScript</td>
 </tr>

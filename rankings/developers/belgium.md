@@ -1478,15 +1478,15 @@
 | 820 | [Christophe Herreman](https://github.com/cherreman) <sub>&#64;cherreman</sub> | **57** | 11 | <sub>Belgium</sub> |
 | 821 | [Fabrice D.](https://github.com/fabd) <sub>&#64;fabd</sub> | **57** | 11 | <sub>Belgium</sub> |
 | 822 | [Benni De Jagere](https://github.com/BenniDeJagere) <sub>&#64;BenniDeJagere</sub> | **57** | 10 | <sub>Belgium</sub> |
-| 823 | [Gauthier Billot](https://github.com/gogoprog) <sub>&#64;gogoprog</sub> | **56** | 174 | <sub>Mons, Belgium</sub> |
-| 824 | [Damiaan Dufaux](https://github.com/Dev1an) <sub>&#64;Dev1an</sub> | **56** | 140 | <sub>Brussels, Belgium</sub> |
-| 825 | [Quentin Gerodel](https://github.com/Swizz) <sub>&#64;Swizz</sub> | **56** | 76 | <sub>Liège, Belgium</sub> |
-| 826 | [Eric Loots](https://github.com/eloots) <sub>&#64;eloots</sub> | **56** | 62 | <sub>Wilrijk, Belgium</sub> |
-| 827 | [Mario Becerra](https://github.com/mariobecerra) <sub>&#64;mariobecerra</sub> | **56** | 61 | <sub>Belgium</sub> |
-| 828 | [Kevin Van Lierde](https://github.com/webketje) <sub>&#64;webketje</sub> | **56** | 56 | <sub>Belgium</sub> |
-| 829 | [Peter Geelen](https://github.com/PeterGeelen) <sub>&#64;PeterGeelen</sub> | **56** | 20 | <sub>Belgium</sub> |
-| 830 | [Nulelu](https://github.com/tikkie) <sub>&#64;tikkie</sub> | **56** | 7 | <sub>Belgium</sub> |
-| 831 | [Sebastien &quot;Seb&quot; Wains](https://github.com/sebw) <sub>&#64;sebw</sub> | **56** | 0 | <sub>Belgium</sub> |
+| 823 | [Sebastien &quot;Seb&quot; Wains](https://github.com/sebw) <sub>&#64;sebw</sub> | **57** | 0 | <sub>Belgium</sub> |
+| 824 | [Gauthier Billot](https://github.com/gogoprog) <sub>&#64;gogoprog</sub> | **56** | 174 | <sub>Mons, Belgium</sub> |
+| 825 | [Damiaan Dufaux](https://github.com/Dev1an) <sub>&#64;Dev1an</sub> | **56** | 140 | <sub>Brussels, Belgium</sub> |
+| 826 | [Quentin Gerodel](https://github.com/Swizz) <sub>&#64;Swizz</sub> | **56** | 76 | <sub>Liège, Belgium</sub> |
+| 827 | [Eric Loots](https://github.com/eloots) <sub>&#64;eloots</sub> | **56** | 62 | <sub>Wilrijk, Belgium</sub> |
+| 828 | [Mario Becerra](https://github.com/mariobecerra) <sub>&#64;mariobecerra</sub> | **56** | 61 | <sub>Belgium</sub> |
+| 829 | [Kevin Van Lierde](https://github.com/webketje) <sub>&#64;webketje</sub> | **56** | 56 | <sub>Belgium</sub> |
+| 830 | [Peter Geelen](https://github.com/PeterGeelen) <sub>&#64;PeterGeelen</sub> | **56** | 20 | <sub>Belgium</sub> |
+| 831 | [Nulelu](https://github.com/tikkie) <sub>&#64;tikkie</sub> | **56** | 7 | <sub>Belgium</sub> |
 | 832 | [tobi](https://github.com/tsmethurst) <sub>&#64;tsmethurst</sub> | **56** | 0 | <sub>Belgium</sub> |
 | 833 | [Ray McDermott](https://github.com/raymcdermott) <sub>&#64;raymcdermott</sub> | **55** | 87 | <sub>Belgium</sub> |
 | 834 | [Andreas Evers](https://github.com/andreasevers) <sub>&#64;andreasevers</sub> | **55** | 77 | <sub>Brussels, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

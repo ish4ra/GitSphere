@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/dpino"><img src="https://avatars.githubusercontent.com/u/11567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpino"><b>Diego Pino</b></a><br><sub>&#64;dpino</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">95</td>
-<td><sub>Košice, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/johnnypea"><img src="https://avatars.githubusercontent.com/u/169748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnypea"><b>Ján Bočínec</b></a><br><sub>&#64;johnnypea</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">42</td>
 <td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/dpino"><img src="https://avatars.githubusercontent.com/u/11567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpino"><b>Diego Pino</b></a><br><sub>&#64;dpino</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">95</td>
+<td><sub>Košice, Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -758,7 +758,7 @@
 | 124 | [Peter Oravec](https://github.com/peteroravec) <sub>&#64;peteroravec</sub> | **67** | 3 | <sub>Slovakia</sub> |
 | 125 | [Stanislav](https://github.com/sv222) <sub>&#64;sv222</sub> | **65** | 0 | <sub>Bratislava</sub> |
 | 126 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **64** | 110 | <sub>Slovakia</sub> |
-| 127 | [Michal Chovanec](https://github.com/michalnand) <sub>&#64;michalnand</sub> | **63** | 99 | <sub>Slovakia</sub> |
+| 127 | [Michal Chovanec](https://github.com/michalnand) <sub>&#64;michalnand</sub> | **63** | 100 | <sub>Slovakia</sub> |
 | 128 | [Robert Starsi](https://github.com/klevo) <sub>&#64;klevo</sub> | **63** | 46 | <sub>Slovakia</sub> |
 | 129 | [Peter Kaššák](https://github.com/cache-sk) <sub>&#64;cache-sk</sub> | **63** | 34 | <sub>Slovakia</sub> |
 | 130 | [Filip Papranec](https://github.com/filippofilip95) <sub>&#64;filippofilip95</sub> | **63** | 29 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,094 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,089 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 871</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1381,13 +1381,13 @@
 | 731 | [Stojancho](https://github.com/sjefremov) <sub>&#64;sjefremov</sub> | **5** | 18 | <sub>Skopje, Macedonia</sub> |
 | 732 | [Ivan Jordanov](https://github.com/1vanjordanov) <sub>&#64;1vanjordanov</sub> | **5** | 17 | <sub>Skopje, Macedonia</sub> |
 | 733 | [AndrejStojov](https://github.com/AndrejStojov) <sub>&#64;AndrejStojov</sub> | **5** | 17 | <sub>Skopje</sub> |
-| 734 | [Amar Jahiji](https://github.com/amarjahiji) <sub>&#64;amarjahiji</sub> | **5** | 16 | <sub>North Macedonia</sub> |
-| 735 | [Andrej](https://github.com/andrejjovanovski) <sub>&#64;andrejjovanovski</sub> | **5** | 16 | <sub>Macedonia</sub> |
-| 736 | [Bojan Dimoski](https://github.com/bdimoski) <sub>&#64;bdimoski</sub> | **5** | 16 | <sub>Skopje</sub> |
-| 737 | [DancheBacheva](https://github.com/DancheBacheva) <sub>&#64;DancheBacheva</sub> | **5** | 16 | <sub>Macedonia</sub> |
-| 738 | [Marina](https://github.com/marinagjorgjievski) <sub>&#64;marinagjorgjievski</sub> | **5** | 16 | <sub>Veles, Macedonia</sub> |
-| 739 | [Valentina Angelovska](https://github.com/ValentinaAng) <sub>&#64;ValentinaAng</sub> | **5** | 16 | <sub>Bitola</sub> |
-| 740 | [Viktor Mileski](https://github.com/viksamiles77) <sub>&#64;viksamiles77</sub> | **5** | 16 | <sub>Macedonia</sub> |
+| 734 | [Andrej](https://github.com/andrejjovanovski) <sub>&#64;andrejjovanovski</sub> | **5** | 16 | <sub>Macedonia</sub> |
+| 735 | [Bojan Dimoski](https://github.com/bdimoski) <sub>&#64;bdimoski</sub> | **5** | 16 | <sub>Skopje</sub> |
+| 736 | [DancheBacheva](https://github.com/DancheBacheva) <sub>&#64;DancheBacheva</sub> | **5** | 16 | <sub>Macedonia</sub> |
+| 737 | [Marina](https://github.com/marinagjorgjievski) <sub>&#64;marinagjorgjievski</sub> | **5** | 16 | <sub>Veles, Macedonia</sub> |
+| 738 | [Valentina Angelovska](https://github.com/ValentinaAng) <sub>&#64;ValentinaAng</sub> | **5** | 16 | <sub>Bitola</sub> |
+| 739 | [Viktor Mileski](https://github.com/viksamiles77) <sub>&#64;viksamiles77</sub> | **5** | 16 | <sub>Macedonia</sub> |
+| 740 | [Amar Jahiji](https://github.com/amarjahiji) <sub>&#64;amarjahiji</sub> | **5** | 15 | <sub>North Macedonia</sub> |
 | 741 | [Angelov0Angel](https://github.com/Angelov0Angel) <sub>&#64;Angelov0Angel</sub> | **5** | 15 | <sub>Skopje, North Macedonia</sub> |
 | 742 | [Ervin Abedin](https://github.com/ErvinAB) <sub>&#64;ErvinAB</sub> | **5** | 15 | <sub>Skopje</sub> |
 | 743 | [Marina Najdoska](https://github.com/maririna) <sub>&#64;maririna</sub> | **5** | 15 | <sub>Skopje, Macedonia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,118 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 79 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

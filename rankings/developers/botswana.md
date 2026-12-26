@@ -876,8 +876,8 @@
 | 242 | [Lefika Andrew Setuke](https://github.com/DR5Y) <sub>&#64;DR5Y</sub> | **3** | 22 | <sub>Gaborone, Botswana</sub> |
 | 243 | [leatile mosimanyana](https://github.com/Cse21-034) <sub>&#64;Cse21-034</sub> | **3** | 21 | <sub>Gaborone</sub> |
 | 244 | [Tumisang Tshimologo](https://github.com/TTshimo) <sub>&#64;TTshimo</sub> | **3** | 20 | <sub>Gaborone, Botswana</sub> |
-| 245 | [Sapphire](https://github.com/sapphire777) <sub>&#64;sapphire777</sub> | **3** | 19 | <sub>Gaborone, Botswana</sub> |
-| 246 | [Alfonzo kgakole](https://github.com/Alfonzo-Kgakole) <sub>&#64;Alfonzo-Kgakole</sub> | **3** | 18 | <sub>Botswana</sub> |
+| 245 | [Alfonzo kgakole](https://github.com/Alfonzo-Kgakole) <sub>&#64;Alfonzo-Kgakole</sub> | **3** | 19 | <sub>Botswana</sub> |
+| 246 | [Sapphire](https://github.com/sapphire777) <sub>&#64;sapphire777</sub> | **3** | 19 | <sub>Gaborone, Botswana</sub> |
 | 247 | [Begang Godwin Nthubu](https://github.com/BegangN) <sub>&#64;BegangN</sub> | **3** | 18 | <sub>Francistown,Botswana</sub> |
 | 248 | [Thabang Mphela](https://github.com/Bow-tech) <sub>&#64;Bow-tech</sub> | **3** | 16 | <sub>Gaborone, Botswana</sub> |
 | 249 | [mmoloki phuthego](https://github.com/Yardsphuthego) <sub>&#64;Yardsphuthego</sub> | **3** | 16 | <sub>gaborone,botswana</sub> |

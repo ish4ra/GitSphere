@@ -711,16 +711,16 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/Besufikad17"><img src="https://avatars.githubusercontent.com/u/64811433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Besufikad17"><b>Besufikad Micheal</b></a><br><sub>&#64;Besufikad17</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">98</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/iamTadaeltadi"><img src="https://avatars.githubusercontent.com/u/109872251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamTadaeltadi"><b>Tadaeel Shewarega</b></a><br><sub>&#64;iamTadaeltadi</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">47</td>
-<td><sub>Ethiopia</sub></td>
+<td><a href="https://github.com/kumsa-Mergia"><img src="https://avatars.githubusercontent.com/u/65948114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kumsa-Mergia"><b>Kumsa Mergia</b></a><br><sub>&#64;kumsa-Mergia</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">41</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Kumsa Mergia](https://github.com/kumsa-Mergia) <sub>&#64;kumsa-Mergia</sub> | **131** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
+| 101 | [Tadaeel Shewarega](https://github.com/iamTadaeltadi) <sub>&#64;iamTadaeltadi</sub> | **131** | 47 | <sub>Ethiopia</sub> |
 | 102 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 88 | <sub>Ethiopia , Addis Ababa</sub> |
 | 103 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **123** | 23 | <sub>Addis Ababa</sub> |
 | 104 | [KALEB DAWIT](https://github.com/kaleb2343) <sub>&#64;kaleb2343</sub> | **123** | 5 | <sub>ETHIOPIA , ADDIS ABABA</sub> |
@@ -834,14 +834,14 @@
 | 200 | [Abraha Kahsay](https://github.com/AbrahaKahsay) <sub>&#64;AbrahaKahsay</sub> | **68** | 74 | <sub>Jimma, Ethiopia</sub> |
 | 201 | [Tewodros Atirsaw Awedew](https://github.com/teddy004) <sub>&#64;teddy004</sub> | **68** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
 | 202 | [freab mesfin](https://github.com/freab) <sub>&#64;freab</sub> | **68** | 34 | <sub>Ethiopia</sub> |
-| 203 | [Nigatu Nigusie](https://github.com/Kakuye) <sub>&#64;Kakuye</sub> | **67** | 652 | <sub>Addis Ababa,Ethiopia</sub> |
-| 204 | [Kumilachew Getie](https://github.com/Kumilachew-g) <sub>&#64;Kumilachew-g</sub> | **67** | 95 | <sub>Addis Ababa, Ethiopia</sub> |
-| 205 | [Degisew Mengist](https://github.com/degisew) <sub>&#64;degisew</sub> | **67** | 79 | <sub>Addis Ababa, Ethiopia</sub> |
-| 206 | [Yonas Tesfu](https://github.com/yonas44) <sub>&#64;yonas44</sub> | **67** | 50 | <sub>Addis Ababa, Ethiopia</sub> |
-| 207 | [Kibru Gebremedhin](https://github.com/kibrug) <sub>&#64;kibrug</sub> | **67** | 42 | <sub>Ethiopia</sub> |
-| 208 | [Kibru Demeke](https://github.com/dKibru) <sub>&#64;dKibru</sub> | **67** | 19 | <sub>Addis Ababa, Ethiopia</sub> |
-| 209 | [sebrin](https://github.com/sebrinamusbah) <sub>&#64;sebrinamusbah</sub> | **67** | 11 | <sub>Ethiopia</sub> |
-| 210 | [Merera Taddesa](https://github.com/merera-ta) <sub>&#64;merera-ta</sub> | **67** | 8 | <sub>Ambo, Jimma, Ethiopia</sub> |
+| 203 | [Kumilachew Getie](https://github.com/Kumilachew-g) <sub>&#64;Kumilachew-g</sub> | **67** | 95 | <sub>Addis Ababa, Ethiopia</sub> |
+| 204 | [Degisew Mengist](https://github.com/degisew) <sub>&#64;degisew</sub> | **67** | 79 | <sub>Addis Ababa, Ethiopia</sub> |
+| 205 | [Yonas Tesfu](https://github.com/yonas44) <sub>&#64;yonas44</sub> | **67** | 50 | <sub>Addis Ababa, Ethiopia</sub> |
+| 206 | [Kibru Gebremedhin](https://github.com/kibrug) <sub>&#64;kibrug</sub> | **67** | 42 | <sub>Ethiopia</sub> |
+| 207 | [Kibru Demeke](https://github.com/dKibru) <sub>&#64;dKibru</sub> | **67** | 19 | <sub>Addis Ababa, Ethiopia</sub> |
+| 208 | [sebrin](https://github.com/sebrinamusbah) <sub>&#64;sebrinamusbah</sub> | **67** | 11 | <sub>Ethiopia</sub> |
+| 209 | [Merera Taddesa](https://github.com/merera-ta) <sub>&#64;merera-ta</sub> | **67** | 8 | <sub>Ambo, Jimma, Ethiopia</sub> |
+| 210 | [Nigatu Nigusie](https://github.com/Kakuye) <sub>&#64;Kakuye</sub> | **66** | 652 | <sub>Addis Ababa,Ethiopia</sub> |
 | 211 | [Anwar Nasir](https://github.com/AnexDev1) <sub>&#64;AnexDev1</sub> | **66** | 98 | <sub>Ethiopia</sub> |
 | 212 | [Lemi Bidika](https://github.com/lemibk) <sub>&#64;lemibk</sub> | **66** | 33 | <sub>Ethiopia</sub> |
 | 213 | [Kaleab S. Melkie](https://github.com/kaleabmelkie) <sub>&#64;kaleabmelkie</sub> | **66** | 32 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,249 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,247 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

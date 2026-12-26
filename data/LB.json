@@ -5,7 +5,7 @@
 "country": {"code":"LB","name":"Lebanon","slug":"lebanon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":38,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":48,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":38,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":51,"terms":61,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGJv-1g","name":"mirror-leech-telegram-bot","nameWithOwner":"anasty17/mirror-leech-telegram-bot","url":"https://github.com/anasty17/mirror-leech-telegram-bot","description":"Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any file/folder from rclone supported clouds…","stars":4394,"forks":5135,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-10-02T18:12:12Z","pushedAt":"2026-12-20T23:23:09Z","archived":false,"owner":{"login":"anasty17","name":"Anas Tayyar","type":"User","url":"https://github.com/anasty17","location":"Saida, Lebanon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk5MzMyNDE0MQ==","name":"Watusi-for-WhatsApp","nameWithOwner":"FouadRaheb/Watusi-for-WhatsApp","url":"https://github.com/FouadRaheb/Watusi-for-WhatsApp","description":"Your all-in-one tweak for WhatsApp Messenger!","stars":2051,"forks":188,"primaryLanguage":null,"license":null,"createdAt":"2017-06-04T15:51:03Z","pushedAt":"2026-12-16T09:49:36Z","archived":false,"owner":{"login":"FouadRaheb","name":"Fouad Raheb","type":"User","url":"https://github.com/FouadRaheb","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLkBqZw","name":"adonisjs-jobs","nameWithOwner":"KABBOUCHI/adonisjs-jobs","url":"https://github.com/KABBOUCHI/adonisjs-jobs","description":"Job processing for AdonisJS","stars":38,"forks":7,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2024-03-22T12:25:48Z","pushedAt":"2026-06-10T15:47:55Z","archived":false,"owner":{"login":"KABBOUCHI","name":"Georges KABBOUCHI","type":"User","url":"https://github.com/KABBOUCHI","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-25"},
   {"rank":100,"id":"R_kgDOQ2FdiA","name":"tideorm","nameWithOwner":"mohamadzoh/tideorm","url":"https://github.com/mohamadzoh/tideorm","description":"Async ActiveRecord ORM for Rust: your structs are the models, relations are fields, and typed queries catch mistakes at compile time. PostgreSQL, MySQL, MariaD…","stars":38,"forks":2,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-01-08T14:28:50Z","pushedAt":"2026-11-27T17:06:18Z","archived":false,"owner":{"login":"mohamadzoh","name":"Mohamad Al Zohbie","type":"User","url":"https://github.com/mohamadzoh","location":"Lebanon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "73da970b04b203ec",
-"updatedAt": "2026-12-26T02:41:37.581Z",
+"contentHash": "8b95820e75fc4905",
+"updatedAt": "2026-12-26T03:22:46.434Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T02:41:37.581Z"
+"generatedAt": "2026-12-26T03:22:46.434Z"
 }

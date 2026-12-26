@@ -912,11 +912,11 @@
 | 270 | [Mariusz Kotas](https://github.com/Marfusios) <sub>&#64;Marfusios</sub> | **133** | 57 | <sub>Czech Republic</sub> |
 | 271 | [Tack](https://github.com/Tackx) <sub>&#64;Tackx</sub> | **133** | 18 | <sub>Czech Republic, EU</sub> |
 | 272 | [Karel Bilek](https://github.com/karelbilek) <sub>&#64;karelbilek</sub> | **132** | 144 | <sub>Prague</sub> |
-| 273 | [Nemanja Mijailovic](https://github.com/Metalnem) <sub>&#64;Metalnem</sub> | **132** | 40 | <sub>Prague, Czech Republic</sub> |
-| 274 | [Adam Horacek](https://github.com/adamhoracek) <sub>&#64;adamhoracek</sub> | **132** | 7 | <sub>Czech Republic</sub> |
-| 275 | [Lukáš Zapletal](https://github.com/lzap) <sub>&#64;lzap</sub> | **131** | 413 | <sub>Olomouc, Czech Republic</sub> |
-| 276 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **131** | 257 | <sub>Czech republic</sub> |
-| 277 | [Jan Kučera](https://github.com/hclivess) <sub>&#64;hclivess</sub> | **131** | 88 | <sub>Ostrava</sub> |
+| 273 | [Jan Kučera](https://github.com/hclivess) <sub>&#64;hclivess</sub> | **132** | 88 | <sub>Ostrava</sub> |
+| 274 | [Nemanja Mijailovic](https://github.com/Metalnem) <sub>&#64;Metalnem</sub> | **132** | 40 | <sub>Prague, Czech Republic</sub> |
+| 275 | [Adam Horacek](https://github.com/adamhoracek) <sub>&#64;adamhoracek</sub> | **132** | 7 | <sub>Czech Republic</sub> |
+| 276 | [Lukáš Zapletal](https://github.com/lzap) <sub>&#64;lzap</sub> | **131** | 413 | <sub>Olomouc, Czech Republic</sub> |
+| 277 | [Martin Pecka](https://github.com/peci1) <sub>&#64;peci1</sub> | **131** | 257 | <sub>Czech republic</sub> |
 | 278 | [Roman Podymov](https://github.com/RomanPodymov) <sub>&#64;RomanPodymov</sub> | **131** | 48 | <sub>Pilsen, Czech republic</sub> |
 | 279 | [ashlen](https://github.com/ashleney) <sub>&#64;ashleney</sub> | **129** | 66 | <sub>Prague, Czech Republic</sub> |
 | 280 | [Jana Moudrá](https://github.com/Janamou) <sub>&#64;Janamou</sub> | **129** | 22 | <sub>Prague</sub> |
@@ -1440,7 +1440,7 @@
 | 782 | [Ondrej Marsalek](https://github.com/OndrejMarsalek) <sub>&#64;OndrejMarsalek</sub> | **48** | 15 | <sub>Prague, Czech Republic</sub> |
 | 783 | [Anna Danilec](https://github.com/annadanilec) <sub>&#64;annadanilec</sub> | **48** | 14 | <sub>Czech Republic</sub> |
 | 784 | [Christopher Horobin](https://github.com/chorobin) <sub>&#64;chorobin</sub> | **48** | 2 | <sub>Czech Republic</sub> |
-| 785 | [Martin](https://github.com/C0rn3j) <sub>&#64;C0rn3j</sub> | **47** | 238 | <sub>Czechia</sub> |
+| 785 | [Martin](https://github.com/C0rn3j) <sub>&#64;C0rn3j</sub> | **47** | 240 | <sub>Czechia</sub> |
 | 786 | [E. Choroba](https://github.com/choroba) <sub>&#64;choroba</sub> | **47** | 176 | <sub>Prague, Czech Republic</sub> |
 | 787 | [Marek Novotný](https://github.com/mareknovotny) <sub>&#64;mareknovotny</sub> | **47** | 139 | <sub>Brno, Czech Republic</sub> |
 | 788 | [Luděk Roleček](https://github.com/lrolecek) <sub>&#64;lrolecek</sub> | **47** | 121 | <sub>Czech Republic</sub> |
@@ -1672,7 +1672,7 @@
 | Praha | 9 | ▏ | #16 <a href="https://github.com/vrana">&#64;vrana</a> |
 | Liberec | 7 | ▏ | #61 <a href="https://github.com/pepe">&#64;pepe</a> |
 | Pilsen | 6 | ▏ | #69 <a href="https://github.com/petrbroz">&#64;petrbroz</a> |
-| Olomouc | 5 | ▏ | #275 <a href="https://github.com/lzap">&#64;lzap</a> |
+| Olomouc | 5 | ▏ | #276 <a href="https://github.com/lzap">&#64;lzap</a> |
 | Zlin | 3 | ▏ | #36 <a href="https://github.com/icebeam7">&#64;icebeam7</a> |
 | Pardubice | 3 | ▏ | #197 <a href="https://github.com/nemecek-filip">&#64;nemecek-filip</a> |
 | Česká republika | 3 | ▏ | #304 <a href="https://github.com/voipmonitor">&#64;voipmonitor</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

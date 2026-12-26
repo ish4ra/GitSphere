@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/Mohamadghoche2004"><img src="https://avatars.githubusercontent.com/u/137831578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamadghoche2004"><b>Mohamad Bachir El ghoche</b></a><br><sub>&#64;Mohamadghoche2004</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">13</td>
+<td><sub>Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/monicakh"><img src="https://avatars.githubusercontent.com/u/99693443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monicakh"><b>Monica Khoury</b></a><br><sub>&#64;monicakh</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">6</td>
 <td><sub>Beirut, Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Mohamadghoche2004"><img src="https://avatars.githubusercontent.com/u/137831578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamadghoche2004"><b>Mohamad Bachir El ghoche</b></a><br><sub>&#64;Mohamadghoche2004</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">13</td>
-<td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,140 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 48 of 61 in round 1.
+- Organizations are excluded. 2,135 attributed developers are tracked; the cutoff is 4 followers.
+- **Location discovery:** term 51 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

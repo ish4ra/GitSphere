@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">33</td>
-<td><sub>Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/mpetrunic"><img src="https://avatars.githubusercontent.com/u/8836210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpetrunic"><b>Marin Petrunić</b></a><br><sub>&#64;mpetrunic</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">104</td>
 <td><sub>Zagreb, CRO</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">33</td>
+<td><sub>Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -737,7 +737,7 @@
 | 103 | [Vedran Bilopavlović](https://github.com/vbilopav) <sub>&#64;vbilopav</sub> | **94** | 0 | <sub>Zagreb</sub> |
 | 104 | [Kristijan Bartol](https://github.com/kristijanbartol) <sub>&#64;kristijanbartol</sub> | **93** | 69 | <sub>Croatia</sub> |
 | 105 | [Darko Macesic](https://github.com/dark64) <sub>&#64;dark64</sub> | **93** | 65 | <sub>Croatia</sub> |
-| 106 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **92** | 35 | <sub>Croatia</sub> |
+| 106 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **93** | 35 | <sub>Croatia</sub> |
 | 107 | [Marin Heđeš](https://github.com/SincerelyFaust) <sub>&#64;SincerelyFaust</sub> | **92** | 13 | <sub>Croatia</sub> |
 | 108 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **90** | 62 | <sub>Zagreb, Croatia</sub> |
 | 109 | [Miro](https://github.com/MiroDojkic) <sub>&#64;MiroDojkic</sub> | **90** | 34 | <sub>Split, Croatia / Johannesburg,…</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,104 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,098 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 26 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

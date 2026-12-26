@@ -305,22 +305,22 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/nano11"><b>ntdevlabs/nano11</b></a><br><sub>Script to build possibly the most trimmed-down Windows 11 experience.</sub></td>
-<td align="right"><b>1,855</b></td>
+<td align="right"><b>1,861</b></td>
 <td align="right">168</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/mihaifm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mihaifm/linq"><b>mihaifm/linq</b></a><br><sub>linq.js - LINQ for JavaScript</sub></td>
+<td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/10-projects-10-hours"><b>florinpop17/10-projects-10-hours</b></a></td>
 <td align="right"><b>1,724</b></td>
-<td align="right">230</td>
+<td align="right">628</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/10-projects-10-hours"><b>florinpop17/10-projects-10-hours</b></a></td>
-<td align="right"><b>1,723</b></td>
-<td align="right">628</td>
+<td><img src="https://github.com/mihaifm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mihaifm/linq"><b>mihaifm/linq</b></a><br><sub>linq.js - LINQ for JavaScript</sub></td>
+<td align="right"><b>1,724</b></td>
+<td align="right">230</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/stefangabos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefangabos/world_countries"><b>stefangabos/world&#95;countries</b></a><br><sub>Constantly updated lists of world countries and their associated alpha-2, alpha-3 and numeric country codes as defined…</sub></td>
-<td align="right"><b>1,592</b></td>
+<td align="right"><b>1,591</b></td>
 <td align="right">384</td>
 <td>PHP</td>
 </tr>
@@ -361,15 +361,15 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/high-performance-java-persistence"><b>vladmihalcea/high-performance-java-persistence</b></a><br><sub>The High-Performance Java Persistence book and video course code examples</sub></td>
-<td align="right"><b>1,508</b></td>
+<td align="right"><b>1,509</b></td>
 <td align="right">520</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/flatris"><b>ovidiuch/flatris</b></a><br><sub>Fast-paced two-player web game</sub></td>
-<td align="right"><b>1,504</b></td>
-<td align="right">5,639</td>
+<td align="right"><b>1,505</b></td>
+<td align="right">5,636</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/uxfront-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uxfront-com/inkline"><b>uxfront-com/inkline</b></a><br><sub>Inkline is the intuitive UI Components library that gives you a developer-friendly foundation for building high-quality…</sub></td>
-<td align="right"><b>1,467</b></td>
+<td align="right"><b>1,469</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>

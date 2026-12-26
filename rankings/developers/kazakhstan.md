@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/margulans"><img src="https://avatars.githubusercontent.com/u/211630471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/margulans"><b>Margulan Seissembayev</b></a><br><sub>&#64;margulans</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">6</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/alimbekovKZ"><img src="https://avatars.githubusercontent.com/u/2087546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alimbekovKZ"><b>Renat Alimbekov</b></a><br><sub>&#64;alimbekovKZ</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">11</td>
 <td><sub>Almaty</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/margulans"><img src="https://avatars.githubusercontent.com/u/211630471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/margulans"><b>Margulan Seissembayev</b></a><br><sub>&#64;margulans</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">6</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -647,31 +647,31 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bivlked"><b>Ivan Bondarev</b></a><br><sub>&#64;bivlked</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">23</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/iyandiyev"><img src="https://avatars.githubusercontent.com/u/64599248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iyandiyev"><b>Ibragim Yandiyev</b></a><br><sub>&#64;iyandiyev</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">175</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/codev0"><img src="https://avatars.githubusercontent.com/u/910573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codev0"><b>Airat Zhanshuakov</b></a><br><sub>&#64;codev0</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">50</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adiletpn"><b>Adilet Zholdasbek</b></a><br><sub>&#64;adiletpn</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">30</td>
 <td><sub>Taraz, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bivlked"><b>Ivan Bondarev</b></a><br><sub>&#64;bivlked</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">23</td>
-<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,405 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

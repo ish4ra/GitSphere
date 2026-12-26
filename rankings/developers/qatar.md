@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1223,15 +1223,15 @@
 | 573 | [Rofhiwa Nekhudzhiga](https://github.com/RofhiwaKN) <sub>&#64;RofhiwaKN</sub> | **2** | 18 | <sub>Al Khor</sub> |
 | 574 | [Ammar Shoeb](https://github.com/iiVertex) <sub>&#64;iiVertex</sub> | **2** | 17 | <sub>Doha, Qatar</sub> |
 | 575 | [Nawal Sajid](https://github.com/NawalSajid) <sub>&#64;NawalSajid</sub> | **2** | 17 | <sub>Doha, Qatar</sub> |
-| 576 | [Diyorbek Imomaliyev](https://github.com/DiyorbekImomaliyev) <sub>&#64;DiyorbekImomaliyev</sub> | **2** | 16 | <sub>Qatar</sub> |
-| 577 | [Ted Haroun](https://github.com/Harounted) <sub>&#64;Harounted</sub> | **2** | 16 | <sub>Doha, Qatar</sub> |
-| 578 | [Hesham Eina Abdalla](https://github.com/hdaw1905) <sub>&#64;hdaw1905</sub> | **2** | 16 | <sub>Doha, Qatar</sub> |
-| 579 | [Elsayed Youness](https://github.com/sayedgig) <sub>&#64;sayedgig</sub> | **2** | 16 | <sub>Doha, Qatar</sub> |
-| 580 | [wassim abouda](https://github.com/aboudawassim) <sub>&#64;aboudawassim</sub> | **2** | 15 | <sub>Doha , Qatar</sub> |
-| 581 | [Yeasin Arafat Rafio](https://github.com/IamYeasinArafat) <sub>&#64;IamYeasinArafat</sub> | **2** | 15 | <sub>Doha, Qatar</sub> |
-| 582 | [Moein Moradi](https://github.com/Moein-dev) <sub>&#64;Moein-dev</sub> | **2** | 15 | <sub>Qatar</sub> |
-| 583 | [Zuhair](https://github.com/mzuhairqadir) <sub>&#64;mzuhairqadir</sub> | **2** | 15 | <sub>Doha, Qatar</sub> |
-| 584 | [Praveen kumar Mathiyazhagan](https://github.com/praveen2410-pk) <sub>&#64;praveen2410-pk</sub> | **2** | 15 | <sub>Qatar</sub> |
+| 576 | [Praveen kumar Mathiyazhagan](https://github.com/praveen2410-pk) <sub>&#64;praveen2410-pk</sub> | **2** | 17 | <sub>Qatar</sub> |
+| 577 | [Diyorbek Imomaliyev](https://github.com/DiyorbekImomaliyev) <sub>&#64;DiyorbekImomaliyev</sub> | **2** | 16 | <sub>Qatar</sub> |
+| 578 | [Ted Haroun](https://github.com/Harounted) <sub>&#64;Harounted</sub> | **2** | 16 | <sub>Doha, Qatar</sub> |
+| 579 | [Hesham Eina Abdalla](https://github.com/hdaw1905) <sub>&#64;hdaw1905</sub> | **2** | 16 | <sub>Doha, Qatar</sub> |
+| 580 | [Elsayed Youness](https://github.com/sayedgig) <sub>&#64;sayedgig</sub> | **2** | 16 | <sub>Doha, Qatar</sub> |
+| 581 | [wassim abouda](https://github.com/aboudawassim) <sub>&#64;aboudawassim</sub> | **2** | 15 | <sub>Doha , Qatar</sub> |
+| 582 | [Yeasin Arafat Rafio](https://github.com/IamYeasinArafat) <sub>&#64;IamYeasinArafat</sub> | **2** | 15 | <sub>Doha, Qatar</sub> |
+| 583 | [Moein Moradi](https://github.com/Moein-dev) <sub>&#64;Moein-dev</sub> | **2** | 15 | <sub>Qatar</sub> |
+| 584 | [Zuhair](https://github.com/mzuhairqadir) <sub>&#64;mzuhairqadir</sub> | **2** | 15 | <sub>Doha, Qatar</sub> |
 | 585 | [Sara Nashbat](https://github.com/saranashbat) <sub>&#64;saranashbat</sub> | **2** | 15 | <sub>Doha, Qatar</sub> |
 | 586 | [Mohammad Inteshar Alam](https://github.com/inteshar) <sub>&#64;inteshar</sub> | **2** | 14 | <sub>Doha, Qatar</sub> |
 | 587 | [Tasneem](https://github.com/tasneem04) <sub>&#64;tasneem04</sub> | **2** | 14 | <sub>Qatar</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,507 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,503 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

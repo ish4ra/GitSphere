@@ -1215,10 +1215,10 @@
 | 565 | [Ibrahim Abdul-Hakim](https://github.com/ShockShadow) <sub>&#64;ShockShadow</sub> | **6** | 7 | <sub>Yemen</sub> |
 | 566 | [Waleed Faisal](https://github.com/waleedfaisalm) <sub>&#64;waleedfaisalm</sub> | **6** | 7 | <sub>yemen</sub> |
 | 567 | [Alghashm](https://github.com/AbuYusof) <sub>&#64;AbuYusof</sub> | **6** | 6 | <sub>Yemen</sub> |
-| 568 | [Azzam Mohammed Al-khadem Abdu](https://github.com/azzam1999) <sub>&#64;azzam1999</sub> | **6** | 6 | <sub>Yemen</sub> |
-| 569 | [Hasan Mahmoud Abdullah Saeed Al-Hamadi](https://github.com/HasanAlhamadi) <sub>&#64;HasanAlhamadi</sub> | **6** | 6 | <sub>Sana&#39;a, Yemen</sub> |
-| 570 | [يوسف الجراش](https://github.com/algarash) <sub>&#64;algarash</sub> | **6** | 5 | <sub>Sanaa&#39;a, Yemen</sub> |
-| 571 | [AYOUB AL-HATTAMI](https://github.com/AyoubAl-hattami) <sub>&#64;AyoubAl-hattami</sub> | **6** | 5 | <sub>Yemen , Sana&#39;a</sub> |
+| 568 | [AYOUB AL-HATTAMI](https://github.com/AyoubAl-hattami) <sub>&#64;AyoubAl-hattami</sub> | **6** | 6 | <sub>Yemen , Sana&#39;a</sub> |
+| 569 | [Azzam Mohammed Al-khadem Abdu](https://github.com/azzam1999) <sub>&#64;azzam1999</sub> | **6** | 6 | <sub>Yemen</sub> |
+| 570 | [Hasan Mahmoud Abdullah Saeed Al-Hamadi](https://github.com/HasanAlhamadi) <sub>&#64;HasanAlhamadi</sub> | **6** | 6 | <sub>Sana&#39;a, Yemen</sub> |
+| 571 | [يوسف الجراش](https://github.com/algarash) <sub>&#64;algarash</sub> | **6** | 5 | <sub>Sanaa&#39;a, Yemen</sub> |
 | 572 | [QW-FOC5ZTالكاسر](https://github.com/extremist-uio) <sub>&#64;extremist-uio</sub> | **6** | 5 | <sub>اليمن</sub> |
 | 573 | [Mukhtar Alawady](https://github.com/mukhtarprov1-hue) <sub>&#64;mukhtarprov1-hue</sub> | **6** | 5 | <sub>Sanaa, Yemen</sub> |
 | 574 | [Alaa Alssadah](https://github.com/aalssadah) <sub>&#64;aalssadah</sub> | **6** | 4 | <sub>Yemen</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,784 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,778 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 112 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

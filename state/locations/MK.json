@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
 "termIndex": 79,
 "specIndex": 0,
-"active": {"term":"Skopje","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:20:53.980Z","stats":{"splits":27,"leaves":26,"pages":46}},
+"active": {"term":"Skopje","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-03T20:30:41Z","2026-12-23T19:20:53Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T21:40:27Z","2022-03-03T20:30:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T21:40:26Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:20:53.980Z","stats":{"splits":29,"leaves":27,"pages":50}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":374,"pages":318,"accounts":5801},
+"stats": {"requests":380,"pages":322,"accounts":5969},
 "updatedAt": "2026-12-23T19:20:53.980Z"
 }

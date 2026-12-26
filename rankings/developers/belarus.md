@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>29,008</b></td>
+<td align="right"><b>29,009</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/Mixaill"><img src="https://avatars.githubusercontent.com/u/704382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mixaill"><b>Mikhail Paulyshka</b></a><br><sub>&#64;Mixaill</sub></td>
 <td align="right"><b>134</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
@@ -751,11 +751,11 @@
 | 117 | [Oleg Karasik](https://github.com/OlegKarasik) <sub>&#64;OlegKarasik</sub> | **46** | 42 | <sub>Minsk, Belarus</sub> |
 | 118 | [Sergey Gavruk](https://github.com/gavruk) <sub>&#64;gavruk</sub> | **46** | 41 | <sub>Minsk, Belarus</sub> |
 | 119 | [Milli](https://github.com/Milli-Mi) <sub>&#64;Milli-Mi</sub> | **46** | 21 | <sub>Belarus, Grodno</sub> |
-| 120 | [Alexander Burkut](https://github.com/aburkut) <sub>&#64;aburkut</sub> | **45** | 95 | <sub>Minsk, Belarus</sub> |
-| 121 | [Vasya](https://github.com/darthvasya) <sub>&#64;darthvasya</sub> | **45** | 93 | <sub>Kopyl, Belarus</sub> |
-| 122 | [Andrew Volkov](https://github.com/vol4ok) <sub>&#64;vol4ok</sub> | **45** | 63 | <sub>Minsk, Belarus</sub> |
-| 123 | [Matusevich Semen](https://github.com/Xotab413) <sub>&#64;Xotab413</sub> | **45** | 29 | <sub>Minsk, Belarus</sub> |
-| 124 | [Andrei Korzh](https://github.com/andkorzh) <sub>&#64;andkorzh</sub> | **45** | 12 | <sub>Belarus</sub> |
+| 120 | [Vasya](https://github.com/darthvasya) <sub>&#64;darthvasya</sub> | **45** | 93 | <sub>Kopyl, Belarus</sub> |
+| 121 | [Andrew Volkov](https://github.com/vol4ok) <sub>&#64;vol4ok</sub> | **45** | 63 | <sub>Minsk, Belarus</sub> |
+| 122 | [Matusevich Semen](https://github.com/Xotab413) <sub>&#64;Xotab413</sub> | **45** | 29 | <sub>Minsk, Belarus</sub> |
+| 123 | [Andrei Korzh](https://github.com/andkorzh) <sub>&#64;andkorzh</sub> | **45** | 12 | <sub>Belarus</sub> |
+| 124 | [Alexander Burkut](https://github.com/aburkut) <sub>&#64;aburkut</sub> | **44** | 95 | <sub>Minsk, Belarus</sub> |
 | 125 | [ksereda](https://github.com/ksereda) <sub>&#64;ksereda</sub> | **44** | 46 | <sub>Belarus, Minsk</sub> |
 | 126 | [Eugene Veretennikov](https://github.com/nitrobin) <sub>&#64;nitrobin</sub> | **44** | 24 | <sub>Belarus, Minsk</sub> |
 | 127 | [Anton Tkachou](https://github.com/NTN-code) <sub>&#64;NTN-code</sub> | **44** | 12 | <sub>Belarus, Minsk</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/thysultan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thysultan/stylis"><b>thysultan/stylis</b></a><br><sub>light – weight css preprocessor</sub></td>
-<td align="right"><b>1,769</b></td>
-<td align="right">91</td>
+<td align="right"><b>1,770</b></td>
+<td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>

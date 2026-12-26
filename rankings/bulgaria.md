@@ -284,21 +284,21 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/selfrefactor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selfrefactor/rambda"><b>selfrefactor/rambda</b></a><br><sub>Typescript focused FP library similar to Remeda and Ramda</sub></td>
-<td align="right"><b>1,760</b></td>
-<td align="right">88</td>
+<td align="right"><b>1,759</b></td>
+<td align="right">89</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.AspNetCore.Mvc"><b>ivaylokenov/MyTested.AspNetCore.Mvc</b></a><br><sub>Fluent testing library for ASP.NET Core MVC.</sub></td>
 <td align="right"><b>1,706</b></td>
-<td align="right">173</td>
+<td align="right">172</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hristo2612.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hristo2612/SQLNoir"><b>hristo2612/SQLNoir</b></a><br><sub>Solve mysteries through SQL.</sub></td>
-<td align="right"><b>1,693</b></td>
+<td align="right"><b>1,694</b></td>
 <td align="right">79</td>
 <td>TypeScript</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
 <td align="right"><b>1,638</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
-<td align="right"><b>1,510</b></td>
+<td align="right"><b>1,512</b></td>
 <td align="right">765</td>
 <td>C</td>
 </tr>

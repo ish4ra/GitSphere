@@ -542,16 +542,16 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/mgaroz"><img src="https://avatars.githubusercontent.com/u/50783268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgaroz"><b>Miguel Garoz</b></a><br><sub>&#64;mgaroz</sub></td>
+<td><a href="https://github.com/OsvaldoLetran"><img src="https://avatars.githubusercontent.com/u/128189664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsvaldoLetran"><b>Jaime Letran</b></a><br><sub>&#64;OsvaldoLetran</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">24</td>
+<td align="right">10</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/OsvaldoLetran"><img src="https://avatars.githubusercontent.com/u/128189664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsvaldoLetran"><b>Jaime Letran</b></a><br><sub>&#64;OsvaldoLetran</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">10</td>
+<td><a href="https://github.com/mgaroz"><img src="https://avatars.githubusercontent.com/u/50783268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgaroz"><b>Miguel Garoz</b></a><br><sub>&#64;mgaroz</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">24</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/EdwinKestler"><img src="https://avatars.githubusercontent.com/u/4536353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdwinKestler"><b>Edwin Kestler</b></a><br><sub>&#64;EdwinKestler</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">272</td>
+<td align="right">275</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -824,13 +824,13 @@
 | 190 | [Fernando Tello](https://github.com/FerJoTello) <sub>&#64;FerJoTello</sub> | **25** | 18 | <sub>Guatemala</sub> |
 | 191 | [Luisan](https://github.com/LuisanSuarez) <sub>&#64;LuisanSuarez</sub> | **25** | 18 | <sub>Guatemala City, Guatemala</sub> |
 | 192 | [Adrián Fúnez](https://github.com/Adriianh) <sub>&#64;Adriianh</sub> | **25** | 13 | <sub>Guatemala</sub> |
-| 193 | [David Vargas](https://github.com/daviddevgt) <sub>&#64;daviddevgt</sub> | **24** | 233 | <sub>Guatemala</sub> |
-| 194 | [Bayron Carranza](https://github.com/bcarranza) <sub>&#64;bcarranza</sub> | **24** | 103 | <sub>Guatemala</sub> |
-| 195 | [Andre Lopez](https://github.com/anndreloopez012) <sub>&#64;anndreloopez012</sub> | **24** | 51 | <sub>Guatemala</sub> |
-| 196 | [Yasmin Elisa Monterroso](https://github.com/iiiasminx) <sub>&#64;iiiasminx</sub> | **24** | 27 | <sub>Guatemala</sub> |
-| 197 | [Jeferson Argueta](https://github.com/srjefers) <sub>&#64;srjefers</sub> | **24** | 22 | <sub>Guatemala</sub> |
-| 198 | [Kimberly Elias](https://github.com/KimEd05) <sub>&#64;KimEd05</sub> | **24** | 20 | <sub>Guatemala</sub> |
-| 199 | [Sofia Castillo](https://github.com/sofiacastillo) <sub>&#64;sofiacastillo</sub> | **24** | 2 | <sub>Guatemala</sub> |
+| 193 | [Bayron Carranza](https://github.com/bcarranza) <sub>&#64;bcarranza</sub> | **24** | 103 | <sub>Guatemala</sub> |
+| 194 | [Andre Lopez](https://github.com/anndreloopez012) <sub>&#64;anndreloopez012</sub> | **24** | 51 | <sub>Guatemala</sub> |
+| 195 | [Yasmin Elisa Monterroso](https://github.com/iiiasminx) <sub>&#64;iiiasminx</sub> | **24** | 27 | <sub>Guatemala</sub> |
+| 196 | [Jeferson Argueta](https://github.com/srjefers) <sub>&#64;srjefers</sub> | **24** | 22 | <sub>Guatemala</sub> |
+| 197 | [Kimberly Elias](https://github.com/KimEd05) <sub>&#64;KimEd05</sub> | **24** | 20 | <sub>Guatemala</sub> |
+| 198 | [Sofia Castillo](https://github.com/sofiacastillo) <sub>&#64;sofiacastillo</sub> | **24** | 2 | <sub>Guatemala</sub> |
+| 199 | [David Vargas](https://github.com/daviddevgt) <sub>&#64;daviddevgt</sub> | **23** | 233 | <sub>Guatemala</sub> |
 | 200 | [María José Baquiax Rodríguez](https://github.com/Be00wulf) <sub>&#64;Be00wulf</sub> | **23** | 86 | <sub>Quetzaltenango</sub> |
 | 201 | [Mario Guerra](https://github.com/MarioGuerra21008) <sub>&#64;MarioGuerra21008</sub> | **23** | 81 | <sub>Guatemala City, Guatemala</sub> |
 | 202 | [Francisco Castillo](https://github.com/FranzCastillo) <sub>&#64;FranzCastillo</sub> | **23** | 80 | <sub>Guatemala</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,059 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,053 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 70 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
