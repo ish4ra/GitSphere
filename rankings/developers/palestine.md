@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/shadeed"><img src="https://avatars.githubusercontent.com/u/8038659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadeed"><b>Ahmad Shadeed</b></a><br><sub>&#64;shadeed</sub></td>
-<td align="right"><b>1,862</b></td>
+<td align="right"><b>1,861</b></td>
 <td align="right">24</td>
 <td><sub>Tulkarm, Palestine</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,912 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,904 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 101 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

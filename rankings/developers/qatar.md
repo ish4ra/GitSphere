@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
 
 </div>
 
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atick-faisal"><b>Atick Faisal</b></a><br><sub>&#64;atick-faisal</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">116</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
@@ -1633,29 +1633,29 @@
 | 975 | [Hafiz Muhammad Muzamal](https://github.com/hafizmuzamal422) <sub>&#64;hafizmuzamal422</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
 | 976 | [Haroon Rasheed](https://github.com/harryuiux) <sub>&#64;harryuiux</sub> | **1** | 2 | <sub>Qatar</sub> |
 | 977 | [Hashir14k](https://github.com/Hasi23) <sub>&#64;Hasi23</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
-| 978 | [Inbox Logistics](https://github.com/inboxlogistics) <sub>&#64;inboxlogistics</sub> | **1** | 2 | <sub>QATAR</sub> |
-| 979 | [ini](https://github.com/inioluwaoaji) <sub>&#64;inioluwaoaji</sub> | **1** | 2 | <sub>doha,qatar</sub> |
-| 980 | [Suchitra Jadhav](https://github.com/jsuchi03) <sub>&#64;jsuchi03</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 981 | [Kamran Ahmed](https://github.com/kamranahmed1977) <sub>&#64;kamranahmed1977</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
-| 982 | [Mahmedd Ahmed 001](https://github.com/Kimoda001) <sub>&#64;Kimoda001</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 983 | [Maha Shekfa](https://github.com/mahashkfa) <sub>&#64;mahashkfa</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 984 | [Mahmoud AlQawasmi](https://github.com/mahmoudqawasmi) <sub>&#64;mahmoudqawasmi</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
-| 985 | [Mohamad Hawi](https://github.com/mohamadhawi1) <sub>&#64;mohamadhawi1</sub> | **1** | 2 | <sub>Qatar-Doha</sub> |
-| 986 | [Mohamed Ahmed](https://github.com/mohamedaggtx) <sub>&#64;mohamedaggtx</sub> | **1** | 2 | <sub>Doha - Qatar</sub> |
-| 987 | [Mohamed AlHaiduos](https://github.com/mohd682) <sub>&#64;mohd682</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 988 | [Ahmad Zaheen Tahiri](https://github.com/moonchaser3) <sub>&#64;moonchaser3</sub> | **1** | 2 | <sub>Qatar, Ar Rayyan</sub> |
-| 989 | [nahah](https://github.com/nahah) <sub>&#64;nahah</sub> | **1** | 2 | <sub>Qatar Doha</sub> |
-| 990 | [Nawal Houti](https://github.com/nawalalhouti) <sub>&#64;nawalalhouti</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 991 | [Rima Homssi](https://github.com/Rima-Homssi) <sub>&#64;Rima-Homssi</sub> | **1** | 2 | <sub>Doha, State Of Qatar</sub> |
-| 992 | [Saira Nazir](https://github.com/sairanazir242) <sub>&#64;sairanazir242</sub> | **1** | 2 | <sub>Al khor, Qatar</sub> |
-| 993 | [M. Taha Srarfi](https://github.com/srarfi98) <sub>&#64;srarfi98</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 994 | [Thomas](https://github.com/tdurrenberger) <sub>&#64;tdurrenberger</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
-| 995 | [techlanka.lk](https://github.com/techlanka) <sub>&#64;techlanka</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 996 | [thanknee](https://github.com/thanknee) <sub>&#64;thanknee</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 997 | [Vishnevi](https://github.com/Vishnevi) <sub>&#64;Vishnevi</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 998 | [Abj](https://github.com/xxABJ) <sub>&#64;xxABJ</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 999 | [VMS](https://github.com/zahidlakhani) <sub>&#64;zahidlakhani</sub> | **1** | 2 | <sub>Qatar</sub> |
-| 1000 | [AHmed Fahad](https://github.com/Ahmedalthani) <sub>&#64;Ahmedalthani</sub> | **1** | 1 | <sub>Qatar</sub> |
+| 978 | [HIK Q TRADING AND SOLUTIONS](https://github.com/hikqatar) <sub>&#64;hikqatar</sub> | **1** | 2 | <sub>Doha Qatar</sub> |
+| 979 | [Inbox Logistics](https://github.com/inboxlogistics) <sub>&#64;inboxlogistics</sub> | **1** | 2 | <sub>QATAR</sub> |
+| 980 | [ini](https://github.com/inioluwaoaji) <sub>&#64;inioluwaoaji</sub> | **1** | 2 | <sub>doha,qatar</sub> |
+| 981 | [Suchitra Jadhav](https://github.com/jsuchi03) <sub>&#64;jsuchi03</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 982 | [Kamran Ahmed](https://github.com/kamranahmed1977) <sub>&#64;kamranahmed1977</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
+| 983 | [Mahmedd Ahmed 001](https://github.com/Kimoda001) <sub>&#64;Kimoda001</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 984 | [Maha Shekfa](https://github.com/mahashkfa) <sub>&#64;mahashkfa</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 985 | [Mahmoud AlQawasmi](https://github.com/mahmoudqawasmi) <sub>&#64;mahmoudqawasmi</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
+| 986 | [Mohamad Hawi](https://github.com/mohamadhawi1) <sub>&#64;mohamadhawi1</sub> | **1** | 2 | <sub>Qatar-Doha</sub> |
+| 987 | [Mohamed Ahmed](https://github.com/mohamedaggtx) <sub>&#64;mohamedaggtx</sub> | **1** | 2 | <sub>Doha - Qatar</sub> |
+| 988 | [Mohamed AlHaiduos](https://github.com/mohd682) <sub>&#64;mohd682</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 989 | [Ahmad Zaheen Tahiri](https://github.com/moonchaser3) <sub>&#64;moonchaser3</sub> | **1** | 2 | <sub>Qatar, Ar Rayyan</sub> |
+| 990 | [nahah](https://github.com/nahah) <sub>&#64;nahah</sub> | **1** | 2 | <sub>Qatar Doha</sub> |
+| 991 | [Nawal Houti](https://github.com/nawalalhouti) <sub>&#64;nawalalhouti</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 992 | [Rima Homssi](https://github.com/Rima-Homssi) <sub>&#64;Rima-Homssi</sub> | **1** | 2 | <sub>Doha, State Of Qatar</sub> |
+| 993 | [Saira Nazir](https://github.com/sairanazir242) <sub>&#64;sairanazir242</sub> | **1** | 2 | <sub>Al khor, Qatar</sub> |
+| 994 | [M. Taha Srarfi](https://github.com/srarfi98) <sub>&#64;srarfi98</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 995 | [Thomas](https://github.com/tdurrenberger) <sub>&#64;tdurrenberger</sub> | **1** | 2 | <sub>Doha, Qatar</sub> |
+| 996 | [techlanka.lk](https://github.com/techlanka) <sub>&#64;techlanka</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 997 | [thanknee](https://github.com/thanknee) <sub>&#64;thanknee</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 998 | [Vishnevi](https://github.com/Vishnevi) <sub>&#64;Vishnevi</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 999 | [Abj](https://github.com/xxABJ) <sub>&#64;xxABJ</sub> | **1** | 2 | <sub>Qatar</sub> |
+| 1000 | [VMS](https://github.com/zahidlakhani) <sub>&#64;zahidlakhani</sub> | **1** | 2 | <sub>Qatar</sub> |
 
 </details>
 
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Doha | 435 | ████████ | #1 <a href="https://github.com/mrpaziresh">&#64;mrpaziresh</a> |
-| Doha Qatar | 22 | ▍ | #165 <a href="https://github.com/Sidra-TBI-FCO">&#64;Sidra-TBI-FCO</a> |
+| Doha Qatar | 23 | ▍ | #165 <a href="https://github.com/Sidra-TBI-FCO">&#64;Sidra-TBI-FCO</a> |
 | Doha - Qatar | 15 | ▎ | #14 <a href="https://github.com/nirzaf">&#64;nirzaf</a> |
 | Al Khor | 6 | ▏ | #170 <a href="https://github.com/evanferns">&#64;evanferns</a> |
 | Qatar-Doha | 4 | ▏ | #161 <a href="https://github.com/Jasemalsadi">&#64;Jasemalsadi</a> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,495 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,487 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

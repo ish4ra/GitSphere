@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;216k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;216k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
 
 </div>
 
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/PentestPad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PentestPad/subzy"><b>PentestPad/subzy</b></a><br><sub>Subdomain takeover vulnerability checker</sub></td>
-<td align="right"><b>1,630</b></td>
+<td align="right"><b>1,632</b></td>
 <td align="right">204</td>
 <td>Go</td>
 </tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,589</b></td>
-<td align="right">75</td>
+<td align="right"><b>1,592</b></td>
+<td align="right">76</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 775 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 145 in round 1.
+- **Location discovery:** term 32 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

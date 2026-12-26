@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 954</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,392</b></td>
+<td align="right"><b>6,393</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,497</b></td>
+<td align="right"><b>2,501</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -908,17 +908,17 @@
 | 266 | [Arthur Brugière](https://github.com/RoiArthurB) <sub>&#64;RoiArthurB</sub> | **35** | 61 | <sub>Null Island</sub> |
 | 267 | [Aidil Baihaqi](https://github.com/aidilbaihaqi) <sub>&#64;aidilbaihaqi</sub> | **35** | 53 | <sub>Bintan, Riau Island</sub> |
 | 268 | [Sofa](https://github.com/SlumberDemon) <sub>&#64;SlumberDemon</sub> | **35** | 42 | <sub>Sofa Island</sub> |
-| 269 | [Cameron Rye](https://github.com/cameronrye) <sub>&#64;cameronrye</sub> | **35** | 30 | <sub>Null Island</sub> |
-| 270 | [Obed Garcia](https://github.com/vlari) <sub>&#64;vlari</sub> | **35** | 29 | <sub>on a small Island</sub> |
-| 271 | [Derek Cash-Peterson](https://github.com/dcashpeterson) <sub>&#64;dcashpeterson</sub> | **35** | 24 | <sub>Reykjavik Iceland</sub> |
-| 272 | [Marinó](https://github.com/marinofranz) <sub>&#64;marinofranz</sub> | **35** | 9 | <sub>Hafnarfjörður, Iceland</sub> |
-| 273 | [mason](https://github.com/stitchesinstalled) <sub>&#64;stitchesinstalled</sub> | **35** | 2 | <sub>docks, party island</sub> |
-| 274 | [silvi](https://github.com/Gachadroid) <sub>&#64;Gachadroid</sub> | **35** | 0 | <sub>mainly near ponytown docks or i…</sub> |
-| 275 | [(𝔸)𝕕𝕞𝕚𝕟 ✧୧](https://github.com/Phos-IsAdmin) <sub>&#64;Phos-IsAdmin</sub> | **35** | 0 | <sub>library, island, or with friends</sub> |
-| 276 | [kXmb](https://github.com/z33ro-kxmb) <sub>&#64;z33ro-kxmb</sub> | **35** | 0 | <sub>Island of #####</sub> |
-| 277 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **34** | 145 | <sub>Reykjavík, Iceland</sub> |
-| 278 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **34** | 84 | <sub>Iceland, Reykyavik</sub> |
-| 279 | [Arnav Mehta](https://github.com/arnavmehta7) <sub>&#64;arnavmehta7</sub> | **34** | 40 | <sub>Island</sub> |
+| 269 | [Arnav Mehta](https://github.com/arnavmehta7) <sub>&#64;arnavmehta7</sub> | **35** | 41 | <sub>Island</sub> |
+| 270 | [Cameron Rye](https://github.com/cameronrye) <sub>&#64;cameronrye</sub> | **35** | 30 | <sub>Null Island</sub> |
+| 271 | [Obed Garcia](https://github.com/vlari) <sub>&#64;vlari</sub> | **35** | 29 | <sub>on a small Island</sub> |
+| 272 | [Derek Cash-Peterson](https://github.com/dcashpeterson) <sub>&#64;dcashpeterson</sub> | **35** | 24 | <sub>Reykjavik Iceland</sub> |
+| 273 | [Marinó](https://github.com/marinofranz) <sub>&#64;marinofranz</sub> | **35** | 9 | <sub>Hafnarfjörður, Iceland</sub> |
+| 274 | [mason](https://github.com/stitchesinstalled) <sub>&#64;stitchesinstalled</sub> | **35** | 2 | <sub>docks, party island</sub> |
+| 275 | [silvi](https://github.com/Gachadroid) <sub>&#64;Gachadroid</sub> | **35** | 0 | <sub>mainly near ponytown docks or i…</sub> |
+| 276 | [(𝔸)𝕕𝕞𝕚𝕟 ✧୧](https://github.com/Phos-IsAdmin) <sub>&#64;Phos-IsAdmin</sub> | **35** | 0 | <sub>library, island, or with friends</sub> |
+| 277 | [kXmb](https://github.com/z33ro-kxmb) <sub>&#64;z33ro-kxmb</sub> | **35** | 0 | <sub>Island of #####</sub> |
+| 278 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **34** | 145 | <sub>Reykjavík, Iceland</sub> |
+| 279 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **34** | 84 | <sub>Iceland, Reykyavik</sub> |
 | 280 | [boogs](https://github.com/boogsbunny) <sub>&#64;boogsbunny</sub> | **34** | 27 | <sub>Sky Island</sub> |
 | 281 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
 | 282 | [꣑୧ miché-sama](https://github.com/hetamyu) <sub>&#64;hetamyu</sub> | **34** | 1 | <sub>hetarea, party island</sub> |
@@ -1678,7 +1678,7 @@
 | Rhodes Island | 6 | ▍ | #70 <a href="https://github.com/AlvISsReimu">&#64;AlvISsReimu</a> |
 | Turtle Island | 6 | ▍ | #213 <a href="https://github.com/joshseyda">&#64;joshseyda</a> |
 | Canary Island | 6 | ▍ | #241 <a href="https://github.com/RubenZagon">&#64;RubenZagon</a> |
-| Reykjavik Iceland | 5 | ▍ | #271 <a href="https://github.com/dcashpeterson">&#64;dcashpeterson</a> |
+| Reykjavik Iceland | 5 | ▍ | #272 <a href="https://github.com/dcashpeterson">&#64;dcashpeterson</a> |
 | North Sentinel Island | 5 | ▍ | #417 <a href="https://github.com/emilydaemon">&#64;emilydaemon</a> |
 | Reykjavík Iceland | 4 | ▎ | #153 <a href="https://github.com/gusthavosouza">&#64;gusthavosouza</a> |
 
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,180 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 28 of 107 in round 1.
+- Organizations are excluded. 2,181 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 31 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

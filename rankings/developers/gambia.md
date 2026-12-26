@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mbaldeh1"><img src="https://avatars.githubusercontent.com/u/82321373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbaldeh1"><b>Muhammed Baldeh</b></a><br><sub>&#64;mbaldeh1</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">49</td>
 <td><sub>The Gambia</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ansuofficial"><img src="https://avatars.githubusercontent.com/u/135176526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ansuofficial"><b>Ansu</b></a><br><sub>&#64;ansuofficial</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">74</td>
 <td><sub>The Gambia</sub></td>
 </tr>

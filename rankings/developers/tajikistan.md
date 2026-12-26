@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TJ.json">JSON</a>
 
 </div>
 
@@ -759,7 +759,7 @@
 | 125 | [Yoqub Shoimardonov](https://github.com/Yoqubjon) <sub>&#64;Yoqubjon</sub> | **15** | 2 | <sub>Dushanbe, Tajikistan</sub> |
 | 126 | [Abdulmajid](https://github.com/ainizoda) <sub>&#64;ainizoda</sub> | **15** | 0 | <sub>Tajikistan</sub> |
 | 127 | [MrSukhrob96](https://github.com/MrSukhrob96) <sub>&#64;MrSukhrob96</sub> | **14** | 68 | <sub>Tajikistan</sub> |
-| 128 | [Komiljon Najmitdinov](https://github.com/nkomiljon) <sub>&#64;nkomiljon</sub> | **14** | 61 | <sub>Tajikistan</sub> |
+| 128 | [Komiljon Najmitdinov](https://github.com/nkomiljon) <sub>&#64;nkomiljon</sub> | **14** | 53 | <sub>Tajikistan</sub> |
 | 129 | [safarovitch&#95;jr](https://github.com/safarovitch) <sub>&#64;safarovitch</sub> | **14** | 46 | <sub>Tajikistan</sub> |
 | 130 | [Nurmuhamad1201](https://github.com/nurmuhamad1201) <sub>&#64;nurmuhamad1201</sub> | **14** | 41 | <sub>Dushanbe,Tajikistan</sub> |
 | 131 | [Khushdil Ikhtiyori](https://github.com/khushdil1201) <sub>&#64;khushdil1201</sub> | **14** | 32 | <sub>Dushanbe</sub> |

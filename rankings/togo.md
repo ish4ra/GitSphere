@@ -605,108 +605,108 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/giannloic16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannloic16/giannloic16"><b>giannloic16/giannloic16</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/leaderdoard"><b>kosher9/leaderdoard</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/tech_event"><b>kosher9/tech&#95;event</b></a><br><sub>A great event about new technologies and tech related products. This could be a good opportunity for you to build a big…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/try_gitflow"><b>kosher9/try&#95;gitflow</b></a><br><sub>A workaround on gitflow.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/paulpascal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulpascal/country_state_city"><b>paulpascal/country&#95;state&#95;city</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/RAMDISK-MAKER-SSHRD-FIXED-"><b>gsmadjaa05/RAMDISK-MAKER-SSHRD-FIXED-</b></a><br><sub>THIS SSHRD SHELL BASED SCRIPT WILL ALLOW YOU BUILD RAMDISK FILES FOR IDEVICES</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/HordRicJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HordRicJr/HordMaps"><b>HordRicJr/HordMaps</b></a><br><sub>HordMaps - A modern navigation app built with Flutter and powered by Azure Maps. Real-time GPS navigation, offline maps…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/AllDotPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AllDotPy/fake-shop"><b>AllDotPy/fake-shop</b></a><br><sub>🎯 FakeShop – A minimalist e-commerce showcase app built with Flet and FletX. 🛍️ Sell items like stickers, t-shirts, h…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/iCloudBypass_SDK"><b>gsmadjaa05/iCloudBypass&#95;SDK</b></a><br><sub>SDK to Bypass iCloud</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Is-Daouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Is-Daouda/is-Engine-Level-Editor"><b>Is-Daouda/is-Engine-Level-Editor</b></a><br><sub>Level Editor of the is::Engine Demo. This version is made for 35 years of Super Mario Bros!</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/lecodeur228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lecodeur228/rodiumai-laravel-sdk"><b>lecodeur228/rodiumai-laravel-sdk</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/starlabman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/starlabman/TradingView-Premium"><b>starlabman/TradingView-Premium</b></a><br><sub>TradingView Premium</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/DibeRebecca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DibeRebecca/TdevChallenge"><b>DibeRebecca/TdevChallenge</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/flutter_gem_linkedin_analyst"><b>Docteur-Parfait/flutter&#95;gem&#95;linkedin&#95;analyst</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/geekobueno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geekobueno/HikariFlix"><b>geekobueno/HikariFlix</b></a><br><sub>A free streaming app for anime and hentai</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/giannloic16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannloic16/giannloic16"><b>giannloic16/giannloic16</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 17 | ████████ | 258 | #16 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
 | JavaScript | 13 | ██████▏ | 216 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
-| No language detected | 13 | ██████▏ | 177 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
+| No language detected | 13 | ██████▏ | 176 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 294 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
 | TypeScript | 6 | ██▉ | 123 | #17 <a href="https://github.com/kof70/coolify-mcp-server">kof70/coolify-mcp-server</a> |
 | C++ | 6 | ██▉ | 77 | #28 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
@@ -750,7 +750,7 @@
 | GDScript | 1 | ▌ | 186 | #3 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
 | QML | 1 | ▌ | 73 | #5 <a href="https://github.com/Einswilli/KivymdStudio">Einswilli/KivymdStudio</a> |
 | R | 1 | ▌ | 13 | #46 <a href="https://github.com/gsmadjaa05/APPLE-A12-INJECTION">gsmadjaa05/APPLE-A12-INJECTION</a> |
-| C# | 1 | ▌ | 7 | #92 <a href="https://github.com/gsmadjaa05/iCloudBypass_SDK">gsmadjaa05/iCloudBypass&#95;SDK</a> |
+| C# | 1 | ▌ | 7 | #91 <a href="https://github.com/gsmadjaa05/iCloudBypass_SDK">gsmadjaa05/iCloudBypass&#95;SDK</a> |
 
 </details>
 

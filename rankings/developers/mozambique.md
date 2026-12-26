@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MZ.json">JSON</a>
 
 </div>
 
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/EACUAMBA"><img src="https://avatars.githubusercontent.com/u/68120258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EACUAMBA"><b>Edilson Alexandre Cuamba</b></a><br><sub>&#64;EACUAMBA</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">77</td>
-<td><sub>Maputo</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/ataidechilaule"><img src="https://avatars.githubusercontent.com/u/38621405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ataidechilaule"><b>Ataíde Chilaúle</b></a><br><sub>&#64;ataidechilaule</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">13</td>
 <td><sub>Mozambique Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/EACUAMBA"><img src="https://avatars.githubusercontent.com/u/68120258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EACUAMBA"><b>Edilson Alexandre Cuamba</b></a><br><sub>&#64;EACUAMBA</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">77</td>
+<td><sub>Maputo</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1679,7 +1679,7 @@
 | Maputo Mozambique | 5 | ▏ | #337 <a href="https://github.com/Denilson87">&#64;Denilson87</a> |
 | Mozambique - Maputo | 5 | ▏ | #576 <a href="https://github.com/CauaAlfa">&#64;CauaAlfa</a> |
 | Mozambique-Maputo | 4 | ▏ | #340 <a href="https://github.com/KelvenBango">&#64;KelvenBango</a> |
-| Mozambique Maputo | 3 | ▏ | #74 <a href="https://github.com/ataidechilaule">&#64;ataidechilaule</a> |
+| Mozambique Maputo | 3 | ▏ | #73 <a href="https://github.com/ataidechilaule">&#64;ataidechilaule</a> |
 | Cidade de Nampula | 3 | ▏ | #186 <a href="https://github.com/Ytsixx">&#64;Ytsixx</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,742 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,734 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 26 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

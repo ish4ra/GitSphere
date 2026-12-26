@@ -836,6 +836,15 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/elomagboka"><img src="https://avatars.githubusercontent.com/u/223946277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elomagboka"><b>Elom Atsou AGBOKA</b></a><br><sub>&#64;elomagboka · 1 followers</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">93</td>
+<td align="right">31</td>
+<td align="right">5</td>
+<td align="right">102</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/jeremi-24"><img src="https://avatars.githubusercontent.com/u/174342564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremi-24"><b>Jérémie Ekoué</b></a><br><sub>&#64;jeremi-24 · 3 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">215</td>
@@ -844,22 +853,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/elisco-latour"><img src="https://avatars.githubusercontent.com/u/7362692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisco-latour"><b>Eli</b></a><br><sub>&#64;elisco-latour · 11 followers</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">191</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/elomagboka"><img src="https://avatars.githubusercontent.com/u/223946277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elomagboka"><b>Elom Atsou AGBOKA</b></a><br><sub>&#64;elomagboka · 1 followers</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">88</td>
-<td align="right">31</td>
-<td align="right">5</td>
-<td align="right">102</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -951,10 +951,10 @@
 | 115 | [Yao Gervais Amoah](https://github.com/gervais-amoah) <sub>&#64;gervais-amoah</sub> | **179** | 155 | 13 | 1 | 0 |
 | 116 | [hèzou BEKE](https://github.com/hezouBeke) <sub>&#64;hezouBeke</sub> | **177** | 169 | 5 | 0 | 0 |
 | 117 | [SOGLO E. Abel](https://github.com/MONSIEUR-RBG) <sub>&#64;MONSIEUR-RBG</sub> | **177** | 157 | 2 | 0 | 0 |
-| 118 | [Godwin AGBEMADOKPONOU](https://github.com/Godark14) <sub>&#64;Godark14</sub> | **175** | 139 | 17 | 0 | 0 |
-| 119 | [BlessCode](https://github.com/AYEDJE) <sub>&#64;AYEDJE</sub> | **174** | 172 | 0 | 0 | 0 |
-| 120 | [Esso](https://github.com/EssoToni) <sub>&#64;EssoToni</sub> | **171** | 158 | 0 | 0 | 0 |
-| 121 | [Komi Rodrigue KOUDAKPO](https://github.com/Rodrigue-k) <sub>&#64;Rodrigue-k</sub> | **168** | 145 | 3 | 0 | 0 |
+| 118 | [Esso](https://github.com/EssoToni) <sub>&#64;EssoToni</sub> | **175** | 162 | 0 | 0 | 0 |
+| 119 | [Godwin AGBEMADOKPONOU](https://github.com/Godark14) <sub>&#64;Godark14</sub> | **175** | 139 | 17 | 0 | 0 |
+| 120 | [BlessCode](https://github.com/AYEDJE) <sub>&#64;AYEDJE</sub> | **174** | 172 | 0 | 0 | 0 |
+| 121 | [Komi Rodrigue KOUDAKPO](https://github.com/Rodrigue-k) <sub>&#64;Rodrigue-k</sub> | **174** | 151 | 3 | 0 | 0 |
 | 122 | [guinwogbegno koffi](https://github.com/70-DIDIER) <sub>&#64;70-DIDIER</sub> | **167** | 138 | 2 | 0 | 0 |
 | 123 | [irin](https://github.com/lecodeur228) <sub>&#64;lecodeur228</sub> | **167** | 114 | 22 | 1 | 1 |
 | 124 | [KOUMEKPO Rodrigue](https://github.com/koumekpoablam3-ux) <sub>&#64;koumekpoablam3-ux</sub> | **166** | 146 | 1 | 0 | 0 |
@@ -1763,7 +1763,7 @@
 | 4 | [Amouzougan Kangni Juvanio](https://github.com/boboPrem1) <sub>&#64;boboPrem1</sub> | **134** | #18 |
 | 5 | [Samuel Nova](https://github.com/Nova2026-graphik) <sub>&#64;Nova2026-graphik</sub> | **126** | #14 |
 | 6 | [Michael Olalekan](https://github.com/JsOptimizer) <sub>&#64;JsOptimizer</sub> | **120** | #82 |
-| 7 | [Elom Atsou AGBOKA](https://github.com/elomagboka) <sub>&#64;elomagboka</sub> | **102** | #93 |
+| 7 | [Elom Atsou AGBOKA](https://github.com/elomagboka) <sub>&#64;elomagboka</sub> | **102** | #91 |
 | 8 | [Jules Zhou](https://github.com/iruzen-dono) <sub>&#64;iruzen-dono</sub> | **96** | #15 |
 | 9 | [Taas S. Ekpaye](https://github.com/woueziou) <sub>&#64;woueziou</sub> | **96** | #23 |
 | 10 | [ASSOUN Akomagni](https://github.com/HordRicJr) <sub>&#64;HordRicJr</sub> | **47** | #37 |

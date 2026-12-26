@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../south-georgia-south-sandwich-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
+| <a href="../south-georgia-south-sandwich-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 16</sub> | <a href="../contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GS.json">JSON</a>
 
 </div>
 
@@ -108,20 +108,27 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/trapia-ui"><img src="https://avatars.githubusercontent.com/u/299917502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trapia-ui"><b>Astre0n</b></a><br><sub>&#64;trapia-ui</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Géorgie du Sud et les Îles Sandwich du Sud</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/Ienaella"><img src="https://avatars.githubusercontent.com/u/25495904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ienaella"><b>Iena</b></a><br><sub>&#64;Ienaella</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>South Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/lpr-587"><img src="https://avatars.githubusercontent.com/u/79888912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lpr-587"><b>lpr-587</b></a><br><sub>&#64;lpr-587</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>South Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/MrTennessee"><img src="https://avatars.githubusercontent.com/u/11378709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrTennessee"><b>Robert</b></a><br><sub>&#64;MrTennessee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -135,7 +142,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 15 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 16 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

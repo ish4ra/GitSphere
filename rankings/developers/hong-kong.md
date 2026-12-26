@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>10,831</b></td>
-<td align="right">153</td>
+<td align="right"><b>10,882</b></td>
+<td align="right">154</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yujincheng08"><b>LoveSy</b></a><br><sub>&#64;yujincheng08</sub></td>
-<td align="right"><b>5,878</b></td>
+<td align="right"><b>5,881</b></td>
 <td align="right">124</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/roboticcam"><img src="https://avatars.githubusercontent.com/u/13326498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticcam"><b>Prof Richard Xu 徐亦达教授</b></a><br><sub>&#64;roboticcam</sub></td>
-<td align="right"><b>5,515</b></td>
+<td align="right"><b>5,514</b></td>
 <td align="right">17</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/hunkim"><img src="https://avatars.githubusercontent.com/u/901975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunkim"><b>Sung Kim</b></a><br><sub>&#64;hunkim</sub></td>
 <td align="right"><b>4,068</b></td>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/byoungd"><img src="https://avatars.githubusercontent.com/u/16145783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byoungd"><b>韩先凯 法海不懂AI</b></a><br><sub>&#64;byoungd</sub></td>
-<td align="right"><b>3,179</b></td>
+<td align="right"><b>3,180</b></td>
 <td align="right">17</td>
 <td><sub>香港</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bdamcoin"><img src="https://avatars.githubusercontent.com/u/55434315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdamcoin"><b>bdamcoin</b></a><br><sub>&#64;bdamcoin</sub></td>
-<td align="right"><b>2,427</b></td>
+<td align="right"><b>2,426</b></td>
 <td align="right">0</td>
 <td><sub>hong kong</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsoncodehk"><b>Johnson Chu</b></a><br><sub>&#64;johnsoncodehk</sub></td>
 <td align="right"><b>1,738</b></td>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,389 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

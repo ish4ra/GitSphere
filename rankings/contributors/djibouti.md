@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/hamoudabass"><img src="https://avatars.githubusercontent.com/u/137313862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoudabass"><b>Hamoud Abass</b></a><br><sub>&#64;hamoudabass · 11 followers</sub></td>
+<td><a href="https://github.com/hamoudabass"><img src="https://avatars.githubusercontent.com/u/137313862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoudabass"><b>Hamoud Abass</b></a><br><sub>&#64;hamoudabass · 9 followers</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">272</td>
 <td align="right">0</td>

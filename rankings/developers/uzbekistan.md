@@ -764,10 +764,10 @@
 | 130 | [Xaitov Ozodbek](https://github.com/Ordo-xsenos) <sub>&#64;Ordo-xsenos</sub> | **103** | 12 | <sub>Tashkent, Uzbekistan</sub> |
 | 131 | [Azizbek Nayimov](https://github.com/nayimov747) <sub>&#64;nayimov747</sub> | **103** | 10 | <sub>Bukhara, Uzbekistan</sub> |
 | 132 | [Izzat Khudoyberganov](https://github.com/izzat-khudoyberganov) <sub>&#64;izzat-khudoyberganov</sub> | **101** | 78 | <sub>Uzbekistan</sub> |
-| 133 | [𓊈 𝗞𝗮𝗺𝗼𝗹𝗯𝗲𝗸 𓊉](https://github.com/orgkamolbek) <sub>&#64;orgkamolbek</sub> | **101** | 20 | <sub>Uzbekistan, Xorazm, Xonqa📍</sub> |
-| 134 | [Sukhrob Khakimov](https://github.com/sukhrobkhakimov) <sub>&#64;sukhrobkhakimov</sub> | **101** | 10 | <sub>Tashkent, Uzbekistan</sub> |
-| 135 | [Alisher Musurmonov](https://github.com/Alisher778) <sub>&#64;Alisher778</sub> | **100** | 89 | <sub>Jizzakh, Uzbekistan</sub> |
-| 136 | [Bekzod Raximov](https://github.com/bekzod818) <sub>&#64;bekzod818</sub> | **100** | 53 | <sub>Showot, Khorezm / Tashkent, Uzb…</sub> |
+| 133 | [Sukhrob Khakimov](https://github.com/sukhrobkhakimov) <sub>&#64;sukhrobkhakimov</sub> | **101** | 10 | <sub>Tashkent, Uzbekistan</sub> |
+| 134 | [Alisher Musurmonov](https://github.com/Alisher778) <sub>&#64;Alisher778</sub> | **100** | 89 | <sub>Jizzakh, Uzbekistan</sub> |
+| 135 | [Bekzod Raximov](https://github.com/bekzod818) <sub>&#64;bekzod818</sub> | **100** | 53 | <sub>Showot, Khorezm / Tashkent, Uzb…</sub> |
+| 136 | [𓊈 𝗞𝗮𝗺𝗼𝗹𝗯𝗲𝗸 𓊉](https://github.com/orgkamolbek) <sub>&#64;orgkamolbek</sub> | **100** | 20 | <sub>Uzbekistan, Xorazm, Xonqa📍</sub> |
 | 137 | [Doniyorbek Tursunov](https://github.com/frontendoniyorbek) <sub>&#64;frontendoniyorbek</sub> | **99** | 143 | <sub>Uzbekistan Toshkent</sub> |
 | 138 | [Abdusamad](https://github.com/sevbo2003) <sub>&#64;sevbo2003</sub> | **99** | 50 | <sub>Uzbekistan</sub> |
 | 139 | [Shukrullo Turgunov](https://github.com/vodiylik) <sub>&#64;vodiylik</sub> | **98** | 52 | <sub>Andijan, Uzbekistan</sub> |
@@ -1679,7 +1679,7 @@
 | Uzbekistan Namangan | 5 | ▏ | #191 <a href="https://github.com/Kasimov-Muhammad7">&#64;Kasimov-Muhammad7</a> |
 | Urgench | 4 | ▏ | #338 <a href="https://github.com/amiryusupov">&#64;amiryusupov</a> |
 | Uzbekistan Toshkent | 3 | ▏ | #121 <a href="https://github.com/themusharraf">&#64;themusharraf</a> |
-| Jizzakh | 3 | ▏ | #135 <a href="https://github.com/Alisher778">&#64;Alisher778</a> |
+| Jizzakh | 3 | ▏ | #134 <a href="https://github.com/Alisher778">&#64;Alisher778</a> |
 | Uzbekistan Fergana | 3 | ▏ | #151 <a href="https://github.com/Abdumajidov2005">&#64;Abdumajidov2005</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

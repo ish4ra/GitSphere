@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">312</td>
-<td><sub>Arcturus</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/skyridertk"><img src="https://avatars.githubusercontent.com/u/18192375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyridertk"><b>Tanaka I Kahwai</b></a><br><sub>&#64;skyridertk</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">46</td>
 <td><sub>Harare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">312</td>
+<td><sub>Arcturus</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,191 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 56 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

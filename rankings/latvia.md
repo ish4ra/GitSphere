@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/aivarsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aivarsk/scrapy-proxies"><b>aivarsk/scrapy-proxies</b></a><br><sub>Random proxy middleware for Scrapy</sub></td>
-<td align="right"><b>1,665</b></td>
+<td align="right"><b>1,663</b></td>
 <td align="right">417</td>
 <td>Python</td>
 </tr>

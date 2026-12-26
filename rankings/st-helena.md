@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;131 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;132 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
 
 </div>
 
@@ -115,45 +115,45 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/openprojectlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App"><b>openprojectlabs/Feasitly-Open-Project-Recipe-App</b></a><br><sub>Cleaned and organized with GitUpload</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/bitomaxsp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitomaxsp/pflogd"><b>bitomaxsp/pflogd</b></a><br><sub>PF logger for macOS</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/declued.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/declued/upl-py"><b>declued/upl-py</b></a><br><sub>UPL Compiler in Python</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/agrometeorologia"><b>fcoliveira-utfpr/agrometeorologia</b></a><br><sub>Estes códigos são relacionados aos procedimentos realizados na área de AGROMETEOROLOGIA do Curso de Agronomia, da UTFPR…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/lamiautfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamiautfpr/GTI01-2020---Site-LAMIA"><b>lamiautfpr/GTI01-2020---Site-LAMIA</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/openprojectlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openprojectlabs/AI-Editor-Pro-Open-Project"><b>openprojectlabs/AI-Editor-Pro-Open-Project</b></a><br><sub>Cleaned and organized with GitUpload</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/openprojectlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App"><b>openprojectlabs/Feasitly-Open-Project-Recipe-App</b></a><br><sub>Cleaned and organized with GitUpload</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -735,15 +735,15 @@
 | Python | 20 | ████████ | 21 | #3 <a href="https://github.com/lamiautfpr/IC02-2019-Painel-de-Dados-Covid19">lamiautfpr/IC02-2019-Painel-de-Dados-Co…</a> |
 | No language detected | 19 | ███████▋ | 6 | #8 <a href="https://github.com/radshiny1992/contrib-pool-3-220">radshiny1992/contrib-pool-3-220</a> |
 | C# | 17 | ██████▊ | 66 | #1 <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api">Gabegi/entity-framework-core-repository…</a> |
-| Jupyter Notebook | 14 | █████▋ | 5 | #16 <a href="https://github.com/fcoliveira-utfpr/agrometeorologia">fcoliveira-utfpr/agrometeorologia</a> |
+| Jupyter Notebook | 14 | █████▋ | 5 | #17 <a href="https://github.com/fcoliveira-utfpr/agrometeorologia">fcoliveira-utfpr/agrometeorologia</a> |
 | HCL | 8 | ███▎ | 7 | #10 <a href="https://github.com/Gabegi/azure-apim-terraform-module">Gabegi/azure-apim-terraform-module</a> |
-| TypeScript | 5 | ██ | 4 | #17 <a href="https://github.com/lamiautfpr/GTI01-2020---Site-LAMIA">lamiautfpr/GTI01-2020---Site-LAMIA</a> |
-| HTML | 3 | █▎ | 2 | #19 <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App">openprojectlabs/Feasitly-Open-Project-R…</a> |
+| TypeScript | 5 | ██ | 4 | #18 <a href="https://github.com/lamiautfpr/GTI01-2020---Site-LAMIA">lamiautfpr/GTI01-2020---Site-LAMIA</a> |
+| HTML | 3 | █▎ | 3 | #14 <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App">openprojectlabs/Feasitly-Open-Project-R…</a> |
 | C++ | 2 | ▊ | 4 | #12 <a href="https://github.com/declued/upl">declued/upl</a> |
-| C | 2 | ▊ | 3 | #14 <a href="https://github.com/bitomaxsp/pflogd">bitomaxsp/pflogd</a> |
+| C | 2 | ▊ | 3 | #15 <a href="https://github.com/bitomaxsp/pflogd">bitomaxsp/pflogd</a> |
 | JavaScript | 2 | ▊ | 0 | #59 <a href="https://github.com/divineubg/indiantrucksimulator-fork">divineubg/indiantrucksimulator-fork</a> |
 | TeX | 1 | ▍ | 9 | #5 <a href="https://github.com/lamiautfpr/TCC-Latex-COCIC-UTFPR-SH">lamiautfpr/TCC-Latex-COCIC-UTFPR-SH</a> |
-| CSS | 1 | ▍ | 2 | #18 <a href="https://github.com/openprojectlabs/AI-Editor-Pro-Open-Project">openprojectlabs/AI-Editor-Pro-Open-Proj…</a> |
+| CSS | 1 | ▍ | 2 | #19 <a href="https://github.com/openprojectlabs/AI-Editor-Pro-Open-Project">openprojectlabs/AI-Editor-Pro-Open-Proj…</a> |
 | Dockerfile | 1 | ▍ | 1 | #33 <a href="https://github.com/openprojectlabs/openproject-ai-coding">openprojectlabs/openproject-ai-coding</a> |
 | Kotlin | 1 | ▍ | 1 | #20 <a href="https://github.com/lamiautfpr/CLB01-2021---Reconhecimento-e-Classificao-de-Produtos-de-Varejo">lamiautfpr/CLB01-2021---Reconhecimento-…</a> |
 | CMake | 1 | ▍ | 0 | #45 <a href="https://github.com/bitomaxsp/avr-gcc-cmake-toolchain">bitomaxsp/avr-gcc-cmake-toolchain</a> |

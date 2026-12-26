@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/stan8086"><img src="https://avatars.githubusercontent.com/u/154884797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stan8086"><b>Jose Rodríguez</b></a><br><sub>&#64;stan8086</sub></td>
-<td align="right"><b>3,788</b></td>
+<td align="right"><b>3,787</b></td>
 <td align="right">13</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deromafilossali"><img src="https://avatars.githubusercontent.com/u/87487520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deromafilossali"><b>Rodrigo</b></a><br><sub>&#64;deromafilossali</sub></td>
-<td align="right"><b>2,285</b></td>
+<td align="right"><b>2,283</b></td>
 <td align="right">2</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sergiornelas"><img src="https://avatars.githubusercontent.com/u/42797252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiornelas"><b>Sergio Ornelas</b></a><br><sub>&#64;sergiornelas</sub></td>
-<td align="right"><b>1,472</b></td>
+<td align="right"><b>1,471</b></td>
 <td align="right">26</td>
 <td><sub>Guadalajara, Mexico</sub></td>
 </tr>
@@ -1075,12 +1075,12 @@
 | 433 | [Andres Araujo](https://github.com/andresaraujo) <sub>&#64;andresaraujo</sub> | **102** | 99 | <sub>Mexico</sub> |
 | 434 | [Eduardo](https://github.com/wero1414) <sub>&#64;wero1414</sub> | **102** | 64 | <sub>Mex</sub> |
 | 435 | [Mark Tellez](https://github.com/marktellez) <sub>&#64;marktellez</sub> | **102** | 9 | <sub>CDMX, Mexico</sub> |
-| 436 | [Juan Glez](https://github.com/SirJohn72-script) <sub>&#64;SirJohn72-script</sub> | **101** | 36 | <sub>CDMX</sub> |
-| 437 | [Jesús Castro](https://github.com/jcstr) <sub>&#64;jcstr</sub> | **101** | 24 | <sub>Jalisco, México</sub> |
-| 438 | [Guillermo Campos Salas](https://github.com/Meitos24) <sub>&#64;Meitos24</sub> | **101** | 9 | <sub>Puebla, Mexico</sub> |
-| 439 | [Dante Castelán Carpinteyro](https://github.com/dantecc10) <sub>&#64;dantecc10</sub> | **100** | 108 | <sub>Puebla, Puebla.</sub> |
-| 440 | [Benjamin Oliva Vazquez](https://github.com/benjov) <sub>&#64;benjov</sub> | **100** | 91 | <sub>México City</sub> |
-| 441 | [Jasiel Guillén](https://github.com/Darkensses) <sub>&#64;Darkensses</sub> | **100** | 51 | <sub>Torreón, COAH, MX</sub> |
+| 436 | [Dante Castelán Carpinteyro](https://github.com/dantecc10) <sub>&#64;dantecc10</sub> | **101** | 108 | <sub>Puebla, Puebla.</sub> |
+| 437 | [Juan Glez](https://github.com/SirJohn72-script) <sub>&#64;SirJohn72-script</sub> | **101** | 36 | <sub>CDMX</sub> |
+| 438 | [Jesús Castro](https://github.com/jcstr) <sub>&#64;jcstr</sub> | **101** | 24 | <sub>Jalisco, México</sub> |
+| 439 | [Benjamin Oliva Vazquez](https://github.com/benjov) <sub>&#64;benjov</sub> | **100** | 91 | <sub>México City</sub> |
+| 440 | [Jasiel Guillén](https://github.com/Darkensses) <sub>&#64;Darkensses</sub> | **100** | 51 | <sub>Torreón, COAH, MX</sub> |
+| 441 | [Guillermo Campos Salas](https://github.com/Meitos24) <sub>&#64;Meitos24</sub> | **100** | 9 | <sub>Puebla, Mexico</sub> |
 | 442 | [jpe230](https://github.com/Jpe230) <sub>&#64;Jpe230</sub> | **99** | 89 | <sub>Mexico</sub> |
 | 443 | [Pablo Tiscornia](https://github.com/pablotis) <sub>&#64;pablotis</sub> | **99** | 37 | <sub>Ciudad de México, México</sub> |
 | 444 | [Iram Martinez Lamas](https://github.com/IramML) <sub>&#64;IramML</sub> | **99** | 27 | <sub>Coahuila, México</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

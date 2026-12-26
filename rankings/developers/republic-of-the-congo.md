@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Shadow8021"><img src="https://avatars.githubusercontent.com/u/116173539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadow8021"><b>Red&#95;Sh&#64;dow</b></a><br><sub>&#64;Shadow8021</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">21</td>
 <td><sub>Congo, brazzaville</sub></td>
 </tr>
@@ -353,59 +353,59 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/destino92"><img src="https://avatars.githubusercontent.com/u/11931357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/destino92"><b>Destino Dello</b></a><br><sub>&#64;destino92</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">99</td>
+<td><sub>CONGO Brazzaville</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Espoir-Loem"><b>Espoir LOEMBA</b></a><br><sub>&#64;Espoir-Loem</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">78</td>
 <td><sub>R.Congo, Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/InefableKoumba"><img src="https://avatars.githubusercontent.com/u/76625159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InefableKoumba"><b>Inefable KOUMBA</b></a><br><sub>&#64;InefableKoumba</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">47</td>
 <td><sub>Republic Of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">37</td>
 <td><sub>Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Codeur-Omniscient"><img src="https://avatars.githubusercontent.com/u/137302651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Codeur-Omniscient"><b>Anthony Dorian</b></a><br><sub>&#64;Codeur-Omniscient</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Brazzaville - Congo</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/danielkatoro"><img src="https://avatars.githubusercontent.com/u/76247018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkatoro"><b>Daniel Katoro</b></a><br><sub>&#64;danielkatoro</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">31</td>
 <td><sub>Goma; Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/mbo2olivier"><img src="https://avatars.githubusercontent.com/u/6231735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbo2olivier"><b>Olivier M. Mukadi</b></a><br><sub>&#64;mbo2olivier</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Kinshasa - R.D.Congo</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/CapSylar"><img src="https://avatars.githubusercontent.com/u/65084960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CapSylar"><b>CapSylar</b></a><br><sub>&#64;CapSylar</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td><sub>Congo</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/destino92"><img src="https://avatars.githubusercontent.com/u/11931357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/destino92"><b>Destino Dello</b></a><br><sub>&#64;destino92</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">99</td>
-<td><sub>CONGO Brazzaville</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1674,7 +1674,7 @@
 | Kinshasa | 32 | █ | #27 <a href="https://github.com/Kingcedloga">&#64;Kingcedloga</a> |
 | République du Congo | 16 | ▌ | #76 <a href="https://github.com/IMANA47">&#64;IMANA47</a> |
 | Goma | 15 | ▌ | #11 <a href="https://github.com/herilion">&#64;herilion</a> |
-| Republic of Congo | 15 | ▌ | #49 <a href="https://github.com/InefableKoumba">&#64;InefableKoumba</a> |
+| Republic of Congo | 15 | ▌ | #50 <a href="https://github.com/InefableKoumba">&#64;InefableKoumba</a> |
 | Pointe Noire | 15 | ▌ | #231 <a href="https://github.com/placide242">&#64;placide242</a> |
 | Lubumbashi | 12 | ▍ | #33 <a href="https://github.com/nathanbangwa243">&#64;nathanbangwa243</a> |
 | Brazzaville Congo | 10 | ▍ | #89 <a href="https://github.com/SedeoLeos">&#64;SedeoLeos</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;67k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GH.json">JSON</a>
 
 </div>
 
@@ -808,18 +808,18 @@
 | 174 | [Samuel Etsiakoh](https://github.com/baiden) <sub>&#64;baiden</sub> | **90** | 47 | <sub>Accra, Ghana</sub> |
 | 175 | [Shadrack Darku](https://github.com/shaddydevops) <sub>&#64;shaddydevops</sub> | **89** | 139 | <sub>Ghana, Accra</sub> |
 | 176 | [Joseph Nii Lante Lamptey](https://github.com/niiwade) <sub>&#64;niiwade</sub> | **87** | 178 | <sub>Accra - Ghana</sub> |
-| 177 | [John Kpordje](https://github.com/Outkarm) <sub>&#64;Outkarm</sub> | **87** | 73 | <sub>Accra, Ghana</sub> |
-| 178 | [Nana Kwadwo](https://github.com/bxffour) <sub>&#64;bxffour</sub> | **87** | 38 | <sub>Accra, Ghana</sub> |
-| 179 | [Christ Erzane Ackah](https://github.com/Erzane) <sub>&#64;Erzane</sub> | **87** | 0 | <sub>Nzema-Aiyinase ,Ghana</sub> |
-| 180 | [Bebli](https://github.com/beblicarl) <sub>&#64;beblicarl</sub> | **86** | 91 | <sub>Ghana</sub> |
-| 181 | [Desmond Owusu Ansah](https://github.com/Owusu-Desmond) <sub>&#64;Owusu-Desmond</sub> | **86** | 79 | <sub>Ghana/western-North-Region/sefw…</sub> |
-| 182 | [ernest opoku-kwarteng](https://github.com/ernest19) <sub>&#64;ernest19</sub> | **86** | 21 | <sub>ACCRA GHANA</sub> |
-| 183 | [Konadu Akwasi Akuoko](https://github.com/Konadu-Akwasi-Akuoko) <sub>&#64;Konadu-Akwasi-Akuoko</sub> | **85** | 89 | <sub>Ghana</sub> |
-| 184 | [Victor Eglein-Komlah](https://github.com/komlahv) <sub>&#64;komlahv</sub> | **85** | 67 | <sub>Ghana</sub> |
-| 185 | [Nicholas Ayim Yaw Yirenkyi (NAYY)](https://github.com/Nicholas-Ayim) <sub>&#64;Nicholas-Ayim</sub> | **85** | 32 | <sub>GHANA</sub> |
-| 186 | [Shadrack Ankomahene](https://github.com/Ankomahene) <sub>&#64;Ankomahene</sub> | **84** | 110 | <sub>Accra - Ghana</sub> |
-| 187 | [Brian Newton](https://github.com/CozyBrian) <sub>&#64;CozyBrian</sub> | **84** | 82 | <sub>Accra, Ghana</sub> |
-| 188 | [Emmanuel Adom](https://github.com/Emmanuel-Adom) <sub>&#64;Emmanuel-Adom</sub> | **84** | 81 | <sub>Ghana</sub> |
+| 177 | [Nana Kwadwo](https://github.com/bxffour) <sub>&#64;bxffour</sub> | **87** | 38 | <sub>Accra, Ghana</sub> |
+| 178 | [Christ Erzane Ackah](https://github.com/Erzane) <sub>&#64;Erzane</sub> | **87** | 0 | <sub>Nzema-Aiyinase ,Ghana</sub> |
+| 179 | [Bebli](https://github.com/beblicarl) <sub>&#64;beblicarl</sub> | **86** | 91 | <sub>Ghana</sub> |
+| 180 | [Desmond Owusu Ansah](https://github.com/Owusu-Desmond) <sub>&#64;Owusu-Desmond</sub> | **86** | 79 | <sub>Ghana/western-North-Region/sefw…</sub> |
+| 181 | [ernest opoku-kwarteng](https://github.com/ernest19) <sub>&#64;ernest19</sub> | **86** | 21 | <sub>ACCRA GHANA</sub> |
+| 182 | [Konadu Akwasi Akuoko](https://github.com/Konadu-Akwasi-Akuoko) <sub>&#64;Konadu-Akwasi-Akuoko</sub> | **85** | 89 | <sub>Ghana</sub> |
+| 183 | [Victor Eglein-Komlah](https://github.com/komlahv) <sub>&#64;komlahv</sub> | **85** | 67 | <sub>Ghana</sub> |
+| 184 | [Nicholas Ayim Yaw Yirenkyi (NAYY)](https://github.com/Nicholas-Ayim) <sub>&#64;Nicholas-Ayim</sub> | **85** | 32 | <sub>GHANA</sub> |
+| 185 | [Shadrack Ankomahene](https://github.com/Ankomahene) <sub>&#64;Ankomahene</sub> | **84** | 110 | <sub>Accra - Ghana</sub> |
+| 186 | [Brian Newton](https://github.com/CozyBrian) <sub>&#64;CozyBrian</sub> | **84** | 82 | <sub>Accra, Ghana</sub> |
+| 187 | [Emmanuel Adom](https://github.com/Emmanuel-Adom) <sub>&#64;Emmanuel-Adom</sub> | **84** | 81 | <sub>Ghana</sub> |
+| 188 | [John Kpordje](https://github.com/Outkarm) <sub>&#64;Outkarm</sub> | **84** | 73 | <sub>Accra, Ghana</sub> |
 | 189 | [Matthew Oduamafu](https://github.com/Matthew-Oduamafu) <sub>&#64;Matthew-Oduamafu</sub> | **84** | 61 | <sub>Berekusu, Ghana</sub> |
 | 190 | [Kwesi Dadson](https://github.com/blitzblade) <sub>&#64;blitzblade</sub> | **84** | 56 | <sub>Tema - Ghana</sub> |
 | 191 | [Kofi Ramos](https://github.com/iamkarsoft) <sub>&#64;iamkarsoft</sub> | **84** | 22 | <sub>Accra, Ghana</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,385 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

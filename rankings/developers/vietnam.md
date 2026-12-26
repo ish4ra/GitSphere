@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/trinhminhtriet"><img src="https://avatars.githubusercontent.com/u/1650997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinhminhtriet"><b>Triet Trinh</b></a><br><sub>&#64;trinhminhtriet</sub></td>
-<td align="right"><b>7,485</b></td>
+<td align="right"><b>7,484</b></td>
 <td align="right">97</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/tulna07"><img src="https://avatars.githubusercontent.com/u/72339711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulna07"><b>Tu Le</b></a><br><sub>&#64;tulna07</sub></td>
-<td align="right"><b>4,522</b></td>
+<td align="right"><b>4,520</b></td>
 <td align="right">39</td>
 <td><sub>Ho Chi Minh City, Vietnam</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/trungdq88"><img src="https://avatars.githubusercontent.com/u/4214509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trungdq88"><b>Tony Dinh</b></a><br><sub>&#64;trungdq88</sub></td>
-<td align="right"><b>2,171</b></td>
+<td align="right"><b>2,172</b></td>
 <td align="right">184</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxrave-dev"><b>Nguyễn Đức Tuấn Minh</b></a><br><sub>&#64;maxrave-dev</sub></td>
-<td align="right"><b>1,794</b></td>
+<td align="right"><b>1,798</b></td>
 <td align="right">50</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/huanchain"><img src="https://avatars.githubusercontent.com/u/13021427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huanchain"><b>Huan Capital</b></a><br><sub>&#64;huanchain</sub></td>
-<td align="right"><b>1,414</b></td>
+<td align="right"><b>1,447</b></td>
 <td align="right">188</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -1115,7 +1115,7 @@
 | 473 | [Tuan Anh Nguyen Dang](https://github.com/taprosoft) <sub>&#64;taprosoft</sub> | **101** | 11 | <sub>Vietnam</sub> |
 | 474 | [phan tan dat](https://github.com/dat5111992) <sub>&#64;dat5111992</sub> | **101** | 6 | <sub>vietnam</sub> |
 | 475 | [tridinh](https://github.com/ledinhtri97) <sub>&#64;ledinhtri97</sub> | **100** | 93 | <sub>Da Nang City</sub> |
-| 476 | [Victor Tran](https://github.com/baysao) <sub>&#64;baysao</sub> | **100** | 75 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 476 | [Victor Tran](https://github.com/baysao) <sub>&#64;baysao</sub> | **100** | 76 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 477 | [VU HOANG ANH](https://github.com/VHAE04) <sub>&#64;VHAE04</sub> | **100** | 55 | <sub>HANOI</sub> |
 | 478 | [Hoàng Ngọc Dung](https://github.com/giunzz) <sub>&#64;giunzz</sub> | **100** | 27 | <sub>Việt Nam</sub> |
 | 479 | [Toan Ha](https://github.com/toanhv0x5e) <sub>&#64;toanhv0x5e</sub> | **100** | 8 | <sub>HCMC, Vietnam</sub> |
@@ -1649,13 +1649,13 @@
 | 991 | [Cheslav Zhuravsky](https://github.com/cheslav-zhur) <sub>&#64;cheslav-zhur</sub> | **48** | 110 | <sub>Da Nang, Vietnam 🇻🇳</sub> |
 | 992 | [Phong Ho](https://github.com/phonght32) <sub>&#64;phonght32</sub> | **48** | 107 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 993 | [Thủy Phước Thịnh](https://github.com/thuyphuocthinh) <sub>&#64;thuyphuocthinh</sub> | **48** | 78 | <sub>Vietnam</sub> |
-| 994 | [Clearlove7](https://github.com/tuongclearlove7) <sub>&#64;tuongclearlove7</sub> | **48** | 66 | <sub>DaNang city - VietNam</sub> |
-| 995 | [tadhg](https://github.com/riordant) <sub>&#64;riordant</sub> | **48** | 52 | <sub>Hanoi, Vietnam</sub> |
-| 996 | [Sang Ngo](https://github.com/sngo25) <sub>&#64;sngo25</sub> | **48** | 50 | <sub>Hanoi, Vietnam</sub> |
-| 997 | [Philip Phuc Nguyen](https://github.com/npvn) <sub>&#64;npvn</sub> | **48** | 34 | <sub>Vietnam</sub> |
-| 998 | [Phat Pham](https://github.com/phatpham9) <sub>&#64;phatpham9</sub> | **48** | 30 | <sub>Vietnam</sub> |
-| 999 | [Cong Nguyen](https://github.com/chicong065) <sub>&#64;chicong065</sub> | **48** | 21 | <sub>Saigon, Vietnam</sub> |
-| 1000 | [Phuc H.](https://github.com/dshongphuc) <sub>&#64;dshongphuc</sub> | **48** | 21 | <sub>Vietnam</sub> |
+| 994 | [tadhg](https://github.com/riordant) <sub>&#64;riordant</sub> | **48** | 52 | <sub>Hanoi, Vietnam</sub> |
+| 995 | [Sang Ngo](https://github.com/sngo25) <sub>&#64;sngo25</sub> | **48** | 50 | <sub>Hanoi, Vietnam</sub> |
+| 996 | [Philip Phuc Nguyen](https://github.com/npvn) <sub>&#64;npvn</sub> | **48** | 34 | <sub>Vietnam</sub> |
+| 997 | [Phat Pham](https://github.com/phatpham9) <sub>&#64;phatpham9</sub> | **48** | 30 | <sub>Vietnam</sub> |
+| 998 | [Cong Nguyen](https://github.com/chicong065) <sub>&#64;chicong065</sub> | **48** | 21 | <sub>Saigon, Vietnam</sub> |
+| 999 | [Phuc H.](https://github.com/dshongphuc) <sub>&#64;dshongphuc</sub> | **48** | 21 | <sub>Vietnam</sub> |
+| 1000 | [Don-Khue Le](https://github.com/khuebeo) <sub>&#64;khuebeo</sub> | **48** | 13 | <sub>Ho Chi Minh city, Vietnam</sub> |
 
 </details>
 
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Hanoi | 142 | ████████ | #17 <a href="https://github.com/sunlight3d">&#64;sunlight3d</a> |
-| Ho Chi Minh City | 139 | ███████▉ | #2 <a href="https://github.com/tulna07">&#64;tulna07</a> |
+| Ho Chi Minh City | 140 | ███████▉ | #2 <a href="https://github.com/tulna07">&#64;tulna07</a> |
 | Ho Chi Minh | 49 | ██▊ | #36 <a href="https://github.com/A">&#64;A</a> |
 | Việt Nam | 32 | █▊ | #33 <a href="https://github.com/fromhgbwithluv">&#64;fromhgbwithluv</a> |
 | Ha Noi | 29 | █▋ | #74 <a href="https://github.com/thaycacac">&#64;thaycacac</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

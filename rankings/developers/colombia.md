@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elyxdev"><img src="https://avatars.githubusercontent.com/u/151476172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyxdev"><b>Elyx</b></a><br><sub>&#64;elyxdev</sub></td>
-<td align="right"><b>27,656</b></td>
+<td align="right"><b>27,654</b></td>
 <td align="right">16</td>
 <td><sub>Medellín, Colombia.</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jkdevcode"><img src="https://avatars.githubusercontent.com/u/174388386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkdevcode"><b>Dario Zamora</b></a><br><sub>&#64;jkdevcode</sub></td>
-<td align="right"><b>7,800</b></td>
+<td align="right"><b>7,799</b></td>
 <td align="right">39</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/guevaraStian"><img src="https://avatars.githubusercontent.com/u/22348210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guevaraStian"><b>GuevaraStian</b></a><br><sub>&#64;guevaraStian</sub></td>
-<td align="right"><b>2,940</b></td>
+<td align="right"><b>2,942</b></td>
 <td align="right">19</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

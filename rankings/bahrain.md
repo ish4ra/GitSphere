@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/a7md0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a7md0/WakeOnLan"><b>a7md0/WakeOnLan</b></a><br><sub>Wake On LAN magic packets generator library for ESP8266 &amp; ESP32 boards</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">21</td>
 <td>C++</td>
 </tr>
@@ -740,7 +740,7 @@
 | PHP | 4 | █▋ | 81 | #25 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
 | HTML | 4 | █▋ | 49 | #44 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
 | Shell | 3 | █▎ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
-| C++ | 3 | █▎ | 241 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
+| C++ | 3 | █▎ | 242 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
 | C | 3 | █▎ | 94 | #24 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
 | Objective-C | 3 | █▎ | 83 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
 | Swift | 3 | █▎ | 30 | #52 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |

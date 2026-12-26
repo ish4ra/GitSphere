@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in R…</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">24</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/krm35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krm35/dofus-multi"><b>krm35/dofus-multi</b></a><br><sub>Jouer en multi sur les serveurs mono avec le no-anim, bot hdv, bot fm, chasses légendaires</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/MohammadFneish7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammadFneish7/Keras_LSTM_Diagram"><b>MohammadFneish7/Keras&#95;LSTM&#95;Diagram</b></a><br><sub>Understanding Keras Recurrent Nets&#39; structure and data flow (mainly LSTM) in a single diagram.</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">33</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in R…</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">24</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -740,7 +740,7 @@
 | PHP | 6 | ███▎ | 850 | #12 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
-| Rust | 4 | ██▏ | 415 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
+| Rust | 4 | ██▏ | 420 | #13 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Swift | 3 | █▋ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
 | Jupyter Notebook | 3 | █▋ | 177 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |

@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/iZaL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iZaL/real-estate-app-ui"><b>iZaL/real-estate-app-ui</b></a><br><sub>Real Estate Property Listing App Built With React Native</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">140</td>
 <td>JavaScript</td>
 </tr>
@@ -737,7 +737,7 @@
 | Java | 7 | ██▏ | 1.3k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
 | Swift | 7 | ██▏ | 443 | #26 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
-| JavaScript | 6 | █▉ | 679 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
+| JavaScript | 6 | █▉ | 680 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
 | No language detected | 4 | █▎ | 307 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | C | 4 | █▎ | 226 | #44 <a href="https://github.com/MaaSTaaR/SSFS">MaaSTaaR/SSFS</a> |
 | Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |

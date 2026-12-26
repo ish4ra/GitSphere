@@ -53,35 +53,35 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntdevlabs"><img src="https://avatars.githubusercontent.com/u/38796849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntdevlabs"><b>NTDEV</b></a><br><sub>&#64;ntdevlabs</sub></td>
-<td align="right"><b>2,541</b></td>
+<td align="right"><b>2,543</b></td>
 <td align="right">5</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/DariusHQ"><img src="https://avatars.githubusercontent.com/u/316382256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusHQ"><b>Darius</b></a><br><sub>&#64;DariusHQ</sub></td>
-<td align="right"><b>2,143</b></td>
+<td align="right"><b>2,142</b></td>
 <td align="right">12</td>
 <td><sub>Romania, Bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/TOPDEV99999"><img src="https://avatars.githubusercontent.com/u/296813120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TOPDEV99999"><b>OmniAgent</b></a><br><sub>&#64;TOPDEV99999</sub></td>
-<td align="right"><b>1,767</b></td>
+<td align="right"><b>1,768</b></td>
 <td align="right">21</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,740</b></td>
+<td align="right"><b>1,745</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/timcreative"><img src="https://avatars.githubusercontent.com/u/6892902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timcreative"><b>Creative Tim</b></a><br><sub>&#64;timcreative</sub></td>
-<td align="right"><b>1,570</b></td>
+<td align="right"><b>1,571</b></td>
 <td align="right">6</td>
 <td><sub>Bucharest</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/AringoldX"><img src="https://avatars.githubusercontent.com/u/15697781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AringoldX"><b>Aringold</b></a><br><sub>&#64;AringoldX</sub></td>
-<td align="right"><b>1,472</b></td>
+<td align="right"><b>1,471</b></td>
 <td align="right">121</td>
 <td><sub>Bacău, Rumania</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/0xcryptosei"><img src="https://avatars.githubusercontent.com/u/26324340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xcryptosei"><b>S.E.I</b></a><br><sub>&#64;0xcryptosei</sub></td>
-<td align="right"><b>1,471</b></td>
+<td align="right"><b>1,469</b></td>
 <td align="right">48</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Gagniuc"><img src="https://avatars.githubusercontent.com/u/88835962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gagniuc"><b>Paul A. Gagniuc</b></a><br><sub>&#64;Gagniuc</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">134</td>
-<td><sub>Bucharest, Romania</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/Whapi-Cloud"><img src="https://avatars.githubusercontent.com/u/143504978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Whapi-Cloud"><b>WhatsApp API for developers</b></a><br><sub>&#64;Whapi-Cloud</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">24</td>
 <td><sub>Romania</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/Gagniuc"><img src="https://avatars.githubusercontent.com/u/88835962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gagniuc"><b>Paul A. Gagniuc</b></a><br><sub>&#64;Gagniuc</sub></td>
+<td align="right"><b>534</b></td>
+<td align="right">134</td>
+<td><sub>Bucharest, Romania</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">120</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -855,14 +855,14 @@
 | 221 | [Marius](https://github.com/ciotlosm) <sub>&#64;ciotlosm</sub> | **103** | 6 | <sub>Cluj-Napoca</sub> |
 | 222 | [Florin Mihalache](https://github.com/florinrm) <sub>&#64;florinrm</sub> | **102** | 99 | <sub>Bucharest</sub> |
 | 223 | [Artur Grigor](https://github.com/arturgrigor) <sub>&#64;arturgrigor</sub> | **101** | 71 | <sub>Cluj-Napoca, Cluj, România</sub> |
-| 224 | [Adrian Ocneanu](https://github.com/aocneanu) <sub>&#64;aocneanu</sub> | **101** | 26 | <sub>Bucharest</sub> |
-| 225 | [Popescu Dan](https://github.com/pdanpdan) <sub>&#64;pdanpdan</sub> | **101** | 17 | <sub>Bucharest, Romania</sub> |
-| 226 | [Cojoc Adrian](https://github.com/CojocAdrian) <sub>&#64;CojocAdrian</sub> | **101** | 5 | <sub>Suceava</sub> |
-| 227 | [Stefan Cristian B.](https://github.com/StefanCristian) <sub>&#64;StefanCristian</sub> | **100** | 68 | <sub>Cluj-Napoca</sub> |
-| 228 | [Șandor Sergiu](https://github.com/micku7zu) <sub>&#64;micku7zu</sub> | **100** | 22 | <sub>Cluj-Napoca</sub> |
-| 229 | [Alexandru Ungur](https://github.com/alexaandru) <sub>&#64;alexaandru</sub> | **100** | 20 | <sub>Oradea, Romania</sub> |
-| 230 | [Narcis-Eusebiu Morong](https://github.com/morong34) <sub>&#64;morong34</sub> | **100** | 3 | <sub>Timisoara</sub> |
-| 231 | [Radu Marias](https://github.com/radumarias) <sub>&#64;radumarias</sub> | **99** | 85 | <sub>Romania</sub> |
+| 224 | [Stefan Cristian B.](https://github.com/StefanCristian) <sub>&#64;StefanCristian</sub> | **101** | 68 | <sub>Cluj-Napoca</sub> |
+| 225 | [Adrian Ocneanu](https://github.com/aocneanu) <sub>&#64;aocneanu</sub> | **101** | 26 | <sub>Bucharest</sub> |
+| 226 | [Popescu Dan](https://github.com/pdanpdan) <sub>&#64;pdanpdan</sub> | **101** | 17 | <sub>Bucharest, Romania</sub> |
+| 227 | [Cojoc Adrian](https://github.com/CojocAdrian) <sub>&#64;CojocAdrian</sub> | **101** | 5 | <sub>Suceava</sub> |
+| 228 | [Radu Marias](https://github.com/radumarias) <sub>&#64;radumarias</sub> | **100** | 85 | <sub>Romania</sub> |
+| 229 | [Șandor Sergiu](https://github.com/micku7zu) <sub>&#64;micku7zu</sub> | **100** | 22 | <sub>Cluj-Napoca</sub> |
+| 230 | [Alexandru Ungur](https://github.com/alexaandru) <sub>&#64;alexaandru</sub> | **100** | 20 | <sub>Oradea, Romania</sub> |
+| 231 | [Narcis-Eusebiu Morong](https://github.com/morong34) <sub>&#64;morong34</sub> | **100** | 3 | <sub>Timisoara</sub> |
 | 232 | [𐂯 JOHNNY .ᐟ 🐸](https://github.com/militarymutt) <sub>&#64;militarymutt</sub> | **99** | 1 | <sub>✦ COD / Military ✦ RDR2 / Wild…</sub> |
 | 233 | [Irina Dumitrascu](https://github.com/dira) <sub>&#64;dira</sub> | **99** | 0 | <sub>Bucharest</sub> |
 | 234 | [Roland Szabo](https://github.com/rolisz) <sub>&#64;rolisz</sub> | **98** | 82 | <sub>Oradea, Romania</sub> |
@@ -1675,7 +1675,7 @@
 | Cluj | 9 | ▎ | #74 <a href="https://github.com/danburzo">&#64;danburzo</a> |
 | Timișoara | 9 | ▎ | #110 <a href="https://github.com/dragostis">&#64;dragostis</a> |
 | Iași | 7 | ▏ | #83 <a href="https://github.com/alinaduca">&#64;alinaduca</a> |
-| Oradea | 7 | ▏ | #229 <a href="https://github.com/alexaandru">&#64;alexaandru</a> |
+| Oradea | 7 | ▏ | #230 <a href="https://github.com/alexaandru">&#64;alexaandru</a> |
 | Cluj Napoca | 6 | ▏ | #84 <a href="https://github.com/alexnm">&#64;alexnm</a> |
 | Constanta | 6 | ▏ | #164 <a href="https://github.com/voltlog">&#64;voltlog</a> |
 | România | 4 | ▏ | #18 <a href="https://github.com/alexandru">&#64;alexandru</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

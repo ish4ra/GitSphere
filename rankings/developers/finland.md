@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,707</b></td>
+<td align="right"><b>22,711</b></td>
 <td align="right">205</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai</sub></td>
-<td align="right"><b>6,838</b></td>
+<td align="right"><b>6,840</b></td>
 <td align="right">109</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -74,21 +74,21 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mluukkai"><img src="https://avatars.githubusercontent.com/u/523235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mluukkai"><b>Matti Luukkainen</b></a><br><sub>&#64;mluukkai</sub></td>
-<td align="right"><b>3,041</b></td>
+<td align="right"><b>3,042</b></td>
 <td align="right">234</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mxgmn"><img src="https://avatars.githubusercontent.com/u/14931730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxgmn"><b>Maxim Gumin</b></a><br><sub>&#64;mxgmn</sub></td>
-<td align="right"><b>2,484</b></td>
+<td align="right"><b>2,485</b></td>
 <td align="right">9</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/bebraw"><img src="https://avatars.githubusercontent.com/u/166921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bebraw"><b>Juho Vepsäläinen</b></a><br><sub>&#64;bebraw</sub></td>
-<td align="right"><b>2,227</b></td>
+<td align="right"><b>2,226</b></td>
 <td align="right">245</td>
 <td><sub>Rautalampi, Finland</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/penberg"><b>Pekka Enberg</b></a><br><sub>&#64;penberg</sub></td>
-<td align="right"><b>2,051</b></td>
+<td align="right"><b>2,050</b></td>
 <td align="right">45</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/HollowMan6"><img src="https://avatars.githubusercontent.com/u/43995067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HollowMan6"><b>ℍ𝕠𝕝𝕝𝕠𝕨 𝕄𝕒𝕟</b></a><br><sub>&#64;HollowMan6</sub></td>
 <td align="right"><b>1,676</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><sub>Otaniemi, Espoo, Finland</sub></td>
 </tr>
 <tr>
@@ -1033,13 +1033,13 @@
 | 391 | [Denzil Ferreira](https://github.com/denzilferreira) <sub>&#64;denzilferreira</sub> | **101** | 59 | <sub>Oulu, Finland</sub> |
 | 392 | [Valeria](https://github.com/pixelsnow) <sub>&#64;pixelsnow</sub> | **101** | 57 | <sub>Helsinki</sub> |
 | 393 | [Jarno Elovirta](https://github.com/jelovirt) <sub>&#64;jelovirt</sub> | **101** | 36 | <sub>Helsinki, Finland</sub> |
-| 394 | [Nestori Syynimaa](https://github.com/NestoriSyynimaa) <sub>&#64;NestoriSyynimaa</sub> | **101** | 3 | <sub>Tampere, Finland</sub> |
-| 395 | [Sang Dang](https://github.com/sangdth) <sub>&#64;sangdth</sub> | **100** | 150 | <sub>Vantaa, Finland</sub> |
-| 396 | [Teppo Kurki](https://github.com/tkurki) <sub>&#64;tkurki</sub> | **100** | 143 | <sub>Helsinki</sub> |
-| 397 | [Ville Saukkonen](https://github.com/villesau) <sub>&#64;villesau</sub> | **100** | 73 | <sub>Helsinki, Finland</sub> |
-| 398 | [Amir Rajabi](https://github.com/tornado80) <sub>&#64;tornado80</sub> | **100** | 33 | <sub>Helsinki, Finland</sub> |
-| 399 | [Luca Hohmann](https://github.com/GilgusMaximus) <sub>&#64;GilgusMaximus</sub> | **100** | 31 | <sub>Finland</sub> |
-| 400 | [Jani Hartikainen](https://github.com/jhartikainen) <sub>&#64;jhartikainen</sub> | **100** | 31 | <sub>Finland</sub> |
+| 394 | [Jani Hartikainen](https://github.com/jhartikainen) <sub>&#64;jhartikainen</sub> | **101** | 31 | <sub>Finland</sub> |
+| 395 | [Nestori Syynimaa](https://github.com/NestoriSyynimaa) <sub>&#64;NestoriSyynimaa</sub> | **101** | 3 | <sub>Tampere, Finland</sub> |
+| 396 | [Sang Dang](https://github.com/sangdth) <sub>&#64;sangdth</sub> | **100** | 150 | <sub>Vantaa, Finland</sub> |
+| 397 | [Teppo Kurki](https://github.com/tkurki) <sub>&#64;tkurki</sub> | **100** | 143 | <sub>Helsinki</sub> |
+| 398 | [Ville Saukkonen](https://github.com/villesau) <sub>&#64;villesau</sub> | **100** | 73 | <sub>Helsinki, Finland</sub> |
+| 399 | [Amir Rajabi](https://github.com/tornado80) <sub>&#64;tornado80</sub> | **100** | 33 | <sub>Helsinki, Finland</sub> |
+| 400 | [Luca Hohmann](https://github.com/GilgusMaximus) <sub>&#64;GilgusMaximus</sub> | **100** | 31 | <sub>Finland</sub> |
 | 401 | [Frank Prößdorf](https://github.com/endor) <sub>&#64;endor</sub> | **99** | 54 | <sub>Tampere, Finland</sub> |
 | 402 | [Chris Hold](https://github.com/chris-hld) <sub>&#64;chris-hld</sub> | **99** | 28 | <sub>Helsinki</sub> |
 | 403 | [Mahdiye](https://github.com/Mahaf68) <sub>&#64;Mahaf68</sub> | **99** | 10 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

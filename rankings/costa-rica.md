@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/tigera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigera/operator"><b>tigera/operator</b></a><br><sub>Kubernetes operator for installing Calico and Calico Enterprise</sub></td>
 <td align="right"><b>217</b></td>
-<td align="right">162</td>
+<td align="right">161</td>
 <td>Go</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -87,157 +87,157 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
+<td align="right"><b>513</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
+<td align="right"><b>510</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/Sandeepruiz1986.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandeepruiz1986/dmitry-sches-diversion"><b>Sandeepruiz1986/dmitry-sches-diversion</b></a><br><sub>Dmitry Sches Diversion is a software synthesizer for Windows that builds layered leads, basses, and pads from four osci…</sub></td>
 <td align="right"><b>488</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><img src="https://github.com/hussc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussc/PTCardTabBar"><b>hussc/PTCardTabBar</b></a> <sub>archived</sub><br><sub>Card-Style TabBarController for iOS</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">62</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AspNetIdentity.WebApi"><b>tjoudeh/AspNetIdentity.WebApi</b></a><br><sub>Tutorial for Building Simple Membership System using ASP.NET Identity 2.1, ASP.NET Web API, and AngularJS</sub></td>
 <td align="right"><b>445</b></td>
 <td align="right">268</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Samra"><b>NSAntoine/Samra</b></a><br><sub>Proper, full-fledged native Asset Catalog explorer &amp; editor for macOS.</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">34</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Revxrsal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Revxrsal/Lamp"><b>Revxrsal/Lamp</b></a><br><sub>A modern annotations-driven commands framework for Java and Kotlin</sub></td>
 <td align="right"><b>362</b></td>
 <td align="right">63</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><img src="https://github.com/RAQUELDESAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RAQUELDESAI/soundtoys-5"><b>RAQUELDESAI/soundtoys-5</b></a><br><sub>Processes audio through analog-modeled effects including saturation, filtering, echo and modulation in the Windows plug…</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><img src="https://github.com/hani-momanii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hani-momanii/SuperNova-Emoji"><b>hani-momanii/SuperNova-Emoji</b></a><br><sub>library to implement and render emojis For Android</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">109</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Minhbailey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minhbailey/arturia-emulator-ii-v"><b>Minhbailey/arturia-emulator-ii-v</b></a><br><sub>Arturia Emulator II V is a software sampler instrument plugin for Windows. Supports Emulator II sample playback, vintag…</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">21</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">26</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/JWTAspNetWebApi"><b>tjoudeh/JWTAspNetWebApi</b></a><br><sub>Tutorial shows how to Issue JSON Web Token in ASP.NET Web API 2 and Owin middleware, then build list of Resource Server…</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">153</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/SaifAqqad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaifAqqad/AHK_MicMute"><b>SaifAqqad/AHK&#95;MicMute</b></a> <sub>archived</sub><br><sub>Super simple mic control with all the tweaks you could ever want</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">24</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/MKMagneticProgress"><b>malkouz/MKMagneticProgress</b></a><br><sub>A circular progress bar for iOS written in Swift</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">49</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/talalmajali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talalmajali/react-native-countdown-component"><b>talalmajali/react-native-countdown-component</b></a><br><sub>React Native CountDown</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">236</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/YahyaOdeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahyaOdeh/HealthWatcher"><b>YahyaOdeh/HealthWatcher</b></a><br><sub>Android Application that can estimate Heart rate, Blood pressure, Respiration rate and Oxygen rate from only the camera…</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">116</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/forgwe958.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/forgwe958/claude-code-cli"><b>forgwe958/claude-code-cli</b></a><br><sub>For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on…</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/zrashwani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zrashwani/arachnid"><b>zrashwani/arachnid</b></a><br><sub>Crawl all unique internal links found on a given website, and extract SEO related information - supports javascript bas…</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">59</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><img src="https://github.com/tamerthamoqa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k"><b>tamerthamoqa/facenet-pytorch-glint360k</b></a><br><sub>A PyTorch implementation of the &#39;FaceNet&#39; paper for training a facial recognition model with Triplet Loss using the gli…</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><img src="https://github.com/DominoKit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DominoKit/domino-ui"><b>DominoKit/domino-ui</b></a><br><sub>Domino-ui</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">46</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/datacamp-downloader"><b>TRoboto/datacamp-downloader</b></a><br><sub>Download your completed courses on Datacamp easily!</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">68</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -732,22 +732,22 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 2.2k | #27 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
+| Python | 16 | ████████ | 2.2k | #29 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
 | Swift | 15 | ███████▌ | 4.3k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
 | TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 10 | █████ | 1.8k | #9 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
-| Rust | 8 | ████ | 2.7k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| Rust | 8 | ████ | 3.3k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
-| Java | 5 | ██▌ | 1.4k | #15 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
-| No language detected | 5 | ██▌ | 865 | #19 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| Java | 5 | ██▌ | 1.4k | #17 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
+| No language detected | 5 | ██▌ | 865 | #21 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #67 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 455 | #36 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | C++ | 2 | █ | 273 | #53 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #48 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #59 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #75 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
-| AutoHotkey | 1 | ▌ | 290 | #21 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
-| PHP | 1 | ▌ | 254 | #26 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
+| AutoHotkey | 1 | ▌ | 290 | #23 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
+| PHP | 1 | ▌ | 254 | #28 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | PowerShell | 1 | ▌ | 127 | #57 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #66 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
 | VHDL | 1 | ▌ | 93 | #69 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |

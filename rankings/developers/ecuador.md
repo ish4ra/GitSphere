@@ -805,12 +805,12 @@
 | 171 | [David Lucero Sigcho](https://github.com/DavidLuceroSigcho) <sub>&#64;DavidLuceroSigcho</sub> | **36** | 34 | <sub>Quito, Ecuador</sub> |
 | 172 | [Romel Vera](https://github.com/RomelSan) <sub>&#64;RomelSan</sub> | **36** | 34 | <sub>Ecuador</sub> |
 | 173 | [Vanessa Proaño](https://github.com/mishka911) <sub>&#64;mishka911</sub> | **36** | 22 | <sub>Ecuador, Quito</sub> |
-| 174 | [Santi](https://github.com/santiyounger) <sub>&#64;santiyounger</sub> | **36** | 10 | <sub>Quito - Ecuador</sub> |
-| 175 | [Bryan Aguilar](https://github.com/baguilar6174) <sub>&#64;baguilar6174</sub> | **35** | 64 | <sub>Riobamba, Ecuador</sub> |
-| 176 | [Oscar Villagran](https://github.com/oovillagran) <sub>&#64;oovillagran</sub> | **35** | 62 | <sub>Santo Domingo, Ecuador</sub> |
-| 177 | [José Córdova Aragundi](https://github.com/SaTuR) <sub>&#64;SaTuR</sub> | **35** | 27 | <sub>Ecuador</sub> |
-| 178 | [BlassGO](https://github.com/BlassGO) <sub>&#64;BlassGO</sub> | **35** | 17 | <sub>Ecuador</sub> |
-| 179 | [I&#39;am Carlos](https://github.com/CarlosTwT) <sub>&#64;CarlosTwT</sub> | **35** | 12 | <sub>Ecuador</sub> |
+| 174 | [Bryan Aguilar](https://github.com/baguilar6174) <sub>&#64;baguilar6174</sub> | **35** | 64 | <sub>Riobamba, Ecuador</sub> |
+| 175 | [Oscar Villagran](https://github.com/oovillagran) <sub>&#64;oovillagran</sub> | **35** | 62 | <sub>Santo Domingo, Ecuador</sub> |
+| 176 | [José Córdova Aragundi](https://github.com/SaTuR) <sub>&#64;SaTuR</sub> | **35** | 27 | <sub>Ecuador</sub> |
+| 177 | [BlassGO](https://github.com/BlassGO) <sub>&#64;BlassGO</sub> | **35** | 17 | <sub>Ecuador</sub> |
+| 178 | [I&#39;am Carlos](https://github.com/CarlosTwT) <sub>&#64;CarlosTwT</sub> | **35** | 12 | <sub>Ecuador</sub> |
+| 179 | [Santi](https://github.com/santiyounger) <sub>&#64;santiyounger</sub> | **35** | 10 | <sub>Quito - Ecuador</sub> |
 | 180 | [Allan Coloma](https://github.com/AllanColoma1701) <sub>&#64;AllanColoma1701</sub> | **35** | 9 | <sub>Milagro-Ecuador</sub> |
 | 181 | [WHITE HACKS](https://github.com/whitehacks00) <sub>&#64;whitehacks00</sub> | **35** | 1 | <sub>Ecuador</sub> |
 | 182 | [Fernando Miño](https://github.com/fernandor777) <sub>&#64;fernandor777</sub> | **34** | 296 | <sub>Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,356 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,348 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

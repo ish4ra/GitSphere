@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;162k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;162k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CZ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/george0st"><img src="https://avatars.githubusercontent.com/u/95856749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/george0st"><b>jist</b></a><br><sub>&#64;george0st</sub></td>
-<td align="right"><b>13,656</b></td>
+<td align="right"><b>13,650</b></td>
 <td align="right">29</td>
 <td><sub>Europe, Czech Republic, Prague</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/panva"><img src="https://avatars.githubusercontent.com/u/241506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panva"><b>Filip Skokan</b></a><br><sub>&#64;panva</sub></td>
-<td align="right"><b>1,775</b></td>
+<td align="right"><b>1,776</b></td>
 <td align="right">79</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasVotruba"><b>Tomas Votruba</b></a><br><sub>&#64;TomasVotruba</sub></td>
 <td align="right"><b>1,646</b></td>
-<td align="right">352</td>
+<td align="right">360</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -1019,9 +1019,9 @@
 | 377 | [TheCubiq](https://github.com/TheCubiq) <sub>&#64;TheCubiq</sub> | **102** | 35 | <sub>Czech Republic</sub> |
 | 378 | [Patrik Smělý](https://github.com/SogoCZE) <sub>&#64;SogoCZE</sub> | **102** | 25 | <sub>Nymburk, Czechia</sub> |
 | 379 | [Jan Procházka](https://github.com/jprochazk) <sub>&#64;jprochazk</sub> | **101** | 159 | <sub>Czechia</sub> |
-| 380 | [Alena Varkockova](https://github.com/alenkacz) <sub>&#64;alenkacz</sub> | **101** | 87 | <sub>Prague</sub> |
-| 381 | [Martin Michálek](https://github.com/machal) <sub>&#64;machal</sub> | **100** | 104 | <sub>Prague, Czech republic</sub> |
-| 382 | [Jack Csákány](https://github.com/chakany) <sub>&#64;chakany</sub> | **100** | 91 | <sub>Prague, Czech Republic</sub> |
+| 380 | [Jack Csákány](https://github.com/chakany) <sub>&#64;chakany</sub> | **101** | 91 | <sub>Prague, Czech Republic</sub> |
+| 381 | [Alena Varkockova](https://github.com/alenkacz) <sub>&#64;alenkacz</sub> | **101** | 87 | <sub>Prague</sub> |
+| 382 | [Martin Michálek](https://github.com/machal) <sub>&#64;machal</sub> | **100** | 104 | <sub>Prague, Czech republic</sub> |
 | 383 | [David Matějka](https://github.com/matej21) <sub>&#64;matej21</sub> | **100** | 70 | <sub>Prague, Czech Republic</sub> |
 | 384 | [Sorki](https://github.com/sorki) <sub>&#64;sorki</sub> | **99** | 240 | <sub>Krno, Czech Republic</sub> |
 | 385 | [Vladimir Orany](https://github.com/musketyr) <sub>&#64;musketyr</sub> | **98** | 192 | <sub>Prague, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

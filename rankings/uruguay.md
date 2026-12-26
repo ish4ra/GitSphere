@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 974</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,297 +206,297 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
+<td align="right"><b>522</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/mathcarignani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathcarignani/MCMHeaderAnimated"><b>mathcarignani/MCMHeaderAnimated</b></a></td>
 <td align="right"><b>507</b></td>
 <td align="right">36</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/URUWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/URUWorks/TeroSubtitler"><b>URUWorks/TeroSubtitler</b></a><br><sub>Tero Subtitler is an open source, cross-platform, and free subtitle editing software.</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">37</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/HorusSoftwareUY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton"><b>HorusSoftwareUY/Xamarin.Forms.Skeleton</b></a><br><sub>The new loading approach for cool apps in Xamarin Forms</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">55</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/Tag"><b>titoBouzout/Tag</b></a><br><sub>Collection of packages about HTML/XML tags.</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/CreateThrive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreateThrive/react-firebase-admin"><b>CreateThrive/react-firebase-admin</b></a><br><sub>React ⚛️ starter kit with Firebase 🔥 and Bulma for setting up an admin dashboard - Highly scalable, PWA, Serverless</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">99</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/simonsanchezart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonsanchezart/textract"><b>simonsanchezart/textract</b></a><br><sub>An application to extract textures from photos.</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Softpatchtree70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softpatchtree70/gb-studio"><b>Softpatchtree70/gb-studio</b></a><br><sub>Gb Studio is a retro adventure game creator that lets you build Game Boy-style RPGs with a visual scripting interface a…</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/pandeyyong85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandeyyong85/soundtrap-for-education"><b>pandeyyong85/soundtrap-for-education</b></a><br><sub>For music educators and students, Soundtrap For Education is the browser based studio that lets classes record and coll…</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/azevedoirfan63.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azevedoirfan63/magix-movie-studio-2026-suite"><b>azevedoirfan63/magix-movie-studio-2026-suite</b></a><br><sub>For video editors working on personal projects, Magix Movie Studio 2026 Suite is the Windows app that edits footage, mi…</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Tintef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tintef/react-google-places-autocomplete"><b>Tintef/react-google-places-autocomplete</b></a><br><sub>React Google Places Autocomplete input -- fully customizable</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">167</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/next-transition-router"><b>ismamz/next-transition-router</b></a><br><sub>Easily add animated transitions between pages using Next.js App Router and your favorite animation library.</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/effectussoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/effectussoftware/react-custom-roulette"><b>effectussoftware/react-custom-roulette</b></a><br><sub>Repository for the react-custom-roulette library</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">141</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/acoppes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoppes/unity-history-window"><b>acoppes/unity-history-window</b></a><br><sub>A simple selection history window for Unity.</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">28</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/postcss-utilities"><b>ismamz/postcss-utilities</b></a><br><sub>PostCSS plugin to add a collection of mixins, shortcuts, helpers and tools for your CSS</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/BufferScroll"><b>titoBouzout/BufferScroll</b></a><br><sub>Remember, restore and sync scroll, bookmarks, marks, folds and cursors. keys: multiple columns one buffer, follow mode,…</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/nachoaIvarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nachoaIvarez/flexbox-react"><b>nachoaIvarez/flexbox-react</b></a> <sub>archived</sub><br><sub>Unopinionated, standard compliant flexbox component. No propietary APIs. Nothing but flexbox.</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/yetanotherco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yetanotherco/aligned_layer"><b>yetanotherco/aligned&#95;layer</b></a><br><sub>Aligned builds the tools that turn Ethereum into the world’s financial backend. One-click solution for wallets, rollups…</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">400</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/linus-torvalds-skills"><b>leopiney/linus-torvalds-skills</b></a><br><sub>A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds&#39; observations on coding pitfalls.</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/maurocarrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurocarrero/sinon-jest-cheatsheet"><b>maurocarrero/sinon-jest-cheatsheet</b></a><br><sub>Some examples on how to achieve the same goal with either of both libraries: sinon and jest. Also some of those goals a…</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/WordCount"><b>titoBouzout/WordCount</b></a> <sub>archived</sub><br><sub>Real-time Word, Char, Line and Page counter, in the status-bar for the document, line or selection. Sublime Text</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/skydiver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skydiver/ewelink-api"><b>skydiver/ewelink-api</b></a><br><sub>eWeLink API for JavaScript</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/san650.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/san650/ember-cli-page-object"><b>san650/ember-cli-page-object</b></a><br><sub>This ember-cli addon eases the construction of page objects on your acceptance and integration tests</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">90</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/zevarito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zevarito/mixpanel"><b>zevarito/mixpanel</b></a><br><sub>Simple lib to track events in Mixpanel service. It can be used in any rack based framework.</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">81</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/devnacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devnacho/mountain_view"><b>devnacho/mountain&#95;view</b></a><br><sub>Living styleguide for Rails</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">26</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/pote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pote/gvp"><b>pote/gvp</b></a><br><sub>Go Versioning Packager</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">28</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/HorusSoftwareUY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HorusSoftwareUY/MaterialDesignControlsPlugin"><b>HorusSoftwareUY/MaterialDesignControlsPlugin</b></a> <sub>archived</sub><br><sub>Material Design Controls Plugin for Xamarin.Forms</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">36</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite-plugin-image-presets"><b>ElMassimo/vite-plugin-image-presets</b></a><br><sub>🖼 Image Presets for Vite.js apps</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/spastorino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spastorino/dynosaur"><b>spastorino/dynosaur</b></a></td>
 <td align="right"><b>258</b></td>
 <td align="right">14</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/httpdss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httpdss/collectd-web"><b>httpdss/collectd-web</b></a><br><sub>Modern, customizable web frontend for Collectd. Visualize system metrics through a responsive dashboard, deploy in minu…</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">72</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/ionic-wordpress-integration"><b>ionicthemes/ionic-wordpress-integration</b></a><br><sub>Ionic Wordpress starter app 😎. Learn how to communicate your ionic app with Wordpress REST API with this starter and d…</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">123</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/atarallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atarallo/TECMINT_MONITOR"><b>atarallo/TECMINT&#95;MONITOR</b></a><br><sub>A Shell Script to Monitor Network, Disk Usage, Uptime, Load Average and RAM Usage in Linux. Originally published on htt…</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">146</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/grazianobolla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grazianobolla/godot-monke-net"><b>grazianobolla/godot-monke-net</b></a><br><sub>Client/Server Authoritative Multiplayer Addon for the Godot Engine</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">22</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/nicoache1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoache1/reanimated-2-animations-challenges"><b>nicoache1/reanimated-2-animations-challenges</b></a><br><sub>React Native animations challenges using the new Reanimated2 API.</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/devnacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devnacho/react-native-music-player"><b>devnacho/react-native-music-player</b></a><br><sub>Practising React Native</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">75</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/SideBarGit"><b>titoBouzout/SideBarGit</b></a><br><sub>Provides Git commands for the Side Bar of Sublime Text.</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/kohesive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kohesive/injekt"><b>kohesive/injekt</b></a> <sub>archived</sub><br><sub>Dependency Injection for Kotlin</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">22</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/RodrigoEspinosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RodrigoEspinosa/gitter-cli"><b>RodrigoEspinosa/gitter-cli</b></a><br><sub>An extremely simple Gitter client for your terminal</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/neuralnoise"><b>leopiney/neuralnoise</b></a><br><sub>The AI Podcast Studio: generate podcasts scripts and their audio version with a team of AI workers in a Podcast Studio…</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/carlosplanchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosplanchon/spidercreator"><b>carlosplanchon/spidercreator</b></a><br><sub>Automated web scraping spider generation using Browser Use and LLMs. Streamline the creation of Playwright-based spider…</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">23</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -735,22 +735,22 @@
 | TypeScript | 20 | ████████ | 29k | #1 <a href="https://github.com/diegomura/react-pdf">diegomura/react-pdf</a> |
 | Python | 17 | ██████▊ | 13k | #3 <a href="https://github.com/omab/python-social-auth">omab/python-social-auth</a> |
 | JavaScript | 15 | ██████ | 5.7k | #14 <a href="https://github.com/hernansartorio/react-nice-dates">hernansartorio/react-nice-dates</a> |
-| Rust | 7 | ██▊ | 2.5k | #25 <a href="https://github.com/pythonlover02/volt-gui">pythonlover02/volt-gui</a> |
+| Rust | 7 | ██▊ | 2.8k | #25 <a href="https://github.com/pythonlover02/volt-gui">pythonlover02/volt-gui</a> |
 | Ruby | 4 | █▋ | 2.3k | #9 <a href="https://github.com/ElMassimo/vite_ruby">ElMassimo/vite&#95;ruby</a> |
 | Shell | 4 | █▋ | 2.0k | #11 <a href="https://github.com/pote/gpm">pote/gpm</a> |
-| C# | 4 | █▋ | 1.3k | #29 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
+| C# | 4 | █▋ | 1.3k | #30 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
 | Swift | 3 | █▎ | 2.8k | #6 <a href="https://github.com/itaybre/CameraController">itaybre/CameraController</a> |
 | No language detected | 3 | █▎ | 1.3k | #19 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
 | HTML | 3 | █▎ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
-| Kotlin | 3 | █▎ | 563 | #64 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
+| Kotlin | 3 | █▎ | 563 | #65 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Jupyter Notebook | 2 | ▊ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
 | C++ | 2 | ▊ | 860 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
 | Clojure | 2 | ▊ | 365 | #81 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
 | Dart | 1 | ▍ | 1.4k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
 | Batchfile | 1 | ▍ | 816 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
 | PHP | 1 | ▍ | 683 | #21 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
-| Pascal | 1 | ▍ | 476 | #28 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
-| Perl | 1 | ▍ | 257 | #57 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
+| Pascal | 1 | ▍ | 476 | #29 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
+| Perl | 1 | ▍ | 257 | #58 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
 | Groovy | 1 | ▍ | 208 | #72 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
 | Assembly | 1 | ▍ | 195 | #79 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
 | SCSS | 1 | ▍ | 190 | #80 <a href="https://github.com/matifandy8/NeoBrutalismCSS">matifandy8/NeoBrutalismCSS</a> |

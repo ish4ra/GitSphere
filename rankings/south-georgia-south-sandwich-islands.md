@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,161 +563,161 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/trapia-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trapia-ui/Astre0n"><b>trapia-ui/Astre0n</b></a> <sub>archived</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Crappy-simco-transport-tool"><b>Voblit/Crappy-simco-transport-tool</b></a><br><sub>Just some crappy vibe coded html tool to give me high and low neans for transport in Sim Companies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/GOST_Kuznyechik_Encryptor"><b>Voblit/GOST&#95;Kuznyechik&#95;Encryptor</b></a><br><sub>Just a simple tool I decided to make after learning about GOST, capable of decently secure encryption. DO NOT USE THIS…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MifireD00M"><b>Voblit/MifireD00M</b></a><br><sub>Putting doom on an Mifare Classic 1k (kind of)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Modem"><b>Voblit/Modem</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/MVK"><b>Voblit/MVK</b></a><br><sub>MVK, english spelling of Моделируемый Войдным Контуром, is a fictional nuclear reactor type I made up in school. it cou…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Pey"><b>Voblit/Pey</b></a><br><sub>Pey.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/rabbithole"><b>Voblit/rabbithole</b></a><br><sub>~get lost in a rabbit hole of your own making... or stay here traveler~</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/riscv-asm"><b>Voblit/riscv-asm</b></a><br><sub>^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/simco-bulletin"><b>Voblit/simco-bulletin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Singularityism"><b>Voblit/Singularityism</b></a><br><sub>A stupid joke :P</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/v86-chromeos"><b>Voblit/v86-chromeos</b></a><br><sub>v86 for google chrome</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/VBcat"><b>Voblit/VBcat</b></a><br><sub>An IDE that allows for the creation and conversion of legacy VBS code soon to be EOL by microsoft into powershell.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/vob.irc"><b>Voblit/vob.irc</b></a><br><sub>thingy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/Voblit"><b>Voblit/Voblit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/wordpad"><b>Voblit/wordpad</b></a><br><sub>ChromeOS/Android/PWA implementation of wordpad. Beautiful</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Voblit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voblit/xropy"><b>Voblit/xropy</b></a><br><sub>friendly neighborhood proxy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/light-bootstrap-4-theme"><b>yuptune/light-bootstrap-4-theme</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/lun.gay"><b>yuptune/lun.gay</b></a><br><sub>the official lun.gay website 🐇</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/MenuForScientists"><b>yuptune/MenuForScientists</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/omgitsiwn.github.io"><b>yuptune/omgitsiwn.github.io</b></a><br><sub>RAHHHHHHHHHHHHHH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/SlideServer"><b>yuptune/SlideServer</b></a><br><sub>fart</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/verbose-waddle"><b>yuptune/verbose-waddle</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/zukijourney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zukijourney/.github"><b>zukijourney/.github</b></a></td>
+<td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/verbose-waddle"><b>yuptune/verbose-waddle</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -760,7 +760,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 101 attributed candidates are tracked.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

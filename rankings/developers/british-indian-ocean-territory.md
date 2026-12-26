@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟢 92</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 8</sub> | <a href="../contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| <a href="../british-indian-ocean-territory.md">⭐<br><sub>Repositories</sub><br><sub>🟢 94</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 9</sub> | <a href="../contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>8</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;100 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>9</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;100 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IO.json">JSON</a>
 
 </div>
 
@@ -78,6 +78,13 @@
 <td align="right">0</td>
 <td><sub>British Indian Ocean Territory</sub></td>
 </tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/SkymonWalkerDX"><img src="https://avatars.githubusercontent.com/u/301110144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkymonWalkerDX"><b>Skymon Walker</b></a><br><sub>&#64;SkymonWalkerDX</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>British Indian Ocean Territory</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -86,7 +93,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 8 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 9 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hippietrail"><b>Andrew Dunbar</b></a><br><sub>&#64;hippietrail · 39 followers</sub></td>
+<td><a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hippietrail"><b>Andrew Dunbar</b></a><br><sub>&#64;hippietrail · 40 followers</sub></td>
 <td align="right"><b>2,590</b></td>
 <td align="right">1,073</td>
 <td align="right">724</td>

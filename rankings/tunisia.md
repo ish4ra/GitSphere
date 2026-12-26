@@ -171,234 +171,234 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/michaelhenderson49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhenderson49/dassault-geovia-gems-2024"><b>michaelhenderson49/dassault-geovia-gems-2024</b></a><br><sub>Models geology and mining operations with drillhole, block and pit design tools in the Windows desktop suite Dassault G…</sub></td>
+<td align="right"><b>521</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
+<td align="right"><b>505</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Ksoup"><b>MohamedRejeb/Ksoup</b></a><br><sub>Fast, streaming HTML and XML parser for Kotlin Multiplatform, with HTML entity encoding and decoding.</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">13</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/salvia-kit"><b>salvia-kit/salvia-kit</b></a><br><sub>Provides 10 Free Beautiful dashboard templates built with Tailwind CSS for React, Next.js, Svelte, Solid, Angular, Vue…</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_zoom_drawer"><b>medyas/flutter&#95;zoom&#95;drawer</b></a><br><sub>A Flutter package with custom implementation of Drawer</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">105</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/cssviewer"><b>miled/cssviewer</b></a><br><sub>CSSViewer. A Google Chrome Extension for fellow Web Developers, Web Designers, and Hobbyists.</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">151</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">95</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">199</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/wordpress-social-login"><b>miled/wordpress-social-login</b></a><br><sub>WordPress Social Login</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">220</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/GuiltyNeuron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuiltyNeuron/ANPR"><b>GuiltyNeuron/ANPR</b></a><br><sub>license plate detection and recognition</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/Self-Hosted-WordPress-Plugin-repository"><b>omarabid/Self-Hosted-WordPress-Plugin-repository</b></a><br><sub>Create your own self-hosted WordPress Plugin repository for pushing automatic updates.</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/HassenPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HassenPy/django-pdb"><b>HassenPy/django-pdb</b></a><br><sub>Gives you &#96;manage.py runserver --pdb&#96; and &#96;manage.py test --pdb&#96;</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><img src="https://github.com/lake-dev-client864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lake-dev-client864/rebus-farm-service"><b>lake-dev-client864/rebus-farm-service</b></a><br><sub>Rebus Farm Service; render farm queue and job submission tool for Windows desktop; scene packaging, node monitoring, ba…</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/kiraaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiraaziz/Neoflow"><b>kiraaziz/Neoflow</b></a><br><sub>Neoflow is an open-source whiteboard application designed for seamless collaboration and creativity. It combines simpli…</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Website-Cloner"><b>X-SLAYER/Website-Cloner</b></a><br><sub>It allows you to download a website from the Internet to a local directory, building recursively all directories, getti…</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">100</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><img src="https://github.com/chniter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chniter/bstreeview"><b>chniter/bstreeview</b></a><br><sub>Bootstrap Treeview, A very simple plugin to build a basic and elegant Treeview with bootstrap 4. See the demo:</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">51</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/AlaBouali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaBouali/bane"><b>AlaBouali/bane</b></a><br><sub>The &quot;bane&quot; Python library stands out as a robust toolkit catering to a wide spectrum of cybersecurity and networking ta…</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Safouene1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safouene1/support-palestine-banner"><b>Safouene1/support-palestine-banner</b></a><br><sub>Simply setup banner for websites to show support for Palestinians.</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">62</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><img src="https://github.com/SelimHorri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelimHorri/ecommerce-microservice-backend-app"><b>SelimHorri/ecommerce-microservice-backend-app</b></a><br><sub>Spring Boot microservices app with Spring Cloud, Robust and resilient backend managing e-Commerce app</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">283</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
 <td align="right"><b>309</b></td>
 <td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/TheJustRun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheJustRun/PiraChest"><b>TheJustRun/PiraChest</b></a><br><sub>An all-in-one desktop app for discovering, downloading, and managing games, ROMs, music, anime, books, TV, YouTube vide…</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/Androspy"><b>Cyb0r9/Androspy</b></a><br><sub>Androspy framework is a Backdoor Crypter &amp; Creator with Automatic IP Poisener</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">68</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Hmzbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision"><b>Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision</b></a></td>
 <td align="right"><b>265</b></td>
 <td align="right">74</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/bessemHmidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bessemHmidi/AngularBeans"><b>bessemHmidi/AngularBeans</b></a></td>
 <td align="right"><b>250</b></td>
 <td align="right">85</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/ispy"><b>Cyb0r9/ispy</b></a><br><sub>ispy V1.0 - Eternalblue(ms17-010)/Bluekeep(CVE-2019-0708) Scanner and exploit ( Metasploit automation )</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Afif13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Afif13/CSS-Pattern"><b>Afif13/CSS-Pattern</b></a><br><sub>A collection of background patterns powered by CSS gradients</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/YassWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YassWorks/Ally"><b>YassWorks/Ally</b></a><br><sub>A private, provider-agnostic AI agent for your terminal.</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/RiadhAdrani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte"><b>RiadhAdrani/slick-portfolio-svelte</b></a><br><sub>Vercel-like style portfolio template for developers.</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">114</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
 <td><img src="https://github.com/hamedbaatour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamedbaatour/angularfire-lite"><b>hamedbaatour/angularfire-lite</b></a><br><sub>:zap: Lightweight library to use Firebase API with Angular</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Safemood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safemood/discountify"><b>Safemood/discountify</b></a><br><sub>Laravel package for dynamic discounts with custom conditions.</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">54</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Flutter-Tiktok-UI-API-Clone"><b>X-SLAYER/Flutter-Tiktok-UI-API-Clone</b></a><br><sub>Flutter Tiktok Ui clone with TikTok private API to fetch videos</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">68</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/michaelhenderson49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhenderson49/dassault-geovia-gems-2024"><b>michaelhenderson49/dassault-geovia-gems-2024</b></a><br><sub>Models geology and mining operations with drillhole, block and pit design tools in the Windows desktop suite Dassault G…</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/Ramewr3698.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ramewr3698/autodesk-flowdesign-2024"><b>Ramewr3698/autodesk-flowdesign-2024</b></a><br><sub>Autodesk Flowdesign 2024 is Autodesk&#39;s virtual wind tunnel for Windows, letting designers run aerodynamic simulations a…</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -734,24 +734,24 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
-| JavaScript | 10 | █████▊ | 2.6k | #26 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
+| JavaScript | 10 | █████▊ | 2.6k | #28 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
 | Shell | 8 | ████▋ | 6.5k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
-| Rust | 8 | ████▋ | 5.9k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| Rust | 8 | ████▋ | 6.5k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
-| PHP | 6 | ███▍ | 1.6k | #29 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
-| Dart | 6 | ███▍ | 1.3k | #24 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
+| PHP | 6 | ███▍ | 1.6k | #31 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
+| Dart | 6 | ███▍ | 1.3k | #26 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
-| Jupyter Notebook | 3 | █▊ | 541 | #44 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
+| Jupyter Notebook | 3 | █▊ | 541 | #46 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | C# | 2 | █▏ | 5.8k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
 | HTML | 2 | █▏ | 868 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
-| Svelte | 2 | █▏ | 380 | #49 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
+| Svelte | 2 | █▏ | 380 | #51 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
-| Visual Basic .NET | 1 | ▋ | 376 | #35 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
-| CSS | 1 | ▋ | 350 | #38 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
-| C++ | 1 | ▋ | 319 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
+| Visual Basic .NET | 1 | ▋ | 376 | #37 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
+| CSS | 1 | ▋ | 350 | #40 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
+| C++ | 1 | ▋ | 319 | #41 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #63 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 155 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 | Astro | 1 | ▋ | 126 | #97 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |

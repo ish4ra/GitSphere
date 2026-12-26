@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/seleznevae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seleznevae/libfort"><b>seleznevae/libfort</b></a><br><sub>C/C++ library to create formatted ASCII tables for console applications</sub></td>
 <td align="right"><b>538</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>C</td>
 </tr>
 <tr>

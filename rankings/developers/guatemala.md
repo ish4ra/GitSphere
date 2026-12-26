@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
 
 </div>
 
@@ -1081,7 +1081,7 @@
 | 439 | [Rolando José Garcia Escobar](https://github.com/rolaescobar) <sub>&#64;rolaescobar</sub> | **13** | 72 | <sub>Guatemala</sub> |
 | 440 | [Diego Auyón](https://github.com/D3AH) <sub>&#64;D3AH</sub> | **13** | 66 | <sub>Guatemala</sub> |
 | 441 | [Isai Figueroa](https://github.com/ifigueroa065) <sub>&#64;ifigueroa065</sub> | **13** | 55 | <sub>Guatemala</sub> |
-| 442 | [Estuardo López](https://github.com/estuardolh) <sub>&#64;estuardolh</sub> | **13** | 47 | <sub>Guatemala</sub> |
+| 442 | [Estuardo López](https://github.com/estuardolh) <sub>&#64;estuardolh</sub> | **13** | 48 | <sub>Guatemala</sub> |
 | 443 | [Yimmi](https://github.com/yimmirp) <sub>&#64;yimmirp</sub> | **13** | 47 | <sub>Guatemala</sub> |
 | 444 | [Andre](https://github.com/AndreLau11) <sub>&#64;AndreLau11</sub> | **13** | 43 | <sub>Guatemala</sub> |
 | 445 | [Guillermo Galindo](https://github.com/DryMemoG) <sub>&#64;DryMemoG</sub> | **13** | 43 | <sub>Quetzaltenango, Guatemala</sub> |
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,046 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 73 of 115 in round 1.
+- Organizations are excluded. 2,040 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 76 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

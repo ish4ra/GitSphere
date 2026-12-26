@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../south-georgia-south-sandwich-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 3</sub> |
+| <a href="../south-georgia-south-sandwich-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;692 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;720 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GS.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/trapia-ui"><img src="https://avatars.githubusercontent.com/u/299917502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trapia-ui"><b>Astre0n</b></a><br><sub>&#64;trapia-ui · 0 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/yuptune"><img src="https://avatars.githubusercontent.com/u/106561594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuptune"><b>yuptune</b></a><br><sub>&#64;yuptune · 8 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">18</td>
@@ -63,7 +72,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jonathan Stanley](https://github.com/jms200) <sub>&#64;jms200</sub> | **14** | #2 |
 | 🥈 | [Voblit](https://github.com/Voblit) <sub>&#64;Voblit</sub> | **3** | #1 |
-| 🥉 | [yuptune](https://github.com/yuptune) <sub>&#64;yuptune</sub> | **3** | #3 |
+| 🥉 | [yuptune](https://github.com/yuptune) <sub>&#64;yuptune</sub> | **3** | #4 |
 
 </details>
 
@@ -89,7 +98,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 15 of 15 discovered developers (0 awaiting measurement).
+- **Measured:** 16 of 16 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 12 Dec 2026.

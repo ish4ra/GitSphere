@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
 
 </div>
 
@@ -80,66 +80,66 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/Irfan-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Irfan-soft/brainworx-bx-masterdesk"><b>Irfan-soft/brainworx-bx-masterdesk</b></a><br><sub>Brainworx Bx Masterdesk is a mastering console plugin for Windows DAWs. Includes a 5-band EQ, stereo width control and…</sub></td>
+<td align="right"><b>515</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/Ideproxy30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideproxy30/horos"><b>Ideproxy30/horos</b></a><br><sub>Horos is a DICOM medical image viewer for macOS that organizes and displays radiology studies, letting clinicians revie…</sub></td>
+<td align="right"><b>514</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/bestfree06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestfree06/otoy-octanerender-2025"><b>bestfree06/otoy-octanerender-2025</b></a><br><sub>Renders physically based GPU and hybrid path-traced scenes with AI denoising and OctaneMaterial workflows in the Window…</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><img src="https://github.com/ellisvirginia115.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisvirginia115/skylum-noiseless-ai"><b>ellisvirginia115/skylum-noiseless-ai</b></a><br><sub>Skylum Noiseless Ai is a noise reduction plugin that removes digital noise from photos while preserving fine detail, fo…</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI"><b>devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI</b></a></td>
 <td align="right"><b>374</b></td>
 <td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/jossephus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jossephus/chuchu"><b>jossephus/chuchu</b></a><br><sub>ssh client for android based on libghostty</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/yohannesgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yohannesgk/blacksmith"><b>yohannesgk/blacksmith</b></a><br><sub>BlacksmithAI is an OPEN-SOURCE advanced penetration testing framework that leverages multiple AI agents to automate sec…</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Streaming-Service-App-UI"><b>devefy/Flutter-Streaming-Service-App-UI</b></a></td>
 <td align="right"><b>242</b></td>
 <td align="right">96</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
 <td><img src="https://github.com/37214728aaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/37214728aaa/android_key_logger"><b>37214728aaa/android&#95;key&#95;logger</b></a></td>
 <td align="right"><b>240</b></td>
 <td align="right">23</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/Ideproxy30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideproxy30/horos"><b>Ideproxy30/horos</b></a><br><sub>Horos is a DICOM medical image viewer for macOS that organizes and displays radiology studies, letting clinicians revie…</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Irfan-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Irfan-soft/brainworx-bx-masterdesk"><b>Irfan-soft/brainworx-bx-masterdesk</b></a><br><sub>Brainworx Bx Masterdesk is a mastering console plugin for Windows DAWs. Includes a 5-band EQ, stereo width control and…</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -734,17 +734,17 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 15 | ████████ | 3.0k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
 | C | 15 | ████████ | 1.1k | #40 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
-| Rust | 11 | █████▉ | 6.6k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| Rust | 11 | █████▉ | 7.2k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | PHP | 11 | █████▉ | 995 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 10 | █████▍ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
-| TypeScript | 9 | ████▊ | 1.0k | #13 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
+| TypeScript | 9 | ████▊ | 1.0k | #15 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 740 | #18 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 316 | #74 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 369 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 952 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #38 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
-| Java | 1 | ▌ | 240 | #15 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
+| Java | 1 | ▌ | 240 | #17 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
 | Emacs Lisp | 1 | ▌ | 156 | #28 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
 | Go | 1 | ▌ | 92 | #45 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #47 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
@@ -761,7 +761,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 58 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 3 of 142 in round 1.
+- **Location discovery:** term 6 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

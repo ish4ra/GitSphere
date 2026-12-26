@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;206k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;206k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BE.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/folke"><img src="https://avatars.githubusercontent.com/u/292349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folke"><b>Folke Lemaitre</b></a><br><sub>&#64;folke</sub></td>
-<td align="right"><b>10,685</b></td>
+<td align="right"><b>10,686</b></td>
 <td align="right">134</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
@@ -39,35 +39,35 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/driesvints"><img src="https://avatars.githubusercontent.com/u/594614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/driesvints"><b>Dries Vints</b></a><br><sub>&#64;driesvints</sub></td>
-<td align="right"><b>5,497</b></td>
+<td align="right"><b>5,498</b></td>
 <td align="right">10</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freekmurze"><b>Freek Van der Herten</b></a><br><sub>&#64;freekmurze</sub></td>
-<td align="right"><b>5,298</b></td>
+<td align="right"><b>5,301</b></td>
 <td align="right">169</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NielsRogge"><b>NielsRogge</b></a><br><sub>&#64;NielsRogge</sub></td>
-<td align="right"><b>4,803</b></td>
+<td align="right"><b>4,806</b></td>
 <td align="right">284</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/JanDeDobbeleer"><img src="https://avatars.githubusercontent.com/u/2492783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanDeDobbeleer"><b>Jan De Dobbeleer</b></a><br><sub>&#64;JanDeDobbeleer</sub></td>
-<td align="right"><b>4,099</b></td>
-<td align="right">119</td>
+<td align="right"><b>4,101</b></td>
+<td align="right">120</td>
 <td><sub>Diest, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/KevinDockx"><img src="https://avatars.githubusercontent.com/u/2431035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinDockx"><b>Kevin Dockx</b></a><br><sub>&#64;KevinDockx</sub></td>
-<td align="right"><b>3,181</b></td>
+<td align="right"><b>3,180</b></td>
 <td align="right">102</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/brendt"><img src="https://avatars.githubusercontent.com/u/6905297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendt"><b>Brent Roose</b></a><br><sub>&#64;brendt</sub></td>
-<td align="right"><b>2,073</b></td>
+<td align="right"><b>2,074</b></td>
 <td align="right">199</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/CorentinJ"><img src="https://avatars.githubusercontent.com/u/12038136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CorentinJ"><b>Corentin Jemine</b></a><br><sub>&#64;CorentinJ</sub></td>
-<td align="right"><b>1,966</b></td>
+<td align="right"><b>1,967</b></td>
 <td align="right">6</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -738,9 +738,9 @@
 | 104 | [Jutho](https://github.com/Jutho) <sub>&#64;Jutho</sub> | **332** | 34 | <sub>Ghent, Belgium</sub> |
 | 105 | [Benoît Legat](https://github.com/blegat) <sub>&#64;blegat</sub> | **331** | 348 | <sub>Louvain-la-Neuve, Belgium</sub> |
 | 106 | [Xavier Damman](https://github.com/xdamman) <sub>&#64;xdamman</sub> | **331** | 107 | <sub>Brussels</sub> |
-| 107 | [Prince Krampah](https://github.com/Princekrampah) <sub>&#64;Princekrampah</sub> | **327** | 147 | <sub>Brussels, Belgium</sub> |
-| 108 | [willeM&#95; Van Onsem](https://github.com/KommuSoft) <sub>&#64;KommuSoft</sub> | **327** | 55 | <sub>Ypres, Belgium</sub> |
-| 109 | [honoki](https://github.com/honoki) <sub>&#64;honoki</sub> | **327** | 25 | <sub>Brussels</sub> |
+| 107 | [honoki](https://github.com/honoki) <sub>&#64;honoki</sub> | **328** | 25 | <sub>Brussels</sub> |
+| 108 | [Prince Krampah](https://github.com/Princekrampah) <sub>&#64;Princekrampah</sub> | **327** | 147 | <sub>Brussels, Belgium</sub> |
+| 109 | [willeM&#95; Van Onsem](https://github.com/KommuSoft) <sub>&#64;KommuSoft</sub> | **327** | 55 | <sub>Ypres, Belgium</sub> |
 | 110 | [Frederik Vanhoutte (Winterbloed)](https://github.com/wblut) <sub>&#64;wblut</sub> | **324** | 10 | <sub>Bruges, Belgium</sub> |
 | 111 | [Mohammed El Amine Mokhtari](https://github.com/amine0110) <sub>&#64;amine0110</sub> | **314** | 97 | <sub>Belgium</sub> |
 | 112 | [Fabrice Niessen](https://github.com/fniessen) <sub>&#64;fniessen</sub> | **311** | 45 | <sub>Leuven, Belgium</sub> |
@@ -1080,10 +1080,10 @@
 | 438 | [Sébastien Dubois](https://github.com/sedubois) <sub>&#64;sedubois</sub> | **102** | 6 | <sub>Brussels, Belgium</sub> |
 | 439 | [Kurt De Greeff](https://github.com/KurtDeGreeff) <sub>&#64;KurtDeGreeff</sub> | **101** | 779 | <sub>Belgium</sub> |
 | 440 | [Glenn Hermans](https://github.com/ghermans) <sub>&#64;ghermans</sub> | **101** | 181 | <sub>Belgium</sub> |
-| 441 | [Jerome Renaux](https://github.com/Jerenaux) <sub>&#64;Jerenaux</sub> | **101** | 14 | <sub>Belgium</sub> |
-| 442 | [Helen](https://github.com/on-os) <sub>&#64;on-os</sub> | **101** | 4 | <sub>Brussels, Belgium</sub> |
-| 443 | [Hans Ott](https://github.com/hansott) <sub>&#64;hansott</sub> | **100** | 41 | <sub>Belgium</sub> |
-| 444 | [Alexandre Lamberty](https://github.com/alexandrelamberty) <sub>&#64;alexandrelamberty</sub> | **100** | 22 | <sub>Chastre, Belgium</sub> |
+| 441 | [Alexandre Lamberty](https://github.com/alexandrelamberty) <sub>&#64;alexandrelamberty</sub> | **101** | 22 | <sub>Chastre, Belgium</sub> |
+| 442 | [Jerome Renaux](https://github.com/Jerenaux) <sub>&#64;Jerenaux</sub> | **101** | 14 | <sub>Belgium</sub> |
+| 443 | [Helen](https://github.com/on-os) <sub>&#64;on-os</sub> | **101** | 4 | <sub>Brussels, Belgium</sub> |
+| 444 | [Hans Ott](https://github.com/hansott) <sub>&#64;hansott</sub> | **100** | 41 | <sub>Belgium</sub> |
 | 445 | [Gregory Boddin](https://github.com/gboddin) <sub>&#64;gboddin</sub> | **99** | 123 | <sub>Belgium</sub> |
 | 446 | [Pieter Claerhout](https://github.com/pieterclaerhout) <sub>&#64;pieterclaerhout</sub> | **99** | 91 | <sub>Beernem, Belgium</sub> |
 | 447 | [Alexander Thomas](https://github.com/DrLex0) <sub>&#64;DrLex0</sub> | **99** | 75 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

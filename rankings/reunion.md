@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Diablolend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Diablolend/Alternative-A2DP-Driver"><b>Diablolend/Alternative-A2DP-Driver</b></a><br><sub>For informational and research purposes only! Alternative A2DP Driver is a device driver that replaces Windows 10/11 in…</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">13</td>
 <td>—</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 9 | █████▏ | 323 | #2 <a href="https://github.com/PhilDL/react-router-gospel-stack">PhilDL/react-router-gospel-stack</a> |
 | PHP | 8 | ████▋ | 333 | #6 <a href="https://github.com/fvsch/kirby-staticbuilder">fvsch/kirby-staticbuilder</a> |
 | Java | 7 | ████ | 137 | #7 <a href="https://github.com/alwyn974/MinecraftBOT">alwyn974/MinecraftBOT</a> |
-| No language detected | 6 | ███▍ | 352 | #3 <a href="https://github.com/Diablolend/Alternative-A2DP-Driver">Diablolend/Alternative-A2DP-Driver</a> |
+| No language detected | 6 | ███▍ | 351 | #3 <a href="https://github.com/Diablolend/Alternative-A2DP-Driver">Diablolend/Alternative-A2DP-Driver</a> |
 | Go | 4 | ██▎ | 515 | #1 <a href="https://github.com/edouard-claude/snip">edouard-claude/snip</a> |
 | Haskell | 4 | ██▎ | 106 | #10 <a href="https://github.com/guibou/PyF">guibou/PyF</a> |
 | CSS | 4 | ██▎ | 24 | #65 <a href="https://github.com/fvsch/sass-mq-build">fvsch/sass-mq-build</a> |

@@ -150,157 +150,157 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/Sunwolfdeploy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunwolfdeploy/autodesk-featurecam-2026"><b>Sunwolfdeploy/autodesk-featurecam-2026</b></a><br><sub>Autodesk Featurecam 2026 is a CAM software for CNC programming on Windows. Covers feature-based machining, turning and…</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-select"><b>asantibanez/livewire-select</b></a><br><sub>Livewire component for dependant and/or searchable select inputs</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">100</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
+<td><img src="https://github.com/sdksmallquery1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdksmallquery1/chaos-vray-6-for-rhino"><b>sdksmallquery1/chaos-vray-6-for-rhino</b></a><br><sub>Chaos Vray 6 For Rhino is a rendering plugin for Rhino on Windows. Includes V-Ray rendering, real-time ray tracing and…</sub></td>
+<td align="right"><b>511</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/anil-lopez35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anil-lopez35/httpie-desktop"><b>anil-lopez35/httpie-desktop</b></a><br><sub>Composes and sends HTTP, GraphQL and REST requests with environment variables and response inspection in HTTPie Desktop.</sub></td>
 <td align="right"><b>492</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Kusumaajay1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kusumaajay1985/dmitry-sches-tantra-2"><b>Kusumaajay1985/dmitry-sches-tantra-2</b></a><br><sub>Modulates multistage envelope and LFO shapes for rhythmic gating and panning in the Windows plugin Tantra 2.</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/laravel-blade-sortable"><b>asantibanez/laravel-blade-sortable</b></a><br><sub>Custom Blade components to add sortable/drag-and-drop HTML elements in your apps.</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">77</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/mrluc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrluc/peerage"><b>mrluc/peerage</b></a><br><sub>Easy Elixir clusters, pluggable discovery. DNS-based (Kubernetes, Weave), UDP multicast, others.</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">19</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Jain-naledi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jain-naledi/world-machine-basic"><b>Jain-naledi/world-machine-basic</b></a><br><sub>World Machine Basic; procedural terrain generation for Windows desktop; node-based erosion, fractal noise layering and…</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/GuptaAminata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuptaAminata/cartoon-animator-5-pipeline"><b>GuptaAminata/cartoon-animator-5-pipeline</b></a><br><sub>Reallusion&#39;s Cartoon Animator 5 Pipeline packages the studio&#39;s 2D animation suite for Windows production workflows, wit…</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/shirley-fisher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirley-fisher/autodesk-autocad-map-3d-2026"><b>shirley-fisher/autodesk-autocad-map-3d-2026</b></a><br><sub>Autodesk AutoCAD Map 3D 2026 is Autodesk&#39;s GIS-focused CAD platform for Windows, combining map data with drafting tools…</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><img src="https://github.com/dmgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmgk/faker"><b>dmgk/faker</b></a><br><sub>A library for generating fake data such as names, addresses, and phone numbers.</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">36</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-status-board"><b>asantibanez/livewire-status-board</b></a><br><sub>Livewire component to show records according to their current status</sub></td>
 <td align="right"><b>339</b></td>
 <td align="right">87</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/cyberspy"><b>Darkmux/cyberspy</b></a><br><sub>Plugin for Termux in order to extend its functions.</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/OneCalendarView"><b>darwin-morocho/OneCalendarView</b></a><br><sub>CalendarView Personalizado para desarrolladores android</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">40</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotLite-MD"><b>GataNina-Li/GataBotLite-MD</b></a><br><sub>𝗕𝗶𝗲𝗻𝘃𝗲𝗻𝗶𝗱𝗼(𝗮)!! 𝗘𝘅𝗽𝗹𝗼𝗿𝗮 𝗲𝘀𝘁𝗲 𝗿𝗲𝗽𝗼𝘀𝗶𝘁𝗼𝗿𝗶𝗼, 𝗚𝗮𝘁𝗮𝗕𝗼𝘁𝗟𝗶𝘁𝗲-𝗠𝗗 🌸 𝗲𝘀 𝘂𝗻 𝗕�…</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">658</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/shoniisrael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shoniisrael/Platzi-Tests"><b>shoniisrael/Platzi-Tests</b></a><br><sub>Evaluación de cuestionarios de habilidades en Platzi, respuestas y preguntas.</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/psobf"><b>TaurusOmar/psobf</b></a><br><sub>PowerShell Obfuscator</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">36</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/sssnake"><b>AngelJumbo/sssnake</b></a><br><sub>cli snake game that plays itself</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-resource-time-grid"><b>asantibanez/livewire-resource-time-grid</b></a><br><sub>Laravel Livewire component to show Events by time and resource in a good looking grid</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">46</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><img src="https://github.com/CondorCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CondorCoders/github-readme-profile"><b>CondorCoders/github-readme-profile</b></a></td>
 <td align="right"><b>229</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/DarkSMS"><b>Darkmux/DarkSMS</b></a><br><sub>DarkSMS es un script que utiliza la API del sitio web (https://textbelt.com) para enviar un mensaje de texto personaliz…</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">15</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/sdksmallquery1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdksmallquery1/chaos-vray-6-for-rhino"><b>sdksmallquery1/chaos-vray-6-for-rhino</b></a><br><sub>Chaos Vray 6 For Rhino is a rendering plugin for Rhino on Windows. Includes V-Ray rendering, real-time ray tracing and…</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/Sunwolfdeploy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunwolfdeploy/autodesk-featurecam-2026"><b>Sunwolfdeploy/autodesk-featurecam-2026</b></a><br><sub>Autodesk Featurecam 2026 is a CAM software for CNC programming on Windows. Covers feature-based machining, turning and…</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">17</td>
-<td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/paipr"><b>olabini/paipr</b></a><br><sub>Paradigms of Artificial Intelligence Programming (in Ruby)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">17</td>
+<td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -735,20 +735,20 @@
 | Python | 13 | ████████ | 6.1k | #4 <a href="https://github.com/bayasdev/envycontrol">bayasdev/envycontrol</a> |
 | Shell | 13 | ████████ | 5.1k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
 | JavaScript | 11 | ██████▊ | 2.9k | #8 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
-| Rust | 9 | █████▌ | 22k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
+| Rust | 9 | █████▌ | 23k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
 | PHP | 9 | █████▌ | 4.2k | #9 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
 | TypeScript | 8 | ████▉ | 1.2k | #41 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
-| No language detected | 7 | ████▎ | 1.1k | #32 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
+| No language detected | 7 | ████▎ | 1.1k | #34 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
 | C | 6 | ███▊ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
 | Dart | 4 | ██▌ | 3.9k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
-| Java | 4 | ██▌ | 781 | #30 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
-| Go | 3 | █▉ | 730 | #27 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
+| Java | 4 | ██▌ | 781 | #32 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
+| Go | 3 | █▉ | 730 | #29 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
 | C# | 2 | █▎ | 2.3k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
-| Elixir | 2 | █▎ | 556 | #23 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
+| Elixir | 2 | █▎ | 556 | #25 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
 | Jupyter Notebook | 2 | █▎ | 192 | #81 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
 | Objective-C | 1 | ▋ | 209 | #43 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
-| Vim Script | 1 | ▋ | 209 | #44 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
-| Ruby | 1 | ▋ | 208 | #45 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
+| Ruby | 1 | ▋ | 208 | #44 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
+| Vim Script | 1 | ▋ | 208 | #45 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
 | TeX | 1 | ▋ | 140 | #65 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
 | Lua | 1 | ▋ | 87 | #93 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
 | HTML | 1 | ▋ | 80 | #97 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |

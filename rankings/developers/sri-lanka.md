@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Thizh"><img src="https://avatars.githubusercontent.com/u/70251552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thizh"><b>Thizh Wick</b></a><br><sub>&#64;Thizh</sub></td>
-<td align="right"><b>3,986</b></td>
+<td align="right"><b>3,983</b></td>
 <td align="right">21</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">139</td>
 <td><sub>Matara, Sri Lanka</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [Yasiru Chamuditha](https://github.com/yasiruchamuditha) <sub>&#64;yasiruchamuditha</sub> | **101** | 27 | <sub>Sri Lanka</sub> |
 | 248 | [Samidu Kaushalaya](https://github.com/samidukushalaya) <sub>&#64;samidukushalaya</sub> | **101** | 13 | <sub>sri lanka</sub> |
 | 249 | [DarkWinzo](https://github.com/DarkWinzo) <sub>&#64;DarkWinzo</sub> | **101** | 12 | <sub>Galle,Sri Lanka</sub> |
-| 250 | [Achintha Kaushalya](https://github.com/kaushalyaherathcs) <sub>&#64;kaushalyaherathcs</sub> | **101** | 3 | <sub>Sri Lanka</sub> |
+| 250 | [kavindu praneeth](https://github.com/praneeth724) <sub>&#64;praneeth724</sub> | **100** | 115 | <sub>Kuliyapitiya</sub> |
 
 </details>
 
@@ -890,10 +890,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [kavindu praneeth](https://github.com/praneeth724) <sub>&#64;praneeth724</sub> | **100** | 115 | <sub>Kuliyapitiya</sub> |
-| 252 | [Anuradha Weeraman](https://github.com/aweeraman) <sub>&#64;aweeraman</sub> | **100** | 99 | <sub>Sri Lanka</sub> |
-| 253 | [Pramuditha](https://github.com/PramudithaWeerakoon) <sub>&#64;PramudithaWeerakoon</sub> | **100** | 82 | <sub>Sri Lanka</sub> |
-| 254 | [Fahith KRM](https://github.com/FahithKRM) <sub>&#64;FahithKRM</sub> | **100** | 31 | <sub>Srilanka</sub> |
+| 251 | [Anuradha Weeraman](https://github.com/aweeraman) <sub>&#64;aweeraman</sub> | **100** | 99 | <sub>Sri Lanka</sub> |
+| 252 | [Pramuditha](https://github.com/PramudithaWeerakoon) <sub>&#64;PramudithaWeerakoon</sub> | **100** | 82 | <sub>Sri Lanka</sub> |
+| 253 | [Fahith KRM](https://github.com/FahithKRM) <sub>&#64;FahithKRM</sub> | **100** | 31 | <sub>Srilanka</sub> |
+| 254 | [Achintha Kaushalya](https://github.com/kaushalyaherathcs) <sub>&#64;kaushalyaherathcs</sub> | **100** | 3 | <sub>Sri Lanka</sub> |
 | 255 | [Eshan M. Herath](https://github.com/eshanmherath) <sub>&#64;eshanmherath</sub> | **99** | 67 | <sub>Colombo, Sri Lanka</sub> |
 | 256 | [Denver Shenal](https://github.com/Paradox2405) <sub>&#64;Paradox2405</sub> | **97** | 59 | <sub>Kandy, Sri Lanka</sub> |
 | 257 | [Mirosh kavinda](https://github.com/mirosh-kavinda) <sub>&#64;mirosh-kavinda</sub> | **97** | 32 | <sub>Matara,sri lanka.</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

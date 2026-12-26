@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ChenYilong"><img src="https://avatars.githubusercontent.com/u/2911921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYilong"><b>ChenYilong</b></a><br><sub>&#64;ChenYilong</sub></td>
-<td align="right"><b>8,559</b></td>
+<td align="right"><b>8,560</b></td>
 <td align="right">39</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/kauer3"><img src="https://avatars.githubusercontent.com/u/68311889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kauer3"><b>Kauê Reis</b></a><br><sub>&#64;kauer3</sub></td>
-<td align="right"><b>1,935</b></td>
+<td align="right"><b>1,937</b></td>
 <td align="right">58</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -959,11 +959,11 @@
 | 317 | [Soren Bouma](https://github.com/sorenbouma) <sub>&#64;sorenbouma</sub> | **102** | 18 | <sub>Auckland, New Zealand</sub> |
 | 318 | [Robbie Mackay](https://github.com/rjmackay) <sub>&#64;rjmackay</sub> | **101** | 109 | <sub>Auckland, NZ</sub> |
 | 319 | [Hamish Friedlander](https://github.com/hafriedlander) <sub>&#64;hafriedlander</sub> | **101** | 71 | <sub>Auckland, New Zealand</sub> |
-| 320 | [LeonZhou](https://github.com/b1412) <sub>&#64;b1412</sub> | **101** | 32 | <sub>Auckland,NewZealand</sub> |
-| 321 | [Neil Blake](https://github.com/neibla) <sub>&#64;neibla</sub> | **101** | 11 | <sub>Auckland, New Zealand</sub> |
-| 322 | [Thorsten Böttger](https://github.com/alto) <sub>&#64;alto</sub> | **100** | 65 | <sub>Wellington, New Zealand</sub> |
-| 323 | [Jacob Torrey](https://github.com/ranok) <sub>&#64;ranok</sub> | **100** | 65 | <sub>NZ</sub> |
-| 324 | [Evan Liu](https://github.com/evan-liu) <sub>&#64;evan-liu</sub> | **100** | 53 | <sub>Auckland, New Zealand</sub> |
+| 320 | [Thorsten Böttger](https://github.com/alto) <sub>&#64;alto</sub> | **101** | 65 | <sub>Wellington, New Zealand</sub> |
+| 321 | [Evan Liu](https://github.com/evan-liu) <sub>&#64;evan-liu</sub> | **101** | 53 | <sub>Auckland, New Zealand</sub> |
+| 322 | [LeonZhou](https://github.com/b1412) <sub>&#64;b1412</sub> | **101** | 32 | <sub>Auckland,NewZealand</sub> |
+| 323 | [Neil Blake](https://github.com/neibla) <sub>&#64;neibla</sub> | **101** | 11 | <sub>Auckland, New Zealand</sub> |
+| 324 | [Jacob Torrey](https://github.com/ranok) <sub>&#64;ranok</sub> | **100** | 65 | <sub>NZ</sub> |
 | 325 | [Hamish MacDonald](https://github.com/kormyen) <sub>&#64;kormyen</sub> | **100** | 16 | <sub>New Zealand</sub> |
 | 326 | [Frank Mullenger](https://github.com/frankmullenger) <sub>&#64;frankmullenger</sub> | **99** | 44 | <sub>Auckland, New Zealand</sub> |
 | 327 | [Charlie Coppinger](https://github.com/coppinger) <sub>&#64;coppinger</sub> | **98** | 86 | <sub>Wellington, New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,329 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,321 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

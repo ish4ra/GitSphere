@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/hitkey-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitkey-io/medusago"><b>hitkey-io/medusago</b></a><br><sub>Go implementation of the Medusa commerce backend, API-compatible with Medusa v2</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">2</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/volleyvision_app"><b>shukkkur/volleyvision&#95;app</b></a><br><sub>Web App for VolleyVision</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">8</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/hitkey-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitkey-io/medusago"><b>hitkey-io/medusago</b></a><br><sub>Go implementation of the Medusa commerce backend, API-compatible with Medusa v2</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 16 | ████████ | 187 | #8 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
 | Python | 13 | ██████▌ | 487 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
-| Go | 12 | ██████ | 178 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
+| Go | 12 | ██████ | 180 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | C# | 12 | ██████ | 169 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Jupyter Notebook | 11 | █████▌ | 96 | #33 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
 | TypeScript | 6 | ███ | 92 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
 
 </div>
 
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam</sub></td>
-<td align="right"><b>2,990</b></td>
+<td align="right"><b>2,989</b></td>
 <td align="right">76</td>
 <td><sub>iraq-baghdad</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/muhammedessa"><img src="https://avatars.githubusercontent.com/u/4664253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedessa"><b>Muhammed Essa</b></a><br><sub>&#64;muhammedessa</sub></td>
-<td align="right"><b>2,290</b></td>
+<td align="right"><b>2,291</b></td>
 <td align="right">190</td>
 <td><sub>IRAQ</sub></td>
 </tr>
@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/0x0face"><img src="https://avatars.githubusercontent.com/u/94797834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x0face"><b>banna</b></a><br><sub>&#64;0x0face</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">2</td>
+<td><sub>Iraq - Kurdistan - Erbil</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/abdulbasit-dev"><img src="https://avatars.githubusercontent.com/u/63780568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulbasit-dev"><b>Abdulbasit Salah</b></a><br><sub>&#64;abdulbasit-dev</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">182</td>
 <td><sub>Iraq - Erbil</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/wisammechano"><img src="https://avatars.githubusercontent.com/u/12988551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisammechano"><b>Wisam Naji</b></a><br><sub>&#64;wisammechano</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">121</td>
 <td><sub>Iraq, Erbil</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/0x0face"><img src="https://avatars.githubusercontent.com/u/94797834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x0face"><b>banna</b></a><br><sub>&#64;0x0face</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">2</td>
-<td><sub>Iraq - Kurdistan - Erbil</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,336 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 23 of 149 in round 2.
+- **Location discovery:** term 24 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

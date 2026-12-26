@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LA.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/hippietrail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hippietrail/RetroGhidra"><b>hippietrail/RetroGhidra</b></a><br><sub>Ghidra loaders &amp; filesystems for retro platforms (ZX Spectrum, Apple II, TRS-80, etc.)</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">10</td>
 <td>Java</td>
 </tr>
@@ -741,7 +741,7 @@
 | HTML | 5 | ██▍ | 10 | #35 <a href="https://github.com/hippietrail/Motorola68000ALine">hippietrail/Motorola68000ALine</a> |
 | Jupyter Notebook | 4 | █▉ | 10 | #25 <a href="https://github.com/os555/Python-reference-in-10mn-Lao-ref">os555/Python-reference-in-10mn-Lao-ref</a> |
 | Go | 4 | █▉ | 8 | #32 <a href="https://github.com/BounkhongDev/go-generator">BounkhongDev/go-generator</a> |
-| Java | 3 | █▍ | 51 | #2 <a href="https://github.com/hippietrail/RetroGhidra">hippietrail/RetroGhidra</a> |
+| Java | 3 | █▍ | 52 | #2 <a href="https://github.com/hippietrail/RetroGhidra">hippietrail/RetroGhidra</a> |
 | TypeScript | 3 | █▍ | 12 | #11 <a href="https://github.com/vilasone455/vscode-context-mcp">vilasone455/vscode-context-mcp</a> |
 | PHP | 2 | █ | 10 | #14 <a href="https://github.com/SaiHtetWaiYan/admin-dashboard">SaiHtetWaiYan/admin-dashboard</a> |
 | Shell | 2 | █ | 5 | #31 <a href="https://github.com/frankxayachack/strapi-mysql-docker">frankxayachack/strapi-mysql-docker</a> |

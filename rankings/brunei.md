@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;895 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;895 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
 
 </div>
 
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/PenguinMiaou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PenguinMiaou/awesome-claude-code-plugins"><b>PenguinMiaou/awesome-claude-code-plugins</b></a><br><sub>A curated, categorized directory of Claude Code plugins — with one-line install commands and community ratings.</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>—</td>
 </tr>
 <tr>

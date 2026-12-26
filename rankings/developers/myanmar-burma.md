@@ -734,16 +734,16 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Soe Moe Thu](https://github.com/thafanseid) <sub>&#64;thafanseid</sub> | **59** | 27 | <sub>Yangon,Myanmar</sub> |
 | 102 | [Kaung Myat Soe &#124; Quix](https://github.com/lizzy-km) <sub>&#64;lizzy-km</sub> | **58** | 128 | <sub>Myanmar</sub> |
-| 103 | [Zay Yar Lin Tun](https://github.com/Zayar-12) <sub>&#64;Zayar-12</sub> | **57** | 26 | <sub>Taunggyi, Shan State , Myanmar</sub> |
-| 104 | [Seo Min](https://github.com/jhon-Min) <sub>&#64;jhon-Min</sub> | **56** | 59 | <sub>Yangon</sub> |
-| 105 | [SMN666](https://github.com/smn666) <sub>&#64;smn666</sub> | **56** | 42 | <sub>Yangon</sub> |
-| 106 | [Ronald](https://github.com/ronaldaug) <sub>&#64;ronaldaug</sub> | **56** | 38 | <sub>Taunggyi, Myanmar</sub> |
-| 107 | [Mya Phoo Thwe](https://github.com/myaphoothwe) <sub>&#64;myaphoothwe</sub> | **56** | 18 | <sub>Yangon, Myanmar</sub> |
-| 108 | [Hann Htay](https://github.com/aungnainghtay-kta) <sub>&#64;aungnainghtay-kta</sub> | **56** | 2 | <sub>Yangon, Myanmar</sub> |
-| 109 | [Agga](https://github.com/HanZawNyein) <sub>&#64;HanZawNyein</sub> | **55** | 201 | <sub>Myanmar</sub> |
-| 110 | [MyoThet](https://github.com/mrmyothet) <sub>&#64;mrmyothet</sub> | **55** | 154 | <sub>Yangon, Myanmar</sub> |
-| 111 | [Kam Khan Sang](https://github.com/r1skkam) <sub>&#64;r1skkam</sub> | **55** | 134 | <sub>Yangon, Myanmar (Burma)</sub> |
-| 112 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **55** | 110 | <sub>Myanmar</sub> |
+| 103 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **57** | 110 | <sub>Myanmar</sub> |
+| 104 | [Zay Yar Lin Tun](https://github.com/Zayar-12) <sub>&#64;Zayar-12</sub> | **57** | 26 | <sub>Taunggyi, Shan State , Myanmar</sub> |
+| 105 | [Seo Min](https://github.com/jhon-Min) <sub>&#64;jhon-Min</sub> | **56** | 59 | <sub>Yangon</sub> |
+| 106 | [SMN666](https://github.com/smn666) <sub>&#64;smn666</sub> | **56** | 42 | <sub>Yangon</sub> |
+| 107 | [Ronald](https://github.com/ronaldaug) <sub>&#64;ronaldaug</sub> | **56** | 38 | <sub>Taunggyi, Myanmar</sub> |
+| 108 | [Mya Phoo Thwe](https://github.com/myaphoothwe) <sub>&#64;myaphoothwe</sub> | **56** | 18 | <sub>Yangon, Myanmar</sub> |
+| 109 | [Hann Htay](https://github.com/aungnainghtay-kta) <sub>&#64;aungnainghtay-kta</sub> | **56** | 2 | <sub>Yangon, Myanmar</sub> |
+| 110 | [Agga](https://github.com/HanZawNyein) <sub>&#64;HanZawNyein</sub> | **55** | 201 | <sub>Myanmar</sub> |
+| 111 | [MyoThet](https://github.com/mrmyothet) <sub>&#64;mrmyothet</sub> | **55** | 154 | <sub>Yangon, Myanmar</sub> |
+| 112 | [Kam Khan Sang](https://github.com/r1skkam) <sub>&#64;r1skkam</sub> | **55** | 134 | <sub>Yangon, Myanmar (Burma)</sub> |
 | 113 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **55** | 25 | <sub>Myanmar</sub> |
 | 114 | [Kaung Htet](https://github.com/mg-kh) <sub>&#64;mg-kh</sub> | **55** | 12 | <sub>Myanmar</sub> |
 | 115 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
@@ -1671,7 +1671,7 @@
 | Mandalay | 62 | ▉ | #11 <a href="https://github.com/datalandtechnology">&#64;datalandtechnology</a> |
 | Magway | 9 | ▏ | #677 <a href="https://github.com/oakkeraung03-pixel">&#64;oakkeraung03-pixel</a> |
 | Mawlamyine | 8 | ▏ | #90 <a href="https://github.com/pndaza">&#64;pndaza</a> |
-| Taunggyi | 7 | ▏ | #103 <a href="https://github.com/Zayar-12">&#64;Zayar-12</a> |
+| Taunggyi | 7 | ▏ | #104 <a href="https://github.com/Zayar-12">&#64;Zayar-12</a> |
 | Yangon Myanmar | 6 | ▏ | #65 <a href="https://github.com/thetmyoekhaing">&#64;thetmyoekhaing</a> |
 | Rakhine State | 5 | ▏ | #187 <a href="https://github.com/thandar-kw">&#64;thandar-kw</a> |
 | Myeik | 4 | ▏ | #55 <a href="https://github.com/Kaung-Myat-Hun">&#64;Kaung-Myat-Hun</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,391 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 31 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

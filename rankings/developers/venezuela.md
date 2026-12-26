@@ -382,29 +382,29 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/gesifred"><img src="https://avatars.githubusercontent.com/u/6007031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gesifred"><b>Wilfred V</b></a><br><sub>&#64;gesifred</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">32</td>
 <td><sub>Maracay</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/tty503"><img src="https://avatars.githubusercontent.com/u/87353259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tty503"><b>Christian Marquez</b></a><br><sub>&#64;tty503</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">1</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/danielzespitia"><img src="https://avatars.githubusercontent.com/u/123336172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielzespitia"><b>Daniel Espitia</b></a><br><sub>&#64;danielzespitia</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">14</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DtxdF"><b>DtxdF</b></a><br><sub>&#64;DtxdF</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">83</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/tty503"><img src="https://avatars.githubusercontent.com/u/87353259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tty503"><b>Christian Marquez</b></a><br><sub>&#64;tty503</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">1</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
 
 </div>
 
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/eliphazbouye"><img src="https://avatars.githubusercontent.com/u/53824344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliphazbouye"><b>Eliphaz Bouye</b></a><br><sub>&#64;eliphazbouye</sub></td>
+<td><a href="https://github.com/soophoo"><img src="https://avatars.githubusercontent.com/u/53824344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soophoo"><b>Sophonie Bouye</b></a><br><sub>&#64;soophoo</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">67</td>
 <td><sub>Abidjan</sub></td>
@@ -647,30 +647,30 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/jgaman"><img src="https://avatars.githubusercontent.com/u/43534237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgaman"><b>Jean Luc GAMAN</b></a><br><sub>&#64;jgaman</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">68</td>
+<td><sub>Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/dric2018"><img src="https://avatars.githubusercontent.com/u/45067126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dric2018"><b>Cedric Manouan</b></a><br><sub>&#64;dric2018</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">49</td>
 <td><sub>Abidjan, Cote d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Centonni"><img src="https://avatars.githubusercontent.com/u/1955872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Centonni"><b>Komi Serge Innocent</b></a><br><sub>&#64;Centonni</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">43</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/elysee15"><img src="https://avatars.githubusercontent.com/u/54010836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elysee15"><b>Elysee Bleu</b></a><br><sub>&#64;elysee15</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">107</td>
-<td><sub>Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/jgaman"><img src="https://avatars.githubusercontent.com/u/43534237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgaman"><b>Jean Luc GAMAN</b></a><br><sub>&#64;jgaman</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">67</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,799 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,794 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 101 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2030,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":85,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2029,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":85,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1196,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":863,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -999,7 +999,7 @@
   {"rank":990,"id":"MDQ6VXNlcjMxMTY2MzY3","login":"Miirindra","name":null,"url":"https://github.com/Miirindra","avatarUrl":"https://avatars.githubusercontent.com/u/31166367?s=80&v=4","followers":4,"publicRepos":23,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":991,"id":"U_kgDOCabOjQ","login":"rehareha261","name":"Rehareha Ranaivo","url":"https://github.com/rehareha261","avatarUrl":"https://avatars.githubusercontent.com/u/161926797?s=80&v=4","followers":4,"publicRepos":23,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":992,"id":"U_kgDOBdr4sQ","login":"idealy-ma","name":"Idealy Mamin'ny Aina","url":"https://github.com/idealy-ma","avatarUrl":"https://avatars.githubusercontent.com/u/98236593?s=80&v=4","followers":4,"publicRepos":21,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":993,"id":"U_kgDOBxfffg","login":"MamyAndry","name":"RATSIMBAZAFY Andrinirina Mamisoa","url":"https://github.com/MamyAndry","avatarUrl":"https://avatars.githubusercontent.com/u/119005054?s=80&v=4","followers":4,"publicRepos":21,"location":"Madagasikara","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
+  {"rank":993,"id":"U_kgDOBxfffg","login":"MamyAndry","name":"RATSIMBAZAFY Andrinirina Mamisoa","url":"https://github.com/MamyAndry","avatarUrl":"https://avatars.githubusercontent.com/u/119005054?s=80&v=4","followers":4,"publicRepos":21,"location":"Madagasikara","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":994,"id":"U_kgDOCeoJUw","login":"AinaRazafinjato","name":"Andrin'Ny Aina RAZAFINJATO","url":"https://github.com/AinaRazafinjato","avatarUrl":"https://avatars.githubusercontent.com/u/166332755?s=80&v=4","followers":4,"publicRepos":19,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":995,"id":"U_kgDOCG2d6w","login":"Leonnit","name":"LeonnitDev","url":"https://github.com/Leonnit","avatarUrl":"https://avatars.githubusercontent.com/u/141401579?s=80&v=4","followers":4,"publicRepos":19,"location":"Antsirabe 110, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":996,"id":"U_kgDOB-En1g","login":"MandaArolala3118","name":"Andrianina Manda Arolala","url":"https://github.com/MandaArolala3118","avatarUrl":"https://avatars.githubusercontent.com/u/132196310?s=80&v=4","followers":4,"publicRepos":19,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ4ODM1Mzcw","login":"Nariniaina","name":"Nariniaina RAMANANTSALAMA","url":"https://github.com/Nariniaina","avatarUrl":"https://avatars.githubusercontent.com/u/48835370?s=80&v=4","followers":4,"publicRepos":18,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQwNDUyNzU3","login":"OdilonDAlex","name":"Odilon D'Alex Nomenjanahary","url":"https://github.com/OdilonDAlex","avatarUrl":"https://avatars.githubusercontent.com/u/40452757?s=80&v=4","followers":4,"publicRepos":18,"location":"Toamasina","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "86d472b76bc21fe4",
-"updatedAt": "2026-12-26T21:32:10.813Z",
-"verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T21:32:10.813Z"
+"contentHash": "9ac079af9c85bc69",
+"updatedAt": "2026-12-26T22:12:55.173Z",
+"verifiedOn": "2026-12-20",
+"generatedAt": "2026-12-26T22:12:55.173Z"
 }

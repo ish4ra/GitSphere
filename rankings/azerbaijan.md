@@ -640,86 +640,86 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/Voctl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voctl/kh9"><b>Voctl/kh9</b></a><br><sub>A 64-bit operating system written from scratch in C and assembly. Boots via GRUB 2.</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">4</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/freedrive"><b>abdullaabdullazade/freedrive</b></a><br><sub>FreeDrive is a self-hosted cloud drive you run as a single binary, delivering a full Google Drive–style experience with…</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/devilkinplusplus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devilkinplusplus/Csharp_Interview_Questions"><b>devilkinplusplus/Csharp&#95;Interview&#95;Questions</b></a></td>
 <td align="right"><b>47</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Rasif-Taghizada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rasif-Taghizada/Educational-Website-ReactJs"><b>Rasif-Taghizada/Educational-Website-ReactJs</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/nurlanvalizada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nurlanvalizada/ProgrammingInCSharpCourse"><b>nurlanvalizada/ProgrammingInCSharpCourse</b></a><br><sub>C# və Asp.Net Core ilə full-stack proqramlaşdırma kursunun github reposu</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">14</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/iamnijat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnijat/keep-money"><b>iamnijat/keep-money</b></a><br><sub>You can start taking control of your personal finance and monthly budget planning with Keep Money. Made with Clean arch…</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">12</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/SeonerVorteX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeonerVorteX/discord-moderation-bot"><b>SeonerVorteX/discord-moderation-bot</b></a><br><sub>Gelişmiş Discord Moderasyon Botu</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/nihaddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaddev/nextjs-discord-auth"><b>nihaddev/nextjs-discord-auth</b></a><br><sub>Next.js and Tailwindcss Discord Oauth2 Example</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/ReadAble"><b>nazarli-shabnam/ReadAble</b></a><br><sub>Mobile assistive reading app that uses on-device OCR, summarization, and TTS to make printed text easier to read for pe…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Memory-Game"><b>MuradIsazade777/Memory-Game</b></a><br><sub>I have got many JS games. This one is perfect game.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Task-Tracker-API"><b>MuradIsazade777/Task-Tracker-API</b></a><br><sub>Task Tracker API — A lightweight and container-based task management system built with Go (Gin), PostgreSQL, and Docker…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/git-explain"><b>nazarli-shabnam/git-explain</b></a><br><sub>Commit smarter, not harder. Suggests git add and git commit from your changes-local heuristics or optional AI. Fast, pr…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">29</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/1mirabbas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mirabbas/Telegram-Premium-Patcher"><b>1mirabbas/Telegram-Premium-Patcher</b></a><br><sub>Telegram premium patcher is a program that unlock Telegram premium features.</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">11</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Python (25 repositories)</summary>
+<summary><b>19 languages</b> — led by Python (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 25 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| Rust | 9 | ██▉ | 2.7k | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
-| TypeScript | 8 | ██▌ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
-| No language detected | 8 | ██▌ | 872 | #19 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
-| Dart | 8 | ██▌ | 817 | #15 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
-| JavaScript | 8 | ██▌ | 413 | #54 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| C# | 7 | ██▎ | 807 | #16 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| Python | 24 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
+| Rust | 9 | ███ | 2.7k | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
+| TypeScript | 8 | ██▋ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
+| No language detected | 8 | ██▋ | 872 | #19 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
+| Dart | 8 | ██▋ | 817 | #15 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| JavaScript | 8 | ██▋ | 413 | #54 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
+| C# | 7 | ██▍ | 807 | #16 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Swift | 5 | █▋ | 431 | #36 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
-| Go | 4 | █▎ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
+| Go | 4 | █▍ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
+| C | 4 | █▍ | 283 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Kotlin | 3 | █ | 479 | #18 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Java | 3 | █ | 319 | #20 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
-| C | 3 | █ | 233 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | PHP | 1 | ▍ | 384 | #14 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
 | HTML | 1 | ▍ | 299 | #17 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | QML | 1 | ▍ | 165 | #26 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
@@ -759,7 +759,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 43 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

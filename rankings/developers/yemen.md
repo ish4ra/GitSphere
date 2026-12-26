@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YE.json">JSON</a>
 
 </div>
 
@@ -486,38 +486,38 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZikaZaki"><b>Zakariya Al-Khamisi</b></a><br><sub>&#64;ZikaZaki</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">193</td>
+<td><sub>Berlin Street, Sana&#39;a, Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/raouf-kamel"><img src="https://avatars.githubusercontent.com/u/157847894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raouf-kamel"><b>raouf-kamel</b></a><br><sub>&#64;raouf-kamel</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">19</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/naif-sameer"><img src="https://avatars.githubusercontent.com/u/42966227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naif-sameer"><b>Naif Sameer</b></a><br><sub>&#64;naif-sameer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">16</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/SadiqAlnaam"><img src="https://avatars.githubusercontent.com/u/122153846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadiqAlnaam"><b>Sadiq Alnaam</b></a><br><sub>&#64;SadiqAlnaam</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">10</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MokarmDev"><b>Mokarm Mohammed</b></a><br><sub>&#64;MokarmDev</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">7</td>
 <td><sub>Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZikaZaki"><b>Zakariya Al-Khamisi</b></a><br><sub>&#64;ZikaZaki</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">193</td>
-<td><sub>Berlin Street, Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,768 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,761 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 118 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

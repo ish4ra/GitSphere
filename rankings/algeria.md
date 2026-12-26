@@ -360,31 +360,31 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/GeekAbdelouahed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeekAbdelouahed/flutter-reaction-button"><b>GeekAbdelouahed/flutter-reaction-button</b></a><br><sub>Flutter Reaction Button is a customizable Flutter package that allows you to easily create interactive buttons with rea…</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">82</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/ibilux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibilux/MobyDroid"><b>ibilux/MobyDroid</b></a><br><sub>Android Device Manager with a Graphic User Interface (GUI) – Manage Android on Linux, Windows and MacOS.</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">19</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><img src="https://github.com/GeekAbdelouahed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeekAbdelouahed/flutter-reaction-button"><b>GeekAbdelouahed/flutter-reaction-button</b></a><br><sub>Flutter Reaction Button is a customizable Flutter package that allows you to easily create interactive buttons with rea…</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">82</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">51</td>
-<td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/angular-pro-sidebar"><b>azouaoui-med/angular-pro-sidebar</b></a><br><sub>Responsive sidebar template with dropdown menu built with angular 7 and bootstrap 4</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">128</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/CVE-2024-23897"><b>h4x0r-dz/CVE-2024-23897</b></a><br><sub>CVE-2024-23897</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">35</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/angular-pro-sidebar"><b>azouaoui-med/angular-pro-sidebar</b></a><br><sub>Responsive sidebar template with dropdown menu built with angular 7 and bootstrap 4</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">128</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 7 of 154 in round 1.
+- **Location discovery:** term 10 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

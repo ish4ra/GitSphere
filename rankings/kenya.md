@@ -556,31 +556,31 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">25</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/joelkanyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelkanyi/sain"><b>joelkanyi/sain</b></a><br><sub>&#91;サイン&#93; A Compose Multiplatform library for capturing and exporting signatures as ImageBitmap with customizable options.…</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/chr0n1k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chr0n1k/AH2021Workshop"><b>chr0n1k/AH2021Workshop</b></a><br><sub>Malware development for red teaming workshop</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">42</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/mattgathu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattgathu/duma"><b>mattgathu/duma</b></a><br><sub>Simple file downloader written in Rust</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">28</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">25</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -592,21 +592,21 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/jkmaina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkmaina/LangGraphProjects"><b>jkmaina/LangGraphProjects</b></a><br><sub>This is the official companion repository for the book The Complete LangGraph Blueprint: Build 50+ AI Agents for Busine…</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">88</td>
+<td align="right"><b>226</b></td>
+<td align="right">87</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
 <td align="right"><b>224</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/officialpkdriller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/officialpkdriller/PK-XMD"><b>officialpkdriller/PK-XMD</b></a><br><sub>𝙋𝙆-𝙓𝙈𝘿 𝘽𝙊𝙏 ♻️🫶 𝙔𝙊𝙐𝙍 𝙊𝙉𝙀 𝙎𝙏𝙊𝙋 𝙎𝙊𝙇𝙐𝙏𝙄𝙊𝙉 𝙁𝙊𝙍 𝙁𝙐𝙉, 𝙐𝙏𝙄𝙇𝙄𝙏𝙔,𝘼𝙉𝘿 𝙈𝙊𝙍𝙀 𝙄𝙉 𝙒…</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">508</td>
 <td>JavaScript</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/Rogendo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rogendo/Mental-health-Chatbot"><b>Rogendo/Mental-health-Chatbot</b></a><br><sub>This is a MULTILINGUAL bot designed to provide emotional support and assistance to individuals struggling with mental h…</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">93</td>
 <td>CSS</td>
 </tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">168</td>
+<td align="right">169</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | Rust | 13 | ███████▍ | 5.0k | #26 <a href="https://github.com/etemesi254/zune-image">etemesi254/zune-image</a> |
 | No language detected | 11 | ██████▎ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
 | TypeScript | 11 | ██████▎ | 6.5k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
-| Python | 11 | ██████▎ | 6.0k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
+| Python | 11 | ██████▎ | 6.1k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
 | Kotlin | 9 | █████▏ | 3.1k | #18 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
 | PHP | 5 | ██▉ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
 | C# | 4 | ██▎ | 928 | #71 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
@@ -744,7 +744,7 @@
 | Shell | 2 | █▏ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
 | C++ | 2 | █▏ | 546 | #64 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
 | HTML | 2 | █▏ | 472 | #69 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
-| CSS | 2 | █▏ | 417 | #87 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
+| CSS | 2 | █▏ | 418 | #87 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
 | Dockerfile | 1 | ▋ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |
 | Jupyter Notebook | 1 | ▋ | 2.6k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |

@@ -54,14 +54,14 @@
 <td align="right">5</td>
 <td><img src="https://github.com/blshaer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blshaer/python-by-example"><b>blshaer/python-by-example</b></a><br><sub>A complete, folder-based guide to the Python language, from basics to advanced concepts, explained through clear, runna…</sub></td>
 <td align="right"><b>215</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ahmedasmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedasmar/devops-claude-skills"><b>ahmedasmar/devops-claude-skills</b></a><br><sub>A Claude Code Skills Marketplace for DevOps workflows</sub></td>
 <td align="right"><b>211</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>

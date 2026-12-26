@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AF.json">JSON</a>
 
 </div>
 
@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/jnorthrup"><img src="https://avatars.githubusercontent.com/u/73514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnorthrup"><b>Jim Northrup</b></a><br><sub>&#64;jnorthrup</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">0</td>
+<td><sub>here, now</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/EhsanHasin"><img src="https://avatars.githubusercontent.com/u/32514844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EhsanHasin"><b>Ehsan Hasin</b></a><br><sub>&#64;EhsanHasin</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">132</td>
 <td><sub>Herat - Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/sediqullahbadakhsh"><img src="https://avatars.githubusercontent.com/u/89765258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sediqullahbadakhsh"><b>Sediqullah Badakhsh</b></a><br><sub>&#64;sediqullahbadakhsh</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">50</td>
 <td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/jnorthrup"><img src="https://avatars.githubusercontent.com/u/73514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnorthrup"><b>Jim Northrup</b></a><br><sub>&#64;jnorthrup</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">0</td>
-<td><sub>here, now</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1198,9 +1198,9 @@
 | 548 | [Masoma Hossaini](https://github.com/Masoma2023) <sub>&#64;Masoma2023</sub> | **8** | 23 | <sub>Herat, Afghanistan</sub> |
 | 549 | [Faridoon Yousafi](https://github.com/faridoonyousafi123) <sub>&#64;faridoonyousafi123</sub> | **8** | 21 | <sub>Kabul, Afghanistan</sub> |
 | 550 | [Massoud Sharifi](https://github.com/MassoudSharifi) <sub>&#64;MassoudSharifi</sub> | **8** | 19 | <sub>Afghanistan</sub> |
-| 551 | [Ali Reza Akbari](https://github.com/akbari-alireza) <sub>&#64;akbari-alireza</sub> | **8** | 17 | <sub>Kabul, Afghanistan</sub> |
-| 552 | [safiullah karimi](https://github.com/Safiullah751) <sub>&#64;Safiullah751</sub> | **8** | 17 | <sub>Herat Afghanistan</sub> |
-| 553 | [Iqbal Nabizada](https://github.com/amiriqbalkhan123) <sub>&#64;amiriqbalkhan123</sub> | **8** | 16 | <sub>Afghanistan</sub> |
+| 551 | [Iqbal Nabizada](https://github.com/amiriqbalkhan123) <sub>&#64;amiriqbalkhan123</sub> | **8** | 18 | <sub>Afghanistan</sub> |
+| 552 | [Ali Reza Akbari](https://github.com/akbari-alireza) <sub>&#64;akbari-alireza</sub> | **8** | 17 | <sub>Kabul, Afghanistan</sub> |
+| 553 | [safiullah karimi](https://github.com/Safiullah751) <sub>&#64;Safiullah751</sub> | **8** | 17 | <sub>Herat Afghanistan</sub> |
 | 554 | [Atefah Abedi](https://github.com/Atefah) <sub>&#64;Atefah</sub> | **8** | 16 | <sub>Herat Afghanistan</sub> |
 | 555 | [MR-SAHEB](https://github.com/MR-SAHEB) <sub>&#64;MR-SAHEB</sub> | **8** | 16 | <sub>Afghanistan</sub> |
 | 556 | [Mustafa Aswadi](https://github.com/MustafaAswadi) <sub>&#64;MustafaAswadi</sub> | **8** | 16 | <sub>Herat, Afghanistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,110 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,106 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 69 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
 
 </div>
 
@@ -122,177 +122,177 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/cliproxykernel2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cliproxykernel2005/bentley-contextcapture"><b>cliproxykernel2005/bentley-contextcapture</b></a><br><sub>For surveyors and mapping teams, Bentley ContextCapture is the Windows app that turns photos and scans into 3D reality…</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
 <td align="right"><b>496</b></td>
 <td align="right">56</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
 <td align="right"><b>493</b></td>
 <td align="right">87</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/KazanExpress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KazanExpress/vue-simple-suggest"><b>KazanExpress/vue-simple-suggest</b></a><br><sub>Feature-rich autocomplete component for Vue.js</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">75</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/romankh3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romankh3/image-comparison"><b>romankh3/image-comparison</b></a><br><sub>Published on Maven Central Java Library that compares 2 images with the same sizes and shows the differences visually b…</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">120</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/pandeyfeng7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandeyfeng7/alien-skin-exposure-x7"><b>pandeyfeng7/alien-skin-exposure-x7</b></a><br><sub>For photographers editing film emulation presets, Alien Skin Exposure X7 is the Windows app that applies analog film lo…</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Sbozkurt41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sbozkurt41/luxion-keyshot-2025"><b>Sbozkurt41/luxion-keyshot-2025</b></a><br><sub>Luxion KeyShot 2025 is a real-time 3D rendering and product visualization app for Windows. Supports GPU ray tracing, pr…</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Alokd44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alokd44/pianoteq-u4-upright"><b>Alokd44/pianoteq-u4-upright</b></a><br><sub>Pianoteq U4 Upright is a physically modeled piano instrument that reproduces the sound of a compact upright piano in a…</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/IDEGROUP1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDEGROUP1990/native-instruments-solid-eq"><b>IDEGROUP1990/native-instruments-solid-eq</b></a><br><sub>Native Instruments Solid Eq; parametric equalizer plugin for the Windows desktop; four-band EQ, low and high shelving f…</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config"><b>Andrey0189/nixos-config</b></a><br><sub>❄️ My old NixOS configuration files</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/creative-director-skill"><b>smixs/creative-director-skill</b></a><br><sub>World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Ca…</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">82</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/python-darslar"><b>anvarnarz/python-darslar</b></a><br><sub>Dasturlash asoslari darslari</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">204</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config-reborn"><b>Andrey0189/nixos-config-reborn</b></a><br><sub>❄️ Ampersand&#39;s redesigned NixOS Config</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/kugaevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kugaevsky/mousetrap-rails"><b>kugaevsky/mousetrap-rails</b></a><br><sub>Rails gem for handling keyboard shortcuts via mousetrap javascript library</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">7</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/MaxFour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaxFour/Music-Player"><b>MaxFour/Music-Player</b></a><br><sub>Lightweight and Material designed Music Player</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">71</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/getspherelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getspherelabs/anypass-kmp"><b>getspherelabs/anypass-kmp</b></a><br><sub>AnyPass: A Compose Multiplatform app for your all-in-one password manager</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/akhatkulov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhatkulov/InstaCracker-CLI"><b>akhatkulov/InstaCracker-CLI</b></a><br><sub>Instagram password cracker - CLI</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/VisualFBEditor"><b>XusinboyBekchanov/VisualFBEditor</b></a><br><sub>IDE for FreeBasic</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">49</td>
 <td>FreeBASIC</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/S1lentium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1lentium/IPTools"><b>S1lentium/IPTools</b></a><br><sub>PHP Library for manipulating network addresses (IPv4 and IPv6)</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">55</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/skill-conductor"><b>smixs/skill-conductor</b></a><br><sub>Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated…</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><img src="https://github.com/unix3dgforce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unix3dgforce/lpunpack"><b>unix3dgforce/lpunpack</b></a><br><sub>command-line tool for extracting partition images from super</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">40</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">37</td>
-<td><img src="https://github.com/Jumabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jumabek/darknet_scripts"><b>Jumabek/darknet&#95;scripts</b></a><br><sub>Auxilary scripts to work with (YOLO) darknet deep learning famework. AKA -&gt; How to generate YOLO anchors?</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">89</td>
+<td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">81</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/cliproxykernel2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cliproxykernel2005/bentley-contextcapture"><b>cliproxykernel2005/bentley-contextcapture</b></a><br><sub>For surveyors and mapping teams, Bentley ContextCapture is the Windows app that turns photos and scans into 3D reality…</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/unix3dgforce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unix3dgforce/lpunpack"><b>unix3dgforce/lpunpack</b></a><br><sub>command-line tool for extracting partition images from super</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">40</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">80</td>
+<td><img src="https://github.com/Jumabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jumabek/darknet_scripts"><b>Jumabek/darknet&#95;scripts</b></a><br><sub>Auxilary scripts to work with (YOLO) darknet deep learning famework. AKA -&gt; How to generate YOLO anchors?</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">89</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -733,22 +733,22 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 28 | ████████ | 13k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
-| Rust | 15 | ████▎ | 3.3k | #19 <a href="https://github.com/pandeyfeng7/alien-skin-exposure-x7">pandeyfeng7/alien-skin-exposure-x7</a> |
+| Rust | 15 | ████▎ | 3.5k | #15 <a href="https://github.com/cliproxykernel2005/bentley-contextcapture">cliproxykernel2005/bentley-contextcaptu…</a> |
 | No language detected | 6 | █▊ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
-| Kotlin | 6 | █▊ | 988 | #30 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
+| Kotlin | 6 | █▊ | 988 | #31 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
 | JavaScript | 5 | █▍ | 4.2k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | Java | 5 | █▍ | 2.5k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | TypeScript | 4 | █▏ | 2.5k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | CSS | 4 | █▏ | 444 | #64 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
-| Nix | 3 | ▉ | 798 | #23 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
-| PHP | 3 | ▉ | 402 | #34 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
+| Nix | 3 | ▉ | 798 | #24 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
+| PHP | 3 | ▉ | 402 | #35 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 1.0k | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
-| Go | 2 | ▋ | 582 | #16 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
-| FreeBASIC | 2 | ▋ | 318 | #33 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
+| Go | 2 | ▋ | 582 | #17 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| FreeBASIC | 2 | ▋ | 318 | #34 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Dart | 2 | ▋ | 214 | #68 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
-| Vue | 1 | ▎ | 457 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
-| Ruby | 1 | ▎ | 287 | #28 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
+| Vue | 1 | ▎ | 457 | #18 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
+| Ruby | 1 | ▎ | 287 | #29 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #43 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | Jupyter Notebook | 1 | ▎ | 169 | #48 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | MDX | 1 | ▎ | 142 | #63 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |

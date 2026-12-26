@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/rwa-kit-js"><b>globalmpc/rwa-kit-js</b></a><br><sub>npm packages for BNB Chain and EVM developers: read contract event history reliably and find creation blocks (evm-log-w…</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -612,30 +612,30 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/MPC"><b>globalmpc/MPC</b></a></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/reiern70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reiern70/antilia-bits"><b>reiern70/antilia-bits</b></a><br><sub>Small contributions to Wicket</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/TutorProgramacion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TutorProgramacion/pyqt-tutorial"><b>TutorProgramacion/pyqt-tutorial</b></a><br><sub>Tutorial crear GUI con PyQT</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/MPC"><b>globalmpc/MPC</b></a></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
 <td align="right">88</td>
 <td><img src="https://github.com/openpeer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openpeer/openpeer"><b>openpeer/openpeer</b></a><br><sub>Trade crypto on our decentralized P2P platform. Select your token and fiat, set your margin, and start trading today.</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -754,7 +754,7 @@
 | Crystal | 1 | ▍ | 29 | #59 <a href="https://github.com/computedproject/ruby2crystal">computedproject/ruby2crystal</a> |
 | Dart | 1 | ▍ | 23 | #70 <a href="https://github.com/globalmpc/rwa-kit-flutter">globalmpc/rwa-kit-flutter</a> |
 | PLSQL | 1 | ▍ | 20 | #76 <a href="https://github.com/aldocano29/AmandaDocxPrinter">aldocano29/AmandaDocxPrinter</a> |
-| CSS | 1 | ▍ | 18 | #87 <a href="https://github.com/globalmpc/MPC">globalmpc/MPC</a> |
+| CSS | 1 | ▍ | 19 | #85 <a href="https://github.com/globalmpc/MPC">globalmpc/MPC</a> |
 | TeX | 1 | ▍ | 16 | #94 <a href="https://github.com/linkmoises/dnd-oneshots">linkmoises/dnd-oneshots</a> |
 | C# | 1 | ▍ | 15 | #98 <a href="https://github.com/shogoki-vnz/SynthRiders-CustomStages">shogoki-vnz/SynthRiders-CustomStages</a> |
 | Shell | 1 | ▍ | 15 | #96 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
