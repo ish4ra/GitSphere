@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:912fe589"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Yerevan","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-27T12:00:25Z","2026-12-22T06:51:53Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2022-03-02T17:08:56Z","2024-07-27T12:00:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T03:25:57Z","2022-03-02T17:08:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T03:25:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:53.587Z","stats":{"splits":30,"leaves":27,"pages":91}},
+"active": {"term":"Yerevan","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T17:08:56Z","2024-07-27T12:00:24Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2017-05-12T03:25:57Z","2022-03-02T17:08:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T03:25:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:53.587Z","stats":{"splits":30,"leaves":28,"pages":97}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":372,"pages":310,"accounts":11177},
+"stats": {"requests":378,"pages":316,"accounts":11435},
 "updatedAt": "2026-12-22T06:51:53.587Z"
 }

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 985</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PS.json">JSON</a>
 
 </div>
 
@@ -1317,10 +1317,10 @@
 | 667 | [Mahmoud Ouda](https://github.com/mahmoud20212) <sub>&#64;mahmoud20212</sub> | **12** | 48 | <sub>Gaza/Palestine</sub> |
 | 668 | [Jamal Al-Kelani](https://github.com/Jamal-Alkelani) <sub>&#64;Jamal-Alkelani</sub> | **12** | 39 | <sub>Palestine</sub> |
 | 669 | [Adham Haisami](https://github.com/AdhamHaisami) <sub>&#64;AdhamHaisami</sub> | **12** | 35 | <sub>Gaza, Palestine</sub> |
-| 670 | [Maha Alkahlout](https://github.com/maha-ahmad1) <sub>&#64;maha-ahmad1</sub> | **12** | 34 | <sub>Palestine-Gaza</sub> |
-| 671 | [Mohannad Hanafi](https://github.com/mohannadhanafi) <sub>&#64;mohannadhanafi</sub> | **12** | 34 | <sub>Palestine</sub> |
-| 672 | [OBADA TAHAYNA](https://github.com/obada-jaras) <sub>&#64;obada-jaras</sub> | **12** | 33 | <sub>Palestine</sub> |
-| 673 | [Tala Abu sheha](https://github.com/talaabusheha) <sub>&#64;talaabusheha</sub> | **12** | 33 | <sub>palestine</sub> |
+| 670 | [Tala Abu sheha](https://github.com/talaabusheha) <sub>&#64;talaabusheha</sub> | **12** | 35 | <sub>palestine</sub> |
+| 671 | [Maha Alkahlout](https://github.com/maha-ahmad1) <sub>&#64;maha-ahmad1</sub> | **12** | 34 | <sub>Palestine-Gaza</sub> |
+| 672 | [Mohannad Hanafi](https://github.com/mohannadhanafi) <sub>&#64;mohannadhanafi</sub> | **12** | 34 | <sub>Palestine</sub> |
+| 673 | [OBADA TAHAYNA](https://github.com/obada-jaras) <sub>&#64;obada-jaras</sub> | **12** | 33 | <sub>Palestine</sub> |
 | 674 | [Hassan&#95;A&#95;karakra](https://github.com/Hassan-A-Karakra) <sub>&#64;Hassan-A-Karakra</sub> | **12** | 31 | <sub>Ramallah, Palestine</sub> |
 | 675 | [Mohammad nasser](https://github.com/mohamadhase) <sub>&#64;mohamadhase</sub> | **12** | 31 | <sub>Palestine,Nablus</sub> |
 | 676 | [Osama M. AbuReesh](https://github.com/OsamaAbuReesh) <sub>&#64;OsamaAbuReesh</sub> | **12** | 31 | <sub>Palestine, Nablus</sub> |
@@ -1373,8 +1373,8 @@
 | 723 | [Raghad Qadah](https://github.com/RaghadQadah) <sub>&#64;RaghadQadah</sub> | **11** | 37 | <sub>Ramallah - Palestine</sub> |
 | 724 | [AbdAlmjed Skaik](https://github.com/abdalmjeds2000) <sub>&#64;abdalmjeds2000</sub> | **11** | 36 | <sub>Gaza-Palestine</sub> |
 | 725 | [Anas Alyan](https://github.com/AnasAlyan) <sub>&#64;AnasAlyan</sub> | **11** | 36 | <sub>Palestine</sub> |
-| 726 | [Amro Eid](https://github.com/AmroEid77) <sub>&#64;AmroEid77</sub> | **11** | 34 | <sub>Palestine</sub> |
-| 727 | [Motasem Anwar](https://github.com/Motasem20007204978) <sub>&#64;Motasem20007204978</sub> | **11** | 34 | <sub>Palestine-Gaza</sub> |
+| 726 | [Motasem Anwar](https://github.com/Motasem20007204978) <sub>&#64;Motasem20007204978</sub> | **11** | 35 | <sub>Palestine-Gaza</sub> |
+| 727 | [Amro Eid](https://github.com/AmroEid77) <sub>&#64;AmroEid77</sub> | **11** | 34 | <sub>Palestine</sub> |
 | 728 | [Mohamed salem](https://github.com/mohamedshanty) <sub>&#64;mohamedshanty</sub> | **11** | 32 | <sub>Gaza,Palestine</sub> |
 | 729 | [Yasmeen Abu Kwaik](https://github.com/YasmeenTak) <sub>&#64;YasmeenTak</sub> | **11** | 32 | <sub>Gaza, Palestine</sub> |
 | 730 | [Jamaloo](https://github.com/Jamal-SaadEddin) <sub>&#64;Jamal-SaadEddin</sub> | **11** | 31 | <sub>Nablus, Palestine</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,971 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 89 of 141 in round 1.
+- Organizations are excluded. 1,963 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 92 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

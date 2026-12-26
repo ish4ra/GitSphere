@@ -668,23 +668,23 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/Odon2266"><img src="https://avatars.githubusercontent.com/u/148008232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odon2266"><b>Odon.Fidinjanaharisoa</b></a><br><sub>&#64;Odon2266</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">10</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/bleak-and-bare"><img src="https://avatars.githubusercontent.com/u/55443338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bleak-and-bare"><b>Patrick Miharisoa</b></a><br><sub>&#64;bleak-and-bare</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">88</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/tsanta22Kyle"><img src="https://avatars.githubusercontent.com/u/152197350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsanta22Kyle"><b>tsanta22Kyle</b></a><br><sub>&#64;tsanta22Kyle</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">41</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/Odon2266"><img src="https://avatars.githubusercontent.com/u/148008232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odon2266"><b>Odon.Fidinjanaharisoa</b></a><br><sub>&#64;Odon2266</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">10</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,055 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,047 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 76 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

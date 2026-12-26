@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>508</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>508</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -1138,21 +1138,21 @@
 | 294 | [Jackfruit - Exotic Markets](https://github.com/jackfruit-exotic) <sub>&#64;jackfruit-exotic</sub> | **11** | 6 | 1 | 0 | 0 |
 | 295 | [Shigure](https://github.com/Chrise2024) <sub>&#64;Chrise2024</sub> | **11** | 3 | 4 | 0 | 2 |
 | 296 | [a stranger to you](https://github.com/RubLud) <sub>&#64;RubLud</sub> | **11** | 0 | 10 | 0 | 0 |
-| 297 | [Nuclear God](https://github.com/godNuclear) <sub>&#64;godNuclear</sub> | **10** | 8 | 0 | 0 | 0 |
-| 298 | [雪ノ下 雪乃](https://github.com/YukinonCC) <sub>&#64;YukinonCC</sub> | **10** | 6 | 0 | 0 | 0 |
-| 299 | [Raphael](https://github.com/Schlaumra) <sub>&#64;Schlaumra</sub> | **10** | 6 | 0 | 0 | 1 |
-| 300 | [Andreas](https://github.com/EASFORPRESIDENT) <sub>&#64;EASFORPRESIDENT</sub> | **10** | 6 | 1 | 3 | 0 |
-| 301 | [asvira](https://github.com/hjannu) <sub>&#64;hjannu</sub> | **10** | 5 | 1 | 0 | 3 |
-| 302 | [DylanTurboSpooling](https://github.com/Dyland94) <sub>&#64;Dyland94</sub> | **10** | 0 | 0 | 0 | 0 |
-| 303 | [Paul](https://github.com/paulaime) <sub>&#64;paulaime</sub> | **9** | 8 | 0 | 0 | 1 |
-| 304 | [Rowan](https://github.com/roprice) <sub>&#64;roprice</sub> | **9** | 8 | 0 | 0 | 0 |
-| 305 | [Squarefox](https://github.com/thesquarefox) <sub>&#64;thesquarefox</sub> | **9** | 8 | 0 | 0 | 0 |
-| 306 | [NOT A VIRUS](https://github.com/hrshsinha) <sub>&#64;hrshsinha</sub> | **9** | 6 | 0 | 0 | 0 |
-| 307 | [Doge](https://github.com/DreamDogeFree) <sub>&#64;DreamDogeFree</sub> | **9** | 5 | 0 | 0 | 0 |
-| 308 | [SB](https://github.com/sabotagebeats) <sub>&#64;sabotagebeats</sub> | **9** | 4 | 1 | 0 | 2 |
-| 309 | [probNotYou](https://github.com/Culasian) <sub>&#64;Culasian</sub> | **9** | 3 | 3 | 0 | 0 |
-| 310 | [Nulligence](https://github.com/nulligence) <sub>&#64;nulligence</sub> | **9** | 0 | 1 | 6 | 0 |
-| 311 | [Crosser](https://github.com/xcross-project) <sub>&#64;xcross-project</sub> | **8** | 7 | 0 | 0 | 0 |
+| 297 | [Crosser](https://github.com/xcross-project) <sub>&#64;xcross-project</sub> | **10** | 9 | 0 | 0 | 0 |
+| 298 | [Nuclear God](https://github.com/godNuclear) <sub>&#64;godNuclear</sub> | **10** | 8 | 0 | 0 | 0 |
+| 299 | [雪ノ下 雪乃](https://github.com/YukinonCC) <sub>&#64;YukinonCC</sub> | **10** | 6 | 0 | 0 | 0 |
+| 300 | [Raphael](https://github.com/Schlaumra) <sub>&#64;Schlaumra</sub> | **10** | 6 | 0 | 0 | 1 |
+| 301 | [Andreas](https://github.com/EASFORPRESIDENT) <sub>&#64;EASFORPRESIDENT</sub> | **10** | 6 | 1 | 3 | 0 |
+| 302 | [asvira](https://github.com/hjannu) <sub>&#64;hjannu</sub> | **10** | 5 | 1 | 0 | 3 |
+| 303 | [DylanTurboSpooling](https://github.com/Dyland94) <sub>&#64;Dyland94</sub> | **10** | 0 | 0 | 0 | 0 |
+| 304 | [Paul](https://github.com/paulaime) <sub>&#64;paulaime</sub> | **9** | 8 | 0 | 0 | 1 |
+| 305 | [Rowan](https://github.com/roprice) <sub>&#64;roprice</sub> | **9** | 8 | 0 | 0 | 0 |
+| 306 | [Squarefox](https://github.com/thesquarefox) <sub>&#64;thesquarefox</sub> | **9** | 8 | 0 | 0 | 0 |
+| 307 | [NOT A VIRUS](https://github.com/hrshsinha) <sub>&#64;hrshsinha</sub> | **9** | 6 | 0 | 0 | 0 |
+| 308 | [Doge](https://github.com/DreamDogeFree) <sub>&#64;DreamDogeFree</sub> | **9** | 5 | 0 | 0 | 0 |
+| 309 | [SB](https://github.com/sabotagebeats) <sub>&#64;sabotagebeats</sub> | **9** | 4 | 1 | 0 | 2 |
+| 310 | [probNotYou](https://github.com/Culasian) <sub>&#64;Culasian</sub> | **9** | 3 | 3 | 0 | 0 |
+| 311 | [Nulligence](https://github.com/nulligence) <sub>&#64;nulligence</sub> | **9** | 0 | 1 | 6 | 0 |
 | 312 | [tismtronics optimizerPro](https://github.com/828kyle) <sub>&#64;828kyle</sub> | **8** | 6 | 0 | 0 | 1 |
 | 313 | [FutureVS](https://github.com/FutureVS) <sub>&#64;FutureVS</sub> | **8** | 5 | 0 | 0 | 0 |
 | 314 | [Infinityvy](https://github.com/Infinityvy) <sub>&#64;Infinityvy</sub> | **8** | 5 | 0 | 0 | 3 |

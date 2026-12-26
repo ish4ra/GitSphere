@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:7b9879"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Tunisia","kind":"organizations","queue":[{"metric":[1526,3051],"created":null,"cursor":null,"page":1},{"metric":[0,1525],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T04:08:10.222Z","stats":{"splits":16,"leaves":15,"pages":15}},
+"active": {"term":"Tunisia","kind":"organizations","queue":[{"metric":[191,381],"created":null,"cursor":null,"page":1},{"metric":[0,190],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T04:08:10.222Z","stats":{"splits":19,"leaves":18,"pages":18}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":363,"pages":305,"accounts":13090},
+"stats": {"requests":369,"pages":308,"accounts":13091},
 "updatedAt": "2026-12-25T04:08:10.222Z"
 }

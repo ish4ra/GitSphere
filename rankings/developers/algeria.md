@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DZ.json">JSON</a>
 
 </div>
 
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/ahmaddahbi"><img src="https://avatars.githubusercontent.com/u/301920879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmaddahbi"><b>Abdelkader B.</b></a><br><sub>&#64;ahmaddahbi</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">1</td>
-<td><sub>Algiers, Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/mdouaour"><img src="https://avatars.githubusercontent.com/u/19255519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdouaour"><b>Mohammed Yassine Douaouria</b></a><br><sub>&#64;mdouaour</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">111</td>
 <td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/ahmaddahbi"><img src="https://avatars.githubusercontent.com/u/301920879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmaddahbi"><b>Abdelkader B.</b></a><br><sub>&#64;ahmaddahbi</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">1</td>
+<td><sub>Algiers, Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/Younesfdj"><img src="https://avatars.githubusercontent.com/u/113609638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younesfdj"><b>Younes Ferradji</b></a><br><sub>&#64;Younesfdj</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">27</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -980,9 +980,9 @@
 | 338 | [Kara Abdelaziz](https://github.com/kara-abdelaziz) <sub>&#64;kara-abdelaziz</sub> | **54** | 12 | <sub>Algeria</sub> |
 | 339 | [Reda Lazri](https://github.com/0rAX0) <sub>&#64;0rAX0</sub> | **54** | 11 | <sub>Algeria</sub> |
 | 340 | [Chakib](https://github.com/ltsgomc) <sub>&#64;ltsgomc</sub> | **54** | 4 | <sub>Algeria</sub> |
-| 341 | [Faycal Amrouche](https://github.com/Faycall1l) <sub>&#64;Faycall1l</sub> | **53** | 27 | <sub>Algeria</sub> |
-| 342 | [Ahlam ✨](https://github.com/Ahlamghribi) <sub>&#64;Ahlamghribi</sub> | **53** | 26 | <sub>Algeria</sub> |
-| 343 | [Akram](https://github.com/yuroyami) <sub>&#64;yuroyami</sub> | **53** | 22 | <sub>Algiers, Algeria 🇩🇿</sub> |
+| 341 | [Akram](https://github.com/yuroyami) <sub>&#64;yuroyami</sub> | **53** | 29 | <sub>Algiers, Algeria 🇩🇿</sub> |
+| 342 | [Faycal Amrouche](https://github.com/Faycall1l) <sub>&#64;Faycall1l</sub> | **53** | 27 | <sub>Algeria</sub> |
+| 343 | [Ahlam ✨](https://github.com/Ahlamghribi) <sub>&#64;Ahlamghribi</sub> | **53** | 26 | <sub>Algeria</sub> |
 | 344 | [Laoumir Mustapha Abdelkader](https://github.com/mostefa-laoumir) <sub>&#64;mostefa-laoumir</sub> | **52** | 60 | <sub>Tiaret, Algeria</sub> |
 | 345 | [Adel](https://github.com/chemiadel) <sub>&#64;chemiadel</sub> | **52** | 59 | <sub>Chlef, Algeria</sub> |
 | 346 | [Abderrahmane BOUKHEZAR](https://github.com/abderrahmane-18) <sub>&#64;abderrahmane-18</sub> | **52** | 33 | <sub>Algiers, Algeria</sub> |
@@ -1032,7 +1032,7 @@
 | 390 | [Sarah Sid](https://github.com/SarahSidAhmed) <sub>&#64;SarahSidAhmed</sub> | **48** | 39 | <sub>Algeria, Algiers</sub> |
 | 391 | [Yahia Mansouri](https://github.com/realyhy) <sub>&#64;realyhy</sub> | **48** | 36 | <sub>Bejaia; Algeria.</sub> |
 | 392 | [Elmouatez Billah Benariba](https://github.com/mouatezbenariba) <sub>&#64;mouatezbenariba</sub> | **48** | 24 | <sub>Algeria</sub> |
-| 393 | [israa chiheb](https://github.com/itsmeisraa) <sub>&#64;itsmeisraa</sub> | **48** | 22 | <sub>Guelma ,Algeria / Bejaia ,Alger…</sub> |
+| 393 | [israa chiheb](https://github.com/itsmeisraa) <sub>&#64;itsmeisraa</sub> | **48** | 23 | <sub>Guelma ,Algeria / Bejaia ,Alger…</sub> |
 | 394 | [Hocine Saad](https://github.com/theHocineSaad) <sub>&#64;theHocineSaad</sub> | **48** | 17 | <sub>Tizi-Ouzou, Algeria</sub> |
 | 395 | [Рабeх Аззам](https://github.com/RabehX) <sub>&#64;RabehX</sub> | **48** | 8 | <sub>Algérie</sub> |
 | 396 | [Bengoudifa Oussama](https://github.com/oussamabng) <sub>&#64;oussamabng</sub> | **47** | 90 | <sub>Algeria, Mostaganem</sub> |

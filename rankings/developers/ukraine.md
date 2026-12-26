@@ -835,7 +835,7 @@
 | 201 | [VBrazhnik](https://github.com/VBrazhnik) <sub>&#64;VBrazhnik</sub> | **211** | 27 | <sub>Ukraine, Kyiv City</sub> |
 | 202 | [Artem Henvald](https://github.com/fre5h) <sub>&#64;fre5h</sub> | **209** | 13 | <sub>Ukraine, Khmelnytskyi</sub> |
 | 203 | [Yuriy Tkach](https://github.com/yuriytkach) <sub>&#64;yuriytkach</sub> | **206** | 54 | <sub>Kyiv, Ukraine</sub> |
-| 204 | [Andrii Oriekhov](https://github.com/andriyor) <sub>&#64;andriyor</sub> | **205** | 241 | <sub>Ukraine, Cherkasy</sub> |
+| 204 | [Andrii Oriekhov](https://github.com/andriyor) <sub>&#64;andriyor</sub> | **205** | 244 | <sub>Ukraine, Cherkasy</sub> |
 | 205 | [Vitalii Mudriy](https://github.com/tapinambur0508) <sub>&#64;tapinambur0508</sub> | **205** | 58 | <sub>Kyiv, Ukraine</sub> |
 | 206 | [Sergeant](https://github.com/Sergeant4) <sub>&#64;Sergeant4</sub> | **203** | 194 | <sub>Ukraine</sub> |
 | 207 | [Denys Otrishko](https://github.com/lundibundi) <sub>&#64;lundibundi</sub> | **203** | 48 | <sub>Kyiv, Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

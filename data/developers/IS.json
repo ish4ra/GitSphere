@@ -5,7 +5,7 @@
 "country": {"code":"IS","name":"Iceland","slug":"iceland"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2230,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":107,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2221,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":107,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC2OB6A","login":"COUNTRY-HUMANS","name":"⎯ EVELEEN.⠀⭐","url":"https://github.com/COUNTRY-HUMANS","avatarUrl":"https://avatars.githubusercontent.com/u/191070696?s=80&v=4","followers":6392,"publicRepos":16,"location":"──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely) ̟ !!","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"MDQ6VXNlcjg0MjI0Ng==","login":"jh3y","name":"Jhey Tompkins","url":"https://github.com/jh3y","avatarUrl":"https://avatars.githubusercontent.com/u/842246?s=80&v=4","followers":3468,"publicRepos":145,"location":"Null Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -52,7 +52,7 @@
   {"rank":43,"id":"MDQ6VXNlcjcwMQ==","login":"jokull","name":"Jökull Sólberg Auðunsson","url":"https://github.com/jokull","avatarUrl":"https://avatars.githubusercontent.com/u/701?s=80&v=4","followers":209,"publicRepos":165,"location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":44,"id":"MDQ6VXNlcjM5MDk3Mzc=","login":"kevien","name":"K3vin","url":"https://github.com/kevien","avatarUrl":"https://avatars.githubusercontent.com/u/3909737?s=80&v=4","followers":199,"publicRepos":225,"location":"iceland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":45,"id":"MDQ6VXNlcjE1MDEzNTY4","login":"sbsigur","name":"Sævar Bergur Sigurgeirsson","url":"https://github.com/sbsigur","avatarUrl":"https://avatars.githubusercontent.com/u/15013568?s=80&v=4","followers":193,"publicRepos":2,"location":"Iceland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
-  {"rank":46,"id":"U_kgDODyb9hg","login":"xooshi","name":"Xyl ‹𝟹","url":"https://github.com/xooshi","avatarUrl":"https://avatars.githubusercontent.com/u/254213510?s=80&v=4","followers":191,"publicRepos":1,"location":"⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧𝙗𝙤𝙧, 𝙞𝙨𝙡𝙖𝙣𝙙, or near the 𝙗𝙖𝙠𝙚𝙧𝙮 with @onemorewish ˙ᵕ˙","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":46,"id":"U_kgDODyb9hg","login":"xooshi","name":"Xyl ‹𝟹","url":"https://github.com/xooshi","avatarUrl":"https://avatars.githubusercontent.com/u/254213510?s=80&v=4","followers":192,"publicRepos":1,"location":"⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧𝙗𝙤𝙧, 𝙞𝙨𝙡𝙖𝙣𝙙, or near the 𝙗𝙖𝙠𝙚𝙧𝙮 with @onemorewish ˙ᵕ˙","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":47,"id":"MDQ6VXNlcjc1MjE3Mw==","login":"seth-brown","name":"Seth Brown","url":"https://github.com/seth-brown","avatarUrl":"https://avatars.githubusercontent.com/u/752173?s=80&v=4","followers":185,"publicRepos":10,"location":"Null Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":48,"id":"U_kgDOD4_Q3A","login":"LooIsSleeping","name":"Half Asleep Loo","url":"https://github.com/LooIsSleeping","avatarUrl":"https://avatars.githubusercontent.com/u/261083356?s=80&v=4","followers":183,"publicRepos":1,"location":"Bakery, Library, Island, literally anywhere else. ALWAYS open to C+H btw... Heh...","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":49,"id":"U_kgDOBgBr1g","login":"omg-xtao","name":"omg-xtao","url":"https://github.com/omg-xtao","avatarUrl":"https://avatars.githubusercontent.com/u/100690902?s=80&v=4","followers":182,"publicRepos":77,"location":"Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMyMDIyMg==","login":"itsjamesre","name":"Jamie Re","url":"https://github.com/itsjamesre","avatarUrl":"https://avatars.githubusercontent.com/u/320222?s=80&v=4","followers":6,"publicRepos":9,"location":"Providence Rhode Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjY0NDAyMDE=","login":"mkdubik","name":"Mikael Dubik","url":"https://github.com/mkdubik","avatarUrl":"https://avatars.githubusercontent.com/u/6440201?s=80&v=4","followers":6,"publicRepos":9,"location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "50e756d62e5bdb46",
-"updatedAt": "2026-12-25T23:28:46.225Z",
+"contentHash": "1c4f446f45f838b5",
+"updatedAt": "2026-12-26T00:07:05.387Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-25T23:28:46.225Z"
+"generatedAt": "2026-12-26T00:07:05.387Z"
 }

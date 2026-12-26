@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SY.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/nawrzqal"><img src="https://avatars.githubusercontent.com/u/109527937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nawrzqal"><b>nawrz qal</b></a><br><sub>&#64;nawrzqal</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">19</td>
 <td><sub>syria</sub></td>
 </tr>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,069 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 66 of 136 in round 1.
+- Organizations are excluded. 2,061 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 69 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

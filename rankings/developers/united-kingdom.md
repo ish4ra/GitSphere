@@ -782,7 +782,7 @@
 | 148 | [Fadhaa Ali](https://github.com/Fadhaa) <sub>&#64;Fadhaa</sub> | **1,769** | 15 | <sub>London-United Kingdom</sub> |
 | 149 | [Lovell Fuller](https://github.com/lovell) <sub>&#64;lovell</sub> | **1,768** | 78 | <sub>London, UK</sub> |
 | 150 | [CryptoCat](https://github.com/Crypto-Cat) <sub>&#64;Crypto-Cat</sub> | **1,756** | 9 | <sub>Belfast, Northern Ireland</sub> |
-| 151 | [Alex Jones](https://github.com/AlexsJones) <sub>&#64;AlexsJones</sub> | **1,730** | 278 | <sub>London</sub> |
+| 151 | [Alex Jones](https://github.com/AlexsJones) <sub>&#64;AlexsJones</sub> | **1,729** | 278 | <sub>London</sub> |
 | 152 | [/XNL-h4ck3r](https://github.com/xnl-h4ck3r) <sub>&#64;xnl-h4ck3r</sub> | **1,704** | 30 | <sub>Wales</sub> |
 | 153 | [Jacob Binnie](https://github.com/jacobbinnie) <sub>&#64;jacobbinnie</sub> | **1,703** | 13 | <sub>London, United Kingdom</sub> |
 | 154 | [Burak Yigit Kaya](https://github.com/BYK) <sub>&#64;BYK</sub> | **1,700** | 68 | <sub>London, UK</sub> |
@@ -901,7 +901,7 @@
 | 259 | [Steve Gordon](https://github.com/stevejgordon) <sub>&#64;stevejgordon</sub> | **1,179** | 152 | <sub>East Sussex, UK</sub> |
 | 260 | [Dave Kerr](https://github.com/dwmkerr) <sub>&#64;dwmkerr</sub> | **1,162** | 135 | <sub>United Kingdom</sub> |
 | 261 | [Steve McDougall](https://github.com/JustSteveKing) <sub>&#64;JustSteveKing</sub> | **1,155** | 262 | <sub>Treherbert, Wales</sub> |
-| 262 | [Huw Prosser](https://github.com/huwprosser) <sub>&#64;huwprosser</sub> | **1,154** | 40 | <sub>London</sub> |
+| 262 | [Huw Prosser](https://github.com/huwprosser) <sub>&#64;huwprosser</sub> | **1,155** | 40 | <sub>London</sub> |
 | 263 | [Bartlomiej Plotka](https://github.com/bwplotka) <sub>&#64;bwplotka</sub> | **1,153** | 165 | <sub>London, UK</sub> |
 | 264 | [simon gladman](https://github.com/FlexMonkey) <sub>&#64;FlexMonkey</sub> | **1,151** | 104 | <sub>London, United Kingdom</sub> |
 | 265 | [Chris Down](https://github.com/cdown) <sub>&#64;cdown</sub> | **1,148** | 133 | <sub>London, England</sub> |
@@ -1283,12 +1283,12 @@
 | 633 | [Chintan Gurjar](https://github.com/iamthefrogy) <sub>&#64;iamthefrogy</sub> | **571** | 18 | <sub>London, United Kingdom</sub> |
 | 634 | [Rayyan](https://github.com/SmashedFrenzy16) <sub>&#64;SmashedFrenzy16</sub> | **570** | 360 | <sub>London, United Kingdom</sub> |
 | 635 | [cawfree](https://github.com/cawfree) <sub>&#64;cawfree</sub> | **570** | 238 | <sub>Liverpooooool, UK</sub> |
-| 636 | [Reece Harris](https://github.com/NotReeceHarris) <sub>&#64;NotReeceHarris</sub> | **569** | 84 | <sub>United Kingdom</sub> |
-| 637 | [Andre Sionek](https://github.com/andresionek91) <sub>&#64;andresionek91</sub> | **569** | 44 | <sub>London, UK</sub> |
-| 638 | [Ben Frain](https://github.com/benfrain) <sub>&#64;benfrain</sub> | **569** | 28 | <sub>Cheshire, UK</sub> |
-| 639 | [Paul](https://github.com/eth0izzle) <sub>&#64;eth0izzle</sub> | **569** | 11 | <sub>London</sub> |
-| 640 | [Philip Howard](https://github.com/Gadgetoid) <sub>&#64;Gadgetoid</sub> | **568** | 255 | <sub>Cambridge, United Kingdom</sub> |
-| 641 | [Joseph Wilk](https://github.com/josephwilk) <sub>&#64;josephwilk</sub> | **568** | 136 | <sub>Bath, UK</sub> |
+| 636 | [Joseph Wilk](https://github.com/josephwilk) <sub>&#64;josephwilk</sub> | **569** | 136 | <sub>Bath, UK</sub> |
+| 637 | [Reece Harris](https://github.com/NotReeceHarris) <sub>&#64;NotReeceHarris</sub> | **569** | 84 | <sub>United Kingdom</sub> |
+| 638 | [Andre Sionek](https://github.com/andresionek91) <sub>&#64;andresionek91</sub> | **569** | 44 | <sub>London, UK</sub> |
+| 639 | [Ben Frain](https://github.com/benfrain) <sub>&#64;benfrain</sub> | **569** | 28 | <sub>Cheshire, UK</sub> |
+| 640 | [Paul](https://github.com/eth0izzle) <sub>&#64;eth0izzle</sub> | **569** | 11 | <sub>London</sub> |
+| 641 | [Philip Howard](https://github.com/Gadgetoid) <sub>&#64;Gadgetoid</sub> | **568** | 255 | <sub>Cambridge, United Kingdom</sub> |
 | 642 | [Shedrack akintayo](https://github.com/hacktivist123) <sub>&#64;hacktivist123</sub> | **567** | 111 | <sub>Manchester, United Kingdom</sub> |
 | 643 | [Phil Nash](https://github.com/philsquared) <sub>&#64;philsquared</sub> | **567** | 59 | <sub>UK</sub> |
 | 644 | [Dan Brown](https://github.com/ssddanbrown) <sub>&#64;ssddanbrown</sub> | **565** | 31 | <sub>Alton, Hampshire, UK</sub> |

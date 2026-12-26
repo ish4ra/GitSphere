@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
 
 </div>
 
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ahmedtechm"><img src="https://avatars.githubusercontent.com/u/121158764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedtechm"><b>Ahmed ALAbri</b></a><br><sub>&#64;ahmedtechm</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">28</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/RanjbarAli"><img src="https://avatars.githubusercontent.com/u/56151133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RanjbarAli"><b>Ali Ranjbar Jelodar</b></a><br><sub>&#64;RanjbarAli</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">14</td>
 <td><sub>Oman, Muscat</sub></td>
 </tr>
@@ -899,15 +899,15 @@
 | 257 | [Mariya Al Shaaibi](https://github.com/MariyaMoh) <sub>&#64;MariyaMoh</sub> | **8** | 15 | <sub>Oman</sub> |
 | 258 | [Youhanna Parvizinejad](https://github.com/ximbesto) <sub>&#64;ximbesto</sub> | **8** | 14 | <sub>Muscat,Oman</sub> |
 | 259 | [Safa](https://github.com/Safa1004) <sub>&#64;Safa1004</sub> | **8** | 13 | <sub>Oman,Muscat</sub> |
-| 260 | [Zahra Al Bulushi](https://github.com/zahra998) <sub>&#64;zahra998</sub> | **8** | 12 | <sub>Oman</sub> |
-| 261 | [Appness Technology](https://github.com/appnessgit) <sub>&#64;appnessgit</sub> | **8** | 11 | <sub>Muscat, Oman</sub> |
-| 262 | [Intisar Amur Al Hinai](https://github.com/Intisar3) <sub>&#64;Intisar3</sub> | **8** | 10 | <sub>Oman, Muscat</sub> |
-| 263 | [Muayid](https://github.com/mumadeit) <sub>&#64;mumadeit</sub> | **8** | 10 | <sub>Oman</sub> |
-| 264 | [Istabraq Al Ruhaili](https://github.com/istabraqruhaili) <sub>&#64;istabraqruhaili</sub> | **8** | 9 | <sub>Muscat - Oman</sub> |
-| 265 | [Hatef Mohammad Ali (Kouzehchi)](https://github.com/happydreammmer) <sub>&#64;happydreammmer</sub> | **8** | 6 | <sub>Muscat, Oman</sub> |
-| 266 | [Ahmed Al Wahaibi](https://github.com/ahmed-wahaibi) <sub>&#64;ahmed-wahaibi</sub> | **8** | 5 | <sub>Oman</sub> |
-| 267 | [FAISAL SARWAR](https://github.com/faisalsarwar) <sub>&#64;faisalsarwar</sub> | **8** | 3 | <sub>Muscat, Oman</sub> |
-| 268 | [Majd-AI](https://github.com/MAJD-AI78) <sub>&#64;MAJD-AI78</sub> | **8** | 1 | <sub>Oman</sub> |
+| 260 | [Mohammed Alsalmi](https://github.com/xXAlSAlMIXx-cs) <sub>&#64;xXAlSAlMIXx-cs</sub> | **8** | 12 | <sub>Oman</sub> |
+| 261 | [Zahra Al Bulushi](https://github.com/zahra998) <sub>&#64;zahra998</sub> | **8** | 12 | <sub>Oman</sub> |
+| 262 | [Appness Technology](https://github.com/appnessgit) <sub>&#64;appnessgit</sub> | **8** | 11 | <sub>Muscat, Oman</sub> |
+| 263 | [Intisar Amur Al Hinai](https://github.com/Intisar3) <sub>&#64;Intisar3</sub> | **8** | 10 | <sub>Oman, Muscat</sub> |
+| 264 | [Muayid](https://github.com/mumadeit) <sub>&#64;mumadeit</sub> | **8** | 10 | <sub>Oman</sub> |
+| 265 | [Istabraq Al Ruhaili](https://github.com/istabraqruhaili) <sub>&#64;istabraqruhaili</sub> | **8** | 9 | <sub>Muscat - Oman</sub> |
+| 266 | [Hatef Mohammad Ali (Kouzehchi)](https://github.com/happydreammmer) <sub>&#64;happydreammmer</sub> | **8** | 6 | <sub>Muscat, Oman</sub> |
+| 267 | [Ahmed Al Wahaibi](https://github.com/ahmed-wahaibi) <sub>&#64;ahmed-wahaibi</sub> | **8** | 5 | <sub>Oman</sub> |
+| 268 | [FAISAL SARWAR](https://github.com/faisalsarwar) <sub>&#64;faisalsarwar</sub> | **8** | 3 | <sub>Muscat, Oman</sub> |
 | 269 | [dhyabi2](https://github.com/dhyabi2) <sub>&#64;dhyabi2</sub> | **7** | 755 | <sub>Oman</sub> |
 | 270 | [Mohammed Salim](https://github.com/mohammed28s) <sub>&#64;mohammed28s</sub> | **7** | 133 | <sub>Oman</sub> |
 | 271 | [Mohammad Faizan Shaikh](https://github.com/faizan2301) <sub>&#64;faizan2301</sub> | **7** | 82 | <sub>Oman</sub> |
@@ -930,102 +930,102 @@
 | 288 | [AjShirin](https://github.com/AjShirin) <sub>&#64;AjShirin</sub> | **7** | 15 | <sub>Oman, Muscat</sub> |
 | 289 | [SamiAlsubhi](https://github.com/SamiAlsubhi) <sub>&#64;SamiAlsubhi</sub> | **7** | 12 | <sub>Muscat, Oman</sub> |
 | 290 | [Sheikha Aljabri](https://github.com/SheikhaJ) <sub>&#64;SheikhaJ</sub> | **7** | 12 | <sub>Muscat, Oman</sub> |
-| 291 | [Mohammed Alsalmi](https://github.com/xXAlSAlMIXx-cs) <sub>&#64;xXAlSAlMIXx-cs</sub> | **7** | 12 | <sub>Oman</sub> |
-| 292 | [Hojjat Bandani](https://github.com/hojjatbandani) <sub>&#64;hojjatbandani</sub> | **7** | 11 | <sub>Muscat, Oman</sub> |
-| 293 | [Sanad](https://github.com/ItsSanad) <sub>&#64;ItsSanad</sub> | **7** | 11 | <sub>Oman</sub> |
-| 294 | [Shahad Al Harthy](https://github.com/Li1-sha) <sub>&#64;Li1-sha</sub> | **7** | 11 | <sub>Muscat, Oman</sub> |
-| 295 | [Suraj Radhakrishnan](https://github.com/surajr1711) <sub>&#64;surajr1711</sub> | **7** | 11 | <sub>Muscat, Oman</sub> |
-| 296 | [Mohammad Adineh](https://github.com/Adineh55) <sub>&#64;Adineh55</sub> | **7** | 10 | <sub>Muscat, Oman</sub> |
-| 297 | [ma7ot](https://github.com/ma7ot) <sub>&#64;ma7ot</sub> | **7** | 10 | <sub>Muscat, Oman</sub> |
-| 298 | [Md. Shadman Abid](https://github.com/A01bidShad37man99455) <sub>&#64;A01bidShad37man99455</sub> | **7** | 8 | <sub>Muscat, Oman</sub> |
-| 299 | [Al Salt Al Bahri](https://github.com/AlSaltAlBahri) <sub>&#64;AlSaltAlBahri</sub> | **7** | 7 | <sub>Muscat, Oman</sub> |
-| 300 | [Pedram Kashani](https://github.com/pedramk) <sub>&#64;pedramk</sub> | **7** | 5 | <sub>Oman</sub> |
-| 301 | [Ayah Al Shanfari](https://github.com/AyahTech) <sub>&#64;AyahTech</sub> | **7** | 4 | <sub>Muscat, Oman.</sub> |
-| 302 | [Malik Al Maamari](https://github.com/Malyck) <sub>&#64;Malyck</sub> | **7** | 3 | <sub>Al Buraimi, Oman</sub> |
-| 303 | [fat tourist](https://github.com/tourist7r) <sub>&#64;tourist7r</sub> | **7** | 3 | <sub>Muscat, Oman</sub> |
-| 304 | [Saif S.S. Al-Wahaibi](https://github.com/SaifAlWahaibi) <sub>&#64;SaifAlWahaibi</sub> | **7** | 2 | <sub>Muscat, Oman</sub> |
-| 305 | [Albayan..](https://github.com/shereiqi1) <sub>&#64;shereiqi1</sub> | **7** | 2 | <sub>Sultanate of Oman</sub> |
-| 306 | [Shihab](https://github.com/Jiddawi) <sub>&#64;Jiddawi</sub> | **7** | 0 | <sub>Oman</sub> |
-| 307 | [Arfin Chowdhury Arif](https://github.com/arfin-2020) <sub>&#64;arfin-2020</sub> | **6** | 117 | <sub>Muscat, Oman</sub> |
-| 308 | [fahdamjad](https://github.com/fahdamjad) <sub>&#64;fahdamjad</sub> | **6** | 109 | <sub>oman</sub> |
-| 309 | [Wejdan Salim Al-Subhi](https://github.com/alwejdan97-stack) <sub>&#64;alwejdan97-stack</sub> | **6** | 62 | <sub>Oman</sub> |
-| 310 | [Da Svilu 3](https://github.com/DaSvilu3) <sub>&#64;DaSvilu3</sub> | **6** | 39 | <sub>Oman</sub> |
-| 311 | [Hossein Basafa](https://github.com/hbasafa) <sub>&#64;hbasafa</sub> | **6** | 31 | <sub>Oman</sub> |
-| 312 | [Jeevan](https://github.com/jeevan356) <sub>&#64;jeevan356</sub> | **6** | 30 | <sub>oman</sub> |
-| 313 | [Abdullah Al Shibli](https://github.com/AbdallahAlShibli) <sub>&#64;AbdallahAlShibli</sub> | **6** | 28 | <sub>Oman, Muscat</sub> |
-| 314 | [Omar Al Raisi](https://github.com/Omar-Alraisi) <sub>&#64;Omar-Alraisi</sub> | **6** | 28 | <sub>Oman</sub> |
-| 315 | [Abdallah WallyAllah](https://github.com/abdallah1097) <sub>&#64;abdallah1097</sub> | **6** | 27 | <sub>Muscat, Oman</sub> |
-| 316 | [Aya](https://github.com/Avx11) <sub>&#64;Avx11</sub> | **6** | 25 | <sub>Sultanate of Oman</sub> |
-| 317 | [Tareq Al-Dhaifani](https://github.com/aldhaifani) <sub>&#64;aldhaifani</sub> | **6** | 24 | <sub>Muscat, Oman</sub> |
-| 318 | [Mohammed Alhadidi](https://github.com/Mohad009) <sub>&#64;Mohad009</sub> | **6** | 24 | <sub>Oman</sub> |
-| 319 | [Noor Alaamri](https://github.com/nxmrii) <sub>&#64;nxmrii</sub> | **6** | 23 | <sub>Oman</sub> |
-| 320 | [Saeed Sattari](https://github.com/SaeedSatari) <sub>&#64;SaeedSatari</sub> | **6** | 22 | <sub>Muscat - Oman</sub> |
-| 321 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **6** | 19 | <sub>Muscat, Oman</sub> |
-| 322 | [falah alshidi](https://github.com/falahalshidi) <sub>&#64;falahalshidi</sub> | **6** | 18 | <sub>oman / saham</sub> |
-| 323 | [Kefi Delafakonam AGBEKO](https://github.com/TroolKong) <sub>&#64;TroolKong</sub> | **6** | 17 | <sub>Oman</sub> |
-| 324 | [Salman KM](https://github.com/Salmankotakuth) <sub>&#64;Salmankotakuth</sub> | **6** | 16 | <sub>Muscat, Oman</sub> |
-| 325 | [Saqer Al Shukaili](https://github.com/TOZXII) <sub>&#64;TOZXII</sub> | **6** | 16 | <sub>Oman</sub> |
-| 326 | [Mohamed Al Hamzy](https://github.com/Alhamzy) <sub>&#64;Alhamzy</sub> | **6** | 15 | <sub>Muscat, Oman</sub> |
-| 327 | [Al-Jolanda Al-Handhali](https://github.com/AljolandaAlhandhali) <sub>&#64;AljolandaAlhandhali</sub> | **6** | 13 | <sub>Oman / Muscat</sub> |
-| 328 | [Mehreen Mansoor](https://github.com/mehhhehe) <sub>&#64;mehhhehe</sub> | **6** | 13 | <sub>Oman</sub> |
-| 329 | [Ammar Alsiyabi](https://github.com/ammark11) <sub>&#64;ammark11</sub> | **6** | 12 | <sub>Oman</sub> |
-| 330 | [Raghuram Krishnamurthy](https://github.com/KRRam) <sub>&#64;KRRam</sub> | **6** | 12 | <sub>Muscat, Oman</sub> |
-| 331 | [AHMED MOHIELDIN](https://github.com/ahmedgm101) <sub>&#64;ahmedgm101</sub> | **6** | 10 | <sub>OMAN</sub> |
-| 332 | [Jeanan Al-Aufy](https://github.com/jeananalaufy) <sub>&#64;jeananalaufy</sub> | **6** | 10 | <sub>Muscat, Oman</sub> |
-| 333 | [Ado](https://github.com/Moadh992) <sub>&#64;Moadh992</sub> | **6** | 10 | <sub>Oman</sub> |
-| 334 | [mootoo11](https://github.com/mootoo11) <sub>&#64;mootoo11</sub> | **6** | 10 | <sub>oman</sub> |
-| 335 | [RSK](https://github.com/rahafsk) <sub>&#64;rahafsk</sub> | **6** | 10 | <sub>OMAN</sub> |
-| 336 | [Naeem Alsaadi](https://github.com/sapomani) <sub>&#64;sapomani</sub> | **6** | 9 | <sub>Oman , Muscat</sub> |
-| 337 | [Adnan Al Qasmi عدنان القاسمي](https://github.com/alqasmii) <sub>&#64;alqasmii</sub> | **6** | 6 | <sub>Oman</sub> |
-| 338 | [Ali Mousavi](https://github.com/alimousavidev) <sub>&#64;alimousavidev</sub> | **6** | 5 | <sub>Oman</sub> |
-| 339 | [Malak Alnairi](https://github.com/Malakdevl) <sub>&#64;Malakdevl</sub> | **6** | 3 | <sub>Oman, Muscat</sub> |
-| 340 | [Ammar Albusaidi](https://github.com/Purp1eHat) <sub>&#64;Purp1eHat</sub> | **6** | 3 | <sub>Oman</sub> |
-| 341 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **6** | 1 | <sub>Oman</sub> |
-| 342 | [Masum Talukder](https://github.com/masum9090) <sub>&#64;masum9090</sub> | **6** | 1 | <sub>Al burami oman</sub> |
-| 343 | [Kaziveh Mehmandoust](https://github.com/KazivehMehmandoust) <sub>&#64;KazivehMehmandoust</sub> | **6** | 0 | <sub>Oman,Masqat</sub> |
-| 344 | [Ebtihal](https://github.com/EbtihalMoosa) <sub>&#64;EbtihalMoosa</sub> | **5** | 82 | <sub>Oman</sub> |
-| 345 | [Fahad](https://github.com/ra7bi) <sub>&#64;ra7bi</sub> | **5** | 74 | <sub>Muscat Oman</sub> |
-| 346 | [Muneera Al Naabi](https://github.com/muneerasaifalnaabi-prog) <sub>&#64;muneerasaifalnaabi-prog</sub> | **5** | 72 | <sub>Oman</sub> |
-| 347 | [Mawadda Alshukaili](https://github.com/Mawadda9962) <sub>&#64;Mawadda9962</sub> | **5** | 63 | <sub>Oman</sub> |
-| 348 | [Shahd AL Abdali](https://github.com/Shahd-geo) <sub>&#64;Shahd-geo</sub> | **5** | 63 | <sub>Oman</sub> |
-| 349 | [Tafjal Hossain Shakil](https://github.com/shakilkhan95) <sub>&#64;shakilkhan95</sub> | **5** | 62 | <sub>Salalah, Oman</sub> |
-| 350 | [Alanoud AlRuqaishi](https://github.com/alanood94895-rgb) <sub>&#64;alanood94895-rgb</sub> | **5** | 56 | <sub>Oman</sub> |
-| 351 | [Umar Hayat](https://github.com/mirzahayat) <sub>&#64;mirzahayat</sub> | **5** | 47 | <sub>Muscat, Oman</sub> |
-| 352 | [Shima Mohammed Ali Al Sharqi](https://github.com/shimaalsharqi) <sub>&#64;shimaalsharqi</sub> | **5** | 43 | <sub>Oman</sub> |
-| 353 | [JABER HOSSAIN](https://github.com/Developer-Jaber) <sub>&#64;Developer-Jaber</sub> | **5** | 42 | <sub>Muscat,Oman</sub> |
-| 354 | [alzahra alsinani.](https://github.com/alzahraalsinani) <sub>&#64;alzahraalsinani</sub> | **5** | 37 | <sub>Sultanate of Oman - North Al Ba…</sub> |
-| 355 | [Sharoouq Al-Badi](https://github.com/Sharouq2512) <sub>&#64;Sharouq2512</sub> | **5** | 37 | <sub>Oman</sub> |
-| 356 | [Mohammed Alshabibi](https://github.com/mohammed-alshabibi) <sub>&#64;mohammed-alshabibi</sub> | **5** | 30 | <sub>Oman</sub> |
-| 357 | [Abir Ghenaiet](https://github.com/Abirghen) <sub>&#64;Abirghen</sub> | **5** | 29 | <sub>Oman</sub> |
-| 358 | [Arnaud](https://github.com/2-towns) <sub>&#64;2-towns</sub> | **5** | 28 | <sub>Oman</sub> |
-| 359 | [Ahmed developer](https://github.com/Ahmednt) <sub>&#64;Ahmednt</sub> | **5** | 28 | <sub>Oman</sub> |
-| 360 | [Ammar Ahmed](https://github.com/Sodaguyprime) <sub>&#64;Sodaguyprime</sub> | **5** | 28 | <sub>Oman, muscat</sub> |
-| 361 | [Jo5&#39;a AlHarthi](https://github.com/urfavjj) <sub>&#64;urfavjj</sub> | **5** | 26 | <sub>Muscat, Oman</sub> |
-| 362 | [Saiful Islam](https://github.com/si97) <sub>&#64;si97</sub> | **5** | 24 | <sub>Muscat, Oman</sub> |
-| 363 | [Abdul Rehman](https://github.com/abdulrehman-tech) <sub>&#64;abdulrehman-tech</sub> | **5** | 21 | <sub>Muscat, Oman</sub> |
-| 364 | [Abdulaziz Al Rashdi](https://github.com/phpawcom) <sub>&#64;phpawcom</sub> | **5** | 21 | <sub>Muscat, Oman</sub> |
-| 365 | [Ahmed Al Ruqaishi](https://github.com/ahmed4014e4014e) <sub>&#64;ahmed4014e4014e</sub> | **5** | 17 | <sub>Muscat, Sultanate of Oman</sub> |
-| 366 | [Fahad Abdulla](https://github.com/X0D4N) <sub>&#64;X0D4N</sub> | **5** | 17 | <sub>Oman</sub> |
-| 367 | [Ibrahim Alrahbi](https://github.com/IbrahimAlrahbi) <sub>&#64;IbrahimAlrahbi</sub> | **5** | 15 | <sub>Muscat, Oman</sub> |
-| 368 | [IBREEZ](https://github.com/IBREEZZ) <sub>&#64;IBREEZZ</sub> | **5** | 14 | <sub>Oman</sub> |
-| 369 | [Mohammad Mansoor](https://github.com/mansoor88) <sub>&#64;mansoor88</sub> | **5** | 14 | <sub>Oman</sub> |
-| 370 | [moaid osama Bashir](https://github.com/moaid-kash) <sub>&#64;moaid-kash</sub> | **5** | 13 | <sub>Oman</sub> |
-| 371 | [tahmoures nassaj](https://github.com/tahmooress) <sub>&#64;tahmooress</sub> | **5** | 13 | <sub>Muscat &#124; Oman</sub> |
-| 372 | [Ajmal C](https://github.com/ajmalc6705) <sub>&#64;ajmalc6705</sub> | **5** | 11 | <sub>Muscut, Oman</sub> |
-| 373 | [Alharith Ahmed](https://github.com/Alharith99) <sub>&#64;Alharith99</sub> | **5** | 10 | <sub>Oman, Muscat</sub> |
-| 374 | [Ali Hussnain](https://github.com/AliHCode) <sub>&#64;AliHCode</sub> | **5** | 10 | <sub>Muscat, Oman</sub> |
-| 375 | [Maaz Asghar](https://github.com/MaazAsghar85) <sub>&#64;MaazAsghar85</sub> | **5** | 10 | <sub>Muscat, Oman</sub> |
-| 376 | [MarwaAlSinawi](https://github.com/MarwaAlSinawi) <sub>&#64;MarwaAlSinawi</sub> | **5** | 9 | <sub>Oman ,Muscat</sub> |
-| 377 | [Ammar Alawaidi](https://github.com/ammarkoz) <sub>&#64;ammarkoz</sub> | **5** | 8 | <sub>Oman</sub> |
-| 378 | [Zamzam Issa Al Balushi](https://github.com/zamzam14) <sub>&#64;zamzam14</sub> | **5** | 7 | <sub>Oman</sub> |
-| 379 | [Abdul-Raheem](https://github.com/0xabdulraheem) <sub>&#64;0xabdulraheem</sub> | **5** | 5 | <sub>Ad Dakhiliyah, Oman</sub> |
-| 380 | [MUKTAR &#39;ABDALLAH AL BATTASHI](https://github.com/MukhtarAlbattashi) <sub>&#64;MukhtarAlbattashi</sub> | **5** | 4 | <sub>Oman</sub> |
-| 381 | [Tuqa AlHosni](https://github.com/Tuqa-Alhosni1) <sub>&#64;Tuqa-Alhosni1</sub> | **5** | 4 | <sub>Muscat, Oman</sub> |
-| 382 | [Hamda Essa Alblushi](https://github.com/hamda-alblushi) <sub>&#64;hamda-alblushi</sub> | **5** | 3 | <sub>oman</sub> |
-| 383 | [ImBlixPR](https://github.com/ImBlixPR) <sub>&#64;ImBlixPR</sub> | **5** | 3 | <sub>Oman</sub> |
-| 384 | [Mohammed](https://github.com/UncCodes) <sub>&#64;UncCodes</sub> | **5** | 3 | <sub>Muscat, Oman</sub> |
-| 385 | [Mahmood Almur](https://github.com/MahmoodAlmur) <sub>&#64;MahmoodAlmur</sub> | **5** | 2 | <sub>Muscat, Oman</sub> |
-| 386 | [Hamed Al-Shukri](https://github.com/hamed-alshukri) <sub>&#64;hamed-alshukri</sub> | **5** | 1 | <sub>Muscat, Oman</sub> |
+| 291 | [Hojjat Bandani](https://github.com/hojjatbandani) <sub>&#64;hojjatbandani</sub> | **7** | 11 | <sub>Muscat, Oman</sub> |
+| 292 | [Sanad](https://github.com/ItsSanad) <sub>&#64;ItsSanad</sub> | **7** | 11 | <sub>Oman</sub> |
+| 293 | [Shahad Al Harthy](https://github.com/Li1-sha) <sub>&#64;Li1-sha</sub> | **7** | 11 | <sub>Muscat, Oman</sub> |
+| 294 | [Suraj Radhakrishnan](https://github.com/surajr1711) <sub>&#64;surajr1711</sub> | **7** | 11 | <sub>Muscat, Oman</sub> |
+| 295 | [Mohammad Adineh](https://github.com/Adineh55) <sub>&#64;Adineh55</sub> | **7** | 10 | <sub>Muscat, Oman</sub> |
+| 296 | [ma7ot](https://github.com/ma7ot) <sub>&#64;ma7ot</sub> | **7** | 10 | <sub>Muscat, Oman</sub> |
+| 297 | [Md. Shadman Abid](https://github.com/A01bidShad37man99455) <sub>&#64;A01bidShad37man99455</sub> | **7** | 8 | <sub>Muscat, Oman</sub> |
+| 298 | [Al Salt Al Bahri](https://github.com/AlSaltAlBahri) <sub>&#64;AlSaltAlBahri</sub> | **7** | 7 | <sub>Muscat, Oman</sub> |
+| 299 | [Pedram Kashani](https://github.com/pedramk) <sub>&#64;pedramk</sub> | **7** | 5 | <sub>Oman</sub> |
+| 300 | [Ayah Al Shanfari](https://github.com/AyahTech) <sub>&#64;AyahTech</sub> | **7** | 4 | <sub>Muscat, Oman.</sub> |
+| 301 | [Malik Al Maamari](https://github.com/Malyck) <sub>&#64;Malyck</sub> | **7** | 3 | <sub>Al Buraimi, Oman</sub> |
+| 302 | [fat tourist](https://github.com/tourist7r) <sub>&#64;tourist7r</sub> | **7** | 3 | <sub>Muscat, Oman</sub> |
+| 303 | [Saif S.S. Al-Wahaibi](https://github.com/SaifAlWahaibi) <sub>&#64;SaifAlWahaibi</sub> | **7** | 2 | <sub>Muscat, Oman</sub> |
+| 304 | [Albayan..](https://github.com/shereiqi1) <sub>&#64;shereiqi1</sub> | **7** | 2 | <sub>Sultanate of Oman</sub> |
+| 305 | [Shihab](https://github.com/Jiddawi) <sub>&#64;Jiddawi</sub> | **7** | 0 | <sub>Oman</sub> |
+| 306 | [Arfin Chowdhury Arif](https://github.com/arfin-2020) <sub>&#64;arfin-2020</sub> | **6** | 117 | <sub>Muscat, Oman</sub> |
+| 307 | [fahdamjad](https://github.com/fahdamjad) <sub>&#64;fahdamjad</sub> | **6** | 109 | <sub>oman</sub> |
+| 308 | [Wejdan Salim Al-Subhi](https://github.com/alwejdan97-stack) <sub>&#64;alwejdan97-stack</sub> | **6** | 62 | <sub>Oman</sub> |
+| 309 | [Da Svilu 3](https://github.com/DaSvilu3) <sub>&#64;DaSvilu3</sub> | **6** | 39 | <sub>Oman</sub> |
+| 310 | [Hossein Basafa](https://github.com/hbasafa) <sub>&#64;hbasafa</sub> | **6** | 31 | <sub>Oman</sub> |
+| 311 | [Jeevan](https://github.com/jeevan356) <sub>&#64;jeevan356</sub> | **6** | 30 | <sub>oman</sub> |
+| 312 | [Abdullah Al Shibli](https://github.com/AbdallahAlShibli) <sub>&#64;AbdallahAlShibli</sub> | **6** | 28 | <sub>Oman, Muscat</sub> |
+| 313 | [Omar Al Raisi](https://github.com/Omar-Alraisi) <sub>&#64;Omar-Alraisi</sub> | **6** | 28 | <sub>Oman</sub> |
+| 314 | [Abdallah WallyAllah](https://github.com/abdallah1097) <sub>&#64;abdallah1097</sub> | **6** | 27 | <sub>Muscat, Oman</sub> |
+| 315 | [Aya](https://github.com/Avx11) <sub>&#64;Avx11</sub> | **6** | 25 | <sub>Sultanate of Oman</sub> |
+| 316 | [Tareq Al-Dhaifani](https://github.com/aldhaifani) <sub>&#64;aldhaifani</sub> | **6** | 24 | <sub>Muscat, Oman</sub> |
+| 317 | [Mohammed Alhadidi](https://github.com/Mohad009) <sub>&#64;Mohad009</sub> | **6** | 24 | <sub>Oman</sub> |
+| 318 | [Noor Alaamri](https://github.com/nxmrii) <sub>&#64;nxmrii</sub> | **6** | 23 | <sub>Oman</sub> |
+| 319 | [Saeed Sattari](https://github.com/SaeedSatari) <sub>&#64;SaeedSatari</sub> | **6** | 22 | <sub>Muscat - Oman</sub> |
+| 320 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **6** | 19 | <sub>Muscat, Oman</sub> |
+| 321 | [falah alshidi](https://github.com/falahalshidi) <sub>&#64;falahalshidi</sub> | **6** | 18 | <sub>oman / saham</sub> |
+| 322 | [Kefi Delafakonam AGBEKO](https://github.com/TroolKong) <sub>&#64;TroolKong</sub> | **6** | 17 | <sub>Oman</sub> |
+| 323 | [Salman KM](https://github.com/Salmankotakuth) <sub>&#64;Salmankotakuth</sub> | **6** | 16 | <sub>Muscat, Oman</sub> |
+| 324 | [Saqer Al Shukaili](https://github.com/TOZXII) <sub>&#64;TOZXII</sub> | **6** | 16 | <sub>Oman</sub> |
+| 325 | [Mohamed Al Hamzy](https://github.com/Alhamzy) <sub>&#64;Alhamzy</sub> | **6** | 15 | <sub>Muscat, Oman</sub> |
+| 326 | [Al-Jolanda Al-Handhali](https://github.com/AljolandaAlhandhali) <sub>&#64;AljolandaAlhandhali</sub> | **6** | 13 | <sub>Oman / Muscat</sub> |
+| 327 | [Mehreen Mansoor](https://github.com/mehhhehe) <sub>&#64;mehhhehe</sub> | **6** | 13 | <sub>Oman</sub> |
+| 328 | [Ammar Alsiyabi](https://github.com/ammark11) <sub>&#64;ammark11</sub> | **6** | 12 | <sub>Oman</sub> |
+| 329 | [Raghuram Krishnamurthy](https://github.com/KRRam) <sub>&#64;KRRam</sub> | **6** | 12 | <sub>Muscat, Oman</sub> |
+| 330 | [AHMED MOHIELDIN](https://github.com/ahmedgm101) <sub>&#64;ahmedgm101</sub> | **6** | 10 | <sub>OMAN</sub> |
+| 331 | [Jeanan Al-Aufy](https://github.com/jeananalaufy) <sub>&#64;jeananalaufy</sub> | **6** | 10 | <sub>Muscat, Oman</sub> |
+| 332 | [Ado](https://github.com/Moadh992) <sub>&#64;Moadh992</sub> | **6** | 10 | <sub>Oman</sub> |
+| 333 | [mootoo11](https://github.com/mootoo11) <sub>&#64;mootoo11</sub> | **6** | 10 | <sub>oman</sub> |
+| 334 | [RSK](https://github.com/rahafsk) <sub>&#64;rahafsk</sub> | **6** | 10 | <sub>OMAN</sub> |
+| 335 | [Naeem Alsaadi](https://github.com/sapomani) <sub>&#64;sapomani</sub> | **6** | 9 | <sub>Oman , Muscat</sub> |
+| 336 | [Adnan Al Qasmi عدنان القاسمي](https://github.com/alqasmii) <sub>&#64;alqasmii</sub> | **6** | 6 | <sub>Oman</sub> |
+| 337 | [Ali Mousavi](https://github.com/alimousavidev) <sub>&#64;alimousavidev</sub> | **6** | 5 | <sub>Oman</sub> |
+| 338 | [Malak Alnairi](https://github.com/Malakdevl) <sub>&#64;Malakdevl</sub> | **6** | 3 | <sub>Oman, Muscat</sub> |
+| 339 | [Ammar Albusaidi](https://github.com/Purp1eHat) <sub>&#64;Purp1eHat</sub> | **6** | 3 | <sub>Oman</sub> |
+| 340 | [Majd-AI](https://github.com/MAJD-AI78) <sub>&#64;MAJD-AI78</sub> | **6** | 1 | <sub>Oman</sub> |
+| 341 | [Masum Talukder](https://github.com/masum9090) <sub>&#64;masum9090</sub> | **6** | 1 | <sub>Al burami oman</sub> |
+| 342 | [Kaziveh Mehmandoust](https://github.com/KazivehMehmandoust) <sub>&#64;KazivehMehmandoust</sub> | **6** | 0 | <sub>Oman,Masqat</sub> |
+| 343 | [Ebtihal](https://github.com/EbtihalMoosa) <sub>&#64;EbtihalMoosa</sub> | **5** | 82 | <sub>Oman</sub> |
+| 344 | [Fahad](https://github.com/ra7bi) <sub>&#64;ra7bi</sub> | **5** | 74 | <sub>Muscat Oman</sub> |
+| 345 | [Muneera Al Naabi](https://github.com/muneerasaifalnaabi-prog) <sub>&#64;muneerasaifalnaabi-prog</sub> | **5** | 72 | <sub>Oman</sub> |
+| 346 | [Mawadda Alshukaili](https://github.com/Mawadda9962) <sub>&#64;Mawadda9962</sub> | **5** | 63 | <sub>Oman</sub> |
+| 347 | [Shahd AL Abdali](https://github.com/Shahd-geo) <sub>&#64;Shahd-geo</sub> | **5** | 63 | <sub>Oman</sub> |
+| 348 | [Tafjal Hossain Shakil](https://github.com/shakilkhan95) <sub>&#64;shakilkhan95</sub> | **5** | 62 | <sub>Salalah, Oman</sub> |
+| 349 | [Alanoud AlRuqaishi](https://github.com/alanood94895-rgb) <sub>&#64;alanood94895-rgb</sub> | **5** | 56 | <sub>Oman</sub> |
+| 350 | [Umar Hayat](https://github.com/mirzahayat) <sub>&#64;mirzahayat</sub> | **5** | 47 | <sub>Muscat, Oman</sub> |
+| 351 | [Shima Mohammed Ali Al Sharqi](https://github.com/shimaalsharqi) <sub>&#64;shimaalsharqi</sub> | **5** | 43 | <sub>Oman</sub> |
+| 352 | [JABER HOSSAIN](https://github.com/Developer-Jaber) <sub>&#64;Developer-Jaber</sub> | **5** | 42 | <sub>Muscat,Oman</sub> |
+| 353 | [alzahra alsinani.](https://github.com/alzahraalsinani) <sub>&#64;alzahraalsinani</sub> | **5** | 37 | <sub>Sultanate of Oman - North Al Ba…</sub> |
+| 354 | [Sharoouq Al-Badi](https://github.com/Sharouq2512) <sub>&#64;Sharouq2512</sub> | **5** | 37 | <sub>Oman</sub> |
+| 355 | [Mohammed Alshabibi](https://github.com/mohammed-alshabibi) <sub>&#64;mohammed-alshabibi</sub> | **5** | 30 | <sub>Oman</sub> |
+| 356 | [Abir Ghenaiet](https://github.com/Abirghen) <sub>&#64;Abirghen</sub> | **5** | 29 | <sub>Oman</sub> |
+| 357 | [Arnaud](https://github.com/2-towns) <sub>&#64;2-towns</sub> | **5** | 28 | <sub>Oman</sub> |
+| 358 | [Ahmed developer](https://github.com/Ahmednt) <sub>&#64;Ahmednt</sub> | **5** | 28 | <sub>Oman</sub> |
+| 359 | [Ammar Ahmed](https://github.com/Sodaguyprime) <sub>&#64;Sodaguyprime</sub> | **5** | 28 | <sub>Oman, muscat</sub> |
+| 360 | [Jo5&#39;a AlHarthi](https://github.com/urfavjj) <sub>&#64;urfavjj</sub> | **5** | 26 | <sub>Muscat, Oman</sub> |
+| 361 | [Saiful Islam](https://github.com/si97) <sub>&#64;si97</sub> | **5** | 24 | <sub>Muscat, Oman</sub> |
+| 362 | [Abdul Rehman](https://github.com/abdulrehman-tech) <sub>&#64;abdulrehman-tech</sub> | **5** | 21 | <sub>Muscat, Oman</sub> |
+| 363 | [Abdulaziz Al Rashdi](https://github.com/phpawcom) <sub>&#64;phpawcom</sub> | **5** | 21 | <sub>Muscat, Oman</sub> |
+| 364 | [Ahmed Al Ruqaishi](https://github.com/ahmed4014e4014e) <sub>&#64;ahmed4014e4014e</sub> | **5** | 17 | <sub>Muscat, Sultanate of Oman</sub> |
+| 365 | [Fahad Abdulla](https://github.com/X0D4N) <sub>&#64;X0D4N</sub> | **5** | 17 | <sub>Oman</sub> |
+| 366 | [Ibrahim Alrahbi](https://github.com/IbrahimAlrahbi) <sub>&#64;IbrahimAlrahbi</sub> | **5** | 15 | <sub>Muscat, Oman</sub> |
+| 367 | [IBREEZ](https://github.com/IBREEZZ) <sub>&#64;IBREEZZ</sub> | **5** | 14 | <sub>Oman</sub> |
+| 368 | [Mohammad Mansoor](https://github.com/mansoor88) <sub>&#64;mansoor88</sub> | **5** | 14 | <sub>Oman</sub> |
+| 369 | [moaid osama Bashir](https://github.com/moaid-kash) <sub>&#64;moaid-kash</sub> | **5** | 13 | <sub>Oman</sub> |
+| 370 | [tahmoures nassaj](https://github.com/tahmooress) <sub>&#64;tahmooress</sub> | **5** | 13 | <sub>Muscat &#124; Oman</sub> |
+| 371 | [Ajmal C](https://github.com/ajmalc6705) <sub>&#64;ajmalc6705</sub> | **5** | 11 | <sub>Muscut, Oman</sub> |
+| 372 | [Alharith Ahmed](https://github.com/Alharith99) <sub>&#64;Alharith99</sub> | **5** | 10 | <sub>Oman, Muscat</sub> |
+| 373 | [Ali Hussnain](https://github.com/AliHCode) <sub>&#64;AliHCode</sub> | **5** | 10 | <sub>Muscat, Oman</sub> |
+| 374 | [Maaz Asghar](https://github.com/MaazAsghar85) <sub>&#64;MaazAsghar85</sub> | **5** | 10 | <sub>Muscat, Oman</sub> |
+| 375 | [MarwaAlSinawi](https://github.com/MarwaAlSinawi) <sub>&#64;MarwaAlSinawi</sub> | **5** | 9 | <sub>Oman ,Muscat</sub> |
+| 376 | [Ammar Alawaidi](https://github.com/ammarkoz) <sub>&#64;ammarkoz</sub> | **5** | 8 | <sub>Oman</sub> |
+| 377 | [Zamzam Issa Al Balushi](https://github.com/zamzam14) <sub>&#64;zamzam14</sub> | **5** | 7 | <sub>Oman</sub> |
+| 378 | [Abdul-Raheem](https://github.com/0xabdulraheem) <sub>&#64;0xabdulraheem</sub> | **5** | 5 | <sub>Ad Dakhiliyah, Oman</sub> |
+| 379 | [MUKTAR &#39;ABDALLAH AL BATTASHI](https://github.com/MukhtarAlbattashi) <sub>&#64;MukhtarAlbattashi</sub> | **5** | 4 | <sub>Oman</sub> |
+| 380 | [Tuqa AlHosni](https://github.com/Tuqa-Alhosni1) <sub>&#64;Tuqa-Alhosni1</sub> | **5** | 4 | <sub>Muscat, Oman</sub> |
+| 381 | [Hamda Essa Alblushi](https://github.com/hamda-alblushi) <sub>&#64;hamda-alblushi</sub> | **5** | 3 | <sub>oman</sub> |
+| 382 | [ImBlixPR](https://github.com/ImBlixPR) <sub>&#64;ImBlixPR</sub> | **5** | 3 | <sub>Oman</sub> |
+| 383 | [Mohammed](https://github.com/UncCodes) <sub>&#64;UncCodes</sub> | **5** | 3 | <sub>Muscat, Oman</sub> |
+| 384 | [Mahmood Almur](https://github.com/MahmoodAlmur) <sub>&#64;MahmoodAlmur</sub> | **5** | 2 | <sub>Muscat, Oman</sub> |
+| 385 | [Hamed Al-Shukri](https://github.com/hamed-alshukri) <sub>&#64;hamed-alshukri</sub> | **5** | 1 | <sub>Muscat, Oman</sub> |
+| 386 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **5** | 1 | <sub>Oman</sub> |
 | 387 | [omar-alsuleimani](https://github.com/omar-alsuleimani) <sub>&#64;omar-alsuleimani</sub> | **5** | 1 | <sub>Oman</sub> |
 | 388 | [Trans Gulf Information Technology](https://github.com/TGIT-OMAN) <sub>&#64;TGIT-OMAN</sub> | **5** | 1 | <sub>Oman</sub> |
 | 389 | [Khalid Ahmed Abdul Rahman Al Zidjali](https://github.com/khalidaou) <sub>&#64;khalidaou</sub> | **5** | 0 | <sub>Oman, Muscat</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,490 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,487 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 22 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

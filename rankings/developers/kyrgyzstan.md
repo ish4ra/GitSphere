@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KG.json">JSON</a>
 
 </div>
 
@@ -844,7 +844,7 @@
 | 210 | [Bekzat](https://github.com/Bekzattdev) <sub>&#64;Bekzattdev</sub> | **20** | 32 | <sub>Kyrgyzstan/Bishkek</sub> |
 | 211 | [AB](https://github.com/devbaktiyarov) <sub>&#64;devbaktiyarov</sub> | **20** | 32 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 212 | [Aizhan (Айжан)](https://github.com/mail-aizhan) <sub>&#64;mail-aizhan</sub> | **20** | 27 | <sub>Bishkek</sub> |
-| 213 | [Akbar Sharipov](https://github.com/viollenaki) <sub>&#64;viollenaki</sub> | **20** | 25 | <sub>Kyrgyzstan</sub> |
+| 213 | [Akbar Sharipov](https://github.com/viollenaki) <sub>&#64;viollenaki</sub> | **20** | 26 | <sub>Kyrgyzstan</sub> |
 | 214 | [Andrew Ivanov](https://github.com/F1ameX) <sub>&#64;F1ameX</sub> | **20** | 18 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 215 | [Alty](https://github.com/laltyshai) <sub>&#64;laltyshai</sub> | **20** | 13 | <sub>Kyrgyzstan</sub> |
 | 216 | [Nursultan Sarazhiev](https://github.com/Sarazhiev) <sub>&#64;Sarazhiev</sub> | **20** | 11 | <sub>Kyrgyzstan, Bishkek</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,178 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,169 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 67 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

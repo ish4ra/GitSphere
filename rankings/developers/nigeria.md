@@ -810,7 +810,7 @@
 | 176 | [Habib Opeyemi Adebayo](https://github.com/habibthadev) <sub>&#64;habibthadev</sub> | **213** | 123 | <sub>Nigeria</sub> |
 | 177 | [Oluwatoyurc](https://github.com/olucode) <sub>&#64;olucode</sub> | **212** | 12 | <sub>Lagos, Nigeria</sub> |
 | 178 | [Oluwole Adebiyi](https://github.com/kingflamez) <sub>&#64;kingflamez</sub> | **210** | 75 | <sub>Lagos</sub> |
-| 179 | [Ayomide Ayodele-Soyebo](https://github.com/AyomideA-S) <sub>&#64;AyomideA-S</sub> | **210** | 72 | <sub>Lagos, Nigeria.</sub> |
+| 179 | [Ayomide Ayodele-Soyebo](https://github.com/AyomideA-S) <sub>&#64;AyomideA-S</sub> | **209** | 73 | <sub>Lagos, Nigeria.</sub> |
 | 180 | [Abdulhameed Abdulhakeem eneye](https://github.com/abduleneye) <sub>&#64;abduleneye</sub> | **209** | 14 | <sub>Nigeria, FCTA Abuja</sub> |
 | 181 | [Oyefolu Toyyib Adeyemi](https://github.com/Oyefolu-CodeWizard) <sub>&#64;Oyefolu-CodeWizard</sub> | **208** | 33 | <sub>Lagos State, Nigeria</sub> |
 | 182 | [clodd007](https://github.com/clodd007) <sub>&#64;clodd007</sub> | **208** | 6 | <sub>Ibadan</sub> |
@@ -822,8 +822,8 @@
 | 188 | [Markatteh](https://github.com/Markatteh) <sub>&#64;Markatteh</sub> | **206** | 2 | <sub>Nigeria</sub> |
 | 189 | [I F E D I L I](https://github.com/saucecodee) <sub>&#64;saucecodee</sub> | **205** | 77 | <sub>Enugu</sub> |
 | 190 | [Ephraim Igbinosa](https://github.com/Ephraim69) <sub>&#64;Ephraim69</sub> | **205** | 43 | <sub>Benin City, Nigeria</sub> |
-| 191 | [Paul Arah](https://github.com/paularah) <sub>&#64;paularah</sub> | **204** | 133 | <sub>Lagos, Nigeria</sub> |
-| 192 | [Qudus Giwa](https://github.com/qudusG) <sub>&#64;qudusG</sub> | **204** | 18 | <sub>Nigeria</sub> |
+| 191 | [Qudus Giwa](https://github.com/qudusG) <sub>&#64;qudusG</sub> | **205** | 18 | <sub>Nigeria</sub> |
+| 192 | [Paul Arah](https://github.com/paularah) <sub>&#64;paularah</sub> | **204** | 133 | <sub>Lagos, Nigeria</sub> |
 | 193 | [Olusegun .O. ADELEKE](https://github.com/osadeleke) <sub>&#64;osadeleke</sub> | **203** | 48 | <sub>Nigeria</sub> |
 | 194 | [Karounwi Anuoluwapo](https://github.com/anoniscoding) <sub>&#64;anoniscoding</sub> | **203** | 12 | <sub>Nigeria</sub> |
 | 195 | [Tomiwa Idowu](https://github.com/cscoderr) <sub>&#64;cscoderr</sub> | **202** | 137 | <sub>Nigeria</sub> |
@@ -840,9 +840,9 @@
 | 206 | [Imran Abdulmalik](https://github.com/isoteriksoftware) <sub>&#64;isoteriksoftware</sub> | **196** | 130 | <sub>Kaduna Nigeria</sub> |
 | 207 | [Adamu Jethro](https://github.com/JayWebtech) <sub>&#64;JayWebtech</sub> | **195** | 201 | <sub>Nigeria</sub> |
 | 208 | [Femi](https://github.com/femi0911) <sub>&#64;femi0911</sub> | **195** | 57 | <sub>Lagos-Nigeria</sub> |
-| 209 | [Isenewo Oluwaseyi Ephraim](https://github.com/Oluwaseyi89) <sub>&#64;Oluwaseyi89</sub> | **194** | 139 | <sub>Nigeria</sub> |
-| 210 | [Adefemi Adeoye](https://github.com/opeolluwa) <sub>&#64;opeolluwa</sub> | **194** | 122 | <sub>Abeokuta, Nigeria</sub> |
-| 211 | [Victor Alagwu](https://github.com/VictorAlagwu) <sub>&#64;VictorAlagwu</sub> | **194** | 58 | <sub>Lagos, Nigeria</sub> |
+| 209 | [Adefemi Adeoye](https://github.com/opeolluwa) <sub>&#64;opeolluwa</sub> | **194** | 122 | <sub>Abeokuta, Nigeria</sub> |
+| 210 | [Victor Alagwu](https://github.com/VictorAlagwu) <sub>&#64;VictorAlagwu</sub> | **194** | 58 | <sub>Lagos, Nigeria</sub> |
+| 211 | [Isenewo Oluwaseyi Ephraim](https://github.com/Oluwaseyi89) <sub>&#64;Oluwaseyi89</sub> | **193** | 139 | <sub>Nigeria</sub> |
 | 212 | [Temitope Douglas](https://github.com/TDgraph) <sub>&#64;TDgraph</sub> | **193** | 69 | <sub>Nigeria</sub> |
 | 213 | [Pama Integrated Business](https://github.com/pama-01) <sub>&#64;pama-01</sub> | **193** | 1 | <sub>Nigeria</sub> |
 | 214 | [Nwagba Okechukwu Martin](https://github.com/Enigma-I-am) <sub>&#64;Enigma-I-am</sub> | **192** | 64 | <sub>Enugu</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

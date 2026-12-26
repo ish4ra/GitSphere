@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/omermaksutii"><img src="https://avatars.githubusercontent.com/u/48365784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omermaksutii"><b>Omer Maksuti</b></a><br><sub>&#64;omermaksutii</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>

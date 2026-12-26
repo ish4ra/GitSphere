@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:bf167182"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Austria","kind":"users","queue":[{"metric":[1,1],"created":["2012-07-18T20:22:06Z","2017-05-06T16:44:10Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2012-07-18T20:22:05Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:28:21.097Z","stats":{"splits":41,"leaves":39,"pages":287}},
+"active": {"term":"Austria","kind":"users","queue":[{"metric":[1,1],"created":["2012-07-18T20:22:06Z","2017-05-06T16:44:10Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2012-07-18T20:22:05Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:28:21.097Z","stats":{"splits":41,"leaves":39,"pages":293}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":328,"pages":287,"accounts":13050},
+"stats": {"requests":334,"pages":293,"accounts":13350},
 "updatedAt": "2026-12-11T09:28:21.097Z"
 }

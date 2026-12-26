@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
 
 </div>
 
@@ -388,38 +388,38 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/JuanReyesVazquez23"><img src="https://avatars.githubusercontent.com/u/283263368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanReyesVazquez23"><b>JuanReyesVazquez23</b></a><br><sub>&#64;JuanReyesVazquez23</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">16</td>
+<td><sub>Santo Domingo, República Dominicana</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/anthonyGarciaa"><img src="https://avatars.githubusercontent.com/u/170729847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonyGarciaa"><b>Anthony</b></a><br><sub>&#64;anthonyGarciaa</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">3</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeasoft"><b>Jearel Alcantara</b></a><br><sub>&#64;jeasoft</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">70</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/gbaldera"><img src="https://avatars.githubusercontent.com/u/1013337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbaldera"><b>Gustavo Rodriguez Baldera</b></a><br><sub>&#64;gbaldera</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">106</td>
 <td><sub>Santiago de los Caballeros, Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/soysantana"><img src="https://avatars.githubusercontent.com/u/81333785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soysantana"><b>Arturo Santana</b></a><br><sub>&#64;soysantana</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">10</td>
 <td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/JuanReyesVazquez23"><img src="https://avatars.githubusercontent.com/u/283263368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanReyesVazquez23"><b>JuanReyesVazquez23</b></a><br><sub>&#64;JuanReyesVazquez23</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">16</td>
-<td><sub>Santo Domingo, República Dominicana</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,045 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,036 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 70 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

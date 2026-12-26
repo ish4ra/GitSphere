@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/joshwcomeau"><img src="https://avatars.githubusercontent.com/u/6692932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshwcomeau"><b>Joshua Comeau</b></a><br><sub>&#64;joshwcomeau</sub></td>
-<td align="right"><b>8,233</b></td>
+<td align="right"><b>8,235</b></td>
 <td align="right">235</td>
 <td><sub>Montreal, QC</sub></td>
 </tr>
@@ -876,9 +876,9 @@
 | 242 | [Paul Ramsey](https://github.com/pramsey) <sub>&#64;pramsey</sub> | **837** | 45 | <sub>Victoria, BC, Canada</sub> |
 | 243 | [Salim Benbouziyane](https://github.com/sb-ocr) <sub>&#64;sb-ocr</sub> | **832** | 13 | <sub>Montreal</sub> |
 | 244 | [Geoff Goodman](https://github.com/ggoodman) <sub>&#64;ggoodman</sub> | **830** | 184 | <sub>Montreal, Canada</sub> |
-| 245 | [Logan](https://github.com/logan-markewich) <sub>&#64;logan-markewich</sub> | **828** | 56 | <sub>Saskatoon, Saskatchewan</sub> |
-| 246 | [Jeff Johnson](https://github.com/fpgadeveloper) <sub>&#64;fpgadeveloper</sub> | **827** | 81 | <sub>Quebec City</sub> |
-| 247 | [Cluvex](https://github.com/CluvexStudio) <sub>&#64;CluvexStudio</sub> | **827** | 35 | <sub>Toronto, Canada</sub> |
+| 245 | [Cluvex](https://github.com/CluvexStudio) <sub>&#64;CluvexStudio</sub> | **829** | 35 | <sub>Toronto, Canada</sub> |
+| 246 | [Logan](https://github.com/logan-markewich) <sub>&#64;logan-markewich</sub> | **828** | 56 | <sub>Saskatoon, Saskatchewan</sub> |
+| 247 | [Jeff Johnson](https://github.com/fpgadeveloper) <sub>&#64;fpgadeveloper</sub> | **827** | 81 | <sub>Quebec City</sub> |
 | 248 | [Josh Soref](https://github.com/jsoref) <sub>&#64;jsoref</sub> | **824** | 3,367 | <sub>Toronto</sub> |
 | 249 | [Evan Debenham](https://github.com/00-Evan) <sub>&#64;00-Evan</sub> | **819** | 9 | <sub>Canada</sub> |
 | 250 | [Ylarod](https://github.com/Ylarod) <sub>&#64;Ylarod</sub> | **817** | 89 | <sub>Canada</sub> |
@@ -1680,7 +1680,7 @@
 | Hamilton | 5 | ▏ | #1 <a href="https://github.com/wesbos">&#64;wesbos</a> |
 | Quebec City | 5 | ▏ | #110 <a href="https://github.com/aburkov">&#64;aburkov</a> |
 | Quebec | 5 | ▏ | #221 <a href="https://github.com/ldionne">&#64;ldionne</a> |
-| Saskatoon | 5 | ▏ | #245 <a href="https://github.com/logan-markewich">&#64;logan-markewich</a> |
+| Saskatoon | 5 | ▏ | #246 <a href="https://github.com/logan-markewich">&#64;logan-markewich</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

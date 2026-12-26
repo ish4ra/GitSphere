@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟢 695</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 281</sub> |
+| <a href="../laos.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟢 695</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 280</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>281</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>280</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–281
+### Ranks 101–280
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–281</b></summary>
+<summary><b>Ranks 251–280</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1101,28 +1101,27 @@
 | 257 | [thai nguyen](https://github.com/aiyviengsport-byte) <sub>&#64;aiyviengsport-byte</sub> | **1** | 0 | 0 | 0 | 0 |
 | 258 | [ArchiBo](https://github.com/ArchiB0) <sub>&#64;ArchiB0</sub> | **1** | 0 | 0 | 0 | 0 |
 | 259 | [Daophasith Southummavong](https://github.com/besttimetotraveltolaos) <sub>&#64;besttimetotraveltolaos</sub> | **1** | 0 | 0 | 0 | 0 |
-| 260 | [Boonpon Kaewkhamphiw](https://github.com/bounponedt2-eng) <sub>&#64;bounponedt2-eng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 261 | [Chanthavisap](https://github.com/chanthavisapsisamouth) <sub>&#64;chanthavisapsisamouth</sub> | **1** | 0 | 0 | 0 | 0 |
-| 262 | [Daophasith Southummavong](https://github.com/dirtbikerentals) <sub>&#64;dirtbikerentals</sub> | **1** | 0 | 0 | 0 | 0 |
-| 263 | [GANYA VIENGXANA](https://github.com/ganyarvn-jpg) <sub>&#64;ganyarvn-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
-| 264 | [Hans Guttman](https://github.com/hansguttman) <sub>&#64;hansguttman</sub> | **1** | 0 | 0 | 0 | 0 |
-| 265 | [jigchore-tech](https://github.com/jigchore-tech) <sub>&#64;jigchore-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 266 | [Kanpong Kittipong](https://github.com/kan-usg) <sub>&#64;kan-usg</sub> | **1** | 0 | 0 | 0 | 0 |
-| 267 | [Lao Fast Technology](https://github.com/Laofast) <sub>&#64;Laofast</sub> | **1** | 0 | 0 | 0 | 0 |
-| 268 | [Leej Twg Kuv Art](https://github.com/leejtwgkuvart) <sub>&#64;leejtwgkuvart</sub> | **1** | 0 | 0 | 0 | 0 |
-| 269 | [MiranaShukoaeno](https://github.com/Minako685685-rgb) <sub>&#64;Minako685685-rgb</sub> | **1** | 0 | 0 | 0 | 0 |
-| 270 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
-| 271 | [Ya](https://github.com/newywtn-oss) <sub>&#64;newywtn-oss</sub> | **1** | 0 | 0 | 0 | 0 |
-| 272 | [SENGDUEAN KHAMMAVONG](https://github.com/noksengdeuan) <sub>&#64;noksengdeuan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 273 | [Souphanthong Phonseya](https://github.com/phonseyakai) <sub>&#64;phonseyakai</sub> | **1** | 0 | 0 | 0 | 0 |
-| 274 | [Phaungphan OUNMANY](https://github.com/phoung2030-droid) <sub>&#64;phoung2030-droid</sub> | **1** | 0 | 0 | 0 | 0 |
-| 275 | [piotr23vy](https://github.com/piotr23vy) <sub>&#64;piotr23vy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 276 | [ปราโมทย์ อินนอก](https://github.com/pramoteinnork) <sub>&#64;pramoteinnork</sub> | **1** | 0 | 0 | 0 | 0 |
-| 277 | [proedgemkt](https://github.com/proedgemkt) <sub>&#64;proedgemkt</sub> | **1** | 0 | 0 | 0 | 0 |
-| 278 | [sonetavanh Orsoukxay](https://github.com/sonetavanhosx-lab) <sub>&#64;sonetavanhosx-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 279 | [Spaky23](https://github.com/Spaky23) <sub>&#64;Spaky23</sub> | **1** | 0 | 0 | 0 | 0 |
-| 280 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
-| 281 | [国旗哥哥](https://github.com/z113772460-sudo) <sub>&#64;z113772460-sudo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 260 | [Chanthavisap](https://github.com/chanthavisapsisamouth) <sub>&#64;chanthavisapsisamouth</sub> | **1** | 0 | 0 | 0 | 0 |
+| 261 | [Daophasith Southummavong](https://github.com/dirtbikerentals) <sub>&#64;dirtbikerentals</sub> | **1** | 0 | 0 | 0 | 0 |
+| 262 | [GANYA VIENGXANA](https://github.com/ganyarvn-jpg) <sub>&#64;ganyarvn-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 263 | [Hans Guttman](https://github.com/hansguttman) <sub>&#64;hansguttman</sub> | **1** | 0 | 0 | 0 | 0 |
+| 264 | [jigchore-tech](https://github.com/jigchore-tech) <sub>&#64;jigchore-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 265 | [Kanpong Kittipong](https://github.com/kan-usg) <sub>&#64;kan-usg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 266 | [Lao Fast Technology](https://github.com/Laofast) <sub>&#64;Laofast</sub> | **1** | 0 | 0 | 0 | 0 |
+| 267 | [Leej Twg Kuv Art](https://github.com/leejtwgkuvart) <sub>&#64;leejtwgkuvart</sub> | **1** | 0 | 0 | 0 | 0 |
+| 268 | [MiranaShukoaeno](https://github.com/Minako685685-rgb) <sub>&#64;Minako685685-rgb</sub> | **1** | 0 | 0 | 0 | 0 |
+| 269 | [Nanthigna Phissamay](https://github.com/Nanthigna) <sub>&#64;Nanthigna</sub> | **1** | 0 | 0 | 0 | 1 |
+| 270 | [Ya](https://github.com/newywtn-oss) <sub>&#64;newywtn-oss</sub> | **1** | 0 | 0 | 0 | 0 |
+| 271 | [SENGDUEAN KHAMMAVONG](https://github.com/noksengdeuan) <sub>&#64;noksengdeuan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 272 | [Souphanthong Phonseya](https://github.com/phonseyakai) <sub>&#64;phonseyakai</sub> | **1** | 0 | 0 | 0 | 0 |
+| 273 | [Phaungphan OUNMANY](https://github.com/phoung2030-droid) <sub>&#64;phoung2030-droid</sub> | **1** | 0 | 0 | 0 | 0 |
+| 274 | [piotr23vy](https://github.com/piotr23vy) <sub>&#64;piotr23vy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 275 | [ปราโมทย์ อินนอก](https://github.com/pramoteinnork) <sub>&#64;pramoteinnork</sub> | **1** | 0 | 0 | 0 | 0 |
+| 276 | [proedgemkt](https://github.com/proedgemkt) <sub>&#64;proedgemkt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 277 | [sonetavanh Orsoukxay](https://github.com/sonetavanhosx-lab) <sub>&#64;sonetavanhosx-lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 278 | [Spaky23](https://github.com/Spaky23) <sub>&#64;Spaky23</sub> | **1** | 0 | 0 | 0 | 0 |
+| 279 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
+| 280 | [国旗哥哥](https://github.com/z113772460-sudo) <sub>&#64;z113772460-sudo</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

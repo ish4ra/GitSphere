@@ -386,8 +386,8 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Dodikhudoev-Ahmad"><img src="https://avatars.githubusercontent.com/u/250576467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dodikhudoev-Ahmad"><b>Ahmad</b></a><br><sub>&#64;Dodikhudoev-Ahmad · 5 followers</sub></td>
-<td align="right"><b>400</b></td>
+<td><a href="https://github.com/Dodikhudoev-Ahmad"><img src="https://avatars.githubusercontent.com/u/250576467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dodikhudoev-Ahmad"><b>Ahmad</b></a><br><sub>&#64;Dodikhudoev-Ahmad · 6 followers</sub></td>
+<td align="right"><b>395</b></td>
 <td align="right">156</td>
 <td align="right">144</td>
 <td align="right">2</td>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Melikzoda-Muslihiddin"><img src="https://avatars.githubusercontent.com/u/250559564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melikzoda-Muslihiddin"><b>Muslim Melikzoda</b></a><br><sub>&#64;Melikzoda-Muslihiddin · 9 followers</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">291</td>
+<td align="right"><b>375</b></td>
+<td align="right">284</td>
 <td align="right">50</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -405,8 +405,8 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/nortadzhiev-rustam"><img src="https://avatars.githubusercontent.com/u/67524074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nortadzhiev-rustam"><b>Rustam Nortadzhiev</b></a><br><sub>&#64;nortadzhiev-rustam · 0 followers</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">296</td>
+<td align="right"><b>367</b></td>
+<td align="right">297</td>
 <td align="right">55</td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -441,14 +441,23 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/treyreri"><img src="https://avatars.githubusercontent.com/u/295565035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/treyreri"><b>Munavvara</b></a><br><sub>&#64;treyreri · 4 followers</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">285</td>
+<td align="right"><b>343</b></td>
+<td align="right">288</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/khusravkhon"><img src="https://avatars.githubusercontent.com/u/115796881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khusravkhon"><b>Nosiri Khusrav</b></a><br><sub>&#64;khusravkhon · 12 followers</sub></td>
+<td align="right"><b>343</b></td>
+<td align="right">284</td>
+<td align="right">57</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/Karavip7"><img src="https://avatars.githubusercontent.com/u/154249695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karavip7"><b>kara</b></a><br><sub>&#64;Karavip7 · 2 followers</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">337</td>
@@ -457,22 +466,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/amir-arch-cyber"><img src="https://avatars.githubusercontent.com/u/291050060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amir-arch-cyber"><b>AMIR</b></a><br><sub>&#64;amir-arch-cyber · 2 followers</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">295</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/khusravkhon"><img src="https://avatars.githubusercontent.com/u/115796881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khusravkhon"><b>Nosiri Khusrav</b></a><br><sub>&#64;khusravkhon · 12 followers</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">279</td>
-<td align="right">55</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">51</td>

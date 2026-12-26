@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 866</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/qiwsir"><img src="https://avatars.githubusercontent.com/u/3646955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qiwsir"><b>老齐</b></a><br><sub>&#64;qiwsir</sub></td>
-<td align="right"><b>5,849</b></td>
+<td align="right"><b>5,850</b></td>
 <td align="right">309</td>
 <td><sub>Suzhou China</sub></td>
 </tr>
@@ -819,7 +819,7 @@
 | 185 | [chybeta](https://github.com/CHYbeta) <sub>&#64;CHYbeta</sub> | **3,141** | 36 | <sub>China</sub> |
 | 186 | [Guangchuang Yu](https://github.com/GuangchuangYu) <sub>&#64;GuangchuangYu</sub> | **3,140** | 108 | <sub>Guangzhou, China</sub> |
 | 187 | [CVMart](https://github.com/extreme-assistant) <sub>&#64;extreme-assistant</sub> | **3,135** | 47 | <sub>Shenzhen,china</sub> |
-| 188 | [Frank Fang](https://github.com/FrankFang) <sub>&#64;FrankFang</sub> | **3,130** | 593 | <sub>Hangzhou, China</sub> |
+| 188 | [Frank Fang](https://github.com/FrankFang) <sub>&#64;FrankFang</sub> | **3,131** | 593 | <sub>Hangzhou, China</sub> |
 | 189 | [Randy](https://github.com/djyde) <sub>&#64;djyde</sub> | **3,122** | 316 | <sub>Guangzhou, China</sub> |
 | 190 | [EvilChen](https://github.com/gh0stkey) <sub>&#64;gh0stkey</sub> | **3,108** | 12 | <sub>China</sub> |
 | 191 | [Airen](https://github.com/airen) <sub>&#64;airen</sub> | **3,099** | 31 | <sub>China</sub> |
@@ -965,7 +965,7 @@
 | 323 | [HyL](https://github.com/hyper0x) <sub>&#64;hyper0x</sub> | **1,958** | 54 | <sub>Beijing, China</sub> |
 | 324 | [Liang Zhang](https://github.com/terrymanu) <sub>&#64;terrymanu</sub> | **1,958** | 6 | <sub>Beijing China</sub> |
 | 325 | [kiui](https://github.com/ashawkey) <sub>&#64;ashawkey</sub> | **1,955** | 106 | <sub>Beijing, China</sub> |
-| 326 | [Nadeshiko Manju](https://github.com/Zheaoli) <sub>&#64;Zheaoli</sub> | **1,944** | 264 | <sub>Beijing, China</sub> |
+| 326 | [Nadeshiko Manju](https://github.com/Zheaoli) <sub>&#64;Zheaoli</sub> | **1,945** | 264 | <sub>Beijing, China</sub> |
 | 327 | [Yong-Xin Liu](https://github.com/YongxinLiu) <sub>&#64;YongxinLiu</sub> | **1,944** | 28 | <sub>Shenzhen</sub> |
 | 328 | [Kai Zhang](https://github.com/cszn) <sub>&#64;cszn</sub> | **1,944** | 14 | <sub>Nanjing</sub> |
 | 329 | [Levi](https://github.com/monkeyWie) <sub>&#64;monkeyWie</sub> | **1,940** | 110 | <sub>Shenzhen, China</sub> |

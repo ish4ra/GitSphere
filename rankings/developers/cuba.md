@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CU.json">JSON</a>
 
 </div>
 
@@ -796,7 +796,7 @@
 | 162 | [Adrian Suarez](https://github.com/NairAd02) <sub>&#64;NairAd02</sub> | **17** | 20 | <sub>Havana, Cuba</sub> |
 | 163 | [DIONNEr](https://github.com/DionnerGonzalez) <sub>&#64;DionnerGonzalez</sub> | **17** | 17 | <sub>Holguín, Cuba</sub> |
 | 164 | [Carlos Fernández](https://github.com/ndy7stillx86ihz) <sub>&#64;ndy7stillx86ihz</sub> | **17** | 15 | <sub>Havana</sub> |
-| 165 | [Frank Aguilar Caraballo](https://github.com/faguilarc) <sub>&#64;faguilarc</sub> | **17** | 11 | <sub>La Habana, Cuba</sub> |
+| 165 | [Frank Aguilar Caraballo](https://github.com/faguilarc) <sub>&#64;faguilarc</sub> | **17** | 14 | <sub>La Habana, Cuba</sub> |
 | 166 | [Yankiel Yong Martínez](https://github.com/YankielYong) <sub>&#64;YankielYong</sub> | **17** | 2 | <sub>La Habana, Cuba</sub> |
 | 167 | [Antonio David Ruban Espinal](https://github.com/antoniodavid) <sub>&#64;antoniodavid</sub> | **16** | 125 | <sub>Cuba</sub> |
 | 168 | [Reinaldo Arsenio Lorenzo Trujillo](https://github.com/reiarseni) <sub>&#64;reiarseni</sub> | **16** | 98 | <sub>Sancti Spiritus, Cuba</sub> |

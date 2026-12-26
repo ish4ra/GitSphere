@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
 
 </div>
 
@@ -960,186 +960,186 @@
 | 318 | [thewizardray](https://github.com/thewizardray7) <sub>&#64;thewizardray7</sub> | **3** | 2 | <sub>Macau SAR</sub> |
 | 319 | [Van Lao](https://github.com/vanlaodev) <sub>&#64;vanlaodev</sub> | **3** | 2 | <sub>Macau, Macao</sub> |
 | 320 | [Yu Bai](https://github.com/yubai90) <sub>&#64;yubai90</sub> | **3** | 2 | <sub>Macau</sub> |
-| 321 | [Ziyue (Julius) YU](https://github.com/ziyue-yu) <sub>&#64;ziyue-yu</sub> | **3** | 2 | <sub>Macau</sub> |
-| 322 | [Alan](https://github.com/Alan2100) <sub>&#64;Alan2100</sub> | **3** | 1 | <sub>Macau</sub> |
-| 323 | [Borris](https://github.com/LiMoo420) <sub>&#64;LiMoo420</sub> | **3** | 1 | <sub>Macau</sub> |
-| 324 | [Liam Lei](https://github.com/linxli3) <sub>&#64;linxli3</sub> | **3** | 1 | <sub>Macau</sub> |
-| 325 | [AccountHswell](https://github.com/HswellSpeclez) <sub>&#64;HswellSpeclez</sub> | **3** | 0 | <sub>Macau</sub> |
-| 326 | [周王安 PENNY WONG-ON CHAO](https://github.com/onpenny) <sub>&#64;onpenny</sub> | **3** | 0 | <sub>Macau</sub> |
-| 327 | [TronNodes](https://github.com/TronNodes) <sub>&#64;TronNodes</sub> | **3** | 0 | <sub>Macau</sub> |
-| 328 | [yongheng.qian](https://github.com/qyhsxdx) <sub>&#64;qyhsxdx</sub> | **2** | 84 | <sub>Macau</sub> |
-| 329 | [KevinHoi128](https://github.com/KevinHoi128) <sub>&#64;KevinHoi128</sub> | **2** | 28 | <sub>Macau</sub> |
-| 330 | [LYU HONGQIANG](https://github.com/lvhongqiang) <sub>&#64;lvhongqiang</sub> | **2** | 28 | <sub>Macao</sub> |
-| 331 | [fangt-gec](https://github.com/tylefang) <sub>&#64;tylefang</sub> | **2** | 26 | <sub>Macau</sub> |
-| 332 | [Vanessa Lam](https://github.com/vanlmlam) <sub>&#64;vanlmlam</sub> | **2** | 26 | <sub>Macao</sub> |
-| 333 | [Yuan Zhen](https://github.com/yuanzhen-lucas) <sub>&#64;yuanzhen-lucas</sub> | **2** | 26 | <sub>Macao</sub> |
-| 334 | [Xavier](https://github.com/ArdenteX) <sub>&#64;ArdenteX</sub> | **2** | 24 | <sub>Macau</sub> |
-| 335 | [Boqi Zhong](https://github.com/BobToy) <sub>&#64;BobToy</sub> | **2** | 23 | <sub>Macau</sub> |
-| 336 | [ZHANG CHI](https://github.com/zion123) <sub>&#64;zion123</sub> | **2** | 22 | <sub>Macau</sub> |
-| 337 | [Aymeric Demange](https://github.com/AymericShini) <sub>&#64;AymericShini</sub> | **2** | 20 | <sub>Macau</sub> |
-| 338 | [EthanChan](https://github.com/EthanChan050430) <sub>&#64;EthanChan050430</sub> | **2** | 20 | <sub>Macao</sub> |
-| 339 | [YANG SHIYUAN](https://github.com/YangSY0628) <sub>&#64;YangSY0628</sub> | **2** | 18 | <sub>Macau</sub> |
-| 340 | [Haoyu Song](https://github.com/Atlas0079) <sub>&#64;Atlas0079</sub> | **2** | 15 | <sub>macau</sub> |
-| 341 | [hon1996](https://github.com/hon20002000) <sub>&#64;hon20002000</sub> | **2** | 13 | <sub>Macau</sub> |
-| 342 | [Billy Lau](https://github.com/billyceline) <sub>&#64;billyceline</sub> | **2** | 12 | <sub>macau</sub> |
-| 343 | [Liang Peng](https://github.com/LiangPeng03) <sub>&#64;LiangPeng03</sub> | **2** | 12 | <sub>macau</sub> |
-| 344 | [Simon CHEN](https://github.com/umsimonchen) <sub>&#64;umsimonchen</sub> | **2** | 12 | <sub>Taipa, Macau</sub> |
-| 345 | [Alex](https://github.com/Alex-Leong) <sub>&#64;Alex-Leong</sub> | **2** | 10 | <sub>Macau</sub> |
-| 346 | [miaozhe cai](https://github.com/cmz269) <sub>&#64;cmz269</sub> | **2** | 10 | <sub>Macao</sub> |
-| 347 | [EtMi832](https://github.com/EtMi832) <sub>&#64;EtMi832</sub> | **2** | 10 | <sub>Macau</sub> |
-| 348 | [HUI XU](https://github.com/MakieHsu) <sub>&#64;MakieHsu</sub> | **2** | 10 | <sub>Avenida do Conselheiro de Inver…</sub> |
-| 349 | [Yu Song](https://github.com/mc-sara) <sub>&#64;mc-sara</sub> | **2** | 10 | <sub>Macau</sub> |
-| 350 | [Ketang Chen](https://github.com/muyuruhua) <sub>&#64;muyuruhua</sub> | **2** | 10 | <sub>Weilong Road, Carmo District, M…</sub> |
-| 351 | [Haoyu Niu](https://github.com/niuniuhaoyu) <sub>&#64;niuniuhaoyu</sub> | **2** | 10 | <sub>macau</sub> |
-| 352 | [Ip Hou Nam](https://github.com/sandelist) <sub>&#64;sandelist</sub> | **2** | 10 | <sub>Macau</sub> |
-| 353 | [Xingyuan Lin](https://github.com/suolun) <sub>&#64;suolun</sub> | **2** | 9 | <sub>Macau</sub> |
-| 354 | [Dash](https://github.com/DamonXie11) <sub>&#64;DamonXie11</sub> | **2** | 8 | <sub>Macau</sub> |
-| 355 | [WEI.Tengbin](https://github.com/dhwtb2009) <sub>&#64;dhwtb2009</sub> | **2** | 8 | <sub>University of Macau Avenida da…</sub> |
-| 356 | [Jiachen Zhong](https://github.com/julightzhong10) <sub>&#64;julightzhong10</sub> | **2** | 8 | <sub>Weifang-&gt;Macao-&gt;LA-&gt;Shanghai</sub> |
-| 357 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **2** | 8 | <sub>Macau</sub> |
-| 358 | [LIU MENG](https://github.com/cityu-lm) <sub>&#64;cityu-lm</sub> | **2** | 7 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
-| 359 | [MayQueen](https://github.com/MayQueen) <sub>&#64;MayQueen</sub> | **2** | 7 | <sub>Macau</sub> |
-| 360 | [Jiang Rui](https://github.com/xxxxxray) <sub>&#64;xxxxxray</sub> | **2** | 7 | <sub>中国澳门特别行政区</sub> |
-| 361 | [zhengliang](https://github.com/zggo) <sub>&#64;zggo</sub> | **2** | 7 | <sub>macau</sub> |
-| 362 | [Qi He](https://github.com/Jokersama2021) <sub>&#64;Jokersama2021</sub> | **2** | 6 | <sub>Macau</sub> |
-| 363 | [Thomas Wu](https://github.com/thomaswlh) <sub>&#64;thomaswlh</sub> | **2** | 6 | <sub>Macau</sub> |
-| 364 | [Leo](https://github.com/YKunlee) <sub>&#64;YKunlee</sub> | **2** | 6 | <sub>Macau</sub> |
-| 365 | [LUO YUANG](https://github.com/asidfuah) <sub>&#64;asidfuah</sub> | **2** | 5 | <sub>University of Macau</sub> |
-| 366 | [SakuraTear](https://github.com/SakuraTearDuDu) <sub>&#64;SakuraTearDuDu</sub> | **2** | 5 | <sub>Macao</sub> |
-| 367 | [vergilsoleyn](https://github.com/vergilsoleyn) <sub>&#64;vergilsoleyn</sub> | **2** | 5 | <sub>Macau</sub> |
-| 368 | [Deonswan Tay](https://github.com/danieisere) <sub>&#64;danieisere</sub> | **2** | 4 | <sub>Macau</sub> |
-| 369 | [Daniel (Bennett) Bai](https://github.com/danielbennett888) <sub>&#64;danielbennett888</sub> | **2** | 4 | <sub>Macau</sub> |
-| 370 | [Stephen](https://github.com/fen88) <sub>&#64;fen88</sub> | **2** | 4 | <sub>Macau</sub> |
-| 371 | [Chi Hou Gao](https://github.com/goABCD) <sub>&#64;goABCD</sub> | **2** | 4 | <sub>Macau</sub> |
-| 372 | [Hongru Han](https://github.com/HanZm521) <sub>&#64;HanZm521</sub> | **2** | 4 | <sub>Taipa, Macau</sub> |
-| 373 | [NI XIANDA](https://github.com/hsientani-ai) <sub>&#64;hsientani-ai</sub> | **2** | 4 | <sub>Macau SAR</sub> |
-| 374 | [ZANG ZIYUE](https://github.com/Lilyyyyyy778) <sub>&#64;Lilyyyyyy778</sub> | **2** | 4 | <sub>University of Macau</sub> |
-| 375 | [Lin Shaolong](https://github.com/linshaolong11) <sub>&#64;linshaolong11</sub> | **2** | 4 | <sub>Macao</sub> |
-| 376 | [Oscar Wong](https://github.com/oscar-wg) <sub>&#64;oscar-wg</sub> | **2** | 4 | <sub>Macau</sub> |
-| 377 | [Xiao Chen](https://github.com/ScottXC) <sub>&#64;ScottXC</sub> | **2** | 4 | <sub>Macao SAR</sub> |
-| 378 | [Jacky tang](https://github.com/UM-Tang) <sub>&#64;UM-Tang</sub> | **2** | 4 | <sub>Macau</sub> |
-| 379 | [Diwen](https://github.com/ddkkwantfly) <sub>&#64;ddkkwantfly</sub> | **2** | 3 | <sub>Zhuhai &amp; Macau</sub> |
-| 380 | [Leo&#95;luliyao](https://github.com/luliyaoLeo) <sub>&#64;luliyaoLeo</sub> | **2** | 3 | <sub>Macao</sub> |
-| 381 | [Paco Index](https://github.com/PacoIndex) <sub>&#64;PacoIndex</sub> | **2** | 3 | <sub>Macau</sub> |
-| 382 | [Sunyuan](https://github.com/qsunyuan) <sub>&#64;qsunyuan</sub> | **2** | 3 | <sub>Macau</sub> |
-| 383 | [da112601](https://github.com/da112601) <sub>&#64;da112601</sub> | **2** | 2 | <sub>Macau</sub> |
-| 384 | [HugoLeng](https://github.com/HugoLeng) <sub>&#64;HugoLeng</sub> | **2** | 2 | <sub>Macao</sub> |
-| 385 | [laywang](https://github.com/lay-wang) <sub>&#64;lay-wang</sub> | **2** | 2 | <sub>Macau</sub> |
-| 386 | [JIONGLIN LI](https://github.com/LI-IIIJL) <sub>&#64;LI-IIIJL</sub> | **2** | 2 | <sub>Macau</sub> |
-| 387 | [maomiko](https://github.com/maomiko) <sub>&#64;maomiko</sub> | **2** | 2 | <sub>Macau</sub> |
-| 388 | [Haomei Jia](https://github.com/MEIMEIMEIMEIMEMEDA) <sub>&#64;MEIMEIMEIMEIMEMEDA</sub> | **2** | 2 | <sub>Macau</sub> |
-| 389 | [Guo Meng](https://github.com/MMRita) <sub>&#64;MMRita</sub> | **2** | 2 | <sub>Macao</sub> |
-| 390 | [Luo Zhengquan](https://github.com/romanticlzd) <sub>&#64;romanticlzd</sub> | **2** | 2 | <sub>Macau</sub> |
-| 391 | [W. Chang](https://github.com/SciImage) <sub>&#64;SciImage</sub> | **2** | 2 | <sub>Macau</sub> |
-| 392 | [ZHANG XUEJIN](https://github.com/XueJinPhysics) <sub>&#64;XueJinPhysics</sub> | **2** | 2 | <sub>Macau</sub> |
-| 393 | [Qikang Zhao](https://github.com/zhaoqkRS) <sub>&#64;zhaoqkRS</sub> | **2** | 2 | <sub>N21, University Road, Taipa, Ma…</sub> |
-| 394 | [gong cheng](https://github.com/cityu-success) <sub>&#64;cityu-success</sub> | **2** | 1 | <sub>Taipa, Macau, Concelho de Macau</sub> |
-| 395 | [Ian Borres](https://github.com/ironshieldph26) <sub>&#64;ironshieldph26</sub> | **2** | 1 | <sub>Macau</sub> |
-| 396 | [Jiahao Xiong](https://github.com/little-boy98) <sub>&#64;little-boy98</sub> | **2** | 1 | <sub>Macau</sub> |
-| 397 | [André Gonçalves](https://github.com/Nips) <sub>&#64;Nips</sub> | **2** | 1 | <sub>Macau</sub> |
-| 398 | [Wenmin Wang](https://github.com/wang-wenmin) <sub>&#64;wang-wenmin</sub> | **2** | 1 | <sub>Macao</sub> |
-| 399 | [wuchiwo](https://github.com/wuchiwo) <sub>&#64;wuchiwo</sub> | **2** | 1 | <sub>Macau</sub> |
-| 400 | [Xiana Zhang(Mingjie Zhang)](https://github.com/XianaZhang) <sub>&#64;XianaZhang</sub> | **2** | 1 | <sub>Macau</sub> |
-| 401 | [Anicuedo](https://github.com/anicuedo) <sub>&#64;anicuedo</sub> | **2** | 0 | <sub>Macau</sub> |
-| 402 | [Benjamin Sou](https://github.com/BatterSIL) <sub>&#64;BatterSIL</sub> | **2** | 0 | <sub>Macau</sub> |
-| 403 | [Kelvin](https://github.com/cuwong) <sub>&#64;cuwong</sub> | **2** | 0 | <sub>Macau</sub> |
-| 404 | [Makao Chan](https://github.com/DeadMacao) <sub>&#64;DeadMacao</sub> | **2** | 0 | <sub>Macau</sub> |
-| 405 | [Dumpling](https://github.com/dpliilqb) <sub>&#64;dpliilqb</sub> | **2** | 0 | <sub>Macau</sub> |
-| 406 | [Weng-Fong Chao](https://github.com/jeffwfchao) <sub>&#64;jeffwfchao</sub> | **2** | 0 | <sub>Macau</sub> |
-| 407 | [Zhengrui Huang (Raycess)](https://github.com/Raycess) <sub>&#64;Raycess</sub> | **2** | 0 | <sub>Macau</sub> |
-| 408 | [sace&#95;king](https://github.com/sace-k) <sub>&#64;sace-k</sub> | **2** | 0 | <sub>macau</sub> |
-| 409 | [FANGMING](https://github.com/ZhengFangming) <sub>&#64;ZhengFangming</sub> | **2** | 0 | <sub>Macau</sub> |
-| 410 | [srib](https://github.com/srib1997) <sub>&#64;srib1997</sub> | **1** | 52 | <sub>macau</sub> |
-| 411 | [Init Iris](https://github.com/Ivyhutting) <sub>&#64;Ivyhutting</sub> | **1** | 48 | <sub>Macao</sub> |
-| 412 | [skyline9394](https://github.com/skyline9394) <sub>&#64;skyline9394</sub> | **1** | 45 | <sub>macau</sub> |
-| 413 | [Sun Tianhao](https://github.com/stickice) <sub>&#64;stickice</sub> | **1** | 44 | <sub>Macau</sub> |
-| 414 | [Gao Lu](https://github.com/umgaolu) <sub>&#64;umgaolu</sub> | **1** | 43 | <sub>Macau</sub> |
-| 415 | [Gavin](https://github.com/hyhs-hqj) <sub>&#64;hyhs-hqj</sub> | **1** | 35 | <sub>Macao</sub> |
-| 416 | [Jeffrey Chan](https://github.com/jeffrey2212) <sub>&#64;jeffrey2212</sub> | **1** | 30 | <sub>Macau</sub> |
-| 417 | [Chon Lai](https://github.com/chonchonj23) <sub>&#64;chonchonj23</sub> | **1** | 29 | <sub>Macau</sub> |
-| 418 | [ferrysany](https://github.com/ferrysany) <sub>&#64;ferrysany</sub> | **1** | 28 | <sub>Macau</sub> |
-| 419 | [Kenfack Arnaud](https://github.com/linuxciscoarnaud) <sub>&#64;linuxciscoarnaud</sub> | **1** | 26 | <sub>Macau</sub> |
-| 420 | [Bert Bristow](https://github.com/bertbristow) <sub>&#64;bertbristow</sub> | **1** | 24 | <sub>Macau</sub> |
-| 421 | [gwnpeter](https://github.com/gwnpeter) <sub>&#64;gwnpeter</sub> | **1** | 24 | <sub>Macau</sub> |
-| 422 | [Harries](https://github.com/zhhyl) <sub>&#64;zhhyl</sub> | **1** | 24 | <sub>Macau</sub> |
-| 423 | [Panco Cheong](https://github.com/PancoCheong) <sub>&#64;PancoCheong</sub> | **1** | 20 | <sub>Macau</sub> |
-| 424 | [Alim](https://github.com/uchqur) <sub>&#64;uchqur</sub> | **1** | 20 | <sub>Macau</sub> |
-| 425 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **1** | 20 | <sub>Macau</sub> |
-| 426 | [MarkChan](https://github.com/boniromou20) <sub>&#64;boniromou20</sub> | **1** | 18 | <sub>Macao</sub> |
-| 427 | [Zhixuan Qi](https://github.com/jachinhades) <sub>&#64;jachinhades</sub> | **1** | 17 | <sub>Macau</sub> |
-| 428 | [Harchimedes](https://github.com/cat-on-tree) <sub>&#64;cat-on-tree</sub> | **1** | 15 | <sub>Macau</sub> |
-| 429 | [Ka-Hou Chan](https://github.com/chankahou0968) <sub>&#64;chankahou0968</sub> | **1** | 14 | <sub>Macau</sub> |
-| 430 | [Ray Lao](https://github.com/raylao925) <sub>&#64;raylao925</sub> | **1** | 14 | <sub>Macau</sub> |
-| 431 | [LI JUNJUN](https://github.com/XDDJUN) <sub>&#64;XDDJUN</sub> | **1** | 14 | <sub>Macao</sub> |
-| 432 | [bossyufeng](https://github.com/bossyufeng) <sub>&#64;bossyufeng</sub> | **1** | 12 | <sub>中国澳门</sub> |
-| 433 | [Letoy Macro](https://github.com/macrokeven) <sub>&#64;macrokeven</sub> | **1** | 12 | <sub>Macau</sub> |
-| 434 | [罗大成](https://github.com/DACHENGLUO) <sub>&#64;DACHENGLUO</sub> | **1** | 11 | <sub>Macau</sub> |
-| 435 | [Gary Lai](https://github.com/garyl2203) <sub>&#64;garyl2203</sub> | **1** | 11 | <sub>Macao</sub> |
-| 436 | [godlonging](https://github.com/godlonging) <sub>&#64;godlonging</sub> | **1** | 11 | <sub>macau</sub> |
-| 437 | [JamesMok](https://github.com/jamesmok102) <sub>&#64;jamesmok102</sub> | **1** | 11 | <sub>MACAU</sub> |
-| 438 | [Jinying](https://github.com/Kinel-Zhu) <sub>&#64;Kinel-Zhu</sub> | **1** | 11 | <sub>Taipa, Macao</sub> |
-| 439 | [Cheung Tin Iao](https://github.com/octopussytnax) <sub>&#64;octopussytnax</sub> | **1** | 11 | <sub>Macau SAR</sub> |
-| 440 | [ookam147](https://github.com/ookam147) <sub>&#64;ookam147</sub> | **1** | 11 | <sub>Macao</sub> |
-| 441 | [Duo.Wang](https://github.com/wangd3109) <sub>&#64;wangd3109</sub> | **1** | 11 | <sub>Macao</sub> |
-| 442 | [ZHANG CONGQUAN](https://github.com/CongquanZhang) <sub>&#64;CongquanZhang</sub> | **1** | 10 | <sub>Macau,Macao</sub> |
-| 443 | [Erli Lyu](https://github.com/erlilyu) <sub>&#64;erlilyu</sub> | **1** | 10 | <sub>Macao</sub> |
-| 444 | [Liyan Huang](https://github.com/Hl21570yyy) <sub>&#64;Hl21570yyy</sub> | **1** | 10 | <sub>Macau</sub> |
-| 445 | [SauronWu](https://github.com/Sauronwu) <sub>&#64;Sauronwu</sub> | **1** | 10 | <sub>macao</sub> |
-| 446 | [Verna](https://github.com/vVvOvOvVv) <sub>&#64;vVvOvOvVv</sub> | **1** | 10 | <sub>Macau SAR</sub> |
-| 447 | [WengKei Kuok](https://github.com/gyqk) <sub>&#64;gyqk</sub> | **1** | 9 | <sub>Macau</sub> |
-| 448 | [Lily](https://github.com/l973903704-source) <sub>&#64;l973903704-source</sub> | **1** | 9 | <sub>Macao Special Administrative Re…</sub> |
-| 449 | [Chi Hang Long](https://github.com/longchihang) <sub>&#64;longchihang</sub> | **1** | 9 | <sub>Macau S.A.R</sub> |
-| 450 | [Mok Leong](https://github.com/mokg) <sub>&#64;mokg</sub> | **1** | 8 | <sub>Macau</sub> |
-| 451 | [pt2go](https://github.com/pt2go) <sub>&#64;pt2go</sub> | **1** | 8 | <sub>Macao</sub> |
-| 452 | [Jing Ning,Xie](https://github.com/tele-boy) <sub>&#64;tele-boy</sub> | **1** | 8 | <sub>Macao</sub> |
-| 453 | [Jacky Wu](https://github.com/wucheong) <sub>&#64;wucheong</sub> | **1** | 8 | <sub>Macau</sub> |
-| 454 | [SOU POK MENG](https://github.com/billsou) <sub>&#64;billsou</sub> | **1** | 7 | <sub>macau</sub> |
-| 455 | [Liqun Xu](https://github.com/flyingflying) <sub>&#64;flyingflying</sub> | **1** | 7 | <sub>Macau</sub> |
-| 456 | [HoxerChan](https://github.com/lipsChan) <sub>&#64;lipsChan</sub> | **1** | 7 | <sub>Macau</sub> |
-| 457 | [Alim Ablat](https://github.com/sehirger) <sub>&#64;sehirger</sub> | **1** | 7 | <sub>Macau</sub> |
-| 458 | [Cohesion-Macau](https://github.com/cohesionmacau) <sub>&#64;cohesionmacau</sub> | **1** | 6 | <sub>Macau</sub> |
-| 459 | [Songyu Li](https://github.com/Ozakikinji55) <sub>&#64;Ozakikinji55</sub> | **1** | 6 | <sub>Macao</sub> |
-| 460 | [S. Wei](https://github.com/PeonyMuds) <sub>&#64;PeonyMuds</sub> | **1** | 6 | <sub>Macau</sub> |
-| 461 | [kyo](https://github.com/pypsj2922) <sub>&#64;pypsj2922</sub> | **1** | 6 | <sub>Macau</sub> |
-| 462 | [Rimuru](https://github.com/RimuruTempest0417) <sub>&#64;RimuruTempest0417</sub> | **1** | 6 | <sub>Macao</sub> |
-| 463 | [孙仁敬](https://github.com/sunrenjing) <sub>&#64;sunrenjing</sub> | **1** | 6 | <sub>University of Macau</sub> |
-| 464 | [sunset331](https://github.com/sunset331) <sub>&#64;sunset331</sub> | **1** | 6 | <sub>MACAU,MUST</sub> |
-| 465 | [JIA HUAHE](https://github.com/Wilsonkongcheng) <sub>&#64;Wilsonkongcheng</sub> | **1** | 6 | <sub>Macau</sub> |
-| 466 | [CHE CHEOK HEI](https://github.com/ardee222) <sub>&#64;ardee222</sub> | **1** | 5 | <sub>Macao</sub> |
-| 467 | [BocrieM](https://github.com/BocrieM11) <sub>&#64;BocrieM11</sub> | **1** | 5 | <sub>中国澳门特别行政区</sub> |
-| 468 | [UMJISHEN](https://github.com/Popping-JI) <sub>&#64;Popping-JI</sub> | **1** | 5 | <sub>macau</sub> |
-| 469 | [#3787](https://github.com/StellASIC) <sub>&#64;StellASIC</sub> | **1** | 5 | <sub>Macao</sub> |
-| 470 | [Aodong GUO](https://github.com/1999Diego) <sub>&#64;1999Diego</sub> | **1** | 4 | <sub>Macau</sub> |
-| 471 | [Ma,Yueqi](https://github.com/DonyMaMUST) <sub>&#64;DonyMaMUST</sub> | **1** | 4 | <sub>Macau</sub> |
-| 472 | [LI HANWEI](https://github.com/henry2025lab) <sub>&#64;henry2025lab</sub> | **1** | 4 | <sub>macau</sub> |
-| 473 | [Jaco Chi-Hong Chong](https://github.com/JacoChong) <sub>&#64;JacoChong</sub> | **1** | 4 | <sub>Macau</sub> |
-| 474 | [tianhao zhu](https://github.com/kirei886) <sub>&#64;kirei886</sub> | **1** | 4 | <sub>Macau</sub> |
-| 475 | [LiXu-cloud](https://github.com/LiXu-cloud) <sub>&#64;LiXu-cloud</sub> | **1** | 4 | <sub>Macao</sub> |
-| 476 | [Mingyang Chen](https://github.com/MingyangChen0211) <sub>&#64;MingyangChen0211</sub> | **1** | 4 | <sub>Taipa, Macau</sub> |
-| 477 | [dDinaTIN](https://github.com/MoYanTIN) <sub>&#64;MoYanTIN</sub> | **1** | 4 | <sub>Macau</sub> |
-| 478 | [Xu xiaoyan](https://github.com/muhanx8-max) <sub>&#64;muhanx8-max</sub> | **1** | 4 | <sub>Macau</sub> |
-| 479 | [LI MENGXIANG](https://github.com/saberXXXX) <sub>&#64;saberXXXX</sub> | **1** | 4 | <sub>Macau</sub> |
-| 480 | [stanley1028](https://github.com/stanley-1028) <sub>&#64;stanley-1028</sub> | **1** | 4 | <sub>macau</sub> |
-| 481 | [Tatiana Titova](https://github.com/titovatatiana) <sub>&#64;titovatatiana</sub> | **1** | 4 | <sub>Macau</sub> |
-| 482 | [UMflyfox](https://github.com/UMflyfox) <sub>&#64;UMflyfox</sub> | **1** | 4 | <sub>Macau</sub> |
-| 483 | [ZEXUAN BIAN](https://github.com/zaxon-b) <sub>&#64;zaxon-b</sub> | **1** | 4 | <sub>Macau</sub> |
-| 484 | [LeeV](https://github.com/709503900) <sub>&#64;709503900</sub> | **1** | 3 | <sub>Macao</sub> |
-| 485 | [Jian Sun](https://github.com/Barry-Jian) <sub>&#64;Barry-Jian</sub> | **1** | 3 | <sub>Macao</sub> |
-| 486 | [Demo4Ai](https://github.com/demo4ai) <sub>&#64;demo4ai</sub> | **1** | 3 | <sub>Macau</sub> |
-| 487 | [853Ruan](https://github.com/globalvet2025) <sub>&#64;globalvet2025</sub> | **1** | 3 | <sub>Macau</sub> |
-| 488 | [CC He](https://github.com/HeCC928) <sub>&#64;HeCC928</sub> | **1** | 3 | <sub>Macau</sub> |
-| 489 | [Jianlin Lin](https://github.com/jianlinlin) <sub>&#64;jianlinlin</sub> | **1** | 3 | <sub>Macao</sub> |
-| 490 | [Yanis](https://github.com/LeiJunyan) <sub>&#64;LeiJunyan</sub> | **1** | 3 | <sub>Macau</sub> |
-| 491 | [Lo](https://github.com/luluthelo) <sub>&#64;luluthelo</sub> | **1** | 3 | <sub>Macau SAR</sub> |
-| 492 | [rasd](https://github.com/rasd-311) <sub>&#64;rasd-311</sub> | **1** | 3 | <sub>Macau</sub> |
-| 493 | [FAN](https://github.com/Ver3ce) <sub>&#64;Ver3ce</sub> | **1** | 3 | <sub>Macao</sub> |
-| 494 | [XIONG CHENGPENG](https://github.com/xxxcp) <sub>&#64;xxxcp</sub> | **1** | 3 | <sub>Macao</sub> |
-| 495 | [CS LI](https://github.com/c-s-li) <sub>&#64;c-s-li</sub> | **1** | 2 | <sub>Macau</sub> |
-| 496 | [Chenghou Tang](https://github.com/chenghoutang) <sub>&#64;chenghoutang</sub> | **1** | 2 | <sub>Macau</sub> |
-| 497 | [Drucilla Liu](https://github.com/DrucillaLiu) <sub>&#64;DrucillaLiu</sub> | **1** | 2 | <sub>Macau</sub> |
-| 498 | [FinsenVong](https://github.com/FinsenVong) <sub>&#64;FinsenVong</sub> | **1** | 2 | <sub>Taiwan.ROC/Macau</sub> |
-| 499 | [Kaijun Luo](https://github.com/Kaijun-Luo) <sub>&#64;Kaijun-Luo</sub> | **1** | 2 | <sub>Macau</sub> |
-| 500 | [Li Boxi](https://github.com/LiPtSn) <sub>&#64;LiPtSn</sub> | **1** | 2 | <sub>macao</sub> |
+| 321 | [Alan](https://github.com/Alan2100) <sub>&#64;Alan2100</sub> | **3** | 1 | <sub>Macau</sub> |
+| 322 | [Borris](https://github.com/LiMoo420) <sub>&#64;LiMoo420</sub> | **3** | 1 | <sub>Macau</sub> |
+| 323 | [Liam Lei](https://github.com/linxli3) <sub>&#64;linxli3</sub> | **3** | 1 | <sub>Macau</sub> |
+| 324 | [AccountHswell](https://github.com/HswellSpeclez) <sub>&#64;HswellSpeclez</sub> | **3** | 0 | <sub>Macau</sub> |
+| 325 | [周王安 PENNY WONG-ON CHAO](https://github.com/onpenny) <sub>&#64;onpenny</sub> | **3** | 0 | <sub>Macau</sub> |
+| 326 | [TronNodes](https://github.com/TronNodes) <sub>&#64;TronNodes</sub> | **3** | 0 | <sub>Macau</sub> |
+| 327 | [yongheng.qian](https://github.com/qyhsxdx) <sub>&#64;qyhsxdx</sub> | **2** | 84 | <sub>Macau</sub> |
+| 328 | [KevinHoi128](https://github.com/KevinHoi128) <sub>&#64;KevinHoi128</sub> | **2** | 28 | <sub>Macau</sub> |
+| 329 | [LYU HONGQIANG](https://github.com/lvhongqiang) <sub>&#64;lvhongqiang</sub> | **2** | 28 | <sub>Macao</sub> |
+| 330 | [fangt-gec](https://github.com/tylefang) <sub>&#64;tylefang</sub> | **2** | 26 | <sub>Macau</sub> |
+| 331 | [Vanessa Lam](https://github.com/vanlmlam) <sub>&#64;vanlmlam</sub> | **2** | 26 | <sub>Macao</sub> |
+| 332 | [Yuan Zhen](https://github.com/yuanzhen-lucas) <sub>&#64;yuanzhen-lucas</sub> | **2** | 26 | <sub>Macao</sub> |
+| 333 | [Xavier](https://github.com/ArdenteX) <sub>&#64;ArdenteX</sub> | **2** | 24 | <sub>Macau</sub> |
+| 334 | [Boqi Zhong](https://github.com/BobToy) <sub>&#64;BobToy</sub> | **2** | 23 | <sub>Macau</sub> |
+| 335 | [ZHANG CHI](https://github.com/zion123) <sub>&#64;zion123</sub> | **2** | 22 | <sub>Macau</sub> |
+| 336 | [Aymeric Demange](https://github.com/AymericShini) <sub>&#64;AymericShini</sub> | **2** | 20 | <sub>Macau</sub> |
+| 337 | [EthanChan](https://github.com/EthanChan050430) <sub>&#64;EthanChan050430</sub> | **2** | 20 | <sub>Macao</sub> |
+| 338 | [YANG SHIYUAN](https://github.com/YangSY0628) <sub>&#64;YangSY0628</sub> | **2** | 18 | <sub>Macau</sub> |
+| 339 | [Haoyu Song](https://github.com/Atlas0079) <sub>&#64;Atlas0079</sub> | **2** | 15 | <sub>macau</sub> |
+| 340 | [hon1996](https://github.com/hon20002000) <sub>&#64;hon20002000</sub> | **2** | 13 | <sub>Macau</sub> |
+| 341 | [Billy Lau](https://github.com/billyceline) <sub>&#64;billyceline</sub> | **2** | 12 | <sub>macau</sub> |
+| 342 | [Liang Peng](https://github.com/LiangPeng03) <sub>&#64;LiangPeng03</sub> | **2** | 12 | <sub>macau</sub> |
+| 343 | [Simon CHEN](https://github.com/umsimonchen) <sub>&#64;umsimonchen</sub> | **2** | 12 | <sub>Taipa, Macau</sub> |
+| 344 | [Alex](https://github.com/Alex-Leong) <sub>&#64;Alex-Leong</sub> | **2** | 10 | <sub>Macau</sub> |
+| 345 | [miaozhe cai](https://github.com/cmz269) <sub>&#64;cmz269</sub> | **2** | 10 | <sub>Macao</sub> |
+| 346 | [EtMi832](https://github.com/EtMi832) <sub>&#64;EtMi832</sub> | **2** | 10 | <sub>Macau</sub> |
+| 347 | [HUI XU](https://github.com/MakieHsu) <sub>&#64;MakieHsu</sub> | **2** | 10 | <sub>Avenida do Conselheiro de Inver…</sub> |
+| 348 | [Yu Song](https://github.com/mc-sara) <sub>&#64;mc-sara</sub> | **2** | 10 | <sub>Macau</sub> |
+| 349 | [Ketang Chen](https://github.com/muyuruhua) <sub>&#64;muyuruhua</sub> | **2** | 10 | <sub>Weilong Road, Carmo District, M…</sub> |
+| 350 | [Haoyu Niu](https://github.com/niuniuhaoyu) <sub>&#64;niuniuhaoyu</sub> | **2** | 10 | <sub>macau</sub> |
+| 351 | [Ip Hou Nam](https://github.com/sandelist) <sub>&#64;sandelist</sub> | **2** | 10 | <sub>Macau</sub> |
+| 352 | [Xingyuan Lin](https://github.com/suolun) <sub>&#64;suolun</sub> | **2** | 9 | <sub>Macau</sub> |
+| 353 | [Dash](https://github.com/DamonXie11) <sub>&#64;DamonXie11</sub> | **2** | 8 | <sub>Macau</sub> |
+| 354 | [WEI.Tengbin](https://github.com/dhwtb2009) <sub>&#64;dhwtb2009</sub> | **2** | 8 | <sub>University of Macau Avenida da…</sub> |
+| 355 | [Jiachen Zhong](https://github.com/julightzhong10) <sub>&#64;julightzhong10</sub> | **2** | 8 | <sub>Weifang-&gt;Macao-&gt;LA-&gt;Shanghai</sub> |
+| 356 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **2** | 8 | <sub>Macau</sub> |
+| 357 | [LIU MENG](https://github.com/cityu-lm) <sub>&#64;cityu-lm</sub> | **2** | 7 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
+| 358 | [MayQueen](https://github.com/MayQueen) <sub>&#64;MayQueen</sub> | **2** | 7 | <sub>Macau</sub> |
+| 359 | [Jiang Rui](https://github.com/xxxxxray) <sub>&#64;xxxxxray</sub> | **2** | 7 | <sub>中国澳门特别行政区</sub> |
+| 360 | [zhengliang](https://github.com/zggo) <sub>&#64;zggo</sub> | **2** | 7 | <sub>macau</sub> |
+| 361 | [Qi He](https://github.com/Jokersama2021) <sub>&#64;Jokersama2021</sub> | **2** | 6 | <sub>Macau</sub> |
+| 362 | [Thomas Wu](https://github.com/thomaswlh) <sub>&#64;thomaswlh</sub> | **2** | 6 | <sub>Macau</sub> |
+| 363 | [Leo](https://github.com/YKunlee) <sub>&#64;YKunlee</sub> | **2** | 6 | <sub>Macau</sub> |
+| 364 | [LUO YUANG](https://github.com/asidfuah) <sub>&#64;asidfuah</sub> | **2** | 5 | <sub>University of Macau</sub> |
+| 365 | [SakuraTear](https://github.com/SakuraTearDuDu) <sub>&#64;SakuraTearDuDu</sub> | **2** | 5 | <sub>Macao</sub> |
+| 366 | [vergilsoleyn](https://github.com/vergilsoleyn) <sub>&#64;vergilsoleyn</sub> | **2** | 5 | <sub>Macau</sub> |
+| 367 | [Deonswan Tay](https://github.com/danieisere) <sub>&#64;danieisere</sub> | **2** | 4 | <sub>Macau</sub> |
+| 368 | [Daniel (Bennett) Bai](https://github.com/danielbennett888) <sub>&#64;danielbennett888</sub> | **2** | 4 | <sub>Macau</sub> |
+| 369 | [Stephen](https://github.com/fen88) <sub>&#64;fen88</sub> | **2** | 4 | <sub>Macau</sub> |
+| 370 | [Chi Hou Gao](https://github.com/goABCD) <sub>&#64;goABCD</sub> | **2** | 4 | <sub>Macau</sub> |
+| 371 | [Hongru Han](https://github.com/HanZm521) <sub>&#64;HanZm521</sub> | **2** | 4 | <sub>Taipa, Macau</sub> |
+| 372 | [NI XIANDA](https://github.com/hsientani-ai) <sub>&#64;hsientani-ai</sub> | **2** | 4 | <sub>Macau SAR</sub> |
+| 373 | [ZANG ZIYUE](https://github.com/Lilyyyyyy778) <sub>&#64;Lilyyyyyy778</sub> | **2** | 4 | <sub>University of Macau</sub> |
+| 374 | [Lin Shaolong](https://github.com/linshaolong11) <sub>&#64;linshaolong11</sub> | **2** | 4 | <sub>Macao</sub> |
+| 375 | [Oscar Wong](https://github.com/oscar-wg) <sub>&#64;oscar-wg</sub> | **2** | 4 | <sub>Macau</sub> |
+| 376 | [Xiao Chen](https://github.com/ScottXC) <sub>&#64;ScottXC</sub> | **2** | 4 | <sub>Macao SAR</sub> |
+| 377 | [Jacky tang](https://github.com/UM-Tang) <sub>&#64;UM-Tang</sub> | **2** | 4 | <sub>Macau</sub> |
+| 378 | [Diwen](https://github.com/ddkkwantfly) <sub>&#64;ddkkwantfly</sub> | **2** | 3 | <sub>Zhuhai &amp; Macau</sub> |
+| 379 | [Leo&#95;luliyao](https://github.com/luliyaoLeo) <sub>&#64;luliyaoLeo</sub> | **2** | 3 | <sub>Macao</sub> |
+| 380 | [Paco Index](https://github.com/PacoIndex) <sub>&#64;PacoIndex</sub> | **2** | 3 | <sub>Macau</sub> |
+| 381 | [Sunyuan](https://github.com/qsunyuan) <sub>&#64;qsunyuan</sub> | **2** | 3 | <sub>Macau</sub> |
+| 382 | [da112601](https://github.com/da112601) <sub>&#64;da112601</sub> | **2** | 2 | <sub>Macau</sub> |
+| 383 | [laywang](https://github.com/lay-wang) <sub>&#64;lay-wang</sub> | **2** | 2 | <sub>Macau</sub> |
+| 384 | [Haomei Jia](https://github.com/MEIMEIMEIMEIMEMEDA) <sub>&#64;MEIMEIMEIMEIMEMEDA</sub> | **2** | 2 | <sub>Macau</sub> |
+| 385 | [Guo Meng](https://github.com/MMRita) <sub>&#64;MMRita</sub> | **2** | 2 | <sub>Macao</sub> |
+| 386 | [Luo Zhengquan](https://github.com/romanticlzd) <sub>&#64;romanticlzd</sub> | **2** | 2 | <sub>Macau</sub> |
+| 387 | [W. Chang](https://github.com/SciImage) <sub>&#64;SciImage</sub> | **2** | 2 | <sub>Macau</sub> |
+| 388 | [ZHANG XUEJIN](https://github.com/XueJinPhysics) <sub>&#64;XueJinPhysics</sub> | **2** | 2 | <sub>Macau</sub> |
+| 389 | [Qikang Zhao](https://github.com/zhaoqkRS) <sub>&#64;zhaoqkRS</sub> | **2** | 2 | <sub>N21, University Road, Taipa, Ma…</sub> |
+| 390 | [Ziyue (Julius) YU](https://github.com/ziyue-yu) <sub>&#64;ziyue-yu</sub> | **2** | 2 | <sub>Macau</sub> |
+| 391 | [gong cheng](https://github.com/cityu-success) <sub>&#64;cityu-success</sub> | **2** | 1 | <sub>Taipa, Macau, Concelho de Macau</sub> |
+| 392 | [Ian Borres](https://github.com/ironshieldph26) <sub>&#64;ironshieldph26</sub> | **2** | 1 | <sub>Macau</sub> |
+| 393 | [Jiahao Xiong](https://github.com/little-boy98) <sub>&#64;little-boy98</sub> | **2** | 1 | <sub>Macau</sub> |
+| 394 | [André Gonçalves](https://github.com/Nips) <sub>&#64;Nips</sub> | **2** | 1 | <sub>Macau</sub> |
+| 395 | [Wenmin Wang](https://github.com/wang-wenmin) <sub>&#64;wang-wenmin</sub> | **2** | 1 | <sub>Macao</sub> |
+| 396 | [wuchiwo](https://github.com/wuchiwo) <sub>&#64;wuchiwo</sub> | **2** | 1 | <sub>Macau</sub> |
+| 397 | [Xiana Zhang(Mingjie Zhang)](https://github.com/XianaZhang) <sub>&#64;XianaZhang</sub> | **2** | 1 | <sub>Macau</sub> |
+| 398 | [Anicuedo](https://github.com/anicuedo) <sub>&#64;anicuedo</sub> | **2** | 0 | <sub>Macau</sub> |
+| 399 | [Benjamin Sou](https://github.com/BatterSIL) <sub>&#64;BatterSIL</sub> | **2** | 0 | <sub>Macau</sub> |
+| 400 | [Kelvin](https://github.com/cuwong) <sub>&#64;cuwong</sub> | **2** | 0 | <sub>Macau</sub> |
+| 401 | [Makao Chan](https://github.com/DeadMacao) <sub>&#64;DeadMacao</sub> | **2** | 0 | <sub>Macau</sub> |
+| 402 | [Dumpling](https://github.com/dpliilqb) <sub>&#64;dpliilqb</sub> | **2** | 0 | <sub>Macau</sub> |
+| 403 | [Weng-Fong Chao](https://github.com/jeffwfchao) <sub>&#64;jeffwfchao</sub> | **2** | 0 | <sub>Macau</sub> |
+| 404 | [Zhengrui Huang (Raycess)](https://github.com/Raycess) <sub>&#64;Raycess</sub> | **2** | 0 | <sub>Macau</sub> |
+| 405 | [sace&#95;king](https://github.com/sace-k) <sub>&#64;sace-k</sub> | **2** | 0 | <sub>macau</sub> |
+| 406 | [FANGMING](https://github.com/ZhengFangming) <sub>&#64;ZhengFangming</sub> | **2** | 0 | <sub>Macau</sub> |
+| 407 | [srib](https://github.com/srib1997) <sub>&#64;srib1997</sub> | **1** | 52 | <sub>macau</sub> |
+| 408 | [Init Iris](https://github.com/Ivyhutting) <sub>&#64;Ivyhutting</sub> | **1** | 48 | <sub>Macao</sub> |
+| 409 | [skyline9394](https://github.com/skyline9394) <sub>&#64;skyline9394</sub> | **1** | 45 | <sub>macau</sub> |
+| 410 | [Sun Tianhao](https://github.com/stickice) <sub>&#64;stickice</sub> | **1** | 44 | <sub>Macau</sub> |
+| 411 | [Gao Lu](https://github.com/umgaolu) <sub>&#64;umgaolu</sub> | **1** | 43 | <sub>Macau</sub> |
+| 412 | [Gavin](https://github.com/hyhs-hqj) <sub>&#64;hyhs-hqj</sub> | **1** | 35 | <sub>Macao</sub> |
+| 413 | [Jeffrey Chan](https://github.com/jeffrey2212) <sub>&#64;jeffrey2212</sub> | **1** | 30 | <sub>Macau</sub> |
+| 414 | [Chon Lai](https://github.com/chonchonj23) <sub>&#64;chonchonj23</sub> | **1** | 29 | <sub>Macau</sub> |
+| 415 | [ferrysany](https://github.com/ferrysany) <sub>&#64;ferrysany</sub> | **1** | 28 | <sub>Macau</sub> |
+| 416 | [Kenfack Arnaud](https://github.com/linuxciscoarnaud) <sub>&#64;linuxciscoarnaud</sub> | **1** | 26 | <sub>Macau</sub> |
+| 417 | [Bert Bristow](https://github.com/bertbristow) <sub>&#64;bertbristow</sub> | **1** | 24 | <sub>Macau</sub> |
+| 418 | [gwnpeter](https://github.com/gwnpeter) <sub>&#64;gwnpeter</sub> | **1** | 24 | <sub>Macau</sub> |
+| 419 | [Harries](https://github.com/zhhyl) <sub>&#64;zhhyl</sub> | **1** | 24 | <sub>Macau</sub> |
+| 420 | [Panco Cheong](https://github.com/PancoCheong) <sub>&#64;PancoCheong</sub> | **1** | 20 | <sub>Macau</sub> |
+| 421 | [Alim](https://github.com/uchqur) <sub>&#64;uchqur</sub> | **1** | 20 | <sub>Macau</sub> |
+| 422 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **1** | 20 | <sub>Macau</sub> |
+| 423 | [MarkChan](https://github.com/boniromou20) <sub>&#64;boniromou20</sub> | **1** | 18 | <sub>Macao</sub> |
+| 424 | [Zhixuan Qi](https://github.com/jachinhades) <sub>&#64;jachinhades</sub> | **1** | 17 | <sub>Macau</sub> |
+| 425 | [Harchimedes](https://github.com/cat-on-tree) <sub>&#64;cat-on-tree</sub> | **1** | 15 | <sub>Macau</sub> |
+| 426 | [Ka-Hou Chan](https://github.com/chankahou0968) <sub>&#64;chankahou0968</sub> | **1** | 14 | <sub>Macau</sub> |
+| 427 | [Ray Lao](https://github.com/raylao925) <sub>&#64;raylao925</sub> | **1** | 14 | <sub>Macau</sub> |
+| 428 | [LI JUNJUN](https://github.com/XDDJUN) <sub>&#64;XDDJUN</sub> | **1** | 14 | <sub>Macao</sub> |
+| 429 | [bossyufeng](https://github.com/bossyufeng) <sub>&#64;bossyufeng</sub> | **1** | 12 | <sub>中国澳门</sub> |
+| 430 | [Letoy Macro](https://github.com/macrokeven) <sub>&#64;macrokeven</sub> | **1** | 12 | <sub>Macau</sub> |
+| 431 | [罗大成](https://github.com/DACHENGLUO) <sub>&#64;DACHENGLUO</sub> | **1** | 11 | <sub>Macau</sub> |
+| 432 | [Gary Lai](https://github.com/garyl2203) <sub>&#64;garyl2203</sub> | **1** | 11 | <sub>Macao</sub> |
+| 433 | [godlonging](https://github.com/godlonging) <sub>&#64;godlonging</sub> | **1** | 11 | <sub>macau</sub> |
+| 434 | [JamesMok](https://github.com/jamesmok102) <sub>&#64;jamesmok102</sub> | **1** | 11 | <sub>MACAU</sub> |
+| 435 | [Jinying](https://github.com/Kinel-Zhu) <sub>&#64;Kinel-Zhu</sub> | **1** | 11 | <sub>Taipa, Macao</sub> |
+| 436 | [Cheung Tin Iao](https://github.com/octopussytnax) <sub>&#64;octopussytnax</sub> | **1** | 11 | <sub>Macau SAR</sub> |
+| 437 | [ookam147](https://github.com/ookam147) <sub>&#64;ookam147</sub> | **1** | 11 | <sub>Macao</sub> |
+| 438 | [Duo.Wang](https://github.com/wangd3109) <sub>&#64;wangd3109</sub> | **1** | 11 | <sub>Macao</sub> |
+| 439 | [ZHANG CONGQUAN](https://github.com/CongquanZhang) <sub>&#64;CongquanZhang</sub> | **1** | 10 | <sub>Macau,Macao</sub> |
+| 440 | [Erli Lyu](https://github.com/erlilyu) <sub>&#64;erlilyu</sub> | **1** | 10 | <sub>Macao</sub> |
+| 441 | [Liyan Huang](https://github.com/Hl21570yyy) <sub>&#64;Hl21570yyy</sub> | **1** | 10 | <sub>Macau</sub> |
+| 442 | [SauronWu](https://github.com/Sauronwu) <sub>&#64;Sauronwu</sub> | **1** | 10 | <sub>macao</sub> |
+| 443 | [Verna](https://github.com/vVvOvOvVv) <sub>&#64;vVvOvOvVv</sub> | **1** | 10 | <sub>Macau SAR</sub> |
+| 444 | [WengKei Kuok](https://github.com/gyqk) <sub>&#64;gyqk</sub> | **1** | 9 | <sub>Macau</sub> |
+| 445 | [Lily](https://github.com/l973903704-source) <sub>&#64;l973903704-source</sub> | **1** | 9 | <sub>Macao Special Administrative Re…</sub> |
+| 446 | [Chi Hang Long](https://github.com/longchihang) <sub>&#64;longchihang</sub> | **1** | 9 | <sub>Macau S.A.R</sub> |
+| 447 | [Mok Leong](https://github.com/mokg) <sub>&#64;mokg</sub> | **1** | 8 | <sub>Macau</sub> |
+| 448 | [pt2go](https://github.com/pt2go) <sub>&#64;pt2go</sub> | **1** | 8 | <sub>Macao</sub> |
+| 449 | [Jing Ning,Xie](https://github.com/tele-boy) <sub>&#64;tele-boy</sub> | **1** | 8 | <sub>Macao</sub> |
+| 450 | [Jacky Wu](https://github.com/wucheong) <sub>&#64;wucheong</sub> | **1** | 8 | <sub>Macau</sub> |
+| 451 | [SOU POK MENG](https://github.com/billsou) <sub>&#64;billsou</sub> | **1** | 7 | <sub>macau</sub> |
+| 452 | [Liqun Xu](https://github.com/flyingflying) <sub>&#64;flyingflying</sub> | **1** | 7 | <sub>Macau</sub> |
+| 453 | [HoxerChan](https://github.com/lipsChan) <sub>&#64;lipsChan</sub> | **1** | 7 | <sub>Macau</sub> |
+| 454 | [Alim Ablat](https://github.com/sehirger) <sub>&#64;sehirger</sub> | **1** | 7 | <sub>Macau</sub> |
+| 455 | [Cohesion-Macau](https://github.com/cohesionmacau) <sub>&#64;cohesionmacau</sub> | **1** | 6 | <sub>Macau</sub> |
+| 456 | [Songyu Li](https://github.com/Ozakikinji55) <sub>&#64;Ozakikinji55</sub> | **1** | 6 | <sub>Macao</sub> |
+| 457 | [S. Wei](https://github.com/PeonyMuds) <sub>&#64;PeonyMuds</sub> | **1** | 6 | <sub>Macau</sub> |
+| 458 | [kyo](https://github.com/pypsj2922) <sub>&#64;pypsj2922</sub> | **1** | 6 | <sub>Macau</sub> |
+| 459 | [Rimuru](https://github.com/RimuruTempest0417) <sub>&#64;RimuruTempest0417</sub> | **1** | 6 | <sub>Macao</sub> |
+| 460 | [孙仁敬](https://github.com/sunrenjing) <sub>&#64;sunrenjing</sub> | **1** | 6 | <sub>University of Macau</sub> |
+| 461 | [sunset331](https://github.com/sunset331) <sub>&#64;sunset331</sub> | **1** | 6 | <sub>MACAU,MUST</sub> |
+| 462 | [JIA HUAHE](https://github.com/Wilsonkongcheng) <sub>&#64;Wilsonkongcheng</sub> | **1** | 6 | <sub>Macau</sub> |
+| 463 | [CHE CHEOK HEI](https://github.com/ardee222) <sub>&#64;ardee222</sub> | **1** | 5 | <sub>Macao</sub> |
+| 464 | [BocrieM](https://github.com/BocrieM11) <sub>&#64;BocrieM11</sub> | **1** | 5 | <sub>中国澳门特别行政区</sub> |
+| 465 | [UMJISHEN](https://github.com/Popping-JI) <sub>&#64;Popping-JI</sub> | **1** | 5 | <sub>macau</sub> |
+| 466 | [#3787](https://github.com/StellASIC) <sub>&#64;StellASIC</sub> | **1** | 5 | <sub>Macao</sub> |
+| 467 | [Aodong GUO](https://github.com/1999Diego) <sub>&#64;1999Diego</sub> | **1** | 4 | <sub>Macau</sub> |
+| 468 | [Ma,Yueqi](https://github.com/DonyMaMUST) <sub>&#64;DonyMaMUST</sub> | **1** | 4 | <sub>Macau</sub> |
+| 469 | [LI HANWEI](https://github.com/henry2025lab) <sub>&#64;henry2025lab</sub> | **1** | 4 | <sub>macau</sub> |
+| 470 | [Jaco Chi-Hong Chong](https://github.com/JacoChong) <sub>&#64;JacoChong</sub> | **1** | 4 | <sub>Macau</sub> |
+| 471 | [tianhao zhu](https://github.com/kirei886) <sub>&#64;kirei886</sub> | **1** | 4 | <sub>Macau</sub> |
+| 472 | [LiXu-cloud](https://github.com/LiXu-cloud) <sub>&#64;LiXu-cloud</sub> | **1** | 4 | <sub>Macao</sub> |
+| 473 | [Mingyang Chen](https://github.com/MingyangChen0211) <sub>&#64;MingyangChen0211</sub> | **1** | 4 | <sub>Taipa, Macau</sub> |
+| 474 | [dDinaTIN](https://github.com/MoYanTIN) <sub>&#64;MoYanTIN</sub> | **1** | 4 | <sub>Macau</sub> |
+| 475 | [Xu xiaoyan](https://github.com/muhanx8-max) <sub>&#64;muhanx8-max</sub> | **1** | 4 | <sub>Macau</sub> |
+| 476 | [LI MENGXIANG](https://github.com/saberXXXX) <sub>&#64;saberXXXX</sub> | **1** | 4 | <sub>Macau</sub> |
+| 477 | [stanley1028](https://github.com/stanley-1028) <sub>&#64;stanley-1028</sub> | **1** | 4 | <sub>macau</sub> |
+| 478 | [Tatiana Titova](https://github.com/titovatatiana) <sub>&#64;titovatatiana</sub> | **1** | 4 | <sub>Macau</sub> |
+| 479 | [UMflyfox](https://github.com/UMflyfox) <sub>&#64;UMflyfox</sub> | **1** | 4 | <sub>Macau</sub> |
+| 480 | [ZEXUAN BIAN](https://github.com/zaxon-b) <sub>&#64;zaxon-b</sub> | **1** | 4 | <sub>Macau</sub> |
+| 481 | [LeeV](https://github.com/709503900) <sub>&#64;709503900</sub> | **1** | 3 | <sub>Macao</sub> |
+| 482 | [Jian Sun](https://github.com/Barry-Jian) <sub>&#64;Barry-Jian</sub> | **1** | 3 | <sub>Macao</sub> |
+| 483 | [Demo4Ai](https://github.com/demo4ai) <sub>&#64;demo4ai</sub> | **1** | 3 | <sub>Macau</sub> |
+| 484 | [853Ruan](https://github.com/globalvet2025) <sub>&#64;globalvet2025</sub> | **1** | 3 | <sub>Macau</sub> |
+| 485 | [CC He](https://github.com/HeCC928) <sub>&#64;HeCC928</sub> | **1** | 3 | <sub>Macau</sub> |
+| 486 | [Jianlin Lin](https://github.com/jianlinlin) <sub>&#64;jianlinlin</sub> | **1** | 3 | <sub>Macao</sub> |
+| 487 | [Yanis](https://github.com/LeiJunyan) <sub>&#64;LeiJunyan</sub> | **1** | 3 | <sub>Macau</sub> |
+| 488 | [Lo](https://github.com/luluthelo) <sub>&#64;luluthelo</sub> | **1** | 3 | <sub>Macau SAR</sub> |
+| 489 | [rasd](https://github.com/rasd-311) <sub>&#64;rasd-311</sub> | **1** | 3 | <sub>Macau</sub> |
+| 490 | [FAN](https://github.com/Ver3ce) <sub>&#64;Ver3ce</sub> | **1** | 3 | <sub>Macao</sub> |
+| 491 | [XIONG CHENGPENG](https://github.com/xxxcp) <sub>&#64;xxxcp</sub> | **1** | 3 | <sub>Macao</sub> |
+| 492 | [CS LI](https://github.com/c-s-li) <sub>&#64;c-s-li</sub> | **1** | 2 | <sub>Macau</sub> |
+| 493 | [Chenghou Tang](https://github.com/chenghoutang) <sub>&#64;chenghoutang</sub> | **1** | 2 | <sub>Macau</sub> |
+| 494 | [Drucilla Liu](https://github.com/DrucillaLiu) <sub>&#64;DrucillaLiu</sub> | **1** | 2 | <sub>Macau</sub> |
+| 495 | [FinsenVong](https://github.com/FinsenVong) <sub>&#64;FinsenVong</sub> | **1** | 2 | <sub>Taiwan.ROC/Macau</sub> |
+| 496 | [HugoLeng](https://github.com/HugoLeng) <sub>&#64;HugoLeng</sub> | **1** | 2 | <sub>Macao</sub> |
+| 497 | [Kaijun Luo](https://github.com/Kaijun-Luo) <sub>&#64;Kaijun-Luo</sub> | **1** | 2 | <sub>Macau</sub> |
+| 498 | [JIONGLIN LI](https://github.com/LI-IIIJL) <sub>&#64;LI-IIIJL</sub> | **1** | 2 | <sub>Macau</sub> |
+| 499 | [Li Boxi](https://github.com/LiPtSn) <sub>&#64;LiPtSn</sub> | **1** | 2 | <sub>macao</sub> |
+| 500 | [GAN WUFENGZHOU](https://github.com/M1kywuu) <sub>&#64;M1kywuu</sub> | **1** | 2 | <sub>Macau</sub> |
 
 </details>
 
@@ -1148,9 +1148,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [GAN WUFENGZHOU](https://github.com/M1kywuu) <sub>&#64;M1kywuu</sub> | **1** | 2 | <sub>Macau</sub> |
-| 502 | [MAN](https://github.com/M4NCRYPT97) <sub>&#64;M4NCRYPT97</sub> | **1** | 2 | <sub>Macao</sub> |
-| 503 | [Samiomacau](https://github.com/macausamio2022) <sub>&#64;macausamio2022</sub> | **1** | 2 | <sub>Macao</sub> |
+| 501 | [MAN](https://github.com/M4NCRYPT97) <sub>&#64;M4NCRYPT97</sub> | **1** | 2 | <sub>Macao</sub> |
+| 502 | [Samiomacau](https://github.com/macausamio2022) <sub>&#64;macausamio2022</sub> | **1** | 2 | <sub>Macao</sub> |
+| 503 | [maomiko](https://github.com/maomiko) <sub>&#64;maomiko</sub> | **1** | 2 | <sub>Macau</sub> |
 | 504 | [Rainlenn](https://github.com/Rainlenn) <sub>&#64;Rainlenn</sub> | **1** | 2 | <sub>Macau</sub> |
 | 505 | [RupertZJC](https://github.com/RupertZJC) <sub>&#64;RupertZJC</sub> | **1** | 2 | <sub>Macau</sub> |
 | 506 | [Zhipeng Zhou](https://github.com/zhou-yong-ai) <sub>&#64;zhou-yong-ai</sub> | **1** | 2 | <sub>University of Macau</sub> |
@@ -1667,11 +1667,11 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | University of Macau | 19 | ████████ | #70 <a href="https://github.com/Abner199">&#64;Abner199</a> |
-| 中国澳门特别行政区 | 16 | ██████▊ | #360 <a href="https://github.com/xxxxxray">&#64;xxxxxray</a> |
+| 中国澳门特别行政区 | 16 | ██████▊ | #359 <a href="https://github.com/xxxxxray">&#64;xxxxxray</a> |
 | Taipa | 10 | ████▎ | #5 <a href="https://github.com/DoongLi">&#64;DoongLi</a> |
-| 中国澳门 | 8 | ███▍ | #432 <a href="https://github.com/bossyufeng">&#64;bossyufeng</a> |
+| 中国澳门 | 8 | ███▍ | #429 <a href="https://github.com/bossyufeng">&#64;bossyufeng</a> |
 | Macau SAR van China (MO) | 4 | █▋ | #579 <a href="https://github.com/dimplesgrippen">&#64;dimplesgrippen</a> |
-| Macau S.A.R | 3 | █▎ | #449 <a href="https://github.com/longchihang">&#64;longchihang</a> |
+| Macau S.A.R | 3 | █▎ | #446 <a href="https://github.com/longchihang">&#64;longchihang</a> |
 | Avenida Wai Long | 3 | █▎ | #680 <a href="https://github.com/choizingnim">&#64;choizingnim</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

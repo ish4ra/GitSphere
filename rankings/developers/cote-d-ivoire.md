@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
 
 </div>
 
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/Sedrickgael"><img src="https://avatars.githubusercontent.com/u/36696703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedrickgael"><b>Sédrick Gael KOUAGNI</b></a><br><sub>&#64;Sedrickgael</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Bino26"><img src="https://avatars.githubusercontent.com/u/81714858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bino26"><b>M&#39;BAYI YANN BANGAH(BINO)</b></a><br><sub>&#64;Bino26</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">63</td>
 <td><sub>Abidjan, Côte D’Ivoire</sub></td>
 </tr>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimalik"><b>Karim Kompissi</b></a><br><sub>&#64;karimalik</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">88</td>
-<td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/flavien-hugs"><img src="https://avatars.githubusercontent.com/u/38668816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flavien-hugs"><b>Flavien HUGS</b></a><br><sub>&#64;flavien-hugs</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">132</td>
 <td><sub>Abidjan - Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/karimalik"><img src="https://avatars.githubusercontent.com/u/40320510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimalik"><b>Karim Kompissi</b></a><br><sub>&#64;karimalik</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">88</td>
+<td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/azizsoule"><img src="https://avatars.githubusercontent.com/u/51265402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizsoule"><b>Aziz Soulé</b></a><br><sub>&#64;azizsoule</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">19</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
@@ -1669,7 +1669,7 @@
 | Abidjan | 629 | ████████ | #4 <a href="https://github.com/devakone">&#64;devakone</a> |
 | Abidjan Côte d&#39;Ivoire | 22 | ▎ | #1 <a href="https://github.com/Langageneo">&#64;Langageneo</a> |
 | Yamoussoukro | 16 | ▎ | #172 <a href="https://github.com/iDevo-ll">&#64;iDevo-ll</a> |
-| Abidjan - Côte d&#39;Ivoire | 10 | ▏ | #20 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
+| Abidjan - Côte d&#39;Ivoire | 10 | ▏ | #19 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
 | Abidjan Cote d&#39;ivoire | 10 | ▏ | #108 <a href="https://github.com/raucheacho">&#64;raucheacho</a> |
 | Cote d&#39;ivoire | 7 | ▏ | #223 <a href="https://github.com/seven-v73">&#64;seven-v73</a> |
 | Côte d&#39;Ivoire - Abidjan | 5 | ▏ | #65 <a href="https://github.com/ferdikam">&#64;ferdikam</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,863 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,855 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 91 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

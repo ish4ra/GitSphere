@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
 
 </div>
 
@@ -1013,8 +1013,8 @@
 | 371 | [Ahmed Khaliif Muumin](https://github.com/muuminbaargeele) <sub>&#64;muuminbaargeele</sub> | **6** | 16 | <sub>Mogadishu - Somalia</sub> |
 | 372 | [Eyman Abdulkadir](https://github.com/Eyman45) <sub>&#64;Eyman45</sub> | **6** | 15 | <sub>Mogadishu,Somalia</sub> |
 | 373 | [mohamuud mohamed](https://github.com/mohamuud) <sub>&#64;mohamuud</sub> | **6** | 13 | <sub>mogadishu</sub> |
-| 374 | [Abdiaziz Mohamed Sahal](https://github.com/binusahal) <sub>&#64;binusahal</sub> | **6** | 11 | <sub>Somalia</sub> |
-| 375 | [Ikram Abdi](https://github.com/Ikramabdi) <sub>&#64;Ikramabdi</sub> | **6** | 11 | <sub>Somalia</sub> |
+| 374 | [Ikram Abdi](https://github.com/Ikramabdi) <sub>&#64;Ikramabdi</sub> | **6** | 12 | <sub>Somalia</sub> |
+| 375 | [Abdiaziz Mohamed Sahal](https://github.com/binusahal) <sub>&#64;binusahal</sub> | **6** | 11 | <sub>Somalia</sub> |
 | 376 | [Abdiwahaab](https://github.com/0x1h3r) <sub>&#64;0x1h3r</sub> | **6** | 10 | <sub>somalia</sub> |
 | 377 | [Abdikadir Abdullahi](https://github.com/AkadirDirey) <sub>&#64;AkadirDirey</sub> | **6** | 10 | <sub>Mogadishu-Somalia</sub> |
 | 378 | [Cabdiraxmaan Cismaan Cali Aadan](https://github.com/maankajr) <sub>&#64;maankajr</sub> | **6** | 10 | <sub>mogadishu , somalia</sub> |
@@ -1136,10 +1136,10 @@
 | 494 | [Abdullahi Ali Abdullahi](https://github.com/AbdallahAlii) <sub>&#64;AbdallahAlii</sub> | **4** | 12 | <sub>Somalia - Mogadishu</sub> |
 | 495 | [Abdirahman Hassan Mohamed](https://github.com/Abdirahmaan-Hassan) <sub>&#64;Abdirahmaan-Hassan</sub> | **4** | 12 | <sub>Mogadishu,Somalia</sub> |
 | 496 | [Mohamed Salad](https://github.com/afkiqabe) <sub>&#64;afkiqabe</sub> | **4** | 12 | <sub>Somalia</sub> |
-| 497 | [Hamdi Mohamed](https://github.com/Hamda-ibrahim) <sub>&#64;Hamda-ibrahim</sub> | **4** | 12 | <sub>Mogadishu, Somalia</sub> |
-| 498 | [Mohamed Abdullahi](https://github.com/ugasyare78) <sub>&#64;ugasyare78</sub> | **4** | 12 | <sub>Mogadishu, Somalia</sub> |
-| 499 | [Abdiaziiz Aweis Bashiir](https://github.com/Abdiaziiz-1717) <sub>&#64;Abdiaziiz-1717</sub> | **4** | 11 | <sub>Mogadishu, Somalia</sub> |
-| 500 | [Akram](https://github.com/akramtata) <sub>&#64;akramtata</sub> | **4** | 11 | <sub>Hargeisa,Somalia</sub> |
+| 497 | [Akram](https://github.com/akramtata) <sub>&#64;akramtata</sub> | **4** | 12 | <sub>Hargeisa,Somalia</sub> |
+| 498 | [Hamdi Mohamed](https://github.com/Hamda-ibrahim) <sub>&#64;Hamda-ibrahim</sub> | **4** | 12 | <sub>Mogadishu, Somalia</sub> |
+| 499 | [Mohamed Abdullahi](https://github.com/ugasyare78) <sub>&#64;ugasyare78</sub> | **4** | 12 | <sub>Mogadishu, Somalia</sub> |
+| 500 | [Abdiaziiz Aweis Bashiir](https://github.com/Abdiaziiz-1717) <sub>&#64;Abdiaziiz-1717</sub> | **4** | 11 | <sub>Mogadishu, Somalia</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,729 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,723 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

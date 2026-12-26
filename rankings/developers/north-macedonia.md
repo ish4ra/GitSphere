@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/hf"><img src="https://avatars.githubusercontent.com/u/295870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hf"><b>Stojan Dimitrovski</b></a><br><sub>&#64;hf</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">82</td>
 <td><sub>Skopje, Republic of North Macedonia</sub></td>
 </tr>
@@ -972,8 +972,8 @@
 | 330 | [Gregori](https://github.com/GregoriBavaro) <sub>&#64;GregoriBavaro</sub> | **12** | 24 | <sub>Skopje</sub> |
 | 331 | [Kaltrin Ismaili](https://github.com/KaltrinI) <sub>&#64;KaltrinI</sub> | **12** | 22 | <sub>Gostivar , Macedonia</sub> |
 | 332 | [Angel Stojchev](https://github.com/Stojchev) <sub>&#64;Stojchev</sub> | **12** | 19 | <sub>North Macedonia</sub> |
-| 333 | [Daniel Ilievski](https://github.com/danielilievskii) <sub>&#64;danielilievskii</sub> | **12** | 18 | <sub>Skopje, North Macedonia</sub> |
-| 334 | [Tamara Ilieva](https://github.com/tamara-ilieva) <sub>&#64;tamara-ilieva</sub> | **12** | 18 | <sub>Skopje</sub> |
+| 333 | [Tamara Ilieva](https://github.com/tamara-ilieva) <sub>&#64;tamara-ilieva</sub> | **12** | 19 | <sub>Skopje</sub> |
+| 334 | [Daniel Ilievski](https://github.com/danielilievskii) <sub>&#64;danielilievskii</sub> | **12** | 18 | <sub>Skopje, North Macedonia</sub> |
 | 335 | [Nikola Kovachevski](https://github.com/kovachwt) <sub>&#64;kovachwt</sub> | **12** | 16 | <sub>Skopje, Macedonia</sub> |
 | 336 | [Darko Stojkovski](https://github.com/macstr1k3r) <sub>&#64;macstr1k3r</sub> | **12** | 15 | <sub>Skopje</sub> |
 | 337 | [Pece Milosev](https://github.com/pmilosev) <sub>&#64;pmilosev</sub> | **12** | 15 | <sub>Macedonia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,003 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 79 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

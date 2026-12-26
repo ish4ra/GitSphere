@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>326</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>326</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HT.json">JSON</a>
 
 </div>
 
@@ -512,6 +512,15 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/creaturefeaturelarry"><img src="https://avatars.githubusercontent.com/u/289495189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creaturefeaturelarry"><b>Larry</b></a><br><sub>&#64;creaturefeaturelarry · 14 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">81</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/jbob9"><img src="https://avatars.githubusercontent.com/u/66387067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbob9"><b>Jean Baptiste Berlensky O.</b></a><br><sub>&#64;jbob9 · 14 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">80</td>
@@ -520,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/heijing-black-whale-ht"><img src="https://avatars.githubusercontent.com/u/281233303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heijing-black-whale-ht"><b>Lowin&#39;s John Anderson Philias</b></a><br><sub>&#64;heijing-black-whale-ht · 0 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">76</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Cmackeydev"><img src="https://avatars.githubusercontent.com/u/24835210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cmackeydev"><b>Mc</b></a><br><sub>&#64;Cmackeydev · 3 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">67</td>
@@ -538,7 +547,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/addwinner"><img src="https://avatars.githubusercontent.com/u/273439161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addwinner"><b>Elie Dessouce</b></a><br><sub>&#64;addwinner · 0 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">74</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/djino64"><img src="https://avatars.githubusercontent.com/u/213857767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djino64"><b>Rood-Kendjino Desmarais</b></a><br><sub>&#64;djino64 · 2 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">69</td>
@@ -556,21 +565,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/AgnusDeiGabriel"><img src="https://avatars.githubusercontent.com/u/199018180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgnusDeiGabriel"><b>Agnus Dei Louis GABRIEL</b></a><br><sub>&#64;AgnusDeiGabriel · 3 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/creaturefeaturelarry"><img src="https://avatars.githubusercontent.com/u/289495189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creaturefeaturelarry"><b>Larry</b></a><br><sub>&#64;creaturefeaturelarry · 14 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">72</td>
-<td align="right">0</td>
-<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1028,18 +1028,18 @@
 | 192 | [Fénélus Germain](https://github.com/fenelusgermain75-png) <sub>&#64;fenelusgermain75-png</sub> | **7** | 3 | 0 | 0 | 0 |
 | 193 | [Mais Saúde Conecta](https://github.com/maissaudecadu) <sub>&#64;maissaudecadu</sub> | **7** | 3 | 1 | 0 | 0 |
 | 194 | [Djouvens Sauvage](https://github.com/sauvagedjouvens1-cmd) <sub>&#64;sauvagedjouvens1-cmd</sub> | **7** | 3 | 0 | 0 | 0 |
-| 195 | [James Destiné](https://github.com/bogosla) <sub>&#64;bogosla</sub> | **6** | 5 | 0 | 0 | 0 |
-| 196 | [Appolon Guy Alain](https://github.com/Appogithub) <sub>&#64;Appogithub</sub> | **6** | 5 | 0 | 0 | 0 |
-| 197 | [Evenson Arisnord](https://github.com/evensonarisnord93) <sub>&#64;evensonarisnord93</sub> | **6** | 5 | 0 | 0 | 0 |
-| 198 | [École Évangélique Baptiste Des Orangers](https://github.com/ecolebaptistedesorangers-design) <sub>&#64;ecolebaptistedesorangers-design</sub> | **6** | 4 | 0 | 0 | 0 |
-| 199 | [Josue Louissaint](https://github.com/josuelouissaint) <sub>&#64;josuelouissaint</sub> | **6** | 4 | 1 | 0 | 0 |
-| 200 | [Othniel Etienne](https://github.com/mxothniel) <sub>&#64;mxothniel</sub> | **6** | 4 | 0 | 0 | 0 |
-| 201 | [Jean Baptiste Woodley](https://github.com/Mr-Woodley) <sub>&#64;Mr-Woodley</sub> | **6** | 3 | 0 | 0 | 0 |
-| 202 | [Dr. Dieudelin Arcangel Legrand - Brothe…](https://github.com/Arcangellegrandbrotherswagg) <sub>&#64;Arcangellegrandbrotherswagg</sub> | **6** | 3 | 0 | 0 | 0 |
-| 203 | [Dajilique Wesley](https://github.com/LilBooda) <sub>&#64;LilBooda</sub> | **6** | 3 | 0 | 0 | 0 |
-| 204 | [Paul Jephte](https://github.com/pjtech286) <sub>&#64;pjtech286</sub> | **6** | 2 | 0 | 0 | 0 |
-| 205 | [Widens Alexandre](https://github.com/waperfect) <sub>&#64;waperfect</sub> | **6** | 2 | 0 | 0 | 0 |
-| 206 | [Flad](https://github.com/fladjdd55) <sub>&#64;fladjdd55</sub> | **5** | 5 | 0 | 0 | 0 |
+| 195 | [Flad](https://github.com/fladjdd55) <sub>&#64;fladjdd55</sub> | **6** | 6 | 0 | 0 | 0 |
+| 196 | [James Destiné](https://github.com/bogosla) <sub>&#64;bogosla</sub> | **6** | 5 | 0 | 0 | 0 |
+| 197 | [Appolon Guy Alain](https://github.com/Appogithub) <sub>&#64;Appogithub</sub> | **6** | 5 | 0 | 0 | 0 |
+| 198 | [Evenson Arisnord](https://github.com/evensonarisnord93) <sub>&#64;evensonarisnord93</sub> | **6** | 5 | 0 | 0 | 0 |
+| 199 | [École Évangélique Baptiste Des Orangers](https://github.com/ecolebaptistedesorangers-design) <sub>&#64;ecolebaptistedesorangers-design</sub> | **6** | 4 | 0 | 0 | 0 |
+| 200 | [Josue Louissaint](https://github.com/josuelouissaint) <sub>&#64;josuelouissaint</sub> | **6** | 4 | 1 | 0 | 0 |
+| 201 | [Othniel Etienne](https://github.com/mxothniel) <sub>&#64;mxothniel</sub> | **6** | 4 | 0 | 0 | 0 |
+| 202 | [Jean Baptiste Woodley](https://github.com/Mr-Woodley) <sub>&#64;Mr-Woodley</sub> | **6** | 3 | 0 | 0 | 0 |
+| 203 | [Dr. Dieudelin Arcangel Legrand - Brothe…](https://github.com/Arcangellegrandbrotherswagg) <sub>&#64;Arcangellegrandbrotherswagg</sub> | **6** | 3 | 0 | 0 | 0 |
+| 204 | [Dajilique Wesley](https://github.com/LilBooda) <sub>&#64;LilBooda</sub> | **6** | 3 | 0 | 0 | 0 |
+| 205 | [Paul Jephte](https://github.com/pjtech286) <sub>&#64;pjtech286</sub> | **6** | 2 | 0 | 0 | 0 |
+| 206 | [Widens Alexandre](https://github.com/waperfect) <sub>&#64;waperfect</sub> | **6** | 2 | 0 | 0 | 0 |
 | 207 | [fater&#95;04](https://github.com/fater04) <sub>&#64;fater04</sub> | **5** | 5 | 0 | 0 | 0 |
 | 208 | [Sergot Ismael Chery](https://github.com/IziDevSpot) <sub>&#64;IziDevSpot</sub> | **5** | 4 | 0 | 0 | 0 |
 | 209 | [Guishny Desor](https://github.com/desorgui) <sub>&#64;desorgui</sub> | **5** | 3 | 0 | 0 | 0 |
@@ -1201,7 +1201,7 @@
 | 🥉 | [Jean-Paul Louidor](https://github.com/louidorjp) <sub>&#64;louidorjp</sub> | **15** | #44 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **10** | #1 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **2** | #2 |
-| 6 | [Larry](https://github.com/creaturefeaturelarry) <sub>&#64;creaturefeaturelarry</sub> | **2** | #61 |
+| 6 | [Larry](https://github.com/creaturefeaturelarry) <sub>&#64;creaturefeaturelarry</sub> | **2** | #55 |
 | 7 | [Keitel Jovin](https://github.com/KeitelDOG) <sub>&#64;KeitelDOG</sub> | **1** | #90 |
 
 </details>
@@ -1218,7 +1218,7 @@
 | 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **34** | #11 |
 | 6 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **5** | #25 |
 | 7 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #71 |
-| 8 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #57 |
+| 8 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #58 |
 | 9 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **3** | #219 |
 | 10 | [Mathurin Bloworlf](https://github.com/bloworlf) <sub>&#64;bloworlf</sub> | **3** | #253 |
 

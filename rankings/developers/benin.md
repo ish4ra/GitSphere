@@ -360,52 +360,52 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/lucidforge-dev"><img src="https://avatars.githubusercontent.com/u/239892604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucidforge-dev"><b>LucidForge Africa</b></a><br><sub>&#64;lucidforge-dev</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">1</td>
+<td><sub>Cotonou, Bénin</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/BlakvGhost"><img src="https://avatars.githubusercontent.com/u/86885681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlakvGhost"><b>Kabirou ALASSANE</b></a><br><sub>&#64;BlakvGhost</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">71</td>
 <td><sub>Bénin - Abomey-Calavi</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/rosasbehoundja"><img src="https://avatars.githubusercontent.com/u/157871053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rosasbehoundja"><b>Rosas Behoundja</b></a><br><sub>&#64;rosasbehoundja</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">41</td>
 <td><sub>Cotonou, Bénin</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/abrahamkoloboe27"><img src="https://avatars.githubusercontent.com/u/114146395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrahamkoloboe27"><b>Abraham KOLOBOE</b></a><br><sub>&#64;abrahamkoloboe27</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">99</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/AnalyticAce"><img src="https://avatars.githubusercontent.com/u/114688102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnalyticAce"><b>DOSSEH Shalom</b></a><br><sub>&#64;AnalyticAce</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">6</td>
 <td><sub>Cotonou, Bénin</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/charbossly"><img src="https://avatars.githubusercontent.com/u/69874512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charbossly"><b>CharbelAssogba</b></a><br><sub>&#64;charbossly</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">105</td>
 <td><sub>Cotonou, Bénin</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/SylvestreZodyorida"><img src="https://avatars.githubusercontent.com/u/108097763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SylvestreZodyorida"><b>Sylvestre AHLONSOU</b></a><br><sub>&#64;SylvestreZodyorida</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">27</td>
 <td><sub>Cotonou Benin</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/lucidforge-dev"><img src="https://avatars.githubusercontent.com/u/239892604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucidforge-dev"><b>LucidForge Africa</b></a><br><sub>&#64;lucidforge-dev</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">1</td>
-<td><sub>Cotonou, Bénin</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -894,7 +894,7 @@
 | 252 | [BIO DBAOU Inoussa](https://github.com/geekl1) <sub>&#64;geekl1</sub> | **8** | 8 | <sub>Bénin (Cotonou)</sub> |
 | 253 | [TABA CHABI K Wahabou](https://github.com/betiwahab) <sub>&#64;betiwahab</sub> | **8** | 6 | <sub>Cotonou</sub> |
 | 254 | [Adisso Yélognissè Babatoundé Farid](https://github.com/Faridadss7) <sub>&#64;Faridadss7</sub> | **8** | 6 | <sub>Benin</sub> |
-| 255 | [Ludic Friedrich](https://github.com/ludicfriedrich) <sub>&#64;ludicfriedrich</sub> | **8** | 1 | <sub>Abomey-Calavi, Bénin</sub> |
+| 255 | [FЯ!ΞÐR1CH](https://github.com/ludicfriedrich) <sub>&#64;ludicfriedrich</sub> | **8** | 1 | <sub>Abomey-Calavi, Bénin</sub> |
 | 256 | [John B.](https://github.com/mdnjohn) <sub>&#64;mdnjohn</sub> | **8** | 0 | <sub>Benin</sub> |
 | 257 | [ISMAEL CHRISTIAN DAOUDA ABASSI](https://github.com/Hop-Syder) <sub>&#64;Hop-Syder</sub> | **7** | 85 | <sub>Benin</sub> |
 | 258 | [Roph PAD](https://github.com/rophpad) <sub>&#64;rophpad</sub> | **7** | 62 | <sub>Benin</sub> |
@@ -1670,7 +1670,7 @@
 | Abomey-Calavi | 76 | █▍ | #9 <a href="https://github.com/prince0xdev">&#64;prince0xdev</a> |
 | Bénin | 31 | ▌ | #5 <a href="https://github.com/MikeCHOKKI">&#64;MikeCHOKKI</a> |
 | Parakou | 18 | ▍ | #34 <a href="https://github.com/Lafiasabigado">&#64;Lafiasabigado</a> |
-| Cotonou Benin | 18 | ▍ | #54 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
+| Cotonou Benin | 18 | ▍ | #55 <a href="https://github.com/SylvestreZodyorida">&#64;SylvestreZodyorida</a> |
 | Cotonou Bénin | 16 | ▎ | #62 <a href="https://github.com/Georges987">&#64;Georges987</a> |
 | Cotonou - Benin | 9 | ▏ | #20 <a href="https://github.com/aploon">&#64;aploon</a> |
 | Abomey Calavi | 7 | ▏ | #95 <a href="https://github.com/FreudArthur">&#64;FreudArthur</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,611 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,605 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxrave-dev"><b>Nguyễn Đức Tuấn Minh</b></a><br><sub>&#64;maxrave-dev</sub></td>
-<td align="right"><b>1,792</b></td>
+<td align="right"><b>1,794</b></td>
 <td align="right">50</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -812,7 +812,7 @@
 | 178 | [Duy Do](https://github.com/duydo) <sub>&#64;duydo</sub> | **215** | 113 | <sub>Vietnam</sub> |
 | 179 | [Tran Nguyen Thuong Truong](https://github.com/thuongtruong1009) <sub>&#64;thuongtruong1009</sub> | **213** | 42 | <sub>Ho Chi Minh City - Viet Nam</sub> |
 | 180 | [Hai Phan](https://github.com/ken107) <sub>&#64;ken107</sub> | **210** | 32 | <sub>Vung Tau, Vietnam</sub> |
-| 181 | [Truong Hoang Dung](https://github.com/revskill10) <sub>&#64;revskill10</sub> | **209** | 1,134 | <sub>Haiphong, Vietnam</sub> |
+| 181 | [Truong Hoang Dung](https://github.com/revskill10) <sub>&#64;revskill10</sub> | **209** | 1,135 | <sub>Haiphong, Vietnam</sub> |
 | 182 | [Harley Trung](https://github.com/harley) <sub>&#64;harley</sub> | **209** | 174 | <sub>Vietnam</sub> |
 | 183 | [Kien Nguyen](https://github.com/ntk148v) <sub>&#64;ntk148v</sub> | **208** | 162 | <sub>Vietnam</sub> |
 | 184 | [Tuan Duong](https://github.com/tuandm) <sub>&#64;tuandm</sub> | **208** | 51 | <sub>HCMC</sub> |
@@ -833,16 +833,16 @@
 | 199 | [🇻🇳](https://github.com/vinhjaxt) <sub>&#64;vinhjaxt</sub> | **199** | 389 | <sub>Hanoi, Vietnam</sub> |
 | 200 | [Victor Tran](https://github.com/tranvictor) <sub>&#64;tranvictor</sub> | **199** | 92 | <sub>Ho Chi Minh city</sub> |
 | 201 | [Kenny Dizi](https://github.com/KennyDizi) <sub>&#64;KennyDizi</sub> | **198** | 635 | <sub>Ho Chi Minh City, VietNam</sub> |
-| 202 | [Dao Huy Hoang](https://github.com/hoangdh) <sub>&#64;hoangdh</sub> | **198** | 70 | <sub>Hanoi, Vietnam</sub> |
-| 203 | [Manh Pham Tien](https://github.com/ManhNho) <sub>&#64;ManhNho</sub> | **198** | 21 | <sub>Ha Noi - Viet Nam</sub> |
-| 204 | [Si Nguyen](https://github.com/tiensixyz) <sub>&#64;tiensixyz</sub> | **197** | 150 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 202 | [Si Nguyen](https://github.com/tiensixyz) <sub>&#64;tiensixyz</sub> | **198** | 150 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 203 | [Dao Huy Hoang](https://github.com/hoangdh) <sub>&#64;hoangdh</sub> | **198** | 70 | <sub>Hanoi, Vietnam</sub> |
+| 204 | [Manh Pham Tien](https://github.com/ManhNho) <sub>&#64;ManhNho</sub> | **198** | 21 | <sub>Ha Noi - Viet Nam</sub> |
 | 205 | [lam](https://github.com/duclamhn6666) <sub>&#64;duclamhn6666</sub> | **197** | 5 | <sub>bac giang</sub> |
 | 206 | [Huynh Trinh](https://github.com/huynhtrinh22) <sub>&#64;huynhtrinh22</sub> | **197** | 5 | <sub>Viet Nam</sub> |
 | 207 | [Jared Allard](https://github.com/jaredallard) <sub>&#64;jaredallard</sub> | **196** | 95 | <sub>Seattle, WA &amp;&amp; HCMC, Vietnam</sub> |
 | 208 | [Tuan Tran (theblackturtle)](https://github.com/theblackturtle) <sub>&#64;theblackturtle</sub> | **195** | 89 | <sub>Vietnam</sub> |
 | 209 | [Quang Nguyễn](https://github.com/quangnh89) <sub>&#64;quangnh89</sub> | **195** | 85 | <sub>Hanoi, Vietnam</sub> |
-| 210 | [vutramy9x](https://github.com/nguyenthoi9x) <sub>&#64;nguyenthoi9x</sub> | **195** | 1 | <sub>Viet Nam</sub> |
-| 211 | [Tăng Huỳnh Tuấn Tú](https://github.com/tuantutanghuynh) <sub>&#64;tuantutanghuynh</sub> | **193** | 29 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 210 | [Tăng Huỳnh Tuấn Tú](https://github.com/tuantutanghuynh) <sub>&#64;tuantutanghuynh</sub> | **195** | 29 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 211 | [vutramy9x](https://github.com/nguyenthoi9x) <sub>&#64;nguyenthoi9x</sub> | **195** | 1 | <sub>Viet Nam</sub> |
 | 212 | [Thanh Tran](https://github.com/trongthanh) <sub>&#64;trongthanh</sub> | **191** | 106 | <sub>Ho Chi Minh city, Vietnam</sub> |
 | 213 | [Tai Do](https://github.com/dntai) <sub>&#64;dntai</sub> | **189** | 388 | <sub>Saigon University, Vietnam</sub> |
 | 214 | [Le Van Hoang](https://github.com/hoang8f) <sub>&#64;hoang8f</sub> | **188** | 54 | <sub>Hà Nội</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

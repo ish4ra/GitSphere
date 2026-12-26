@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/yezz123"><img src="https://avatars.githubusercontent.com/u/52716203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yezz123"><b>Yasser Tahiri</b></a><br><sub>&#64;yezz123</sub></td>
-<td align="right"><b>918</b></td>
+<td align="right"><b>919</b></td>
 <td align="right">53</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -773,8 +773,8 @@
 | 139 | [Ayoub Bellaoui](https://github.com/AyoubBellaoui) <sub>&#64;AyoubBellaoui</sub> | **205** | 31 | <sub>Casablanca</sub> |
 | 140 | [Amine Rachidi](https://github.com/sullivanolivia) <sub>&#64;sullivanolivia</sub> | **205** | 31 | <sub>Casablanca, Morocco</sub> |
 | 141 | [Abdelmawla Fellani](https://github.com/AbdelmawlaFellani) <sub>&#64;AbdelmawlaFellani</sub> | **202** | 31 | <sub>Morocco</sub> |
-| 142 | [Omar MHAIMDAT](https://github.com/omarmhaimdat) <sub>&#64;omarmhaimdat</sub> | **201** | 68 | <sub>Morocco</sub> |
-| 143 | [Anas Magane](https://github.com/Anas-Magane) <sub>&#64;Anas-Magane</sub> | **200** | 27 | <sub>Morocco, Fez.</sub> |
+| 142 | [Anas Magane](https://github.com/Anas-Magane) <sub>&#64;Anas-Magane</sub> | **200** | 27 | <sub>Morocco, Fez.</sub> |
+| 143 | [Omar MHAIMDAT](https://github.com/omarmhaimdat) <sub>&#64;omarmhaimdat</sub> | **198** | 68 | <sub>Morocco</sub> |
 | 144 | [Anir Bellahcen](https://github.com/memis-narif) <sub>&#64;memis-narif</sub> | **198** | 10 | <sub>AL hoceima, Rif, Northern Moroc…</sub> |
 | 145 | [2nani](https://github.com/ET-TOUNANI) <sub>&#64;ET-TOUNANI</sub> | **197** | 66 | <sub>Casablanca</sub> |
 | 146 | [Ahmed Yakoubi](https://github.com/YKO-01) <sub>&#64;YKO-01</sub> | **196** | 34 | <sub>Morocco</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,453 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

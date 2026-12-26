@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">92</td>
 <td><sub>DR CONGO</sub></td>
 </tr>
@@ -1527,15 +1527,15 @@
 | 869 | [Médard Kongolo](https://github.com/MrdKongolo) <sub>&#64;MrdKongolo</sub> | **1** | 24 | <sub>Lubumbashi, DRC</sub> |
 | 870 | [Nathan](https://github.com/Nathan-Sasa) <sub>&#64;Nathan-Sasa</sub> | **1** | 24 | <sub>Kinshasa</sub> |
 | 871 | [Mireb commercial](https://github.com/franklin-mireb) <sub>&#64;franklin-mireb</sub> | **1** | 23 | <sub>Kinshasa</sub> |
-| 872 | [emmanuel badibanga](https://github.com/leprodigeEmmabdb) <sub>&#64;leprodigeEmmabdb</sub> | **1** | 23 | <sub>drc</sub> |
-| 873 | [Martin Bitha](https://github.com/martinbitha5) <sub>&#64;martinbitha5</sub> | **1** | 22 | <sub>Kinshasa</sub> |
-| 874 | [Moustapha Mukwini](https://github.com/Moustapha530) <sub>&#64;Moustapha530</sub> | **1** | 22 | <sub>Kinshasa</sub> |
-| 875 | [Stanislas Mumbere](https://github.com/mumberestanny-eng) <sub>&#64;mumberestanny-eng</sub> | **1** | 22 | <sub>Goma, North-Kivu</sub> |
-| 876 | [#lamus](https://github.com/musombokelwa) <sub>&#64;musombokelwa</sub> | **1** | 21 | <sub>lubumbashi</sub> |
-| 877 | [Shekina banza](https://github.com/ShekinaBanza) <sub>&#64;ShekinaBanza</sub> | **1** | 21 | <sub>Lubumbashi</sub> |
-| 878 | [TSHIANGALA Mardochée](https://github.com/TheRealLionn) <sub>&#64;TheRealLionn</sub> | **1** | 21 | <sub>lubumbashi</sub> |
-| 879 | [Dorcas Nehema](https://github.com/Doecas) <sub>&#64;Doecas</sub> | **1** | 20 | <sub>kinshasa</sub> |
-| 880 | [Israel ILUNGA](https://github.com/israelilunga) <sub>&#64;israelilunga</sub> | **1** | 20 | <sub>Kinshasa, UNIKIN</sub> |
+| 872 | [Israel ILUNGA](https://github.com/israelilunga) <sub>&#64;israelilunga</sub> | **1** | 23 | <sub>Kinshasa, UNIKIN</sub> |
+| 873 | [emmanuel badibanga](https://github.com/leprodigeEmmabdb) <sub>&#64;leprodigeEmmabdb</sub> | **1** | 23 | <sub>drc</sub> |
+| 874 | [Martin Bitha](https://github.com/martinbitha5) <sub>&#64;martinbitha5</sub> | **1** | 22 | <sub>Kinshasa</sub> |
+| 875 | [Moustapha Mukwini](https://github.com/Moustapha530) <sub>&#64;Moustapha530</sub> | **1** | 22 | <sub>Kinshasa</sub> |
+| 876 | [Stanislas Mumbere](https://github.com/mumberestanny-eng) <sub>&#64;mumberestanny-eng</sub> | **1** | 22 | <sub>Goma, North-Kivu</sub> |
+| 877 | [#lamus](https://github.com/musombokelwa) <sub>&#64;musombokelwa</sub> | **1** | 21 | <sub>lubumbashi</sub> |
+| 878 | [Shekina banza](https://github.com/ShekinaBanza) <sub>&#64;ShekinaBanza</sub> | **1** | 21 | <sub>Lubumbashi</sub> |
+| 879 | [TSHIANGALA Mardochée](https://github.com/TheRealLionn) <sub>&#64;TheRealLionn</sub> | **1** | 21 | <sub>lubumbashi</sub> |
+| 880 | [Dorcas Nehema](https://github.com/Doecas) <sub>&#64;Doecas</sub> | **1** | 20 | <sub>kinshasa</sub> |
 | 881 | [Jessy Kalanga](https://github.com/jess-tech-dev) <sub>&#64;jess-tech-dev</sub> | **1** | 20 | <sub>🇨🇩 Kinshasa, Democratic Repub…</sub> |
 | 882 | [KABU DIA NZAMBI DON](https://github.com/Don-kabu) <sub>&#64;Don-kabu</sub> | **1** | 19 | <sub>kinshasa</sub> |
 | 883 | [David lusenge](https://github.com/Dav3333333) <sub>&#64;Dav3333333</sub> | **1** | 18 | <sub>BENI DRC</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,844 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,836 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

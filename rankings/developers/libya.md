@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
 
 </div>
 
@@ -1262,11 +1262,11 @@
 | 612 | [sir.sv7](https://github.com/sir-sv7) <sub>&#64;sir-sv7</sub> | **1** | 12 | <sub>Libya</sub> |
 | 613 | [Almonther&#95;altumi](https://github.com/almonther-altumi) <sub>&#64;almonther-altumi</sub> | **1** | 11 | <sub>Libya</sub> |
 | 614 | [shimboo](https://github.com/shimboo) <sub>&#64;shimboo</sub> | **1** | 11 | <sub>Libya</sub> |
-| 615 | [moh-SBETA](https://github.com/moh-sbeta) <sub>&#64;moh-sbeta</sub> | **1** | 10 | <sub>Tripoli Libya</sub> |
-| 616 | [abdullahalhmali](https://github.com/abdoalhmali) <sub>&#64;abdoalhmali</sub> | **1** | 9 | <sub>libya</sub> |
-| 617 | [Ahmed Alghazali](https://github.com/ahmed-alghazali) <sub>&#64;ahmed-alghazali</sub> | **1** | 9 | <sub>Libya</sub> |
-| 618 | [Ali kablan](https://github.com/Ali-kablan) <sub>&#64;Ali-kablan</sub> | **1** | 9 | <sub>libya</sub> |
-| 619 | [Haytham Yousuf](https://github.com/engerberlond-art) <sub>&#64;engerberlond-art</sub> | **1** | 9 | <sub>Tripoli, libya (remote)</sub> |
+| 615 | [Haytham Yousuf](https://github.com/engerberlond-art) <sub>&#64;engerberlond-art</sub> | **1** | 10 | <sub>Tripoli, libya (remote)</sub> |
+| 616 | [moh-SBETA](https://github.com/moh-sbeta) <sub>&#64;moh-sbeta</sub> | **1** | 10 | <sub>Tripoli Libya</sub> |
+| 617 | [abdullahalhmali](https://github.com/abdoalhmali) <sub>&#64;abdoalhmali</sub> | **1** | 9 | <sub>libya</sub> |
+| 618 | [Ahmed Alghazali](https://github.com/ahmed-alghazali) <sub>&#64;ahmed-alghazali</sub> | **1** | 9 | <sub>Libya</sub> |
+| 619 | [Ali kablan](https://github.com/Ali-kablan) <sub>&#64;Ali-kablan</sub> | **1** | 9 | <sub>libya</sub> |
 | 620 | [Abdulwahhab O.Bukamar](https://github.com/w1ty) <sub>&#64;w1ty</sub> | **1** | 9 | <sub>Libya</sub> |
 | 621 | [Saad hmad hmad gshgsh](https://github.com/hmads5843-debug) <sub>&#64;hmads5843-debug</sub> | **1** | 8 | <sub>🇱🇾 ليبيا</sub> |
 | 622 | [Ahmed Ben Mansur](https://github.com/ixmnsr) <sub>&#64;ixmnsr</sub> | **1** | 8 | <sub>Libya, Tripoli</sub> |

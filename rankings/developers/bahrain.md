@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
 
 </div>
 
@@ -1081,15 +1081,15 @@
 | 439 | [Muhammad Ramzan](https://github.com/arbabmuhammadramzandev) <sub>&#64;arbabmuhammadramzandev</sub> | **2** | 8 | <sub>Bahrain</sub> |
 | 440 | [Fatema-J](https://github.com/Fatema-J) <sub>&#64;Fatema-J</sub> | **2** | 8 | <sub>Bahrain</sub> |
 | 441 | [Hussain Mubarak](https://github.com/HussainMubarak24) <sub>&#64;HussainMubarak24</sub> | **2** | 8 | <sub>Bahrain</sub> |
-| 442 | [Eng.Walaa](https://github.com/Walaa2S) <sub>&#64;Walaa2S</sub> | **2** | 8 | <sub>Bahrain</sub> |
-| 443 | [Abbas Azhar Al Abdulwahab](https://github.com/6wgu) <sub>&#64;6wgu</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 444 | [Eng. Abdulla Sabt](https://github.com/abod323) <sub>&#64;abod323</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 445 | [Anusree K S](https://github.com/AnusreeKS) <sub>&#64;AnusreeKS</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 446 | [Code Experts](https://github.com/CodeExperts973) <sub>&#64;CodeExperts973</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 447 | [Daen Antule](https://github.com/daenawesome) <sub>&#64;daenawesome</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 448 | [Madhan](https://github.com/madhusaran) <sub>&#64;madhusaran</sub> | **2** | 7 | <sub>Bahrain</sub> |
-| 449 | [Mahmood Sharif](https://github.com/Mahmood-Sharif) <sub>&#64;Mahmood-Sharif</sub> | **2** | 7 | <sub>Manama, Bahrain</sub> |
-| 450 | [Yaseen A. Naser](https://github.com/Rajallah) <sub>&#64;Rajallah</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 442 | [Yaseen A. Naser](https://github.com/Rajallah) <sub>&#64;Rajallah</sub> | **2** | 8 | <sub>Bahrain</sub> |
+| 443 | [Eng.Walaa](https://github.com/Walaa2S) <sub>&#64;Walaa2S</sub> | **2** | 8 | <sub>Bahrain</sub> |
+| 444 | [Abbas Azhar Al Abdulwahab](https://github.com/6wgu) <sub>&#64;6wgu</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 445 | [Eng. Abdulla Sabt](https://github.com/abod323) <sub>&#64;abod323</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 446 | [Anusree K S](https://github.com/AnusreeKS) <sub>&#64;AnusreeKS</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 447 | [Code Experts](https://github.com/CodeExperts973) <sub>&#64;CodeExperts973</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 448 | [Daen Antule](https://github.com/daenawesome) <sub>&#64;daenawesome</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 449 | [Madhan](https://github.com/madhusaran) <sub>&#64;madhusaran</sub> | **2** | 7 | <sub>Bahrain</sub> |
+| 450 | [Mahmood Sharif](https://github.com/Mahmood-Sharif) <sub>&#64;Mahmood-Sharif</sub> | **2** | 7 | <sub>Manama, Bahrain</sub> |
 | 451 | [Rusty Rojo](https://github.com/rustywebguy) <sub>&#64;rustywebguy</sub> | **2** | 7 | <sub>Bahrain</sub> |
 | 452 | [Salman](https://github.com/salman2k5) <sub>&#64;salman2k5</sub> | **2** | 7 | <sub>Bahrain</sub> |
 | 453 | [Ajit Abraham](https://github.com/Ajitweb) <sub>&#64;Ajitweb</sub> | **2** | 6 | <sub>Kingdom of Bahrain</sub> |

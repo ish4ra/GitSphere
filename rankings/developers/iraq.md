@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
 
 </div>
 
@@ -1634,7 +1634,7 @@
 | 976 | [Mohammed Taqi Hussein Abbas](https://github.com/mhmdTaqi-code) <sub>&#64;mhmdTaqi-code</sub> | **6** | 32 | <sub>iraq baghdad</sub> |
 | 977 | [Thoalfeqar Gata](https://github.com/Thoalfeqar-gata) <sub>&#64;Thoalfeqar-gata</sub> | **6** | 30 | <sub>Iraq</sub> |
 | 978 | [Hussein Ali Jaseb](https://github.com/xdc7-css) <sub>&#64;xdc7-css</sub> | **6** | 30 | <sub>iraq</sub> |
-| 979 | [Akar Jaza](https://github.com/akar-jaza) <sub>&#64;akar-jaza</sub> | **6** | 28 | <sub>Iraq</sub> |
+| 979 | [Akar Jaza](https://github.com/akar-jaza) <sub>&#64;akar-jaza</sub> | **6** | 28 | <sub>Sulaymaniyah, Iraq</sub> |
 | 980 | [Abdulrahman Ghazi](https://github.com/ipys) <sub>&#64;ipys</sub> | **6** | 25 | <sub>Iraq,Mosul</sub> |
 | 981 | [Optimus](https://github.com/lordm121) <sub>&#64;lordm121</sub> | **6** | 25 | <sub>iraq/kurdistan</sub> |
 | 982 | [Dv : sajad bahaa](https://github.com/sajadbahaa) <sub>&#64;sajadbahaa</sub> | **6** | 24 | <sub>Iraq,Baghdad</sub> |
@@ -1669,7 +1669,7 @@
 | Baghdad | 159 | ████████ | #1 <a href="https://github.com/Aziz-AXG">&#64;Aziz-AXG</a> |
 | Erbil | 106 | █████▍ | #19 <a href="https://github.com/ShahramShakiba">&#64;ShahramShakiba</a> |
 | Iraq - Baghdad | 15 | ▊ | #31 <a href="https://github.com/Asiasama710">&#64;Asiasama710</a> |
-| Sulaymaniyah | 14 | ▊ | #32 <a href="https://github.com/broosk1993">&#64;broosk1993</a> |
+| Sulaymaniyah | 15 | ▊ | #32 <a href="https://github.com/broosk1993">&#64;broosk1993</a> |
 | Iraq-Baghdad | 11 | ▌ | #2 <a href="https://github.com/sajjad-salam">&#64;sajjad-salam</a> |
 | Mosul | 9 | ▌ | #42 <a href="https://github.com/devfalah">&#64;devfalah</a> |
 | Iraq Baghdad | 7 | ▍ | #40 <a href="https://github.com/falahgs">&#64;falahgs</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,334 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,325 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 18 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

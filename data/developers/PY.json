@@ -5,7 +5,7 @@
 "country": {"code":"PY","name":"Paraguay","slug":"paraguay"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":1749,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":97,"terms":113,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":1741,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":100,"terms":113,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIwMTEw","login":"matiasinsaurralde","name":"Matías Insaurralde","url":"https://github.com/matiasinsaurralde","avatarUrl":"https://avatars.githubusercontent.com/u/20110?s=80&v=4","followers":2062,"publicRepos":458,"location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"MDQ6VXNlcjI0NDM5Nzg3","login":"PavelDoGreat","name":"Pavel Dobryakov","url":"https://github.com/PavelDoGreat","avatarUrl":"https://avatars.githubusercontent.com/u/24439787?s=80&v=4","followers":1375,"publicRepos":5,"location":"Cosmos","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMxMzUyMTc2","login":"rodney-estigarribia","name":"Rodney Estigarribia","url":"https://github.com/rodney-estigarribia","avatarUrl":"https://avatars.githubusercontent.com/u/31352176?s=80&v=4","followers":5,"publicRepos":4,"location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjU1MzAxODIx","login":"fabiancardozo99","name":"Fabian Cardozo","url":"https://github.com/fabiancardozo99","avatarUrl":"https://avatars.githubusercontent.com/u/55301821?s=80&v=4","followers":5,"publicRepos":3,"location":"Asunción, Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "e11f202906672a69",
-"updatedAt": "2026-12-25T23:28:46.225Z",
+"contentHash": "9a5e9613eb725121",
+"updatedAt": "2026-12-26T00:07:05.387Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-25T23:28:46.225Z"
+"generatedAt": "2026-12-26T00:07:05.387Z"
 }

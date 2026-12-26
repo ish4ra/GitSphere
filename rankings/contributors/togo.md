@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>853</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;108k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>853</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;109k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
 
 </div>
 
@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/divtona"><img src="https://avatars.githubusercontent.com/u/166262591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divtona"><b>Divin AGBENOHEVI</b></a><br><sub>&#64;divtona · 0 followers</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">457</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/ndimorle"><img src="https://avatars.githubusercontent.com/u/76732415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndimorle"><b>N&#39;di Morlé Koudeka</b></a><br><sub>&#64;ndimorle · 1 followers</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">453</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/paka-ops"><img src="https://avatars.githubusercontent.com/u/195327195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paka-ops"><b>Essosolim Joël PAKA</b></a><br><sub>&#64;paka-ops · 0 followers</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">401</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/DATAGNIKAN"><img src="https://avatars.githubusercontent.com/u/37832556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DATAGNIKAN"><b>DATAGNI K. Armand Noël</b></a><br><sub>&#64;DATAGNIKAN · 6 followers</sub></td>
 <td align="right"><b>446</b></td>
 <td align="right">435</td>
@@ -394,56 +403,47 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><a href="https://github.com/Tanguy-coder"><img src="https://avatars.githubusercontent.com/u/58363906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tanguy-coder"><b>TanguyDev</b></a><br><sub>&#64;Tanguy-coder · 2 followers</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">390</td>
-<td align="right">23</td>
+<td align="right">43</td>
+<td><a href="https://github.com/Alfred-bit-co"><img src="https://avatars.githubusercontent.com/u/203364491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfred-bit-co"><b>Alfred</b></a><br><sub>&#64;Alfred-bit-co · 8 followers</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">328</td>
+<td align="right">81</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">10</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Modsontech45"><img src="https://avatars.githubusercontent.com/u/131668620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Modsontech45"><b>Modson Tande</b></a><br><sub>&#64;Modsontech45 · 6 followers</sub></td>
-<td align="right"><b>428</b></td>
-<td align="right">400</td>
+<td align="right"><b>431</b></td>
+<td align="right">403</td>
 <td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><a href="https://github.com/divtona"><img src="https://avatars.githubusercontent.com/u/166262591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divtona"><b>Divin AGBENOHEVI</b></a><br><sub>&#64;divtona · 0 followers</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">417</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">45</td>
-<td><a href="https://github.com/mbairamadjialfred0712-td"><img src="https://avatars.githubusercontent.com/u/266805532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbairamadjialfred0712-td"><b>mbairamadjialfred0712-td</b></a><br><sub>&#64;mbairamadjialfred0712-td · 0 followers</sub></td>
-<td align="right"><b>410</b></td>
-<td align="right">403</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Tanguy-coder"><img src="https://avatars.githubusercontent.com/u/58363906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tanguy-coder"><b>TanguyDev</b></a><br><sub>&#64;Tanguy-coder · 2 followers</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">381</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Alfred-bit-co"><img src="https://avatars.githubusercontent.com/u/203364491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfred-bit-co"><b>Alfred</b></a><br><sub>&#64;Alfred-bit-co · 8 followers</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">313</td>
-<td align="right">75</td>
+<td><a href="https://github.com/flex68016-del"><img src="https://avatars.githubusercontent.com/u/278218832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flex68016-del"><b>Duah Prince Yao AMANKWAAH</b></a><br><sub>&#64;flex68016-del · 3 followers</sub></td>
+<td align="right"><b>418</b></td>
+<td align="right">374</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/flex68016-del"><img src="https://avatars.githubusercontent.com/u/278218832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flex68016-del"><b>Duah Prince Yao AMANKWAAH</b></a><br><sub>&#64;flex68016-del · 3 followers</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">355</td>
-<td align="right">1</td>
+<td><a href="https://github.com/mbairamadjialfred0712-td"><img src="https://avatars.githubusercontent.com/u/266805532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbairamadjialfred0712-td"><b>mbairamadjialfred0712-td</b></a><br><sub>&#64;mbairamadjialfred0712-td · 0 followers</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">403</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/yannick-maya"><img src="https://avatars.githubusercontent.com/u/138124217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yannick-maya"><b>YannickMaya</b></a><br><sub>&#64;yannick-maya · 1 followers</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">365</td>
+<td align="right"><b>388</b></td>
+<td align="right">371</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -503,15 +503,6 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Ada-style"><img src="https://avatars.githubusercontent.com/u/243527377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ada-style"><b>Prunelle ADOSSI</b></a><br><sub>&#64;Ada-style · 3 followers</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">353</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/Koj-Kyo"><img src="https://avatars.githubusercontent.com/u/122357318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koj-Kyo"><b>Koj-Kyo</b></a><br><sub>&#64;Koj-Kyo · 65 followers</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">357</td>
@@ -520,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Josiskino"><img src="https://avatars.githubusercontent.com/u/40522472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josiskino"><b>Josué Marcus LASSEY-ASSIAKOLEY</b></a><br><sub>&#64;Josiskino · 1 followers</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">330</td>
@@ -529,11 +520,20 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/elomAglan"><img src="https://avatars.githubusercontent.com/u/156069899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elomAglan"><b>elom aglan</b></a><br><sub>&#64;elomAglan · 3 followers</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">350</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/Ada-style"><img src="https://avatars.githubusercontent.com/u/243527377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ada-style"><b>Prunelle ADOSSI</b></a><br><sub>&#64;Ada-style · 3 followers</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">339</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/BoazAK"><img src="https://avatars.githubusercontent.com/u/39335283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoazAK"><b>Boaz Kodjo BoazAK</b></a><br><sub>&#64;BoazAK · 17 followers</sub></td>
+<td><a href="https://github.com/BoazAK"><img src="https://avatars.githubusercontent.com/u/39335283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoazAK"><b>Boaz Kodjo BoazAK</b></a><br><sub>&#64;BoazAK · 18 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">260</td>
 <td align="right">1</td>

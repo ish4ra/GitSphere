@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,115 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 57 of 171 in round 1.
+- Organizations are excluded. 2,116 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 60 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

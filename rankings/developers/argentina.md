@@ -845,10 +845,10 @@
 | 211 | [PH Reda](https://github.com/phreda4) <sub>&#64;phreda4</sub> | **199** | 24 | <sub>Argentina</sub> |
 | 212 | [Agustín Bergé](https://github.com/K-ballo) <sub>&#64;K-ballo</sub> | **199** | 13 | <sub>Bahía Blanca, Argentina</sub> |
 | 213 | [Damián Suárez](https://github.com/retrofox) <sub>&#64;retrofox</sub> | **197** | 83 | <sub>Centenario, Neuquen, Argentina</sub> |
-| 214 | [Jeremías](https://github.com/JerePrograma) <sub>&#64;JerePrograma</sub> | **196** | 59 | <sub>Argentina</sub> |
-| 215 | [Valentin Barco](https://github.com/ValentinBarco) <sub>&#64;ValentinBarco</sub> | **196** | 14 | <sub>Argentina, Buenos Aires</sub> |
-| 216 | [UTN-FRA. Tecnicaturas en programación](https://github.com/tecnicaturasutnfra) <sub>&#64;tecnicaturasutnfra</sub> | **196** | 2 | <sub>Argentina</sub> |
-| 217 | [David Toledo](https://github.com/DT1010) <sub>&#64;DT1010</sub> | **196** | 0 | <sub>Argentina</sub> |
+| 214 | [David Toledo](https://github.com/DT1010) <sub>&#64;DT1010</sub> | **197** | 0 | <sub>Argentina</sub> |
+| 215 | [Jeremías](https://github.com/JerePrograma) <sub>&#64;JerePrograma</sub> | **196** | 59 | <sub>Argentina</sub> |
+| 216 | [Valentin Barco](https://github.com/ValentinBarco) <sub>&#64;ValentinBarco</sub> | **196** | 14 | <sub>Argentina, Buenos Aires</sub> |
+| 217 | [UTN-FRA. Tecnicaturas en programación](https://github.com/tecnicaturasutnfra) <sub>&#64;tecnicaturasutnfra</sub> | **196** | 2 | <sub>Argentina</sub> |
 | 218 | [Alejandro Gonzalo Vera](https://github.com/AlexielArdilla) <sub>&#64;AlexielArdilla</sub> | **195** | 31 | <sub>Argentina</sub> |
 | 219 | [Johanna Palo](https://github.com/JoaPaloBael) <sub>&#64;JoaPaloBael</sub> | **194** | 10 | <sub>Argentina</sub> |
 | 220 | [Ivan Litteri](https://github.com/ilitteri) <sub>&#64;ilitteri</sub> | **193** | 41 | <sub>Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

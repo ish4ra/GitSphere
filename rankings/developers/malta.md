@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
 
 </div>
 
@@ -780,12 +780,12 @@
 | 146 | [Kyle Pullicino](https://github.com/KPull) <sub>&#64;KPull</sub> | **22** | 25 | <sub>Malta</sub> |
 | 147 | [Sandor](https://github.com/sandorTuranszky) <sub>&#64;sandorTuranszky</sub> | **22** | 21 | <sub>Malta</sub> |
 | 148 | [Andreas Schroth](https://github.com/andreasschroth) <sub>&#64;andreasschroth</sub> | **22** | 17 | <sub>St. Julians, Malta</sub> |
-| 149 | [Zaqueu Santos](https://github.com/ZaqueuLima3) <sub>&#64;ZaqueuLima3</sub> | **22** | 11 | <sub>Malta</sub> |
-| 150 | [Eren Yay](https://github.com/ErenYay) <sub>&#64;ErenYay</sub> | **22** | 2 | <sub>Malta</sub> |
-| 151 | [Jonathan Mifsud](https://github.com/jonmifsud) <sub>&#64;jonmifsud</sub> | **21** | 61 | <sub>Malta</sub> |
-| 152 | [Clément Guerin](https://github.com/ClementGuerin) <sub>&#64;ClementGuerin</sub> | **21** | 58 | <sub>Malta</sub> |
-| 153 | [Heini-Maria Kotipelto](https://github.com/Heini-Maria) <sub>&#64;Heini-Maria</sub> | **21** | 24 | <sub>Malta</sub> |
-| 154 | [Matthew Nessworthy](https://github.com/matthewnessworthy) <sub>&#64;matthewnessworthy</sub> | **21** | 11 | <sub>Gozo, Malta</sub> |
+| 149 | [Eren Yay](https://github.com/ErenYay) <sub>&#64;ErenYay</sub> | **22** | 2 | <sub>Malta</sub> |
+| 150 | [Jonathan Mifsud](https://github.com/jonmifsud) <sub>&#64;jonmifsud</sub> | **21** | 61 | <sub>Malta</sub> |
+| 151 | [Clément Guerin](https://github.com/ClementGuerin) <sub>&#64;ClementGuerin</sub> | **21** | 58 | <sub>Malta</sub> |
+| 152 | [Heini-Maria Kotipelto](https://github.com/Heini-Maria) <sub>&#64;Heini-Maria</sub> | **21** | 24 | <sub>Malta</sub> |
+| 153 | [Matthew Nessworthy](https://github.com/matthewnessworthy) <sub>&#64;matthewnessworthy</sub> | **21** | 11 | <sub>Gozo, Malta</sub> |
+| 154 | [Zaqueu Santos](https://github.com/ZaqueuLima3) <sub>&#64;ZaqueuLima3</sub> | **21** | 11 | <sub>Malta</sub> |
 | 155 | [Gianmarco Alberti](https://github.com/gianmarcoalberti) <sub>&#64;gianmarcoalberti</sub> | **21** | 9 | <sub>Malta</sub> |
 | 156 | [A.Onur Özcan](https://github.com/aonurozcan) <sub>&#64;aonurozcan</sub> | **21** | 8 | <sub>Malta</sub> |
 | 157 | [Esra A.](https://github.com/esraspages) <sub>&#64;esraspages</sub> | **21** | 6 | <sub>Malta</sub> |
@@ -1670,7 +1670,7 @@
 | Valletta | 12 | ██████ | #111 <a href="https://github.com/Alain-Bearez">&#64;Alain-Bearez</a> |
 | Msida | 8 | ████ | #32 <a href="https://github.com/osuobiem">&#64;osuobiem</a> |
 | Naxxar | 5 | ██▌ | #177 <a href="https://github.com/ranareehanaslam">&#64;ranareehanaslam</a> |
-| Gozo | 4 | ██ | #154 <a href="https://github.com/matthewnessworthy">&#64;matthewnessworthy</a> |
+| Gozo | 4 | ██ | #153 <a href="https://github.com/matthewnessworthy">&#64;matthewnessworthy</a> |
 | Malte | 4 | ██ | #276 <a href="https://github.com/mohamedhabibchallouf">&#64;mohamedhabibchallouf</a> |
 | Luqa | 3 | █▌ | #12 <a href="https://github.com/jirevwe">&#64;jirevwe</a> |
 | Pieta | 3 | █▌ | #27 <a href="https://github.com/cybernerdie">&#64;cybernerdie</a> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,636 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,628 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":13,"candidates":1920,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":78,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":13,"candidates":1911,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":78,"terms":185,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCPnO1Q","login":"martian56","name":"Martian","url":"https://github.com/martian56","avatarUrl":"https://avatars.githubusercontent.com/u/150589141?s=80&v=4","followers":2083,"publicRepos":134,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDOBa49Gg","login":"eldarlrd","name":"Eldar Paşazadə","url":"https://github.com/eldarlrd","avatarUrl":"https://avatars.githubusercontent.com/u/95304986?s=80&v=4","followers":1197,"publicRepos":25,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg0NjgxNjc3","login":"MammadovKamran","name":"Kamran Mammadov","url":"https://github.com/MammadovKamran","avatarUrl":"https://avatars.githubusercontent.com/u/84681677?s=80&v=4","followers":13,"publicRepos":51,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"U_kgDOBeuz3g","login":"abdbyrmv","name":"Abdullah Bayramov","url":"https://github.com/abdbyrmv","avatarUrl":"https://avatars.githubusercontent.com/u/99333086?s=80&v=4","followers":13,"publicRepos":50,"location":"Sumqayit, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "27f6b738b0e63a6d",
-"updatedAt": "2026-12-25T23:28:46.225Z",
+"contentHash": "4ba46e35543b5c58",
+"updatedAt": "2026-12-26T00:07:05.387Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-25T23:28:46.225Z"
+"generatedAt": "2026-12-26T00:07:05.387Z"
 }

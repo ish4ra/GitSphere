@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CR.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,671</b></td>
+<td align="right"><b>15,670</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -856,7 +856,7 @@
 | 222 | [Sergio Morales Esquivel](https://github.com/Fireblend) <sub>&#64;Fireblend</sub> | **25** | 37 | <sub>San Jose, Costa Rica</sub> |
 | 223 | [Harold Bernethe Soto González](https://github.com/bernethe) <sub>&#64;bernethe</sub> | **25** | 36 | <sub>Costa Rica</sub> |
 | 224 | [Julio Guerra](https://github.com/JulioWar) <sub>&#64;JulioWar</sub> | **25** | 32 | <sub>Costa Rica</sub> |
-| 225 | [Stefano Gerli](https://github.com/sGerli) <sub>&#64;sGerli</sub> | **25** | 23 | <sub>San Jose, Costa Rica</sub> |
+| 225 | [Stefano Gerli](https://github.com/sGerli) <sub>&#64;sGerli</sub> | **25** | 24 | <sub>San Jose, Costa Rica</sub> |
 | 226 | [Josué Azofeifa](https://github.com/josueazc) <sub>&#64;josueazc</sub> | **25** | 21 | <sub>San José, Costa Rica</sub> |
 | 227 | [Roy Rivera](https://github.com/royriver23) <sub>&#64;royriver23</sub> | **25** | 21 | <sub>San José, Costa Rica</sub> |
 | 228 | [Jose Rodolfo](https://github.com/Zenidog8) <sub>&#64;Zenidog8</sub> | **25** | 8 | <sub>Alajuela, Costa Rica</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

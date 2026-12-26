@@ -5,7 +5,7 @@
 "country": {"code":"SY","name":"Syria","slug":"syria"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":2069,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":66,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":2061,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":69,"terms":136,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBsjJDA","login":"meory101","name":"Nour Othman","url":"https://github.com/meory101","avatarUrl":"https://avatars.githubusercontent.com/u/113821964?s=80&v=4","followers":733,"publicRepos":49,"location":"Damascus Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDODkIebg","login":"jamilhelal37","name":"Jamil Helal","url":"https://github.com/jamilhelal37","avatarUrl":"https://avatars.githubusercontent.com/u/239214190?s=80&v=4","followers":375,"publicRepos":8,"location":"SYRIA - ALEPPO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -15,7 +15,7 @@
   {"rank":6,"id":"U_kgDOCVwrJQ","login":"Loay-zeid","name":"Loay zeid","url":"https://github.com/Loay-zeid","avatarUrl":"https://avatars.githubusercontent.com/u/157035301?s=80&v=4","followers":283,"publicRepos":16,"location":"Aleppo","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-25"},
   {"rank":7,"id":"MDQ6VXNlcjQ2MTYwNzI3","login":"firasuke","name":"Firas Khana","url":"https://github.com/firasuke","avatarUrl":"https://avatars.githubusercontent.com/u/46160727?s=80&v=4","followers":223,"publicRepos":65,"location":"Aleppo, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":8,"id":"U_kgDOB_OhUQ","login":"milad1450","name":"milad","url":"https://github.com/milad1450","avatarUrl":"https://avatars.githubusercontent.com/u/133407057?s=80&v=4","followers":220,"publicRepos":450,"location":"ghasam","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
-  {"rank":9,"id":"U_kgDOBodDgQ","login":"nawrzqal","name":"nawrz qal","url":"https://github.com/nawrzqal","avatarUrl":"https://avatars.githubusercontent.com/u/109527937?s=80&v=4","followers":197,"publicRepos":19,"location":"syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":9,"id":"U_kgDOBodDgQ","login":"nawrzqal","name":"nawrz qal","url":"https://github.com/nawrzqal","avatarUrl":"https://avatars.githubusercontent.com/u/109527937?s=80&v=4","followers":196,"publicRepos":19,"location":"syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":10,"id":"U_kgDOCVU4kQ","login":"hassansaker","name":null,"url":"https://github.com/hassansaker","avatarUrl":"https://avatars.githubusercontent.com/u/156579985?s=80&v=4","followers":184,"publicRepos":27,"location":"Damascus","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-25"},
   {"rank":11,"id":"MDQ6VXNlcjEwMTI2NTcx","login":"fahadlilgar","name":"fahadlilgar","url":"https://github.com/fahadlilgar","avatarUrl":"https://avatars.githubusercontent.com/u/10126571?s=80&v=4","followers":179,"publicRepos":28,"location":"QRT","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":12,"id":"U_kgDOBun1Mw","login":"simabilony","name":"Sima Bilony","url":"https://github.com/simabilony","avatarUrl":"https://avatars.githubusercontent.com/u/115995955?s=80&v=4","followers":168,"publicRepos":45,"location":"Syria/Aleppo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -92,7 +92,7 @@
   {"rank":83,"id":"U_kgDOBzsaoQ","login":"GitGud-f","name":"Mayas Al Khateeb","url":"https://github.com/GitGud-f","avatarUrl":"https://avatars.githubusercontent.com/u/121313953?s=80&v=4","followers":28,"publicRepos":18,"location":"Syria, Damascus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":84,"id":"U_kgDOCal1WQ","login":"MohamedQatish","name":"Mohamed Qatish","url":"https://github.com/MohamedQatish","avatarUrl":"https://avatars.githubusercontent.com/u/162100569?s=80&v=4","followers":28,"publicRepos":14,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":85,"id":"U_kgDOCBHPoQ","login":"Mustafa-Bleidi","name":"Mustafa Bleidi","url":"https://github.com/Mustafa-Bleidi","avatarUrl":"https://avatars.githubusercontent.com/u/135384993?s=80&v=4","followers":28,"publicRepos":9,"location":"Damascus, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
-  {"rank":86,"id":"MDQ6VXNlcjgwMjAxNzg5","login":"MahmoudMiehob","name":"Mahmoud Miehob","url":"https://github.com/MahmoudMiehob","avatarUrl":"https://avatars.githubusercontent.com/u/80201789?s=80&v=4","followers":27,"publicRepos":19,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
+  {"rank":86,"id":"MDQ6VXNlcjgwMjAxNzg5","login":"MahmoudMiehob","name":"Mahmoud Miehob","url":"https://github.com/MahmoudMiehob","avatarUrl":"https://avatars.githubusercontent.com/u/80201789?s=80&v=4","followers":27,"publicRepos":19,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":87,"id":"U_kgDOEM5Mfw","login":"AdnanAlkrde","name":"Adnan Alkurdi","url":"https://github.com/AdnanAlkrde","avatarUrl":"https://avatars.githubusercontent.com/u/281955455?s=80&v=4","followers":27,"publicRepos":11,"location":"Damascus","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
   {"rank":88,"id":"MDQ6VXNlcjQyODY3NTU1","login":"wesam-alsohle","name":"Wesam Alsohle","url":"https://github.com/wesam-alsohle","avatarUrl":"https://avatars.githubusercontent.com/u/42867555?s=80&v=4","followers":27,"publicRepos":11,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":89,"id":"MDQ6VXNlcjc1MjA3NDg5","login":"muawiya98","name":"Muawiya Hussein Aldanaf","url":"https://github.com/muawiya98","avatarUrl":"https://avatars.githubusercontent.com/u/75207489?s=80&v=4","followers":26,"publicRepos":55,"location":"Damascus, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCLWU2Q","login":"r1356-w","name":"Rand Oraij","url":"https://github.com/r1356-w","avatarUrl":"https://avatars.githubusercontent.com/u/146117849?s=80&v=4","followers":2,"publicRepos":16,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjc3MTk0MDQx","login":"abbas-al-turkmani","name":"abbas al-turkmani","url":"https://github.com/abbas-al-turkmani","avatarUrl":"https://avatars.githubusercontent.com/u/77194041?s=80&v=4","followers":2,"publicRepos":15,"location":"damascus syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "37893813b533c920",
-"updatedAt": "2026-12-25T23:28:46.225Z",
-"verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T23:28:46.225Z"
+"contentHash": "6c6d4cf9d4c468e9",
+"updatedAt": "2026-12-26T00:07:05.387Z",
+"verifiedOn": "2026-12-19",
+"generatedAt": "2026-12-26T00:07:05.387Z"
 }

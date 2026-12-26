@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -783,7 +783,7 @@
 | 149 | [agris](https://github.com/agrism) <sub>&#64;agrism</sub> | **34** | 115 | <sub>Latvia</sub> |
 | 150 | [Shallon Maria](https://github.com/Shallon20) <sub>&#64;Shallon20</sub> | **34** | 47 | <sub>Latvia</sub> |
 | 151 | [Pavel Birukov](https://github.com/pablobirukov) <sub>&#64;pablobirukov</sub> | **34** | 35 | <sub>Riga, Latvia</sub> |
-| 152 | [Padmaraj Nidagundi](https://github.com/padmarajnidagundi) <sub>&#64;padmarajnidagundi</sub> | **34** | 29 | <sub>Latvia, Riga</sub> |
+| 152 | [Padmaraj Nidagundi](https://github.com/padmarajnidagundi) <sub>&#64;padmarajnidagundi</sub> | **34** | 30 | <sub>Latvia, Riga</sub> |
 | 153 | [Robert Sergeev](https://github.com/robertsergeev) <sub>&#64;robertsergeev</sub> | **34** | 28 | <sub>Riga, Latvia</sub> |
 | 154 | [Shvembldr](https://github.com/Shvembldr) <sub>&#64;Shvembldr</sub> | **34** | 4 | <sub>Latvia</sub> |
 | 155 | [Sergio Uribe](https://github.com/sergiouribe) <sub>&#64;sergiouribe</sub> | **33** | 113 | <sub>Latvija</sub> |
@@ -909,21 +909,21 @@
 | 267 | [Uldis Zingis](https://github.com/uldiszz) <sub>&#64;uldiszz</sub> | **24** | 45 | <sub>Latvia</sub> |
 | 268 | [Jurijs I](https://github.com/os11k) <sub>&#64;os11k</sub> | **24** | 35 | <sub>Latvia</sub> |
 | 269 | [Ali Güngör](https://github.com/aligungor) <sub>&#64;aligungor</sub> | **24** | 33 | <sub>Riga, Latvia</sub> |
-| 270 | [Anton](https://github.com/makes3nse) <sub>&#64;makes3nse</sub> | **24** | 29 | <sub>Riga, Latvia</sub> |
-| 271 | [rvikmanis](https://github.com/rvikmanis) <sub>&#64;rvikmanis</sub> | **24** | 28 | <sub>Riga, Latvia</sub> |
-| 272 | [Ilya Sabelnikov](https://github.com/fruit) <sub>&#64;fruit</sub> | **24** | 27 | <sub>Latvia, Riga</sub> |
-| 273 | [Beck](https://github.com/Somebi) <sub>&#64;Somebi</sub> | **24** | 22 | <sub>Latvia</sub> |
-| 274 | [Valeriy Baibossynov](https://github.com/vooolll) <sub>&#64;vooolll</sub> | **24** | 11 | <sub>Riga, Latvia</sub> |
-| 275 | [Rinalds Domanovs](https://github.com/Sangsom) <sub>&#64;Sangsom</sub> | **24** | 8 | <sub>Latvia</sub> |
-| 276 | [Roland Abou Younes](https://github.com/MDGrey33) <sub>&#64;MDGrey33</sub> | **24** | 6 | <sub>Riga, Latvia</sub> |
-| 277 | [eID-LV](https://github.com/eID-LV) <sub>&#64;eID-LV</sub> | **24** | 5 | <sub>Riga, Latvia</sub> |
-| 278 | [Nikolay Arhipov](https://github.com/nikarh) <sub>&#64;nikarh</sub> | **24** | 0 | <sub>Latvia</sub> |
-| 279 | [Erlens](https://github.com/ErlensGadzans) <sub>&#64;ErlensGadzans</sub> | **23** | 95 | <sub>Riga, Latvia</sub> |
-| 280 | [Aleksejs Uzans](https://github.com/Aleksejs0585) <sub>&#64;Aleksejs0585</sub> | **23** | 94 | <sub>Latvia</sub> |
-| 281 | [Husan Davronov](https://github.com/kumanboy) <sub>&#64;kumanboy</sub> | **23** | 84 | <sub>Riga, Latvia</sub> |
-| 282 | [Gurbanov](https://github.com/Dadebay) <sub>&#64;Dadebay</sub> | **23** | 80 | <sub>Riga, Latvia</sub> |
-| 283 | [Yanis Lukes](https://github.com/Pendrokar) <sub>&#64;Pendrokar</sub> | **23** | 46 | <sub>Riga, Latvia</sub> |
-| 284 | [Nauris Dorbe](https://github.com/Naurislv) <sub>&#64;Naurislv</sub> | **23** | 32 | <sub>Riga, Latvia</sub> |
+| 270 | [rvikmanis](https://github.com/rvikmanis) <sub>&#64;rvikmanis</sub> | **24** | 28 | <sub>Riga, Latvia</sub> |
+| 271 | [Ilya Sabelnikov](https://github.com/fruit) <sub>&#64;fruit</sub> | **24** | 27 | <sub>Latvia, Riga</sub> |
+| 272 | [Beck](https://github.com/Somebi) <sub>&#64;Somebi</sub> | **24** | 22 | <sub>Latvia</sub> |
+| 273 | [Valeriy Baibossynov](https://github.com/vooolll) <sub>&#64;vooolll</sub> | **24** | 11 | <sub>Riga, Latvia</sub> |
+| 274 | [Rinalds Domanovs](https://github.com/Sangsom) <sub>&#64;Sangsom</sub> | **24** | 8 | <sub>Latvia</sub> |
+| 275 | [Roland Abou Younes](https://github.com/MDGrey33) <sub>&#64;MDGrey33</sub> | **24** | 6 | <sub>Riga, Latvia</sub> |
+| 276 | [eID-LV](https://github.com/eID-LV) <sub>&#64;eID-LV</sub> | **24** | 5 | <sub>Riga, Latvia</sub> |
+| 277 | [Nikolay Arhipov](https://github.com/nikarh) <sub>&#64;nikarh</sub> | **24** | 0 | <sub>Latvia</sub> |
+| 278 | [Erlens](https://github.com/ErlensGadzans) <sub>&#64;ErlensGadzans</sub> | **23** | 95 | <sub>Riga, Latvia</sub> |
+| 279 | [Aleksejs Uzans](https://github.com/Aleksejs0585) <sub>&#64;Aleksejs0585</sub> | **23** | 94 | <sub>Latvia</sub> |
+| 280 | [Husan Davronov](https://github.com/kumanboy) <sub>&#64;kumanboy</sub> | **23** | 84 | <sub>Riga, Latvia</sub> |
+| 281 | [Gurbanov](https://github.com/Dadebay) <sub>&#64;Dadebay</sub> | **23** | 80 | <sub>Riga, Latvia</sub> |
+| 282 | [Yanis Lukes](https://github.com/Pendrokar) <sub>&#64;Pendrokar</sub> | **23** | 46 | <sub>Riga, Latvia</sub> |
+| 283 | [Nauris Dorbe](https://github.com/Naurislv) <sub>&#64;Naurislv</sub> | **23** | 32 | <sub>Riga, Latvia</sub> |
+| 284 | [Anton](https://github.com/makes3nse) <sub>&#64;makes3nse</sub> | **23** | 29 | <sub>Riga, Latvia</sub> |
 | 285 | [Nauris Linde](https://github.com/FaZeRs) <sub>&#64;FaZeRs</sub> | **23** | 28 | <sub>Liepaja, Latvia</sub> |
 | 286 | [Ruslans Tarasovs](https://github.com/rtar) <sub>&#64;rtar</sub> | **23** | 21 | <sub>Riga, Latvia</sub> |
 | 287 | [Kaspars Zarinovs](https://github.com/kasparszarinovs) <sub>&#64;kasparszarinovs</sub> | **23** | 9 | <sub>Riga, Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,025 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

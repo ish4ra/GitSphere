@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 986</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
 
 </div>
 
@@ -874,11 +874,11 @@
 | 240 | [Rahmatullayev Suhrob](https://github.com/sarbondev) <sub>&#64;sarbondev</sub> | **54** | 4 | <sub>Uzbekistan / Tashkent</sub> |
 | 241 | [Roziboy](https://github.com/roziqov1011) <sub>&#64;roziqov1011</sub> | **53** | 183 | <sub>Uzbekistan</sub> |
 | 242 | [TemurMalik](https://github.com/AbdullayevTemurmalik) <sub>&#64;AbdullayevTemurmalik</sub> | **53** | 103 | <sub>Uzbekistan</sub> |
-| 243 | [Temur Alisherov](https://github.com/TemurbekCode) <sub>&#64;TemurbekCode</sub> | **53** | 12 | <sub>Samarkand, Uzbekistan</sub> |
-| 244 | [Javlon Fattoev](https://github.com/javlonfattoev) <sub>&#64;javlonfattoev</sub> | **53** | 9 | <sub>Tashkent, Uzbekistan</sub> |
-| 245 | [Valisher Botirov](https://github.com/ValisherBotirov) <sub>&#64;ValisherBotirov</sub> | **52** | 129 | <sub>Uzbekistan/Tashkent</sub> |
-| 246 | [Saidqodirxon Rahim ibn Abdullo](https://github.com/SaidqodirxonUz) <sub>&#64;SaidqodirxonUz</sub> | **52** | 79 | <sub>Uzbekistan</sub> |
-| 247 | [Abbos Khamidov](https://github.com/abbos-khamidov) <sub>&#64;abbos-khamidov</sub> | **52** | 67 | <sub>Uzbekistan</sub> |
+| 243 | [Abbos Khamidov](https://github.com/abbos-khamidov) <sub>&#64;abbos-khamidov</sub> | **53** | 67 | <sub>Uzbekistan</sub> |
+| 244 | [Temur Alisherov](https://github.com/TemurbekCode) <sub>&#64;TemurbekCode</sub> | **53** | 12 | <sub>Samarkand, Uzbekistan</sub> |
+| 245 | [Javlon Fattoev](https://github.com/javlonfattoev) <sub>&#64;javlonfattoev</sub> | **53** | 9 | <sub>Tashkent, Uzbekistan</sub> |
+| 246 | [Valisher Botirov](https://github.com/ValisherBotirov) <sub>&#64;ValisherBotirov</sub> | **52** | 129 | <sub>Uzbekistan/Tashkent</sub> |
+| 247 | [Saidqodirxon Rahim ibn Abdullo](https://github.com/SaidqodirxonUz) <sub>&#64;SaidqodirxonUz</sub> | **52** | 79 | <sub>Uzbekistan</sub> |
 | 248 | [Doston Husanov](https://github.com/dostonHusanov) <sub>&#64;dostonHusanov</sub> | **52** | 44 | <sub>Uzbekistan</sub> |
 | 249 | [Uktam Turgunov](https://github.com/OktamTurgun) <sub>&#64;OktamTurgun</sub> | **52** | 33 | <sub>Tashkent, Uzbekistan</sub> |
 | 250 | [Turgunov Hayotbek](https://github.com/Hayotbek-Turgunov) <sub>&#64;Hayotbek-Turgunov</sub> | **52** | 22 | <sub>Uzbekistan Namangan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
 
 </div>
 
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/zielinskikrzysz"><img src="https://avatars.githubusercontent.com/u/301914916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zielinskikrzysz"><b>Mugisha</b></a><br><sub>&#64;zielinskikrzysz</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">1</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/markocira"><img src="https://avatars.githubusercontent.com/u/284610149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markocira"><b>Mark Ocira</b></a><br><sub>&#64;markocira</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">12</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -661,44 +661,44 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/DerrickML"><img src="https://avatars.githubusercontent.com/u/40387583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerrickML"><b>Derrick L. Mayiku</b></a><br><sub>&#64;DerrickML</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">60</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/Ociba"><img src="https://avatars.githubusercontent.com/u/40115823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ociba"><b>Ociba</b></a><br><sub>&#64;Ociba</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">55</td>
 <td><sub>Kampala Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/tfastdigital"><img src="https://avatars.githubusercontent.com/u/198201809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfastdigital"><b>Kalyango Brian</b></a><br><sub>&#64;tfastdigital</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">39</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/MfrankUg"><img src="https://avatars.githubusercontent.com/u/100847088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MfrankUg"><b>FRANK MUHN</b></a><br><sub>&#64;MfrankUg</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">104</td>
 <td><sub>Kampala Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Kyomuhe"><img src="https://avatars.githubusercontent.com/u/107883020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kyomuhe"><b>Kyomuhendo Precious</b></a><br><sub>&#64;Kyomuhe</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">29</td>
 <td><sub>Uganda kampala</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/as1ndu"><img src="https://avatars.githubusercontent.com/u/4271996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/as1ndu"><b>Asindu</b></a><br><sub>&#64;as1ndu</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">12</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/DerrickML"><img src="https://avatars.githubusercontent.com/u/40387583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerrickML"><b>Derrick L. Mayiku</b></a><br><sub>&#64;DerrickML</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">60</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -809,7 +809,7 @@
 | 175 | [Elijah Rwothoromo](https://github.com/Rwothoromo) <sub>&#64;Rwothoromo</sub> | **46** | 57 | <sub>Kampala, Uganda</sub> |
 | 176 | [Banobe Pascal](https://github.com/banobepascal) <sub>&#64;banobepascal</sub> | **46** | 43 | <sub>Kampala, Uganda</sub> |
 | 177 | [colinmarklubembe](https://github.com/colinmarklubembe) <sub>&#64;colinmarklubembe</sub> | **46** | 39 | <sub>Kampala, Uganda</sub> |
-| 178 | [Kayiira Edward](https://github.com/edkaydev) <sub>&#64;edkaydev</sub> | **46** | 27 | <sub>Uganda</sub> |
+| 178 | [Kayiira Edward](https://github.com/edkaydev) <sub>&#64;edkaydev</sub> | **46** | 28 | <sub>Uganda</sub> |
 | 179 | [Vien Bamanyisa](https://github.com/bamanyisa) <sub>&#64;bamanyisa</sub> | **46** | 0 | <sub>Kampala, Uganda</sub> |
 | 180 | [Muhwezi Deo](https://github.com/MuhweziDeo) <sub>&#64;MuhweziDeo</sub> | **45** | 150 | <sub>Uganda</sub> |
 | 181 | [Phemia Ampaire](https://github.com/ampaire) <sub>&#64;ampaire</sub> | **45** | 93 | <sub>Uganda</sub> |
@@ -1672,7 +1672,7 @@
 | Kampala-Uganda | 17 | ▎ | #66 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
 | Mbarara | 11 | ▎ | #26 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |
 | Entebbe | 10 | ▏ | #148 <a href="https://github.com/francis951">&#64;francis951</a> |
-| Uganda kampala | 7 | ▏ | #95 <a href="https://github.com/Kyomuhe">&#64;Kyomuhe</a> |
+| Uganda kampala | 7 | ▏ | #96 <a href="https://github.com/Kyomuhe">&#64;Kyomuhe</a> |
 | Uganda-Kampala | 4 | ▏ | #187 <a href="https://github.com/Balikuddembe">&#64;Balikuddembe</a> |
 | Kampala- Uganda | 4 | ▏ | #284 <a href="https://github.com/Daniel-Kigozi">&#64;Daniel-Kigozi</a> |
 | Kampala -Uganda | 3 | ▏ | #12 <a href="https://github.com/MUKE-coder">&#64;MUKE-coder</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,951 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,943 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 26 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

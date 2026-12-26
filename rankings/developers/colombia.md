@@ -732,15 +732,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Juan Ramirez](https://github.com/juanramirezc2) <sub>&#64;juanramirezc2</sub> | **197** | 27 | <sub>Colombia</sub> |
+| 101 | [Juan Ramirez](https://github.com/juanramirezc2) <sub>&#64;juanramirezc2</sub> | **198** | 27 | <sub>Colombia</sub> |
 | 102 | [ManuDev](https://github.com/FingerTipsSN) <sub>&#64;FingerTipsSN</sub> | **197** | 6 | <sub>Colombia</sub> |
 | 103 | [Pedro Acosta](https://github.com/pedroacosta04) <sub>&#64;pedroacosta04</sub> | **197** | 6 | <sub>bogotá</sub> |
-| 104 | [Daniel Herrera Sánchez](https://github.com/weincoder) <sub>&#64;weincoder</sub> | **194** | 98 | <sub>Medellín</sub> |
+| 104 | [Daniel Herrera Sánchez](https://github.com/weincoder) <sub>&#64;weincoder</sub> | **195** | 98 | <sub>Medellín</sub> |
 | 105 | [Nicolás Guarín-Zapata](https://github.com/nicoguaro) <sub>&#64;nicoguaro</sub> | **194** | 88 | <sub>Medellín</sub> |
 | 106 | [Juan Carlos Ruiz Pacheco](https://github.com/JuanKRuiz) <sub>&#64;JuanKRuiz</sub> | **194** | 28 | <sub>Bogotá, Colombia</sub> |
 | 107 | [Julian David](https://github.com/juliandavidmr) <sub>&#64;juliandavidmr</sub> | **191** | 161 | <sub>Colombia, Huila</sub> |
 | 108 | [Hernando Enrique Moreno Moreno](https://github.com/hulkike) <sub>&#64;hulkike</sub> | **190** | 172 | <sub>Colombia, Bogotá</sub> |
-| 109 | [Andres Galvis B](https://github.com/AndresGB1) <sub>&#64;AndresGB1</sub> | **189** | 34 | <sub>Bogota D.C</sub> |
+| 109 | [Andres Galvis B](https://github.com/AndresGB1) <sub>&#64;AndresGB1</sub> | **190** | 34 | <sub>Bogota D.C</sub> |
 | 110 | [Steveen Echeverri](https://github.com/StyvenSoft) <sub>&#64;StyvenSoft</sub> | **187** | 101 | <sub>Colombia</sub> |
 | 111 | [Pedraza A. Henry](https://github.com/merlinepedra) <sub>&#64;merlinepedra</sub> | **186** | 1,076 | <sub>Colombia</sub> |
 | 112 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **185** | 44 | <sub>Cali, Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

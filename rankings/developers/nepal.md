@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Sujan-shrestha7"><img src="https://avatars.githubusercontent.com/u/69748127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sujan-shrestha7"><b>Sujan Shrestha</b></a><br><sub>&#64;Sujan-shrestha7</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">42</td>
+<td><sub>kathmandu, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/caseydev"><img src="https://avatars.githubusercontent.com/u/4696688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caseydev"><b>Ram Kumar Gajurel</b></a><br><sub>&#64;caseydev</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">119</td>
 <td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/Sujan-shrestha7"><img src="https://avatars.githubusercontent.com/u/69748127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sujan-shrestha7"><b>Sujan Shrestha</b></a><br><sub>&#64;Sujan-shrestha7</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">42</td>
-<td><sub>kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1106,16 +1106,16 @@
 | 464 | [Abhinav Pandey](https://github.com/Abhinavxox) <sub>&#64;Abhinavxox</sub> | **53** | 66 | <sub>Kathmandu, Nepal</sub> |
 | 465 | [Nabin Saud](https://github.com/Nabwinsaud) <sub>&#64;Nabwinsaud</sub> | **53** | 60 | <sub>Kathmandu Nepal</sub> |
 | 466 | [Bishal Pahari](https://github.com/Bishal-Pahari) <sub>&#64;Bishal-Pahari</sub> | **53** | 56 | <sub>Kathmandu, Nepal</sub> |
-| 467 | [Prajjwal Live](https://github.com/prajjwallive) <sub>&#64;prajjwallive</sub> | **53** | 35 | <sub>Nepal</sub> |
-| 468 | [Sujal Kokh Shrestha](https://github.com/SujalKokh) <sub>&#64;SujalKokh</sub> | **53** | 34 | <sub>Nepal</sub> |
-| 469 | [Navin Ayer](https://github.com/thenav56) <sub>&#64;thenav56</sub> | **53** | 22 | <sub>Kathmandu, Nepal</sub> |
-| 470 | [Sushil Tiwari](https://github.com/susilnem) <sub>&#64;susilnem</sub> | **53** | 16 | <sub>kathmandu,Nepal</sub> |
-| 471 | [keshab shrestha](https://github.com/keshabshrestha007) <sub>&#64;keshabshrestha007</sub> | **53** | 5 | <sub>Jhapa, Nepal</sub> |
-| 472 | [Kishor Kc](https://github.com/devkishor8007) <sub>&#64;devkishor8007</sub> | **52** | 175 | <sub>Kathmandu, Nepal</sub> |
-| 473 | [Jumper](https://github.com/neroze) <sub>&#64;neroze</sub> | **52** | 105 | <sub>kathmandu, Nepal</sub> |
-| 474 | [Sajjan Karna](https://github.com/SajjanKarn) <sub>&#64;SajjanKarn</sub> | **52** | 90 | <sub>Kathmandu, Nepal</sub> |
-| 475 | [Sanjay Maharjan](https://github.com/sanjaymhj) <sub>&#64;sanjaymhj</sub> | **52** | 55 | <sub>Nepal</sub> |
-| 476 | [Pramod Laha](https://github.com/pramodlaha08) <sub>&#64;pramodlaha08</sub> | **52** | 47 | <sub>Nepal</sub> |
+| 467 | [Pramod Laha](https://github.com/pramodlaha08) <sub>&#64;pramodlaha08</sub> | **53** | 47 | <sub>Nepal</sub> |
+| 468 | [Prajjwal Live](https://github.com/prajjwallive) <sub>&#64;prajjwallive</sub> | **53** | 35 | <sub>Nepal</sub> |
+| 469 | [Sujal Kokh Shrestha](https://github.com/SujalKokh) <sub>&#64;SujalKokh</sub> | **53** | 34 | <sub>Nepal</sub> |
+| 470 | [Navin Ayer](https://github.com/thenav56) <sub>&#64;thenav56</sub> | **53** | 22 | <sub>Kathmandu, Nepal</sub> |
+| 471 | [Sushil Tiwari](https://github.com/susilnem) <sub>&#64;susilnem</sub> | **53** | 16 | <sub>kathmandu,Nepal</sub> |
+| 472 | [keshab shrestha](https://github.com/keshabshrestha007) <sub>&#64;keshabshrestha007</sub> | **53** | 5 | <sub>Jhapa, Nepal</sub> |
+| 473 | [Kishor Kc](https://github.com/devkishor8007) <sub>&#64;devkishor8007</sub> | **52** | 175 | <sub>Kathmandu, Nepal</sub> |
+| 474 | [Jumper](https://github.com/neroze) <sub>&#64;neroze</sub> | **52** | 105 | <sub>kathmandu, Nepal</sub> |
+| 475 | [Sajjan Karna](https://github.com/SajjanKarn) <sub>&#64;SajjanKarn</sub> | **52** | 90 | <sub>Kathmandu, Nepal</sub> |
+| 476 | [Sanjay Maharjan](https://github.com/sanjaymhj) <sub>&#64;sanjaymhj</sub> | **52** | 55 | <sub>Nepal</sub> |
 | 477 | [Gauravlovescode](https://github.com/gyr0byte) <sub>&#64;gyr0byte</sub> | **52** | 35 | <sub>Nepal</sub> |
 | 478 | [Biju Chaudhary](https://github.com/bj11-coded) <sub>&#64;bj11-coded</sub> | **52** | 31 | <sub>tilottma-5, Manigram, Rupandehi…</sub> |
 | 479 | [Pratik](https://github.com/pratikluitel) <sub>&#64;pratikluitel</sub> | **52** | 28 | <sub>Bhaktapur, Bagmati Pradesh, Nep…</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,415 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
