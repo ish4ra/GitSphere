@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>597</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;74k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>597</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;74k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
 
 </div>
 
@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/Abka012"><img src="https://avatars.githubusercontent.com/u/137623447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abka012"><b>Abka Ferguson</b></a><br><sub>&#64;Abka012 · 2 followers</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">279</td>
+<td align="right"><b>290</b></td>
+<td align="right">280</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>

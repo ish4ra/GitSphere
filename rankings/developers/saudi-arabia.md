@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;68k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;68k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SA.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/BotolMehedi"><img src="https://avatars.githubusercontent.com/u/64999484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BotolMehedi"><b>Md. Mehedi Hasan</b></a><br><sub>&#64;BotolMehedi</sub></td>
-<td align="right"><b>1,324</b></td>
+<td align="right"><b>1,325</b></td>
 <td align="right">35</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -766,7 +766,7 @@
 | 132 | [Mamdouh](https://github.com/Mamdouh66) <sub>&#64;Mamdouh66</sub> | **104** | 37 | <sub>Riyadh</sub> |
 | 133 | [Ruyuf Hussein Alhumaidi](https://github.com/Reyoof11) <sub>&#64;Reyoof11</sub> | **104** | 11 | <sub>Saudi arabia 🇸🇦</sub> |
 | 134 | [Muhammad Alrabeiah](https://github.com/malrabeiah) <sub>&#64;malrabeiah</sub> | **104** | 6 | <sub>Riyadh, Saudi Arabia</sub> |
-| 135 | [🇲🇴🇭🇦🇲🇲🇪🇩 🇧🇮🇳 🇯🇺🇧🇦🇾🇷](https://github.com/PaTarY0t) <sub>&#64;PaTarY0t</sub> | **103** | 31 | <sub>saudi arabia</sub> |
+| 135 | [🇲🇴🇭🇦🇲🇲🇪🇩 🇧🇮🇳 🇯🇺🇧🇦🇾🇷](https://github.com/PaTarY0t) <sub>&#64;PaTarY0t</sub> | **102** | 31 | <sub>saudi arabia</sub> |
 | 136 | [Dmitrii Khizbullin](https://github.com/dmitrii-khizbullin) <sub>&#64;dmitrii-khizbullin</sub> | **102** | 29 | <sub>KAUST, Saudi Arabia</sub> |
 | 137 | [AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi) <sub>&#64;AbdulRhmanAlfaifi</sub> | **102** | 24 | <sub>Riyadh</sub> |
 | 138 | [Danah Alsarrani](https://github.com/dralsarrani) <sub>&#64;dralsarrani</sub> | **102** | 15 | <sub>Kingdom of Saudi Arabia (KSA)</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -944,7 +944,7 @@
 | 302 | [Vivien H.](https://github.com/YellowFlash2012) <sub>&#64;YellowFlash2012</sub> | **6** | 83 | <sub>Benin</sub> |
 | 303 | [Julian ADJIBI](https://github.com/webcreation-dev) <sub>&#64;webcreation-dev</sub> | **6** | 75 | <sub>Cotonou , Benin</sub> |
 | 304 | [Orace EDJO](https://github.com/orace18) <sub>&#64;orace18</sub> | **6** | 59 | <sub>Cotonou, Bénin</sub> |
-| 305 | [Enagnon Ulrich Gislain Segla](https://github.com/malcomx2022) <sub>&#64;malcomx2022</sub> | **6** | 52 | <sub>cotonou</sub> |
+| 305 | [Enagnon Ulrich Gislain Segla](https://github.com/malcomx2022) <sub>&#64;malcomx2022</sub> | **6** | 54 | <sub>cotonou</sub> |
 | 306 | [Anselme Victor AKPOVI](https://github.com/codianselme) <sub>&#64;codianselme</sub> | **6** | 50 | <sub>Abomey-Calavi (Bénin)</sub> |
 | 307 | [TOGBEDJI Daziano](https://github.com/DazBot13-boopt) <sub>&#64;DazBot13-boopt</sub> | **6** | 49 | <sub>Cotonou</sub> |
 | 308 | [Kevin ADOSSOU](https://github.com/kevinCaris) <sub>&#64;kevinCaris</sub> | **6** | 47 | <sub>Zogbadje/Abomey calavi</sub> |
@@ -1021,9 +1021,9 @@
 | 379 | [GEORGEO AGBAHUNGBA](https://github.com/TripleCrownDiamond) <sub>&#64;TripleCrownDiamond</sub> | **4** | 60 | <sub>Cotonou</sub> |
 | 380 | [Christian Kossi Placktor Hounsounou](https://github.com/kossichris) <sub>&#64;kossichris</sub> | **4** | 57 | <sub>Benin</sub> |
 | 381 | [Yao Marius SODOKIN](https://github.com/SodokinMarius) <sub>&#64;SodokinMarius</sub> | **4** | 56 | <sub>Abomey Calavi - Benin</sub> |
-| 382 | [Vivien Ogoun](https://github.com/vivienogoun1) <sub>&#64;vivienogoun1</sub> | **4** | 54 | <sub>Benin</sub> |
-| 383 | [LOKOSSOU SOTON Mario Miguel Dylane](https://github.com/Mario-sh) <sub>&#64;Mario-sh</sub> | **4** | 53 | <sub>Cotonou Bénin</sub> |
-| 384 | [SOSSOU Ulrich](https://github.com/usossou57) <sub>&#64;usossou57</sub> | **4** | 53 | <sub>Cotonou, Bénin</sub> |
+| 382 | [SOSSOU Ulrich](https://github.com/usossou57) <sub>&#64;usossou57</sub> | **4** | 54 | <sub>Cotonou, Bénin</sub> |
+| 383 | [Vivien Ogoun](https://github.com/vivienogoun1) <sub>&#64;vivienogoun1</sub> | **4** | 54 | <sub>Benin</sub> |
+| 384 | [LOKOSSOU SOTON Mario Miguel Dylane](https://github.com/Mario-sh) <sub>&#64;Mario-sh</sub> | **4** | 53 | <sub>Cotonou Bénin</sub> |
 | 385 | [KINNOUME S. Borel](https://github.com/Kinbor1994) <sub>&#64;Kinbor1994</sub> | **4** | 50 | <sub>BENIN</sub> |
 | 386 | [Ulrich Houngbo](https://github.com/Ulrich-HOUNGBO) <sub>&#64;Ulrich-HOUNGBO</sub> | **4** | 46 | <sub>Cotonou, BJ</sub> |
 | 387 | [AKPLA Eric](https://github.com/kplaricos) <sub>&#64;kplaricos</sub> | **4** | 45 | <sub>Benin</sub> |
@@ -1077,7 +1077,7 @@
 | 435 | [Internet Society Benin](https://github.com/isocbenin) <sub>&#64;isocbenin</sub> | **4** | 0 | <sub>Benin</sub> |
 | 436 | [Amour Akowakou](https://github.com/devakowakou) <sub>&#64;devakowakou</sub> | **3** | 161 | <sub>Cotonou</sub> |
 | 437 | [Wilfrid Nas](https://github.com/nastib) <sub>&#64;nastib</sub> | **3** | 77 | <sub>Cotonou, Bénin</sub> |
-| 438 | [AngeAugustin](https://github.com/AngeAugustin) <sub>&#64;AngeAugustin</sub> | **3** | 61 | <sub>Cotonou, Bénin</sub> |
+| 438 | [AngeAugustin](https://github.com/AngeAugustin) <sub>&#64;AngeAugustin</sub> | **3** | 62 | <sub>Cotonou, Bénin</sub> |
 | 439 | [Mohamed Fadel](https://github.com/Mohamed-Fdl) <sub>&#64;Mohamed-Fdl</sub> | **3** | 55 | <sub>Cotonou - Benin</sub> |
 | 440 | [Miche Mario](https://github.com/Miche-Mario) <sub>&#64;Miche-Mario</sub> | **3** | 44 | <sub>Benin</sub> |
 | 441 | [Amen Manassé AKPOVI](https://github.com/AkmaDev) <sub>&#64;AkmaDev</sub> | **3** | 43 | <sub>Cotonou, Bénin</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,578 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,575 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

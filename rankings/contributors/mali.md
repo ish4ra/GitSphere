@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MFOF7310"><b>MFOFANA</b></a><br><sub>&#64;MFOF7310 · 9 followers</sub></td>
+<td><a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MFOF7310"><b>MFOFANA</b></a><br><sub>&#64;MFOF7310 · 8 followers</sub></td>
 <td align="right"><b>4,695</b></td>
 <td align="right">4,658</td>
 <td align="right">19</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 64 followers</sub></td>
+<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto · 62 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">41</td>
 <td align="right">1</td>

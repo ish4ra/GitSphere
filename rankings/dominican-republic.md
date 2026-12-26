@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/upet"><b>lab-cosmo/upet</b></a><br><sub>Universal machine-learning models for advanced atomistic simulations</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">28</td>
+<td align="right"><b>257</b></td>
+<td align="right">30</td>
 <td>Python</td>
 </tr>
 <tr>

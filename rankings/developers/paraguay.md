@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
 
 </div>
 
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/emilioeduardob"><img src="https://avatars.githubusercontent.com/u/18532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilioeduardob"><b>Emilio Blanco</b></a><br><sub>&#64;emilioeduardob</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">43</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -904,7 +904,7 @@
 | 262 | [Carlitos Vargas](https://github.com/vargascarlitos) <sub>&#64;vargascarlitos</sub> | **22** | 29 | <sub>Paraguay</sub> |
 | 263 | [Sebastian Insfran](https://github.com/drFrancia) <sub>&#64;drFrancia</sub> | **22** | 27 | <sub>Paraguay - Central</sub> |
 | 264 | [Manu Cabello](https://github.com/ManuCodello) <sub>&#64;ManuCodello</sub> | **22** | 25 | <sub>Paraguay</sub> |
-| 265 | [Fernando Rios](https://github.com/fer334) <sub>&#64;fer334</sub> | **22** | 23 | <sub>Paraguay</sub> |
+| 265 | [Fernando Rios](https://github.com/fer334) <sub>&#64;fer334</sub> | **22** | 24 | <sub>Paraguay</sub> |
 | 266 | [Daniel Ughelli](https://github.com/viktor992) <sub>&#64;viktor992</sub> | **22** | 22 | <sub>Paraguay</sub> |
 | 267 | [Carlos Alarcón Scura](https://github.com/CarlosScura) <sub>&#64;CarlosScura</sub> | **22** | 19 | <sub>Paraguay</sub> |
 | 268 | [Koki Dure](https://github.com/kokidure) <sub>&#64;kokidure</sub> | **22** | 17 | <sub>Paraguay</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,696 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,691 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 108 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

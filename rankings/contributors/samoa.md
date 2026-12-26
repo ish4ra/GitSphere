@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Radr443"><img src="https://avatars.githubusercontent.com/u/189172251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Radr443"><b>Radr</b></a><br><sub>&#64;Radr443 · 2 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">145</td>
-<td align="right">0</td>
+<td align="right"><b>152</b></td>
+<td align="right">147</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -201,6 +201,7 @@
 | 🥉 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #6 |
 | 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **9** | #9 |
 | 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #3 |
+| 6 | [Radr](https://github.com/Radr443) <sub>&#64;Radr443</sub> | **1** | #5 |
 
 </details>
 

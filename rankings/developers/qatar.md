@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/ouailkhelas"><img src="https://avatars.githubusercontent.com/u/218421177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouailkhelas"><b>Ouail Mokhtar Khelas</b></a><br><sub>&#64;ouailkhelas</sub></td>
+<td><a href="https://github.com/thm-msror"><img src="https://avatars.githubusercontent.com/u/91428847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thm-msror"><b>Tehreem Masroor</b></a><br><sub>&#64;thm-msror</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">43</td>
-<td><sub>Doha, Qatar</sub></td>
+<td align="right">25</td>
+<td><sub>Al-Rayyan, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/thm-msror"><img src="https://avatars.githubusercontent.com/u/91428847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thm-msror"><b>Tehreem Masroor</b></a><br><sub>&#64;thm-msror</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">25</td>
-<td><sub>Al-Rayyan, Qatar</sub></td>
+<td><a href="https://github.com/ouailkhelas"><img src="https://avatars.githubusercontent.com/u/218421177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouailkhelas"><b>Ouail Mokhtar Khelas</b></a><br><sub>&#64;ouailkhelas</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">43</td>
+<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -790,21 +790,21 @@
 | 156 | [Fatih](https://github.com/fatihdurgut) <sub>&#64;fatihdurgut</sub> | **12** | 114 | <sub>Qatar</sub> |
 | 157 | [Omar Selim](https://github.com/OMARSELIM) <sub>&#64;OMARSELIM</sub> | **12** | 70 | <sub>qatar</sub> |
 | 158 | [samuel joseph (samstickkz)](https://github.com/samstickkz) <sub>&#64;samstickkz</sub> | **12** | 54 | <sub>QATAR</sub> |
-| 159 | [Mohanad Ghali](https://github.com/mghalix) <sub>&#64;mghalix</sub> | **12** | 40 | <sub>Doha, Qatar</sub> |
-| 160 | [Jasem Al-Sadi](https://github.com/Jasemalsadi) <sub>&#64;Jasemalsadi</sub> | **12** | 35 | <sub>Qatar-Doha</sub> |
-| 161 | [Mohamed Achraf BEN MOHAMED](https://github.com/MohamedAchraf) <sub>&#64;MohamedAchraf</sub> | **12** | 34 | <sub>Qatar</sub> |
-| 162 | [Anthony](https://github.com/elorm116) <sub>&#64;elorm116</sub> | **12** | 19 | <sub>Doha, Qatar</sub> |
-| 163 | [Ahmed Balta](https://github.com/Balta8) <sub>&#64;Balta8</sub> | **12** | 15 | <sub>Qatar</sub> |
-| 164 | [Tumor Biology and Immunology Lab &#64; Sidr…](https://github.com/Sidra-TBI-FCO) <sub>&#64;Sidra-TBI-FCO</sub> | **12** | 11 | <sub>Doha Qatar</sub> |
-| 165 | [ajalil.folio3](https://github.com/abroojalil) <sub>&#64;abroojalil</sub> | **12** | 10 | <sub>Doha, Qatar</sub> |
-| 166 | [iyad-salameh](https://github.com/iyad-salameh) <sub>&#64;iyad-salameh</sub> | **12** | 10 | <sub>QATAR</sub> |
-| 167 | [Julian Sam](https://github.com/Julian-Sam) <sub>&#64;Julian-Sam</sub> | **12** | 10 | <sub>Doha, Qatar</sub> |
-| 168 | [Naveed Ur Rehman](https://github.com/naveedrehman90001) <sub>&#64;naveedrehman90001</sub> | **12** | 9 | <sub>qatar</sub> |
-| 169 | [Evan Fernandes](https://github.com/evanferns) <sub>&#64;evanferns</sub> | **12** | 6 | <sub>Al Khor, Qatar</sub> |
-| 170 | [Osama Hardan](https://github.com/ohardan) <sub>&#64;ohardan</sub> | **12** | 1 | <sub>Doha, Qatar</sub> |
-| 171 | [Mohammed Haddad](https://github.com/megomars) <sub>&#64;megomars</sub> | **11** | 69 | <sub>Qatar</sub> |
-| 172 | [Med Zarroug](https://github.com/MedZed) <sub>&#64;MedZed</sub> | **11** | 67 | <sub>Qatar</sub> |
-| 173 | [Abrar74774](https://github.com/Abrar74774) <sub>&#64;Abrar74774</sub> | **11** | 48 | <sub>Qatar</sub> |
+| 159 | [Abrar74774](https://github.com/Abrar74774) <sub>&#64;Abrar74774</sub> | **12** | 48 | <sub>Qatar</sub> |
+| 160 | [Mohanad Ghali](https://github.com/mghalix) <sub>&#64;mghalix</sub> | **12** | 40 | <sub>Doha, Qatar</sub> |
+| 161 | [Jasem Al-Sadi](https://github.com/Jasemalsadi) <sub>&#64;Jasemalsadi</sub> | **12** | 35 | <sub>Qatar-Doha</sub> |
+| 162 | [Mohamed Achraf BEN MOHAMED](https://github.com/MohamedAchraf) <sub>&#64;MohamedAchraf</sub> | **12** | 34 | <sub>Qatar</sub> |
+| 163 | [Anthony](https://github.com/elorm116) <sub>&#64;elorm116</sub> | **12** | 19 | <sub>Doha, Qatar</sub> |
+| 164 | [Ahmed Balta](https://github.com/Balta8) <sub>&#64;Balta8</sub> | **12** | 15 | <sub>Qatar</sub> |
+| 165 | [Tumor Biology and Immunology Lab &#64; Sidr…](https://github.com/Sidra-TBI-FCO) <sub>&#64;Sidra-TBI-FCO</sub> | **12** | 11 | <sub>Doha Qatar</sub> |
+| 166 | [ajalil.folio3](https://github.com/abroojalil) <sub>&#64;abroojalil</sub> | **12** | 10 | <sub>Doha, Qatar</sub> |
+| 167 | [iyad-salameh](https://github.com/iyad-salameh) <sub>&#64;iyad-salameh</sub> | **12** | 10 | <sub>QATAR</sub> |
+| 168 | [Julian Sam](https://github.com/Julian-Sam) <sub>&#64;Julian-Sam</sub> | **12** | 10 | <sub>Doha, Qatar</sub> |
+| 169 | [Naveed Ur Rehman](https://github.com/naveedrehman90001) <sub>&#64;naveedrehman90001</sub> | **12** | 9 | <sub>qatar</sub> |
+| 170 | [Evan Fernandes](https://github.com/evanferns) <sub>&#64;evanferns</sub> | **12** | 6 | <sub>Al Khor, Qatar</sub> |
+| 171 | [Osama Hardan](https://github.com/ohardan) <sub>&#64;ohardan</sub> | **12** | 1 | <sub>Doha, Qatar</sub> |
+| 172 | [Mohammed Haddad](https://github.com/megomars) <sub>&#64;megomars</sub> | **11** | 69 | <sub>Qatar</sub> |
+| 173 | [Med Zarroug](https://github.com/MedZed) <sub>&#64;MedZed</sub> | **11** | 67 | <sub>Qatar</sub> |
 | 174 | [Mohamed Hossam](https://github.com/mohamedhossam237) <sub>&#64;mohamedhossam237</sub> | **11** | 48 | <sub>Qatar</sub> |
 | 175 | [Rafaa Ahmed](https://github.com/rafaesam) <sub>&#64;rafaesam</sub> | **11** | 24 | <sub>Doha, Qatar</sub> |
 | 176 | [Mohamed Ahmed](https://github.com/radw4nn) <sub>&#64;radw4nn</sub> | **11** | 22 | <sub>Qatar</sub> |
@@ -1667,10 +1667,10 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Doha | 435 | ████████ | #1 <a href="https://github.com/mrpaziresh">&#64;mrpaziresh</a> |
-| Doha Qatar | 22 | ▍ | #164 <a href="https://github.com/Sidra-TBI-FCO">&#64;Sidra-TBI-FCO</a> |
+| Doha Qatar | 22 | ▍ | #165 <a href="https://github.com/Sidra-TBI-FCO">&#64;Sidra-TBI-FCO</a> |
 | Doha - Qatar | 15 | ▎ | #14 <a href="https://github.com/nirzaf">&#64;nirzaf</a> |
-| Al Khor | 6 | ▏ | #169 <a href="https://github.com/evanferns">&#64;evanferns</a> |
-| Qatar-Doha | 4 | ▏ | #160 <a href="https://github.com/Jasemalsadi">&#64;Jasemalsadi</a> |
+| Al Khor | 6 | ▏ | #170 <a href="https://github.com/evanferns">&#64;evanferns</a> |
+| Qatar-Doha | 4 | ▏ | #161 <a href="https://github.com/Jasemalsadi">&#64;Jasemalsadi</a> |
 | Doha-Qatar | 4 | ▏ | #361 <a href="https://github.com/Lenashajahan555">&#64;Lenashajahan555</a> |
 | Lusail | 3 | ▏ | #226 <a href="https://github.com/YASSlNE">&#64;YASSlNE</a> |
 | Qatar - Doha | 3 | ▏ | #397 <a href="https://github.com/ibrncfe">&#64;ibrncfe</a> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,500 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,495 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

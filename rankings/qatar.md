@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Abrar74774.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abrar74774/FossFLOW"><b>Abrar74774/FossFLOW</b></a><br><sub>Make beautiful isometric infrastructure diagrams. (A continuation of stan-smith/FossFLOW)</sub></td>
 <td align="right"><b>239</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/NADEEF"><b>qcri/NADEEF</b></a><br><sub>A Generalized Data Cleaning System</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>

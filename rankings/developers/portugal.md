@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;253k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;253k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PT.json">JSON</a>
 
 </div>
 
@@ -779,8 +779,8 @@
 | 145 | [JP Dias](https://github.com/jpdias) <sub>&#64;jpdias</sub> | **271** | 58 | <sub>Porto, Portugal</sub> |
 | 146 | [João Pina](https://github.com/tomahock) <sub>&#64;tomahock</sub> | **271** | 47 | <sub>Portugal</sub> |
 | 147 | [Sérgio Gomes](https://github.com/sgomes) <sub>&#64;sgomes</sub> | **271** | 42 | <sub>Lisbon, Portugal</sub> |
-| 148 | [Fernando Correia](https://github.com/FACorreiaa) <sub>&#64;FACorreiaa</sub> | **270** | 143 | <sub>Portugal</sub> |
-| 149 | [dfdx047](https://github.com/dfdx047) <sub>&#64;dfdx047</sub> | **270** | 35 | <sub>Portugal</sub> |
+| 148 | [dfdx047](https://github.com/dfdx047) <sub>&#64;dfdx047</sub> | **271** | 35 | <sub>Portugal</sub> |
+| 149 | [Fernando Correia](https://github.com/FACorreiaa) <sub>&#64;FACorreiaa</sub> | **270** | 143 | <sub>Portugal</sub> |
 | 150 | [Sandrina Pereira](https://github.com/sandrina-p) <sub>&#64;sandrina-p</sub> | **268** | 63 | <sub>Porto, Portugal</sub> |
 | 151 | [Walter Cruz](https://github.com/waltergcc) <sub>&#64;waltergcc</sub> | **267** | 22 | <sub>Porto, Portugal</sub> |
 | 152 | [Johan Bergström](https://github.com/jbergstroem) <sub>&#64;jbergstroem</sub> | **262** | 127 | <sub>Lisbon, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

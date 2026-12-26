@@ -620,9 +620,9 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/sudanl"><img src="https://avatars.githubusercontent.com/u/57032474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudanl"><b>Shudong Liu</b></a><br><sub>&#64;sudanl · 55 followers</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">141</td>
+<td><a href="https://github.com/sudanl"><img src="https://avatars.githubusercontent.com/u/57032474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudanl"><b>Shudong Liu</b></a><br><sub>&#64;sudanl · 56 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">142</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -882,8 +882,8 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/BeteixZ"><img src="https://avatars.githubusercontent.com/u/17287792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeteixZ"><b>Izaiah Zhang</b></a><br><sub>&#64;BeteixZ · 15 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">71</td>
+<td align="right"><b>90</b></td>
+<td align="right">72</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">6</td>

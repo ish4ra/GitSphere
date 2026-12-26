@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/ispy"><b>Cyb0r9/ispy</b></a><br><sub>ispy V1.0 - Eternalblue(ms17-010)/Bluekeep(CVE-2019-0708) Scanner and exploit ( Metasploit automation )</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/RiadhAdrani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte"><b>RiadhAdrani/slick-portfolio-svelte</b></a><br><sub>Vercel-like style portfolio template for developers.</sub></td>
 <td align="right"><b>238</b></td>
-<td align="right">115</td>
+<td align="right">114</td>
 <td>Svelte</td>
 </tr>
 <tr>

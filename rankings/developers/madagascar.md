@@ -535,59 +535,59 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/Nandrianinaraobelina"><img src="https://avatars.githubusercontent.com/u/196411582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandrianinaraobelina"><b>&#64;Nandrianina</b></a><br><sub>&#64;Nandrianinaraobelina</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">28</td>
+<td><sub>Fianarantsoa Andrainjato (Madagascar 🇲🇬)</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/AnachiAndria"><img src="https://avatars.githubusercontent.com/u/110989600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnachiAndria"><b>Achina ANDRIA</b></a><br><sub>&#64;AnachiAndria</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">22</td>
 <td><sub>MADAGASCAR</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/hramaroson"><img src="https://avatars.githubusercontent.com/u/39248388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hramaroson"><b>Herizo Ramaroson</b></a><br><sub>&#64;hramaroson</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">20</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
+<td><a href="https://github.com/anjaniacatus"><img src="https://avatars.githubusercontent.com/u/652121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjaniacatus"><b>Afenomamy</b></a><br><sub>&#64;anjaniacatus</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">28</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Tomefy5"><img src="https://avatars.githubusercontent.com/u/171571362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tomefy5"><b>Tomefy Ny Soa Andry Tsiresy Andriambonihaja</b></a><br><sub>&#64;Tomefy5</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">12</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Rafanambinantsoa"><img src="https://avatars.githubusercontent.com/u/92847594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafanambinantsoa"><b>Maminirina Karim RAFANAMBINANTSOA</b></a><br><sub>&#64;Rafanambinantsoa</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">95</td>
 <td><sub>Fianarantsoa</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><a href="https://github.com/anjaniacatus"><img src="https://avatars.githubusercontent.com/u/652121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjaniacatus"><b>Afenomamy</b></a><br><sub>&#64;anjaniacatus</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">28</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/LegendaryGhost"><img src="https://avatars.githubusercontent.com/u/108069670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LegendaryGhost"><b>Rihantiana Mbolatsiory</b></a><br><sub>&#64;LegendaryGhost</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">54</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/josoavj"><img src="https://avatars.githubusercontent.com/u/76913187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoavj"><b>Josoa Vonjiniaina</b></a><br><sub>&#64;josoavj</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">50</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/Nandrianinaraobelina"><img src="https://avatars.githubusercontent.com/u/196411582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandrianinaraobelina"><b>&#64;Nandrianina</b></a><br><sub>&#64;Nandrianinaraobelina</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">28</td>
-<td><sub>Fianarantsoa Andrainjato (Madagascar 🇲🇬)</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1261,8 +1261,8 @@
 | 611 | [Noëlla MANOHISITRAKA](https://github.com/Noella-dev) <sub>&#64;Noella-dev</sub> | **8** | 23 | <sub>Madagascar</sub> |
 | 612 | [Christiano David](https://github.com/ChristianoDc7) <sub>&#64;ChristianoDc7</sub> | **8** | 22 | <sub>Antananarivo, Madagascar</sub> |
 | 613 | [RASOANAIVO Andry Jimmy](https://github.com/jimrjboys) <sub>&#64;jimrjboys</sub> | **8** | 22 | <sub>Antananarivo</sub> |
-| 614 | [Michel Gisenaël](https://github.com/Necrometal) <sub>&#64;Necrometal</sub> | **8** | 21 | <sub>Madagascar</sub> |
-| 615 | [Randy](https://github.com/Randy3227-cmd) <sub>&#64;Randy3227-cmd</sub> | **8** | 21 | <sub>Madagascar</sub> |
+| 614 | [Randy](https://github.com/Randy3227-cmd) <sub>&#64;Randy3227-cmd</sub> | **8** | 22 | <sub>Madagascar</sub> |
+| 615 | [Michel Gisenaël](https://github.com/Necrometal) <sub>&#64;Necrometal</sub> | **8** | 21 | <sub>Madagascar</sub> |
 | 616 | [Eric Fahendrena](https://github.com/eric-fahendrena) <sub>&#64;eric-fahendrena</sub> | **8** | 19 | <sub>301 Fianarantsoa, Madagascar</sub> |
 | 617 | [Michael Randria](https://github.com/KhaelM) <sub>&#64;KhaelM</sub> | **8** | 19 | <sub>Madagascar</sub> |
 | 618 | [RANDRIANARISOA Mahenina](https://github.com/NARIHY) <sub>&#64;NARIHY</sub> | **8** | 19 | <sub>Antananarivo/MADAGASCAR</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,031 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,030 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 85 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

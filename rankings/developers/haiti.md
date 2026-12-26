@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Lemayzeur"><img src="https://avatars.githubusercontent.com/u/16821387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lemayzeur"><b>Lub Lorry Lamysère</b></a><br><sub>&#64;Lemayzeur</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">29</td>
 <td><sub>Port-au-Prince - Haiti</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/DybyTechX"><img src="https://avatars.githubusercontent.com/u/248158357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DybyTechX"><b>DybyTechX</b></a><br><sub>&#64;DybyTechX</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">6</td>
+<td><sub>haiti</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/jfstephane"><img src="https://avatars.githubusercontent.com/u/16004386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfstephane"><b>Jules Frantz Stephane Loubeau</b></a><br><sub>&#64;jfstephane</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">38</td>
 <td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/DybyTechX"><img src="https://avatars.githubusercontent.com/u/248158357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DybyTechX"><b>DybyTechX</b></a><br><sub>&#64;DybyTechX</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">6</td>
-<td><sub>haiti</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -570,73 +570,73 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/DevBeneymar"><img src="https://avatars.githubusercontent.com/u/35748619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevBeneymar"><b>Petit-Homme Ben-Jacques</b></a><br><sub>&#64;DevBeneymar</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">20</td>
-<td><sub>Port-au-prince, Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/valfranceau"><img src="https://avatars.githubusercontent.com/u/49002022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valfranceau"><b>Val Franceau</b></a><br><sub>&#64;valfranceau</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">16</td>
 <td><sub>Petion-Ville, Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/youko509"><img src="https://avatars.githubusercontent.com/u/68854342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youko509"><b>Erico Saint-Charles</b></a><br><sub>&#64;youko509</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">12</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/twokecrypto"><img src="https://avatars.githubusercontent.com/u/222605385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twokecrypto"><b>Kominote TWOKECRYPTO</b></a><br><sub>&#64;twokecrypto</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">10</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/tolly00"><img src="https://avatars.githubusercontent.com/u/65375269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tolly00"><b>Alberto Sylveus</b></a><br><sub>&#64;tolly00</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">195</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/cornets28"><img src="https://avatars.githubusercontent.com/u/48605767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cornets28"><b>Samuel Cornet</b></a><br><sub>&#64;cornets28</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">85</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/BGTheodore"><img src="https://avatars.githubusercontent.com/u/20250161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BGTheodore"><b>Barbara G. Theodore</b></a><br><sub>&#64;BGTheodore</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">50</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Djeeone12"><img src="https://avatars.githubusercontent.com/u/60454100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djeeone12"><b>Gregory</b></a><br><sub>&#64;Djeeone12</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">34</td>
 <td><sub>haiti</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/marctysonclebert"><img src="https://avatars.githubusercontent.com/u/87963414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marctysonclebert"><b>CLÉBERT Marc Tyson</b></a><br><sub>&#64;marctysonclebert</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">22</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/weinerkervens"><img src="https://avatars.githubusercontent.com/u/24784347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weinerkervens"><b>Weiner Kervens Pierre</b></a><br><sub>&#64;weinerkervens</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">22</td>
 <td><sub>Port-au-Prince, Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/DevBeneymar"><img src="https://avatars.githubusercontent.com/u/35748619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevBeneymar"><b>Petit-Homme Ben-Jacques</b></a><br><sub>&#64;DevBeneymar</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">20</td>
+<td><sub>Port-au-prince, Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1451,7 +1451,7 @@
 | Delmas | 8 | ▋ | #33 <a href="https://github.com/eddo4life">&#64;eddo4life</a> |
 | Cap-Haitien | 7 | ▌ | #212 <a href="https://github.com/Oursoil">&#64;Oursoil</a> |
 | Cap-Haïtien | 6 | ▌ | #36 <a href="https://github.com/dolphfi">&#64;dolphfi</a> |
-| petion-ville | 6 | ▌ | #80 <a href="https://github.com/valfranceau">&#64;valfranceau</a> |
+| petion-ville | 6 | ▌ | #79 <a href="https://github.com/valfranceau">&#64;valfranceau</a> |
 | Les Cayes | 5 | ▍ | #11 <a href="https://github.com/odilson-dev">&#64;odilson-dev</a> |
 | Port-au-Prince Haiti | 5 | ▍ | #161 <a href="https://github.com/ddarbouze">&#64;ddarbouze</a> |
 | Jacmel | 5 | ▍ | #340 <a href="https://github.com/Fla2411">&#64;Fla2411</a> |

@@ -262,52 +262,52 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/Smilex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smilex/GameNetworkingSockets-Odin"><b>Smilex/GameNetworkingSockets-Odin</b></a><br><sub>Odin bindings for Valve&#39;s GameNetworkingSockets</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>Odin</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/Teldarheimur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teldarheimur/telda"><b>Teldarheimur/telda</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Smilex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smilex/itj_csv"><b>Smilex/itj&#95;csv</b></a><br><sub>A header only C CSV parsing library, in style of the stb headers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/TimonPeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimonPeng/XcodeGhost_server"><b>TimonPeng/XcodeGhost&#95;server</b></a><br><sub>XcodeGhost&#95;server</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/cybercrimecat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybercrimecat/cybercrimecat.github.io"><b>cybercrimecat/cybercrimecat.github.io</b></a><br><sub>public blog filez</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/foroyskt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foroyskt/umset"><b>foroyskt/umset</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/kruseio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kruseio/pakka"><b>kruseio/pakka</b></a><br><sub>A cross platform meta package manager with auto snapshotting file system based transactions</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/Smilex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smilex/GameNetworkingSockets-Odin"><b>Smilex/GameNetworkingSockets-Odin</b></a><br><sub>Odin bindings for Valve&#39;s GameNetworkingSockets</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>Odin</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -744,13 +744,13 @@
 | Jupyter Notebook | 3 | █▌ | 4 | #47 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
 | Scala | 2 | █ | 19 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
 | Java | 2 | █ | 12 | #18 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
-| Odin | 2 | █ | 9 | #30 <a href="https://github.com/Smilex/umka-lang-odin">Smilex/umka-lang-odin</a> |
+| Odin | 2 | █ | 10 | #30 <a href="https://github.com/Smilex/umka-lang-odin">Smilex/umka-lang-odin</a> |
 | Lua | 2 | █ | 8 | #28 <a href="https://github.com/Niflheimrx/surfkultur-surf">Niflheimrx/surfkultur-surf</a> |
 | Go | 2 | █ | 7 | #31 <a href="https://github.com/BergurDavidsen/GoProjects">BergurDavidsen/GoProjects</a> |
 | AutoHotkey | 2 | █ | 5 | #42 <a href="https://github.com/Brian-ED/APL-keyboard-with-AutoHotKey">Brian-ED/APL-keyboard-with-AutoHotKey</a> |
 | Shell | 1 | ▌ | 30 | #7 <a href="https://github.com/argilzar/vagrant-nzb">argilzar/vagrant-nzb</a> |
 | PowerShell | 1 | ▌ | 6 | #27 <a href="https://github.com/Rogn/copilot-cli-agent-observer">Rogn/copilot-cli-agent-observer</a> |
-| Ruby | 1 | ▌ | 3 | #39 <a href="https://github.com/foroyskt/umset">foroyskt/umset</a> |
+| Ruby | 1 | ▌ | 3 | #40 <a href="https://github.com/foroyskt/umset">foroyskt/umset</a> |
 | Agda | 1 | ▌ | 2 | #67 <a href="https://github.com/Brian-ED/transitions-and-trees">Brian-ED/transitions-and-trees</a> |
 | Kotlin | 1 | ▌ | 2 | #72 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
 | PHP | 1 | ▌ | 2 | #53 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |

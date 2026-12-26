@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/riteta-rimon"><img src="https://avatars.githubusercontent.com/u/182829735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riteta-rimon"><b>Riteta Rimon</b></a><br><sub>&#64;riteta-rimon · 0 followers</sub></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -190,11 +190,11 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **3** | #11 |
-| 🥈 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #13 |
-| 🥉 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **1** | #1 |
-| 4 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #7 |
-| 5 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #9 |
+| 🥇 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #13 |
+| 🥈 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **1** | #1 |
+| 🥉 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #7 |
+| 4 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #9 |
+| 5 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **1** | #11 |
 | 6 | [Aleksandr](https://github.com/marukiyoko) <sub>&#64;marukiyoko</sub> | **1** | #16 |
 
 </details>

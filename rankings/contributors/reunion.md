@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -541,8 +541,8 @@
 <td align="right">58</td>
 <td><a href="https://github.com/AntoinePetit95"><img src="https://avatars.githubusercontent.com/u/129684995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntoinePetit95"><b>Antoine PETIT</b></a><br><sub>&#64;AntoinePetit95 · 1 followers</sub></td>
 <td align="right"><b>73</b></td>
-<td align="right">64</td>
-<td align="right">5</td>
+<td align="right">63</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>

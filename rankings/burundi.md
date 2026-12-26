@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;512 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;511 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
 
 </div>
 
@@ -374,262 +374,262 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/XPTOOLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XPTOOLS/clawcode"><b>XPTOOLS/clawcode</b></a><br><sub>This is a clean-room rewrite of the leaked &quot;Claw Code&quot; for studying &quot;harness engineering&quot; — how AI coding assistants st…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/gatarelib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gatarelib/Arduino_Projects"><b>gatarelib/Arduino&#95;Projects</b></a><br><sub>These are My Arduino Projects</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/blogs-app"><b>joffreynk/blogs-app</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/kubwacu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubwacu/shule-student-app"><b>kubwacu/shule-student-app</b></a><br><sub>A mobile application for university students to manage their academic life: view schedules, access course details and g…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/low-quality-pasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby"><b>low-quality-pasta/neutron-nation-has-scammed-gaby</b></a><br><sub>Leak of neutron.gg pasted shit. Nation scam my friend Gaby for a menu since he cant code one himself. stupid paster</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Ahmadfils.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmadfils/Ahmadfils"><b>Ahmadfils/Ahmadfils</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ArtcalO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArtcalO/first-vue-ionic-app"><b>ArtcalO/first-vue-ionic-app</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/IGICOCORO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IGICOCORO/Gestion-des-immobiliers"><b>IGICOCORO/Gestion-des-immobiliers</b></a><br><sub>Gestion des Loyers des Bureaux dans un immeuble est une application servant à gérer les locations des Bureaux au sein d…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/INGANZAMARUMPU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INGANZAMARUMPU/ZKTecoAPI-Django"><b>INGANZAMARUMPU/ZKTecoAPI-Django</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Janeirohurley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Janeirohurley/Gevent-Backend"><b>Janeirohurley/Gevent-Backend</b></a><br><sub>Django REST API for GEvent, an event management platform for Burundi.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/Awesome-books-with-ES6"><b>joffreynk/Awesome-books-with-ES6</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/awesomeBooks"><b>joffreynk/awesomeBooks</b></a><br><sub>the website to help people add, and remove the books</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/book-store"><b>joffreynk/book-store</b></a><br><sub>The Book Store App is the app that is builtusing React, Bootstrap, and Book end point API. The user can add, edit, remo…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/catelog-of-my-things"><b>joffreynk/catelog-of-my-things</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/e_shop"><b>joffreynk/e&#95;shop</b></a><br><sub>The E-store is Ruby on rails app that helps users to keep track of the items which they buy. The items are sorted in th…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/my-enumerable"><b>joffreynk/my-enumerable</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/online-shop"><b>joffreynk/online-shop</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/phone-store"><b>joffreynk/phone-store</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/schoolLibrary"><b>joffreynk/schoolLibrary</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/todo-with-react"><b>joffreynk/todo-with-react</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/try-gitflow"><b>joffreynk/try-gitflow</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/whatsapp-clone"><b>joffreynk/whatsapp-clone</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/JovinMtl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JovinMtl/GeFar"><b>JovinMtl/GeFar</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/liberatricebaizer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liberatricebaizer/Colors"><b>liberatricebaizer/Colors</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Ndikuma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ndikuma/Gevent"><b>Ndikuma/Gevent</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/github-slideshow"><b>ndikumanaisaie/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/hallo-microverse"><b>ndikumanaisaie/hallo-microverse</b></a><br><sub>first microverse project</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/JestTests"><b>ndikumanaisaie/JestTests</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/math-magician"><b>ndikumanaisaie/math-magician</b></a><br><sub>&quot;Math magicians&quot; is a website for all fans of mathematics. It is a Single Page App (SPA) that allows users to make simp…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/ndikumana_abel"><b>ndikumanaisaie/ndikumana&#95;abel</b></a><br><sub>repository for tribute&#95;page</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/ndikumana_olaide"><b>ndikumanaisaie/ndikumana&#95;olaide</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/oop_school_library"><b>ndikumanaisaie/oop&#95;school&#95;library</b></a><br><sub>OOP SCHOOL LIBRARY is a tool that lets librarian of OOP University to record what books are in the library and who borr…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/portfolio"><b>ndikumanaisaie/portfolio</b></a><br><sub>This is my portofolio. A complete mobolie first website that features all my projects, skills and ambitions. It is comp…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ntzwilly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntzwilly/To_Do_List"><b>ntzwilly/To&#95;Do&#95;List</b></a><br><sub>Built with vanilla JS, this app is a tool that helps to organize your day. It simply lists the things that you need to…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/shadmamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadmamba/mcp-contexte-gpt"><b>shadmamba/mcp-contexte-gpt</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/alidi-hassani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alidi-hassani/BLADE-XMD-V2.1.0"><b>alidi-hassani/BLADE-XMD-V2.1.0</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ndorerejesusmarie07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndorerejesusmarie07/ndorerejesusmarie07"><b>ndorerejesusmarie07/ndorerejesusmarie07</b></a><br><sub>NDORERE Jésus Marie is a computer engineering student and full-stack, developer based in Bujumbura, Burundi. He built a…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/XPTOOLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XPTOOLS/clawcode"><b>XPTOOLS/clawcode</b></a><br><sub>This is a clean-room rewrite of the leaked &quot;Claw Code&quot; for studying &quot;harness engineering&quot; — how AI coding assistants st…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -742,11 +742,11 @@
 | TypeScript | 2 | ▌ | 12 | #10 <a href="https://github.com/muco-rolle/mucotresor.com">muco-rolle/mucotresor.com</a> |
 | MATLAB | 2 | ▌ | 11 | #30 <a href="https://github.com/TonyBimenyi/MFASMC-Containmemnt-Control">TonyBimenyi/MFASMC-Containmemnt-Control</a> |
 | PLpgSQL | 1 | ▎ | 5 | #43 <a href="https://github.com/joffreynk/Vet-clinic">joffreynk/Vet-clinic</a> |
-| C | 1 | ▎ | 4 | #52 <a href="https://github.com/gatarelib/Arduino_Projects">gatarelib/Arduino&#95;Projects</a> |
-| C++ | 1 | ▎ | 4 | #55 <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby">low-quality-pasta/neutron-nation-has-sc…</a> |
-| Rust | 1 | ▎ | 4 | #51 <a href="https://github.com/XPTOOLS/clawcode">XPTOOLS/clawcode</a> |
-| Vue | 1 | ▎ | 4 | #73 <a href="https://github.com/JovinMtl/GeFar">JovinMtl/GeFar</a> |
+| C | 1 | ▎ | 4 | #51 <a href="https://github.com/gatarelib/Arduino_Projects">gatarelib/Arduino&#95;Projects</a> |
+| C++ | 1 | ▎ | 4 | #54 <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby">low-quality-pasta/neutron-nation-has-sc…</a> |
+| Vue | 1 | ▎ | 4 | #72 <a href="https://github.com/JovinMtl/GeFar">JovinMtl/GeFar</a> |
 | Kotlin | 1 | ▎ | 3 | #92 <a href="https://github.com/Janeirohurley/WorldExplorer">Janeirohurley/WorldExplorer</a> |
+| Rust | 1 | ▎ | 3 | #87 <a href="https://github.com/XPTOOLS/clawcode">XPTOOLS/clawcode</a> |
 
 </details>
 

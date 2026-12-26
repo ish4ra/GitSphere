@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -766,17 +766,17 @@
 | 132 | [Jesús A. Moreno Acevedo](https://github.com/JMoreno2212) <sub>&#64;JMoreno2212</sub> | **19** | 25 | <sub>Puerto Rico</sub> |
 | 133 | [Judith Espinal](https://github.com/judiihh) <sub>&#64;judiihh</sub> | **19** | 21 | <sub>Puerto Rico</sub> |
 | 134 | [Antonio De Jesus Santiago](https://github.com/Antoniofdjs) <sub>&#64;Antoniofdjs</sub> | **19** | 20 | <sub>Puerto Rico</sub> |
-| 135 | [Rafael Rivera](https://github.com/indie3d) <sub>&#64;indie3d</sub> | **19** | 11 | <sub>Puerto Rico</sub> |
-| 136 | [Edwin Moreno](https://github.com/devmoreno) <sub>&#64;devmoreno</sub> | **19** | 5 | <sub>Aguadilla, Puerto Rico</sub> |
-| 137 | [Edgardo Carreras](https://github.com/donedgardo) <sub>&#64;donedgardo</sub> | **18** | 116 | <sub>Caguas, Puerto Rico</sub> |
-| 138 | [va2ron1](https://github.com/va2ron1) <sub>&#64;va2ron1</sub> | **18** | 85 | <sub>Puerto Rico</sub> |
-| 139 | [Omar Ramos](https://github.com/omarramos) <sub>&#64;omarramos</sub> | **18** | 47 | <sub>Puerto Rico</sub> |
-| 140 | [Gabriel](https://github.com/gabriel4649) <sub>&#64;gabriel4649</sub> | **18** | 38 | <sub>San Juan, Puerto Rico</sub> |
-| 141 | [Jorge Perez](https://github.com/jorgeluis11) <sub>&#64;jorgeluis11</sub> | **18** | 35 | <sub>Puerto Rico</sub> |
-| 142 | [Marko Schütz-Schmuck](https://github.com/MarkoSchuetz) <sub>&#64;MarkoSchuetz</sub> | **18** | 35 | <sub>Puerto Rico</sub> |
-| 143 | [Christopher Soriano](https://github.com/csoriano2832) <sub>&#64;csoriano2832</sub> | **18** | 24 | <sub>Puerto Rico</sub> |
-| 144 | [Rafael O. Vega Rodriguez](https://github.com/rvegarodz) <sub>&#64;rvegarodz</sub> | **18** | 16 | <sub>Puerto Rico</sub> |
-| 145 | [Jason Camacho](https://github.com/jasonco-dev) <sub>&#64;jasonco-dev</sub> | **18** | 15 | <sub>Guaynabo, Puerto Rico</sub> |
+| 135 | [Jason Camacho](https://github.com/jasonco-dev) <sub>&#64;jasonco-dev</sub> | **19** | 15 | <sub>Guaynabo, Puerto Rico</sub> |
+| 136 | [Rafael Rivera](https://github.com/indie3d) <sub>&#64;indie3d</sub> | **19** | 11 | <sub>Puerto Rico</sub> |
+| 137 | [Edwin Moreno](https://github.com/devmoreno) <sub>&#64;devmoreno</sub> | **19** | 5 | <sub>Aguadilla, Puerto Rico</sub> |
+| 138 | [Edgardo Carreras](https://github.com/donedgardo) <sub>&#64;donedgardo</sub> | **18** | 116 | <sub>Caguas, Puerto Rico</sub> |
+| 139 | [va2ron1](https://github.com/va2ron1) <sub>&#64;va2ron1</sub> | **18** | 85 | <sub>Puerto Rico</sub> |
+| 140 | [Omar Ramos](https://github.com/omarramos) <sub>&#64;omarramos</sub> | **18** | 47 | <sub>Puerto Rico</sub> |
+| 141 | [Gabriel](https://github.com/gabriel4649) <sub>&#64;gabriel4649</sub> | **18** | 38 | <sub>San Juan, Puerto Rico</sub> |
+| 142 | [Jorge Perez](https://github.com/jorgeluis11) <sub>&#64;jorgeluis11</sub> | **18** | 35 | <sub>Puerto Rico</sub> |
+| 143 | [Marko Schütz-Schmuck](https://github.com/MarkoSchuetz) <sub>&#64;MarkoSchuetz</sub> | **18** | 35 | <sub>Puerto Rico</sub> |
+| 144 | [Christopher Soriano](https://github.com/csoriano2832) <sub>&#64;csoriano2832</sub> | **18** | 24 | <sub>Puerto Rico</sub> |
+| 145 | [Rafael O. Vega Rodriguez](https://github.com/rvegarodz) <sub>&#64;rvegarodz</sub> | **18** | 16 | <sub>Puerto Rico</sub> |
 | 146 | [Genesis Rivera](https://github.com/genesisrrios) <sub>&#64;genesisrrios</sub> | **18** | 11 | <sub>Puerto Rico</sub> |
 | 147 | [franck nouyrigat](https://github.com/peignoir) <sub>&#64;peignoir</sub> | **18** | 8 | <sub>Puerto Rico</sub> |
 | 148 | [Alberto Colon](https://github.com/betocolon23) <sub>&#64;betocolon23</sub> | **18** | 6 | <sub>Puerto Rico</sub> |
@@ -1668,9 +1668,9 @@
 | :-- | --: | :-- | :-- |
 | San Juan | 113 | ████████ | #10 <a href="https://github.com/JamesMessinger">&#64;JamesMessinger</a> |
 | Mayagüez | 20 | █▍ | #13 <a href="https://github.com/bvelez">&#64;bvelez</a> |
-| Caguas | 15 | █ | #137 <a href="https://github.com/donedgardo">&#64;donedgardo</a> |
+| Caguas | 15 | █ | #138 <a href="https://github.com/donedgardo">&#64;donedgardo</a> |
 | Mayaguez | 12 | ▉ | #30 <a href="https://github.com/LuisMontejo">&#64;LuisMontejo</a> |
-| Guaynabo | 11 | ▊ | #145 <a href="https://github.com/jasonco-dev">&#64;jasonco-dev</a> |
+| Guaynabo | 11 | ▊ | #135 <a href="https://github.com/jasonco-dev">&#64;jasonco-dev</a> |
 | Aguadilla | 9 | ▋ | #12 <a href="https://github.com/FrenzyExists">&#64;FrenzyExists</a> |
 | Bayamon | 7 | ▌ | #55 <a href="https://github.com/rickymunizjr">&#64;rickymunizjr</a> |
 | Ponce | 6 | ▍ | #68 <a href="https://github.com/Pachecodes">&#64;Pachecodes</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,613 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,608 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

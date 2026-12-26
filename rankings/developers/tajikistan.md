@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/AzamBayzaev"><img src="https://avatars.githubusercontent.com/u/201711708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzamBayzaev"><b>Azam</b></a><br><sub>&#64;AzamBayzaev</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">2</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>
@@ -790,7 +790,7 @@
 | 156 | [Raihana Ahmadi](https://github.com/Riyhana) <sub>&#64;Riyhana</sub> | **13** | 9 | <sub>Tajikistan</sub> |
 | 157 | [ilhoms](https://github.com/saidovv) <sub>&#64;saidovv</sub> | **13** | 8 | <sub>Dushanbe</sub> |
 | 158 | [Shahboz Shodiev](https://github.com/ShahbozHalim) <sub>&#64;ShahbozHalim</sub> | **13** | 7 | <sub>Dushanbe, Tajikistan</sub> |
-| 159 | [Muhammadjon Sharipov](https://github.com/tajweb) <sub>&#64;tajweb</sub> | **13** | 6 | <sub>Dushanbe, Tajikistan</sub> |
+| 159 | [Muhammadjon Sharipov](https://github.com/tajweb) <sub>&#64;tajweb</sub> | **13** | 7 | <sub>Dushanbe, Tajikistan</sub> |
 | 160 | [Shukurzoda Saidmehroj](https://github.com/SaidMehroj) <sub>&#64;SaidMehroj</sub> | **13** | 3 | <sub>Dushanbe, Tajikistan</sub> |
 | 161 | [Fotima Yorova](https://github.com/YorovaFotima) <sub>&#64;YorovaFotima</sub> | **13** | 3 | <sub>Dushanbe</sub> |
 | 162 | [Xusrav](https://github.com/Xusrav) <sub>&#64;Xusrav</sub> | **13** | 0 | <sub>Tajikistan, Dushanbe</sub> |
@@ -1481,13 +1481,13 @@
 | 823 | [Iso](https://github.com/webdeveloperprogrammer2-eng) <sub>&#64;webdeveloperprogrammer2-eng</sub> | **0** | 15 | <sub>Tajikistan</sub> |
 | 824 | [Расулов Алиджон](https://github.com/alirasssulov-crypto) <sub>&#64;alirasssulov-crypto</sub> | **0** | 14 | <sub>Dushanbe, Tajikistan</sub> |
 | 825 | [Жахонгир Джураев](https://github.com/JahongirJuraev) <sub>&#64;JahongirJuraev</sub> | **0** | 14 | <sub>Таджикистан</sub> |
-| 826 | [Shokhrukh Otabekov](https://github.com/ShOtabekov) <sub>&#64;ShOtabekov</sub> | **0** | 14 | <sub>Khujand, Tajikistan</sub> |
-| 827 | [Emomali Abdulloev](https://github.com/texnik-texnik) <sub>&#64;texnik-texnik</sub> | **0** | 14 | <sub>Tajikistan</sub> |
-| 828 | [Musoev Muhammadjon](https://github.com/MuhammadMusa1) <sub>&#64;MuhammadMusa1</sub> | **0** | 13 | <sub>Таджикистан</sub> |
-| 829 | [BP08](https://github.com/bahrom0) <sub>&#64;bahrom0</sub> | **0** | 12 | <sub>Tajikistan</sub> |
-| 830 | [Kolado](https://github.com/kolado112) <sub>&#64;kolado112</sub> | **0** | 12 | <sub>Tajikistan</sub> |
-| 831 | [Muhammadali](https://github.com/kurbanovmuhammadali) <sub>&#64;kurbanovmuhammadali</sub> | **0** | 12 | <sub>Tajikistan</sub> |
-| 832 | [Parviz](https://github.com/MkGold-Programmist) <sub>&#64;MkGold-Programmist</sub> | **0** | 12 | <sub>Tajikistan</sub> |
+| 826 | [Parviz](https://github.com/MkGold-Programmist) <sub>&#64;MkGold-Programmist</sub> | **0** | 14 | <sub>Tajikistan</sub> |
+| 827 | [Shokhrukh Otabekov](https://github.com/ShOtabekov) <sub>&#64;ShOtabekov</sub> | **0** | 14 | <sub>Khujand, Tajikistan</sub> |
+| 828 | [Emomali Abdulloev](https://github.com/texnik-texnik) <sub>&#64;texnik-texnik</sub> | **0** | 14 | <sub>Tajikistan</sub> |
+| 829 | [Musoev Muhammadjon](https://github.com/MuhammadMusa1) <sub>&#64;MuhammadMusa1</sub> | **0** | 13 | <sub>Таджикистан</sub> |
+| 830 | [BP08](https://github.com/bahrom0) <sub>&#64;bahrom0</sub> | **0** | 12 | <sub>Tajikistan</sub> |
+| 831 | [Kolado](https://github.com/kolado112) <sub>&#64;kolado112</sub> | **0** | 12 | <sub>Tajikistan</sub> |
+| 832 | [Muhammadali](https://github.com/kurbanovmuhammadali) <sub>&#64;kurbanovmuhammadali</sub> | **0** | 12 | <sub>Tajikistan</sub> |
 | 833 | [Isfandiyor Ashurov](https://github.com/ashurovCode) <sub>&#64;ashurovCode</sub> | **0** | 11 | <sub>Tajikistan</sub> |
 | 834 | [HEXA](https://github.com/faridunshakarbekov001-dev) <sub>&#64;faridunshakarbekov001-dev</sub> | **0** | 11 | <sub>Dushanbe/Tajikistan</sub> |
 | 835 | [Farrukh](https://github.com/FarrukhSh) <sub>&#64;FarrukhSh</sub> | **0** | 11 | <sub>Dushanbe, Tajikistan</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
 
 </div>
 
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/hoolymama"><img src="https://avatars.githubusercontent.com/u/83855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoolymama"><b>Julian Mann</b></a><br><sub>&#64;hoolymama</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">17</td>
 <td><sub>Panama</sub></td>
 </tr>
@@ -1038,9 +1038,9 @@
 | 396 | [Victor Augusto Valderrama](https://github.com/victoraugusto1026) <sub>&#64;victoraugusto1026</sub> | **4** | 13 | <sub>Panama</sub> |
 | 397 | [パブロ](https://github.com/aespablo) <sub>&#64;aespablo</sub> | **4** | 12 | <sub>Panama</sub> |
 | 398 | [Angel W. Miller](https://github.com/angel-wm) <sub>&#64;angel-wm</sub> | **4** | 12 | <sub>Panama City, Panama</sub> |
-| 399 | [NINOSHKA](https://github.com/ninoshkavega) <sub>&#64;ninoshkavega</sub> | **4** | 12 | <sub>Panama</sub> |
-| 400 | [Julio Ruiz](https://github.com/tejada05) <sub>&#64;tejada05</sub> | **4** | 12 | <sub>Panama</sub> |
-| 401 | [Angel Lindo](https://github.com/angellindo) <sub>&#64;angellindo</sub> | **4** | 11 | <sub>Panama</sub> |
+| 399 | [Angel Lindo](https://github.com/angellindo) <sub>&#64;angellindo</sub> | **4** | 12 | <sub>Panama</sub> |
+| 400 | [NINOSHKA](https://github.com/ninoshkavega) <sub>&#64;ninoshkavega</sub> | **4** | 12 | <sub>Panama</sub> |
+| 401 | [Julio Ruiz](https://github.com/tejada05) <sub>&#64;tejada05</sub> | **4** | 12 | <sub>Panama</sub> |
 | 402 | [Jesus Castaneda](https://github.com/jcastaneda06) <sub>&#64;jcastaneda06</sub> | **4** | 11 | <sub>Panama, Panama</sub> |
 | 403 | [Dimas modes](https://github.com/LaviejaD) <sub>&#64;LaviejaD</sub> | **4** | 11 | <sub>Panama</sub> |
 | 404 | [Pablo Sánchez](https://github.com/pablo2611) <sub>&#64;pablo2611</sub> | **4** | 11 | <sub>Panama</sub> |
@@ -1213,8 +1213,8 @@
 | 563 | [Gabriel](https://github.com/gabriel-del13) <sub>&#64;gabriel-del13</sub> | **2** | 19 | <sub>Panama</sub> |
 | 564 | [Moises Corkidi](https://github.com/mcorkidi) <sub>&#64;mcorkidi</sub> | **2** | 19 | <sub>Panama</sub> |
 | 565 | [Santiago Guada](https://github.com/sguadav) <sub>&#64;sguadav</sub> | **2** | 19 | <sub>Panama</sub> |
-| 566 | [Abdiel Pinzón Carrera](https://github.com/AbdielP) <sub>&#64;AbdielP</sub> | **2** | 18 | <sub>Panama</sub> |
-| 567 | [Jose Martinez](https://github.com/jmmartinez1985) <sub>&#64;jmmartinez1985</sub> | **2** | 18 | <sub>Panama</sub> |
+| 566 | [Jose Martinez](https://github.com/jmmartinez1985) <sub>&#64;jmmartinez1985</sub> | **2** | 18 | <sub>Panama</sub> |
+| 567 | [Abdiel Pinzón Carrera](https://github.com/AbdielP) <sub>&#64;AbdielP</sub> | **2** | 17 | <sub>Panama</sub> |
 | 568 | [Gabriel Alejandro Jaimes](https://github.com/jaimesbgab) <sub>&#64;jaimesbgab</sub> | **2** | 17 | <sub>Panama, Panama City</sub> |
 | 569 | [Jaison Palacio](https://github.com/jaisonabdiel25) <sub>&#64;jaisonabdiel25</sub> | **2** | 17 | <sub>Panama</sub> |
 | 570 | [dsMiguel](https://github.com/MxguelS) <sub>&#64;MxguelS</sub> | **2** | 17 | <sub>Panama</sub> |
@@ -1324,26 +1324,26 @@
 | 674 | [CCambra](https://github.com/ccambra) <sub>&#64;ccambra</sub> | **2** | 1 | <sub>Panama</sub> |
 | 675 | [Daniel Barrionuevo](https://github.com/danieldbg) <sub>&#64;danieldbg</sub> | **2** | 1 | <sub>Panama</sub> |
 | 676 | [Eyalh Espinosa](https://github.com/daniman62) <sub>&#64;daniman62</sub> | **2** | 1 | <sub>Panama City, Panama</sub> |
-| 677 | [Fran](https://github.com/Francisco1881) <sub>&#64;Francisco1881</sub> | **2** | 1 | <sub>Panama</sub> |
-| 678 | [Alejandro](https://github.com/HalocDev) <sub>&#64;HalocDev</sub> | **2** | 1 | <sub>Panama City, Panama</sub> |
-| 679 | [Roberto J. Cerrud](https://github.com/IntruderPTY) <sub>&#64;IntruderPTY</sub> | **2** | 1 | <sub>Panama</sub> |
-| 680 | [Isaac Vidal ZG](https://github.com/IsaacVidalx) <sub>&#64;IsaacVidalx</sub> | **2** | 1 | <sub>Panama</sub> |
-| 681 | [Luis Fernando](https://github.com/luisfernando) <sub>&#64;luisfernando</sub> | **2** | 1 | <sub>Panama</sub> |
-| 682 | [ri.ght00008](https://github.com/noemi2330) <sub>&#64;noemi2330</sub> | **2** | 1 | <sub>Panama,Panama</sub> |
-| 683 | [Havi](https://github.com/Panama202) <sub>&#64;Panama202</sub> | **2** | 1 | <sub>Panama</sub> |
-| 684 | [Plinio Nunez](https://github.com/plinionunez) <sub>&#64;plinionunez</sub> | **2** | 1 | <sub>Panama</sub> |
-| 685 | [Hjupter Cerrud](https://github.com/vds-hjupter) <sub>&#64;vds-hjupter</sub> | **2** | 1 | <sub>Panama</sub> |
-| 686 | [Victoria Bazán](https://github.com/VictoriaBazan) <sub>&#64;VictoriaBazan</sub> | **2** | 1 | <sub>Panama</sub> |
-| 687 | [Yanick Alexander](https://github.com/YannickAlexander) <sub>&#64;YannickAlexander</sub> | **2** | 1 | <sub>Panama city, Panama</sub> |
-| 688 | [Alan Hevia](https://github.com/Al-Hevia) <sub>&#64;Al-Hevia</sub> | **2** | 0 | <sub>Panama City, Panama</sub> |
-| 689 | [Alexis Wong](https://github.com/alexis-wong) <sub>&#64;alexis-wong</sub> | **2** | 0 | <sub>Panama</sub> |
-| 690 | [Angeline](https://github.com/angiemalyshka) <sub>&#64;angiemalyshka</sub> | **2** | 0 | <sub>Panama</sub> |
-| 691 | [Anthony Dandrade](https://github.com/AnthonyRamses) <sub>&#64;AnthonyRamses</sub> | **2** | 0 | <sub>Panama</sub> |
-| 692 | [Brad Gawne](https://github.com/bgawne) <sub>&#64;bgawne</sub> | **2** | 0 | <sub>Panama</sub> |
-| 693 | [Ix shells](https://github.com/caribbeanglitch) <sub>&#64;caribbeanglitch</sub> | **2** | 0 | <sub>Panama</sub> |
-| 694 | [Diego Suárez](https://github.com/diegoven) <sub>&#64;diegoven</sub> | **2** | 0 | <sub>Panama City, Panama</sub> |
-| 695 | [Elizabeth Knopf](https://github.com/eknopf) <sub>&#64;eknopf</sub> | **2** | 0 | <sub>San Francisco, CA / Panama City…</sub> |
-| 696 | [Chris-Chris](https://github.com/enderyun) <sub>&#64;enderyun</sub> | **2** | 0 | <sub>Panama</sub> |
+| 677 | [Chris-Chris](https://github.com/enderyun) <sub>&#64;enderyun</sub> | **2** | 1 | <sub>Panama</sub> |
+| 678 | [Fran](https://github.com/Francisco1881) <sub>&#64;Francisco1881</sub> | **2** | 1 | <sub>Panama</sub> |
+| 679 | [Alejandro](https://github.com/HalocDev) <sub>&#64;HalocDev</sub> | **2** | 1 | <sub>Panama City, Panama</sub> |
+| 680 | [Roberto J. Cerrud](https://github.com/IntruderPTY) <sub>&#64;IntruderPTY</sub> | **2** | 1 | <sub>Panama</sub> |
+| 681 | [Isaac Vidal ZG](https://github.com/IsaacVidalx) <sub>&#64;IsaacVidalx</sub> | **2** | 1 | <sub>Panama</sub> |
+| 682 | [Luis Fernando](https://github.com/luisfernando) <sub>&#64;luisfernando</sub> | **2** | 1 | <sub>Panama</sub> |
+| 683 | [ri.ght00008](https://github.com/noemi2330) <sub>&#64;noemi2330</sub> | **2** | 1 | <sub>Panama,Panama</sub> |
+| 684 | [Havi](https://github.com/Panama202) <sub>&#64;Panama202</sub> | **2** | 1 | <sub>Panama</sub> |
+| 685 | [Plinio Nunez](https://github.com/plinionunez) <sub>&#64;plinionunez</sub> | **2** | 1 | <sub>Panama</sub> |
+| 686 | [Hjupter Cerrud](https://github.com/vds-hjupter) <sub>&#64;vds-hjupter</sub> | **2** | 1 | <sub>Panama</sub> |
+| 687 | [Victoria Bazán](https://github.com/VictoriaBazan) <sub>&#64;VictoriaBazan</sub> | **2** | 1 | <sub>Panama</sub> |
+| 688 | [Yanick Alexander](https://github.com/YannickAlexander) <sub>&#64;YannickAlexander</sub> | **2** | 1 | <sub>Panama city, Panama</sub> |
+| 689 | [Alan Hevia](https://github.com/Al-Hevia) <sub>&#64;Al-Hevia</sub> | **2** | 0 | <sub>Panama City, Panama</sub> |
+| 690 | [Alexis Wong](https://github.com/alexis-wong) <sub>&#64;alexis-wong</sub> | **2** | 0 | <sub>Panama</sub> |
+| 691 | [Angeline](https://github.com/angiemalyshka) <sub>&#64;angiemalyshka</sub> | **2** | 0 | <sub>Panama</sub> |
+| 692 | [Anthony Dandrade](https://github.com/AnthonyRamses) <sub>&#64;AnthonyRamses</sub> | **2** | 0 | <sub>Panama</sub> |
+| 693 | [Brad Gawne](https://github.com/bgawne) <sub>&#64;bgawne</sub> | **2** | 0 | <sub>Panama</sub> |
+| 694 | [Ix shells](https://github.com/caribbeanglitch) <sub>&#64;caribbeanglitch</sub> | **2** | 0 | <sub>Panama</sub> |
+| 695 | [Diego Suárez](https://github.com/diegoven) <sub>&#64;diegoven</sub> | **2** | 0 | <sub>Panama City, Panama</sub> |
+| 696 | [Elizabeth Knopf](https://github.com/eknopf) <sub>&#64;eknopf</sub> | **2** | 0 | <sub>San Francisco, CA / Panama City…</sub> |
 | 697 | [INX GROUP](https://github.com/innuvex) <sub>&#64;innuvex</sub> | **2** | 0 | <sub>PANAMA</sub> |
 | 698 | [Wicon](https://github.com/jaherrera) <sub>&#64;jaherrera</sub> | **2** | 0 | <sub>Panama</sub> |
 | 699 | [Jhulitte Pérez](https://github.com/jhulitteperez) <sub>&#64;jhulitteperez</sub> | **2** | 0 | <sub>Panama city, Panama</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,446 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,445 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

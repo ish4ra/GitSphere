@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 995</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
 
 </div>
 
@@ -868,18 +868,18 @@
 | 234 | [glitch21-dev](https://github.com/glitch21-dev) <sub>&#64;glitch21-dev</sub> | **16** | 21 | <sub>Lusaka/Zambia</sub> |
 | 235 | [Geoffrey Kasuba Sichali](https://github.com/kasuba97) <sub>&#64;kasuba97</sub> | **16** | 21 | <sub>Zambia</sub> |
 | 236 | [Martin Tembo](https://github.com/martin-geeks) <sub>&#64;martin-geeks</sub> | **16** | 19 | <sub>Lusaka</sub> |
-| 237 | [Luis Roy Zulu](https://github.com/LuisRoyZulu06) <sub>&#64;LuisRoyZulu06</sub> | **16** | 8 | <sub>Lusaka, Zambia</sub> |
-| 238 | [Mwango](https://github.com/Kandeta) <sub>&#64;Kandeta</sub> | **16** | 6 | <sub>Lusaka</sub> |
-| 239 | [Thompson Manda](https://github.com/thompsonmanda08) <sub>&#64;thompsonmanda08</sub> | **15** | 48 | <sub>Zambia</sub> |
-| 240 | [Zeeng](https://github.com/MulleOne) <sub>&#64;MulleOne</sub> | **15** | 43 | <sub>Lusaka, Zambia</sub> |
-| 241 | [Hezron Simumba](https://github.com/Hezron-Simumba) <sub>&#64;Hezron-Simumba</sub> | **15** | 33 | <sub>Lusaka</sub> |
-| 242 | [Samson Kwizela](https://github.com/SamsonKwizela) <sub>&#64;SamsonKwizela</sub> | **15** | 33 | <sub>Lusaka, Zambia</sub> |
-| 243 | [Patrick Sikalinda](https://github.com/Patrick1Rhode) <sub>&#64;Patrick1Rhode</sub> | **15** | 24 | <sub>Lusaka,Zambia</sub> |
-| 244 | [Ndame Sepete](https://github.com/Keep27) <sub>&#64;Keep27</sub> | **15** | 22 | <sub>Zambia</sub> |
-| 245 | [Enala Kwenda](https://github.com/nalakwenda) <sub>&#64;nalakwenda</sub> | **15** | 19 | <sub>Lusaka, Zambia</sub> |
-| 246 | [Raph049](https://github.com/Raph049) <sub>&#64;Raph049</sub> | **15** | 19 | <sub>Zambia</sub> |
-| 247 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **15** | 15 | <sub>Lusaka, Zambia</sub> |
-| 248 | [Ack-Mawé 🐥](https://github.com/ackmawe) <sub>&#64;ackmawe</sub> | **15** | 14 | <sub>Zambia, Africa</sub> |
+| 237 | [Ack-Mawé 🐥](https://github.com/ackmawe) <sub>&#64;ackmawe</sub> | **16** | 14 | <sub>Zambia, Africa</sub> |
+| 238 | [Luis Roy Zulu](https://github.com/LuisRoyZulu06) <sub>&#64;LuisRoyZulu06</sub> | **16** | 8 | <sub>Lusaka, Zambia</sub> |
+| 239 | [Mwango](https://github.com/Kandeta) <sub>&#64;Kandeta</sub> | **16** | 6 | <sub>Lusaka</sub> |
+| 240 | [Thompson Manda](https://github.com/thompsonmanda08) <sub>&#64;thompsonmanda08</sub> | **15** | 48 | <sub>Zambia</sub> |
+| 241 | [Zeeng](https://github.com/MulleOne) <sub>&#64;MulleOne</sub> | **15** | 43 | <sub>Lusaka, Zambia</sub> |
+| 242 | [Hezron Simumba](https://github.com/Hezron-Simumba) <sub>&#64;Hezron-Simumba</sub> | **15** | 33 | <sub>Lusaka</sub> |
+| 243 | [Samson Kwizela](https://github.com/SamsonKwizela) <sub>&#64;SamsonKwizela</sub> | **15** | 33 | <sub>Lusaka, Zambia</sub> |
+| 244 | [Patrick Sikalinda](https://github.com/Patrick1Rhode) <sub>&#64;Patrick1Rhode</sub> | **15** | 24 | <sub>Lusaka,Zambia</sub> |
+| 245 | [Ndame Sepete](https://github.com/Keep27) <sub>&#64;Keep27</sub> | **15** | 22 | <sub>Zambia</sub> |
+| 246 | [Enala Kwenda](https://github.com/nalakwenda) <sub>&#64;nalakwenda</sub> | **15** | 19 | <sub>Lusaka, Zambia</sub> |
+| 247 | [Raph049](https://github.com/Raph049) <sub>&#64;Raph049</sub> | **15** | 19 | <sub>Zambia</sub> |
+| 248 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **15** | 15 | <sub>Lusaka, Zambia</sub> |
 | 249 | [Hellen Zulu](https://github.com/hellen004) <sub>&#64;hellen004</sub> | **15** | 14 | <sub>Lusaka, Zambia</sub> |
 | 250 | [sosten](https://github.com/sosten303) <sub>&#64;sosten303</sub> | **15** | 14 | <sub>Lusaka,Zambia</sub> |
 
@@ -1320,8 +1320,8 @@
 | 670 | [Kutemba Chinambu](https://github.com/Kutembachinambu) <sub>&#64;Kutembachinambu</sub> | **4** | 16 | <sub>Zambia</sub> |
 | 671 | [Michelle Mayambu](https://github.com/MichelleMayambu) <sub>&#64;MichelleMayambu</sub> | **4** | 16 | <sub>Lusaka,Zambia</sub> |
 | 672 | [Judith Nyasha Bwembya](https://github.com/judith-bwembya) <sub>&#64;judith-bwembya</sub> | **4** | 15 | <sub>Lusaka, Zambia</sub> |
-| 673 | [Precious Mapalo Nayingwa](https://github.com/mapalo-precious) <sub>&#64;mapalo-precious</sub> | **4** | 15 | <sub>Zambia</sub> |
-| 674 | [Lushomo Lungo](https://github.com/Lushomo53) <sub>&#64;Lushomo53</sub> | **4** | 14 | <sub>Lusaka, Zambia</sub> |
+| 673 | [Lushomo Lungo](https://github.com/Lushomo53) <sub>&#64;Lushomo53</sub> | **4** | 15 | <sub>Lusaka, Zambia</sub> |
+| 674 | [Precious Mapalo Nayingwa](https://github.com/mapalo-precious) <sub>&#64;mapalo-precious</sub> | **4** | 15 | <sub>Zambia</sub> |
 | 675 | [Suwilanji Silwamba](https://github.com/Suwi-inc) <sub>&#64;Suwi-inc</sub> | **4** | 14 | <sub>Lusaka</sub> |
 | 676 | [Hamusonde Muntanga](https://github.com/nosiemaker) <sub>&#64;nosiemaker</sub> | **4** | 13 | <sub>Lusaka, Zambia</sub> |
 | 677 | [Chisanga Edward Mwiche](https://github.com/CHISANGA1) <sub>&#64;CHISANGA1</sub> | **4** | 12 | <sub>Zambia</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,902 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 76 of 83 in round 1.
+- Organizations are excluded. 1,897 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 79 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

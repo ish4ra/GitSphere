@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
 
 </div>
 
@@ -542,31 +542,31 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">5</td>
-<td><sub>Rwanda - Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/brunoblaise"><img src="https://avatars.githubusercontent.com/u/25270994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunoblaise"><b>Mudacumura Brunoblaise</b></a><br><sub>&#64;brunoblaise</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">214</td>
 <td><sub>kigali</sub></td>
 </tr>
 <tr>
+<td align="right">76</td>
+<td><a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-Melon"><b>Emmanuel Gatwech</b></a><br><sub>&#64;Emmanuel-Melon</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">116</td>
+<td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
 <td align="right">77</td>
+<td><a href="https://github.com/Remy1010"><img src="https://avatars.githubusercontent.com/u/276074275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Remy1010"><b>CYUSA REMY ISHIMWE</b></a><br><sub>&#64;Remy1010</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">5</td>
+<td><sub>Rwanda - Kigali</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/claranceliberi"><img src="https://avatars.githubusercontent.com/u/60586899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claranceliberi"><b>Clarance Liberiste Ntwari</b></a><br><sub>&#64;claranceliberi</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">163</td>
 <td><sub>Kigali,Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/Emmanuel-Melon"><img src="https://avatars.githubusercontent.com/u/21015204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-Melon"><b>Emmanuel Gatwech</b></a><br><sub>&#64;Emmanuel-Melon</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">116</td>
-<td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -689,37 +689,37 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/aimemalaika"><img src="https://avatars.githubusercontent.com/u/28307960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimemalaika"><b>Aime Malaika</b></a><br><sub>&#64;aimemalaika</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">116</td>
+<td><sub>Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/itsgratien"><img src="https://avatars.githubusercontent.com/u/27460888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgratien"><b>gratien</b></a><br><sub>&#64;itsgratien</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">74</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/edenlisk"><img src="https://avatars.githubusercontent.com/u/112102365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edenlisk"><b>Enock Nkumbuyedeni Nsanzimfura</b></a><br><sub>&#64;edenlisk</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">66</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/nshimiyeemmy"><img src="https://avatars.githubusercontent.com/u/52126336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshimiyeemmy"><b>Nshimiye Emmy</b></a><br><sub>&#64;nshimiyeemmy</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">62</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Chiki-tella"><img src="https://avatars.githubusercontent.com/u/182369638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chiki-tella"><b>Christella Munezero Impano</b></a><br><sub>&#64;Chiki-tella</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">44</td>
-<td><sub>Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/aimemalaika"><img src="https://avatars.githubusercontent.com/u/28307960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimemalaika"><b>Aime Malaika</b></a><br><sub>&#64;aimemalaika</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">116</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 </tbody>
@@ -823,10 +823,10 @@
 | 189 | [Marie Grâce Bahati](https://github.com/mariegrace31) <sub>&#64;mariegrace31</sub> | **56** | 61 | <sub>Kigali</sub> |
 | 190 | [Nishimwe Prince](https://github.com/nishimweprince) <sub>&#64;nishimweprince</sub> | **56** | 50 | <sub>Kigali, Rwanda</sub> |
 | 191 | [Samuel Wanza](https://github.com/Samuelwanza) <sub>&#64;Samuelwanza</sub> | **55** | 97 | <sub>Rwanda</sub> |
-| 192 | [Benjamin](https://github.com/Aurumdev952) <sub>&#64;Aurumdev952</sub> | **55** | 64 | <sub>Rwanda</sub> |
-| 193 | [D Regis](https://github.com/cielo-b) <sub>&#64;cielo-b</sub> | **54** | 171 | <sub>Kigali - Rwanda</sub> |
-| 194 | [Cynthia Iradukunda](https://github.com/ciradu2204) <sub>&#64;ciradu2204</sub> | **54** | 109 | <sub>Rwanda</sub> |
-| 195 | [Samuel Nishimwe](https://github.com/ceelogre) <sub>&#64;ceelogre</sub> | **54** | 85 | <sub>Rwanda</sub> |
+| 192 | [D Regis](https://github.com/cielo-b) <sub>&#64;cielo-b</sub> | **54** | 171 | <sub>Kigali - Rwanda</sub> |
+| 193 | [Cynthia Iradukunda](https://github.com/ciradu2204) <sub>&#64;ciradu2204</sub> | **54** | 109 | <sub>Rwanda</sub> |
+| 194 | [Samuel Nishimwe](https://github.com/ceelogre) <sub>&#64;ceelogre</sub> | **54** | 85 | <sub>Rwanda</sub> |
+| 195 | [Benjamin](https://github.com/Aurumdev952) <sub>&#64;Aurumdev952</sub> | **54** | 64 | <sub>Rwanda</sub> |
 | 196 | [Gloire Mutaliko (Salva)](https://github.com/GloireMutaliko21) <sub>&#64;GloireMutaliko21</sub> | **54** | 46 | <sub>Kigali, Rwanda</sub> |
 | 197 | [Yakin-dev](https://github.com/Yakin-dev) <sub>&#64;Yakin-dev</sub> | **54** | 3 | <sub>Kigali-Masoro</sub> |
 | 198 | [Donat Uwamahoro](https://github.com/uwadonat) <sub>&#64;uwadonat</sub> | **53** | 61 | <sub>Rwanda, Kigali</sub> |
@@ -1671,7 +1671,7 @@
 | Kigali-Rwanda | 53 | ▊ | #15 <a href="https://github.com/Mucyo-chris">&#64;Mucyo-chris</a> |
 | Kigali - Rwanda | 28 | ▍ | #148 <a href="https://github.com/u-leslie">&#64;u-leslie</a> |
 | Musanze | 7 | ▏ | #54 <a href="https://github.com/josue12554">&#64;josue12554</a> |
-| Rwanda - Kigali | 6 | ▏ | #75 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
+| Rwanda - Kigali | 6 | ▏ | #77 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
 | Kigali- Rwanda | 6 | ▏ | #200 <a href="https://github.com/Reconfort">&#64;Reconfort</a> |
 | Rwanda-Kigali | 5 | ▏ | #16 <a href="https://github.com/Goal651">&#64;Goal651</a> |
 | Nyabihu | 5 | ▏ | #73 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,389 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 9 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

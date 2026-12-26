@@ -762,8 +762,8 @@
 | 128 | [&#95;Wrath&#95;](https://github.com/KENMOEmarc) <sub>&#64;KENMOEmarc</sub> | **45** | 45 | <sub>Cameroon</sub> |
 | 129 | [Chapdel KAMGA](https://github.com/chapdel) <sub>&#64;chapdel</sub> | **44** | 241 | <sub>Yaounde, Cameroon</sub> |
 | 130 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **44** | 118 | <sub>Buea ,Cameroon</sub> |
-| 131 | [ivantom](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **43** | 132 | <sub>Cameroon</sub> |
-| 132 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **43** | 101 | <sub>Cameroon</sub> |
+| 131 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **44** | 101 | <sub>Cameroon</sub> |
+| 132 | [ivantom](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **43** | 132 | <sub>Cameroon</sub> |
 | 133 | [Ngu Kingsely Junior Cho](https://github.com/Kingstalux) <sub>&#64;Kingstalux</sub> | **43** | 83 | <sub>Cameroon</sub> |
 | 134 | [Tambe Salome](https://github.com/giftcup) <sub>&#64;giftcup</sub> | **43** | 76 | <sub>Cameroon</sub> |
 | 135 | [TIZIH MARK MARKO](https://github.com/TIZIHMARKP) <sub>&#64;TIZIHMARKP</sub> | **43** | 66 | <sub>Cameroon</sub> |

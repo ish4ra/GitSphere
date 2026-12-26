@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/masalaempire"><img src="https://avatars.githubusercontent.com/u/135567944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalaempire"><b>SimonLM</b></a><br><sub>&#64;masalaempire · 2 followers</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">256</td>
-<td align="right">28</td>
+<td align="right"><b>332</b></td>
+<td align="right">286</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Pocket-sys32"><img src="https://avatars.githubusercontent.com/u/78187710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pocket-sys32"><b>Manraj Thandi</b></a><br><sub>&#64;Pocket-sys32 · 10 followers</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">233</td>
+<td align="right"><b>271</b></td>
+<td align="right">240</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO · 152 followers</sub></td>
+<td><a href="https://github.com/ASGDLO"><img src="https://avatars.githubusercontent.com/u/32297705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ASGDLO"><b>ASGDLO</b></a><br><sub>&#64;ASGDLO · 151 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -505,7 +505,7 @@
 | 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **222** | #1 |
 | 🥈 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **73** | #2 |
 | 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **51** | #10 |
-| 4 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **28** | #5 |
+| 4 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **29** | #5 |
 | 5 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **25** | #8 |
 | 6 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #22 |
 | 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #7 |

@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT"><b>NoxCoreDev/NOXFREEMINIBOT</b></a><br><sub>Open-source WhatsApp multi-device bot built with Node.js and Baileys, with pairing-code setup, MongoDB-backed sessions,…</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">98</td>
+<td align="right">101</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -528,24 +528,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/nimbasms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimbasms/nimbasms-php"><b>nimbasms/nimbasms-php</b></a><br><sub>A PHP module for communicating with Nimba SMS API.</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><img src="https://github.com/FATAschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FATAschool/JobAPI"><b>FATAschool/JobAPI</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/hams94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hams94/Kotlin_RecyclerView_CardView"><b>hams94/Kotlin&#95;RecyclerView&#95;CardView</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/nimbasms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimbasms/nimbasms-php"><b>nimbasms/nimbasms-php</b></a><br><sub>A PHP module for communicating with Nimba SMS API.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">76</td>

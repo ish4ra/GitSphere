@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/FranckNz05"><img src="https://avatars.githubusercontent.com/u/163849734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranckNz05"><b>Franck Nz</b></a><br><sub>&#64;FranckNz05 · 1 followers</sub></td>
+<td><a href="https://github.com/FranckNz05"><img src="https://avatars.githubusercontent.com/u/163849734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranckNz05"><b>Franck Nz</b></a><br><sub>&#64;FranckNz05 · 2 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">120</td>
 <td align="right">1</td>
@@ -952,9 +952,9 @@
 | 116 | [Welcom Olsen](https://github.com/Welcomolsen) <sub>&#64;Welcomolsen</sub> | **75** | 38 | 37 | 0 | 0 |
 | 117 | [glody lubaba mbutwile](https://github.com/glody007) <sub>&#64;glody007</sub> | **73** | 64 | 1 | 0 | 0 |
 | 118 | [Boum Mpoyo](https://github.com/boum-mpoyo) <sub>&#64;boum-mpoyo</sub> | **68** | 64 | 0 | 0 | 0 |
-| 119 | [BAKALUBA EDWARD](https://github.com/EDIBAKS) <sub>&#64;EDIBAKS</sub> | **66** | 63 | 0 | 0 | 0 |
-| 120 | [PACOME ISSA](https://github.com/pacomeissa) <sub>&#64;pacomeissa</sub> | **65** | 54 | 5 | 1 | 0 |
-| 121 | [Soleil Ultra](https://github.com/elengamessisoleil-hash) <sub>&#64;elengamessisoleil-hash</sub> | **65** | 45 | 6 | 4 | 0 |
+| 119 | [PACOME ISSA](https://github.com/pacomeissa) <sub>&#64;pacomeissa</sub> | **65** | 54 | 5 | 1 | 0 |
+| 120 | [Soleil Ultra](https://github.com/elengamessisoleil-hash) <sub>&#64;elengamessisoleil-hash</sub> | **65** | 45 | 6 | 4 | 0 |
+| 121 | [BAKALUBA EDWARD](https://github.com/EDIBAKS) <sub>&#64;EDIBAKS</sub> | **64** | 61 | 0 | 0 | 0 |
 | 122 | [Daniel Katoro](https://github.com/danielkatoro) <sub>&#64;danielkatoro</sub> | **64** | 59 | 4 | 0 | 0 |
 | 123 | [Tiif](https://github.com/Aldy150) <sub>&#64;Aldy150</sub> | **64** | 58 | 0 | 0 | 0 |
 | 124 | [Dyesse YUMBA](https://github.com/dyesseyumba) <sub>&#64;dyesseyumba</sub> | **62** | 59 | 2 | 0 | 0 |

@@ -530,14 +530,14 @@
 <td align="right">73</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/laravel-angular-cms"><b>DimiMikadze/laravel-angular-cms</b></a> <sub>archived</sub><br><sub>CMS built on Laravel, AngularJS and Material Design</sub></td>
 <td align="right"><b>268</b></td>
-<td align="right">98</td>
+<td align="right">97</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">46</td>
+<td align="right"><b>266</b></td>
+<td align="right">47</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -564,8 +564,8 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">23</td>
+<td align="right"><b>244</b></td>
+<td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>

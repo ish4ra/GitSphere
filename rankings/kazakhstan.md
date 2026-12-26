@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/itsezlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsezlife/flutter-instagram-offline-first-clone"><b>itsezlife/flutter-instagram-offline-first-clone</b></a><br><sub>Production-ready Flutter Instagram clone with complete offline-first architecture using PowerSync &amp; Supabase. Features…</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">101</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/vi-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vi-k/bubble"><b>vi-k/bubble</b></a><br><sub>Speech bubble for Flutter</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">58</td>
 <td>Dart</td>
 </tr>
@@ -542,37 +542,37 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">21</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/talgautb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talgautb/frontenders"><b>talgautb/frontenders</b></a><br><sub>List of awesome frontenders</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">4,060</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/libs.kmp.icerock.dev"><b>icerockdev/libs.kmp.icerock.dev</b></a><br><sub>Kotlin Multiplatform libraries list with info auto-fetch</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Aldeshov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aldeshov/ADBFileExplorer"><b>Aldeshov/ADBFileExplorer</b></a><br><sub>File Explorer for Android devices</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">37</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/tokkozhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokkozhin/react-native-qrcode-styled"><b>tokkozhin/react-native-qrcode-styled</b></a><br><sub>Fully customizable QR Codes generator for React Native</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
@@ -746,7 +746,7 @@
 | TypeScript | 3 | █▌ | 1.8k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | PHP | 3 | █▌ | 945 | #46 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
-| Dart | 3 | █▌ | 870 | #62 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
+| Dart | 3 | █▌ | 868 | #62 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
 | Rich Text Format | 1 | ▌ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
 | SCSS | 1 | ▌ | 439 | #50 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
 | Objective-C | 1 | ▌ | 390 | #55 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |

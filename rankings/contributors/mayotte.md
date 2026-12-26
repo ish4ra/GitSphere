@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/charlychyes"><img src="https://avatars.githubusercontent.com/u/141306490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlychyes"><b>student SAYNA</b></a><br><sub>&#64;charlychyes · 0 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">39</td>
+<td align="right"><b>49</b></td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

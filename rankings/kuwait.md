@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Voulnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voulnet/CVE-2017-8759-Exploit-sample"><b>Voulnet/CVE-2017-8759-Exploit-sample</b></a><br><sub>Running CVE-2017-8759 exploit sample.</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">89</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/smokeme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smokeme/payloadGenerator"><b>smokeme/payloadGenerator</b></a><br><sub>Generate obfuscated meterpreter shells</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>

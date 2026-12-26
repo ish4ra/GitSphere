@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Eltion"><img src="https://avatars.githubusercontent.com/u/18504798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eltion"><b>Eltion</b></a><br><sub>&#64;Eltion</sub></td>
-<td align="right"><b>562</b></td>
+<td align="right"><b>561</b></td>
 <td align="right">8</td>
 <td><sub>Kosovo</sub></td>
 </tr>
@@ -866,10 +866,10 @@
 | 232 | [Andi Emini](https://github.com/andiemini) <sub>&#64;andiemini</sub> | **9** | 14 | <sub>Kosovo</sub> |
 | 233 | [Faton Xhema](https://github.com/Fatonxhema) <sub>&#64;Fatonxhema</sub> | **9** | 14 | <sub>Kosovo</sub> |
 | 234 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **9** | 14 | <sub>Prishtina, Kosovo</sub> |
-| 235 | [Arbresha Ejupi](https://github.com/arbreshaejupi) <sub>&#64;arbreshaejupi</sub> | **9** | 13 | <sub>Kosovo</sub> |
-| 236 | [Leotrim Vojvoda](https://github.com/leotrimvojvoda) <sub>&#64;leotrimvojvoda</sub> | **9** | 13 | <sub>Kosovo</sub> |
-| 237 | [Robert Nikolla](https://github.com/robnikolla) <sub>&#64;robnikolla</sub> | **9** | 13 | <sub>Kosovo</sub> |
-| 238 | [Enes Pacarizi](https://github.com/YyepPo) <sub>&#64;YyepPo</sub> | **9** | 13 | <sub>Kosovo</sub> |
+| 235 | [Enes Pacarizi](https://github.com/YyepPo) <sub>&#64;YyepPo</sub> | **9** | 14 | <sub>Kosovo</sub> |
+| 236 | [Arbresha Ejupi](https://github.com/arbreshaejupi) <sub>&#64;arbreshaejupi</sub> | **9** | 13 | <sub>Kosovo</sub> |
+| 237 | [Leotrim Vojvoda](https://github.com/leotrimvojvoda) <sub>&#64;leotrimvojvoda</sub> | **9** | 13 | <sub>Kosovo</sub> |
+| 238 | [Robert Nikolla](https://github.com/robnikolla) <sub>&#64;robnikolla</sub> | **9** | 13 | <sub>Kosovo</sub> |
 | 239 | [Erind Avdiu](https://github.com/eriDev1) <sub>&#64;eriDev1</sub> | **9** | 11 | <sub>Ferizaj, Kosovo</sub> |
 | 240 | [Besnik Mahmuti](https://github.com/BesnikMahmuti) <sub>&#64;BesnikMahmuti</sub> | **9** | 9 | <sub>Prishtina,Kosovo</sub> |
 | 241 | [Drijoni](https://github.com/Drijoni) <sub>&#64;Drijoni</sub> | **9** | 8 | <sub>Kosovo</sub> |
@@ -902,7 +902,7 @@
 | 260 | [Nart Pacarizi](https://github.com/nartjunior) <sub>&#64;nartjunior</sub> | **8** | 23 | <sub>Kosovo</sub> |
 | 261 | [Etrit Tahiri](https://github.com/tahirietrit-zz) <sub>&#64;tahirietrit-zz</sub> | **8** | 22 | <sub>Prishtina, Kosovo</sub> |
 | 262 | [Mustafe Hyseni](https://github.com/tafhyseni) <sub>&#64;tafhyseni</sub> | **8** | 15 | <sub>Prishtina, Kosovo</sub> |
-| 263 | [Edber](https://github.com/edberv1) <sub>&#64;edberv1</sub> | **8** | 13 | <sub>Kosovo</sub> |
+| 263 | [Edber](https://github.com/edberv1) <sub>&#64;edberv1</sub> | **8** | 14 | <sub>Kosovo</sub> |
 | 264 | [Eladiad Sadiku](https://github.com/eladiad) <sub>&#64;eladiad</sub> | **8** | 12 | <sub>Kosovo</sub> |
 | 265 | [TrimMuharremi](https://github.com/TrimMuharremi) <sub>&#64;TrimMuharremi</sub> | **8** | 11 | <sub>Kosova</sub> |
 | 266 | [Betim Ismaili](https://github.com/betimismaili) <sub>&#64;betimismaili</sub> | **8** | 8 | <sub>Prishtina, Kosova</sub> |
@@ -981,63 +981,63 @@
 | 339 | [Liridon Alimi](https://github.com/liridonalimi) <sub>&#64;liridonalimi</sub> | **6** | 7 | <sub>Kosovo</sub> |
 | 340 | [Rion Hasolli](https://github.com/RionHasolli1) <sub>&#64;RionHasolli1</sub> | **6** | 7 | <sub>Prishtina,Kosovo</sub> |
 | 341 | [Yll Veliu](https://github.com/yllveliu) <sub>&#64;yllveliu</sub> | **6** | 7 | <sub>Kosovo</sub> |
-| 342 | [Adelina Hajrizi](https://github.com/adelinahajrizi) <sub>&#64;adelinahajrizi</sub> | **6** | 6 | <sub>Pristina, Kosovo</sub> |
-| 343 | [Agon Gashi](https://github.com/agonmagic) <sub>&#64;agonmagic</sub> | **6** | 6 | <sub>Mitrovica, Kosovo</sub> |
-| 344 | [Jon Dujaka](https://github.com/jondujaka) <sub>&#64;jondujaka</sub> | **6** | 6 | <sub>Kosovo</sub> |
-| 345 | [Pëllumb Sadiku](https://github.com/pellumbsadiku) <sub>&#64;pellumbsadiku</sub> | **6** | 6 | <sub>Kosova</sub> |
-| 346 | [Rinon Beselica](https://github.com/rinonb) <sub>&#64;rinonb</sub> | **6** | 6 | <sub>Prishtina, Kosovo</sub> |
-| 347 | [Rion](https://github.com/rionhalili) <sub>&#64;rionhalili</sub> | **6** | 6 | <sub>Kosovo</sub> |
-| 348 | [Amar Begolli](https://github.com/amarbegolli) <sub>&#64;amarbegolli</sub> | **6** | 5 | <sub>Kosovo</sub> |
-| 349 | [Amire Gerguri](https://github.com/amiregerguri) <sub>&#64;amiregerguri</sub> | **6** | 5 | <sub>Kosovo</sub> |
-| 350 | [Sara Ramadani](https://github.com/ssaraa-ra) <sub>&#64;ssaraa-ra</sub> | **6** | 5 | <sub>Kosovo</sub> |
-| 351 | [Lorik Aliu](https://github.com/lorik-aliuu) <sub>&#64;lorik-aliuu</sub> | **6** | 4 | <sub>Kosova</sub> |
-| 352 | [Lorik Gashi](https://github.com/lorikgashi) <sub>&#64;lorikgashi</sub> | **6** | 4 | <sub>Pristina, Kosovo</sub> |
-| 353 | [Armend Kadrija](https://github.com/armendkadrija) <sub>&#64;armendkadrija</sub> | **6** | 3 | <sub>Prishtina, Kosova 🇽🇰</sub> |
-| 354 | [Betim Tasholli](https://github.com/betimtasholli) <sub>&#64;betimtasholli</sub> | **6** | 3 | <sub>Kosovo</sub> |
-| 355 | [Jon Klinaku](https://github.com/jklinaku) <sub>&#64;jklinaku</sub> | **6** | 3 | <sub>Prishtina, Kosova</sub> |
-| 356 | [Joni](https://github.com/JonHajdini) <sub>&#64;JonHajdini</sub> | **6** | 3 | <sub>Prishtinë,Kosova</sub> |
-| 357 | [Tafil Osmani](https://github.com/taffil) <sub>&#64;taffil</sub> | **6** | 3 | <sub>Mitrovicë, Kosovo</sub> |
-| 358 | [lumprv](https://github.com/lumprv) <sub>&#64;lumprv</sub> | **6** | 2 | <sub>Kosovo</sub> |
-| 359 | [MarigonaHamiti](https://github.com/marigonahamiti) <sub>&#64;marigonahamiti</sub> | **6** | 2 | <sub>Mitrovica, Kosovo</sub> |
-| 360 | [Begatim Berisha](https://github.com/Begatimb) <sub>&#64;Begatimb</sub> | **6** | 1 | <sub>Kosovo</sub> |
-| 361 | [canolli](https://github.com/canollis) <sub>&#64;canollis</sub> | **6** | 1 | <sub>Republic of Kosovo</sub> |
-| 362 | [Sejdi Gashi](https://github.com/sejdigashi) <sub>&#64;sejdigashi</sub> | **6** | 1 | <sub>Kosova</sub> |
-| 363 | [Arbnor Osmani](https://github.com/arbnorosmani) <sub>&#64;arbnorosmani</sub> | **6** | 0 | <sub>Kosovo</sub> |
-| 364 | [Floridon Rama](https://github.com/fr992) <sub>&#64;fr992</sub> | **6** | 0 | <sub>Kosovo</sub> |
-| 365 | [Olti Berisha](https://github.com/oltiberisha) <sub>&#64;oltiberisha</sub> | **6** | 0 | <sub>Kosovo</sub> |
-| 366 | [Blend Shala](https://github.com/blendshalaa) <sub>&#64;blendshalaa</sub> | **5** | 66 | <sub>Kosovo</sub> |
-| 367 | [OltLatifi](https://github.com/OltLatifi) <sub>&#64;OltLatifi</sub> | **5** | 48 | <sub>Gjilan, Kosovë</sub> |
-| 368 | [Arianit Krasniqi](https://github.com/arianitk19) <sub>&#64;arianitk19</sub> | **5** | 46 | <sub>Gjakove,Kosovo</sub> |
-| 369 | [Sofia](https://github.com/MaDGiiRL) <sub>&#64;MaDGiiRL</sub> | **5** | 32 | <sub>Prizren, Kosovo</sub> |
-| 370 | [MarigonaN](https://github.com/MarigonaN) <sub>&#64;MarigonaN</sub> | **5** | 28 | <sub>Prizren, Kosovo</sub> |
-| 371 | [Ergin K](https://github.com/ergini) <sub>&#64;ergini</sub> | **5** | 27 | <sub>Pristina, Kosovo</sub> |
-| 372 | [Enis Zekiqi](https://github.com/EnisZekiqi) <sub>&#64;EnisZekiqi</sub> | **5** | 24 | <sub>Vushtrri Kosovo</sub> |
-| 373 | [Orgest Pasha](https://github.com/OrgestPasha) <sub>&#64;OrgestPasha</sub> | **5** | 23 | <sub>Pristina Kosovo</sub> |
-| 374 | [Rrezon Pllana](https://github.com/RrezonPllana) <sub>&#64;RrezonPllana</sub> | **5** | 20 | <sub>Kosovo</sub> |
-| 375 | [albanasllani](https://github.com/albanasllani) <sub>&#64;albanasllani</sub> | **5** | 18 | <sub>Kosovo</sub> |
-| 376 | [Donat Gosalci](https://github.com/donatgosalci) <sub>&#64;donatgosalci</sub> | **5** | 17 | <sub>Kosovo</sub> |
-| 377 | [Erion](https://github.com/Erion14) <sub>&#64;Erion14</sub> | **5** | 15 | <sub>Prishtina, Kosovo</sub> |
-| 378 | [Durim Jusaj](https://github.com/durimjusaj) <sub>&#64;durimjusaj</sub> | **5** | 14 | <sub>Prishtine, Kosovo</sub> |
-| 379 | [Rrezon](https://github.com/Rrez44) <sub>&#64;Rrez44</sub> | **5** | 14 | <sub>Kosovo</sub> |
-| 380 | [Arianit](https://github.com/arianit) <sub>&#64;arianit</sub> | **5** | 13 | <sub>Kosovo</sub> |
-| 381 | [Lendrit](https://github.com/Len2) <sub>&#64;Len2</sub> | **5** | 13 | <sub>Kosovo</sub> |
-| 382 | [Nora Iseni](https://github.com/Noraisn) <sub>&#64;Noraisn</sub> | **5** | 13 | <sub>Kosovo</sub> |
-| 383 | [Ebrar Dushullovci](https://github.com/ebrardushullovcii) <sub>&#64;ebrardushullovcii</sub> | **5** | 12 | <sub>Prishtina, Kosovo</sub> |
-| 384 | [Erdona Kadriolli](https://github.com/erdonakadriolli) <sub>&#64;erdonakadriolli</sub> | **5** | 12 | <sub>Kosova</sub> |
-| 385 | [Diona Gerxhaliu](https://github.com/Diona-coder1) <sub>&#64;Diona-coder1</sub> | **5** | 10 | <sub>Kosovo</sub> |
-| 386 | [Drin](https://github.com/DrinMarevci) <sub>&#64;DrinMarevci</sub> | **5** | 10 | <sub>Kosovo</sub> |
-| 387 | [Ismet Hamzaj](https://github.com/IsmetHamzaj) <sub>&#64;IsmetHamzaj</sub> | **5** | 10 | <sub>Kosovo Prizren</sub> |
-| 388 | [Adenis Shala](https://github.com/MeetTheAdenis) <sub>&#64;MeetTheAdenis</sub> | **5** | 10 | <sub>Kosovo</sub> |
-| 389 | [Trim Maloku](https://github.com/ziraael) <sub>&#64;ziraael</sub> | **5** | 10 | <sub>Kosovo</sub> |
-| 390 | [Alban Mulaki](https://github.com/AlbanMulaki) <sub>&#64;AlbanMulaki</sub> | **5** | 9 | <sub>Ferizaj</sub> |
-| 391 | [Fitim Krasniqi](https://github.com/fkras) <sub>&#64;fkras</sub> | **5** | 9 | <sub>Prishtina, Kosovo</sub> |
-| 392 | [Lekë Markaj](https://github.com/LekeMarkaj) <sub>&#64;LekeMarkaj</sub> | **5** | 9 | <sub>Kosovo, Prishtina</sub> |
-| 393 | [Meriton](https://github.com/meritonf) <sub>&#64;meritonf</sub> | **5** | 9 | <sub>Kosovo/Albania , Pristina</sub> |
-| 394 | [Bleron Limani](https://github.com/bleroni) <sub>&#64;bleroni</sub> | **5** | 8 | <sub>Prishtina, Kosovo</sub> |
-| 395 | [Edonit Rexhepi](https://github.com/edoniti) <sub>&#64;edoniti</sub> | **5** | 8 | <sub>Prishtina, Kosova</sub> |
-| 396 | [Muhamed Vrajolli](https://github.com/MuhamedVrajolli) <sub>&#64;MuhamedVrajolli</sub> | **5** | 8 | <sub>Kosova</sub> |
-| 397 | [Eduard Jaha](https://github.com/EduardJaha) <sub>&#64;EduardJaha</sub> | **5** | 7 | <sub>Pristina</sub> |
-| 398 | [Bukhat](https://github.com/3q5i) <sub>&#64;3q5i</sub> | **5** | 6 | <sub>Kosovo</sub> |
+| 342 | [Bukhat](https://github.com/3q5i) <sub>&#64;3q5i</sub> | **6** | 6 | <sub>Kosovo</sub> |
+| 343 | [Adelina Hajrizi](https://github.com/adelinahajrizi) <sub>&#64;adelinahajrizi</sub> | **6** | 6 | <sub>Pristina, Kosovo</sub> |
+| 344 | [Agon Gashi](https://github.com/agonmagic) <sub>&#64;agonmagic</sub> | **6** | 6 | <sub>Mitrovica, Kosovo</sub> |
+| 345 | [Jon Dujaka](https://github.com/jondujaka) <sub>&#64;jondujaka</sub> | **6** | 6 | <sub>Kosovo</sub> |
+| 346 | [Pëllumb Sadiku](https://github.com/pellumbsadiku) <sub>&#64;pellumbsadiku</sub> | **6** | 6 | <sub>Kosova</sub> |
+| 347 | [Rinon Beselica](https://github.com/rinonb) <sub>&#64;rinonb</sub> | **6** | 6 | <sub>Prishtina, Kosovo</sub> |
+| 348 | [Rion](https://github.com/rionhalili) <sub>&#64;rionhalili</sub> | **6** | 6 | <sub>Kosovo</sub> |
+| 349 | [Amar Begolli](https://github.com/amarbegolli) <sub>&#64;amarbegolli</sub> | **6** | 5 | <sub>Kosovo</sub> |
+| 350 | [Amire Gerguri](https://github.com/amiregerguri) <sub>&#64;amiregerguri</sub> | **6** | 5 | <sub>Kosovo</sub> |
+| 351 | [Sara Ramadani](https://github.com/ssaraa-ra) <sub>&#64;ssaraa-ra</sub> | **6** | 5 | <sub>Kosovo</sub> |
+| 352 | [Lorik Aliu](https://github.com/lorik-aliuu) <sub>&#64;lorik-aliuu</sub> | **6** | 4 | <sub>Kosova</sub> |
+| 353 | [Lorik Gashi](https://github.com/lorikgashi) <sub>&#64;lorikgashi</sub> | **6** | 4 | <sub>Pristina, Kosovo</sub> |
+| 354 | [Armend Kadrija](https://github.com/armendkadrija) <sub>&#64;armendkadrija</sub> | **6** | 3 | <sub>Prishtina, Kosova 🇽🇰</sub> |
+| 355 | [Betim Tasholli](https://github.com/betimtasholli) <sub>&#64;betimtasholli</sub> | **6** | 3 | <sub>Kosovo</sub> |
+| 356 | [Jon Klinaku](https://github.com/jklinaku) <sub>&#64;jklinaku</sub> | **6** | 3 | <sub>Prishtina, Kosova</sub> |
+| 357 | [Joni](https://github.com/JonHajdini) <sub>&#64;JonHajdini</sub> | **6** | 3 | <sub>Prishtinë,Kosova</sub> |
+| 358 | [Tafil Osmani](https://github.com/taffil) <sub>&#64;taffil</sub> | **6** | 3 | <sub>Mitrovicë, Kosovo</sub> |
+| 359 | [lumprv](https://github.com/lumprv) <sub>&#64;lumprv</sub> | **6** | 2 | <sub>Kosovo</sub> |
+| 360 | [MarigonaHamiti](https://github.com/marigonahamiti) <sub>&#64;marigonahamiti</sub> | **6** | 2 | <sub>Mitrovica, Kosovo</sub> |
+| 361 | [Begatim Berisha](https://github.com/Begatimb) <sub>&#64;Begatimb</sub> | **6** | 1 | <sub>Kosovo</sub> |
+| 362 | [canolli](https://github.com/canollis) <sub>&#64;canollis</sub> | **6** | 1 | <sub>Republic of Kosovo</sub> |
+| 363 | [Sejdi Gashi](https://github.com/sejdigashi) <sub>&#64;sejdigashi</sub> | **6** | 1 | <sub>Kosova</sub> |
+| 364 | [Arbnor Osmani](https://github.com/arbnorosmani) <sub>&#64;arbnorosmani</sub> | **6** | 0 | <sub>Kosovo</sub> |
+| 365 | [Floridon Rama](https://github.com/fr992) <sub>&#64;fr992</sub> | **6** | 0 | <sub>Kosovo</sub> |
+| 366 | [Olti Berisha](https://github.com/oltiberisha) <sub>&#64;oltiberisha</sub> | **6** | 0 | <sub>Kosovo</sub> |
+| 367 | [Blend Shala](https://github.com/blendshalaa) <sub>&#64;blendshalaa</sub> | **5** | 66 | <sub>Kosovo</sub> |
+| 368 | [OltLatifi](https://github.com/OltLatifi) <sub>&#64;OltLatifi</sub> | **5** | 48 | <sub>Gjilan, Kosovë</sub> |
+| 369 | [Arianit Krasniqi](https://github.com/arianitk19) <sub>&#64;arianitk19</sub> | **5** | 46 | <sub>Gjakove,Kosovo</sub> |
+| 370 | [Sofia](https://github.com/MaDGiiRL) <sub>&#64;MaDGiiRL</sub> | **5** | 32 | <sub>Prizren, Kosovo</sub> |
+| 371 | [MarigonaN](https://github.com/MarigonaN) <sub>&#64;MarigonaN</sub> | **5** | 28 | <sub>Prizren, Kosovo</sub> |
+| 372 | [Ergin K](https://github.com/ergini) <sub>&#64;ergini</sub> | **5** | 27 | <sub>Pristina, Kosovo</sub> |
+| 373 | [Enis Zekiqi](https://github.com/EnisZekiqi) <sub>&#64;EnisZekiqi</sub> | **5** | 24 | <sub>Vushtrri Kosovo</sub> |
+| 374 | [Orgest Pasha](https://github.com/OrgestPasha) <sub>&#64;OrgestPasha</sub> | **5** | 23 | <sub>Pristina Kosovo</sub> |
+| 375 | [Rrezon Pllana](https://github.com/RrezonPllana) <sub>&#64;RrezonPllana</sub> | **5** | 20 | <sub>Kosovo</sub> |
+| 376 | [albanasllani](https://github.com/albanasllani) <sub>&#64;albanasllani</sub> | **5** | 18 | <sub>Kosovo</sub> |
+| 377 | [Donat Gosalci](https://github.com/donatgosalci) <sub>&#64;donatgosalci</sub> | **5** | 17 | <sub>Kosovo</sub> |
+| 378 | [Erion](https://github.com/Erion14) <sub>&#64;Erion14</sub> | **5** | 15 | <sub>Prishtina, Kosovo</sub> |
+| 379 | [Durim Jusaj](https://github.com/durimjusaj) <sub>&#64;durimjusaj</sub> | **5** | 14 | <sub>Prishtine, Kosovo</sub> |
+| 380 | [Rrezon](https://github.com/Rrez44) <sub>&#64;Rrez44</sub> | **5** | 14 | <sub>Kosovo</sub> |
+| 381 | [Arianit](https://github.com/arianit) <sub>&#64;arianit</sub> | **5** | 13 | <sub>Kosovo</sub> |
+| 382 | [Lendrit](https://github.com/Len2) <sub>&#64;Len2</sub> | **5** | 13 | <sub>Kosovo</sub> |
+| 383 | [Nora Iseni](https://github.com/Noraisn) <sub>&#64;Noraisn</sub> | **5** | 13 | <sub>Kosovo</sub> |
+| 384 | [Ebrar Dushullovci](https://github.com/ebrardushullovcii) <sub>&#64;ebrardushullovcii</sub> | **5** | 12 | <sub>Prishtina, Kosovo</sub> |
+| 385 | [Erdona Kadriolli](https://github.com/erdonakadriolli) <sub>&#64;erdonakadriolli</sub> | **5** | 12 | <sub>Kosova</sub> |
+| 386 | [Diona Gerxhaliu](https://github.com/Diona-coder1) <sub>&#64;Diona-coder1</sub> | **5** | 10 | <sub>Kosovo</sub> |
+| 387 | [Drin](https://github.com/DrinMarevci) <sub>&#64;DrinMarevci</sub> | **5** | 10 | <sub>Kosovo</sub> |
+| 388 | [Ismet Hamzaj](https://github.com/IsmetHamzaj) <sub>&#64;IsmetHamzaj</sub> | **5** | 10 | <sub>Kosovo Prizren</sub> |
+| 389 | [Adenis Shala](https://github.com/MeetTheAdenis) <sub>&#64;MeetTheAdenis</sub> | **5** | 10 | <sub>Kosovo</sub> |
+| 390 | [Trim Maloku](https://github.com/ziraael) <sub>&#64;ziraael</sub> | **5** | 10 | <sub>Kosovo</sub> |
+| 391 | [Alban Mulaki](https://github.com/AlbanMulaki) <sub>&#64;AlbanMulaki</sub> | **5** | 9 | <sub>Ferizaj</sub> |
+| 392 | [Fitim Krasniqi](https://github.com/fkras) <sub>&#64;fkras</sub> | **5** | 9 | <sub>Prishtina, Kosovo</sub> |
+| 393 | [Lekë Markaj](https://github.com/LekeMarkaj) <sub>&#64;LekeMarkaj</sub> | **5** | 9 | <sub>Kosovo, Prishtina</sub> |
+| 394 | [Meriton](https://github.com/meritonf) <sub>&#64;meritonf</sub> | **5** | 9 | <sub>Kosovo/Albania , Pristina</sub> |
+| 395 | [Bleron Limani](https://github.com/bleroni) <sub>&#64;bleroni</sub> | **5** | 8 | <sub>Prishtina, Kosovo</sub> |
+| 396 | [Edonit Rexhepi](https://github.com/edoniti) <sub>&#64;edoniti</sub> | **5** | 8 | <sub>Prishtina, Kosova</sub> |
+| 397 | [Muhamed Vrajolli](https://github.com/MuhamedVrajolli) <sub>&#64;MuhamedVrajolli</sub> | **5** | 8 | <sub>Kosova</sub> |
+| 398 | [Eduard Jaha](https://github.com/EduardJaha) <sub>&#64;EduardJaha</sub> | **5** | 7 | <sub>Pristina</sub> |
 | 399 | [Anjeza Gllareva](https://github.com/anjezagllareva) <sub>&#64;anjezagllareva</sub> | **5** | 6 | <sub>Prishtina,Kosovo</sub> |
 | 400 | [Dion Vogliqi](https://github.com/dionvogliqi) <sub>&#64;dionvogliqi</sub> | **5** | 6 | <sub>Kosovo</sub> |
 | 401 | [Eron Rexha](https://github.com/Eron-Rexha) <sub>&#64;Eron-Rexha</sub> | **5** | 6 | <sub>Kosovo</sub> |

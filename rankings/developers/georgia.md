@@ -757,9 +757,9 @@
 | 123 | [tornikeo](https://github.com/tornikeo) <sub>&#64;tornikeo</sub> | **68** | 241 | <sub>Georgia, Tbilisi</sub> |
 | 124 | [Giorgi Okruadze](https://github.com/GiorgiOkruadze) <sub>&#64;GiorgiOkruadze</sub> | **68** | 39 | <sub>Tbilisi</sub> |
 | 125 | [Matt Malishev](https://github.com/darwinanddavis) <sub>&#64;darwinanddavis</sub> | **67** | 77 | <sub>Tbilisi, GE</sub> |
-| 126 | [Giorgi Shalvashvili](https://github.com/shalva97) <sub>&#64;shalva97</sub> | **66** | 75 | <sub>Tbilisi</sub> |
-| 127 | [German Khokhlov](https://github.com/gekh) <sub>&#64;gekh</sub> | **66** | 27 | <sub>Tbilisi</sub> |
-| 128 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **65** | 156 | <sub>Tbilisi</sub> |
+| 126 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **66** | 156 | <sub>Tbilisi</sub> |
+| 127 | [Giorgi Shalvashvili](https://github.com/shalva97) <sub>&#64;shalva97</sub> | **66** | 75 | <sub>Tbilisi</sub> |
+| 128 | [German Khokhlov](https://github.com/gekh) <sub>&#64;gekh</sub> | **66** | 27 | <sub>Tbilisi</sub> |
 | 129 | [Vsevolod Romashov](https://github.com/7even) <sub>&#64;7even</sub> | **65** | 77 | <sub>Tbilisi, Georgia</sub> |
 | 130 | [Giorgi Jalali](https://github.com/Giorgi-Jalali) <sub>&#64;Giorgi-Jalali</sub> | **65** | 34 | <sub>Tbilisi, Georgia</sub> |
 | 131 | [Guri Getsadze](https://github.com/getsadzeg) <sub>&#64;getsadzeg</sub> | **65** | 25 | <sub>Tbilisi</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,439 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 44 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 898</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/berbicanes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berbicanes/apiark"><b>berbicanes/apiark</b></a><br><sub>Privacy-first API platform built with Tauri v2. No login, no cloud, ~60 MB RAM. A lightweight Postman alternative.</sub></td>
-<td align="right"><b>1,308</b></td>
+<td align="right"><b>1,307</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/vladotesanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladotesanovic/angular2-express-starter"><b>vladotesanovic/angular2-express-starter</b></a><br><sub>Angular 8 and Express :family: ( Heroku ready )</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">224</td>
+<td align="right">223</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/Nbc66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nbc66/source-sdk-2013-ce"><b>Nbc66/source-sdk-2013-ce</b></a><br><sub>Source SDK 2013 Community Edition is a fork of the 2013 sdk repo of the source engine which fixes most of the things th…</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">93</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/codaxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codaxy/wkhtmltopdf"><b>codaxy/wkhtmltopdf</b></a> <sub>archived</sub><br><sub>C# wrapper around excellent wkhtmltopdf console utility.</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">83</td>
 <td>C#</td>
 </tr>
@@ -750,7 +750,7 @@
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
 | CSS | 1 | ▍ | 302 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
-| C++ | 1 | ▍ | 267 | #40 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
+| C++ | 1 | ▍ | 266 | #40 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
 | Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |
 | Ruby | 1 | ▍ | 82 | #84 <a href="https://github.com/komljen/ceph-salt">komljen/ceph-salt</a> |
 | C | 1 | ▍ | 71 | #98 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
@@ -764,7 +764,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 123 in round 1.
+- **Location discovery:** term 24 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

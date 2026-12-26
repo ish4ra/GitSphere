@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>609</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>609</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
 
 </div>
 
@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/sherif414"><img src="https://avatars.githubusercontent.com/u/70265506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sherif414"><b>shareef</b></a><br><sub>&#64;sherif414 · 7 followers</sub></td>
+<td align="right"><b>695</b></td>
+<td align="right">679</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/saifeldinkhedir-coder"><img src="https://avatars.githubusercontent.com/u/249758198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saifeldinkhedir-coder"><b>Seifeldin M G Alkhedir</b></a><br><sub>&#64;saifeldinkhedir-coder · 1 followers</sub></td>
 <td align="right"><b>690</b></td>
 <td align="right">677</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/sherif414"><img src="https://avatars.githubusercontent.com/u/70265506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sherif414"><b>shareef</b></a><br><sub>&#64;sherif414 · 7 followers</sub></td>
-<td align="right"><b>687</b></td>
-<td align="right">671</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1121,19 +1121,19 @@
 | 277 | [Awad elgaily](https://github.com/AWADKILLERB) <sub>&#64;AWADKILLERB</sub> | **17** | 15 | 0 | 0 | 0 |
 | 278 | [Amro Mohammed](https://github.com/Amr0Mohammed) <sub>&#64;Amr0Mohammed</sub> | **17** | 13 | 0 | 0 | 0 |
 | 279 | [محمد فرح عبدالله احمد](https://github.com/mohamedfarah1822005-cyber) <sub>&#64;mohamedfarah1822005-cyber</sub> | **17** | 12 | 0 | 0 | 0 |
-| 280 | [Osman](https://github.com/samsayt71-source) <sub>&#64;samsayt71-source</sub> | **17** | 9 | 0 | 0 | 0 |
-| 281 | [mohammed&#95;ali](https://github.com/Xmood96) <sub>&#64;Xmood96</sub> | **17** | 4 | 0 | 0 | 0 |
-| 282 | [Mhadi Ahmed](https://github.com/mhadiahmed) <sub>&#64;mhadiahmed</sub> | **16** | 15 | 0 | 0 | 0 |
-| 283 | [Ali Abdullah](https://github.com/3li-3bdullah) <sub>&#64;3li-3bdullah</sub> | **16** | 15 | 0 | 0 | 0 |
-| 284 | [Hawaa Basheer](https://github.com/123hawaa) <sub>&#64;123hawaa</sub> | **16** | 15 | 0 | 0 | 0 |
-| 285 | [Abdulrhman](https://github.com/Abdulrhmen40) <sub>&#64;Abdulrhmen40</sub> | **16** | 14 | 0 | 0 | 0 |
-| 286 | [Ahmed Ibrahim](https://github.com/ahmed1om) <sub>&#64;ahmed1om</sub> | **16** | 13 | 0 | 0 | 0 |
-| 287 | [Muhammad Al-Tayeb](https://github.com/altaidmahmadgithup-debug) <sub>&#64;altaidmahmadgithup-debug</sub> | **16** | 13 | 0 | 0 | 0 |
-| 288 | [Mohamed Abobakr](https://github.com/Mohamedcoder35) <sub>&#64;Mohamedcoder35</sub> | **16** | 12 | 0 | 0 | 0 |
-| 289 | [Ahmed&#95;Altahir](https://github.com/ahmedaltahir92) <sub>&#64;ahmedaltahir92</sub> | **16** | 11 | 0 | 0 | 0 |
-| 290 | [Mo7amed Yagoub](https://github.com/mo7medyagoub) <sub>&#64;mo7medyagoub</sub> | **16** | 11 | 0 | 0 | 0 |
-| 291 | [Sapsfi](https://github.com/Sapsfi) <sub>&#64;Sapsfi</sub> | **16** | 10 | 4 | 0 | 1 |
-| 292 | [MohammedAlmustafa Abdallah](https://github.com/i7mada249) <sub>&#64;i7mada249</sub> | **16** | 10 | 1 | 0 | 0 |
+| 280 | [MohammedAlmustafa Abdallah](https://github.com/i7mada249) <sub>&#64;i7mada249</sub> | **17** | 11 | 1 | 0 | 0 |
+| 281 | [Osman](https://github.com/samsayt71-source) <sub>&#64;samsayt71-source</sub> | **17** | 9 | 0 | 0 | 0 |
+| 282 | [mohammed&#95;ali](https://github.com/Xmood96) <sub>&#64;Xmood96</sub> | **17** | 4 | 0 | 0 | 0 |
+| 283 | [Mhadi Ahmed](https://github.com/mhadiahmed) <sub>&#64;mhadiahmed</sub> | **16** | 15 | 0 | 0 | 0 |
+| 284 | [Ali Abdullah](https://github.com/3li-3bdullah) <sub>&#64;3li-3bdullah</sub> | **16** | 15 | 0 | 0 | 0 |
+| 285 | [Hawaa Basheer](https://github.com/123hawaa) <sub>&#64;123hawaa</sub> | **16** | 15 | 0 | 0 | 0 |
+| 286 | [Abdulrhman](https://github.com/Abdulrhmen40) <sub>&#64;Abdulrhmen40</sub> | **16** | 14 | 0 | 0 | 0 |
+| 287 | [Ahmed Ibrahim](https://github.com/ahmed1om) <sub>&#64;ahmed1om</sub> | **16** | 13 | 0 | 0 | 0 |
+| 288 | [Muhammad Al-Tayeb](https://github.com/altaidmahmadgithup-debug) <sub>&#64;altaidmahmadgithup-debug</sub> | **16** | 13 | 0 | 0 | 0 |
+| 289 | [Mohamed Abobakr](https://github.com/Mohamedcoder35) <sub>&#64;Mohamedcoder35</sub> | **16** | 12 | 0 | 0 | 0 |
+| 290 | [Ahmed&#95;Altahir](https://github.com/ahmedaltahir92) <sub>&#64;ahmedaltahir92</sub> | **16** | 11 | 0 | 0 | 0 |
+| 291 | [Mo7amed Yagoub](https://github.com/mo7medyagoub) <sub>&#64;mo7medyagoub</sub> | **16** | 11 | 0 | 0 | 0 |
+| 292 | [Sapsfi](https://github.com/Sapsfi) <sub>&#64;Sapsfi</sub> | **16** | 10 | 4 | 0 | 1 |
 | 293 | [Younis Alteab](https://github.com/Amononadv) <sub>&#64;Amononadv</sub> | **16** | 9 | 0 | 0 | 0 |
 | 294 | [Mohammed Ahmed](https://github.com/Gasimhacker) <sub>&#64;Gasimhacker</sub> | **15** | 14 | 0 | 0 | 0 |
 | 295 | [Khalil Taha Mohamed, Obeid](https://github.com/khalileibad) <sub>&#64;khalileibad</sub> | **15** | 14 | 0 | 0 | 0 |
@@ -1512,7 +1512,7 @@
 | 5 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #4 |
 | 6 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **21** | #12 |
 | 7 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **16** | #173 |
-| 8 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #9 |
+| 8 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #8 |
 | 9 | [Ashraf Alhaj](https://github.com/hacktolove) <sub>&#64;hacktolove</sub> | **14** | #92 |
 | 10 | [MoKa204](https://github.com/MoKa204) <sub>&#64;MoKa204</sub> | **14** | #190 |
 
@@ -1522,7 +1522,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,371 of 1,484 discovered developers (113 awaiting measurement).
+- **Measured:** 1,371 of 1,479 discovered developers (108 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

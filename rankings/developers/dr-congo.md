@@ -1340,8 +1340,8 @@
 | 690 | [Barth Lungele](https://github.com/AxeBart) <sub>&#64;AxeBart</sub> | **2** | 31 | <sub>kinshasa</sub> |
 | 691 | [Moise Makoso](https://github.com/Maks-moses) <sub>&#64;Maks-moses</sub> | **2** | 29 | <sub>Congo DRC Kinshasa</sub> |
 | 692 | [Ephraim Yaba](https://github.com/ephraim-25) <sub>&#64;ephraim-25</sub> | **2** | 28 | <sub>Kinshasa</sub> |
-| 693 | [merveille](https://github.com/kamite2000) <sub>&#64;kamite2000</sub> | **2** | 27 | <sub>goma/DR Congo</sub> |
-| 694 | [Berthollet Munihire](https://github.com/berthollet-mun) <sub>&#64;berthollet-mun</sub> | **2** | 26 | <sub>Democratic Republic of the Congo</sub> |
+| 693 | [Berthollet Munihire](https://github.com/berthollet-mun) <sub>&#64;berthollet-mun</sub> | **2** | 27 | <sub>Democratic Republic of the Congo</sub> |
+| 694 | [merveille](https://github.com/kamite2000) <sub>&#64;kamite2000</sub> | **2** | 27 | <sub>goma/DR Congo</sub> |
 | 695 | [scola](https://github.com/kabengelescola21) <sub>&#64;kabengelescola21</sub> | **2** | 26 | <sub>Lubumbashi</sub> |
 | 696 | [Don Makila](https://github.com/LeProdige07) <sub>&#64;LeProdige07</sub> | **2** | 26 | <sub>Kinshasa, DRC</sub> |
 | 697 | [Terra Kimba](https://github.com/Tkimba4) <sub>&#64;Tkimba4</sub> | **2** | 26 | <sub>Kinshasa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,823 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,820 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

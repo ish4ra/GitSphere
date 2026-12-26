@@ -536,8 +536,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/omnirexflora-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnirexflora-labs/omnicoreagent"><b>omnirexflora-labs/omnicoreagent</b></a><br><sub>The Python runtime for unattended, governed agents—policy-checked before every action, idempotency-safe across crashes,…</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">61</td>
+<td align="right"><b>256</b></td>
+<td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>

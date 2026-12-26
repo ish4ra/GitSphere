@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channyeintun"><b>Chan Nyein Tun</b></a><br><sub>&#64;channyeintun</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">291</td>
 <td><sub>Mandalay, Myanmar</sub></td>
 </tr>
@@ -758,10 +758,10 @@
 | 124 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **49** | 70 | <sub>Yangon, Myanmar</sub> |
 | 125 | [Shin Thant](https://github.com/Shin-Thant) <sub>&#64;Shin-Thant</sub> | **49** | 60 | <sub>Yangon</sub> |
 | 126 | [Minn Thike Tunn](https://github.com/MinnThikeTunn) <sub>&#64;MinnThikeTunn</sub> | **49** | 58 | <sub>Yangon</sub> |
-| 127 | [Kaung Myat Thu](https://github.com/EthanPeddie) <sub>&#64;EthanPeddie</sub> | **49** | 22 | <sub>Yangon</sub> |
-| 128 | [SiThuTun](https://github.com/SiThuTuntimehacker) <sub>&#64;SiThuTuntimehacker</sub> | **48** | 26 | <sub>Myanmar</sub> |
-| 129 | [Mg Chit](https://github.com/mgchit-coding) <sub>&#64;mgchit-coding</sub> | **48** | 23 | <sub>Yangon, Myanmar</sub> |
-| 130 | [zxn](https://github.com/MrZXN777) <sub>&#64;MrZXN777</sub> | **47** | 58 | <sub>myanmar</sub> |
+| 127 | [zxn](https://github.com/MrZXN777) <sub>&#64;MrZXN777</sub> | **49** | 58 | <sub>myanmar</sub> |
+| 128 | [Kaung Myat Thu](https://github.com/EthanPeddie) <sub>&#64;EthanPeddie</sub> | **49** | 22 | <sub>Yangon</sub> |
+| 129 | [SiThuTun](https://github.com/SiThuTuntimehacker) <sub>&#64;SiThuTuntimehacker</sub> | **48** | 26 | <sub>Myanmar</sub> |
+| 130 | [Mg Chit](https://github.com/mgchit-coding) <sub>&#64;mgchit-coding</sub> | **48** | 23 | <sub>Yangon, Myanmar</sub> |
 | 131 | [Yan Aung Hein](https://github.com/yaunghein) <sub>&#64;yaunghein</sub> | **47** | 48 | <sub>Myanmar</sub> |
 | 132 | [Htet Pyie Phyoe Maung](https://github.com/htetpyie) <sub>&#64;htetpyie</sub> | **47** | 41 | <sub>Yangon, Myanmar</sub> |
 | 133 | [thelapyae](https://github.com/thelapyae) <sub>&#64;thelapyae</sub> | **46** | 27 | <sub>Myanmar</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 31 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

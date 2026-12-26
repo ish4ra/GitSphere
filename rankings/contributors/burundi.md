@@ -161,9 +161,9 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 28 followers</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">227</td>
+<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 27 followers</sub></td>
+<td align="right"><b>257</b></td>
+<td align="right">242</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,15 +224,6 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/132737li"><img src="https://avatars.githubusercontent.com/u/263338034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/132737li"><b>Léon corazón</b></a><br><sub>&#64;132737li · 1 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">169</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/IdrissMulenga"><img src="https://avatars.githubusercontent.com/u/99842820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdrissMulenga"><b>IdrissM</b></a><br><sub>&#64;IdrissMulenga · 3 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">158</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/BlazeRUMARIZA"><img src="https://avatars.githubusercontent.com/u/156286605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlazeRUMARIZA"><b>Blaze RUMARIZA</b></a><br><sub>&#64;BlazeRUMARIZA · 1 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">164</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jeanluckashindi-pro"><img src="https://avatars.githubusercontent.com/u/231194907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanluckashindi-pro"><b>Jean-Luc Kashindi Nestor</b></a><br><sub>&#64;jeanluckashindi-pro · 1 followers</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">147</td>
@@ -259,8 +250,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils · 69 followers</sub></td>
+<td align="right">26</td>
+<td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils · 68 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">132</td>
 <td align="right">5</td>
@@ -268,7 +259,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Boi2026"><img src="https://avatars.githubusercontent.com/u/322953291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boi2026"><b>Burundi Optimization &amp; Intelligence (BOI)</b></a><br><sub>&#64;Boi2026 · 0 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">128</td>
@@ -277,10 +268,19 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Christardev"><img src="https://avatars.githubusercontent.com/u/100851330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christardev"><b>NIJIMBERE Jean-Christar</b></a><br><sub>&#64;Christardev · 5 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">121</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/132737li"><img src="https://avatars.githubusercontent.com/u/263338034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/132737li"><b>Léon corazón</b></a><br><sub>&#64;132737li · 1 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">117</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -332,19 +332,19 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/TonyBimenyi"><img src="https://avatars.githubusercontent.com/u/83509726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyBimenyi"><b>TonyBimenyi</b></a><br><sub>&#64;TonyBimenyi · 32 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">110</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Yanhozanam"><img src="https://avatars.githubusercontent.com/u/211491712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yanhozanam"><b>Yan Hozanam Mbonyumugisha</b></a><br><sub>&#64;Yanhozanam · 2 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">106</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Yanhozanam"><img src="https://avatars.githubusercontent.com/u/211491712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yanhozanam"><b>Yan Hozanam Mbonyumugisha</b></a><br><sub>&#64;Yanhozanam · 2 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">103</td>
-<td align="right">2</td>
+<td><a href="https://github.com/TonyBimenyi"><img src="https://avatars.githubusercontent.com/u/83509726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyBimenyi"><b>TonyBimenyi</b></a><br><sub>&#64;TonyBimenyi · 32 followers</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">110</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1187,7 +1187,7 @@
 | 5 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **30** | #18 |
 | 6 | [Franck Nsabimana](https://github.com/sgenlecroyant) <sub>&#64;sgenlecroyant</sub> | **29** | #56 |
 | 7 | [Jubu Niyoko Dev](https://github.com/JubuNiyokoDev) <sub>&#64;JubuNiyokoDev</sub> | **23** | #11 |
-| 8 | [IdrissM](https://github.com/IdrissMulenga) <sub>&#64;IdrissMulenga</sub> | **19** | #24 |
+| 8 | [IdrissM](https://github.com/IdrissMulenga) <sub>&#64;IdrissMulenga</sub> | **19** | #23 |
 | 9 | [Vital Zagabe Neophite](https://github.com/Ir-vital) <sub>&#64;Ir-vital</sub> | **12** | #119 |
 | 10 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **8** | #32 |
 
@@ -1217,7 +1217,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **61** | #5 |
-| 🥈 | [Burundi Optimization &amp; Intelligence (BO…](https://github.com/Boi2026) <sub>&#64;Boi2026</sub> | **11** | #28 |
+| 🥈 | [Burundi Optimization &amp; Intelligence (BO…](https://github.com/Boi2026) <sub>&#64;Boi2026</sub> | **11** | #27 |
 | 🥉 | [Trésor Muco](https://github.com/muco-rolle) <sub>&#64;muco-rolle</sub> | **11** | #95 |
 | 4 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | #18 |
 | 5 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **2** | #106 |
@@ -1225,7 +1225,7 @@
 | 7 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **2** | #197 |
 | 8 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **1** | #8 |
 | 9 | [Janeiro Hurley](https://github.com/Janeirohurley) <sub>&#64;Janeirohurley</sub> | **1** | #9 |
-| 10 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #27 |
+| 10 | [Ahmadfils](https://github.com/Ahmadfils) <sub>&#64;Ahmadfils</sub> | **1** | #26 |
 
 </details>
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 641</sub> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 643</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>641</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>643</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
 
 </div>
 
@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/LukeCloete"><img src="https://avatars.githubusercontent.com/u/114778021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeCloete"><b>Luke Cloete</b></a><br><sub>&#64;LukeCloete · 4 followers</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">143</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">66</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/m-spangenberg"><img src="https://avatars.githubusercontent.com/u/20540855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-spangenberg"><b>Marthinus Spangenberg</b></a><br><sub>&#64;m-spangenberg · 30 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">225</td>
@@ -394,13 +385,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/holgarkotze-commits"><img src="https://avatars.githubusercontent.com/u/260594693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holgarkotze-commits"><b>STITCH WORX INC.</b></a><br><sub>&#64;holgarkotze-commits · 6 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">177</td>
 <td align="right">33</td>
 <td align="right">2</td>
 <td align="right">25</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/LukeCloete"><img src="https://avatars.githubusercontent.com/u/114778021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeCloete"><b>Luke Cloete</b></a><br><sub>&#64;LukeCloete · 4 followers</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">138</td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">66</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–641
+### Ranks 101–643
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–641</b></summary>
+<summary><b>Ranks 501–643</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1489,8 +1489,10 @@
 | 637 | [Nuoman](https://github.com/nuoman761-cyber) <sub>&#64;nuoman761-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
 | 638 | [Oiltech Namibia](https://github.com/oiltechnamibia) <sub>&#64;oiltechnamibia</sub> | **1** | 0 | 0 | 0 | 0 |
 | 639 | [Omick Again](https://github.com/omickagain-star) <sub>&#64;omickagain-star</sub> | **1** | 0 | 0 | 0 | 0 |
-| 640 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
-| 641 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
+| 640 | [Paulina Ndamona Believe Shipale](https://github.com/PaulinaNdamonaBelieveShipale) <sub>&#64;PaulinaNdamonaBelieveShipale</sub> | **1** | 0 | 0 | 0 | 0 |
+| 641 | [Michael Pekalski](https://github.com/pektechnam) <sub>&#64;pektechnam</sub> | **1** | 0 | 0 | 0 | 0 |
+| 642 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
+| 643 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1540,12 +1542,12 @@
 | 🥇 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **471** | #1 |
 | 🥈 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **254** | #7 |
 | 🥉 | [Calvin Moses](https://github.com/codeecal) <sub>&#64;codeecal</sub> | **96** | #91 |
-| 4 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **66** | #40 |
+| 4 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **66** | #42 |
 | 5 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **64** | #3 |
 | 6 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #70 |
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **49** | #4 |
 | 8 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **33** | #62 |
-| 9 | [STITCH WORX INC.](https://github.com/holgarkotze-commits) <sub>&#64;holgarkotze-commits</sub> | **25** | #42 |
+| 9 | [STITCH WORX INC.](https://github.com/holgarkotze-commits) <sub>&#64;holgarkotze-commits</sub> | **25** | #41 |
 | 10 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **23** | #12 |
 
 </details>
@@ -1554,7 +1556,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,425 of 1,528 discovered developers (103 awaiting measurement).
+- **Measured:** 1,426 of 1,524 discovered developers (98 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

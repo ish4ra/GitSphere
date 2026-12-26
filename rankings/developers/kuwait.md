@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
 
 </div>
 
@@ -311,23 +311,23 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/AbdelazizMoustafa1"><img src="https://avatars.githubusercontent.com/u/40801573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelazizMoustafa1"><b>Abdelaziz Moustafa</b></a><br><sub>&#64;AbdelazizMoustafa1</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">12</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/drhema"><img src="https://avatars.githubusercontent.com/u/8281473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drhema"><b>Ibrahim Elsherbiny</b></a><br><sub>&#64;drhema</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">136</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/AbdullahAlh"><img src="https://avatars.githubusercontent.com/u/3493883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahAlh"><b>Abdullah Alhussainan</b></a><br><sub>&#64;AbdullahAlh</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">14</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/AbdelazizMoustafa1"><img src="https://avatars.githubusercontent.com/u/40801573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelazizMoustafa1"><b>Abdelaziz Moustafa</b></a><br><sub>&#64;AbdelazizMoustafa1</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">12</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -1262,13 +1262,13 @@
 | 612 | [Muhammad Usman Al Haq](https://github.com/muhammadusmanalhaq) <sub>&#64;muhammadusmanalhaq</sub> | **1** | 18 | <sub>Kuwait</sub> |
 | 613 | [Omar Dawoud](https://github.com/omardawoud54) <sub>&#64;omardawoud54</sub> | **1** | 17 | <sub>Kuwait</sub> |
 | 614 | [Faheem Ibn Habib](https://github.com/faheem92mt) <sub>&#64;faheem92mt</sub> | **1** | 16 | <sub>Kuwait</sub> |
-| 615 | [Mohammed Elshwehy](https://github.com/MysteryBuilders) <sub>&#64;MysteryBuilders</sub> | **1** | 16 | <sub>Kuwait</sub> |
-| 616 | [Saleh Ghaleb](https://github.com/sghaleb) <sub>&#64;sghaleb</sub> | **1** | 16 | <sub>Kuwait</sub> |
-| 617 | [Ali Karam](https://github.com/AliQ80) <sub>&#64;AliQ80</sub> | **1** | 15 | <sub>Kuwait</sub> |
-| 618 | [Awadh Obaid](https://github.com/AwadhObaid) <sub>&#64;AwadhObaid</sub> | **1** | 15 | <sub>Kuwait</sub> |
-| 619 | [Ben](https://github.com/bentech4u) <sub>&#64;bentech4u</sub> | **1** | 15 | <sub>Kuwait</sub> |
-| 620 | [Mariam Kinawi](https://github.com/mmkinawi) <sub>&#64;mmkinawi</sub> | **1** | 15 | <sub>Kuwait</sub> |
-| 621 | [Mohamed Nabel Abdeldayem](https://github.com/mohamednabel91) <sub>&#64;mohamednabel91</sub> | **1** | 15 | <sub>Kuwait</sub> |
+| 615 | [Mohamed Nabel Abdeldayem](https://github.com/mohamednabel91) <sub>&#64;mohamednabel91</sub> | **1** | 16 | <sub>Kuwait</sub> |
+| 616 | [Mohammed Elshwehy](https://github.com/MysteryBuilders) <sub>&#64;MysteryBuilders</sub> | **1** | 16 | <sub>Kuwait</sub> |
+| 617 | [Saleh Ghaleb](https://github.com/sghaleb) <sub>&#64;sghaleb</sub> | **1** | 16 | <sub>Kuwait</sub> |
+| 618 | [Ali Karam](https://github.com/AliQ80) <sub>&#64;AliQ80</sub> | **1** | 15 | <sub>Kuwait</sub> |
+| 619 | [Awadh Obaid](https://github.com/AwadhObaid) <sub>&#64;AwadhObaid</sub> | **1** | 15 | <sub>Kuwait</sub> |
+| 620 | [Ben](https://github.com/bentech4u) <sub>&#64;bentech4u</sub> | **1** | 15 | <sub>Kuwait</sub> |
+| 621 | [Mariam Kinawi](https://github.com/mmkinawi) <sub>&#64;mmkinawi</sub> | **1** | 15 | <sub>Kuwait</sub> |
 | 622 | [Nizaaf Dabir](https://github.com/NizaafDabir) <sub>&#64;NizaafDabir</sub> | **1** | 15 | <sub>Kuwait</sub> |
 | 623 | [beshr](https://github.com/beshrismael) <sub>&#64;beshrismael</sub> | **1** | 14 | <sub>kuwait</sub> |
 | 624 | [Marc Esso](https://github.com/e55o) <sub>&#64;e55o</sub> | **1** | 14 | <sub>Kuwait</sub> |

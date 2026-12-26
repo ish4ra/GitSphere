@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/TheProjectLumina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheProjectLumina/LuminaClient"><b>TheProjectLumina/LuminaClient</b></a><br><sub>Lumina Client For Android With Cross Platform Proxy Support</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">80</td>
+<td align="right"><b>274</b></td>
+<td align="right">81</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/boxkit"><b>ublue-os/boxkit</b></a><br><sub>Build your own custom OCI distrobox container</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">108</td>
 <td>Shell</td>
 </tr>

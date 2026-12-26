@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;134 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;133 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">219</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
@@ -199,24 +199,24 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/laloe74"><img src="https://avatars.githubusercontent.com/u/162503841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laloe74"><b>laloe74</b></a><br><sub>&#64;laloe74</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Solomon Islands</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/srllogisticservices"><img src="https://avatars.githubusercontent.com/u/270536794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srllogisticservices"><b>SRL LOGISTICS &amp; HOLDINGS</b></a><br><sub>&#64;srllogisticservices</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Honiara</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/crazyladyleon"><img src="https://avatars.githubusercontent.com/u/182382479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crazyladyleon"><b>crazyladyleon</b></a><br><sub>&#64;crazyladyleon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Salomonseilanden (SB)</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/laloe74"><img src="https://avatars.githubusercontent.com/u/162503841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laloe74"><b>laloe74</b></a><br><sub>&#64;laloe74</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -705,7 +705,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Honiara | 39 | ████████ | #3 <a href="https://github.com/bryanrscott">&#64;bryanrscott</a> |
-| Salomonseilanden (SB) | 4 | ▉ | #27 <a href="https://github.com/crazyladyleon">&#64;crazyladyleon</a> |
+| Salomonseilanden (SB) | 4 | ▉ | #28 <a href="https://github.com/crazyladyleon">&#64;crazyladyleon</a> |
 | Solomon Islands (SB) | 3 | ▋ | #30 <a href="https://github.com/sweetypiesnoxj">&#64;sweetypiesnoxj</a> |
 | Honiara Solomon Islands | 3 | ▋ | #45 <a href="https://github.com/ace-real-property">&#64;ace-real-property</a> |
 

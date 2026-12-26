@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/sjchoi86"><img src="https://avatars.githubusercontent.com/u/14815269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjchoi86"><b>Sungjoon</b></a><br><sub>&#64;sjchoi86</sub></td>
-<td align="right"><b>1,562</b></td>
+<td align="right"><b>1,563</b></td>
 <td align="right">89</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -747,7 +747,7 @@
 | 113 | [Soyoung](https://github.com/SoYoung210) <sub>&#64;SoYoung210</sub> | **580** | 55 | <sub>Seoul, Korea</sub> |
 | 114 | [Keon Lee](https://github.com/keonlee9420) <sub>&#64;keonlee9420</sub> | **580** | 35 | <sub>Seoul, Republic of Korea</sub> |
 | 115 | [Zeeshan Lakhani](https://github.com/zeeshanlakhani) <sub>&#64;zeeshanlakhani</sub> | **573** | 37 | <sub>Incheon, South Korea</sub> |
-| 116 | [Junseong Kim](https://github.com/kimjunseong04) <sub>&#64;kimjunseong04</sub> | **569** | 21 | <sub>South Korea</sub> |
+| 116 | [Junseong Kim](https://github.com/kimjunseong04) <sub>&#64;kimjunseong04</sub> | **570** | 21 | <sub>South Korea</sub> |
 | 117 | [Choonghyun Ryu](https://github.com/choonghyunryu) <sub>&#64;choonghyunryu</sub> | **568** | 66 | <sub>Seoul, South Korea</sub> |
 | 118 | [Dave MacLeod](https://github.com/Dhghomon) <sub>&#64;Dhghomon</sub> | **567** | 44 | <sub>Seoul, Korea</sub> |
 | 119 | [Choi HeungBae](https://github.com/jacking75) <sub>&#64;jacking75</sub> | **566** | 86 | <sub>Seoul, Korea</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

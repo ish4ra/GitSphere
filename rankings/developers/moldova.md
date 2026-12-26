@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
 
 </div>
 
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/strdr4605"><img src="https://avatars.githubusercontent.com/u/16056918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strdr4605"><b>Dragoș Străinu</b></a><br><sub>&#64;strdr4605</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">141</td>
+<td align="right"><b>103</b></td>
+<td align="right">142</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
@@ -1547,11 +1547,11 @@
 | 889 | [Diana](https://github.com/dyannary) <sub>&#64;dyannary</sub> | **3** | 25 | <sub>Moldova</sub> |
 | 890 | [Jukka](https://github.com/webornottoweb) <sub>&#64;webornottoweb</sub> | **3** | 25 | <sub>Tiraspol, Moldova</sub> |
 | 891 | [Adelina Temciuc](https://github.com/Adelina1905) <sub>&#64;Adelina1905</sub> | **3** | 23 | <sub>Moldova, Chisinau</sub> |
-| 892 | [Vasile Morari](https://github.com/morarivasile) <sub>&#64;morarivasile</sub> | **3** | 23 | <sub>Moldova, Chisinau</sub> |
-| 893 | [Stepan Kotok](https://github.com/StKotok) <sub>&#64;StKotok</sub> | **3** | 23 | <sub>Chișinău, Moldova</sub> |
-| 894 | [Colosov Alexei](https://github.com/AlexLX2) <sub>&#64;AlexLX2</sub> | **3** | 22 | <sub>Chisinau, Moldova</sub> |
-| 895 | [Roman Hutanu](https://github.com/BukinPK) <sub>&#64;BukinPK</sub> | **3** | 22 | <sub>Moldova</sub> |
-| 896 | [Daniel Cuzneţov](https://github.com/DCDie) <sub>&#64;DCDie</sub> | **3** | 22 | <sub>Moldova</sub> |
+| 892 | [Daniel Cuzneţov](https://github.com/DCDie) <sub>&#64;DCDie</sub> | **3** | 23 | <sub>Moldova</sub> |
+| 893 | [Vasile Morari](https://github.com/morarivasile) <sub>&#64;morarivasile</sub> | **3** | 23 | <sub>Moldova, Chisinau</sub> |
+| 894 | [Stepan Kotok](https://github.com/StKotok) <sub>&#64;StKotok</sub> | **3** | 23 | <sub>Chișinău, Moldova</sub> |
+| 895 | [Colosov Alexei](https://github.com/AlexLX2) <sub>&#64;AlexLX2</sub> | **3** | 22 | <sub>Chisinau, Moldova</sub> |
+| 896 | [Roman Hutanu](https://github.com/BukinPK) <sub>&#64;BukinPK</sub> | **3** | 22 | <sub>Moldova</sub> |
 | 897 | [Frunze Vladislav](https://github.com/frunzev) <sub>&#64;frunzev</sub> | **3** | 22 | <sub>Moldova</sub> |
 | 898 | [Artur Sincarenco](https://github.com/arcismd) <sub>&#64;arcismd</sub> | **3** | 21 | <sub>Chișinău, Moldova</sub> |
 | 899 | [Catalin](https://github.com/Catal1nPopa) <sub>&#64;Catal1nPopa</sub> | **3** | 21 | <sub>Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,808 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,803 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 99 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

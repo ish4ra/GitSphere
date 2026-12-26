@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/dark-kill"><b>SaadAhla/dark-kill</b></a><br><sub>A user-mode code and its rootkit that will Kill EDR Processes permanently by leveraging the power of Process Creation B…</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">53</td>
 <td>C++</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/C2-Hunter"><b>ZeroMemoryEx/C2-Hunter</b></a><br><sub>Extract C2 Traffic</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">38</td>
 <td>C++</td>
 </tr>

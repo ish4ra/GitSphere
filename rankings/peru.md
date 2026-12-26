@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/rogergcc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogergcc/AndroidEducationApp"><b>rogergcc/AndroidEducationApp</b></a><br><sub>Android Education App adding Design Course App UI</sub></td>
 <td align="right"><b>276</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>Java</td>
 </tr>
 <tr>

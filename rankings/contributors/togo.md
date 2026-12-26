@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>853</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;109k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>853</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;109k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
 
 </div>
 
@@ -940,18 +940,18 @@
 | 104 | [Omar Scheph](https://github.com/Scheph-96) <sub>&#64;Scheph-96</sub> | **202** | 200 | 0 | 0 | 0 |
 | 105 | [Dieu donné K. Jules MILEGNE](https://github.com/Godwin-Jules) <sub>&#64;Godwin-Jules</sub> | **199** | 181 | 4 | 0 | 0 |
 | 106 | [Patrice Akotse](https://github.com/geonidas6) <sub>&#64;geonidas6</sub> | **199** | 170 | 2 | 0 | 0 |
-| 107 | [Abosse Kodjo Astrid](https://github.com/abostridev) <sub>&#64;abostridev</sub> | **196** | 172 | 13 | 0 | 0 |
-| 108 | [ADJOGBLE Kossi Bernard Etonam](https://github.com/HACKER2025998) <sub>&#64;HACKER2025998</sub> | **196** | 148 | 10 | 0 | 10 |
-| 109 | [DIFEZI T. Chissou](https://github.com/Spawin) <sub>&#64;Spawin</sub> | **194** | 187 | 1 | 0 | 0 |
-| 110 | [TOFA Emmanuel Evamé](https://github.com/0xManusdev) <sub>&#64;0xManusdev</sub> | **191** | 159 | 2 | 0 | 0 |
-| 111 | [Godwin AGBEMADOKPONOU](https://github.com/Godark14) <sub>&#64;Godark14</sub> | **189** | 152 | 17 | 0 | 0 |
+| 107 | [Paguiyedou SAKPANI](https://github.com/SAKPANI) <sub>&#64;SAKPANI</sub> | **197** | 180 | 0 | 0 | 1 |
+| 108 | [Abosse Kodjo Astrid](https://github.com/abostridev) <sub>&#64;abostridev</sub> | **196** | 172 | 13 | 0 | 0 |
+| 109 | [ADJOGBLE Kossi Bernard Etonam](https://github.com/HACKER2025998) <sub>&#64;HACKER2025998</sub> | **196** | 148 | 10 | 0 | 10 |
+| 110 | [DIFEZI T. Chissou](https://github.com/Spawin) <sub>&#64;Spawin</sub> | **194** | 187 | 1 | 0 | 0 |
+| 111 | [TOFA Emmanuel Evamé](https://github.com/0xManusdev) <sub>&#64;0xManusdev</sub> | **191** | 159 | 2 | 0 | 0 |
 | 112 | [NTK](https://github.com/NouvelleTechnologie) <sub>&#64;NouvelleTechnologie</sub> | **186** | 181 | 1 | 0 | 0 |
 | 113 | [WOROU Koffi Jude Prudencio](https://github.com/J-Cicero) <sub>&#64;J-Cicero</sub> | **186** | 156 | 6 | 8 | 0 |
 | 114 | [EDOH BEDI Komi Godwin](https://github.com/Godwin-creator) <sub>&#64;Godwin-creator</sub> | **183** | 145 | 7 | 0 | 0 |
 | 115 | [Yao Gervais Amoah](https://github.com/gervais-amoah) <sub>&#64;gervais-amoah</sub> | **179** | 155 | 13 | 1 | 0 |
 | 116 | [hèzou BEKE](https://github.com/hezouBeke) <sub>&#64;hezouBeke</sub> | **177** | 169 | 5 | 0 | 0 |
-| 117 | [Paguiyedou SAKPANI](https://github.com/SAKPANI) <sub>&#64;SAKPANI</sub> | **177** | 160 | 0 | 0 | 1 |
-| 118 | [SOGLO E. Abel](https://github.com/MONSIEUR-RBG) <sub>&#64;MONSIEUR-RBG</sub> | **177** | 157 | 2 | 0 | 0 |
+| 117 | [SOGLO E. Abel](https://github.com/MONSIEUR-RBG) <sub>&#64;MONSIEUR-RBG</sub> | **177** | 157 | 2 | 0 | 0 |
+| 118 | [Godwin AGBEMADOKPONOU](https://github.com/Godark14) <sub>&#64;Godark14</sub> | **175** | 139 | 17 | 0 | 0 |
 | 119 | [BlessCode](https://github.com/AYEDJE) <sub>&#64;AYEDJE</sub> | **174** | 172 | 0 | 0 | 0 |
 | 120 | [Esso](https://github.com/EssoToni) <sub>&#64;EssoToni</sub> | **171** | 158 | 0 | 0 | 0 |
 | 121 | [Komi Rodrigue KOUDAKPO](https://github.com/Rodrigue-k) <sub>&#64;Rodrigue-k</sub> | **168** | 145 | 3 | 0 | 0 |
@@ -1020,12 +1020,12 @@
 | 184 | [Eli](https://github.com/Awoesso) <sub>&#64;Awoesso</sub> | **103** | 86 | 3 | 0 | 0 |
 | 185 | [AGBONAGBAN Constantin](https://github.com/lewenbach228) <sub>&#64;lewenbach228</sub> | **102** | 90 | 0 | 0 | 0 |
 | 186 | [Xeno-369](https://github.com/Xeno-369) <sub>&#64;Xeno-369</sub> | **102** | 86 | 0 | 0 | 0 |
-| 187 | [h13ris](https://github.com/hi3ris) <sub>&#64;hi3ris</sub> | **102** | 47 | 21 | 0 | 1 |
-| 188 | [Devotak&#95;u](https://github.com/GedeonRO) <sub>&#64;GedeonRO</sub> | **100** | 95 | 2 | 0 | 0 |
-| 189 | [Teddy ASSIH](https://github.com/Ionfinisher) <sub>&#64;Ionfinisher</sub> | **100** | 81 | 12 | 1 | 0 |
-| 190 | [Medard MINLEKIB](https://github.com/MedardTesla) <sub>&#64;MedardTesla</sub> | **99** | 93 | 1 | 0 | 0 |
-| 191 | [Gbeze Kofi Nutefe](https://github.com/Nutefe) <sub>&#64;Nutefe</sub> | **99** | 90 | 2 | 1 | 0 |
-| 192 | [IDRISSOU Djabir](https://github.com/djabiridrissou) <sub>&#64;djabiridrissou</sub> | **99** | 71 | 21 | 0 | 0 |
+| 187 | [IDRISSOU Djabir](https://github.com/djabiridrissou) <sub>&#64;djabiridrissou</sub> | **102** | 74 | 21 | 0 | 0 |
+| 188 | [h13ris](https://github.com/hi3ris) <sub>&#64;hi3ris</sub> | **102** | 47 | 21 | 0 | 1 |
+| 189 | [Devotak&#95;u](https://github.com/GedeonRO) <sub>&#64;GedeonRO</sub> | **100** | 95 | 2 | 0 | 0 |
+| 190 | [Teddy ASSIH](https://github.com/Ionfinisher) <sub>&#64;Ionfinisher</sub> | **100** | 81 | 12 | 1 | 0 |
+| 191 | [Medard MINLEKIB](https://github.com/MedardTesla) <sub>&#64;MedardTesla</sub> | **99** | 93 | 1 | 0 | 0 |
+| 192 | [Gbeze Kofi Nutefe](https://github.com/Nutefe) <sub>&#64;Nutefe</sub> | **99** | 90 | 2 | 1 | 0 |
 | 193 | [AMENOUSSI Ablam Jules](https://github.com/AMENOUSSI) <sub>&#64;AMENOUSSI</sub> | **98** | 92 | 0 | 0 | 0 |
 | 194 | [Nabil-wizard-dev](https://github.com/Nabil-wizard-dev) <sub>&#64;Nabil-wizard-dev</sub> | **97** | 88 | 0 | 0 | 0 |
 | 195 | [APETOGBO Ayao Christ-Joël](https://github.com/ChristJoel) <sub>&#64;ChristJoel</sub> | **97** | 47 | 0 | 0 | 0 |

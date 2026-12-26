@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Hamza5"><img src="https://avatars.githubusercontent.com/u/7011111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza5"><b>Hamza Abbad</b></a><br><sub>&#64;Hamza5</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>746</b></td>
 <td align="right">42</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/bkader"><img src="https://avatars.githubusercontent.com/u/4732702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkader"><b>Kader Bouyakoub</b></a><br><sub>&#64;bkader</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">56</td>
 <td><sub>Djelfa — Algeria</sub></td>
 </tr>
@@ -789,10 +789,10 @@
 | 155 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **106** | 1,078 | <sub>Alger Algeria</sub> |
 | 156 | [Zakaria](https://github.com/zaki031) <sub>&#64;zaki031</sub> | **106** | 21 | <sub>Oran, Algeria</sub> |
 | 157 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **105** | 22 | <sub>Algeria,Alger</sub> |
-| 158 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **105** | 13 | <sub>Algeria</sub> |
-| 159 | [Younes1](https://github.com/Younes1u) <sub>&#64;Younes1u</sub> | **105** | 7 | <sub>Algérie</sub> |
-| 160 | [Toumi Meriem](https://github.com/Eve-SatOrU) <sub>&#64;Eve-SatOrU</sub> | **104** | 39 | <sub>algeria</sub> |
-| 161 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **103** | 162 | <sub>Algeria</sub> |
+| 158 | [Younes1](https://github.com/Younes1u) <sub>&#64;Younes1u</sub> | **105** | 7 | <sub>Algérie</sub> |
+| 159 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **104** | 13 | <sub>Algeria</sub> |
+| 160 | [Ahmed Belmehnouf](https://github.com/Untitled-Master) <sub>&#64;Untitled-Master</sub> | **103** | 162 | <sub>Algeria</sub> |
+| 161 | [Toumi Meriem](https://github.com/Eve-SatOrU) <sub>&#64;Eve-SatOrU</sub> | **103** | 39 | <sub>algeria</sub> |
 | 162 | [hiba NEHILI](https://github.com/hibounashi) <sub>&#64;hibounashi</sub> | **103** | 34 | <sub>Algeria , Skikda &#124; Bejaia</sub> |
 | 163 | [Elaziz Dhia eddine](https://github.com/dhiaa00) <sub>&#64;dhiaa00</sub> | **103** | 28 | <sub>Algeria</sub> |
 | 164 | [Aicha Aid](https://github.com/GitTeaching) <sub>&#64;GitTeaching</sub> | **102** | 62 | <sub>Algiers, Algeria</sub> |
@@ -968,7 +968,7 @@
 | 326 | [Alaa Eddine Aouimeur](https://github.com/AlaaEdAouimeur) <sub>&#64;AlaaEdAouimeur</sub> | **56** | 58 | <sub>Oran ,Algeria</sub> |
 | 327 | [zakarya saoual](https://github.com/SaoualZakarya) <sub>&#64;SaoualZakarya</sub> | **56** | 24 | <sub>Algeria</sub> |
 | 328 | [merzouka youness](https://github.com/merzouka) <sub>&#64;merzouka</sub> | **56** | 23 | <sub>Algeria</sub> |
-| 329 | [Bilux](https://github.com/ibilux) <sub>&#64;ibilux</sub> | **55** | 280 | <sub>Algeria</sub> |
+| 329 | [Bilux](https://github.com/ibilux) <sub>&#64;ibilux</sub> | **55** | 281 | <sub>Algeria</sub> |
 | 330 | [Gaouaoui Kamel](https://github.com/Scorpion197) <sub>&#64;Scorpion197</sub> | **55** | 43 | <sub>Algeria</sub> |
 | 331 | [Abdellah C.](https://github.com/sneetsher) <sub>&#64;sneetsher</sub> | **55** | 20 | <sub>Jijel, Algeria</sub> |
 | 332 | [ayoub touati](https://github.com/cuddest) <sub>&#64;cuddest</sub> | **55** | 17 | <sub>Bordj El Kiffan , Algiers , Alg…</sub> |
@@ -1674,7 +1674,7 @@
 | Tiaret | 10 | ▊ | #9 <a href="https://github.com/Younes-Charfaoui">&#64;Younes-Charfaoui</a> |
 | Annaba | 10 | ▊ | #32 <a href="https://github.com/01walid">&#64;01walid</a> |
 | Batna | 8 | ▌ | #286 <a href="https://github.com/BadreddineZatout">&#64;BadreddineZatout</a> |
-| Algérie | 7 | ▌ | #159 <a href="https://github.com/Younes1u">&#64;Younes1u</a> |
+| Algérie | 7 | ▌ | #158 <a href="https://github.com/Younes1u">&#64;Younes1u</a> |
 | Jijel | 6 | ▍ | #8 <a href="https://github.com/yasserbdj96">&#64;yasserbdj96</a> |
 | Alger | 6 | ▍ | #110 <a href="https://github.com/Habibouldmoussa">&#64;Habibouldmoussa</a> |
 | Blida | 6 | ▍ | #138 <a href="https://github.com/akramex-dz">&#64;akramex-dz</a> |

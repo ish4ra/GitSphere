@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
 
 </div>
 
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Bleistein"><img src="https://avatars.githubusercontent.com/u/701474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bleistein"><b>Michael Bleistein</b></a><br><sub>&#64;Bleistein · 1 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/bluelink-os"><img src="https://avatars.githubusercontent.com/u/345057346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluelink-os"><b>BlueLink OS</b></a><br><sub>&#64;bluelink-os · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Bleistein"><img src="https://avatars.githubusercontent.com/u/701474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bleistein"><b>Michael Bleistein</b></a><br><sub>&#64;Bleistein · 1 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -220,7 +220,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [AI-Isaiah](https://github.com/AI-Isaiah) <sub>&#64;AI-Isaiah</sub> | **44** | #1 |
 | 🥈 | [N&#39;Khoy K. R. Stoutt](https://github.com/khaliidrahiim) <sub>&#64;khaliidrahiim</sub> | **5** | #5 |
-| 🥉 | [Michael Bleistein](https://github.com/Bleistein) <sub>&#64;Bleistein</sub> | **4** | #13 |
+| 🥉 | [Michael Bleistein](https://github.com/Bleistein) <sub>&#64;Bleistein</sub> | **5** | #12 |
 | 4 | [Melbo](https://github.com/melbo-io) <sub>&#64;melbo-io</sub> | **1** | #6 |
 
 </details>

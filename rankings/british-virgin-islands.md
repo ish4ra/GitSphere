@@ -388,52 +388,52 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/unytco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unytco/smart_agreement_library"><b>unytco/smart&#95;agreement&#95;library</b></a><br><sub>Collections of RAVE&#39;s</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
+<td>Rhai</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/AltEstate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltEstate/altestate"><b>AltEstate/altestate</b></a><br><sub>DApps Customization Kit</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/pow-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pow-co/boostpow-api"><b>pow-co/boostpow-api</b></a><br><sub>&#42;&#42;With Boost Server Your Apps Cut Straight To the Signal That Bitcoin Values&#42;&#42; - full index of all boosted content - ap…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/ibalpaca-subgraph"><b>Galxe/ibalpaca-subgraph</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/pow-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pow-co/askbitcoin"><b>pow-co/askbitcoin</b></a><br><sub>Ask Bitcoin a Question - Bitcoin AI Ranks the Top Answers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/pow-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pow-co/pow.co"><b>pow-co/pow.co</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/poppler-http"><b>justmoon/poppler-http</b></a><br><sub>A fork of the poppler project supporting HTTP streaming</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/unytco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unytco/smart_agreement_library"><b>unytco/smart&#95;agreement&#95;library</b></a><br><sub>Collections of RAVE&#39;s</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td>Rhai</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -748,8 +748,8 @@
 | Circom | 1 | ▎ | 25 | #24 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
 | MDX | 1 | ▎ | 16 | #33 <a href="https://github.com/Galxe/docs">Galxe/docs</a> |
 | PHP | 1 | ▎ | 9 | #48 <a href="https://github.com/justmoon/krumo">justmoon/krumo</a> |
-| HTML | 1 | ▎ | 7 | #53 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
-| Rhai | 1 | ▎ | 7 | #59 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
+| Rhai | 1 | ▎ | 8 | #53 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
+| HTML | 1 | ▎ | 7 | #54 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
 | Move | 1 | ▎ | 5 | #81 <a href="https://github.com/kgen-protocol/smartcontracts">kgen-protocol/smartcontracts</a> |
 | SCSS | 1 | ▎ | 5 | #75 <a href="https://github.com/0xHashstack/open-ui">0xHashstack/open-ui</a> |
 | Cairo | 1 | ▎ | 4 | #94 <a href="https://github.com/Galxe/galxe-starknet-contracts">Galxe/galxe-starknet-contracts</a> |

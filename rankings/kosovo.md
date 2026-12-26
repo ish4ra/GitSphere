@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">17</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/amiranagram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiranagram/localizator"><b>amiranagram/localizator</b></a><br><sub>Scan your Laravel project and generate language files ready to translate in language(s) of choosing.</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">33</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">16</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -748,7 +748,7 @@
 | Dart | 2 | ▉ | 39 | #65 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | C | 2 | ▉ | 36 | #71 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
 | Lua | 2 | ▉ | 36 | #69 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |
-| Rust | 1 | ▍ | 242 | #7 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
+| Rust | 1 | ▍ | 247 | #6 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
 | Verilog | 1 | ▍ | 23 | #59 <a href="https://github.com/lorentsinani/16bitCPU-Verilog">lorentsinani/16bitCPU-Verilog</a> |
 | Shell | 1 | ▍ | 22 | #64 <a href="https://github.com/dionmulaj/EnumVolcano">dionmulaj/EnumVolcano</a> |
 | PLpgSQL | 1 | ▍ | 17 | #80 <a href="https://github.com/Donard97/vet-clinic-database">Donard97/vet-clinic-database</a> |

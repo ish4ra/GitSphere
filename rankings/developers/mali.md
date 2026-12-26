@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">18</td>
-<td><sub>Mali/Bamako</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/GUIND0"><img src="https://avatars.githubusercontent.com/u/29681997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUIND0"><b>Souleymane Guindo</b></a><br><sub>&#64;GUIND0</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">5</td>
 <td><sub>Mali</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">18</td>
+<td><sub>Mali/Bamako</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -472,52 +472,52 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MFOF7310"><b>MFOFANA</b></a><br><sub>&#64;MFOF7310</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">11</td>
-<td><sub>Bamako,Mali</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/abbgoesghost"><img src="https://avatars.githubusercontent.com/u/169849347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbgoesghost"><b>Aboubacar</b></a><br><sub>&#64;abbgoesghost</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/madymadesc"><img src="https://avatars.githubusercontent.com/u/69767147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madymadesc"><b>Mady CAMARA</b></a><br><sub>&#64;madymadesc</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">53</td>
 <td><sub>Bamako</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/AbduRahmanS"><img src="https://avatars.githubusercontent.com/u/45968972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbduRahmanS"><b>Abdrahamane Sarambounou</b></a><br><sub>&#64;AbduRahmanS</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">35</td>
 <td><sub>Bamako</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/minato223"><img src="https://avatars.githubusercontent.com/u/71100950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minato223"><b>Lamine Diarra</b></a><br><sub>&#64;minato223</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">28</td>
 <td><sub>Bamako &#124; Mali</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Malamine-Diabira"><img src="https://avatars.githubusercontent.com/u/112198746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malamine-Diabira"><b>Malamine Diabira</b></a><br><sub>&#64;Malamine-Diabira</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">18</td>
 <td><sub>Bamako (Mali)</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/crafto-dnk"><img src="https://avatars.githubusercontent.com/u/99532146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crafto-dnk"><b>Hamady Danioko</b></a><br><sub>&#64;crafto-dnk</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">11</td>
 <td><sub>Mali</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MFOF7310"><b>MFOFANA</b></a><br><sub>&#64;MFOF7310</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">11</td>
+<td><sub>Bamako,Mali</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
 
 </div>
 
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -754,7 +754,7 @@
 | 120 | [Marek Jakub](https://github.com/marek-jakub) <sub>&#64;marek-jakub</sub> | **68** | 16 | <sub>Slovakia</sub> |
 | 121 | [Mykyta S.](https://github.com/MykytaSalykin) <sub>&#64;MykytaSalykin</sub> | **68** | 8 | <sub>Slovakia</sub> |
 | 122 | [Jan Margeta](https://github.com/jmargeta) <sub>&#64;jmargeta</sub> | **67** | 107 | <sub>Trencianska Tepla, Slovakia</sub> |
-| 123 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **67** | 93 | <sub>Bratislava, Slovakia</sub> |
+| 123 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **67** | 94 | <sub>Bratislava, Slovakia</sub> |
 | 124 | [Peter Oravec](https://github.com/peteroravec) <sub>&#64;peteroravec</sub> | **67** | 3 | <sub>Slovakia</sub> |
 | 125 | [Stanislav](https://github.com/sv222) <sub>&#64;sv222</sub> | **65** | 0 | <sub>Bratislava</sub> |
 | 126 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **64** | 110 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,085 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,080 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

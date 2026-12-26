@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/VisualFBEditor"><b>XusinboyBekchanov/VisualFBEditor</b></a><br><sub>IDE for FreeBasic</sub></td>
 <td align="right"><b>237</b></td>
-<td align="right">50</td>
+<td align="right">49</td>
 <td>FreeBASIC</td>
 </tr>
 <tr>

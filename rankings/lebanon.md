@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/kernel-callback-removal"><b>V-i-x-x/kernel-callback-removal</b></a><br><sub>kernel callback removal (Bypassing EDR Detections)</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">44</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/nova-impersonate"><b>KABBOUCHI/nova-impersonate</b></a><br><sub>A Laravel Nova field allows you to authenticate as your users.</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">37</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/kernel-callback-removal"><b>V-i-x-x/kernel-callback-removal</b></a><br><sub>kernel callback removal (Bypassing EDR Detections)</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">43</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -736,8 +736,8 @@
 | JavaScript | 14 | ███████▌ | 1.1k | #16 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
 | TypeScript | 9 | ████▊ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
 | No language detected | 8 | ████▎ | 3.0k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
-| C++ | 7 | ███▊ | 692 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
-| PHP | 6 | ███▎ | 850 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
+| C++ | 7 | ███▊ | 693 | #11 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
+| PHP | 6 | ███▎ | 850 | #12 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
 | Rust | 4 | ██▏ | 415 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
 
 </div>
 
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299</sub></td>
+<td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">90</td>
-<td><sub>Angola/Luanda</sub></td>
+<td align="right">173</td>
+<td><sub>Luanda-Angola</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">173</td>
-<td><sub>Luanda-Angola</sub></td>
+<td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">98</td>
+<td><sub>Angola/Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/felixdomingos1"><img src="https://avatars.githubusercontent.com/u/97100392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixdomingos1"><b>Félix Domingos</b></a><br><sub>&#64;felixdomingos1</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">112</td>
+<td><sub>Angola, Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/AdilsonFuxe"><img src="https://avatars.githubusercontent.com/u/43540224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdilsonFuxe"><b>Adilson Fuxe</b></a><br><sub>&#64;AdilsonFuxe</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">72</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/julombe"><img src="https://avatars.githubusercontent.com/u/58216968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julombe"><b>José Ulombe</b></a><br><sub>&#64;julombe</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">50</td>
 <td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/felixdomingos1"><img src="https://avatars.githubusercontent.com/u/97100392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixdomingos1"><b>Félix Domingos</b></a><br><sub>&#64;felixdomingos1</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">110</td>
-<td><sub>Angola, Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Luanda | 409 | ████████ | #2 <a href="https://github.com/MarcioQuimbundo">&#64;MarcioQuimbundo</a> |
-| Luanda-Angola | 35 | ▋ | #31 <a href="https://github.com/Antonio-Gabriel">&#64;Antonio-Gabriel</a> |
+| Luanda-Angola | 35 | ▋ | #30 <a href="https://github.com/Antonio-Gabriel">&#64;Antonio-Gabriel</a> |
 | Luanda - Angola | 27 | ▌ | #1 <a href="https://github.com/ismaely">&#64;ismaely</a> |
 | Angola-Luanda | 26 | ▌ | #37 <a href="https://github.com/ZeferinoDias">&#64;ZeferinoDias</a> |
 | Angola - Luanda | 18 | ▍ | #26 <a href="https://github.com/tavaresevaristo">&#64;tavaresevaristo</a> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,305 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 36 of 134 in round 1.
+- Organizations are excluded. 2,318 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 39 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/NavodPeiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NavodPeiris/speechlib"><b>NavodPeiris/speechlib</b></a><br><sub>Speechlib is a library that unifies speaker diarization, transcription and speaker recognition in a single pipeline to…</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -620,14 +620,14 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/url-shortener-app"><b>poorna-soysa/url-shortener-app</b></a><br><sub>This repository contains a n URL Shortener sample application built with .NET 10 , NET Aspire, PostgreSQL</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">98</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">128</td>
 <td>Python</td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/prabhasha2006.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prabhasha2006/Red-Dragon"><b>prabhasha2006/Red-Dragon</b></a><br><sub>Welcome To ☬𝗥𝗘𝗗༒𝗗𝗥𝗔𝗚𝗢𝗡-𝗕𝗢𝗧࿐</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">4,111</td>
+<td align="right">4,112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/hmislk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmislk/hmis"><b>hmislk/hmis</b></a><br><sub>This is an Open Source Java EE based Hospital Information Management System</sub></td>
 <td align="right"><b>248</b></td>
-<td align="right">140</td>
+<td align="right">139</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;129k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;129k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TH.json">JSON</a>
 
 </div>
 
@@ -773,10 +773,10 @@
 | 139 | [Naing Linn Khant](https://github.com/nainglinnkhant) <sub>&#64;nainglinnkhant</sub> | **176** | 39 | <sub>Bangkok</sub> |
 | 140 | [DOM CHAROENYOS](https://github.com/dome) <sub>&#64;dome</sub> | **175** | 284 | <sub>Thailand</sub> |
 | 141 | [Kittipod Lambangchang](https://github.com/Kittonn) <sub>&#64;Kittonn</sub> | **173** | 70 | <sub>Bangkok, Thailand</sub> |
-| 142 | [Chanchana Sornsoontorn](https://github.com/offchan42) <sub>&#64;offchan42</sub> | **172** | 62 | <sub>Thailand</sub> |
-| 143 | [Ruchida](https://github.com/Fai) <sub>&#64;Fai</sub> | **172** | 47 | <sub>Bangkok</sub> |
-| 144 | [Sitinut Waisara](https://github.com/maxmacstn) <sub>&#64;maxmacstn</sub> | **171** | 73 | <sub>Bangkok, TH</sub> |
-| 145 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **170** | 261 | <sub>Bangkok</sub> |
+| 142 | [Ruchida](https://github.com/Fai) <sub>&#64;Fai</sub> | **172** | 47 | <sub>Bangkok</sub> |
+| 143 | [Sitinut Waisara](https://github.com/maxmacstn) <sub>&#64;maxmacstn</sub> | **171** | 73 | <sub>Bangkok, TH</sub> |
+| 144 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **170** | 261 | <sub>Bangkok</sub> |
+| 145 | [Chanchana Sornsoontorn](https://github.com/offchan42) <sub>&#64;offchan42</sub> | **170** | 62 | <sub>Thailand</sub> |
 | 146 | [Benjamin Benda Gates](https://github.com/Saramagrean) <sub>&#64;Saramagrean</sub> | **170** | 21 | <sub>Thailand</sub> |
 | 147 | [Nattee Niparnan](https://github.com/nattee) <sub>&#64;nattee</sub> | **170** | 20 | <sub>Bangkok, THAILAND</sub> |
 | 148 | [Kongpon Charanwattanakit](https://github.com/kykungz) <sub>&#64;kykungz</sub> | **169** | 120 | <sub>Bangkok, Thailand</sub> |
@@ -923,9 +923,9 @@
 | 281 | [Preawpan Thamapipol](https://github.com/Tezigudo) <sub>&#64;Tezigudo</sub> | **104** | 79 | <sub>Bangkok, Thailand</sub> |
 | 282 | [Thibault Jan Beyer](https://github.com/ThibaultJanBeyer) <sub>&#64;ThibaultJanBeyer</sub> | **104** | 78 | <sub>ChiangMai, Thailand</sub> |
 | 283 | [Pichet Itngam](https://github.com/notsu) <sub>&#64;notsu</sub> | **104** | 42 | <sub>Bangkok, Thailand</sub> |
-| 284 | [Kittichai Sangthong](https://github.com/mohamedaljazeera) <sub>&#64;mohamedaljazeera</sub> | **104** | 15 | <sub>Bangkok, Thailand</sub> |
-| 285 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **103** | 157 | <sub>Phuket, Thailand</sub> |
-| 286 | [FewPz](https://github.com/FewPz) <sub>&#64;FewPz</sub> | **103** | 36 | <sub>Songkhla, Thailand</sub> |
+| 284 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **103** | 157 | <sub>Phuket, Thailand</sub> |
+| 285 | [FewPz](https://github.com/FewPz) <sub>&#64;FewPz</sub> | **103** | 36 | <sub>Songkhla, Thailand</sub> |
+| 286 | [Kittichai Sangthong](https://github.com/mohamedaljazeera) <sub>&#64;mohamedaljazeera</sub> | **103** | 15 | <sub>Bangkok, Thailand</sub> |
 | 287 | [Tanasittx](https://github.com/Tanasittx) <sub>&#64;Tanasittx</sub> | **103** | 9 | <sub>Thailand</sub> |
 | 288 | [June](https://github.com/thuraaungjune) <sub>&#64;thuraaungjune</sub> | **102** | 208 | <sub>Bangkok</sub> |
 | 289 | [Logan Koester](https://github.com/logankoester) <sub>&#64;logankoester</sub> | **102** | 200 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,425 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

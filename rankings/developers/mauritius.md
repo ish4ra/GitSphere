@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ</sub></td>
-<td align="right"><b>728</b></td>
+<td align="right"><b>729</b></td>
 <td align="right">455</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -1573,22 +1573,22 @@
 | 915 | [EKLAVYA VITHUL TUHALOO](https://github.com/Eklavya-Vithul-Tuhaloo) <sub>&#64;Eklavya-Vithul-Tuhaloo</sub> | **0** | 8 | <sub>Mauritius</sub> |
 | 916 | [Emmanuel Pam](https://github.com/emmanuelpam03) <sub>&#64;emmanuelpam03</sub> | **0** | 8 | <sub>Mauritius</sub> |
 | 917 | [Fabien Jeremie Noellette](https://github.com/fabz-jz19) <sub>&#64;fabz-jz19</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 918 | [Kavish Khoodeeram](https://github.com/Kavish07) <sub>&#64;Kavish07</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 919 | [Sebastien Mimi](https://github.com/Lateblumer88) <sub>&#64;Lateblumer88</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 920 | [Nawjeet Singh](https://github.com/nawjeet) <sub>&#64;nawjeet</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 921 | [Nuzhah Kureemun](https://github.com/Nuzhah95) <sub>&#64;Nuzhah95</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 922 | [Powoh Phinehas](https://github.com/Phinehas2006) <sub>&#64;Phinehas2006</sub> | **0** | 8 | <sub>Pamplemousses-Mauritius</sub> |
-| 923 | [Rajeev Khoodeeram](https://github.com/rajeevmu) <sub>&#64;rajeevmu</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 924 | [RPA Team](https://github.com/rpateamanglo) <sub>&#64;rpateamanglo</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 925 | [steven-cyberblock](https://github.com/steven-cyberblock) <sub>&#64;steven-cyberblock</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 926 | [Suhail Wohedally](https://github.com/wxsbysuhail) <sub>&#64;wxsbysuhail</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 927 | [xRetr0Dot](https://github.com/xRetr0Dot) <sub>&#64;xRetr0Dot</sub> | **0** | 8 | <sub>Mauritius</sub> |
-| 928 | [ajary randriatsiferana](https://github.com/ajarianaka) <sub>&#64;ajarianaka</sub> | **0** | 7 | <sub>mauritius</sub> |
-| 929 | [GHUNSHYAM KUMAR ROGBEER](https://github.com/ARISTOTYS) <sub>&#64;ARISTOTYS</sub> | **0** | 7 | <sub>MAURITIUS</sub> |
-| 930 | [Ahmad Ashfaq](https://github.com/ashfaaqmungur4-dot) <sub>&#64;ashfaaqmungur4-dot</sub> | **0** | 7 | <sub>Mauritius</sub> |
-| 931 | [Varma Ramgoolam](https://github.com/death49) <sub>&#64;death49</sub> | **0** | 7 | <sub>Mauritius</sub> |
-| 932 | [Giovanni S Marianne](https://github.com/giovanni1707) <sub>&#64;giovanni1707</sub> | **0** | 7 | <sub>Mauritius</sub> |
-| 933 | [Ismaël NJATONIRINA RAJAONARISON](https://github.com/ismaelnjatonirina) <sub>&#64;ismaelnjatonirina</sub> | **0** | 7 | <sub>La Tour Koenig, Mauritius</sub> |
+| 918 | [Ismaël NJATONIRINA RAJAONARISON](https://github.com/ismaelnjatonirina) <sub>&#64;ismaelnjatonirina</sub> | **0** | 8 | <sub>La Tour Koenig, Mauritius</sub> |
+| 919 | [Kavish Khoodeeram](https://github.com/Kavish07) <sub>&#64;Kavish07</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 920 | [Sebastien Mimi](https://github.com/Lateblumer88) <sub>&#64;Lateblumer88</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 921 | [Nawjeet Singh](https://github.com/nawjeet) <sub>&#64;nawjeet</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 922 | [Nuzhah Kureemun](https://github.com/Nuzhah95) <sub>&#64;Nuzhah95</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 923 | [Powoh Phinehas](https://github.com/Phinehas2006) <sub>&#64;Phinehas2006</sub> | **0** | 8 | <sub>Pamplemousses-Mauritius</sub> |
+| 924 | [Rajeev Khoodeeram](https://github.com/rajeevmu) <sub>&#64;rajeevmu</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 925 | [RPA Team](https://github.com/rpateamanglo) <sub>&#64;rpateamanglo</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 926 | [steven-cyberblock](https://github.com/steven-cyberblock) <sub>&#64;steven-cyberblock</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 927 | [Suhail Wohedally](https://github.com/wxsbysuhail) <sub>&#64;wxsbysuhail</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 928 | [xRetr0Dot](https://github.com/xRetr0Dot) <sub>&#64;xRetr0Dot</sub> | **0** | 8 | <sub>Mauritius</sub> |
+| 929 | [ajary randriatsiferana](https://github.com/ajarianaka) <sub>&#64;ajarianaka</sub> | **0** | 7 | <sub>mauritius</sub> |
+| 930 | [GHUNSHYAM KUMAR ROGBEER](https://github.com/ARISTOTYS) <sub>&#64;ARISTOTYS</sub> | **0** | 7 | <sub>MAURITIUS</sub> |
+| 931 | [Ahmad Ashfaq](https://github.com/ashfaaqmungur4-dot) <sub>&#64;ashfaaqmungur4-dot</sub> | **0** | 7 | <sub>Mauritius</sub> |
+| 932 | [Varma Ramgoolam](https://github.com/death49) <sub>&#64;death49</sub> | **0** | 7 | <sub>Mauritius</sub> |
+| 933 | [Giovanni S Marianne](https://github.com/giovanni1707) <sub>&#64;giovanni1707</sub> | **0** | 7 | <sub>Mauritius</sub> |
 | 934 | [Viviane Kabanyana](https://github.com/Kaviviane) <sub>&#64;Kaviviane</sub> | **0** | 7 | <sub>Pamplemouses, Mauritius</sub> |
 | 935 | [Kévin Busty](https://github.com/kevingb21) <sub>&#64;kevingb21</sub> | **0** | 7 | <sub>Mauritius</sub> |
 | 936 | [Lileshwar Amatah](https://github.com/Lileshwar26) <sub>&#64;Lileshwar26</sub> | **0** | 7 | <sub>Mauritius</sub> |

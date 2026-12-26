@@ -108,38 +108,38 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><img src="https://github.com/GulomovCreative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GulomovCreative/FetchIt"><b>GulomovCreative/FetchIt</b></a><br><sub>Формы на MODX без перезагрузки: Fetch API, FormIt, защита от спама. Один пакет для MODX 2.8 и 3.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">6</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/CodeForces-Python-Soltuions"><b>shukkkur/CodeForces-Python-Soltuions</b></a><br><sub>Python solutions to Codeforces problems</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/behruzinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/behruzinho/MacSense"><b>behruzinho/MacSense</b></a><br><sub>Native macOS system monitor: CPU, memory, GPU, battery, temperatures, fans, storage and network. SwiftUI, five language…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/Akbar1437.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akbar1437/oversize-shop"><b>Akbar1437/oversize-shop</b></a> <sub>archived</sub><br><sub>Oversize shop e-commerce website full-stack!</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/guloff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guloff/folio-firmware"><b>guloff/folio-firmware</b></a><br><sub>Folio — personal firmware for Xteink X4 Pro (CrossPoint Reader fork) with the InkLink iOS companion</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/GulomovCreative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GulomovCreative/FetchIt"><b>GulomovCreative/FetchIt</b></a><br><sub>Формы на MODX без перезагрузки: Fetch API, FormIt, защита от спама. Один пакет для MODX 2.8 и 3.</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">6</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/AzamBayzaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzamBayzaev/AzamBayzaev"><b>AzamBayzaev/AzamBayzaev</b></a><br><sub>About me</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/behruzrahimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/behruzrahimov/simple-blockchain"><b>behruzrahimov/simple-blockchain</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/calculator"><b>kurushqosimi/calculator</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/GraphConstructor"><b>kurushqosimi/GraphConstructor</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/PharmacyManagementSystem"><b>kurushqosimi/PharmacyManagementSystem</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/kurushqosimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurushqosimi/textEditor"><b>kurushqosimi/textEditor</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/SaidMehroj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaidMehroj/hardware-decoding"><b>SaidMehroj/hardware-decoding</b></a><br><sub>Выпускная Квалификационная Работа МГУ 2025</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/Analyzing-The-Discovery-of-Handwashing"><b>shukkkur/Analyzing-The-Discovery-of-Handwashing</b></a><br><sub>Analyzing the medical data Dr.Semmelweis collected.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/Gender-Prediction-using-Sound"><b>shukkkur/Gender-Prediction-using-Sound</b></a><br><sub>Analyzing the gender distribution of children&#39;s book writers and use sound to match names to gender.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/Predict-Species-from-Images"><b>shukkkur/Predict-Species-from-Images</b></a><br><sub>Building a model that can automatically detect honey bees and bumble bees in images</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/ucaStudentStore_bot"><b>shukkkur/ucaStudentStore&#95;bot</b></a><br><sub>E-Commerce Telegram Bot for UCA Students</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/SuhrobKholmurodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuhrobKholmurodov/monkeytype"><b>SuhrobKholmurodov/monkeytype</b></a><br><sub>A minimalistic typing test site to improve your typing skills and track your progress. Inspired by https://monkeytype.c…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/komdil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komdil/DMaster"><b>komdil/DMaster</b></a><br><sub>Simple desktop application of an Agile sprint board based on WPF C#, allowing your team to collaborate in real time. Th…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Abdukahhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdukahhor/swe"><b>Abdukahhor/swe</b></a><br><sub>Sample project in clean code (Golang)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/RahimovAbdurahmon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RahimovAbdurahmon/Royal-shop"><b>RahimovAbdurahmon/Royal-shop</b></a><br><sub>Online-shop using ReactJs and Redux</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/FoxBerry.Web"><b>abdullokhonz/FoxBerry.Web</b></a><br><sub>FoxBerry.Web: Angular frontend for the FoxBerry social network platform, consuming the FoxBerry.API.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -737,18 +737,18 @@
 | Go | 12 | ██████ | 178 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | C# | 12 | ██████ | 169 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Jupyter Notebook | 11 | █████▌ | 96 | #33 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
-| TypeScript | 7 | ███▌ | 98 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
-| No language detected | 4 | ██ | 44 | #20 <a href="https://github.com/Abdughafur/Abdughafur">Abdughafur/Abdughafur</a> |
-| Java | 4 | ██ | 28 | #87 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
+| TypeScript | 6 | ███ | 92 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
+| No language detected | 5 | ██▌ | 51 | #20 <a href="https://github.com/Abdughafur/Abdughafur">Abdughafur/Abdughafur</a> |
+| Java | 4 | ██ | 28 | #88 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
 | Kotlin | 3 | █▌ | 29 | #21 <a href="https://github.com/Abdughafur/ChessTime">Abdughafur/ChessTime</a> |
 | C++ | 3 | █▌ | 25 | #49 <a href="https://github.com/awtb/Rita">awtb/Rita</a> |
 | Rust | 2 | █ | 89 | #5 <a href="https://github.com/veyxov/qanata">veyxov/qanata</a> |
-| PHP | 2 | █ | 82 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
-| C | 2 | █ | 29 | #16 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
+| PHP | 2 | █ | 87 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
+| C | 2 | █ | 29 | #17 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
 | CSS | 2 | █ | 21 | #32 <a href="https://github.com/Abdughafur/TaskMaster">Abdughafur/TaskMaster</a> |
 | Lua | 2 | █ | 21 | #39 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
 | HTML | 2 | █ | 19 | #36 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
-| Swift | 1 | ▌ | 18 | #14 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
+| Swift | 1 | ▌ | 18 | #15 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
 | Shell | 1 | ▌ | 13 | #24 <a href="https://github.com/sr-44/dots">sr-44/dots</a> |
 | SQL | 1 | ▌ | 8 | #70 <a href="https://github.com/shukkkur/International-Debt-Statistics">shukkkur/International-Debt-Statistics</a> |
 

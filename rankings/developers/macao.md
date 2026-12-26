@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/sudanl"><img src="https://avatars.githubusercontent.com/u/57032474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudanl"><b>Shudong Liu</b></a><br><sub>&#64;sudanl</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">28</td>
 <td><sub>Macau SAR</sub></td>
 </tr>

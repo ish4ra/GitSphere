@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/Yacoubou-seidou"><img src="https://avatars.githubusercontent.com/u/84572891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacoubou-seidou"><b>Yacos</b></a><br><sub>&#64;Yacoubou-seidou</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">114</td>
+<td><sub>Niamey/Niger</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/abass-dev"><img src="https://avatars.githubusercontent.com/u/83253804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abass-dev"><b>Mr. Abass</b></a><br><sub>&#64;abass-dev</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">71</td>
 <td><sub>Niamey, Niger</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/Yacoubou-seidou"><img src="https://avatars.githubusercontent.com/u/84572891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacoubou-seidou"><b>Yacos</b></a><br><sub>&#64;Yacoubou-seidou</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">114</td>
-<td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>

@@ -757,12 +757,12 @@
 | 123 | [Victoriano](https://github.com/V-Juarez) <sub>&#64;V-Juarez</sub> | **33** | 64 | <sub>Guatemala</sub> |
 | 124 | [Francisco Suarez](https://github.com/Yosoyfr) <sub>&#64;Yosoyfr</sub> | **33** | 45 | <sub>Guatemala City, Guatemala</sub> |
 | 125 | [Marco Leiva](https://github.com/mleivag3) <sub>&#64;mleivag3</sub> | **33** | 12 | <sub>Guatemala</sub> |
-| 126 | [Daniel Alfredo Rayo Roldán](https://github.com/DanielRasho) <sub>&#64;DanielRasho</sub> | **32** | 141 | <sub>Guatemala</sub> |
-| 127 | [Yeffri J. Salazar](https://github.com/yeffrimic) <sub>&#64;yeffrimic</sub> | **32** | 124 | <sub>Guatemala</sub> |
-| 128 | [Erick Díaz Saborio](https://github.com/ErickDiaz) <sub>&#64;ErickDiaz</sub> | **32** | 97 | <sub>Guatemala</sub> |
-| 129 | [Christian O. Arana Navas](https://github.com/COANelmejor) <sub>&#64;COANelmejor</sub> | **32** | 81 | <sub>Guatemala</sub> |
-| 130 | [Andree Avalos](https://github.com/AndreeAvalos) <sub>&#64;AndreeAvalos</sub> | **32** | 52 | <sub>Guatemala</sub> |
-| 131 | [Fredy Daniel Flores Lemus](https://github.com/fredydlemus) <sub>&#64;fredydlemus</sub> | **31** | 153 | <sub>Guatemala, Guatemala</sub> |
+| 126 | [Fredy Daniel Flores Lemus](https://github.com/fredydlemus) <sub>&#64;fredydlemus</sub> | **32** | 153 | <sub>Guatemala, Guatemala</sub> |
+| 127 | [Daniel Alfredo Rayo Roldán](https://github.com/DanielRasho) <sub>&#64;DanielRasho</sub> | **32** | 141 | <sub>Guatemala</sub> |
+| 128 | [Yeffri J. Salazar](https://github.com/yeffrimic) <sub>&#64;yeffrimic</sub> | **32** | 124 | <sub>Guatemala</sub> |
+| 129 | [Erick Díaz Saborio](https://github.com/ErickDiaz) <sub>&#64;ErickDiaz</sub> | **32** | 97 | <sub>Guatemala</sub> |
+| 130 | [Christian O. Arana Navas](https://github.com/COANelmejor) <sub>&#64;COANelmejor</sub> | **32** | 81 | <sub>Guatemala</sub> |
+| 131 | [Andree Avalos](https://github.com/AndreeAvalos) <sub>&#64;AndreeAvalos</sub> | **32** | 52 | <sub>Guatemala</sub> |
 | 132 | [Josue Ortega](https://github.com/noahfx) <sub>&#64;noahfx</sub> | **31** | 52 | <sub>Guatemala</sub> |
 | 133 | [Luis Vasquez](https://github.com/lvasquez) <sub>&#64;lvasquez</sub> | **31** | 41 | <sub>Guatemala</sub> |
 | 134 | [Gerardo Chay](https://github.com/gerchay) <sub>&#64;gerchay</sub> | **31** | 39 | <sub>Guatemala</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,051 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,046 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 73 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

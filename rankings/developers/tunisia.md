@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
 
 </div>
 
@@ -776,20 +776,20 @@
 | 142 | [Eya Laouini](https://github.com/Eya-Laouini) <sub>&#64;Eya-Laouini</sub> | **104** | 19 | <sub>Tunisia</sub> |
 | 143 | [bettaieb](https://github.com/medalibettaieb) <sub>&#64;medalibettaieb</sub> | **103** | 251 | <sub>Tunis</sub> |
 | 144 | [Sayed Hamdi](https://github.com/sayedhamdi) <sub>&#64;sayedhamdi</sub> | **103** | 111 | <sub>Tunisia</sub> |
-| 145 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **103** | 49 | <sub>Tunisia</sub> |
-| 146 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
-| 147 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 513 | <sub>Tunisia</sub> |
-| 148 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
-| 149 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
-| 150 | [Mohamed Reguigui](https://github.com/ReguiguiMohamed) <sub>&#64;ReguiguiMohamed</sub> | **100** | 52 | <sub>Sfax , Tunisia</sub> |
+| 145 | [Mohamed Reguigui](https://github.com/ReguiguiMohamed) <sub>&#64;ReguiguiMohamed</sub> | **103** | 53 | <sub>Sfax , Tunisia</sub> |
+| 146 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **103** | 49 | <sub>Tunisia</sub> |
+| 147 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
+| 148 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 513 | <sub>Tunisia</sub> |
+| 149 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
+| 150 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
 | 151 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **100** | 43 | <sub>Tunisia</sub> |
 | 152 | [Shukri AlGhunmi](https://github.com/chokri29) <sub>&#64;chokri29</sub> | **100** | 5 | <sub>Tunisia</sub> |
 | 153 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |
 | 154 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **97** | 57 | <sub>tunisia</sub> |
 | 155 | [Ahmed Rebai](https://github.com/AhmedRebai) <sub>&#64;AhmedRebai</sub> | **97** | 49 | <sub>Tunis Tunisia</sub> |
 | 156 | [Anis Eleuch](https://github.com/vadmeste) <sub>&#64;vadmeste</sub> | **95** | 73 | <sub>Tunis, Tunisia</sub> |
-| 157 | [painor](https://github.com/painor) <sub>&#64;painor</sub> | **92** | 56 | <sub>Tunisia</sub> |
-| 158 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **92** | 43 | <sub>Tunis, Tunisia</sub> |
+| 157 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **94** | 43 | <sub>Tunis, Tunisia</sub> |
+| 158 | [painor](https://github.com/painor) <sub>&#64;painor</sub> | **92** | 56 | <sub>Tunisia</sub> |
 | 159 | [Ali Jendoubi](https://github.com/ichala) <sub>&#64;ichala</sub> | **92** | 41 | <sub>tunisia</sub> |
 | 160 | [Ghabbara hanene](https://github.com/Hanene2004) <sub>&#64;Hanene2004</sub> | **92** | 34 | <sub>Tunisia</sub> |
 | 161 | [Hamza Souidi](https://github.com/imohag9) <sub>&#64;imohag9</sub> | **92** | 31 | <sub>Tunis,Tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,323 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,318 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

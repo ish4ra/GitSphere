@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax"><b>AfigAliyev/Cinemax</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android.</sub></td>
-<td align="right"><b>264</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">30</td>
 <td>Kotlin</td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/abdullaabdullazade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullaabdullazade/freedrive"><b>abdullaabdullazade/freedrive</b></a><br><sub>FreeDrive is a self-hosted cloud drive you run as a single binary, delivering a full Google Drive–style experience with…</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | Swift | 5 | █▋ | 431 | #36 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | Go | 4 | █▎ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
-| Kotlin | 3 | █ | 478 | #18 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
+| Kotlin | 3 | █ | 479 | #18 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Java | 3 | █ | 319 | #20 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | C | 3 | █ | 233 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | PHP | 1 | ▍ | 384 | #14 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 87 of 185 in round 1.
+- **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -523,22 +523,22 @@
 <td align="right">72</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
 <td align="right"><b>257</b></td>
-<td align="right">944</td>
+<td align="right">947</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">1,758</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">36</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">1,760</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">75</td>

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">904</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
@@ -870,18 +870,18 @@
 | 236 | [John P Singbah](https://github.com/singbah) <sub>&#64;singbah</sub> | **0** | 18 | <sub>Liberia</sub> |
 | 237 | [Emmanuel Y. Zeahn](https://github.com/zeahn-tech) <sub>&#64;zeahn-tech</sub> | **0** | 18 | <sub>Monrovia, Liberia</sub> |
 | 238 | [Princess Yamah Davies](https://github.com/Yamahdavies) <sub>&#64;Yamahdavies</sub> | **0** | 17 | <sub>Monrovia,Liberia</sub> |
-| 239 | [Darlingstone Kyne](https://github.com/ashford232) <sub>&#64;ashford232</sub> | **0** | 16 | <sub>Monrovia Liberia</sub> |
-| 240 | [joshuarandolph](https://github.com/joshuadev-eng) <sub>&#64;joshuadev-eng</sub> | **0** | 16 | <sub>liberia</sub> |
-| 241 | [Aaron Thompson King](https://github.com/KLEMATK) <sub>&#64;KLEMATK</sub> | **0** | 16 | <sub>Monrovia, Liberia</sub> |
-| 242 | [forkingandcountry](https://github.com/ForKingAndCountry) <sub>&#64;ForKingAndCountry</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
-| 243 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
-| 244 | [Kenn](https://github.com/Kengbo) <sub>&#64;Kengbo</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
-| 245 | [MZ3u5](https://github.com/kwesimarkss) <sub>&#64;kwesimarkss</sub> | **0** | 15 | <sub>Liberia</sub> |
-| 246 | [Prinstine Group of Companies](https://github.com/prinstinegroupofcompanies) <sub>&#64;prinstinegroupofcompanies</sub> | **0** | 15 | <sub>Liberia</sub> |
-| 247 | [Varvee M. Kamara](https://github.com/varveemkamara-art) <sub>&#64;varveemkamara-art</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
-| 248 | [King-Liven Kwaku Acheampong](https://github.com/Ashantiking) <sub>&#64;Ashantiking</sub> | **0** | 14 | <sub>Liberia</sub> |
-| 249 | [Johnson Flomo](https://github.com/Johnson-hub1) <sub>&#64;Johnson-hub1</sub> | **0** | 14 | <sub>Voinjama City, Lofa County</sub> |
-| 250 | [Leolee S Gibson](https://github.com/leoleesgibson) <sub>&#64;leoleesgibson</sub> | **0** | 14 | <sub>Monrovia Liberia</sub> |
+| 239 | [joshuarandolph](https://github.com/joshuadev-eng) <sub>&#64;joshuadev-eng</sub> | **0** | 16 | <sub>liberia</sub> |
+| 240 | [Aaron Thompson King](https://github.com/KLEMATK) <sub>&#64;KLEMATK</sub> | **0** | 16 | <sub>Monrovia, Liberia</sub> |
+| 241 | [forkingandcountry](https://github.com/ForKingAndCountry) <sub>&#64;ForKingAndCountry</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
+| 242 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
+| 243 | [Kenn](https://github.com/Kengbo) <sub>&#64;Kengbo</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
+| 244 | [MZ3u5](https://github.com/kwesimarkss) <sub>&#64;kwesimarkss</sub> | **0** | 15 | <sub>Liberia</sub> |
+| 245 | [Prinstine Group of Companies](https://github.com/prinstinegroupofcompanies) <sub>&#64;prinstinegroupofcompanies</sub> | **0** | 15 | <sub>Liberia</sub> |
+| 246 | [Varvee M. Kamara](https://github.com/varveemkamara-art) <sub>&#64;varveemkamara-art</sub> | **0** | 15 | <sub>Monrovia, Liberia</sub> |
+| 247 | [King-Liven Kwaku Acheampong](https://github.com/Ashantiking) <sub>&#64;Ashantiking</sub> | **0** | 14 | <sub>Liberia</sub> |
+| 248 | [Johnson Flomo](https://github.com/Johnson-hub1) <sub>&#64;Johnson-hub1</sub> | **0** | 14 | <sub>Voinjama City, Lofa County</sub> |
+| 249 | [Leolee S Gibson](https://github.com/leoleesgibson) <sub>&#64;leoleesgibson</sub> | **0** | 14 | <sub>Monrovia Liberia</sub> |
+| 250 | [Darlingstone Kyne](https://github.com/ashford232) <sub>&#64;ashford232</sub> | **0** | 13 | <sub>Monrovia Liberia</sub> |
 
 </details>
 

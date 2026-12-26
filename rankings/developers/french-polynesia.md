@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;778 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;778 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
 
 </div>
 
@@ -661,31 +661,31 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>French Polynesia</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/KendalCantrelrii4"><img src="https://avatars.githubusercontent.com/u/176112713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KendalCantrelrii4"><b>Polysaiyajin</b></a><br><sub>&#64;KendalCantrelrii4</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>French Polynesia (PF)</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/cafrioliverrayson"><img src="https://avatars.githubusercontent.com/u/183289210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafrioliverrayson"><b>cafrioliverrayson</b></a><br><sub>&#64;cafrioliverrayson</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Frans-Polynesië (PF)</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/childishguynardur"><img src="https://avatars.githubusercontent.com/u/182448206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/childishguynardur"><b>childishguynardur</b></a><br><sub>&#64;childishguynardur</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Frans-Polynesië (PF)</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/Freezermod"><img src="https://avatars.githubusercontent.com/u/71080485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freezermod"><b>Freezermod</b></a><br><sub>&#64;Freezermod</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>French Polynesia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -820,7 +820,7 @@
 | Polynésie Française | 12 | ███▎ | #42 <a href="https://github.com/AJamelot">&#64;AJamelot</a> |
 | Bora Bora | 5 | █▍ | #7 <a href="https://github.com/chinmayrelkar">&#64;chinmayrelkar</a> |
 | Moorea | 3 | ▉ | #43 <a href="https://github.com/JeanWenc">&#64;JeanWenc</a> |
-| French Polynesia (PF) | 3 | ▉ | #92 <a href="https://github.com/KendalCantrelrii4">&#64;KendalCantrelrii4</a> |
+| French Polynesia (PF) | 3 | ▉ | #93 <a href="https://github.com/KendalCantrelrii4">&#64;KendalCantrelrii4</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

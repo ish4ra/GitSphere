@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/clawdbrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawdbrunner/captcha-solver"><b>clawdbrunner/captcha-solver</b></a><br><sub>CAPTCHA solver: CloakBrowser prevention + 2Captcha/CapSolver fallback. 30+ types supported.</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/substrate-collectables-workshop"><b>shawntabrizi/substrate-collectables-workshop</b></a><br><sub>A guided tutorial for building an NFT marketplace with the Polkadot SDK</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">111</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/clawdbrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawdbrunner/captcha-solver"><b>clawdbrunner/captcha-solver</b></a><br><sub>CAPTCHA solver: CloakBrowser prevention + 2Captcha/CapSolver fallback. 30+ types supported.</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">20</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -738,7 +738,7 @@
 | No language detected | 10 | █████ | 4.1k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
 | Shell | 8 | ████ | 3.0k | #10 <a href="https://github.com/jgmdev/ddos-deflate">jgmdev/ddos-deflate</a> |
 | PowerShell | 7 | ███▌ | 2.3k | #9 <a href="https://github.com/darkoperator/Posh-SSH">darkoperator/Posh-SSH</a> |
-| Rust | 4 | ██ | 477 | #33 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
+| Rust | 4 | ██ | 477 | #34 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
 | HTML | 3 | █▌ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
 | TypeScript | 3 | █▌ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
 | Ruby | 3 | █▌ | 754 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |

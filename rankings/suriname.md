@@ -339,129 +339,129 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/SynoSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SynoSoftware/TinyTorrent2"><b>SynoSoftware/TinyTorrent2</b></a><br><sub>Free, open-source torrent client for Windows. No ads, no spyware, light on memory. Finished movies wait in a library wi…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/extensionsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/extensionsapp/habrahabr-firefox"><b>extensionsapp/habrahabr-firefox</b></a><br><sub>Объединение постов Хабрахабр + Geektimes + Мегамозг, в одну ленту на Habrahabr.ru</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/kareldonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareldonk/C-Posters"><b>kareldonk/C-Posters</b></a><br><sub>Some posters about the C++ programming language.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/tradingview-mail-watcher"><b>pawiromitchel/tradingview-mail-watcher</b></a><br><sub>A Node app that listens to incoming mail from TradingView</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/divengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divengine/enum"><b>divengine/enum</b></a><br><sub>PHP Enum Solution using classes and type hinting. Also you can build a taxonomies of enums!</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/JhonatanJavierDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JhonatanJavierDev/SampLauncher"><b>JhonatanJavierDev/SampLauncher</b></a><br><sub>A small piece of code to build an app launcher for GTA SA Multiplayer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/1inch-swap"><b>pawiromitchel/1inch-swap</b></a><br><sub>on-chain trading with the 1inch API</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/ragnarok22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ragnarok22/ragnarok22"><b>ragnarok22/ragnarok22</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/ragnarok22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ragnarok22/whatsapp-numbers"><b>ragnarok22/whatsapp-numbers</b></a><br><sub>An easy way to write someone in Whatsapp without saving their number</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/CreativeYudai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreativeYudai/ui-ux-knowledge-base"><b>CreativeYudai/ui-ux-knowledge-base</b></a><br><sub>An archive of all resources and guides to help you kickstart your career as a web UI/UX designer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/eSaniello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eSaniello/emotionless_ordermanagement"><b>eSaniello/emotionless&#95;ordermanagement</b></a><br><sub>Order management app made in Flutter Web</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/eSaniello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eSaniello/MT4-Batch-Backtester"><b>eSaniello/MT4-Batch-Backtester</b></a><br><sub>A simple script that backtests an EA on the pairs that I specified in one go.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>VBScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/N3RDCLASH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3RDCLASH/chat-api"><b>N3RDCLASH/chat-api</b></a><br><sub>Simple Socket IO node.js chat api</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/N3RDCLASH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3RDCLASH/mail-drive-sync"><b>N3RDCLASH/mail-drive-sync</b></a><br><sub>A Node app that listens to incoming mail from my school and auto uploads the attachments to google drive.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/pawiromitchel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawiromitchel/starnieuws-scraper"><b>pawiromitchel/starnieuws-scraper</b></a><br><sub>A Web Scraper designed to read from starnieuws.com</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/ragnarok22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ragnarok22/coder-life"><b>ragnarok22/coder-life</b></a><br><sub>A simple game for the day to day of a coder&#39;s life</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/ragnarok22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ragnarok22/nvim-config"><b>ragnarok22/nvim-config</b></a><br><sub>My personal neovim configuration</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/shayant98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayant98/tblCinemasConcept"><b>shayant98/tblCinemasConcept</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/SynoSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SynoSoftware/TinyTorrent2"><b>SynoSoftware/TinyTorrent2</b></a><br><sub>Free, open-source torrent client for Windows. No ads, no spyware, light on memory. Finished movies wait in a library wi…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -744,12 +744,12 @@
 | C++ | 2 | ▌ | 189 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
 | Lua | 2 | ▌ | 26 | #10 <a href="https://github.com/ragnarok22/whereami.nvim">ragnarok22/whereami.nvim</a> |
 | Java | 2 | ▌ | 15 | #14 <a href="https://github.com/nerkarso/self-order-kiosk">nerkarso/self-order-kiosk</a> |
-| C# | 2 | ▌ | 8 | #50 <a href="https://github.com/JhonatanJavierDev/SampLauncher">JhonatanJavierDev/SampLauncher</a> |
+| C# | 2 | ▌ | 9 | #46 <a href="https://github.com/SynoSoftware/TinyTorrent2">SynoSoftware/TinyTorrent2</a> |
 | Rust | 1 | ▎ | 244 | #1 <a href="https://github.com/giannisanni/pulsar">giannisanni/pulsar</a> |
 | Pawn | 1 | ▎ | 9 | #22 <a href="https://github.com/JhonatanJavierDev/SampDixRP">JhonatanJavierDev/SampDixRP</a> |
 | CSS | 1 | ▎ | 8 | #25 <a href="https://github.com/pawiromitchel/codecourse-authentication-with-slim">pawiromitchel/codecourse-authentication…</a> |
 | Swift | 1 | ▎ | 5 | #45 <a href="https://github.com/ragnarok22/ChimeDock">ragnarok22/ChimeDock</a> |
-| VBScript | 1 | ▎ | 4 | #56 <a href="https://github.com/eSaniello/MT4-Batch-Backtester">eSaniello/MT4-Batch-Backtester</a> |
+| VBScript | 1 | ▎ | 4 | #57 <a href="https://github.com/eSaniello/MT4-Batch-Backtester">eSaniello/MT4-Batch-Backtester</a> |
 | C | 1 | ▎ | 2 | #98 <a href="https://github.com/dwnity/dfuse">dwnity/dfuse</a> |
 
 </details>

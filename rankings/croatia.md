@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;214k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;216k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/the-shop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-shop/mitnc"><b>the-shop/mitnc</b></a><br><sub>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC</sub></td>
-<td align="right"><b>23,275</b></td>
-<td align="right">648</td>
+<td align="right"><b>25,152</b></td>
+<td align="right">716</td>
 <td>—</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/judge0"><b>judge0/judge0</b></a><br><sub>Robust, fast, scalable, and sandboxed open-source online code execution system for humans and AI.</sub></td>
-<td align="right"><b>4,544</b></td>
+<td align="right"><b>4,547</b></td>
 <td align="right">943</td>
 <td>HTML</td>
 </tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Megabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Megabit/Blazorise"><b>Megabit/Blazorise</b></a><br><sub>Blazorise is a component library built on top of Blazor with support for CSS frameworks like Bootstrap, Tailwind, Bulma…</sub></td>
-<td align="right"><b>3,538</b></td>
-<td align="right">530</td>
+<td align="right"><b>3,536</b></td>
+<td align="right">529</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/teamtnt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamtnt/tntsearch"><b>teamtnt/tntsearch</b></a><br><sub>A fully featured full text search engine written in PHP</sub></td>
-<td align="right"><b>3,196</b></td>
-<td align="right">295</td>
+<td align="right"><b>3,197</b></td>
+<td align="right">294</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -543,8 +543,8 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
-<td align="right"><b>1,073</b></td>
-<td align="right">193</td>
+<td align="right"><b>1,082</b></td>
+<td align="right">194</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/ditdot-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ditdot-dev/vue-flow-form"><b>ditdot-dev/vue-flow-form</b></a><br><sub>Create conversational conditional-logic forms with Vue.js.</sub></td>
-<td align="right"><b>804</b></td>
+<td align="right"><b>805</b></td>
 <td align="right">172</td>
 <td>Vue</td>
 </tr>
@@ -736,7 +736,7 @@
 | TypeScript | 17 | ███▎ | 28k | #12 <a href="https://github.com/adrianhajdin/portfolio">adrianhajdin/portfolio</a> |
 | Python | 9 | █▊ | 20k | #2 <a href="https://github.com/stamparm/maltrail">stamparm/maltrail</a> |
 | PHP | 4 | ▊ | 6.3k | #17 <a href="https://github.com/teamtnt/tntsearch">teamtnt/tntsearch</a> |
-| No language detected | 3 | ▋ | 27k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |
+| No language detected | 3 | ▋ | 29k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |
 | HTML | 3 | ▋ | 13k | #5 <a href="https://github.com/nibzard/awesome-agentic-patterns">nibzard/awesome-agentic-patterns</a> |
 | Java | 3 | ▋ | 4.6k | #26 <a href="https://github.com/dmilicic/Android-Clean-Boilerplate">dmilicic/Android-Clean-Boilerplate</a> |
 | Go | 3 | ▋ | 4.0k | #38 <a href="https://github.com/PentestPad/subzy">PentestPad/subzy</a> |
@@ -750,7 +750,7 @@
 | Rust | 1 | ▎ | 1.6k | #40 <a href="https://github.com/hudikhq/hoodik">hudikhq/hoodik</a> |
 | VBA | 1 | ▎ | 1.4k | #52 <a href="https://github.com/ivankokan/Excel2LaTeX">ivankokan/Excel2LaTeX</a> |
 | C | 1 | ▎ | 878 | #91 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
-| Vue | 1 | ▎ | 804 | #97 <a href="https://github.com/ditdot-dev/vue-flow-form">ditdot-dev/vue-flow-form</a> |
+| Vue | 1 | ▎ | 805 | #97 <a href="https://github.com/ditdot-dev/vue-flow-form">ditdot-dev/vue-flow-form</a> |
 
 </details>
 

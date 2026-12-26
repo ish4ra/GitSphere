@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KG.json">JSON</a>
 
 </div>
 
@@ -737,7 +737,7 @@
 | 103 | [Gleb Azarov](https://github.com/CheerlessCloud) <sub>&#64;CheerlessCloud</sub> | **34** | 35 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 104 | [Adilet Maratov](https://github.com/adiletmaratov) <sub>&#64;adiletmaratov</sub> | **34** | 21 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 105 | [Nurbol](https://github.com/chorobaev) <sub>&#64;chorobaev</sub> | **33** | 16 | <sub>Bishkek</sub> |
-| 106 | [Ziya Arslan](https://github.com/ziya-arslan) <sub>&#64;ziya-arslan</sub> | **33** | 8 | <sub>Kyrgyzstan</sub> |
+| 106 | [Ziya Arslan](https://github.com/ziya-arslan) <sub>&#64;ziya-arslan</sub> | **33** | 9 | <sub>Kyrgyzstan</sub> |
 | 107 | [Dmirii Kobozev](https://github.com/dkob1996) <sub>&#64;dkob1996</sub> | **33** | 5 | <sub>Kyrgyzstan</sub> |
 | 108 | [Vadim Glebov](https://github.com/vglebov) <sub>&#64;vglebov</sub> | **33** | 4 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 109 | [Azamat Kuanyshev](https://github.com/Quaaani) <sub>&#64;Quaaani</sub> | **32** | 12 | <sub>Bishkek, Kyrgyzstan</sub> |
@@ -833,35 +833,35 @@
 | 199 | [Islambek Shamshiev](https://github.com/SakeXYZ) <sub>&#64;SakeXYZ</sub> | **21** | 21 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 200 | [Zarylbek](https://github.com/demo1222) <sub>&#64;demo1222</sub> | **21** | 19 | <sub>Kyrgyzstan</sub> |
 | 201 | [Belek](https://github.com/belek) <sub>&#64;belek</sub> | **21** | 13 | <sub>Kyrgyzstan</sub> |
-| 202 | [Edil Usobaiev](https://github.com/eusobai) <sub>&#64;eusobai</sub> | **21** | 11 | <sub>Kyrgyzstan</sub> |
-| 203 | [Kasymbek R. Tashbaev](https://github.com/tkas9mbek) <sub>&#64;tkas9mbek</sub> | **21** | 6 | <sub>Jalal-Abad, Kyrgyzstan</sub> |
-| 204 | [Alexander Astashov](https://github.com/aastashov) <sub>&#64;aastashov</sub> | **21** | 4 | <sub>Kyrgyzstan Bishkek</sub> |
-| 205 | [Uluk](https://github.com/UlukUlanbekov) <sub>&#64;UlukUlanbekov</sub> | **21** | 3 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 206 | [Rustam Keneev Nurdinovich](https://github.com/RustamKeneev) <sub>&#64;RustamKeneev</sub> | **20** | 153 | <sub>Bishkek</sub> |
-| 207 | [QwQ](https://github.com/Huiyicc) <sub>&#64;Huiyicc</sub> | **20** | 134 | <sub>Kyrgyzstan</sub> |
-| 208 | [Kairat Kubanychbek uulu](https://github.com/ImKairat) <sub>&#64;ImKairat</sub> | **20** | 42 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 209 | [Kozhomuratov Ulan](https://github.com/isratmir) <sub>&#64;isratmir</sub> | **20** | 37 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 210 | [Bekzat](https://github.com/Bekzattdev) <sub>&#64;Bekzattdev</sub> | **20** | 32 | <sub>Kyrgyzstan/Bishkek</sub> |
-| 211 | [AB](https://github.com/devbaktiyarov) <sub>&#64;devbaktiyarov</sub> | **20** | 32 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 212 | [Aizhan (Айжан)](https://github.com/mail-aizhan) <sub>&#64;mail-aizhan</sub> | **20** | 27 | <sub>Bishkek</sub> |
-| 213 | [Akbar Sharipov](https://github.com/viollenaki) <sub>&#64;viollenaki</sub> | **20** | 26 | <sub>Kyrgyzstan</sub> |
-| 214 | [Andrew Ivanov](https://github.com/F1ameX) <sub>&#64;F1ameX</sub> | **20** | 18 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 215 | [Alty](https://github.com/laltyshai) <sub>&#64;laltyshai</sub> | **20** | 13 | <sub>Kyrgyzstan</sub> |
-| 216 | [Nursultan Sarazhiev](https://github.com/Sarazhiev) <sub>&#64;Sarazhiev</sub> | **20** | 11 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 217 | [Baiel Bakytov](https://github.com/bayel-bakytov) <sub>&#64;bayel-bakytov</sub> | **20** | 10 | <sub>Bishkek</sub> |
-| 218 | [Tariel](https://github.com/Tariel27) <sub>&#64;Tariel27</sub> | **20** | 5 | <sub>Kyrgyzstan</sub> |
-| 219 | [KanybekovMaksat](https://github.com/KanybekovMaksat) <sub>&#64;KanybekovMaksat</sub> | **19** | 85 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 220 | [Danil Panarin](https://github.com/toutEstCool) <sub>&#64;toutEstCool</sub> | **19** | 82 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 221 | [7anara](https://github.com/7anara) <sub>&#64;7anara</sub> | **19** | 79 | <sub>Bishkek</sub> |
-| 222 | [Nursultan Zhanybekov](https://github.com/arnursultan) <sub>&#64;arnursultan</sub> | **19** | 58 | <sub>Osh, Kyrgyzstan</sub> |
-| 223 | [Aitolkun](https://github.com/salymbaeva17) <sub>&#64;salymbaeva17</sub> | **19** | 55 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 224 | [Aibek Karatay](https://github.com/aibekdv) <sub>&#64;aibekdv</sub> | **19** | 38 | <sub>BISHKEK, KYRGYZSTAN.</sub> |
-| 225 | [Dmitry Stepanov](https://github.com/md5orsha256) <sub>&#64;md5orsha256</sub> | **19** | 38 | <sub>Bishkek</sub> |
-| 226 | [adyl](https://github.com/adylnurmatov) <sub>&#64;adylnurmatov</sub> | **19** | 34 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 227 | [Sherdos](https://github.com/Sherdos) <sub>&#64;Sherdos</sub> | **19** | 33 | <sub>KYRGYZSTAN, Bishkek</sub> |
-| 228 | [Erbol Kenzhebekov](https://github.com/Anixii) <sub>&#64;Anixii</sub> | **19** | 30 | <sub>Kyrgyzstan</sub> |
-| 229 | [pasha&#95;introvert](https://github.com/PavelAgarkov) <sub>&#64;PavelAgarkov</sub> | **19** | 25 | <sub>Bishkek</sub> |
-| 230 | [Malik Kekenov](https://github.com/kemalik) <sub>&#64;kemalik</sub> | **19** | 21 | <sub>Bishkek</sub> |
+| 202 | [Kasymbek R. Tashbaev](https://github.com/tkas9mbek) <sub>&#64;tkas9mbek</sub> | **21** | 6 | <sub>Jalal-Abad, Kyrgyzstan</sub> |
+| 203 | [Alexander Astashov](https://github.com/aastashov) <sub>&#64;aastashov</sub> | **21** | 4 | <sub>Kyrgyzstan Bishkek</sub> |
+| 204 | [Uluk](https://github.com/UlukUlanbekov) <sub>&#64;UlukUlanbekov</sub> | **21** | 3 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 205 | [Rustam Keneev Nurdinovich](https://github.com/RustamKeneev) <sub>&#64;RustamKeneev</sub> | **20** | 153 | <sub>Bishkek</sub> |
+| 206 | [QwQ](https://github.com/Huiyicc) <sub>&#64;Huiyicc</sub> | **20** | 134 | <sub>Kyrgyzstan</sub> |
+| 207 | [Kairat Kubanychbek uulu](https://github.com/ImKairat) <sub>&#64;ImKairat</sub> | **20** | 42 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 208 | [Kozhomuratov Ulan](https://github.com/isratmir) <sub>&#64;isratmir</sub> | **20** | 37 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 209 | [Bekzat](https://github.com/Bekzattdev) <sub>&#64;Bekzattdev</sub> | **20** | 32 | <sub>Kyrgyzstan/Bishkek</sub> |
+| 210 | [AB](https://github.com/devbaktiyarov) <sub>&#64;devbaktiyarov</sub> | **20** | 32 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 211 | [Aizhan (Айжан)](https://github.com/mail-aizhan) <sub>&#64;mail-aizhan</sub> | **20** | 27 | <sub>Bishkek</sub> |
+| 212 | [Akbar Sharipov](https://github.com/viollenaki) <sub>&#64;viollenaki</sub> | **20** | 26 | <sub>Kyrgyzstan</sub> |
+| 213 | [Andrew Ivanov](https://github.com/F1ameX) <sub>&#64;F1ameX</sub> | **20** | 18 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 214 | [Alty](https://github.com/laltyshai) <sub>&#64;laltyshai</sub> | **20** | 15 | <sub>Kyrgyzstan</sub> |
+| 215 | [Nursultan Sarazhiev](https://github.com/Sarazhiev) <sub>&#64;Sarazhiev</sub> | **20** | 11 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 216 | [Baiel Bakytov](https://github.com/bayel-bakytov) <sub>&#64;bayel-bakytov</sub> | **20** | 10 | <sub>Bishkek</sub> |
+| 217 | [Tariel](https://github.com/Tariel27) <sub>&#64;Tariel27</sub> | **20** | 5 | <sub>Kyrgyzstan</sub> |
+| 218 | [KanybekovMaksat](https://github.com/KanybekovMaksat) <sub>&#64;KanybekovMaksat</sub> | **19** | 85 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 219 | [Danil Panarin](https://github.com/toutEstCool) <sub>&#64;toutEstCool</sub> | **19** | 82 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 220 | [7anara](https://github.com/7anara) <sub>&#64;7anara</sub> | **19** | 79 | <sub>Bishkek</sub> |
+| 221 | [Nursultan Zhanybekov](https://github.com/arnursultan) <sub>&#64;arnursultan</sub> | **19** | 58 | <sub>Osh, Kyrgyzstan</sub> |
+| 222 | [Aitolkun](https://github.com/salymbaeva17) <sub>&#64;salymbaeva17</sub> | **19** | 55 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 223 | [Aibek Karatay](https://github.com/aibekdv) <sub>&#64;aibekdv</sub> | **19** | 38 | <sub>BISHKEK, KYRGYZSTAN.</sub> |
+| 224 | [Dmitry Stepanov](https://github.com/md5orsha256) <sub>&#64;md5orsha256</sub> | **19** | 38 | <sub>Bishkek</sub> |
+| 225 | [adyl](https://github.com/adylnurmatov) <sub>&#64;adylnurmatov</sub> | **19** | 34 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 226 | [Sherdos](https://github.com/Sherdos) <sub>&#64;Sherdos</sub> | **19** | 33 | <sub>KYRGYZSTAN, Bishkek</sub> |
+| 227 | [Erbol Kenzhebekov](https://github.com/Anixii) <sub>&#64;Anixii</sub> | **19** | 30 | <sub>Kyrgyzstan</sub> |
+| 228 | [pasha&#95;introvert](https://github.com/PavelAgarkov) <sub>&#64;PavelAgarkov</sub> | **19** | 25 | <sub>Bishkek</sub> |
+| 229 | [Malik Kekenov](https://github.com/kemalik) <sub>&#64;kemalik</sub> | **19** | 21 | <sub>Bishkek</sub> |
+| 230 | [Edil Usobaiev](https://github.com/eusobai) <sub>&#64;eusobai</sub> | **19** | 11 | <sub>Kyrgyzstan</sub> |
 | 231 | [Zamir Sabyrzhanov](https://github.com/zsabyrzhanov) <sub>&#64;zsabyrzhanov</sub> | **19** | 11 | <sub>Bishkek</sub> |
 | 232 | [Phantather](https://github.com/Phantather) <sub>&#64;Phantather</sub> | **19** | 9 | <sub>Kyrgyzstan</sub> |
 | 233 | [Jorupbek](https://github.com/Jorupbek) <sub>&#64;Jorupbek</sub> | **19** | 4 | <sub>Kyrgyzstan, Bishkek</sub> |
@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Ramzi Abdulalishoev](https://github.com/Ramzi-444) <sub>&#64;Ramzi-444</sub> | **18** | 13 | <sub>Naryn, Kyrgyzstan</sub> |
+| 251 | [Ramzi Abdulalishoev](https://github.com/Ramzi-444) <sub>&#64;Ramzi-444</sub> | **18** | 14 | <sub>Naryn, Kyrgyzstan</sub> |
 | 252 | [Karina ★彡](https://github.com/corianderr) <sub>&#64;corianderr</sub> | **18** | 9 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 253 | [Avaz](https://github.com/AvazMAX) <sub>&#64;AvazMAX</sub> | **18** | 2 | <sub>Bishkek</sub> |
 | 254 | [DIOR](https://github.com/dioritdev) <sub>&#64;dioritdev</sub> | **18** | 1 | <sub>Kyrgyzstan/Osh</sub> |
@@ -1249,9 +1249,9 @@
 | 599 | [Yryskeldi](https://github.com/YryskeldiCore) <sub>&#64;YryskeldiCore</sub> | **9** | 28 | <sub>Kyrgyzstan</sub> |
 | 600 | [Nurdin Ulanov](https://github.com/ulanov-nurdin) <sub>&#64;ulanov-nurdin</sub> | **9** | 26 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 601 | [Kubanychbek](https://github.com/ktalipov) <sub>&#64;ktalipov</sub> | **9** | 25 | <sub>Kyrgyzstan</sub> |
-| 602 | [Umutai](https://github.com/UmutaiAitmamatova) <sub>&#64;UmutaiAitmamatova</sub> | **9** | 25 | <sub>Bishkek</sub> |
-| 603 | [IBRAIN](https://github.com/ibrain-school) <sub>&#64;ibrain-school</sub> | **9** | 24 | <sub>Bishkek</sub> |
-| 604 | [Ramazan](https://github.com/NurgazievichR) <sub>&#64;NurgazievichR</sub> | **9** | 24 | <sub>Kyrgyzstan</sub> |
+| 602 | [Ramazan](https://github.com/NurgazievichR) <sub>&#64;NurgazievichR</sub> | **9** | 25 | <sub>Kyrgyzstan</sub> |
+| 603 | [Umutai](https://github.com/UmutaiAitmamatova) <sub>&#64;UmutaiAitmamatova</sub> | **9** | 25 | <sub>Bishkek</sub> |
+| 604 | [IBRAIN](https://github.com/ibrain-school) <sub>&#64;ibrain-school</sub> | **9** | 24 | <sub>Bishkek</sub> |
 | 605 | [Baiaaly](https://github.com/ric1709) <sub>&#64;ric1709</sub> | **9** | 23 | <sub>Bishkek</sub> |
 | 606 | [Zhaina](https://github.com/zhainaalmaz) <sub>&#64;zhainaalmaz</sub> | **9** | 23 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 607 | [Altynbek Alymzhanov](https://github.com/altynalym) <sub>&#64;altynalym</sub> | **9** | 22 | <sub>Bishkek, Kyrgyzstan</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,115 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 76 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>36</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DM.json">JSON</a>
 
 </div>
 
@@ -62,20 +62,20 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/Ph03nix-T3ars"><img src="https://avatars.githubusercontent.com/u/229400868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ph03nix-T3ars"><b>Ph03nix-T3ars (Ph03nix-T3ars)</b></a><br><sub>&#64;Ph03nix-T3ars · 0 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/DerejSoftt"><img src="https://avatars.githubusercontent.com/u/203043156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerejSoftt"><b>DerejSoft</b></a><br><sub>&#64;DerejSoftt · 2 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">68</td>
 <td align="right">28</td>
 <td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/Ph03nix-T3ars"><img src="https://avatars.githubusercontent.com/u/229400868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ph03nix-T3ars"><b>Ph03nix-T3ars (Ph03nix-T3ars)</b></a><br><sub>&#64;Ph03nix-T3ars · 0 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -360,7 +360,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jeriel Francis](https://github.com/Seityl) <sub>&#64;Seityl</sub> | **67** | #3 |
 | 🥈 | [ChimaloCode](https://github.com/CodeAriCos28) <sub>&#64;CodeAriCos28</sub> | **62** | #1 |
-| 🥉 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **28** | #5 |
+| 🥉 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **28** | #6 |
 | 4 | [Aylon Johnson](https://github.com/xeno3dev) <sub>&#64;xeno3dev</sub> | **17** | #4 |
 | 5 | [Clatasha](https://github.com/Clatasha) <sub>&#64;Clatasha</sub> | **11** | #2 |
 | 6 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
@@ -377,7 +377,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [ChimaloCode](https://github.com/CodeAriCos28) <sub>&#64;CodeAriCos28</sub> | **14** | #1 |
-| 🥈 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **3** | #5 |
+| 🥈 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **3** | #6 |
 
 </details>
 

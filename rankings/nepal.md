@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/anaida07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaida07/MEVN-boilerplate"><b>anaida07/MEVN-boilerplate</b></a><br><sub>A fullstack boilerplate with Mongo, ExpressJS, VueJS and NodeJS.</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">110</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/web-design-course-restaurant"><b>vijaythapa333/web-design-course-restaurant</b></a><br><sub>This is a Restaurant Theme Website Template, designed using html and css.</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">199</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/anaida07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaida07/MEVN-boilerplate"><b>anaida07/MEVN-boilerplate</b></a><br><sub>A fullstack boilerplate with Mongo, ExpressJS, VueJS and NodeJS.</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">110</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -474,14 +474,14 @@
 <td align="right">65</td>
 <td><img src="https://github.com/neplexlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplexlabs/canvacord"><b>neplexlabs/canvacord</b></a> <sub>archived</sub><br><sub>Easily generate images using react-like components in nodejs. Canvacord is suitable for creating dynamic images such as…</sub></td>
 <td align="right"><b>253</b></td>
-<td align="right">71</td>
+<td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/rubiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubiin/tsumiki"><b>rubiin/tsumiki</b></a><br><sub>modular panel written on fabric</sub></td>
 <td align="right"><b>239</b></td>
-<td align="right">19</td>
+<td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>

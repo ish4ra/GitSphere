@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 362</sub></a> | <a href="./contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 172</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 362</sub></a> | <a href="./contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;292 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;293 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GA.json">JSON</a>
 
 </div>
 
@@ -87,52 +87,52 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/itzune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itzune/futo-basque"><b>itzune/futo-basque</b></a><br><sub>Basque (euskara) transformer language model for FUTO Keyboard&#39;s Transformer LM system</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/mendoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mendoc/smsforwarder"><b>mendoc/smsforwarder</b></a><br><sub>SMS Forwarder est une application mobile permettant de transférer les SMS reçus d’un téléphone vers une autre destinati…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/Steeven1995.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Steeven1995/ebilling-ts"><b>Steeven1995/ebilling-ts</b></a><br><sub>Quick starter Ebilling Digitech Africa function for make payement via Mobile Money</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/Wazestudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wazestudio/void-linux"><b>Wazestudio/void-linux</b></a><br><sub>Terminal Linux On Android</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/bangaromaric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangaromaric/api-geo"><b>bangaromaric/api-geo</b></a><br><sub>Découvre le Gabon</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/bibangjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bibangjoseph/flutter-social-design"><b>bibangjoseph/flutter-social-design</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/Crazynotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crazynotdev/Desk-Gpt"><b>Crazynotdev/Desk-Gpt</b></a><br><sub>unofficial jailbreak gpt :</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/itzune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itzune/futo-basque"><b>itzune/futo-basque</b></a><br><sub>Basque (euskara) transformer language model for FUTO Keyboard&#39;s Transformer LM system</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -734,14 +734,14 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 53 | #2 <a href="https://github.com/Steeven1995/my_quick_stater_nodejs">Steeven1995/my&#95;quick&#95;stater&#95;nodejs</a> |
 | HTML | 17 | ██████▊ | 32 | #23 <a href="https://github.com/bibangjoseph/formulaire-reactif">bibangjoseph/formulaire-reactif</a> |
-| Python | 11 | ████▍ | 24 | #9 <a href="https://github.com/Ggboykxz/APEX">Ggboykxz/APEX</a> |
+| Python | 11 | ████▍ | 25 | #9 <a href="https://github.com/Ggboykxz/APEX">Ggboykxz/APEX</a> |
 | TypeScript | 9 | ███▋ | 25 | #8 <a href="https://github.com/bibangjoseph/ng-input-validation">bibangjoseph/ng-input-validation</a> |
 | C# | 9 | ███▋ | 16 | #18 <a href="https://github.com/abdoulayedong/WeatherXam">abdoulayedong/WeatherXam</a> |
 | No language detected | 8 | ███▎ | 73 | #1 <a href="https://github.com/Mantas-2155X/illusion-wine-guide">Mantas-2155X/illusion-wine-guide</a> |
 | PHP | 7 | ██▊ | 22 | #5 <a href="https://github.com/maestrodimateo/simple-rabbitmq">maestrodimateo/simple-rabbitmq</a> |
-| Kotlin | 5 | ██ | 13 | #12 <a href="https://github.com/Wazestudio/void-linux">Wazestudio/void-linux</a> |
+| Kotlin | 5 | ██ | 13 | #13 <a href="https://github.com/Wazestudio/void-linux">Wazestudio/void-linux</a> |
 | Java | 3 | █▎ | 11 | #7 <a href="https://github.com/bangaromaric/spring-ai">bangaromaric/spring-ai</a> |
-| Dart | 3 | █▎ | 10 | #14 <a href="https://github.com/bibangjoseph/flutter-social-design">bibangjoseph/flutter-social-design</a> |
+| Dart | 3 | █▎ | 10 | #15 <a href="https://github.com/bibangjoseph/flutter-social-design">bibangjoseph/flutter-social-design</a> |
 | CSS | 2 | ▊ | 4 | #50 <a href="https://github.com/MbiamouRichy/richy00.github.io">MbiamouRichy/richy00.github.io</a> |
 | Blade | 1 | ▍ | 2 | #49 <a href="https://github.com/maestrodimateo/scramble-search">maestrodimateo/scramble-search</a> |
 | Jupyter Notebook | 1 | ▍ | 2 | #33 <a href="https://github.com/KevineNM/Syst-me_Scoring_Credit">KevineNM/Syst-me&#95;Scoring&#95;Credit</a> |

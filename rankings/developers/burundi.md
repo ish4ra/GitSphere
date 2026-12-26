@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">38</td>
 <td><sub>Bujumbura-Burundi</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">14</td>
 <td><sub>Burundi/Bujumbura</sub></td>
 </tr>
@@ -921,8 +921,8 @@
 | 279 | [muheto tresor](https://github.com/tresormuheto3) <sub>&#64;tresormuheto3</sub> | **1** | 23 | <sub>burundi-buja</sub> |
 | 280 | [Georges Katiera Amos (Aigle)](https://github.com/georgesamoskey) <sub>&#64;georgesamoskey</sub> | **1** | 21 | <sub>bujumbura</sub> |
 | 281 | [Hori Munana](https://github.com/horimunana) <sub>&#64;horimunana</sub> | **1** | 21 | <sub>Burundi</sub> |
-| 282 | [Léon corazón](https://github.com/132737li) <sub>&#64;132737li</sub> | **1** | 18 | <sub>Bujumbura Burundi</sub> |
-| 283 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **1** | 18 | <sub>Burundi</sub> |
+| 282 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **1** | 18 | <sub>Burundi</sub> |
+| 283 | [Léon corazón](https://github.com/132737li) <sub>&#64;132737li</sub> | **1** | 15 | <sub>Bujumbura Burundi</sub> |
 | 284 | [Matenga Grace](https://github.com/matengagrace) <sub>&#64;matengagrace</sub> | **1** | 14 | <sub>Bujumbura</sub> |
 | 285 | [Nick Baptiste](https://github.com/NickBa257) <sub>&#64;NickBa257</sub> | **1** | 13 | <sub>Burundi</sub> |
 | 286 | [ISABWE Béni Rayson](https://github.com/BeniRayson) <sub>&#64;BeniRayson</sub> | **1** | 11 | <sub>Nyakabiga - Mukaza - Bujumbura…</sub> |
