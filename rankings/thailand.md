@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
-<td align="right"><b>19,523</b></td>
-<td align="right">641</td>
+<td align="right"><b>19,527</b></td>
+<td align="right">644</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,457</b></td>
-<td align="right">2,589</td>
+<td align="right"><b>17,465</b></td>
+<td align="right">2,590</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,314</b></td>
-<td align="right">2,347</td>
+<td align="right"><b>11,316</b></td>
+<td align="right">2,346</td>
 <td>C#</td>
 </tr>
 <tr>

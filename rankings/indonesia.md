@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a> <sub>archived</sub><br><sub>Useful tool to track location or mobile number</sub></td>
-<td align="right"><b>21,229</b></td>
-<td align="right">2,888</td>
+<td align="right"><b>21,234</b></td>
+<td align="right">2,892</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
-<td align="right"><b>18,069</b></td>
-<td align="right">4,201</td>
+<td align="right"><b>18,097</b></td>
+<td align="right">4,205</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/miqdadbadjuber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miqdadbadjuber/anti-slop"><b>miqdadbadjuber/anti-slop</b></a><br><sub>Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.</sub></td>
-<td align="right"><b>11,881</b></td>
-<td align="right">785</td>
+<td align="right"><b>11,923</b></td>
+<td align="right">788</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Kristories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kristories/awesome-guidelines"><b>Kristories/awesome-guidelines</b></a><br><sub>Programming style, best practices, and coding conventions.</sub></td>
-<td align="right"><b>11,358</b></td>
-<td align="right">616</td>
+<td align="right"><b>11,360</b></td>
+<td align="right">617</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>infosecn1nja/Red-Teaming-Toolkit</b></a><br><sub>This repository contains cutting-edge open-source security tools (OST) for a red teamer and threat hunter.</sub></td>
-<td align="right"><b>10,978</b></td>
+<td align="right"><b>10,980</b></td>
 <td align="right">2,408</td>
 <td>—</td>
 </tr>

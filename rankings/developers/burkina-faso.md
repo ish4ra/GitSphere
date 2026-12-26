@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/theobosomtwe"><img src="https://avatars.githubusercontent.com/u/92045955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theobosomtwe"><b>Theophilus&#95;Bosomtwe</b></a><br><sub>&#64;theobosomtwe</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">18</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>

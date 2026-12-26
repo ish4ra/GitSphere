@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohmiler"><b>miler</b></a><br><sub>&#64;ohmiler</sub></td>
-<td align="right"><b>975</b></td>
+<td align="right"><b>977</b></td>
 <td align="right">438</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/up1"><img src="https://avatars.githubusercontent.com/u/25113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/up1"><b>Somkiat Puisungnoen</b></a><br><sub>&#64;up1</sub></td>
-<td align="right"><b>958</b></td>
+<td align="right"><b>959</b></td>
 <td align="right">2,894</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heypoom"><b>Phoomparin Mano</b></a><br><sub>&#64;heypoom</sub></td>
-<td align="right"><b>863</b></td>
+<td align="right"><b>864</b></td>
 <td align="right">328</td>
 <td><sub>Bangkok, Thailand.</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mameeewin"><img src="https://avatars.githubusercontent.com/u/42092608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mameeewin"><b>Thawin Chalermdit</b></a><br><sub>&#64;mameeewin</sub></td>
-<td align="right"><b>805</b></td>
+<td align="right"><b>806</b></td>
 <td align="right">30</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -1477,26 +1477,26 @@
 | 819 | [Vasiliy Kattouf](https://github.com/kattouf) <sub>&#64;kattouf</sub> | **42** | 40 | <sub>Bangkok</sub> |
 | 820 | [Ashira Aungsumal](https://github.com/DeepAung) <sub>&#64;DeepAung</sub> | **42** | 35 | <sub>Bangkok, Thailand</sub> |
 | 821 | [pongsapuck j.](https://github.com/puckj) <sub>&#64;puckj</sub> | **42** | 33 | <sub>thailand</sub> |
-| 822 | [Joe Guilmette](https://github.com/joeguilmette) <sub>&#64;joeguilmette</sub> | **42** | 28 | <sub>Bangkok, Thailand</sub> |
-| 823 | [Phuwanart Larpmark](https://github.com/phuwanart) <sub>&#64;phuwanart</sub> | **42** | 25 | <sub>Bangkok, Thailand</sub> |
-| 824 | [Rath Panyowat](https://github.com/rathpanyowat) <sub>&#64;rathpanyowat</sub> | **42** | 24 | <sub>Thailand</sub> |
-| 825 | [senni](https://github.com/senni-huemwang) <sub>&#64;senni-huemwang</sub> | **42** | 23 | <sub>Thailand</sub> |
-| 826 | [MAVIS](https://github.com/ptnmay) <sub>&#64;ptnmay</sub> | **42** | 19 | <sub>Thailand</sub> |
-| 827 | [Nattharat Kondanna Wiriyakulnan](https://github.com/Benzbeeb) <sub>&#64;Benzbeeb</sub> | **42** | 18 | <sub>Thailand</sub> |
-| 828 | [Theerapong Laowrungrat](https://github.com/BioMaRu) <sub>&#64;BioMaRu</sub> | **42** | 18 | <sub>Thailand</sub> |
-| 829 | [KHAMPEERADA P.](https://github.com/TKishioru) <sub>&#64;TKishioru</sub> | **42** | 11 | <sub>Thailand</sub> |
-| 830 | [SUTHA](https://github.com/JAKEYSLINKY) <sub>&#64;JAKEYSLINKY</sub> | **42** | 7 | <sub>Bangkok, Thailand</sub> |
-| 831 | [TinLethax](https://github.com/TiNredmc) <sub>&#64;TiNredmc</sub> | **41** | 111 | <sub>Bangkok, Thailand</sub> |
-| 832 | [botbotbot](https://github.com/ibotdotout) <sub>&#64;ibotdotout</sub> | **41** | 74 | <sub>Thailand</sub> |
-| 833 | [Tipatai Puthanukunkit](https://github.com/Judrummer) <sub>&#64;Judrummer</sub> | **41** | 69 | <sub>Bangkok, Thailand</sub> |
-| 834 | [Peaches](https://github.com/vasin-peach) <sub>&#64;vasin-peach</sub> | **41** | 58 | <sub>BKK, Thailand</sub> |
-| 835 | [Poohdish Rattanavijai](https://github.com/RobGThai) <sub>&#64;RobGThai</sub> | **41** | 57 | <sub>Bangkok, Thailand</sub> |
-| 836 | [Traitanit Huangsri](https://github.com/nottyo) <sub>&#64;nottyo</sub> | **41** | 53 | <sub>Bangkok, Thailand</sub> |
-| 837 | [Punsiri Boonyakiat](https://github.com/punsiriboo) <sub>&#64;punsiriboo</sub> | **41** | 53 | <sub>Bangkok, Thailand</sub> |
-| 838 | [lukkiddd](https://github.com/lukkiddd) <sub>&#64;lukkiddd</sub> | **41** | 47 | <sub>Bangkok, Thailand</sub> |
-| 839 | [Anusid W.](https://github.com/ttxking) <sub>&#64;ttxking</sub> | **41** | 34 | <sub>Bangkok, Thailand</sub> |
-| 840 | [Yuttapichai Kerdcharoen](https://github.com/pnxguide) <sub>&#64;pnxguide</sub> | **41** | 32 | <sub>Bangkok, Thailand</sub> |
-| 841 | [vhscom](https://github.com/vhscom) <sub>&#64;vhscom</sub> | **41** | 30 | <sub>Phuket, Thailand</sub> |
+| 822 | [vhscom](https://github.com/vhscom) <sub>&#64;vhscom</sub> | **42** | 30 | <sub>Phuket, Thailand</sub> |
+| 823 | [Joe Guilmette](https://github.com/joeguilmette) <sub>&#64;joeguilmette</sub> | **42** | 28 | <sub>Bangkok, Thailand</sub> |
+| 824 | [Phuwanart Larpmark](https://github.com/phuwanart) <sub>&#64;phuwanart</sub> | **42** | 25 | <sub>Bangkok, Thailand</sub> |
+| 825 | [Rath Panyowat](https://github.com/rathpanyowat) <sub>&#64;rathpanyowat</sub> | **42** | 24 | <sub>Thailand</sub> |
+| 826 | [senni](https://github.com/senni-huemwang) <sub>&#64;senni-huemwang</sub> | **42** | 23 | <sub>Thailand</sub> |
+| 827 | [MAVIS](https://github.com/ptnmay) <sub>&#64;ptnmay</sub> | **42** | 19 | <sub>Thailand</sub> |
+| 828 | [Nattharat Kondanna Wiriyakulnan](https://github.com/Benzbeeb) <sub>&#64;Benzbeeb</sub> | **42** | 18 | <sub>Thailand</sub> |
+| 829 | [Theerapong Laowrungrat](https://github.com/BioMaRu) <sub>&#64;BioMaRu</sub> | **42** | 18 | <sub>Thailand</sub> |
+| 830 | [KHAMPEERADA P.](https://github.com/TKishioru) <sub>&#64;TKishioru</sub> | **42** | 11 | <sub>Thailand</sub> |
+| 831 | [SUTHA](https://github.com/JAKEYSLINKY) <sub>&#64;JAKEYSLINKY</sub> | **42** | 7 | <sub>Bangkok, Thailand</sub> |
+| 832 | [TinLethax](https://github.com/TiNredmc) <sub>&#64;TiNredmc</sub> | **41** | 111 | <sub>Bangkok, Thailand</sub> |
+| 833 | [botbotbot](https://github.com/ibotdotout) <sub>&#64;ibotdotout</sub> | **41** | 74 | <sub>Thailand</sub> |
+| 834 | [Tipatai Puthanukunkit](https://github.com/Judrummer) <sub>&#64;Judrummer</sub> | **41** | 69 | <sub>Bangkok, Thailand</sub> |
+| 835 | [Peaches](https://github.com/vasin-peach) <sub>&#64;vasin-peach</sub> | **41** | 58 | <sub>BKK, Thailand</sub> |
+| 836 | [Poohdish Rattanavijai](https://github.com/RobGThai) <sub>&#64;RobGThai</sub> | **41** | 57 | <sub>Bangkok, Thailand</sub> |
+| 837 | [Traitanit Huangsri](https://github.com/nottyo) <sub>&#64;nottyo</sub> | **41** | 53 | <sub>Bangkok, Thailand</sub> |
+| 838 | [Punsiri Boonyakiat](https://github.com/punsiriboo) <sub>&#64;punsiriboo</sub> | **41** | 53 | <sub>Bangkok, Thailand</sub> |
+| 839 | [lukkiddd](https://github.com/lukkiddd) <sub>&#64;lukkiddd</sub> | **41** | 47 | <sub>Bangkok, Thailand</sub> |
+| 840 | [Anusid W.](https://github.com/ttxking) <sub>&#64;ttxking</sub> | **41** | 34 | <sub>Bangkok, Thailand</sub> |
+| 841 | [Yuttapichai Kerdcharoen](https://github.com/pnxguide) <sub>&#64;pnxguide</sub> | **41** | 32 | <sub>Bangkok, Thailand</sub> |
 | 842 | [Momin Mehmood Butt](https://github.com/momin-butt) <sub>&#64;momin-butt</sub> | **41** | 18 | <sub>Bangkok, Thailand</sub> |
 | 843 | [Axm.pachara](https://github.com/Pachared) <sub>&#64;Pachared</sub> | **41** | 17 | <sub>Thailand</sub> |
 | 844 | [Saltywan](https://github.com/Saltywan) <sub>&#64;Saltywan</sub> | **41** | 15 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

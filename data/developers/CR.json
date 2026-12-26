@@ -5,11 +5,11 @@
 "country": {"code":"CR","name":"Costa Rica","slug":"costa-rica"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":2408,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":2398,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0Mzg1MDM=","login":"Klerith","name":"Fernando Herrera","url":"https://github.com/Klerith","avatarUrl":"https://avatars.githubusercontent.com/u/3438503?s=80&v=4","followers":15671,"publicRepos":579,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"U_kgDOCxYo9w","login":"glittercowboy","name":"TÂCHES","url":"https://github.com/glittercowboy","avatarUrl":"https://avatars.githubusercontent.com/u/186001655?s=80&v=4","followers":1288,"publicRepos":28,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
-  {"rank":3,"id":"MDQ6VXNlcjMwMTY0NDQ3","login":"jorneycr","name":"Jorney Lopez","url":"https://github.com/jorneycr","avatarUrl":"https://avatars.githubusercontent.com/u/30164447?s=80&v=4","followers":772,"publicRepos":111,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":3,"id":"MDQ6VXNlcjMwMTY0NDQ3","login":"jorneycr","name":"Jorney Lopez","url":"https://github.com/jorneycr","avatarUrl":"https://avatars.githubusercontent.com/u/30164447?s=80&v=4","followers":772,"publicRepos":111,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":4,"id":"MDQ6VXNlcjM3OTA0","login":"tito","name":"Mathieu Virbel","url":"https://github.com/tito","avatarUrl":"https://avatars.githubusercontent.com/u/37904?s=80&v=4","followers":537,"publicRepos":132,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":5,"id":"MDQ6VXNlcjU1NzYwMDI0","login":"r0r0x-xx","name":"r0r0x","url":"https://github.com/r0r0x-xx","avatarUrl":"https://avatars.githubusercontent.com/u/55760024?s=80&v=4","followers":497,"publicRepos":22,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":6,"id":"MDQ6VXNlcjc5MTk4Mg==","login":"siddharta1337","name":"Carlos Solis","url":"https://github.com/siddharta1337","avatarUrl":"https://avatars.githubusercontent.com/u/791982?s=80&v=4","followers":490,"publicRepos":63,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
@@ -730,7 +730,7 @@
   {"rank":721,"id":"MDQ6VXNlcjI3Mzg3Mw==","login":"lillyanka-zz","name":"Lilliana Viquez Murillo","url":"https://github.com/lillyanka-zz","avatarUrl":"https://avatars.githubusercontent.com/u/273873?s=80&v=4","followers":10,"publicRepos":20,"location":"San Jose, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":722,"id":"MDQ6VXNlcjg1MzE3NjQz","login":"aarsenal04","name":"Andrea Fernández","url":"https://github.com/aarsenal04","avatarUrl":"https://avatars.githubusercontent.com/u/85317643?s=80&v=4","followers":10,"publicRepos":19,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":723,"id":"MDQ6VXNlcjI4Njk0NzI4","login":"dawidh15","name":"David Martínez C.","url":"https://github.com/dawidh15","avatarUrl":"https://avatars.githubusercontent.com/u/28694728?s=80&v=4","followers":10,"publicRepos":19,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":724,"id":"MDQ6VXNlcjU4ODUzMTE=","login":"johelaq","name":"Johel Alvarez Quiros","url":"https://github.com/johelaq","avatarUrl":"https://avatars.githubusercontent.com/u/5885311?s=80&v=4","followers":10,"publicRepos":19,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":724,"id":"MDQ6VXNlcjU4ODUzMTE=","login":"johelaq","name":"Johel Alvarez Quiros","url":"https://github.com/johelaq","avatarUrl":"https://avatars.githubusercontent.com/u/5885311?s=80&v=4","followers":10,"publicRepos":19,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":725,"id":"MDQ6VXNlcjY0MzI2MDA5","login":"Kenfoxfire","name":"Kenneth","url":"https://github.com/Kenfoxfire","avatarUrl":"https://avatars.githubusercontent.com/u/64326009?s=80&v=4","followers":10,"publicRepos":19,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":726,"id":"MDQ6VXNlcjg0OTc2MDk=","login":"cristian-ramirez","name":"Cristian Ramírez","url":"https://github.com/cristian-ramirez","avatarUrl":"https://avatars.githubusercontent.com/u/8497609?s=80&v=4","followers":10,"publicRepos":18,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":727,"id":"U_kgDOCWBKMQ","login":"DilanHern","name":"Dilan Hernandez","url":"https://github.com/DilanHern","avatarUrl":"https://avatars.githubusercontent.com/u/157305393?s=80&v=4","followers":10,"publicRepos":18,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEwMDI0MDc=","login":"debianw","name":"Walter Chacon Solis","url":"https://github.com/debianw","avatarUrl":"https://avatars.githubusercontent.com/u/1002407?s=80&v=4","followers":7,"publicRepos":127,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDOBoLwTw","login":"jul1998","name":"Julián Andrés","url":"https://github.com/jul1998","avatarUrl":"https://avatars.githubusercontent.com/u/109244495?s=80&v=4","followers":7,"publicRepos":112,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "5cd6a177ece0a63d",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "d4452f4682497f76",
+"updatedAt": "2026-12-26T22:50:41.110Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T22:50:41.110Z"
 }

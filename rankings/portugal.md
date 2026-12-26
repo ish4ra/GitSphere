@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
-<td align="right"><b>12,370</b></td>
-<td align="right">2,007</td>
+<td align="right"><b>12,374</b></td>
+<td align="right">2,008</td>
 <td>Python</td>
 </tr>
 <tr>

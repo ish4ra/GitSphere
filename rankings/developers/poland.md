@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/keen9955"><img src="https://avatars.githubusercontent.com/u/171054513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keen9955"><b>Kacper</b></a><br><sub>&#64;keen9955</sub></td>
+<td align="right"><b>1,274</b></td>
+<td align="right">49</td>
+<td><sub>Warsaw, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/czlonkowski"><img src="https://avatars.githubusercontent.com/u/56956555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/czlonkowski"><b>Romuald Członkowski</b></a><br><sub>&#64;czlonkowski</sub></td>
 <td align="right"><b>1,274</b></td>
 <td align="right">30</td>
 <td><sub>Warsaw</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/keen9955"><img src="https://avatars.githubusercontent.com/u/171054513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keen9955"><b>Kacper</b></a><br><sub>&#64;keen9955</sub></td>
-<td align="right"><b>1,251</b></td>
-<td align="right">49</td>
-<td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/qarmin"><img src="https://avatars.githubusercontent.com/u/41945903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qarmin"><b>Rafał Mikrut</b></a><br><sub>&#64;qarmin</sub></td>
-<td align="right"><b>1,140</b></td>
+<td align="right"><b>1,142</b></td>
 <td align="right">105</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/dettox"><img src="https://avatars.githubusercontent.com/u/6758883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dettox"><b>Piotr</b></a><br><sub>&#64;dettox</sub></td>
+<td align="right"><b>1,017</b></td>
+<td align="right">70</td>
+<td><sub>Wroclaw, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/terjanq"><img src="https://avatars.githubusercontent.com/u/11320896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terjanq"><b>terjanq</b></a><br><sub>&#64;terjanq</sub></td>
 <td align="right"><b>1,004</b></td>
 <td align="right">41</td>
 <td><sub>Poland</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/pavlov-mike"><img src="https://avatars.githubusercontent.com/u/146579882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlov-mike"><b>Pavlov Mike</b></a><br><sub>&#64;pavlov-mike</sub></td>
-<td align="right"><b>995</b></td>
-<td align="right">5</td>
-<td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/pavlov-mike"><img src="https://avatars.githubusercontent.com/u/146579882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlov-mike"><b>Pavlov Mike</b></a><br><sub>&#64;pavlov-mike</sub></td>
+<td align="right"><b>992</b></td>
+<td align="right">5</td>
+<td><sub>Warsaw, Poland</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/PatrykIA"><img src="https://avatars.githubusercontent.com/u/173186412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatrykIA"><b>Patryk Rogowski</b></a><br><sub>&#64;PatrykIA</sub></td>
 <td align="right"><b>981</b></td>
 <td align="right">20</td>
 <td><sub>Warsaw</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/dettox"><img src="https://avatars.githubusercontent.com/u/6758883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dettox"><b>Piotr</b></a><br><sub>&#64;dettox</sub></td>
-<td align="right"><b>970</b></td>
-<td align="right">70</td>
-<td><sub>Wroclaw, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/exelban"><img src="https://avatars.githubusercontent.com/u/13332412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exelban"><b>Serhiy Mytrovtsiy</b></a><br><sub>&#64;exelban</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>949</b></td>
 <td align="right">20</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/potiuk"><img src="https://avatars.githubusercontent.com/u/595491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/potiuk"><b>Jarek Potiuk</b></a><br><sub>&#64;potiuk</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">290</td>
 <td><sub>Warsaw</sub></td>
 </tr>
@@ -431,22 +431,22 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/helloroman"><img src="https://avatars.githubusercontent.com/u/9623791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helloroman"><b>Adam</b></a><br><sub>&#64;helloroman</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">59</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/marcingrzejszczak"><img src="https://avatars.githubusercontent.com/u/3297437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcingrzejszczak"><b>Marcin Grzejszczak</b></a><br><sub>&#64;marcingrzejszczak</sub></td>
-<td align="right"><b>894</b></td>
-<td align="right">334</td>
+<td><a href="https://github.com/EgorBo"><img src="https://avatars.githubusercontent.com/u/523221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EgorBo"><b>Egor Bogatov</b></a><br><sub>&#64;EgorBo</sub></td>
+<td align="right"><b>895</b></td>
+<td align="right">81</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/EgorBo"><img src="https://avatars.githubusercontent.com/u/523221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EgorBo"><b>Egor Bogatov</b></a><br><sub>&#64;EgorBo</sub></td>
+<td><a href="https://github.com/marcingrzejszczak"><img src="https://avatars.githubusercontent.com/u/3297437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcingrzejszczak"><b>Marcin Grzejszczak</b></a><br><sub>&#64;marcingrzejszczak</sub></td>
 <td align="right"><b>894</b></td>
-<td align="right">81</td>
+<td align="right">334</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/ku1ik"><img src="https://avatars.githubusercontent.com/u/17589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ku1ik"><b>Marcin Kulik</b></a><br><sub>&#64;ku1ik</sub></td>
-<td align="right"><b>834</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">123</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -1673,7 +1673,7 @@
 | Gdańsk | 23 | ▊ | #57 <a href="https://github.com/adamsitnik">&#64;adamsitnik</a> |
 | Poznań | 21 | ▊ | #16 <a href="https://github.com/ambv">&#64;ambv</a> |
 | Cracow | 19 | ▋ | #22 <a href="https://github.com/frogermcs">&#64;frogermcs</a> |
-| Wroclaw | 14 | ▌ | #47 <a href="https://github.com/ihor">&#64;ihor</a> |
+| Wroclaw | 14 | ▌ | #45 <a href="https://github.com/dettox">&#64;dettox</a> |
 | Warszawa | 13 | ▌ | #80 <a href="https://github.com/hamxy">&#64;hamxy</a> |
 | Gdansk | 11 | ▍ | #3 <a href="https://github.com/JohnSundell">&#64;JohnSundell</a> |
 | Polska | 8 | ▎ | #54 <a href="https://github.com/Mati365">&#64;Mati365</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

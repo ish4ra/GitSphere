@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/schalkventer"><img src="https://avatars.githubusercontent.com/u/14258328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkventer"><b>Schalk Venter</b></a><br><sub>&#64;schalkventer</sub></td>
-<td align="right"><b>1,178</b></td>
+<td align="right"><b>1,180</b></td>
 <td align="right">207</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/cobusgreyling"><img src="https://avatars.githubusercontent.com/u/7868717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cobusgreyling"><b>Cobus Greyling</b></a><br><sub>&#64;cobusgreyling</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">202</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/ruanbekker"><img src="https://avatars.githubusercontent.com/u/567298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruanbekker"><b>Ruan Bekker</b></a><br><sub>&#64;ruanbekker</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">401</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -832,8 +832,8 @@
 | 198 | [Michael E.](https://github.com/okmich) <sub>&#64;okmich</sub> | **113** | 52 | <sub>Johannesburg, South Africa</sub> |
 | 199 | [ordnmash](https://github.com/Ordnmash) <sub>&#64;Ordnmash</sub> | **112** | 19 | <sub>South Africa, Mpumalanga, Mkhuh…</sub> |
 | 200 | [Rashaad Essop](https://github.com/skopp) <sub>&#64;skopp</sub> | **111** | 839 | <sub>Johannesburg, South Africa</sub> |
-| 201 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **111** | 7 | <sub>South Africa</sub> |
-| 202 | [Alexander Oloo](https://github.com/alekcz) <sub>&#64;alekcz</sub> | **110** | 81 | <sub>Pretoria, Gauteng, South Africa</sub> |
+| 201 | [Alexander Oloo](https://github.com/alekcz) <sub>&#64;alekcz</sub> | **111** | 81 | <sub>Pretoria, Gauteng, South Africa</sub> |
+| 202 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **111** | 7 | <sub>South Africa</sub> |
 | 203 | [Reabetswe Matake](https://github.com/Rea2003) <sub>&#64;Rea2003</sub> | **110** | 10 | <sub>Germiston</sub> |
 | 204 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **109** | 225 | <sub>South Africa</sub> |
 | 205 | [Solomzi Jikani](https://github.com/wiredmartian) <sub>&#64;wiredmartian</sub> | **109** | 66 | <sub>South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

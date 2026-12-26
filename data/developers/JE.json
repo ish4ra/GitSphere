@@ -465,7 +465,7 @@
   {"rank":456,"id":"MDQ6VXNlcjY0NDQ2NDgz","login":"justin-clay","name":"Justin Clay","url":"https://github.com/justin-clay","avatarUrl":"https://avatars.githubusercontent.com/u/64446483?s=80&v=4","followers":0,"publicRepos":2,"location":"Philadelphia / South Jersey Area","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":457,"id":"MDQ6VXNlcjIyNjA4MDk4","login":"kevinackerman7","name":"Kevin Ackerman","url":"https://github.com/kevinackerman7","avatarUrl":"https://avatars.githubusercontent.com/u/22608098?s=80&v=4","followers":0,"publicRepos":2,"location":"The College of New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":458,"id":"U_kgDOB8pUiA","login":"kheng51","name":"Kyle Heng","url":"https://github.com/kheng51","avatarUrl":"https://avatars.githubusercontent.com/u/130700424?s=80&v=4","followers":0,"publicRepos":2,"location":"New York City Metropolitan Area (North Jersey)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":459,"id":"MDQ6VXNlcjU3NTY3MTQx","login":"LenardDaVinche","name":"Leandro J. Gomes Baroca","url":"https://github.com/LenardDaVinche","avatarUrl":"https://avatars.githubusercontent.com/u/57567141?s=80&v=4","followers":0,"publicRepos":2,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":459,"id":"MDQ6VXNlcjU3NTY3MTQx","login":"LenardDaVinche","name":"Leandro J. Gomes Baroca","url":"https://github.com/LenardDaVinche","avatarUrl":"https://avatars.githubusercontent.com/u/57567141?s=80&v=4","followers":0,"publicRepos":2,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":460,"id":"U_kgDOCTIy_Q","login":"LikableTester82","name":"LikableTester82","url":"https://github.com/LikableTester82","avatarUrl":"https://avatars.githubusercontent.com/u/154284797?s=80&v=4","followers":0,"publicRepos":2,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":461,"id":"MDQ6VXNlcjY4NjEyMjI5","login":"Liz-bat","name":"Liz","url":"https://github.com/Liz-bat","avatarUrl":"https://avatars.githubusercontent.com/u/68612229?s=80&v=4","followers":0,"publicRepos":2,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":462,"id":"MDQ6VXNlcjQ2NjExNjQy","login":"lzhu06","name":"lzhu06","url":"https://github.com/lzhu06","avatarUrl":"https://avatars.githubusercontent.com/u/46611642?s=80&v=4","followers":0,"publicRepos":2,"location":"North Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -732,8 +732,8 @@
   {"rank":723,"id":"U_kgDODKmqEQ","login":"yulizaJewels","name":"Yuliza Jewels","url":"https://github.com/yulizaJewels","avatarUrl":"https://avatars.githubusercontent.com/u/212445713?s=80&v=4","followers":0,"publicRepos":0,"location":"newark new jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":724,"id":"U_kgDOCIfCMQ","login":"ZMirsky","name":"Zach Mirsky","url":"https://github.com/ZMirsky","avatarUrl":"https://avatars.githubusercontent.com/u/143114801?s=80&v=4","followers":0,"publicRepos":0,"location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "dc11c61cca22fc66",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "804be747122baff3",
+"updatedAt": "2026-12-26T22:50:41.110Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T22:50:41.110Z"
 }

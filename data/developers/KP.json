@@ -29,7 +29,7 @@
   {"rank":20,"id":"MDQ6VXNlcjgyOTQyNTg0","login":"AmbitiousJun","name":"小陈","url":"https://github.com/AmbitiousJun","avatarUrl":"https://avatars.githubusercontent.com/u/82942584?s=80&v=4","followers":19,"publicRepos":37,"location":"Guang Dong","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":21,"id":"MDQ6VXNlcjQ1NzAzMjEw","login":"zhuchangwu","name":"赐我白日梦","url":"https://github.com/zhuchangwu","avatarUrl":"https://avatars.githubusercontent.com/u/45703210?s=80&v=4","followers":19,"publicRepos":24,"location":"Shan Dong Province","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":22,"id":"U_kgDOB-w0mQ","login":"danilima8","name":"Daniele Lima","url":"https://github.com/danilima8","avatarUrl":"https://avatars.githubusercontent.com/u/132920473?s=80&v=4","followers":18,"publicRepos":3,"location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
-  {"rank":23,"id":"MDQ6VXNlcjc2NjYxODQw","login":"retributions","name":null,"url":"https://github.com/retributions","avatarUrl":"https://avatars.githubusercontent.com/u/76661840?s=80&v=4","followers":16,"publicRepos":58,"location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":23,"id":"MDQ6VXNlcjc2NjYxODQw","login":"retributions","name":null,"url":"https://github.com/retributions","avatarUrl":"https://avatars.githubusercontent.com/u/76661840?s=80&v=4","followers":16,"publicRepos":58,"location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":24,"id":"U_kgDOCTjK1A","login":"VisionVerse","name":"Vision Verse","url":"https://github.com/VisionVerse","avatarUrl":"https://avatars.githubusercontent.com/u/154716884?s=80&v=4","followers":16,"publicRepos":23,"location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":25,"id":"MDQ6VXNlcjQ3NTkwMjMz","login":"DillerOFire","name":"VerpaSRP","url":"https://github.com/DillerOFire","avatarUrl":"https://avatars.githubusercontent.com/u/47590233?s=80&v=4","followers":14,"publicRepos":51,"location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":26,"id":"MDQ6VXNlcjc4NTc4MTk1","login":"sakweli","name":"Josh Sakweli","url":"https://github.com/sakweli","avatarUrl":"https://avatars.githubusercontent.com/u/78578195?s=80&v=4","followers":14,"publicRepos":28,"location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -592,8 +592,8 @@
   {"rank":583,"id":"U_kgDOEWaWtA","login":"zorrpro","name":"Florr.io","url":"https://github.com/zorrpro","avatarUrl":"https://avatars.githubusercontent.com/u/291935924?s=80&v=4","followers":0,"publicRepos":0,"location":"Pyongyang, North Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":584,"id":"MDQ6VXNlcjE2MTY3MDY5","login":"zxc789d","name":"zxc789d","url":"https://github.com/zxc789d","avatarUrl":"https://avatars.githubusercontent.com/u/16167069?s=80&v=4","followers":0,"publicRepos":0,"location":"Pyongyang, North Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "39719aff1a6d29dc",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "e8ab2d54f0c0bd42",
+"updatedAt": "2026-12-26T22:50:41.110Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T22:50:41.110Z"
 }

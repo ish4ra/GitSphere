@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/linux-insides"><b>0xAX/linux-insides</b></a><br><sub>A book-in-progress about the Linux kernel and its insides.</sub></td>
-<td align="right"><b>33,847</b></td>
-<td align="right">3,574</td>
+<td align="right"><b>33,848</b></td>
+<td align="right">3,573</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/memreduct"><b>henrypp/memreduct</b></a><br><sub>Lightweight real-time memory management application to monitor and clean system memory on your computer.</sub></td>
-<td align="right"><b>11,904</b></td>
+<td align="right"><b>11,929</b></td>
 <td align="right">671</td>
 <td>C</td>
 </tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>1,283</b></td>
-<td align="right">51</td>
+<td align="right"><b>1,289</b></td>
+<td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 204 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 850</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1130,10 +1130,10 @@
 | 488 | [DonEx Code](https://github.com/donexdoc) <sub>&#64;donexdoc</sub> | **11** | 19 | <sub>Kyrgyzstan</sub> |
 | 489 | [Nursen-Okenov](https://github.com/Nursen-Okenov) <sub>&#64;Nursen-Okenov</sub> | **11** | 19 | <sub>Kyrgyzstan, Karakol.</sub> |
 | 490 | [Sabitov Ruslan](https://github.com/Ruslansabitov312) <sub>&#64;Ruslansabitov312</sub> | **11** | 19 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 491 | [Nurzhigit](https://github.com/Nurzhigit97) <sub>&#64;Nurzhigit97</sub> | **11** | 17 | <sub>Kyrgyzstan,Bishkek</sub> |
-| 492 | [Tim](https://github.com/timurchikk) <sub>&#64;timurchikk</sub> | **11** | 17 | <sub>Earth, Kyrgyzstan, Bishkek</sub> |
-| 493 | [Aiperi Ormonbekova](https://github.com/AiperiOrmonbekowa) <sub>&#64;AiperiOrmonbekowa</sub> | **11** | 15 | <sub>Bishkek</sub> |
-| 494 | [xsander](https://github.com/emilov2501) <sub>&#64;emilov2501</sub> | **11** | 15 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 491 | [xsander](https://github.com/emilov2501) <sub>&#64;emilov2501</sub> | **11** | 17 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 492 | [Nurzhigit](https://github.com/Nurzhigit97) <sub>&#64;Nurzhigit97</sub> | **11** | 17 | <sub>Kyrgyzstan,Bishkek</sub> |
+| 493 | [Tim](https://github.com/timurchikk) <sub>&#64;timurchikk</sub> | **11** | 17 | <sub>Earth, Kyrgyzstan, Bishkek</sub> |
+| 494 | [Aiperi Ormonbekova](https://github.com/AiperiOrmonbekowa) <sub>&#64;AiperiOrmonbekowa</sub> | **11** | 15 | <sub>Bishkek</sub> |
 | 495 | [Sergeityshchenko](https://github.com/Sergeityshchenko) <sub>&#64;Sergeityshchenko</sub> | **11** | 15 | <sub>Kyrgyzstan, Karakol.</sub> |
 | 496 | [Syimyk Zhantoroev](https://github.com/Zhantoroev) <sub>&#64;Zhantoroev</sub> | **11** | 15 | <sub>Bishkek</sub> |
 | 497 | [Alen](https://github.com/devAlen01) <sub>&#64;devAlen01</sub> | **11** | 14 | <sub>Kyrgyzstan, Bishkek</sub> |
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,107 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 76 of 89 in round 1.
+- Organizations are excluded. 2,097 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 79 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

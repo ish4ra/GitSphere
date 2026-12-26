@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/lrlna"><img src="https://avatars.githubusercontent.com/u/8107784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lrlna"><b>Iryna Shestak</b></a><br><sub>&#64;lrlna</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,098</b></td>
 <td align="right">114</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/ilyamiro"><img src="https://avatars.githubusercontent.com/u/142908366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyamiro"><b>Illia Miroshnichenko</b></a><br><sub>&#64;ilyamiro</sub></td>
 <td align="right"><b>944</b></td>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/MariaNattestad"><img src="https://avatars.githubusercontent.com/u/7958077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariaNattestad"><b>Maria Nattestad</b></a><br><sub>&#64;MariaNattestad</sub></td>
-<td align="right"><b>846</b></td>
+<td align="right"><b>847</b></td>
 <td align="right">28</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -739,8 +739,8 @@
 | 105 | [Kristoffer Strube](https://github.com/KristofferStrube) <sub>&#64;KristofferStrube</sub> | **319** | 86 | <sub>Aarhus, Denmark</sub> |
 | 106 | [Søren Fuglede Jørgensen](https://github.com/fuglede) <sub>&#64;fuglede</sub> | **317** | 27 | <sub>Denmark</sub> |
 | 107 | [Johan Rosenkilde](https://github.com/johanrosenkilde) <sub>&#64;johanrosenkilde</sub> | **317** | 9 | <sub>Copenhagen, Denmark</sub> |
-| 108 | [Mick Hansen](https://github.com/mickhansen) <sub>&#64;mickhansen</sub> | **316** | 25 | <sub>Copenhagen, Denmark</sub> |
-| 109 | [Alexander Hansen Færøy](https://github.com/ahf) <sub>&#64;ahf</sub> | **315** | 77 | <sub>Copenhagen, Denmark</sub> |
+| 108 | [Alexander Hansen Færøy](https://github.com/ahf) <sub>&#64;ahf</sub> | **316** | 77 | <sub>Copenhagen, Denmark</sub> |
+| 109 | [Mick Hansen](https://github.com/mickhansen) <sub>&#64;mickhansen</sub> | **316** | 25 | <sub>Copenhagen, Denmark</sub> |
 | 110 | [Christian Bager Bach Houmann](https://github.com/chhoumann) <sub>&#64;chhoumann</sub> | **314** | 89 | <sub>Aalborg, DK</sub> |
 | 111 | [Kristian Mandrup](https://github.com/kristianmandrup) <sub>&#64;kristianmandrup</sub> | **310** | 1,360 | <sub>Copenhagen</sub> |
 | 112 | [Simon Klee](https://github.com/simonklee) <sub>&#64;simonklee</sub> | **310** | 119 | <sub>Copenhagen</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

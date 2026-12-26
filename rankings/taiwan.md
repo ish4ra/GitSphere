@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;892k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;893k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
 
 </div>
 
@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a><br><sub>The definitive list that answers &quot;I want to do X in Python, which tool should I use?&quot;</sub></td>
-<td align="right"><b>342,434</b></td>
-<td align="right">29,280</td>
+<td align="right"><b>342,653</b></td>
+<td align="right">29,283</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/Magisk"><b>topjohnwu/Magisk</b></a><br><sub>The Magic Mask for Android</sub></td>
-<td align="right"><b>65,092</b></td>
-<td align="right">19,971</td>
+<td align="right"><b>65,132</b></td>
+<td align="right">19,995</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Koimsurai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Koimsurai/Arke"><b>Koimsurai/Arke</b></a><br><sub>A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</sub></td>
-<td align="right"><b>27,083</b></td>
-<td align="right">1,079</td>
+<td align="right"><b>27,878</b></td>
+<td align="right">1,101</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/yorukot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yorukot/superfile"><b>yorukot/superfile</b></a><br><sub>Pretty fancy and modern terminal file manager</sub></td>
-<td align="right"><b>24,286</b></td>
+<td align="right"><b>24,292</b></td>
 <td align="right">770</td>
 <td>Go</td>
 </tr>
@@ -54,21 +54,21 @@
 <td align="right">5</td>
 <td><img src="https://github.com/chentsulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chentsulin/awesome-graphql"><b>chentsulin/awesome-graphql</b></a><br><sub>Awesome list of GraphQL</sub></td>
 <td align="right"><b>15,191</b></td>
-<td align="right">1,255</td>
+<td align="right">1,256</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/qazbnm456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qazbnm456/awesome-web-security"><b>qazbnm456/awesome-web-security</b></a><br><sub>🐶 A curated list of Web Security materials and resources.</sub></td>
-<td align="right"><b>14,198</b></td>
-<td align="right">1,899</td>
+<td align="right"><b>14,197</b></td>
+<td align="right">1,902</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ikatyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikatyang/emoji-cheat-sheet"><b>ikatyang/emoji-cheat-sheet</b></a><br><sub>A markdown version emoji cheat sheet</sub></td>
-<td align="right"><b>13,833</b></td>
-<td align="right">4,582</td>
+<td align="right"><b>13,832</b></td>
+<td align="right">4,581</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/TV"><b>FongMi/TV</b></a></td>
-<td align="right"><b>11,247</b></td>
-<td align="right">3,213</td>
+<td align="right"><b>11,267</b></td>
+<td align="right">3,219</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/hamuleite"><b>hoochanlon/hamuleite</b></a><br><sub>🌊深度整合全球顶尖学术、金融与教育资源：学术板块汇聚 JSTOR、Taylor &amp; Francis、剑桥大学出版社等权威平台的论文，并接入 Z-Library 影子图书馆的海量电子书；教育板块收录香港、新加坡从小学到高中以及大学学科教科…</sub></td>
-<td align="right"><b>10,261</b></td>
-<td align="right">1,923</td>
+<td align="right"><b>10,263</b></td>
+<td align="right">1,922</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/hackmdio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hackmdio/codimd"><b>hackmdio/codimd</b></a><br><sub>CodiMD - Realtime collaborative markdown notes on all platforms.</sub></td>
-<td align="right"><b>10,162</b></td>
+<td align="right"><b>10,163</b></td>
 <td align="right">1,121</td>
 <td>JavaScript</td>
 </tr>
@@ -732,12 +732,12 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 414k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
+| Python | 16 | ████████ | 415k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
 | JavaScript | 15 | ███████▌ | 64k | #11 <a href="https://github.com/jhen0409/react-native-debugger">jhen0409/react-native-debugger</a> |
 | No language detected | 13 | ██████▌ | 70k | #5 <a href="https://github.com/chentsulin/awesome-graphql">chentsulin/awesome-graphql</a> |
 | TypeScript | 10 | █████ | 43k | #7 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |
 | Go | 9 | ████▌ | 74k | #4 <a href="https://github.com/yorukot/superfile">yorukot/superfile</a> |
-| Kotlin | 6 | ███ | 81k | #2 <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
+| Kotlin | 6 | ███ | 82k | #2 <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
 | Rust | 4 | ██ | 37k | #3 <a href="https://github.com/Koimsurai/Arke">Koimsurai/Arke</a> |
 | C++ | 4 | ██ | 11k | #52 <a href="https://github.com/guillaumechereau/goxel">guillaumechereau/goxel</a> |
 | Java | 3 | █▌ | 21k | #9 <a href="https://github.com/FongMi/TV">FongMi/TV</a> |

@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugovk"><b>Hugo van Kemenade</b></a><br><sub>&#64;hugovk</sub></td>
-<td align="right"><b>1,228</b></td>
+<td align="right"><b>1,227</b></td>
 <td align="right">1,425</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -208,13 +208,13 @@
 <td align="right">27</td>
 <td><a href="https://github.com/unitycoder"><img src="https://avatars.githubusercontent.com/u/5438317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unitycoder"><b>mika</b></a><br><sub>&#64;unitycoder</sub></td>
 <td align="right"><b>1,014</b></td>
-<td align="right">4,899</td>
+<td align="right">4,900</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
-<td align="right"><b>1,010</b></td>
+<td align="right"><b>1,012</b></td>
 <td align="right">8</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -1052,7 +1052,7 @@
 | 410 | [Olaf Yunus Laitinen Imanov](https://github.com/olaflaitinen) <sub>&#64;olaflaitinen</sub> | **98** | 26 | <sub>Helsinki, Finland</sub> |
 | 411 | [Andrew Quinn](https://github.com/hiAndrewQuinn) <sub>&#64;hiAndrewQuinn</sub> | **97** | 87 | <sub>Finland</sub> |
 | 412 | [Jouni Helske](https://github.com/helske) <sub>&#64;helske</sub> | **97** | 61 | <sub>Finland</sub> |
-| 413 | [Okko Hakola](https://github.com/hakolao) <sub>&#64;hakolao</sub> | **97** | 46 | <sub>Helsinki, Finland</sub> |
+| 413 | [Okko Hakola](https://github.com/hakolao) <sub>&#64;hakolao</sub> | **97** | 47 | <sub>Helsinki, Finland</sub> |
 | 414 | [Janne Sinivirta](https://github.com/vertti) <sub>&#64;vertti</sub> | **97** | 43 | <sub>Finland</sub> |
 | 415 | [Konstantinos Drossos](https://github.com/dr-costas) <sub>&#64;dr-costas</sub> | **97** | 34 | <sub>Finland</sub> |
 | 416 | [Roni Väyrynen](https://github.com/ronivay) <sub>&#64;ronivay</sub> | **97** | 17 | <sub>Järvenpää, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

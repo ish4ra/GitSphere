@@ -242,14 +242,14 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/sarlinpe"><img src="https://avatars.githubusercontent.com/u/15985472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarlinpe"><b>Paul-Edouard Sarlin</b></a><br><sub>&#64;sarlinpe</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">43</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/saelo"><img src="https://avatars.githubusercontent.com/u/2453290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saelo"><b>Samuel Groß</b></a><br><sub>&#64;saelo</sub></td>
-<td align="right"><b>1,335</b></td>
+<td align="right"><b>1,336</b></td>
 <td align="right">29</td>
 <td><sub>Zürich, Switzerland</sub></td>
 </tr>
@@ -263,28 +263,28 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/sandy081"><img src="https://avatars.githubusercontent.com/u/10746682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandy081"><b>Sandeep Somavarapu</b></a><br><sub>&#64;sandy081</sub></td>
-<td align="right"><b>1,318</b></td>
+<td align="right"><b>1,320</b></td>
 <td align="right">92</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoSaverioZuppichini"><b>Francesco Saverio Zuppichini</b></a><br><sub>&#64;FrancescoSaverioZuppichini</sub></td>
-<td align="right"><b>1,315</b></td>
+<td align="right"><b>1,317</b></td>
 <td align="right">384</td>
 <td><sub>Lugano, Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/The-Compiler"><img src="https://avatars.githubusercontent.com/u/625793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Compiler"><b>Freya Bruhin</b></a><br><sub>&#64;The-Compiler</sub></td>
-<td align="right"><b>1,311</b></td>
+<td align="right"><b>1,312</b></td>
 <td align="right">59</td>
 <td><sub>Winterthur, Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/jrieken"><img src="https://avatars.githubusercontent.com/u/1794099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrieken"><b>Johannes Rieken</b></a><br><sub>&#64;jrieken</sub></td>
-<td align="right"><b>1,277</b></td>
+<td align="right"><b>1,278</b></td>
 <td align="right">73</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/daniel149afonso"><img src="https://avatars.githubusercontent.com/u/182422760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel149afonso"><b>Daniel</b></a><br><sub>&#64;daniel149afonso</sub></td>
-<td align="right"><b>1,161</b></td>
+<td align="right"><b>1,158</b></td>
 <td align="right">35</td>
 <td><sub>Geneva, Switzerland</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/sspaeti"><img src="https://avatars.githubusercontent.com/u/689199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sspaeti"><b>Simon Späti</b></a><br><sub>&#64;sspaeti</sub></td>
-<td align="right"><b>923</b></td>
+<td align="right"><b>922</b></td>
 <td align="right">81</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/lszomoru"><img src="https://avatars.githubusercontent.com/u/3372902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lszomoru"><b>Ladislau Szomoru</b></a><br><sub>&#64;lszomoru</sub></td>
-<td align="right"><b>874</b></td>
+<td align="right"><b>877</b></td>
 <td align="right">40</td>
 <td><sub>Zürich, Switzerland</sub></td>
 </tr>
@@ -754,7 +754,7 @@
 | 120 | [Michaël Defferrard](https://github.com/mdeff) <sub>&#64;mdeff</sub> | **531** | 32 | <sub>Switzerland</sub> |
 | 121 | [Micha Reiser](https://github.com/MichaReiser) <sub>&#64;MichaReiser</sub> | **528** | 91 | <sub>Switzerland</sub> |
 | 122 | [Diago Dryson](https://github.com/diagodryson) <sub>&#64;diagodryson</sub> | **527** | 18 | <sub>Geneva, Switzerland</sub> |
-| 123 | [Michael Vorburger](https://github.com/vorburger) <sub>&#64;vorburger</sub> | **523** | 639 | <sub>Switzerland</sub> |
+| 123 | [Michael Vorburger](https://github.com/vorburger) <sub>&#64;vorburger</sub> | **526** | 639 | <sub>Switzerland</sub> |
 | 124 | [Sébastien Doeraene](https://github.com/sjrd) <sub>&#64;sjrd</sub> | **523** | 205 | <sub>Lausanne, Switzerland</sub> |
 | 125 | [Tobie Langel](https://github.com/tobie) <sub>&#64;tobie</sub> | **519** | 230 | <sub>Geneva, Switzerland</sub> |
 | 126 | [Pierre Bourdon](https://github.com/delroth) <sub>&#64;delroth</sub> | **517** | 94 | <sub>Zürich, Switzerland</sub> |
@@ -790,9 +790,9 @@
 | 156 | [Kumar Shridhar](https://github.com/kumar-shridhar) <sub>&#64;kumar-shridhar</sub> | **458** | 78 | <sub>Zürich, Switzerland</sub> |
 | 157 | [Mayank Mittal](https://github.com/Mayankm96) <sub>&#64;Mayankm96</sub> | **458** | 57 | <sub>Zurich, Switzerland</sub> |
 | 158 | [Alex Denisov](https://github.com/AlexDenisov) <sub>&#64;AlexDenisov</sub> | **456** | 89 | <sub>Zurich, Switzerland</sub> |
-| 159 | [Haofei Xu](https://github.com/haofeixu) <sub>&#64;haofeixu</sub> | **453** | 4 | <sub>Switzerland</sub> |
-| 160 | [Grégoire Saunier](https://github.com/gregsaun) <sub>&#64;gregsaun</sub> | **450** | 12 | <sub>Switzerland</sub> |
-| 161 | [jonathanmuller](https://github.com/jonathanmuller) <sub>&#64;jonathanmuller</sub> | **441** | 6 | <sub>Lausanne</sub> |
+| 159 | [jonathanmuller](https://github.com/jonathanmuller) <sub>&#64;jonathanmuller</sub> | **455** | 6 | <sub>Lausanne</sub> |
+| 160 | [Haofei Xu](https://github.com/haofeixu) <sub>&#64;haofeixu</sub> | **453** | 4 | <sub>Switzerland</sub> |
+| 161 | [Grégoire Saunier](https://github.com/gregsaun) <sub>&#64;gregsaun</sub> | **450** | 12 | <sub>Switzerland</sub> |
 | 162 | [Krzysztof Kozlowski](https://github.com/krzk) <sub>&#64;krzk</sub> | **438** | 43 | <sub>Switzerland</sub> |
 | 163 | [Bastian Rieck](https://github.com/Pseudomanifold) <sub>&#64;Pseudomanifold</sub> | **436** | 73 | <sub>Fribourg, Switzerland</sub> |
 | 164 | [Massimo Banzi](https://github.com/mbanzi) <sub>&#64;mbanzi</sub> | **434** | 3 | <sub>Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

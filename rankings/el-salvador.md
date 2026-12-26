@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/pyspider"><b>binux/pyspider</b></a> <sub>archived</sub><br><sub>A Powerful Spider(Web Crawler) System in Python.</sub></td>
-<td align="right"><b>16,730</b></td>
-<td align="right">3,597</td>
+<td align="right"><b>16,731</b></td>
+<td align="right">3,596</td>
 <td>Python</td>
 </tr>
 <tr>

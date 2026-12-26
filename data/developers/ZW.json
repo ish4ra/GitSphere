@@ -5,9 +5,9 @@
 "country": {"code":"ZW","name":"Zimbabwe","slug":"zimbabwe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":2191,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":56,"terms":66,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":3,"candidates":2182,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":56,"terms":66,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOCCSyhg","login":"sehmaluva","name":"Malvin T. Machingura","url":"https://github.com/sehmaluva","avatarUrl":"https://avatars.githubusercontent.com/u/136622726?s=80&v=4","followers":1304,"publicRepos":40,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
+  {"rank":1,"id":"U_kgDOCCSyhg","login":"sehmaluva","name":"Malvin T. Machingura","url":"https://github.com/sehmaluva","avatarUrl":"https://avatars.githubusercontent.com/u/136622726?s=80&v=4","followers":1304,"publicRepos":40,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"U_kgDODElJQQ","login":"mrfr8nk","name":"𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡","url":"https://github.com/mrfr8nk","avatarUrl":"https://avatars.githubusercontent.com/u/206129473?s=80&v=4","followers":626,"publicRepos":108,"location":"Zimbabwe, Harare","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":3,"id":"U_kgDOD3LSSQ","login":"nelsonnzou-crypt","name":"Tapiwanashe Nelson Nzou","url":"https://github.com/nelsonnzou-crypt","avatarUrl":"https://avatars.githubusercontent.com/u/259183177?s=80&v=4","followers":591,"publicRepos":43,"location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":4,"id":"U_kgDODigMxQ","login":"BL00DYBOI","name":null,"url":"https://github.com/BL00DYBOI","avatarUrl":"https://avatars.githubusercontent.com/u/237505733?s=80&v=4","followers":545,"publicRepos":12,"location":"𝑼𝒔𝒖𝒂𝒍𝒍𝒚 𝒘 𝒎𝒚 𝒇𝒓𝒊𝒆𝒏𝒅𝒔 𝒐𝒏 𝒔𝒂𝒇/ 𝒗𝒏! / I fl mi friends/ 17+/ I dont int if ur under 14","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
@@ -570,7 +570,7 @@
   {"rank":561,"id":"MDQ6VXNlcjE5ODcwNTQ1","login":"orion-pax","name":"tafadzwac","url":"https://github.com/orion-pax","avatarUrl":"https://avatars.githubusercontent.com/u/19870545?s=80&v=4","followers":6,"publicRepos":39,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":562,"id":"MDQ6VXNlcjUwMTQyNjIw","login":"danielmpofu","name":"Daniel T Mpofu","url":"https://github.com/danielmpofu","avatarUrl":"https://avatars.githubusercontent.com/u/50142620?s=80&v=4","followers":6,"publicRepos":35,"location":"Harare","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
   {"rank":563,"id":"MDQ6VXNlcjE4NTY5ODc5","login":"AllanKayz","name":"Allan Kanyemba","url":"https://github.com/AllanKayz","avatarUrl":"https://avatars.githubusercontent.com/u/18569879?s=80&v=4","followers":6,"publicRepos":34,"location":"Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
-  {"rank":564,"id":"MDQ6VXNlcjQxMTg1MDY=","login":"tonyduanesmith","name":"Tony Duane Smith","url":"https://github.com/tonyduanesmith","avatarUrl":"https://avatars.githubusercontent.com/u/4118506?s=80&v=4","followers":6,"publicRepos":34,"location":"Midlands","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
+  {"rank":564,"id":"MDQ6VXNlcjQxMTg1MDY=","login":"tonyduanesmith","name":"Tony Duane Smith","url":"https://github.com/tonyduanesmith","avatarUrl":"https://avatars.githubusercontent.com/u/4118506?s=80&v=4","followers":6,"publicRepos":34,"location":"Midlands","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-26"},
   {"rank":565,"id":"U_kgDOBrAuKw","login":"malmanyeza","name":"Malvern Manyeza","url":"https://github.com/malmanyeza","avatarUrl":"https://avatars.githubusercontent.com/u/112209451?s=80&v=4","followers":6,"publicRepos":32,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":566,"id":"MDQ6VXNlcjYyMjk3MDc3","login":"SamuelMakoholi","name":"Samuel Makoholi","url":"https://github.com/SamuelMakoholi","avatarUrl":"https://avatars.githubusercontent.com/u/62297077?s=80&v=4","followers":6,"publicRepos":32,"location":"9 Coleshill Close, Greendale Harare","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-22"},
   {"rank":567,"id":"MDQ6VXNlcjg3NjE4MDU4","login":"divinesaun","name":"Divine Saungweme","url":"https://github.com/divinesaun","avatarUrl":"https://avatars.githubusercontent.com/u/87618058?s=80&v=4","followers":6,"publicRepos":29,"location":"Harare","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjYyODQ2MzQ3","login":"collengura","name":"Collen Gura","url":"https://github.com/collengura","avatarUrl":"https://avatars.githubusercontent.com/u/62846347?s=80&v=4","followers":3,"publicRepos":1,"location":"Chakari, Mashonaland West Province, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjkxMDA0Mzk4","login":"dark-dayone","name":"Bhekumuzi","url":"https://github.com/dark-dayone","avatarUrl":"https://avatars.githubusercontent.com/u/91004398?s=80&v=4","followers":3,"publicRepos":1,"location":"Harare","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "18e21cfaf3d5d482",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "87a617e67a84b07c",
+"updatedAt": "2026-12-26T22:50:41.110Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T22:50:41.110Z"
 }

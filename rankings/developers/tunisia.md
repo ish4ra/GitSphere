@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira</sub></td>
-<td align="right"><b>1,260</b></td>
+<td align="right"><b>1,259</b></td>
 <td align="right">118</td>
 <td><sub>Monastir, Tunisia</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/nizar787"><img src="https://avatars.githubusercontent.com/u/94905403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nizar787"><b>Nizar Harb</b></a><br><sub>&#64;nizar787</sub></td>
-<td align="right"><b>1,214</b></td>
+<td align="right"><b>1,215</b></td>
 <td align="right">77</td>
 <td><sub>Tunis,Tunisia</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403</sub></td>
-<td align="right"><b>1,007</b></td>
+<td align="right"><b>1,008</b></td>
 <td align="right">36</td>
 <td><sub>Gafsa-Tunisia</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,311 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,302 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

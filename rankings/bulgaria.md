@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/open-source-games"><b>bobeff/open-source-games</b></a><br><sub>A list of open source games.</sub></td>
-<td align="right"><b>19,192</b></td>
-<td align="right">1,948</td>
+<td align="right"><b>19,198</b></td>
+<td align="right">1,951</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/react-in-patterns"><b>krasimir/react-in-patterns</b></a><br><sub>A free book that talks about design patterns/techniques used while developing with React.</sub></td>
-<td align="right"><b>13,571</b></td>
+<td align="right"><b>13,569</b></td>
 <td align="right">975</td>
 <td>JavaScript</td>
 </tr>

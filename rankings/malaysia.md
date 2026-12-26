@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/LunaTV"><b>MoonTechLab/LunaTV</b></a><br><sub>本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源</sub></td>
-<td align="right"><b>11,159</b></td>
-<td align="right">9,338</td>
+<td align="right"><b>11,164</b></td>
+<td align="right">9,336</td>
 <td>TypeScript</td>
 </tr>
 <tr>

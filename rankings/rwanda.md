@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/gasangw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers"><b>gasangw/NestJS-Interview-Questions-And-Answers</b></a><br><sub>This repository aims to be a comprehensive resource for NestJS developers preparing for interviews. Whether you&#39;re a be…</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">48</td>
 <td>—</td>
 </tr>
@@ -740,7 +740,7 @@
 | HTML | 4 | █▏ | 231 | #19 <a href="https://github.com/izzymeker23/batman-arkham-knight-nsfw-mod">izzymeker23/batman-arkham-knight-nsfw-m…</a> |
 | Kotlin | 4 | █▏ | 203 | #23 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | PHP | 3 | ▊ | 64 | #58 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
-| No language detected | 2 | ▌ | 217 | #13 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
+| No language detected | 2 | ▌ | 216 | #13 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | Go | 2 | ▌ | 99 | #27 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #30 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
 | C | 2 | ▌ | 44 | #72 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
 - 70 multi-repository owners are queued for expansion.
-- **Location discovery:** term 9 of 36 in round 1.
+- **Location discovery:** term 11 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

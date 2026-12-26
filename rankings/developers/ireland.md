@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Hstkj23"><img src="https://avatars.githubusercontent.com/u/86565570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hstkj23"><b>Hase</b></a><br><sub>&#64;Hstkj23</sub></td>
-<td align="right"><b>1,269</b></td>
+<td align="right"><b>1,268</b></td>
 <td align="right">56</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filipesilva"><b>Filipe Silva</b></a><br><sub>&#64;filipesilva</sub></td>
 <td align="right"><b>1,158</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/arp242"><img src="https://avatars.githubusercontent.com/u/1032692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arp242"><b>Martin Tournoij</b></a><br><sub>&#64;arp242</sub></td>
-<td align="right"><b>1,061</b></td>
+<td align="right"><b>1,062</b></td>
 <td align="right">142</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/avidLearnerInProgress"><img src="https://avatars.githubusercontent.com/u/28640082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avidLearnerInProgress"><b>Chirag Shah</b></a><br><sub>&#64;avidLearnerInProgress</sub></td>
-<td align="right"><b>806</b></td>
+<td align="right"><b>805</b></td>
 <td align="right">126</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/moetayuko"><img src="https://avatars.githubusercontent.com/u/5774651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moetayuko"><b>moetayuko</b></a><br><sub>&#64;moetayuko</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">120</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey</sub></td>
+<td align="right"><b>345</b></td>
+<td align="right">112</td>
+<td><sub>Dublin</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/rlaphoenix"><img src="https://avatars.githubusercontent.com/u/17136956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlaphoenix"><b>rlaphoenix</b></a><br><sub>&#64;rlaphoenix</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">26</td>
 <td><sub>Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">112</td>
-<td><sub>Dublin</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

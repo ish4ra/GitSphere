@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/NJul"><img src="https://avatars.githubusercontent.com/u/36565595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NJul"><b>Nina</b></a><br><sub>&#64;NJul</sub></td>
-<td align="right"><b>1,222</b></td>
+<td align="right"><b>1,223</b></td>
 <td align="right">37</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/knoxryder323"><img src="https://avatars.githubusercontent.com/u/27845032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knoxryder323"><b>Ustym Kushnir</b></a><br><sub>&#64;knoxryder323</sub></td>
-<td align="right"><b>1,186</b></td>
+<td align="right"><b>1,185</b></td>
 <td align="right">2</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Dmytro1991ua"><img src="https://avatars.githubusercontent.com/u/61331410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmytro1991ua"><b>Dmytro Kurchenko</b></a><br><sub>&#64;Dmytro1991ua</sub></td>
-<td align="right"><b>1,095</b></td>
+<td align="right"><b>1,096</b></td>
 <td align="right">36</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>953</b></td>
+<td align="right"><b>954</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/IvanGoncharov"><img src="https://avatars.githubusercontent.com/u/8336157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanGoncharov"><b>Ivan Goncharov</b></a><br><sub>&#64;IvanGoncharov</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">54</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/NeoZorK"><img src="https://avatars.githubusercontent.com/u/63606118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoZorK"><b>Rostyslav Shcherbyna</b></a><br><sub>&#64;NeoZorK</sub></td>
-<td align="right"><b>862</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">4</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/dgam777"><img src="https://avatars.githubusercontent.com/u/35722068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgam777"><b>bear crypto</b></a><br><sub>&#64;dgam777</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>848</b></td>
 <td align="right">27</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/AndriyPapirnyk"><img src="https://avatars.githubusercontent.com/u/105712915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndriyPapirnyk"><b>Andriy Papirnyk</b></a><br><sub>&#64;AndriyPapirnyk</sub></td>
-<td align="right"><b>804</b></td>
+<td align="right"><b>803</b></td>
 <td align="right">74</td>
 <td><sub>Ukraine , Lviv</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

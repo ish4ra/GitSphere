@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
-<td align="right"><b>124,278</b></td>
-<td align="right">14,025</td>
+<td align="right"><b>124,377</b></td>
+<td align="right">14,022</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
-<td align="right"><b>47,589</b></td>
-<td align="right">2,482</td>
+<td align="right"><b>47,624</b></td>
+<td align="right">2,489</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
-<td align="right"><b>29,928</b></td>
-<td align="right">853</td>
+<td align="right"><b>29,931</b></td>
+<td align="right">854</td>
 <td>C</td>
 </tr>
 <tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AndyMik90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyMik90/Aperant"><b>AndyMik90/Aperant</b></a><br><sub>Autonomous multi-session AI coding</sub></td>
-<td align="right"><b>14,640</b></td>
+<td align="right"><b>14,639</b></td>
 <td align="right">1,860</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unleash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unleash/unleash"><b>Unleash/unleash</b></a><br><sub>Open-source feature management platform</sub></td>
-<td align="right"><b>14,409</b></td>
+<td align="right"><b>14,410</b></td>
 <td align="right">937</td>
 <td>TypeScript</td>
 </tr>

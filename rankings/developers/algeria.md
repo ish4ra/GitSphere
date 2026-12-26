@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/elhadjx"><img src="https://avatars.githubusercontent.com/u/36198012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhadjx"><b>Hadj H.</b></a><br><sub>&#64;elhadjx</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,231</b></td>
 <td align="right">39</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -81,21 +81,21 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Younes-Charfaoui"><img src="https://avatars.githubusercontent.com/u/31278093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younes-Charfaoui"><b>Younes Charfaoui</b></a><br><sub>&#64;Younes-Charfaoui</sub></td>
-<td align="right"><b>1,026</b></td>
+<td align="right"><b>1,027</b></td>
 <td align="right">63</td>
 <td><sub>Tiaret, Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/kh-mahmoud"><img src="https://avatars.githubusercontent.com/u/97807779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kh-mahmoud"><b>Khouchane Mahmoud</b></a><br><sub>&#64;kh-mahmoud</sub></td>
-<td align="right"><b>980</b></td>
+<td align="right"><b>977</b></td>
 <td align="right">55</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/medzino2000"><img src="https://avatars.githubusercontent.com/u/99444055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medzino2000"><b>med zino</b></a><br><sub>&#64;medzino2000</sub></td>
-<td align="right"><b>907</b></td>
+<td align="right"><b>905</b></td>
 <td align="right">21</td>
 <td><sub>algeria</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mssm199996"><img src="https://avatars.githubusercontent.com/u/50867911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mssm199996"><b>MOULEY SLIMANE Sidi Mohamed</b></a><br><sub>&#64;mssm199996</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">39</td>
 <td><sub>Algeria, Tlemcen</sub></td>
 </tr>

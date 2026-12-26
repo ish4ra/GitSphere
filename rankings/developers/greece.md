@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">305</td>
+<td align="right"><b>951</b></td>
+<td align="right">309</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>

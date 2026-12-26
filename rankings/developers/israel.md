@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romange"><b>Roman Gershman</b></a><br><sub>&#64;romange</sub></td>
-<td align="right"><b>1,079</b></td>
+<td align="right"><b>1,080</b></td>
 <td align="right">111</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/eladb"><img src="https://avatars.githubusercontent.com/u/598796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eladb"><b>Elad Ben-Israel</b></a><br><sub>&#64;eladb</sub></td>
 <td align="right"><b>888</b></td>
-<td align="right">161</td>
+<td align="right">162</td>
 <td><sub>Tel-Aviv</sub></td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/kuchin"><img src="https://avatars.githubusercontent.com/u/87963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuchin"><b>Dima Kuchin</b></a><br><sub>&#64;kuchin</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">13</td>
 <td><sub>Israel</sub></td>
 </tr>

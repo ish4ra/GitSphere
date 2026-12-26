@@ -25,218 +25,218 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rustdesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustdesk/rustdesk"><b>rustdesk/rustdesk</b></a><br><sub>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</sub></td>
-<td align="right"><b>137,594</b></td>
-<td align="right">22,757</td>
+<td align="right"><b>137,753</b></td>
+<td align="right">22,796</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/security-audit-skill"><b>cloudflare/security-audit-skill</b></a><br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</sub></td>
-<td align="right"><b>90,251</b></td>
-<td align="right">6,223</td>
+<td align="right"><b>90,397</b></td>
+<td align="right">6,228</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/unclecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unclecode/crawl4ai"><b>unclecode/crawl4ai</b></a><br><sub>Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a…</sub></td>
-<td align="right"><b>89,427</b></td>
-<td align="right">9,393</td>
+<td align="right"><b>89,461</b></td>
+<td align="right">9,402</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/deer-flow"><b>bytedance/deer-flow</b></a><br><sub>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memorie…</sub></td>
-<td align="right"><b>86,789</b></td>
-<td align="right">12,386</td>
+<td align="right"><b>86,807</b></td>
+<td align="right">12,397</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/toeverything.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toeverything/AFFiNE"><b>toeverything/AFFiNE</b></a><br><sub>There can be more than Notion and Miro. AFFiNE(pronounced &#91;ə‘fain&#93;) is a next-gen knowledge base that brings planning,…</sub></td>
-<td align="right"><b>83,314</b></td>
-<td align="right">6,026</td>
+<td align="right"><b>83,340</b></td>
+<td align="right">6,028</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/shareAI-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shareAI-lab/learn-claude-code"><b>shareAI-lab/learn-claude-code</b></a><br><sub>Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1</sub></td>
-<td align="right"><b>82,042</b></td>
-<td align="right">13,009</td>
+<td align="right"><b>82,068</b></td>
+<td align="right">13,012</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/NanmiCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NanmiCoder/MediaCrawler"><b>NanmiCoder/MediaCrawler</b></a> <sub>archived</sub><br><sub>该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.</sub></td>
-<td align="right"><b>71,748</b></td>
-<td align="right">13,578</td>
+<td align="right"><b>71,739</b></td>
+<td align="right">13,579</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/RSSHub"><b>DIYgod/RSSHub</b></a><br><sub>🧡 Everything is RSSible</sub></td>
-<td align="right"><b>47,803</b></td>
+<td align="right"><b>47,818</b></td>
 <td align="right">10,336</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/UI-TARS-desktop"><b>bytedance/UI-TARS-desktop</b></a> <sub>archived</sub><br><sub>The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra</sub></td>
-<td align="right"><b>39,603</b></td>
+<td align="right"><b>39,599</b></td>
 <td align="right">4,086</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/XingangPan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XingangPan/DragGAN"><b>XingangPan/DragGAN</b></a><br><sub>Official Code for DragGAN (SIGGRAPH 2023)</sub></td>
-<td align="right"><b>35,800</b></td>
-<td align="right">3,398</td>
+<td align="right"><b>35,798</b></td>
+<td align="right">3,397</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/niklasvh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasvh/html2canvas"><b>niklasvh/html2canvas</b></a><br><sub>Screenshots with JavaScript</sub></td>
-<td align="right"><b>31,912</b></td>
-<td align="right">4,847</td>
+<td align="right"><b>31,911</b></td>
+<td align="right">4,846</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/citrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/citrolabs/ego-lite"><b>citrolabs/ego-lite</b></a><br><sub>The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your A…</sub></td>
-<td align="right"><b>29,820</b></td>
-<td align="right">1,697</td>
+<td align="right"><b>29,918</b></td>
+<td align="right">1,698</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/pingora"><b>cloudflare/pingora</b></a><br><sub>A library for building fast, reliable and evolvable network services.</sub></td>
-<td align="right"><b>28,510</b></td>
-<td align="right">1,903</td>
+<td align="right"><b>28,516</b></td>
+<td align="right">1,907</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/OtterMind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OtterMind/Chat2DB"><b>OtterMind/Chat2DB</b></a><br><sub>Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and da…</sub></td>
-<td align="right"><b>28,396</b></td>
-<td align="right">3,045</td>
+<td align="right"><b>28,397</b></td>
+<td align="right">3,046</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/LibreSpark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LibreSpark/LibreTV"><b>LibreSpark/LibreTV</b></a><br><sub>一分钟搭建影视站，支持Docker等部署方式</sub></td>
-<td align="right"><b>28,254</b></td>
-<td align="right">32,603</td>
+<td align="right"><b>28,303</b></td>
+<td align="right">32,616</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Vonng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vonng/ddia"><b>Vonng/ddia</b></a><br><sub>《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译</sub></td>
-<td align="right"><b>24,096</b></td>
-<td align="right">4,568</td>
+<td align="right"><b>24,097</b></td>
+<td align="right">4,567</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/longbridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/longbridge/gpui-kit"><b>longbridge/gpui-kit</b></a><br><sub>Rust GUI components for building fantastic cross-platform desktop application by using GPUI.</sub></td>
-<td align="right"><b>23,939</b></td>
-<td align="right">1,517</td>
+<td align="right"><b>23,997</b></td>
+<td align="right">1,527</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/izackwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/izackwu/TeachYourselfCS-CN"><b>izackwu/TeachYourselfCS-CN</b></a><br><sub>TeachYourselfCS 的中文翻译 &#124; A Chinese translation of TeachYourselfCS</sub></td>
-<td align="right"><b>22,233</b></td>
+<td align="right"><b>22,234</b></td>
 <td align="right">3,305</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/matiassingers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiassingers/awesome-readme"><b>matiassingers/awesome-readme</b></a><br><sub>A curated list of awesome READMEs</sub></td>
-<td align="right"><b>21,888</b></td>
+<td align="right"><b>21,887</b></td>
 <td align="right">3,950</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/camsong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camsong/You-Dont-Need-jQuery"><b>camsong/You-Dont-Need-jQuery</b></a><br><sub>Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.</sub></td>
-<td align="right"><b>20,115</b></td>
+<td align="right"><b>20,113</b></td>
 <td align="right">1,693</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/iCHAIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iCHAIT/awesome-macOS"><b>iCHAIT/awesome-macOS</b></a><br><sub> A curated list of awesome applications, softwares, tools and shiny things for macOS.</sub></td>
-<td align="right"><b>19,639</b></td>
-<td align="right">2,085</td>
+<td align="right"><b>19,642</b></td>
+<td align="right">2,100</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/subquery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subquery/subql"><b>subquery/subql</b></a><br><sub>SubQuery is an Open, Flexible, Fast and Universal data indexing framework for web3. Our mission is to help developers c…</sub></td>
-<td align="right"><b>18,688</b></td>
-<td align="right">396</td>
+<td align="right"><b>18,687</b></td>
+<td align="right">397</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/larksuite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/larksuite/cli"><b>larksuite/cli</b></a><br><sub>The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business…</sub></td>
-<td align="right"><b>18,489</b></td>
-<td align="right">1,349</td>
+<td align="right"><b>18,497</b></td>
+<td align="right">1,352</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/sczhou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sczhou/CodeFormer"><b>sczhou/CodeFormer</b></a><br><sub>&#91;NeurIPS 2022&#93; Towards Robust Blind Face Restoration with Codebook Lookup Transformer</sub></td>
-<td align="right"><b>18,304</b></td>
-<td align="right">3,734</td>
+<td align="right"><b>18,305</b></td>
+<td align="right">3,733</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ffmpegwasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ffmpegwasm/ffmpeg.wasm"><b>ffmpegwasm/ffmpeg.wasm</b></a><br><sub>FFmpeg for browser, powered by WebAssembly</sub></td>
-<td align="right"><b>18,114</b></td>
+<td align="right"><b>18,120</b></td>
 <td align="right">1,134</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/GreyDGL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreyDGL/PentestGPT"><b>GreyDGL/PentestGPT</b></a><br><sub>Automated Penetration Testing Agentic Framework Powered by Large Language Models</sub></td>
-<td align="right"><b>17,122</b></td>
+<td align="right"><b>17,139</b></td>
 <td align="right">3,074</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/cloudflared"><b>cloudflare/cloudflared</b></a><br><sub>Cloudflare Tunnel client</sub></td>
-<td align="right"><b>17,108</b></td>
-<td align="right">1,604</td>
+<td align="right"><b>17,112</b></td>
+<td align="right">1,606</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/OrcaSlicer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OrcaSlicer/OrcaSlicer"><b>OrcaSlicer/OrcaSlicer</b></a><br><sub>G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)</sub></td>
-<td align="right"><b>17,060</b></td>
-<td align="right">3,771</td>
+<td align="right"><b>17,078</b></td>
+<td align="right">3,779</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/duixcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duixcom/Duix-Avatar"><b>duixcom/Duix-Avatar</b></a><br><sub>🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.</sub></td>
-<td align="right"><b>16,938</b></td>
-<td align="right">2,906</td>
+<td align="right"><b>16,945</b></td>
+<td align="right">2,908</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/DPlayer"><b>DIYgod/DPlayer</b></a><br><sub>:lollipop: Wow, such a lovely HTML5 danmaku video player</sub></td>
-<td align="right"><b>16,580</b></td>
+<td align="right"><b>16,579</b></td>
 <td align="right">2,477</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/NanmiCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NanmiCoder/cc-haha"><b>NanmiCoder/cc-haha</b></a><br><sub>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。…</sub></td>
-<td align="right"><b>15,921</b></td>
-<td align="right">8,597</td>
+<td align="right"><b>15,928</b></td>
+<td align="right">8,596</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -248,36 +248,36 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/moonD4rk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonD4rk/HackBrowserData"><b>moonD4rk/HackBrowserData</b></a><br><sub>Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized se…</sub></td>
-<td align="right"><b>15,128</b></td>
+<td><img src="https://github.com/moonD4rk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonD4rk/HackBrowserData"><b>moonD4rk/HackBrowserData</b></a><br><sub>Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.</sub></td>
+<td align="right"><b>15,130</b></td>
 <td align="right">1,866</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/YouMind-OpenLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts"><b>YouMind-OpenLab/awesome-nano-banana-pro-prompts</b></a><br><sub>🍌 World&#39;s largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google G…</sub></td>
-<td align="right"><b>14,163</b></td>
-<td align="right">1,476</td>
+<td align="right"><b>14,170</b></td>
+<td align="right">1,475</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AmazingAng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmazingAng/WTF-Solidity"><b>AmazingAng/WTF-Solidity</b></a><br><sub>WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy</sub></td>
 <td align="right"><b>14,080</b></td>
-<td align="right">2,428</td>
+<td align="right">2,427</td>
 <td>Solidity</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/NoFxAiOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoFxAiOS/nofx"><b>NoFxAiOS/nofx</b></a><br><sub>Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.</sub></td>
 <td align="right"><b>13,484</b></td>
-<td align="right">3,111</td>
+<td align="right">3,114</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/glzr-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glzr-io/glazewm"><b>glzr-io/glazewm</b></a><br><sub>GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.</sub></td>
-<td align="right"><b>13,182</b></td>
+<td align="right"><b>13,189</b></td>
 <td align="right">503</td>
 <td>Rust</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/quiche"><b>cloudflare/quiche</b></a><br><sub>🥧 Savoury implementation of the QUIC transport protocol and HTTP/3</sub></td>
 <td align="right"><b>12,938</b></td>
-<td align="right">1,231</td>
+<td align="right">1,233</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -298,28 +298,28 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/loverajoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loverajoel/jstips"><b>loverajoel/jstips</b></a><br><sub>This is about useful JS tips!</sub></td>
-<td align="right"><b>12,402</b></td>
+<td align="right"><b>12,401</b></td>
 <td align="right">775</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/trae-agent"><b>bytedance/trae-agent</b></a><br><sub>Trae Agent is an LLM-based agent for general purpose software engineering tasks.</sub></td>
-<td align="right"><b>12,260</b></td>
-<td align="right">1,372</td>
+<td align="right"><b>12,261</b></td>
+<td align="right">1,373</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/cloudflare-os"><b>cloudflare/cloudflare-os</b></a><br><sub>Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company…</sub></td>
-<td align="right"><b>12,217</b></td>
-<td align="right">1,549</td>
+<td align="right"><b>12,225</b></td>
+<td align="right">1,550</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/assimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assimon/dujiaoka"><b>assimon/dujiaoka</b></a> <sub>archived</sub><br><sub>🦄独角数卡(自动售货系统)-开源站长自动化售货解决方案、高效、稳定、快速！🚀🚀🎉🎉</sub></td>
-<td align="right"><b>12,087</b></td>
+<td align="right"><b>12,088</b></td>
 <td align="right">2,779</td>
 <td>—</td>
 </tr>
@@ -340,70 +340,70 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/averygan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/averygan/reclip"><b>averygan/reclip</b></a><br><sub>Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.</sub></td>
-<td align="right"><b>11,349</b></td>
-<td align="right">1,662</td>
+<td align="right"><b>11,352</b></td>
+<td align="right">1,663</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/JamesNK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamesNK/Newtonsoft.Json"><b>JamesNK/Newtonsoft.Json</b></a><br><sub>Json.NET is a popular high-performance JSON framework for .NET</sub></td>
-<td align="right"><b>11,326</b></td>
+<td align="right"><b>11,327</b></td>
 <td align="right">3,295</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Hackl0us.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hackl0us/SS-Rule-Snippet"><b>Hackl0us/SS-Rule-Snippet</b></a><br><sub>搜集、整理、维护 Surge / Quantumult (X) / Shadowrocket / Surfboard / clash (Premium) 实用规则。</sub></td>
-<td align="right"><b>11,176</b></td>
+<td align="right"><b>11,177</b></td>
 <td align="right">1,742</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/rustdesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustdesk/rustdesk-server"><b>rustdesk/rustdesk-server</b></a><br><sub>RustDesk Server Program</sub></td>
-<td align="right"><b>11,057</b></td>
-<td align="right">2,979</td>
+<td align="right"><b>11,068</b></td>
+<td align="right">2,980</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/filecxx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filecxx/FileCentipede"><b>filecxx/FileCentipede</b></a><br><sub>Cross-platform internet upload/download manager for HTTP(S), FTP(S), SSH, magnet-link, BitTorrent, m3u8, mpd, ed2k, and…</sub></td>
 <td align="right"><b>10,952</b></td>
-<td align="right">686</td>
+<td align="right">687</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/timlrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timlrx/tailwind-nextjs-starter-blog"><b>timlrx/tailwind-nextjs-starter-blog</b></a><br><sub>This is a Next.js, Tailwind CSS blogging starter template. Comes out of the box configured with the latest technologies…</sub></td>
-<td align="right"><b>10,546</b></td>
+<td align="right"><b>10,545</b></td>
 <td align="right">2,584</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/oceanbase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oceanbase/oceanbase"><b>oceanbase/oceanbase</b></a><br><sub>OceanBase is the unified distributed database for the AI era — open-source, multi-model, one engine for your most deman…</sub></td>
-<td align="right"><b>10,492</b></td>
-<td align="right">1,945</td>
+<td align="right"><b>10,494</b></td>
+<td align="right">1,947</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/YouMind-OpenLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YouMind-OpenLab/awesome-gpt-image-2"><b>YouMind-OpenLab/awesome-gpt-image-2</b></a><br><sub>🚀 World&#39;s largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages.…</sub></td>
-<td align="right"><b>10,419</b></td>
-<td align="right">906</td>
+<td align="right"><b>10,421</b></td>
+<td align="right">905</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/fossasia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fossasia/visdom"><b>fossasia/visdom</b></a><br><sub>Tool for real-time visualization, monitoring and collaborative analysis of AI/ML experiments and live data. Supports Py…</sub></td>
-<td align="right"><b>10,369</b></td>
-<td align="right">1,396</td>
+<td align="right"><b>10,370</b></td>
+<td align="right">1,399</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/computer"><b>cloudflare/computer</b></a><br><sub>Give your agent a computer 👾</sub></td>
-<td align="right"><b>10,038</b></td>
+<td align="right"><b>10,040</b></td>
 <td align="right">607</td>
 <td>TypeScript</td>
 </tr>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 421k | #5 <a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a> |
-| Python | 17 | █████▋ | 445k | #3 <a href="https://github.com/unclecode/crawl4ai">unclecode/crawl4ai</a> |
-| JavaScript | 16 | █████▍ | 275k | #2 <a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a> |
+| Python | 17 | █████▋ | 446k | #3 <a href="https://github.com/unclecode/crawl4ai">unclecode/crawl4ai</a> |
+| JavaScript | 16 | █████▍ | 276k | #2 <a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a> |
 | No language detected | 12 | ████ | 212k | #7 <a href="https://github.com/NanmiCoder/MediaCrawler">NanmiCoder/MediaCrawler</a> |
 | Rust | 8 | ██▋ | 243k | #1 <a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a> |
 | Go | 8 | ██▋ | 98k | #23 <a href="https://github.com/larksuite/cli">larksuite/cli</a> |

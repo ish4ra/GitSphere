@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MunGell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunGell/awesome-for-beginners"><b>MunGell/awesome-for-beginners</b></a><br><sub>A list of awesome beginners-friendly projects.</sub></td>
-<td align="right"><b>92,851</b></td>
-<td align="right">8,113</td>
+<td align="right"><b>92,888</b></td>
+<td align="right">8,114</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/tashfeenahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tashfeenahmed/freellmapi"><b>tashfeenahmed/freellmapi</b></a><br><sub>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any…</sub></td>
-<td align="right"><b>69,020</b></td>
-<td align="right">10,606</td>
+<td align="right"><b>69,328</b></td>
+<td align="right">10,668</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/rufus"><b>pbatard/rufus</b></a><br><sub>The Reliable USB Formatting Utility</sub></td>
-<td align="right"><b>38,823</b></td>
-<td align="right">3,241</td>
+<td align="right"><b>38,829</b></td>
+<td align="right">3,244</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/intro.js"><b>usablica/intro.js</b></a><br><sub>Lightweight, user-friendly onboarding tour library</sub></td>
-<td align="right"><b>23,463</b></td>
+<td align="right"><b>23,464</b></td>
 <td align="right">2,540</td>
 <td>TypeScript</td>
 </tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ttroy50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttroy50/cmake-examples"><b>ttroy50/cmake-examples</b></a><br><sub>Useful CMake Examples</sub></td>
-<td align="right"><b>13,067</b></td>
+<td align="right"><b>13,066</b></td>
 <td align="right">2,499</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/inversify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inversify/InversifyJS"><b>inversify/InversifyJS</b></a><br><sub>Powerful and lightweight inversion of control container. Moved to https://github.com/inversify/monorepo</sub></td>
-<td align="right"><b>12,034</b></td>
+<td align="right"><b>12,033</b></td>
 <td align="right">705</td>
 <td>TypeScript</td>
 </tr>
@@ -738,7 +738,7 @@
 | JavaScript | 7 | ██▊ | 21k | #12 <a href="https://github.com/techfort/LokiJS">techfort/LokiJS</a> |
 | Go | 7 | ██▊ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |
 | Java | 7 | ██▊ | 13k | #37 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
-| No language detected | 6 | ██▍ | 106k | #1 <a href="https://github.com/MunGell/awesome-for-beginners">MunGell/awesome-for-beginners</a> |
+| No language detected | 6 | ██▍ | 107k | #1 <a href="https://github.com/MunGell/awesome-for-beginners">MunGell/awesome-for-beginners</a> |
 | Swift | 4 | █▋ | 7.7k | #46 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
 | C++ | 3 | █▎ | 5.7k | #48 <a href="https://github.com/moneymanagerex/moneymanagerex">moneymanagerex/moneymanagerex</a> |
 | Kotlin | 2 | ▊ | 8.9k | #16 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/the-shop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-shop/mitnc"><b>the-shop/mitnc</b></a><br><sub>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC</sub></td>
-<td align="right"><b>25,152</b></td>
-<td align="right">716</td>
+<td align="right"><b>25,157</b></td>
+<td align="right">717</td>
 <td>—</td>
 </tr>
 <tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-code"><b>Chalarangelo/30-seconds-of-code</b></a><br><sub>Coding articles to level up your development skills</sub></td>
-<td align="right"><b>129,864</b></td>
-<td align="right">12,504</td>
+<td align="right"><b>129,877</b></td>
+<td align="right">12,506</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -39,43 +39,43 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-css"><b>Chalarangelo/30-seconds-of-css</b></a> <sub>archived</sub><br><sub>Short CSS code snippets for all your development needs</sub></td>
-<td align="right"><b>15,953</b></td>
+<td align="right"><b>15,952</b></td>
 <td align="right">985</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/terminals-are-sexy"><b>k4m4/terminals-are-sexy</b></a><br><sub>💥 A curated list of Terminal frameworks, plugins &amp; resources for CLI lovers.</sub></td>
-<td align="right"><b>13,171</b></td>
+<td align="right"><b>13,172</b></td>
 <td align="right">663</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/flag-icons"><b>lipis/flag-icons</b></a><br><sub>:flags: A curated collection of all country flags in SVG — plus the CSS for easier integration</sub></td>
-<td align="right"><b>12,620</b></td>
-<td align="right">1,948</td>
-<td>HTML</td>
+<td align="right"><b>12,621</b></td>
+<td align="right">1,946</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-interviews"><b>Chalarangelo/30-seconds-of-interviews</b></a> <sub>archived</sub><br><sub>A curated collection of common interview questions to help you prepare for your next interview.</sub></td>
-<td align="right"><b>12,117</b></td>
+<td align="right"><b>12,116</b></td>
 <td align="right">966</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/movies-for-hackers"><b>k4m4/movies-for-hackers</b></a><br><sub>🎬 A curated list of movies every hacker &amp; cyberpunk must watch.</sub></td>
-<td align="right"><b>12,055</b></td>
+<td align="right"><b>12,057</b></td>
 <td align="right">928</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Orama-Interactive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orama-Interactive/Pixelorama"><b>Orama-Interactive/Pixelorama</b></a><br><sub>Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to…</sub></td>
-<td align="right"><b>11,578</b></td>
-<td align="right">651</td>
+<td align="right"><b>11,592</b></td>
+<td align="right">652</td>
 <td>GDScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 41k | #9 <a href="https://github.com/Chalarangelo/30-seconds-of-python">Chalarangelo/30-seconds-of-python</a> |
-| JavaScript | 13 | █████▊ | 176k | #1 <a href="https://github.com/Chalarangelo/30-seconds-of-code">Chalarangelo/30-seconds-of-code</a> |
+| JavaScript | 14 | ██████▎ | 189k | #1 <a href="https://github.com/Chalarangelo/30-seconds-of-code">Chalarangelo/30-seconds-of-code</a> |
 | C++ | 12 | █████▍ | 13k | #42 <a href="https://github.com/Swordpdf/PS5SX2">Swordpdf/PS5SX2</a> |
 | Shell | 7 | ███▏ | 33k | #4 <a href="https://github.com/k4m4/terminals-are-sexy">k4m4/terminals-are-sexy</a> |
 | No language detected | 7 | ███▏ | 14k | #12 <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet">S1ckB0y1337/Active-Directory-Exploitati…</a> |
@@ -741,9 +741,9 @@
 | TypeScript | 5 | ██▎ | 4.8k | #46 <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda">bitloops/ddd-hexagonal-cqrs-es-eda</a> |
 | C | 5 | ██▎ | 4.5k | #52 <a href="https://github.com/anestisb/vdexExtractor">anestisb/vdexExtractor</a> |
 | CSS | 3 | █▍ | 20k | #3 <a href="https://github.com/Chalarangelo/30-seconds-of-css">Chalarangelo/30-seconds-of-css</a> |
-| HTML | 3 | █▍ | 16k | #5 <a href="https://github.com/lipis/flag-icons">lipis/flag-icons</a> |
 | Java | 3 | █▍ | 4.3k | #29 <a href="https://github.com/chrisk44/Hijacker">chrisk44/Hijacker</a> |
 | Rust | 2 | ▉ | 5.6k | #22 <a href="https://github.com/trickster0/OffensiveRust">trickster0/OffensiveRust</a> |
+| HTML | 2 | ▉ | 3.7k | #25 <a href="https://github.com/lipis/bootstrap-social">lipis/bootstrap-social</a> |
 | Ruby | 2 | ▉ | 3.6k | #40 <a href="https://github.com/charkost/prosopite">charkost/prosopite</a> |
 | PHP | 2 | ▉ | 3.5k | #32 <a href="https://github.com/Chalarangelo/30-seconds-of-php">Chalarangelo/30-seconds-of-php</a> |
 | Emacs Lisp | 2 | ▉ | 2.8k | #41 <a href="https://github.com/daviwil/emacs-from-scratch">daviwil/emacs-from-scratch</a> |

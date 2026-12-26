@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hintjens"><img src="https://avatars.githubusercontent.com/u/307976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hintjens"><b>Pieter Hintjens</b></a><br><sub>&#64;hintjens</sub></td>
-<td align="right"><b>1,344</b></td>
+<td align="right"><b>1,345</b></td>
 <td align="right">94</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/hazexone"><img src="https://avatars.githubusercontent.com/u/33762985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hazexone"><b>Haze</b></a><br><sub>&#64;hazexone</sub></td>
-<td align="right"><b>1,184</b></td>
+<td align="right"><b>1,182</b></td>
 <td align="right">4</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -172,21 +172,21 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jestemAria"><img src="https://avatars.githubusercontent.com/u/52974021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestemAria"><b>Aria Radmehr</b></a><br><sub>&#64;jestemAria</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,088</b></td>
 <td align="right">23</td>
 <td><sub>Brussels</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/fpodoo"><img src="https://avatars.githubusercontent.com/u/6844179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fpodoo"><b>Fabien Pinckaers</b></a><br><sub>&#64;fpodoo</sub></td>
-<td align="right"><b>1,078</b></td>
-<td align="right">8</td>
+<td align="right"><b>1,079</b></td>
+<td align="right">9</td>
 <td><sub>Grand-Rosière, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GillCleeren"><img src="https://avatars.githubusercontent.com/u/3843413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GillCleeren"><b>Gill Cleeren</b></a><br><sub>&#64;GillCleeren</sub></td>
-<td align="right"><b>1,054</b></td>
+<td align="right"><b>1,055</b></td>
 <td align="right">72</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/svlandeg"><img src="https://avatars.githubusercontent.com/u/8796347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svlandeg"><b>Sofie Van Landeghem</b></a><br><sub>&#64;svlandeg</sub></td>
-<td align="right"><b>1,008</b></td>
+<td align="right"><b>1,009</b></td>
 <td align="right">180</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/MichaelDeBoey"><img src="https://avatars.githubusercontent.com/u/6643991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelDeBoey"><b>Michaël De Boey</b></a><br><sub>&#64;MichaelDeBoey</sub></td>
-<td align="right"><b>989</b></td>
+<td align="right"><b>990</b></td>
 <td align="right">132</td>
 <td><sub>Sint-Niklaas, Belgium</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/bramus"><img src="https://avatars.githubusercontent.com/u/213073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bramus"><b>Bramus</b></a><br><sub>&#64;bramus</sub></td>
-<td align="right"><b>961</b></td>
+<td align="right"><b>962</b></td>
 <td align="right">156</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

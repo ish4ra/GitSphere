@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">17</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">19</td>
+<td><sub>Ghar</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/RadmanBZ"><img src="https://avatars.githubusercontent.com/u/175339500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RadmanBZ"><b>Radman Bayatzadeh</b></a><br><sub>&#64;RadmanBZ</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">9</td>
 <td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/ozyern"><img src="https://avatars.githubusercontent.com/u/239429285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozyern"><b>Aditya Jha</b></a><br><sub>&#64;ozyern</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">0</td>
-<td><sub>Ghar</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -647,52 +647,52 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/samiio"><img src="https://avatars.githubusercontent.com/u/68220905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samiio"><b>Sami Ali</b></a><br><sub>&#64;samiio</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">0</td>
-<td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/nourkrimesh"><img src="https://avatars.githubusercontent.com/u/22308223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nourkrimesh"><b>Nour Krimesh</b></a><br><sub>&#64;nourkrimesh</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">68</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/effone"><img src="https://avatars.githubusercontent.com/u/21265591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/effone"><b>Debabrata Trivedi</b></a><br><sub>&#64;effone</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">29</td>
 <td><sub>Kolkata / Mumbai, India Ⲽ Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Rahma-AlWadhahi"><img src="https://avatars.githubusercontent.com/u/61970868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rahma-AlWadhahi"><b>Rahma Al-Wadhahi</b></a><br><sub>&#64;Rahma-AlWadhahi</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">24</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/SiavashGolchoobian"><img src="https://avatars.githubusercontent.com/u/29855915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiavashGolchoobian"><b>Siavash Golchoobian</b></a><br><sub>&#64;SiavashGolchoobian</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/ghassan-alkulaibi"><img src="https://avatars.githubusercontent.com/u/94655483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghassan-alkulaibi"><b>Ghassan</b></a><br><sub>&#64;ghassan-alkulaibi</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/wahaibi0"><img src="https://avatars.githubusercontent.com/u/94776083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wahaibi0"><b>Ahmed Al Wahaibi</b></a><br><sub>&#64;wahaibi0</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/samiio"><img src="https://avatars.githubusercontent.com/u/68220905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samiio"><b>Sami Ali</b></a><br><sub>&#64;samiio</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">0</td>
+<td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,452 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,446 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 22 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

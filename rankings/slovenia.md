@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports a…</sub></td>
-<td align="right"><b>69,270</b></td>
-<td align="right">7,797</td>
+<td align="right"><b>69,712</b></td>
+<td align="right">7,846</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/decap-cms"><b>decaporg/decap-cms</b></a><br><sub>A Git-based CMS for static site generators (formerly Netlify CMS)</sub></td>
-<td align="right"><b>19,516</b></td>
-<td align="right">3,156</td>
+<td align="right"><b>19,517</b></td>
+<td align="right">3,157</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 80 of 220 in round 1.
+- **Location discovery:** term 83 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

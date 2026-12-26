@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/pi"><b>earendil-works/pi</b></a><br><sub>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</sub></td>
-<td align="right"><b>129,690</b></td>
-<td align="right">16,860</td>
+<td align="right"><b>129,835</b></td>
+<td align="right">16,894</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/m1k1o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1k1o/neko"><b>m1k1o/neko</b></a><br><sub>A self hosted virtual browser that runs in docker and uses WebRTC.</sub></td>
-<td align="right"><b>22,858</b></td>
-<td align="right">1,687</td>
+<td align="right"><b>22,861</b></td>
+<td align="right">1,688</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sandboxie-plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandboxie-plus/Sandboxie"><b>sandboxie-plus/Sandboxie</b></a><br><sub>Sandboxie Plus &amp; Classic</sub></td>
-<td align="right"><b>20,428</b></td>
-<td align="right">2,139</td>
+<td align="right"><b>20,437</b></td>
+<td align="right">2,141</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/enyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enyo/dropzone"><b>enyo/dropzone</b></a><br><sub>Dropzone is an easy to use drag&#39;n&#39;drop library. It supports image previews and shows nice progress bars.</sub></td>
-<td align="right"><b>18,401</b></td>
+<td align="right"><b>18,400</b></td>
 <td align="right">3,218</td>
 <td>JavaScript</td>
 </tr>
@@ -61,21 +61,21 @@
 <td align="right">6</td>
 <td><img src="https://github.com/CoatiSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoatiSoftware/Sourcetrail"><b>CoatiSoftware/Sourcetrail</b></a> <sub>archived</sub><br><sub>Sourcetrail - free and open-source interactive source explorer</sub></td>
 <td align="right"><b>16,437</b></td>
-<td align="right">1,687</td>
+<td align="right">1,689</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/janpaepke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janpaepke/ScrollMagic"><b>janpaepke/ScrollMagic</b></a><br><sub>The javascript library for magical scroll interactions.</sub></td>
-<td align="right"><b>14,964</b></td>
+<td align="right"><b>14,965</b></td>
 <td align="right">2,101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/safing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safing/portmaster"><b>safing/portmaster</b></a><br><sub>🏔 Love Freedom - ❌ Block Mass Surveillance</sub></td>
-<td align="right"><b>14,550</b></td>
-<td align="right">651</td>
+<td align="right"><b>14,553</b></td>
+<td align="right">652</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/imsnif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imsnif/bandwhich"><b>imsnif/bandwhich</b></a><br><sub>Terminal bandwidth utilization tool</sub></td>
-<td align="right"><b>12,191</b></td>
-<td align="right">355</td>
+<td align="right"><b>12,194</b></td>
+<td align="right">357</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/MaterialDrawer"><b>mikepenz/MaterialDrawer</b></a><br><sub>The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.</sub></td>
-<td align="right"><b>11,645</b></td>
-<td align="right">2,004</td>
+<td align="right"><b>11,646</b></td>
+<td align="right">2,003</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/timolins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timolins/react-hot-toast"><b>timolins/react-hot-toast</b></a><br><sub>Smoking Hot React Notifications 🔥</sub></td>
-<td align="right"><b>10,999</b></td>
+<td align="right"><b>11,006</b></td>
 <td align="right">382</td>
 <td>TypeScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 15 | ████████ | 218k | #1 <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> |
+| TypeScript | 15 | ████████ | 219k | #1 <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> |
 | Python | 13 | ██████▉ | 61k | #11 <a href="https://github.com/alexjc/neural-enhance">alexjc/neural-enhance</a> |
 | Kotlin | 7 | ███▊ | 70k | #2 <a href="https://github.com/PhilJay/MPAndroidChart">PhilJay/MPAndroidChart</a> |
 | No language detected | 7 | ███▊ | 25k | #28 <a href="https://github.com/chassing/linux-sysadmin-interview-questions">chassing/linux-sysadmin-interview-quest…</a> |

@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
 <td align="right"><b>3,428</b></td>
-<td align="right">393</td>
+<td align="right">394</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/polodarb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polodarb/GMS-Flags"><b>polodarb/GMS-Flags</b></a> <sub>archived</sub><br><sub>GMS Flags is a tool for changing parameters in Google services to activate or deactivate certain functionality in Googl…</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>964</b></td>
 <td align="right">26</td>
 <td>Kotlin</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 353 stars; 150 attributed candidates are tracked.
-- 88 multi-repository owners are queued for expansion.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr"><b>seerr-team/seerr</b></a><br><sub>Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>13,625</b></td>
-<td align="right">1,198</td>
+<td align="right"><b>13,633</b></td>
+<td align="right">1,200</td>
 <td>TypeScript</td>
 </tr>
 <tr>

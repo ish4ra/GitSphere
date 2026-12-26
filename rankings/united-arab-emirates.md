@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vxcontrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vxcontrol/pentagi"><b>vxcontrol/pentagi</b></a><br><sub>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</sub></td>
-<td align="right"><b>36,956</b></td>
-<td align="right">6,141</td>
+<td align="right"><b>36,978</b></td>
+<td align="right">6,147</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/anefzaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anefzaoui/misterdownloadmanager"><b>anefzaoui/misterdownloadmanager</b></a><br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Wind…</sub></td>
-<td align="right"><b>27,198</b></td>
-<td align="right">2,230</td>
+<td align="right"><b>27,358</b></td>
+<td align="right">2,243</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/0x4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4m4/hexstrike-ai"><b>0x4m4/hexstrike-ai</b></a><br><sub>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150…</sub></td>
-<td align="right"><b>16,868</b></td>
-<td align="right">3,414</td>
+<td align="right"><b>16,950</b></td>
+<td align="right">3,425</td>
 <td>Python</td>
 </tr>
 <tr>

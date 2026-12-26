@@ -25,35 +25,35 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/docling-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docling-project/docling"><b>docling-project/docling</b></a><br><sub>Get your documents ready for gen AI</sub></td>
-<td align="right"><b>72,442</b></td>
-<td align="right">5,766</td>
+<td align="right"><b>72,460</b></td>
+<td align="right">5,784</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/WerWolv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WerWolv/ImHex"><b>WerWolv/ImHex</b></a><br><sub>🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.</sub></td>
-<td align="right"><b>56,454</b></td>
+<td align="right"><b>56,464</b></td>
 <td align="right">2,682</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/romkatv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romkatv/powerlevel10k"><b>romkatv/powerlevel10k</b></a><br><sub>A Zsh theme</sub></td>
-<td align="right"><b>55,478</b></td>
+<td align="right"><b>55,476</b></td>
 <td align="right">2,442</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FujiwaraChoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FujiwaraChoki/MoneyPrinterV2"><b>FujiwaraChoki/MoneyPrinterV2</b></a><br><sub>Automate the process of making money online.</sub></td>
-<td align="right"><b>32,780</b></td>
-<td align="right">3,488</td>
+<td align="right"><b>32,781</b></td>
+<td align="right">3,490</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/twpayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twpayne/chezmoi"><b>twpayne/chezmoi</b></a><br><sub>Manage your dotfiles across multiple diverse machines, securely.</sub></td>
-<td align="right"><b>22,688</b></td>
+<td align="right"><b>22,692</b></td>
 <td align="right">709</td>
 <td>Go</td>
 </tr>
@@ -68,35 +68,35 @@
 <td align="right">7</td>
 <td><img src="https://github.com/antonmedv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonmedv/fx"><b>antonmedv/fx</b></a><br><sub>Terminal JSON viewer &amp; processor</sub></td>
 <td align="right"><b>20,757</b></td>
-<td align="right">516</td>
+<td align="right">517</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/paperjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paperjs/paper.js"><b>paperjs/paper.js</b></a><br><sub>The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Ca…</sub></td>
-<td align="right"><b>15,277</b></td>
+<td align="right"><b>15,279</b></td>
 <td align="right">1,273</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/scala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scala/scala"><b>scala/scala</b></a><br><sub>Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scal…</sub></td>
-<td align="right"><b>14,508</b></td>
-<td align="right">3,099</td>
+<td align="right"><b>14,509</b></td>
+<td align="right">3,098</td>
 <td>Scala</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/FujiwaraChoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FujiwaraChoki/MoneyPrinter"><b>FujiwaraChoki/MoneyPrinter</b></a><br><sub>Automate Creation of YouTube Shorts using MoviePy.</sub></td>
-<td align="right"><b>14,359</b></td>
-<td align="right">1,852</td>
+<td align="right"><b>14,363</b></td>
+<td align="right">1,853</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/chartist-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chartist-js/chartist"><b>chartist-js/chartist</b></a><br><sub>Simple responsive charts</sub></td>
-<td align="right"><b>13,471</b></td>
-<td align="right">2,467</td>
+<td align="right"><b>13,472</b></td>
+<td align="right">2,469</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -108,22 +108,22 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/CyberTimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberTimon/RapidRAW"><b>CyberTimon/RapidRAW</b></a><br><sub>A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.</sub></td>
-<td align="right"><b>11,703</b></td>
-<td align="right">744</td>
-<td>Rust</td>
+<td><img src="https://github.com/jonathanmuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathanmuller/NoModem"><b>jonathanmuller/NoModem</b></a><br><sub>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…</sub></td>
+<td align="right"><b>11,885</b></td>
+<td align="right">1,618</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/jonathanmuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathanmuller/NoModem"><b>jonathanmuller/NoModem</b></a><br><sub>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…</sub></td>
-<td align="right"><b>11,681</b></td>
-<td align="right">1,572</td>
-<td>C</td>
+<td><img src="https://github.com/CyberTimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberTimon/RapidRAW"><b>CyberTimon/RapidRAW</b></a><br><sub>A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.</sub></td>
+<td align="right"><b>11,717</b></td>
+<td align="right">749</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/SonarSource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SonarSource/sonarqube"><b>SonarSource/sonarqube</b></a><br><sub>Continuous Inspection</sub></td>
-<td align="right"><b>11,288</b></td>
+<td align="right"><b>11,290</b></td>
 <td align="right">2,259</td>
 <td>Java</td>
 </tr>
@@ -736,9 +736,9 @@
 | TypeScript | 13 | ██████▌ | 94k | #8 <a href="https://github.com/paperjs/paper.js">paperjs/paper.js</a> |
 | C++ | 11 | █████▌ | 106k | #2 <a href="https://github.com/WerWolv/ImHex">WerWolv/ImHex</a> |
 | JavaScript | 9 | ████▌ | 65k | #12 <a href="https://github.com/jwagner/smartcrop.js">jwagner/smartcrop.js</a> |
-| Rust | 8 | ████ | 57k | #13 <a href="https://github.com/CyberTimon/RapidRAW">CyberTimon/RapidRAW</a> |
+| Rust | 8 | ████ | 57k | #14 <a href="https://github.com/CyberTimon/RapidRAW">CyberTimon/RapidRAW</a> |
 | Go | 5 | ██▌ | 56k | #5 <a href="https://github.com/twpayne/chezmoi">twpayne/chezmoi</a> |
-| C | 5 | ██▌ | 32k | #14 <a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a> |
+| C | 5 | ██▌ | 32k | #13 <a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a> |
 | No language detected | 5 | ██▌ | 26k | #43 <a href="https://github.com/hobby-kube/guide">hobby-kube/guide</a> |
 | Shell | 4 | ██ | 68k | #3 <a href="https://github.com/romkatv/powerlevel10k">romkatv/powerlevel10k</a> |
 | Java | 4 | ██ | 26k | #15 <a href="https://github.com/SonarSource/sonarqube">SonarSource/sonarqube</a> |

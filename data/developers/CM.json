@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2414,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2412,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":115,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCsl9RA","login":"JOELNATHAN544","name":"Joel Nathan Wanko","url":"https://github.com/JOELNATHAN544","avatarUrl":"https://avatars.githubusercontent.com/u/180976964?s=80&v=4","followers":1410,"publicRepos":50,"location":"Cameroon, Bangangté","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDQ6VXNlcjYyMjY5Njkz","login":"ln-dev7","name":"LN","url":"https://github.com/ln-dev7","avatarUrl":"https://avatars.githubusercontent.com/u/62269693?s=80&v=4","followers":1274,"publicRepos":280,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCJKTkg","login":"Donaldmbajouen","name":"Donald Mbajouen Njemi","url":"https://github.com/Donaldmbajouen","avatarUrl":"https://avatars.githubusercontent.com/u/143823762?s=80&v=4","followers":5,"publicRepos":44,"location":"Yaounde. Cameroun","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjYwMTc4MjMy","login":"Jocelin-La-Roch","name":"jocelin fowe","url":"https://github.com/Jocelin-La-Roch","avatarUrl":"https://avatars.githubusercontent.com/u/60178232?s=80&v=4","followers":5,"publicRepos":44,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "46e5d88987a3afe6",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "ab9d9d57f14991ef",
+"updatedAt": "2026-12-26T22:50:41.110Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T22:50:41.110Z"
 }

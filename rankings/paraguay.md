@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"><b>PavelDoGreat/WebGL-Fluid-Simulation</b></a><br><sub>Play with fluids in your browser (works even on mobile)</sub></td>
-<td align="right"><b>17,082</b></td>
-<td align="right">1,951</td>
+<td align="right"><b>17,088</b></td>
+<td align="right">1,952</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast"><b>Karlheinzniebuhr/LiquidityMapperFast</b></a><br><sub>Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpet…</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">97</td>
+<td align="right"><b>201</b></td>
+<td align="right">98</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 108 of 113 in round 1.
+- **Location discovery:** term 111 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

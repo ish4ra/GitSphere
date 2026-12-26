@@ -5,7 +5,7 @@
 "country": {"code":"HN","name":"Honduras","slug":"honduras"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1557,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":111,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1547,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":111,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ3MDQyMzI0","login":"Siumauricio","name":"Mauricio Siu","url":"https://github.com/Siumauricio","avatarUrl":"https://avatars.githubusercontent.com/u/47042324?s=80&v=4","followers":634,"publicRepos":95,"location":"Honduras, San Pedro Sula","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDQ6VXNlcjM4NjA1NzM=","login":"dansiegel","name":"Dan Siegel","url":"https://github.com/dansiegel","avatarUrl":"https://avatars.githubusercontent.com/u/3860573?s=80&v=4","followers":514,"publicRepos":110,"location":"Roatan, Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -290,7 +290,7 @@
   {"rank":281,"id":"MDQ6VXNlcjExODI0MTcy","login":"Ariasover","name":"Cristopher Arias","url":"https://github.com/Ariasover","avatarUrl":"https://avatars.githubusercontent.com/u/11824172?s=80&v=4","followers":9,"publicRepos":4,"location":"Tegucigalpa,Honduras","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":282,"id":"MDQ6VXNlcjI4NjEyODg5","login":"christiandsanchez","name":"Christian Sánchez","url":"https://github.com/christiandsanchez","avatarUrl":"https://avatars.githubusercontent.com/u/28612889?s=80&v=4","followers":9,"publicRepos":4,"location":"San Pedro Sula","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":283,"id":"U_kgDOBY9ViQ","login":"michael-sanchez-uvi","name":"Michael Sanchez","url":"https://github.com/michael-sanchez-uvi","avatarUrl":"https://avatars.githubusercontent.com/u/93279625?s=80&v=4","followers":9,"publicRepos":4,"location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
-  {"rank":284,"id":"U_kgDOCkF3Rw","login":"MalloyTheDev","name":"Brendan Malloy","url":"https://github.com/MalloyTheDev","avatarUrl":"https://avatars.githubusercontent.com/u/172062535?s=80&v=4","followers":9,"publicRepos":null,"location":"Virgina","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
+  {"rank":284,"id":"U_kgDOCkF3Rw","login":"MalloyTheDev","name":"Brendan Malloy","url":"https://github.com/MalloyTheDev","avatarUrl":"https://avatars.githubusercontent.com/u/172062535?s=80&v=4","followers":9,"location":"Virgina","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":285,"id":"MDQ6VXNlcjIxNjI4NjM=","login":"mmelara","name":"Marcelo Melara","url":"https://github.com/mmelara","avatarUrl":"https://avatars.githubusercontent.com/u/2162863?s=80&v=4","followers":9,"publicRepos":0,"location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":286,"id":"MDQ6VXNlcjEyMTMwNjAw","login":"sullymancia","name":"Sully Mancia","url":"https://github.com/sullymancia","avatarUrl":"https://avatars.githubusercontent.com/u/12130600?s=80&v=4","followers":9,"publicRepos":0,"location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":287,"id":"MDQ6VXNlcjIwNjAxOTgx","login":"Oscarluiis","name":"Oscar Sánchez","url":"https://github.com/Oscarluiis","avatarUrl":"https://avatars.githubusercontent.com/u/20601981?s=80&v=4","followers":8,"publicRepos":79,"location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBtoDNg","login":"KatieChiu","name":"Katie Chiu","url":"https://github.com/KatieChiu","avatarUrl":"https://avatars.githubusercontent.com/u/114950966?s=80&v=4","followers":1,"publicRepos":25,"location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"U_kgDOBv9fAg","login":"laurelcerrato","name":"Laurel Xiomara Cerrato Ramírez","url":"https://github.com/laurelcerrato","avatarUrl":"https://avatars.githubusercontent.com/u/117399298?s=80&v=4","followers":1,"publicRepos":25,"location":"Honduras","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "8ff7bc740207fe24",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "6c109aaf959463e3",
+"updatedAt": "2026-12-26T22:50:41.110Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T22:50:41.110Z"
 }

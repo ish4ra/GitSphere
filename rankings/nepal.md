@@ -598,31 +598,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/GaneshKhadka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GaneshKhadka/Employee-management-system-in-laravel"><b>GaneshKhadka/Employee-management-system-in-laravel</b></a><br><sub>Employee management system.This is a project based on laravel framework.You can fork it and can download or clone it.</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">92</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/chamanbravo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chamanbravo/upstat"><b>chamanbravo/upstat</b></a><br><sub>🟢 a simple open-source, self-hosted status monitoring tool</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/smaranchand.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smaranchand/bucky"><b>smaranchand/bucky</b></a><br><sub>Bucky (An automatic S3 bucket discovery tool)</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">28</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">11</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>

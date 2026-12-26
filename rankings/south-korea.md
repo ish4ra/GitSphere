@@ -25,120 +25,120 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/oh-my-openagent"><b>code-yeongyu/oh-my-openagent</b></a><br><sub>OmO: Just type &quot;mass ulw&quot; keyword with your prompt. Now you are the master of graph engineering.</sub></td>
-<td align="right"><b>71,643</b></td>
-<td align="right">5,859</td>
+<td align="right"><b>71,657</b></td>
+<td align="right">5,856</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mingrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mingrammer/diagrams"><b>mingrammer/diagrams</b></a><br><sub>:art: Diagram as Code for prototyping cloud system architectures</sub></td>
-<td align="right"><b>42,868</b></td>
+<td align="right"><b>42,870</b></td>
 <td align="right">2,737</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/oh-my-claudecode"><b>Yeachan-Heo/oh-my-claudecode</b></a><br><sub>Teams-first Multi-agent orchestration for Claude Code</sub></td>
-<td align="right"><b>41,435</b></td>
+<td align="right"><b>41,439</b></td>
 <td align="right">3,686</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/KnifeLemon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnifeLemon/Filee"><b>KnifeLemon/Filee</b></a><br><sub>Free, open-source file converter. Convert 300+ formats offline by drag &amp; drop — images, PDF, Word, Excel, PowerPoint, H…</sub></td>
-<td align="right"><b>39,460</b></td>
-<td align="right">2,235</td>
+<td align="right"><b>39,734</b></td>
+<td align="right">2,249</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/oh-my-codex"><b>Yeachan-Heo/oh-my-codex</b></a><br><sub>OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.</sub></td>
-<td align="right"><b>33,990</b></td>
+<td align="right"><b>33,987</b></td>
 <td align="right">2,542</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/yunjey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunjey/pytorch-tutorial"><b>yunjey/pytorch-tutorial</b></a><br><sub>PyTorch Tutorial for Deep Learning Researchers</sub></td>
-<td align="right"><b>32,528</b></td>
-<td align="right">8,174</td>
+<td align="right"><b>32,527</b></td>
+<td align="right">8,172</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/opendataloader-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opendataloader-project/opendataloader-pdf"><b>opendataloader-project/opendataloader-pdf</b></a><br><sub>PDF Parser for AI-ready data. Open-source.</sub></td>
-<td align="right"><b>30,802</b></td>
-<td align="right">2,944</td>
+<td align="right"><b>30,804</b></td>
+<td align="right">2,947</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/posquit0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/posquit0/Awesome-CV"><b>posquit0/Awesome-CV</b></a><br><sub>:page&#95;facing&#95;up: Awesome CV is LaTeX template for your outstanding job application</sub></td>
-<td align="right"><b>29,149</b></td>
-<td align="right">5,276</td>
+<td align="right"><b>29,150</b></td>
+<td align="right">5,277</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jundot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jundot/omlx"><b>jundot/omlx</b></a><br><sub>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</sub></td>
-<td align="right"><b>26,313</b></td>
-<td align="right">2,540</td>
+<td align="right"><b>26,356</b></td>
+<td align="right">2,543</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/terryum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terryum/awesome-deep-learning-papers"><b>terryum/awesome-deep-learning-papers</b></a><br><sub>The most cited deep learning papers</sub></td>
 <td align="right"><b>26,201</b></td>
-<td align="right">4,381</td>
+<td align="right">4,380</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/BitterSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitterSecurity/Decepticon"><b>BitterSecurity/Decepticon</b></a><br><sub>Autonomous Hacking Agent for Red Team</sub></td>
-<td align="right"><b>23,976</b></td>
-<td align="right">4,083</td>
+<td align="right"><b>24,370</b></td>
+<td align="right">4,171</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/lidge-jun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lidge-jun/opencodex"><b>lidge-jun/opencodex</b></a><br><sub>Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Co…</sub></td>
-<td align="right"><b>19,216</b></td>
-<td align="right">1,584</td>
+<td align="right"><b>19,219</b></td>
+<td align="right">1,587</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/nhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhn/tui.editor"><b>nhn/tui.editor</b></a> <sub>archived</sub><br><sub>🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart &amp; UML Extensible.</sub></td>
-<td align="right"><b>17,969</b></td>
+<td align="right"><b>17,968</b></td>
 <td align="right">1,847</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/gyoogle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gyoogle/tech-interview-for-developer"><b>gyoogle/tech-interview-for-developer</b></a><br><sub>👶🏻 신입 개발자 전공 지식 &amp; 기술 면접 백과사전 📖</sub></td>
-<td align="right"><b>17,727</b></td>
+<td align="right"><b>17,726</b></td>
 <td align="right">3,729</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/public-api-lists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/public-api-lists/public-api-lists"><b>public-api-lists/public-api-lists</b></a><br><sub>A curated list of free public APIs — searchable, community-maintained, with a free JSON API.</sub></td>
-<td align="right"><b>16,672</b></td>
-<td align="right">2,233</td>
+<td align="right"><b>16,680</b></td>
+<td align="right">2,243</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/jujumilk3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jujumilk3/leaked-system-prompts"><b>jujumilk3/leaked-system-prompts</b></a><br><sub>Collection of leaked system prompts</sub></td>
-<td align="right"><b>15,055</b></td>
-<td align="right">2,099</td>
+<td align="right"><b>15,054</b></td>
+<td align="right">2,098</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/nlp-tutorial"><b>graykode/nlp-tutorial</b></a><br><sub>Natural Language Processing Tutorial for Deep Learning Researchers</sub></td>
-<td align="right"><b>14,935</b></td>
-<td align="right">3,909</td>
+<td align="right"><b>14,934</b></td>
+<td align="right">3,908</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -151,21 +151,21 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/0xk1h0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xk1h0/ChatGPT_DAN"><b>0xk1h0/ChatGPT&#95;DAN</b></a><br><sub>ChatGPT DAN, Jailbreaks prompt</sub></td>
-<td align="right"><b>13,708</b></td>
-<td align="right">1,414</td>
+<td align="right"><b>13,712</b></td>
+<td align="right">1,416</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/abus-aikorea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abus-aikorea/voice-pro"><b>abus-aikorea/voice-pro</b></a><br><sub>Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 &amp; F5-TTS…</sub></td>
 <td align="right"><b>13,575</b></td>
-<td align="right">1,929</td>
+<td align="right">1,928</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/gurugio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurugio/lowlevelprogramming-university"><b>gurugio/lowlevelprogramming-university</b></a> <sub>archived</sub><br><sub>How to be low-level programmer</sub></td>
-<td align="right"><b>12,762</b></td>
+<td align="right"><b>12,763</b></td>
 <td align="right">888</td>
 <td>—</td>
 </tr>
@@ -180,28 +180,28 @@
 <td align="right">23</td>
 <td><img src="https://github.com/summernote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/summernote/summernote"><b>summernote/summernote</b></a><br><sub>Super Simple WYSIWYG Editor</sub></td>
 <td align="right"><b>11,833</b></td>
-<td align="right">2,245</td>
+<td align="right">2,246</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/toss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toss/es-toolkit"><b>toss/es-toolkit</b></a><br><sub>A modern JavaScript utility library that&#39;s 2-3 times faster and up to 97% smaller, a major upgrade to lodash.</sub></td>
 <td align="right"><b>11,421</b></td>
-<td align="right">671</td>
+<td align="right">672</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/hoya012.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoya012/deep_learning_object_detection"><b>hoya012/deep&#95;learning&#95;object&#95;detection</b></a><br><sub>A paper list of object detection using deep learning.</sub></td>
-<td align="right"><b>11,373</b></td>
+<td align="right"><b>11,374</b></td>
 <td align="right">2,725</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jojoldu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoldu/junior-recruit-scheduler"><b>jojoldu/junior-recruit-scheduler</b></a><br><sub>주니어 개발자 채용 정보</sub></td>
-<td align="right"><b>11,242</b></td>
-<td align="right">1,585</td>
+<td align="right"><b>11,240</b></td>
+<td align="right">1,584</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 29 | ████████ | 262k | #2 <a href="https://github.com/mingrammer/diagrams">mingrammer/diagrams</a> |
+| Python | 29 | ████████ | 263k | #2 <a href="https://github.com/mingrammer/diagrams">mingrammer/diagrams</a> |
 | TypeScript | 17 | ████▊ | 259k | #1 <a href="https://github.com/code-yeongyu/oh-my-openagent">code-yeongyu/oh-my-openagent</a> |
 | No language detected | 16 | ████▍ | 114k | #15 <a href="https://github.com/public-api-lists/public-api-lists">public-api-lists/public-api-lists</a> |
 | JavaScript | 9 | ██▌ | 77k | #18 <a href="https://github.com/davidshimjs/qrcodejs">davidshimjs/qrcodejs</a> |
@@ -745,7 +745,7 @@
 | Shell | 2 | ▌ | 11k | #31 <a href="https://github.com/Dhghomon/easy_rust">Dhghomon/easy&#95;rust</a> |
 | C++ | 2 | ▌ | 11k | #35 <a href="https://github.com/ipkn/crow">ipkn/crow</a> |
 | Kotlin | 2 | ▌ | 6.3k | #95 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
-| C# | 1 | ▎ | 39k | #4 <a href="https://github.com/KnifeLemon/Filee">KnifeLemon/Filee</a> |
+| C# | 1 | ▎ | 40k | #4 <a href="https://github.com/KnifeLemon/Filee">KnifeLemon/Filee</a> |
 | SCSS | 1 | ▎ | 6.0k | #47 <a href="https://github.com/black7375/Firefox-UI-Fix">black7375/Firefox-UI-Fix</a> |
 | Handlebars | 1 | ▎ | 5.6k | #49 <a href="https://github.com/yeun/open-color">yeun/open-color</a> |
 | Ruby | 1 | ▎ | 5.2k | #53 <a href="https://github.com/hahwul/WebHackersWeapons">hahwul/WebHackersWeapons</a> |

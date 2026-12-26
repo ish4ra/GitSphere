@@ -130,23 +130,23 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Rorychhattish"><img src="https://avatars.githubusercontent.com/u/189593596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rorychhattish"><b>Chhatish kumar Sah</b></a><br><sub>&#64;Rorychhattish</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">21</td>
 <td><sub>Janakpur, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
-<td align="right"><b>839</b></td>
-<td align="right">131</td>
-<td><sub>Kathmandu, Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/ritesh-chauhan0x1"><img src="https://avatars.githubusercontent.com/u/155845254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritesh-chauhan0x1"><b>Ritesh Chauhan</b></a><br><sub>&#64;ritesh-chauhan0x1</sub></td>
 <td align="right"><b>839</b></td>
 <td align="right">99</td>
 <td><sub>Birgunj , Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
+<td align="right"><b>836</b></td>
+<td align="right">131</td>
+<td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/twlite"><img src="https://avatars.githubusercontent.com/u/46562212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twlite"><b>Twilight</b></a><br><sub>&#64;twlite</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">494</td>
 <td><sub>Bhaktapur, Nepal</sub></td>
 </tr>
@@ -1679,7 +1679,7 @@
 | Chitwan | 5 | ▏ | #107 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
 | Dharan | 5 | ▏ | #269 <a href="https://github.com/achyutkneupane">&#64;achyutkneupane</a> |
 | Banepa | 4 | ▏ | #362 <a href="https://github.com/divyaswormakai">&#64;divyaswormakai</a> |
-| Birgunj | 3 | ▏ | #18 <a href="https://github.com/ritesh-chauhan0x1">&#64;ritesh-chauhan0x1</a> |
+| Birgunj | 3 | ▏ | #17 <a href="https://github.com/ritesh-chauhan0x1">&#64;ritesh-chauhan0x1</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,403 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

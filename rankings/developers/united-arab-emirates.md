@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Viktotovich"><img src="https://avatars.githubusercontent.com/u/148013724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Viktotovich"><b>Vladimir Laskin</b></a><br><sub>&#64;Viktotovich</sub></td>
-<td align="right"><b>1,272</b></td>
+<td align="right"><b>1,270</b></td>
 <td align="right">77</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/yerdaulet-damir"><img src="https://avatars.githubusercontent.com/u/81626048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yerdaulet-damir"><b>Yerdaulet D</b></a><br><sub>&#64;yerdaulet-damir</sub></td>
-<td align="right"><b>1,081</b></td>
+<td align="right"><b>1,080</b></td>
 <td align="right">29</td>
 <td><sub>United Arab Emirates</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/0x4m4"><img src="https://avatars.githubusercontent.com/u/127080303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4m4"><b>Muhammad Osama</b></a><br><sub>&#64;0x4m4</sub></td>
-<td align="right"><b>1,013</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">14</td>
 <td><sub>United Arab Emirates</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/IamDevDan"><img src="https://avatars.githubusercontent.com/u/135226561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IamDevDan"><b>Rush Dev</b></a><br><sub>&#64;IamDevDan</sub></td>
-<td align="right"><b>999</b></td>
+<td align="right"><b>998</b></td>
 <td align="right">104</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ombharatiya"><img src="https://avatars.githubusercontent.com/u/25508581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ombharatiya"><b>OM</b></a><br><sub>&#64;ombharatiya</sub></td>
-<td align="right"><b>853</b></td>
+<td align="right"><b>855</b></td>
 <td align="right">64</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -159,27 +159,27 @@
 <td align="right">20</td>
 <td><a href="https://github.com/graninas"><img src="https://avatars.githubusercontent.com/u/828659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/graninas"><b>Alexander Granin</b></a><br><sub>&#64;graninas</sub></td>
 <td align="right"><b>819</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>UAE, Dubai</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/fathikhalil"><img src="https://avatars.githubusercontent.com/u/34607458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathikhalil"><b>fathiKhalil</b></a><br><sub>&#64;fathikhalil</sub></td>
-<td align="right"><b>791</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">10</td>
 <td><sub>Dubai / UAE</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/khaled-bellal"><img src="https://avatars.githubusercontent.com/u/109519791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaled-bellal"><b>khaled&#95;bellal</b></a><br><sub>&#64;khaled-bellal</sub></td>
-<td align="right"><b>787</b></td>
+<td align="right"><b>788</b></td>
 <td align="right">110</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/lazherbtr"><img src="https://avatars.githubusercontent.com/u/108631379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazherbtr"><b>LazherBtr</b></a><br><sub>&#64;lazherbtr</sub></td>
-<td align="right"><b>775</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">79</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anefzaoui"><b>Ahmed Nefzaoui</b></a><br><sub>&#64;anefzaoui</sub></td>
-<td align="right"><b>678</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">133</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 1,987 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus"><b>maxwellito/vivus</b></a><br><sub>JavaScript library to make drawing animation on SVG</sub></td>
 <td align="right"><b>15,511</b></td>
-<td align="right">1,131</td>
+<td align="right">1,130</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/akabiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akabiru/faker-bot"><b>akabiru/faker-bot</b></a> <sub>archived</sub><br><sub>A tool to make it easier to pick the right Faker methods to generate the fake data you need. 🔍</sub></td>
 <td align="right"><b>199</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td>Ruby</td>
 </tr>
 <tr>

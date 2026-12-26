@@ -123,11 +123,11 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 4 | 🇭🇰 [Hong Kong](./hong-kong.md) | 🟢 100 | 1.3M | <sub>Anduin2017/HowToCook · ★ 105k</sub> |
 | 5 | 🇯🇵 [Japan](./japan.md) | 🟢 100 | 1.2M | <sub>TapXWorld/ChinaTextbook · ★ 86k</sub> |
 | 6 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 100 | 981k | <sub>code-yeongyu/oh-my-openagent · ★ 72k</sub> |
-| 7 | 🇹🇼 [Taiwan](./taiwan.md) | 🟢 100 | 892k | <sub>vinta/awesome-python · ★ 342k</sub> |
+| 7 | 🇹🇼 [Taiwan](./taiwan.md) | 🟢 100 | 893k | <sub>vinta/awesome-python · ★ 343k</sub> |
 | 8 | 🇮🇱 [Israel](./israel.md) | 🟢 100 | 824k | <sub>goldbergyoni/nodebestpractices · ★ 106k</sub> |
 | 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 685k | <sub>f/prompts.chat · ★ 182k</sub> |
-| 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 504k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 172k</sub> |
-| 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 395k | <sub>shanraisshan/claude-code-best-pract… · ★ 76k</sub> |
+| 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 505k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 173k</sub> |
+| 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 425k | <sub>shanraisshan/claude-code-best-pract… · ★ 76k</sub> |
 | 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 287k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
 | 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 264k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 200k | <sub>elysiajs/elysia · ★ 20k</sub> |
@@ -184,7 +184,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 7 | 🇵🇱 [Poland](./poland.md) | 🟢 100 | 1.1M | <sub>trimstray/the-book-of-secret-knowle… · ★ 269k</sub> |
 | 8 | 🇮🇹 [Italy](./italy.md) | 🟢 100 | 938k | <sub>FiloSottile/mkcert · ★ 60k</sub> |
 | 9 | 🇨🇭 [Switzerland](./switzerland.md) | 🟢 100 | 847k | <sub>docling-project/docling · ★ 72k</sub> |
-| 10 | 🇫🇮 [Finland](./finland.md) | 🟢 100 | 692k | <sub>iluwatar/java-design-patterns · ★ 95k</sub> |
+| 10 | 🇫🇮 [Finland](./finland.md) | 🟢 100 | 693k | <sub>iluwatar/java-design-patterns · ★ 95k</sub> |
 | 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 689k | <sub>earendil-works/pi · ★ 130k</sub> |
 | 12 | 🇳🇴 [Norway](./norway.md) | 🟢 100 | 608k | <sub>sherlock-project/sherlock · ★ 124k</sub> |
 | 13 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 100 | 601k | <sub>serhii-londar/open-source-mac-os-ap… · ★ 53k</sub> |
@@ -198,11 +198,11 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
 | 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 252k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 228k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
-| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 218k | <sub>Niko1221/Strata · ★ 69k</sub> |
+| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 218k | <sub>Niko1221/Strata · ★ 70k</sub> |
 | 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 216k | <sub>the-shop/mitnc · ★ 25k</sub> |
 | 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 185k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
-| 28 | 🇲🇹 [Malta](./malta.md) | 🟢 100 | 170k | <sub>ripienaar/free-for-dev · ★ 146k</sub> |
+| 28 | 🇲🇹 [Malta](./malta.md) | 🟢 100 | 170k | <sub>ripienaar/free-for-dev · ★ 147k</sub> |
 | 29 | 🇷🇸 [Serbia](./serbia.md) | 🟢 100 | 166k | <sub>milanm/DevOps-Roadmap · ★ 21k</sub> |
 | 30 | 🇮🇸 [Iceland](./iceland.md) | 🟢 100 | 163k | <sub>asgeirtj/system&#95;prompts&#95;leaks · ★ 75k</sub> |
 | 31 | 🇧🇾 [Belarus](./belarus.md) | 🟢 100 | 135k | <sub>boykopovar/AnyPS5 · ★ 64k</sub> |

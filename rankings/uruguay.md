@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 986</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/diegomura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegomura/react-pdf"><b>diegomura/react-pdf</b></a><br><sub>📄 Create PDF files using React</sub></td>
-<td align="right"><b>16,875</b></td>
-<td align="right">1,379</td>
+<td align="right"><b>16,876</b></td>
+<td align="right">1,381</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/matiaszanolli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiaszanolli/sega-vr-disasm"><b>matiaszanolli/sega-vr-disasm</b></a><br><sub>Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress)</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>Assembly</td>
 </tr>
 <tr>

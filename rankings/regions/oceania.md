@@ -23,16 +23,16 @@
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a> | <b>84,702</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 🥈 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a> | <b>53,666</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 🥉 | <img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a> | <b>44,449</b> | Shell | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 4 | <img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a> | <b>39,068</b> | TypeScript | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
-| 5 | <img src="https://github.com/webadderallorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webadderallorg/Recordly"><b>webadderallorg/Recordly</b></a> | <b>38,898</b> | TypeScript | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 6 | <img src="https://github.com/wailsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wailsapp/wails"><b>wailsapp/wails</b></a> | <b>37,439</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 7 | <img src="https://github.com/BVLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BVLC/caffe"><b>BVLC/caffe</b></a> | <b>34,536</b> | C++ | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 8 | <img src="https://github.com/atlassian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlassian/react-beautiful-dnd"><b>atlassian/react-beautiful-dnd</b></a> <sub>archived</sub> | <b>33,852</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 9 | <img src="https://github.com/lemomo-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemomo-ai/lemo-opuscar"><b>lemomo-ai/lemo-opuscar</b></a> | <b>33,328</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
-| 10 | <img src="https://github.com/authelia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/authelia/authelia"><b>authelia/authelia</b></a> | <b>30,011</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥇 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a> | <b>84,720</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥈 | <img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a> | <b>53,668</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 🥉 | <img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a> | <b>44,585</b> | Shell | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 4 | <img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a> | <b>39,073</b> | TypeScript | 🇳🇿 <a href="../new-zealand.md">New Zealand</a> |
+| 5 | <img src="https://github.com/webadderallorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webadderallorg/Recordly"><b>webadderallorg/Recordly</b></a> | <b>38,915</b> | TypeScript | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 6 | <img src="https://github.com/wailsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wailsapp/wails"><b>wailsapp/wails</b></a> | <b>37,447</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 7 | <img src="https://github.com/BVLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BVLC/caffe"><b>BVLC/caffe</b></a> | <b>34,535</b> | C++ | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 8 | <img src="https://github.com/atlassian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlassian/react-beautiful-dnd"><b>atlassian/react-beautiful-dnd</b></a> <sub>archived</sub> | <b>33,851</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 9 | <img src="https://github.com/lemomo-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemomo-ai/lemo-opuscar"><b>lemomo-ai/lemo-opuscar</b></a> | <b>33,594</b> | JavaScript | 🇦🇺 <a href="../australia.md">Australia</a> |
+| 10 | <img src="https://github.com/authelia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/authelia/authelia"><b>authelia/authelia</b></a> | <b>30,019</b> | Go | 🇦🇺 <a href="../australia.md">Australia</a> |
 
 ### 👥 Top developers in Oceania
 
@@ -40,7 +40,7 @@
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/76661?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ageron"><b>Aurélien Geron</b></a> <sub>&#64;ageron</sub> | <b>18,114</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5948934?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a> <sub>&#64;nicknochnack</sub> | <b>13,149</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,136</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,137</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/179065?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/haileys"><b>Hailey Somerville</b></a> <sub>&#64;haileys</sub> | <b>9,483</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/1101211?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a> <sub>&#64;brendangregg</sub> | <b>9,040</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/2911921?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong"><b>ChenYilong</b></a> <sub>&#64;ChenYilong</sub> | <b>8,560</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |

@@ -40,13 +40,13 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">470</td>
+<td align="right">474</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/ScorpioFento"><img src="https://avatars.githubusercontent.com/u/200630441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScorpioFento"><b>Pyae Sone Tun</b></a><br><sub>&#64;ScorpioFento</sub></td>
-<td align="right"><b>882</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">5</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,391 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 31 of 161 in round 1.
+- Organizations are excluded. 2,387 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 34 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

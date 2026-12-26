@@ -5,10 +5,10 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2029,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":85,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2029,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":88,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1196,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
-  {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":863,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
+  {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1198,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
+  {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":862,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":3,"id":"U_kgDOCgHYnQ","login":"DavFilsDev","name":"F. Miharisoa David Fils RATIANDRAIBE","url":"https://github.com/DavFilsDev","avatarUrl":"https://avatars.githubusercontent.com/u/167893149?s=80&v=4","followers":627,"publicRepos":107,"location":"Antananarivo Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":4,"id":"MDQ6VXNlcjE1ODc3MTA2","login":"tsirysndr","name":"Tsiry Sandratraina","url":"https://github.com/tsirysndr","avatarUrl":"https://avatars.githubusercontent.com/u/15877106?s=80&v=4","followers":615,"publicRepos":353,"location":"Antananarivo / Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":5,"id":"MDQ6VXNlcjYwODQ5MTMw","login":"mattnix4","name":"Nix Ra","url":"https://github.com/mattnix4","avatarUrl":"https://avatars.githubusercontent.com/u/60849130?s=80&v=4","followers":416,"publicRepos":117,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ4ODM1Mzcw","login":"Nariniaina","name":"Nariniaina RAMANANTSALAMA","url":"https://github.com/Nariniaina","avatarUrl":"https://avatars.githubusercontent.com/u/48835370?s=80&v=4","followers":4,"publicRepos":18,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQwNDUyNzU3","login":"OdilonDAlex","name":"Odilon D'Alex Nomenjanahary","url":"https://github.com/OdilonDAlex","avatarUrl":"https://avatars.githubusercontent.com/u/40452757?s=80&v=4","followers":4,"publicRepos":18,"location":"Toamasina","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "9ac079af9c85bc69",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "f802f562f02c46b9",
+"updatedAt": "2026-12-26T22:50:41.110Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T22:50:41.110Z"
 }

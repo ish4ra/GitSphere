@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1337,20 +1337,20 @@
 | 687 | [erkhembayar gantulga](https://github.com/erhmay) <sub>&#64;erhmay</sub> | **2** | 1 | <sub>ulaanbaatar/mongolia</sub> |
 | 688 | [KhanZanon.](https://github.com/khanzanon) <sub>&#64;khanzanon</sub> | **2** | 1 | <sub>anon- mongolia.</sub> |
 | 689 | [Munkhbat.E](https://github.com/Mattbillion) <sub>&#64;Mattbillion</sub> | **2** | 1 | <sub>Ulaanbaatar</sub> |
-| 690 | [Miga](https://github.com/migashde) <sub>&#64;migashde</sub> | **2** | 1 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 691 | [Munhsaihan](https://github.com/muugiik23) <sub>&#64;muugiik23</sub> | **2** | 1 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 692 | [tsendsuren](https://github.com/ninjatunabn) <sub>&#64;ninjatunabn</sub> | **2** | 1 | <sub>Mongolia</sub> |
-| 693 | [Tumenjargal](https://github.com/tumenjargal) <sub>&#64;tumenjargal</sub> | **2** | 1 | <sub>Mongolia</sub> |
-| 694 | [baigal](https://github.com/baigal) <sub>&#64;baigal</sub> | **2** | 0 | <sub>china inner mongolia</sub> |
-| 695 | [Bold-Erdene](https://github.com/Bold-Erdene) <sub>&#64;Bold-Erdene</sub> | **2** | 0 | <sub>Mongolia</sub> |
-| 696 | [byka](https://github.com/byka74) <sub>&#64;byka74</sub> | **2** | 0 | <sub>Ulaanbaatar</sub> |
-| 697 | [Munkhsaikhan](https://github.com/chmunkhsaikhan) <sub>&#64;chmunkhsaikhan</sub> | **2** | 0 | <sub>Mongolia</sub> |
-| 698 | [Дөлгөөн Мөнгөнсарнай](https://github.com/Disshook) <sub>&#64;Disshook</sub> | **2** | 0 | <sub>Ulaanbaatar</sub> |
-| 699 | [Duurenbayar D](https://github.com/duurenbayar) <sub>&#64;duurenbayar</sub> | **2** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 700 | [Erbold Namid](https://github.com/erboldna) <sub>&#64;erboldna</sub> | **2** | 0 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 701 | [gantulga](https://github.com/gantulga-mezorn) <sub>&#64;gantulga-mezorn</sub> | **2** | 0 | <sub>Mongolia</sub> |
-| 702 | [seku](https://github.com/imseku) <sub>&#64;imseku</sub> | **2** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 703 | [Margad Soyombo](https://github.com/margads) <sub>&#64;margads</sub> | **2** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 690 | [Munhsaihan](https://github.com/muugiik23) <sub>&#64;muugiik23</sub> | **2** | 1 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 691 | [tsendsuren](https://github.com/ninjatunabn) <sub>&#64;ninjatunabn</sub> | **2** | 1 | <sub>Mongolia</sub> |
+| 692 | [Tumenjargal](https://github.com/tumenjargal) <sub>&#64;tumenjargal</sub> | **2** | 1 | <sub>Mongolia</sub> |
+| 693 | [baigal](https://github.com/baigal) <sub>&#64;baigal</sub> | **2** | 0 | <sub>china inner mongolia</sub> |
+| 694 | [Bold-Erdene](https://github.com/Bold-Erdene) <sub>&#64;Bold-Erdene</sub> | **2** | 0 | <sub>Mongolia</sub> |
+| 695 | [byka](https://github.com/byka74) <sub>&#64;byka74</sub> | **2** | 0 | <sub>Ulaanbaatar</sub> |
+| 696 | [Munkhsaikhan](https://github.com/chmunkhsaikhan) <sub>&#64;chmunkhsaikhan</sub> | **2** | 0 | <sub>Mongolia</sub> |
+| 697 | [Дөлгөөн Мөнгөнсарнай](https://github.com/Disshook) <sub>&#64;Disshook</sub> | **2** | 0 | <sub>Ulaanbaatar</sub> |
+| 698 | [Duurenbayar D](https://github.com/duurenbayar) <sub>&#64;duurenbayar</sub> | **2** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 699 | [Erbold Namid](https://github.com/erboldna) <sub>&#64;erboldna</sub> | **2** | 0 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 700 | [gantulga](https://github.com/gantulga-mezorn) <sub>&#64;gantulga-mezorn</sub> | **2** | 0 | <sub>Mongolia</sub> |
+| 701 | [seku](https://github.com/imseku) <sub>&#64;imseku</sub> | **2** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 702 | [Margad Soyombo](https://github.com/margads) <sub>&#64;margads</sub> | **2** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 703 | [Miga](https://github.com/migashde) <sub>&#64;migashde</sub> | **2** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 704 | [NARAN](https://github.com/NarandrS) <sub>&#64;NarandrS</sub> | **2** | 0 | <sub>Ulaanbaatar</sub> |
 | 705 | [Gino](https://github.com/OtgonbaatarMendbayar) <sub>&#64;OtgonbaatarMendbayar</sub> | **2** | 0 | <sub>Mongolia</sub> |
 | 706 | [purevsuren900823](https://github.com/purevsuren900823) <sub>&#64;purevsuren900823</sub> | **2** | 0 | <sub>mongolia</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,821 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 102 of 152 in round 1.
+- Organizations are excluded. 1,816 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 105 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
