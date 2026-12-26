@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,515</b></td>
+<td align="right"><b>9,520</b></td>
 <td align="right">638</td>
 <td>Go</td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gokadzev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokadzev/Musify"><b>gokadzev/Musify</b></a><br><sub>Unlock the full potential of music: Stream effortlessly with one app!</sub></td>
-<td align="right"><b>4,616</b></td>
-<td align="right">460</td>
+<td align="right"><b>4,621</b></td>
+<td align="right">461</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/php-developer-roadmap"><b>thecodeholic/php-developer-roadmap</b></a><br><sub>This is PHP Developer Roadmap</sub></td>
-<td align="right"><b>3,638</b></td>
+<td align="right"><b>3,639</b></td>
 <td align="right">749</td>
 <td>—</td>
 </tr>

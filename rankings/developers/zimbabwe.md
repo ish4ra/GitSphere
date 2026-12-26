@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 986</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk</sub></td>
 <td align="right"><b>626</b></td>
-<td align="right">108</td>
+<td align="right">111</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/nelsonnzou-crypt"><img src="https://avatars.githubusercontent.com/u/259183177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonnzou-crypt"><b>Tapiwanashe Nelson Nzou</b></a><br><sub>&#64;nelsonnzou-crypt</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">43</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,182 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 56 of 66 in round 1.
+- Organizations are excluded. 2,173 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 59 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

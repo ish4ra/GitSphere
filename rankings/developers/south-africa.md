@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/mortolian"><img src="https://avatars.githubusercontent.com/u/12611057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortolian"><b>Gideon Schoonbee</b></a><br><sub>&#64;mortolian</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">25</td>
 <td><sub>Western Cape, South Africa</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ghost2468developer"><img src="https://avatars.githubusercontent.com/u/160495796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghost2468developer"><b>Kenneth Siyabonga Ncube</b></a><br><sub>&#64;ghost2468developer</sub></td>
-<td align="right"><b>686</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">64</td>
 <td><sub>Johannesburg, Gauteng, SA</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/morristech"><img src="https://avatars.githubusercontent.com/u/619183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morristech"><b>Wade</b></a><br><sub>&#64;morristech</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">15,270</td>
 <td><sub>Cape Town, ZA</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/rizonesoft"><img src="https://avatars.githubusercontent.com/u/8640728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizonesoft"><b>Derick Payne</b></a><br><sub>&#64;rizonesoft</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">36</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

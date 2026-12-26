@@ -962,24 +962,24 @@
 | 320 | [Binta SOW](https://github.com/BintaSOW1) <sub>&#64;BintaSOW1</sub> | **14** | 26 | <sub>Senegal</sub> |
 | 321 | [Samba Sene](https://github.com/sambaseness) <sub>&#64;sambaseness</sub> | **14** | 26 | <sub>Senegal, Dakar</sub> |
 | 322 | [Mouhamadou Tidiane Seck](https://github.com/moha528) <sub>&#64;moha528</sub> | **14** | 15 | <sub>Dakar, Senegal</sub> |
-| 323 | [Snar Sal — CEO of SENASAL](https://github.com/SENASAL) <sub>&#64;SENASAL</sub> | **14** | 8 | <sub>Senegal</sub> |
-| 324 | [Sidy Diop](https://github.com/Sidydiop2580) <sub>&#64;Sidydiop2580</sub> | **14** | 3 | <sub>Dakar</sub> |
-| 325 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **13** | 79 | <sub>Dakar, senegal</sub> |
-| 326 | [Baye Fily](https://github.com/baayfily) <sub>&#64;baayfily</sub> | **13** | 43 | <sub>Dakar, Sénégal</sub> |
-| 327 | [Ramata KA](https://github.com/kumbissk) <sub>&#64;kumbissk</sub> | **13** | 42 | <sub>Dakar, SN</sub> |
-| 328 | [Dame Gaye](https://github.com/dgthegeek) <sub>&#64;dgthegeek</sub> | **13** | 41 | <sub>Senegal</sub> |
-| 329 | [Sidy Mohamed SAIZONOU](https://github.com/sidymohamed12) <sub>&#64;sidymohamed12</sub> | **13** | 41 | <sub>Dakar, Sénégal</sub> |
-| 330 | [Mouhamadou Bamba DIOP](https://github.com/BambaSpoid) <sub>&#64;BambaSpoid</sub> | **13** | 32 | <sub>Dakar, Senegal</sub> |
-| 331 | [Abdoul](https://github.com/mbodj01) <sub>&#64;mbodj01</sub> | **13** | 32 | <sub>Dakar</sub> |
-| 332 | [Baye Mbaye Badiane](https://github.com/dessteyu) <sub>&#64;dessteyu</sub> | **13** | 28 | <sub>Dakar</sub> |
-| 333 | [maman nafy ndiaye](https://github.com/Mnafyndiaye) <sub>&#64;Mnafyndiaye</sub> | **13** | 27 | <sub>dakar</sub> |
-| 334 | [Bathily&#95;SeydinaAboubacarSadikh](https://github.com/Bouba6) <sub>&#64;Bouba6</sub> | **13** | 26 | <sub>Dakar-Senegal</sub> |
-| 335 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **13** | 23 | <sub>Sénégal</sub> |
-| 336 | [Alioune Badara](https://github.com/Badara-Senpai) <sub>&#64;Badara-Senpai</sub> | **13** | 22 | <sub>Dakar - Senegal</sub> |
-| 337 | [Joel Gaetan HASSAM OBAH](https://github.com/Hojgaetan) <sub>&#64;Hojgaetan</sub> | **13** | 16 | <sub>Dakar-Senegal</sub> |
-| 338 | [Ibrahima TALL](https://github.com/IbrahimaTall) <sub>&#64;IbrahimaTall</sub> | **13** | 14 | <sub>Dakar, Senegal</sub> |
-| 339 | [KPlus](https://github.com/kriimoohh) <sub>&#64;kriimoohh</sub> | **13** | 14 | <sub>Guédiawaye</sub> |
-| 340 | [Pape Birame Thiombane](https://github.com/biramth) <sub>&#64;biramth</sub> | **13** | 11 | <sub>Dakar, Sénégal</sub> |
+| 323 | [Sidy Diop](https://github.com/Sidydiop2580) <sub>&#64;Sidydiop2580</sub> | **14** | 3 | <sub>Dakar</sub> |
+| 324 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **13** | 79 | <sub>Dakar, senegal</sub> |
+| 325 | [Baye Fily](https://github.com/baayfily) <sub>&#64;baayfily</sub> | **13** | 43 | <sub>Dakar, Sénégal</sub> |
+| 326 | [Ramata KA](https://github.com/kumbissk) <sub>&#64;kumbissk</sub> | **13** | 42 | <sub>Dakar, SN</sub> |
+| 327 | [Dame Gaye](https://github.com/dgthegeek) <sub>&#64;dgthegeek</sub> | **13** | 41 | <sub>Senegal</sub> |
+| 328 | [Sidy Mohamed SAIZONOU](https://github.com/sidymohamed12) <sub>&#64;sidymohamed12</sub> | **13** | 41 | <sub>Dakar, Sénégal</sub> |
+| 329 | [Mouhamadou Bamba DIOP](https://github.com/BambaSpoid) <sub>&#64;BambaSpoid</sub> | **13** | 32 | <sub>Dakar, Senegal</sub> |
+| 330 | [Abdoul](https://github.com/mbodj01) <sub>&#64;mbodj01</sub> | **13** | 32 | <sub>Dakar</sub> |
+| 331 | [Baye Mbaye Badiane](https://github.com/dessteyu) <sub>&#64;dessteyu</sub> | **13** | 28 | <sub>Dakar</sub> |
+| 332 | [maman nafy ndiaye](https://github.com/Mnafyndiaye) <sub>&#64;Mnafyndiaye</sub> | **13** | 27 | <sub>dakar</sub> |
+| 333 | [Bathily&#95;SeydinaAboubacarSadikh](https://github.com/Bouba6) <sub>&#64;Bouba6</sub> | **13** | 26 | <sub>Dakar-Senegal</sub> |
+| 334 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **13** | 23 | <sub>Sénégal</sub> |
+| 335 | [Alioune Badara](https://github.com/Badara-Senpai) <sub>&#64;Badara-Senpai</sub> | **13** | 22 | <sub>Dakar - Senegal</sub> |
+| 336 | [Joel Gaetan HASSAM OBAH](https://github.com/Hojgaetan) <sub>&#64;Hojgaetan</sub> | **13** | 16 | <sub>Dakar-Senegal</sub> |
+| 337 | [Ibrahima TALL](https://github.com/IbrahimaTall) <sub>&#64;IbrahimaTall</sub> | **13** | 14 | <sub>Dakar, Senegal</sub> |
+| 338 | [KPlus](https://github.com/kriimoohh) <sub>&#64;kriimoohh</sub> | **13** | 14 | <sub>Guédiawaye</sub> |
+| 339 | [Pape Birame Thiombane](https://github.com/biramth) <sub>&#64;biramth</sub> | **13** | 11 | <sub>Dakar, Sénégal</sub> |
+| 340 | [Snar Sal — CEO of SENASAL](https://github.com/SENASAL) <sub>&#64;SENASAL</sub> | **13** | 8 | <sub>Senegal</sub> |
 | 341 | [s1m0n3rdx](https://github.com/boysimon10) <sub>&#64;boysimon10</sub> | **13** | 5 | <sub>Dakar, Sénégal</sub> |
 | 342 | [Haby Dico](https://github.com/haby2608dico) <sub>&#64;haby2608dico</sub> | **13** | 4 | <sub>Dakar/Sénégal</sub> |
 | 343 | [Iboumbeng](https://github.com/iboumbeng) <sub>&#64;iboumbeng</sub> | **13** | 2 | <sub>Dakar, Sénégal</sub> |
@@ -1673,7 +1673,7 @@
 | Dakar Sénégal | 10 | ▏ | #19 <a href="https://github.com/kasali">&#64;kasali</a> |
 | Dakar Senegal | 8 | ▏ | #88 <a href="https://github.com/pape-medoune">&#64;pape-medoune</a> |
 | Dakar - Sénégal | 7 | ▏ | #20 <a href="https://github.com/ngorseck">&#64;ngorseck</a> |
-| Dakar-Senegal | 7 | ▏ | #334 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
+| Dakar-Senegal | 7 | ▏ | #333 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
 | Dakar-Sénégal | 5 | ▏ | #203 <a href="https://github.com/NgallaJuke">&#64;NgallaJuke</a> |
 | Senegal Dakar | 4 | ▏ | #96 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |
 | Mbour | 4 | ▏ | #160 <a href="https://github.com/ndams55">&#64;ndams55</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,764 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,762 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 101 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

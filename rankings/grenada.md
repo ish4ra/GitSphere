@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBots"><b>rubenlagus/TelegramBots</b></a><br><sub>Java library to create bots using Telegram Bots API</sub></td>
-<td align="right"><b>5,579</b></td>
+<td align="right"><b>5,580</b></td>
 <td align="right">1,366</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
-<td align="right"><b>5,300</b></td>
+<td align="right"><b>5,302</b></td>
 <td align="right">1,166</td>
 <td>Jupyter Notebook</td>
 </tr>

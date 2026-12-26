@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;237k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
 
 </div>
 
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/zoechi"><img src="https://avatars.githubusercontent.com/u/405837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoechi"><b>Günter Zöchbauer</b></a><br><sub>&#64;zoechi</sub></td>
-<td align="right"><b>707</b></td>
+<td align="right"><b>708</b></td>
 <td align="right">70</td>
 <td><sub>Linz/Austria</sub></td>
 </tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
+<td align="right"><b>598</b></td>
+<td align="right">22</td>
+<td><sub>Vienna, Austria, Europe</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/enyo"><img src="https://avatars.githubusercontent.com/u/133277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enyo"><b>Mat Simon</b></a><br><sub>&#64;enyo</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">167</td>
 <td><sub>Vienna, Austria</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
-<td align="right"><b>596</b></td>
-<td align="right">22</td>
-<td><sub>Vienna, Austria, Europe</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">20</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/jrief"><img src="https://avatars.githubusercontent.com/u/1132472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrief"><b>Jacob Rief</b></a><br><sub>&#64;jrief</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">78</td>
 <td><sub>Innsbruck, Tirol, Austria</sub></td>
 </tr>
@@ -733,9 +733,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Christoph Reiter](https://github.com/lazka) <sub>&#64;lazka</sub> | **363** | 212 | <sub>Graz</sub> |
-| 102 | [Roman Khavronenko](https://github.com/hagen1778) <sub>&#64;hagen1778</sub> | **363** | 41 | <sub>Vienna</sub> |
-| 103 | [Stefan Natter](https://github.com/natterstefan) <sub>&#64;natterstefan</sub> | **362** | 184 | <sub>Austria</sub> |
-| 104 | [David Herberth](https://github.com/Dav1dde) <sub>&#64;Dav1dde</sub> | **362** | 99 | <sub>Vienna / ArchLinux / K8S</sub> |
+| 102 | [David Herberth](https://github.com/Dav1dde) <sub>&#64;Dav1dde</sub> | **363** | 99 | <sub>Vienna / ArchLinux / K8S</sub> |
+| 103 | [Roman Khavronenko](https://github.com/hagen1778) <sub>&#64;hagen1778</sub> | **363** | 41 | <sub>Vienna</sub> |
+| 104 | [Stefan Natter](https://github.com/natterstefan) <sub>&#64;natterstefan</sub> | **362** | 184 | <sub>Austria</sub> |
 | 105 | [Patrick Favre](https://github.com/patrickfav) <sub>&#64;patrickfav</sub> | **361** | 50 | <sub>Vienna</sub> |
 | 106 | [Tobias Nießen](https://github.com/tniessen) <sub>&#64;tniessen</sub> | **356** | 155 | <sub>Vienna, Austria</sub> |
 | 107 | [Classic298](https://github.com/Classic298) <sub>&#64;Classic298</sub> | **355** | 17 | <sub>Austria</sub> |
@@ -793,9 +793,9 @@
 | 159 | [Yi Zhe Ang](https://github.com/yizhe-ang) <sub>&#64;yizhe-ang</sub> | **263** | 48 | <sub>Vienna, Austria</sub> |
 | 160 | [Franz Josef Kaiser](https://github.com/franz-josef-kaiser) <sub>&#64;franz-josef-kaiser</sub> | **259** | 103 | <sub>Vienna</sub> |
 | 161 | [pi](https://github.com/PiMaker) <sub>&#64;PiMaker</sub> | **259** | 67 | <sub>Vienna, Austria</sub> |
-| 162 | [Alexander Schranz](https://github.com/alexander-schranz) <sub>&#64;alexander-schranz</sub> | **258** | 385 | <sub>Schwarzenberg (Vorarlberg), Aus…</sub> |
-| 163 | [Lorena Abad Crespo](https://github.com/loreabad6) <sub>&#64;loreabad6</sub> | **258** | 54 | <sub>Salzburg, Austria</sub> |
-| 164 | [Patrick Kranzlmueller](https://github.com/sehmaschine) <sub>&#64;sehmaschine</sub> | **258** | 24 | <sub>Vienna, Austria</sub> |
+| 162 | [Patrick Kranzlmueller](https://github.com/sehmaschine) <sub>&#64;sehmaschine</sub> | **259** | 24 | <sub>Vienna, Austria</sub> |
+| 163 | [Alexander Schranz](https://github.com/alexander-schranz) <sub>&#64;alexander-schranz</sub> | **258** | 385 | <sub>Schwarzenberg (Vorarlberg), Aus…</sub> |
+| 164 | [Lorena Abad Crespo](https://github.com/loreabad6) <sub>&#64;loreabad6</sub> | **258** | 54 | <sub>Salzburg, Austria</sub> |
 | 165 | [Priscila Oliveira](https://github.com/priscilawebdev) <sub>&#64;priscilawebdev</sub> | **256** | 6 | <sub>Vienna, Austria</sub> |
 | 166 | [Mehmet Akif Cifci](https://github.com/themanoftalent) <sub>&#64;themanoftalent</sub> | **255** | 54 | <sub>Wien</sub> |
 | 167 | [Miklós Koren](https://github.com/korenmiklos) <sub>&#64;korenmiklos</sub> | **251** | 151 | <sub>Vienna</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

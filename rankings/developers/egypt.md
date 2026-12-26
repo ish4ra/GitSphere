@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Galhoom22"><img src="https://avatars.githubusercontent.com/u/102315329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Galhoom22"><b>Abdelrahman Galhoom</b></a><br><sub>&#64;Galhoom22</sub></td>
-<td align="right"><b>731</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">10</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/usamaaelgendy"><img src="https://avatars.githubusercontent.com/u/48976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usamaaelgendy"><b>Usama Elgendy</b></a><br><sub>&#64;usamaaelgendy</sub></td>
-<td align="right"><b>668</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">117</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/revolover00"><img src="https://avatars.githubusercontent.com/u/263253198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revolover00"><b>patrick jane</b></a><br><sub>&#64;revolover00</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">13</td>
 <td><sub>Cairo</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/fadynabil10"><img src="https://avatars.githubusercontent.com/u/35051247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fadynabil10"><b>Fady Nabil</b></a><br><sub>&#64;fadynabil10</sub></td>
-<td align="right"><b>627</b></td>
+<td align="right"><b>626</b></td>
 <td align="right">113</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/Islam412"><img src="https://avatars.githubusercontent.com/u/125691487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam412"><b>Islam Hamdy</b></a><br><sub>&#64;Islam412</sub></td>
 <td align="right"><b>599</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/SamDozer"><img src="https://avatars.githubusercontent.com/u/77494584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamDozer"><b>Hossam</b></a><br><sub>&#64;SamDozer</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">28</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

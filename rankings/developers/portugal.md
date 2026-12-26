@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/jovbcorreia"><img src="https://avatars.githubusercontent.com/u/95988463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jovbcorreia"><b>João Vilas-Boas Coreia</b></a><br><sub>&#64;jovbcorreia</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>724</b></td>
 <td align="right">24</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/andrew--r"><img src="https://avatars.githubusercontent.com/u/2734841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrew--r"><b>Andrey Romanov</b></a><br><sub>&#64;andrew--r</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">60</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/Fytex"><img src="https://avatars.githubusercontent.com/u/25065248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fytex"><b>Fytex</b></a><br><sub>&#64;Fytex</sub></td>
-<td align="right"><b>677</b></td>
+<td align="right"><b>676</b></td>
 <td align="right">38</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ponces"><img src="https://avatars.githubusercontent.com/u/4687488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ponces"><b>Alberto Ponces</b></a><br><sub>&#64;ponces</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">24</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

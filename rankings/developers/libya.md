@@ -1013,7 +1013,7 @@
 | 371 | [Ali](https://github.com/killow84) <sub>&#64;killow84</sub> | **4** | 88 | <sub>Benghazi-Libya</sub> |
 | 372 | [mustafa jaber](https://github.com/bofamj) <sub>&#64;bofamj</sub> | **4** | 63 | <sub>Tripoli Libya</sub> |
 | 373 | [Marwan](https://github.com/Marwan1998) <sub>&#64;Marwan1998</sub> | **4** | 38 | <sub>Libya</sub> |
-| 374 | [Anas Eddanfor](https://github.com/AnasAdda) <sub>&#64;AnasAdda</sub> | **4** | 29 | <sub>Libya</sub> |
+| 374 | [Anas Eddanfor](https://github.com/AnasAdda) <sub>&#64;AnasAdda</sub> | **4** | 30 | <sub>Libya</sub> |
 | 375 | [Maede](https://github.com/isitmaede) <sub>&#64;isitmaede</sub> | **4** | 27 | <sub>libya</sub> |
 | 376 | [faragbuograra](https://github.com/faragbuograra) <sub>&#64;faragbuograra</sub> | **4** | 25 | <sub>Libya</sub> |
 | 377 | [trOyYey](https://github.com/trOyYey) <sub>&#64;trOyYey</sub> | **4** | 25 | <sub>Libya</sub> |
@@ -1250,8 +1250,8 @@
 | 600 | [Esmail Abumahlola](https://github.com/ESMAILMH) <sub>&#64;ESMAILMH</sub> | **1** | 16 | <sub>Tripoli, Libya</sub> |
 | 601 | [Maram Manita](https://github.com/maram-manita) <sub>&#64;maram-manita</sub> | **1** | 16 | <sub>Libya</sub> |
 | 602 | [Abdussalam Khasheba](https://github.com/Abdu5Hussein) <sub>&#64;Abdu5Hussein</sub> | **1** | 15 | <sub>Tripoli, Libya</sub> |
-| 603 | [Mohamed Ali Abohsan](https://github.com/DevMohamedAli) <sub>&#64;DevMohamedAli</sub> | **1** | 15 | <sub>Libya</sub> |
-| 604 | [Adel Alawami](https://github.com/Adel1Alawami) <sub>&#64;Adel1Alawami</sub> | **1** | 14 | <sub>Libya</sub> |
+| 603 | [Adel Alawami](https://github.com/Adel1Alawami) <sub>&#64;Adel1Alawami</sub> | **1** | 14 | <sub>Libya</sub> |
+| 604 | [Mohamed Ali Abohsan](https://github.com/DevMohamedAli) <sub>&#64;DevMohamedAli</sub> | **1** | 14 | <sub>Libya</sub> |
 | 605 | [Hamida Dribika](https://github.com/Hamidadribika) <sub>&#64;Hamidadribika</sub> | **1** | 14 | <sub>Libya</sub> |
 | 606 | [Taha Alhajni](https://github.com/Taha969) <sub>&#64;Taha969</sub> | **1** | 14 | <sub>Libya</sub> |
 | 607 | [Younis Muhammed](https://github.com/younisbosefi) <sub>&#64;younisbosefi</sub> | **1** | 14 | <sub>Tripoli, Libya</sub> |

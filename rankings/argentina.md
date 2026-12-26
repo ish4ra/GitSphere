@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/guarinogabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guarinogabriel/Mac-CLI"><b>guarinogabriel/Mac-CLI</b></a><br><sub> macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line…</sub></td>
-<td align="right"><b>9,143</b></td>
+<td align="right"><b>9,142</b></td>
 <td align="right">327</td>
 <td>Shell</td>
 </tr>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
-<td align="right"><b>6,645</b></td>
+<td align="right"><b>6,646</b></td>
 <td align="right">341</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/devlooped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlooped/moq"><b>devlooped/moq</b></a><br><sub>The most popular and friendly mocking framework for .NET</sub></td>
-<td align="right"><b>6,407</b></td>
+<td align="right"><b>6,406</b></td>
 <td align="right">827</td>
 <td>C#</td>
 </tr>
@@ -95,28 +95,28 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,889</b></td>
-<td align="right">532</td>
+<td align="right"><b>5,891</b></td>
+<td align="right">533</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/andmarti1424.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andmarti1424/sc-im"><b>andmarti1424/sc-im</b></a><br><sub>sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal</sub></td>
-<td align="right"><b>5,734</b></td>
+<td align="right"><b>5,735</b></td>
 <td align="right">236</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benjamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjamine/jsondiffpatch"><b>benjamine/jsondiffpatch</b></a><br><sub>Diff &amp; patch JavaScript objects</sub></td>
-<td align="right"><b>5,353</b></td>
-<td align="right">503</td>
+<td align="right"><b>5,354</b></td>
+<td align="right">504</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/w3af"><b>andresriancho/w3af</b></a><br><sub>w3af: web application attack and audit framework, the open source web vulnerability scanner.</sub></td>
-<td align="right"><b>4,917</b></td>
+<td align="right"><b>4,918</b></td>
 <td align="right">1,238</td>
 <td>Python</td>
 </tr>
@@ -739,7 +739,7 @@
 | TypeScript | 5 | █▋ | 10k | #13 <a href="https://github.com/benjamine/jsondiffpatch">benjamine/jsondiffpatch</a> |
 | Rust | 5 | █▋ | 6.1k | #27 <a href="https://github.com/seppo0010/rsedis">seppo0010/rsedis</a> |
 | C# | 4 | █▎ | 14k | #8 <a href="https://github.com/devlooped/moq">devlooped/moq</a> |
-| C | 3 | █ | 7.7k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
+| C | 3 | █ | 7.8k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
 | HTML | 3 | █ | 3.7k | #31 <a href="https://github.com/linuxmobile/hyprland-dots">linuxmobile/hyprland-dots</a> |
 | Java | 3 | █ | 3.3k | #36 <a href="https://github.com/jknack/handlebars.java">jknack/handlebars.java</a> |
 | C++ | 2 | ▋ | 43k | #1 <a href="https://github.com/aseprite/aseprite">aseprite/aseprite</a> |

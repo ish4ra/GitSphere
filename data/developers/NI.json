@@ -5,7 +5,7 @@
 "country": {"code":"NI","name":"Nicaragua","slug":"nicaragua"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":2,"candidates":1482,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":2,"candidates":1478,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBlXdYA","login":"CrisLottz","name":"Cris Lottz","url":"https://github.com/CrisLottz","avatarUrl":"https://avatars.githubusercontent.com/u/106290528?s=80&v=4","followers":2044,"publicRepos":18,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDQ6VXNlcjE4MTUzMw==","login":"paulomcnally","name":"Paulo McNally","url":"https://github.com/paulomcnally","avatarUrl":"https://avatars.githubusercontent.com/u/181533?s=80&v=4","followers":211,"publicRepos":377,"location":"Mangua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE3OTMzNjg4","login":"jessi6692","name":"Jessica Ruiz","url":"https://github.com/jessi6692","avatarUrl":"https://avatars.githubusercontent.com/u/17933688?s=80&v=4","followers":2,"publicRepos":4,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjM1Njc5OTQw","login":"Ricvr98","name":"Richard Valverde","url":"https://github.com/Ricvr98","avatarUrl":"https://avatars.githubusercontent.com/u/35679940?s=80&v=4","followers":2,"publicRepos":4,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "e7ce9bf4ca29a79e",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "26fca911d137445b",
+"updatedAt": "2026-12-26T23:29:26.807Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-26T23:29:26.807Z"
 }

@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
-<td align="right"><b>6,954</b></td>
-<td align="right">1,228</td>
+<td align="right"><b>6,955</b></td>
+<td align="right">1,229</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,869</b></td>
-<td align="right">357</td>
+<td align="right"><b>5,871</b></td>
+<td align="right">358</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,706</b></td>
-<td align="right">759</td>
+<td align="right"><b>4,712</b></td>
+<td align="right">761</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/tinyauthapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinyauthapp/tinyauth"><b>tinyauthapp/tinyauth</b></a><br><sub>The tiniest OpenID Certified™ authorization and authentication server you have ever seen.</sub></td>
-<td align="right"><b>8,637</b></td>
+<td align="right"><b>8,639</b></td>
 <td align="right">311</td>
 <td>Go</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/S1ckB0y1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet"><b>S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet</b></a><br><sub>A cheat sheet that contains common enumeration and attack methods for Windows Active Directory.</sub></td>
-<td align="right"><b>6,835</b></td>
+<td align="right"><b>6,833</b></td>
 <td align="right">1,332</td>
 <td>—</td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-react"><b>Chalarangelo/30-seconds-of-react</b></a> <sub>archived</sub><br><sub>Short React code snippets for all your development needs</sub></td>
-<td align="right"><b>5,057</b></td>
+<td align="right"><b>5,056</b></td>
 <td align="right">472</td>
 <td>JavaScript</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/sgoudelis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgoudelis/ground-station"><b>sgoudelis/ground-station</b></a><br><sub>Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control,…</sub></td>
-<td align="right"><b>4,936</b></td>
+<td align="right"><b>4,938</b></td>
 <td align="right">859</td>
 <td>JavaScript</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,629</b></td>
+<td align="right"><b>3,634</b></td>
 <td align="right">328</td>
 <td>JavaScript</td>
 </tr>

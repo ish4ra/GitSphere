@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/moudey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudey/Shell"><b>moudey/Shell</b></a><br><sub>Powerful context menu manager for Windows File Explorer</sub></td>
-<td align="right"><b>7,063</b></td>
+<td align="right"><b>7,069</b></td>
 <td align="right">285</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadIbrahiim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadIbrahiim/Website-downloader"><b>AhmadIbrahiim/Website-downloader</b></a><br><sub>💡 Download the complete source code of any website (including all assets). &#91; Javascripts, Stylesheets, Images &#93; using…</sub></td>
-<td align="right"><b>6,725</b></td>
-<td align="right">1,489</td>
+<td align="right"><b>6,727</b></td>
+<td align="right">1,488</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/M-Abozaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M-Abozaid/esp32-c3-adblock"><b>M-Abozaid/esp32-c3-adblock</b></a><br><sub>Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searche…</sub></td>
-<td align="right"><b>3,842</b></td>
+<td align="right"><b>3,861</b></td>
 <td align="right">454</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/llm-awq"><b>mit-han-lab/llm-awq</b></a><br><sub>&#91;MLSys 2024 Best Paper Award&#93; AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration</sub></td>
-<td align="right"><b>3,690</b></td>
+<td align="right"><b>3,691</b></td>
 <td align="right">329</td>
 <td>Python</td>
 </tr>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/efficientvit"><b>mit-han-lab/efficientvit</b></a><br><sub>Efficient vision foundation models for high-resolution generation and perception.</sub></td>
 <td align="right"><b>3,381</b></td>
-<td align="right">260</td>
+<td align="right">261</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/bevfusion"><b>mit-han-lab/bevfusion</b></a> <sub>archived</sub><br><sub>&#91;ICRA&#39;23&#93; BEVFusion: Multi-Task Multi-Sensor Fusion with Unified Bird&#39;s-Eye View Representation</sub></td>
-<td align="right"><b>3,234</b></td>
+<td align="right"><b>3,235</b></td>
 <td align="right">626</td>
 <td>Python</td>
 </tr>

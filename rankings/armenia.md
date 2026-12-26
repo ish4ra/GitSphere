@@ -40,13 +40,13 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/USearch"><b>unum-cloud/USearch</b></a><br><sub>One proximity graph for vector search, sparse products &amp; attention across RAM, VRAM &amp; NVMe, over dense vectors, sequenc…</sub></td>
 <td align="right"><b>4,436</b></td>
-<td align="right">398</td>
+<td align="right">399</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-status-pages"><b>ivbeg/awesome-status-pages</b></a><br><sub>Awesome list of status page open source software, services and public status pages of major internet companies</sub></td>
-<td align="right"><b>3,867</b></td>
+<td align="right"><b>3,868</b></td>
 <td align="right">321</td>
 <td>—</td>
 </tr>

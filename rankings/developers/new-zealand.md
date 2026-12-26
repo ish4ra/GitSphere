@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/oieduardorabelo"><img src="https://avatars.githubusercontent.com/u/829902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oieduardorabelo"><b>Eduardo Rabelo</b></a><br><sub>&#64;oieduardorabelo</sub></td>
 <td align="right"><b>685</b></td>
-<td align="right">193</td>
+<td align="right">194</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanbr"><b>Fanboynz</b></a><br><sub>&#64;ryanbr</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">43</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/meshcollider"><img src="https://avatars.githubusercontent.com/u/3211283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meshcollider"><b>Samuel Dobson</b></a><br><sub>&#64;meshcollider</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">24</td>
 <td><sub>Aotearoa &#124; New Zealand</sub></td>
 </tr>
@@ -798,8 +798,8 @@
 | 164 | [iforce2d](https://github.com/iforce2d) <sub>&#64;iforce2d</sub> | **175** | 24 | <sub>New Zealand</sub> |
 | 165 | [Nick Young](https://github.com/neon-ninja) <sub>&#64;neon-ninja</sub> | **172** | 109 | <sub>Auckland, NZ</sub> |
 | 166 | [Yuan Fu](https://github.com/MrFuFuFu) <sub>&#64;MrFuFuFu</sub> | **172** | 35 | <sub>New Zealand</sub> |
-| 167 | [Matt](https://github.com/mtongnz) <sub>&#64;mtongnz</sub> | **171** | 18 | <sub>Auckland, New Zealand</sub> |
-| 168 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **169** | 32 | <sub>Auckland, New Zealand</sub> |
+| 167 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **172** | 32 | <sub>Auckland, New Zealand</sub> |
+| 168 | [Matt](https://github.com/mtongnz) <sub>&#64;mtongnz</sub> | **171** | 18 | <sub>Auckland, New Zealand</sub> |
 | 169 | [Greg Hewgill](https://github.com/ghewgill) <sub>&#64;ghewgill</sub> | **168** | 84 | <sub>Ōtautahi, Aotearoa</sub> |
 | 170 | [Christopher Crouzet](https://github.com/christophercrouzet) <sub>&#64;christophercrouzet</sub> | **168** | 19 | <sub>Wellington, New Zealand</sub> |
 | 171 | [Andrew Munro](https://github.com/amdrew) <sub>&#64;amdrew</sub> | **167** | 25 | <sub>New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,332 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

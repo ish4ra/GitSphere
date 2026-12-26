@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/cinic"><img src="https://avatars.githubusercontent.com/u/67061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cinic"><b>Alexandr Andreev</b></a><br><sub>&#64;cinic</sub></td>
-<td align="right"><b>634</b></td>
+<td align="right"><b>643</b></td>
 <td align="right">64</td>
 <td><sub>Russia, Saint-Petersburg</sub></td>
 </tr>
@@ -395,31 +395,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/FilimonovAlexey"><img src="https://avatars.githubusercontent.com/u/102375152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FilimonovAlexey"><b>Filimonov Alexey</b></a><br><sub>&#64;FilimonovAlexey</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">48</td>
-<td><sub>Russia, Novosibirsk</sub></td>
+<td><a href="https://github.com/cs2-dma"><img src="https://avatars.githubusercontent.com/u/330042266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cs2-dma"><b>CS2 DMA</b></a><br><sub>&#64;cs2-dma</sub></td>
+<td align="right"><b>618</b></td>
+<td align="right">1</td>
+<td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/FilimonovAlexey"><img src="https://avatars.githubusercontent.com/u/102375152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FilimonovAlexey"><b>Filimonov Alexey</b></a><br><sub>&#64;FilimonovAlexey</sub></td>
+<td align="right"><b>616</b></td>
+<td align="right">47</td>
+<td><sub>Russia, Novosibirsk</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/AlexGladkov"><img src="https://avatars.githubusercontent.com/u/17588191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGladkov"><b>Alex</b></a><br><sub>&#64;AlexGladkov</sub></td>
 <td align="right"><b>613</b></td>
 <td align="right">88</td>
 <td><sub>Russia</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Kurganov1993"><img src="https://avatars.githubusercontent.com/u/148395751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kurganov1993"><b>Kurganov Andrew</b></a><br><sub>&#64;Kurganov1993</sub></td>
-<td align="right"><b>613</b></td>
+<td align="right"><b>612</b></td>
 <td align="right">9</td>
 <td><sub>Russia, Moscow</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/cs2-dma"><img src="https://avatars.githubusercontent.com/u/330042266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cs2-dma"><b>CS2 DMA</b></a><br><sub>&#64;cs2-dma</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">1</td>
-<td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/Domaman202"><img src="https://avatars.githubusercontent.com/u/51743763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Domaman202"><b>DomamaN202</b></a><br><sub>&#64;Domaman202</sub></td>
-<td align="right"><b>582</b></td>
+<td align="right"><b>581</b></td>
 <td align="right">103</td>
 <td><sub>Russia, Donetsk</sub></td>
 </tr>
@@ -466,14 +466,14 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Kamil665"><img src="https://avatars.githubusercontent.com/u/212176676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kamil665"><b>Kamil665</b></a><br><sub>&#64;Kamil665</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>572</b></td>
 <td align="right">41</td>
 <td><sub>Krasnodar</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Kerminator1973"><img src="https://avatars.githubusercontent.com/u/32524563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kerminator1973"><b>Maksim Rozhkov</b></a><br><sub>&#64;Kerminator1973</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">18</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/aleksanderlamkov"><img src="https://avatars.githubusercontent.com/u/69209610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksanderlamkov"><b>Aleksander Lamkov</b></a><br><sub>&#64;aleksanderlamkov</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>553</b></td>
 <td align="right">54</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahenzon"><b>Suren Khorenyan</b></a><br><sub>&#64;mahenzon</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/adw0rd"><img src="https://avatars.githubusercontent.com/u/546889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adw0rd"><b>Mikhail Andreev</b></a><br><sub>&#64;adw0rd</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">78</td>
 <td><sub>Russian, Saint-Petersburg</sub></td>
 </tr>
@@ -847,10 +847,10 @@
 | 213 | [Grachev Mikhail](https://github.com/mgrachev) <sub>&#64;mgrachev</sub> | **242** | 20 | <sub>Moscow</sub> |
 | 214 | [Ilya Ilyinykh](https://github.com/IlyasYOY) <sub>&#64;IlyasYOY</sub> | **241** | 90 | <sub>Russia, Saint Petersburg.</sub> |
 | 215 | [Серёжа](https://github.com/tsergeytovarov) <sub>&#64;tsergeytovarov</sub> | **241** | 84 | <sub>Russia, Moscow</sub> |
-| 216 | [Ruslan Salimov](https://github.com/Salimov-dev) <sub>&#64;Salimov-dev</sub> | **241** | 43 | <sub>Saint Petersburg</sub> |
-| 217 | [Sergey Yeriomin](https://github.com/yeriomin) <sub>&#64;yeriomin</sub> | **241** | 33 | <sub>Saint-Petersburg, Russia</sub> |
-| 218 | [Alexander Kosarev](https://github.com/alex-kosarev) <sub>&#64;alex-kosarev</sub> | **241** | 31 | <sub>Kurgan, Russian Federation</sub> |
-| 219 | [Alexey Kopytov](https://github.com/akopytov) <sub>&#64;akopytov</sub> | **240** | 44 | <sub>Moscow, Russia</sub> |
+| 216 | [Alexey Kopytov](https://github.com/akopytov) <sub>&#64;akopytov</sub> | **241** | 44 | <sub>Moscow, Russia</sub> |
+| 217 | [Ruslan Salimov](https://github.com/Salimov-dev) <sub>&#64;Salimov-dev</sub> | **241** | 43 | <sub>Saint Petersburg</sub> |
+| 218 | [Sergey Yeriomin](https://github.com/yeriomin) <sub>&#64;yeriomin</sub> | **241** | 33 | <sub>Saint-Petersburg, Russia</sub> |
+| 219 | [Alexander Kosarev](https://github.com/alex-kosarev) <sub>&#64;alex-kosarev</sub> | **241** | 31 | <sub>Kurgan, Russian Federation</sub> |
 | 220 | [Artem Kuznetsov](https://github.com/arkuznetsov) <sub>&#64;arkuznetsov</sub> | **238** | 91 | <sub>Moscow</sub> |
 | 221 | [Andrey](https://github.com/MisterZtr) <sub>&#64;MisterZtr</sub> | **238** | 28 | <sub>Russia</sub> |
 | 222 | [Media Explorer](https://github.com/mediaexplorer74) <sub>&#64;mediaexplorer74</sub> | **237** | 311 | <sub>Moscow, Russia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,901</b></td>
-<td align="right">555</td>
+<td align="right"><b>8,907</b></td>
+<td align="right">554</td>
 <td>Batchfile</td>
 </tr>
 <tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/canvas-ui"><b>DavidHDev/canvas-ui</b></a><br><sub>A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.</sub></td>
-<td align="right"><b>6,113</b></td>
+<td align="right"><b>6,129</b></td>
 <td align="right">309</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/alin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alin23/Lunar"><b>alin23/Lunar</b></a><br><sub>Intelligent adaptive brightness for your external monitors</sub></td>
-<td align="right"><b>5,748</b></td>
+<td align="right"><b>5,749</b></td>
 <td align="right">151</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/soketi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soketi/soketi"><b>soketi/soketi</b></a><br><sub>Next-gen, Pusher-compatible, open-source WebSockets server. Simple, fast, and resilient. 📣</sub></td>
-<td align="right"><b>5,637</b></td>
+<td align="right"><b>5,638</b></td>
 <td align="right">362</td>
 <td>TypeScript</td>
 </tr>
@@ -124,28 +124,28 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/dramatiq"><b>Bogdanp/dramatiq</b></a><br><sub>A fast and reliable background task processing library for Python 3.</sub></td>
 <td align="right"><b>5,347</b></td>
-<td align="right">392</td>
+<td align="right">391</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/vue-bits"><b>DavidHDev/vue-bits</b></a><br><sub>An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable…</sub></td>
-<td align="right"><b>4,746</b></td>
+<td align="right"><b>4,747</b></td>
 <td align="right">190</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/percollate"><b>danburzo/percollate</b></a><br><sub>A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs.</sub></td>
-<td align="right"><b>4,706</b></td>
+<td align="right"><b>4,705</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
-<td align="right"><b>4,501</b></td>
-<td align="right">1,127</td>
+<td align="right"><b>4,500</b></td>
+<td align="right">1,132</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>4,186</b></td>
+<td align="right"><b>4,196</b></td>
 <td align="right">396</td>
 <td>—</td>
 </tr>
@@ -180,13 +180,13 @@
 <td align="right">23</td>
 <td><img src="https://github.com/axnsan12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axnsan12/drf-yasg"><b>axnsan12/drf-yasg</b></a><br><sub>Automated generation of real Swagger/OpenAPI 2.0 schemas from Django REST Framework code.</sub></td>
 <td align="right"><b>3,545</b></td>
-<td align="right">441</td>
+<td align="right">442</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,293</b></td>
+<td align="right"><b>3,294</b></td>
 <td align="right">349</td>
 <td>JavaScript</td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
 <td align="right"><b>3,276</b></td>
-<td align="right">141</td>
+<td align="right">146</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"HR","name":"Croatia","slug":"croatia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":10,"candidates":2103,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":145,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":10,"candidates":2093,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":145,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI0ODk4NTU5","login":"adrianhajdin","name":"Adrian Hajdin - JS Mastery","url":"https://github.com/adrianhajdin","avatarUrl":"https://avatars.githubusercontent.com/u/24898559?s=80&v=4","followers":37590,"publicRepos":172,"location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDQ6VXNlcjIzMjQ4NzI2","login":"AntonioErdeljac","name":"Antonio Erdeljac","url":"https://github.com/AntonioErdeljac","avatarUrl":"https://avatars.githubusercontent.com/u/23248726?s=80&v=4","followers":9104,"publicRepos":117,"location":"Zagreb, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -18,7 +18,7 @@
   {"rank":9,"id":"MDQ6VXNlcjE0MzA2MDM=","login":"Swader","name":"Bruno Škvorc","url":"https://github.com/Swader","avatarUrl":"https://avatars.githubusercontent.com/u/1430603?s=80&v=4","followers":780,"publicRepos":329,"location":"Zagreb, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":10,"id":"MDQ6VXNlcjYwNDM1NDA=","login":"ivandoric","name":"Ivan Dorić","url":"https://github.com/ivandoric","avatarUrl":"https://avatars.githubusercontent.com/u/6043540?s=80&v=4","followers":768,"publicRepos":44,"location":"Osijek, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":11,"id":"MDQ6VXNlcjM1OTM3NDgz","login":"ivan-sincek","name":"Ivan Šincek","url":"https://github.com/ivan-sincek","avatarUrl":"https://avatars.githubusercontent.com/u/35937483?s=80&v=4","followers":680,"publicRepos":51,"location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
-  {"rank":12,"id":"MDQ6VXNlcjkwMDMwMg==","login":"stsrki","name":"Mladen Macanović","url":"https://github.com/stsrki","avatarUrl":"https://avatars.githubusercontent.com/u/900302?s=80&v=4","followers":615,"publicRepos":48,"location":"Split, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
+  {"rank":12,"id":"MDQ6VXNlcjkwMDMwMg==","login":"stsrki","name":"Mladen Macanović","url":"https://github.com/stsrki","avatarUrl":"https://avatars.githubusercontent.com/u/900302?s=80&v=4","followers":615,"publicRepos":48,"location":"Split, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":13,"id":"MDQ6VXNlcjY4NTc1","login":"kost","name":"kost","url":"https://github.com/kost","avatarUrl":"https://avatars.githubusercontent.com/u/68575?s=80&v=4","followers":582,"publicRepos":254,"location":"Zagreb, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":14,"id":"MDQ6VXNlcjQ3MTI3OA==","login":"silvenon","name":"Matija Marohnić","url":"https://github.com/silvenon","avatarUrl":"https://avatars.githubusercontent.com/u/471278?s=80&v=4","followers":417,"publicRepos":106,"location":"Zagreb, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":15,"id":"MDQ6VXNlcjE3MjE1ODA4","login":"filbabic","name":"Filip Babic","url":"https://github.com/filbabic","avatarUrl":"https://avatars.githubusercontent.com/u/17215808?s=80&v=4","followers":414,"publicRepos":32,"location":"Osijek, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE4MDQ2Njc=","login":"fzilic","name":"Franjo Žilić","url":"https://github.com/fzilic","avatarUrl":"https://avatars.githubusercontent.com/u/1804667?s=80&v=4","followers":10,"publicRepos":15,"location":"Zagreb, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQwNTgxOTc4","login":"imikodanic","name":"miki","url":"https://github.com/imikodanic","avatarUrl":"https://avatars.githubusercontent.com/u/40581978?s=80&v=4","followers":10,"publicRepos":15,"location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "cbf05c8a5a42e260",
-"updatedAt": "2026-12-26T22:50:41.110Z",
+"contentHash": "72b023dadb35f8bb",
+"updatedAt": "2026-12-26T23:29:26.807Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:50:41.110Z"
+"generatedAt": "2026-12-26T23:29:26.807Z"
 }

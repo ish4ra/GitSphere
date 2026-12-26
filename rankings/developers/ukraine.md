@@ -320,13 +320,13 @@
 <td align="right">43</td>
 <td><a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Latand"><b>Kostiantyn Kriuchkov</b></a><br><sub>&#64;Latand</sub></td>
 <td align="right"><b>735</b></td>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/javadev"><img src="https://avatars.githubusercontent.com/u/348496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javadev"><b>Valentyn Kolesnikov</b></a><br><sub>&#64;javadev</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>702</b></td>
 <td align="right">12</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/serhiy-storchaka"><img src="https://avatars.githubusercontent.com/u/3659035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhiy-storchaka"><b>Serhiy Storchaka</b></a><br><sub>&#64;serhiy-storchaka</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">25</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -906,9 +906,9 @@
 | 264 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **164** | 5 | <sub>ukraine</sub> |
 | 265 | [MarcaDian](https://github.com/MarcaDian) <sub>&#64;MarcaDian</sub> | **164** | 3 | <sub>Ukraine</sub> |
 | 266 | [Dan Antoshchenko](https://github.com/TropComplique) <sub>&#64;TropComplique</sub> | **163** | 35 | <sub>Kyiv, Ukraine</sub> |
-| 267 | [Kate Dorosh](https://github.com/KateDorosh) <sub>&#64;KateDorosh</sub> | **163** | 10 | <sub>Ukraine</sub> |
-| 268 | [Vladyslav Dalechyn](https://github.com/dalechyn) <sub>&#64;dalechyn</sub> | **162** | 103 | <sub>Kyiv, Ukraine</sub> |
-| 269 | [Danylo](https://github.com/werman) <sub>&#64;werman</sub> | **162** | 30 | <sub>Ukraine</sub> |
+| 267 | [Danylo](https://github.com/werman) <sub>&#64;werman</sub> | **163** | 30 | <sub>Ukraine</sub> |
+| 268 | [Kate Dorosh](https://github.com/KateDorosh) <sub>&#64;KateDorosh</sub> | **163** | 10 | <sub>Ukraine</sub> |
+| 269 | [Vladyslav Dalechyn](https://github.com/dalechyn) <sub>&#64;dalechyn</sub> | **162** | 103 | <sub>Kyiv, Ukraine</sub> |
 | 270 | [Bogdan0184](https://github.com/superstarlancer) <sub>&#64;superstarlancer</sub> | **162** | 22 | <sub>Ukraine</sub> |
 | 271 | [Andrii Hazin](https://github.com/ndrhzn) <sub>&#64;ndrhzn</sub> | **160** | 27 | <sub>Kyiv</sub> |
 | 272 | [Vladyslav Spirin](https://github.com/vladspirin) <sub>&#64;vladspirin</sub> | **160** | 6 | <sub>Chernivtsi, Ukraine</sub> |
@@ -1296,11 +1296,11 @@
 | 646 | [Drive4ik](https://github.com/Drive4ik) <sub>&#64;Drive4ik</sub> | **75** | 3 | <sub>Ukraine</sub> |
 | 647 | [Tokio](https://github.com/Inna-Mykytiuk) <sub>&#64;Inna-Mykytiuk</sub> | **74** | 120 | <sub>Ukraine</sub> |
 | 648 | [NightStrang6r](https://github.com/NightStrang6r) <sub>&#64;NightStrang6r</sub> | **74** | 43 | <sub>Ukraine</sub> |
-| 649 | [XNODE](https://github.com/Xnode-sh) <sub>&#64;Xnode-sh</sub> | **74** | 16 | <sub>Ukraine</sub> |
-| 650 | [Oleksandr Pupena](https://github.com/pupenasan) <sub>&#64;pupenasan</sub> | **73** | 53 | <sub>Kyiv, Ukraine</sub> |
-| 651 | [Roman Kalnytskyi](https://github.com/imdrasil) <sub>&#64;imdrasil</sub> | **73** | 50 | <sub>Kyiv</sub> |
-| 652 | [Jeka](https://github.com/jeka911) <sub>&#64;jeka911</sub> | **73** | 44 | <sub>Ukraine</sub> |
-| 653 | [Croff](https://github.com/croffasia) <sub>&#64;croffasia</sub> | **73** | 25 | <sub>Ukraine, Kyiv</sub> |
+| 649 | [Croff](https://github.com/croffasia) <sub>&#64;croffasia</sub> | **74** | 25 | <sub>Ukraine, Kyiv</sub> |
+| 650 | [XNODE](https://github.com/Xnode-sh) <sub>&#64;Xnode-sh</sub> | **74** | 16 | <sub>Ukraine</sub> |
+| 651 | [Oleksandr Pupena](https://github.com/pupenasan) <sub>&#64;pupenasan</sub> | **73** | 53 | <sub>Kyiv, Ukraine</sub> |
+| 652 | [Roman Kalnytskyi](https://github.com/imdrasil) <sub>&#64;imdrasil</sub> | **73** | 50 | <sub>Kyiv</sub> |
+| 653 | [Jeka](https://github.com/jeka911) <sub>&#64;jeka911</sub> | **73** | 44 | <sub>Ukraine</sub> |
 | 654 | [Taras](https://github.com/Northfear) <sub>&#64;Northfear</sub> | **73** | 25 | <sub>Ukraine</sub> |
 | 655 | [Alexandr Irza](https://github.com/irzyxa) <sub>&#64;irzyxa</sub> | **73** | 9 | <sub>Ukraine</sub> |
 | 656 | [Volodymyr Sydorskyi](https://github.com/VSydorskyy) <sub>&#64;VSydorskyy</sub> | **73** | 0 | <sub>Kyiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

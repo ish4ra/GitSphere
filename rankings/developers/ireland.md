@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/KevinMulhern"><img src="https://avatars.githubusercontent.com/u/7963776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinMulhern"><b>Kevin</b></a><br><sub>&#64;KevinMulhern</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">56</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/ElectNewt"><img src="https://avatars.githubusercontent.com/u/1971861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElectNewt"><b>Ivan Abad</b></a><br><sub>&#64;ElectNewt</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>523</b></td>
 <td align="right">50</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/abdelazeem201"><img src="https://avatars.githubusercontent.com/u/58098260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelazeem201"><b>Ahmed Abdelazeem</b></a><br><sub>&#64;abdelazeem201</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">109</td>
 <td><sub>Dublin, Ireland.</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

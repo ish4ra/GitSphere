@@ -221,23 +221,23 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/powerhdeleon"><img src="https://avatars.githubusercontent.com/u/1091493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/powerhdeleon"><b>Héctor de León</b></a><br><sub>&#64;powerhdeleon</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>733</b></td>
 <td align="right">22</td>
 <td><sub>México</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
+<td align="right"><b>724</b></td>
+<td align="right">171</td>
+<td><sub>Mexico City</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/lavrton"><img src="https://avatars.githubusercontent.com/u/1443320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavrton"><b>Anton Lavrenov</b></a><br><sub>&#64;lavrton</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">40</td>
 <td><sub>Cancun, Mexico</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
-<td align="right"><b>718</b></td>
-<td align="right">171</td>
-<td><sub>Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Mata13"><img src="https://avatars.githubusercontent.com/u/36939966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mata13"><b>Space Marc 🪐</b></a><br><sub>&#64;Mata13</sub></td>
-<td align="right"><b>642</b></td>
+<td align="right"><b>643</b></td>
 <td align="right">27</td>
 <td><sub>Mexico City, Mexico</sub></td>
 </tr>
@@ -333,14 +333,14 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/ranon-rat"><img src="https://avatars.githubusercontent.com/u/66473662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ranon-rat"><b>ranon rat</b></a><br><sub>&#64;ranon-rat</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">116</td>
 <td><sub>Mexico/Cdmx</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/hectormenendez"><img src="https://avatars.githubusercontent.com/u/154102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectormenendez"><b>Hector Menendez</b></a><br><sub>&#64;hectormenendez</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">8</td>
 <td><sub>Merida, Mexico</sub></td>
 </tr>
@@ -1680,7 +1680,7 @@
 | Mérida | 6 | ▎ | #126 <a href="https://github.com/jerolan">&#64;jerolan</a> |
 | Querétaro | 6 | ▎ | #128 <a href="https://github.com/alexcamachogz">&#64;alexcamachogz</a> |
 | San Luis Potosí | 6 | ▎ | #324 <a href="https://github.com/ninhoProgrammer">&#64;ninhoProgrammer</a> |
-| Cancun | 5 | ▏ | #30 <a href="https://github.com/lavrton">&#64;lavrton</a> |
+| Cancun | 5 | ▏ | #31 <a href="https://github.com/lavrton">&#64;lavrton</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

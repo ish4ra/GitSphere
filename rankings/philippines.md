@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet"><b>audreyfeldroy/favicon-cheat-sheet</b></a><br><sub>Obsessive cheat sheet to favicon sizes/types.</sub></td>
-<td align="right"><b>9,909</b></td>
+<td align="right"><b>9,908</b></td>
 <td align="right">395</td>
 <td>—</td>
 </tr>
@@ -40,14 +40,14 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-datatables"><b>yajra/laravel-datatables</b></a><br><sub>jQuery DataTables API for Laravel</sub></td>
 <td align="right"><b>4,862</b></td>
-<td align="right">844</td>
+<td align="right">843</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage"><b>audreyfeldroy/cookiecutter-pypackage</b></a><br><sub>Cookiecutter template for a Python package.</sub></td>
 <td align="right"><b>4,604</b></td>
-<td align="right">1,779</td>
+<td align="right">1,778</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,591</b></td>
-<td align="right">110</td>
+<td align="right"><b>3,594</b></td>
+<td align="right">111</td>
 <td>Rust</td>
 </tr>
 <tr>

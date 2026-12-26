@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pqoqubbw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pqoqubbw/icons"><b>pqoqubbw/icons</b></a><br><sub>beautifully crafted animated icons</sub></td>
-<td align="right"><b>8,449</b></td>
+<td align="right"><b>8,453</b></td>
 <td align="right">301</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/milanvarady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanvarady/Applite"><b>milanvarady/Applite</b></a><br><sub>A native macOS app store for software that isn&#39;t on the App Store, backed by Homebrew Cask</sub></td>
-<td align="right"><b>7,209</b></td>
+<td align="right"><b>7,210</b></td>
 <td align="right">190</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/nogon"><b>asciimoo/nogon</b></a><br><sub>Your own search engine</sub></td>
-<td align="right"><b>6,470</b></td>
+<td align="right"><b>6,473</b></td>
 <td align="right">298</td>
 <td>Go</td>
 </tr>
@@ -68,21 +68,21 @@
 <td align="right">7</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/Messenger"><b>relatedcode/Messenger</b></a><br><sub>Messenger</sub></td>
 <td align="right"><b>4,762</b></td>
-<td align="right">1,096</td>
+<td align="right">1,095</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,818</b></td>
-<td align="right">797</td>
+<td align="right"><b>3,820</b></td>
+<td align="right">798</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
 <td align="right"><b>3,589</b></td>
-<td align="right">251</td>
+<td align="right">252</td>
 <td>Python</td>
 </tr>
 <tr>

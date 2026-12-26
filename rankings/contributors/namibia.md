@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 647</sub> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 650</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>647</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>650</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–647
+### Ranks 101–650
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–647</b></summary>
+<summary><b>Ranks 501–650</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1495,8 +1495,11 @@
 | 643 | [Petrus Shitembi](https://github.com/petrusshitembi) <sub>&#64;petrusshitembi</sub> | **1** | 0 | 0 | 0 | 0 |
 | 644 | [raimundnd-dotcom](https://github.com/raimundnd-dotcom) <sub>&#64;raimundnd-dotcom</sub> | **1** | 0 | 0 | 0 | 0 |
 | 645 | [EveraldoJourneyToSuccess](https://github.com/raldojourney30-pixel) <sub>&#64;raldojourney30-pixel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 646 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
-| 647 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
+| 646 | [RedSpark Digital](https://github.com/redsparkdigital-spec) <sub>&#64;redsparkdigital-spec</sub> | **1** | 0 | 0 | 0 | 0 |
+| 647 | [RobotschoolNamibia](https://github.com/RobotschoolV2) <sub>&#64;RobotschoolV2</sub> | **1** | 0 | 0 | 0 | 0 |
+| 648 | [Rosina Nenkono](https://github.com/RosinaNenkono) <sub>&#64;RosinaNenkono</sub> | **1** | 0 | 0 | 0 | 0 |
+| 649 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
+| 650 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1560,7 +1563,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,426 of 1,507 discovered developers (81 awaiting measurement).
+- **Measured:** 1,428 of 1,500 discovered developers (72 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

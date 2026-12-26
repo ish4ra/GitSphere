@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OmarUTEC"><img src="https://avatars.githubusercontent.com/u/91240794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarUTEC"><b>Om&#64;r</b></a><br><sub>&#64;OmarUTEC</sub></td>
-<td align="right"><b>668</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">103</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jorgemunozl"><img src="https://avatars.githubusercontent.com/u/133463267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgemunozl"><b>jorge-munoz-lar</b></a><br><sub>&#64;jorgemunozl</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">24</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/dcajasn"><img src="https://avatars.githubusercontent.com/u/61527316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcajasn"><b>Riskfolio</b></a><br><sub>&#64;dcajasn</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">7</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,305 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,296 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

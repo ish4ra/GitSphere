@@ -179,21 +179,21 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/sisyphus-dev-ai"><img src="https://avatars.githubusercontent.com/u/238992291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisyphus-dev-ai"><b>Dori</b></a><br><sub>&#64;sisyphus-dev-ai</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">0</td>
 <td><sub>Ephyra, Thesprotia</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/stevsharp"><img src="https://avatars.githubusercontent.com/u/1948318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevsharp"><b>Spyros Ponaris</b></a><br><sub>&#64;stevsharp</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">134</td>
 <td><sub>Athens Greece</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/stasinopoulos"><img src="https://avatars.githubusercontent.com/u/5289251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stasinopoulos"><b>Anastasios Stasinopoulos</b></a><br><sub>&#64;stasinopoulos</sub></td>
-<td align="right"><b>663</b></td>
+<td align="right"><b>664</b></td>
 <td align="right">33</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/hackerd2020"><img src="https://avatars.githubusercontent.com/u/67505023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hackerd2020"><b>hackerd2020</b></a><br><sub>&#64;hackerd2020</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>591</b></td>
 <td align="right">1</td>
 <td><sub>Kolonaki</sub></td>
 </tr>
@@ -242,13 +242,13 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/edisleka"><img src="https://avatars.githubusercontent.com/u/88153881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edisleka"><b>Edis Leka</b></a><br><sub>&#64;edisleka</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">42</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/7uture"><img src="https://avatars.githubusercontent.com/u/187107836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7uture"><b>seven</b></a><br><sub>&#64;7uture</sub></td>
+<td><a href="https://github.com/7ntyy"><img src="https://avatars.githubusercontent.com/u/187107836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7ntyy"><b>seven</b></a><br><sub>&#64;7ntyy</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">1</td>
 <td><sub>Greece</sub></td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,414 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,411 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

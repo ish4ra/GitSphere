@@ -54,13 +54,13 @@
 <td align="right">5</td>
 <td><img src="https://github.com/buresdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buresdv/Cork"><b>buresdv/Cork</b></a><br><sub>Fast GUI for Homebrew written in SwiftUI. Since 2022, NO AI</sub></td>
 <td align="right"><b>4,745</b></td>
-<td align="right">283</td>
+<td align="right">282</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AndrewStetsenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation"><b>AndrewStetsenko/tech-jobs-with-relocation</b></a><br><sub>All-in-one guide to getting a tech job abroad 🌎</sub></td>
-<td align="right"><b>4,622</b></td>
+<td align="right"><b>4,624</b></td>
 <td align="right">478</td>
 <td>—</td>
 </tr>

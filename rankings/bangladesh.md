@@ -39,35 +39,35 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/KnockOutEZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnockOutEZ/wigolo"><b>KnockOutEZ/wigolo</b></a><br><sub>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $…</sub></td>
-<td align="right"><b>5,748</b></td>
+<td align="right"><b>5,749</b></td>
 <td align="right">497</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/KernelSU-Next.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KernelSU-Next/KernelSU-Next"><b>KernelSU-Next/KernelSU-Next</b></a><br><sub>An advanced Kernel based root solution for Android</sub></td>
-<td align="right"><b>5,333</b></td>
-<td align="right">1,397</td>
+<td align="right"><b>5,348</b></td>
+<td align="right">1,398</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
+<td><img src="https://github.com/sudiptacmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudiptacmd/homedroid"><b>sudiptacmd/homedroid</b></a><br><sub>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent…</sub></td>
+<td align="right"><b>5,127</b></td>
+<td align="right">487</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/GLWTPL"><b>me-shaon/GLWTPL</b></a><br><sub>&quot;Good Luck With That&quot; Public License</sub></td>
-<td align="right"><b>5,071</b></td>
+<td align="right"><b>5,070</b></td>
 <td align="right">170</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><img src="https://github.com/sudiptacmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudiptacmd/homedroid"><b>sudiptacmd/homedroid</b></a><br><sub>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent…</sub></td>
-<td align="right"><b>5,027</b></td>
-<td align="right">477</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">7</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/13ft"><b>wasi-master/13ft</b></a><br><sub>My own custom 12ft.io replacement</sub></td>
-<td align="right"><b>4,806</b></td>
+<td align="right"><b>4,809</b></td>
 <td align="right">263</td>
 <td>Python</td>
 </tr>
@@ -75,20 +75,20 @@
 <td align="right">8</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
 <td align="right"><b>4,053</b></td>
-<td align="right">249</td>
+<td align="right">250</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,048</b></td>
+<td align="right"><b>4,052</b></td>
 <td align="right">674</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/Iconify"><b>Mahmud0808/Iconify</b></a><br><sub>Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification pane…</sub></td>
-<td align="right"><b>3,338</b></td>
+<td align="right"><b>3,339</b></td>
 <td align="right">161</td>
 <td>Kotlin</td>
 </tr>
@@ -732,13 +732,13 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 20 | ████████ | 25k | #5 <a href="https://github.com/me-shaon/GLWTPL">me-shaon/GLWTPL</a> |
+| No language detected | 20 | ████████ | 25k | #6 <a href="https://github.com/me-shaon/GLWTPL">me-shaon/GLWTPL</a> |
 | Python | 12 | ████▊ | 18k | #7 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
 | TypeScript | 10 | ████ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
 | PHP | 9 | ███▋ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
 | JavaScript | 9 | ███▋ | 9.0k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 8 | ███▎ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
-| Kotlin | 7 | ██▊ | 15k | #6 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
+| Kotlin | 7 | ██▊ | 15k | #5 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Shell | 4 | █▋ | 6.8k | #9 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
 | CSS | 4 | █▋ | 4.2k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
 | Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |

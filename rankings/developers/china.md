@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ruanyf"><img src="https://avatars.githubusercontent.com/u/905434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a><br><sub>&#64;ruanyf</sub></td>
-<td align="right"><b>88,274</b></td>
+<td align="right"><b>88,273</b></td>
 <td align="right">80</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/ustbhuangyi"><img src="https://avatars.githubusercontent.com/u/5359011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ustbhuangyi"><b>HuangYi</b></a><br><sub>&#64;ustbhuangyi</sub></td>
-<td align="right"><b>9,666</b></td>
+<td align="right"><b>9,665</b></td>
 <td align="right">75</td>
 <td><sub>HeFei,China</sub></td>
 </tr>
@@ -978,7 +978,7 @@
 | 336 | [Yegucheng](https://github.com/zangqilong198812) <sub>&#64;zangqilong198812</sub> | **1,896** | 68 | <sub>China</sub> |
 | 337 | [MartinRGB](https://github.com/MartinRGB) <sub>&#64;MartinRGB</sub> | **1,888** | 261 | <sub>Beijing,China</sub> |
 | 338 | [砖家](https://github.com/brickspert) <sub>&#64;brickspert</sub> | **1,884** | 33 | <sub>Hangzhou, China</sub> |
-| 339 | [徐小夕](https://github.com/MrXujiang) <sub>&#64;MrXujiang</sub> | **1,882** | 134 | <sub>chongqing</sub> |
+| 339 | [徐小夕](https://github.com/MrXujiang) <sub>&#64;MrXujiang</sub> | **1,881** | 134 | <sub>chongqing</sub> |
 | 340 | [Nealyang](https://github.com/Nealyang) <sub>&#64;Nealyang</sub> | **1,879** | 45 | <sub>HangZhou, China</sub> |
 | 341 | [tobe](https://github.com/tobegit3hub) <sub>&#64;tobegit3hub</sub> | **1,878** | 159 | <sub>China</sub> |
 | 342 | [Haoliang Gao](https://github.com/popomore) <sub>&#64;popomore</sub> | **1,876** | 285 | <sub>Hangzhou China</sub> |

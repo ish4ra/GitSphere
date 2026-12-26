@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/xThreeh"><img src="https://avatars.githubusercontent.com/u/16139465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xThreeh"><b>Franco Ceballos Rastello</b></a><br><sub>&#64;xThreeh</sub></td>
-<td align="right"><b>698</b></td>
-<td align="right">10</td>
+<td align="right"><b>695</b></td>
+<td align="right">11</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/maaferna"><img src="https://avatars.githubusercontent.com/u/55238942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maaferna"><b>Marco Antonio Parra Fernández</b></a><br><sub>&#64;maaferna</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>559</b></td>
 <td align="right">21</td>
 <td><sub>Chillan, Chile</sub></td>
 </tr>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/ClaudiaRojasSoto"><img src="https://avatars.githubusercontent.com/u/97201255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClaudiaRojasSoto"><b>Claudia P. R. Soto</b></a><br><sub>&#64;ClaudiaRojasSoto</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">104</td>
-<td><sub>Copiapó, Atacama. Chile</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/profesorfaco"><img src="https://avatars.githubusercontent.com/u/7999767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profesorfaco"><b>Felipe Cortez</b></a><br><sub>&#64;profesorfaco</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">106</td>
 <td><sub>SCL</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/ClaudiaRojasSoto"><img src="https://avatars.githubusercontent.com/u/97201255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClaudiaRojasSoto"><b>Claudia P. R. Soto</b></a><br><sub>&#64;ClaudiaRojasSoto</sub></td>
+<td align="right"><b>504</b></td>
+<td align="right">104</td>
+<td><sub>Copiapó, Atacama. Chile</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

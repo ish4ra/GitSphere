@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 554</sub> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 553</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>554</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;57k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>553</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;57k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–554
+### Ranks 101–553
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–554</b></summary>
+<summary><b>Ranks 501–553</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1396,14 +1396,13 @@
 | 544 | [Priscille MALONGA](https://github.com/priscillearmella-cloud) <sub>&#64;priscillearmella-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
 | 545 | [revenu-coder](https://github.com/revenudev) <sub>&#64;revenudev</sub> | **1** | 0 | 0 | 0 | 0 |
 | 546 | [Romaric Tour Guide](https://github.com/romarictourguide) <sub>&#64;romarictourguide</sub> | **1** | 0 | 0 | 0 | 0 |
-| 547 | [Dany Romaric KOUMBA-NZASSI](https://github.com/roy1l) <sub>&#64;roy1l</sub> | **1** | 0 | 0 | 0 | 0 |
-| 548 | [SAMER SURUR](https://github.com/samersurur-wq) <sub>&#64;samersurur-wq</sub> | **1** | 0 | 0 | 0 | 0 |
-| 549 | [Monsieur l&#39;Ambassadeur Joyeux Aurel Pré…](https://github.com/SJL-Ambassadeur) <sub>&#64;SJL-Ambassadeur</sub> | **1** | 0 | 0 | 0 | 0 |
-| 550 | [syljorez&#95;darlon](https://github.com/syljorezcreation-byte) <sub>&#64;syljorezcreation-byte</sub> | **1** | 0 | 0 | 0 | 0 |
-| 551 | [TCHI-BOU Ing](https://github.com/tchikodibm-dotcom) <sub>&#64;tchikodibm-dotcom</sub> | **1** | 0 | 0 | 0 | 0 |
-| 552 | [wiilpay](https://github.com/wiilpayservice01-star) <sub>&#64;wiilpayservice01-star</sub> | **1** | 0 | 0 | 0 | 0 |
-| 553 | [Martin King](https://github.com/wouterdra-sketch) <sub>&#64;wouterdra-sketch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 554 | [ZLECAF TUNE](https://github.com/zlecaftune) <sub>&#64;zlecaftune</sub> | **1** | 0 | 0 | 0 | 0 |
+| 547 | [SAMER SURUR](https://github.com/samersurur-wq) <sub>&#64;samersurur-wq</sub> | **1** | 0 | 0 | 0 | 0 |
+| 548 | [Monsieur l&#39;Ambassadeur Joyeux Aurel Pré…](https://github.com/SJL-Ambassadeur) <sub>&#64;SJL-Ambassadeur</sub> | **1** | 0 | 0 | 0 | 0 |
+| 549 | [syljorez&#95;darlon](https://github.com/syljorezcreation-byte) <sub>&#64;syljorezcreation-byte</sub> | **1** | 0 | 0 | 0 | 0 |
+| 550 | [TCHI-BOU Ing](https://github.com/tchikodibm-dotcom) <sub>&#64;tchikodibm-dotcom</sub> | **1** | 0 | 0 | 0 | 0 |
+| 551 | [wiilpay](https://github.com/wiilpayservice01-star) <sub>&#64;wiilpayservice01-star</sub> | **1** | 0 | 0 | 0 | 0 |
+| 552 | [Martin King](https://github.com/wouterdra-sketch) <sub>&#64;wouterdra-sketch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 553 | [ZLECAF TUNE](https://github.com/zlecaftune) <sub>&#64;zlecaftune</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

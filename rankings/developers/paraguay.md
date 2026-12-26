@@ -668,30 +668,30 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/gvso"><img src="https://avatars.githubusercontent.com/u/2955158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvso"><b>Getulio Valentin Sánchez</b></a><br><sub>&#64;gvso</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">6</td>
-<td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/josemlegal"><img src="https://avatars.githubusercontent.com/u/96390036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josemlegal"><b>José Martínez</b></a><br><sub>&#64;josemlegal</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">37</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/armandospxp"><img src="https://avatars.githubusercontent.com/u/37161438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armandospxp"><b>Armando Rodríguez</b></a><br><sub>&#64;armandospxp</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">27</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Tesam"><img src="https://avatars.githubusercontent.com/u/24614720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tesam"><b>Techi Samudio</b></a><br><sub>&#64;Tesam</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">13</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/gvso"><img src="https://avatars.githubusercontent.com/u/2955158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvso"><b>Getulio Valentin Sánchez</b></a><br><sub>&#64;gvso</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">6</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -914,26 +914,26 @@
 | 272 | [Andy Aquino](https://github.com/aquiandres) <sub>&#64;aquiandres</sub> | **22** | 11 | <sub>Paraguay</sub> |
 | 273 | [Alberto Fleitas](https://github.com/betofleitass) <sub>&#64;betofleitass</sub> | **22** | 8 | <sub>Paraguay</sub> |
 | 274 | [Gabriel Alberto Giménez](https://github.com/ggimenez) <sub>&#64;ggimenez</sub> | **22** | 7 | <sub>Paraguay</sub> |
-| 275 | [Jesús Alderete Insfrán](https://github.com/jesusalderetein) <sub>&#64;jesusalderetein</sub> | **22** | 6 | <sub>Asunción, Paraguay</sub> |
-| 276 | [Ricardo Saucedo](https://github.com/Richardopy) <sub>&#64;Richardopy</sub> | **22** | 6 | <sub>Paraguay</sub> |
-| 277 | [Ivan Benitez](https://github.com/IvanBenitez85) <sub>&#64;IvanBenitez85</sub> | **22** | 5 | <sub>Paraguay</sub> |
-| 278 | [Steven Ayala](https://github.com/stevenayal) <sub>&#64;stevenayal</sub> | **21** | 157 | <sub>Asunción, Paraguay</sub> |
-| 279 | [Martin Medina](https://github.com/MacroHEX) <sub>&#64;MacroHEX</sub> | **21** | 66 | <sub>Paraguay</sub> |
-| 280 | [Isaias S. Silva](https://github.com/ssisaias) <sub>&#64;ssisaias</sub> | **21** | 63 | <sub>Paraguay</sub> |
-| 281 | [Lucas Isaias Casco](https://github.com/isaias-alt) <sub>&#64;isaias-alt</sub> | **21** | 58 | <sub>Paraguay</sub> |
-| 282 | [Matías Salomón](https://github.com/MatiasSalomon01) <sub>&#64;MatiasSalomon01</sub> | **21** | 40 | <sub>Paraguay</sub> |
-| 283 | [Jose Pino](https://github.com/josepino) <sub>&#64;josepino</sub> | **21** | 38 | <sub>Asuncion, Paraguay</sub> |
-| 284 | [Valdemar Ortiz](https://github.com/valdeortiz) <sub>&#64;valdeortiz</sub> | **21** | 29 | <sub>Paraguay</sub> |
-| 285 | [Joyce Kepler](https://github.com/joykepler) <sub>&#64;joykepler</sub> | **21** | 26 | <sub>Paraguay</sub> |
-| 286 | [Alejandro Arriola](https://github.com/alevarriola) <sub>&#64;alevarriola</sub> | **21** | 25 | <sub>Paraguay</sub> |
-| 287 | [Carlos Troya](https://github.com/CTroya) <sub>&#64;CTroya</sub> | **21** | 24 | <sub>Asunción, Paraguay</sub> |
-| 288 | [Clara Berendsen](https://github.com/claraberendsen) <sub>&#64;claraberendsen</sub> | **21** | 18 | <sub>Asuncion, Paraguay</sub> |
-| 289 | [Keila Gonzalez](https://github.com/Kw-52923) <sub>&#64;Kw-52923</sub> | **21** | 18 | <sub>Itauguá - Paraguay</sub> |
-| 290 | [Antonio Fornerón](https://github.com/antonioforn) <sub>&#64;antonioforn</sub> | **21** | 12 | <sub>Paraguay</sub> |
-| 291 | [Andreas Haller](https://github.com/TheAndiHaller) <sub>&#64;TheAndiHaller</sub> | **21** | 12 | <sub>Itapúa, Paraguay</sub> |
-| 292 | [Ana](https://github.com/analiabritez) <sub>&#64;analiabritez</sub> | **21** | 11 | <sub>Asunción - Paraguay</sub> |
-| 293 | [Elias Mascheroni](https://github.com/EliasMasche) <sub>&#64;EliasMasche</sub> | **21** | 10 | <sub>Paraguay</sub> |
-| 294 | [Carlos Almeida](https://github.com/kararade) <sub>&#64;kararade</sub> | **21** | 10 | <sub>San Lorenzo, Paraguay</sub> |
+| 275 | [Ricardo Saucedo](https://github.com/Richardopy) <sub>&#64;Richardopy</sub> | **22** | 6 | <sub>Paraguay</sub> |
+| 276 | [Ivan Benitez](https://github.com/IvanBenitez85) <sub>&#64;IvanBenitez85</sub> | **22** | 5 | <sub>Paraguay</sub> |
+| 277 | [Steven Ayala](https://github.com/stevenayal) <sub>&#64;stevenayal</sub> | **21** | 157 | <sub>Asunción, Paraguay</sub> |
+| 278 | [Martin Medina](https://github.com/MacroHEX) <sub>&#64;MacroHEX</sub> | **21** | 66 | <sub>Paraguay</sub> |
+| 279 | [Isaias S. Silva](https://github.com/ssisaias) <sub>&#64;ssisaias</sub> | **21** | 63 | <sub>Paraguay</sub> |
+| 280 | [Lucas Isaias Casco](https://github.com/isaias-alt) <sub>&#64;isaias-alt</sub> | **21** | 58 | <sub>Paraguay</sub> |
+| 281 | [Matías Salomón](https://github.com/MatiasSalomon01) <sub>&#64;MatiasSalomon01</sub> | **21** | 40 | <sub>Paraguay</sub> |
+| 282 | [Jose Pino](https://github.com/josepino) <sub>&#64;josepino</sub> | **21** | 38 | <sub>Asuncion, Paraguay</sub> |
+| 283 | [Valdemar Ortiz](https://github.com/valdeortiz) <sub>&#64;valdeortiz</sub> | **21** | 29 | <sub>Paraguay</sub> |
+| 284 | [Joyce Kepler](https://github.com/joykepler) <sub>&#64;joykepler</sub> | **21** | 26 | <sub>Paraguay</sub> |
+| 285 | [Alejandro Arriola](https://github.com/alevarriola) <sub>&#64;alevarriola</sub> | **21** | 25 | <sub>Paraguay</sub> |
+| 286 | [Carlos Troya](https://github.com/CTroya) <sub>&#64;CTroya</sub> | **21** | 24 | <sub>Asunción, Paraguay</sub> |
+| 287 | [Clara Berendsen](https://github.com/claraberendsen) <sub>&#64;claraberendsen</sub> | **21** | 18 | <sub>Asuncion, Paraguay</sub> |
+| 288 | [Keila Gonzalez](https://github.com/Kw-52923) <sub>&#64;Kw-52923</sub> | **21** | 18 | <sub>Itauguá - Paraguay</sub> |
+| 289 | [Antonio Fornerón](https://github.com/antonioforn) <sub>&#64;antonioforn</sub> | **21** | 12 | <sub>Paraguay</sub> |
+| 290 | [Andreas Haller](https://github.com/TheAndiHaller) <sub>&#64;TheAndiHaller</sub> | **21** | 12 | <sub>Itapúa, Paraguay</sub> |
+| 291 | [Ana](https://github.com/analiabritez) <sub>&#64;analiabritez</sub> | **21** | 11 | <sub>Asunción - Paraguay</sub> |
+| 292 | [Elias Mascheroni](https://github.com/EliasMasche) <sub>&#64;EliasMasche</sub> | **21** | 10 | <sub>Paraguay</sub> |
+| 293 | [Carlos Almeida](https://github.com/kararade) <sub>&#64;kararade</sub> | **21** | 10 | <sub>San Lorenzo, Paraguay</sub> |
+| 294 | [Jesús Alderete Insfrán](https://github.com/jesusalderetein) <sub>&#64;jesusalderetein</sub> | **21** | 6 | <sub>Asunción, Paraguay</sub> |
 | 295 | [Luna](https://github.com/LunaCaniza) <sub>&#64;LunaCaniza</sub> | **21** | 1 | <sub>Paraguay</sub> |
 | 296 | [Francisco Riveros](https://github.com/fjriveros) <sub>&#64;fjriveros</sub> | **21** | 0 | <sub>Limpio - Paraguay</sub> |
 | 297 | [Jorge Morinigo Ferloni](https://github.com/morinigoferloni) <sub>&#64;morinigoferloni</sub> | **21** | 0 | <sub>San Ignacio Guazú Misiones Para…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,674 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,665 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 111 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

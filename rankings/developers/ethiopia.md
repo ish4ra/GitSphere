@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseAsrie"><b>Tadesse Asrie</b></a><br><sub>&#64;TadesseAsrie</sub></td>
-<td align="right"><b>694</b></td>
+<td align="right"><b>690</b></td>
 <td align="right">48</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -124,20 +124,20 @@
 <td align="right">15</td>
 <td><a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frectonz"><b>Fraol Lemecha</b></a><br><sub>&#64;frectonz</sub></td>
 <td align="right"><b>685</b></td>
-<td align="right">210</td>
+<td align="right">211</td>
 <td><sub>Ethiopia, Addis Abeba</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/melaku2402"><img src="https://avatars.githubusercontent.com/u/200127809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melaku2402"><b>Melaku Adane</b></a><br><sub>&#64;melaku2402</sub></td>
-<td align="right"><b>647</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">27</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ashnafi1426"><img src="https://avatars.githubusercontent.com/u/201331839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashnafi1426"><b>Ashenafi sileshi</b></a><br><sub>&#64;ashnafi1426</sub></td>
-<td align="right"><b>632</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">66</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -151,21 +151,21 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/yared2124"><img src="https://avatars.githubusercontent.com/u/219840869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yared2124"><b>yared aregayehu</b></a><br><sub>&#64;yared2124</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>562</b></td>
 <td align="right">62</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Yohannes90"><img src="https://avatars.githubusercontent.com/u/116464283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yohannes90"><b>Yohannes Mekonnen</b></a><br><sub>&#64;Yohannes90</sub></td>
-<td align="right"><b>551</b></td>
+<td align="right"><b>550</b></td>
 <td align="right">91</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/eyobiabebe"><img src="https://avatars.githubusercontent.com/u/130441555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyobiabebe"><b>Eyobi Abebe</b></a><br><sub>&#64;eyobiabebe</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">13</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/bwakjira"><img src="https://avatars.githubusercontent.com/u/122601548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwakjira"><b>Bariii</b></a><br><sub>&#64;bwakjira</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">2</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,248 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 6 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

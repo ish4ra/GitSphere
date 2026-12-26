@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
-<td align="right"><b>9,614</b></td>
+<td align="right"><b>9,613</b></td>
 <td align="right">442</td>
 <td>CSS</td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/skhd"><b>asmvik/skhd</b></a><br><sub>Simple hotkey daemon for macOS</sub></td>
-<td align="right"><b>8,180</b></td>
+<td align="right"><b>8,181</b></td>
 <td align="right">238</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/tailspin"><b>bensadeh/tailspin</b></a><br><sub>🌀 A log file highlighter</sub></td>
-<td align="right"><b>8,133</b></td>
+<td align="right"><b>8,134</b></td>
 <td align="right">151</td>
 <td>Rust</td>
 </tr>
@@ -116,21 +116,21 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/erikgrinaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erikgrinaker/toydb"><b>erikgrinaker/toydb</b></a><br><sub>Distributed SQL database in Rust, written as an educational project</sub></td>
-<td align="right"><b>7,319</b></td>
+<td align="right"><b>7,317</b></td>
 <td align="right">620</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/os-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os-js/OS.js"><b>os-js/OS.js</b></a><br><sub>OS.js - JavaScript Web Desktop Platform</sub></td>
-<td align="right"><b>7,084</b></td>
+<td align="right"><b>7,083</b></td>
 <td align="right">867</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/raphw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raphw/byte-buddy"><b>raphw/byte-buddy</b></a><br><sub>Runtime code generation for the Java virtual machine.</sub></td>
-<td align="right"><b>6,907</b></td>
+<td align="right"><b>6,908</b></td>
 <td align="right">852</td>
 <td>Java</td>
 </tr>
@@ -138,20 +138,20 @@
 <td align="right">17</td>
 <td><img src="https://github.com/karlstav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlstav/cava"><b>karlstav/cava</b></a><br><sub>Cross-platform Audio Visualizer</sub></td>
 <td align="right"><b>6,611</b></td>
-<td align="right">310</td>
+<td align="right">311</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/ecrmnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ecrmnn/collect.js"><b>ecrmnn/collect.js</b></a><br><sub>💎 Convenient and dependency free wrapper for working with arrays and objects</sub></td>
-<td align="right"><b>6,535</b></td>
+<td align="right"><b>6,534</b></td>
 <td align="right">303</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/auduno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/auduno/clmtrackr"><b>auduno/clmtrackr</b></a><br><sub>Javascript library for precise tracking of facial features via Constrained Local Models</sub></td>
-<td align="right"><b>6,494</b></td>
+<td align="right"><b>6,493</b></td>
 <td align="right">1,124</td>
 <td>JavaScript</td>
 </tr>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/awesome-ios-architecture"><b>onmyway133/awesome-ios-architecture</b></a><br><sub>:japanese&#95;castle: Better ways to structure iOS apps</sub></td>
-<td align="right"><b>5,269</b></td>
+<td align="right"><b>5,268</b></td>
 <td align="right">518</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Maxteabag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxteabag/sqlit"><b>Maxteabag/sqlit</b></a><br><sub>A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more.</sub></td>
-<td align="right"><b>5,051</b></td>
+<td align="right"><b>5,050</b></td>
 <td align="right">188</td>
 <td>Python</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mikke89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikke89/RmlUi"><b>mikke89/RmlUi</b></a><br><sub>RmlUi - The HTML/CSS User Interface library evolved</sub></td>
-<td align="right"><b>4,767</b></td>
+<td align="right"><b>4,768</b></td>
 <td align="right">533</td>
 <td>C++</td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/haugene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haugene/docker-transmission-openvpn"><b>haugene/docker-transmission-openvpn</b></a><br><sub>Docker container running Transmission torrent client with WebUI over an OpenVPN tunnel</sub></td>
 <td align="right"><b>4,583</b></td>
-<td align="right">1,159</td>
+<td align="right">1,160</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/arnegiacomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnegiacomo/fugleramme"><b>arnegiacomo/fugleramme</b></a><br><sub>Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand…</sub></td>
-<td align="right"><b>4,233</b></td>
+<td align="right"><b>4,238</b></td>
 <td align="right">199</td>
 <td>Python</td>
 </tr>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/martinothamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinothamar/Mediator"><b>martinothamar/Mediator</b></a><br><sub>A high performance implementation of Mediator pattern in .NET using source generators.</sub></td>
-<td align="right"><b>3,768</b></td>
+<td align="right"><b>3,767</b></td>
 <td align="right">184</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Acmesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acmesec/PromptJailbreakManual"><b>Acmesec/PromptJailbreakManual</b></a><br><sub>Prompt越狱手册</sub></td>
-<td align="right"><b>3,727</b></td>
+<td align="right"><b>3,728</b></td>
 <td align="right">383</td>
 <td>—</td>
 </tr>

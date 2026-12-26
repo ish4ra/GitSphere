@@ -26,13 +26,13 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_ui_challenges"><b>lohanidamodar/flutter&#95;ui&#95;challenges</b></a> <sub>archived</sub><br><sub>Updated for Flutter 3.x &#42;&#42; 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux…</sub></td>
 <td align="right"><b>4,733</b></td>
-<td align="right">1,374</td>
+<td align="right">1,373</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
-<td align="right"><b>3,959</b></td>
+<td align="right"><b>3,962</b></td>
 <td align="right">295</td>
 <td>Python</td>
 </tr>

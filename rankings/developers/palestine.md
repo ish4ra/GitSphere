@@ -1626,9 +1626,9 @@
 | 968 | [Saeed Mohammad Sabra](https://github.com/Saeed-Sabra) <sub>&#64;Saeed-Sabra</sub> | **8** | 20 | <sub>Palestine</sub> |
 | 969 | [Taleed Hamadneh](https://github.com/taleed606) <sub>&#64;taleed606</sub> | **8** | 19 | <sub>Ramallah, Palestine</sub> |
 | 970 | [Mohammed AlHourani](https://github.com/MhmdHourani) <sub>&#64;MhmdHourani</sub> | **8** | 18 | <sub>Palestine</sub> |
-| 971 | [Ahmed Ibrahim](https://github.com/Ahmedibrahim66) <sub>&#64;Ahmedibrahim66</sub> | **8** | 17 | <sub>Ramallah,Palestine</sub> |
-| 972 | [Ibraheem Qadi](https://github.com/IbraheemQadi) <sub>&#64;IbraheemQadi</sub> | **8** | 17 | <sub>Palestine</sub> |
-| 973 | [YamenRM](https://github.com/YamenRM) <sub>&#64;YamenRM</sub> | **8** | 17 | <sub>palestine,gaza</sub> |
+| 971 | [YamenRM](https://github.com/YamenRM) <sub>&#64;YamenRM</sub> | **8** | 18 | <sub>palestine,gaza</sub> |
+| 972 | [Ahmed Ibrahim](https://github.com/Ahmedibrahim66) <sub>&#64;Ahmedibrahim66</sub> | **8** | 17 | <sub>Ramallah,Palestine</sub> |
+| 973 | [Ibraheem Qadi](https://github.com/IbraheemQadi) <sub>&#64;IbraheemQadi</sub> | **8** | 17 | <sub>Palestine</sub> |
 | 974 | [Mosab Anini](https://github.com/manini-1) <sub>&#64;manini-1</sub> | **8** | 16 | <sub>Palestine</sub> |
 | 975 | [Mohammad Hamo](https://github.com/MohammadHamo912) <sub>&#64;MohammadHamo912</sub> | **8** | 16 | <sub>Palestine</sub> |
 | 976 | [Ameed Salama](https://github.com/Ameed-salameh) <sub>&#64;Ameed-salameh</sub> | **8** | 15 | <sub>Palestine</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,895 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,886 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 104 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

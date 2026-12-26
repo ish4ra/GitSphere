@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/bats"><b>sstephenson/bats</b></a> <sub>archived</sub><br><sub>Bash Automated Testing System</sub></td>
 <td align="right"><b>7,092</b></td>
-<td align="right">504</td>
+<td align="right">503</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Live-Charts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Live-Charts/Live-Charts"><b>Live-Charts/Live-Charts</b></a> <sub>archived</sub><br><sub>Simple, flexible, interactive &amp; powerful charts, maps and gauges for .Net</sub></td>
-<td align="right"><b>5,533</b></td>
+<td align="right"><b>5,532</b></td>
 <td align="right">1,318</td>
 <td>C#</td>
 </tr>
@@ -60,22 +60,22 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gh0stzk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gh0stzk/dotfiles"><b>gh0stzk/dotfiles</b></a><br><sub>BSPWM environment with 18 themes. With a theme selector to change on the fly.</sub></td>
-<td align="right"><b>4,822</b></td>
+<td align="right"><b>4,823</b></td>
 <td align="right">318</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/BoxFactura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BoxFactura/pulltorefresh.js"><b>BoxFactura/pulltorefresh.js</b></a><br><sub>A quick and powerful plugin for your pull-to-refresh needs in your webapp.</sub></td>
-<td align="right"><b>3,993</b></td>
-<td align="right">272</td>
+<td align="right"><b>3,992</b></td>
+<td align="right">271</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/json-schema-faker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/json-schema-faker/json-schema-faker"><b>json-schema-faker/json-schema-faker</b></a><br><sub>JSON-Schema + fake data generators</sub></td>
 <td align="right"><b>3,451</b></td>
-<td align="right">345</td>
+<td align="right">346</td>
 <td>JavaScript</td>
 </tr>
 <tr>

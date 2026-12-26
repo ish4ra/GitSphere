@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flasky"><b>miguelgrinberg/flasky</b></a><br><sub>Companion code to my O&#39;Reilly book &quot;Flask Web Development&quot;, second edition.</sub></td>
 <td align="right"><b>8,720</b></td>
-<td align="right">4,235</td>
+<td align="right">4,233</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/arp242.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arp242/goatcounter"><b>arp242/goatcounter</b></a><br><sub>Easy web analytics. No tracking of personal data.</sub></td>
-<td align="right"><b>6,285</b></td>
-<td align="right">290</td>
+<td align="right"><b>6,288</b></td>
+<td align="right">291</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -124,27 +124,27 @@
 <td align="right">15</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/Flask-SocketIO"><b>miguelgrinberg/Flask-SocketIO</b></a><br><sub>Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio</sub></td>
 <td align="right"><b>5,499</b></td>
-<td align="right">897</td>
+<td align="right">896</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Tapadoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tapadoo/Alerter"><b>Tapadoo/Alerter</b></a><br><sub>An Android Alerting Library</sub></td>
-<td align="right"><b>5,499</b></td>
+<td align="right"><b>5,498</b></td>
 <td align="right">623</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ministackorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ministackorg/ministack"><b>ministackorg/ministack</b></a><br><sub>Ministack: Free, open-source local AWS emulator - 60+ services, Terraform compatible, real databases. Free forever. MIT…</sub></td>
-<td align="right"><b>5,273</b></td>
+<td align="right"><b>5,277</b></td>
 <td align="right">577</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/cpq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cpq/bare-metal-programming-guide"><b>cpq/bare-metal-programming-guide</b></a><br><sub>A bare metal programming guide (ARM microcontrollers)</sub></td>
-<td align="right"><b>5,132</b></td>
+<td align="right"><b>5,134</b></td>
 <td align="right">468</td>
 <td>C</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/tmoroney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmoroney/auto-subs"><b>tmoroney/auto-subs</b></a><br><sub>On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.</sub></td>
-<td align="right"><b>4,717</b></td>
+<td align="right"><b>4,718</b></td>
 <td align="right">347</td>
 <td>TypeScript</td>
 </tr>
@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/HiEventsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HiEventsDev/Hi.Events"><b>HiEventsDev/Hi.Events</b></a><br><sub>Open-source event management and ticket selling platform — perfect for concerts, conferences, and everything in between…</sub></td>
-<td align="right"><b>4,245</b></td>
+<td align="right"><b>4,246</b></td>
 <td align="right">773</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/XlsxWriter"><b>jmcnamara/XlsxWriter</b></a><br><sub>A Python module for creating Excel XLSX files.</sub></td>
-<td align="right"><b>4,004</b></td>
+<td align="right"><b>4,005</b></td>
 <td align="right">699</td>
 <td>Python</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/EntySec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EntySec/Ghost"><b>EntySec/Ghost</b></a><br><sub>Ghost Framework is an Android post-exploitation framework that exploits the Android Debug Bridge to remotely access an…</sub></td>
-<td align="right"><b>3,469</b></td>
+<td align="right"><b>3,470</b></td>
 <td align="right">1,054</td>
 <td>Python</td>
 </tr>
@@ -222,13 +222,13 @@
 <td align="right">29</td>
 <td><img src="https://github.com/joreilly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joreilly/PeopleInSpace"><b>joreilly/PeopleInSpace</b></a><br><sub>Kotlin Multiplatform sample with SwiftUI, Jetpack Compose, Compose for Wear, Compose for Desktop, and Compose for Web c…</sub></td>
 <td align="right"><b>3,451</b></td>
-<td align="right">318</td>
+<td align="right">317</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/stephenfewer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenfewer/ReflectiveDLLInjection"><b>stephenfewer/ReflectiveDLLInjection</b></a><br><sub>Reflective DLL injection is a library injection technique in which the concept of reflective programming is employed to…</sub></td>
-<td align="right"><b>3,414</b></td>
+<td align="right"><b>3,415</b></td>
 <td align="right">811</td>
 <td>C</td>
 </tr>

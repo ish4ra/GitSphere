@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;685k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;686k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
 
 </div>
 
@@ -88,22 +88,22 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gokcehan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokcehan/lf"><b>gokcehan/lf</b></a><br><sub>Terminal file manager</sub></td>
-<td align="right"><b>9,649</b></td>
+<td align="right"><b>9,651</b></td>
 <td align="right">398</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/oguzhaninan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oguzhaninan/Stacer"><b>oguzhaninan/Stacer</b></a><br><sub>Linux System Optimizer and Monitoring - https://oguzhaninan.github.io/Stacer-Web</sub></td>
-<td align="right"><b>9,354</b></td>
-<td align="right">628</td>
+<td align="right"><b>9,355</b></td>
+<td align="right">627</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mertJF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mertJF/tailblocks"><b>mertJF/tailblocks</b></a><br><sub>Ready-to-use Tailwind CSS blocks.</sub></td>
-<td align="right"><b>8,867</b></td>
-<td align="right">820</td>
+<td align="right"><b>8,866</b></td>
+<td align="right">819</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/agmmnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agmmnn/awesome-blender"><b>agmmnn/awesome-blender</b></a><br><sub>🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app &amp; MCP server.</sub></td>
-<td align="right"><b>8,166</b></td>
-<td align="right">544</td>
+<td align="right"><b>8,179</b></td>
+<td align="right">547</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bilalgursen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilalgursen/liquid-glass"><b>bilalgursen/liquid-glass</b></a><br><sub>Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.</sub></td>
-<td align="right"><b>8,095</b></td>
+<td align="right"><b>8,167</b></td>
 <td align="right">462</td>
 <td>TypeScript</td>
 </tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/arslanbilal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arslanbilal/git-cheat-sheet"><b>arslanbilal/git-cheat-sheet</b></a><br><sub>:octocat: git and git flow cheat sheet</sub></td>
-<td align="right"><b>7,503</b></td>
+<td align="right"><b>7,505</b></td>
 <td align="right">1,438</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sharpemu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharpemu/sharpemu"><b>sharpemu/sharpemu</b></a><br><sub>A PlayStation 5 emulator for Windows and Linux.</sub></td>
-<td align="right"><b>6,776</b></td>
+<td align="right"><b>6,780</b></td>
 <td align="right">604</td>
 <td>C#</td>
 </tr>
@@ -166,14 +166,14 @@
 <td align="right">21</td>
 <td><img src="https://github.com/buger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buger/jsonparser"><b>buger/jsonparser</b></a><br><sub>THE fastest alternative JSON parser for Go that does not require schema</sub></td>
 <td align="right"><b>5,665</b></td>
-<td align="right">466</td>
+<td align="right">468</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/obss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obss/sahi"><b>obss/sahi</b></a><br><sub>Framework agnostic sliced/tiled inference + interactive ui + error analysis plots</sub></td>
-<td align="right"><b>5,661</b></td>
-<td align="right">816</td>
+<td align="right"><b>5,663</b></td>
+<td align="right">817</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/atilaahmettaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atilaahmettaner/tradingmcp"><b>atilaahmettaner/tradingmcp</b></a><br><sub>MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news…</sub></td>
-<td align="right"><b>5,431</b></td>
-<td align="right">1,044</td>
+<td align="right"><b>5,434</b></td>
+<td align="right">1,045</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -200,21 +200,21 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/frknkrc44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frknkrc44/HMA-OSS"><b>frknkrc44/HMA-OSS</b></a><br><sub>A Zygisk module to hide your app list, settings, package installers and some more. It is a fork of Hide My Applist proj…</sub></td>
-<td align="right"><b>4,827</b></td>
-<td align="right">299</td>
+<td align="right"><b>4,838</b></td>
+<td align="right">302</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/R3nzTheCodeGOD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R3nzTheCodeGOD/R3nzSkin"><b>R3nzTheCodeGOD/R3nzSkin</b></a> <sub>archived</sub><br><sub>Skin changer for League of Legends (LOL)</sub></td>
-<td align="right"><b>4,815</b></td>
-<td align="right">898</td>
+<td align="right"><b>4,814</b></td>
+<td align="right">897</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/textream"><b>f/textream</b></a><br><sub>Textream is a free macOS and iOS teleprompter app for streamers, interviewers, and presenters. It highlights your scrip…</sub></td>
-<td align="right"><b>4,588</b></td>
+<td align="right"><b>4,592</b></td>
 <td align="right">346</td>
 <td>Swift</td>
 </tr>
@@ -249,14 +249,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTubeCobalt"><b>reisxd/TizenTubeCobalt</b></a><br><sub>Experience TizenTube on other devices that are not Tizen.</sub></td>
-<td align="right"><b>3,874</b></td>
-<td align="right">241</td>
+<td align="right"><b>3,884</b></td>
+<td align="right">239</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/sarpstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpstar/cinecode"><b>sarpstar/cinecode</b></a><br><sub>Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the…</sub></td>
-<td align="right"><b>3,645</b></td>
+<td align="right"><b>3,649</b></td>
 <td align="right">598</td>
 <td>Python</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/athasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athasdev/athas"><b>athasdev/athas</b></a><br><sub>A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents,…</sub></td>
-<td align="right"><b>3,375</b></td>
-<td align="right">282</td>
+<td align="right"><b>3,376</b></td>
+<td align="right">284</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/KhazP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhazP/vibe-coding-prompt-template"><b>KhazP/vibe-coding-prompt-template</b></a><br><sub>Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs</sub></td>
 <td align="right"><b>3,320</b></td>
-<td align="right">393</td>
+<td align="right">394</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Pierrot-l3-F0U"><img src="https://avatars.githubusercontent.com/u/20808453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pierrot-l3-F0U"><b>Pierrot-l3-F0U</b></a><br><sub>&#64;Pierrot-l3-F0U</sub></td>
-<td align="right"><b>553</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">8</td>
 <td><sub>Babylon</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,326 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,316 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 24 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

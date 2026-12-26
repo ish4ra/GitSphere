@@ -53,35 +53,35 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/gixy"><b>yandex/gixy</b></a><br><sub>Nginx configuration static analyzer</sub></td>
-<td align="right"><b>8,546</b></td>
+<td align="right"><b>8,545</b></td>
 <td align="right">452</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/awesome-web-scraping"><b>lorien/awesome-web-scraping</b></a><br><sub>List of libraries, tools and APIs for web scraping and data processing.</sub></td>
-<td align="right"><b>8,303</b></td>
-<td align="right">1,005</td>
+<td align="right"><b>8,304</b></td>
+<td align="right">1,007</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyhalight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyhalight/voice-over-translation"><b>ilyhalight/voice-over-translation</b></a><br><sub>Смотрите видео на другом языке с закадровым переводом и субтитрами в любом браузере</sub></td>
 <td align="right"><b>7,907</b></td>
-<td align="right">470</td>
+<td align="right">471</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/akopytov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akopytov/sysbench"><b>akopytov/sysbench</b></a><br><sub>Scriptable database and system performance benchmark</sub></td>
-<td align="right"><b>6,816</b></td>
+<td align="right"><b>6,815</b></td>
 <td align="right">1,154</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/Practical_RL"><b>yandexdataschool/Practical&#95;RL</b></a><br><sub>A course in reinforcement learning in the wild</sub></td>
-<td align="right"><b>6,641</b></td>
+<td align="right"><b>6,640</b></td>
 <td align="right">1,807</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/NearDrop"><b>grishka/NearDrop</b></a><br><sub>An unofficial Google Nearby Share/Quick Share app for macOS</sub></td>
-<td align="right"><b>6,387</b></td>
+<td align="right"><b>6,386</b></td>
 <td align="right">251</td>
 <td>Swift</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/exyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exyte/Macaw"><b>exyte/Macaw</b></a><br><sub>Powerful and easy-to-use vector graphics Swift library with SVG support</sub></td>
 <td align="right"><b>6,037</b></td>
-<td align="right">565</td>
+<td align="right">563</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/disintegration.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintegration/imaging"><b>disintegration/imaging</b></a><br><sub>Imaging is a simple image processing package for Go</sub></td>
 <td align="right"><b>5,771</b></td>
-<td align="right">488</td>
+<td align="right">490</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/antonkomarev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonkomarev/github-profile-views-counter"><b>antonkomarev/github-profile-views-counter</b></a><br><sub>It counts how many times your GitHub profile has been viewed. Free cloud micro-service.</sub></td>
-<td align="right"><b>5,094</b></td>
-<td align="right">428</td>
+<td align="right"><b>5,095</b></td>
+<td align="right">427</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Aleksoid1978.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleksoid1978/MPC-BE"><b>Aleksoid1978/MPC-BE</b></a><br><sub>MPC-BE – универсальный проигрыватель аудио и видеофайлов для операционной системы Windows.</sub></td>
-<td align="right"><b>4,885</b></td>
-<td align="right">232</td>
+<td align="right"><b>4,891</b></td>
+<td align="right">233</td>
 <td>C</td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/emmetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmetio/emmet"><b>emmetio/emmet</b></a><br><sub>The essential toolkit for web-developers</sub></td>
 <td align="right"><b>4,538</b></td>
-<td align="right">511</td>
+<td align="right">512</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/constverum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/constverum/ProxyBroker"><b>constverum/ProxyBroker</b></a><br><sub>Proxy &#91;Finder &#124; Checker &#124; Server&#93;. HTTP(S) &amp; SOCKS :performing&#95;arts:</sub></td>
-<td align="right"><b>4,178</b></td>
+<td align="right"><b>4,179</b></td>
 <td align="right">1,181</td>
 <td>Python</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/esokolov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esokolov/ml-course-hse"><b>esokolov/ml-course-hse</b></a><br><sub>Машинное обучение на ФКН ВШЭ</sub></td>
 <td align="right"><b>4,078</b></td>
-<td align="right">1,263</td>
+<td align="right">1,262</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/odyssey"><b>yandex/odyssey</b></a><br><sub>Scalable PostgreSQL connection manager</sub></td>
 <td align="right"><b>3,650</b></td>
-<td align="right">231</td>
+<td align="right">232</td>
 <td>C</td>
 </tr>
 <tr>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AlexanderPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderPro/SmartSystemMenu"><b>AlexanderPro/SmartSystemMenu</b></a><br><sub>SmartSystemMenu extends system menu of all windows in the system</sub></td>
-<td align="right"><b>3,381</b></td>
+<td align="right"><b>3,382</b></td>
 <td align="right">179</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/InoriRus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InoriRus/Kyty"><b>InoriRus/Kyty</b></a><br><sub>PS4 &amp; PS5 emulator</sub></td>
-<td align="right"><b>3,317</b></td>
+<td align="right"><b>3,316</b></td>
 <td align="right">203</td>
 <td>C++</td>
 </tr>

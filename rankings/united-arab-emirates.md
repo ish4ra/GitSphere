@@ -46,15 +46,15 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/arasatasaygin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arasatasaygin/is.js"><b>arasatasaygin/is.js</b></a><br><sub>Micro check library</sub></td>
-<td align="right"><b>9,054</b></td>
+<td align="right"><b>9,053</b></td>
 <td align="right">612</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Gaurav-Gosain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gaurav-Gosain/tuios"><b>Gaurav-Gosain/tuios</b></a><br><sub>A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restar…</sub></td>
-<td align="right"><b>7,049</b></td>
-<td align="right">372</td>
+<td align="right"><b>7,050</b></td>
+<td align="right">374</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -88,22 +88,22 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Manavarya09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manavarya09/design-extract"><b>Manavarya09/design-extract</b></a><br><sub>Extract any website&#39;s complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server fo…</sub></td>
-<td align="right"><b>5,408</b></td>
+<td align="right"><b>5,424</b></td>
 <td align="right">444</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/pet"><b>knqyf263/pet</b></a><br><sub>Simple command-line snippet manager</sub></td>
-<td align="right"><b>5,406</b></td>
+<td align="right"><b>5,405</b></td>
 <td align="right">258</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/ai-system-design-guide"><b>ombharatiya/ai-system-design-guide</b></a><br><sub>AI system design guide for engineers building production AI systems and evals.</sub></td>
-<td align="right"><b>5,107</b></td>
-<td align="right">1,015</td>
+<td align="right"><b>5,117</b></td>
+<td align="right">1,016</td>
 <td>—</td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/robinebers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinebers/openusage"><b>robinebers/openusage</b></a><br><sub>Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open…</sub></td>
-<td align="right"><b>4,753</b></td>
-<td align="right">597</td>
+<td align="right"><b>4,755</b></td>
+<td align="right">598</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/photoshopCClinux"><b>Gictorbit/photoshopCClinux</b></a><br><sub>Photoshop CC v19 installer for Gnu/Linux</sub></td>
-<td align="right"><b>4,523</b></td>
+<td align="right"><b>4,525</b></td>
 <td align="right">317</td>
 <td>Shell</td>
 </tr>

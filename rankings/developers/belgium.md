@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/waldo1001"><img src="https://avatars.githubusercontent.com/u/12088142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldo1001"><b>waldo</b></a><br><sub>&#64;waldo1001</sub></td>
+<td><a href="https://github.com/bartjacobs"><img src="https://avatars.githubusercontent.com/u/215708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartjacobs"><b>Bart Jacobs</b></a><br><sub>&#64;bartjacobs</sub></td>
 <td align="right"><b>526</b></td>
-<td align="right">78</td>
+<td align="right">94</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/bartjacobs"><img src="https://avatars.githubusercontent.com/u/215708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartjacobs"><b>Bart Jacobs</b></a><br><sub>&#64;bartjacobs</sub></td>
-<td align="right"><b>525</b></td>
-<td align="right">94</td>
+<td><a href="https://github.com/waldo1001"><img src="https://avatars.githubusercontent.com/u/12088142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waldo1001"><b>waldo</b></a><br><sub>&#64;waldo1001</sub></td>
+<td align="right"><b>526</b></td>
+<td align="right">78</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/sleeyax"><img src="https://avatars.githubusercontent.com/u/30344294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleeyax"><b>Sleeyax</b></a><br><sub>&#64;sleeyax</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">210</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -805,8 +805,8 @@
 | 171 | [Ike Devolder](https://github.com/BlackIkeEagle) <sub>&#64;BlackIkeEagle</sub> | **230** | 15 | <sub>Belgium</sub> |
 | 172 | [Pema Gurung](https://github.com/pemagrg1) <sub>&#64;pemagrg1</sub> | **228** | 45 | <sub>Belgium</sub> |
 | 173 | [Daiderd Jordan](https://github.com/LnL7) <sub>&#64;LnL7</sub> | **227** | 95 | <sub>Belgium</sub> |
-| 174 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **226** | 92 | <sub>Belgium</sub> |
-| 175 | [Ruben Vermeersch](https://github.com/rubenv) <sub>&#64;rubenv</sub> | **225** | 199 | <sub>Belgium</sub> |
+| 174 | [Ruben Vermeersch](https://github.com/rubenv) <sub>&#64;rubenv</sub> | **226** | 199 | <sub>Belgium</sub> |
+| 175 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **226** | 92 | <sub>Belgium</sub> |
 | 176 | [Koen Van Impe](https://github.com/cudeso) <sub>&#64;cudeso</sub> | **225** | 194 | <sub>Brugge, Belgium</sub> |
 | 177 | [Stefan Van Damme](https://github.com/stefanvd) <sub>&#64;stefanvd</sub> | **225** | 10 | <sub>Antwerpen, Belgium</sub> |
 | 178 | [Matt Casters](https://github.com/mattcasters) <sub>&#64;mattcasters</sub> | **224** | 76 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

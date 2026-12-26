@@ -1285,7 +1285,7 @@
 | 635 | [Meri Chonishvili](https://github.com/MeryChon) <sub>&#64;MeryChon</sub> | **17** | 31 | <sub>Georgia, Tbilisi</sub> |
 | 636 | [Tsotne Chakhvadze](https://github.com/tsotne95) <sub>&#64;tsotne95</sub> | **17** | 31 | <sub>Tbilisi, Georgia</sub> |
 | 637 | [Mamuka](https://github.com/mamukinto) <sub>&#64;mamukinto</sub> | **17** | 30 | <sub>Tbilisi, Georgia</sub> |
-| 638 | [Alexander Karpov](https://github.com/ostrenkiy) <sub>&#64;ostrenkiy</sub> | **17** | 26 | <sub>Tbilisi, Georgia</sub> |
+| 638 | [Alexander Karpov](https://github.com/ostrenkiy) <sub>&#64;ostrenkiy</sub> | **17** | 27 | <sub>Tbilisi, Georgia</sub> |
 | 639 | [Saba Babluani](https://github.com/sabababluani) <sub>&#64;sabababluani</sub> | **17** | 23 | <sub>Tbilisi, Georgia</sub> |
 | 640 | [Giorgi Duchidze](https://github.com/gduchidze) <sub>&#64;gduchidze</sub> | **17** | 21 | <sub>Tbilisi</sub> |
 | 641 | [Pavel](https://github.com/eL1fe) <sub>&#64;eL1fe</sub> | **17** | 20 | <sub>Tbilisi, Georgia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,413 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 47 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

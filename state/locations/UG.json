@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
 "termIndex": 26,
 "specIndex": 0,
-"active": {"term":"Business","kind":"users","queue":[{"metric":[0,47],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T13:16:57.530Z","stats":{"splits":21,"leaves":21,"pages":21}},
+"active": {"term":"Business","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T13:16:57.530Z","stats":{"splits":24,"leaves":24,"pages":24}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":385,"pages":305,"accounts":9370},
+"stats": {"requests":391,"pages":308,"accounts":9412},
 "updatedAt": "2026-12-25T11:22:44.052Z"
 }

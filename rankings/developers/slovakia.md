@@ -750,9 +750,9 @@
 | 116 | [z00m](https://github.com/z00m128) <sub>&#64;z00m128</sub> | **72** | 0 | <sub>Smolenice</sub> |
 | 117 | [Robin Cussol](https://github.com/RobinCsl) <sub>&#64;RobinCsl</sub> | **70** | 63 | <sub>Trenčín, Slovakia</sub> |
 | 118 | [Tomáš Jašek](https://github.com/tomsik68) <sub>&#64;tomsik68</sub> | **69** | 101 | <sub>Bratislava, Slovakia</sub> |
-| 119 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **68** | 43 | <sub>Bratislava, Slovakia</sub> |
-| 120 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
-| 121 | [Marek Jakub](https://github.com/marek-jakub) <sub>&#64;marek-jakub</sub> | **68** | 16 | <sub>Slovakia</sub> |
+| 119 | [Marek Jakub](https://github.com/marek-jakub) <sub>&#64;marek-jakub</sub> | **69** | 16 | <sub>Slovakia</sub> |
+| 120 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **68** | 43 | <sub>Bratislava, Slovakia</sub> |
+| 121 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
 | 122 | [Mykyta S.](https://github.com/MykytaSalykin) <sub>&#64;MykytaSalykin</sub> | **68** | 8 | <sub>Slovakia</sub> |
 | 123 | [Jan Margeta](https://github.com/jmargeta) <sub>&#64;jmargeta</sub> | **67** | 107 | <sub>Trencianska Tepla, Slovakia</sub> |
 | 124 | [Ivan Dlugos](https://github.com/vaind) <sub>&#64;vaind</sub> | **67** | 94 | <sub>Bratislava, Slovakia</sub> |
@@ -777,7 +777,7 @@
 | 143 | [Peter Plevko](https://github.com/PeterPlevko) <sub>&#64;PeterPlevko</sub> | **59** | 6 | <sub>Slovakia</sub> |
 | 144 | [Silver Zachara](https://github.com/silverqx) <sub>&#64;silverqx</sub> | **57** | 78 | <sub>Slovakia</sub> |
 | 145 | [Michael Scholtz](https://github.com/scholtzm) <sub>&#64;scholtzm</sub> | **57** | 30 | <sub>Bratislava, Slovakia</sub> |
-| 146 | [stanleyprojects](https://github.com/stanleyondrus) <sub>&#64;stanleyondrus</sub> | **57** | 16 | <sub>Slovakia</sub> |
+| 146 | [stanleyprojects](https://github.com/stanleyondrus) <sub>&#64;stanleyondrus</sub> | **57** | 17 | <sub>Slovakia</sub> |
 | 147 | [rmd26](https://github.com/robert2687) <sub>&#64;robert2687</sub> | **56** | 243 | <sub>Slovakia</sub> |
 | 148 | [Daniel Derevjanik](https://github.com/dderevjanik) <sub>&#64;dderevjanik</sub> | **56** | 104 | <sub>Slovakia</sub> |
 | 149 | [Matei Copot](https://github.com/towc) <sub>&#64;towc</sub> | **55** | 111 | <sub>Bratislava, SK</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,072 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,063 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

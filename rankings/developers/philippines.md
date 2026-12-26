@@ -201,41 +201,41 @@
 <td align="right">26</td>
 <td><a href="https://github.com/worksinshadow"><img src="https://avatars.githubusercontent.com/u/46703268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/worksinshadow"><b>あゆみ</b></a><br><sub>&#64;worksinshadow</sub></td>
 <td align="right"><b>614</b></td>
-<td align="right">150</td>
+<td align="right">144</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/tyron12233"><img src="https://avatars.githubusercontent.com/u/74818961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyron12233"><b>tyron</b></a><br><sub>&#64;tyron12233</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">69</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/JohnAxel04"><img src="https://avatars.githubusercontent.com/u/224013364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnAxel04"><b>John Axel De Leon</b></a><br><sub>&#64;JohnAxel04</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">52</td>
 <td><sub>Lucena City,Quezon</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/ZenXen7"><img src="https://avatars.githubusercontent.com/u/119471599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZenXen7"><b>KC</b></a><br><sub>&#64;ZenXen7</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">50</td>
 <td><sub>Cebu City, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/phjpdev"><img src="https://avatars.githubusercontent.com/u/73754684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phjpdev"><b>Jean Patrick</b></a><br><sub>&#64;phjpdev</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">48</td>
 <td><sub>Taytay, Philippine</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/jgudo"><img src="https://avatars.githubusercontent.com/u/30772059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgudo"><b>Julius Guevarra</b></a><br><sub>&#64;jgudo</sub></td>
-<td align="right"><b>543</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">89</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">102</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/prxncxss03"><img src="https://avatars.githubusercontent.com/u/84000523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prxncxss03"><b>Princess Pocon</b></a><br><sub>&#64;prxncxss03</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">25</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/devDacs"><img src="https://avatars.githubusercontent.com/u/341454856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devDacs"><b>Joshua Dacasin</b></a><br><sub>&#64;devDacs</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>502</b></td>
 <td align="right">5</td>
 <td><sub>Dagupan City, PH</sub></td>
 </tr>
@@ -703,7 +703,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/iceyio"><img src="https://avatars.githubusercontent.com/u/136171343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iceyio"><b>Icey</b></a><br><sub>&#64;iceyio</sub></td>
+<td><a href="https://github.com/iceyio"><img src="https://avatars.githubusercontent.com/u/136171343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iceyio"><b>Immanuel Isaiah</b></a><br><sub>&#64;iceyio</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">47</td>
 <td><sub>Philippines</sub></td>
@@ -1059,15 +1059,15 @@
 | 417 | [Nathaniel Ramos](https://github.com/nathaniel-ramos-dev) <sub>&#64;nathaniel-ramos-dev</sub> | **80** | 95 | <sub>Baggao, Cagayan, Philippines</sub> |
 | 418 | [Matteu](https://github.com/MatteuSan) <sub>&#64;MatteuSan</sub> | **80** | 76 | <sub>Philippines</sub> |
 | 419 | [Gram Liu](https://github.com/gramliu) <sub>&#64;gramliu</sub> | **80** | 57 | <sub>San Francisco, USA; Cebu, Phili…</sub> |
-| 420 | [Evan](https://github.com/eevan7a9) <sub>&#64;eevan7a9</sub> | **80** | 41 | <sub>Philippines</sub> |
-| 421 | [ranelpadon](https://github.com/ranelpadon) <sub>&#64;ranelpadon</sub> | **80** | 33 | <sub>Philippines</sub> |
-| 422 | [e-Gizmo Mechatronix Central](https://github.com/e-Gizmo) <sub>&#64;e-Gizmo</sub> | **79** | 154 | <sub>2/F VSC Building, 2313 Corner C…</sub> |
-| 423 | [Aldrin Navarro](https://github.com/aldnav) <sub>&#64;aldnav</sub> | **79** | 135 | <sub>Cebu, Philippines</sub> |
-| 424 | [EMMAN](https://github.com/emmanpbarrameda) <sub>&#64;emmanpbarrameda</sub> | **79** | 75 | <sub>Philippines</sub> |
-| 425 | [John Vincent Corcega](https://github.com/TenSeventy7) <sub>&#64;TenSeventy7</sub> | **79** | 68 | <sub>Philippines</sub> |
-| 426 | [Gino Tria](https://github.com/ginotria) <sub>&#64;ginotria</sub> | **79** | 60 | <sub>Philippines</sub> |
-| 427 | [Jasper Gabriel](https://github.com/jdg2896) <sub>&#64;jdg2896</sub> | **79** | 53 | <sub>Philippines</sub> |
-| 428 | [Arnel Jan Sarmiento](https://github.com/ArJSarmiento) <sub>&#64;ArJSarmiento</sub> | **79** | 47 | <sub>Davao City, Philippines</sub> |
+| 420 | [Arnel Jan Sarmiento](https://github.com/ArJSarmiento) <sub>&#64;ArJSarmiento</sub> | **80** | 47 | <sub>Davao City, Philippines</sub> |
+| 421 | [Evan](https://github.com/eevan7a9) <sub>&#64;eevan7a9</sub> | **80** | 41 | <sub>Philippines</sub> |
+| 422 | [ranelpadon](https://github.com/ranelpadon) <sub>&#64;ranelpadon</sub> | **80** | 33 | <sub>Philippines</sub> |
+| 423 | [e-Gizmo Mechatronix Central](https://github.com/e-Gizmo) <sub>&#64;e-Gizmo</sub> | **79** | 154 | <sub>2/F VSC Building, 2313 Corner C…</sub> |
+| 424 | [Aldrin Navarro](https://github.com/aldnav) <sub>&#64;aldnav</sub> | **79** | 135 | <sub>Cebu, Philippines</sub> |
+| 425 | [EMMAN](https://github.com/emmanpbarrameda) <sub>&#64;emmanpbarrameda</sub> | **79** | 75 | <sub>Philippines</sub> |
+| 426 | [John Vincent Corcega](https://github.com/TenSeventy7) <sub>&#64;TenSeventy7</sub> | **79** | 68 | <sub>Philippines</sub> |
+| 427 | [Gino Tria](https://github.com/ginotria) <sub>&#64;ginotria</sub> | **79** | 60 | <sub>Philippines</sub> |
+| 428 | [Jasper Gabriel](https://github.com/jdg2896) <sub>&#64;jdg2896</sub> | **79** | 53 | <sub>Philippines</sub> |
 | 429 | [Carlo Fontanos](https://github.com/carlo-fontanos) <sub>&#64;carlo-fontanos</sub> | **79** | 32 | <sub>Baguio City, Philippines</sub> |
 | 430 | [Luke Symon A. Alamil](https://github.com/LOOOOOOK12) <sub>&#64;LOOOOOOK12</sub> | **79** | 27 | <sub>Philippines</sub> |
 | 431 | [Venus Lumanglas](https://github.com/binos30) <sub>&#64;binos30</sub> | **79** | 17 | <sub>Philippines</sub> |

@@ -620,42 +620,42 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/timarney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timarney/react-app-rewired"><b>timarney/react-app-rewired</b></a> <sub>archived</sub><br><sub>Override create-react-app webpack configs without ejecting</sub></td>
-<td align="right"><b>9,828</b></td>
+<td align="right"><b>9,829</b></td>
 <td align="right">416</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ange-yaghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ange-yaghi/engine-sim"><b>ange-yaghi/engine-sim</b></a><br><sub>Combustion engine simulator that generates realistic audio.</sub></td>
-<td align="right"><b>9,789</b></td>
+<td align="right"><b>9,793</b></td>
 <td align="right">1,001</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/sdelements.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdelements/lets-chat"><b>sdelements/lets-chat</b></a> <sub>archived</sub><br><sub>Self-hosted chat app for small teams</sub></td>
-<td align="right"><b>9,781</b></td>
-<td align="right">1,547</td>
+<td align="right"><b>9,780</b></td>
+<td align="right">1,546</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/dickwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dickwu/apple-design-skill"><b>dickwu/apple-design-skill</b></a><br><sub>Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible…</sub></td>
-<td align="right"><b>9,665</b></td>
-<td align="right">717</td>
+<td align="right"><b>9,762</b></td>
+<td align="right">725</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/garrettj403.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garrettj403/SciencePlots"><b>garrettj403/SciencePlots</b></a><br><sub>Matplotlib styles for scientific plotting</sub></td>
-<td align="right"><b>9,500</b></td>
-<td align="right">827</td>
+<td align="right"><b>9,557</b></td>
+<td align="right">829</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/gabrielbull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielbull/react-desktop"><b>gabrielbull/react-desktop</b></a><br><sub>React UI Components for macOS High Sierra and Windows 10</sub></td>
-<td align="right"><b>9,463</b></td>
+<td align="right"><b>9,462</b></td>
 <td align="right">441</td>
 <td>JavaScript</td>
 </tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/bigbluebutton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigbluebutton/bigbluebutton"><b>bigbluebutton/bigbluebutton</b></a><br><sub>A complete web conferencing system for virtual classes and more!</sub></td>
 <td align="right"><b>9,309</b></td>
-<td align="right">5,982</td>
+<td align="right">5,981</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -683,15 +683,15 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/htm"><b>developit/htm</b></a><br><sub>Hyperscript Tagged Markup: JSX alternative using standard tagged templates, with compiler support.</sub></td>
-<td align="right"><b>9,046</b></td>
+<td align="right"><b>9,045</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/Uberi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uberi/speech_recognition"><b>Uberi/speech&#95;recognition</b></a><br><sub>Speech recognition module for Python, supporting several engines and APIs, online and offline.</sub></td>
-<td align="right"><b>9,009</b></td>
-<td align="right">2,423</td>
+<td align="right"><b>9,015</b></td>
+<td align="right">2,424</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/rematch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rematch/rematch"><b>rematch/rematch</b></a> <sub>archived</sub><br><sub>The Redux Framework</sub></td>
-<td align="right"><b>8,378</b></td>
+<td align="right"><b>8,377</b></td>
 <td align="right">405</td>
 <td>TypeScript</td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/microbundle"><b>developit/microbundle</b></a><br><sub>📦 Zero-configuration bundler for tiny modules.</sub></td>
-<td align="right"><b>8,214</b></td>
+<td align="right"><b>8,213</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8,214 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 8,213 stars; 150 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

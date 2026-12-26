@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-langchain"><b>kyrolabs/awesome-langchain</b></a><br><sub>😎 Awesome list of tools and projects with the awesome LangChain framework</sub></td>
 <td align="right"><b>9,625</b></td>
-<td align="right">1,042</td>
+<td align="right">1,043</td>
 <td>—</td>
 </tr>
 <tr>
@@ -96,13 +96,13 @@
 <td align="right">11</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a><br><sub>Next generation web scanner</sub></td>
 <td align="right"><b>7,103</b></td>
-<td align="right">1,029</td>
+<td align="right">1,032</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CYLTabBarController"><b>ChenYilong/CYLTabBarController</b></a><br><sub>&#91;EN&#93;A cross-platform tab bar library (iOS, Android, Flutter, React Native, WeChat Mini Program and HarmonyOS) with clas…</sub></td>
-<td align="right"><b>7,086</b></td>
+<td align="right"><b>7,087</b></td>
 <td align="right">1,460</td>
 <td>Swift</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/executeautomation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/executeautomation/mcp-playwright"><b>executeautomation/mcp-playwright</b></a><br><sub>Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and…</sub></td>
 <td align="right"><b>5,684</b></td>
-<td align="right">544</td>
+<td align="right">545</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/Android-PIN-Bruteforce"><b>urbanadventurer/Android-PIN-Bruteforce</b></a><br><sub>Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforc…</sub></td>
-<td align="right"><b>4,944</b></td>
-<td align="right">862</td>
+<td align="right"><b>4,945</b></td>
+<td align="right">863</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/iOS9AdaptationTips"><b>ChenYilong/iOS9AdaptationTips</b></a><br><sub>iOS9适配系列教程（iOS开发学习交流群： https://github.com/ChenYilong/iOSBlog/issues/21）</sub></td>
-<td align="right"><b>4,426</b></td>
+<td align="right"><b>4,425</b></td>
 <td align="right">973</td>
 <td>Objective-C</td>
 </tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-po…</sub></td>
-<td align="right"><b>3,937</b></td>
-<td align="right">594</td>
+<td align="right"><b>4,035</b></td>
+<td align="right">610</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Jupyter Notebook | 5 | ██▉ | 75k | #2 <a href="https://github.com/ageron/handson-ml2">ageron/handson-ml2</a> |
 | Ruby | 4 | ██▎ | 13k | #11 <a href="https://github.com/urbanadventurer/WhatWeb">urbanadventurer/WhatWeb</a> |
 | Shell | 3 | █▊ | 25k | #4 <a href="https://github.com/deviantony/docker-elk">deviantony/docker-elk</a> |
-| HTML | 3 | █▊ | 6.7k | #20 <a href="https://github.com/artemnovitckii/claude-animation-skills">artemnovitckii/claude-animation-skills</a> |
+| HTML | 3 | █▊ | 6.8k | #20 <a href="https://github.com/artemnovitckii/claude-animation-skills">artemnovitckii/claude-animation-skills</a> |
 | Elixir | 3 | █▊ | 5.8k | #40 <a href="https://github.com/edgurgel/httpoison">edgurgel/httpoison</a> |
 | C | 3 | █▊ | 5.7k | #39 <a href="https://github.com/SwiftLaTeX/SwiftLaTeX">SwiftLaTeX/SwiftLaTeX</a> |
 | PHP | 3 | █▊ | 4.6k | #49 <a href="https://github.com/jsdecena/laracom">jsdecena/laracom</a> |

@@ -117,42 +117,42 @@
 <td align="right">14</td>
 <td><img src="https://github.com/alexjc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexjc/neural-doodle"><b>alexjc/neural-doodle</b></a> <sub>archived</sub><br><sub>Turn your two-bit doodles into fine artworks with deep neural networks, generate seamless textures from photos, transfe…</sub></td>
 <td align="right"><b>9,837</b></td>
-<td align="right">886</td>
+<td align="right">885</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/litedb-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litedb-org/LiteDB"><b>litedb-org/LiteDB</b></a><br><sub>LiteDB - A .NET NoSQL Document Store in a single data file</sub></td>
 <td align="right"><b>9,499</b></td>
-<td align="right">1,326</td>
+<td align="right">1,327</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AppHouseKitchen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring"><b>AppHouseKitchen/AlDente-Battery&#95;Care&#95;and&#95;Monitoring</b></a><br><sub>Menu bar Tool to set Charge Limits and Prolong Battery Lifespan</sub></td>
-<td align="right"><b>9,271</b></td>
+<td align="right"><b>9,270</b></td>
 <td align="right">335</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/vendurehq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vendurehq/vendure"><b>vendurehq/vendure</b></a><br><sub>Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL</sub></td>
-<td align="right"><b>8,668</b></td>
-<td align="right">1,597</td>
+<td align="right"><b>8,669</b></td>
+<td align="right">1,598</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/mherrmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mherrmann/helium"><b>mherrmann/helium</b></a><br><sub>Lighter web automation with Python</sub></td>
-<td align="right"><b>8,342</b></td>
+<td align="right"><b>8,341</b></td>
 <td align="right">505</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/MrLesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrLesk/Backlog.md"><b>MrLesk/Backlog.md</b></a><br><sub>Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem</sub></td>
-<td align="right"><b>7,900</b></td>
-<td align="right">540</td>
+<td align="right"><b>7,916</b></td>
+<td align="right">541</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -172,15 +172,15 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Arthur-Ficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur-Ficial/apfel"><b>Arthur-Ficial/apfel</b></a><br><sub>The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Int…</sub></td>
-<td align="right"><b>6,680</b></td>
+<td align="right"><b>6,681</b></td>
 <td align="right">256</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/gsantner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsantner/markor"><b>gsantner/markor</b></a><br><sub>Text editor - Notes, ToDo &amp; Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..</sub></td>
-<td align="right"><b>6,633</b></td>
-<td align="right">593</td>
+<td align="right"><b>6,636</b></td>
+<td align="right">594</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/pbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbek/QOwnNotes"><b>pbek/QOwnNotes</b></a><br><sub>QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.</sub></td>
-<td align="right"><b>6,016</b></td>
+<td align="right"><b>6,017</b></td>
 <td align="right">493</td>
 <td>C++</td>
 </tr>
@@ -235,15 +235,15 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/kimai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimai/kimai"><b>kimai/kimai</b></a><br><sub>Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can m…</sub></td>
-<td align="right"><b>5,232</b></td>
-<td align="right">911</td>
+<td align="right"><b>5,236</b></td>
+<td align="right">910</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/serratus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serratus/quaggaJS"><b>serratus/quaggaJS</b></a><br><sub>An advanced barcode-scanner written in JavaScript</sub></td>
 <td align="right"><b>5,202</b></td>
-<td align="right">961</td>
+<td align="right">960</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/gocryptfs"><b>rfjakob/gocryptfs</b></a><br><sub>Encrypted overlay filesystem written in Go</sub></td>
-<td align="right"><b>4,857</b></td>
+<td align="right"><b>4,860</b></td>
 <td align="right">315</td>
 <td>Go</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/r0f1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0f1/datascience"><b>r0f1/datascience</b></a><br><sub>Curated list of Python resources for data science.</sub></td>
-<td align="right"><b>4,705</b></td>
-<td align="right">734</td>
+<td align="right"><b>4,706</b></td>
+<td align="right">733</td>
 <td>—</td>
 </tr>
 <tr>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/AboutLibraries"><b>mikepenz/AboutLibraries</b></a><br><sub>AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and p…</sub></td>
-<td align="right"><b>4,540</b></td>
-<td align="right">626</td>
+<td align="right"><b>4,541</b></td>
+<td align="right">625</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/earlyoom"><b>rfjakob/earlyoom</b></a><br><sub>earlyoom - Early OOM Daemon for Linux</sub></td>
-<td align="right"><b>4,471</b></td>
+<td align="right"><b>4,473</b></td>
 <td align="right">222</td>
 <td>C</td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/nefarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nefarius/ViGEmBus"><b>nefarius/ViGEmBus</b></a> <sub>archived</sub><br><sub>Windows kernel-mode driver emulating well-known USB game controllers.</sub></td>
 <td align="right"><b>4,217</b></td>
-<td align="right">435</td>
+<td align="right">436</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -353,66 +353,66 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/pimcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pimcore/pimcore"><b>pimcore/pimcore</b></a><br><sub>Core Framework for the Open Core Data &amp; Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS &amp; Digital Commerce)</sub></td>
-<td align="right"><b>3,903</b></td>
-<td align="right">1,508</td>
-<td>PHP</td>
+<td><img src="https://github.com/Goblinmine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goblinmine/homelab-diagram"><b>Goblinmine/homelab-diagram</b></a><br><sub>Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let a…</sub></td>
+<td align="right"><b>3,916</b></td>
+<td align="right">313</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/pimcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pimcore/pimcore"><b>pimcore/pimcore</b></a><br><sub>Core Framework for the Open Core Data &amp; Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS &amp; Digital Commerce)</sub></td>
+<td align="right"><b>3,903</b></td>
+<td align="right">1,507</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/01mf02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01mf02/jaq"><b>01mf02/jaq</b></a><br><sub>A jq clone focussed on correctness, speed, and simplicity</sub></td>
 <td align="right"><b>3,893</b></td>
 <td align="right">138</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/DavidXanatos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidXanatos/TaskExplorer"><b>DavidXanatos/TaskExplorer</b></a><br><sub>Power full Task Manager for Windows and Linux</sub></td>
-<td align="right"><b>3,886</b></td>
+<td align="right"><b>3,887</b></td>
 <td align="right">306</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/FastAdapter"><b>mikepenz/FastAdapter</b></a> <sub>archived</sub><br><sub>The bullet proof, fast and easy to use adapter library, which minimizes developing time to a fraction...</sub></td>
 <td align="right"><b>3,874</b></td>
 <td align="right">489</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">52</td>
-<td><img src="https://github.com/Goblinmine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goblinmine/homelab-diagram"><b>Goblinmine/homelab-diagram</b></a><br><sub>Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let a…</sub></td>
-<td align="right"><b>3,874</b></td>
-<td align="right">312</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">53</td>
 <td><img src="https://github.com/MauriceNino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauriceNino/dashdot"><b>MauriceNino/dashdot</b></a><br><sub>A simple, modern server dashboard, primarily used by smaller private servers</sub></td>
-<td align="right"><b>3,758</b></td>
+<td align="right"><b>3,765</b></td>
 <td align="right">157</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/nomacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nomacs/nomacs"><b>nomacs/nomacs</b></a><br><sub>nomacs is a free image viewer for windows, linux, and mac systems.</sub></td>
-<td align="right"><b>3,459</b></td>
+<td align="right"><b>3,460</b></td>
 <td align="right">230</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/pwmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwmt/zathura"><b>pwmt/zathura</b></a><br><sub>Document viewer</sub></td>
-<td align="right"><b>3,454</b></td>
-<td align="right">253</td>
-<td>C</td>
+<td><img src="https://github.com/tpoechtrager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tpoechtrager/osxcross"><b>tpoechtrager/osxcross</b></a><br><sub>MacOS Cross-Toolchain for Linux and &#42;BSD</sub></td>
+<td align="right"><b>3,455</b></td>
+<td align="right">372</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/tpoechtrager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tpoechtrager/osxcross"><b>tpoechtrager/osxcross</b></a><br><sub>MacOS Cross-Toolchain for Linux and &#42;BSD</sub></td>
-<td align="right"><b>3,453</b></td>
-<td align="right">372</td>
-<td>C++</td>
+<td><img src="https://github.com/pwmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwmt/zathura"><b>pwmt/zathura</b></a><br><sub>Document viewer</sub></td>
+<td align="right"><b>3,454</b></td>
+<td align="right">254</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/agent-stuff"><b>mitsuhiko/agent-stuff</b></a><br><sub>These are commands I use with agents, mostly Claude</sub></td>
-<td align="right"><b>3,271</b></td>
+<td align="right"><b>3,272</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
@@ -743,7 +743,7 @@
 | Go | 5 | ██▋ | 48k | #3 <a href="https://github.com/m1k1o/neko">m1k1o/neko</a> |
 | JavaScript | 5 | ██▋ | 31k | #5 <a href="https://github.com/enyo/dropzone">enyo/dropzone</a> |
 | C# | 5 | ██▋ | 25k | #15 <a href="https://github.com/litedb-org/LiteDB">litedb-org/LiteDB</a> |
-| PHP | 5 | ██▋ | 22k | #20 <a href="https://github.com/webmozarts/assert">webmozarts/assert</a> |
+| PHP | 5 | ██▋ | 23k | #20 <a href="https://github.com/webmozarts/assert">webmozarts/assert</a> |
 | Swift | 4 | ██▏ | 21k | #16 <a href="https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring">AppHouseKitchen/AlDente-Battery&#95;Care&#95;an…</a> |
 | Lua | 2 | █▏ | 10k | #21 <a href="https://github.com/mfussenegger/nvim-dap">mfussenegger/nvim-dap</a> |
 | Shell | 2 | █▏ | 9.2k | #24 <a href="https://github.com/dehydrated-io/dehydrated">dehydrated-io/dehydrated</a> |

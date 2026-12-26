@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/andreafabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafabrizi/Dropbox-Uploader"><b>andreafabrizi/Dropbox-Uploader</b></a><br><sub>Dropbox Uploader is a BASH script which can be used to upload, download, list or delete files from Dropbox, an online f…</sub></td>
-<td align="right"><b>6,594</b></td>
+<td align="right"><b>6,593</b></td>
 <td align="right">1,041</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Vedenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vedenin/useful-java-links"><b>Vedenin/useful-java-links</b></a><br><sub>A list of useful Java frameworks, libraries, software and hello worlds examples</sub></td>
-<td align="right"><b>6,216</b></td>
+<td align="right"><b>6,217</b></td>
 <td align="right">1,192</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/ddns-updater"><b>qdm12/ddns-updater</b></a><br><sub>Container to update DNS records periodically with WebUI for many DNS providers</sub></td>
-<td align="right"><b>3,326</b></td>
+<td align="right"><b>3,327</b></td>
 <td align="right">292</td>
 <td>Go</td>
 </tr>

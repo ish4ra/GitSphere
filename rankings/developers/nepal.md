@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/prabinpanta0"><img src="https://avatars.githubusercontent.com/u/87630026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabinpanta0"><b>Prabin Panta</b></a><br><sub>&#64;prabinpanta0</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">61</td>
+<td align="right"><b>557</b></td>
+<td align="right">62</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>

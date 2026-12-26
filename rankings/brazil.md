@@ -277,28 +277,28 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/iuricode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuricode/padroes-de-commits"><b>iuricode/padroes-de-commits</b></a><br><sub>Padrões de commits</sub></td>
-<td align="right"><b>9,774</b></td>
+<td align="right"><b>9,776</b></td>
 <td align="right">1,389</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/matheusfelipeog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matheusfelipeog/beautiful-docs"><b>matheusfelipeog/beautiful-docs</b></a><br><sub>Pointers to useful, well-written, and otherwise beautiful documentation.</sub></td>
-<td align="right"><b>9,556</b></td>
-<td align="right">604</td>
+<td align="right"><b>9,554</b></td>
+<td align="right">605</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/WenyuChiou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WenyuChiou/awesome-agentic-ai-zh"><b>WenyuChiou/awesome-agentic-ai-zh</b></a><br><sub>A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ cur…</sub></td>
-<td align="right"><b>9,354</b></td>
-<td align="right">1,152</td>
+<td align="right"><b>9,360</b></td>
+<td align="right">1,153</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/insidegui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insidegui/VirtualBuddy"><b>insidegui/VirtualBuddy</b></a><br><sub>Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4</sub></td>
-<td align="right"><b>9,228</b></td>
+<td align="right"><b>9,231</b></td>
 <td align="right">286</td>
 <td>Swift</td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/backend-br.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/backend-br/vagas"><b>backend-br/vagas</b></a><br><sub>Divulgação de vagas para pessoas desenvolvedoras backend, via issues do GitHub.</sub></td>
-<td align="right"><b>8,121</b></td>
+<td align="right"><b>8,123</b></td>
 <td align="right">200</td>
 <td>—</td>
 </tr>
@@ -320,48 +320,48 @@
 <td align="right">43</td>
 <td><img src="https://github.com/luchina-gabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luchina-gabriel/OSX-PROXMOX"><b>luchina-gabriel/OSX-PROXMOX</b></a><br><sub>Voilà, install macOS on ANY Computer! This is really and magic easiest way! PVE 7.XX ~ 9.XX Support and macOS High Sier…</sub></td>
 <td align="right"><b>8,010</b></td>
-<td align="right">636</td>
+<td align="right">635</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/gilbarbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilbarbara/react-joyride"><b>gilbarbara/react-joyride</b></a><br><sub>Create guided tours in your apps</sub></td>
-<td align="right"><b>7,921</b></td>
+<td align="right"><b>7,922</b></td>
 <td align="right">594</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/clappr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clappr/clappr"><b>clappr/clappr</b></a><br><sub>An extensible, plugin-oriented, HTML5-first media player for the web</sub></td>
-<td align="right"><b>7,570</b></td>
+<td align="right"><b>7,572</b></td>
 <td align="right">860</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/infoslack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoslack/awesome-web-hacking"><b>infoslack/awesome-web-hacking</b></a><br><sub>A list of web application security</sub></td>
-<td align="right"><b>7,401</b></td>
-<td align="right">1,395</td>
+<td align="right"><b>7,402</b></td>
+<td align="right">1,396</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/tech-leads-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tech-leads-club/agent-skills"><b>tech-leads-club/agent-skills</b></a><br><sub>The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilo…</sub></td>
-<td align="right"><b>7,316</b></td>
+<td align="right"><b>7,317</b></td>
 <td align="right">575</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/autoscrape-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autoscrape-labs/pydoll"><b>autoscrape-labs/pydoll</b></a><br><sub>Pydoll is a library for automating chromium-based browsers without a WebDriver, offering realistic interactions.</sub></td>
-<td align="right"><b>7,189</b></td>
+<td align="right"><b>7,188</b></td>
 <td align="right">416</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/gilbarbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilbarbara/logos"><b>gilbarbara/logos</b></a><br><sub>A huge collection of SVG logos</sub></td>
-<td align="right"><b>6,884</b></td>
+<td align="right"><b>6,885</b></td>
 <td align="right">755</td>
 <td>SVG</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/RomuloOliveira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RomuloOliveira/commit-messages-guide"><b>RomuloOliveira/commit-messages-guide</b></a><br><sub>A guide to understand the importance of commit messages and how to write them well</sub></td>
-<td align="right"><b>6,763</b></td>
+<td align="right"><b>6,762</b></td>
 <td align="right">335</td>
 <td>—</td>
 </tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/ebertti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebertti/awesome-telegram"><b>ebertti/awesome-telegram</b></a><br><sub>Collection great groups, channels, bots and libraries for Telegram</sub></td>
-<td align="right"><b>6,389</b></td>
-<td align="right">870</td>
+<td align="right"><b>6,390</b></td>
+<td align="right">873</td>
 <td>—</td>
 </tr>
 <tr>
@@ -418,13 +418,13 @@
 <td align="right">57</td>
 <td><img src="https://github.com/lpereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lpereira/lwan"><b>lpereira/lwan</b></a><br><sub>Experimental, scalable, high performance HTTP server</sub></td>
 <td align="right"><b>6,049</b></td>
-<td align="right">548</td>
+<td align="right">549</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/srizzon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srizzon/git-city"><b>srizzon/git-city</b></a><br><sub>Your GitHub profile as a 3D pixel art building in an interactive city</sub></td>
-<td align="right"><b>6,032</b></td>
+<td align="right"><b>6,033</b></td>
 <td align="right">290</td>
 <td>TypeScript</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/Respect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Respect/Validation"><b>Respect/Validation</b></a><br><sub>The most awesome validation engine ever created for PHP</sub></td>
 <td align="right"><b>6,029</b></td>
-<td align="right">769</td>
+<td align="right">768</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/KingOfBugbounty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KingOfBugbounty/KingOfBugBountyTips"><b>KingOfBugbounty/KingOfBugBountyTips</b></a><br><sub>Our main goal is to share tips from some well-known bughunters. Using recon methodology, we are able to find subdomains…</sub></td>
 <td align="right"><b>5,617</b></td>
-<td align="right">991</td>
+<td align="right">992</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -480,28 +480,28 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/filipecalegario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipecalegario/awesome-vibe-coding"><b>filipecalegario/awesome-vibe-coding</b></a><br><sub>A curated list of vibe coding references, collaborating with AI to write code.</sub></td>
-<td align="right"><b>5,510</b></td>
-<td align="right">1,014</td>
+<td align="right"><b>5,511</b></td>
+<td align="right">1,018</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/mentebinaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mentebinaria/retoolkit"><b>mentebinaria/retoolkit</b></a><br><sub>Reverse Engineer&#39;s Toolkit</sub></td>
-<td align="right"><b>5,352</b></td>
+<td align="right"><b>5,350</b></td>
 <td align="right">543</td>
 <td>Inno Setup</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/kelvins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvins/awesome-mlops"><b>kelvins/awesome-mlops</b></a><br><sub>:sunglasses: A curated list of awesome MLOps tools</sub></td>
-<td align="right"><b>5,336</b></td>
-<td align="right">899</td>
+<td align="right"><b>5,337</b></td>
+<td align="right">903</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/bernaferrari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernaferrari/FigmaToCode"><b>bernaferrari/FigmaToCode</b></a><br><sub>Generate responsive pages and apps on HTML, Tailwind, Flutter and SwiftUI.</sub></td>
-<td align="right"><b>5,334</b></td>
+<td align="right"><b>5,335</b></td>
 <td align="right">511</td>
 <td>TypeScript</td>
 </tr>
@@ -522,14 +522,14 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/iuricode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuricode/recursos-gratuitos"><b>iuricode/recursos-gratuitos</b></a><br><sub>Coleção com links para desenvolvimento</sub></td>
-<td align="right"><b>5,105</b></td>
-<td align="right">382</td>
+<td align="right"><b>5,106</b></td>
+<td align="right">381</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/UndeadSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UndeadSec/SocialFish"><b>UndeadSec/SocialFish</b></a><br><sub>Phishing Tool &amp; Information Collector</sub></td>
-<td align="right"><b>5,005</b></td>
+<td align="right"><b>5,006</b></td>
 <td align="right">1,459</td>
 <td>CSS</td>
 </tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/REA-Prompts"><b>JoasASantos/REA-Prompts</b></a><br><sub>REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any prog…</sub></td>
-<td align="right"><b>4,836</b></td>
-<td align="right">827</td>
+<td align="right"><b>4,842</b></td>
+<td align="right">830</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/gustavoguanabara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara/gustavoguanabara.github.io"><b>gustavoguanabara/gustavoguanabara.github.io</b></a><br><sub>Página do perfil</sub></td>
-<td align="right"><b>4,834</b></td>
+<td align="right"><b>4,840</b></td>
 <td align="right">332</td>
 <td>—</td>
 </tr>
@@ -585,15 +585,15 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/PerformanC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PerformanC/ReZygisk"><b>PerformanC/ReZygisk</b></a><br><sub>Transparent implementation of Zygisk.</sub></td>
-<td align="right"><b>4,263</b></td>
+<td align="right"><b>4,267</b></td>
 <td align="right">418</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/gustavoguanabara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara/javascript"><b>gustavoguanabara/javascript</b></a><br><sub>Curso de JavaScript</sub></td>
-<td align="right"><b>4,251</b></td>
-<td align="right">580</td>
+<td align="right"><b>4,255</b></td>
+<td align="right">581</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -606,23 +606,23 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/avibrazil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avibrazil/RDM"><b>avibrazil/RDM</b></a> <sub>archived</sub><br><sub>Easily set Mac Retina display to higher unsupported resolutions</sub></td>
-<td align="right"><b>4,212</b></td>
+<td align="right"><b>4,211</b></td>
 <td align="right">405</td>
 <td>Objective-C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/strelov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strelov1/freehire"><b>strelov1/freehire</b></a><br><sub>Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browse…</sub></td>
+<td align="right"><b>4,197</b></td>
+<td align="right">450</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/andersao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersao/l5-repository"><b>andersao/l5-repository</b></a><br><sub>Laravel 5 - Repositories to abstract the database layer</sub></td>
 <td align="right"><b>4,191</b></td>
 <td align="right">873</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/strelov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strelov1/freehire"><b>strelov1/freehire</b></a><br><sub>Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browse…</sub></td>
-<td align="right"><b>4,176</b></td>
-<td align="right">448</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -648,21 +648,21 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/ran-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ran-j/PS2Recomp"><b>ran-j/PS2Recomp</b></a><br><sub>Playstation 2 Static Recompiler &amp; Runtime Tool to make native PC ports</sub></td>
-<td align="right"><b>4,013</b></td>
-<td align="right">299</td>
+<td align="right"><b>4,016</b></td>
+<td align="right">300</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/daltonmenezes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daltonmenezes/aura-theme"><b>daltonmenezes/aura-theme</b></a><br><sub>✨ A beautiful dark theme for your favorite apps.</sub></td>
-<td align="right"><b>3,830</b></td>
+<td align="right"><b>3,828</b></td>
 <td align="right">182</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/leandromoreira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leandromoreira/cdn-up-and-running"><b>leandromoreira/cdn-up-and-running</b></a><br><sub>CDN Up and Running - Building a CDN from Scratch to Learn about CDN, Nginx, Lua, Prometheus, Grafana, Load balancing, a…</sub></td>
-<td align="right"><b>3,722</b></td>
+<td align="right"><b>3,721</b></td>
 <td align="right">240</td>
 <td>Lua</td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/filipecalegario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipecalegario/awesome-generative-ai"><b>filipecalegario/awesome-generative-ai</b></a><br><sub>A curated list of Generative AI tools, works, models, and references</sub></td>
-<td align="right"><b>3,597</b></td>
+<td align="right"><b>3,596</b></td>
 <td align="right">1,087</td>
 <td>—</td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/michelpereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelpereira/awesome-open-source-games"><b>michelpereira/awesome-open-source-games</b></a><br><sub>Collection of Games that have the source code available on GitHub</sub></td>
-<td align="right"><b>3,515</b></td>
+<td align="right"><b>3,516</b></td>
 <td align="right">341</td>
 <td>—</td>
 </tr>
@@ -751,7 +751,7 @@
 | Jupyter Notebook | 1 | ▍ | 16k | #20 <a href="https://github.com/leandromoreira/digital_video_introduction">leandromoreira/digital&#95;video&#95;introducti…</a> |
 | SVG | 1 | ▍ | 6.9k | #49 <a href="https://github.com/gilbarbara/logos">gilbarbara/logos</a> |
 | PowerShell | 1 | ▍ | 6.3k | #56 <a href="https://github.com/LeDragoX/Win-Debloat-Tools">LeDragoX/Win-Debloat-Tools</a> |
-| Inno Setup | 1 | ▍ | 5.4k | #67 <a href="https://github.com/mentebinaria/retoolkit">mentebinaria/retoolkit</a> |
+| Inno Setup | 1 | ▍ | 5.3k | #67 <a href="https://github.com/mentebinaria/retoolkit">mentebinaria/retoolkit</a> |
 | Batchfile | 1 | ▍ | 4.8k | #76 <a href="https://github.com/JoasASantos/REA-Prompts">JoasASantos/REA-Prompts</a> |
 | Objective-C++ | 1 | ▍ | 4.2k | #84 <a href="https://github.com/avibrazil/RDM">avibrazil/RDM</a> |
 | Lua | 1 | ▍ | 3.7k | #92 <a href="https://github.com/leandromoreira/cdn-up-and-running">leandromoreira/cdn-up-and-running</a> |

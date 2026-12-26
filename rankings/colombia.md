@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/tomasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasr/molokai"><b>tomasr/molokai</b></a><br><sub>Molokai color scheme for Vim</sub></td>
 <td align="right"><b>3,619</b></td>
-<td align="right">1,621</td>
+<td align="right">1,620</td>
 <td>Vim Script</td>
 </tr>
 <tr>

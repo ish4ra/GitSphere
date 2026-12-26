@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeyBiryukov"><b>Sergey Biryukov</b></a><br><sub>&#64;SergeyBiryukov</sub></td>
-<td align="right"><b>688</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">40</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
@@ -1563,8 +1563,8 @@
 | 905 | [Ishenbekovna](https://github.com/Cholpon-Ishenbekova) <sub>&#64;Cholpon-Ishenbekova</sub> | **6** | 16 | <sub>Naryn, Kyrgyzstan</sub> |
 | 906 | [Halida](https://github.com/Halida81) <sub>&#64;Halida81</sub> | **6** | 16 | <sub>Bishkek</sub> |
 | 907 | [Saidulla](https://github.com/Saidulla14) <sub>&#64;Saidulla14</sub> | **6** | 16 | <sub>Bishkek</sub> |
-| 908 | [Temirlan](https://github.com/temirlan07) <sub>&#64;temirlan07</sub> | **6** | 16 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 909 | [Roman Sokolov](https://github.com/sokoloff-rv) <sub>&#64;sokoloff-rv</sub> | **6** | 15 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 908 | [Roman Sokolov](https://github.com/sokoloff-rv) <sub>&#64;sokoloff-rv</sub> | **6** | 16 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 909 | [Temirlan](https://github.com/temirlan07) <sub>&#64;temirlan07</sub> | **6** | 16 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 910 | [Tahirov Abdulloh](https://github.com/tahiroVSC) <sub>&#64;tahiroVSC</sub> | **6** | 15 | <sub>Kyrgyzstan/Osh</sub> |
 | 911 | [diana](https://github.com/dianaZhusubalieva) <sub>&#64;dianaZhusubalieva</sub> | **6** | 14 | <sub>Kyrgyzstan</sub> |
 | 912 | [Asel](https://github.com/Kazymbekova) <sub>&#64;Kazymbekova</sub> | **6** | 14 | <sub>Bishkek</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,097 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,087 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 79 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

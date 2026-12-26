@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mxssl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxssl/sre-interview-prep-guide"><b>mxssl/sre-interview-prep-guide</b></a><br><sub>Site Reliability Engineer Interview Preparation Guide</sub></td>
-<td align="right"><b>9,302</b></td>
+<td align="right"><b>9,303</b></td>
 <td align="right">2,351</td>
 <td>—</td>
 </tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/jbaysolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbaysolutions/vue-grid-layout"><b>jbaysolutions/vue-grid-layout</b></a><br><sub>A draggable and resizable grid layout, for Vue.js.</sub></td>
-<td align="right"><b>7,394</b></td>
-<td align="right">1,522</td>
+<td align="right"><b>7,393</b></td>
+<td align="right">1,523</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/3d-force-graph"><b>vasturiano/3d-force-graph</b></a><br><sub>3D force-directed graph component using ThreeJS/WebGL</sub></td>
-<td align="right"><b>6,717</b></td>
+<td align="right"><b>6,724</b></td>
 <td align="right">1,049</td>
 <td>HTML</td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/pedrommcarrasco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedrommcarrasco/Brooklyn"><b>pedrommcarrasco/Brooklyn</b></a><br><sub>🍎 Screensaver inspired by Apple&#39;s Event on October 30, 2018</sub></td>
-<td align="right"><b>5,612</b></td>
+<td align="right"><b>5,614</b></td>
 <td align="right">278</td>
 <td>Swift</td>
 </tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/dpgaspar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpgaspar/Flask-AppBuilder"><b>dpgaspar/Flask-AppBuilder</b></a><br><sub>Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD genera…</sub></td>
 <td align="right"><b>4,963</b></td>
-<td align="right">1,441</td>
+<td align="right">1,442</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,843</b></td>
-<td align="right">790</td>
+<td align="right"><b>4,862</b></td>
+<td align="right">794</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/ultimate-react-course"><b>jonasschmedtmann/ultimate-react-course</b></a><br><sub>Starter files, final projects, and FAQ for my Ultimate React course</sub></td>
 <td align="right"><b>4,534</b></td>
-<td align="right">2,859</td>
+<td align="right">2,858</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-json-web-tokens"><b>dwyl/learn-json-web-tokens</b></a><br><sub>:closed&#95;lock&#95;with&#95;key: Learn how to use JSON Web Token (JWT) to secure your next Web App! (Tutorial/Example with Tests!…</sub></td>
-<td align="right"><b>4,170</b></td>
+<td align="right"><b>4,169</b></td>
 <td align="right">239</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/arainho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arainho/awesome-api-security"><b>arainho/awesome-api-security</b></a> <sub>archived</sub><br><sub>A collection of awesome API Security tools and resources. The focus goes to open-source tools and resources that benefi…</sub></td>
-<td align="right"><b>3,869</b></td>
+<td align="right"><b>3,868</b></td>
 <td align="right">664</td>
 <td>—</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/react-force-graph"><b>vasturiano/react-force-graph</b></a><br><sub>React component for 2D, 3D, VR and AR force directed graphs</sub></td>
-<td align="right"><b>3,404</b></td>
+<td align="right"><b>3,403</b></td>
 <td align="right">356</td>
 <td>HTML</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/globe.gl"><b>vasturiano/globe.gl</b></a><br><sub>UI component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
-<td align="right"><b>3,278</b></td>
+<td align="right"><b>3,279</b></td>
 <td align="right">439</td>
 <td>HTML</td>
 </tr>

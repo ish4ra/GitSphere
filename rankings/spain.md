@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/aliasrobotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliasrobotics/cai"><b>aliasrobotics/cai</b></a> <sub>archived</sub><br><sub>Cybersecurity AI (CAI), the framework for AI Security</sub></td>
-<td align="right"><b>9,911</b></td>
-<td align="right">1,627</td>
+<td align="right"><b>9,912</b></td>
+<td align="right">1,626</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/yagop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yagop/node-telegram-bot-api"><b>yagop/node-telegram-bot-api</b></a><br><sub>Telegram Bot API for NodeJS</sub></td>
-<td align="right"><b>9,220</b></td>
-<td align="right">1,642</td>
+<td align="right"><b>9,221</b></td>
+<td align="right">1,643</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/roadmap-retos-programacion"><b>mouredev/roadmap-retos-programacion</b></a><br><sub>Ruta de estudio basada en ejercicios de código de la comunidad MoureDev para aprender y practicar lógica usando cualqui…</sub></td>
-<td align="right"><b>9,045</b></td>
-<td align="right">6,481</td>
+<td align="right"><b>9,048</b></td>
+<td align="right">6,479</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai/easings.net"><b>ai/easings.net</b></a><br><sub>Easing Functions Cheat Sheet</sub></td>
-<td align="right"><b>8,747</b></td>
-<td align="right">695</td>
+<td align="right"><b>8,746</b></td>
+<td align="right">694</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -228,28 +228,28 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/hello-javascript"><b>mouredev/hello-javascript</b></a><br><sub>Curso para aprender el lenguaje de programación JavaScript desde cero y para principiantes. +120 lecciones, 14 horas en…</sub></td>
-<td align="right"><b>8,506</b></td>
-<td align="right">2,167</td>
+<td align="right"><b>8,509</b></td>
+<td align="right">2,168</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/six2dez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/six2dez/reconftw"><b>six2dez/reconftw</b></a><br><sub>reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform s…</sub></td>
-<td align="right"><b>8,499</b></td>
+<td align="right"><b>8,500</b></td>
 <td align="right">1,274</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/ArisGuimera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArisGuimera/Android-Expert"><b>ArisGuimera/Android-Expert</b></a><br><sub>Aprende a PROGRAMAR aplicaciones ANDROID en KOTLIN sin conocimientos previos</sub></td>
-<td align="right"><b>7,562</b></td>
+<td align="right"><b>7,561</b></td>
 <td align="right">176</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/dmunozv04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmunozv04/iSponsorBlockTV"><b>dmunozv04/iSponsorBlockTV</b></a><br><sub>SponsorBlock client for all YouTube for TV clients.</sub></td>
-<td align="right"><b>7,473</b></td>
+<td align="right"><b>7,475</b></td>
 <td align="right">360</td>
 <td>Python</td>
 </tr>
@@ -263,21 +263,21 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai/size-limit"><b>ai/size-limit</b></a><br><sub>Calculate the real cost to run your JS app or lib to keep good performance. Show error in pull request if the cost exce…</sub></td>
-<td align="right"><b>7,064</b></td>
+<td align="right"><b>7,065</b></td>
 <td align="right">1,747</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/gpbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gpbl/react-day-picker"><b>gpbl/react-day-picker</b></a><br><sub>DayPicker is a customizable date picker component for React. Add date pickers, calendars, and date inputs to your web a…</sub></td>
-<td align="right"><b>6,966</b></td>
-<td align="right">806</td>
+<td align="right"><b>6,980</b></td>
+<td align="right">815</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/pditommaso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pditommaso/awesome-pipeline"><b>pditommaso/awesome-pipeline</b></a><br><sub>A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin</sub></td>
-<td align="right"><b>6,640</b></td>
+<td align="right"><b>6,639</b></td>
 <td align="right">657</td>
 <td>—</td>
 </tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/keyvanakbary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keyvanakbary/learning-notes"><b>keyvanakbary/learning-notes</b></a><br><sub>Notes on books I read, talks I watch, articles I study, and papers I love</sub></td>
-<td align="right"><b>6,513</b></td>
-<td align="right">1,333</td>
+<td align="right"><b>6,514</b></td>
+<td align="right">1,334</td>
 <td>SCSS</td>
 </tr>
 <tr>
@@ -305,21 +305,21 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/pheralb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pheralb/svgl"><b>pheralb/svgl</b></a><br><sub>🧩 A beautiful library with SVG logos. Built with Sveltekit &amp; Tailwind CSS.</sub></td>
-<td align="right"><b>6,463</b></td>
-<td align="right">913</td>
+<td align="right"><b>6,464</b></td>
+<td align="right">912</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/timeseriesAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timeseriesAI/tsai"><b>timeseriesAI/tsai</b></a><br><sub>Time series Timeseries Deep Learning Machine Learning Python Pytorch fastai &#124; State-of-the-art Deep Learning library fo…</sub></td>
 <td align="right"><b>6,167</b></td>
-<td align="right">725</td>
+<td align="right">724</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/tonikelope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonikelope/megabasterd"><b>tonikelope/megabasterd</b></a><br><sub>Yet another unofficial cross-platform MEGA downloader/uploader/streaming suite.</sub></td>
-<td align="right"><b>5,893</b></td>
+<td align="right"><b>5,895</b></td>
 <td align="right">656</td>
 <td>C++</td>
 </tr>
@@ -327,13 +327,13 @@
 <td align="right">44</td>
 <td><img src="https://github.com/antoniolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antoniolg/androidmvp"><b>antoniolg/androidmvp</b></a> <sub>archived</sub><br><sub>MVP Android Example</sub></td>
 <td align="right"><b>5,881</b></td>
-<td align="right">1,544</td>
+<td align="right">1,543</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/mouredev"><b>mouredev/mouredev</b></a><br><sub>Hola 👋 Soy Brais Moure 💻 Freelance full-stack dev 📲 iOS &amp; Android engineer ♥️ Swift &amp; Kotlin 📖 YouTube, Twitch, Dis…</sub></td>
-<td align="right"><b>5,816</b></td>
+<td align="right"><b>5,817</b></td>
 <td align="right">644</td>
 <td>—</td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/retos-programacion-2023"><b>mouredev/retos-programacion-2023</b></a><br><sub>Ejercicios de código semanales en 2023 de la comunidad MoureDev para practicar lógica en cualquier lenguaje de programa…</sub></td>
 <td align="right"><b>5,662</b></td>
-<td align="right">2,841</td>
+<td align="right">2,839</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -362,20 +362,20 @@
 <td align="right">49</td>
 <td><img src="https://github.com/lmenezes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmenezes/cerebro"><b>lmenezes/cerebro</b></a></td>
 <td align="right"><b>5,596</b></td>
-<td align="right">733</td>
+<td align="right">732</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/flectar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flectar/mail"><b>flectar/mail</b></a><br><sub>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of priva…</sub></td>
-<td align="right"><b>5,467</b></td>
-<td align="right">349</td>
+<td align="right"><b>5,561</b></td>
+<td align="right">353</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/LionSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LionSec/katoolin"><b>LionSec/katoolin</b></a><br><sub>Automatically install all Kali linux tools</sub></td>
-<td align="right"><b>5,415</b></td>
+<td align="right"><b>5,416</b></td>
 <td align="right">1,409</td>
 <td>Python</td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/gibsjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gibsjose/cpp-cheat-sheet"><b>gibsjose/cpp-cheat-sheet</b></a><br><sub>C++ Syntax, Data Structures, and Algorithms Cheat Sheet</sub></td>
-<td align="right"><b>5,307</b></td>
+<td align="right"><b>5,309</b></td>
 <td align="right">1,456</td>
 <td>C++</td>
 </tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/davidarroyo1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidarroyo1234/InstagramUnfollowers"><b>davidarroyo1234/InstagramUnfollowers</b></a><br><sub>Check if people follows you back on Instagram.</sub></td>
-<td align="right"><b>5,160</b></td>
+<td align="right"><b>5,161</b></td>
 <td align="right">460</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/gusmanb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gusmanb/logicanalyzer"><b>gusmanb/logicanalyzer</b></a><br><sub>24 channel, 100Msps logic analyzer hardware and software</sub></td>
-<td align="right"><b>5,135</b></td>
+<td align="right"><b>5,138</b></td>
 <td align="right">573</td>
 <td>Python</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/one-day-one-language"><b>mouredev/one-day-one-language</b></a><br><sub>Cómo dar en un día tus primeros pasos en cada lenguaje de programación. Introducción, configuración e instalación, usos…</sub></td>
-<td align="right"><b>5,052</b></td>
+<td align="right"><b>5,053</b></td>
 <td align="right">265</td>
 <td>C#</td>
 </tr>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/andrewekhalel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewekhalel/MLQuestions"><b>andrewekhalel/MLQuestions</b></a><br><sub>Machine Learning and Computer Vision Engineer - Technical Interview Questions</sub></td>
 <td align="right"><b>5,002</b></td>
-<td align="right">801</td>
+<td align="right">800</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/mouredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouredev/hello-java"><b>mouredev/hello-java</b></a><br><sub>Curso para aprender el lenguaje de programación Java y Programación Orientada a Objetos (POO) desde cero y para princip…</sub></td>
-<td align="right"><b>4,838</b></td>
-<td align="right">437</td>
+<td align="right"><b>4,843</b></td>
+<td align="right">438</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -459,35 +459,35 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Almamu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almamu/linux-wallpaperengine"><b>Almamu/linux-wallpaperengine</b></a><br><sub>Wallpaper Engine backgrounds for Linux!</sub></td>
-<td align="right"><b>4,812</b></td>
-<td align="right">262</td>
+<td align="right"><b>4,815</b></td>
+<td align="right">261</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/dkron-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkron-io/dkron"><b>dkron-io/dkron</b></a><br><sub>Dkron - Distributed, fault tolerant job scheduling system https://dkron.io</sub></td>
-<td align="right"><b>4,752</b></td>
-<td align="right">418</td>
+<td align="right"><b>4,753</b></td>
+<td align="right">419</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/carltongibson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carltongibson/django-filter"><b>carltongibson/django-filter</b></a><br><sub>A generic system for filtering Django QuerySets based on user selections</sub></td>
 <td align="right"><b>4,686</b></td>
-<td align="right">785</td>
+<td align="right">786</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/joxeankoret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joxeankoret/diaphora"><b>joxeankoret/diaphora</b></a><br><sub>Diaphora, the most advanced Free and Open Source program diffing tool.</sub></td>
-<td align="right"><b>4,501</b></td>
+<td align="right"><b>4,500</b></td>
 <td align="right">425</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/autobase-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autobase-tech/autobase"><b>autobase-tech/autobase</b></a><br><sub>Automated database platform for PostgreSQL® - Your own DBaaS.</sub></td>
-<td align="right"><b>4,461</b></td>
+<td align="right"><b>4,462</b></td>
 <td align="right">617</td>
 <td>Jinja</td>
 </tr>
@@ -501,29 +501,29 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/albfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/albfan/miraclecast"><b>albfan/miraclecast</b></a><br><sub>Connect external monitors to your system via Wifi-Display specification also known as Miracast</sub></td>
-<td align="right"><b>4,373</b></td>
+<td align="right"><b>4,372</b></td>
 <td align="right">438</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/elrumo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elrumo/macOS_Big_Sur_icons_replacements"><b>elrumo/macOS&#95;Big&#95;Sur&#95;icons&#95;replacements</b></a><br><sub>Replacement icons for popular apps in the style of macOS Big Sur</sub></td>
-<td align="right"><b>4,333</b></td>
+<td align="right"><b>4,334</b></td>
 <td align="right">222</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/rebelytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelytics/one-skill-to-rule-them-all"><b>rebelytics/one-skill-to-rule-them-all</b></a><br><sub>The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflo…</sub></td>
-<td align="right"><b>4,272</b></td>
+<td align="right"><b>4,280</b></td>
 <td align="right">443</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/IAHispano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IAHispano/Applio"><b>IAHispano/Applio</b></a><br><sub>A simple, high-quality voice conversion tool focused on ease of use and performance.</sub></td>
-<td align="right"><b>4,240</b></td>
-<td align="right">674</td>
+<td align="right"><b>4,244</b></td>
+<td align="right">673</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/mcuadros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcuadros/ofelia"><b>mcuadros/ofelia</b></a><br><sub>A docker job scheduler (aka. crontab for docker)</sub></td>
 <td align="right"><b>4,046</b></td>
-<td align="right">214</td>
+<td align="right">215</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -551,13 +551,13 @@
 <td align="right">76</td>
 <td><img src="https://github.com/gonzalezreal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gonzalezreal/swift-markdown-ui"><b>gonzalezreal/swift-markdown-ui</b></a><br><sub>Maintenance mode — new development in Textual: https://github.com/gonzalezreal/textual</sub></td>
 <td align="right"><b>3,947</b></td>
-<td align="right">559</td>
+<td align="right">558</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/a0rtega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a0rtega/pafish"><b>a0rtega/pafish</b></a> <sub>archived</sub><br><sub>Pafish is a testing tool that uses different techniques to detect virtual machines and malware analysis environments in…</sub></td>
-<td align="right"><b>3,947</b></td>
+<td align="right"><b>3,946</b></td>
 <td align="right">501</td>
 <td>C</td>
 </tr>
@@ -571,14 +571,14 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/AtalayaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtalayaLabs/OxiCloud"><b>AtalayaLabs/OxiCloud</b></a><br><sub>☁️ Ultra-fast, secure &amp; lightweight self-hosted cloud storage — your files, photos, calendars &amp; contacts, all in one pl…</sub></td>
-<td align="right"><b>3,852</b></td>
-<td align="right">214</td>
+<td align="right"><b>3,862</b></td>
+<td align="right">213</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/pwntester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwntester/ysoserial.net"><b>pwntester/ysoserial.net</b></a><br><sub>Deserialization payload generator for a variety of .NET formatters</sub></td>
-<td align="right"><b>3,819</b></td>
+<td align="right"><b>3,822</b></td>
 <td align="right">529</td>
 <td>C#</td>
 </tr>
@@ -592,14 +592,14 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/wesammustafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesammustafa/Claude-Code-Quest"><b>wesammustafa/Claude-Code-Quest</b></a><br><sub>Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact c…</sub></td>
-<td align="right"><b>3,789</b></td>
+<td align="right"><b>3,790</b></td>
 <td align="right">423</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/D3Ext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3Ext/aesthetic-wallpapers"><b>D3Ext/aesthetic-wallpapers</b></a><br><sub>An awesome collection of aesthetic wallpapers</sub></td>
-<td align="right"><b>3,755</b></td>
+<td align="right"><b>3,760</b></td>
 <td align="right">174</td>
 <td>—</td>
 </tr>
@@ -614,20 +614,20 @@
 <td align="right">85</td>
 <td><img src="https://github.com/ctubio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctubio/Krypto-trading-bot"><b>ctubio/Krypto-trading-bot</b></a><br><sub>Self-hosted crypto trading bot (automated high frequency market making) written in C++</sub></td>
 <td align="right"><b>3,737</b></td>
-<td align="right">823</td>
+<td align="right">822</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/dreamingechoes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamingechoes/awesome-mental-health"><b>dreamingechoes/awesome-mental-health</b></a><br><sub>A curated list of awesome articles, websites and resources about mental health in the software industry.</sub></td>
-<td align="right"><b>3,708</b></td>
+<td align="right"><b>3,709</b></td>
 <td align="right">227</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/httptoolkit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httptoolkit/httptoolkit"><b>httptoolkit/httptoolkit</b></a><br><sub>HTTP Toolkit is a beautiful &amp; open-source tool for debugging, testing and building with HTTP(S) on Windows, Linux &amp; Mac…</sub></td>
-<td align="right"><b>3,689</b></td>
+<td align="right"><b>3,691</b></td>
 <td align="right">126</td>
 <td>—</td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/pwntester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwntester/octo.nvim"><b>pwntester/octo.nvim</b></a><br><sub>Edit and review GitHub issues and pull requests from the comfort of your favorite editor</sub></td>
-<td align="right"><b>3,430</b></td>
+<td align="right"><b>3,431</b></td>
 <td align="right">254</td>
 <td>Lua</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/aleixrodriala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleixrodriala/wa-tunnel"><b>aleixrodriala/wa-tunnel</b></a><br><sub>Tunneling Internet traffic over Whatsapp</sub></td>
-<td align="right"><b>3,348</b></td>
+<td align="right"><b>3,347</b></td>
 <td align="right">164</td>
 <td>JavaScript</td>
 </tr>

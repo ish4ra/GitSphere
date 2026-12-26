@@ -1097,13 +1097,13 @@
 | 455 | [Eduardo Binns](https://github.com/EdBinns) <sub>&#64;EdBinns</sub> | **14** | 25 | <sub>San Carlos, Costa Rica</sub> |
 | 456 | [Kendall González León](https://github.com/kendall1997) <sub>&#64;kendall1997</sub> | **14** | 23 | <sub>Costa Rica</sub> |
 | 457 | [Ronny Delgado](https://github.com/ronnythedev) <sub>&#64;ronnythedev</sub> | **14** | 23 | <sub>Costa Rica</sub> |
-| 458 | [Zel](https://github.com/zelkru) <sub>&#64;zelkru</sub> | **14** | 22 | <sub>Costa Rica</sub> |
-| 459 | [Alexia Cerdas Aguilar](https://github.com/aleedca) <sub>&#64;aleedca</sub> | **14** | 20 | <sub>Costa Rica</sub> |
-| 460 | [Thomas BM](https://github.com/Saturnxs) <sub>&#64;Saturnxs</sub> | **14** | 20 | <sub>San José, Costa Rica</sub> |
-| 461 | [Luis Diego Fallas](https://github.com/ldfallas) <sub>&#64;ldfallas</sub> | **14** | 18 | <sub>Costa Rica</sub> |
-| 462 | [Andrew Gutierrez Castro](https://github.com/AndrewGutierrezCastro) <sub>&#64;AndrewGutierrezCastro</sub> | **14** | 16 | <sub>Costa Rica, Limón</sub> |
-| 463 | [Kendall Fonseca](https://github.com/kfonsecah) <sub>&#64;kfonsecah</sub> | **14** | 16 | <sub>Costa Rica</sub> |
-| 464 | [Oscar Vargas Granados](https://github.com/OscarVargasG) <sub>&#64;OscarVargasG</sub> | **14** | 15 | <sub>Costa Rica</sub> |
+| 458 | [Alexia Cerdas Aguilar](https://github.com/aleedca) <sub>&#64;aleedca</sub> | **14** | 20 | <sub>Costa Rica</sub> |
+| 459 | [Thomas BM](https://github.com/Saturnxs) <sub>&#64;Saturnxs</sub> | **14** | 20 | <sub>San José, Costa Rica</sub> |
+| 460 | [Luis Diego Fallas](https://github.com/ldfallas) <sub>&#64;ldfallas</sub> | **14** | 18 | <sub>Costa Rica</sub> |
+| 461 | [Andrew Gutierrez Castro](https://github.com/AndrewGutierrezCastro) <sub>&#64;AndrewGutierrezCastro</sub> | **14** | 16 | <sub>Costa Rica, Limón</sub> |
+| 462 | [Kendall Fonseca](https://github.com/kfonsecah) <sub>&#64;kfonsecah</sub> | **14** | 16 | <sub>Costa Rica</sub> |
+| 463 | [Oscar Vargas Granados](https://github.com/OscarVargasG) <sub>&#64;OscarVargasG</sub> | **14** | 15 | <sub>Costa Rica</sub> |
+| 464 | [Zel](https://github.com/zelkru) <sub>&#64;zelkru</sub> | **14** | 14 | <sub>Costa Rica</sub> |
 | 465 | [Ronald Herrera Gámez](https://github.com/ronaldhgamez) <sub>&#64;ronaldhgamez</sub> | **14** | 13 | <sub>Costa Rica</sub> |
 | 466 | [Melissa](https://github.com/meliarce12) <sub>&#64;meliarce12</sub> | **14** | 11 | <sub>San Jose, Costa Rica</sub> |
 | 467 | [Sebastian Matey](https://github.com/SMatey) <sub>&#64;SMatey</sub> | **14** | 11 | <sub>Costa Rica</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,398 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

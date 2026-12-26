@@ -551,13 +551,13 @@
 <td align="right">76</td>
 <td><img src="https://github.com/InsertKoinIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InsertKoinIO/koin"><b>InsertKoinIO/koin</b></a><br><sub>Koin - pragmatic dependency injection for Kotlin &amp; Kotlin Multiplatform. Koin DSL or Koin Annotations (JSR-330), compil…</sub></td>
 <td align="right"><b>10,031</b></td>
-<td align="right">797</td>
+<td align="right">796</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/domlysz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domlysz/BlenderGIS"><b>domlysz/BlenderGIS</b></a><br><sub>Blender addons to make the bridge between Blender and geographic data</sub></td>
-<td align="right"><b>9,941</b></td>
+<td align="right"><b>9,951</b></td>
 <td align="right">1,569</td>
 <td>Python</td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/Kozea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kozea/WeasyPrint"><b>Kozea/WeasyPrint</b></a><br><sub>The awesome document factory</sub></td>
 <td align="right"><b>9,872</b></td>
-<td align="right">941</td>
+<td align="right">942</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -579,14 +579,14 @@
 <td align="right">80</td>
 <td><img src="https://github.com/AdrienTorris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrienTorris/awesome-blazor"><b>AdrienTorris/awesome-blazor</b></a><br><sub>Resources for Blazor, a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly.</sub></td>
 <td align="right"><b>9,402</b></td>
-<td align="right">1,013</td>
+<td align="right">1,014</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/PrestaShop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrestaShop/PrestaShop"><b>PrestaShop/PrestaShop</b></a><br><sub>PrestaShop is the universal open-source software platform to build your e-commerce solution.</sub></td>
-<td align="right"><b>9,301</b></td>
-<td align="right">5,081</td>
+<td align="right"><b>9,306</b></td>
+<td align="right">5,083</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -613,28 +613,28 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/Xfennec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xfennec/progress"><b>Xfennec/progress</b></a><br><sub>Linux tool to show progress for cp, mv, dd, ... (formerly known as cv)</sub></td>
-<td align="right"><b>8,857</b></td>
+<td align="right"><b>8,858</b></td>
 <td align="right">310</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/jd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jd/tenacity"><b>jd/tenacity</b></a><br><sub>Retrying library for Python</sub></td>
-<td align="right"><b>8,855</b></td>
-<td align="right">436</td>
+<td align="right"><b>8,852</b></td>
+<td align="right">438</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/groue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groue/GRDB.swift"><b>groue/GRDB.swift</b></a><br><sub>A toolkit for SQLite databases, with a focus on application development</sub></td>
-<td align="right"><b>8,794</b></td>
+<td align="right"><b>8,796</b></td>
 <td align="right">1,150</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/TheRobotStudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRobotStudio/SO-ARM100"><b>TheRobotStudio/SO-ARM100</b></a><br><sub>Standard Open Arm 100</sub></td>
-<td align="right"><b>8,671</b></td>
+<td align="right"><b>8,675</b></td>
 <td align="right">822</td>
 <td>—</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/cryptpad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptpad/cryptpad"><b>cryptpad/cryptpad</b></a><br><sub>Collaborative office suite, end-to-end encrypted and open-source.</sub></td>
-<td align="right"><b>8,156</b></td>
+<td align="right"><b>8,155</b></td>
 <td align="right">893</td>
 <td>JavaScript</td>
 </tr>
@@ -669,29 +669,29 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Dolibarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dolibarr/dolibarr"><b>Dolibarr/dolibarr</b></a><br><sub>Dolibarr ERP CRM is a modern software package to manage your company or foundation&#39;s activity (contacts, suppliers, inv…</sub></td>
-<td align="right"><b>8,015</b></td>
+<td align="right"><b>8,014</b></td>
 <td align="right">3,689</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Abdess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdess/retrobios"><b>Abdess/retrobios</b></a><br><sub>BIOS and firmware files for emulators, put in the right folder and checked: RetroArch, Batocera, Recalbox, EmuDeck, Ret…</sub></td>
-<td align="right"><b>7,982</b></td>
-<td align="right">735</td>
+<td align="right"><b>7,990</b></td>
+<td align="right">736</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/martin-olivier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martin-olivier/airgorah"><b>martin-olivier/airgorah</b></a><br><sub>A WiFi security auditing software</sub></td>
-<td align="right"><b>7,950</b></td>
-<td align="right">1,171</td>
+<td align="right"><b>7,959</b></td>
+<td align="right">1,175</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/teh-cmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teh-cmc/go-internals"><b>teh-cmc/go-internals</b></a><br><sub>A book about the internals of the Go programming language.</sub></td>
 <td align="right"><b>7,935</b></td>
-<td align="right">350</td>
+<td align="right">351</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -704,15 +704,15 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/FlorianBruniaux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlorianBruniaux/claude-code-ultimate-guide"><b>FlorianBruniaux/claude-code-ultimate-guide</b></a><br><sub>The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready…</sub></td>
-<td align="right"><b>7,781</b></td>
-<td align="right">973</td>
+<td align="right"><b>7,785</b></td>
+<td align="right">974</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/T3MP3ST"><b>elder-plinius/T3MP3ST</b></a><br><sub>autonomous red teaming platform; multi-agent offensive-security meta-harness</sub></td>
-<td align="right"><b>7,598</b></td>
-<td align="right">1,657</td>
+<td align="right"><b>7,615</b></td>
+<td align="right">1,659</td>
 <td>TypeScript</td>
 </tr>
 <tr>

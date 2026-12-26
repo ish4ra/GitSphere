@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/davidjerleke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidjerleke/embla-carousel"><b>davidjerleke/embla-carousel</b></a><br><sub>A lightweight carousel library with fluid motion and great swipe precision.</sub></td>
-<td align="right"><b>8,679</b></td>
-<td align="right">294</td>
+<td align="right"><b>8,703</b></td>
+<td align="right">299</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -326,15 +326,15 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/aladdinpersson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aladdinpersson/Machine-Learning-Collection"><b>aladdinpersson/Machine-Learning-Collection</b></a><br><sub>A resource for learning about Machine learning &amp; Deep Learning</sub></td>
-<td align="right"><b>8,487</b></td>
-<td align="right">2,766</td>
+<td align="right"><b>8,488</b></td>
+<td align="right">2,764</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/pcileech"><b>ufrisk/pcileech</b></a><br><sub>Direct Memory Access (DMA) Attack Software</sub></td>
-<td align="right"><b>8,061</b></td>
-<td align="right">1,017</td>
+<td align="right"><b>8,060</b></td>
+<td align="right">1,016</td>
 <td>C</td>
 </tr>
 <tr>
@@ -355,13 +355,13 @@
 <td align="right">48</td>
 <td><img src="https://github.com/eriklindernoren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eriklindernoren/PyTorch-YOLOv3"><b>eriklindernoren/PyTorch-YOLOv3</b></a><br><sub>Minimal PyTorch implementation of YOLOv3</sub></td>
 <td align="right"><b>7,435</b></td>
-<td align="right">2,567</td>
+<td align="right">2,566</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Openpanel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Openpanel-dev/openpanel"><b>Openpanel-dev/openpanel</b></a><br><sub>OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional se…</sub></td>
-<td align="right"><b>7,418</b></td>
+<td align="right"><b>7,424</b></td>
 <td align="right">577</td>
 <td>TypeScript</td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/pardeike.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pardeike/Harmony"><b>pardeike/Harmony</b></a><br><sub>A library for patching, replacing and decorating .NET and Mono methods during runtime</sub></td>
 <td align="right"><b>6,784</b></td>
-<td align="right">587</td>
+<td align="right">586</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -410,29 +410,29 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/spotify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spotify/pedalboard"><b>spotify/pedalboard</b></a><br><sub>🎛 🔊 A Python library for audio.</sub></td>
-<td align="right"><b>6,605</b></td>
-<td align="right">395</td>
+<td align="right"><b>6,607</b></td>
+<td align="right">398</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/defold.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/defold/defold"><b>defold/defold</b></a><br><sub>Defold is a completely free to use game engine for development of desktop, console, mobile and web games.</sub></td>
-<td align="right"><b>6,548</b></td>
+<td align="right"><b>6,556</b></td>
 <td align="right">486</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/spotify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spotify/basic-pitch"><b>spotify/basic-pitch</b></a><br><sub>A lightweight yet powerful audio-to-MIDI converter with pitch bend detection</sub></td>
-<td align="right"><b>6,298</b></td>
-<td align="right">596</td>
+<td align="right"><b>6,301</b></td>
+<td align="right">597</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/arvidn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arvidn/libtorrent"><b>arvidn/libtorrent</b></a><br><sub>an efficient feature complete C++ bittorrent implementation</sub></td>
 <td align="right"><b>6,175</b></td>
-<td align="right">1,153</td>
+<td align="right">1,152</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/lindell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lindell/JsBarcode"><b>lindell/JsBarcode</b></a><br><sub>Barcode generation library written in JavaScript that works in both the browser and on Node.js</sub></td>
 <td align="right"><b>5,905</b></td>
-<td align="right">1,112</td>
+<td align="right">1,113</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -460,14 +460,14 @@
 <td align="right">63</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/tempo"><b>grafana/tempo</b></a><br><sub>Grafana Tempo is a high volume, minimal dependency distributed tracing backend.</sub></td>
 <td align="right"><b>5,640</b></td>
-<td align="right">814</td>
+<td align="right">815</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/moxiecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moxiecode/plupload"><b>moxiecode/plupload</b></a><br><sub>Plupload is JavaScript API for building file uploaders. It supports multiple file selection, file filtering, chunked up…</sub></td>
 <td align="right"><b>5,610</b></td>
-<td align="right">1,384</td>
+<td align="right">1,383</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/heyman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyman/heynote"><b>heyman/heynote</b></a><br><sub>A dedicated scratchpad for power users</sub></td>
-<td align="right"><b>5,409</b></td>
+<td align="right"><b>5,408</b></td>
 <td align="right">305</td>
 <td>JavaScript</td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/johnste.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnste/finicky"><b>johnste/finicky</b></a><br><sub>A macOS app for customizing which browser to start</sub></td>
-<td align="right"><b>5,401</b></td>
+<td align="right"><b>5,402</b></td>
 <td align="right">235</td>
 <td>TypeScript</td>
 </tr>
@@ -537,34 +537,34 @@
 <td align="right">74</td>
 <td><img src="https://github.com/jendrikseipp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jendrikseipp/vulture"><b>jendrikseipp/vulture</b></a><br><sub>Find dead Python code</sub></td>
 <td align="right"><b>5,068</b></td>
-<td align="right">241</td>
+<td align="right">242</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/schteppe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schteppe/cannon.js"><b>schteppe/cannon.js</b></a><br><sub>A lightweight 3D physics engine written in JavaScript.</sub></td>
 <td align="right"><b>5,015</b></td>
-<td align="right">743</td>
+<td align="right">745</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/spotify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spotify/docker-gc"><b>spotify/docker-gc</b></a> <sub>archived</sub><br><sub>INACTIVE: Docker garbage collection of containers and images</sub></td>
-<td align="right"><b>5,004</b></td>
+<td align="right"><b>5,003</b></td>
 <td align="right">428</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/capricorn86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/capricorn86/happy-dom"><b>capricorn86/happy-dom</b></a><br><sub>A JavaScript implementation of a web browser without its graphical user interface</sub></td>
-<td align="right"><b>4,815</b></td>
-<td align="right">419</td>
+<td align="right"><b>4,817</b></td>
+<td align="right">422</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/bjesus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bjesus/pipet"><b>bjesus/pipet</b></a><br><sub>Swiss-army tool for scraping and extracting data from online assets, made for hackers</sub></td>
-<td align="right"><b>4,778</b></td>
+<td align="right"><b>4,779</b></td>
 <td align="right">223</td>
 <td>Go</td>
 </tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/MultiMC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MultiMC/Launcher"><b>MultiMC/Launcher</b></a><br><sub>A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once</sub></td>
 <td align="right"><b>4,710</b></td>
-<td align="right">1,055</td>
+<td align="right">1,056</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/jonaslejon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonaslejon/malicious-pdf"><b>jonaslejon/malicious-pdf</b></a><br><sub>💀 Generate malicious PDF test files for testing phone-home callbacks, SSRF, XSS, NTLM credential theft, and data exfil…</sub></td>
-<td align="right"><b>4,563</b></td>
+<td align="right"><b>4,564</b></td>
 <td align="right">603</td>
 <td>Python</td>
 </tr>
@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/MemProcFS"><b>ufrisk/MemProcFS</b></a><br><sub>MemProcFS is an easy and convenient way of analyzing physical memory via API or by viewing the physical memory as files…</sub></td>
-<td align="right"><b>4,455</b></td>
-<td align="right">526</td>
+<td align="right"><b>4,454</b></td>
+<td align="right">525</td>
 <td>C</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/OptimalBits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OptimalBits/redbird"><b>OptimalBits/redbird</b></a><br><sub>A modern reverse proxy for node</sub></td>
-<td align="right"><b>4,399</b></td>
+<td align="right"><b>4,398</b></td>
 <td align="right">274</td>
 <td>TypeScript</td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/raiyanyahya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raiyanyahya/how-to-train-your-gpt"><b>raiyanyahya/how-to-train-your-gpt</b></a><br><sub>Build a modern LLM from scratch. Every line commented. Explained like we are five.</sub></td>
-<td align="right"><b>4,324</b></td>
+<td align="right"><b>4,326</b></td>
 <td align="right">520</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -698,13 +698,13 @@
 <td align="right">97</td>
 <td><img src="https://github.com/grananqvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading"><b>grananqvist/Awesome-Quant-Machine-Learning-Trading</b></a><br><sub>Quant/Algorithm trading resources with an emphasis on Machine Learning</sub></td>
 <td align="right"><b>4,189</b></td>
-<td align="right">715</td>
+<td align="right">716</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/alex-shpak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alex-shpak/hugo-book"><b>alex-shpak/hugo-book</b></a><br><sub>Hugo documentation theme as simple as plain book</sub></td>
-<td align="right"><b>4,121</b></td>
+<td align="right"><b>4,122</b></td>
 <td align="right">1,305</td>
 <td>CSS</td>
 </tr>
