@@ -215,62 +215,62 @@
 <td align="right">28</td>
 <td><img src="https://github.com/meirwah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meirwah/awesome-workflow-engines"><b>meirwah/awesome-workflow-engines</b></a><br><sub>A curated list of awesome open source workflow engines</sub></td>
 <td align="right"><b>7,976</b></td>
-<td align="right">802</td>
+<td align="right">801</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/filsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filsv/iOSDeviceSupport"><b>filsv/iOSDeviceSupport</b></a><br><sub>Xcode iPhoneOS (iOS) DeviceSupport files (6.0 - 17.0)</sub></td>
-<td align="right"><b>7,189</b></td>
-<td align="right">941</td>
+<td align="right"><b>7,188</b></td>
+<td align="right">940</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/hygen"><b>jondot/hygen</b></a><br><sub>The simple, fast, and scalable code generator that lives in your project.</sub></td>
-<td align="right"><b>5,918</b></td>
+<td align="right"><b>5,919</b></td>
 <td align="right">274</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/komodorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komodorio/helm-dashboard"><b>komodorio/helm-dashboard</b></a><br><sub>The missing UI for Helm - visualize your releases</sub></td>
-<td align="right"><b>5,873</b></td>
+<td align="right"><b>5,875</b></td>
 <td align="right">367</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/cli"><b>snyk/cli</b></a><br><sub>Snyk CLI scans and monitors your projects for security vulnerabilities.</sub></td>
-<td align="right"><b>5,732</b></td>
+<td align="right"><b>5,735</b></td>
 <td align="right">704</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/omriharel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omriharel/deej"><b>omriharel/deej</b></a><br><sub>Set app volumes with real sliders! deej is an Arduino &amp; Go project to let you build your own hardware mixer for Windows…</sub></td>
-<td align="right"><b>5,545</b></td>
+<td align="right"><b>5,548</b></td>
 <td align="right">589</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/may215.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/may215/awesome-termux-hacking"><b>may215/awesome-termux-hacking</b></a><br><sub>⚡️An awesome list of the best Termux hacking tools</sub></td>
-<td align="right"><b>5,014</b></td>
-<td align="right">385</td>
+<td align="right"><b>5,018</b></td>
+<td align="right">384</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ronreiter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronreiter/interactive-tutorials"><b>ronreiter/interactive-tutorials</b></a><br><sub>Interactive Tutorials</sub></td>
-<td align="right"><b>4,872</b></td>
-<td align="right">2,886</td>
+<td align="right"><b>4,879</b></td>
+<td align="right">2,884</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/yoav-lavi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoav-lavi/melody"><b>yoav-lavi/melody</b></a><br><sub>Melody is a language that compiles to regular expressions and aims to be more readable and maintainable</sub></td>
-<td align="right"><b>4,742</b></td>
+<td align="right"><b>4,743</b></td>
 <td align="right">62</td>
 <td>Rust</td>
 </tr>
@@ -284,21 +284,21 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/ComfyUI-LTXVideo"><b>Lightricks/ComfyUI-LTXVideo</b></a><br><sub>LTX-Video Support for ComfyUI</sub></td>
-<td align="right"><b>4,346</b></td>
-<td align="right">534</td>
+<td align="right"><b>4,354</b></td>
+<td align="right">536</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/nodejs-cli-apps-best-practices"><b>lirantal/nodejs-cli-apps-best-practices</b></a><br><sub>The largest Node.js CLI Apps best practices list ✨</sub></td>
-<td align="right"><b>4,160</b></td>
+<td align="right"><b>4,164</b></td>
 <td align="right">165</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/dockly"><b>lirantal/dockly</b></a><br><sub>Immersive terminal interface for managing docker containers and services</sub></td>
-<td align="right"><b>4,045</b></td>
+<td align="right"><b>4,046</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
@@ -319,49 +319,49 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/awesome-devenv"><b>jondot/awesome-devenv</b></a><br><sub>A curated list of awesome tools, resources and workflow tips making an awesome development environment.</sub></td>
-<td align="right"><b>3,440</b></td>
-<td align="right">213</td>
+<td align="right"><b>3,442</b></td>
+<td align="right">214</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/adamcohenhillel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamcohenhillel/ADeus"><b>adamcohenhillel/ADeus</b></a><br><sub>An open source AI wearable device that captures what you say and hear in the real world and then transcribes and stores…</sub></td>
-<td align="right"><b>3,437</b></td>
-<td align="right">330</td>
+<td align="right"><b>3,439</b></td>
+<td align="right">329</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/agent-scan"><b>snyk/agent-scan</b></a><br><sub>Security scanner for AI agents, MCP servers and agent skills.</sub></td>
-<td align="right"><b>3,380</b></td>
-<td align="right">324</td>
+<td align="right"><b>3,396</b></td>
+<td align="right">326</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/ronami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronami/minipack"><b>ronami/minipack</b></a><br><sub>📦 A simplified example of a modern module bundler written in JavaScript</sub></td>
-<td align="right"><b>3,301</b></td>
+<td align="right"><b>3,300</b></td>
 <td align="right">323</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/shaked6540.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaked6540/YoutubePlaylistDownloader"><b>shaked6540/YoutubePlaylistDownloader</b></a><br><sub>A tool to download whole playlists, channels or single videos from youtube and also optionally convert them to almost a…</sub></td>
-<td align="right"><b>3,234</b></td>
-<td align="right">504</td>
+<td align="right"><b>3,247</b></td>
+<td align="right">505</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/alexei-led.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexei-led/pumba"><b>alexei-led/pumba</b></a><br><sub>Chaos testing, network emulation, and stress testing tool for containers</sub></td>
-<td align="right"><b>3,193</b></td>
+<td align="right"><b>3,194</b></td>
 <td align="right">224</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/LeoNatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeoNatan/LNPopupController"><b>LeoNatan/LNPopupController</b></a><br><sub>A framework for presenting view controllers as popups of other view controllers, much like the Apple Music and Podcasts…</sub></td>
-<td align="right"><b>3,149</b></td>
+<td align="right"><b>3,150</b></td>
 <td align="right">353</td>
 <td>Objective-C++</td>
 </tr>

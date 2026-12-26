@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/LeonidasEsteban"><img src="https://avatars.githubusercontent.com/u/1150114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonidasEsteban"><b>Leonidas Esteban</b></a><br><sub>&#64;LeonidasEsteban</sub></td>
-<td align="right"><b>5,089</b></td>
+<td align="right"><b>5,090</b></td>
 <td align="right">210</td>
 <td><sub>Ciudad de México</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

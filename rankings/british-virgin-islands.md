@@ -185,24 +185,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/identity-protocol"><b>Galxe/identity-protocol</b></a><br><sub>Monorepo of Galxe Identity Protocol</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">12</td>
+<td>Circom</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/denostr-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denostr-lab/denny"><b>denostr-lab/denny</b></a><br><sub>a nostr client for encrypted group chat</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/reduct"><b>justmoon/reduct</b></a><br><sub>Functional Dependency Injection (DI) for JavaScript</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/identity-protocol"><b>Galxe/identity-protocol</b></a><br><sub>Monorepo of Galxe Identity Protocol</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">12</td>
-<td>Circom</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -745,7 +745,7 @@
 | C | 2 | ▋ | 11 | #70 <a href="https://github.com/justmoon/bzing">justmoon/bzing</a> |
 | C# | 1 | ▎ | 83 | #7 <a href="https://github.com/Dener1111/LowRes">Dener1111/LowRes</a> |
 | Dockerfile | 1 | ▎ | 32 | #21 <a href="https://github.com/overliner/ocash-mining-pool">overliner/ocash-mining-pool</a> |
-| Circom | 1 | ▎ | 24 | #26 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
+| Circom | 1 | ▎ | 25 | #24 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
 | MDX | 1 | ▎ | 16 | #33 <a href="https://github.com/Galxe/docs">Galxe/docs</a> |
 | PHP | 1 | ▎ | 9 | #48 <a href="https://github.com/justmoon/krumo">justmoon/krumo</a> |
 | HTML | 1 | ▎ | 7 | #53 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |

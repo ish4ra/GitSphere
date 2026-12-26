@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">114</td>
+<td><sub>San Pedro Sula, Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/andriksantos"><img src="https://avatars.githubusercontent.com/u/28710616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriksantos"><b>Andrik Santos</b></a><br><sub>&#64;andriksantos</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">18</td>
 <td><sub>Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">114</td>
-<td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,600 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,591 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

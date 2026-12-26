@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/dan1471.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dan1471/FREE-openai-api-keys"><b>dan1471/FREE-openai-api-keys</b></a><br><sub>collection for free openai keys to use in your projects</sub></td>
-<td align="right"><b>5,982</b></td>
-<td align="right">605</td>
+<td align="right"><b>5,990</b></td>
+<td align="right">607</td>
 <td>—</td>
 </tr>
 <tr>

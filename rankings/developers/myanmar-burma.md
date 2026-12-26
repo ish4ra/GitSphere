@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/mango-ai-lab"><img src="https://avatars.githubusercontent.com/u/48912393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mango-ai-lab"><b>MANGO AI</b></a><br><sub>&#64;mango-ai-lab</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">10</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,421 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,412 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 27 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

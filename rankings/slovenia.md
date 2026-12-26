@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/buresdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/buresdv/Cork"><b>buresdv/Cork</b></a><br><sub>Fast GUI for Homebrew written in SwiftUI. Since 2022, NO AI</sub></td>
-<td align="right"><b>4,744</b></td>
+<td align="right"><b>4,745</b></td>
 <td align="right">283</td>
 <td>Swift</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/filips123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filips123/PWAsForFirefox"><b>filips123/PWAsForFirefox</b></a><br><sub>A tool to install, manage and use Progressive Web Apps (PWAs) in Mozilla Firefox</sub></td>
-<td align="right"><b>3,178</b></td>
+<td align="right"><b>3,179</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 71 of 220 in round 1.
+- **Location discovery:** term 74 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

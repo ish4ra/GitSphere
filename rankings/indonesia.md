@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/alsyundawy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS"><b>alsyundawy/Microsoft-Office-For-MacOS</b></a> <sub>archived</sub><br><sub>Installer Microsoft Office For MacOS</sub></td>
-<td align="right"><b>8,600</b></td>
-<td align="right">1,173</td>
+<td align="right"><b>8,603</b></td>
+<td align="right">1,170</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -81,29 +81,29 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/daffainfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daffainfo/AllAboutBugBounty"><b>daffainfo/AllAboutBugBounty</b></a><br><sub>All about bug bounty (bypasses, payloads, and etc)</sub></td>
-<td align="right"><b>7,142</b></td>
-<td align="right">1,295</td>
+<td align="right"><b>7,144</b></td>
+<td align="right">1,294</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/apkleaks"><b>dwisiswant0/apkleaks</b></a><br><sub>Scanning APK file for URIs, endpoints &amp; secrets.</sub></td>
-<td align="right"><b>6,430</b></td>
+<td align="right"><b>6,433</b></td>
 <td align="right">608</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/farizdotid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA"><b>farizdotid/DAFTAR-API-LOKAL-INDONESIA</b></a><br><sub>Berisi API tentang Data Indonesia ataupun API yang dibuat oleh developer Indonesia &lt;3</sub></td>
-<td align="right"><b>5,422</b></td>
-<td align="right">1,530</td>
+<td align="right"><b>5,425</b></td>
+<td align="right">1,528</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/aldinokemal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice"><b>aldinokemal/go-whatsapp-web-multidevice</b></a><br><sub>GOWA - WhatsApp REST API with support for UI, Voice &amp; Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built wit…</sub></td>
-<td align="right"><b>5,324</b></td>
-<td align="right">1,304</td>
+<td align="right"><b>5,354</b></td>
+<td align="right">1,309</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -116,36 +116,36 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/AD-Attack-Defense"><b>infosecn1nja/AD-Attack-Defense</b></a><br><sub>Attack and defend active directory using modern post exploitation adversary tradecraft activity</sub></td>
-<td align="right"><b>4,896</b></td>
-<td align="right">1,085</td>
+<td align="right"><b>4,900</b></td>
+<td align="right">1,087</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ericc-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericc-ch/copilot-api"><b>ericc-ch/copilot-api</b></a><br><sub>Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!</sub></td>
-<td align="right"><b>4,168</b></td>
+<td align="right"><b>4,164</b></td>
 <td align="right">670</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that…</sub></td>
-<td align="right"><b>3,909</b></td>
-<td align="right">473</td>
+<td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that…</sub></td>
+<td align="right"><b>3,976</b></td>
+<td align="right">483</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/stisla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stisla/stisla"><b>stisla/stisla</b></a><br><sub>Component library built on constraint.</sub></td>
-<td align="right"><b>3,762</b></td>
-<td align="right">888</td>
+<td align="right"><b>3,763</b></td>
+<td align="right">887</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anggrayudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anggrayudi/android-hidden-api"><b>anggrayudi/android-hidden-api</b></a><br><sub>A library that provides access to Android hidden APIs and internal resources.</sub></td>
-<td align="right"><b>3,623</b></td>
-<td align="right">647</td>
+<td align="right"><b>3,624</b></td>
+<td align="right">648</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/tegal1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tegal1337/CiLocks"><b>tegal1337/CiLocks</b></a><br><sub>Crack Interface lockscreen, Metasploit and More Android/IOS Hacking</sub></td>
-<td align="right"><b>3,504</b></td>
+<td align="right"><b>3,507</b></td>
 <td align="right">649</td>
 <td>HTML</td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/theodorusclarence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorusclarence/ts-nextjs-tailwind-starter"><b>theodorusclarence/ts-nextjs-tailwind-starter</b></a><br><sub>🔋 Next.js + Tailwind CSS + TypeScript starter and boilerplate packed with useful development features</sub></td>
-<td align="right"><b>3,399</b></td>
-<td align="right">608</td>
+<td align="right"><b>3,400</b></td>
+<td align="right">607</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/awesome-oneliner-bugbounty"><b>dwisiswant0/awesome-oneliner-bugbounty</b></a><br><sub>A collection of awesome one-liner scripts especially for bug bounty tips.</sub></td>
-<td align="right"><b>3,227</b></td>
+<td align="right"><b>3,228</b></td>
 <td align="right">625</td>
 <td>—</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/zuramai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuramai/mazer"><b>zuramai/mazer</b></a><br><sub>Free and Open-source Bootstrap 5 Admin Dashboard Template and Landing Page</sub></td>
-<td align="right"><b>3,112</b></td>
+<td align="right"><b>3,114</b></td>
 <td align="right">987</td>
 <td>HTML</td>
 </tr>

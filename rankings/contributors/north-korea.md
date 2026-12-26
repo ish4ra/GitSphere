@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/EwingYangs"><img src="https://avatars.githubusercontent.com/u/24787600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EwingYangs"><b>Ewing</b></a><br><sub>&#64;EwingYangs · 95 followers</sub></td>
+<td><a href="https://github.com/EwingYangs"><img src="https://avatars.githubusercontent.com/u/24787600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EwingYangs"><b>Ewing</b></a><br><sub>&#64;EwingYangs · 94 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">91</td>
 <td align="right">0</td>

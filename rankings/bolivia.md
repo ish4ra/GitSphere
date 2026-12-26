@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ospfranco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospfranco/sol"><b>ospfranco/sol</b></a><br><sub>MacOS launcher &amp; command palette</sub></td>
-<td align="right"><b>3,263</b></td>
+<td align="right"><b>3,269</b></td>
 <td align="right">203</td>
 <td>TypeScript</td>
 </tr>

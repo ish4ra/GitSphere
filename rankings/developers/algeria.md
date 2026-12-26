@@ -737,7 +737,7 @@
 | 103 | [Amel Khiri](https://github.com/algerina) <sub>&#64;algerina</sub> | **150** | 125 | <sub>Algeria</sub> |
 | 104 | [Dhiya Kellouche](https://github.com/proXDhiya) <sub>&#64;proXDhiya</sub> | **150** | 32 | <sub>algeria-Chlef</sub> |
 | 105 | [Nedjwa Bouraiou](https://github.com/nedjwab) <sub>&#64;nedjwab</sub> | **150** | 31 | <sub>constantine algeria</sub> |
-| 106 | [MHD](https://github.com/mhdcodes) <sub>&#64;mhdcodes</sub> | **148** | 18 | <sub>Algeria</sub> |
+| 106 | [MHD](https://github.com/mhdcodes) <sub>&#64;mhdcodes</sub> | **149** | 18 | <sub>Algeria</sub> |
 | 107 | [Ahmed Yacine Bouchouareb](https://github.com/chechna9) <sub>&#64;chechna9</sub> | **147** | 45 | <sub>Algeria</sub> |
 | 108 | [Rafa Houssam](https://github.com/rafa-houssam) <sub>&#64;rafa-houssam</sub> | **145** | 30 | <sub>Algeria</sub> |
 | 109 | [Rayan allali](https://github.com/Rayan-Allali) <sub>&#64;Rayan-Allali</sub> | **145** | 17 | <sub>Algiers</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,290 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 2,287 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 1 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

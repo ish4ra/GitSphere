@@ -5,7 +5,7 @@
 "country": {"code":"TZ","name":"Tanzania","slug":"tanzania"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":35,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":145,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":35,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":145,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzcyNzI1NDQ=","name":"3DTilesRendererJS","nameWithOwner":"NASA-AMMOS/3DTilesRendererJS","url":"https://github.com/NASA-AMMOS/3DTilesRendererJS","description":"Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f","stars":2579,"forks":444,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-01-30T17:59:39Z","pushedAt":"2026-12-15T03:06:17Z","archived":false,"owner":{"login":"NASA-AMMOS","name":"NASA Advanced Multi-Mission Operations System","type":"Organization","url":"https://github.com/NASA-AMMOS","location":"NASA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk0MjU3MzE3MA==","name":"utron","nameWithOwner":"gernest/utron","url":"https://github.com/gernest/utron","description":"A lightweight MVC framework for Go(Golang)","stars":2210,"forks":144,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2015-09-16T07:55:54Z","pushedAt":"2018-10-28T20:04:59Z","archived":true,"owner":{"login":"gernest","name":"Geofrey Ernest","type":"User","url":"https://github.com/gernest","location":"Arusha, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKRLtyQ","name":"ecommerce-dashboard","nameWithOwner":"Kayange123/ecommerce-dashboard","url":"https://github.com/Kayange123/ecommerce-dashboard","description":"A NextJs Ecommerce Admin dashboard to manage stores, billboards, categories and products to the official E-commerce web and mobile Apps.","stars":35,"forks":6,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-09-08T20:18:49Z","pushedAt":"2026-12-17T17:03:10Z","archived":false,"owner":{"login":"Kayange123","name":"Ayubu Kayange","type":"User","url":"https://github.com/Kayange123","location":"Dar Es Salaam , Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOMJU_wg","name":"wifite-3.0","nameWithOwner":"avict18/wifite-3.0","url":"https://github.com/avict18/wifite-3.0","description":"Wifite is a Python-based tool that scans for nearby Wi-Fi networks and attempts to crack their passwords using various methods. This tool is designed for educa…","stars":35,"forks":5,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-06-14T10:22:16Z","pushedAt":"2025-12-08T23:09:03Z","archived":false,"owner":{"login":"avict18","name":"Aaron Vic","type":"User","url":"https://github.com/avict18","location":"Tanzania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "05fc5b69cb6f7e39",
-"updatedAt": "2026-12-26T01:25:29.233Z",
+"contentHash": "823b8ffdb9e35eb2",
+"updatedAt": "2026-12-26T02:03:51.183Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-26T01:25:29.233Z"
+"generatedAt": "2026-12-26T02:03:51.183Z"
 }

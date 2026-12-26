@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/qiandao"><b>binux/qiandao</b></a><br><sub>签到</sub></td>
-<td align="right"><b>3,411</b></td>
-<td align="right">669</td>
+<td align="right"><b>3,410</b></td>
+<td align="right">668</td>
 <td>JavaScript</td>
 </tr>
 <tr>

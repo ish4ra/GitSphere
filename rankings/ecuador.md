@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,531</b></td>
-<td align="right">116</td>
+<td align="right"><b>3,574</b></td>
+<td align="right">117</td>
 <td>Dart</td>
 </tr>
 <tr>

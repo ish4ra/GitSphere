@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/tomkerkhove"><img src="https://avatars.githubusercontent.com/u/4345663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomkerkhove"><b>Tom Kerkhove</b></a><br><sub>&#64;tomkerkhove</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>655</b></td>
 <td align="right">202</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -915,8 +915,8 @@
 | 273 | [Stijn Debrouwere](https://github.com/debrouwere) <sub>&#64;debrouwere</sub> | **153** | 77 | <sub>Ghent, Belgium</sub> |
 | 274 | [NickB](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
 | 275 | [Ben Lauwens](https://github.com/BenLauwens) <sub>&#64;BenLauwens</sub> | **152** | 28 | <sub>Brussels</sub> |
-| 276 | [Kinho](https://github.com/kinhosz) <sub>&#64;kinhosz</sub> | **150** | 60 | <sub>Louvain-la-Neuve Belgium</sub> |
-| 277 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **150** | 29 | <sub>Belgium</sub> |
+| 276 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **151** | 29 | <sub>Belgium</sub> |
+| 277 | [Kinho](https://github.com/kinhosz) <sub>&#64;kinhosz</sub> | **150** | 60 | <sub>Louvain-la-Neuve Belgium</sub> |
 | 278 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **149** | 126 | <sub>Belgium</sub> |
 | 279 | [Thijs Feryn](https://github.com/ThijsFeryn) <sub>&#64;ThijsFeryn</sub> | **149** | 74 | <sub>Diksmuide, Belgium</sub> |
 | 280 | [Timo Beckers](https://github.com/ti-mo) <sub>&#64;ti-mo</sub> | **149** | 47 | <sub>Belgium</sub> |
@@ -926,7 +926,7 @@
 | 284 | [Baptiste Grosjean](https://github.com/grosjeanbaptiste) <sub>&#64;grosjeanbaptiste</sub> | **148** | 18 | <sub>Bruxelles</sub> |
 | 285 | [Florian Verdonck](https://github.com/nojaf) <sub>&#64;nojaf</sub> | **147** | 267 | <sub>Ypres</sub> |
 | 286 | [Davy De Waele](https://github.com/ddewaele) <sub>&#64;ddewaele</sub> | **147** | 212 | <sub>Belgium</sub> |
-| 287 | [Pieter-Jan Briers](https://github.com/PJB3005) <sub>&#64;PJB3005</sub> | **147** | 174 | <sub>Belgium</sub> |
+| 287 | [Pieter-Jan Briers](https://github.com/PJB3005) <sub>&#64;PJB3005</sub> | **147** | 176 | <sub>Belgium</sub> |
 | 288 | [Geoffrey Dhuyvetters](https://github.com/geoffreydhuyvetters) <sub>&#64;geoffreydhuyvetters</sub> | **147** | 3 | <sub>Belgium</sub> |
 | 289 | [Robrecht Cannoodt](https://github.com/rcannood) <sub>&#64;rcannood</sub> | **146** | 145 | <sub>Ghent, Belgium</sub> |
 | 290 | [Sebastien Sanfilippo](https://github.com/sebsan) <sub>&#64;sebsan</sub> | **146** | 7 | <sub>Belgium</sub> |
@@ -1257,7 +1257,7 @@
 | 607 | [Patrick Hochstenbach](https://github.com/phochste) <sub>&#64;phochste</sub> | **75** | 102 | <sub>Ghent, Belgium</sub> |
 | 608 | [Emeric Beaufays](https://github.com/ebeaufay) <sub>&#64;ebeaufay</sub> | **75** | 9 | <sub>Belgium</sub> |
 | 609 | [Sébastien Santoro](https://github.com/dereckson) <sub>&#64;dereckson</sub> | **74** | 235 | <sub>Belgium</sub> |
-| 610 | [Bart De Lathouwer](https://github.com/lathoub) <sub>&#64;lathoub</sub> | **74** | 44 | <sub>Brussels, Belgium</sub> |
+| 610 | [Bart De Lathouwer](https://github.com/lathoub) <sub>&#64;lathoub</sub> | **74** | 45 | <sub>Brussels, Belgium</sub> |
 | 611 | [Slimani Mohammed](https://github.com/mohammedSlimani) <sub>&#64;mohammedSlimani</sub> | **74** | 34 | <sub>Belgium</sub> |
 | 612 | [Jonathan McHugh](https://github.com/indieterminacy) <sub>&#64;indieterminacy</sub> | **73** | 145 | <sub>Brussels, Belgium</sub> |
 | 613 | [Jeroen Op &#39;t Eynde](https://github.com/Duologic) <sub>&#64;Duologic</sub> | **73** | 136 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

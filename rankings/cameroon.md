@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/circle"><b>ln-dev7/circle</b></a><br><sub>UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows trackin…</sub></td>
-<td align="right"><b>4,810</b></td>
-<td align="right">506</td>
+<td align="right"><b>4,809</b></td>
+<td align="right">505</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kpidiba"><img src="https://avatars.githubusercontent.com/u/61798569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpidiba"><b>KaizenCoder</b></a><br><sub>&#64;kpidiba</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">55</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/starlabman"><img src="https://avatars.githubusercontent.com/u/50450380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starlabman"><b>starlabman</b></a><br><sub>&#64;starlabman</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">155</td>
 <td><sub>Lomé TOGO</sub></td>
 </tr>
@@ -353,30 +353,30 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/DJOMATIN-AHO-Christian"><img src="https://avatars.githubusercontent.com/u/117571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJOMATIN-AHO-Christian"><b>DJOMATIN AHO Christian</b></a><br><sub>&#64;DJOMATIN-AHO-Christian</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">32</td>
+<td><sub>Lomé</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/bilclever"><img src="https://avatars.githubusercontent.com/u/153348076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilclever"><b>sanoussi bilale</b></a><br><sub>&#64;bilclever</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">16</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Airkid29"><img src="https://avatars.githubusercontent.com/u/175663410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Airkid29"><b>BAWA Abdoul-Rachid</b></a><br><sub>&#64;Airkid29</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">53</td>
 <td><sub>Lome-Togo</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/ezokovich"><img src="https://avatars.githubusercontent.com/u/100726144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezokovich"><b>Ezoun koffi victor</b></a><br><sub>&#64;ezokovich</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">41</td>
-<td><sub>Lomé</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/DJOMATIN-AHO-Christian"><img src="https://avatars.githubusercontent.com/u/117571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJOMATIN-AHO-Christian"><b>DJOMATIN AHO Christian</b></a><br><sub>&#64;DJOMATIN-AHO-Christian</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">32</td>
 <td><sub>Lomé</sub></td>
 </tr>
 <tr>

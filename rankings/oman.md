@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc"><b>sanjeed5/awesome-cursor-rules-mdc</b></a><br><sub>Curated list of awesome Cursor Rules .mdc files</sub></td>
-<td align="right"><b>3,587</b></td>
-<td align="right">458</td>
+<td align="right"><b>3,586</b></td>
+<td align="right">457</td>
 <td>Python</td>
 </tr>
 <tr>

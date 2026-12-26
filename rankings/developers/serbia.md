@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/dusansimic"><img src="https://avatars.githubusercontent.com/u/12685466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusansimic"><b>Dušan Simić</b></a><br><sub>&#64;dusansimic</sub></td>
 <td align="right"><b>148</b></td>
-<td align="right">278</td>
+<td align="right">279</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Aliaksandr Zhukau](https://github.com/azhukaudev) <sub>&#64;azhukaudev</sub> | **145** | 8 | <sub>Serbia</sub> |
+| 101 | [Aliaksandr Zhukau](https://github.com/azhukaudev) <sub>&#64;azhukaudev</sub> | **145** | 9 | <sub>Serbia</sub> |
 | 102 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **143** | 281 | <sub>Beograd</sub> |
 | 103 | [Demka](https://github.com/GeorgiyDemo) <sub>&#64;GeorgiyDemo</sub> | **142** | 40 | <sub>Belgrade, Serbia</sub> |
 | 104 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **141** | 141 | <sub>Belgrade, Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

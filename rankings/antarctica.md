@@ -46,22 +46,22 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a><br><sub>Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and ot…</sub></td>
-<td align="right"><b>6,415</b></td>
-<td align="right">342</td>
+<td align="right"><b>6,723</b></td>
+<td align="right">374</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub><br><sub>&#91;Unmaintained, see README&#93; An ecosystem of Rust libraries for working with large language models</sub></td>
-<td align="right"><b>6,138</b></td>
-<td align="right">380</td>
+<td align="right"><b>6,139</b></td>
+<td align="right">381</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a><br><sub>Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponso…</sub></td>
-<td align="right"><b>4,045</b></td>
-<td align="right">4,211</td>
+<td align="right"><b>4,052</b></td>
+<td align="right">4,228</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Shell | 13 | ████████ | 6.3k | #8 <a href="https://github.com/ublue-os/bluefin">ublue-os/bluefin</a> |
 | Python | 10 | ██████▏ | 4.2k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
 | Go | 9 | █████▌ | 2.6k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
-| TypeScript | 8 | ████▉ | 16k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
+| TypeScript | 8 | ████▉ | 17k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
 | C# | 8 | ████▉ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
 | JavaScript | 8 | ████▉ | 2.1k | #22 <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern">TerraFirmaGreg-Team/Modpack-Modern</a> |
 | No language detected | 7 | ████▎ | 14k | #2 <a href="https://github.com/r-lyeh/single_file_libs">r-lyeh/single&#95;file&#95;libs</a> |

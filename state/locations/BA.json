@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:49:42.887Z",
 "terms": {"count":123,"fingerprint":"123:985f2af0"},
-"termIndex": 20,
+"termIndex": 21,
 "specIndex": 0,
-"active": {"term":"Banja Luka","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-25T20:32:21.335Z","stats":{"pages":12}},
+"active": {"term":"Mostar","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T01:46:44.698Z","stats":{"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":378,"pages":293,"accounts":9264},
-"updatedAt": "2026-12-25T18:37:03.088Z"
+"stats": {"requests":384,"pages":299,"accounts":9513},
+"updatedAt": "2026-12-26T01:46:44.698Z"
 }

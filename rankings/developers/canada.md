@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentvatne"><b>Brent Vatne</b></a><br><sub>&#64;brentvatne</sub></td>
-<td align="right"><b>4,562</b></td>
+<td align="right"><b>4,563</b></td>
 <td align="right">655</td>
 <td><sub>Vancouver, Canada</sub></td>
 </tr>
@@ -1610,10 +1610,10 @@
 | 952 | [Paul Morrison](https://github.com/jpaulm) <sub>&#64;jpaulm</sub> | **273** | 20 | <sub>Canada</sub> |
 | 953 | [Carol](https://github.com/carolandrade1) <sub>&#64;carolandrade1</sub> | **273** | 16 | <sub>Canada</sub> |
 | 954 | [Gabe](https://github.com/garbles) <sub>&#64;garbles</sub> | **272** | 119 | <sub>Canada</sub> |
-| 955 | [SpikeHD](https://github.com/SpikeHD) <sub>&#64;SpikeHD</sub> | **272** | 86 | <sub>Canada</sub> |
-| 956 | [Mohamed Moussa](https://github.com/mmmoussa) <sub>&#64;mmmoussa</sub> | **272** | 29 | <sub>Canada</sub> |
-| 957 | [Kevin Yap](https://github.com/iKevinY) <sub>&#64;iKevinY</sub> | **272** | 21 | <sub>Toronto, Canada</sub> |
-| 958 | [David Garcia](https://github.com/david-gpu) <sub>&#64;david-gpu</sub> | **272** | 8 | <sub>Toronto, Canada</sub> |
+| 955 | [Mohamed Moussa](https://github.com/mmmoussa) <sub>&#64;mmmoussa</sub> | **272** | 29 | <sub>Canada</sub> |
+| 956 | [Kevin Yap](https://github.com/iKevinY) <sub>&#64;iKevinY</sub> | **272** | 21 | <sub>Toronto, Canada</sub> |
+| 957 | [David Garcia](https://github.com/david-gpu) <sub>&#64;david-gpu</sub> | **272** | 8 | <sub>Toronto, Canada</sub> |
+| 958 | [SpikeHD](https://github.com/SpikeHD) <sub>&#64;SpikeHD</sub> | **271** | 86 | <sub>Canada</sub> |
 | 959 | [John Boxall](https://github.com/johnboxall) <sub>&#64;johnboxall</sub> | **271** | 65 | <sub>Vancouver, Canada</sub> |
 | 960 | [epitron](https://github.com/epitron) <sub>&#64;epitron</sub> | **270** | 109 | <sub>Toronto</sub> |
 | 961 | [justkawal](https://github.com/justkawal) <sub>&#64;justkawal</sub> | **270** | 60 | <sub>Ontario, Canada</sub> |

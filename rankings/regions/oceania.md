@@ -73,7 +73,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
 | 🇦🇺 <a href="../australia.md">Australia</a> | 🟢 <a href="../australia.md">100</a> | 1.4M | 🟢 <a href="../developers/australia.md">1,000</a> | 🟡 <a href="../contributors/australia.md">1,000</a> |
-| 🇳🇿 <a href="../new-zealand.md">New Zealand</a> | 🟢 <a href="../new-zealand.md">100</a> | 391k | 🟡 <a href="../developers/new-zealand.md">1,000</a> | 🟡 <a href="../contributors/new-zealand.md">1,000</a> |
+| 🇳🇿 <a href="../new-zealand.md">New Zealand</a> | 🟢 <a href="../new-zealand.md">100</a> | 392k | 🟡 <a href="../developers/new-zealand.md">1,000</a> | 🟡 <a href="../contributors/new-zealand.md">1,000</a> |
 | 🇨🇽 <a href="../christmas-island.md">Christmas Island</a> | 🟢 <a href="../christmas-island.md">100</a> | 3.0k | 🟢 <a href="../developers/christmas-island.md">69</a> | 🟢 <a href="../contributors/christmas-island.md">19</a> |
 | 🇨🇨 <a href="../cocos-keeling-islands.md">Cocos (Keeling) Islands</a> | 🟢 <a href="../cocos-keeling-islands.md">66</a> | 33 | 🟢 <a href="../developers/cocos-keeling-islands.md">3</a> | 🟢 <a href="../contributors/cocos-keeling-islands.md">1</a> |
 | 🇳🇫 <a href="../norfolk-island.md">Norfolk Island</a> | 🟢 <a href="../norfolk-island.md">23</a> | 10 | 🟢 <a href="../developers/norfolk-island.md">6</a> | 🟢 <a href="../contributors/norfolk-island.md">2</a> |

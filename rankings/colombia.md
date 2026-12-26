@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold"><b>aqlaboratory/openfold</b></a><br><sub>Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2</sub></td>
 <td align="right"><b>3,468</b></td>
-<td align="right">708</td>
+<td align="right">707</td>
 <td>Python</td>
 </tr>
 <tr>

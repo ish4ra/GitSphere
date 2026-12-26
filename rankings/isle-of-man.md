@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/autosize"><b>jackmoore/autosize</b></a> <sub>archived</sub><br><sub>Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.</sub></td>
-<td align="right"><b>5,075</b></td>
+<td align="right"><b>5,074</b></td>
 <td align="right">689</td>
 <td>JavaScript</td>
 </tr>

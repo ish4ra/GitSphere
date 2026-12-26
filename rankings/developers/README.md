@@ -159,7 +159,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 40 | 🇸🇾 [Syria](./syria.md) | 🟡 1,000 | 8.6k | <sub>&#64;meory101 · 733</sub> |
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.6k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.2k | <sub>&#64;ken0225 · 427</sub> |
-| 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 792 | 4.6k | <sub>&#64;Kemalstudio · 251</sub> |
+| 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 792 | 4.7k | <sub>&#64;Kemalstudio · 251</sub> |
 | 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.6k | <sub>&#64;abdullokhonz · 432</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 722</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 208</sub> |
@@ -213,7 +213,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
 | 38 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 1,000 | 10.0k | <sub>&#64;henryruhs · 650</sub> |
-| 39 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 9.8k | <sub>&#64;marjanovicbrane · 968</sub> |
+| 39 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 9.9k | <sub>&#64;marjanovicbrane · 968</sub> |
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟢 1,000 | 7.6k | <sub>&#64;therustmonk · 799</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 498 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |
 | 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 365 | 4.3k | <sub>&#64;jackmoore · 1.9k</sub> |
@@ -262,7 +262,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 206 | 493 | <sub>&#64;johnsBeharry · 140</sub> |
 | 27 | 🇲🇶 [Martinique](./martinique.md) | 🟢 181 | 436 | <sub>&#64;diasjorge · 84</sub> |
 | 28 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 60 | 294 | <sub>&#64;Allisterh · 66</sub> |
-| 29 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 61 | 282 | <sub>&#64;iluvvamps · 152</sub> |
+| 29 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 61 | 283 | <sub>&#64;iluvvamps · 153</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 159 | 251 | <sub>&#64;EstherPlomp · 70</sub> |
 | 31 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 48 | 215 | <sub>&#64;UncleJ4ck · 150</sub> |
 | 32 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 43 | 190 | <sub>&#64;karimcambridge · 145</sub> |

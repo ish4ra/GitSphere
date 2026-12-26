@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JP.json">JSON</a>
 
 </div>
 
@@ -361,49 +361,49 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/coteditor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coteditor/CotEditor"><b>coteditor/CotEditor</b></a><br><sub>Lightweight Plain Text Editor for macOS</sub></td>
-<td align="right"><b>8,805</b></td>
+<td align="right"><b>8,813</b></td>
 <td align="right">558</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Floorp-Projects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floorp-Projects/Floorp"><b>Floorp-Projects/Floorp</b></a><br><sub>All of source code of Floorp 12, the most Advanced and Fastest Firefox derivative 🦊</sub></td>
-<td align="right"><b>8,557</b></td>
-<td align="right">289</td>
+<td align="right"><b>8,562</b></td>
+<td align="right">291</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/kishikawakatsumi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kishikawakatsumi/KeychainAccess"><b>kishikawakatsumi/KeychainAccess</b></a><br><sub>Simple Swift wrapper for Keychain that works on iOS, watchOS, tvOS and macOS.</sub></td>
-<td align="right"><b>8,267</b></td>
-<td align="right">862</td>
+<td align="right"><b>8,268</b></td>
+<td align="right">863</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/PyMySQL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyMySQL/PyMySQL"><b>PyMySQL/PyMySQL</b></a><br><sub>MySQL client library for Python</sub></td>
-<td align="right"><b>7,866</b></td>
+<td align="right"><b>7,862</b></td>
 <td align="right">1,455</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/yhatt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yhatt/marp"><b>yhatt/marp</b></a> <sub>archived</sub><br><sub>The site of classic Markdown presentation writer app</sub></td>
-<td align="right"><b>7,836</b></td>
-<td align="right">385</td>
+<td align="right"><b>7,833</b></td>
+<td align="right">384</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/foostan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foostan/crkbd"><b>foostan/crkbd</b></a><br><sub>Corne keyboard, a split keyboard with 3x6 column staggered keys and 3 thumb keys.</sub></td>
-<td align="right"><b>7,778</b></td>
+<td align="right"><b>7,780</b></td>
 <td align="right">1,110</td>
 <td>Makefile</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/mob-sakai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mob-sakai/UIEffect"><b>mob-sakai/UIEffect</b></a><br><sub>UIEffect is an open-source package that allows you to intuitively apply rich UI effects directly from the Inspector or…</sub></td>
-<td align="right"><b>7,755</b></td>
+<td align="right"><b>7,757</b></td>
 <td align="right">951</td>
 <td>C#</td>
 </tr>
@@ -411,34 +411,34 @@
 <td align="right">56</td>
 <td><img src="https://github.com/AntixK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntixK/PyTorch-VAE"><b>AntixK/PyTorch-VAE</b></a><br><sub>A Collection of Variational Autoencoders (VAE) in PyTorch.</sub></td>
 <td align="right"><b>7,678</b></td>
-<td align="right">1,177</td>
+<td align="right">1,176</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/SakanaAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SakanaAI/AI-Scientist-v2"><b>SakanaAI/AI-Scientist-v2</b></a><br><sub>The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search</sub></td>
-<td align="right"><b>7,659</b></td>
-<td align="right">1,028</td>
+<td align="right"><b>7,660</b></td>
+<td align="right">1,029</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/MoeKoeMusic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoeKoeMusic/MoeKoeMusic"><b>MoeKoeMusic/MoeKoeMusic</b></a><br><sub>一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Windo…</sub></td>
-<td align="right"><b>7,450</b></td>
-<td align="right">476</td>
+<td align="right"><b>7,466</b></td>
+<td align="right">478</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/craftzdog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftzdog/dotfiles"><b>craftzdog/dotfiles</b></a><br><sub>My personal dotfiles</sub></td>
-<td align="right"><b>7,412</b></td>
-<td align="right">1,152</td>
+<td align="right"><b>7,423</b></td>
+<td align="right">1,153</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/yuk7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuk7/ArchWSL"><b>yuk7/ArchWSL</b></a><br><sub>ArchLinux based WSL Distribution. Supports multiple install.</sub></td>
-<td align="right"><b>7,386</b></td>
+<td align="right"><b>7,384</b></td>
 <td align="right">198</td>
 <td>Makefile</td>
 </tr>
@@ -452,14 +452,14 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/marcan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcan/takeover.sh"><b>marcan/takeover.sh</b></a><br><sub>Wipe and reinstall a running Linux system via SSH, without rebooting. You know you want to.</sub></td>
-<td align="right"><b>7,337</b></td>
+<td align="right"><b>7,333</b></td>
 <td align="right">360</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/neuecc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neuecc/UniRx"><b>neuecc/UniRx</b></a> <sub>archived</sub><br><sub>Reactive Extensions for Unity</sub></td>
-<td align="right"><b>7,309</b></td>
+<td align="right"><b>7,308</b></td>
 <td align="right">869</td>
 <td>C#</td>
 </tr>
@@ -480,21 +480,21 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/koharu-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koharu-rs/koharu"><b>koharu-rs/koharu</b></a><br><sub>ML-powered manga translator, written in Rust.</sub></td>
-<td align="right"><b>7,145</b></td>
-<td align="right">548</td>
+<td align="right"><b>7,175</b></td>
+<td align="right">555</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/ogaclejapan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ogaclejapan/SmartTabLayout"><b>ogaclejapan/SmartTabLayout</b></a> <sub>archived</sub><br><sub>A custom ViewPager title strip which gives continuous feedback to the user when scrolling</sub></td>
-<td align="right"><b>7,038</b></td>
+<td align="right"><b>7,037</b></td>
 <td align="right">1,317</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/yuin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuin/gopher-lua"><b>yuin/gopher-lua</b></a><br><sub>GopherLua: VM and compiler for Lua in Go</sub></td>
-<td align="right"><b>7,018</b></td>
+<td align="right"><b>7,020</b></td>
 <td align="right">723</td>
 <td>Go</td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/Andyyyy64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andyyyy64/whichllm"><b>Andyyyy64/whichllm</b></a><br><sub>Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not…</sub></td>
 <td align="right"><b>6,945</b></td>
-<td align="right">389</td>
+<td align="right">394</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/SAWARATSUKI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SAWARATSUKI/KawaiiLogos"><b>SAWARATSUKI/KawaiiLogos</b></a></td>
-<td align="right"><b>6,881</b></td>
+<td align="right"><b>6,887</b></td>
 <td align="right">186</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/itchyny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itchyny/lightline.vim"><b>itchyny/lightline.vim</b></a><br><sub>A light and configurable statusline/tabline plugin for Vim</sub></td>
-<td align="right"><b>6,872</b></td>
+<td align="right"><b>6,873</b></td>
 <td align="right">315</td>
 <td>Vim Script</td>
 </tr>
@@ -530,27 +530,27 @@
 <td align="right">73</td>
 <td><img src="https://github.com/Cysharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cysharp/MessagePack-CSharp"><b>Cysharp/MessagePack-CSharp</b></a><br><sub>The extremely fast MessagePack serializer for C#. / msgpack.org&#91;C#&#93;</sub></td>
 <td align="right"><b>6,862</b></td>
-<td align="right">784</td>
+<td align="right">785</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/Tatsu-syo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tatsu-syo/noMeiryoUI"><b>Tatsu-syo/noMeiryoUI</b></a><br><sub>No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11.</sub></td>
-<td align="right"><b>6,848</b></td>
-<td align="right">189</td>
+<td align="right"><b>6,852</b></td>
+<td align="right">190</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/andrewmd5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewmd5/Borderless-Gaming"><b>andrewmd5/Borderless-Gaming</b></a><br><sub>Play your favorite games in a borderless window; no more time consuming alt-tabs.</sub></td>
-<td align="right"><b>6,741</b></td>
-<td align="right">645</td>
+<td align="right"><b>6,742</b></td>
+<td align="right">647</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/iorate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iorate/ublacklist"><b>iorate/ublacklist</b></a><br><sub>Blocks specific sites from appearing in Google search results</sub></td>
-<td align="right"><b>6,711</b></td>
+<td align="right"><b>6,710</b></td>
 <td align="right">347</td>
 <td>TypeScript</td>
 </tr>
@@ -558,13 +558,13 @@
 <td align="right">77</td>
 <td><img src="https://github.com/ryo-ma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ryo-ma/github-profile-trophy"><b>ryo-ma/github-profile-trophy</b></a><br><sub>🏆 Add dynamically generated GitHub Stat Trophies on your readme</sub></td>
 <td align="right"><b>6,701</b></td>
-<td align="right">2,276</td>
+<td align="right">2,279</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/cambecc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cambecc/earth"><b>cambecc/earth</b></a><br><sub>a project to visualize global weather conditions</sub></td>
-<td align="right"><b>6,640</b></td>
+<td align="right"><b>6,642</b></td>
 <td align="right">1,251</td>
 <td>JavaScript</td>
 </tr>
@@ -578,50 +578,50 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/rui314.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rui314/8cc"><b>rui314/8cc</b></a><br><sub>A Small C Compiler</sub></td>
-<td align="right"><b>6,432</b></td>
-<td align="right">764</td>
+<td align="right"><b>6,435</b></td>
+<td align="right">763</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/richeditor-android"><b>wasabeef/richeditor-android</b></a><br><sub>RichEditor for Android is a beautiful Rich Text WYSIWYG Editor for Android.</sub></td>
-<td align="right"><b>6,341</b></td>
+<td align="right"><b>6,338</b></td>
 <td align="right">1,201</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/dalance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalance/procs"><b>dalance/procs</b></a><br><sub>A modern replacement for ps written in Rust</sub></td>
-<td align="right"><b>6,334</b></td>
-<td align="right">251</td>
+<td align="right"><b>6,336</b></td>
+<td align="right">252</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/Hironsan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hironsan/BossSensor"><b>Hironsan/BossSensor</b></a><br><sub>Hide screen when boss is approaching.</sub></td>
-<td align="right"><b>6,291</b></td>
-<td align="right">1,063</td>
+<td align="right"><b>6,289</b></td>
+<td align="right">1,062</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/antfu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antfu/eslint-config"><b>antfu/eslint-config</b></a><br><sub>Anthony&#39;s ESLint config preset</sub></td>
-<td align="right"><b>6,279</b></td>
-<td align="right">578</td>
+<td align="right"><b>6,280</b></td>
+<td align="right">577</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/TsudaKageyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TsudaKageyu/minhook"><b>TsudaKageyu/minhook</b></a><br><sub>The Minimalistic x86/x64 API Hooking Library for Windows</sub></td>
 <td align="right"><b>6,188</b></td>
-<td align="right">1,113</td>
+<td align="right">1,115</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/antfu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antfu/skills"><b>antfu/skills</b></a><br><sub>Anthony Fu&#39;s curated collection of agent skills.</sub></td>
-<td align="right"><b>6,169</b></td>
-<td align="right">345</td>
+<td align="right"><b>6,175</b></td>
+<td align="right">344</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -634,22 +634,22 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/ynqa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ynqa/jnv"><b>ynqa/jnv</b></a><br><sub>Interactive JSON filter using jq</sub></td>
-<td align="right"><b>6,148</b></td>
+<td align="right"><b>6,149</b></td>
 <td align="right">82</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/shimat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shimat/opencvsharp"><b>shimat/opencvsharp</b></a><br><sub>OpenCV wrapper for .NET</sub></td>
-<td align="right"><b>6,146</b></td>
-<td align="right">1,247</td>
+<td align="right"><b>6,147</b></td>
+<td align="right">1,248</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/hirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hirak/prestissimo"><b>hirak/prestissimo</b></a><br><sub>composer parallel install plugin</sub></td>
 <td align="right"><b>6,101</b></td>
-<td align="right">166</td>
+<td align="right">165</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/mysticatea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysticatea/npm-run-all"><b>mysticatea/npm-run-all</b></a><br><sub>A CLI tool to run multiple npm-scripts in parallel or sequential.</sub></td>
 <td align="right"><b>5,829</b></td>
-<td align="right">240</td>
+<td align="right">239</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -684,20 +684,20 @@
 <td align="right">95</td>
 <td><img src="https://github.com/drakeet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drakeet/MultiType"><b>drakeet/MultiType</b></a><br><sub>Flexible multiple types for Android RecyclerView.</sub></td>
 <td align="right"><b>5,739</b></td>
-<td align="right">741</td>
+<td align="right">742</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/dennybritz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennybritz/cnn-text-classification-tf"><b>dennybritz/cnn-text-classification-tf</b></a><br><sub>Convolutional Neural Network for Text Classification in Tensorflow</sub></td>
-<td align="right"><b>5,681</b></td>
+<td align="right"><b>5,680</b></td>
 <td align="right">2,711</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/rhysd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhysd/vim.wasm"><b>rhysd/vim.wasm</b></a><br><sub>Vim editor ported to WebAssembly</sub></td>
-<td align="right"><b>5,656</b></td>
+<td align="right"><b>5,655</b></td>
 <td align="right">150</td>
 <td>Vim Script</td>
 </tr>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/yujiosaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yujiosaka/headless-chrome-crawler"><b>yujiosaka/headless-chrome-crawler</b></a><br><sub>Distributed crawler powered by Headless Chrome</sub></td>
-<td align="right"><b>5,624</b></td>
+<td align="right"><b>5,623</b></td>
 <td align="right">404</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/tonarino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonarino/innernet"><b>tonarino/innernet</b></a><br><sub>A private network system that uses WireGuard under the hood.</sub></td>
-<td align="right"><b>5,593</b></td>
+<td align="right"><b>5,595</b></td>
 <td align="right">219</td>
 <td>Rust</td>
 </tr>
@@ -754,7 +754,7 @@
 | CSS | 1 | ▋ | 14k | #22 <a href="https://github.com/XiaomingX/ai-money-maker-handbook">XiaomingX/ai-money-maker-handbook</a> |
 | Objective-C | 1 | ▋ | 9.6k | #42 <a href="https://github.com/kevinzhow/PNChart">kevinzhow/PNChart</a> |
 | Shell | 1 | ▋ | 7.3k | #62 <a href="https://github.com/marcan/takeover.sh">marcan/takeover.sh</a> |
-| C++ | 1 | ▋ | 6.8k | #74 <a href="https://github.com/Tatsu-syo/noMeiryoUI">Tatsu-syo/noMeiryoUI</a> |
+| C++ | 1 | ▋ | 6.9k | #74 <a href="https://github.com/Tatsu-syo/noMeiryoUI">Tatsu-syo/noMeiryoUI</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 5,593 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 5,595 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

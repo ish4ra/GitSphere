@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,946</b></td>
+<td align="right"><b>25,947</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/johnBuffer"><img src="https://avatars.githubusercontent.com/u/9960400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnBuffer"><b>Jean Tampon</b></a><br><sub>&#64;johnBuffer</sub></td>
-<td align="right"><b>3,403</b></td>
+<td align="right"><b>3,405</b></td>
 <td align="right">104</td>
 <td><sub>France</sub></td>
 </tr>
@@ -759,7 +759,7 @@
 | 125 | [Charlie Bromberg](https://github.com/ShutdownRepo) <sub>&#64;ShutdownRepo</sub> | **1,196** | 36 | <sub>France</sub> |
 | 126 | [Science étonnante](https://github.com/scienceetonnante) <sub>&#64;scienceetonnante</sub> | **1,195** | 32 | <sub>Paris</sub> |
 | 127 | [Nicolas Cannasse](https://github.com/ncannasse) <sub>&#64;ncannasse</sub> | **1,144** | 52 | <sub>Bordeaux, France</sub> |
-| 128 | [TRS](https://github.com/TheRobotStudio) <sub>&#64;TheRobotStudio</sub> | **1,141** | 26 | <sub>France</sub> |
+| 128 | [TRS](https://github.com/TheRobotStudio) <sub>&#64;TheRobotStudio</sub> | **1,142** | 26 | <sub>France</sub> |
 | 129 | [Valentin Lobstein](https://github.com/Chocapikk) <sub>&#64;Chocapikk</sub> | **1,138** | 193 | <sub>France</sub> |
 | 130 | [Nicolas POMEPUY](https://github.com/PomepuyN) <sub>&#64;PomepuyN</sub> | **1,138** | 26 | <sub>France</sub> |
 | 131 | [Jollie](https://github.com/jolliesol) <sub>&#64;jolliesol</sub> | **1,136** | 61 | <sub>Paris</sub> |
@@ -796,8 +796,8 @@
 | 162 | [Robin payot](https://github.com/Robpayot) <sub>&#64;Robpayot</sub> | **960** | 32 | <sub>Paris</sub> |
 | 163 | [Bruno Levy](https://github.com/BrunoLevy) <sub>&#64;BrunoLevy</sub> | **960** | 29 | <sub>Saclay, France</sub> |
 | 164 | [Antonio Ribeiro](https://github.com/antonioribeiro) <sub>&#64;antonioribeiro</sub> | **955** | 277 | <sub>Paris, France</sub> |
-| 165 | [Jean-François Puget](https://github.com/jfpuget) <sub>&#64;jfpuget</sub> | **955** | 23 | <sub>Nice area, France</sub> |
-| 166 | [Gabz](https://github.com/gabinschiro) <sub>&#64;gabinschiro</sub> | **955** | 2 | <sub>France</sub> |
+| 165 | [Gabz](https://github.com/gabinschiro) <sub>&#64;gabinschiro</sub> | **955** | 2 | <sub>France</sub> |
+| 166 | [Jean-François Puget](https://github.com/jfpuget) <sub>&#64;jfpuget</sub> | **954** | 23 | <sub>Nice area, France</sub> |
 | 167 | [Elie Michel](https://github.com/eliemichel) <sub>&#64;eliemichel</sub> | **953** | 194 | <sub>Paris</sub> |
 | 168 | [Jason CHAMPAGNE](https://github.com/jasonchampagne) <sub>&#64;jasonchampagne</sub> | **952** | 15 | <sub>France</sub> |
 | 169 | [lroudge](https://github.com/lroudge) <sub>&#64;lroudge</sub> | **949** | 20 | <sub>Paris</sub> |
@@ -808,7 +808,7 @@
 | 174 | [Andrews Cordolino Sobral](https://github.com/andrewssobral) <sub>&#64;andrewssobral</sub> | **930** | 200 | <sub>Paris, France</sub> |
 | 175 | [Arthur Sonzogni](https://github.com/ArthurSonzogni) <sub>&#64;ArthurSonzogni</sub> | **930** | 156 | <sub>Paris</sub> |
 | 176 | [Graven &#124; Developpement](https://github.com/GravenilvecTV) <sub>&#64;GravenilvecTV</sub> | **923** | 74 | <sub>Paris</sub> |
-| 177 | [Colin Fay](https://github.com/ColinFay) <sub>&#64;ColinFay</sub> | **922** | 195 | <sub>Rennes, France</sub> |
+| 177 | [Colin Fay](https://github.com/ColinFay) <sub>&#64;ColinFay</sub> | **921** | 195 | <sub>Rennes, France</sub> |
 | 178 | [Pixis](https://github.com/Hackndo) <sub>&#64;Hackndo</sub> | **913** | 84 | <sub>Paris</sub> |
 | 179 | [Leo Camus](https://github.com/Dev-next-gen) <sub>&#64;Dev-next-gen</sub> | **912** | 267 | <sub>Paris</sub> |
 | 180 | [Stéphane Caron](https://github.com/stephane-caron) <sub>&#64;stephane-caron</sub> | **894** | 58 | <sub>Paris</sub> |

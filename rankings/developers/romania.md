@@ -779,10 +779,10 @@
 | 145 | [Andrei Cioban](https://github.com/andreicioban) <sub>&#64;andreicioban</sub> | **153** | 47 | <sub>Romania</sub> |
 | 146 | [Richard Vencu](https://github.com/rvencu) <sub>&#64;rvencu</sub> | **153** | 29 | <sub>Sibiu, Romania</sub> |
 | 147 | [Roland Bogosi](https://github.com/RoliSoft) <sub>&#64;RoliSoft</sub> | **152** | 32 | <sub>Târgu Mureș, Romania</sub> |
-| 148 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **149** | 147 | <sub>Bucharest</sub> |
+| 148 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **150** | 147 | <sub>Bucharest</sub> |
 | 149 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **147** | 37 | <sub>Bucharest</sub> |
-| 150 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **146** | 72 | <sub>Bucharest</sub> |
-| 151 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **146** | 32 | <sub>Cluj-Napoca Romania</sub> |
+| 150 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **147** | 32 | <sub>Cluj-Napoca Romania</sub> |
+| 151 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **146** | 72 | <sub>Bucharest</sub> |
 | 152 | [CRISTIAN CIUREA](https://github.com/cristianciurea) <sub>&#64;cristianciurea</sub> | **144** | 3 | <sub>Bucharest, Romania</sub> |
 | 153 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **143** | 28 | <sub>Bucharest</sub> |
 | 154 | [Liviu Epure](https://github.com/liviuepure) <sub>&#64;liviuepure</sub> | **142** | 336 | <sub>Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,431 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

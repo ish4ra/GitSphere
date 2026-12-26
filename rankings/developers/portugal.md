@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/cusspvz"><img src="https://avatars.githubusercontent.com/u/3604053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cusspvz"><b>José Moreira</b></a><br><sub>&#64;cusspvz</sub></td>
-<td align="right"><b>8,339</b></td>
+<td align="right"><b>8,338</b></td>
 <td align="right">173</td>
 <td><sub>Póvoa de Varzim, Porto, Portugal</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/m1guelpf"><img src="https://avatars.githubusercontent.com/u/23558090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1guelpf"><b>Miguel Piedrafita</b></a><br><sub>&#64;m1guelpf</sub></td>
-<td align="right"><b>3,520</b></td>
+<td align="right"><b>3,519</b></td>
 <td align="right">300</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/guithepc"><img src="https://avatars.githubusercontent.com/u/77997696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guithepc"><b>Guilherme Pessoa</b></a><br><sub>&#64;guithepc</sub></td>
-<td align="right"><b>1,522</b></td>
+<td align="right"><b>1,524</b></td>
 <td align="right">11</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarmo"><b>Rui Carmo</b></a><br><sub>&#64;rcarmo</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>746</b></td>
 <td align="right">445</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -931,7 +931,7 @@
 | 289 | [Diogo Pratas](https://github.com/pratas) <sub>&#64;pratas</sub> | **153** | 53 | <sub>Aveiro, Portugal</sub> |
 | 290 | [Rui Alves](https://github.com/xRuiAlves) <sub>&#64;xRuiAlves</sub> | **152** | 69 | <sub>Porto, Portugal</sub> |
 | 291 | [Júlia Silva](https://github.com/JuliaMendes) <sub>&#64;JuliaMendes</sub> | **152** | 48 | <sub>Portugal</sub> |
-| 292 | [Diego Coy](https://github.com/funnierinspanish) <sub>&#64;funnierinspanish</sub> | **151** | 142 | <sub>Portugal</sub> |
+| 292 | [Diego Coy](https://github.com/funnierinspanish) <sub>&#64;funnierinspanish</sub> | **151** | 143 | <sub>Portugal</sub> |
 | 293 | [Hélio Guilherme](https://github.com/HelioGuilherme66) <sub>&#64;HelioGuilherme66</sub> | **151** | 87 | <sub>Portugal</sub> |
 | 294 | [R3Ck](https://github.com/rennancockles) <sub>&#64;rennancockles</sub> | **151** | 66 | <sub>Portugal</sub> |
 | 295 | [Francisco Neves](https://github.com/fntneves) <sub>&#64;fntneves</sub> | **151** | 11 | <sub>Guimarães, Portugal</sub> |
@@ -939,8 +939,8 @@
 | 297 | [Rafal Pastuszak](https://github.com/paprikka) <sub>&#64;paprikka</sub> | **150** | 126 | <sub>Remote (Portugal)</sub> |
 | 298 | [Kuninoto](https://github.com/Kuninoto) <sub>&#64;Kuninoto</sub> | **150** | 21 | <sub>Portugal</sub> |
 | 299 | [andrei](https://github.com/andmironov) <sub>&#64;andmironov</sub> | **150** | 6 | <sub>Portugal</sub> |
-| 300 | [Efraim Luís Marcelino](https://github.com/EfraimDeveloper) <sub>&#64;EfraimDeveloper</sub> | **149** | 43 | <sub>Portugal</sub> |
-| 301 | [Rafawastaken](https://github.com/Rafawastaken) <sub>&#64;Rafawastaken</sub> | **149** | 11 | <sub>Portugal</sub> |
+| 300 | [Rafawastaken](https://github.com/Rafawastaken) <sub>&#64;Rafawastaken</sub> | **149** | 11 | <sub>Portugal</sub> |
+| 301 | [Efraim Luís Marcelino](https://github.com/EfraimDeveloper) <sub>&#64;EfraimDeveloper</sub> | **148** | 43 | <sub>Portugal</sub> |
 | 302 | [Roberto Carlos Medina](https://github.com/robertocarlosmedina) <sub>&#64;robertocarlosmedina</sub> | **147** | 47 | <sub>Lisbon, Portugal</sub> |
 | 303 | [Jaime Bernardo](https://github.com/jaimecbernardo) <sub>&#64;jaimecbernardo</sub> | **147** | 34 | <sub>Portugal</sub> |
 | 304 | [Vadim Lopatin](https://github.com/buggins) <sub>&#64;buggins</sub> | **146** | 61 | <sub>Porto, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

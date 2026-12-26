@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adjanour"><b>YOUNG KIRK</b></a><br><sub>&#64;Adjanour</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">27</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/KwabenBerko"><img src="https://avatars.githubusercontent.com/u/13765161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KwabenBerko"><b>Kwabena Bio Berko</b></a><br><sub>&#64;KwabenBerko</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">46</td>
 <td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adjanour"><b>YOUNG KIRK</b></a><br><sub>&#64;Adjanour</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">27</td>
-<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/dowusuabeyie"><img src="https://avatars.githubusercontent.com/u/83135226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dowusuabeyie"><b>Dominic Owusu Abeyie</b></a><br><sub>&#64;dowusuabeyie</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">18</td>
 <td><sub>Kumasi, Ghana</sub></td>
 </tr>
@@ -619,10 +619,10 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/amponsemmichael"><img src="https://avatars.githubusercontent.com/u/16745538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amponsemmichael"><b>Amponsem Michael</b></a><br><sub>&#64;amponsemmichael</sub></td>
+<td><a href="https://github.com/theduo34"><img src="https://avatars.githubusercontent.com/u/80518848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theduo34"><b>Emmanuel Somuah</b></a><br><sub>&#64;theduo34</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">44</td>
-<td><sub>Ghana</sub></td>
+<td align="right">40</td>
+<td><sub>Accra Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -633,10 +633,10 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/theduo34"><img src="https://avatars.githubusercontent.com/u/80518848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theduo34"><b>Emmanuel Somuah</b></a><br><sub>&#64;theduo34</sub></td>
+<td><a href="https://github.com/amponsemmichael"><img src="https://avatars.githubusercontent.com/u/16745538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amponsemmichael"><b>Amponsem Michael</b></a><br><sub>&#64;amponsemmichael</sub></td>
 <td align="right"><b>145</b></td>
-<td align="right">40</td>
-<td><sub>Accra Ghana</sub></td>
+<td align="right">44</td>
+<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,350 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,345 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

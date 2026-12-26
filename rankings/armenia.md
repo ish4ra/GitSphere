@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/USearch"><b>unum-cloud/USearch</b></a><br><sub>One proximity graph for vector search, sparse products &amp; attention across RAM, VRAM &amp; NVMe, over dense vectors, sequenc…</sub></td>
-<td align="right"><b>4,437</b></td>
+<td align="right"><b>4,436</b></td>
 <td align="right">398</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ivbeg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivbeg/awesome-status-pages"><b>ivbeg/awesome-status-pages</b></a><br><sub>Awesome list of status page open source software, services and public status pages of major internet companies</sub></td>
-<td align="right"><b>3,865</b></td>
+<td align="right"><b>3,867</b></td>
 <td align="right">321</td>
 <td>—</td>
 </tr>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/screeps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/screeps/screeps"><b>screeps/screeps</b></a><br><sub>A standalone server for programming game Screeps</sub></td>
 <td align="right"><b>3,367</b></td>
-<td align="right">238</td>
+<td align="right">237</td>
 <td>JavaScript</td>
 </tr>
 <tr>

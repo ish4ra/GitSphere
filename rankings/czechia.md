@@ -74,91 +74,91 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/retdec"><b>avast/retdec</b></a><br><sub>RetDec is a retargetable machine-code decompiler based on LLVM.</sub></td>
-<td align="right"><b>8,683</b></td>
-<td align="right">1,002</td>
+<td align="right"><b>8,687</b></td>
+<td align="right">1,003</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/photopea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/photopea/photopea"><b>photopea/photopea</b></a><br><sub>Photopea is online image editor</sub></td>
-<td align="right"><b>8,571</b></td>
+<td align="right"><b>8,566</b></td>
 <td align="right">335</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vrana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrana/adminer"><b>vrana/adminer</b></a><br><sub>Database management in a single PHP file</sub></td>
-<td align="right"><b>7,999</b></td>
-<td align="right">1,185</td>
+<td align="right"><b>8,006</b></td>
+<td align="right">1,184</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/jose"><b>panva/jose</b></a><br><sub>JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes</sub></td>
-<td align="right"><b>7,936</b></td>
-<td align="right">393</td>
+<td align="right"><b>7,946</b></td>
+<td align="right">391</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/coells.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coells/100days"><b>coells/100days</b></a><br><sub>100 days of algorithms</sub></td>
-<td align="right"><b>7,464</b></td>
+<td align="right"><b>7,463</b></td>
 <td align="right">1,148</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dbgate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbgate/dbgate"><b>dbgate/dbgate</b></a><br><sub>Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as we…</sub></td>
-<td align="right"><b>7,427</b></td>
-<td align="right">515</td>
+<td align="right"><b>7,428</b></td>
+<td align="right">517</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sottlmarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sottlmarek/DevSecOps"><b>sottlmarek/DevSecOps</b></a><br><sub>Ultimate DevSecOps library</sub></td>
-<td align="right"><b>6,994</b></td>
-<td align="right">1,256</td>
+<td align="right"><b>6,998</b></td>
+<td align="right">1,261</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-bugbounty-tools"><b>vavkamil/awesome-bugbounty-tools</b></a><br><sub>A curated list of various bug bounty tools</sub></td>
-<td align="right"><b>6,550</b></td>
-<td align="right">1,058</td>
+<td align="right"><b>6,556</b></td>
+<td align="right">1,059</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dundee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dundee/gdu"><b>dundee/gdu</b></a><br><sub>Fast disk usage analyzer with console and web interface written in Go</sub></td>
-<td align="right"><b>6,300</b></td>
-<td align="right">285</td>
+<td align="right"><b>6,304</b></td>
+<td align="right">289</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/WeblateOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeblateOrg/weblate"><b>WeblateOrg/weblate</b></a><br><sub>Web based localization tool with tight version control integration.</sub></td>
-<td align="right"><b>6,220</b></td>
-<td align="right">1,414</td>
+<td align="right"><b>6,223</b></td>
+<td align="right">1,416</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/JakubOnderka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubOnderka/PHP-Console-Highlighter"><b>JakubOnderka/PHP-Console-Highlighter</b></a><br><sub>Highlight PHP code in terminal</sub></td>
-<td align="right"><b>6,141</b></td>
+<td align="right"><b>6,142</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/jindrapetrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jindrapetrik/jpexs-decompiler"><b>jindrapetrik/jpexs-decompiler</b></a><br><sub>JPEXS Free Flash Decompiler (FFDec) is open-source Flash SWF decompiler and editor. Extract and edit ActionScript, imag…</sub></td>
-<td align="right"><b>6,134</b></td>
-<td align="right">810</td>
+<td align="right"><b>6,135</b></td>
+<td align="right">813</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/JakubOnderka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubOnderka/PHP-Console-Color"><b>JakubOnderka/PHP-Console-Color</b></a><br><sub>Simple library for creating colored console ouput</sub></td>
-<td align="right"><b>6,102</b></td>
+<td align="right"><b>6,103</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/clientIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clientIO/joint"><b>clientIO/joint</b></a><br><sub>A proven SVG-based JavaScript diagramming library powering exceptional UIs</sub></td>
-<td align="right"><b>5,409</b></td>
+<td align="right"><b>5,410</b></td>
 <td align="right">891</td>
 <td>JavaScript</td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/jankotek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jankotek/mapdb"><b>jankotek/mapdb</b></a><br><sub>MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use…</sub></td>
 <td align="right"><b>5,052</b></td>
-<td align="right">877</td>
+<td align="right">876</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Disassembler0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Disassembler0/Win10-Initial-Setup-Script"><b>Disassembler0/Win10-Initial-Setup-Script</b></a> <sub>archived</sub><br><sub>PowerShell script for automation of routine tasks done after fresh installations of Windows 10 / Server 2016 / Server 2…</sub></td>
-<td align="right"><b>4,617</b></td>
-<td align="right">1,004</td>
+<td align="right"><b>4,616</b></td>
+<td align="right">1,005</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/dvorka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvorka/hstr"><b>dvorka/hstr</b></a><br><sub>Bash and Zsh shell history TUI suggest box - easily view, navigate, search and manage your command history.</sub></td>
-<td align="right"><b>4,475</b></td>
+<td align="right"><b>4,474</b></td>
 <td align="right">240</td>
 <td>C</td>
 </tr>
@@ -215,42 +215,42 @@
 <td align="right">28</td>
 <td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/diff-pdf"><b>vslavik/diff-pdf</b></a><br><sub>A simple tool for visually comparing two PDF files</sub></td>
 <td align="right"><b>4,382</b></td>
-<td align="right">267</td>
+<td align="right">268</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/tolgee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolgee/tolgee-platform"><b>tolgee/tolgee-platform</b></a><br><sub>Developer &amp; translator friendly web-based localization platform</sub></td>
 <td align="right"><b>4,177</b></td>
-<td align="right">386</td>
+<td align="right">387</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/patriksimek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patriksimek/vm2"><b>patriksimek/vm2</b></a><br><sub>Advanced vm/sandbox for Node.js</sub></td>
-<td align="right"><b>4,118</b></td>
+<td align="right"><b>4,119</b></td>
 <td align="right">334</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/schemathesis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schemathesis/schemathesis"><b>schemathesis/schemathesis</b></a><br><sub>Catch API bugs before your users do</sub></td>
-<td align="right"><b>3,924</b></td>
-<td align="right">248</td>
+<td align="right"><b>3,938</b></td>
+<td align="right">251</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/hanickadot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hanickadot/compile-time-regular-expressions"><b>hanickadot/compile-time-regular-expressions</b></a><br><sub>Compile Time Regular Expression in C++</sub></td>
-<td align="right"><b>3,897</b></td>
+<td align="right"><b>3,899</b></td>
 <td align="right">209</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/node-oidc-provider"><b>panva/node-oidc-provider</b></a><br><sub>OpenID Certified™ OAuth 2.0 Authorization Server implementation for Node.js</sub></td>
-<td align="right"><b>3,880</b></td>
-<td align="right">797</td>
+<td align="right"><b>3,879</b></td>
+<td align="right">795</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/skoruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skoruba/IdentityServer4.Admin"><b>skoruba/IdentityServer4.Admin</b></a> <sub>archived</sub><br><sub>The administration for the IdentityServer4 and Asp.Net Core Identity</sub></td>
-<td align="right"><b>3,570</b></td>
+<td align="right"><b>3,567</b></td>
 <td align="right">1,137</td>
 <td>C#</td>
 </tr>
@@ -298,15 +298,15 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/pasky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pasky/chrome-cdp-skill"><b>pasky/chrome-cdp-skill</b></a><br><sub>Give your AI agent access to your live Chrome session — works out of the box, connects to tabs you already have open</sub></td>
-<td align="right"><b>3,289</b></td>
-<td align="right">204</td>
+<td align="right"><b>3,291</b></td>
+<td align="right">205</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/adelsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adelsz/pgtyped"><b>adelsz/pgtyped</b></a><br><sub>pgTyped - Typesafe SQL in TypeScript</sub></td>
 <td align="right"><b>3,284</b></td>
-<td align="right">125</td>
+<td align="right">127</td>
 <td>TypeScript</td>
 </tr>
 <tr>

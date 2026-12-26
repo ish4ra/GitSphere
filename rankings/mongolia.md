@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 781</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/open-apps"><b>tortuvshin/open-apps</b></a><br><sub>A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn…</sub></td>
-<td align="right"><b>4,527</b></td>
-<td align="right">912</td>
+<td align="right"><b>4,531</b></td>
+<td align="right">928</td>
 <td>Astro</td>
 </tr>
 <tr>

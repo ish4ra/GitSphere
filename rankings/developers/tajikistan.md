@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/SharifzodaIbrohim"><img src="https://avatars.githubusercontent.com/u/246934907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharifzodaIbrohim"><b>Sharifzoda Ibrohim</b></a><br><sub>&#64;SharifzodaIbrohim</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">9</td>
 <td><sub>Tajikistan</sub></td>
 </tr>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mxhm11cr"><img src="https://avatars.githubusercontent.com/u/100222176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxhm11cr"><b>Leminos</b></a><br><sub>&#64;mxhm11cr</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">5</td>
 <td><sub>Balkan</sub></td>
 </tr>

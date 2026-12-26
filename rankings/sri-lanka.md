@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;89k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;90k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
 
 </div>
 
@@ -25,49 +25,49 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
-<td align="right"><b>8,726</b></td>
-<td align="right">567</td>
+<td align="right"><b>8,728</b></td>
+<td align="right">568</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/InukaAsith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InukaAsith/TwinDesk"><b>InukaAsith/TwinDesk</b></a><br><sub>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notificat…</sub></td>
-<td align="right"><b>7,563</b></td>
-<td align="right">648</td>
+<td align="right"><b>7,859</b></td>
+<td align="right">679</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lakinduakash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakinduakash/linux-wifi-hotspot"><b>lakinduakash/linux-wifi-hotspot</b></a><br><sub>Feature-rich wifi hotspot creator for Linux which provides both GUI and command-line interface. It is also able to crea…</sub></td>
-<td align="right"><b>4,488</b></td>
-<td align="right">403</td>
+<td align="right"><b>4,490</b></td>
+<td align="right">405</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,325</b></td>
-<td align="right">137</td>
+<td align="right"><b>4,350</b></td>
+<td align="right">141</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>3,792</b></td>
-<td align="right">367</td>
+<td align="right"><b>3,820</b></td>
+<td align="right">368</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
-<td align="right"><b>3,485</b></td>
+<td align="right"><b>3,486</b></td>
 <td align="right">672</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,334</b></td>
+<td align="right"><b>3,335</b></td>
 <td align="right">408</td>
 <td>TypeScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 27 | ████████ | 23k | #2 <a href="https://github.com/InukaAsith/TwinDesk">InukaAsith/TwinDesk</a> |
+| JavaScript | 27 | ████████ | 24k | #2 <a href="https://github.com/InukaAsith/TwinDesk">InukaAsith/TwinDesk</a> |
 | Python | 14 | ████▏ | 8.4k | #12 <a href="https://github.com/mmz-001/knowledge_gpt">mmz-001/knowledge&#95;gpt</a> |
 | TypeScript | 8 | ██▍ | 7.4k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
 | No language detected | 8 | ██▍ | 6.6k | #6 <a href="https://github.com/chanakaudaya/solution-architecture-patterns">chanakaudaya/solution-architecture-patt…</a> |
@@ -740,7 +740,7 @@
 | Shell | 4 | █▏ | 6.5k | #3 <a href="https://github.com/lakinduakash/linux-wifi-hotspot">lakinduakash/linux-wifi-hotspot</a> |
 | CSS | 4 | █▏ | 2.0k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | C | 3 | ▉ | 12k | #1 <a href="https://github.com/neutralinojs/neutralinojs">neutralinojs/neutralinojs</a> |
-| Kotlin | 3 | ▉ | 8.4k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
+| Kotlin | 3 | ▉ | 8.5k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
 | Swift | 3 | ▉ | 2.0k | #19 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
 | PHP | 3 | ▉ | 1.2k | #50 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | Go | 2 | ▋ | 907 | #37 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |

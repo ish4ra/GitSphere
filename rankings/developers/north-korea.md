@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EwingYangs"><img src="https://avatars.githubusercontent.com/u/24787600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EwingYangs"><b>Ewing</b></a><br><sub>&#64;EwingYangs</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">49</td>
 <td><sub>Guang Dong</sub></td>
 </tr>

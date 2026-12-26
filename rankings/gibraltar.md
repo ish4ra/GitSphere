@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/edgenode"><b>Holo-Host/edgenode</b></a><br><sub>Holochain Edge Nodes for running decentralized hApps</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">6</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/dummy-dna"><b>Holo-Host/dummy-dna</b></a><br><sub>This is a test dna for Holo or Holochain services testing</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/gnosis_vpn-client"><b>gnosis/gnosis&#95;vpn-client</b></a><br><sub>Gnosis VPN system service</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">10</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/edgenode"><b>Holo-Host/edgenode</b></a><br><sub>Holochain Edge Nodes for running decentralized hApps</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">6</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -740,7 +740,7 @@
 | Go | 4 | █▎ | 743 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
 | Swift | 3 | ▉ | 680 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
-| Shell | 3 | ▉ | 417 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
+| Shell | 3 | ▉ | 418 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
 | CSS | 3 | ▉ | 157 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
 | C# | 2 | ▋ | 591 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
 | C | 2 | ▋ | 433 | #7 <a href="https://github.com/miohtama/python-Levenshtein">miohtama/python-Levenshtein</a> |

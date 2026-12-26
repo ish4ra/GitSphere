@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Gaurav-Gosain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gaurav-Gosain/tuios"><b>Gaurav-Gosain/tuios</b></a><br><sub>A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restar…</sub></td>
-<td align="right"><b>7,029</b></td>
-<td align="right">366</td>
+<td align="right"><b>7,049</b></td>
+<td align="right">372</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/swisspol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swisspol/GCDWebServer"><b>swisspol/GCDWebServer</b></a> <sub>archived</sub><br><sub>The #1 HTTP server for iOS, macOS &amp; tvOS (also includes web based uploader &amp; WebDAV server)</sub></td>
-<td align="right"><b>6,621</b></td>
+<td align="right"><b>6,619</b></td>
 <td align="right">1,318</td>
 <td>Objective-C</td>
 </tr>
@@ -74,36 +74,36 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jpuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpuri/react-draft-wysiwyg"><b>jpuri/react-draft-wysiwyg</b></a><br><sub>A Wysiwyg editor build on top of ReactJS and DraftJS. https://jpuri.github.io/react-draft-wysiwyg</sub></td>
-<td align="right"><b>6,439</b></td>
+<td align="right"><b>6,438</b></td>
 <td align="right">1,140</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions"><b>ombharatiya/FAANG-Coding-Interview-Questions</b></a><br><sub>A curated List of Coding Questions Asked in FAANG Interviews</sub></td>
-<td align="right"><b>6,229</b></td>
-<td align="right">1,471</td>
+<td align="right"><b>6,235</b></td>
+<td align="right">1,473</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/pet"><b>knqyf263/pet</b></a><br><sub>Simple command-line snippet manager</sub></td>
-<td align="right"><b>5,407</b></td>
-<td align="right">257</td>
-<td>Go</td>
+<td><img src="https://github.com/Manavarya09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manavarya09/design-extract"><b>Manavarya09/design-extract</b></a><br><sub>Extract any website&#39;s complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server fo…</sub></td>
+<td align="right"><b>5,408</b></td>
+<td align="right">444</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Manavarya09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manavarya09/design-extract"><b>Manavarya09/design-extract</b></a><br><sub>Extract any website&#39;s complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server fo…</sub></td>
-<td align="right"><b>5,386</b></td>
-<td align="right">440</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/pet"><b>knqyf263/pet</b></a><br><sub>Simple command-line snippet manager</sub></td>
+<td align="right"><b>5,406</b></td>
+<td align="right">258</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/ai-system-design-guide"><b>ombharatiya/ai-system-design-guide</b></a><br><sub>AI system design guide for engineers building production AI systems and evals.</sub></td>
-<td align="right"><b>5,087</b></td>
-<td align="right">1,009</td>
+<td align="right"><b>5,107</b></td>
+<td align="right">1,015</td>
 <td>—</td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/robinebers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinebers/openusage"><b>robinebers/openusage</b></a><br><sub>Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open…</sub></td>
-<td align="right"><b>4,749</b></td>
-<td align="right">596</td>
+<td align="right"><b>4,753</b></td>
+<td align="right">597</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Gictorbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gictorbit/photoshopCClinux"><b>Gictorbit/photoshopCClinux</b></a><br><sub>Photoshop CC v19 installer for Gnu/Linux</sub></td>
-<td align="right"><b>4,524</b></td>
+<td align="right"><b>4,523</b></td>
 <td align="right">317</td>
 <td>Shell</td>
 </tr>
@@ -137,21 +137,21 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/TarrySingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials"><b>TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials</b></a><br><sub>Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act co…</sub></td>
-<td align="right"><b>4,041</b></td>
+<td align="right"><b>4,043</b></td>
 <td align="right">1,615</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/waka-readme-stats"><b>anmol098/waka-readme-stats</b></a><br><sub>This GitHub action helps to add cool dev metrics to your github profile Readme</sub></td>
-<td align="right"><b>4,011</b></td>
-<td align="right">657</td>
+<td align="right"><b>4,014</b></td>
+<td align="right">656</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/wa0x6e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wa0x6e/cal-heatmap"><b>wa0x6e/cal-heatmap</b></a><br><sub>Cal-Heatmap is a javascript charting library to create a time-series calendar heatmap</sub></td>
-<td align="right"><b>3,129</b></td>
+<td align="right"><b>3,130</b></td>
 <td align="right">303</td>
 <td>TypeScript</td>
 </tr>

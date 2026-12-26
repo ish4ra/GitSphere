@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/athphane"><img src="https://avatars.githubusercontent.com/u/13810742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athphane"><b>Athfan Khaleel</b></a><br><sub>&#64;athphane · 66 followers</sub></td>
+<td><a href="https://github.com/athphane"><img src="https://avatars.githubusercontent.com/u/13810742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athphane"><b>Athfan Khaleel</b></a><br><sub>&#64;athphane · 67 followers</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">282</td>
 <td align="right">34</td>

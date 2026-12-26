@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiv3r"><b>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</b></a><br><sub>&#64;xiv3r</sub></td>
-<td align="right"><b>838</b></td>
+<td align="right"><b>839</b></td>
 <td align="right">468</td>
 <td><sub>Malaybalay City Philippines</sub></td>
 </tr>
@@ -823,13 +823,13 @@
 | 189 | [Zech Bron](https://github.com/ZechBron) <sub>&#64;ZechBron</sub> | **152** | 26 | <sub>Philippines</sub> |
 | 190 | [David Yu](https://github.com/dyu) <sub>&#64;dyu</sub> | **151** | 420 | <sub>Cebu, Philippines</sub> |
 | 191 | [Joenell Canlas Alonzo](https://github.com/alonzojoe) <sub>&#64;alonzojoe</sub> | **151** | 119 | <sub>Pampanga, Philippines 2020</sub> |
-| 192 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **150** | 39 | <sub>Philippines</sub> |
+| 192 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **151** | 39 | <sub>Philippines</sub> |
 | 193 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **149** | 102 | <sub>Philippines</sub> |
 | 194 | [R4TKN](https://github.com/rusyln) <sub>&#64;rusyln</sub> | **149** | 36 | <sub>Philippines</sub> |
-| 195 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **148** | 43 | <sub>Philippines</sub> |
-| 196 | [Gene Diaz](https://github.com/genediazjr) <sub>&#64;genediazjr</sub> | **148** | 24 | <sub>Philippines</sub> |
-| 197 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 29 | <sub>Aklan, Philippines</sub> |
-| 198 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **146** | 101 | <sub>Philippines</sub> |
+| 195 | [Gene Diaz](https://github.com/genediazjr) <sub>&#64;genediazjr</sub> | **148** | 24 | <sub>Philippines</sub> |
+| 196 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **147** | 101 | <sub>Philippines</sub> |
+| 197 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **147** | 43 | <sub>Philippines</sub> |
+| 198 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 29 | <sub>Aklan, Philippines</sub> |
 | 199 | [Wilfred V. Pine](https://github.com/wilfredpine) <sub>&#64;wilfredpine</sub> | **146** | 33 | <sub>Calapan City, Oriental Mindoro,…</sub> |
 | 200 | [Kristian Quirapas](https://github.com/kquirapas) <sub>&#64;kquirapas</sub> | **145** | 210 | <sub>Philippines</sub> |
 | 201 | [Jaggy](https://github.com/jaggy) <sub>&#64;jaggy</sub> | **145** | 63 | <sub>Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -790,12 +790,12 @@
 | 156 | [Adam Kariv](https://github.com/akariv) <sub>&#64;akariv</sub> | **152** | 162 | <sub>Israel</sub> |
 | 157 | [Arnold Robbins](https://github.com/arnoldrobbins) <sub>&#64;arnoldrobbins</sub> | **152** | 35 | <sub>Israel</sub> |
 | 158 | [Shai Alon](https://github.com/shaialon) <sub>&#64;shaialon</sub> | **151** | 106 | <sub>Israel</sub> |
-| 159 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **151** | 38 | <sub>Haifa, Israel</sub> |
-| 160 | [Shai Almog](https://github.com/shai-almog) <sub>&#64;shai-almog</sub> | **150** | 84 | <sub>Tel Aviv</sub> |
+| 159 | [Shai Almog](https://github.com/shai-almog) <sub>&#64;shai-almog</sub> | **150** | 84 | <sub>Tel Aviv</sub> |
+| 160 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **150** | 40 | <sub>Haifa, Israel</sub> |
 | 161 | [Tal](https://github.com/mrT23) <sub>&#64;mrT23</sub> | **150** | 37 | <sub>Tel Aviv</sub> |
 | 162 | [Avi Avni](https://github.com/AviAvni) <sub>&#64;AviAvni</sub> | **149** | 26 | <sub>Israel</sub> |
-| 163 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **149** | 3 | <sub>Israel</sub> |
-| 164 | [Nir Gazit](https://github.com/nirga) <sub>&#64;nirga</sub> | **148** | 46 | <sub>Israel</sub> |
+| 163 | [Nir Gazit](https://github.com/nirga) <sub>&#64;nirga</sub> | **148** | 46 | <sub>Israel</sub> |
+| 164 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **148** | 3 | <sub>Israel</sub> |
 | 165 | [Jossef Kadouri](https://github.com/jossef) <sub>&#64;jossef</sub> | **146** | 67 | <sub>Tel Aviv, Israel</sub> |
 | 166 | [Zvi Mints](https://github.com/ZviMints) <sub>&#64;ZviMints</sub> | **146** | 36 | <sub>Israel</sub> |
 | 167 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **145** | 11 | <sub>Israel</sub> |
@@ -999,16 +999,16 @@
 | 357 | [Jeff Moskowitz](https://github.com/TheMoskowitz) <sub>&#64;TheMoskowitz</sub> | **75** | 17 | <sub>Tel Aviv</sub> |
 | 358 | [Ben Grunfeld](https://github.com/bengrunfeld) <sub>&#64;bengrunfeld</sub> | **74** | 129 | <sub>Jerusalem, Israel</sub> |
 | 359 | [Sivan Ratson](https://github.com/Sivan22) <sub>&#64;Sivan22</sub> | **74** | 47 | <sub>Israel</sub> |
-| 360 | [Uri Shamay](https://github.com/cmpxchg16) <sub>&#64;cmpxchg16</sub> | **74** | 21 | <sub>Israel</sub> |
-| 361 | [Yoav Ganbar](https://github.com/hamatoyogi) <sub>&#64;hamatoyogi</sub> | **74** | 0 | <sub>Tel Aviv-Yafo</sub> |
-| 362 | [Shimon Doodkin](https://github.com/shimondoodkin) <sub>&#64;shimondoodkin</sub> | **73** | 253 | <sub>Haifa, Israel</sub> |
-| 363 | [Arthur Zamarin](https://github.com/arthurzam) <sub>&#64;arthurzam</sub> | **73** | 59 | <sub>Israel</sub> |
-| 364 | [Nehemiah Kivelevitz](https://github.com/NehemiahK) <sub>&#64;NehemiahK</sub> | **73** | 58 | <sub>Israel</sub> |
-| 365 | [Omer Morad](https://github.com/omermorad) <sub>&#64;omermorad</sub> | **73** | 36 | <sub>Tel Aviv</sub> |
-| 366 | [Kobi Zaltzberg](https://github.com/kobizz) <sub>&#64;kobizz</sub> | **73** | 32 | <sub>Israel</sub> |
-| 367 | [Dean Langsam](https://github.com/DeanLa) <sub>&#64;DeanLa</sub> | **73** | 27 | <sub>Israel</sub> |
-| 368 | [yuval-harpaz](https://github.com/yuval-harpaz) <sub>&#64;yuval-harpaz</sub> | **73** | 27 | <sub>Israel</sub> |
-| 369 | [Roee Aharoni](https://github.com/roeeaharoni) <sub>&#64;roeeaharoni</sub> | **73** | 22 | <sub>Israel</sub> |
+| 360 | [Roee Aharoni](https://github.com/roeeaharoni) <sub>&#64;roeeaharoni</sub> | **74** | 22 | <sub>Israel</sub> |
+| 361 | [Uri Shamay](https://github.com/cmpxchg16) <sub>&#64;cmpxchg16</sub> | **74** | 21 | <sub>Israel</sub> |
+| 362 | [Yoav Ganbar](https://github.com/hamatoyogi) <sub>&#64;hamatoyogi</sub> | **74** | 0 | <sub>Tel Aviv-Yafo</sub> |
+| 363 | [Shimon Doodkin](https://github.com/shimondoodkin) <sub>&#64;shimondoodkin</sub> | **73** | 253 | <sub>Haifa, Israel</sub> |
+| 364 | [Arthur Zamarin](https://github.com/arthurzam) <sub>&#64;arthurzam</sub> | **73** | 59 | <sub>Israel</sub> |
+| 365 | [Nehemiah Kivelevitz](https://github.com/NehemiahK) <sub>&#64;NehemiahK</sub> | **73** | 58 | <sub>Israel</sub> |
+| 366 | [Omer Morad](https://github.com/omermorad) <sub>&#64;omermorad</sub> | **73** | 36 | <sub>Tel Aviv</sub> |
+| 367 | [Kobi Zaltzberg](https://github.com/kobizz) <sub>&#64;kobizz</sub> | **73** | 32 | <sub>Israel</sub> |
+| 368 | [Dean Langsam](https://github.com/DeanLa) <sub>&#64;DeanLa</sub> | **73** | 27 | <sub>Israel</sub> |
+| 369 | [yuval-harpaz](https://github.com/yuval-harpaz) <sub>&#64;yuval-harpaz</sub> | **73** | 27 | <sub>Israel</sub> |
 | 370 | [mathematician Victor Porton](https://github.com/vporton) <sub>&#64;vporton</sub> | **72** | 312 | <sub>Ashkelon, Israel</sub> |
 | 371 | [Eyal Cohen](https://github.com/eyalcohen4) <sub>&#64;eyalcohen4</sub> | **72** | 117 | <sub>Israel</sub> |
 | 372 | [Yuri Prezument](https://github.com/yprez) <sub>&#64;yprez</sub> | **72** | 60 | <sub>Israel</sub> |
@@ -1675,7 +1675,7 @@
 | Ramat Gan | 4 | ▏ | #54 <a href="https://github.com/zsuraski">&#64;zsuraski</a> |
 | Herzliya | 3 | ▏ | #26 <a href="https://github.com/avikivity">&#64;avikivity</a> |
 | Raanana | 3 | ▏ | #106 <a href="https://github.com/t0mer">&#64;t0mer</a> |
-| Tel Aviv-Yafo | 3 | ▏ | #361 <a href="https://github.com/hamatoyogi">&#64;hamatoyogi</a> |
+| Tel Aviv-Yafo | 3 | ▏ | #362 <a href="https://github.com/hamatoyogi">&#64;hamatoyogi</a> |
 | Tel Aviv Israel | 3 | ▏ | #412 <a href="https://github.com/LironHazan">&#64;LironHazan</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,379 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,376 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

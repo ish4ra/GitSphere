@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 996</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,38 +605,38 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/php-py"><b>omaralalwi/php-py</b></a><br><sub>Interact with python in PHP applications</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/sgeto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgeto/Betty"><b>sgeto/Betty</b></a><br><sub>A userscript that assists in finding open directories with Google.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/HamzaBlala49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamzaBlala49/react-compat-check"><b>HamzaBlala49/react-compat-check</b></a><br><sub>A CLI tool to analyze React project dependencies and determine compatibility with a target React version.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/GitHydra"><b>Alqudimi/GitHydra</b></a><br><sub>🔱 GitHydra — Beautiful bilingual (AR/EN) Git automation CLI: 36 command groups, interactive menus, local web dashboard…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Alqudimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alqudimi/Telegram-bot-Techno"><b>Alqudimi/Telegram-bot-Techno</b></a><br><sub>تيكنو: بوت تيليجرام متقدم ومتكامل لإدارة المجموعات بذكاء اصطناعي — حماية، إدارة، وتفاعل ذكي في بوت واحد.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/omaralalwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omaralalwi/php-py"><b>omaralalwi/php-py</b></a><br><sub>Interact with python in PHP applications</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">3</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 20 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 109 of 131 in round 1.
+- **Location discovery:** term 112 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

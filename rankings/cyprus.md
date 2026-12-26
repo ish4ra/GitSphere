@@ -67,43 +67,43 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver"><b>semver/semver</b></a><br><sub>Semantic Versioning Specification</sub></td>
-<td align="right"><b>7,897</b></td>
+<td align="right"><b>7,900</b></td>
 <td align="right">787</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardFilters"><b>AdguardTeam/AdguardFilters</b></a><br><sub>AdGuard Content Blocking Filters</sub></td>
-<td align="right"><b>4,684</b></td>
-<td align="right">844</td>
+<td align="right"><b>4,689</b></td>
+<td align="right">841</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
-<td align="right"><b>4,631</b></td>
+<td align="right"><b>4,632</b></td>
 <td align="right">470</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,214</b></td>
+<td align="right"><b>4,216</b></td>
 <td align="right">219</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,675</b></td>
+<td align="right"><b>3,678</b></td>
 <td align="right">267</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,446</b></td>
-<td align="right">353</td>
+<td align="right"><b>3,452</b></td>
+<td align="right">354</td>
 <td>Go</td>
 </tr>
 <tr>

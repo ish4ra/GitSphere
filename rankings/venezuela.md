@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax"><b>lusaxweb/vuesax</b></a><br><sub>New Framework Components for Vue.js 2</sub></td>
-<td align="right"><b>5,560</b></td>
+<td align="right"><b>5,559</b></td>
 <td align="right">710</td>
 <td>Vue</td>
 </tr>

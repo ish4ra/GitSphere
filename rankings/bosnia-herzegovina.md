@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 867</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-c"><b>inputsh/awesome-c</b></a> <sub>archived</sub><br><sub>Continuing the development of awesome-c list on GitHub</sub></td>
-<td align="right"><b>3,863</b></td>
-<td align="right">364</td>
+<td align="right"><b>3,864</b></td>
+<td align="right">363</td>
 <td>—</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 123 in round 1.
+- **Location discovery:** term 21 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -60,21 +60,21 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/joe-bell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joe-bell/cva"><b>joe-bell/cva</b></a><br><sub>Class Variance Authority</sub></td>
-<td align="right"><b>6,929</b></td>
+<td align="right"><b>6,931</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/iconify"><b>iconify/iconify</b></a><br><sub>Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto E…</sub></td>
-<td align="right"><b>6,455</b></td>
+<td align="right"><b>6,465</b></td>
 <td align="right">213</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Wolg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wolg/awesome-swift"><b>Wolg/awesome-swift</b></a><br><sub>A curated list of awesome Swift frameworks, libraries and software.</sub></td>
-<td align="right"><b>5,913</b></td>
+<td align="right"><b>5,915</b></td>
 <td align="right">541</td>
 <td>—</td>
 </tr>
@@ -82,13 +82,13 @@
 <td align="right">9</td>
 <td><img src="https://github.com/surveyjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/surveyjs/survey-library"><b>surveyjs/survey-library</b></a><br><sub>Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, mu…</sub></td>
 <td align="right"><b>4,954</b></td>
-<td align="right">945</td>
+<td align="right">950</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/s4kibs4mi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4kibs4mi/java-developer-roadmap"><b>s4kibs4mi/java-developer-roadmap</b></a><br><sub>Roadmap to becoming a Java developer in 2027</sub></td>
-<td align="right"><b>4,557</b></td>
+<td align="right"><b>4,556</b></td>
 <td align="right">562</td>
 <td>Java</td>
 </tr>

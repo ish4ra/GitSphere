@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 913</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IN.json">JSON</a>
 
 </div>
 
@@ -585,29 +585,29 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/amitshekhariitbhu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amitshekhariitbhu/Android-Debug-Database"><b>amitshekhariitbhu/Android-Debug-Database</b></a><br><sub>A library for debugging android databases and shared preferences - Make Debugging Great Again</sub></td>
-<td align="right"><b>8,722</b></td>
+<td align="right"><b>8,723</b></td>
 <td align="right">880</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/repowise-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/repowise-dev/repowise"><b>repowise-dev/repowise</b></a><br><sub>Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and pr…</sub></td>
-<td align="right"><b>8,675</b></td>
-<td align="right">1,247</td>
+<td align="right"><b>8,693</b></td>
+<td align="right">1,292</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/sitaramc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitaramc/gitolite"><b>sitaramc/gitolite</b></a><br><sub>Hosting git repositories -- Gitolite allows you to setup git hosting on a central server, with very fine-grained access…</sub></td>
-<td align="right"><b>8,598</b></td>
+<td align="right"><b>8,599</b></td>
 <td align="right">997</td>
 <td>Perl</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hiteshchoudhary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary/chai-backend"><b>hiteshchoudhary/chai-backend</b></a><br><sub>A video series on chai aur code youtube channel</sub></td>
-<td align="right"><b>8,523</b></td>
-<td align="right">1,260</td>
+<td align="right"><b>8,526</b></td>
+<td align="right">1,262</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -620,21 +620,21 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ParthJadhav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthJadhav/app-store-screenshots"><b>ParthJadhav/app-store-screenshots</b></a><br><sub>end to end app store screenshot creation using AI</sub></td>
-<td align="right"><b>8,354</b></td>
+<td align="right"><b>8,378</b></td>
 <td align="right">590</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/Acode-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acode-Foundation/Acode"><b>Acode-Foundation/Acode</b></a><br><sub>Acode - powerful text/code editor for android/ios</sub></td>
-<td align="right"><b>8,302</b></td>
-<td align="right">1,850</td>
+<td align="right"><b>8,358</b></td>
+<td align="right">1,871</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/C-Sharp"><b>TheAlgorithms/C-Sharp</b></a><br><sub>All algorithms implemented in C#.</sub></td>
-<td align="right"><b>8,230</b></td>
+<td align="right"><b>8,231</b></td>
 <td align="right">1,704</td>
 <td>C#</td>
 </tr>
@@ -648,79 +648,79 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/aritraroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aritraroy/UltimateAndroidReference"><b>aritraroy/UltimateAndroidReference</b></a><br><sub>:rocket: Ultimate Android Reference - Your Road to Become a Better Android Developer</sub></td>
-<td align="right"><b>8,060</b></td>
-<td align="right">1,266</td>
+<td align="right"><b>8,063</b></td>
+<td align="right">1,265</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/collabnix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/collabnix/dockerlabs"><b>collabnix/dockerlabs</b></a><br><sub>Docker - Beginners &#124; Intermediate &#124; Advanced</sub></td>
-<td align="right"><b>8,039</b></td>
+<td align="right"><b>8,040</b></td>
 <td align="right">2,161</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/prasadgujar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prasadgujar/low-level-design-primer"><b>prasadgujar/low-level-design-primer</b></a><br><sub>Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for th…</sub></td>
-<td align="right"><b>8,020</b></td>
-<td align="right">2,488</td>
+<td align="right"><b>8,023</b></td>
+<td align="right">2,487</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/InterceptSuite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InterceptSuite/ProxyBridge"><b>InterceptSuite/ProxyBridge</b></a><br><sub>Proxy Client to force proxy to any Windows, MacOS, Linux, Android &amp; iOS Application TCP and UDP traffic</sub></td>
-<td align="right"><b>7,912</b></td>
-<td align="right">503</td>
+<td align="right"><b>7,974</b></td>
+<td align="right">504</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/techiescamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techiescamp/kubernetes-learning-path"><b>techiescamp/kubernetes-learning-path</b></a><br><sub>A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)</sub></td>
-<td align="right"><b>7,707</b></td>
-<td align="right">1,016</td>
-<td>—</td>
+<td><img src="https://github.com/Clash-Projects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clash-Projects/LastWave-Native"><b>Clash-Projects/LastWave-Native</b></a><br><sub>Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons &amp; ad…</sub></td>
+<td align="right"><b>7,826</b></td>
+<td align="right">315</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/0xInfection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInfection/Awesome-WAF"><b>0xInfection/Awesome-WAF</b></a><br><sub>Everything about Web Application Firewalls (WAFs) from a security eyelens! 🔥</sub></td>
-<td align="right"><b>7,705</b></td>
-<td align="right">1,170</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/iam-veeramalla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla/Docker-Zero-to-Hero"><b>iam-veeramalla/Docker-Zero-to-Hero</b></a><br><sub>Repo to learn Docker with examples. Contributions are most welcome.</sub></td>
-<td align="right"><b>7,602</b></td>
-<td align="right">14,783</td>
+<td><img src="https://github.com/techiescamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techiescamp/kubernetes-learning-path"><b>techiescamp/kubernetes-learning-path</b></a><br><sub>A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)</sub></td>
+<td align="right"><b>7,715</b></td>
+<td align="right">1,020</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">96</td>
+<td><img src="https://github.com/0xInfection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xInfection/Awesome-WAF"><b>0xInfection/Awesome-WAF</b></a><br><sub>Everything about Web Application Firewalls (WAFs) from a security eyelens! 🔥</sub></td>
+<td align="right"><b>7,707</b></td>
+<td align="right">1,171</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">97</td>
+<td><img src="https://github.com/iam-veeramalla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla/Docker-Zero-to-Hero"><b>iam-veeramalla/Docker-Zero-to-Hero</b></a><br><sub>Repo to learn Docker with examples. Contributions are most welcome.</sub></td>
+<td align="right"><b>7,606</b></td>
+<td align="right">14,786</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/ApoorvSaxena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApoorvSaxena/lozad.js"><b>ApoorvSaxena/lozad.js</b></a><br><sub>🔥 Highly performant, light ~1kb and configurable lazy loader in pure JS with no dependencies for responsive images, if…</sub></td>
 <td align="right"><b>7,479</b></td>
 <td align="right">433</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/KathanP19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KathanP19/HowToHunt"><b>KathanP19/HowToHunt</b></a><br><sub>Collection of methodology and test case for various web vulnerabilities.</sub></td>
-<td align="right"><b>7,405</b></td>
-<td align="right">1,987</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Kiranism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kiranism/next-shadcn-dashboard-starter"><b>Kiranism/next-shadcn-dashboard-starter</b></a><br><sub>Free, open source, AI-first admin dashboard template built with Next.js 16, shadcn/ui, Tailwind CSS, and TypeScript. Pr…</sub></td>
-<td align="right"><b>7,405</b></td>
-<td align="right">1,648</td>
+<td align="right"><b>7,410</b></td>
+<td align="right">1,646</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Clash-Projects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clash-Projects/LastWave-Native"><b>Clash-Projects/LastWave-Native</b></a><br><sub>Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons &amp; ad…</sub></td>
-<td align="right"><b>7,362</b></td>
-<td align="right">304</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/KathanP19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KathanP19/HowToHunt"><b>KathanP19/HowToHunt</b></a><br><sub>Collection of methodology and test case for various web vulnerabilities.</sub></td>
+<td align="right"><b>7,404</b></td>
+<td align="right">1,987</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -743,7 +743,7 @@
 | Dart | 3 | █ | 61k | #25 <a href="https://github.com/mitesh77/Best-Flutter-UI-Templates">mitesh77/Best-Flutter-UI-Templates</a> |
 | Shell | 3 | █ | 33k | #41 <a href="https://github.com/ramitsurana/awesome-kubernetes">ramitsurana/awesome-kubernetes</a> |
 | C# | 3 | █ | 30k | #61 <a href="https://github.com/MathewSachin/Captura">MathewSachin/Captura</a> |
-| Kotlin | 3 | █ | 28k | #57 <a href="https://github.com/Shabinder/SpotiFlyer">Shabinder/SpotiFlyer</a> |
+| Kotlin | 3 | █ | 29k | #57 <a href="https://github.com/Shabinder/SpotiFlyer">Shabinder/SpotiFlyer</a> |
 | C++ | 2 | ▊ | 70k | #15 <a href="https://github.com/Fincept-Corporation/FinceptTerminal">Fincept-Corporation/FinceptTerminal</a> |
 | C | 2 | ▊ | 31k | #27 <a href="https://github.com/TheAlgorithms/C">TheAlgorithms/C</a> |
 | CSS | 2 | ▊ | 28k | #32 <a href="https://github.com/uvdesk/community-skeleton">uvdesk/community-skeleton</a> |
@@ -759,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 7,362 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 7,404 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

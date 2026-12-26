@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/awesome-open-gpt"><b>EwingYangs/awesome-open-gpt</b></a><br><sub>Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥</sub></td>
-<td align="right"><b>6,079</b></td>
-<td align="right">541</td>
+<td align="right"><b>6,078</b></td>
+<td align="right">540</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/JonathanMonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonathanMonga/flutter_colorize"><b>JonathanMonga/flutter&#95;colorize</b></a><br><sub>Collection of 1000 + pre-loaded colors for Flutter.</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><img src="https://github.com/bernard-ng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernard-ng/points-of-interest"><b>bernard-ng/points-of-interest</b></a><br><sub>Points of Interest: collaborative hotspot mapping through anonymous crowdsourcing</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/JonathanMonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonathanMonga/flutter_colorize"><b>JonathanMonga/flutter&#95;colorize</b></a><br><sub>Collection of 1000 + pre-loaded colors for Flutter.</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">62</td>

@@ -682,31 +682,31 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Ublimjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ublimjo/termux"><b>Ublimjo/termux</b></a><br><sub>Termux-api wrapper for python</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/tokyramarozaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokyramarozaka/crkbd-corne-v3-keymap"><b>tokyramarozaka/crkbd-corne-v3-keymap</b></a><br><sub>My current keymap for the Corne V3</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/daggerverse"><b>tsirysndr/daggerverse</b></a><br><sub>My Collection of Dagger Modules 💻 📦✨🪐 🌌</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/julkwel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/julkwel/Hello-World"><b>julkwel/Hello-World</b></a><br><sub>Hello world in all programming langage .....</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">21</td>
 <td>Assembly</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Ublimjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ublimjo/termux"><b>Ublimjo/termux</b></a><br><sub>Termux-api wrapper for python</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 21 | ████████ | 1.2k | #5 <a href="https://github.com/fetrarij/ngx-daterangepicker-material">fetrarij/ngx-daterangepicker-material</a> |
-| Python | 16 | ██████▏ | 681 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
+| Python | 16 | ██████▏ | 682 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
 | Rust | 13 | █████ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
 | No language detected | 12 | ████▋ | 383 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
 | PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
@@ -754,7 +754,7 @@
 | HTML | 1 | ▍ | 29 | #66 <a href="https://github.com/tsiresymila1/flutter_better_auth">tsiresymila1/flutter&#95;better&#95;auth</a> |
 | MATLAB | 1 | ▍ | 29 | #67 <a href="https://github.com/netZoo/netZooM">netZoo/netZooM</a> |
 | MQL5 | 1 | ▍ | 20 | #87 <a href="https://github.com/Don-Gio/QuantumTius">Don-Gio/QuantumTius</a> |
-| Assembly | 1 | ▍ | 18 | #97 <a href="https://github.com/julkwel/Hello-World">julkwel/Hello-World</a> |
+| Assembly | 1 | ▍ | 18 | #98 <a href="https://github.com/julkwel/Hello-World">julkwel/Hello-World</a> |
 
 </details>
 

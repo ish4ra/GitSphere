@@ -584,6 +584,15 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Shend-T"><img src="https://avatars.githubusercontent.com/u/237500586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shend-T"><b>Shend</b></a><br><sub>&#64;Shend-T · 0 followers</sub></td>
+<td align="right"><b>238</b></td>
+<td align="right">205</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/artinrexhepii"><img src="https://avatars.githubusercontent.com/u/66282654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artinrexhepii"><b>Artin Rexhepi</b></a><br><sub>&#64;artinrexhepii · 10 followers</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">234</td>
@@ -592,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/egzonpllana"><img src="https://avatars.githubusercontent.com/u/27929436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egzonpllana"><b>Egzon Pllana</b></a><br><sub>&#64;egzonpllana · 43 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">224</td>
@@ -601,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/blendshalaa"><img src="https://avatars.githubusercontent.com/u/90574525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blendshalaa"><b>Blend Shala</b></a><br><sub>&#64;blendshalaa · 5 followers</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">196</td>
@@ -610,7 +619,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Fillonit"><img src="https://avatars.githubusercontent.com/u/34984304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fillonit"><b>Fillonit Ibishi</b></a><br><sub>&#64;Fillonit · 24 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">212</td>
@@ -619,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/gashiartim"><img src="https://avatars.githubusercontent.com/u/73635267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gashiartim"><b>Artim Gashi</b></a><br><sub>&#64;gashiartim · 24 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">188</td>
@@ -628,7 +637,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/biantsh"><img src="https://avatars.githubusercontent.com/u/94078217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biantsh"><b>Biant Shkololli</b></a><br><sub>&#64;biantsh · 22 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">231</td>
@@ -637,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/liridonalimi"><img src="https://avatars.githubusercontent.com/u/54065912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liridonalimi"><b>Liridon Alimi</b></a><br><sub>&#64;liridonalimi · 6 followers</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">172</td>
@@ -646,20 +655,11 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Leartt1"><img src="https://avatars.githubusercontent.com/u/128748038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leartt1"><b>Leart Tytyri</b></a><br><sub>&#64;Leartt1 · 0 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">214</td>
 <td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/Shend-T"><img src="https://avatars.githubusercontent.com/u/237500586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shend-T"><b>Shend</b></a><br><sub>&#64;Shend-T · 0 followers</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">192</td>
-<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -693,11 +693,11 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/UvejsGj"><img src="https://avatars.githubusercontent.com/u/61552503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UvejsGj"><b>Uvejs Gjelaj</b></a><br><sub>&#64;UvejsGj · 7 followers</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">167</td>
-<td align="right">10</td>
+<td align="right"><b>200</b></td>
+<td align="right">180</td>
+<td align="right">9</td>
 <td align="right">1</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">76</td>

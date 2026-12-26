@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugadani"><b>Dániel Buga</b></a><br><sub>&#64;bugadani</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">176</td>
+<td><sub>Budapest, HU</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/KendiJ"><img src="https://avatars.githubusercontent.com/u/32739391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KendiJ"><b>Kendi J</b></a><br><sub>&#64;KendiJ</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">70</td>
 <td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugadani"><b>Dániel Buga</b></a><br><sub>&#64;bugadani</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">176</td>
-<td><sub>Budapest, HU</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,439 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

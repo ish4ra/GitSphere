@@ -53,71 +53,71 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/ggwave"><b>ggerganov/ggwave</b></a><br><sub>Tiny data-over-sound library</sub></td>
-<td align="right"><b>7,990</b></td>
+<td align="right"><b>7,993</b></td>
 <td align="right">491</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/spantaleev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spantaleev/matrix-docker-ansible-deploy"><b>spantaleev/matrix-docker-ansible-deploy</b></a><br><sub>🐳 Matrix (An open network for secure, decentralized communication) server setup using Ansible and Docker</sub></td>
-<td align="right"><b>6,540</b></td>
+<td align="right"><b>6,542</b></td>
 <td align="right">1,170</td>
 <td>Jinja</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/petyosi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petyosi/react-virtuoso"><b>petyosi/react-virtuoso</b></a><br><sub>The most powerful virtual list component for React</sub></td>
-<td align="right"><b>6,492</b></td>
-<td align="right">380</td>
+<td align="right"><b>6,493</b></td>
+<td align="right">381</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/introduction-to-bash-scripting"><b>bobbyiliev/introduction-to-bash-scripting</b></a><br><sub>Free Introduction to Bash Scripting eBook</sub></td>
-<td align="right"><b>6,413</b></td>
+<td align="right"><b>6,415</b></td>
 <td align="right">676</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide"><b>HackSoftware/Django-Styleguide</b></a><br><sub>Django styleguide used in HackSoft projects</sub></td>
-<td align="right"><b>6,323</b></td>
+<td align="right"><b>6,327</b></td>
 <td align="right">615</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/prelude"><b>bbatsov/prelude</b></a><br><sub>Prelude is an enhanced Emacs 29.1+ distribution that should make your experience with Emacs both more pleasant and more…</sub></td>
-<td align="right"><b>5,350</b></td>
+<td align="right"><b>5,349</b></td>
 <td align="right">1,857</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/NaughtyAttributes"><b>dbrizov/NaughtyAttributes</b></a><br><sub>Attribute Extensions for Unity</sub></td>
-<td align="right"><b>5,232</b></td>
-<td align="right">502</td>
+<td align="right"><b>5,231</b></td>
+<td align="right">501</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/vakata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vakata/jstree"><b>vakata/jstree</b></a><br><sub>jquery tree plugin</sub></td>
 <td align="right"><b>5,173</b></td>
-<td align="right">1,354</td>
+<td align="right">1,353</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/radzenhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radzenhq/radzen-blazor"><b>radzenhq/radzen-blazor</b></a><br><sub>Radzen Blazor is the most sophisticated free UI component library for Blazor: 160+ native components including DataGrid…</sub></td>
 <td align="right"><b>4,400</b></td>
-<td align="right">971</td>
+<td align="right">972</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/bbatsov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbatsov/projectile"><b>bbatsov/projectile</b></a><br><sub>Project Interaction Library for Emacs</sub></td>
 <td align="right"><b>4,256</b></td>
-<td align="right">592</td>
+<td align="right">593</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -137,28 +137,28 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncWebServer"><b>me-no-dev/ESPAsyncWebServer</b></a> <sub>archived</sub><br><sub>Async Web Server for ESP8266 and ESP32</sub></td>
-<td align="right"><b>4,040</b></td>
+<td align="right"><b>4,039</b></td>
 <td align="right">1,392</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
-<td align="right"><b>4,034</b></td>
-<td align="right">883</td>
+<td align="right"><b>4,036</b></td>
+<td align="right">884</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,867</b></td>
+<td align="right"><b>3,868</b></td>
 <td align="right">474</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/imtui"><b>ggerganov/imtui</b></a><br><sub>ImTui: Immediate Mode Text-based User Interface C++ Library</sub></td>
-<td align="right"><b>3,641</b></td>
+<td align="right"><b>3,640</b></td>
 <td align="right">156</td>
 <td>C++</td>
 </tr>
@@ -166,28 +166,28 @@
 <td align="right">21</td>
 <td><img src="https://github.com/microweber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/microweber/microweber"><b>microweber/microweber</b></a><br><sub>Drag and Drop Website Builder and CMS with E-commerce</sub></td>
 <td align="right"><b>3,449</b></td>
-<td align="right">931</td>
+<td align="right">932</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/deepsyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepsyx/home-automation"><b>deepsyx/home-automation</b></a><br><sub>Raspberry Pi 3 based home automation with NodeJS and React Native.</sub></td>
-<td align="right"><b>3,372</b></td>
+<td align="right"><b>3,370</b></td>
 <td align="right">242</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Ivy-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivy-Apps/ivy-wallet"><b>Ivy-Apps/ivy-wallet</b></a> <sub>archived</sub><br><sub>Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the…</sub></td>
-<td align="right"><b>3,188</b></td>
-<td align="right">1,059</td>
+<td align="right"><b>3,191</b></td>
+<td align="right">1,065</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/presmihaylov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presmihaylov/booknotes"><b>presmihaylov/booknotes</b></a><br><sub>A collection of my book notes on various subjects, mainly computer science</sub></td>
 <td align="right"><b>3,110</b></td>
-<td align="right">819</td>
+<td align="right">820</td>
 <td>Java</td>
 </tr>
 <tr>

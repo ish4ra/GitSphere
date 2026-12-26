@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;392k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NZ.json">JSON</a>
 
 </div>
 
@@ -88,57 +88,57 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Mooophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mooophy/Cpp-Primer"><b>Mooophy/Cpp-Primer</b></a><br><sub>C++ Primer 5 answers</sub></td>
-<td align="right"><b>8,287</b></td>
-<td align="right">2,937</td>
+<td align="right"><b>8,288</b></td>
+<td align="right">2,936</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a><br><sub>Next generation web scanner</sub></td>
-<td align="right"><b>7,096</b></td>
-<td align="right">1,028</td>
+<td align="right"><b>7,103</b></td>
+<td align="right">1,029</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CYLTabBarController"><b>ChenYilong/CYLTabBarController</b></a><br><sub>&#91;EN&#93;A cross-platform tab bar library (iOS, Android, Flutter, React Native, WeChat Mini Program and HarmonyOS) with clas…</sub></td>
-<td align="right"><b>7,085</b></td>
+<td align="right"><b>7,086</b></td>
 <td align="right">1,460</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/VeNoMouS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VeNoMouS/cloudscraper"><b>VeNoMouS/cloudscraper</b></a><br><sub>A Python module to bypass Cloudflare&#39;s anti-bot page.</sub></td>
-<td align="right"><b>6,847</b></td>
-<td align="right">634</td>
+<td align="right"><b>6,849</b></td>
+<td align="right">633</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/standard-readme"><b>RichardLitt/standard-readme</b></a><br><sub>A standard style for README files</sub></td>
-<td align="right"><b>6,411</b></td>
+<td align="right"><b>6,413</b></td>
 <td align="right">2,492</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/executeautomation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/executeautomation/mcp-playwright"><b>executeautomation/mcp-playwright</b></a><br><sub>Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and…</sub></td>
-<td align="right"><b>5,686</b></td>
+<td align="right"><b>5,684</b></td>
 <td align="right">544</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/brentvollebregt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brentvollebregt/auto-py-to-exe"><b>brentvollebregt/auto-py-to-exe</b></a><br><sub>Converts .py to .exe using a simple graphical interface</sub></td>
-<td align="right"><b>5,006</b></td>
+<td align="right"><b>5,005</b></td>
 <td align="right">818</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/Android-PIN-Bruteforce"><b>urbanadventurer/Android-PIN-Bruteforce</b></a><br><sub>Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforc…</sub></td>
-<td align="right"><b>4,939</b></td>
-<td align="right">861</td>
+<td align="right"><b>4,944</b></td>
+<td align="right">862</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -151,30 +151,30 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/ketoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ketoo/NoahGameFrame"><b>ketoo/NoahGameFrame</b></a><br><sub>A fast, scalable, distributed game server engine/framework for C++, include the actor library, network library, can be…</sub></td>
-<td align="right"><b>4,176</b></td>
-<td align="right">1,108</td>
+<td align="right"><b>4,174</b></td>
+<td align="right">1,107</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-po…</sub></td>
+<td align="right"><b>3,937</b></td>
+<td align="right">594</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/nrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nrc/r4cppp"><b>nrc/r4cppp</b></a><br><sub>Rust for C++ programmers</sub></td>
-<td align="right"><b>3,902</b></td>
+<td align="right"><b>3,899</b></td>
 <td align="right">300</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/zeman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeman/perfmap"><b>zeman/perfmap</b></a><br><sub>Front-end performance heatmap bookmarklet.</sub></td>
 <td align="right"><b>3,753</b></td>
 <td align="right">126</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-po…</sub></td>
-<td align="right"><b>3,600</b></td>
-<td align="right">530</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -741,13 +741,13 @@
 | Jupyter Notebook | 5 | ██▉ | 75k | #2 <a href="https://github.com/ageron/handson-ml2">ageron/handson-ml2</a> |
 | Ruby | 4 | ██▎ | 13k | #11 <a href="https://github.com/urbanadventurer/WhatWeb">urbanadventurer/WhatWeb</a> |
 | Shell | 3 | █▊ | 25k | #4 <a href="https://github.com/deviantony/docker-elk">deviantony/docker-elk</a> |
-| HTML | 3 | █▊ | 6.4k | #22 <a href="https://github.com/artemnovitckii/claude-animation-skills">artemnovitckii/claude-animation-skills</a> |
+| HTML | 3 | █▊ | 6.7k | #20 <a href="https://github.com/artemnovitckii/claude-animation-skills">artemnovitckii/claude-animation-skills</a> |
 | Elixir | 3 | █▊ | 5.8k | #40 <a href="https://github.com/edgurgel/httpoison">edgurgel/httpoison</a> |
 | C | 3 | █▊ | 5.7k | #39 <a href="https://github.com/SwiftLaTeX/SwiftLaTeX">SwiftLaTeX/SwiftLaTeX</a> |
 | PHP | 3 | █▊ | 4.6k | #49 <a href="https://github.com/jsdecena/laracom">jsdecena/laracom</a> |
 | Swift | 2 | █▏ | 17k | #9 <a href="https://github.com/ChenYilong/iOSInterviewQuestions">ChenYilong/iOSInterviewQuestions</a> |
 | Objective-C | 2 | █▏ | 7.3k | #18 <a href="https://github.com/ChenYilong/iOS9AdaptationTips">ChenYilong/iOS9AdaptationTips</a> |
-| Rust | 2 | █▏ | 6.0k | #20 <a href="https://github.com/nrc/r4cppp">nrc/r4cppp</a> |
+| Rust | 2 | █▏ | 6.0k | #21 <a href="https://github.com/nrc/r4cppp">nrc/r4cppp</a> |
 | C# | 2 | █▏ | 5.7k | #28 <a href="https://github.com/ashmind/SharpLab">ashmind/SharpLab</a> |
 | Kotlin | 1 | ▋ | 1.9k | #54 <a href="https://github.com/meganz/android">meganz/android</a> |
 | PowerShell | 1 | ▋ | 1.7k | #63 <a href="https://github.com/Windos/BurntToast">Windos/BurntToast</a> |

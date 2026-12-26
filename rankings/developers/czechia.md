@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/sottlmarek"><img src="https://avatars.githubusercontent.com/u/40571887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sottlmarek"><b>Marek Šottl</b></a><br><sub>&#64;sottlmarek</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">12</td>
-<td><sub>Prague</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/msadowski"><img src="https://avatars.githubusercontent.com/u/6543766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msadowski"><b>Mateusz Sadowski</b></a><br><sub>&#64;msadowski</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">41</td>
 <td><sub>Prague, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/sottlmarek"><img src="https://avatars.githubusercontent.com/u/40571887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sottlmarek"><b>Marek Šottl</b></a><br><sub>&#64;sottlmarek</sub></td>
+<td align="right"><b>396</b></td>
+<td align="right">12</td>
+<td><sub>Prague</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -854,7 +854,7 @@
 | 220 | [Adam Farden](https://github.com/stellirin) <sub>&#64;stellirin</sub> | **151** | 5 | <sub>Czech Republic</sub> |
 | 221 | [Vladimír Čunát](https://github.com/vcunat) <sub>&#64;vcunat</sub> | **150** | 64 | <sub>Czech Republic</sub> |
 | 222 | [Milan Pavlik](https://github.com/easyCZ) <sub>&#64;easyCZ</sub> | **150** | 60 | <sub>Prague, CZE</sub> |
-| 223 | [Tomas Korcak](https://github.com/korczis) <sub>&#64;korczis</sub> | **149** | 456 | <sub>Brno, Czech Republic</sub> |
+| 223 | [Tomas Korcak](https://github.com/korczis) <sub>&#64;korczis</sub> | **149** | 458 | <sub>Brno, Czech Republic</sub> |
 | 224 | [Matej Sirovatka](https://github.com/S1ro1) <sub>&#64;S1ro1</sub> | **149** | 82 | <sub>Brno, Czech Republic</sub> |
 | 225 | [nexpid](https://github.com/nexpid) <sub>&#64;nexpid</sub> | **149** | 55 | <sub>Czech Republic</sub> |
 | 226 | [Tomáš Báča](https://github.com/klaxalk) <sub>&#64;klaxalk</sub> | **149** | 53 | <sub>Prague</sub> |
@@ -872,11 +872,11 @@
 | 238 | [Honza Černý](https://github.com/chemix) <sub>&#64;chemix</sub> | **145** | 36 | <sub>Kostelec nad Orlici, Červená Vo…</sub> |
 | 239 | [Petr Brzek](https://github.com/petrbrzek) <sub>&#64;petrbrzek</sub> | **144** | 98 | <sub>Prague, Czech Republic</sub> |
 | 240 | [Jakub Beneš](https://github.com/jukben) <sub>&#64;jukben</sub> | **143** | 105 | <sub>Prague, Czech Republic</sub> |
-| 241 | [Honza Cibulka](https://github.com/datastory) <sub>&#64;datastory</sub> | **143** | 51 | <sub>Prague</sub> |
-| 242 | [Richard](https://github.com/ricccrd) <sub>&#64;ricccrd</sub> | **143** | 23 | <sub>Czech Republic</sub> |
-| 243 | [Ivan Kaloyanov](https://github.com/IvanKaloyanov) <sub>&#64;IvanKaloyanov</sub> | **143** | 11 | <sub>Prague</sub> |
-| 244 | [Josef](https://github.com/vacekj) <sub>&#64;vacekj</sub> | **142** | 186 | <sub>Czech Republic</sub> |
-| 245 | [Jiří Polášek](https://github.com/jiripolasek) <sub>&#64;jiripolasek</sub> | **142** | 73 | <sub>Brno, Czech Republic</sub> |
+| 241 | [Jiří Polášek](https://github.com/jiripolasek) <sub>&#64;jiripolasek</sub> | **143** | 73 | <sub>Brno, Czech Republic</sub> |
+| 242 | [Honza Cibulka](https://github.com/datastory) <sub>&#64;datastory</sub> | **143** | 51 | <sub>Prague</sub> |
+| 243 | [Richard](https://github.com/ricccrd) <sub>&#64;ricccrd</sub> | **143** | 23 | <sub>Czech Republic</sub> |
+| 244 | [Ivan Kaloyanov](https://github.com/IvanKaloyanov) <sub>&#64;IvanKaloyanov</sub> | **143** | 11 | <sub>Prague</sub> |
+| 245 | [Josef](https://github.com/vacekj) <sub>&#64;vacekj</sub> | **142** | 186 | <sub>Czech Republic</sub> |
 | 246 | [Vojta Stavik](https://github.com/VojtaStavik) <sub>&#64;VojtaStavik</sub> | **142** | 49 | <sub>Prague</sub> |
 | 247 | [Michal Šimek](https://github.com/michalsimek) <sub>&#64;michalsimek</sub> | **142** | 44 | <sub>Czech Republic</sub> |
 | 248 | [Oleksandr Balan](https://github.com/oleksandrbalan) <sub>&#64;oleksandrbalan</sub> | **142** | 14 | <sub>Prague</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

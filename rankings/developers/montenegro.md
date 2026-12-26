@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/sondreb"><img src="https://avatars.githubusercontent.com/u/309938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondreb"><b>SondreB</b></a><br><sub>&#64;sondreb</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">248</td>
 <td><sub>Bar, Montenegro</sub></td>
 </tr>
@@ -751,7 +751,7 @@
 | 117 | [Yiğit ALTINTAŞ](https://github.com/yigitaltintas) <sub>&#64;yigitaltintas</sub> | **14** | 9 | <sub>Montenegro</sub> |
 | 118 | [Vuk Knežević](https://github.com/kuvk) <sub>&#64;kuvk</sub> | **14** | 2 | <sub>Montenegro</sub> |
 | 119 | [Stefan Milikic](https://github.com/stemili) <sub>&#64;stemili</sub> | **14** | 0 | <sub>Podgorica, Montenegro</sub> |
-| 120 | [Andrey Velikoredchanin](https://github.com/UncleAndy) <sub>&#64;UncleAndy</sub> | **13** | 194 | <sub>Montenegro</sub> |
+| 120 | [Andrey Velikoredchanin](https://github.com/UncleAndy) <sub>&#64;UncleAndy</sub> | **13** | 199 | <sub>Montenegro</sub> |
 | 121 | [Vuk Samardžić](https://github.com/vuksamardzic) <sub>&#64;vuksamardzic</sub> | **13** | 41 | <sub>Montenegro</sub> |
 | 122 | [Skyggedans](https://github.com/Skyggedans) <sub>&#64;Skyggedans</sub> | **13** | 38 | <sub>Kotor Bay, Montenegro</sub> |
 | 123 | [Matvey Melishev](https://github.com/melishev) <sub>&#64;melishev</sub> | **13** | 31 | <sub>Budva, ME</sub> |

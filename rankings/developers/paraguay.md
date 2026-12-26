@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">27</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -1255,11 +1255,11 @@
 | 605 | [Diego](https://github.com/diegobugs) <sub>&#64;diegobugs</sub> | **10** | 9 | <sub>Hohenau, Paraguay</sub> |
 | 606 | [Christian Zelaya](https://github.com/eduzetapy) <sub>&#64;eduzetapy</sub> | **10** | 9 | <sub>Paraguay</sub> |
 | 607 | [Nelson Canatta](https://github.com/ncanatta) <sub>&#64;ncanatta</sub> | **10** | 9 | <sub>Luque, Paraguay</sub> |
-| 608 | [Alexandre Khalil Awada](https://github.com/AlexXAwada) <sub>&#64;AlexXAwada</sub> | **10** | 7 | <sub>Ciudad del este</sub> |
-| 609 | [Isaias Fernandez](https://github.com/iarmoa) <sub>&#64;iarmoa</sub> | **10** | 7 | <sub>Paraguay</sub> |
-| 610 | [María Inés Benítez Riveros](https://github.com/mbenitezri) <sub>&#64;mbenitezri</sub> | **10** | 7 | <sub>Paraguay</sub> |
-| 611 | [Osmar](https://github.com/osmar-vil) <sub>&#64;osmar-vil</sub> | **10** | 7 | <sub>Paraguay</sub> |
-| 612 | [Santiago Franco](https://github.com/ssaniefrancc) <sub>&#64;ssaniefrancc</sub> | **10** | 7 | <sub>Paraguay</sub> |
+| 608 | [Santiago Franco](https://github.com/ssaniefrancc) <sub>&#64;ssaniefrancc</sub> | **10** | 8 | <sub>Paraguay</sub> |
+| 609 | [Alexandre Khalil Awada](https://github.com/AlexXAwada) <sub>&#64;AlexXAwada</sub> | **10** | 7 | <sub>Ciudad del este</sub> |
+| 610 | [Isaias Fernandez](https://github.com/iarmoa) <sub>&#64;iarmoa</sub> | **10** | 7 | <sub>Paraguay</sub> |
+| 611 | [María Inés Benítez Riveros](https://github.com/mbenitezri) <sub>&#64;mbenitezri</sub> | **10** | 7 | <sub>Paraguay</sub> |
+| 612 | [Osmar](https://github.com/osmar-vil) <sub>&#64;osmar-vil</sub> | **10** | 7 | <sub>Paraguay</sub> |
 | 613 | [Belen Maldonado](https://github.com/BelenMaldonado) <sub>&#64;BelenMaldonado</sub> | **10** | 6 | <sub>Asuncion, Paraguay</sub> |
 | 614 | [Hernán Cabañas](https://github.com/88azerty) <sub>&#64;88azerty</sub> | **10** | 5 | <sub>Paraguay</sub> |
 | 615 | [Javier Preda](https://github.com/javierpreda) <sub>&#64;javierpreda</sub> | **10** | 4 | <sub>Asunción, Paraguay</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,725 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,716 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 102 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

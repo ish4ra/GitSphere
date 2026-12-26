@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/hakluke"><img src="https://avatars.githubusercontent.com/u/13975395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakluke"><b>Luke Stephens (hakluke)</b></a><br><sub>&#64;hakluke</sub></td>
-<td align="right"><b>3,505</b></td>
+<td align="right"><b>3,507</b></td>
 <td align="right">69</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -761,7 +761,7 @@
 | 127 | [Michael Hart](https://github.com/mhart) <sub>&#64;mhart</sub> | **831** | 75 | <sub>Melbourne</sub> |
 | 128 | [Wilson Chen](https://github.com/unruledboy) <sub>&#64;unruledboy</sub> | **829** | 19 | <sub>Sydney, Australia</sub> |
 | 129 | [Damien George](https://github.com/dpgeorge) <sub>&#64;dpgeorge</sub> | **825** | 24 | <sub>Melbourne, AU</sub> |
-| 130 | [milord.eth earthangel.eth &quot;wakethefucku…](https://github.com/bokkypoobah) <sub>&#64;bokkypoobah</sub> | **824** | 222 | <sub>Sydney, Australia</sub> |
+| 130 | [milord.eth earthangel.eth &quot;wakethefucku…](https://github.com/bokkypoobah) <sub>&#64;bokkypoobah</sub> | **823** | 222 | <sub>Sydney, Australia</sub> |
 | 131 | [Mark Harris](https://github.com/harrism) <sub>&#64;harrism</sub> | **811** | 58 | <sub>Larnook, NSW Australia</sub> |
 | 132 | [Sam McHardy](https://github.com/sammchardy) <sub>&#64;sammchardy</sub> | **795** | 15 | <sub>Australia</sub> |
 | 133 | [initstring](https://github.com/initstring) <sub>&#64;initstring</sub> | **779** | 36 | <sub>Melbourne, Australia</sub> |
@@ -825,7 +825,7 @@
 | 191 | [Michael Neale](https://github.com/michaelneale) <sub>&#64;michaelneale</sub> | **599** | 341 | <sub>Blue Mountains, Australia</sub> |
 | 192 | [Hamish Willee](https://github.com/hamishwillee) <sub>&#64;hamishwillee</sub> | **598** | 132 | <sub>Melbourne, Australia</sub> |
 | 193 | [Nathan Hoad](https://github.com/nathanhoad) <sub>&#64;nathanhoad</sub> | **598** | 30 | <sub>Australia</sub> |
-| 194 | [Joshua Hibbert](https://github.com/joshnh) <sub>&#64;joshnh</sub> | **598** | 19 | <sub>Australia</sub> |
+| 194 | [Joshua Hibbert](https://github.com/joshnh) <sub>&#64;joshnh</sub> | **597** | 19 | <sub>Australia</sub> |
 | 195 | [hendrik swanepoel](https://github.com/hendrikswan) <sub>&#64;hendrikswan</sub> | **596** | 102 | <sub>Sydney, Australia</sub> |
 | 196 | [Tiago Matos](https://github.com/tiagomatosweb) <sub>&#64;tiagomatosweb</sub> | **594** | 89 | <sub>Sydney - NSW - Australia</sub> |
 | 197 | [Rick Davidson](https://github.com/rickdavidson) <sub>&#64;rickdavidson</sub> | **594** | 1 | <sub>Australia</sub> |
@@ -1045,9 +1045,9 @@
 | 403 | [Rikka0&#95;0小六花](https://github.com/rikka0w0) <sub>&#64;rikka0w0</sub> | **342** | 88 | <sub>Sydney</sub> |
 | 404 | [Max Huang](https://github.com/nosir) <sub>&#64;nosir</sub> | **342** | 7 | <sub>Sydney, Australia</sub> |
 | 405 | [Stuart Douglas](https://github.com/stuartwdouglas) <sub>&#64;stuartwdouglas</sub> | **341** | 310 | <sub>Orange NSW Australia</sub> |
-| 406 | [Adam Scarr](https://github.com/vektah) <sub>&#64;vektah</sub> | **341** | 73 | <sub>Melbourne, Australia</sub> |
-| 407 | [Austin Huang](https://github.com/lemonadesaltbagel) <sub>&#64;lemonadesaltbagel</sub> | **341** | 35 | <sub>Sydney, Australia</sub> |
-| 408 | [Brad](https://github.com/beeradmoore) <sub>&#64;beeradmoore</sub> | **340** | 184 | <sub>Melbourne</sub> |
+| 406 | [Brad](https://github.com/beeradmoore) <sub>&#64;beeradmoore</sub> | **341** | 184 | <sub>Melbourne</sub> |
+| 407 | [Adam Scarr](https://github.com/vektah) <sub>&#64;vektah</sub> | **341** | 73 | <sub>Melbourne, Australia</sub> |
+| 408 | [Austin Huang](https://github.com/lemonadesaltbagel) <sub>&#64;lemonadesaltbagel</sub> | **341** | 35 | <sub>Sydney, Australia</sub> |
 | 409 | [Jacqui Lough](https://github.com/jacqui) <sub>&#64;jacqui</sub> | **340** | 138 | <sub>Melbourne</sub> |
 | 410 | [Thushan Ganegedara](https://github.com/thushv89) <sub>&#64;thushv89</sub> | **340** | 68 | <sub>Sydney</sub> |
 | 411 | [luisdoros](https://github.com/luisdoros) <sub>&#64;luisdoros</sub> | **340** | 10 | <sub>Sydney</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

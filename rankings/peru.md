@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
-<td align="right"><b>6,955</b></td>
-<td align="right">1,231</td>
+<td align="right"><b>6,954</b></td>
+<td align="right">1,228</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,866</b></td>
+<td align="right"><b>5,869</b></td>
 <td align="right">357</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,684</b></td>
-<td align="right">754</td>
+<td align="right"><b>4,706</b></td>
+<td align="right">759</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Ender3V2S1"><b>mriscoc/Ender3V2S1</b></a><br><sub>This is optimized firmware for Ender3 V2/S1 3D printers.</sub></td>
-<td align="right"><b>3,211</b></td>
-<td align="right">448</td>
+<td align="right"><b>3,213</b></td>
+<td align="right">451</td>
 <td>C++</td>
 </tr>
 <tr>

@@ -74,77 +74,77 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/tokyonight.nvim"><b>folke/tokyonight.nvim</b></a><br><sub>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional…</sub></td>
-<td align="right"><b>8,361</b></td>
+<td align="right"><b>8,367</b></td>
 <td align="right">559</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/snacks.nvim"><b>folke/snacks.nvim</b></a><br><sub>🍿 A collection of QoL plugins for Neovim</sub></td>
-<td align="right"><b>8,287</b></td>
-<td align="right">544</td>
+<td align="right"><b>8,291</b></td>
+<td align="right">546</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/which-key.nvim"><b>folke/which-key.nvim</b></a><br><sub>💥 Create key bindings that stick. WhichKey helps you remember your Neovim keymaps, by showing available keybindings in…</sub></td>
-<td align="right"><b>7,445</b></td>
-<td align="right">279</td>
+<td align="right"><b>7,446</b></td>
+<td align="right">280</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/trouble.nvim"><b>folke/trouble.nvim</b></a><br><sub>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble yo…</sub></td>
-<td align="right"><b>7,003</b></td>
-<td align="right">222</td>
+<td align="right"><b>7,006</b></td>
+<td align="right">223</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/RobinHerbots.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobinHerbots/Inputmask"><b>RobinHerbots/Inputmask</b></a><br><sub>Input Mask plugin</sub></td>
-<td align="right"><b>6,443</b></td>
-<td align="right">2,092</td>
+<td align="right"><b>6,441</b></td>
+<td align="right">2,091</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/nWidart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nWidart/laravel-modules"><b>nWidart/laravel-modules</b></a><br><sub>Module Management In Laravel</sub></td>
-<td align="right"><b>6,245</b></td>
-<td align="right">1,010</td>
+<td align="right"><b>6,247</b></td>
+<td align="right">1,008</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JanVanRyswyck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanVanRyswyck/awesome-talks"><b>JanVanRyswyck/awesome-talks</b></a><br><sub>Awesome online talks and screencasts</sub></td>
-<td align="right"><b>6,220</b></td>
+<td align="right"><b>6,221</b></td>
 <td align="right">414</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-medialibrary"><b>spatie/laravel-medialibrary</b></a><br><sub>Associate files with Eloquent models</sub></td>
-<td align="right"><b>6,169</b></td>
-<td align="right">1,094</td>
+<td align="right"><b>6,172</b></td>
+<td align="right">1,100</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-backup"><b>spatie/laravel-backup</b></a><br><sub>A package to backup your Laravel app</sub></td>
-<td align="right"><b>6,036</b></td>
-<td align="right">791</td>
+<td align="right"><b>6,035</b></td>
+<td align="right">796</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bendc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendc/animateplus"><b>bendc/animateplus</b></a><br><sub>A+ animation module for the modern web</sub></td>
-<td align="right"><b>5,944</b></td>
+<td align="right"><b>5,945</b></td>
 <td align="right">278</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-activitylog"><b>spatie/laravel-activitylog</b></a><br><sub>Log activity inside your Laravel app</sub></td>
-<td align="right"><b>5,917</b></td>
+<td align="right"><b>5,916</b></td>
 <td align="right">748</td>
 <td>PHP</td>
 </tr>
@@ -152,14 +152,14 @@
 <td align="right">19</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/noice.nvim"><b>folke/noice.nvim</b></a><br><sub>💥 Highly experimental plugin that completely replaces the UI for messages, cmdline and the popupmenu.</sub></td>
 <td align="right"><b>5,835</b></td>
-<td align="right">186</td>
+<td align="right">187</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/useplunk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/useplunk/plunk"><b>useplunk/plunk</b></a><br><sub>The Open-Source Email Platform</sub></td>
-<td align="right"><b>5,684</b></td>
-<td align="right">450</td>
+<td align="right"><b>5,690</b></td>
+<td align="right">451</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/JanDeDobbeleer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanDeDobbeleer/oh-my-posh2"><b>JanDeDobbeleer/oh-my-posh2</b></a> <sub>archived</sub><br><sub>A prompt theming engine for Powershell</sub></td>
-<td align="right"><b>5,203</b></td>
+<td align="right"><b>5,200</b></td>
 <td align="right">272</td>
 <td>PowerShell</td>
 </tr>
@@ -186,84 +186,84 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/agent"><b>jenssegers/agent</b></a><br><sub>👮 A PHP desktop/mobile user agent parser with support for Laravel, based on Mobiledetect</sub></td>
-<td align="right"><b>4,915</b></td>
-<td align="right">552</td>
+<td align="right"><b>4,914</b></td>
+<td align="right">553</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Clooos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clooos/Bubble-Card"><b>Clooos/Bubble-Card</b></a><br><sub>Bubble Card is a minimalist and customizable card collection for Home Assistant, featuring modern pop-ups and an integr…</sub></td>
-<td align="right"><b>4,820</b></td>
+<td align="right"><b>4,825</b></td>
 <td align="right">213</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-query-builder"><b>spatie/laravel-query-builder</b></a><br><sub>Easily build Eloquent queries from API requests</sub></td>
-<td align="right"><b>4,465</b></td>
+<td align="right"><b>4,462</b></td>
 <td align="right">426</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/jarnedemeulemeester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarnedemeulemeester/findroid"><b>jarnedemeulemeester/findroid</b></a><br><sub>Third-party native Jellyfin Android app</sub></td>
-<td align="right"><b>4,331</b></td>
-<td align="right">352</td>
+<td align="right"><b>4,338</b></td>
+<td align="right">359</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/phpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpro/grumphp"><b>phpro/grumphp</b></a><br><sub>A PHP code-quality tool</sub></td>
 <td align="right"><b>4,321</b></td>
-<td align="right">448</td>
+<td align="right">449</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/flash.nvim"><b>folke/flash.nvim</b></a><br><sub>Navigate your code with search labels, enhanced character motions and Treesitter integration</sub></td>
-<td align="right"><b>4,297</b></td>
+<td align="right"><b>4,299</b></td>
 <td align="right">104</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/jedi4ever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jedi4ever/veewee"><b>jedi4ever/veewee</b></a><br><sub>Easing the building of vagrant boxes</sub></td>
-<td align="right"><b>4,258</b></td>
+<td align="right"><b>4,259</b></td>
 <td align="right">757</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/todo-comments.nvim"><b>folke/todo-comments.nvim</b></a><br><sub>✅ Highlight, list and search todo comments in your projects</sub></td>
-<td align="right"><b>4,233</b></td>
-<td align="right">147</td>
+<td align="right"><b>4,234</b></td>
+<td align="right">145</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/bendc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendc/sprint"><b>bendc/sprint</b></a><br><sub>A tiny, lightning fast jQuery-like library for modern browsers.</sub></td>
 <td align="right"><b>4,172</b></td>
-<td align="right">158</td>
+<td align="right">156</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/gijsroge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gijsroge/tilt.js"><b>gijsroge/tilt.js</b></a><br><sub>A tiny 60+fps parallax tilt hover effect for jQuery.</sub></td>
-<td align="right"><b>3,844</b></td>
-<td align="right">835</td>
+<td align="right"><b>3,845</b></td>
+<td align="right">834</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/FLIF-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FLIF-hub/FLIF"><b>FLIF-hub/FLIF</b></a><br><sub>Free Lossless Image Format</sub></td>
-<td align="right"><b>3,750</b></td>
+<td align="right"><b>3,748</b></td>
 <td align="right">230</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/Martichou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Martichou/rquickshare"><b>Martichou/rquickshare</b></a><br><sub>Rust implementation of NearbyShare/QuickShare from Android for Linux and macOS.</sub></td>
-<td align="right"><b>3,696</b></td>
+<td align="right"><b>3,699</b></td>
 <td align="right">160</td>
 <td>Rust</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/ctimmerm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctimmerm/axios-mock-adapter"><b>ctimmerm/axios-mock-adapter</b></a><br><sub>Axios adapter that allows to easily mock requests</sub></td>
 <td align="right"><b>3,535</b></td>
-<td align="right">248</td>
+<td align="right">247</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/aapatre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aapatre/Automatic-Udemy-Course-Enroller-GET-PAID-UDEMY-COURSES-for-FREE"><b>aapatre/Automatic-Udemy-Course-Enroller-GET-PAID-UDEMY-COURSES-for-FREE</b></a><br><sub>Do you want to LEARN NEW STUFF for FREE? Don&#39;t worry, with the power of web-scraping and automation, this script will f…</sub></td>
 <td align="right"><b>3,280</b></td>
-<td align="right">549</td>
+<td align="right">548</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -333,15 +333,15 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/jobrunr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobrunr/jobrunr"><b>jobrunr/jobrunr</b></a><br><sub>An extremely easy way to perform background processing in Java. Backed by persistent storage. Open and free for commerc…</sub></td>
-<td align="right"><b>3,122</b></td>
+<td align="right"><b>3,124</b></td>
 <td align="right">332</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/automagica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/automagica/automagica"><b>automagica/automagica</b></a><br><sub>AI-powered Smart Robotic Process Automation 🤖</sub></td>
-<td align="right"><b>3,102</b></td>
-<td align="right">482</td>
+<td align="right"><b>3,101</b></td>
+<td align="right">481</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Jupyter Notebook | 1 | ▎ | 12k | #6 <a href="https://github.com/NielsRogge/Transformers-Tutorials">NielsRogge/Transformers-Tutorials</a> |
 | PowerShell | 1 | ▎ | 5.2k | #22 <a href="https://github.com/JanDeDobbeleer/oh-my-posh2">JanDeDobbeleer/oh-my-posh2</a> |
 | Kotlin | 1 | ▎ | 4.3k | #27 <a href="https://github.com/jarnedemeulemeester/findroid">jarnedemeulemeester/findroid</a> |
-| C++ | 1 | ▎ | 3.8k | #34 <a href="https://github.com/FLIF-hub/FLIF">FLIF-hub/FLIF</a> |
+| C++ | 1 | ▎ | 3.7k | #34 <a href="https://github.com/FLIF-hub/FLIF">FLIF-hub/FLIF</a> |
 | Rust | 1 | ▎ | 3.7k | #35 <a href="https://github.com/Martichou/rquickshare">Martichou/rquickshare</a> |
 | Stylus | 1 | ▎ | 3.5k | #40 <a href="https://github.com/probberechts/hexo-theme-cactus">probberechts/hexo-theme-cactus</a> |
 | Ruby | 1 | ▎ | 3.1k | #48 <a href="https://github.com/nathanvda/cocoon">nathanvda/cocoon</a> |

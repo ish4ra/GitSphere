@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Linux-Bash-Commands"><b>trinib/Linux-Bash-Commands</b></a><br><sub>:godmode: Ultimate list of Linux bash commands, cheatsheets and resources</sub></td>
-<td align="right"><b>4,198</b></td>
-<td align="right">317</td>
+<td align="right"><b>4,204</b></td>
+<td align="right">324</td>
 <td>—</td>
 </tr>
 <tr>

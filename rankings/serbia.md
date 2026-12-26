@@ -53,28 +53,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/oblac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oblac/jodd"><b>oblac/jodd</b></a><br><sub>Jodd! Lightweight. Java. Zero dependencies. Use what you like.</sub></td>
-<td align="right"><b>4,031</b></td>
-<td align="right">710</td>
+<td align="right"><b>4,029</b></td>
+<td align="right">709</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DotNet-Developer-Roadmap"><b>milanm/DotNet-Developer-Roadmap</b></a><br><sub>The comprehensive .NET Developer Roadmap for 2026 by seniority level.</sub></td>
-<td align="right"><b>3,784</b></td>
+<td align="right"><b>3,783</b></td>
 <td align="right">440</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
-<td align="right"><b>3,373</b></td>
-<td align="right">85</td>
+<td align="right"><b>3,380</b></td>
+<td align="right">91</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/xregexp"><b>slevithan/xregexp</b></a><br><sub>Extended JavaScript regular expressions</sub></td>
-<td align="right"><b>3,322</b></td>
+<td align="right"><b>3,321</b></td>
 <td align="right">275</td>
 <td>JavaScript</td>
 </tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
-<td align="right"><b>4,394</b></td>
-<td align="right">687</td>
+<td align="right"><b>4,397</b></td>
+<td align="right">684</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp"><b>NYAN-x-CAT/AsyncRAT-C-Sharp</b></a><br><sub>Open-Source Remote Administration Tool For Windows C# (RAT)</sub></td>
-<td align="right"><b>3,103</b></td>
+<td align="right"><b>3,102</b></td>
 <td align="right">865</td>
 <td>C#</td>
 </tr>

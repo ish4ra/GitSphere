@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:10:27.375Z",
 "terms": {"count":220,"fingerprint":"220:7c3454d"},
-"termIndex": 71,
-"specIndex": 1,
-"active": null,
+"termIndex": 74,
+"specIndex": 0,
+"active": {"term":"Kranj","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T01:42:07.056Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":371,"pages":318,"accounts":6782},
-"updatedAt": "2026-12-25T23:46:02.406Z"
+"stats": {"requests":377,"pages":324,"accounts":6832},
+"updatedAt": "2026-12-26T01:42:07.056Z"
 }

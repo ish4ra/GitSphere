@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;980k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;981k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KR.json">JSON</a>
 
 </div>
 
@@ -228,36 +228,36 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/NomaDamas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NomaDamas/k-skill"><b>NomaDamas/k-skill</b></a><br><sub>한국인을 위한 스킬 모음집 - 에이전트를 한국인으로</sub></td>
-<td align="right"><b>8,751</b></td>
-<td align="right">1,051</td>
+<td align="right"><b>8,759</b></td>
+<td align="right">1,060</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/Dhghomon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhghomon/easy_rust"><b>Dhghomon/easy&#95;rust</b></a><br><sub>Rust explained using easy English</sub></td>
-<td align="right"><b>8,298</b></td>
+<td align="right"><b>8,295</b></td>
 <td align="right">388</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/utkuozbulak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utkuozbulak/pytorch-cnn-visualizations"><b>utkuozbulak/pytorch-cnn-visualizations</b></a><br><sub>Pytorch implementation of convolutional neural network visualization techniques</sub></td>
-<td align="right"><b>8,240</b></td>
-<td align="right">1,495</td>
+<td align="right"><b>8,239</b></td>
+<td align="right">1,496</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/nhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhn/tui.image-editor"><b>nhn/tui.image-editor</b></a> <sub>archived</sub><br><sub>🍞🎨 Full-featured photo image editor using canvas. It is really easy, and it comes with great filters.</sub></td>
-<td align="right"><b>7,662</b></td>
+<td align="right"><b>7,658</b></td>
 <td align="right">1,375</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/kska32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kska32/ebooks"><b>kska32/ebooks</b></a><br><sub>收藏的一些经典的历史、政治、心理、哲学、数学、计算机方面电子书(约10万本）</sub></td>
-<td align="right"><b>7,643</b></td>
-<td align="right">992</td>
+<td align="right"><b>7,647</b></td>
+<td align="right">994</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -270,84 +270,84 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/dust3r"><b>naver/dust3r</b></a><br><sub>DUSt3R: Geometric 3D Vision Made Easy</sub></td>
-<td align="right"><b>7,438</b></td>
+<td align="right"><b>7,439</b></td>
 <td align="right">771</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/jiwoochris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiwoochris/artex-global"><b>jiwoochris/artex-global</b></a><br><sub>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to K…</sub></td>
-<td align="right"><b>6,781</b></td>
-<td align="right">4,826</td>
+<td align="right"><b>6,877</b></td>
+<td align="right">4,867</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/codertimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codertimo/BERT-pytorch"><b>codertimo/BERT-pytorch</b></a><br><sub>Google AI 2018 BERT pytorch implementation</sub></td>
-<td align="right"><b>6,523</b></td>
+<td align="right"><b>6,522</b></td>
 <td align="right">1,299</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Q00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Q00/ouroboros"><b>Q00/ouroboros</b></a><br><sub>Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolut…</sub></td>
-<td align="right"><b>6,452</b></td>
-<td align="right">630</td>
+<td align="right"><b>6,458</b></td>
+<td align="right">631</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/fe-news"><b>naver/fe-news</b></a><br><sub>FE 기술 소식 큐레이션 뉴스레터</sub></td>
-<td align="right"><b>6,286</b></td>
+<td align="right"><b>6,285</b></td>
 <td align="right">318</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/sooperset.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sooperset/mcp-atlassian"><b>sooperset/mcp-atlassian</b></a><br><sub>MCP server for Atlassian tools (Confluence, Jira)</sub></td>
-<td align="right"><b>6,239</b></td>
-<td align="right">1,496</td>
+<td align="right"><b>6,246</b></td>
+<td align="right">1,497</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/taki0112.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taki0112/UGATIT"><b>taki0112/UGATIT</b></a><br><sub>Official Tensorflow implementation of U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instan…</sub></td>
 <td align="right"><b>6,100</b></td>
-<td align="right">1,002</td>
+<td align="right">1,001</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/junhoyeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junhoyeo/tokscale"><b>junhoyeo/tokscale</b></a><br><sub>🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracke…</sub></td>
-<td align="right"><b>6,072</b></td>
-<td align="right">485</td>
+<td align="right"><b>6,096</b></td>
+<td align="right">493</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/billboard.js"><b>naver/billboard.js</b></a><br><sub>📊 Re-usable, easy interface JavaScript chart library based on D3.js, with SVG and Canvas rendering support</sub></td>
 <td align="right"><b>6,033</b></td>
-<td align="right">364</td>
+<td align="right">365</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/ksundong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ksundong/backend-interview-question"><b>ksundong/backend-interview-question</b></a><br><sub>백엔드 개발자로 입사를 준비하며 받았던 질문, 예상했던 질문, 인터넷 참고한 질문(CC BY-NC)</sub></td>
-<td align="right"><b>5,989</b></td>
+<td align="right"><b>5,990</b></td>
 <td align="right">1,160</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/samchon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samchon/typia"><b>samchon/typia</b></a><br><sub>Super-fast/easy runtime validators and serializers via transformation</sub></td>
-<td align="right"><b>5,985</b></td>
+<td align="right"><b>5,987</b></td>
 <td align="right">237</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/black7375.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/black7375/Firefox-UI-Fix"><b>black7375/Firefox-UI-Fix</b></a><br><sub>🦊 I respect proton UI and aim to improve it.</sub></td>
-<td align="right"><b>5,968</b></td>
+<td align="right"><b>5,971</b></td>
 <td align="right">204</td>
 <td>SCSS</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/utilForever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utilForever/game-developer-roadmap"><b>utilForever/game-developer-roadmap</b></a><br><sub>Roadmap to becoming a game developer in 2022</sub></td>
 <td align="right"><b>5,798</b></td>
-<td align="right">490</td>
+<td align="right">489</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -368,56 +368,56 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/hahwul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hahwul/dalfox"><b>hahwul/dalfox</b></a><br><sub>🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.</sub></td>
-<td align="right"><b>5,486</b></td>
-<td align="right">600</td>
+<td align="right"><b>5,494</b></td>
+<td align="right">601</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/nhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhn/tui.chart"><b>nhn/tui.chart</b></a> <sub>archived</sub><br><sub>🍞📊 Beautiful chart for data visualization.</sub></td>
-<td align="right"><b>5,385</b></td>
+<td align="right"><b>5,384</b></td>
 <td align="right">315</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/yunjey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunjey/stargan"><b>yunjey/stargan</b></a><br><sub>StarGAN - Official PyTorch Implementation (CVPR 2018)</sub></td>
-<td align="right"><b>5,298</b></td>
-<td align="right">951</td>
+<td align="right"><b>5,295</b></td>
+<td align="right">950</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/hahwul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hahwul/WebHackersWeapons"><b>hahwul/WebHackersWeapons</b></a><br><sub>⚔️ Web Hacker&#39;s Weapons / A collection of cool tools used by Web hackers. Happy hacking , Happy bug-hunting</sub></td>
-<td align="right"><b>5,225</b></td>
+<td align="right"><b>5,227</b></td>
 <td align="right">872</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/dsdanielpark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsdanielpark/Bard-API"><b>dsdanielpark/Bard-API</b></a> <sub>archived</sub><br><sub>The unofficial python package that returns response of Google Bard through cookie value.</sub></td>
-<td align="right"><b>5,149</b></td>
-<td align="right">484</td>
+<td align="right"><b>5,148</b></td>
+<td align="right">483</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/xvzc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xvzc/spoofdpi"><b>xvzc/spoofdpi</b></a><br><sub>Simple and fast anti-censorship tool written in Go</sub></td>
-<td align="right"><b>5,088</b></td>
+<td align="right"><b>5,094</b></td>
 <td align="right">332</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/going-doer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/going-doer/Paper2Code"><b>going-doer/Paper2Code</b></a><br><sub>Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning</sub></td>
-<td align="right"><b>5,064</b></td>
+<td align="right"><b>5,067</b></td>
 <td align="right">694</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/WooVictory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WooVictory/Ready-For-Tech-Interview"><b>WooVictory/Ready-For-Tech-Interview</b></a><br><sub>💻 신입 개발자로서 지식을 쌓기 위해 공부하는 공간 👨💻</sub></td>
-<td align="right"><b>4,976</b></td>
+<td align="right"><b>4,975</b></td>
 <td align="right">526</td>
 <td>—</td>
 </tr>
@@ -430,22 +430,22 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/Bing-su.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bing-su/adetailer"><b>Bing-su/adetailer</b></a><br><sub>Auto detecting, masking and inpainting with detection model.</sub></td>
-<td align="right"><b>4,811</b></td>
-<td align="right">397</td>
+<td><img src="https://github.com/aldegad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldegad/sprite-gen"><b>aldegad/sprite-gen</b></a><br><sub>Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extractio…</sub></td>
+<td align="right"><b>4,859</b></td>
+<td align="right">504</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/aldegad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldegad/sprite-gen"><b>aldegad/sprite-gen</b></a><br><sub>Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extractio…</sub></td>
-<td align="right"><b>4,806</b></td>
-<td align="right">498</td>
+<td><img src="https://github.com/Bing-su.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bing-su/adetailer"><b>Bing-su/adetailer</b></a><br><sub>Auto detecting, masking and inpainting with detection model.</sub></td>
+<td align="right"><b>4,809</b></td>
+<td align="right">397</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/hyunwoongko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyunwoongko/transformer"><b>hyunwoongko/transformer</b></a><br><sub>Transformer: PyTorch Implementation of &quot;Attention Is All You Need&quot;</sub></td>
-<td align="right"><b>4,689</b></td>
+<td align="right"><b>4,690</b></td>
 <td align="right">640</td>
 <td>Python</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/brave-people.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brave-people/brave-tech-interview"><b>brave-people/brave-tech-interview</b></a><br><sub>🙋 핵심을 질문하다. 그리고 용감하게 대답하다. 국내 IT기업부터 실리콘밸리까지 &quot;현직자가 해설해주는 기술면접&quot;</sub></td>
-<td align="right"><b>4,470</b></td>
+<td align="right"><b>4,469</b></td>
 <td align="right">306</td>
 <td>—</td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/bryandlee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryandlee/animegan2-pytorch"><b>bryandlee/animegan2-pytorch</b></a><br><sub>PyTorch implementation of AnimeGANv2</sub></td>
 <td align="right"><b>4,453</b></td>
-<td align="right">636</td>
+<td align="right">635</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -487,14 +487,14 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/edwardkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edwardkim/rhwp"><b>edwardkim/rhwp</b></a><br><sub>아래한글 hwp viewer and editor by rust and wasm</sub></td>
-<td align="right"><b>4,256</b></td>
-<td align="right">846</td>
+<td align="right"><b>4,259</b></td>
+<td align="right">845</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/matt1398.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matt1398/claude-devtools"><b>matt1398/claude-devtools</b></a><br><sub>The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in…</sub></td>
-<td align="right"><b>4,097</b></td>
+<td align="right"><b>4,104</b></td>
 <td align="right">318</td>
 <td>TypeScript</td>
 </tr>
@@ -502,13 +502,13 @@
 <td align="right">69</td>
 <td><img src="https://github.com/jinwchoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinwchoi/awesome-action-recognition"><b>jinwchoi/awesome-action-recognition</b></a><br><sub>A curated list of action recognition and related area resources</sub></td>
 <td align="right"><b>4,052</b></td>
-<td align="right">718</td>
+<td align="right">717</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/lazycodex"><b>code-yeongyu/lazycodex</b></a><br><sub>The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion insi…</sub></td>
-<td align="right"><b>4,028</b></td>
+<td align="right"><b>4,029</b></td>
 <td align="right">258</td>
 <td>TypeScript</td>
 </tr>
@@ -522,56 +522,56 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/andabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andabi/deep-voice-conversion"><b>andabi/deep-voice-conversion</b></a><br><sub>Deep neural networks for voice conversion (voice style transfer) in Tensorflow</sub></td>
-<td align="right"><b>3,934</b></td>
+<td align="right"><b>3,933</b></td>
 <td align="right">815</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/abtop"><b>graykode/abtop</b></a><br><sub>Like htop, but for AI coding agents. Monitor Claude Code &amp; Codex CLI sessions, tokens, context window, rate limits, and…</sub></td>
-<td align="right"><b>3,922</b></td>
+<td align="right"><b>3,929</b></td>
 <td align="right">354</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/dl0312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dl0312/open-apis-korea"><b>dl0312/open-apis-korea</b></a><br><sub>🇰🇷 한국어 사용자를 위한 서비스에 사용하기 위한 오픈 API 모음</sub></td>
-<td align="right"><b>3,883</b></td>
+<td align="right"><b>3,884</b></td>
 <td align="right">420</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/mingrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mingrammer/go-web-framework-stars"><b>mingrammer/go-web-framework-stars</b></a><br><sub>:star: Web frameworks for Go, most starred on GitHub</sub></td>
-<td align="right"><b>3,851</b></td>
-<td align="right">262</td>
+<td align="right"><b>3,853</b></td>
+<td align="right">263</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/ncsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncsoft/Unreal.js"><b>ncsoft/Unreal.js</b></a><br><sub>Unreal.js: Javascript runtime built for UnrealEngine</sub></td>
 <td align="right"><b>3,741</b></td>
-<td align="right">348</td>
+<td align="right">347</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/orioncactus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orioncactus/pretendard"><b>orioncactus/pretendard</b></a><br><sub>어느 플랫폼에서든 사용할 수 있는 system-ui 대체 글꼴 &#124; A system-ui alternative font for all cross-platform</sub></td>
-<td align="right"><b>3,708</b></td>
+<td align="right"><b>3,713</b></td>
 <td align="right">215</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/ssut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssut/payload-dumper-go"><b>ssut/payload-dumper-go</b></a><br><sub>an android OTA payload dumper written in Go</sub></td>
-<td align="right"><b>3,690</b></td>
+<td align="right"><b>3,700</b></td>
 <td align="right">302</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/rlcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rlcode/reinforcement-learning"><b>rlcode/reinforcement-learning</b></a><br><sub>Minimal and Clean Reinforcement Learning Examples</sub></td>
-<td align="right"><b>3,681</b></td>
+<td align="right"><b>3,680</b></td>
 <td align="right">735</td>
 <td>Python</td>
 </tr>
@@ -579,14 +579,14 @@
 <td align="right">80</td>
 <td><img src="https://github.com/baeharam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baeharam/Must-Know-About-Frontend"><b>baeharam/Must-Know-About-Frontend</b></a><br><sub>:mortar&#95;board: 취준생이라면 알면 좋을 프론트엔드 관련 지식들</sub></td>
 <td align="right"><b>3,668</b></td>
-<td align="right">569</td>
+<td align="right">570</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/awesome-devblog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awesome-devblog/awesome-devblog"><b>awesome-devblog/awesome-devblog</b></a><br><sub>어썸데브블로그. 국내 개발/기술 블로그 모음(only 실명으로).</sub></td>
-<td align="right"><b>3,585</b></td>
-<td align="right">739</td>
+<td align="right"><b>3,586</b></td>
+<td align="right">740</td>
 <td>—</td>
 </tr>
 <tr>
@@ -599,23 +599,23 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/vozlt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vozlt/nginx-module-vts"><b>vozlt/nginx-module-vts</b></a><br><sub>Nginx virtual host traffic status module</sub></td>
-<td align="right"><b>3,510</b></td>
+<td align="right"><b>3,511</b></td>
 <td align="right">487</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
+<td align="right"><b>3,409</b></td>
+<td align="right">598</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/leehosung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leehosung/awesome-devteam"><b>leehosung/awesome-devteam</b></a><br><sub>좋은 개발팀을 만드는데 도움이 되는 자료</sub></td>
 <td align="right"><b>3,392</b></td>
 <td align="right">291</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,375</b></td>
-<td align="right">592</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/OvenMediaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OvenMediaLabs/OvenMediaEngine"><b>OvenMediaLabs/OvenMediaEngine</b></a><br><sub>OvenMediaEngine (OME) is a Sub-Second Latency Live Streaming Server with Large-Scale and High-Definition. #WebRTC #LLHLS</sub></td>
 <td align="right"><b>3,321</b></td>
-<td align="right">1,151</td>
+<td align="right">1,152</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -648,15 +648,15 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/nlp-roadmap"><b>graykode/nlp-roadmap</b></a><br><sub>ROADMAP(Mind Map) and KEYWORD for students those who have interest in learning NLP</sub></td>
-<td align="right"><b>3,264</b></td>
+<td align="right"><b>3,263</b></td>
 <td align="right">510</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/minar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minar09/awesome-virtual-try-on"><b>minar09/awesome-virtual-try-on</b></a><br><sub>A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.</sub></td>
-<td align="right"><b>3,239</b></td>
-<td align="right">389</td>
+<td align="right"><b>3,240</b></td>
+<td align="right">393</td>
 <td>—</td>
 </tr>
 <tr>
@@ -669,36 +669,36 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
-<td align="right"><b>3,203</b></td>
+<td align="right"><b>3,204</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,194</b></td>
-<td align="right">469</td>
+<td align="right"><b>3,203</b></td>
+<td align="right">475</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/kciter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kciter/qart.js"><b>kciter/qart.js</b></a><br><sub>Generate artistic QR code. 🎨</sub></td>
+<td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
 <td align="right"><b>3,182</b></td>
-<td align="right">175</td>
-<td>JavaScript</td>
+<td align="right">240</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,177</b></td>
-<td align="right">239</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/kciter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kciter/qart.js"><b>kciter/qart.js</b></a><br><sub>Generate artistic QR code. 🎨</sub></td>
+<td align="right"><b>3,181</b></td>
+<td align="right">175</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/kewlbear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kewlbear/FFmpeg-iOS-build-script"><b>kewlbear/FFmpeg-iOS-build-script</b></a><br><sub>Shell scripts to build FFmpeg for iOS and tvOS</sub></td>
 <td align="right"><b>3,097</b></td>
-<td align="right">888</td>
+<td align="right">887</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -737,14 +737,14 @@
 | No language detected | 16 | ████▍ | 114k | #15 <a href="https://github.com/public-api-lists/public-api-lists">public-api-lists/public-api-lists</a> |
 | JavaScript | 9 | ██▌ | 77k | #18 <a href="https://github.com/davidshimjs/qrcodejs">davidshimjs/qrcodejs</a> |
 | Rust | 5 | █▍ | 26k | #43 <a href="https://github.com/junhoyeo/tokscale">junhoyeo/tokscale</a> |
-| Go | 4 | █▏ | 19k | #37 <a href="https://github.com/jiwoochris/artex-global">jiwoochris/artex-global</a> |
+| Go | 4 | █▏ | 20k | #37 <a href="https://github.com/jiwoochris/artex-global">jiwoochris/artex-global</a> |
 | Swift | 3 | ▉ | 11k | #65 <a href="https://github.com/devxoul/Then">devxoul/Then</a> |
 | TeX | 2 | ▌ | 55k | #8 <a href="https://github.com/posquit0/Awesome-CV">posquit0/Awesome-CV</a> |
 | Java | 2 | ▌ | 49k | #7 <a href="https://github.com/opendataloader-project/opendataloader-pdf">opendataloader-project/opendataloader-p…</a> |
 | Jupyter Notebook | 2 | ▌ | 19k | #17 <a href="https://github.com/graykode/nlp-tutorial">graykode/nlp-tutorial</a> |
 | Shell | 2 | ▌ | 11k | #31 <a href="https://github.com/Dhghomon/easy_rust">Dhghomon/easy&#95;rust</a> |
 | C++ | 2 | ▌ | 11k | #35 <a href="https://github.com/ipkn/crow">ipkn/crow</a> |
-| Kotlin | 2 | ▌ | 6.3k | #96 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
+| Kotlin | 2 | ▌ | 6.3k | #95 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
 | C# | 1 | ▎ | 39k | #4 <a href="https://github.com/KnifeLemon/Filee">KnifeLemon/Filee</a> |
 | SCSS | 1 | ▎ | 6.0k | #47 <a href="https://github.com/black7375/Firefox-UI-Fix">black7375/Firefox-UI-Fix</a> |
 | Handlebars | 1 | ▎ | 5.6k | #49 <a href="https://github.com/yeun/open-color">yeun/open-color</a> |

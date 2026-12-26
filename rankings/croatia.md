@@ -32,35 +32,35 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/maltrail"><b>stamparm/maltrail</b></a><br><sub>Malicious traffic detection system</sub></td>
-<td align="right"><b>8,695</b></td>
-<td align="right">1,277</td>
+<td align="right"><b>8,706</b></td>
+<td align="right">1,278</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_3D_developer_portfolio"><b>adrianhajdin/project&#95;3D&#95;developer&#95;portfolio</b></a><br><sub>The most impressive websites in the world use 3D graphics and animations to bring their content to life. Learn how to b…</sub></td>
 <td align="right"><b>7,145</b></td>
-<td align="right">1,688</td>
+<td align="right">1,687</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ivpusic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpusic/react-native-image-crop-picker"><b>ivpusic/react-native-image-crop-picker</b></a><br><sub>iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping</sub></td>
-<td align="right"><b>6,342</b></td>
+<td align="right"><b>6,343</b></td>
 <td align="right">1,607</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/nibzard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibzard/awesome-agentic-patterns"><b>nibzard/awesome-agentic-patterns</b></a><br><sub>A curated catalogue of awesome agentic AI patterns</sub></td>
-<td align="right"><b>5,138</b></td>
-<td align="right">503</td>
+<td align="right"><b>5,146</b></td>
+<td align="right">506</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_mern_memories"><b>adrianhajdin/project&#95;mern&#95;memories</b></a><br><sub>This is a code repository for the corresponding video tutorial. Using React, Node.js, Express &amp; MongoDB you&#39;ll learn ho…</sub></td>
-<td align="right"><b>5,120</b></td>
+<td align="right"><b>5,119</b></td>
 <td align="right">1,870</td>
 <td>JavaScript</td>
 </tr>
@@ -75,14 +75,14 @@
 <td align="right">8</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_web3.0"><b>adrianhajdin/project&#95;web3.0</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Web 3.0 React Sol…</sub></td>
 <td align="right"><b>4,240</b></td>
-<td align="right">1,173</td>
+<td align="right">1,172</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_chat_application"><b>adrianhajdin/project&#95;chat&#95;application</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
-<td align="right"><b>4,128</b></td>
-<td align="right">1,854</td>
+<td align="right"><b>4,127</b></td>
+<td align="right">1,852</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio"><b>adrianhajdin/portfolio</b></a><br><sub>Modern &amp; Minimal JS Mastery Portfolio</sub></td>
-<td align="right"><b>3,651</b></td>
-<td align="right">785</td>
+<td align="right"><b>3,650</b></td>
+<td align="right">783</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -116,22 +116,22 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio_website"><b>adrianhajdin/portfolio&#95;website</b></a><br><sub>Tutorial created by Enyel Sequeira, taught by JavaScript Mastery</sub></td>
-<td align="right"><b>3,489</b></td>
-<td align="right">719</td>
+<td align="right"><b>3,487</b></td>
+<td align="right">718</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Tinche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tinche/aiofiles"><b>Tinche/aiofiles</b></a><br><sub>File support for asyncio</sub></td>
 <td align="right"><b>3,273</b></td>
-<td align="right">192</td>
+<td align="right">195</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/banking"><b>adrianhajdin/banking</b></a><br><sub>Horizon is a modern banking platform for everyone.</sub></td>
-<td align="right"><b>3,246</b></td>
-<td align="right">1,015</td>
+<td align="right"><b>3,247</b></td>
+<td align="right">1,014</td>
 <td>TypeScript</td>
 </tr>
 <tr>

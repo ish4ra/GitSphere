@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/evoiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evoiz/Agentic-Design-Patterns"><b>evoiz/Agentic-Design-Patterns</b></a></td>
-<td align="right"><b>4,270</b></td>
-<td align="right">655</td>
+<td align="right"><b>4,275</b></td>
+<td align="right">657</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -276,24 +276,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/DMouayad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DMouayad/my_quran"><b>DMouayad/my&#95;quran</b></a><br><sub>Lightweight, offline Quran with advanced search</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">10</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/ahmadmokaddam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadmokaddam/Whatsapp-Revael"><b>ahmadmokaddam/Whatsapp-Revael</b></a><br><sub>ipa</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/alifcommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifcommunity/compiler"><b>alifcommunity/compiler</b></a> <sub>archived</sub><br><sub>Alif compiler</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">13</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/DMouayad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DMouayad/my_quran"><b>DMouayad/my&#95;quran</b></a><br><sub>Lightweight, offline Quran with advanced search</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">10</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -737,7 +737,7 @@
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
 | TypeScript | 8 | ███▍ | 590 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
-| Dart | 7 | ███ | 379 | #16 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
+| Dart | 7 | ███ | 380 | #16 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 301 | #24 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
-- **Location discovery:** term 69 of 136 in round 1.
+- **Location discovery:** term 72 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

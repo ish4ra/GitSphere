@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/al1abb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al1abb/invoify"><b>al1abb/invoify</b></a><br><sub>An invoice generator app built using Next.js, Typescript, and Shadcn</sub></td>
 <td align="right"><b>6,414</b></td>
-<td align="right">761</td>
+<td align="right">762</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 81 of 185 in round 1.
+- **Location discovery:** term 84 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

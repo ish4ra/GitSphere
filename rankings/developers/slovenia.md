@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/mytja"><img src="https://avatars.githubusercontent.com/u/52399966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mytja"><b>Mitja Ševerkar</b></a><br><sub>&#64;mytja</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">74</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -1389,8 +1389,8 @@
 | 739 | [Leško](https://github.com/LeskoIam) <sub>&#64;LeskoIam</sub> | **10** | 24 | <sub>Slovenia</sub> |
 | 740 | [Aljaž Kern](https://github.com/aljaz90) <sub>&#64;aljaz90</sub> | **10** | 23 | <sub>Ljubljana, Slovenia</sub> |
 | 741 | [jernejp21](https://github.com/jernejp21) <sub>&#64;jernejp21</sub> | **10** | 23 | <sub>Slovenija</sub> |
-| 742 | [Rok Palhartinger](https://github.com/palhartinger) <sub>&#64;palhartinger</sub> | **10** | 22 | <sub>Celje, Slovenija</sub> |
-| 743 | [Egej Vencelj](https://github.com/eVen-gits) <sub>&#64;eVen-gits</sub> | **10** | 21 | <sub>Kranj, Slovenia</sub> |
+| 742 | [Egej Vencelj](https://github.com/eVen-gits) <sub>&#64;eVen-gits</sub> | **10** | 22 | <sub>Kranj, Slovenia</sub> |
+| 743 | [Rok Palhartinger](https://github.com/palhartinger) <sub>&#64;palhartinger</sub> | **10** | 22 | <sub>Celje, Slovenija</sub> |
 | 744 | [Miha Moskon](https://github.com/mmoskon) <sub>&#64;mmoskon</sub> | **10** | 21 | <sub>Slovenia</sub> |
 | 745 | [Sašo Pavlič](https://github.com/SasoPavlic) <sub>&#64;SasoPavlic</sub> | **10** | 20 | <sub>Slovenia</sub> |
 | 746 | [Matej Frančeškin](https://github.com/MatejFranceskin) <sub>&#64;MatejFranceskin</sub> | **10** | 19 | <sub>Slovenia</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,917 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 71 of 220 in round 1.
+- Organizations are excluded. 1,941 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 74 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

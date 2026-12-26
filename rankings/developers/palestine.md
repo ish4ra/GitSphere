@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 997</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/DiaeddinTahboub"><img src="https://avatars.githubusercontent.com/u/109191767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiaeddinTahboub"><b>Diaeddin Tahboub</b></a><br><sub>&#64;DiaeddinTahboub</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">7</td>
-<td><sub>Palestine - Ramallah</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/abasjr"><img src="https://avatars.githubusercontent.com/u/36306922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abasjr"><b>Abas D. Baskoro</b></a><br><sub>&#64;abasjr</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">50</td>
 <td><sub>Al Quds, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/DiaeddinTahboub"><img src="https://avatars.githubusercontent.com/u/109191767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiaeddinTahboub"><b>Diaeddin Tahboub</b></a><br><sub>&#64;DiaeddinTahboub</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">7</td>
+<td><sub>Palestine - Ramallah</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1674,7 +1674,7 @@
 | Gaza Strip | 14 | █▎ | #55 <a href="https://github.com/MohamedAbuAmira">&#64;MohamedAbuAmira</a> |
 | Tulkarm | 12 | █ | #1 <a href="https://github.com/shadeed">&#64;shadeed</a> |
 | Jenin | 11 | ▉ | #14 <a href="https://github.com/Nedal-Esrar">&#64;Nedal-Esrar</a> |
-| Palestine - Ramallah | 11 | ▉ | #20 <a href="https://github.com/DiaeddinTahboub">&#64;DiaeddinTahboub</a> |
+| Palestine - Ramallah | 11 | ▉ | #21 <a href="https://github.com/DiaeddinTahboub">&#64;DiaeddinTahboub</a> |
 | Ramallah - Palestine | 11 | ▉ | #332 <a href="https://github.com/diaabadaha">&#64;diaabadaha</a> |
 | Gaza - Palestine | 10 | ▉ | #62 <a href="https://github.com/mohammedsalah7">&#64;mohammedsalah7</a> |
 | Palestine-Tulkarm | 9 | ▊ | #6 <a href="https://github.com/Hadi-Badran">&#64;Hadi-Badran</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,945 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,936 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 95 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

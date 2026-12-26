@@ -444,44 +444,44 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/cagr1"><img src="https://avatars.githubusercontent.com/u/18517357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cagr1"><b>Carlos Gallardo</b></a><br><sub>&#64;cagr1</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">32</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/ddmendozac"><img src="https://avatars.githubusercontent.com/u/36995035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddmendozac"><b>Denis Darío Mendoza</b></a><br><sub>&#64;ddmendozac</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">1</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/pasthortown"><img src="https://avatars.githubusercontent.com/u/31218717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pasthortown"><b>Luis Alfonso Salazar Vaca</b></a><br><sub>&#64;pasthortown</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">128</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/sestrella"><img src="https://avatars.githubusercontent.com/u/2049686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sestrella"><b>Sebastián Estrella</b></a><br><sub>&#64;sestrella</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">78</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ronnypro1"><img src="https://avatars.githubusercontent.com/u/77854490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnypro1"><b>RN&#95;ny</b></a><br><sub>&#64;ronnypro1</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">31</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/israteneda"><img src="https://avatars.githubusercontent.com/u/20668624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israteneda"><b>Israel Teneda</b></a><br><sub>&#64;israteneda</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">83</td>
-<td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/cagr1"><img src="https://avatars.githubusercontent.com/u/18517357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cagr1"><b>Carlos Gallardo</b></a><br><sub>&#64;cagr1</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">32</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,395 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,386 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

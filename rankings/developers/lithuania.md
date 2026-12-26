@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,16 +255,16 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/ton31337"><img src="https://avatars.githubusercontent.com/u/3352707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ton31337"><b>Donatas Abraitis</b></a><br><sub>&#64;ton31337</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">145</td>
+<td><a href="https://github.com/Arnasne"><img src="https://avatars.githubusercontent.com/u/72889626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnasne"><b>Arnas</b></a><br><sub>&#64;Arnasne</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">13</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Arnasne"><img src="https://avatars.githubusercontent.com/u/72889626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnasne"><b>Arnas</b></a><br><sub>&#64;Arnasne</sub></td>
+<td><a href="https://github.com/ton31337"><img src="https://avatars.githubusercontent.com/u/3352707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ton31337"><b>Donatas Abraitis</b></a><br><sub>&#64;ton31337</sub></td>
 <td align="right"><b>144</b></td>
-<td align="right">13</td>
+<td align="right">145</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
@@ -975,16 +975,16 @@
 | 333 | [Andrius Kripaitis](https://github.com/kranux) <sub>&#64;kranux</sub> | **26** | 28 | <sub>Vilnius, Lithuania</sub> |
 | 334 | [Gediminas Rapolavicius](https://github.com/GedRap) <sub>&#64;GedRap</sub> | **26** | 23 | <sub>Lithuania</sub> |
 | 335 | [younes bouyzem](https://github.com/ybouyzem) <sub>&#64;ybouyzem</sub> | **26** | 23 | <sub>Vilnius, Lithuania</sub> |
-| 336 | [Aurelijus Valeiša](https://github.com/aurelijus) <sub>&#64;aurelijus</sub> | **26** | 18 | <sub>Lithuania</sub> |
-| 337 | [Tautminas Cibulskis](https://github.com/tautminas) <sub>&#64;tautminas</sub> | **26** | 18 | <sub>Vilnius, Lithuania</sub> |
-| 338 | [Arnas Gečas](https://github.com/arnas) <sub>&#64;arnas</sub> | **26** | 13 | <sub>Lithuania</sub> |
-| 339 | [rob](https://github.com/RobertasMurnikovas) <sub>&#64;RobertasMurnikovas</sub> | **26** | 12 | <sub>Vilnius, Lithuania</sub> |
-| 340 | [Ivan](https://github.com/ishadoowstriker) <sub>&#64;ishadoowstriker</sub> | **26** | 5 | <sub>Vilnius, Lithuania</sub> |
-| 341 | [tosiara](https://github.com/tosiara) <sub>&#64;tosiara</sub> | **25** | 63 | <sub>Kaunas, Lithuania</sub> |
-| 342 | [Lukas](https://github.com/lukaskornis) <sub>&#64;lukaskornis</sub> | **25** | 30 | <sub>Lithuania</sub> |
-| 343 | [Eimantas](https://github.com/eimkasp) <sub>&#64;eimkasp</sub> | **25** | 21 | <sub>Lithuania, Kaunas</sub> |
-| 344 | [Valentinas Kasteckis](https://github.com/kasteckis) <sub>&#64;kasteckis</sub> | **25** | 21 | <sub>Lithuania, Kaunas</sub> |
-| 345 | [Fenwick](https://github.com/FjgarciaMac) <sub>&#64;FjgarciaMac</sub> | **25** | 20 | <sub>Vilnius, Lithuania</sub> |
+| 336 | [Tautminas Cibulskis](https://github.com/tautminas) <sub>&#64;tautminas</sub> | **26** | 18 | <sub>Vilnius, Lithuania</sub> |
+| 337 | [Arnas Gečas](https://github.com/arnas) <sub>&#64;arnas</sub> | **26** | 13 | <sub>Lithuania</sub> |
+| 338 | [rob](https://github.com/RobertasMurnikovas) <sub>&#64;RobertasMurnikovas</sub> | **26** | 12 | <sub>Vilnius, Lithuania</sub> |
+| 339 | [Ivan](https://github.com/ishadoowstriker) <sub>&#64;ishadoowstriker</sub> | **26** | 5 | <sub>Vilnius, Lithuania</sub> |
+| 340 | [tosiara](https://github.com/tosiara) <sub>&#64;tosiara</sub> | **25** | 63 | <sub>Kaunas, Lithuania</sub> |
+| 341 | [Lukas](https://github.com/lukaskornis) <sub>&#64;lukaskornis</sub> | **25** | 30 | <sub>Lithuania</sub> |
+| 342 | [Eimantas](https://github.com/eimkasp) <sub>&#64;eimkasp</sub> | **25** | 21 | <sub>Lithuania, Kaunas</sub> |
+| 343 | [Valentinas Kasteckis](https://github.com/kasteckis) <sub>&#64;kasteckis</sub> | **25** | 21 | <sub>Lithuania, Kaunas</sub> |
+| 344 | [Fenwick](https://github.com/FjgarciaMac) <sub>&#64;FjgarciaMac</sub> | **25** | 20 | <sub>Vilnius, Lithuania</sub> |
+| 345 | [Aurelijus Valeiša](https://github.com/aurelijus) <sub>&#64;aurelijus</sub> | **25** | 18 | <sub>Lithuania</sub> |
 | 346 | [Jokūbas Banaitis](https://github.com/execut4ble) <sub>&#64;execut4ble</sub> | **25** | 10 | <sub>Lithuania</sub> |
 | 347 | [Pavel](https://github.com/nooovik) <sub>&#64;nooovik</sub> | **25** | 6 | <sub>Vilnius, Lithuania</sub> |
 | 348 | [Dmitry](https://github.com/dmalinooov) <sub>&#64;dmalinooov</sub> | **25** | 5 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,185 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 26 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

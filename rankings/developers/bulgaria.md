@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/petyosi"><img src="https://avatars.githubusercontent.com/u/13347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petyosi"><b>Petyo Ivanov</b></a><br><sub>&#64;petyosi</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>420</b></td>
 <td align="right">29</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -1275,23 +1275,23 @@
 | 625 | [Titomir Dinew](https://github.com/matsidor1975) <sub>&#64;matsidor1975</sub> | **36** | 225 | <sub>Bulgaria</sub> |
 | 626 | [Mehmet Basrioğlu](https://github.com/mhmtbsrglu) <sub>&#64;mhmtbsrglu</sub> | **36** | 54 | <sub>Bulgaria</sub> |
 | 627 | [Ianis Vasilev](https://github.com/v--) <sub>&#64;v--</sub> | **36** | 48 | <sub>Sofia, Bulgaria</sub> |
-| 628 | [svrakata](https://github.com/svrakata) <sub>&#64;svrakata</sub> | **36** | 42 | <sub>Bulgaria</sub> |
-| 629 | [Zhelyan Radoev](https://github.com/jeliozver) <sub>&#64;jeliozver</sub> | **36** | 33 | <sub>Varna, Bulgaria</sub> |
-| 630 | [Peter Dimitrov](https://github.com/peterdidimitrov) <sub>&#64;peterdidimitrov</sub> | **36** | 32 | <sub>Sofia, Bulgaria</sub> |
-| 631 | [Nikolay Lazarov](https://github.com/nvlbg) <sub>&#64;nvlbg</sub> | **36** | 23 | <sub>Sofia, Bulgaria</sub> |
-| 632 | [Teodor Kostadinov](https://github.com/TeogopK) <sub>&#64;TeogopK</sub> | **36** | 21 | <sub>Sofia, Bulgaria</sub> |
-| 633 | [daniel](https://github.com/danielkorth) <sub>&#64;danielkorth</sub> | **36** | 16 | <sub>Sofia, Bulgaria</sub> |
-| 634 | [Kalin Petrov](https://github.com/kalinpetrovbg) <sub>&#64;kalinpetrovbg</sub> | **36** | 14 | <sub>Bulgaria</sub> |
-| 635 | [goofy5752](https://github.com/goofy5752) <sub>&#64;goofy5752</sub> | **36** | 10 | <sub>Plovdiv, Bulgaria</sub> |
-| 636 | [Ivaylo Ivanov](https://github.com/ivoivanov0830006) <sub>&#64;ivoivanov0830006</sub> | **36** | 10 | <sub>Varna, Bulgaria</sub> |
-| 637 | [Miroslav Hadzhiev](https://github.com/Xtigyro) <sub>&#64;Xtigyro</sub> | **36** | 10 | <sub>Sofia, Bulgaria</sub> |
-| 638 | [Georgi Petrov](https://github.com/Petrov-connect) <sub>&#64;Petrov-connect</sub> | **36** | 8 | <sub>Sofia , Bulgaria</sub> |
-| 639 | [ZapryanZapryanov](https://github.com/ZapryanZapryanov) <sub>&#64;ZapryanZapryanov</sub> | **36** | 8 | <sub>Asenovgrad, Bulgaria</sub> |
-| 640 | [Nikola Totev](https://github.com/NikolaTotev) <sub>&#64;NikolaTotev</sub> | **35** | 71 | <sub>Bulgaria</sub> |
-| 641 | [Rippanda12](https://github.com/Rippanda12) <sub>&#64;Rippanda12</sub> | **35** | 60 | <sub>Bulgaria</sub> |
-| 642 | [Ivan Kolev](https://github.com/InKolev) <sub>&#64;InKolev</sub> | **35** | 58 | <sub>Bulgaria</sub> |
-| 643 | [Ivan Siderov](https://github.com/sideroff) <sub>&#64;sideroff</sub> | **35** | 56 | <sub>Sofia, Bulgaria</sub> |
-| 644 | [Miro Yovchev](https://github.com/myovchev) <sub>&#64;myovchev</sub> | **35** | 45 | <sub>Bulgaria</sub> |
+| 628 | [Miro Yovchev](https://github.com/myovchev) <sub>&#64;myovchev</sub> | **36** | 45 | <sub>Bulgaria</sub> |
+| 629 | [svrakata](https://github.com/svrakata) <sub>&#64;svrakata</sub> | **36** | 42 | <sub>Bulgaria</sub> |
+| 630 | [Zhelyan Radoev](https://github.com/jeliozver) <sub>&#64;jeliozver</sub> | **36** | 33 | <sub>Varna, Bulgaria</sub> |
+| 631 | [Peter Dimitrov](https://github.com/peterdidimitrov) <sub>&#64;peterdidimitrov</sub> | **36** | 32 | <sub>Sofia, Bulgaria</sub> |
+| 632 | [Nikolay Lazarov](https://github.com/nvlbg) <sub>&#64;nvlbg</sub> | **36** | 23 | <sub>Sofia, Bulgaria</sub> |
+| 633 | [Teodor Kostadinov](https://github.com/TeogopK) <sub>&#64;TeogopK</sub> | **36** | 21 | <sub>Sofia, Bulgaria</sub> |
+| 634 | [daniel](https://github.com/danielkorth) <sub>&#64;danielkorth</sub> | **36** | 16 | <sub>Sofia, Bulgaria</sub> |
+| 635 | [Kalin Petrov](https://github.com/kalinpetrovbg) <sub>&#64;kalinpetrovbg</sub> | **36** | 14 | <sub>Bulgaria</sub> |
+| 636 | [goofy5752](https://github.com/goofy5752) <sub>&#64;goofy5752</sub> | **36** | 10 | <sub>Plovdiv, Bulgaria</sub> |
+| 637 | [Ivaylo Ivanov](https://github.com/ivoivanov0830006) <sub>&#64;ivoivanov0830006</sub> | **36** | 10 | <sub>Varna, Bulgaria</sub> |
+| 638 | [Miroslav Hadzhiev](https://github.com/Xtigyro) <sub>&#64;Xtigyro</sub> | **36** | 10 | <sub>Sofia, Bulgaria</sub> |
+| 639 | [Georgi Petrov](https://github.com/Petrov-connect) <sub>&#64;Petrov-connect</sub> | **36** | 8 | <sub>Sofia , Bulgaria</sub> |
+| 640 | [ZapryanZapryanov](https://github.com/ZapryanZapryanov) <sub>&#64;ZapryanZapryanov</sub> | **36** | 8 | <sub>Asenovgrad, Bulgaria</sub> |
+| 641 | [Nikola Totev](https://github.com/NikolaTotev) <sub>&#64;NikolaTotev</sub> | **35** | 71 | <sub>Bulgaria</sub> |
+| 642 | [Rippanda12](https://github.com/Rippanda12) <sub>&#64;Rippanda12</sub> | **35** | 60 | <sub>Bulgaria</sub> |
+| 643 | [Ivan Kolev](https://github.com/InKolev) <sub>&#64;InKolev</sub> | **35** | 58 | <sub>Bulgaria</sub> |
+| 644 | [Ivan Siderov](https://github.com/sideroff) <sub>&#64;sideroff</sub> | **35** | 56 | <sub>Sofia, Bulgaria</sub> |
 | 645 | [Yordan Kanchelov](https://github.com/yordan-kanchelov) <sub>&#64;yordan-kanchelov</sub> | **35** | 41 | <sub>Sofia , Bulgaria</sub> |
 | 646 | [Evgeniya Manolova](https://github.com/zzeni) <sub>&#64;zzeni</sub> | **35** | 41 | <sub>Bulgaria</sub> |
 | 647 | [Boris Vassilev](https://github.com/BorisVassilev1) <sub>&#64;BorisVassilev1</sub> | **35** | 37 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pqoqubbw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pqoqubbw/icons"><b>pqoqubbw/icons</b></a><br><sub>beautifully crafted animated icons</sub></td>
-<td align="right"><b>8,397</b></td>
-<td align="right">299</td>
+<td align="right"><b>8,449</b></td>
+<td align="right">301</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/milanvarady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanvarady/Applite"><b>milanvarady/Applite</b></a><br><sub>A native macOS app store for software that isn&#39;t on the App Store, backed by Homebrew Cask</sub></td>
-<td align="right"><b>7,207</b></td>
+<td align="right"><b>7,209</b></td>
 <td align="right">190</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/nogon"><b>asciimoo/nogon</b></a><br><sub>Your own search engine</sub></td>
-<td align="right"><b>6,465</b></td>
+<td align="right"><b>6,470</b></td>
 <td align="right">298</td>
 <td>Go</td>
 </tr>
@@ -67,22 +67,22 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/Messenger"><b>relatedcode/Messenger</b></a><br><sub>Messenger</sub></td>
-<td align="right"><b>4,763</b></td>
+<td align="right"><b>4,762</b></td>
 <td align="right">1,096</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,815</b></td>
-<td align="right">795</td>
+<td align="right"><b>3,818</b></td>
+<td align="right">797</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
-<td align="right"><b>3,587</b></td>
-<td align="right">250</td>
+<td align="right"><b>3,589</b></td>
+<td align="right">251</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/UnrealCLR"><b>nxrighthere/UnrealCLR</b></a><br><sub>Unreal Engine .NET 6 integration</sub></td>
-<td align="right"><b>3,303</b></td>
+<td align="right"><b>3,301</b></td>
 <td align="right">249</td>
 <td>C#</td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,126</b></td>
+<td align="right"><b>3,127</b></td>
 <td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/dotfiles"><b>Aylur/dotfiles</b></a><br><sub>My personal config files</sub></td>
-<td align="right"><b>3,103</b></td>
+<td align="right"><b>3,104</b></td>
 <td align="right">136</td>
 <td>Lua</td>
 </tr>

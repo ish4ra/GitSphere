@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.1M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.1M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CA.json">JSON</a>
 
 </div>
 
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/ethers-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ethers-io/ethers.js"><b>ethers-io/ethers.js</b></a><br><sub>Complete Ethereum library and wallet implementation in JavaScript.</sub></td>
-<td align="right"><b>8,733</b></td>
+<td align="right"><b>8,734</b></td>
 <td align="right">2,162</td>
 <td>TypeScript</td>
 </tr>
@@ -705,20 +705,20 @@
 <td align="right">98</td>
 <td><img src="https://github.com/rematch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rematch/rematch"><b>rematch/rematch</b></a> <sub>archived</sub><br><sub>The Redux Framework</sub></td>
 <td align="right"><b>8,378</b></td>
-<td align="right">406</td>
+<td align="right">405</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/lmcinnes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmcinnes/umap"><b>lmcinnes/umap</b></a><br><sub>Uniform Manifold Approximation and Projection</sub></td>
-<td align="right"><b>8,357</b></td>
-<td align="right">916</td>
+<td align="right"><b>8,358</b></td>
+<td align="right">925</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/microbundle"><b>developit/microbundle</b></a><br><sub>📦 Zero-configuration bundler for tiny modules.</sub></td>
-<td align="right"><b>8,220</b></td>
+<td align="right"><b>8,214</b></td>
 <td align="right">361</td>
 <td>JavaScript</td>
 </tr>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8,220 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 8,214 stars; 150 attributed candidates are tracked.
 - 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

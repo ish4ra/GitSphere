@@ -696,24 +696,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/cash-v3"><b>etherfi-protocol/cash-v3</b></a></td>
+<td align="right"><b>20</b></td>
+<td align="right">19</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/quadratictrust"><b>gitcoinco/quadratictrust</b></a> <sub>archived</sub><br><sub>QF where you fund with your clout - not your $$$</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/elixxir-xxdk-dev-docs"><b>xxfoundation/elixxir-xxdk-dev-docs</b></a><br><sub>This repo is a mirror of https://git.xx.network/elixxir/xxdk-dev-docs.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/cash-v3"><b>etherfi-protocol/cash-v3</b></a></td>
-<td align="right"><b>19</b></td>
-<td align="right">19</td>
-<td>Solidity</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -736,7 +736,7 @@
 | JavaScript | 17 | ██████▊ | 2.6k | #1 <a href="https://github.com/gitcoinco/web">gitcoinco/web</a> |
 | No language detected | 16 | ██████▍ | 2.2k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
 | TypeScript | 16 | ██████▍ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
-| Solidity | 8 | ███▎ | 615 | #18 <a href="https://github.com/etherfi-protocol/smart-contracts">etherfi-protocol/smart-contracts</a> |
+| Solidity | 8 | ███▎ | 616 | #18 <a href="https://github.com/etherfi-protocol/smart-contracts">etherfi-protocol/smart-contracts</a> |
 | Python | 6 | ██▍ | 681 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
 | C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |

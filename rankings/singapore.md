@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SG.json">JSON</a>
 
 </div>
 
@@ -508,50 +508,50 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/flowgram.ai"><b>bytedance/flowgram.ai</b></a><br><sub>FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps…</sub></td>
-<td align="right"><b>8,659</b></td>
-<td align="right">805</td>
+<td align="right"><b>8,666</b></td>
+<td align="right">804</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/eooce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eooce/nodejs-argo"><b>eooce/nodejs-argo</b></a><br><sub>nodejs-argo是一个强大的Argo隧道部署工具，专为PaaS平台和游戏玩具平台设计。它支持多种代理协议(VLESS、VMess、Trojan)等，有直连协议(Socks5、Hysteria2、Reality)可选开启，并集成了哪吒…</sub></td>
-<td align="right"><b>8,530</b></td>
-<td align="right">13,590</td>
+<td align="right"><b>8,533</b></td>
+<td align="right">13,587</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/duixcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duixcom/Duix-Mobile"><b>duixcom/Duix-Mobile</b></a><br><sub>🚀 The best real-time interactive AI avatar(digital human) with on-premise deployment and &lt;1.5 s latency.</sub></td>
-<td align="right"><b>8,390</b></td>
-<td align="right">1,249</td>
+<td align="right"><b>8,392</b></td>
+<td align="right">1,250</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ztjhz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ztjhz/BetterChatGPT"><b>ztjhz/BetterChatGPT</b></a><br><sub>An amazing UI for OpenAI&#39;s ChatGPT (Website + Windows + MacOS + Linux)</sub></td>
-<td align="right"><b>8,368</b></td>
-<td align="right">2,572</td>
+<td align="right"><b>8,365</b></td>
+<td align="right">2,573</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/gaozhangmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaozhangmin/boxplayer"><b>gaozhangmin/boxplayer</b></a><br><sub>BoxPlayer - 聚合网盘管理+影视聚合 支持 Windows Linux iOS macOS tvOS Android</sub></td>
-<td align="right"><b>8,296</b></td>
-<td align="right">524</td>
+<td align="right"><b>8,327</b></td>
+<td align="right">526</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/yeyintminthuhtut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeyintminthuhtut/Awesome-Red-Teaming"><b>yeyintminthuhtut/Awesome-Red-Teaming</b></a><br><sub>List of Awesome Red Teaming Resources</sub></td>
-<td align="right"><b>8,188</b></td>
+<td align="right"><b>8,193</b></td>
 <td align="right">1,749</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/napi-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/napi-rs/napi-rs"><b>napi-rs/napi-rs</b></a><br><sub>A framework for building compiled Node.js add-ons in Rust via Node-API</sub></td>
-<td align="right"><b>8,170</b></td>
-<td align="right">452</td>
+<td align="right"><b>8,174</b></td>
+<td align="right">453</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/crownpku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crownpku/Awesome-Chinese-NLP"><b>crownpku/Awesome-Chinese-NLP</b></a><br><sub>A curated list of resources for Chinese NLP 中文自然语言处理相关资料</sub></td>
-<td align="right"><b>7,918</b></td>
+<td align="right"><b>7,916</b></td>
 <td align="right">1,697</td>
 <td>—</td>
 </tr>
@@ -572,91 +572,91 @@
 <td align="right">79</td>
 <td><img src="https://github.com/7kms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/7kms/react-illustration-series"><b>7kms/react-illustration-series</b></a><br><sub>图解react源码, 用大量配图的方式, 致力于将react原理表述清楚.</sub></td>
 <td align="right"><b>7,908</b></td>
-<td align="right">829</td>
+<td align="right">830</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/Plachtaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Plachtaa/VALL-E-X"><b>Plachtaa/VALL-E-X</b></a> <sub>archived</sub><br><sub>An open source implementation of Microsoft&#39;s VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github…</sub></td>
-<td align="right"><b>7,898</b></td>
-<td align="right">769</td>
+<td><img src="https://github.com/SkyworkAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkyworkAI/SkyReels-V2"><b>SkyworkAI/SkyReels-V2</b></a><br><sub>SkyReels-V2: Infinite-length Film Generative model</sub></td>
+<td align="right"><b>7,903</b></td>
+<td align="right">1,755</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/SkyworkAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkyworkAI/SkyReels-V2"><b>SkyworkAI/SkyReels-V2</b></a><br><sub>SkyReels-V2: Infinite-length Film Generative model</sub></td>
-<td align="right"><b>7,889</b></td>
-<td align="right">1,750</td>
+<td><img src="https://github.com/Plachtaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Plachtaa/VALL-E-X"><b>Plachtaa/VALL-E-X</b></a> <sub>archived</sub><br><sub>An open source implementation of Microsoft&#39;s VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github…</sub></td>
+<td align="right"><b>7,897</b></td>
+<td align="right">769</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/APlayer"><b>DIYgod/APlayer</b></a><br><sub>:lollipop: Wow, such a beautiful HTML5 music player</sub></td>
-<td align="right"><b>7,696</b></td>
+<td align="right"><b>7,697</b></td>
 <td align="right">1,046</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/cmliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmliu/CF-Workers-SUB"><b>cmliu/CF-Workers-SUB</b></a> <sub>archived</sub><br><sub>这个是一个通过 Cloudflare Workers 搭建，将你任意节点与多个订阅汇聚成专属于你的订阅链接</sub></td>
-<td align="right"><b>7,503</b></td>
-<td align="right">8,905</td>
+<td align="right"><b>7,505</b></td>
+<td align="right">8,903</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Hackl0us.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hackl0us/GeoIP2-CN"><b>Hackl0us/GeoIP2-CN</b></a><br><sub>小巧精悍、准确、实用 GeoIP2 数据库</sub></td>
-<td align="right"><b>7,486</b></td>
+<td align="right"><b>7,489</b></td>
 <td align="right">218</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/DIYgod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIYgod/RSSHub-Radar"><b>DIYgod/RSSHub-Radar</b></a><br><sub>🧡 Browser extension that simplifies finding and subscribing RSS and RSSHub</sub></td>
-<td align="right"><b>7,454</b></td>
-<td align="right">426</td>
+<td align="right"><b>7,457</b></td>
+<td align="right">427</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/cobaltdisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobaltdisco/Google-Chinese-Results-Blocklist"><b>cobaltdisco/Google-Chinese-Results-Blocklist</b></a><br><sub>我终于能用谷歌搜中文了……</sub></td>
-<td align="right"><b>7,432</b></td>
-<td align="right">273</td>
+<td align="right"><b>7,429</b></td>
+<td align="right">272</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/boringtun"><b>cloudflare/boringtun</b></a><br><sub>Userspace WireGuard® Implementation in Rust</sub></td>
-<td align="right"><b>7,308</b></td>
-<td align="right">551</td>
+<td align="right"><b>7,312</b></td>
+<td align="right">552</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/sczhou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sczhou/ProPainter"><b>sczhou/ProPainter</b></a><br><sub>&#91;ICCV 2023&#93; ProPainter: Improving Propagation and Transformer for Video Inpainting</sub></td>
-<td align="right"><b>7,189</b></td>
-<td align="right">838</td>
+<td align="right"><b>7,190</b></td>
+<td align="right">839</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/grab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grab/cursor-talk-to-figma-mcp"><b>grab/cursor-talk-to-figma-mcp</b></a><br><sub>TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and Figma, allowing Agentic AI to communicat…</sub></td>
-<td align="right"><b>7,176</b></td>
+<td align="right"><b>7,183</b></td>
 <td align="right">814</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/abhivaikar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abhivaikar/howtheytest"><b>abhivaikar/howtheytest</b></a><br><sub>A collection of public resources about how software companies test their software</sub></td>
-<td align="right"><b>6,896</b></td>
+<td align="right"><b>6,893</b></td>
 <td align="right">643</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/j3ssie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j3ssie/osmedeus"><b>j3ssie/osmedeus</b></a><br><sub>A Modern Orchestration Engine for Security</sub></td>
-<td align="right"><b>6,704</b></td>
-<td align="right">1,049</td>
+<td align="right"><b>6,705</b></td>
+<td align="right">1,047</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -669,57 +669,57 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/melonjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melonjs/melonJS"><b>melonjs/melonJS</b></a><br><sub>A modern &amp; fully featured HTML5 game engine (2D &amp; 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in…</sub></td>
-<td align="right"><b>6,571</b></td>
-<td align="right">693</td>
+<td align="right"><b>6,577</b></td>
+<td align="right">698</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/LatentSync"><b>bytedance/LatentSync</b></a><br><sub>Taming Stable Diffusion for Lip Sync!</sub></td>
-<td align="right"><b>6,436</b></td>
-<td align="right">1,029</td>
+<td align="right"><b>6,459</b></td>
+<td align="right">1,034</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/cmliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmliu/WorkerVless2sub"><b>cmliu/WorkerVless2sub</b></a><br><sub>自动化批量替换生成优选线路 VMess / VLESS / Trojan 节点的 优选订阅生成器</sub></td>
-<td align="right"><b>6,381</b></td>
-<td align="right">7,622</td>
+<td align="right"><b>6,386</b></td>
+<td align="right">7,620</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/aisingapore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aisingapore/TagUI"><b>aisingapore/TagUI</b></a><br><sub>Free RPA tool by AI Singapore</sub></td>
-<td align="right"><b>6,356</b></td>
-<td align="right">649</td>
-<td>PHP</td>
+<td><img src="https://github.com/RfidResearchGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RfidResearchGroup/proxmark3"><b>RfidResearchGroup/proxmark3</b></a><br><sub>Iceman Fork - Proxmark3</sub></td>
+<td align="right"><b>6,368</b></td>
+<td align="right">1,520</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/RfidResearchGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RfidResearchGroup/proxmark3"><b>RfidResearchGroup/proxmark3</b></a><br><sub>Iceman Fork - Proxmark3</sub></td>
+<td><img src="https://github.com/aisingapore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aisingapore/TagUI"><b>aisingapore/TagUI</b></a><br><sub>Free RPA tool by AI Singapore</sub></td>
 <td align="right"><b>6,355</b></td>
-<td align="right">1,512</td>
-<td>C</td>
+<td align="right">648</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/cloudflare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cloudflare/agents"><b>cloudflare/agents</b></a><br><sub>Build and deploy AI Agents on Cloudflare</sub></td>
-<td align="right"><b>6,310</b></td>
-<td align="right">924</td>
+<td align="right"><b>6,330</b></td>
+<td align="right">922</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/mebjas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mebjas/html5-qrcode"><b>mebjas/html5-qrcode</b></a><br><sub>A cross platform HTML5 QR code reader. See end to end implementation at: https://scanapp.org</sub></td>
 <td align="right"><b>6,262</b></td>
-<td align="right">1,149</td>
+<td align="right">1,148</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/eooce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eooce/node-ws"><b>eooce/node-ws</b></a><br><sub>基于serverless实现的vless+trojan+shadowsocks+vmess四协议 + Telegram webproxy，无内核，node环境通用项目</sub></td>
-<td align="right"><b>6,243</b></td>
-<td align="right">10,048</td>
+<td align="right"><b>6,242</b></td>
+<td align="right">10,040</td>
 <td>HTML</td>
 </tr>
 </tbody>
@@ -745,7 +745,7 @@
 | Solidity | 1 | ▍ | 14k | #35 <a href="https://github.com/AmazingAng/WTF-Solidity">AmazingAng/WTF-Solidity</a> |
 | C# | 1 | ▍ | 11k | #47 <a href="https://github.com/JamesNK/Newtonsoft.Json">JamesNK/Newtonsoft.Json</a> |
 | Objective-C | 1 | ▍ | 8.0k | #77 <a href="https://github.com/path/FastImageCache">path/FastImageCache</a> |
-| PHP | 1 | ▍ | 6.4k | #96 <a href="https://github.com/aisingapore/TagUI">aisingapore/TagUI</a> |
+| PHP | 1 | ▍ | 6.4k | #97 <a href="https://github.com/aisingapore/TagUI">aisingapore/TagUI</a> |
 
 </details>
 
@@ -754,7 +754,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6,243 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 6,242 stars; 150 attributed candidates are tracked.
 - 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

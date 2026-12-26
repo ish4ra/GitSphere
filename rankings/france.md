@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.0M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.0M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FR.json">JSON</a>
 
 </div>
 
@@ -627,36 +627,36 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/groue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groue/GRDB.swift"><b>groue/GRDB.swift</b></a><br><sub>A toolkit for SQLite databases, with a focus on application development</sub></td>
-<td align="right"><b>8,789</b></td>
-<td align="right">1,145</td>
+<td align="right"><b>8,794</b></td>
+<td align="right">1,150</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/TheRobotStudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRobotStudio/SO-ARM100"><b>TheRobotStudio/SO-ARM100</b></a><br><sub>Standard Open Arm 100</sub></td>
-<td align="right"><b>8,621</b></td>
-<td align="right">818</td>
+<td align="right"><b>8,671</b></td>
+<td align="right">822</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/baskerville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baskerville/bspwm"><b>baskerville/bspwm</b></a><br><sub>A tiling window manager based on binary space partitioning</sub></td>
-<td align="right"><b>8,353</b></td>
+<td align="right"><b>8,350</b></td>
 <td align="right">441</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/samber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samber/awesome-prometheus-alerts"><b>samber/awesome-prometheus-alerts</b></a><br><sub>🚨 Collection of Prometheus alerting rules</sub></td>
-<td align="right"><b>8,291</b></td>
-<td align="right">1,173</td>
+<td align="right"><b>8,293</b></td>
+<td align="right">1,179</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/cryptpad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptpad/cryptpad"><b>cryptpad/cryptpad</b></a><br><sub>Collaborative office suite, end-to-end encrypted and open-source.</sub></td>
-<td align="right"><b>8,150</b></td>
-<td align="right">890</td>
+<td align="right"><b>8,156</b></td>
+<td align="right">893</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -669,30 +669,30 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Dolibarr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dolibarr/dolibarr"><b>Dolibarr/dolibarr</b></a><br><sub>Dolibarr ERP CRM is a modern software package to manage your company or foundation&#39;s activity (contacts, suppliers, inv…</sub></td>
-<td align="right"><b>7,999</b></td>
-<td align="right">3,680</td>
+<td align="right"><b>8,015</b></td>
+<td align="right">3,689</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Abdess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdess/retrobios"><b>Abdess/retrobios</b></a><br><sub>BIOS and firmware files for emulators, put in the right folder and checked: RetroArch, Batocera, Recalbox, EmuDeck, Ret…</sub></td>
-<td align="right"><b>7,969</b></td>
-<td align="right">734</td>
+<td align="right"><b>7,982</b></td>
+<td align="right">735</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/teh-cmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teh-cmc/go-internals"><b>teh-cmc/go-internals</b></a><br><sub>A book about the internals of the Go programming language.</sub></td>
-<td align="right"><b>7,938</b></td>
-<td align="right">350</td>
-<td>Go</td>
+<td><img src="https://github.com/martin-olivier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martin-olivier/airgorah"><b>martin-olivier/airgorah</b></a><br><sub>A WiFi security auditing software</sub></td>
+<td align="right"><b>7,950</b></td>
+<td align="right">1,171</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/martin-olivier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martin-olivier/airgorah"><b>martin-olivier/airgorah</b></a><br><sub>A WiFi security auditing software</sub></td>
-<td align="right"><b>7,924</b></td>
-<td align="right">1,169</td>
-<td>Rust</td>
+<td><img src="https://github.com/teh-cmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teh-cmc/go-internals"><b>teh-cmc/go-internals</b></a><br><sub>A book about the internals of the Go programming language.</sub></td>
+<td align="right"><b>7,935</b></td>
+<td align="right">350</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -704,23 +704,23 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/FlorianBruniaux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlorianBruniaux/claude-code-ultimate-guide"><b>FlorianBruniaux/claude-code-ultimate-guide</b></a><br><sub>The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready…</sub></td>
-<td align="right"><b>7,759</b></td>
-<td align="right">971</td>
+<td align="right"><b>7,781</b></td>
+<td align="right">973</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/ninenines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninenines/cowboy"><b>ninenines/cowboy</b></a><br><sub>Small, fast, modern HTTP server for Erlang/OTP.</sub></td>
-<td align="right"><b>7,527</b></td>
-<td align="right">1,178</td>
-<td>Erlang</td>
+<td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/T3MP3ST"><b>elder-plinius/T3MP3ST</b></a><br><sub>autonomous red teaming platform; multi-agent offensive-security meta-harness</sub></td>
+<td align="right"><b>7,598</b></td>
+<td align="right">1,657</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/T3MP3ST"><b>elder-plinius/T3MP3ST</b></a><br><sub>autonomous red teaming platform; multi-agent offensive-security meta-harness</sub></td>
-<td align="right"><b>7,526</b></td>
-<td align="right">1,634</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/ninenines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ninenines/cowboy"><b>ninenines/cowboy</b></a><br><sub>Small, fast, modern HTTP server for Erlang/OTP.</sub></td>
+<td align="right"><b>7,530</b></td>
+<td align="right">1,178</td>
+<td>Erlang</td>
 </tr>
 </tbody>
 </table>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 26 | ████████ | 454k | #6 <a href="https://github.com/luongnv89/claude-howto">luongnv89/claude-howto</a> |
 | JavaScript | 12 | ███▊ | 345k | #3 <a href="https://github.com/juliangarnier/anime">juliangarnier/anime</a> |
-| TypeScript | 11 | ███▍ | 154k | #20 <a href="https://github.com/marmelab/react-admin">marmelab/react-admin</a> |
+| TypeScript | 11 | ███▍ | 155k | #20 <a href="https://github.com/marmelab/react-admin">marmelab/react-admin</a> |
 | Rust | 9 | ██▊ | 212k | #1 <a href="https://github.com/rtk-ai/rtk">rtk-ai/rtk</a> |
 | No language detected | 8 | ██▌ | 161k | #5 <a href="https://github.com/elder-plinius/CL4R1T4S">elder-plinius/CL4R1T4S</a> |
 | Go | 7 | ██▏ | 127k | #12 <a href="https://github.com/The-Vibe-Company/quivr">The-Vibe-Company/quivr</a> |
@@ -751,7 +751,7 @@
 | Swift | 1 | ▎ | 8.8k | #87 <a href="https://github.com/groue/GRDB.swift">groue/GRDB.swift</a> |
 | Astro | 1 | ▎ | 8.3k | #90 <a href="https://github.com/samber/awesome-prometheus-alerts">samber/awesome-prometheus-alerts</a> |
 | Java | 1 | ▎ | 8.1k | #92 <a href="https://github.com/florent37/MaterialViewPager">florent37/MaterialViewPager</a> |
-| Erlang | 1 | ▎ | 7.5k | #99 <a href="https://github.com/ninenines/cowboy">ninenines/cowboy</a> |
+| Erlang | 1 | ▎ | 7.5k | #100 <a href="https://github.com/ninenines/cowboy">ninenines/cowboy</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 7,526 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 7,530 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

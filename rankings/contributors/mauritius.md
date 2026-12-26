@@ -720,8 +720,8 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/isalotra"><img src="https://avatars.githubusercontent.com/u/69400143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isalotra"><b>Isalotra RAKOTONIAINA</b></a><br><sub>&#64;isalotra · 6 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">219</td>
+<td align="right"><b>216</b></td>
+<td align="right">216</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -755,6 +755,15 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/loicfred"><img src="https://avatars.githubusercontent.com/u/60476871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loicfred"><b>Loic Fred.C</b></a><br><sub>&#64;loicfred · 9 followers</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">195</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/lbo-development"><img src="https://avatars.githubusercontent.com/u/270090641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbo-development"><b>LBO-Development</b></a><br><sub>&#64;lbo-development · 0 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">190</td>
@@ -763,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Aichido"><img src="https://avatars.githubusercontent.com/u/59829368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aichido"><b>Tahiry</b></a><br><sub>&#64;Aichido · 1 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">149</td>
@@ -772,7 +781,16 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
+<td><a href="https://github.com/Meeran-O-Meter"><img src="https://avatars.githubusercontent.com/u/249413426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meeran-O-Meter"><b>Meeran</b></a><br><sub>&#64;Meeran-O-Meter · 5 followers</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">178</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/cedpoilly"><img src="https://avatars.githubusercontent.com/u/11003819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cedpoilly"><b>Cedric</b></a><br><sub>&#64;cedpoilly · 94 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">129</td>
@@ -781,7 +799,7 @@
 <td align="right">25</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><a href="https://github.com/andrashejj"><img src="https://avatars.githubusercontent.com/u/19875268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrashejj"><b>Andras Hejj</b></a><br><sub>&#64;andrashejj · 7 followers</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">149</td>
@@ -790,28 +808,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><a href="https://github.com/Meeran-O-Meter"><img src="https://avatars.githubusercontent.com/u/249413426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meeran-O-Meter"><b>Meeran</b></a><br><sub>&#64;Meeran-O-Meter · 5 followers</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">171</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/loicfred"><img src="https://avatars.githubusercontent.com/u/60476871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loicfred"><b>Loic Fred.C</b></a><br><sub>&#64;loicfred · 9 followers</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">177</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">88</td>
 <td><a href="https://github.com/Dykel"><img src="https://avatars.githubusercontent.com/u/19708701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dykel"><b>Joseph Jonathan COLLET</b></a><br><sub>&#64;Dykel · 3 followers</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">175</td>
+<td align="right"><b>188</b></td>
+<td align="right">177</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -819,8 +819,8 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/vikeshrooplall"><img src="https://avatars.githubusercontent.com/u/218301488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikeshrooplall"><b>Vikesh Rooplall</b></a><br><sub>&#64;vikeshrooplall · 1 followers</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">148</td>
+<td align="right"><b>180</b></td>
+<td align="right">145</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">26</td>

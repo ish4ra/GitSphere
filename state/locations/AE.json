@@ -6,9 +6,9 @@
 "terms": {"count":98,"fingerprint":"98:a1ab058f"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"United Arab Emirates","kind":"organizations","queue":[{"metric":[0,0],"created":["2024-07-27T12:00:02Z","2025-10-09T09:25:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-03-02T17:08:36Z","2024-07-27T12:00:01Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T03:25:44Z","2022-03-02T17:08:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T03:25:43Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:27.949Z","stats":{"splits":32,"leaves":29,"pages":97}},
+"active": {"term":"United Arab Emirates","kind":"organizations","queue":[{"metric":[0,0],"created":["2024-07-27T12:00:02Z","2025-10-09T09:25:44Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2022-03-02T17:08:36Z","2024-07-27T12:00:01Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T03:25:44Z","2022-03-02T17:08:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T03:25:43Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:27.949Z","stats":{"splits":32,"leaves":29,"pages":103}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":378,"pages":309,"accounts":13046},
+"stats": {"requests":384,"pages":315,"accounts":13346},
 "updatedAt": "2026-12-22T06:51:27.949Z"
 }

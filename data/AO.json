@@ -5,7 +5,7 @@
 "country": {"code":"AO","name":"Angola","slug":"angola"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":16,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":16,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":33,"terms":134,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNjU2ODQ1MzU=","name":"100-redteam-projects","nameWithOwner":"kurogai/100-redteam-projects","url":"https://github.com/kurogai/100-redteam-projects","description":"Projects for security students","stars":2948,"forks":419,"primaryLanguage":"Python","license":null,"createdAt":"2020-05-20T20:57:38Z","pushedAt":"2026-03-29T15:40:43Z","archived":false,"owner":{"login":"kurogai","name":"Héber Júlio","type":"User","url":"https://github.com/kurogai","location":"Luanda / Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTYzNjIwNTk=","name":"menu_flutter","nameWithOwner":"braulio94/menu_flutter","url":"https://github.com/braulio94/menu_flutter","description":"🍝 restaurant menu app made with flutter inspired by this design https://goo.gl/jChLBV","stars":620,"forks":134,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2018-01-05T08:35:43Z","pushedAt":"2020-07-26T04:18:56Z","archived":false,"owner":{"login":"braulio94","name":"Braulio Cassule","type":"User","url":"https://github.com/braulio94","location":"Luanda, Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKWusTA","name":"-CVE-2023-30845","nameWithOwner":"himori123/-CVE-2023-30845","url":"https://github.com/himori123/-CVE-2023-30845","description":"Explore CVE 2023-30845 automatically across multiple subdomains","stars":16,"forks":2,"primaryLanguage":"Shell","license":null,"createdAt":"2023-09-22T01:14:20Z","pushedAt":"2023-09-30T06:37:40Z","archived":false,"owner":{"login":"himori123","name":"himori","type":"User","url":"https://github.com/himori123","location":"Luanda/Angola","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-25"},
   {"rank":100,"id":"R_kgDOSlupew","name":"docker-inspect-api","nameWithOwner":"mr-body/docker-inspect-api","url":"https://github.com/mr-body/docker-inspect-api","description":"Este projeto permite inspecionar e listar informações do ambiente Docker de forma simples através de endpoints HTTP, incluindo containers em execução, imagens,…","stars":16,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2026-05-23T12:32:14Z","pushedAt":"2026-10-16T07:54:46Z","archived":false,"owner":{"login":"mr-body","name":"Walter Alexandre Santana","type":"User","url":"https://github.com/mr-body","location":"Africa,Angola,Luanda, golf2","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "7d9e9645abea179a",
-"updatedAt": "2026-12-26T01:25:29.233Z",
+"contentHash": "c74751ea04783e44",
+"updatedAt": "2026-12-26T02:03:51.183Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-26T01:25:29.233Z"
+"generatedAt": "2026-12-26T02:03:51.183Z"
 }

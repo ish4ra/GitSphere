@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/skhd"><b>asmvik/skhd</b></a><br><sub>Simple hotkey daemon for macOS</sub></td>
-<td align="right"><b>8,181</b></td>
+<td align="right"><b>8,180</b></td>
 <td align="right">238</td>
 <td>C</td>
 </tr>
@@ -103,20 +103,20 @@
 <td align="right">12</td>
 <td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/tailspin"><b>bensadeh/tailspin</b></a><br><sub>🌀 A log file highlighter</sub></td>
 <td align="right"><b>8,133</b></td>
-<td align="right">152</td>
+<td align="right">151</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ChrisRM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisRM/material-theme-jetbrains"><b>ChrisRM/material-theme-jetbrains</b></a><br><sub>JetBrains theme of Material Theme</sub></td>
 <td align="right"><b>7,711</b></td>
-<td align="right">435</td>
+<td align="right">434</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/erikgrinaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erikgrinaker/toydb"><b>erikgrinaker/toydb</b></a><br><sub>Distributed SQL database in Rust, written as an educational project</sub></td>
-<td align="right"><b>7,317</b></td>
+<td align="right"><b>7,319</b></td>
 <td align="right">620</td>
 <td>Rust</td>
 </tr>
@@ -130,15 +130,15 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/raphw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raphw/byte-buddy"><b>raphw/byte-buddy</b></a><br><sub>Runtime code generation for the Java virtual machine.</sub></td>
-<td align="right"><b>6,906</b></td>
-<td align="right">853</td>
+<td align="right"><b>6,907</b></td>
+<td align="right">852</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/karlstav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlstav/cava"><b>karlstav/cava</b></a><br><sub>Cross-platform Audio Visualizer</sub></td>
-<td align="right"><b>6,602</b></td>
-<td align="right">307</td>
+<td align="right"><b>6,611</b></td>
+<td align="right">310</td>
 <td>C</td>
 </tr>
 <tr>
@@ -152,34 +152,34 @@
 <td align="right">19</td>
 <td><img src="https://github.com/auduno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/auduno/clmtrackr"><b>auduno/clmtrackr</b></a><br><sub>Javascript library for precise tracking of facial features via Constrained Local Models</sub></td>
 <td align="right"><b>6,494</b></td>
-<td align="right">1,125</td>
+<td align="right">1,124</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/lervag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lervag/vimtex"><b>lervag/vimtex</b></a><br><sub>VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.</sub></td>
-<td align="right"><b>6,426</b></td>
+<td align="right"><b>6,428</b></td>
 <td align="right">423</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mikaelbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikaelbr/node-notifier"><b>mikaelbr/node-notifier</b></a><br><sub>A Node.js module for sending notifications on native Mac, Windows and Linux (or Growl as fallback)</sub></td>
-<td align="right"><b>5,843</b></td>
+<td align="right"><b>5,844</b></td>
 <td align="right">318</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/editly"><b>mifi/editly</b></a><br><sub>Slick, declarative command line video editing &amp; API</sub></td>
-<td align="right"><b>5,687</b></td>
-<td align="right">404</td>
+<td align="right"><b>5,692</b></td>
+<td align="right">405</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/awesome-ios-animation"><b>onmyway133/awesome-ios-animation</b></a><br><sub>:umbrella: A collection of iOS animation repos</sub></td>
-<td align="right"><b>5,453</b></td>
+<td align="right"><b>5,452</b></td>
 <td align="right">557</td>
 <td>—</td>
 </tr>
@@ -193,42 +193,42 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Maxteabag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxteabag/sqlit"><b>Maxteabag/sqlit</b></a><br><sub>A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more.</sub></td>
-<td align="right"><b>5,042</b></td>
+<td align="right"><b>5,051</b></td>
 <td align="right">188</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/rakshasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakshasa/rtorrent"><b>rakshasa/rtorrent</b></a><br><sub>rTorrent BitTorrent client</sub></td>
-<td align="right"><b>4,908</b></td>
-<td align="right">488</td>
+<td align="right"><b>4,913</b></td>
+<td align="right">492</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/hyperoslo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperoslo/ImagePicker"><b>hyperoslo/ImagePicker</b></a><br><sub>:camera: Reinventing the way ImagePicker works.</sub></td>
 <td align="right"><b>4,871</b></td>
-<td align="right">667</td>
+<td align="right">666</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/atlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlemo/SubtlePatterns"><b>atlemo/SubtlePatterns</b></a><br><sub>All the patterns</sub></td>
-<td align="right"><b>4,811</b></td>
-<td align="right">427</td>
+<td align="right"><b>4,810</b></td>
+<td align="right">426</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mikke89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikke89/RmlUi"><b>mikke89/RmlUi</b></a><br><sub>RmlUi - The HTML/CSS User Interface library evolved</sub></td>
-<td align="right"><b>4,759</b></td>
-<td align="right">532</td>
+<td align="right"><b>4,767</b></td>
+<td align="right">533</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/haugene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haugene/docker-transmission-openvpn"><b>haugene/docker-transmission-openvpn</b></a><br><sub>Docker container running Transmission torrent client with WebUI over an OpenVPN tunnel</sub></td>
-<td align="right"><b>4,581</b></td>
+<td align="right"><b>4,583</b></td>
 <td align="right">1,159</td>
 <td>Shell</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mpolden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mpolden/echoip"><b>mpolden/echoip</b></a><br><sub>A simple IP address lookup service.</sub></td>
-<td align="right"><b>4,369</b></td>
+<td align="right"><b>4,370</b></td>
 <td align="right">568</td>
 <td>Go</td>
 </tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/arnegiacomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnegiacomo/fugleramme"><b>arnegiacomo/fugleramme</b></a><br><sub>Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand…</sub></td>
-<td align="right"><b>4,229</b></td>
-<td align="right">194</td>
+<td align="right"><b>4,233</b></td>
+<td align="right">199</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/hampusborgos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hampusborgos/country-flags"><b>hampusborgos/country-flags</b></a><br><sub>SVG and PNG renders of all countries&#39; flags.</sub></td>
-<td align="right"><b>3,800</b></td>
-<td align="right">1,003</td>
+<td align="right"><b>3,801</b></td>
+<td align="right">1,002</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/antonbabenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonbabenko/pre-commit-terraform"><b>antonbabenko/pre-commit-terraform</b></a><br><sub>pre-commit git hooks to take care of Terraform configurations 🇺🇦</sub></td>
-<td align="right"><b>3,799</b></td>
+<td align="right"><b>3,800</b></td>
 <td align="right">590</td>
 <td>Shell</td>
 </tr>
@@ -291,21 +291,21 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Acmesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acmesec/PromptJailbreakManual"><b>Acmesec/PromptJailbreakManual</b></a><br><sub>Prompt越狱手册</sub></td>
-<td align="right"><b>3,726</b></td>
+<td align="right"><b>3,727</b></td>
 <td align="right">383</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hyperoslo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperoslo/Whisper"><b>hyperoslo/Whisper</b></a><br><sub>:mega: Whisper is a component that will make the task of display messages and in-app notifications simple. It has three…</sub></td>
-<td align="right"><b>3,716</b></td>
-<td align="right">357</td>
+<td align="right"><b>3,717</b></td>
+<td align="right">356</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/auduno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/auduno/headtrackr"><b>auduno/headtrackr</b></a><br><sub>Javascript library for headtracking via webcam and WebRTC/getUserMedia</sub></td>
-<td align="right"><b>3,687</b></td>
+<td align="right"><b>3,686</b></td>
 <td align="right">497</td>
 <td>JavaScript</td>
 </tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/sdushantha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdushantha/wifi-password"><b>sdushantha/wifi-password</b></a><br><sub>Quickly fetch your WiFi password and if needed, generate a QR code of your WiFi to allow phones to easily connect</sub></td>
-<td align="right"><b>3,168</b></td>
-<td align="right">362</td>
+<td align="right"><b>3,169</b></td>
+<td align="right">364</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -347,8 +347,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/HansKristian-Work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HansKristian-Work/vkd3d-proton"><b>HansKristian-Work/vkd3d-proton</b></a><br><sub>Fork of VKD3D. Development branches for Proton&#39;s Direct3D 12 implementation.</sub></td>
-<td align="right"><b>3,114</b></td>
-<td align="right">429</td>
+<td align="right"><b>3,116</b></td>
+<td align="right">433</td>
 <td>C</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Go | 4 | ██▋ | 18k | #10 <a href="https://github.com/prasmussen/gdrive">prasmussen/gdrive</a> |
 | C++ | 4 | ██▋ | 14k | #26 <a href="https://github.com/rakshasa/rtorrent">rakshasa/rtorrent</a> |
 | C# | 3 | ██ | 11k | #33 <a href="https://github.com/khellang/Scrutor">khellang/Scrutor</a> |
-| TeX | 2 | █▍ | 9.1k | #20 <a href="https://github.com/lervag/vimtex">lervag/vimtex</a> |
+| TeX | 2 | █▍ | 9.2k | #20 <a href="https://github.com/lervag/vimtex">lervag/vimtex</a> |
 | Emacs Lisp | 2 | █▍ | 4.3k | #66 <a href="https://github.com/magnars/multiple-cursors.el">magnars/multiple-cursors.el</a> |
 | Vue | 1 | ▋ | 20k | #4 <a href="https://github.com/tipsy/profile-summary-for-github">tipsy/profile-summary-for-github</a> |
 | CSS | 1 | ▋ | 9.6k | #9 <a href="https://github.com/kmaasrud/awesome-obsidian">kmaasrud/awesome-obsidian</a> |
