@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
 
 </div>
 
@@ -206,29 +206,29 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
-<td align="right"><b>463</b></td>
-<td align="right">156</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">51</td>
 <td>Shell</td>
 </tr>
 <tr>
+<td align="right">28</td>
+<td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
+<td align="right"><b>464</b></td>
+<td align="right">158</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">29</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/containers"><b>home-operations/containers</b></a><br><sub>Community project for building application containers</sub></td>
-<td align="right"><b>450</b></td>
-<td align="right">56</td>
+<td align="right"><b>451</b></td>
+<td align="right">55</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/DawVert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DawVert/DawVert"><b>DawVert/DawVert</b></a><br><sub>DawVert - The DAW ConVERTer</sub></td>
-<td align="right"><b>444</b></td>
+<td align="right"><b>447</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -243,13 +243,13 @@
 <td align="right">32</td>
 <td><img src="https://github.com/paulaime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulaime/awesome-privacy"><b>paulaime/awesome-privacy</b></a><br><sub>A curated list of tools and services that respect your privacy.</sub></td>
 <td align="right"><b>419</b></td>
-<td align="right">112</td>
+<td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/tfdsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfdsoft/famidash"><b>tfdsoft/famidash</b></a><br><sub>Geometry Dash for the Nintendo Entertainment System</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">54</td>
 <td>Assembly</td>
 </tr>
@@ -270,42 +270,42 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/tuppr"><b>home-operations/tuppr</b></a><br><sub>Kubernetes controller to upgrade Talos and Kubernetes</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">31</td>
+<td align="right"><b>385</b></td>
+<td align="right">33</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-dx"><b>ublue-os/bazzite-dx</b></a> <sub>archived</sub><br><sub>The Bazzite Developer Experience</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">57</td>
-<td>Shell</td>
+<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpDesk"><b>swcstudiospace/PumpDesk</b></a><br><sub>PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, self-improving trading desk run…</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">127</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-dx"><b>ublue-os/bazzite-dx</b></a> <sub>archived</sub><br><sub>The Bazzite Developer Experience</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">56</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/tinybits"><b>r-lyeh/tinybits</b></a><br><sub>Tiny bits and useful snippets that I keep using everywhere (C, C++)</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">27</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/external-dns-unifi-webhook"><b>home-operations/external-dns-unifi-webhook</b></a><br><sub>External-DNS Webhook to manage UniFi DNS Records</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">13</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpDesk"><b>swcstudiospace/PumpDesk</b></a><br><sub>PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, self-improving trading desk run…</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">116</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">41</td>
 <td><img src="https://github.com/sympa-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sympa-community/sympa"><b>sympa-community/sympa</b></a><br><sub>Sympa, Mailing List Management Software</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">153</td>
 <td>Perl</td>
 </tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/AutoBuildMarlin"><b>MarlinFirmware/AutoBuildMarlin</b></a><br><sub>Visual Studio Code extension to more easily build Marlin Firmware</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -742,15 +742,15 @@
 | C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
 | Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
-| Dockerfile | 4 | ██▌ | 974 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Dockerfile | 4 | ██▌ | 975 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Rust | 3 | █▉ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
 | HTML | 2 | █▎ | 295 | #68 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
-| Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
-| Perl | 1 | ▋ | 321 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
+| Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
+| Perl | 1 | ▋ | 322 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
 | Vim Snippet | 1 | ▋ | 168 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
 | CSS | 1 | ▋ | 127 | #86 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
 | Swift | 1 | ▋ | 121 | #90 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |

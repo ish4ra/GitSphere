@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;200k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;200k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TH.json">JSON</a>
 
 </div>
 
@@ -647,73 +647,73 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nocamera"><b>os6/nocamera</b></a><br><sub>read the color of anything you hold to your macbook&#39;s screen, with the camera off</sub></td>
+<td align="right"><b>595</b></td>
+<td align="right">35</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/wangkanai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wangkanai/wangkanai"><b>wangkanai/wangkanai</b></a><br><sub>Wangkanai is a collection of ASP.NET Core libraries that was developed internally over time and share common usage that…</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">82</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/zdk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zdk/lowfat"><b>zdk/lowfat</b></a><br><sub>lowfat - slim your command output. strips noise, saves tokens.</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/elden-github"><b>SaltyAom/elden-github</b></a><br><sub>Elden Ring experience for GitHub</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/bun-http-framework-benchmark"><b>SaltyAom/bun-http-framework-benchmark</b></a><br><sub>Compare throughput benchmark from various Bun HTTP framework</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jomei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomei/notionapi"><b>jomei/notionapi</b></a><br><sub>A Notion API SDK, written in Golang</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">84</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/natural.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natural/java2python"><b>natural/java2python</b></a><br><sub>Simple but effective library to translate Java source code to Python.</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>572</b></td>
 <td align="right">244</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/afourmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afourmy/flask-gentelella"><b>afourmy/flask-gentelella</b></a><br><sub>Gentelella template powered by Flask</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">190</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/GoogleDirectionLibrary"><b>akexorcist/GoogleDirectionLibrary</b></a><br><sub>&#91;Android&#93; Library for Google Direction API for Google Maps Android API v2</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">171</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/gifgen"><b>lukechilds/gifgen</b></a><br><sub>Simple high quality GIF encoding</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">28</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nocamera"><b>os6/nocamera</b></a><br><sub>read the color of anything you hold to your macbook&#39;s screen, with the camera off</sub></td>
-<td align="right"><b>553</b></td>
-<td align="right">32</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -743,7 +743,7 @@
 | HTML | 4 | ██ | 3.2k | #46 <a href="https://github.com/syabro/neat-annotations">syabro/neat-annotations</a> |
 | Shell | 3 | █▌ | 9.9k | #5 <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom&#95;OpenClash&#95;Rules</a> |
 | Vue | 3 | █▌ | 4.7k | #24 <a href="https://github.com/ratiw/vuetable-2">ratiw/vuetable-2</a> |
-| Swift | 3 | █▌ | 4.5k | #17 <a href="https://github.com/os6/nospeaker">os6/nospeaker</a> |
+| Swift | 3 | █▌ | 4.6k | #17 <a href="https://github.com/os6/nospeaker">os6/nospeaker</a> |
 | Objective-C | 3 | █▌ | 3.9k | #20 <a href="https://github.com/zoonooz/ZFDragableModalTransition">zoonooz/ZFDragableModalTransition</a> |
 | Java | 3 | █▌ | 3.5k | #32 <a href="https://github.com/akexorcist/BluetoothSPPLibrary">akexorcist/BluetoothSPPLibrary</a> |
 | Rust | 3 | █▌ | 2.7k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |

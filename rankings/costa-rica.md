@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
 
 </div>
 
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/labexp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labexp/osmtracker-android"><b>labexp/osmtracker-android</b></a><br><sub>GPS tracking tool for OpenStreetMap</sub></td>
 <td align="right"><b>564</b></td>
-<td align="right">261</td>
+<td align="right">262</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>497</b></td>
 <td align="right">49</td>
 <td>—</td>
 </tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">75</td>
+<td align="right"><b>466</b></td>
+<td align="right">76</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/simplyhexagonal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simplyhexagonal/short-unique-id"><b>simplyhexagonal/short-unique-id</b></a><br><sub>Short Unique ID (UUID) generation library. Available in NPM.</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Arikatsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arikatsu/WutheringWaves_Data"><b>Arikatsu/WutheringWaves&#95;Data</b></a><br><sub>A repository containing datamined data for the game Wuthering Waves</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/animate_do_package"><b>Klerith/animate&#95;do&#95;package</b></a><br><sub>Animate&#95;do Package</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">39</td>
 <td>Dart</td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/jetm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jetm/mediatek-mt7927-dkms"><b>jetm/mediatek-mt7927-dkms</b></a><br><sub>DKMS package for MediaTek MT7927/MT6639 Filogic 380 WiFi 7 + Bluetooth on Linux</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">24</td>
 <td>Shell</td>
 </tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">26</td>
+<td align="right"><b>284</b></td>
+<td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | TypeScript | 12 | █████ | 4.5k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
 | JavaScript | 8 | ███▍ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
 | Java | 5 | ██▏ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
-| Dart | 5 | ██▏ | 906 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
+| Dart | 5 | ██▏ | 905 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
 | HTML | 5 | ██▏ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
 | Shell | 4 | █▋ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
 | C++ | 3 | █▎ | 738 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |

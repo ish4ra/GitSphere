@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Bin-Huang"><img src="https://avatars.githubusercontent.com/u/20723142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bin-Huang"><b>Benn Huang</b></a><br><sub>&#64;Bin-Huang</sub></td>
-<td align="right"><b>1,508</b></td>
+<td align="right"><b>1,509</b></td>
 <td align="right">85</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -1474,17 +1474,17 @@
 | 816 | [tib36](https://github.com/tib36) <sub>&#64;tib36</sub> | **111** | 3 | <sub>Singapore（新加坡）</sub> |
 | 817 | [jckim.xyz](https://github.com/jckdotim) <sub>&#64;jckdotim</sub> | **110** | 77 | <sub>Singapore, Seoul</sub> |
 | 818 | [Nguyen Cao Duy](https://github.com/ncduy0303) <sub>&#64;ncduy0303</sub> | **110** | 59 | <sub>Singapore</sub> |
-| 819 | [Aditya Morolia](https://github.com/AdityaMorolia) <sub>&#64;AdityaMorolia</sub> | **110** | 48 | <sub>Singapore</sub> |
-| 820 | [Hunter Nield](https://github.com/hunter) <sub>&#64;hunter</sub> | **110** | 9 | <sub>Singapore</sub> |
-| 821 | [Yidi Jiang](https://github.com/Jiang-Yidi) <sub>&#64;Jiang-Yidi</sub> | **110** | 6 | <sub>Singapore</sub> |
-| 822 | [Chai Pin Zheng](https://github.com/Ducksss) <sub>&#64;Ducksss</sub> | **109** | 228 | <sub>Kent Ridge, Singapore</sub> |
-| 823 | [Lee](https://github.com/Leetfs) <sub>&#64;Leetfs</sub> | **109** | 64 | <sub>Working remotely in Singapore</sub> |
-| 824 | [Lei He](https://github.com/heleidsn) <sub>&#64;heleidsn</sub> | **109** | 59 | <sub>Singapore</sub> |
-| 825 | [Huiren Woo](https://github.com/GIANTCRAB) <sub>&#64;GIANTCRAB</sub> | **109** | 43 | <sub>Singapore</sub> |
-| 826 | [Xu Kuan](https://github.com/xukuanHIT) <sub>&#64;xukuanHIT</sub> | **109** | 43 | <sub>Singapore</sub> |
-| 827 | [Jubaer Alnazi](https://github.com/h33tlit) <sub>&#64;h33tlit</sub> | **109** | 8 | <sub>Singapore</sub> |
-| 828 | [Liang](https://github.com/qbig) <sub>&#64;qbig</sub> | **108** | 207 | <sub>Singapore</sub> |
-| 829 | [Bernard Teo](https://github.com/btzy) <sub>&#64;btzy</sub> | **108** | 73 | <sub>Singapore</sub> |
+| 819 | [Hunter Nield](https://github.com/hunter) <sub>&#64;hunter</sub> | **110** | 9 | <sub>Singapore</sub> |
+| 820 | [Yidi Jiang](https://github.com/Jiang-Yidi) <sub>&#64;Jiang-Yidi</sub> | **110** | 6 | <sub>Singapore</sub> |
+| 821 | [Chai Pin Zheng](https://github.com/Ducksss) <sub>&#64;Ducksss</sub> | **109** | 229 | <sub>Kent Ridge, Singapore</sub> |
+| 822 | [Lee](https://github.com/Leetfs) <sub>&#64;Leetfs</sub> | **109** | 64 | <sub>Working remotely in Singapore</sub> |
+| 823 | [Lei He](https://github.com/heleidsn) <sub>&#64;heleidsn</sub> | **109** | 59 | <sub>Singapore</sub> |
+| 824 | [Huiren Woo](https://github.com/GIANTCRAB) <sub>&#64;GIANTCRAB</sub> | **109** | 43 | <sub>Singapore</sub> |
+| 825 | [Xu Kuan](https://github.com/xukuanHIT) <sub>&#64;xukuanHIT</sub> | **109** | 43 | <sub>Singapore</sub> |
+| 826 | [Jubaer Alnazi](https://github.com/h33tlit) <sub>&#64;h33tlit</sub> | **109** | 8 | <sub>Singapore</sub> |
+| 827 | [Liang](https://github.com/qbig) <sub>&#64;qbig</sub> | **108** | 207 | <sub>Singapore</sub> |
+| 828 | [Bernard Teo](https://github.com/btzy) <sub>&#64;btzy</sub> | **108** | 73 | <sub>Singapore</sub> |
+| 829 | [Aditya Morolia](https://github.com/AdityaMorolia) <sub>&#64;AdityaMorolia</sub> | **108** | 48 | <sub>Singapore</sub> |
 | 830 | [roman10](https://github.com/roman10) <sub>&#64;roman10</sub> | **108** | 23 | <sub>Singapore</sub> |
 | 831 | [Juanxi Tian](https://github.com/tianshijing) <sub>&#64;tianshijing</sub> | **108** | 16 | <sub>Singapore</sub> |
 | 832 | [Shilin](https://github.com/Shilin-LU) <sub>&#64;Shilin-LU</sub> | **108** | 8 | <sub>Singapore</sub> |
@@ -1492,7 +1492,7 @@
 | 834 | [AngrySean](https://github.com/xujihui1985) <sub>&#64;xujihui1985</sub> | **107** | 127 | <sub>Singapore</sub> |
 | 835 | [Hans](https://github.com/zhanghanduo) <sub>&#64;zhanghanduo</sub> | **107** | 98 | <sub>Singapore</sub> |
 | 836 | [NIU ZHIHENG](https://github.com/niuzhiheng) <sub>&#64;niuzhiheng</sub> | **107** | 48 | <sub>Singapore</sub> |
-| 837 | [Gerald Yeo](https://github.com/yeojz) <sub>&#64;yeojz</sub> | **107** | 39 | <sub>Singapore</sub> |
+| 837 | [Gerald Yeo](https://github.com/yeojz) <sub>&#64;yeojz</sub> | **107** | 40 | <sub>Singapore</sub> |
 | 838 | [YuhuiXu](https://github.com/yuhuixu1993) <sub>&#64;yuhuixu1993</sub> | **107** | 23 | <sub>Singapore</sub> |
 | 839 | [Longtao Zheng](https://github.com/ltzheng) <sub>&#64;ltzheng</sub> | **107** | 13 | <sub>Singapore</sub> |
 | 840 | [YangruiEmma](https://github.com/YangruiEmma) <sub>&#64;YangruiEmma</sub> | **107** | 7 | <sub>Singapore</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 90 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 90 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;264k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;264k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vxcontrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vxcontrol/pentagi"><b>vxcontrol/pentagi</b></a><br><sub>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</sub></td>
-<td align="right"><b>36,770</b></td>
-<td align="right">6,092</td>
+<td align="right"><b>36,956</b></td>
+<td align="right">6,141</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/builderz-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/builderz-labs/mission-control"><b>builderz-labs/mission-control</b></a><br><sub>Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, C…</sub></td>
-<td align="right"><b>6,595</b></td>
-<td align="right">158</td>
+<td align="right"><b>6,610</b></td>
+<td align="right">159</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,297</b></td>
-<td align="right">343</td>
+<td align="right"><b>2,298</b></td>
+<td align="right">342</td>
 <td>—</td>
 </tr>
 <tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/tryAGI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tryAGI/LangChain"><b>tryAGI/LangChain</b></a><br><sub>C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are ope…</sub></td>
-<td align="right"><b>1,084</b></td>
-<td align="right">158</td>
+<td align="right"><b>1,085</b></td>
+<td align="right">159</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/2captcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2captcha/2captcha-python"><b>2captcha/2captcha-python</b></a><br><sub>Python 3 package for easy integration with the API of 2captcha captcha solving service to bypass recaptcha, сloudflare…</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>817</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
@@ -620,22 +620,22 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/jublo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jublo/codebird-php"><b>jublo/codebird-php</b></a><br><sub>Easy access to the Twitter REST API, Direct Messages API, Account Activity API, TON (Object Nest) API and Twitter Ads A…</sub></td>
-<td align="right"><b>770</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">225</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/echo724.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echo724/notion2md"><b>echo724/notion2md</b></a><br><sub>Notion Markdown Exporter with Python Cli</sub></td>
+<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
 <td align="right"><b>759</b></td>
-<td align="right">61</td>
+<td align="right">275</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
-<td align="right"><b>757</b></td>
-<td align="right">275</td>
+<td><img src="https://github.com/echo724.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echo724/notion2md"><b>echo724/notion2md</b></a><br><sub>Notion Markdown Exporter with Python Cli</sub></td>
+<td align="right"><b>759</b></td>
+<td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>

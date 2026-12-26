@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;123k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;123k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
 
 </div>
 
@@ -339,30 +339,30 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/PsiphonOverMITM"><b>B3hnamR/PsiphonOverMITM</b></a></td>
+<td align="right"><b>547</b></td>
+<td align="right">74</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/bkhezry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkhezry/weather"><b>bkhezry/weather</b></a><br><sub>⛈ Weather app with OpenWeatherMap API</sub></td>
+<td align="right"><b>546</b></td>
+<td align="right">198</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/NarimanN2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NarimanN2/ollama-playground"><b>NarimanN2/ollama-playground</b></a><br><sub>Interesting LLM projects that I created for my YouTube channel using Ollama&#39;s open-source models.</sub></td>
 <td align="right"><b>546</b></td>
 <td align="right">190</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/B3hnamR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B3hnamR/PsiphonOverMITM"><b>B3hnamR/PsiphonOverMITM</b></a></td>
-<td align="right"><b>546</b></td>
-<td align="right">75</td>
-<td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/bkhezry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkhezry/weather"><b>bkhezry/weather</b></a><br><sub>⛈ Weather app with OpenWeatherMap API</sub></td>
-<td align="right"><b>545</b></td>
-<td align="right">198</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">49</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/tconfig"><b>ircfspace/tconfig</b></a><br><sub>Free V2RAY Proxy List</sub></td>
 <td align="right"><b>542</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/AhmadRafiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadRafiee/DevOps_Certification"><b>AhmadRafiee/DevOps&#95;Certification</b></a><br><sub>A comprehensive repository for mastering DevOps skills and tools. Explore topics like Docker, Kubernetes, Ansible, Terr…</sub></td>
-<td align="right"><b>530</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">138</td>
 <td>Shell</td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/iranianNationalCode"><b>majidh1/iranianNationalCode</b></a><br><sub>NationalCode - CodeMelli Generator &amp; Validator</sub></td>
-<td align="right"><b>518</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner"><b>vfarid/cf-ip-scanner</b></a><br><sub>Cloudflare IP Scanner</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">233</td>
+<td align="right">232</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols and External Nodes</sub></td>
-<td align="right"><b>504</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/warpkey"><b>ircfspace/warpkey</b></a> <sub>archived</sub><br><sub>WARP+ Keys Collector</sub></td>
 <td align="right"><b>491</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -438,15 +438,15 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/Dashboard-Design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dashboard-Design/Power-BI-Design-Files"><b>Dashboard-Design/Power-BI-Design-Files</b></a><br><sub>A library of Power BI dashboards, design files, datasets, and visualization resources. Learn dashboard design, explore…</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">135</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>474</b></td>
-<td align="right">1,304</td>
+<td align="right"><b>475</b></td>
+<td align="right">1,306</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -466,30 +466,30 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
-<td align="right"><b>465</b></td>
-<td align="right">106</td>
+<td align="right"><b>467</b></td>
+<td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/AzadNetCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzadNetCH/Clash"><b>AzadNetCH/Clash</b></a><br><sub>Free ShadowSocks &amp; V2ray Config</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
-<td align="right"><b>461</b></td>
-<td align="right">104</td>
-<td>Python</td>
+<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
+<td align="right"><b>464</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">24</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
+<td align="right"><b>462</b></td>
+<td align="right">104</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -508,14 +508,14 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/Shadowsocks-Cloak-Installer"><b>HirbodBehnam/Shadowsocks-Cloak-Installer</b></a><br><sub>A one-key script to setup Cloak plugin with Shadowsocks on your server</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">97</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/GoFarsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoFarsi/book"><b>GoFarsi/book</b></a><br><sub>کتاب آزاد (آنلاین/آفلاین) زبان برنامهنویسی گو فارسی</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">113</td>
 <td>HTML</td>
 </tr>
@@ -535,7 +535,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/saeedmasoudie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedmasoudie/pywarp"><b>saeedmasoudie/pywarp</b></a><br><sub>Pywarp is a powerful replacement for the official Cloudflare WARP app, offering an intuitive UI and extended options, i…</sub></td>
+<td><img src="https://github.com/saeedmasoudie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saeedmasoudie/pywarp"><b>saeedmasoudie/pywarp</b></a><br><sub>PyWarp is an unofficial, open-source desktop interface for the Cloudflare WARP client (warp-cli), combining all standar…</sub></td>
 <td align="right"><b>435</b></td>
 <td align="right">35</td>
 <td>QML</td>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/erfjab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erfjab/Backuper"><b>erfjab/Backuper</b></a><br><sub>Backuper is an automated backup script with full customization options.</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">80</td>
+<td align="right">79</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">53</td>
 <td>HTML</td>
 </tr>
@@ -662,30 +662,30 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">116</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/opiran-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opiran-club/VPS-Optimizer"><b>opiran-club/VPS-Optimizer</b></a><br><sub>Linux Optimizer One-click bash script , swap maker and bbr tcp congestion control , xanmod kernel and bbrv3</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">94</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Server"><b>IRNova/Nova-Server</b></a><br><sub>Self-hosted, censorship-resistant proxy server with an all-in-one admin panel for Xray-core, sing-box, Hysteria2, and A…</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">91</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Mds92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mds92/MD.BootstrapPersianDateTimePicker"><b>Mds92/MD.BootstrapPersianDateTimePicker</b></a><br><sub>Bootstrap Persian/Gregorian Date Time Picker</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">103</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/opiran-club.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opiran-club/VPS-Optimizer"><b>opiran-club/VPS-Optimizer</b></a><br><sub>Linux Optimizer One-click bash script , swap maker and bbr tcp congestion control , xanmod kernel and bbrv3</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">94</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -696,23 +696,23 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/ehsan-mohammadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsan-mohammadi/Aim-IK"><b>ehsan-mohammadi/Aim-IK</b></a><br><sub>A Unity package, to procedurally orientate the character&#39;s head (and spine) in a direction without using any animation…</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">30</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner-py"><b>vfarid/cf-ip-scanner-py</b></a><br><sub>Cloudflare&#39;s IP Scanner in Python</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">72</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><img src="https://github.com/ehsan-mohammadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsan-mohammadi/Aim-IK"><b>ehsan-mohammadi/Aim-IK</b></a><br><sub>A Unity package, to procedurally orientate the character&#39;s head (and spine) in a direction without using any animation…</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">30</td>
+<td>C#</td>
+</tr>
+<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/DevWinUI"><b>ghost1372/DevWinUI</b></a><br><sub>DevWinUI is a collection of useful classes, controls, styles, and codes for WinUI 3. Create a WinUI app in less than a…</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">38</td>
+<td align="right"><b>357</b></td>
+<td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |
 | Jupyter Notebook | 2 | █▏ | 1.1k | #42 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
 | Dart | 2 | █▏ | 979 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
-| PowerShell | 2 | █▏ | 960 | #47 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
+| PowerShell | 2 | █▏ | 961 | #46 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
 | Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
 | Rust | 1 | ▌ | 486 | #59 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |

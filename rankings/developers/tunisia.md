@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri</sub></td>
-<td align="right"><b>2,295</b></td>
+<td align="right"><b>2,293</b></td>
 <td align="right">97</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loukious"><b>Loukious</b></a><br><sub>&#64;Loukious</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">115</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -761,15 +761,15 @@
 | 127 | [ammar mariam](https://github.com/Mariamamar) <sub>&#64;Mariamamar</sub> | **113** | 3 | <sub>tunis</sub> |
 | 128 | [Aliester](https://github.com/AliesterEroan) <sub>&#64;AliesterEroan</sub> | **112** | 21 | <sub>Tunisia</sub> |
 | 129 | [Exil](https://github.com/exil0867) <sub>&#64;exil0867</sub> | **111** | 44 | <sub>Monastir, Tunisia</sub> |
-| 130 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
-| 131 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **110** | 50 | <sub>Tunisia</sub> |
-| 132 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **110** | 16 | <sub>Tunis</sub> |
-| 133 | [Miled](https://github.com/miled) <sub>&#64;miled</sub> | **110** | 9 | <sub>Tunisia, Tunis.</sub> |
-| 134 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **109** | 120 | <sub>Tunisia</sub> |
-| 135 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **108** | 42 | <sub>Tunisia</sub> |
+| 130 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **110** | 120 | <sub>Tunisia</sub> |
+| 131 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
+| 132 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **110** | 50 | <sub>Tunisia</sub> |
+| 133 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **110** | 16 | <sub>Tunis</sub> |
+| 134 | [Miled](https://github.com/miled) <sub>&#64;miled</sub> | **110** | 9 | <sub>Tunisia, Tunis.</sub> |
+| 135 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **109** | 42 | <sub>Tunisia</sub> |
 | 136 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **108** | 25 | <sub>Tunisia</sub> |
-| 137 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **108** | 13 | <sub>Tunisia</sub> |
-| 138 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
+| 137 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
+| 138 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **107** | 13 | <sub>Tunisia</sub> |
 | 139 | [Chedli Ben Yaghlane](https://github.com/medchedli) <sub>&#64;medchedli</sub> | **107** | 4 | <sub>Tunisia</sub> |
 | 140 | [lamisChebbi](https://github.com/lamisChebbi) <sub>&#64;lamisChebbi</sub> | **106** | 11 | <sub>Tunisia</sub> |
 | 141 | [Adem Baccara](https://github.com/Adembc) <sub>&#64;Adembc</sub> | **105** | 56 | <sub>Tunisia</sub> |
@@ -1244,8 +1244,8 @@
 | 594 | [Atef Mechken](https://github.com/atefMck) <sub>&#64;atefMck</sub> | **26** | 37 | <sub>Tunisia</sub> |
 | 595 | [Ahmed Mahfoudh](https://github.com/stratospherique) <sub>&#64;stratospherique</sub> | **26** | 36 | <sub>Monastir, Tunisia</sub> |
 | 596 | [Mohamed Trigui](https://github.com/MotriTN) <sub>&#64;MotriTN</sub> | **26** | 34 | <sub>Sfax, Tunisia</sub> |
-| 597 | [Hajer Betabessi](https://github.com/hbetabessi) <sub>&#64;hbetabessi</sub> | **26** | 32 | <sub>Tunis, Tunisia</sub> |
-| 598 | [Mohamed Ali](https://github.com/MohamedAli1937) <sub>&#64;MohamedAli1937</sub> | **26** | 31 | <sub>Tunisia</sub> |
+| 597 | [Mohamed Ali](https://github.com/MohamedAli1937) <sub>&#64;MohamedAli1937</sub> | **26** | 33 | <sub>Tunisia</sub> |
+| 598 | [Hajer Betabessi](https://github.com/hbetabessi) <sub>&#64;hbetabessi</sub> | **26** | 32 | <sub>Tunis, Tunisia</sub> |
 | 599 | [Hamdi Boumaiza](https://github.com/HamdiBoumaiza) <sub>&#64;HamdiBoumaiza</sub> | **26** | 29 | <sub>Tunisia</sub> |
 | 600 | [Gaith O’Nahdi](https://github.com/devtunis) <sub>&#64;devtunis</sub> | **26** | 28 | <sub>Tunisia</sub> |
 | 601 | [kalboussi Karim](https://github.com/kalboussiKarim) <sub>&#64;kalboussiKarim</sub> | **26** | 26 | <sub>Sousse, Tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,325 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,323 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

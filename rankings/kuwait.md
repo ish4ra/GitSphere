@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KW.json">JSON</a>
 
 </div>
 
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-Crypter"><b>NYAN-x-CAT/Lime-Crypter</b></a><br><sub>Simple obfuscation tool</sub></td>
 <td align="right"><b>557</b></td>
-<td align="right">196</td>
+<td align="right">197</td>
 <td>C#</td>
 </tr>
 <tr>

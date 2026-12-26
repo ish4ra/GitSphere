@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 970</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;70k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;70k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
 
 </div>
 
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/pythonlover02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonlover02/volt-gui"><b>pythonlover02/volt-gui</b></a><br><sub>My AMD Adrenaline / NVIDIA Settings Linux Alternative</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/URUWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/URUWorks/TeroSubtitler"><b>URUWorks/TeroSubtitler</b></a><br><sub>Tero Subtitler is an open source, cross-platform, and free subtitle editing software.</sub></td>
 <td align="right"><b>476</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Pascal</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/next-transition-router"><b>ismamz/next-transition-router</b></a><br><sub>Easily add animated transitions between pages using Next.js App Router and your favorite animation library.</sub></td>
 <td align="right"><b>372</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>

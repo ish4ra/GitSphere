@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;125k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;125k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
 
 </div>
 
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/redrabbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redrabbit/git.limo"><b>redrabbit/git.limo</b></a><br><sub>A Git source code management tool powered by Elixir with easy installation &amp; high extensibility.</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">45</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/HBiSoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HBiSoft/HBRecorder"><b>HBiSoft/HBRecorder</b></a><br><sub>Lightweight screen recording Android library</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">156</td>
 <td>Java</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/czue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/czue/django-wedding-website"><b>czue/django-wedding-website</b></a><br><sub>A django-powered wedding website and guest-management system</sub></td>
-<td align="right"><b>501</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">286</td>
 <td>HTML</td>
 </tr>
@@ -502,13 +502,13 @@
 <td align="right">69</td>
 <td><img src="https://github.com/andrewtimberlake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewtimberlake/elixir-mail"><b>andrewtimberlake/elixir-mail</b></a><br><sub>Build composable mail messages</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">77</td>
+<td align="right">79</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/EtherealSX2"><b>Trixarian/EtherealSX2</b></a><br><sub>Port of PCSX2 for mobile platforms</sub></td>
-<td align="right"><b>497</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/MWR-CyberSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MWR-CyberSec/PXEThief"><b>MWR-CyberSec/PXEThief</b></a><br><sub>PXEThief is a set of tooling that can extract passwords from the Operating System Deployment functionality in Microsoft…</sub></td>
 <td align="right"><b>441</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/leonjza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonjza/awesome-nmap-grep"><b>leonjza/awesome-nmap-grep</b></a><br><sub>Awesome Nmap Grep</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">57</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/sorcery"><b>alexmojaki/sorcery</b></a><br><sub>Dark magic delights in Python</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">23</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/leonjza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonjza/awesome-nmap-grep"><b>leonjza/awesome-nmap-grep</b></a><br><sub>Awesome Nmap Grep</sub></td>
+<td align="right"><b>429</b></td>
+<td align="right">57</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -662,14 +662,14 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/Asjas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asjas/prisma-redis-middleware"><b>Asjas/prisma-redis-middleware</b></a> <sub>archived</sub><br><sub>Prisma Middleware for caching queries in Redis</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/David-vz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/David-vz/MonsterHunterPortable3rdHDRemake"><b>David-vz/MonsterHunterPortable3rdHDRemake</b></a><br><sub>Repo for a texture upscaling project for PSP&#39;s Monster Hunter Portable 3rd HD</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">286</td>
 <td>Python</td>
 </tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/kellerza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kellerza/sunsynk"><b>kellerza/sunsynk</b></a><br><sub>Deye/Sunsynk Inverter Python library and Home Assistant OS Addon</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">166</td>
+<td align="right"><b>347</b></td>
+<td align="right">167</td>
 <td>Python</td>
 </tr>
 <tr>

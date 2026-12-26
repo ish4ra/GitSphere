@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntfargo"><img src="https://avatars.githubusercontent.com/u/32229490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntfargo"><b>Nathan Fargo</b></a><br><sub>&#64;ntfargo</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>472</b></td>
 <td align="right">9</td>
 <td><sub>Silent Hill</sub></td>
 </tr>

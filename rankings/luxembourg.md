@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;105k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LU.json">JSON</a>
 
 </div>
 
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/mercator"><b>sourcentis/mercator</b></a><br><sub>Mapping the information system / Cartographie du système d&#39;information</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">83</td>
 <td>PHP</td>
 </tr>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/andreafabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafabrizi/prism"><b>andreafabrizi/prism</b></a><br><sub>PRISM is an user space stealth reverse shell backdoor, written in pure C.</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">165</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/CIRCL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CIRCL/Circlean"><b>CIRCL/Circlean</b></a><br><sub>USB key cleaner</sub></td>
-<td align="right"><b>487</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">72</td>
 <td>Python</td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/PS-Multi-Tools"><b>SvenGDK/PS-Multi-Tools</b></a><br><sub>Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP &amp; PS Vita, containing downloads for homebrew,…</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">29</td>
 <td>C#</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/dns"><b>qdm12/dns</b></a><br><sub>Docker DNS server on steroids to access DNS-over-TLS from Cloudflare, Google, Quad9, Quadrant or CleanBrowsing</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/pandora-analysis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pandora-analysis/pandora"><b>pandora-analysis/pandora</b></a><br><sub>Pandora is an analysis framework to discover if a file is suspicious and conveniently show the results</sub></td>
 <td align="right"><b>291</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/hgourvest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hgourvest/node-firebird"><b>hgourvest/node-firebird</b></a><br><sub>Pure javascript and asynchronous Firebird client for Node.js.</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">145</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/jdel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdel/sspks"><b>jdel/sspks</b></a><br><sub>A very simple Synology Package Server, reverse engineered from the official Synology package repository and SynoCommuni…</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">66</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/eLvErDe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eLvErDe/hwraid"><b>eLvErDe/hwraid</b></a><br><sub>HWRaid: Free code from http://hwraid.le-vert.net</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">108</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/hgourvest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hgourvest/node-firebird"><b>hgourvest/node-firebird</b></a><br><sub>Pure javascript and asynchronous Firebird client for Node.js.</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">145</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 87 of 144 in round 1.
+- **Location discovery:** term 90 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -1850,14 +1850,14 @@
 | 990 | [Vojtech Pavlovsky](https://github.com/vaetas) <sub>&#64;vaetas</sub> | **48** | 37 | 1 | 0 | 0 |
 | 991 | [Michal Moudrý](https://github.com/MichalMoudry) <sub>&#64;MichalMoudry</sub> | **48** | 37 | 9 | 0 | 0 |
 | 992 | [David Becvarik](https://github.com/rwngwn) <sub>&#64;rwngwn</sub> | **47** | 43 | 1 | 0 | 0 |
-| 993 | [Ondřej Sojka](https://github.com/ondrejsojka) <sub>&#64;ondrejsojka</sub> | **47** | 19 | 12 | 0 | 4 |
-| 994 | [Jakub Kadlubiec](https://github.com/jakubka) <sub>&#64;jakubka</sub> | **47** | 19 | 19 | 9 | 0 |
-| 995 | [Daniel Benisti](https://github.com/virusxd521) <sub>&#64;virusxd521</sub> | **47** | 15 | 6 | 0 | 11 |
-| 996 | [Petr Filip](https://github.com/petrfilip) <sub>&#64;petrfilip</sub> | **47** | 9 | 9 | 0 | 19 |
-| 997 | [Philip Procházka](https://github.com/philipprochazka) <sub>&#64;philipprochazka</sub> | **47** | 0 | 0 | 0 | 0 |
-| 998 | [Pavel Balusek](https://github.com/Pawlost) <sub>&#64;Pawlost</sub> | **46** | 40 | 0 | 0 | 5 |
-| 999 | [Johnny Cajthaml](https://github.com/jancajthaml) <sub>&#64;jancajthaml</sub> | **46** | 1 | 3 | 0 | 0 |
-| 1000 | [James Fuller](https://github.com/xquery) <sub>&#64;xquery</sub> | **45** | 16 | 15 | 11 | 2 |
+| 993 | [Michal Čaplygin](https://github.com/myfonj) <sub>&#64;myfonj</sub> | **47** | 34 | 2 | 0 | 5 |
+| 994 | [Ondřej Sojka](https://github.com/ondrejsojka) <sub>&#64;ondrejsojka</sub> | **47** | 19 | 12 | 0 | 4 |
+| 995 | [Jakub Kadlubiec](https://github.com/jakubka) <sub>&#64;jakubka</sub> | **47** | 19 | 19 | 9 | 0 |
+| 996 | [Daniel Benisti](https://github.com/virusxd521) <sub>&#64;virusxd521</sub> | **47** | 15 | 6 | 0 | 11 |
+| 997 | [Petr Filip](https://github.com/petrfilip) <sub>&#64;petrfilip</sub> | **47** | 9 | 9 | 0 | 19 |
+| 998 | [Philip Procházka](https://github.com/philipprochazka) <sub>&#64;philipprochazka</sub> | **47** | 0 | 0 | 0 | 0 |
+| 999 | [Pavel Balusek](https://github.com/Pawlost) <sub>&#64;Pawlost</sub> | **46** | 40 | 0 | 0 | 5 |
+| 1000 | [Johnny Cajthaml](https://github.com/jancajthaml) <sub>&#64;jancajthaml</sub> | **46** | 1 | 3 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,371 of 2,470 discovered developers (1,099 awaiting measurement).
+- **Measured:** 1,371 of 2,467 discovered developers (1,096 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.

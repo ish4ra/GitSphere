@@ -178,16 +178,16 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">57</td>
+<td><a href="https://github.com/KudakwasheM"><img src="https://avatars.githubusercontent.com/u/36713559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KudakwasheM"><b>Kudakwashe Masaya</b></a><br><sub>&#64;KudakwasheM</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">20</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/KudakwasheM"><img src="https://avatars.githubusercontent.com/u/36713559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KudakwasheM"><b>Kudakwashe Masaya</b></a><br><sub>&#64;KudakwasheM</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">57</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
@@ -1407,8 +1407,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [Brighton Mzacana](https://github.com/br3eze-code) <sub>&#64;br3eze-code</sub> | **4** | 25 | <sub>Zimbabwe, BYO</sub> |
-| 752 | [Kudakwashe Chiyaka](https://github.com/chiyakaKuda) <sub>&#64;chiyakaKuda</sub> | **4** | 24 | <sub>Harare</sub> |
-| 753 | [ntokozo](https://github.com/meshiaret) <sub>&#64;meshiaret</sub> | **4** | 24 | <sub>Bulawayo</sub> |
+| 752 | [ntokozo](https://github.com/meshiaret) <sub>&#64;meshiaret</sub> | **4** | 25 | <sub>Bulawayo</sub> |
+| 753 | [Kudakwashe Chiyaka](https://github.com/chiyakaKuda) <sub>&#64;chiyakaKuda</sub> | **4** | 24 | <sub>Harare</sub> |
 | 754 | [Stephen Tobigah Maldima](https://github.com/maldima11) <sub>&#64;maldima11</sub> | **4** | 23 | <sub>Bulawayo, Zimbabwe</sub> |
 | 755 | [Tendai D. Zhou](https://github.com/SteamrollerZ4) <sub>&#64;SteamrollerZ4</sub> | **4** | 23 | <sub>Zimbabwe</sub> |
 | 756 | [Emmanuel Motsi](https://github.com/emmanuelmotsi) <sub>&#64;emmanuelmotsi</sub> | **4** | 22 | <sub>Zimbabwe, Harare</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,202 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,200 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 53 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

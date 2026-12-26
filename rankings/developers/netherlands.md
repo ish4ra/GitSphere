@@ -849,7 +849,7 @@
 | 215 | [Malt Whiskey](https://github.com/MaltWhiskey) <sub>&#64;MaltWhiskey</sub> | **490** | 57 | <sub>The Netherlands</sub> |
 | 216 | [Jurre](https://github.com/jurre) <sub>&#64;jurre</sub> | **486** | 83 | <sub>Groningen, the Netherlands</sub> |
 | 217 | [Jochum van der Ploeg](https://github.com/wolfenrain) <sub>&#64;wolfenrain</sub> | **485** | 48 | <sub>Netherlands</sub> |
-| 218 | [Melissa](https://github.com/codecat) <sub>&#64;codecat</sub> | **483** | 162 | <sub>Heerhugowaard, The Netherlands</sub> |
+| 218 | [Melissa](https://github.com/codecat) <sub>&#64;codecat</sub> | **484** | 162 | <sub>Heerhugowaard, The Netherlands</sub> |
 | 219 | [Angga Dwi Arifandi](https://github.com/blackmenthor) <sub>&#64;blackmenthor</sub> | **482** | 133 | <sub>Utrecht, Netherlands</sub> |
 | 220 | [0xabad1dea (Melissa Elliott)](https://github.com/0xabad1dea) <sub>&#64;0xabad1dea</sub> | **482** | 18 | <sub>Netherlands</sub> |
 | 221 | [Diego Rojas](https://github.com/thediegorojas) <sub>&#64;thediegorojas</sub> | **482** | 10 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

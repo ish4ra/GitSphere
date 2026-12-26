@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ProcessInjectionTechniques"><b>Offensive-Panda/ProcessInjectionTechniques</b></a><br><sub>This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals wh…</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">86</td>
 <td>C++</td>
 </tr>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/RWX_MEMEORY_HUNT_AND_INJECTION_DV"><b>Offensive-Panda/RWX&#95;MEMEORY&#95;HUNT&#95;AND&#95;INJECTION&#95;DV</b></a><br><sub>Abusing Windows fork API and OneDrive.exe process to inject the malicious shellcode without allocating new RWX memory r…</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">48</td>
+<td align="right"><b>295</b></td>
+<td align="right">49</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/myofficework000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide"><b>myofficework000/Jetpack-Compose-All-in-one-Guide</b></a><br><sub>Learn step by step UI development using Jetpack compose &#91;beginners to advance&#93;</sub></td>
-<td align="right"><b>290</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">33</td>
 <td>Kotlin</td>
 </tr>
@@ -742,7 +742,7 @@
 | R | 5 | █▋ | 398 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
 | Java | 5 | █▋ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
 | C# | 4 | █▍ | 184 | #59 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
-| Kotlin | 3 | █ | 604 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
+| Kotlin | 3 | █ | 605 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
 | PHP | 3 | █ | 146 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 310 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |

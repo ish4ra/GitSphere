@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/anisul-Islam"><img src="https://avatars.githubusercontent.com/u/28184926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anisul-Islam"><b>Anisul Islam</b></a><br><sub>&#64;anisul-Islam</sub></td>
-<td align="right"><b>6,789</b></td>
+<td align="right"><b>6,788</b></td>
 <td align="right">168</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
@@ -990,10 +990,10 @@
 | 348 | [Juha Tauriainen](https://github.com/JuhQ) <sub>&#64;JuhQ</sub> | **112** | 280 | <sub>Helsinki, Finland</sub> |
 | 349 | [Enrique Santos](https://github.com/blueminder) <sub>&#64;blueminder</sub> | **112** | 40 | <sub>Helsinki, Finland</sub> |
 | 350 | [Anna-Maria Meriniemi](https://github.com/TheAMM) <sub>&#64;TheAMM</sub> | **112** | 20 | <sub>Finland</sub> |
-| 351 | [Javier Hernandez](https://github.com/wickathou) <sub>&#64;wickathou</sub> | **111** | 158 | <sub>Helsinki</sub> |
-| 352 | [Heikki Hannikainen](https://github.com/hessu) <sub>&#64;hessu</sub> | **111** | 99 | <sub>Helsinki, Finland</sub> |
-| 353 | [Henrique Lacreta Alves](https://github.com/henriquelalves) <sub>&#64;henriquelalves</sub> | **111** | 73 | <sub>Helsinki, Finland</sub> |
-| 354 | [Kadidja Pukki](https://github.com/KadiPukki) <sub>&#64;KadiPukki</sub> | **111** | 21 | <sub>Helsinki, Finland</sub> |
+| 351 | [Heikki Hannikainen](https://github.com/hessu) <sub>&#64;hessu</sub> | **111** | 99 | <sub>Helsinki, Finland</sub> |
+| 352 | [Henrique Lacreta Alves](https://github.com/henriquelalves) <sub>&#64;henriquelalves</sub> | **111** | 73 | <sub>Helsinki, Finland</sub> |
+| 353 | [Kadidja Pukki](https://github.com/KadiPukki) <sub>&#64;KadiPukki</sub> | **111** | 21 | <sub>Helsinki, Finland</sub> |
+| 354 | [Javier Hernandez](https://github.com/wickathou) <sub>&#64;wickathou</sub> | **110** | 158 | <sub>Helsinki</sub> |
 | 355 | [Jarmo Puttonen](https://github.com/putsi) <sub>&#64;putsi</sub> | **110** | 28 | <sub>Finland</sub> |
 | 356 | [Lewis](https://github.com/oystercafe) <sub>&#64;oystercafe</sub> | **110** | 19 | <sub>Helsinki</sub> |
 | 357 | [Eero af Heurlin](https://github.com/rambo) <sub>&#64;rambo</sub> | **109** | 118 | <sub>Finland</sub> |
@@ -1006,7 +1006,7 @@
 | 364 | [Ville Lautanala](https://github.com/lautis) <sub>&#64;lautis</sub> | **107** | 138 | <sub>Helsinki, Finland</sub> |
 | 365 | [Matti Virkkunen](https://github.com/mvirkkunen) <sub>&#64;mvirkkunen</sub> | **107** | 88 | <sub>Finland</sub> |
 | 366 | [Antti Haapala](https://github.com/ztane) <sub>&#64;ztane</sub> | **107** | 77 | <sub>Oulu, Finland</sub> |
-| 367 | [Dmitry Yutkin](https://github.com/yutkin) <sub>&#64;yutkin</sub> | **107** | 39 | <sub>Helsini, Finland</sub> |
+| 367 | [Dmitry Yutkin](https://github.com/yutkin) <sub>&#64;yutkin</sub> | **107** | 40 | <sub>Helsini, Finland</sub> |
 | 368 | [Johan Hedberg](https://github.com/jhedberg) <sub>&#64;jhedberg</sub> | **107** | 23 | <sub>Helsinki</sub> |
 | 369 | [Sami Vänttinen](https://github.com/varjolintu) <sub>&#64;varjolintu</sub> | **107** | 16 | <sub>Oulu, Finland</sub> |
 | 370 | [Juuso Haavisto](https://github.com/jhvst) <sub>&#64;jhvst</sub> | **106** | 81 | <sub>Oulu, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

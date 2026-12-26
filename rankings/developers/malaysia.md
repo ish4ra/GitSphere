@@ -812,17 +812,17 @@
 | 178 | [Irshu](https://github.com/irshu355) <sub>&#64;irshu355</sub> | **111** | 43 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 179 | [Boonsuen Oh](https://github.com/boonsuen) <sub>&#64;boonsuen</sub> | **111** | 32 | <sub>Malaysia</sub> |
 | 180 | [aamiradeeb](https://github.com/aamiradeeb) <sub>&#64;aamiradeeb</sub> | **111** | 11 | <sub>Malaysia</sub> |
-| 181 | [Izhar Firdaus](https://github.com/kagesenshi) <sub>&#64;kagesenshi</sub> | **110** | 120 | <sub>Malaysia</sub> |
-| 182 | [Ameer Shah](https://github.com/ameershah48) <sub>&#64;ameershah48</sub> | **110** | 43 | <sub>Shah Alam</sub> |
-| 183 | [#1 green lover](https://github.com/aphmalaysia) <sub>&#64;aphmalaysia</sub> | **110** | 1 | <sub>not rlly in the hetalia fandom,…</sub> |
+| 181 | [#1 green lover](https://github.com/aphmalaysia) <sub>&#64;aphmalaysia</sub> | **111** | 1 | <sub>not rlly in the hetalia fandom,…</sub> |
+| 182 | [Izhar Firdaus](https://github.com/kagesenshi) <sub>&#64;kagesenshi</sub> | **110** | 120 | <sub>Malaysia</sub> |
+| 183 | [Ameer Shah](https://github.com/ameershah48) <sub>&#64;ameershah48</sub> | **110** | 43 | <sub>Shah Alam</sub> |
 | 184 | [MD ALIM UL KARIM](https://github.com/aukgit) <sub>&#64;aukgit</sub> | **109** | 157 | <sub>Malaysia</sub> |
 | 185 | [Asif Muntasir Shuaib](https://github.com/asifmuntasir) <sub>&#64;asifmuntasir</sub> | **109** | 75 | <sub>Pulau Penang, Malaysia</sub> |
 | 186 | [Eric Teubert](https://github.com/eteubert) <sub>&#64;eteubert</sub> | **109** | 60 | <sub>Malaysia</sub> |
 | 187 | [Johnson](https://github.com/superoo7) <sub>&#64;superoo7</sub> | **108** | 212 | <sub>Malaysia</sub> |
-| 188 | [Fahmi Fisal](https://github.com/Justryuz) <sub>&#64;Justryuz</sub> | **107** | 124 | <sub>Malaysia, Selangor</sub> |
-| 189 | [Nash Muhandes](https://github.com/nashmuhandes) <sub>&#64;nashmuhandes</sub> | **107** | 74 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 190 | [Colin Charles](https://github.com/byte) <sub>&#64;byte</sub> | **107** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 191 | [John yk](https://github.com/aldano-ark) <sub>&#64;aldano-ark</sub> | **107** | 39 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 188 | [John yk](https://github.com/aldano-ark) <sub>&#64;aldano-ark</sub> | **108** | 39 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 189 | [Fahmi Fisal](https://github.com/Justryuz) <sub>&#64;Justryuz</sub> | **107** | 124 | <sub>Malaysia, Selangor</sub> |
+| 190 | [Nash Muhandes](https://github.com/nashmuhandes) <sub>&#64;nashmuhandes</sub> | **107** | 74 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 191 | [Colin Charles](https://github.com/byte) <sub>&#64;byte</sub> | **107** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 192 | [Amir Muazzam](https://github.com/larryTheCoder) <sub>&#64;larryTheCoder</sub> | **106** | 37 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 193 | [Aisha K.](https://github.com/ahassanjiqx) <sub>&#64;ahassanjiqx</sub> | **105** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 194 | [Ong Zhi Zheng](https://github.com/ongzzzzzz) <sub>&#64;ongzzzzzz</sub> | **104** | 81 | <sub>Penang, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,322 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,329 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

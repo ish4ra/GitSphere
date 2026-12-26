@@ -949,8 +949,8 @@
 | 113 | [Benit Batomene](https://github.com/Pilgrim2112) <sub>&#64;Pilgrim2112</sub> | **76** | 64 | 3 | 0 | 0 |
 | 114 | [Kazadi Athanase Muamba](https://github.com/atherbeauta) <sub>&#64;atherbeauta</sub> | **75** | 68 | 0 | 0 | 0 |
 | 115 | [Aziz Coder 3.0](https://github.com/azizcoder3) <sub>&#64;azizcoder3</sub> | **75** | 65 | 0 | 0 | 0 |
-| 116 | [glody lubaba mbutwile](https://github.com/glody007) <sub>&#64;glody007</sub> | **73** | 64 | 1 | 0 | 0 |
-| 117 | [Welcom Olsen](https://github.com/Welcomolsen) <sub>&#64;Welcomolsen</sub> | **73** | 37 | 36 | 0 | 0 |
+| 116 | [Welcom Olsen](https://github.com/Welcomolsen) <sub>&#64;Welcomolsen</sub> | **75** | 38 | 37 | 0 | 0 |
+| 117 | [glody lubaba mbutwile](https://github.com/glody007) <sub>&#64;glody007</sub> | **73** | 64 | 1 | 0 | 0 |
 | 118 | [Boum Mpoyo](https://github.com/boum-mpoyo) <sub>&#64;boum-mpoyo</sub> | **68** | 64 | 0 | 0 | 0 |
 | 119 | [BAKALUBA EDWARD](https://github.com/EDIBAKS) <sub>&#64;EDIBAKS</sub> | **66** | 63 | 0 | 0 | 0 |
 | 120 | [PACOME ISSA](https://github.com/pacomeissa) <sub>&#64;pacomeissa</sub> | **65** | 54 | 5 | 1 | 0 |
@@ -1063,8 +1063,8 @@
 | 227 | [Steven CIBAMBO](https://github.com/Stevencibambo) <sub>&#64;Stevencibambo</sub> | **20** | 17 | 0 | 0 | 0 |
 | 228 | [Azaelbiv](https://github.com/Azaelbiv) <sub>&#64;Azaelbiv</sub> | **20** | 17 | 0 | 0 | 0 |
 | 229 | [René-Vann Kariston Kevine KANDZA](https://github.com/Kevine-ops) <sub>&#64;Kevine-ops</sub> | **20** | 16 | 0 | 0 | 0 |
-| 230 | [Jovy Monka](https://github.com/jovyzabel) <sub>&#64;jovyzabel</sub> | **20** | 15 | 5 | 0 | 0 |
-| 231 | [Gradi Kenga (Codexx Nova)](https://github.com/saphirbleu) <sub>&#64;saphirbleu</sub> | **20** | 15 | 0 | 0 | 0 |
+| 230 | [Gradi Kenga (Codexx Nova)](https://github.com/saphirbleu) <sub>&#64;saphirbleu</sub> | **20** | 15 | 0 | 0 | 0 |
+| 231 | [Jovy Monka](https://github.com/jovyzabel) <sub>&#64;jovyzabel</sub> | **20** | 15 | 5 | 0 | 0 |
 | 232 | [yanno15](https://github.com/yanno15) <sub>&#64;yanno15</sub> | **19** | 18 | 0 | 0 | 0 |
 | 233 | [Boum Mpoyo](https://github.com/umbembemushikabengabosiboummpoyo) <sub>&#64;umbembemushikabengabosiboummpoyo</sub> | **19** | 17 | 0 | 0 | 0 |
 | 234 | [Nyv](https://github.com/supernyv) <sub>&#64;supernyv</sub> | **19** | 16 | 1 | 0 | 0 |

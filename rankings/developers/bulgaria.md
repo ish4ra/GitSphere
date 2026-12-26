@@ -1148,7 +1148,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Byurhan Nurula](https://github.com/byurhannurula) <sub>&#64;byurhannurula</sub> | **46** | 47 | <sub>Ruse, Bulgaria</sub> |
+| 501 | [Byurhan Nurula](https://github.com/byurhannurula) <sub>&#64;byurhannurula</sub> | **46** | 48 | <sub>Ruse, Bulgaria</sub> |
 | 502 | [Stanislav Stoyanov](https://github.com/stanislavstoyanov99) <sub>&#64;stanislavstoyanov99</sub> | **46** | 41 | <sub>Radomir, Bulgaria</sub> |
 | 503 | [Ivan Arabadzhiyski](https://github.com/18ivan18) <sub>&#64;18ivan18</sub> | **46** | 31 | <sub>Sofia, Bulgaria</sub> |
 | 504 | [Vladimir Vassilev](https://github.com/vlood) <sub>&#64;vlood</sub> | **46** | 28 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

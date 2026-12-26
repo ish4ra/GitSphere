@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/MCP-Packet-Tracer"><b>Mats2208/MCP-Packet-Tracer</b></a><br><sub>AI-powered Cisco Packet Tracer automation over MCP. Describe a network in natural language and it generates, validates…</sub></td>
-<td align="right"><b>492</b></td>
+<td align="right"><b>497</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>

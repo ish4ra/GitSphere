@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,827</b></td>
+<td align="right"><b>23,834</b></td>
 <td align="right">225</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/matheusbattisti"><img src="https://avatars.githubusercontent.com/u/11837941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matheusbattisti"><b>Matheus Battisti - Hora de Codar</b></a><br><sub>&#64;matheusbattisti</sub></td>
-<td align="right"><b>15,437</b></td>
+<td align="right"><b>15,438</b></td>
 <td align="right">199</td>
 <td><sub>Floripa, Brasil</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/alineai18"><img src="https://avatars.githubusercontent.com/u/93167956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alineai18"><b>Aline Angela Ibers</b></a><br><sub>&#64;alineai18</sub></td>
-<td align="right"><b>8,255</b></td>
+<td align="right"><b>8,254</b></td>
 <td align="right">4</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -898,9 +898,9 @@
 | 256 | [L. Pereira](https://github.com/lpereira) <sub>&#64;lpereira</sub> | **1,030** | 97 | <sub>Brazil</sub> |
 | 257 | [Daiane Santos](https://github.com/wh0isdxk) <sub>&#64;wh0isdxk</sub> | **1,027** | 82 | <sub>Brazil</sub> |
 | 258 | [Jhonatan de Souza](https://github.com/Jhonatan-de-Souza) <sub>&#64;Jhonatan-de-Souza</sub> | **1,022** | 23 | <sub>SC, Brasil</sub> |
-| 259 | [William Oliveira](https://github.com/gnuwilliam) <sub>&#64;gnuwilliam</sub> | **1,017** | 114 | <sub>Brazil</sub> |
-| 260 | [João Carlos Lima e Silva](https://github.com/joaocarloslima) <sub>&#64;joaocarloslima</sub> | **1,016** | 246 | <sub>Brazil, São Paulo</sub> |
-| 261 | [Jackson Pires](https://github.com/jacksonpires) <sub>&#64;jacksonpires</sub> | **1,016** | 128 | <sub>Recife / PE</sub> |
+| 259 | [Jackson Pires](https://github.com/jacksonpires) <sub>&#64;jacksonpires</sub> | **1,017** | 128 | <sub>Recife / PE</sub> |
+| 260 | [William Oliveira](https://github.com/gnuwilliam) <sub>&#64;gnuwilliam</sub> | **1,017** | 114 | <sub>Brazil</sub> |
+| 261 | [João Carlos Lima e Silva](https://github.com/joaocarloslima) <sub>&#64;joaocarloslima</sub> | **1,016** | 246 | <sub>Brazil, São Paulo</sub> |
 | 262 | [Alexandre Saints](https://github.com/alexandresaints) <sub>&#64;alexandresaints</sub> | **1,013** | 52 | <sub>Rio de Janeiro</sub> |
 | 263 | [Vinícius Gonçalves](https://github.com/vncscds) <sub>&#64;vncscds</sub> | **1,004** | 43 | <sub>Brazil</sub> |
 | 264 | [Cida Castello](https://github.com/cidacastello) <sub>&#64;cidacastello</sub> | **1,002** | 3 | <sub>São Paulo</sub> |
@@ -1022,8 +1022,8 @@
 | 380 | [GoogleINURL](https://github.com/googleinurl) <sub>&#64;googleinurl</sub> | **766** | 21 | <sub>Brasil</sub> |
 | 381 | [Zurubabel](https://github.com/Zurubabel) <sub>&#64;Zurubabel</sub> | **765** | 37 | <sub>Brazil</sub> |
 | 382 | [Izaac Baptista](https://github.com/IzaacBaptista) <sub>&#64;IzaacBaptista</sub> | **763** | 92 | <sub>Jaragua do Sul - Santa Catarina</sub> |
-| 383 | [Christopher Ribeiro](https://github.com/ChristoPy) <sub>&#64;ChristoPy</sub> | **761** | 85 | <sub>Brazil</sub> |
-| 384 | [Camilo Cunha de Azevedo](https://github.com/Camilotk) <sub>&#64;Camilotk</sub> | **760** | 249 | <sub>Bento Gonçalves, RS, Brasil</sub> |
+| 383 | [Camilo Cunha de Azevedo](https://github.com/Camilotk) <sub>&#64;Camilotk</sub> | **760** | 249 | <sub>Bento Gonçalves, RS, Brasil</sub> |
+| 384 | [Christopher Ribeiro](https://github.com/ChristoPy) <sub>&#64;ChristoPy</sub> | **760** | 85 | <sub>Brazil</sub> |
 | 385 | [Wesley Victor](https://github.com/WV-Wesley-Victor) <sub>&#64;WV-Wesley-Victor</sub> | **758** | 36 | <sub>Itaquaquecetuba / SP - Brasil</sub> |
 | 386 | [Tomás Araújo](https://github.com/psatomas) <sub>&#64;psatomas</sub> | **755** | 78 | <sub>Recife</sub> |
 | 387 | [Agatha](https://github.com/agathafr) <sub>&#64;agathafr</sub> | **754** | 74 | <sub>Brasil</sub> |

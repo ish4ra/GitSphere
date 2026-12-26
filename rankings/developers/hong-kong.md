@@ -836,7 +836,7 @@
 | 202 | [Tianju Xue](https://github.com/tianjuxue) <sub>&#64;tianjuxue</sub> | **192** | 13 | <sub>Hong Kong</sub> |
 | 203 | [Coff0xc](https://github.com/Coff0xc) <sub>&#64;Coff0xc</sub> | **191** | 12 | <sub>Hong kong</sub> |
 | 204 | [hongyang](https://github.com/HongyangDu) <sub>&#64;HongyangDu</sub> | **190** | 27 | <sub>Hong Kong</sub> |
-| 205 | [Zhe Liu](https://github.com/happinesslz) <sub>&#64;happinesslz</sub> | **189** | 18 | <sub>Hong Kong</sub> |
+| 205 | [Zhe Liu](https://github.com/happinesslz) <sub>&#64;happinesslz</sub> | **188** | 18 | <sub>Hong Kong</sub> |
 | 206 | [Sida DAI](https://github.com/sddai) <sub>&#64;sddai</sub> | **187** | 783 | <sub>Hong Kong</sub> |
 | 207 | [Harry Wu](https://github.com/HTGAzureX1212) <sub>&#64;HTGAzureX1212</sub> | **187** | 64 | <sub>Hong Kong</sub> |
 | 208 | [Mirza Waleed](https://github.com/waleedgeo) <sub>&#64;waleedgeo</sub> | **187** | 40 | <sub>Hong Kong SAR</sub> |
@@ -918,8 +918,8 @@
 | 276 | [Wang Zuo](https://github.com/wangzuo) <sub>&#64;wangzuo</sub> | **150** | 86 | <sub>Hong Kong</sub> |
 | 277 | [chenxin](https://github.com/chenxin-dlut) <sub>&#64;chenxin-dlut</sub> | **150** | 13 | <sub>Hong Kong</sub> |
 | 278 | [Guangyu (Gary) HU](https://github.com/Gy-Hu) <sub>&#64;Gy-Hu</sub> | **149** | 107 | <sub>Hong Kong</sub> |
-| 279 | [Ma, Xiaochen](https://github.com/SunnyHaze) <sub>&#64;SunnyHaze</sub> | **149** | 73 | <sub>Hong Kong SAR</sub> |
-| 280 | [Bill Chan](https://github.com/billpwchan) <sub>&#64;billpwchan</sub> | **148** | 77 | <sub>Hong Kong</sub> |
+| 279 | [Bill Chan](https://github.com/billpwchan) <sub>&#64;billpwchan</sub> | **149** | 77 | <sub>Hong Kong</sub> |
+| 280 | [Ma, Xiaochen](https://github.com/SunnyHaze) <sub>&#64;SunnyHaze</sub> | **149** | 73 | <sub>Hong Kong SAR</sub> |
 | 281 | [Wendy](https://github.com/wendy7756) <sub>&#64;wendy7756</sub> | **148** | 21 | <sub>Hong Kong</sub> |
 | 282 | [Liangting](https://github.com/Tingliangstu) <sub>&#64;Tingliangstu</sub> | **146** | 27 | <sub>Hong Kong</sub> |
 | 283 | [yeephycho](https://github.com/yeephycho) <sub>&#64;yeephycho</sub> | **146** | 12 | <sub>Hong Kong</sub> |
@@ -1042,9 +1042,9 @@
 | 400 | [Shaohua Li](https://github.com/shao-hua-li) <sub>&#64;shao-hua-li</sub> | **111** | 38 | <sub>Hong Kong</sub> |
 | 401 | [Ben Dai](https://github.com/statmlben) <sub>&#64;statmlben</sub> | **111** | 17 | <sub>Hong Kong SAR</sub> |
 | 402 | [Dr. Martin Choy](https://github.com/mtchoy) <sub>&#64;mtchoy</sub> | **111** | 11 | <sub>Hong Kong</sub> |
-| 403 | [Ma Chang](https://github.com/chang-github-00) <sub>&#64;chang-github-00</sub> | **110** | 52 | <sub>Hong Kong</sub> |
-| 404 | [Zac Wellmer](https://github.com/zacwellmer) <sub>&#64;zacwellmer</sub> | **110** | 8 | <sub>Hong Kong</sub> |
-| 405 | [Chao YIN (尹超)](https://github.com/PointCloudYC) <sub>&#64;PointCloudYC</sub> | **109** | 196 | <sub>Hong Kong</sub> |
+| 403 | [Chao YIN (尹超)](https://github.com/PointCloudYC) <sub>&#64;PointCloudYC</sub> | **110** | 196 | <sub>Hong Kong</sub> |
+| 404 | [Ma Chang](https://github.com/chang-github-00) <sub>&#64;chang-github-00</sub> | **110** | 52 | <sub>Hong Kong</sub> |
+| 405 | [Zac Wellmer](https://github.com/zacwellmer) <sub>&#64;zacwellmer</sub> | **110** | 8 | <sub>Hong Kong</sub> |
 | 406 | [Wong Hoi Sing Edison](https://github.com/hswong3i) <sub>&#64;hswong3i</sub> | **109** | 49 | <sub>Hong Kong</sub> |
 | 407 | [Alexey Zhokhov](https://github.com/donbeave) <sub>&#64;donbeave</sub> | **109** | 25 | <sub>Hong Kong</sub> |
 | 408 | [Wei Liu](https://github.com/VPeterV) <sub>&#64;VPeterV</sub> | **109** | 19 | <sub>Hongkong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,392 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,391 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

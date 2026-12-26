@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AF.json">JSON</a>
 
 </div>
 
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcng"><b>openlibrecommunity/olcng</b></a><br><sub>olcng - fast, simple VPN</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">21</td>
+<td align="right"><b>420</b></td>
+<td align="right">22</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Login-Page-3"><b>afgprogrammer/Flutter-Login-Page-3</b></a><br><sub>Flutter Beautiful Login Page Design and Animation - day 14</sub></td>
-<td align="right"><b>307</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">80</td>
 <td>Dart</td>
 </tr>
@@ -479,31 +479,31 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/sghr-sdqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sghr-sdqi/NIGHTRIDE"><b>sghr-sdqi/NIGHTRIDE</b></a></td>
+<td align="right"><b>40</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/React-Laravel-HRMS"><b>Nasratullah-Shafiq/React-Laravel-HRMS</b></a><br><sub>React js Laravel HRMS Project using API. this is the complete project of Human Reasource Management System. which store…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-e621-integration"><b>AntiCope/meteor-e621-integration</b></a><br><sub>Admire great artworks from the comfort of Meteor Client</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Avalon-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avalon-Group/Blizzard-Device-Identification-Explained"><b>Avalon-Group/Blizzard-Device-Identification-Explained</b></a><br><sub>The main purpose of this repository is to explain the internal Overwatch functions of the Blizzard-Device-Identificatio…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">4</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/sghr-sdqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sghr-sdqi/NIGHTRIDE"><b>sghr-sdqi/NIGHTRIDE</b></a></td>
-<td align="right"><b>38</b></td>
-<td align="right">1</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -740,11 +740,11 @@
 | Python | 6 | █▌ | 368 | #27 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 977 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
-| CSS | 3 | ▊ | 108 | #69 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
+| CSS | 3 | ▊ | 110 | #66 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
 | Rust | 2 | ▌ | 674 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
 | HTML | 2 | ▌ | 167 | #31 <a href="https://github.com/shayanheidari01/rubika">shayanheidari01/rubika</a> |
 | C# | 2 | ▌ | 66 | #94 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
-| Kotlin | 1 | ▎ | 418 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
+| Kotlin | 1 | ▎ | 420 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
 | SQL | 1 | ▎ | 114 | #36 <a href="https://github.com/ssahibsingh/Social-Media-Database-Project">ssahibsingh/Social-Media-Database-Proje…</a> |
 | Cuda | 1 | ▎ | 86 | #40 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
 | Shell | 1 | ▎ | 50 | #61 <a href="https://github.com/jnorthrup/conductor2">jnorthrup/conductor2</a> |

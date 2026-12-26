@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;118k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;118k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
 
 </div>
 
@@ -493,22 +493,22 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>524</b></td>
+<td align="right">101</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/vignetteapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vignetteapp/vignette"><b>vignetteapp/vignette</b></a><br><sub>The open source VTuber software. ❤</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">97</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/jskherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jskherman/imprecv"><b>jskherman/imprecv</b></a><br><sub>A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data.</sub></td>
-<td align="right"><b>518</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">80</td>
 <td>Typst</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>
@@ -536,8 +536,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/AngeloJacobo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloJacobo/UberDDR3"><b>AngeloJacobo/UberDDR3</b></a><br><sub>Opensource DDR3 Controller</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">84</td>
+<td align="right"><b>499</b></td>
+<td align="right">85</td>
 <td>Verilog</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/WisdomSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WisdomSky/Cloudflared-web"><b>WisdomSky/Cloudflared-web</b></a><br><sub>Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remote…</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">53</td>
 <td>JavaScript</td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/benjsicam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjsicam/react-nestjs-rest-microservices"><b>benjsicam/react-nestjs-rest-microservices</b></a><br><sub>Full stack Web Application built on React + NestJS with REST API and gRPC back-end microservices. Used for learning/tri…</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">117</td>
 <td>TypeScript</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/AccountGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AccountGo/accountgo"><b>AccountGo/accountgo</b></a><br><sub>Modern multi-tenant cloud ERP and accounting suite built with .NET 10, React 19, and Tailwind CSS v4 on Cloudflare Work…</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">322</td>
 <td>C#</td>
 </tr>
@@ -586,13 +586,13 @@
 <td align="right">81</td>
 <td><img src="https://github.com/dlarroder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlarroder/dalelarroder"><b>dlarroder/dalelarroder</b></a><br><sub>⚡️ My website built with Next.js, TypeScript, Tailwind, MDX</sub></td>
 <td align="right"><b>444</b></td>
-<td align="right">67</td>
+<td align="right">66</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">220</td>
 <td>—</td>
 </tr>
@@ -675,29 +675,29 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
+<td align="right"><b>375</b></td>
+<td align="right">79</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/goldcoders-corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldcoders-corp/vuetified"><b>goldcoders-corp/vuetified</b></a><br><sub>Laravel Starter App Using Vue ,Vuetify, and InertiaJS.</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">80</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/warengonzaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/warengonzaga/css-text-portrait-builder"><b>warengonzaga/css-text-portrait-builder</b></a><br><sub>A popular pure CSS text portrait builder for your loved ones. 🥰</sub></td>
+<td align="right">96</td>
+<td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/dash2dock-lite"><b>icedman/dash2dock-lite</b></a><br><sub>A minimal and animated implementation of dash to dock</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">76</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">97</td>
 <td><img src="https://github.com/mamertofabian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamertofabian/mcp-everything-search"><b>mamertofabian/mcp-everything-search</b></a></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>373</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
@@ -755,8 +755,8 @@
 | QML | 1 | ▌ | 806 | #39 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 633 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 599 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
-| Typst | 1 | ▌ | 518 | #70 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
-| Verilog | 1 | ▌ | 498 | #74 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
+| Typst | 1 | ▌ | 519 | #70 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
+| Verilog | 1 | ▌ | 499 | #74 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 
 </details>
 

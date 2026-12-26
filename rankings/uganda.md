@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/nmmapper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmmapper/dnsdumpster"><b>nmmapper/dnsdumpster</b></a><br><sub>A tool to perform DNS reconnaissance on target networks. Among the DNS information got from include subdomains, mx reco…</sub></td>
 <td align="right"><b>384</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>

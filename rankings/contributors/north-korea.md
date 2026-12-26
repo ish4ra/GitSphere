@@ -990,10 +990,10 @@
 | 154 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
 | 155 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
 | 156 | [SvmuxTheMaster](https://github.com/SvmuxTheMaster) <sub>&#64;SvmuxTheMaster</sub> | **1** | 0 | 0 | 0 | 1 |
-| 157 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
-| 158 | [fl1ppyXD](https://github.com/fl1ppyXD) <sub>&#64;fl1ppyXD</sub> | **1** | 0 | 0 | 0 | 1 |
-| 159 | [MaximePichavant](https://github.com/MaximePichavant) <sub>&#64;MaximePichavant</sub> | **1** | 0 | 0 | 0 | 0 |
-| 160 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
+| 157 | [fl1ppyXD](https://github.com/fl1ppyXD) <sub>&#64;fl1ppyXD</sub> | **1** | 0 | 0 | 0 | 1 |
+| 158 | [MaximePichavant](https://github.com/MaximePichavant) <sub>&#64;MaximePichavant</sub> | **1** | 0 | 0 | 0 | 0 |
+| 159 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
+| 160 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
 | 161 | [JIANG CHEN](https://github.com/JiangChen404) <sub>&#64;JiangChen404</sub> | **1** | 0 | 0 | 0 | 0 |
 | 162 | [Kim Wang](https://github.com/Kim9wang) <sub>&#64;Kim9wang</sub> | **1** | 0 | 0 | 0 | 1 |
 | 163 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |

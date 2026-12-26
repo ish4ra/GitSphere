@@ -947,17 +947,17 @@
 | 111 | [Xevin](https://github.com/justirycn) <sub>&#64;justirycn</sub> | **16** | 12 | 3 | 0 | 0 |
 | 112 | [soozakoo](https://github.com/soozakoo) <sub>&#64;soozakoo</sub> | **16** | 12 | 0 | 0 | 0 |
 | 113 | [Jason](https://github.com/cxc1357) <sub>&#64;cxc1357</sub> | **16** | 5 | 2 | 0 | 2 |
-| 114 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **16** | 0 | 16 | 0 | 0 |
-| 115 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **16** | 0 | 0 | 0 | 0 |
-| 116 | [Shujie Chan](https://github.com/chenshujiechan) <sub>&#64;chenshujiechan</sub> | **15** | 13 | 0 | 0 | 0 |
-| 117 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **15** | 12 | 0 | 0 | 0 |
-| 118 | [yangstar](https://github.com/hxtsg) <sub>&#64;hxtsg</sub> | **15** | 11 | 0 | 0 | 0 |
-| 119 | [Veil](https://github.com/black-coffee-mix) <sub>&#64;black-coffee-mix</sub> | **15** | 6 | 3 | 0 | 1 |
-| 120 | [Calem Adrian](https://github.com/codekaylem) <sub>&#64;codekaylem</sub> | **14** | 13 | 0 | 0 | 0 |
-| 121 | [Chance&#95;MiaoX](https://github.com/chaneyyu) <sub>&#64;chaneyyu</sub> | **14** | 13 | 0 | 0 | 0 |
-| 122 | [Steven Gauna](https://github.com/SteeGauna) <sub>&#64;SteeGauna</sub> | **14** | 13 | 0 | 0 | 0 |
-| 123 | [Group](https://github.com/wlkjw) <sub>&#64;wlkjw</sub> | **14** | 12 | 0 | 0 | 0 |
-| 124 | [TianYu Ye](https://github.com/Ticysis) <sub>&#64;Ticysis</sub> | **14** | 5 | 1 | 0 | 2 |
+| 114 | [TianYu Ye](https://github.com/Ticysis) <sub>&#64;Ticysis</sub> | **16** | 5 | 2 | 0 | 2 |
+| 115 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **16** | 0 | 16 | 0 | 0 |
+| 116 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **16** | 0 | 0 | 0 | 0 |
+| 117 | [Shujie Chan](https://github.com/chenshujiechan) <sub>&#64;chenshujiechan</sub> | **15** | 13 | 0 | 0 | 0 |
+| 118 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **15** | 12 | 0 | 0 | 0 |
+| 119 | [yangstar](https://github.com/hxtsg) <sub>&#64;hxtsg</sub> | **15** | 11 | 0 | 0 | 0 |
+| 120 | [Veil](https://github.com/black-coffee-mix) <sub>&#64;black-coffee-mix</sub> | **15** | 6 | 3 | 0 | 1 |
+| 121 | [Calem Adrian](https://github.com/codekaylem) <sub>&#64;codekaylem</sub> | **14** | 13 | 0 | 0 | 0 |
+| 122 | [Chance&#95;MiaoX](https://github.com/chaneyyu) <sub>&#64;chaneyyu</sub> | **14** | 13 | 0 | 0 | 0 |
+| 123 | [Steven Gauna](https://github.com/SteeGauna) <sub>&#64;SteeGauna</sub> | **14** | 13 | 0 | 0 | 0 |
+| 124 | [Group](https://github.com/wlkjw) <sub>&#64;wlkjw</sub> | **14** | 12 | 0 | 0 | 0 |
 | 125 | [lilongwang](https://github.com/kklt010) <sub>&#64;kklt010</sub> | **14** | 5 | 0 | 0 | 0 |
 | 126 | [Peng Yu Huang](https://github.com/JackSlowFucck) <sub>&#64;JackSlowFucck</sub> | **14** | 0 | 0 | 0 | 0 |
 | 127 | [Kavishek Kumar](https://github.com/KavishekKK) <sub>&#64;KavishekKK</sub> | **13** | 11 | 0 | 0 | 0 |

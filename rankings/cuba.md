@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">285</td>
+<td align="right"><b>349</b></td>
+<td align="right">295</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C++ | 5 | █▌ | 790 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | C# | 5 | █▌ | 183 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Java | 5 | █▌ | 139 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
-| HTML | 3 | ▉ | 389 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
+| HTML | 3 | ▉ | 396 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | PHP | 3 | ▉ | 104 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
 | CSS | 3 | ▉ | 82 | #26 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
 | TeX | 2 | ▋ | 80 | #23 <a href="https://github.com/matcom/dm">matcom/dm</a> |

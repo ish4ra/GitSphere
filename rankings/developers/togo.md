@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/ica1010"><img src="https://avatars.githubusercontent.com/u/112101582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ica1010"><b>Ghislin</b></a><br><sub>&#64;ica1010</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">51</td>
-<td><sub>Lomé , Togo</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/KronosCodeur"><img src="https://avatars.githubusercontent.com/u/100278019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KronosCodeur"><b>KronosCodeur</b></a><br><sub>&#64;KronosCodeur</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">70</td>
 <td><sub>Lomé,Togo</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/ica1010"><img src="https://avatars.githubusercontent.com/u/112101582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ica1010"><b>Ghislin</b></a><br><sub>&#64;ica1010</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">51</td>
+<td><sub>Lomé , Togo</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -563,45 +563,45 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/thedoombee"><img src="https://avatars.githubusercontent.com/u/200649435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedoombee"><b>nethaneel</b></a><br><sub>&#64;thedoombee</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">9</td>
-<td><sub>Lomé,Togo</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henocn"><b>Henoc N&#39;GASAMA</b></a><br><sub>&#64;henocn</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">75</td>
 <td><sub>Kara, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKELI"><b>Maxime KELI</b></a><br><sub>&#64;MaximeKELI</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">74</td>
 <td><sub>Lome,TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/sebandroidev"><img src="https://avatars.githubusercontent.com/u/80514409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebandroidev"><b>Sebastien NOGBEDJI</b></a><br><sub>&#64;sebandroidev</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">43</td>
 <td><sub>Lomé, TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/GTW503"><img src="https://avatars.githubusercontent.com/u/120370939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GTW503"><b>MEK</b></a><br><sub>&#64;GTW503</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">37</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Moubarakdev"><img src="https://avatars.githubusercontent.com/u/70237695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moubarakdev"><b>Moubarak KERIM</b></a><br><sub>&#64;Moubarakdev</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">32</td>
 <td><sub>TOGO-Lomé</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/thedoombee"><img src="https://avatars.githubusercontent.com/u/200649435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedoombee"><b>nethaneel</b></a><br><sub>&#64;thedoombee</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">9</td>
+<td><sub>Lomé,Togo</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -878,8 +878,8 @@
 | 244 | [Thershold](https://github.com/alikizang) <sub>&#64;alikizang</sub> | **6** | 92 | <sub>Lomé-Togo</sub> |
 | 245 | [Modson Tande](https://github.com/Modsontech45) <sub>&#64;Modsontech45</sub> | **6** | 70 | <sub>Togo, Lome</sub> |
 | 246 | [FulbertDev-AI](https://github.com/FulbertDev-AI) <sub>&#64;FulbertDev-AI</sub> | **6** | 58 | <sub>Lomé,Togo</sub> |
-| 247 | [Jean-Christ BODJONA](https://github.com/jean-chr) <sub>&#64;jean-chr</sub> | **6** | 50 | <sub>Togo</sub> |
-| 248 | [Michel&#95;DJREKE](https://github.com/Michel-DJREKE) <sub>&#64;Michel-DJREKE</sub> | **6** | 50 | <sub>Togo &#124; GMT+0</sub> |
+| 247 | [Michel&#95;DJREKE](https://github.com/Michel-DJREKE) <sub>&#64;Michel-DJREKE</sub> | **6** | 52 | <sub>Togo &#124; GMT+0</sub> |
+| 248 | [Jean-Christ BODJONA](https://github.com/jean-chr) <sub>&#64;jean-chr</sub> | **6** | 50 | <sub>Togo</sub> |
 | 249 | [ditoma KEGDIGOMA](https://github.com/rigo1999) <sub>&#64;rigo1999</sub> | **6** | 50 | <sub>Lomé Togo</sub> |
 | 250 | [HOGNON](https://github.com/KDAVID9h) <sub>&#64;KDAVID9h</sub> | **6** | 45 | <sub>Lomé, Togo</sub> |
 
@@ -1672,9 +1672,9 @@
 | Lome-Togo | 42 | █ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |
 | Lomé - Togo | 42 | █ | #56 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
 | Lomé Togo | 30 | ▊ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
-| Kara | 16 | ▍ | #79 <a href="https://github.com/henocn">&#64;henocn</a> |
+| Kara | 16 | ▍ | #78 <a href="https://github.com/henocn">&#64;henocn</a> |
 | Lome Togo | 14 | ▍ | #100 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
-| Togo-Lomé | 12 | ▎ | #83 <a href="https://github.com/Moubarakdev">&#64;Moubarakdev</a> |
+| Togo-Lomé | 12 | ▎ | #82 <a href="https://github.com/Moubarakdev">&#64;Moubarakdev</a> |
 | Sokodé | 5 | ▏ | #357 <a href="https://github.com/mbaroland">&#64;mbaroland</a> |
 | Tsévié | 4 | ▏ | #337 <a href="https://github.com/urbainBalogou">&#64;urbainBalogou</a> |
 | Togo-lome | 4 | ▏ | #720 <a href="https://github.com/Abjr001">&#64;Abjr001</a> |

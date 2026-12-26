@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HACKER2025998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HACKER2025998/cvedeck"><b>HACKER2025998/cvedeck</b></a><br><sub>Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV,…</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">119</td>
+<td align="right"><b>553</b></td>
+<td align="right">128</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -129,31 +129,31 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/os228"><b>Docteur-Parfait/os228</b></a><br><sub>Les projets Togolais pour le hackoctoberfest</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">37</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/ventilator_animation"><b>omarfarouk228/ventilator&#95;animation</b></a><br><sub>Flutter animation demo: a spinning 3-blade fan built with custom animations</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/kof70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kof70/coolify-mcp-server"><b>kof70/coolify-mcp-server</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/FlutterTogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlutterTogo/flutter-desktop-codelab"><b>FlutterTogo/flutter-desktop-codelab</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><img src="https://github.com/Docteur-Parfait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Docteur-Parfait/os228"><b>Docteur-Parfait/os228</b></a><br><sub>Les projets Togolais pour le hackoctoberfest</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">37</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -423,66 +423,66 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Gildas29-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gildas29-tech/nasa_spaceAPP_2026"><b>Gildas29-tech/nasa&#95;spaceAPP&#95;2026</b></a><br><sub>FieldShift est une plateforme mondiale d’intelligence agricole qui combine données satellitaires, climatiques et géospa…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/Godwin-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godwin-creator/Neon-survival"><b>Godwin-creator/Neon-survival</b></a><br><sub>A minimalist, high-speed survival game built in 60 minutes using Cursor AI.</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/dictionary"><b>kosher9/dictionary</b></a><br><sub>A CLI dictionnary app. Create your own dictionnary and save everything you want. Anything but text only :)</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">59</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/NiceCheckBox"><b>kosher9/NiceCheckBox</b></a><br><sub>A custom checkbox for android native application. Looks a bit amazing. You can customize it a set your own colors.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">60</td>
 <td><img src="https://github.com/kosher9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosher9/pasthee"><b>kosher9/pasthee</b></a><br><sub>A chrome extension to see texts you copied. No account needed. Only local storage used.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">61</td>
 <td><img src="https://github.com/omarfarouk228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarfarouk228/window_animation"><b>omarfarouk228/window&#95;animation</b></a><br><sub>An animated window</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Togodevelopers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Togodevelopers/Api_commune_Togo"><b>Togodevelopers/Api&#95;commune&#95;Togo</b></a><br><sub>Where we build an open source API to retrieve some data about Togo&#39;s region</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">63</td>
 <td><img src="https://github.com/amk-7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amk-7/gestion_contact"><b>amk-7/gestion&#95;contact</b></a><br><sub>Une application de gestion de contact pour un article et un cours sur comment créer et déployer une application web fai…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">64</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/CHECKM8-DFU-EXPLOIT"><b>gsmadjaa05/CHECKM8-DFU-EXPLOIT</b></a><br><sub>Windows Built Checkm8 experiment to understand AP/SEP internals.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/Gildas29-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gildas29-tech/nasa_spaceAPP_2026"><b>Gildas29-tech/nasa&#95;spaceAPP&#95;2026</b></a><br><sub>FieldShift est une plateforme mondiale d’intelligence agricole qui combine données satellitaires, climatiques et géospa…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/Godwin-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Godwin-creator/Neon-survival"><b>Godwin-creator/Neon-survival</b></a><br><sub>A minimalist, high-speed survival game built in 60 minutes using Cursor AI.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -732,17 +732,17 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Dart | 17 | ████████ | 258 | #17 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
-| JavaScript | 13 | ██████▏ | 217 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
+| Dart | 17 | ████████ | 258 | #16 <a href="https://github.com/omarfarouk228/ventilator_animation">omarfarouk228/ventilator&#95;animation</a> |
+| JavaScript | 13 | ██████▏ | 216 | #9 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
 | No language detected | 13 | ██████▏ | 177 | #7 <a href="https://github.com/jordanBuilder/bitcoin-bruteforce">jordanBuilder/bitcoin-bruteforce</a> |
 | Python | 12 | █████▋ | 294 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
-| TypeScript | 6 | ██▉ | 125 | #16 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
+| TypeScript | 6 | ██▉ | 123 | #17 <a href="https://github.com/kof70/coolify-mcp-server">kof70/coolify-mcp-server</a> |
 | C++ | 6 | ██▉ | 77 | #28 <a href="https://github.com/omarfarouk228/flutter_bottle">omarfarouk228/flutter&#95;bottle</a> |
 | Java | 4 | █▉ | 110 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
 | HTML | 4 | █▉ | 99 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | Kotlin | 4 | █▉ | 60 | #14 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
 | Go | 4 | █▉ | 47 | #44 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
-| Rust | 3 | █▍ | 549 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
+| Rust | 3 | █▍ | 588 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
 | PHP | 3 | █▍ | 28 | #57 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | CSS | 3 | █▍ | 27 | #69 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | C | 2 | █ | 249 | #2 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |

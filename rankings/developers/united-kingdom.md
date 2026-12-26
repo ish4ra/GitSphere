@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 995</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 997</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock</sub></td>
-<td align="right"><b>61,686</b></td>
+<td align="right"><b>61,762</b></td>
 <td align="right">228</td>
 <td><sub>Oxfordshire</sub></td>
 </tr>
@@ -875,7 +875,7 @@
 | 241 | [Jake Wright](https://github.com/jakewright) <sub>&#64;jakewright</sub> | **1,231** | 17 | <sub>London</sub> |
 | 242 | [Michele Bertoli](https://github.com/MicheleBertoli) <sub>&#64;MicheleBertoli</sub> | **1,229** | 83 | <sub>London, England</sub> |
 | 243 | [Pablo Galindo Salgado](https://github.com/pablogsal) <sub>&#64;pablogsal</sub> | **1,226** | 103 | <sub>London, United Kingdom</sub> |
-| 244 | [Billy Ellis](https://github.com/Billy-Ellis) <sub>&#64;Billy-Ellis</sub> | **1,223** | 23 | <sub>London</sub> |
+| 244 | [Billy Ellis](https://github.com/Billy-Ellis) <sub>&#64;Billy-Ellis</sub> | **1,224** | 23 | <sub>London</sub> |
 | 245 | [Jon Kuperman](https://github.com/jkup) <sub>&#64;jkup</sub> | **1,221** | 223 | <sub>London</sub> |
 | 246 | [Christian S. Perone](https://github.com/perone) <sub>&#64;perone</sub> | **1,216** | 49 | <sub>London, United Kingdom</sub> |
 | 247 | [Loris Leiva](https://github.com/lorisleiva) <sub>&#64;lorisleiva</sub> | **1,212** | 84 | <sub>United Kingdom</sub> |
@@ -1347,9 +1347,9 @@
 | 697 | [Eugene Suleimanov](https://github.com/proselytear) <sub>&#64;proselytear</sub> | **524** | 55 | <sub>United Kingdom</sub> |
 | 698 | [Alex Ioannides](https://github.com/AlexIoannides) <sub>&#64;AlexIoannides</sub> | **523** | 31 | <sub>London, UK</sub> |
 | 699 | [Naresh](https://github.com/ghostwriternr) <sub>&#64;ghostwriternr</sub> | **522** | 142 | <sub>London, UK</sub> |
-| 700 | [Rafal W.](https://github.com/kenorb) <sub>&#64;kenorb</sub> | **522** | 76 | <sub>London</sub> |
-| 701 | [Nat Pryce](https://github.com/npryce) <sub>&#64;npryce</sub> | **522** | 71 | <sub>London</sub> |
-| 702 | [Numman Ali](https://github.com/numman-ali) <sub>&#64;numman-ali</sub> | **522** | 25 | <sub>UK (Remote)</sub> |
+| 700 | [Nat Pryce](https://github.com/npryce) <sub>&#64;npryce</sub> | **522** | 71 | <sub>London</sub> |
+| 701 | [Numman Ali](https://github.com/numman-ali) <sub>&#64;numman-ali</sub> | **522** | 25 | <sub>UK (Remote)</sub> |
+| 702 | [Rafal W.](https://github.com/kenorb) <sub>&#64;kenorb</sub> | **521** | 76 | <sub>London</sub> |
 | 703 | [Gary Rennie](https://github.com/Gazler) <sub>&#64;Gazler</sub> | **520** | 258 | <sub>Midlands, UK</sub> |
 | 704 | [Laura buns](https://github.com/walaura) <sub>&#64;walaura</sub> | **520** | 95 | <sub>London, GB</sub> |
 | 705 | [Steve Loughran](https://github.com/steveloughran) <sub>&#64;steveloughran</sub> | **520** | 60 | <sub>Bristol, England</sub> |

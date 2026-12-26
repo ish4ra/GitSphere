@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/thomasp85"><img src="https://avatars.githubusercontent.com/u/1775316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasp85"><b>Thomas Lin Pedersen</b></a><br><sub>&#64;thomasp85</sub></td>
-<td align="right"><b>3,296</b></td>
+<td align="right"><b>3,297</b></td>
 <td align="right">141</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/mjebrahimi"><img src="https://avatars.githubusercontent.com/u/23256135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjebrahimi"><b>Mohammad Ebrahimi</b></a><br><sub>&#64;mjebrahimi</sub></td>
-<td align="right"><b>901</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">99</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/lkarlslund"><img src="https://avatars.githubusercontent.com/u/8929787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lkarlslund"><b>Lars Karlslund</b></a><br><sub>&#64;lkarlslund</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">97</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -999,11 +999,11 @@
 | 357 | [Simon Gray](https://github.com/simongray) <sub>&#64;simongray</sub> | **112** | 65 | <sub>Copenhagen, Denmark</sub> |
 | 358 | [Alexander G. Nielsen](https://github.com/4lgn) <sub>&#64;4lgn</sub> | **112** | 13 | <sub>Copenhagen, Denmark</sub> |
 | 359 | [Kasper Lund](https://github.com/kasperl) <sub>&#64;kasperl</sub> | **112** | 10 | <sub>Aarhus, Denmark</sub> |
-| 360 | [Terry Mun-Andersen](https://github.com/terrymun) <sub>&#64;terrymun</sub> | **111** | 51 | <sub>Aarhus, DK</sub> |
-| 361 | [Tugbars Heptaskin](https://github.com/Tugbars) <sub>&#64;Tugbars</sub> | **111** | 35 | <sub>Denmark</sub> |
-| 362 | [Aemiii91](https://github.com/Aemiii91) <sub>&#64;Aemiii91</sub> | **111** | 12 | <sub>Denmark</sub> |
-| 363 | [Jody Phelan](https://github.com/jodyphelan) <sub>&#64;jodyphelan</sub> | **110** | 143 | <sub>København, Danmark</sub> |
-| 364 | [Andri Óskarsson](https://github.com/andrioid) <sub>&#64;andrioid</sub> | **110** | 65 | <sub>Aalborg, Denmark</sub> |
+| 360 | [Andri Óskarsson](https://github.com/andrioid) <sub>&#64;andrioid</sub> | **111** | 65 | <sub>Aalborg, Denmark</sub> |
+| 361 | [Terry Mun-Andersen](https://github.com/terrymun) <sub>&#64;terrymun</sub> | **111** | 51 | <sub>Aarhus, DK</sub> |
+| 362 | [Tugbars Heptaskin](https://github.com/Tugbars) <sub>&#64;Tugbars</sub> | **111** | 35 | <sub>Denmark</sub> |
+| 363 | [Aemiii91](https://github.com/Aemiii91) <sub>&#64;Aemiii91</sub> | **111** | 12 | <sub>Denmark</sub> |
+| 364 | [Jody Phelan](https://github.com/jodyphelan) <sub>&#64;jodyphelan</sub> | **110** | 143 | <sub>København, Danmark</sub> |
 | 365 | [Jan Aagaard Meier](https://github.com/janmeier) <sub>&#64;janmeier</sub> | **110** | 34 | <sub>Denmark</sub> |
 | 366 | [Asger Nyman Christiansen](https://github.com/asny) <sub>&#64;asny</sub> | **110** | 25 | <sub>Denmark</sub> |
 | 367 | [Dmytro Pasko](https://github.com/dimapasko) <sub>&#64;dimapasko</sub> | **110** | 12 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

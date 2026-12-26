@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;92k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;92k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SV.json">JSON</a>
 
 </div>
 
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-auth-example"><b>leosuncin/nest-auth-example</b></a><br><sub>Nest.js authentication with Passport. Realworld example</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">60</td>
 <td>TypeScript</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/gitkit"><b>sosedoff/gitkit</b></a><br><sub>Git toolkit for Go: Smart HTTP server, SSH server, hook receiver</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">52</td>
 <td>Go</td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/kanelm"><b>huytd/kanelm</b></a><br><sub>Kanban board built with Elm</sub></td>
 <td align="right"><b>308</b></td>
-<td align="right">28</td>
+<td align="right">27</td>
 <td>Elm</td>
 </tr>
 <tr>

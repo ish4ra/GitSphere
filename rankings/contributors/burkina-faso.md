@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/TaniaW777"><img src="https://avatars.githubusercontent.com/u/200526578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaniaW777"><b>Wendtoin Filomène Tania ZABRE</b></a><br><sub>&#64;TaniaW777 · 5 followers</sub></td>
+<td align="right"><b>641</b></td>
+<td align="right">553</td>
+<td align="right">60</td>
+<td align="right">15</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue · 61 followers</sub></td>
 <td align="right"><b>639</b></td>
 <td align="right">482</td>
@@ -187,7 +196,7 @@
 <td align="right">79</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/kiswend"><img src="https://avatars.githubusercontent.com/u/4375081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiswend"><b>Nathan K. DELMA</b></a><br><sub>&#64;kiswend · 5 followers</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">609</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/nanaelie"><img src="https://avatars.githubusercontent.com/u/91574567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nanaelie"><b>Nana Elie</b></a><br><sub>&#64;nanaelie · 19 followers</sub></td>
 <td align="right"><b>621</b></td>
 <td align="right">585</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/ALIX6S"><img src="https://avatars.githubusercontent.com/u/199744771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALIX6S"><b>Alix Carine VEBAMBA</b></a><br><sub>&#64;ALIX6S · 4 followers</sub></td>
 <td align="right"><b>585</b></td>
 <td align="right">571</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serge-eric-kalaga"><b>KALAGA Serge Eric</b></a><br><sub>&#64;serge-eric-kalaga · 24 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">554</td>
@@ -223,21 +232,12 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/danielschillem"><img src="https://avatars.githubusercontent.com/u/64925634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielschillem"><b>Daniel Schillem KARAMBIRI</b></a><br><sub>&#64;danielschillem · 1 followers</sub></td>
 <td align="right"><b>559</b></td>
 <td align="right">541</td>
 <td align="right">2</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/TaniaW777"><img src="https://avatars.githubusercontent.com/u/200526578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaniaW777"><b>Wendtoin Filomène Tania ZABRE</b></a><br><sub>&#64;TaniaW777 · 5 followers</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">422</td>
-<td align="right">59</td>
-<td align="right">15</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -987,19 +987,19 @@
 | 151 | [Laurent NIKIEMA](https://github.com/Laurentzo1992) <sub>&#64;Laurentzo1992</sub> | **59** | 56 | 0 | 0 | 0 |
 | 152 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **59** | 46 | 2 | 0 | 0 |
 | 153 | [Johanne Hasley DIESSONGO](https://github.com/johannehasley-code) <sub>&#64;johannehasley-code</sub> | **59** | 31 | 5 | 1 | 6 |
-| 154 | [DOAMBA Lory Hesdrie](https://github.com/Lory578) <sub>&#64;Lory578</sub> | **58** | 44 | 12 | 0 | 0 |
-| 155 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **58** | 34 | 3 | 1 | 0 |
-| 156 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **57** | 14 | 1 | 40 | 0 |
-| 157 | [lougoudoro](https://github.com/Lougoudoro) <sub>&#64;Lougoudoro</sub> | **55** | 46 | 3 | 0 | 0 |
-| 158 | [Landry Ouarma](https://github.com/Killmonger27) <sub>&#64;Killmonger27</sub> | **55** | 39 | 9 | 1 | 0 |
-| 159 | [Kenneth&#95;Jacob&#95;Sissima&#95;KY](https://github.com/Kenneth-KY) <sub>&#64;Kenneth-KY</sub> | **55** | 37 | 0 | 0 | 0 |
-| 160 | [ZIOUBOU Pierre](https://github.com/pierre74az) <sub>&#64;pierre74az</sub> | **54** | 50 | 2 | 0 | 0 |
-| 161 | [Justin BONKOUNGOU](https://github.com/JustinBKG) <sub>&#64;JustinBKG</sub> | **54** | 48 | 1 | 0 | 1 |
-| 162 | [Betsaleel Dakuyo](https://github.com/DevBlock777) <sub>&#64;DevBlock777</sub> | **54** | 40 | 0 | 0 | 0 |
-| 163 | [Ouedraogo Issaka](https://github.com/ouedraogoissaka00956) <sub>&#64;ouedraogoissaka00956</sub> | **53** | 44 | 0 | 0 | 0 |
-| 164 | [Arnold Jonas CONVOLBO](https://github.com/Zeh-Eox) <sub>&#64;Zeh-Eox</sub> | **53** | 39 | 2 | 0 | 0 |
-| 165 | [Wilfried Bertrand](https://github.com/bertdelaspeed) <sub>&#64;bertdelaspeed</sub> | **53** | 25 | 26 | 0 | 0 |
-| 166 | [KABORE Ismaël Yves](https://github.com/Yves2110) <sub>&#64;Yves2110</sub> | **51** | 49 | 1 | 0 | 0 |
+| 154 | [KABORE Ismaël Yves](https://github.com/Yves2110) <sub>&#64;Yves2110</sub> | **58** | 55 | 2 | 0 | 0 |
+| 155 | [DOAMBA Lory Hesdrie](https://github.com/Lory578) <sub>&#64;Lory578</sub> | **58** | 44 | 12 | 0 | 0 |
+| 156 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **58** | 34 | 3 | 1 | 0 |
+| 157 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **57** | 14 | 1 | 40 | 0 |
+| 158 | [lougoudoro](https://github.com/Lougoudoro) <sub>&#64;Lougoudoro</sub> | **55** | 46 | 3 | 0 | 0 |
+| 159 | [Landry Ouarma](https://github.com/Killmonger27) <sub>&#64;Killmonger27</sub> | **55** | 39 | 9 | 1 | 0 |
+| 160 | [Kenneth&#95;Jacob&#95;Sissima&#95;KY](https://github.com/Kenneth-KY) <sub>&#64;Kenneth-KY</sub> | **55** | 37 | 0 | 0 | 0 |
+| 161 | [ZIOUBOU Pierre](https://github.com/pierre74az) <sub>&#64;pierre74az</sub> | **54** | 50 | 2 | 0 | 0 |
+| 162 | [Justin BONKOUNGOU](https://github.com/JustinBKG) <sub>&#64;JustinBKG</sub> | **54** | 48 | 1 | 0 | 1 |
+| 163 | [Betsaleel Dakuyo](https://github.com/DevBlock777) <sub>&#64;DevBlock777</sub> | **54** | 40 | 0 | 0 | 0 |
+| 164 | [Ouedraogo Issaka](https://github.com/ouedraogoissaka00956) <sub>&#64;ouedraogoissaka00956</sub> | **53** | 44 | 0 | 0 | 0 |
+| 165 | [Arnold Jonas CONVOLBO](https://github.com/Zeh-Eox) <sub>&#64;Zeh-Eox</sub> | **53** | 39 | 2 | 0 | 0 |
+| 166 | [Wilfried Bertrand](https://github.com/bertdelaspeed) <sub>&#64;bertdelaspeed</sub> | **53** | 25 | 26 | 0 | 0 |
 | 167 | [Ludovic Moyenga](https://github.com/villeg300) <sub>&#64;villeg300</sub> | **51** | 48 | 0 | 0 | 0 |
 | 168 | [Moustapha COMPAORE](https://github.com/moustacompa) <sub>&#64;moustacompa</sub> | **51** | 44 | 0 | 0 | 0 |
 | 169 | [Mannsin Komba Cyprien SAWADOGO](https://github.com/mannsinkomba) <sub>&#64;mannsinkomba</sub> | **50** | 50 | 0 | 0 | 0 |
@@ -1476,10 +1476,10 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **185** | #3 |
-| 🥈 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **40** | #156 |
+| 🥈 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **40** | #157 |
 | 🥉 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **21** | #9 |
 | 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **15** | #2 |
-| 5 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **15** | #24 |
+| 5 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **15** | #18 |
 | 6 | [Eliel Gmiminou Koni COULIBALY](https://github.com/Cooleliel) <sub>&#64;Cooleliel</sub> | **14** | #44 |
 | 7 | [Pankassi Jean-Louis Rayane BICABA](https://github.com/PANK4SS) <sub>&#64;PANK4SS</sub> | **9** | #15 |
 | 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **9** | #31 |
@@ -1497,7 +1497,7 @@
 | 🥈 | [Enokdev](https://github.com/tky0065) <sub>&#64;tky0065</sub> | **148** | #4 |
 | 🥉 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **94** | #2 |
 | 4 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **90** | #5 |
-| 5 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **79** | #18 |
+| 5 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **79** | #19 |
 | 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **68** | #12 |
 | 7 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **56** | #11 |
 | 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **46** | #31 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;170k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;170k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
 
 </div>
 
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
-<td align="right"><b>528</b></td>
-<td align="right">56</td>
-<td>Rust</td>
+<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
+<td align="right"><b>539</b></td>
+<td align="right">126</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">120</td>
-<td>Python</td>
+<td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/cargo-packager"><b>crabnebula-dev/cargo-packager</b></a><br><sub>Rust executable packager, bundler and updater.</sub></td>
+<td align="right"><b>529</b></td>
+<td align="right">56</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">53</td>
+<td align="right"><b>436</b></td>
+<td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/devtools"><b>crabnebula-dev/devtools</b></a><br><sub>Inspect and Debug your Tauri applications in style 💃</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>433</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/waynebonc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public"><b>waynebonc/iDeviceLogAnalyzer-public</b></a><br><sub>A quick and easy panic log extraction and analysis tool for iDevices.</sub></td>
-<td align="right"><b>403</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">113</td>
 <td>—</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 5.3k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
+| Python | 16 | ████████ | 5.4k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
 | JavaScript | 16 | ████████ | 2.7k | #24 <a href="https://github.com/mattcg/socks5-http-client">mattcg/socks5-http-client</a> |
 | Ruby | 10 | █████ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
 | C++ | 8 | ████ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
@@ -741,7 +741,7 @@
 | Shell | 6 | ███ | 776 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
 | C | 5 | ██▌ | 1.0k | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
 | HTML | 3 | █▌ | 147k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
-| Rust | 3 | █▌ | 746 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
+| Rust | 3 | █▌ | 747 | #7 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
 | Java | 3 | █▌ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
 | Haxe | 2 | █ | 484 | #15 <a href="https://github.com/ianharrigan/haxeui">ianharrigan/haxeui</a> |
 | C# | 2 | █ | 459 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |

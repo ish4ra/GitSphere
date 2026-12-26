@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;185k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;185k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
 
 </div>
 
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/kube-mods.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kube-mods/kubejs"><b>kube-mods/kubejs</b></a></td>
 <td align="right"><b>486</b></td>
-<td align="right">134</td>
+<td align="right">135</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -404,14 +404,14 @@
 <td align="right">55</td>
 <td><img src="https://github.com/netxms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netxms/netxms"><b>netxms/netxms</b></a><br><sub>NetXMS - Open Source network and infrastructure monitoring and management</sub></td>
 <td align="right"><b>443</b></td>
-<td align="right">93</td>
+<td align="right">94</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/core"><b>ONLYOFFICE/core</b></a><br><sub>Server core components which are a part of ONLYOFFICE Document Server</sub></td>
 <td align="right"><b>431</b></td>
-<td align="right">332</td>
+<td align="right">335</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">449</td>
+<td align="right">453</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">343</td>
+<td align="right"><b>354</b></td>
+<td align="right">348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/DashboardPack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashboardPack/architectui-html-theme-free"><b>DashboardPack/architectui-html-theme-free</b></a><br><sub>ArchitectUI Dashboard Free is lightweight and comes packed with the minimal set of components to get you started. If yo…</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">153</td>
 <td>Handlebars</td>
 </tr>
@@ -537,14 +537,14 @@
 <td align="right">74</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/kiaalap"><b>puikinsh/kiaalap</b></a><br><sub>Free admin dashboard template focused on education, online course and school management. Build using Bootstrap 5 and Vi…</sub></td>
 <td align="right"><b>330</b></td>
-<td align="right">242</td>
+<td align="right">243</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice-owncloud"><b>ONLYOFFICE/onlyoffice-owncloud</b></a><br><sub>The app which enables the users to edit office documents from ownCloud using ONLYOFFICE Document Server, allows multipl…</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">99</td>
+<td align="right"><b>329</b></td>
+<td align="right">100</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -570,45 +570,45 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
+<td align="right"><b>313</b></td>
+<td align="right">49</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/Maksims.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maksims/web-udp-public"><b>Maksims/web-udp-public</b></a><br><sub>Public demand for Web UDP</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/mbrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbrock/wisp"><b>mbrock/wisp</b></a><br><sub>Lisp in WebAssembly</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">50</td>
+<td align="right">82</td>
+<td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
+<td align="right"><b>300</b></td>
+<td align="right">76</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/emoRaivis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emoRaivis/MacMorpheus"><b>emoRaivis/MacMorpheus</b></a><br><sub>3D 180/360 video player for macOS and PSVR</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">54</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">111</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">84</td>
-<td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">76</td>
-<td>—</td>
+<td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">112</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -634,8 +634,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">44</td>
+<td align="right"><b>286</b></td>
+<td align="right">46</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -753,8 +753,8 @@
 | PowerShell | 1 | ▌ | 453 | #53 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
 | Kotlin | 1 | ▌ | 407 | #60 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
 | Batchfile | 1 | ▌ | 388 | #66 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
-| Handlebars | 1 | ▌ | 338 | #72 <a href="https://github.com/DashboardPack/architectui-html-theme-free">DashboardPack/architectui-html-theme-fr…</a> |
-| Objective-C | 1 | ▌ | 299 | #82 <a href="https://github.com/emoRaivis/MacMorpheus">emoRaivis/MacMorpheus</a> |
+| Handlebars | 1 | ▌ | 339 | #72 <a href="https://github.com/DashboardPack/architectui-html-theme-free">DashboardPack/architectui-html-theme-fr…</a> |
+| Objective-C | 1 | ▌ | 299 | #83 <a href="https://github.com/emoRaivis/MacMorpheus">emoRaivis/MacMorpheus</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 261 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

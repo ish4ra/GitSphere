@@ -264,13 +264,13 @@
 <td align="right">35</td>
 <td><a href="https://github.com/Raherinotoavina"><img src="https://avatars.githubusercontent.com/u/114745728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raherinotoavina"><b>RAHERINOTOAVINA Safidy Mariel</b></a><br><sub>&#64;Raherinotoavina</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">21</td>
 <td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,030 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 82 of 174 in round 1.
+- Organizations are excluded. 2,031 attributed developers are tracked; the cutoff is 4 followers.
+- **Location discovery:** term 85 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

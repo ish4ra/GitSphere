@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>26,960</b></td>
+<td align="right"><b>26,964</b></td>
 <td align="right">353</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -753,9 +753,9 @@
 | 119 | [David Rutten](https://github.com/DavidRutten) <sub>&#64;DavidRutten</sub> | **332** | 7 | <sub>Tyrol, Austria</sub> |
 | 120 | [TannerGabriel](https://github.com/TannerGabriel) <sub>&#64;TannerGabriel</sub> | **329** | 23 | <sub>Austria</sub> |
 | 121 | [Nenad](https://github.com/nenadmarinkovic) <sub>&#64;nenadmarinkovic</sub> | **328** | 23 | <sub>Vienna, Austria</sub> |
-| 122 | [Alexander Tong](https://github.com/atong01) <sub>&#64;atong01</sub> | **326** | 112 | <sub>Vienna, Austria</sub> |
-| 123 | [Raphael Luba](https://github.com/rluba) <sub>&#64;rluba</sub> | **326** | 90 | <sub>Vienna, Austria</sub> |
-| 124 | [Martin Kaltenbrunner](https://github.com/mkalten) <sub>&#64;mkalten</sub> | **326** | 30 | <sub>Linz, Austria</sub> |
+| 122 | [Martin Kaltenbrunner](https://github.com/mkalten) <sub>&#64;mkalten</sub> | **327** | 30 | <sub>Linz, Austria</sub> |
+| 123 | [Alexander Tong](https://github.com/atong01) <sub>&#64;atong01</sub> | **326** | 112 | <sub>Vienna, Austria</sub> |
+| 124 | [Raphael Luba](https://github.com/rluba) <sub>&#64;rluba</sub> | **326** | 90 | <sub>Vienna, Austria</sub> |
 | 125 | [Nicolas Haunold](https://github.com/westbaer) <sub>&#64;westbaer</sub> | **326** | 28 | <sub>Vienna, Austria</sub> |
 | 126 | [Christoph](https://github.com/ich777) <sub>&#64;ich777</sub> | **324** | 236 | <sub>Austria - Lunz</sub> |
 | 127 | [Sebastian Lorenz](https://github.com/fubhy) <sub>&#64;fubhy</sub> | **323** | 39 | <sub>Vienna, Austria</sub> |
@@ -1122,24 +1122,24 @@
 | 480 | [Christina Troger](https://github.com/christroger) <sub>&#64;christroger</sub> | **112** | 2 | <sub>Kufstein</sub> |
 | 481 | [Michael Haberler](https://github.com/mhaberler) <sub>&#64;mhaberler</sub> | **111** | 697 | <sub>Austria</sub> |
 | 482 | [Thomas R. Koll](https://github.com/TomK32) <sub>&#64;TomK32</sub> | **111** | 164 | <sub>Linz, Austria</sub> |
-| 483 | [Philip Popien](https://github.com/DeepVoltaire) <sub>&#64;DeepVoltaire</sub> | **111** | 30 | <sub>Graz, Austria</sub> |
-| 484 | [T. E. Kalaycı](https://github.com/tekrei) <sub>&#64;tekrei</sub> | **111** | 14 | <sub>Austria</sub> |
-| 485 | [Max Riegler](https://github.com/rinukkusu) <sub>&#64;rinukkusu</sub> | **110** | 71 | <sub>Graz, Austria</sub> |
-| 486 | [Michael](https://github.com/tonka3000) <sub>&#64;tonka3000</sub> | **110** | 52 | <sub>Austria</sub> |
-| 487 | [Michael Färber](https://github.com/01mf02) <sub>&#64;01mf02</sub> | **110** | 41 | <sub>Innsbruck</sub> |
-| 488 | [Roland Kwitt](https://github.com/rkwitt) <sub>&#64;rkwitt</sub> | **110** | 38 | <sub>Salzburg, Austria</sub> |
-| 489 | [Soroush Rabiei](https://github.com/soroush) <sub>&#64;soroush</sub> | **110** | 37 | <sub>Austria</sub> |
+| 483 | [Soroush Rabiei](https://github.com/soroush) <sub>&#64;soroush</sub> | **111** | 37 | <sub>Austria</sub> |
+| 484 | [Philip Popien](https://github.com/DeepVoltaire) <sub>&#64;DeepVoltaire</sub> | **111** | 30 | <sub>Graz, Austria</sub> |
+| 485 | [T. E. Kalaycı](https://github.com/tekrei) <sub>&#64;tekrei</sub> | **111** | 14 | <sub>Austria</sub> |
+| 486 | [Max Riegler](https://github.com/rinukkusu) <sub>&#64;rinukkusu</sub> | **110** | 71 | <sub>Graz, Austria</sub> |
+| 487 | [Michael](https://github.com/tonka3000) <sub>&#64;tonka3000</sub> | **110** | 52 | <sub>Austria</sub> |
+| 488 | [Michael Färber](https://github.com/01mf02) <sub>&#64;01mf02</sub> | **110** | 41 | <sub>Innsbruck</sub> |
+| 489 | [Roland Kwitt](https://github.com/rkwitt) <sub>&#64;rkwitt</sub> | **110** | 38 | <sub>Salzburg, Austria</sub> |
 | 490 | [Benjamin Klotz](https://github.com/tak1n) <sub>&#64;tak1n</sub> | **110** | 22 | <sub>Tyrol / Austria</sub> |
 | 491 | [Felix Schneider](https://github.com/trueberryless) <sub>&#64;trueberryless</sub> | **109** | 113 | <sub>Austria</sub> |
-| 492 | [Viktor Halupka](https://github.com/goAuD) <sub>&#64;goAuD</sub> | **109** | 9 | <sub>Austria</sub> |
-| 493 | [SAADAOUI HAYTHEM](https://github.com/saadaouihaithem) <sub>&#64;saadaouihaithem</sub> | **108** | 120 | <sub>Austria</sub> |
-| 494 | [Riedl Kevin, Bsc.](https://github.com/wsdt) <sub>&#64;wsdt</sub> | **108** | 106 | <sub>Innsbruck, Tirol, Austria</sub> |
-| 495 | [Lukas Aichbauer](https://github.com/aichbauer) <sub>&#64;aichbauer</sub> | **108** | 100 | <sub>Vienna</sub> |
-| 496 | [Joseph C. Lehner](https://github.com/jclehner) <sub>&#64;jclehner</sub> | **108** | 72 | <sub>Vienna, Austria</sub> |
-| 497 | [Tom Schindl](https://github.com/tomsontom) <sub>&#64;tomsontom</sub> | **108** | 71 | <sub>Innsbruck</sub> |
-| 498 | [Ali Rezaiyan](https://github.com/rezaiyan) <sub>&#64;rezaiyan</sub> | **108** | 69 | <sub>Vienna</sub> |
-| 499 | [Sladjan Ilic](https://github.com/isladjan) <sub>&#64;isladjan</sub> | **108** | 19 | <sub>Austria</sub> |
-| 500 | [uberhalit](https://github.com/uberhalit) <sub>&#64;uberhalit</sub> | **108** | 13 | <sub>Austria</sub> |
+| 492 | [SAADAOUI HAYTHEM](https://github.com/saadaouihaithem) <sub>&#64;saadaouihaithem</sub> | **108** | 120 | <sub>Austria</sub> |
+| 493 | [Riedl Kevin, Bsc.](https://github.com/wsdt) <sub>&#64;wsdt</sub> | **108** | 106 | <sub>Innsbruck, Tirol, Austria</sub> |
+| 494 | [Lukas Aichbauer](https://github.com/aichbauer) <sub>&#64;aichbauer</sub> | **108** | 100 | <sub>Vienna</sub> |
+| 495 | [Joseph C. Lehner](https://github.com/jclehner) <sub>&#64;jclehner</sub> | **108** | 72 | <sub>Vienna, Austria</sub> |
+| 496 | [Tom Schindl](https://github.com/tomsontom) <sub>&#64;tomsontom</sub> | **108** | 71 | <sub>Innsbruck</sub> |
+| 497 | [Ali Rezaiyan](https://github.com/rezaiyan) <sub>&#64;rezaiyan</sub> | **108** | 69 | <sub>Vienna</sub> |
+| 498 | [Sladjan Ilic](https://github.com/isladjan) <sub>&#64;isladjan</sub> | **108** | 19 | <sub>Austria</sub> |
+| 499 | [uberhalit](https://github.com/uberhalit) <sub>&#64;uberhalit</sub> | **108** | 13 | <sub>Austria</sub> |
+| 500 | [Viktor Halupka](https://github.com/goAuD) <sub>&#64;goAuD</sub> | **108** | 9 | <sub>Austria</sub> |
 
 </details>
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

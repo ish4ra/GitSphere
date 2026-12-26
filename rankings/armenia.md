@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AM.json">JSON</a>
 
 </div>
 
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/khoren93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khoren93/SwiftHub"><b>khoren93/SwiftHub</b></a><br><sub>GitHub iOS client in RxSwift and MVVM-C clean architecture</sub></td>
 <td align="right"><b>3,116</b></td>
-<td align="right">539</td>
+<td align="right">538</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/umka-lang"><b>vtereshkov/umka-lang</b></a><br><sub>Umka: a statically typed embeddable scripting language</sub></td>
-<td align="right"><b>2,154</b></td>
+<td align="right"><b>2,156</b></td>
 <td align="right">85</td>
 <td>C</td>
 </tr>
@@ -124,13 +124,13 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Vagr9K.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vagr9K/gatsby-advanced-starter"><b>Vagr9K/gatsby-advanced-starter</b></a><br><sub>A high performance skeleton starter for GatsbyJS with an advanced feature set.</sub></td>
 <td align="right"><b>1,554</b></td>
-<td align="right">388</td>
+<td align="right">387</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/khanamiryan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder"><b>khanamiryan/php-qrcode-detector-decoder</b></a><br><sub>This is a PHP library to detect and decode QR-codes. This is first and only QR code reader that works without extension…</sub></td>
-<td align="right"><b>1,414</b></td>
+<td align="right"><b>1,413</b></td>
 <td align="right">322</td>
 <td>PHP</td>
 </tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/shahen94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahen94/react-native-video-processing"><b>shahen94/react-native-video-processing</b></a><br><sub>Native Video editing/trimming/compressing :movie&#95;camera: library for React-Native</sub></td>
-<td align="right"><b>1,292</b></td>
-<td align="right">322</td>
+<td align="right"><b>1,293</b></td>
+<td align="right">321</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -297,22 +297,22 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
+<td align="right"><b>539</b></td>
+<td align="right">43</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/seleznevae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seleznevae/libfort"><b>seleznevae/libfort</b></a><br><sub>C/C++ library to create formatted ASCII tables for console applications</sub></td>
 <td align="right"><b>538</b></td>
 <td align="right">70</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><img src="https://github.com/maloyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maloyan/manim-web"><b>maloyan/manim-web</b></a><br><sub>Mathematical animations for the web — Manim in TypeScript</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">43</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><img src="https://github.com/AlexGoOn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexGoOn/the-most-vulnerable-dotnet-app"><b>AlexGoOn/the-most-vulnerable-dotnet-app</b></a><br><sub>This educational repository showcases the most common vulnerabilities found in .NET applications</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">82</td>
 <td>HTML</td>
 </tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/talos"><b>rockbite/talos</b></a><br><sub>Talos Particle Engine</sub></td>
+<td align="right"><b>473</b></td>
+<td align="right">48</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/ColoredShadowImageView"><b>armcha/ColoredShadowImageView</b></a><br><sub>ColoredShadowImageView allows you to create a beautiful shadow around the image based on corresponding area colors.</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">40</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/rockbite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockbite/talos"><b>rockbite/talos</b></a><br><sub>Talos Particle Engine</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">47</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/karpetrosyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karpetrosyan/hishel"><b>karpetrosyan/hishel</b></a><br><sub>Elegant HTTP Caching for Python</sub></td>
 <td align="right"><b>425</b></td>
-<td align="right">57</td>
+<td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/screeps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/screeps/tutorial-scripts"><b>screeps/tutorial-scripts</b></a><br><sub>Ready to use code examples from the Screeps tutorial</sub></td>
 <td align="right"><b>412</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/vsdudakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsdudakov/fastadmin"><b>vsdudakov/fastadmin</b></a><br><sub>Easy-to-use admin dashboard (admin panel) for FastAPI, Flask and Django, inspired by Django Admin. Works with Tortoise…</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">38</td>
 <td>Python</td>
 </tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/shahen94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahen94/react-native-switch"><b>shahen94/react-native-switch</b></a><br><sub>Customisable switch component for RN</sub></td>
 <td align="right"><b>293</b></td>
-<td align="right">169</td>
+<td align="right">168</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/rasjonell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasjonell/dashbrew"><b>rasjonell/dashbrew</b></a><br><sub>TUI dashboard builder that lets you visualize data from scripts and APIs right in your console</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">8</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/nubick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nubick/unity-utils"><b>nubick/unity-utils</b></a><br><sub>Different help scripts for Unity engine.</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">63</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/rasjonell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasjonell/dashbrew"><b>rasjonell/dashbrew</b></a><br><sub>TUI dashboard builder that lets you visualize data from scripts and APIs right in your console</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">8</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">89</td>

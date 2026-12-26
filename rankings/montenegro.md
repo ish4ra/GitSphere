@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ME.json">JSON</a>
 
 </div>
 
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/IvanDrokin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IvanDrokin/torch-conv-kan"><b>IvanDrokin/torch-conv-kan</b></a><br><sub>This project is dedicated to the implementation and research of Kolmogorov-Arnold convolutional networks. The repositor…</sub></td>
 <td align="right"><b>533</b></td>
-<td align="right">43</td>
+<td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/raycastly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raycastly/texture-ripper"><b>raycastly/texture-ripper</b></a><br><sub>Extract and flatten textures from perspective images.</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">23</td>
+<td align="right"><b>335</b></td>
+<td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>

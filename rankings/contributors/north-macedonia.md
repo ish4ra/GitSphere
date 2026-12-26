@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/ermalkamishi"><img src="https://avatars.githubusercontent.com/u/174056143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ermalkamishi"><b>Ermal</b></a><br><sub>&#64;ermalkamishi · 1 followers</sub></td>
+<td><a href="https://github.com/ermalkamishi"><img src="https://avatars.githubusercontent.com/u/174056143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ermalkamishi"><b>Ermal</b></a><br><sub>&#64;ermalkamishi · 0 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">314</td>
 <td align="right">6</td>
@@ -1797,7 +1797,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,191 discovered developers (891 awaiting measurement).
+- **Measured:** 1,300 of 2,248 discovered developers (948 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 79 of 142 in round 1.

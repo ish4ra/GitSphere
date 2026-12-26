@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">21</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/naaih"><img src="https://avatars.githubusercontent.com/u/24250947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naaih"><b>🌱</b></a><br><sub>&#64;naaih</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">37</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/ibnnajjaar"><img src="https://avatars.githubusercontent.com/u/7188633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibnnajjaar"><b>Hussain Afeef</b></a><br><sub>&#64;ibnnajjaar</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">35</td>
 <td><sub>Male&#39;, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">21</td>
-<td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

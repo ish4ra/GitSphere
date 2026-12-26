@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;228k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;228k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
 
 </div>
 
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/toggl-open-source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl-open-source/toggldesktop"><b>toggl-open-source/toggldesktop</b></a> <sub>archived</sub><br><sub>Toggl Desktop app for Windows, Mac and Linux</sub></td>
 <td align="right"><b>1,867</b></td>
-<td align="right">285</td>
+<td align="right">284</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,087</b></td>
-<td align="right">96</td>
+<td align="right"><b>1,099</b></td>
+<td align="right">97</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -486,31 +486,31 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
+<td align="right"><b>727</b></td>
+<td align="right">47</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/jpmml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpmml/sklearn2pmml"><b>jpmml/sklearn2pmml</b></a><br><sub>Python library for converting Scikit-Learn pipelines to PMML</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">119</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/rubygarage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubygarage/collection-view-layouts"><b>rubygarage/collection-view-layouts</b></a><br><sub>A library that implements custom flow layouts for iOS apps</sub></td>
 <td align="right"><b>687</b></td>
 <td align="right">86</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
-<td align="right"><b>681</b></td>
-<td align="right">43</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
-<td align="right"><b>530</b></td>
+<td align="right"><b>529</b></td>
 <td align="right">148</td>
 <td>Python</td>
 </tr>
@@ -752,7 +752,7 @@
 | Lua | 1 | ▍ | 1.3k | #37 <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring">JoosepAlviste/nvim-ts-context-commentst…</a> |
 | Markdown | 1 | ▍ | 1.1k | #45 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
-| Swift | 1 | ▍ | 687 | #69 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
+| Swift | 1 | ▍ | 687 | #70 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
 | Vim Script | 1 | ▍ | 674 | #73 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
 | PowerShell | 1 | ▍ | 614 | #84 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
 | CSS | 1 | ▍ | 543 | #92 <a href="https://github.com/usetania/tania">usetania/tania</a> |

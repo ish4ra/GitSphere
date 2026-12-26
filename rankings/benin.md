@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BJ.json">JSON</a>
 
 </div>
 
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/brexis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brexis/qml-bootstrap"><b>brexis/qml-bootstrap</b></a><br><sub>Sweet Qml components inspired from Ionic framework style for mobile and desktop Qt/Qml projects</sub></td>
 <td align="right"><b>412</b></td>
-<td align="right">107</td>
+<td align="right">106</td>
 <td>QML</td>
 </tr>
 <tr>

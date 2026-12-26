@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Babunashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Babunashvili/Books-To-Read-Before-You-Die"><b>Babunashvili/Books-To-Read-Before-You-Die</b></a></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">184</td>
 <td>—</td>
 </tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/cofob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cofob/autogenlib"><b>cofob/autogenlib</b></a><br><sub>Import wisdom, export code.</sub></td>
+<td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-android"><b>h-mdm/hmdm-android</b></a><br><sub>Mobile Device Management (MDM) System for Android (mobile agent - launcher). Used for silent app installation and sendi…</sub></td>
 <td align="right"><b>384</b></td>
-<td align="right">15</td>
-<td>Python</td>
+<td align="right">218</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-android"><b>h-mdm/hmdm-android</b></a><br><sub>Mobile Device Management (MDM) System for Android (mobile agent - launcher). Used for silent app installation and sendi…</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">217</td>
-<td>Java</td>
+<td><img src="https://github.com/cofob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cofob/autogenlib"><b>cofob/autogenlib</b></a><br><sub>Import wisdom, export code.</sub></td>
+<td align="right"><b>384</b></td>
+<td align="right">14</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/dakenf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dakenf/diffusers.js"><b>dakenf/diffusers.js</b></a><br><sub>diffusers implementation for node.js and browser</sub></td>
-<td align="right"><b>356</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/sepivip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepivip/SeekerClaw"><b>sepivip/SeekerClaw</b></a><br><sub>Turn your Solana Seeker (or any Android phone) into a 24/7 personal AI agent</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">83</td>
 <td>JavaScript</td>
 </tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/zmievsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zmievsa/cadwyn"><b>zmievsa/cadwyn</b></a><br><sub>Stripe-like API versioning in FastAPI</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">60</td>
+<td align="right"><b>314</b></td>
+<td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | Shell | 3 | █▍ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | HTML | 2 | ▉ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Java | 2 | ▉ | 971 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Java | 2 | ▉ | 972 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Swift | 2 | ▉ | 910 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #79 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |

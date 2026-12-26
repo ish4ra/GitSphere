@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;50k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;50k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PR.json">JSON</a>
 
 </div>
 
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Metasploit-Plugins"><b>darkoperator/Metasploit-Plugins</b></a><br><sub>Plugins for Metasploit Framework</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">121</td>
 <td>Ruby</td>
 </tr>
@@ -186,28 +186,28 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Posh-SecMod"><b>darkoperator/Posh-SecMod</b></a><br><sub>PowerShell Module with Security cmdlets for security work</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">87</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Keinta15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Keinta15/Magisk-iOS-Emoji"><b>Keinta15/Magisk-iOS-Emoji</b></a><br><sub>Systemlessly replaces emoji font with iOS Emoji</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">55</td>
+<td align="right"><b>427</b></td>
+<td align="right">56</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">483</td>
+<td align="right"><b>421</b></td>
+<td align="right">497</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/Fortnitebuilds"><b>n6617x/Fortnitebuilds</b></a><br><sub>The largest Fortnite Builds archive.</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">98</td>
 <td>—</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/ooovenenoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ooovenenoso/BadUSB-GPT"><b>ooovenenoso/BadUSB-GPT</b></a><br><sub>This repo houses Rubber Ducky scripts integrated with OpenAI&#39;s GPT. Designed for ethical hackers and researchers, it me…</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
@@ -741,7 +741,7 @@
 | Rust | 4 | ██ | 477 | #33 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
 | HTML | 3 | █▌ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
 | TypeScript | 3 | █▌ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
-| Ruby | 3 | █▌ | 755 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
+| Ruby | 3 | █▌ | 754 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
 | PHP | 3 | █▌ | 309 | #40 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
 | CoffeeScript | 2 | █ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
 | Jupyter Notebook | 2 | █ | 207 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,280</b></td>
-<td align="right">889</td>
+<td align="right"><b>12,286</b></td>
+<td align="right">890</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
-<td align="right"><b>5,231</b></td>
+<td align="right"><b>5,234</b></td>
 <td align="right">426</td>
 <td>—</td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/enisdenjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enisdenjo/graphql-ws"><b>enisdenjo/graphql-ws</b></a><br><sub>Coherent, zero-dependency, lazy, simple, GraphQL over WebSocket Protocol compliant server and client.</sub></td>
-<td align="right"><b>1,873</b></td>
-<td align="right">190</td>
+<td align="right"><b>1,874</b></td>
+<td align="right">191</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/adnanademovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanademovic/rosrust"><b>adnanademovic/rosrust</b></a><br><sub>Pure Rust implementation of a ROS client library</sub></td>
 <td align="right"><b>788</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Toni-d-e-v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"><b>Toni-d-e-v/Aurora-Icloud-bypass</b></a><br><sub>Free set of tools and scripts for unlocking older IOS devices using checkra1n and python</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/enisdenjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enisdenjo/graphql-sse"><b>enisdenjo/graphql-sse</b></a><br><sub>Zero-dependency, HTTP/1 safe, simple, GraphQL over Server-Sent Events Protocol server and client.</sub></td>
 <td align="right"><b>462</b></td>
-<td align="right">33</td>
+<td align="right">32</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/t14m4t"><b>MS-WEB-BN/t14m4t</b></a><br><sub>Automated brute-forcing attack tool.</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">83</td>
 <td>Shell</td>
 </tr>

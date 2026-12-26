@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/triniwiz"><img src="https://avatars.githubusercontent.com/u/6695919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triniwiz"><b>Osei Fortune</b></a><br><sub>&#64;triniwiz</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">312</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/creativenull"><img src="https://avatars.githubusercontent.com/u/3767728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creativenull"><b>Arnold Chand</b></a><br><sub>&#64;creativenull</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">74</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/chrisdev"><img src="https://avatars.githubusercontent.com/u/701689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisdev"><b>Christopher Clarke</b></a><br><sub>&#64;chrisdev</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">94</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/creativenull"><img src="https://avatars.githubusercontent.com/u/3767728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creativenull"><b>Arnold Chand</b></a><br><sub>&#64;creativenull</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">74</td>
+<td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

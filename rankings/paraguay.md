@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
 
 </div>
 
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/yokarakas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yokarakas/jarvis"><b>yokarakas/jarvis</b></a><br><sub>MARK LS is a real-time cross-platform voice AI built on Gemini Live API. Featuring OSINT username lookup across 400+ pl…</sub></td>
 <td align="right"><b>501</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/pwh-pwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwh-pwh/douyinVd"><b>pwh-pwh/douyinVd</b></a><br><sub>基于deno的抖音视频图文无水印下载，支持cf worker,vercel,deno deploy,docker部署</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">202</td>
+<td align="right"><b>381</b></td>
+<td align="right">201</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/vito-go.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vito-go/mywords"><b>vito-go/mywords</b></a><br><sub>通过在线浏览或手动输入网址，自动提取网页中的单词及其上下文。软件会对单词进行去重、统计，并筛选出陌生的单词。作为一款开源字典工具，它将成为您英语学习的得力助手。</sub></td>
 <td align="right"><b>283</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 105 of 113 in round 1.
+- **Location discovery:** term 108 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

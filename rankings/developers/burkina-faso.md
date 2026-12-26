@@ -776,7 +776,7 @@
 | 142 | [DERRA Abdoul Rachide](https://github.com/RachDerra) <sub>&#64;RachDerra</sub> | **5** | 28 | <sub>Ouagadougou</sub> |
 | 143 | [Ezechiel TIBIRI](https://github.com/Ezechiel-Tibiri) <sub>&#64;Ezechiel-Tibiri</sub> | **5** | 26 | <sub>Ouagadougou</sub> |
 | 144 | [Ouedraogo Issaka](https://github.com/ouedraogoissaka00956) <sub>&#64;ouedraogoissaka00956</sub> | **5** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 145 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **5** | 19 | <sub>Burkina Faso</sub> |
+| 145 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **5** | 20 | <sub>Burkina Faso</sub> |
 | 146 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **5** | 17 | <sub>Bobo-Dioulasso</sub> |
 | 147 | [MANLY Thomas](https://github.com/Thomslionel) <sub>&#64;Thomslionel</sub> | **5** | 17 | <sub>Burkina-Faso</sub> |
 | 148 | [GANGO Siméon](https://github.com/gangosimeon) <sub>&#64;gangosimeon</sub> | **5** | 16 | <sub>Ouagadougou</sub> |

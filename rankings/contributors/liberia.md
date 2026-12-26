@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/Karam-0-Jasper"><img src="https://avatars.githubusercontent.com/u/241026211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karam-0-Jasper"><b>Karamba Zelany</b></a><br><sub>&#64;Karam-0-Jasper · 0 followers</sub></td>
+<td align="right"><b>270</b></td>
+<td align="right">152</td>
+<td align="right">103</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/pastoreekahk96"><img src="https://avatars.githubusercontent.com/u/139224166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pastoreekahk96"><b>Pastoreekahk S Arthur</b></a><br><sub>&#64;pastoreekahk96 · 33 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">245</td>
@@ -178,20 +187,11 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Yennego"><img src="https://avatars.githubusercontent.com/u/78429947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yennego"><b>Zayzay J. Yennego</b></a><br><sub>&#64;Yennego · 0 followers</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">220</td>
 <td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Karam-0-Jasper"><img src="https://avatars.githubusercontent.com/u/241026211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karam-0-Jasper"><b>Karamba Zelany</b></a><br><sub>&#64;Karam-0-Jasper · 0 followers</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">139</td>
-<td align="right">95</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -386,18 +386,18 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Ogiwara-unu"><img src="https://avatars.githubusercontent.com/u/115027613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogiwara-unu"><b>Randall Alv</b></a><br><sub>&#64;Ogiwara-unu · 7 followers</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">80</td>
+<td><a href="https://github.com/prinstinegroupofcompanies"><img src="https://avatars.githubusercontent.com/u/288333795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prinstinegroupofcompanies"><b>Prinstine Group of Companies</b></a><br><sub>&#64;prinstinegroupofcompanies · 0 followers</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">91</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/prinstinegroupofcompanies"><img src="https://avatars.githubusercontent.com/u/288333795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prinstinegroupofcompanies"><b>Prinstine Group of Companies</b></a><br><sub>&#64;prinstinegroupofcompanies · 0 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">86</td>
+<td><a href="https://github.com/Ogiwara-unu"><img src="https://avatars.githubusercontent.com/u/115027613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogiwara-unu"><b>Randall Alv</b></a><br><sub>&#64;Ogiwara-unu · 7 followers</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">80</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1225,8 +1225,8 @@
 | 🥈 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **187** | #5 |
 | 🥉 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **140** | #1 |
 | 4 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #6 |
-| 5 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **102** | #13 |
-| 6 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **95** | #19 |
+| 5 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **103** | #17 |
+| 6 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **102** | #13 |
 | 7 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **65** | #7 |
 | 8 | [Carlos Talavera](https://github.com/Carlostala04) <sub>&#64;Carlostala04</sub> | **52** | #3 |
 | 9 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **41** | #22 |
@@ -1259,7 +1259,7 @@
 | 🥇 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **34** | #10 |
 | 🥈 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **20** | #1 |
 | 🥉 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **14** | #7 |
-| 4 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #17 |
+| 4 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #18 |
 | 5 | [Chris Octavius](https://github.com/ChrisOctavius) <sub>&#64;ChrisOctavius</sub> | **9** | #99 |
 | 6 | [Alton V. Kesselly](https://github.com/kessellyalton) <sub>&#64;kessellyalton</sub> | **5** | #67 |
 | 7 | [Martin M Sheriff](https://github.com/1989shack) <sub>&#64;1989shack</sub> | **4** | #12 |

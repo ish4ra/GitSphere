@@ -311,7 +311,7 @@
   {"rank":302,"id":"U_kgDOD1nvhg","login":"chadinnovation","name":"Chad Innovation","url":"https://github.com/chadinnovation","avatarUrl":"https://avatars.githubusercontent.com/u/257552262?s=80&v=4","followers":0,"publicRepos":0,"location":"N’Djamena, Chad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":303,"id":"U_kgDODFzBwg","login":"Consulat-sd","name":"القنصلية العامة لجمهورية السودان بأبشي - تشاد","url":"https://github.com/Consulat-sd","avatarUrl":"https://avatars.githubusercontent.com/u/207405506?s=80&v=4","followers":0,"publicRepos":0,"location":"Abéché Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":304,"id":"U_kgDODV4GLw","login":"djeknakor6-boop","name":"DJEKORNOM NAKOR","url":"https://github.com/djeknakor6-boop","avatarUrl":"https://avatars.githubusercontent.com/u/224265775?s=80&v=4","followers":0,"publicRepos":0,"location":"GASSI, Avenue Jacques Nadjingar Porte: 1733 N'Djamena TCHAD","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
-  {"rank":305,"id":"U_kgDOEehuKQ","login":"Douglas07-web","name":null,"url":"https://github.com/Douglas07-web","avatarUrl":"https://avatars.githubusercontent.com/u/300445225?s=80&v=4","followers":0,"publicRepos":0,"location":"![Location](https://img.shields.io/badge/Location-Bulawayo%2C%20ZW-4CAF50?style=for-the-badge)","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
+  {"rank":305,"id":"U_kgDOEehuKQ","login":"Douglas07-web","name":null,"url":"https://github.com/Douglas07-web","avatarUrl":"https://avatars.githubusercontent.com/u/300445225?s=80&v=4","followers":0,"publicRepos":0,"location":"![Location](https://img.shields.io/badge/Location-Bulawayo%2C%20ZW-4CAF50?style=for-the-badge)","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":306,"id":"U_kgDOB9UcVg","login":"fdevoto","name":"Facundo Devoto","url":"https://github.com/fdevoto","avatarUrl":"https://avatars.githubusercontent.com/u/131406934?s=80&v=4","followers":0,"publicRepos":0,"location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":307,"id":"U_kgDOC9xQPw","login":"FrancoOcampoBer","name":"Franco Ocampo","url":"https://github.com/FrancoOcampoBer","avatarUrl":"https://avatars.githubusercontent.com/u/198987839?s=80&v=4","followers":0,"publicRepos":0,"location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":308,"id":"U_kgDODlpKuw","login":"Frederic-Zak","name":"FREDERIC_GIT","url":"https://github.com/Frederic-Zak","avatarUrl":"https://avatars.githubusercontent.com/u/240798395?s=80&v=4","followers":0,"publicRepos":0,"location":"Tchad/N'Djamena","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -345,8 +345,8 @@
   {"rank":336,"id":"U_kgDOCx1EJA","login":"Youssoufsalehyoussouf","name":"Youssouf Saleh Youssouf","url":"https://github.com/Youssoufsalehyoussouf","avatarUrl":"https://avatars.githubusercontent.com/u/186467364?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinebor, Ndjamena - Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":337,"id":"U_kgDOCppc1g","login":"ZaraZsa","name":"Zara_Saleh","url":"https://github.com/ZaraZsa","avatarUrl":"https://avatars.githubusercontent.com/u/177888470?s=80&v=4","followers":0,"publicRepos":0,"location":"Ndjamena, Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "379afe6c9f52806c",
-"updatedAt": "2026-12-26T10:31:17.298Z",
+"contentHash": "1bc55bb2f69038fc",
+"updatedAt": "2026-12-26T17:01:44.397Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T10:31:17.298Z"
+"generatedAt": "2026-12-26T17:01:44.397Z"
 }

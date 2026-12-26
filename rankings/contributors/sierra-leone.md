@@ -341,19 +341,19 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Swaray10"><img src="https://avatars.githubusercontent.com/u/94499324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swaray10"><b>Alusine Swaray</b></a><br><sub>&#64;Swaray10 · 4 followers</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">180</td>
-<td align="right">4</td>
+<td><a href="https://github.com/Aliyaconteh"><img src="https://avatars.githubusercontent.com/u/186465639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aliyaconteh"><b>Aliya Conteh</b></a><br><sub>&#64;Aliyaconteh · 0 followers</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">171</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Aliyaconteh"><img src="https://avatars.githubusercontent.com/u/186465639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aliyaconteh"><b>Aliya Conteh</b></a><br><sub>&#64;Aliyaconteh · 0 followers</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">169</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Swaray10"><img src="https://avatars.githubusercontent.com/u/94499324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swaray10"><b>Alusine Swaray</b></a><br><sub>&#64;Swaray10 · 4 followers</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">180</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

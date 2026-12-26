@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
 
@@ -620,8 +620,8 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
-<td align="right"><b>551</b></td>
-<td align="right">110</td>
+<td align="right"><b>550</b></td>
+<td align="right">109</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/patchright-enhanced"><b>whaleyxbt/patchright-enhanced</b></a><br><sub>Browser automation toolkit for QA, monitoring and internal workflows</sub></td>
+<td align="right"><b>521</b></td>
+<td align="right">97</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/sopov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sopov/resumeio2pdf"><b>sopov/resumeio2pdf</b></a><br><sub>Convert resume.io to pdf</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">90</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/patchright-enhanced"><b>whaleyxbt/patchright-enhanced</b></a><br><sub>Browser automation toolkit for QA, monitoring and internal workflows</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">97</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/M1z23R.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1z23R/ESP8266-EvilTwin"><b>M1z23R/ESP8266-EvilTwin</b></a><br><sub>ESP8266-Evil Twin with deauth capability</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">84</td>
 <td>C++</td>
 </tr>

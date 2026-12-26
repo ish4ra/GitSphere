@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/crisnsz"><img src="https://avatars.githubusercontent.com/u/51567822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crisnsz"><b>crisnsz</b></a><br><sub>&#64;crisnsz</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>San Pedro Sula, Cortes, Honduras</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,572 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,569 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>19 Dec 2025</b> to <b>19 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>26 Dec 2025</b> to <b>26 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MohammedAliSharafuddin"><img src="https://avatars.githubusercontent.com/u/50414472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAliSharafuddin"><b>Mohammed Ali Sharafuddin</b></a><br><sub>&#64;MohammedAliSharafuddin · 3 followers</sub></td>
-<td align="right"><b>3,337</b></td>
-<td align="right">3,301</td>
-<td align="right">10</td>
+<td align="right"><b>3,343</b></td>
+<td align="right">3,305</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500 · 23 followers</sub></td>
+<td align="right"><b>585</b></td>
+<td align="right">390</td>
+<td align="right">47</td>
+<td align="right">127</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/fazofazaal"><img src="https://avatars.githubusercontent.com/u/24852995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazofazaal"><b>Hussain Fazaal</b></a><br><sub>&#64;fazofazaal · 33 followers</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">243</td>
 <td align="right">123</td>
 <td align="right">211</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500 · 22 followers</sub></td>
-<td align="right"><b>553</b></td>
-<td align="right">369</td>
-<td align="right">39</td>
-<td align="right">124</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1229,11 +1229,11 @@
 | 🥉 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **140** | #21 |
 | 4 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **137** | #3 |
 | 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **132** | #7 |
-| 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **123** | #15 |
+| 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **123** | #16 |
 | 7 | [Asadh Shujau](https://github.com/asadhshujau) <sub>&#64;asadhshujau</sub> | **73** | #28 |
 | 8 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #33 |
 | 9 | [72](https://github.com/72sevenzy2) <sub>&#64;72sevenzy2</sub> | **53** | #4 |
-| 10 | [Nattu Adnan](https://github.com/reallynattu) <sub>&#64;reallynattu</sub> | **47** | #75 |
+| 10 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **47** | #15 |
 
 </details>
 
@@ -1243,8 +1243,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **285** | #12 |
-| 🥈 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **211** | #15 |
-| 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **124** | #16 |
+| 🥈 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **211** | #16 |
+| 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **127** | #15 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **43** | #21 |
 | 5 | [miljau](https://github.com/menixator) <sub>&#64;menixator</sub> | **9** | #96 |
 | 6 | [Athfan Khaleel](https://github.com/athphane) <sub>&#64;athphane</sub> | **6** | #24 |

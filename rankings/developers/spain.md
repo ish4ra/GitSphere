@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfarcic"><b>Viktor Farcic</b></a><br><sub>&#64;vfarcic</sub></td>
-<td align="right"><b>3,315</b></td>
+<td align="right"><b>3,314</b></td>
 <td align="right">520</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/ManzDev"><img src="https://avatars.githubusercontent.com/u/1507150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManzDev"><b>Manz</b></a><br><sub>&#64;ManzDev</sub></td>
-<td align="right"><b>2,423</b></td>
+<td align="right"><b>2,422</b></td>
 <td align="right">279</td>
 <td><sub>Santa Cruz de Tenerife</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/R0rt1z2"><img src="https://avatars.githubusercontent.com/u/39171306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R0rt1z2"><b>Roger Ortiz</b></a><br><sub>&#64;R0rt1z2</sub></td>
-<td align="right"><b>1,182</b></td>
+<td align="right"><b>1,183</b></td>
 <td align="right">101</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -892,7 +892,7 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Umut Gökbayrak](https://github.com/umutgokbayrak) <sub>&#64;umutgokbayrak</sub> | **399** | 14 | <sub>Valencia, ES</sub> |
 | 252 | [Sergio Garcia Murillo](https://github.com/murillo128) <sub>&#64;murillo128</sub> | **398** | 87 | <sub>Madrid - Spain</sub> |
-| 253 | [jcesarmobile](https://github.com/jcesarmobile) <sub>&#64;jcesarmobile</sub> | **395** | 284 | <sub>Spain</sub> |
+| 253 | [jcesarmobile](https://github.com/jcesarmobile) <sub>&#64;jcesarmobile</sub> | **396** | 284 | <sub>Spain</sub> |
 | 254 | [Julian Xhokaxhiu](https://github.com/julianxhokaxhiu) <sub>&#64;julianxhokaxhiu</sub> | **394** | 189 | <sub>Barcelona, Spain</sub> |
 | 255 | [Mikel Artetxe](https://github.com/artetxem) <sub>&#64;artetxem</sub> | **394** | 10 | <sub>Basque Country</sub> |
 | 256 | [Agustín Gimenez Bernad](https://github.com/gusmanb) <sub>&#64;gusmanb</sub> | **392** | 76 | <sub>Spain</sub> |
@@ -1445,19 +1445,19 @@
 | 787 | [German Martinez](https://github.com/germaaan) <sub>&#64;germaaan</sub> | **153** | 67 | <sub>Granada (Andalucía), Spain</sub> |
 | 788 | [Alejandro López](https://github.com/alopezsanchez) <sub>&#64;alopezsanchez</sub> | **153** | 52 | <sub>A Coruña. Spain</sub> |
 | 789 | [Enrique Herreros](https://github.com/eherrerosj) <sub>&#64;eherrerosj</sub> | **153** | 24 | <sub>Madrid, Spain</sub> |
-| 790 | [Séverin Lemaignan](https://github.com/severin-lemaignan) <sub>&#64;severin-lemaignan</sub> | **152** | 206 | <sub>Barcelona, Spain</sub> |
-| 791 | [Fabrizio Balliano](https://github.com/fballiano) <sub>&#64;fballiano</sub> | **152** | 80 | <sub>Spain</sub> |
-| 792 | [cybervaca](https://github.com/cybervaca) <sub>&#64;cybervaca</sub> | **152** | 49 | <sub>Spain</sub> |
-| 793 | [Denis Granha](https://github.com/denisgranha) <sub>&#64;denisgranha</sub> | **152** | 34 | <sub>Madrid, Spain</sub> |
-| 794 | [ahbejarano](https://github.com/lwjglgamedev) <sub>&#64;lwjglgamedev</sub> | **152** | 10 | <sub>Spain</sub> |
-| 795 | [Mánu Fosela](https://github.com/manufosela) <sub>&#64;manufosela</sub> | **151** | 230 | <sub>Spain</sub> |
-| 796 | [Steven de Salas](https://github.com/sdesalas) <sub>&#64;sdesalas</sub> | **151** | 188 | <sub>Madrid</sub> |
-| 797 | [William Orr](https://github.com/worr) <sub>&#64;worr</sub> | **151** | 143 | <sub>Barcelona, España</sub> |
-| 798 | [Sergio Gasquez Arcos](https://github.com/SergioGasquez) <sub>&#64;SergioGasquez</sub> | **151** | 89 | <sub>Barcelona, Spain</sub> |
-| 799 | [Mia Salazar](https://github.com/Mia-Salazar) <sub>&#64;Mia-Salazar</sub> | **151** | 52 | <sub>Spain</sub> |
-| 800 | [Alvaro Jover-Alvarez](https://github.com/vorixo) <sub>&#64;vorixo</sub> | **151** | 23 | <sub>Spain</sub> |
-| 801 | [Jorge](https://github.com/jorgectf) <sub>&#64;jorgectf</sub> | **150** | 333 | <sub>Spain</sub> |
-| 802 | [Microck](https://github.com/Microck) <sub>&#64;Microck</sub> | **150** | 229 | <sub>Spain</sub> |
+| 790 | [Microck](https://github.com/Microck) <sub>&#64;Microck</sub> | **152** | 229 | <sub>Spain</sub> |
+| 791 | [Séverin Lemaignan](https://github.com/severin-lemaignan) <sub>&#64;severin-lemaignan</sub> | **152** | 206 | <sub>Barcelona, Spain</sub> |
+| 792 | [Fabrizio Balliano](https://github.com/fballiano) <sub>&#64;fballiano</sub> | **152** | 80 | <sub>Spain</sub> |
+| 793 | [cybervaca](https://github.com/cybervaca) <sub>&#64;cybervaca</sub> | **152** | 49 | <sub>Spain</sub> |
+| 794 | [Denis Granha](https://github.com/denisgranha) <sub>&#64;denisgranha</sub> | **152** | 34 | <sub>Madrid, Spain</sub> |
+| 795 | [ahbejarano](https://github.com/lwjglgamedev) <sub>&#64;lwjglgamedev</sub> | **152** | 10 | <sub>Spain</sub> |
+| 796 | [Mánu Fosela](https://github.com/manufosela) <sub>&#64;manufosela</sub> | **151** | 230 | <sub>Spain</sub> |
+| 797 | [Steven de Salas](https://github.com/sdesalas) <sub>&#64;sdesalas</sub> | **151** | 188 | <sub>Madrid</sub> |
+| 798 | [William Orr](https://github.com/worr) <sub>&#64;worr</sub> | **151** | 143 | <sub>Barcelona, España</sub> |
+| 799 | [Sergio Gasquez Arcos](https://github.com/SergioGasquez) <sub>&#64;SergioGasquez</sub> | **151** | 89 | <sub>Barcelona, Spain</sub> |
+| 800 | [Mia Salazar](https://github.com/Mia-Salazar) <sub>&#64;Mia-Salazar</sub> | **151** | 52 | <sub>Spain</sub> |
+| 801 | [Alvaro Jover-Alvarez](https://github.com/vorixo) <sub>&#64;vorixo</sub> | **151** | 23 | <sub>Spain</sub> |
+| 802 | [Jorge](https://github.com/jorgectf) <sub>&#64;jorgectf</sub> | **150** | 333 | <sub>Spain</sub> |
 | 803 | [Chris Witko](https://github.com/chriswitko) <sub>&#64;chriswitko</sub> | **150** | 163 | <sub>Spain</sub> |
 | 804 | [Francisco Pinto Santos](https://github.com/GandalFran) <sub>&#64;GandalFran</sub> | **150** | 68 | <sub>Madrid, Spain</sub> |
 | 805 | [Alejandro Calderon-Mateos](https://github.com/acaldero) <sub>&#64;acaldero</sub> | **150** | 50 | <sub>Spain</sub> |

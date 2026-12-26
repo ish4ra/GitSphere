@@ -409,24 +409,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/kasongo-mavetya-emmanuel"><img src="https://avatars.githubusercontent.com/u/56942977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasongo-mavetya-emmanuel"><b>Kasongo Mavetya Emmanuel</b></a><br><sub>&#64;kasongo-mavetya-emmanuel</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">38</td>
-<td><sub>DRC/Kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/MarienMupenda"><img src="https://avatars.githubusercontent.com/u/57844897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarienMupenda"><b>Marien Mupenda</b></a><br><sub>&#64;MarienMupenda</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">71</td>
 <td><sub>Lubumbashi</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/frida-magola"><img src="https://avatars.githubusercontent.com/u/45467823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frida-magola"><b>Frida Magola</b></a><br><sub>&#64;frida-magola</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">34</td>
 <td><sub>Kolwezi, DRC</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/kasongo-mavetya-emmanuel"><img src="https://avatars.githubusercontent.com/u/56942977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasongo-mavetya-emmanuel"><b>Kasongo Mavetya Emmanuel</b></a><br><sub>&#64;kasongo-mavetya-emmanuel</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">38</td>
+<td><sub>DRC/Kinshasa</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -1676,7 +1676,7 @@
 | Congo Kinshasa | 14 | ▎ | #21 <a href="https://github.com/hktom">&#64;hktom</a> |
 | Kinshasa DRC | 14 | ▎ | #23 <a href="https://github.com/fdis111">&#64;fdis111</a> |
 | Butembo | 14 | ▎ | #32 <a href="https://github.com/Baraka24">&#64;Baraka24</a> |
-| Kolwezi | 11 | ▎ | #58 <a href="https://github.com/frida-magola">&#64;frida-magola</a> |
+| Kolwezi | 11 | ▎ | #57 <a href="https://github.com/frida-magola">&#64;frida-magola</a> |
 | Kinshasa - DRC | 8 | ▏ | #64 <a href="https://github.com/Joelfioti">&#64;Joelfioti</a> |
 | Kisangani | 6 | ▏ | #118 <a href="https://github.com/JeMaMokuma">&#64;JeMaMokuma</a> |
 | Goma DRC | 6 | ▏ | #171 <a href="https://github.com/alvinBM">&#64;alvinBM</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,824 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,823 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

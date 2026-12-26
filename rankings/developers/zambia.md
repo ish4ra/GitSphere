@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/YambwaImwaka"><img src="https://avatars.githubusercontent.com/u/88658526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YambwaImwaka"><b>Yambwa Imwaka</b></a><br><sub>&#64;YambwaImwaka</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">24</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/JojoBaPb"><img src="https://avatars.githubusercontent.com/u/117759646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JojoBaPb"><b>Sipo Joe Mudenda</b></a><br><sub>&#64;JojoBaPb</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">48</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -824,7 +824,7 @@
 | 190 | [DalitsoBanda](https://github.com/Dalliso-banda) <sub>&#64;Dalliso-banda</sub> | **20** | 32 | <sub>Lusaka, zambia</sub> |
 | 191 | [Michael Phiri](https://github.com/michael-codesjs) <sub>&#64;michael-codesjs</sub> | **20** | 25 | <sub>Lusaka, Zambia</sub> |
 | 192 | [Shihab](https://github.com/fish-afk) <sub>&#64;fish-afk</sub> | **20** | 15 | <sub>Lusaka,Zambia</sub> |
-| 193 | [Patson Tembo](https://github.com/Pateh-mj) <sub>&#64;Pateh-mj</sub> | **20** | 14 | <sub>Zambia</sub> |
+| 193 | [Patson Tembo](https://github.com/Pateh-mj) <sub>&#64;Pateh-mj</sub> | **20** | 15 | <sub>Zambia</sub> |
 | 194 | [Mundia Mwala](https://github.com/glidematrix) <sub>&#64;glidematrix</sub> | **20** | 13 | <sub>Lusaka, Zambia</sub> |
 | 195 | [Ebeliel Kimya](https://github.com/Ebelielk) <sub>&#64;Ebelielk</sub> | **20** | 10 | <sub>Lusaka, Lusaka, Zambia</sub> |
 | 196 | [Hugh Chileshe](https://github.com/hughchileshe) <sub>&#64;hughchileshe</sub> | **20** | 3 | <sub>Lusaka, Zambia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,904 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,902 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 76 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

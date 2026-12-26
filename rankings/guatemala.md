@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/SHAdd0WTAka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHAdd0WTAka/Zen-Ai-Pentest"><b>SHAdd0WTAka/Zen-Ai-Pentest</b></a><br><sub>🛡⚔️AI-Powered Penetration Testing Framework with automated vulnerability scanning, multi-agent system, and compliance…</sub></td>
 <td align="right"><b>552</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
@@ -747,7 +747,7 @@
 | Astro | 3 | █▌ | 329 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▌ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
-| Rust | 2 | █ | 520 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
+| Rust | 2 | █ | 521 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
 | CSS | 2 | █ | 482 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
 | Jupyter Notebook | 2 | █ | 140 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
 | Pascal | 2 | █ | 87 | #41 <a href="https://github.com/jachguate/jachLogMgr">jachguate/jachLogMgr</a> |

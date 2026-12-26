@@ -769,13 +769,13 @@
 | 135 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **101** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
 | 136 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
 | 137 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
-| 138 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 101 | <sub>Ethiopia</sub> |
-| 139 | [Madiso Melese](https://github.com/MadisoMelese) <sub>&#64;MadisoMelese</sub> | **97** | 40 | <sub>Ethiopia</sub> |
-| 140 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **96** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
-| 141 | [Besufikad Hosiso](https://github.com/BesufikadHosiso) <sub>&#64;BesufikadHosiso</sub> | **96** | 30 | <sub>Ethiopia</sub> |
-| 142 | [Umar Ahmad](https://github.com/babasaraki) <sub>&#64;babasaraki</sub> | **95** | 415 | <sub>Ethiopia</sub> |
-| 143 | [Mohamed (cakeintech) Ibrahim](https://github.com/CakeInTech) <sub>&#64;CakeInTech</sub> | **95** | 94 | <sub>Addis ababa, Ethiopia</sub> |
-| 144 | [Biruk Worku](https://github.com/birukbr7) <sub>&#64;birukbr7</sub> | **95** | 0 | <sub>Addis abeba</sub> |
+| 138 | [Biruk Worku](https://github.com/birukbr7) <sub>&#64;birukbr7</sub> | **99** | 0 | <sub>Addis abeba</sub> |
+| 139 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 101 | <sub>Ethiopia</sub> |
+| 140 | [Madiso Melese](https://github.com/MadisoMelese) <sub>&#64;MadisoMelese</sub> | **97** | 40 | <sub>Ethiopia</sub> |
+| 141 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **96** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
+| 142 | [Besufikad Hosiso](https://github.com/BesufikadHosiso) <sub>&#64;BesufikadHosiso</sub> | **96** | 30 | <sub>Ethiopia</sub> |
+| 143 | [Umar Ahmad](https://github.com/babasaraki) <sub>&#64;babasaraki</sub> | **95** | 415 | <sub>Ethiopia</sub> |
+| 144 | [Mohamed (cakeintech) Ibrahim](https://github.com/CakeInTech) <sub>&#64;CakeInTech</sub> | **95** | 94 | <sub>Addis ababa, Ethiopia</sub> |
 | 145 | [YaynCheye](https://github.com/yayner2002) <sub>&#64;yayner2002</sub> | **94** | 77 | <sub>Addis Ababa, Ethiopia</sub> |
 | 146 | [Ezira Tigab](https://github.com/eziraa) <sub>&#64;eziraa</sub> | **92** | 93 | <sub>Bahir Dar, Ethiopia</sub> |
 | 147 | [Temesgen Meles](https://github.com/TemesgenMeles) <sub>&#64;TemesgenMeles</sub> | **91** | 14 | <sub>Dessie, Ethiopia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,262 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 3 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

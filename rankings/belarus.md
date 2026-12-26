@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
 
 </div>
 
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/alexzhirkevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexzhirkevich/qrose"><b>alexzhirkevich/qrose</b></a><br><sub>A pure-Kotlin barcode generation library with a customizable graphical implementation for Compose Multiplatform</sub></td>
-<td align="right"><b>552</b></td>
+<td align="right"><b>554</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/SEVA77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEVA77/circuitjs1"><b>SEVA77/circuitjs1</b></a><br><sub>Standalone (offline) version of the Circuit Simulator with small modifications based on modified NW.js.</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>533</b></td>
 <td align="right">79</td>
 <td>Java</td>
 </tr>
@@ -250,13 +250,13 @@
 <td align="right">33</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/free-heroku-alternatives"><b>DmitryScaletta/free-heroku-alternatives</b></a><br><sub>Comparison of free Heroku alternatives for backend applications</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitTemplates"><b>Nice3point/RevitTemplates</b></a><br><sub>Project templates for Revit add-ins</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">67</td>
 <td>C#</td>
 </tr>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">202</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/Python-100-days"><b>BEPb/Python-100-days</b></a><br><sub>Изучи питон / python за 100 дней</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
@@ -299,21 +299,21 @@
 <td align="right">40</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/cpp-rotor"><b>basiliscos/cpp-rotor</b></a><br><sub>Event loop friendly C++ actor micro-framework, supervisable</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Briclyaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Briclyaz/NLSound"><b>Briclyaz/NLSound</b></a><br><sub>System-level Android audio enhancement module for Magisk, KernelSU &amp; APatch. Removes DSP limiters, unlocks 4Hz sub-bass…</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyBox"><b>boykopovar/AnyBox</b></a> <sub>archived</sub><br><sub>Compatibility layer for Xbox Series apps on Windows</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">14</td>
+<td align="right"><b>357</b></td>
+<td align="right">15</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">46</td>
+<td align="right"><b>329</b></td>
+<td align="right">47</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/beatportdl"><b>unspok3n/beatportdl</b></a><br><sub>Beatport &amp; Beatsource downloader (FLAC, AAC)</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>282</b></td>
 <td align="right">67</td>
 <td>Go</td>
 </tr>
@@ -750,8 +750,8 @@
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
 | 1C Enterprise | 1 | ▋ | 705 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
 | Vim Script | 1 | ▋ | 352 | #43 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
+| Assembly | 1 | ▋ | 329 | #45 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
 | Erlang | 1 | ▋ | 329 | #44 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |
-| Assembly | 1 | ▋ | 326 | #45 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
 | C | 1 | ▋ | 254 | #55 <a href="https://github.com/sybrexsys/VersyPDF">sybrexsys/VersyPDF</a> |
 | Pawn | 1 | ▋ | 248 | #57 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
 | Objective-C | 1 | ▋ | 242 | #60 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |

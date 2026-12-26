@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 961</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/epic-spinners"><b>epicmaxco/epic-spinners</b></a><br><sub>Easy to use css spinners collection with Vue.js integration</sub></td>
-<td align="right"><b>3,911</b></td>
+<td align="right"><b>3,907</b></td>
 <td align="right">350</td>
 <td>Vue</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/supergateway"><b>supercorp-ai/supergateway</b></a><br><sub>MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP server…</sub></td>
-<td align="right"><b>3,091</b></td>
+<td align="right"><b>3,100</b></td>
 <td align="right">283</td>
 <td>TypeScript</td>
 </tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/LiveHelperChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiveHelperChat/livehelperchat"><b>LiveHelperChat/livehelperchat</b></a><br><sub>Live Helper Chat - live support for your website. Featuring web and mobile apps, Voice &amp; Video &amp; ScreenShare. Supports…</sub></td>
-<td align="right"><b>2,261</b></td>
-<td align="right">746</td>
+<td align="right"><b>2,263</b></td>
+<td align="right">744</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Decodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Decodo/Decodo"><b>Decodo/Decodo</b></a><br><sub>HTTP(S)/SOCKS5 rotating residential proxies - code examples &amp; general information.</sub></td>
-<td align="right"><b>1,280</b></td>
+<td align="right"><b>1,281</b></td>
 <td align="right">60</td>
 <td>Java</td>
 </tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>836</b></td>
-<td align="right">63</td>
+<td align="right"><b>838</b></td>
+<td align="right">65</td>
 <td>C</td>
 </tr>
 <tr>
@@ -354,8 +354,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/UgnisSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UgnisSoftware/react-spreadsheet-import"><b>UgnisSoftware/react-spreadsheet-import</b></a><br><sub>Import flow for Excel (.xlsx) and CSV file with automated column matching and validation.</sub></td>
-<td align="right"><b>560</b></td>
-<td align="right">156</td>
+<td align="right"><b>561</b></td>
+<td align="right">155</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus"><b>gytis-ivaskevicius/flake-utils-plus</b></a><br><sub>Use Nix flakes without any fluff.</sub></td>
-<td align="right"><b>547</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">56</td>
 <td>Nix</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/alvyxaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvyxaz/barebones-masterserver"><b>alvyxaz/barebones-masterserver</b></a><br><sub>Master Server framework for Unity</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">94</td>
 <td>C#</td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
 <td align="right"><b>455</b></td>
-<td align="right">95</td>
+<td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
+<td align="right"><b>432</b></td>
+<td align="right">20</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/MariusAlch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MariusAlch/json-to-ts"><b>MariusAlch/json-to-ts</b></a><br><sub>Convert jsons to typescript interfaces</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">62</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Nedomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nedomas/zapata"><b>Nedomas/zapata</b></a><br><sub>An Automatic Automated Test Writer</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">23</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
-<td align="right"><b>407</b></td>
-<td align="right">20</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/m-khvoinitsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-khvoinitsky/dark-background-light-text-extension"><b>m-khvoinitsky/dark-background-light-text-extension</b></a><br><sub>Firefox addon that turns every page colors into &quot;light text on dark background&quot;</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -564,21 +564,21 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/smol-v"><b>aras-p/smol-v</b></a><br><sub>SMOL-V: like Vulkan/Khronos SPIR-V, but smaller.</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">23</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/kedder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kedder/ofxstatement"><b>kedder/ofxstatement</b></a><br><sub>Tool to convert proprietary bank statement to OFX format, suitable for importing to GnuCash or other personal finance a…</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">82</td>
+<td align="right"><b>370</b></td>
+<td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Miceuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Miceuz/PlantWateringAlarm"><b>Miceuz/PlantWateringAlarm</b></a><br><sub>A soil humidity level sensor based on ATTINY44. Uses capacitive sensing.</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">83</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -600,21 +600,21 @@
 <td align="right">83</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/superinterface"><b>supercorp-ai/superinterface</b></a><br><sub>Superinterface is an AI assistants library for building AI capabilities into your app or website. You use React compone…</sub></td>
 <td align="right"><b>345</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/jakutis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakutis/httpinvoke"><b>jakutis/httpinvoke</b></a><br><sub>A no-dependencies HTTP client library for browsers and Node.js with a promise-based or Node.js-style callback-based API…</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">15</td>
+<td><img src="https://github.com/lekevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lekevicius/october30"><b>lekevicius/october30</b></a><br><sub>macOS Screen Saver showing 371 Apple logos from their 2018 iPad event</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/lekevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lekevicius/october30"><b>lekevicius/october30</b></a><br><sub>macOS Screen Saver showing 371 Apple logos from their 2018 iPad event</sub></td>
+<td><img src="https://github.com/jakutis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jakutis/httpinvoke"><b>jakutis/httpinvoke</b></a><br><sub>A no-dependencies HTTP client library for browsers and Node.js with a promise-based or Node.js-style callback-based API…</sub></td>
 <td align="right"><b>341</b></td>
-<td align="right">13</td>
+<td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/lemonlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lemonlabs/ExpandableButtonMenu"><b>lemonlabs/ExpandableButtonMenu</b></a><br><sub>&#91;DEPRECATED&#93; An Android library for an expandable button menu</sub></td>
 <td align="right"><b>319</b></td>
-<td align="right">114</td>
+<td align="right">113</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/ml-sharp-web"><b>bring-shrubbery/ml-sharp-web</b></a><br><sub>Web playground to create Gaussian Splats using Apple&#39;s SHARP model</sub></td>
-<td align="right"><b>305</b></td>
-<td align="right">10</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/ntacamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntacamp/404.notrollsallowed.com"><b>ntacamp/404.notrollsallowed.com</b></a><br><sub>404 Event Not Found</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">146</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/ntacamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntacamp/404.notrollsallowed.com"><b>ntacamp/404.notrollsallowed.com</b></a><br><sub>404 Event Not Found</sub></td>
-<td align="right"><b>303</b></td>
-<td align="right">146</td>
-<td>HTML</td>
+<td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/ml-sharp-web"><b>bring-shrubbery/ml-sharp-web</b></a><br><sub>Web playground to create Gaussian Splats using Apple&#39;s SHARP model</sub></td>
+<td align="right"><b>306</b></td>
+<td align="right">10</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/walmis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walmis/blackmagic-espidf"><b>walmis/blackmagic-espidf</b></a><br><sub>Blackmagic Wireless SWD Debug probe hosted on esp-idf SDK (for ESP8266) with UART on Telnet port and HTTP using xterm.js</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td>C</td>
 </tr>
 </tbody>
@@ -741,22 +741,22 @@
 | JavaScript | 5 | ██▉ | 4.9k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
 | No language detected | 5 | ██▉ | 2.1k | #40 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▎ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
-| Rust | 4 | ██▎ | 1.5k | #67 <a href="https://github.com/jvitkauskas/m-flasher">jvitkauskas/m-flasher</a> |
-| C# | 3 | █▊ | 5.6k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
+| Rust | 4 | ██▎ | 1.6k | #65 <a href="https://github.com/jvitkauskas/m-flasher">jvitkauskas/m-flasher</a> |
+| C# | 3 | █▊ | 5.5k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
 | C | 3 | █▊ | 2.9k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
 | HTML | 3 | █▊ | 1.5k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
 | Nix | 3 | █▊ | 1.3k | #50 <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus">gytis-ivaskevicius/flake-utils-plus</a> |
 | Dart | 2 | █▏ | 2.4k | #13 <a href="https://github.com/mkobuolys/flutter-design-patterns">mkobuolys/flutter-design-patterns</a> |
 | Swift | 2 | █▏ | 2.3k | #12 <a href="https://github.com/sauliusgrigaitis/Swifton">sauliusgrigaitis/Swifton</a> |
 | Lua | 2 | █▏ | 1.1k | #39 <a href="https://github.com/Insality/druid">Insality/druid</a> |
-| Ruby | 2 | █▏ | 728 | #66 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
+| Ruby | 2 | █▏ | 728 | #67 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
 | Shell | 1 | ▋ | 628 | #37 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
 | Zig | 1 | ▋ | 590 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
 | Kotlin | 1 | ▋ | 569 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 377 | #76 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
-| Jupyter Notebook | 1 | ▋ | 368 | #80 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
+| Jupyter Notebook | 1 | ▋ | 369 | #80 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
 | MDX | 1 | ▋ | 325 | #92 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
 
 </details>

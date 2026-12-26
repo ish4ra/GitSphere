@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/AyuGramDocs"><b>AyuGram/AyuGramDocs</b></a><br><sub>Simple documentation. Powered by retype.</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">45</td>
 <td>—</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/paynow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paynow/Paynow-NodeJS-SDK"><b>paynow/Paynow-NodeJS-SDK</b></a><br><sub>NodeJS SDK for Zimbabwe&#39;s leading payments gateway, Paynow</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">32</td>
 <td>TypeScript</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 30 | ████████ | 3.4k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
 | TypeScript | 28 | ███████▌ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
 | Python | 12 | ███▎ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 9 | ██▍ | 919 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| No language detected | 9 | ██▍ | 921 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
 | HTML | 7 | █▉ | 270 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 5 | █▍ | 193 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | PHP | 2 | ▌ | 245 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |

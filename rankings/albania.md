@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 917</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 918</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/james-see.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/james-see/ltx-video-mac"><b>james-see/ltx-video-mac</b></a><br><sub>Native macOS app for local AI video on Apple Silicon — LTX-2, LTX-2.3, LTX-2.5, and MiniMax H3</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">63</td>
 <td>Swift</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/simple-php-website"><b>banago/simple-php-website</b></a><br><sub>An introductory example of how to build a simple and minimal website built with PHP.</sub></td>
 <td align="right"><b>325</b></td>
-<td align="right">803</td>
+<td align="right">804</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/licavalentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/licavalentin/audiobookbay"><b>licavalentin/audiobookbay</b></a><br><sub>✨🎧AudioBookBay Scraper🎧✨</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">9</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><img src="https://github.com/olso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olso/go-wasm-cat-game-on-canvas-with-docker"><b>olso/go-wasm-cat-game-on-canvas-with-docker</b></a><br><sub>The world’s easiest introduction to WebAssembly with Golang</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/imatix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imatix/zguide2"><b>imatix/zguide2</b></a> <sub>archived</sub><br><sub>The Guide for 0MQ/2.2</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">31</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/licavalentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/licavalentin/audiobookbay"><b>licavalentin/audiobookbay</b></a><br><sub>✨🎧AudioBookBay Scraper🎧✨</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -744,7 +744,7 @@
 | C# | 3 | █▍ | 86 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
 | C++ | 2 | █ | 710 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
-| Swift | 2 | █ | 548 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| Swift | 2 | █ | 550 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | Java | 2 | █ | 115 | #40 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | █ | 79 | #61 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |

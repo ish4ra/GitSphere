@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AD.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jmpsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmpsec/osctrl"><b>jmpsec/osctrl</b></a><br><sub>Fast and efficient osquery management</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">79</td>
 <td>Go</td>
 </tr>
@@ -94,29 +94,29 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Danziger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danziger/slotjs"><b>Danziger/slotjs</b></a><br><sub>🎰 Circular slot machine mobile-first SPA built using JavaScript, CSS variables and Emojis!</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">106</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/vramshare"><b>Cinderella-Man/vramshare</b></a><br><sub>Share video memory between NVIDIA, AMD and Intel GPUs on Linux: NVIDIA cards of different generations (Tesla V100, RTX…</sub></td>
+<td align="right"><b>384</b></td>
+<td align="right">39</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/Danziger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danziger/slotjs"><b>Danziger/slotjs</b></a><br><sub>🎰 Circular slot machine mobile-first SPA built using JavaScript, CSS variables and Emojis!</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">105</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/django-jinja"><b>niwinz/django-jinja</b></a><br><sub>Simple and nonobstructive jinja2 integration with Django.</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/vramshare"><b>Cinderella-Man/vramshare</b></a><br><sub>Share video memory between NVIDIA, AMD and Intel GPUs on Linux: NVIDIA cards of different generations (Tesla V100, RTX…</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">37</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
-| Python | 19 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
+| Python | 19 | ████████ | 1.7k | #13 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
 | TypeScript | 9 | ███▊ | 597 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
 | C++ | 6 | ██▌ | 1.3k | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
 | Elixir | 6 | ██▌ | 430 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
@@ -748,7 +748,7 @@
 | Groovy | 2 | ▉ | 108 | #43 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
 | Pascal | 2 | ▉ | 60 | #71 <a href="https://github.com/cadetill/gmlib_v1">cadetill/gmlib&#95;v1</a> |
 | Shell | 2 | ▉ | 51 | #70 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
-| Go | 1 | ▍ | 557 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
+| Go | 1 | ▍ | 558 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
 | CSS | 1 | ▍ | 302 | #15 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
 | Rust | 1 | ▍ | 140 | #23 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |
 | Arduino | 1 | ▍ | 118 | #26 <a href="https://github.com/XaviTorello/mifare-classic-toolkit">XaviTorello/mifare-classic-toolkit</a> |

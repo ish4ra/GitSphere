@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -737,7 +737,7 @@
 | 103 | [Jackson](https://github.com/jackverneda) <sub>&#64;jackverneda</sub> | **24** | 14 | <sub>La Habana, Cuba</sub> |
 | 104 | [Shorazi Azizov](https://github.com/shorazi) <sub>&#64;shorazi</sub> | **24** | 9 | <sub>Cienfuegos, Cuba</sub> |
 | 105 | [Javier Marrero](https://github.com/JavierMarrero) <sub>&#64;JavierMarrero</sub> | **24** | 8 | <sub>Havana, Cuba.</sub> |
-| 106 | [Armando](https://github.com/Armando284) <sub>&#64;Armando284</sub> | **23** | 94 | <sub>Banes, Holguín, Cuba</sub> |
+| 106 | [Armando](https://github.com/Armando284) <sub>&#64;Armando284</sub> | **23** | 95 | <sub>Banes, Holguín, Cuba</sub> |
 | 107 | [Javier Alejandro](https://github.com/JalexCode) <sub>&#64;JalexCode</sub> | **23** | 53 | <sub>Cuba</sub> |
 | 108 | [David Alba](https://github.com/dvalba) <sub>&#64;dvalba</sub> | **23** | 23 | <sub>Havana, Cuba</sub> |
 | 109 | [Yulesky Gonzalez](https://github.com/BlitzKriegCod) <sub>&#64;BlitzKriegCod</sub> | **23** | 15 | <sub>Cuba</sub> |
@@ -805,8 +805,8 @@
 | 171 | [Hery Martin](https://github.com/ScorpionXII) <sub>&#64;ScorpionXII</sub> | **16** | 53 | <sub>Cuba</sub> |
 | 172 | [Daryll](https://github.com/DaryllLorenzo) <sub>&#64;DaryllLorenzo</sub> | **16** | 41 | <sub>La Habana, Cuba</sub> |
 | 173 | [Adrian Hernandez](https://github.com/adrianhdez929) <sub>&#64;adrianhdez929</sub> | **16** | 32 | <sub>Havana, Cuba</sub> |
-| 174 | [Guillermo González Calderín](https://github.com/guillezdev) <sub>&#64;guillezdev</sub> | **16** | 30 | <sub>matanzas,Cuba</sub> |
-| 175 | [Raúl Cobiellas](https://github.com/raulodev) <sub>&#64;raulodev</sub> | **16** | 29 | <sub>Cuba</sub> |
+| 174 | [Raúl Cobiellas](https://github.com/raulodev) <sub>&#64;raulodev</sub> | **16** | 31 | <sub>Cuba</sub> |
+| 175 | [Guillermo González Calderín](https://github.com/guillezdev) <sub>&#64;guillezdev</sub> | **16** | 30 | <sub>matanzas,Cuba</sub> |
 | 176 | [Daniel Dans Abelenda](https://github.com/DDansAbelenda) <sub>&#64;DDansAbelenda</sub> | **16** | 28 | <sub>Cuba</sub> |
 | 177 | [Dayron Alexis Díaz Rodríguez](https://github.com/daxhoDev) <sub>&#64;daxhoDev</sub> | **16** | 25 | <sub>Holguín, Cuba</sub> |
 | 178 | [Guille Ferriol](https://github.com/guilleferrioldev) <sub>&#64;guilleferrioldev</sub> | **16** | 16 | <sub>Havana/Cuba</sub> |

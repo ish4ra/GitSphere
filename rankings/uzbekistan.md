@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
 
 </div>
 
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/canva-clone"><b>Davronov-Alimardon/canva-clone</b></a><br><sub>A production-ready graphic design SaaS platform with an intuitive drag-and-drop editor, AI-powered features, and comple…</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">268</td>
+<td align="right"><b>549</b></td>
+<td align="right">269</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>543</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
-<td align="right"><b>491</b></td>
-<td align="right">86</td>
-<td>Go</td>
+<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
+<td align="right"><b>496</b></td>
+<td align="right">56</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">53</td>
-<td>C++</td>
+<td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
+<td align="right"><b>493</b></td>
+<td align="right">87</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -186,15 +186,15 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/creative-director-skill"><b>smixs/creative-director-skill</b></a><br><sub>World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Ca…</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">81</td>
+<td align="right"><b>329</b></td>
+<td align="right">82</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config-reborn"><b>Andrey0189/nixos-config-reborn</b></a><br><sub>❄️ Ampersand&#39;s redesigned NixOS Config</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
@@ -740,11 +740,11 @@
 | Java | 5 | █▍ | 2.5k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | TypeScript | 4 | █▏ | 2.5k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | CSS | 4 | █▏ | 444 | #64 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
-| Nix | 3 | ▉ | 799 | #23 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
+| Nix | 3 | ▉ | 798 | #23 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #34 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
-| C++ | 2 | ▋ | 998 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
-| Go | 2 | ▋ | 580 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| C++ | 2 | ▋ | 1.0k | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
+| Go | 2 | ▋ | 582 | #16 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 318 | #33 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Dart | 2 | ▋ | 214 | #68 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | Vue | 1 | ▎ | 457 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |

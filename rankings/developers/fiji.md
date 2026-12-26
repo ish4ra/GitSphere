@@ -862,9 +862,9 @@
 | 228 | [Micah Amd](https://github.com/micahamd) <sub>&#64;micahamd</sub> | **1** | 21 | <sub>Fiji</sub> |
 | 229 | [Alex Lin](https://github.com/dsdfc) <sub>&#64;dsdfc</sub> | **1** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 230 | [Lueilwitz Dick](https://github.com/hackpointt) <sub>&#64;hackpointt</sub> | **1** | 17 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 231 | [jkCC](https://github.com/xutianq999) <sub>&#64;xutianq999</sub> | **1** | 17 | <sub>05885 ,Emelia Rest ,Marcelenepo…</sub> |
-| 232 | [Lueilkk](https://github.com/fangyukui) <sub>&#64;fangyukui</sub> | **1** | 16 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 233 | [TianYu Ye](https://github.com/Ticysis) <sub>&#64;Ticysis</sub> | **1** | 16 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 231 | [TianYu Ye](https://github.com/Ticysis) <sub>&#64;Ticysis</sub> | **1** | 17 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 232 | [jkCC](https://github.com/xutianq999) <sub>&#64;xutianq999</sub> | **1** | 17 | <sub>05885 ,Emelia Rest ,Marcelenepo…</sub> |
+| 233 | [Lueilkk](https://github.com/fangyukui) <sub>&#64;fangyukui</sub> | **1** | 16 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 234 | [AndyLiu Lastminute](https://github.com/jiahuei2cs) <sub>&#64;jiahuei2cs</sub> | **1** | 15 | <sub>0158 ,Emelia Rest ,Marcelenepor…</sub> |
 | 235 | [Clifton Hills](https://github.com/mengfanjie95) <sub>&#64;mengfanjie95</sub> | **1** | 15 | <sub>TianJin0588 ,Emelia Rest ,Marce…</sub> |
 | 236 | [Cubi&#95;666](https://github.com/cy948389020) <sub>&#64;cy948389020</sub> | **1** | 14 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |

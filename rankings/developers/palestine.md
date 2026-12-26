@@ -1375,7 +1375,7 @@
 | 725 | [Anas Alyan](https://github.com/AnasAlyan) <sub>&#64;AnasAlyan</sub> | **11** | 36 | <sub>Palestine</sub> |
 | 726 | [Motasem Anwar](https://github.com/Motasem20007204978) <sub>&#64;Motasem20007204978</sub> | **11** | 35 | <sub>Palestine-Gaza</sub> |
 | 727 | [Amro Eid](https://github.com/AmroEid77) <sub>&#64;AmroEid77</sub> | **11** | 34 | <sub>Palestine</sub> |
-| 728 | [Mohamed salem](https://github.com/mohamedshanty) <sub>&#64;mohamedshanty</sub> | **11** | 32 | <sub>Gaza,Palestine</sub> |
+| 728 | [Mohamed salem](https://github.com/mohamedshanty) <sub>&#64;mohamedshanty</sub> | **11** | 34 | <sub>Gaza,Palestine</sub> |
 | 729 | [Yasmeen Abu Kwaik](https://github.com/YasmeenTak) <sub>&#64;YasmeenTak</sub> | **11** | 32 | <sub>Gaza, Palestine</sub> |
 | 730 | [Jamaloo](https://github.com/Jamal-SaadEddin) <sub>&#64;Jamal-SaadEddin</sub> | **11** | 31 | <sub>Nablus, Palestine</sub> |
 | 731 | [Yazan Habash](https://github.com/Yazan-Habash114) <sub>&#64;Yazan-Habash114</sub> | **11** | 31 | <sub>Nablus/Palestine</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,918 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 98 of 141 in round 1.
+- Organizations are excluded. 1,917 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 101 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

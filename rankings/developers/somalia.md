@@ -932,8 +932,8 @@
 | 290 | [Abdirahman Abdirazak](https://github.com/Tusbahle) <sub>&#64;Tusbahle</sub> | **8** | 12 | <sub>Somalia</sub> |
 | 291 | [Abdisalan Abdullahi Mohamed](https://github.com/aamadan) <sub>&#64;aamadan</sub> | **8** | 11 | <sub>Mogadishu Somalia</sub> |
 | 292 | [Hassan Ali](https://github.com/HassAlli) <sub>&#64;HassAlli</sub> | **8** | 11 | <sub>Somalia</sub> |
-| 293 | [Barkhad Mohamed](https://github.com/BarkhadMD) <sub>&#64;BarkhadMD</sub> | **8** | 10 | <sub>Somalia</sub> |
-| 294 | [Ishak Abdiaziz Hussein](https://github.com/IshakAbdiazizHussen) <sub>&#64;IshakAbdiazizHussen</sub> | **8** | 10 | <sub>Mogadisho, Somalia</sub> |
+| 293 | [Ishak Abdiaziz Hussein](https://github.com/IshakAbdiazizHussen) <sub>&#64;IshakAbdiazizHussen</sub> | **8** | 11 | <sub>Mogadisho, Somalia</sub> |
+| 294 | [Barkhad Mohamed](https://github.com/BarkhadMD) <sub>&#64;BarkhadMD</sub> | **8** | 10 | <sub>Somalia</sub> |
 | 295 | [Mahdi Abdulkadir](https://github.com/Mahdi-Mnx) <sub>&#64;Mahdi-Mnx</sub> | **8** | 10 | <sub>Mogadishu-Somalia</sub> |
 | 296 | [Fatima Hassan Mohamed](https://github.com/FatymaHassan) <sub>&#64;FatymaHassan</sub> | **8** | 8 | <sub>Mogadishu , Somalia</sub> |
 | 297 | [Ibrahim](https://github.com/ibrahimmoalim) <sub>&#64;ibrahimmoalim</sub> | **8** | 8 | <sub>Garowe, Somalia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,695 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,693 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

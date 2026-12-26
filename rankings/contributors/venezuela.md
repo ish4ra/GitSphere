@@ -1855,9 +1855,9 @@
 | 995 | [Bernardo Peña](https://github.com/bpena) <sub>&#64;bpena</sub> | **2** | 0 | 0 | 0 | 0 |
 | 996 | [Isaac Galviz](https://github.com/Bagboy16) <sub>&#64;Bagboy16</sub> | **2** | 0 | 1 | 0 | 0 |
 | 997 | [Alexis Artigas](https://github.com/alexisartigas) <sub>&#64;alexisartigas</sub> | **2** | 0 | 0 | 0 | 1 |
-| 998 | [José Rodríguez](https://github.com/joalrope) <sub>&#64;joalrope</sub> | **2** | 0 | 0 | 0 | 0 |
-| 999 | [Luis Moreno](https://github.com/rzlams) <sub>&#64;rzlams</sub> | **2** | 0 | 1 | 0 | 0 |
-| 1000 | [El Aguacate 🥑](https://github.com/ch1nux) <sub>&#64;ch1nux</sub> | **1** | 1 | 0 | 0 | 0 |
+| 998 | [Octavio Vargas](https://github.com/fitovargas) <sub>&#64;fitovargas</sub> | **2** | 0 | 0 | 0 | 0 |
+| 999 | [José Rodríguez](https://github.com/joalrope) <sub>&#64;joalrope</sub> | **2** | 0 | 0 | 0 | 0 |
+| 1000 | [Luis Moreno](https://github.com/rzlams) <sub>&#64;rzlams</sub> | **2** | 0 | 1 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,287 of 2,500 discovered developers (1,213 awaiting measurement).
+- **Measured:** 1,289 of 2,500 discovered developers (1,211 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

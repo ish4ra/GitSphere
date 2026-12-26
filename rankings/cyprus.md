@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
 
 </div>
 
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -493,23 +493,23 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">37</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/cname-trackers"><b>AdguardTeam/cname-trackers</b></a><br><sub>This repository contains a list of popular CNAME trackers</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
-<td align="right"><b>436</b></td>
-<td align="right">37</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/HostlistsRegistry"><b>AdguardTeam/HostlistsRegistry</b></a><br><sub>Known hosts blocklists that are made available to the users of AdGuard products</sub></td>
 <td align="right"><b>428</b></td>
-<td align="right">117</td>
+<td align="right">116</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Bearle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bearle/django-private-chat"><b>Bearle/django-private-chat</b></a><br><sub>(Deprecated - Please check out https://github.com/Bearle/django&#95;private&#95;chat2) Django one-to-one Websocket-based Asynci…</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">130</td>
 <td>HTML</td>
 </tr>
@@ -557,8 +557,8 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/merikbest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/merikbest/ecommerce-spring-reactjs"><b>merikbest/ecommerce-spring-reactjs</b></a><br><sub>🌺 eCommerce online shop. Using Java, Spring Boot, JWT, OAuth2.0, React.js, Redux Toolkit, Ant Design, REST API, GraphQL</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">211</td>
+<td align="right"><b>399</b></td>
+<td align="right">210</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/osai-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osai-ai/tensor-stream"><b>osai-ai/tensor-stream</b></a><br><sub>A library for real-time video stream decoding to CUDA memory</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">44</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><img src="https://github.com/jk1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jk1/Gradle-License-Report"><b>jk1/Gradle-License-Report</b></a><br><sub>A plugin for generating reports about the licenses of third party software using Gradle</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">112</td>
 <td>Groovy</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/osai-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osai-ai/tensor-stream"><b>osai-ai/tensor-stream</b></a><br><sub>A library for real-time video stream decoding to CUDA memory</sub></td>
+<td align="right"><b>385</b></td>
+<td align="right">44</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -598,22 +598,22 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch"><b>Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch</b></a><br><sub>A transfer learning fault diagnosis repository covering popular algorithms</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">44</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/FiltersRegistry"><b>AdguardTeam/FiltersRegistry</b></a><br><sub>Known filters subscriptions transformed for better compatibility with AdGuard</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">75</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Xiaohan-Chen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch"><b>Xiaohan-Chen/transfer-learning-fault-diagnosis-pytorch</b></a><br><sub>A transfer learning fault diagnosis repository covering popular algorithms</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">44</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><img src="https://github.com/onegray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onegray/RadioButton-ios"><b>onegray/RadioButton-ios</b></a><br><sub>Lightweight RadioButton class for iOS</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">67</td>
 <td>Objective-C</td>
 </tr>
@@ -641,14 +641,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/dotfiles"><b>protesilaos/dotfiles</b></a><br><sub>Configuration files for Emacs, tiling window managers, and related for Linux. Managed with GNU Stow.</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">27</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/VizzleTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VizzleTF/luci-theme-footstrap"><b>VizzleTF/luci-theme-footstrap</b></a><br><sub>A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout</sub></td>
-<td align="right"><b>356</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/nival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nival/Blitzkrieg"><b>nival/Blitzkrieg</b></a><br><sub>Blitzkrieg is a 2003 real-time tactics video game based on the events of World War II and the first title in the Blitzk…</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">63</td>
 <td>Rich Text Format</td>
 </tr>
@@ -748,12 +748,12 @@
 | HTML | 2 | █▎ | 1.3k | #33 <a href="https://github.com/paracycle/slackthemes">paracycle/slackthemes</a> |
 | Java | 2 | █▎ | 1.2k | #35 <a href="https://github.com/AdguardTeam/ContentBlocker">AdguardTeam/ContentBlocker</a> |
 | Jupyter Notebook | 2 | █▎ | 924 | #60 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
-| Shell | 2 | █▎ | 769 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
+| Shell | 2 | █▎ | 770 | #68 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
 | Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 579 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
-| Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
-| Rich Text Format | 1 | ▋ | 336 | #96 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
+| Groovy | 1 | ▋ | 385 | #79 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
+| Rich Text Format | 1 | ▋ | 337 | #96 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
 | CSS | 1 | ▋ | 331 | #100 <a href="https://github.com/arturpanteleev/backendinterview">arturpanteleev/backendinterview</a> |
 
 </details>

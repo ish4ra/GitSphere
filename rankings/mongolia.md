@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MN.json">JSON</a>
 
 </div>
 
@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/flow-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flow-mn/flow"><b>flow-mn/flow</b></a><br><sub>A personal finance tracker app built with love, and Flutter</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">80</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/clearflask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clearflask/clearflask"><b>clearflask/clearflask</b></a><br><sub>Listen to your users during product development with ClearFlask</sub></td>
-<td align="right"><b>453</b></td>
-<td align="right">46</td>
+<td align="right"><b>454</b></td>
+<td align="right">47</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/kusule1351-hue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kusule1351-hue/thought-desk"><b>kusule1351-hue/thought-desk</b></a><br><sub>A fast, local-first Notion alternative built with Rust + Tauri. Block editor, nested pages, full-text search, black-and…</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
@@ -732,10 +732,10 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Java | 14 | ████████ | 804 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
+| Java | 14 | ████████ | 805 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
 | JavaScript | 14 | ████████ | 522 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
 | TypeScript | 13 | ███████▍ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
-| Dart | 12 | ██████▉ | 1.1k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
+| Dart | 12 | ██████▉ | 1.0k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | PHP | 6 | ███▍ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
 | No language detected | 6 | ███▍ | 78 | #52 <a href="https://github.com/DL-Circle/3D-DDPM">DL-Circle/3D-DDPM</a> |
 | Go | 4 | ██▎ | 338 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
-- **Location discovery:** term 99 of 152 in round 1.
+- **Location discovery:** term 102 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

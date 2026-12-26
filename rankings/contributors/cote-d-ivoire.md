@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/ctlinker"><img src="https://avatars.githubusercontent.com/u/166874035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctlinker"><b>C</b></a><br><sub>&#64;ctlinker · 4 followers</sub></td>
+<td><a href="https://github.com/ctlinker"><img src="https://avatars.githubusercontent.com/u/166874035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctlinker"><b>Let C</b></a><br><sub>&#64;ctlinker · 4 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">323</td>
 <td align="right">5</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,368 of 1,808 discovered developers (440 awaiting measurement).
+- **Measured:** 1,368 of 1,805 discovered developers (437 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 100 of 151 in round 1.

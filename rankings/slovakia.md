@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
 
 </div>
 
@@ -402,73 +402,73 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
+<td align="right"><b>569</b></td>
+<td align="right">102</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/bielikb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bielikb/xcframeworks"><b>bielikb/xcframeworks</b></a><br><sub>Demonstration of creating and integrating xcframeworks and their co-op with static libraries and Swift packages</sub></td>
 <td align="right"><b>553</b></td>
 <td align="right">47</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Voice-Recorder"><b>SimpleMobileTools/Simple-Voice-Recorder</b></a><br><sub>An easy way of recording any discussion or sounds without ads or internet access</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">152</td>
+<td align="right">151</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/JAndrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JAndrassy/ArduinoOTA"><b>JAndrassy/ArduinoOTA</b></a><br><sub>Arduino library to upload sketch over network to Arduino board with WiFi or Ethernet libraries</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">96</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Draw"><b>SimpleMobileTools/Simple-Draw</b></a><br><sub>A canvas you can draw on with different colors.</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">181</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/DusanKasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DusanKasan/Knapsack"><b>DusanKasan/Knapsack</b></a><br><sub>Collection pipeline library for PHP</sub></td>
 <td align="right"><b>532</b></td>
 <td align="right">59</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/mareksuscak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mareksuscak/cs50"><b>mareksuscak/cs50</b></a><br><sub>🎓 Harvard CS50x — 2018 solutions 👨🏫</sub></td>
 <td align="right"><b>524</b></td>
 <td align="right">406</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/web3coach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web3coach/the-blockchain-bar"><b>web3coach/the-blockchain-bar</b></a> <sub>archived</sub><br><sub>The source-code for: &quot;Build a Blockchain from Scratch in Go&quot; eBook.</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">185</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">112</td>
+<td align="right"><b>510</b></td>
+<td align="right">115</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/igm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igm/sockjs-go"><b>igm/sockjs-go</b></a><br><sub>WebSocket emulation - Go server library</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">97</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">85</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
+<td align="right"><b>498</b></td>
+<td align="right">47</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/skiselkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skiselkov/BetterPushbackC"><b>skiselkov/BetterPushbackC</b></a> <sub>archived</sub><br><sub>This is the BetterPushback plugin for X-Plane 11 and X-Plane 12</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">140</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/matus-chochlik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matus-chochlik/oglplus"><b>matus-chochlik/oglplus</b></a><br><sub>OGLplus is a collection of open-source, cross-platform libraries which implement an object-oriented facade over the Ope…</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">70</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">47</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/sneakyevil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sneakyevil/IL2CPP_Resolver"><b>sneakyevil/IL2CPP&#95;Resolver</b></a><br><sub>A run-time API resolver for IL2CPP Unity.</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">89</td>
 <td>C++</td>
 </tr>
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
+<td align="right"><b>451</b></td>
+<td align="right">81</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/RobiNN1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobiNN1/phpCacheAdmin"><b>RobiNN1/phpCacheAdmin</b></a><br><sub>Web GUI for managing Redis, Memcached, APCu, OPCache and Realpath with data management.</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">20</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">80</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -598,10 +598,10 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
+<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
 <td align="right"><b>427</b></td>
-<td align="right">32</td>
-<td>JavaScript</td>
+<td align="right">65</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -612,10 +612,10 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">64</td>
-<td>Rust</td>
+<td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">32</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -676,14 +676,14 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Flashlight"><b>SimpleMobileTools/Simple-Flashlight</b></a><br><sub>A simple modern flashlight with SOS, stroboscope &amp; bright display, has no ads.</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">176</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/dderevjanik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dderevjanik/github-vscode-icons"><b>dderevjanik/github-vscode-icons</b></a><br><sub>📦 vscode-icons for github, nearly 1000 file/folder icons</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/sv222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sv222/aws-cloud-architecture-handbook"><b>sv222/aws-cloud-architecture-handbook</b></a><br><sub>Practical AWS cloud architecture handbook for engineers: core services, design patterns, limits, security, cost optimiz…</sub></td>
 <td align="right"><b>361</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td>—</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | C++ | 8 | ██▊ | 12k | #4 <a href="https://github.com/JakubVojvoda/design-patterns-cpp">JakubVojvoda/design-patterns-cpp</a> |
 | No language detected | 8 | ██▊ | 8.5k | #13 <a href="https://github.com/michalmalik/linux-re-101">michalmalik/linux-re-101</a> |
 | TypeScript | 5 | █▊ | 6.3k | #10 <a href="https://github.com/dorny/paths-filter">dorny/paths-filter</a> |
-| C# | 4 | █▍ | 1.9k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
+| C# | 4 | █▍ | 2.0k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
 | Go | 3 | █ | 7.5k | #2 <a href="https://github.com/ondrajz/go-callvis">ondrajz/go-callvis</a> |
 | PHP | 3 | █ | 6.9k | #3 <a href="https://github.com/itsgoingd/clockwork">itsgoingd/clockwork</a> |
 | Java | 3 | █ | 2.4k | #21 <a href="https://github.com/mauron85/react-native-background-geolocation">mauron85/react-native-background-geoloc…</a> |
@@ -750,7 +750,7 @@
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
 | Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
 | Zig | 1 | ▍ | 728 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
-| Shell | 1 | ▍ | 553 | #55 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
+| Shell | 1 | ▍ | 553 | #56 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
 | Assembly | 1 | ▍ | 475 | #72 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
 | Objective-C | 1 | ▍ | 396 | #89 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |
 

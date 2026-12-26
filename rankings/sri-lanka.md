@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;90k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;90k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
 
 </div>
 
@@ -284,15 +284,15 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/theRealUnd3rdog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theRealUnd3rdog/Godot_Noshot_Controller"><b>theRealUnd3rdog/Godot&#95;Noshot&#95;Controller</b></a><br><sub>NOSHOT First Person Controller</sub></td>
-<td align="right"><b>549</b></td>
+<td align="right"><b>550</b></td>
 <td align="right">62</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/All-Url-Uploader"><b>kalanakt/All-Url-Uploader</b></a><br><sub>A simple telegram Bot, Upload Media File&#124; video To telegram using the direct download link. (youtube, Mediafire, google…</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">1,094</td>
+<td align="right"><b>542</b></td>
+<td align="right">1,091</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/my-internet"><b>sameerasw/my-internet</b></a><br><sub>Custom CSS to make the web transparent, beautiful and zen. Main style repo for the Zen Internet add-on</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">143</td>
+<td align="right"><b>497</b></td>
+<td align="right">144</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>491</b></td>
 <td align="right">61</td>
 <td>TypeScript</td>
 </tr>
@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/VehanRajintha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module"><b>VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module</b></a><br><sub>This is a Magisk module and from this you can get Unlimited Google Cloud Storage to backup Photos and Videos on your de…</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">21</td>
+<td align="right"><b>393</b></td>
+<td align="right">20</td>
 <td>—</td>
 </tr>
 <tr>
@@ -430,22 +430,22 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
+<td align="right"><b>382</b></td>
+<td align="right">162</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/RavishaHesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavishaHesh/PDFJsAnnotations"><b>RavishaHesh/PDFJsAnnotations</b></a><br><sub>Wrapper for PDF JS to add annotations</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">104</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
-<td align="right"><b>381</b></td>
-<td align="right">162</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">61</td>
 <td><img src="https://github.com/viduraakalanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions"><b>viduraakalanka/HDL-Bits-Solutions</b></a><br><sub>This is a repository containing solutions to the problem statements given in HDL Bits website.</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">107</td>
 <td>Verilog</td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">139</td>
+<td align="right">140</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">105</td>
+<td align="right">104</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/Sameera-Perera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App"><b>Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App</b></a><br><sub>A modern E-Commerce mobile application built with Flutter, TDD, Clean Architecture, and BLoC.</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">105</td>
 <td>Dart</td>
 </tr>
@@ -529,8 +529,8 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">51</td>
+<td align="right"><b>306</b></td>
+<td align="right">54</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/kasun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasun/python-tail"><b>kasun/python-tail</b></a><br><sub>Unix tail follow implementation in python</sub></td>
 <td align="right"><b>297</b></td>
-<td align="right">105</td>
+<td align="right">104</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">197</td>
+<td align="right"><b>293</b></td>
+<td align="right">203</td>
 <td>—</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/miyurudassanayake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miyurudassanayake/sni-injector"><b>miyurudassanayake/sni-injector</b></a><br><sub>SNI Injecting tool for free internet (HTTP Injector)</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>
@@ -751,9 +751,9 @@
 | C++ | 1 | ▎ | 2.7k | #8 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
 | Rust | 1 | ▎ | 992 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 980 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
-| Verilog | 1 | ▎ | 378 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
+| Verilog | 1 | ▎ | 379 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
 | Astro | 1 | ▎ | 348 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
-| Dart | 1 | ▎ | 309 | #70 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
+| Dart | 1 | ▎ | 310 | #70 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
 | Blade | 1 | ▎ | 230 | #98 <a href="https://github.com/dasundev/livewire-dropzone">dasundev/livewire-dropzone</a> |
 
 </details>

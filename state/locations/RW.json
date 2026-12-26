@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:09:08.263Z",
 "terms": {"count":36,"fingerprint":"36:10b669c6"},
-"termIndex": 8,
+"termIndex": 9,
 "specIndex": 0,
-"active": {"term":"Kigali","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T19:42:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T15:25:18.612Z","stats":{"splits":31,"leaves":31,"pages":141}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":383,"pages":321,"accounts":12940},
-"updatedAt": "2026-12-21T15:25:18.612Z"
+"stats": {"requests":389,"pages":327,"accounts":13192},
+"updatedAt": "2026-12-26T16:40:38.569Z"
 }

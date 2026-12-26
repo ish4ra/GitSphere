@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jure"><img src="https://avatars.githubusercontent.com/u/238667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jure"><b>Jure Triglav</b></a><br><sub>&#64;jure</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">40</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
@@ -774,11 +774,11 @@
 | 140 | [Simon Šuster](https://github.com/SimonSuster) <sub>&#64;SimonSuster</sub> | **50** | 42 | <sub>Slovenia</sub> |
 | 141 | [Jernej L.](https://github.com/JernejL) <sub>&#64;JernejL</sub> | **50** | 27 | <sub>Slovenia</sub> |
 | 142 | [Tadej Janež](https://github.com/tjanez) <sub>&#64;tjanez</sub> | **49** | 113 | <sub>Slovenia</sub> |
-| 143 | [Luka Pintarič](https://github.com/AtmaOVictu) <sub>&#64;AtmaOVictu</sub> | **49** | 46 | <sub>Ptuj Slovenija</sub> |
-| 144 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **48** | 94 | <sub>Ljubljana, Slovenia</sub> |
-| 145 | [Matic Jurglič](https://github.com/jurgenwerk) <sub>&#64;jurgenwerk</sub> | **48** | 90 | <sub>Slovenija</sub> |
-| 146 | [Mitja Bezenšek](https://github.com/MitjaBezensek) <sub>&#64;MitjaBezensek</sub> | **48** | 59 | <sub>Slovenia</sub> |
-| 147 | [Urban Škudnik](https://github.com/uskudnik) <sub>&#64;uskudnik</sub> | **48** | 51 | <sub>Ljubljana, Slovenia</sub> |
+| 143 | [Urban Škudnik](https://github.com/uskudnik) <sub>&#64;uskudnik</sub> | **49** | 51 | <sub>Ljubljana, Slovenia</sub> |
+| 144 | [Luka Pintarič](https://github.com/AtmaOVictu) <sub>&#64;AtmaOVictu</sub> | **49** | 46 | <sub>Ptuj Slovenija</sub> |
+| 145 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **48** | 94 | <sub>Ljubljana, Slovenia</sub> |
+| 146 | [Matic Jurglič](https://github.com/jurgenwerk) <sub>&#64;jurgenwerk</sub> | **48** | 90 | <sub>Slovenija</sub> |
+| 147 | [Mitja Bezenšek](https://github.com/MitjaBezensek) <sub>&#64;MitjaBezensek</sub> | **48** | 59 | <sub>Slovenia</sub> |
 | 148 | [Patrick](https://github.com/patik123) <sub>&#64;patik123</sub> | **48** | 9 | <sub>Slovenia</sub> |
 | 149 | [Mario Rub](https://github.com/mario-rub) <sub>&#64;mario-rub</sub> | **48** | 2 | <sub>Slovenia</sub> |
 | 150 | [Andraž Bajt](https://github.com/edofic) <sub>&#64;edofic</sub> | **47** | 104 | <sub>Ljubljana, Slovenia</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,962 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,960 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 77 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

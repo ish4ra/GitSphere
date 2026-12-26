@@ -810,7 +810,7 @@
 | 176 | [moussa diallo](https://github.com/moussadiallo) <sub>&#64;moussadiallo</sub> | **27** | 11 | <sub>Dakar</sub> |
 | 177 | [Mohamed Johnson](https://github.com/LPIX-11) <sub>&#64;LPIX-11</sub> | **26** | 66 | <sub>Dakar / Sénégal</sub> |
 | 178 | [Souleymane Sidibe](https://github.com/soulesidibe) <sub>&#64;soulesidibe</sub> | **26** | 66 | <sub>Dakar, Sénégal</sub> |
-| 179 | [Pavel Romanus](https://github.com/Shado2107) <sub>&#64;Shado2107</sub> | **26** | 56 | <sub>Dkr, Senegal</sub> |
+| 179 | [Pavel Romanus](https://github.com/Shado2107) <sub>&#64;Shado2107</sub> | **26** | 57 | <sub>Dkr, Senegal</sub> |
 | 180 | [Ahmed Dame Samb](https://github.com/ahmeddamesamb) <sub>&#64;ahmeddamesamb</sub> | **26** | 53 | <sub>Dakar</sub> |
 | 181 | [Ousmane KA](https://github.com/Ousoka) <sub>&#64;Ousoka</sub> | **26** | 48 | <sub>Diamniadio - Dakar/Senegal</sub> |
 | 182 | [Babacar NDONG](https://github.com/babstrap) <sub>&#64;babstrap</sub> | **26** | 43 | <sub>Dakar, Sénégal</sub> |
@@ -1337,9 +1337,9 @@
 | 687 | [AssaneDev](https://github.com/assdiop) <sub>&#64;assdiop</sub> | **4** | 58 | <sub>Dakar,SENEGAL</sub> |
 | 688 | [Abdoulaye Gueye](https://github.com/Bayelaye313) <sub>&#64;Bayelaye313</sub> | **4** | 54 | <sub>SENEGAL</sub> |
 | 689 | [Oumar Thiombane](https://github.com/vibedarkness) <sub>&#64;vibedarkness</sub> | **4** | 53 | <sub>Dakar, Senegal</sub> |
-| 690 | [diarra lassana](https://github.com/laspi0) <sub>&#64;laspi0</sub> | **4** | 49 | <sub>dakar</sub> |
-| 691 | [Mass Gueye](https://github.com/mass-gueye) <sub>&#64;mass-gueye</sub> | **4** | 49 | <sub>Dakar</sub> |
-| 692 | [Dieu Merci KIMPOLO](https://github.com/DieuMerciKIMPOLO) <sub>&#64;DieuMerciKIMPOLO</sub> | **4** | 48 | <sub>Dakar, Sénégal</sub> |
+| 690 | [Dieu Merci KIMPOLO](https://github.com/DieuMerciKIMPOLO) <sub>&#64;DieuMerciKIMPOLO</sub> | **4** | 50 | <sub>Dakar, Sénégal</sub> |
+| 691 | [diarra lassana](https://github.com/laspi0) <sub>&#64;laspi0</sub> | **4** | 49 | <sub>dakar</sub> |
+| 692 | [Mass Gueye](https://github.com/mass-gueye) <sub>&#64;mass-gueye</sub> | **4** | 49 | <sub>Dakar</sub> |
 | 693 | [LeRoiDavid](https://github.com/LeRoiDavid) <sub>&#64;LeRoiDavid</sub> | **4** | 47 | <sub>Sénégal / Dakar</sub> |
 | 694 | [MANIMPIRE GASANA Elysee](https://github.com/GasanaElysee12) <sub>&#64;GasanaElysee12</sub> | **4** | 46 | <sub>Senegal</sub> |
 | 695 | [Amadou Diakha Diop](https://github.com/add23082004) <sub>&#64;add23082004</sub> | **4** | 42 | <sub>Dakar, Senegal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,773 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,772 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 95 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

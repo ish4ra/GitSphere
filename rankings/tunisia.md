@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/x3omdax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x3omdax/PenBox"><b>x3omdax/PenBox</b></a><br><sub>PenBox - A Penetration Testing Framework - The Tool With All The Tools , The Hacker&#39;s Repo</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">198</td>
 <td>Python</td>
 </tr>
@@ -192,31 +192,31 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/cssviewer"><b>miled/cssviewer</b></a><br><sub>CSSViewer. A Google Chrome Extension for fellow Web Developers, Web Designers, and Hobbyists.</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">152</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
-<td align="right"><b>462</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">200</td>
+<td align="right">26</td>
+<td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/cssviewer"><b>miled/cssviewer</b></a><br><sub>CSSViewer. A Google Chrome Extension for fellow Web Developers, Web Designers, and Hobbyists.</sub></td>
+<td align="right"><b>462</b></td>
+<td align="right">151</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">94</td>
+<td align="right"><b>412</b></td>
+<td align="right">95</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
+<td align="right"><b>405</b></td>
+<td align="right">199</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/Self-Hosted-WordPress-Plugin-repository"><b>omarabid/Self-Hosted-WordPress-Plugin-repository</b></a><br><sub>Create your own self-hosted WordPress Plugin repository for pushing automatic updates.</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">124</td>
 <td>PHP</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Website-Cloner"><b>X-SLAYER/Website-Cloner</b></a><br><sub>It allows you to download a website from the Internet to a local directory, building recursively all directories, getti…</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">100</td>
 <td>Visual Basic .NET</td>
 </tr>
@@ -285,13 +285,13 @@
 <td align="right">38</td>
 <td><img src="https://github.com/Safouene1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Safouene1/support-palestine-banner"><b>Safouene1/support-palestine-banner</b></a><br><sub>Simply setup banner for websites to show support for Palestinians.</sub></td>
 <td align="right"><b>350</b></td>
-<td align="right">63</td>
+<td align="right">62</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -305,14 +305,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/TikTokStreamKeyGenerator"><b>Loukious/TikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">78</td>
+<td align="right"><b>309</b></td>
+<td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/TheJustRun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheJustRun/PiraChest"><b>TheJustRun/PiraChest</b></a><br><sub>An all-in-one desktop app for discovering, downloading, and managing games, ROMs, music, anime, books, TV, YouTube vide…</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
-| JavaScript | 10 | █████▊ | 2.6k | #25 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
+| JavaScript | 10 | █████▊ | 2.6k | #26 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
 | Shell | 8 | ████▋ | 6.5k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | Rust | 8 | ████▋ | 5.9k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
@@ -749,9 +749,9 @@
 | Svelte | 2 | █▏ | 380 | #49 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
-| Visual Basic .NET | 1 | ▋ | 375 | #35 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
+| Visual Basic .NET | 1 | ▋ | 376 | #35 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
 | CSS | 1 | ▋ | 350 | #38 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
-| C++ | 1 | ▋ | 318 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
+| C++ | 1 | ▋ | 319 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #63 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 155 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 | Astro | 1 | ▋ | 126 | #97 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |

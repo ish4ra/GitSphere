@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/tsotsi116"><img src="https://avatars.githubusercontent.com/u/6791464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsotsi116"><b>Joshua Khondowe</b></a><br><sub>&#64;tsotsi116</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">24</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -807,18 +807,18 @@
 | 173 | [Robert Maneno](https://github.com/robertjmaneno) <sub>&#64;robertjmaneno</sub> | **20** | 18 | <sub>Blantyre, Malawi</sub> |
 | 174 | [Mackay Chirwa](https://github.com/mackaychirwa) <sub>&#64;mackaychirwa</sub> | **20** | 16 | <sub>Malawi</sub> |
 | 175 | [Christopher Kamowatimwa](https://github.com/Christopher0985) <sub>&#64;Christopher0985</sub> | **20** | 11 | <sub>Blantyre, Malawi</sub> |
-| 176 | [Mervin Chimwaza](https://github.com/Mervin-31) <sub>&#64;Mervin-31</sub> | **20** | 9 | <sub>Lilongwe</sub> |
-| 177 | [Gracious Thindwa](https://github.com/Gracious18-dev) <sub>&#64;Gracious18-dev</sub> | **20** | 5 | <sub>Lilongwe, Malawi</sub> |
-| 178 | [Noel Phiri](https://github.com/Metro13) <sub>&#64;Metro13</sub> | **19** | 58 | <sub>Malawi</sub> |
-| 179 | [Code0498](https://github.com/0498drew) <sub>&#64;0498drew</sub> | **19** | 31 | <sub>MALAWI</sub> |
-| 180 | [Mzati](https://github.com/Mzati1) <sub>&#64;Mzati1</sub> | **19** | 5 | <sub>Malawi</sub> |
-| 181 | [Kondwani Hara](https://github.com/kondwa) <sub>&#64;kondwa</sub> | **18** | 62 | <sub>Blantyre, Malawi</sub> |
-| 182 | [Patrick Ken Kalonde](https://github.com/Kalondepatrick) <sub>&#64;Kalondepatrick</sub> | **18** | 38 | <sub>Blantyre, Malawi</sub> |
-| 183 | [Mike Andrew Msaka](https://github.com/Omikhe) <sub>&#64;Omikhe</sub> | **18** | 36 | <sub>Malawi</sub> |
-| 184 | [Mathews Jere](https://github.com/jahnical) <sub>&#64;jahnical</sub> | **18** | 27 | <sub>Zomba, Malawi</sub> |
-| 185 | [Nathan-kasambara](https://github.com/Nathan-kasambara) <sub>&#64;Nathan-kasambara</sub> | **18** | 21 | <sub>Lilongwe</sub> |
-| 186 | [Hope Sain](https://github.com/hopesain) <sub>&#64;hopesain</sub> | **18** | 9 | <sub>Malawi</sub> |
-| 187 | [Misheck Champopa](https://github.com/M8Sh3ck01) <sub>&#64;M8Sh3ck01</sub> | **18** | 9 | <sub>Malawi, Mzuzu</sub> |
+| 176 | [Misheck Champopa](https://github.com/M8Sh3ck01) <sub>&#64;M8Sh3ck01</sub> | **20** | 9 | <sub>Malawi, Mzuzu</sub> |
+| 177 | [Mervin Chimwaza](https://github.com/Mervin-31) <sub>&#64;Mervin-31</sub> | **20** | 9 | <sub>Lilongwe</sub> |
+| 178 | [Gracious Thindwa](https://github.com/Gracious18-dev) <sub>&#64;Gracious18-dev</sub> | **20** | 5 | <sub>Lilongwe, Malawi</sub> |
+| 179 | [Noel Phiri](https://github.com/Metro13) <sub>&#64;Metro13</sub> | **19** | 58 | <sub>Malawi</sub> |
+| 180 | [Code0498](https://github.com/0498drew) <sub>&#64;0498drew</sub> | **19** | 31 | <sub>MALAWI</sub> |
+| 181 | [Mzati](https://github.com/Mzati1) <sub>&#64;Mzati1</sub> | **19** | 5 | <sub>Malawi</sub> |
+| 182 | [Kondwani Hara](https://github.com/kondwa) <sub>&#64;kondwa</sub> | **18** | 62 | <sub>Blantyre, Malawi</sub> |
+| 183 | [Patrick Ken Kalonde](https://github.com/Kalondepatrick) <sub>&#64;Kalondepatrick</sub> | **18** | 38 | <sub>Blantyre, Malawi</sub> |
+| 184 | [Mike Andrew Msaka](https://github.com/Omikhe) <sub>&#64;Omikhe</sub> | **18** | 36 | <sub>Malawi</sub> |
+| 185 | [Mathews Jere](https://github.com/jahnical) <sub>&#64;jahnical</sub> | **18** | 27 | <sub>Zomba, Malawi</sub> |
+| 186 | [Nathan-kasambara](https://github.com/Nathan-kasambara) <sub>&#64;Nathan-kasambara</sub> | **18** | 21 | <sub>Lilongwe</sub> |
+| 187 | [Hope Sain](https://github.com/hopesain) <sub>&#64;hopesain</sub> | **18** | 9 | <sub>Malawi</sub> |
 | 188 | [Mwayi Kamvantope](https://github.com/MFS05Maledixion) <sub>&#64;MFS05Maledixion</sub> | **18** | 5 | <sub>Lilongwe</sub> |
 | 189 | [Francis Makwinja](https://github.com/francisdrizzy) <sub>&#64;francisdrizzy</sub> | **18** | 2 | <sub>Lilongwe, Malawi</sub> |
 | 190 | [Petros Kayange](https://github.com/petroskayange) <sub>&#64;petroskayange</sub> | **17** | 26 | <sub>Malawi</sub> |
@@ -919,7 +919,7 @@
 | 277 | [PATRICK PHANDERA](https://github.com/patrickphandera) <sub>&#64;patrickphandera</sub> | **10** | 36 | <sub>LIlongwe</sub> |
 | 278 | [Evance](https://github.com/evancechapuma) <sub>&#64;evancechapuma</sub> | **10** | 35 | <sub>Malawi</sub> |
 | 279 | [Rabecca Mulinda](https://github.com/beckymlinda) <sub>&#64;beckymlinda</sub> | **10** | 29 | <sub>Lilongwe</sub> |
-| 280 | [Aku](https://github.com/mooshcat07) <sub>&#64;mooshcat07</sub> | **10** | 27 | <sub>Malawi, Lilongwe</sub> |
+| 280 | [Aku](https://github.com/mooshcat07) <sub>&#64;mooshcat07</sub> | **10** | 28 | <sub>Malawi, Lilongwe</sub> |
 | 281 | [Onesimus Kalindawalo](https://github.com/onesimuskalindawalo) <sub>&#64;onesimuskalindawalo</sub> | **10** | 26 | <sub>Lilongwe</sub> |
 | 282 | [Amelia Taylor](https://github.com/avtaylor) <sub>&#64;avtaylor</sub> | **10** | 23 | <sub>Malawi</sub> |
 | 283 | [George Sichinga](https://github.com/GeorgeSichinga) <sub>&#64;GeorgeSichinga</sub> | **10** | 20 | <sub>Malawi</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,479 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,477 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

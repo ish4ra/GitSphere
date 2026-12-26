@@ -414,9 +414,9 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/jakariahossain12"><img src="https://avatars.githubusercontent.com/u/154108705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakariahossain12"><b>Md.Jakaria</b></a><br><sub>&#64;jakariahossain12 · 1 followers</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">227</td>
-<td align="right">52</td>
+<td align="right"><b>283</b></td>
+<td align="right">225</td>
+<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

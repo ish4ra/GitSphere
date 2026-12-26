@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;951 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;950 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/qwen3.8-Flash-DGX"><b>blazux/qwen3.8-Flash-DGX</b></a><br><sub>recipe for running Qwen3.8-Flash-Next on a single DGX Spark</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>563</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 19 | ████████ | 41 | #10 <a href="https://github.com/MaslowCorporation/GTA-VICE-CITY-VR">MaslowCorporation/GTA-VICE-CITY-VR</a> |
 | Ruby | 13 | █████▌ | 112 | #2 <a href="https://github.com/diasjorge/redmine-cli">diasjorge/redmine-cli</a> |
-| Python | 12 | █████ | 589 | #1 <a href="https://github.com/blazux/qwen3.8-Flash-DGX">blazux/qwen3.8-Flash-DGX</a> |
+| Python | 12 | █████ | 588 | #1 <a href="https://github.com/blazux/qwen3.8-Flash-DGX">blazux/qwen3.8-Flash-DGX</a> |
 | JavaScript | 11 | ████▋ | 18 | #19 <a href="https://github.com/b1nj/userscripts">b1nj/userscripts</a> |
 | Go | 7 | ███ | 38 | #7 <a href="https://github.com/blazux/prism">blazux/prism</a> |
 | HTML | 7 | ███ | 28 | #4 <a href="https://github.com/b1nj/b1njTimeline">b1nj/b1njTimeline</a> |

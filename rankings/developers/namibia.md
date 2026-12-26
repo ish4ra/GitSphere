@@ -577,44 +577,44 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/asenmwa"><img src="https://avatars.githubusercontent.com/u/20928020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenmwa"><b>Asen Mwandemele</b></a><br><sub>&#64;asenmwa</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">17</td>
+<td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/sakaria26"><img src="https://avatars.githubusercontent.com/u/83029306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakaria26"><b>Sakaria Nghivafe</b></a><br><sub>&#64;sakaria26</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/mou-rush"><img src="https://avatars.githubusercontent.com/u/69241623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mou-rush"><b>Moureen</b></a><br><sub>&#64;mou-rush</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">92</td>
 <td><sub>Swakopmund, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Ashivudhi"><img src="https://avatars.githubusercontent.com/u/35877509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashivudhi"><b>Erro Remaider Ashivudhi</b></a><br><sub>&#64;Ashivudhi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">66</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Sylver11"><img src="https://avatars.githubusercontent.com/u/47780005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sylver11"><b>Justus Voigt</b></a><br><sub>&#64;Sylver11</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">40</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/ishe96"><img src="https://avatars.githubusercontent.com/u/49202967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishe96"><b>Isheanesu Madamombe</b></a><br><sub>&#64;ishe96</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">27</td>
-<td><sub>Windhoek, Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/asenmwa"><img src="https://avatars.githubusercontent.com/u/20928020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenmwa"><b>Asen Mwandemele</b></a><br><sub>&#64;asenmwa</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">17</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,530 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,528 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

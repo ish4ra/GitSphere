@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/wow"><b>gernest/wow</b></a> <sub>archived</sub><br><sub>:open&#95;mouth::exclamation::exclamation: Wow:exclamation: now my Go commandline app is spinning with :rainbow: and :horse:</sub></td>
 <td align="right"><b>508</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/alright"><b>Kalebu/alright</b></a><br><sub>Python wrapper for WhatsApp web-based on selenium</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">117</td>
 <td>Python</td>
 </tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Panny777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Panny777/Meizu-Myvu-Client"><b>Panny777/Meizu-Myvu-Client</b></a><br><sub>All MYVU clients in one monorepo</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">19</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/mtangoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtangoo/wxDatabase"><b>mtangoo/wxDatabase</b></a><br><sub>wxWidgets library for connecting to major relational database</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">17</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Panny777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Panny777/Meizu-Myvu-Client"><b>Panny777/Meizu-Myvu-Client</b></a><br><sub>All MYVU clients in one monorepo</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">17</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -750,7 +750,7 @@
 | Shell | 1 | ▎ | 75 | #53 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
 | Dart | 1 | ▎ | 70 | #55 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
 | GDScript | 1 | ▎ | 70 | #56 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
-| C++ | 1 | ▎ | 37 | #93 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
+| C++ | 1 | ▎ | 37 | #94 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
 
 </details>
 

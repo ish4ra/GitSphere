@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
 
 </div>
 
@@ -283,22 +283,22 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
+<td align="right"><b>506</b></td>
+<td align="right">39</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/yelouafi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yelouafi/petit-dom"><b>yelouafi/petit-dom</b></a><br><sub>minimalist virtual dom library</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><img src="https://github.com/AmineSoukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmineSoukara/amazon-music"><b>AmineSoukara/amazon-music</b></a><br><sub>Amazon Music API, offering metadata, playback, search, and lookups for tracks, albums, artists, playlists, and podcasts…</sub></td>
-<td align="right"><b>504</b></td>
-<td align="right">39</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">40</td>
 <td><img src="https://github.com/yassir-jeraidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassir-jeraidi/full-calendar"><b>yassir-jeraidi/full-calendar</b></a><br><sub>A feature-rich calendar application built with React, TypeScript, and ShadCN UI components. This project provides a cus…</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">56</td>
 <td>TypeScript</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Gmail-Creation-Automation-Python"><b>khaouitiabdelhakim/Gmail-Creation-Automation-Python</b></a><br><sub>This script allows you to automate the creation of Gmail accounts using the Selenium automation framework with the Chro…</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>
@@ -474,41 +474,41 @@
 <td align="right">65</td>
 <td><img src="https://github.com/ombhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombhd/Cleaner_42"><b>ombhd/Cleaner&#95;42</b></a><br><sub>A cross-platform system cleaner for 42Network students that removes cache files, browser data, and temporary files to f…</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/mirleft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirleft/ocaml-tls"><b>mirleft/ocaml-tls</b></a><br><sub>TLS in pure OCaml</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">72</td>
-<td>OCaml</td>
+<td><img src="https://github.com/MaherAzzouzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaherAzzouzi/CVE-2022-37706-LPE-exploit"><b>MaherAzzouzi/CVE-2022-37706-LPE-exploit</b></a><br><sub>A reliable exploit + write-up to elevate privileges to root. (Tested on Ubuntu 22.04)</sub></td>
+<td align="right"><b>323</b></td>
+<td align="right">40</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/mirleft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirleft/ocaml-tls"><b>mirleft/ocaml-tls</b></a><br><sub>TLS in pure OCaml</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">73</td>
+<td>OCaml</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/D1rkLdr"><b>SaadAhla/D1rkLdr</b></a><br><sub>Shellcode Loader with Indirect Dynamic syscall Implementation , shellcode in MAC format, API resolving from PEB, Syscal…</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">66</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/MaherAzzouzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaherAzzouzi/CVE-2022-37706-LPE-exploit"><b>MaherAzzouzi/CVE-2022-37706-LPE-exploit</b></a><br><sub>A reliable exploit + write-up to elevate privileges to root. (Tested on Ubuntu 22.04)</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">40</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Mohammedcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohammedcha/gplay-scraper"><b>Mohammedcha/gplay-scraper</b></a><br><sub>GPlay Scraper is a powerful Python Google Play scraper library for extracting comprehensive app data from the Google Pl…</sub></td>
 <td align="right"><b>314</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/xM0kht4r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xM0kht4r/AV-EDR-Killer"><b>xM0kht4r/AV-EDR-Killer</b></a><br><sub>AV/EDR processes termination by exploiting a vulnerable driver (BYOVD)</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">55</td>
 <td>Rust</td>
 </tr>
@@ -543,8 +543,8 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">164</td>
+<td align="right"><b>300</b></td>
+<td align="right">163</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/MrMugiwara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrMugiwara/CTF-Tools"><b>MrMugiwara/CTF-Tools</b></a><br><sub>Useful CTF Tools</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>
@@ -753,7 +753,7 @@
 | C# | 1 | ▌ | 510 | #37 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | Swift | 1 | ▌ | 383 | #54 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▌ | 363 | #60 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
-| OCaml | 1 | ▌ | 322 | #66 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
+| OCaml | 1 | ▌ | 322 | #67 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
 | Blade | 1 | ▌ | 307 | #73 <a href="https://github.com/sheafui/components">sheafui/components</a> |
 | Astro | 1 | ▌ | 298 | #76 <a href="https://github.com/geeksblabla/geeksblabla.community">geeksblabla/geeksblabla.community</a> |
 | CSS | 1 | ▌ | 244 | #92 <a href="https://github.com/Forstman1/inception-42">Forstman1/inception-42</a> |

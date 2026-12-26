@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/timkmecl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timkmecl/chatgpt-vscode"><b>timkmecl/chatgpt-vscode</b></a><br><sub>VSCode extension that allows you to use ChatGPT or GPT4 inside the IDE (400k+ installs; cited in ACM/IEEE ASE &#39;23)</sub></td>
 <td align="right"><b>341</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>Free, open source habit tracker with notes and tasks, for Web, Windows, Linux, Android, iOS, macOS and self-hosted. Bui…</sub></td>
+<td align="right"><b>321</b></td>
+<td align="right">31</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/lexandera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lexandera/Aardwolf"><b>lexandera/Aardwolf</b></a> <sub>archived</sub><br><sub>A remote JavaScript debugger for Android/iOS/WindowsPhone7/BlackBerry6. Written in JavaScript.</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">36</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/OpenHabitTracker"><b>Jinjinov/OpenHabitTracker</b></a><br><sub>Free, open source habit tracker with notes and tasks, for Web, Windows, Linux, Android, iOS, macOS and self-hosted. Bui…</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">31</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">69</td>

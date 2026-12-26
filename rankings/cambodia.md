@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/angkosal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angkosal/laravel-pos"><b>angkosal/laravel-pos</b></a><br><sub>Web Based Point Of Sale(POS) Application using Laravel</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>515</b></td>
 <td align="right">294</td>
 <td>PHP</td>
 </tr>
@@ -743,7 +743,7 @@
 | Vue | 4 | █▌ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
 | Lua | 3 | █▏ | 274 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
 | C++ | 3 | █▏ | 191 | #49 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
-| PHP | 2 | ▊ | 600 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
+| PHP | 2 | ▊ | 601 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
 | C | 2 | ▊ | 110 | #57 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
 | Jupyter Notebook | 1 | ▍ | 249 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
 | C# | 1 | ▍ | 76 | #47 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |

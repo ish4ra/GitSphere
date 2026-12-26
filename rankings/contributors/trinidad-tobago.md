@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/triniwiz"><img src="https://avatars.githubusercontent.com/u/6695919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triniwiz"><b>Osei Fortune</b></a><br><sub>&#64;triniwiz · 223 followers</sub></td>
+<td><a href="https://github.com/triniwiz"><img src="https://avatars.githubusercontent.com/u/6695919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triniwiz"><b>Osei Fortune</b></a><br><sub>&#64;triniwiz · 224 followers</sub></td>
 <td align="right"><b>3,271</b></td>
 <td align="right">2,609</td>
 <td align="right">588</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/creativenull"><img src="https://avatars.githubusercontent.com/u/3767728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creativenull"><b>Arnold Chand</b></a><br><sub>&#64;creativenull · 69 followers</sub></td>
+<td><a href="https://github.com/creativenull"><img src="https://avatars.githubusercontent.com/u/3767728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creativenull"><b>Arnold Chand</b></a><br><sub>&#64;creativenull · 67 followers</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">724</td>
 <td align="right">3</td>
@@ -576,9 +576,9 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/Zaneeyboy"><img src="https://avatars.githubusercontent.com/u/40801075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaneeyboy"><b>Zane Mohammed</b></a><br><sub>&#64;Zaneeyboy · 2 followers</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">85</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

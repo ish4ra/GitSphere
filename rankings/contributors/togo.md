@@ -495,8 +495,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/tresor-del"><img src="https://avatars.githubusercontent.com/u/172784013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tresor-del"><b>Trésor</b></a><br><sub>&#64;tresor-del · 23 followers</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">336</td>
+<td align="right"><b>393</b></td>
+<td align="right">337</td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">7</td>

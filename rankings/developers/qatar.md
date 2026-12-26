@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1411,11 +1411,11 @@
 | 753 | [Mohammed Rishin Poolat](https://github.com/rishinpoolat) <sub>&#64;rishinpoolat</sub> | **1** | 26 | <sub>Doha, Qatar</sub> |
 | 754 | [Syed Saqlain](https://github.com/syedsaqlain34) <sub>&#64;syedsaqlain34</sub> | **1** | 26 | <sub>Doha, Qatar</sub> |
 | 755 | [Urbanmove 8 Team](https://github.com/urbanmove8-qatar) <sub>&#64;urbanmove8-qatar</sub> | **1** | 25 | <sub>Doha, Qatar</sub> |
-| 756 | [Mohammed Maaz Rayeen](https://github.com/0maaz-01) <sub>&#64;0maaz-01</sub> | **1** | 23 | <sub>Doha, Qatar</sub> |
-| 757 | [Aiman Aali](https://github.com/aimanaali) <sub>&#64;aimanaali</sub> | **1** | 23 | <sub>Qatar</sub> |
-| 758 | [DeFi Junkie](https://github.com/BZO95) <sub>&#64;BZO95</sub> | **1** | 23 | <sub>Qatar</sub> |
-| 759 | [Muhammad Faizan](https://github.com/faizu-619) <sub>&#64;faizu-619</sub> | **1** | 23 | <sub>Doha, Qatar</sub> |
-| 760 | [Shivam Raj](https://github.com/Shivambhatia-debug) <sub>&#64;Shivambhatia-debug</sub> | **1** | 23 | <sub>Qatar</sub> |
+| 756 | [Shivam Raj](https://github.com/Shivambhatia-debug) <sub>&#64;Shivambhatia-debug</sub> | **1** | 24 | <sub>Qatar</sub> |
+| 757 | [Mohammed Maaz Rayeen](https://github.com/0maaz-01) <sub>&#64;0maaz-01</sub> | **1** | 23 | <sub>Doha, Qatar</sub> |
+| 758 | [Aiman Aali](https://github.com/aimanaali) <sub>&#64;aimanaali</sub> | **1** | 23 | <sub>Qatar</sub> |
+| 759 | [DeFi Junkie](https://github.com/BZO95) <sub>&#64;BZO95</sub> | **1** | 23 | <sub>Qatar</sub> |
+| 760 | [Muhammad Faizan](https://github.com/faizu-619) <sub>&#64;faizu-619</sub> | **1** | 23 | <sub>Doha, Qatar</sub> |
 | 761 | [Suhaib khater](https://github.com/suhaibkhatr) <sub>&#64;suhaibkhatr</sub> | **1** | 23 | <sub>Qatar, Doha</sub> |
 | 762 | [Adewumi Sunday](https://github.com/Ade911) <sub>&#64;Ade911</sub> | **1** | 22 | <sub>Qatar</sub> |
 | 763 | [Bittu Kumar](https://github.com/bittukumarrk) <sub>&#64;bittukumarrk</sub> | **1** | 22 | <sub>Qatar doha</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,501 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,500 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

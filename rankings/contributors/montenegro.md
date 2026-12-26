@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Timev"><img src="https://avatars.githubusercontent.com/u/16383350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timev"><b>Evgenii Timofeev</b></a><br><sub>&#64;Timev · 3 followers</sub></td>
-<td align="right"><b>4,706</b></td>
-<td align="right">2,177</td>
-<td align="right">1,601</td>
+<td align="right"><b>4,876</b></td>
+<td align="right">2,283</td>
+<td align="right">1,646</td>
 <td align="right">19</td>
-<td align="right">901</td>
+<td align="right">920</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -1518,7 +1518,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **4,085** | #2 |
 | 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **2,003** | #3 |
-| 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **1,601** | #7 |
+| 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **1,646** | #7 |
 | 4 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1,309** | #13 |
 | 5 | [SashaRX](https://github.com/SashaRX) <sub>&#64;SashaRX</sub> | **1,155** | #14 |
 | 6 | [Константин Зивенко](https://github.com/KonstZiv) <sub>&#64;KonstZiv</sub> | **863** | #8 |
@@ -1554,7 +1554,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **3,846** | #2 |
 | 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **1,057** | #3 |
-| 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **901** | #7 |
+| 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **920** | #7 |
 | 4 | [Константин Зивенко](https://github.com/KonstZiv) <sub>&#64;KonstZiv</sub> | **307** | #8 |
 | 5 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **157** | #5 |
 | 6 | [Vladimir Zhilin](https://github.com/vzhn) <sub>&#64;vzhn</sub> | **154** | #52 |

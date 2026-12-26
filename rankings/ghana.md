@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
 
 </div>
 
@@ -45,129 +45,129 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/catherineonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catherineonline1987/accountedge"><b>catherineonline1987/accountedge</b></a><br><sub>Accountedge is a small-business accounting package from the team behind Accountedge, covering invoicing, bank reconcili…</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
+<td align="right"><b>480</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/story_view"><b>blackmann/story&#95;view</b></a><br><sub>Story view for apps with stories.</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">394</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">7</td>
 <td><img src="https://github.com/mkhstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkhstar/suneditor-react"><b>mkhstar/suneditor-react</b></a><br><sub>A React Component for SunEditor (WYSIWYG editor)</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">98</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">8</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/Final-Senior-Year-Project-"><b>Williano/Final-Senior-Year-Project-</b></a><br><sub>My College Final(Senior) Year Project</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><img src="https://github.com/frankodoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankodoom/Vehicle-In-Motion"><b>frankodoom/Vehicle-In-Motion</b></a><br><sub>This is a basic implementation of location listener using Google Maps Api</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">114</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">10</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/Tasky-Mobile-App"><b>iamEtornam/Tasky-Mobile-App</b></a><br><sub>A task manager built with Flutter, Serverless, Postgres, Firebase</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">61</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">11</td>
 <td><img src="https://github.com/Ahurein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahurein/rein_player"><b>Ahurein/rein&#95;player</b></a><br><sub>A fast and intuitive video player with a clean UI, inspired by PotPlayer, designed for Linux and macOS.</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">21</td>
+<td align="right"><b>291</b></td>
+<td align="right">27</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><img src="https://github.com/finixbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finixbit/elf-parser"><b>finixbit/elf-parser</b></a><br><sub>Lightweight elf binary parser with no external dependencies - Sections, Symbols, Relocations, Segments</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr"><b>MusheAbdulHakim/Laravel-Smarthr</b></a><br><sub>A complete hr management system developed with the laravel framework.</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">123</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">141</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp"><b>heyOnuoha/Free-Fintech-Engineering-Bootcamp</b></a><br><sub>Free learning materials on Fintech Engineering!</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/craftdarkred5987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftdarkred5987/keil-uvision"><b>craftdarkred5987/keil-uvision</b></a><br><sub>Keil uVision from Arm provides an integrated development environment for embedded firmware, combining the C compiler to…</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
 <td><img src="https://github.com/mcofie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcofie/Tik-Tok-App-Clone-Flutter"><b>mcofie/Tik-Tok-App-Clone-Flutter</b></a><br><sub>A clone of the TikTok App using Flutter.</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">102</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><img src="https://github.com/donjajo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donjajo/php-jsondb"><b>donjajo/php-jsondb</b></a><br><sub>A PHP Class that reads JSON file as a database. Use for sample DBs</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">52</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><img src="https://github.com/liangdouglas4432.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangdouglas4432/vir2-electri6ity"><b>liangdouglas4432/vir2-electri6ity</b></a><br><sub>Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitar…</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><img src="https://github.com/urdadx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urdadx/librelinks"><b>urdadx/librelinks</b></a><br><sub>an opensource link in bio platform for everyone 🪄</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">21</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Pharmacy-management-system"><b>MusheAbdulHakim/Pharmacy-management-system</b></a><br><sub>A complete pharmacy management system with Laravel 8 for small businesses.</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">97</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/catherineonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catherineonline1987/accountedge"><b>catherineonline1987/accountedge</b></a><br><sub>Accountedge is a small-business accounting package from the team behind Accountedge, covering invoicing, bank reconcili…</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -732,20 +732,20 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Dart | 14 | ████████ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
-| JavaScript | 14 | ████████ | 1.6k | #18 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
+| Dart | 14 | ████████ | 2.2k | #6 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
+| JavaScript | 14 | ████████ | 1.6k | #20 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
 | TypeScript | 12 | ██████▉ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
-| PHP | 11 | ██████▎ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| No language detected | 8 | ████▋ | 892 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| PHP | 11 | ██████▎ | 1.5k | #13 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
+| No language detected | 8 | ████▋ | 892 | #15 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| Rust | 7 | ████ | 1.2k | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
-| Java | 7 | ████ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| C++ | 4 | ██▎ | 461 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
+| Rust | 7 | ████ | 1.7k | #4 <a href="https://github.com/catherineonline1987/accountedge">catherineonline1987/accountedge</a> |
+| Java | 7 | ████ | 828 | #9 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| C++ | 4 | ██▎ | 461 | #12 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | CSS | 4 | ██▎ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | Go | 3 | █▊ | 317 | #33 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | HTML | 2 | █▏ | 182 | #41 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #36 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
-| Lua | 1 | ▋ | 247 | #12 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
+| Lua | 1 | ▋ | 247 | #14 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
 | Jupyter Notebook | 1 | ▋ | 106 | #44 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Shell | 1 | ▋ | 90 | #56 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Crystal | 1 | ▋ | 57 | #78 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
