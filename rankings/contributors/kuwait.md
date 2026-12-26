@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 683</sub> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 683</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>683</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>683</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;106k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
 
 </div>
 
@@ -36,18 +36,18 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/BAWES"><img src="https://avatars.githubusercontent.com/u/5470101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAWES"><b>Khalid Al-Mutawa</b></a><br><sub>&#64;BAWES · 24 followers</sub></td>
-<td align="right"><b>10,220</b></td>
-<td align="right">2,703</td>
-<td align="right">5,664</td>
-<td align="right">518</td>
-<td align="right">1,277</td>
+<td align="right"><b>11,136</b></td>
+<td align="right">2,679</td>
+<td align="right">6,277</td>
+<td align="right">702</td>
+<td align="right">1,414</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/SiteQ8"><img src="https://avatars.githubusercontent.com/u/311682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiteQ8"><b>Ali AlEnezi</b></a><br><sub>&#64;SiteQ8 · 28 followers</sub></td>
-<td align="right"><b>7,306</b></td>
-<td align="right">7,100</td>
-<td align="right">105</td>
+<td><a href="https://github.com/SiteQ8"><img src="https://avatars.githubusercontent.com/u/311682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiteQ8"><b>Ali AlEnezi</b></a><br><sub>&#64;SiteQ8 · 29 followers</sub></td>
+<td align="right"><b>10,322</b></td>
+<td align="right">10,112</td>
+<td align="right">109</td>
 <td align="right">7</td>
 <td align="right">4</td>
 </tr>
@@ -81,29 +81,29 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/fahadTheTechIdea"><img src="https://avatars.githubusercontent.com/u/50146019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahadTheTechIdea"><b>Fahad Aldhubaib</b></a><br><sub>&#64;fahadTheTechIdea · 6 followers</sub></td>
-<td align="right"><b>2,596</b></td>
-<td align="right">2,586</td>
+<td align="right"><b>2,592</b></td>
+<td align="right">2,582</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/Abdulkader-Safi"><img src="https://avatars.githubusercontent.com/u/53955839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulkader-Safi"><b>Abdulkader Safi</b></a><br><sub>&#64;Abdulkader-Safi · 81 followers</sub></td>
+<td align="right"><b>2,382</b></td>
+<td align="right">2,184</td>
+<td align="right">143</td>
+<td align="right">0</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/HusseinBaraja"><img src="https://avatars.githubusercontent.com/u/84399536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HusseinBaraja"><b>Hussein Ba Ragaa</b></a><br><sub>&#64;HusseinBaraja · 1 followers</sub></td>
 <td align="right"><b>2,183</b></td>
 <td align="right">1,950</td>
 <td align="right">227</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/Abdulkader-Safi"><img src="https://avatars.githubusercontent.com/u/53955839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulkader-Safi"><b>Abdulkader Safi</b></a><br><sub>&#64;Abdulkader-Safi · 81 followers</sub></td>
-<td align="right"><b>2,108</b></td>
-<td align="right">1,919</td>
-<td align="right">134</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1543,13 +1543,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **5,664** | #2 |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **6,277** | #2 |
 | 🥈 | [Kuwait Computer Repair on Call](https://github.com/quadrillion-q8) <sub>&#64;quadrillion-q8</sub> | **800** | #4 |
 | 🥉 | [Synapse-Solutions](https://github.com/Synapsekw) <sub>&#64;Synapsekw</sub> | **398** | #1 |
 | 4 | [Usamah Klair](https://github.com/usamahklair) <sub>&#64;usamahklair</sub> | **275** | #18 |
 | 5 | [BoxLink](https://github.com/boxlinknet) <sub>&#64;boxlinknet</sub> | **254** | #5 |
 | 6 | [Abdulmohsen](https://github.com/arabcoders) <sub>&#64;arabcoders</sub> | **247** | #14 |
-| 7 | [Hussein Ba Ragaa](https://github.com/HusseinBaraja) <sub>&#64;HusseinBaraja</sub> | **227** | #8 |
+| 7 | [Hussein Ba Ragaa](https://github.com/HusseinBaraja) <sub>&#64;HusseinBaraja</sub> | **227** | #9 |
 | 8 | [ahmad al mohammad](https://github.com/Ahmad-Ali-mohammad) <sub>&#64;Ahmad-Ali-mohammad</sub> | **194** | #32 |
 | 9 | [meshal](https://github.com/mshll) <sub>&#64;mshll</sub> | **174** | #13 |
 | 10 | [Mubder Alfaris](https://github.com/Mubder) <sub>&#64;Mubder</sub> | **151** | #6 |
@@ -1561,7 +1561,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **518** | #2 |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **702** | #2 |
 | 🥈 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **32** | #16 |
 | 🥉 | [Abdalrahman Albthali](https://github.com/albthali) <sub>&#64;albthali</sub> | **15** | #385 |
 | 4 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **7** | #3 |
@@ -1579,7 +1579,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **1,277** | #2 |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **1,414** | #2 |
 | 🥈 | [anajar](https://github.com/a-najar) <sub>&#64;a-najar</sub> | **84** | #56 |
 | 🥉 | [Mubder Alfaris](https://github.com/Mubder) <sub>&#64;Mubder</sub> | **37** | #6 |
 | 4 | [Ahmad Mollaei](https://github.com/lonlydwolf) <sub>&#64;lonlydwolf</sub> | **34** | #15 |
@@ -1595,8 +1595,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,401 of 1,406 discovered developers (5 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,404 of 1,404 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

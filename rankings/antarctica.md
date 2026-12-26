@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a><br><sub>Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all commo…</sub></td>
-<td align="right"><b>17,715</b></td>
-<td align="right">19,740</td>
+<td align="right"><b>17,716</b></td>
+<td align="right">19,745</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a><br><sub>List of single-file C/C++ libraries, with emphasis on clause-less licenses.</sub></td>
-<td align="right"><b>10,049</b></td>
-<td align="right">642</td>
+<td align="right"><b>10,048</b></td>
+<td align="right">643</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a><br><sub>Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets, and home theater PCs.</sub></td>
-<td align="right"><b>9,522</b></td>
-<td align="right">1,202</td>
+<td align="right"><b>9,533</b></td>
+<td align="right">1,208</td>
 <td>Just</td>
 </tr>
 <tr>

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/hrydgard"><img src="https://avatars.githubusercontent.com/u/130929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrydgard"><b>Henrik Rydgård</b></a><br><sub>&#64;hrydgard</sub></td>
-<td align="right"><b>7,283</b></td>
+<td align="right"><b>7,284</b></td>
 <td align="right">82</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -1178,7 +1178,7 @@
 | 528 | [Tommy Killander](https://github.com/tkilla64) <sub>&#64;tkilla64</sub> | **169** | 6 | <sub>Sweden</sub> |
 | 529 | [Arthur Denner](https://github.com/arthurdenner) <sub>&#64;arthurdenner</sub> | **168** | 227 | <sub>Stockholm, Sweden</sub> |
 | 530 | [Terje Larsen](https://github.com/terlar) <sub>&#64;terlar</sub> | **167** | 141 | <sub>Sweden</sub> |
-| 531 | [Maciej Swic](https://github.com/maciekish) <sub>&#64;maciekish</sub> | **167** | 96 | <sub>Stockholm, Sweden</sub> |
+| 531 | [Maciej Swic](https://github.com/maciekish) <sub>&#64;maciekish</sub> | **167** | 97 | <sub>Stockholm, Sweden</sub> |
 | 532 | [Mikael Roos](https://github.com/mosbth) <sub>&#64;mosbth</sub> | **167** | 77 | <sub>Ronneby &amp; Bankeryd, Sweden</sub> |
 | 533 | [Andras Nemes](https://github.com/andras-nemes) <sub>&#64;andras-nemes</sub> | **167** | 35 | <sub>Stockholm, Sweden</sub> |
 | 534 | [Ulrik Strid](https://github.com/ulrikstrid) <sub>&#64;ulrikstrid</sub> | **166** | 251 | <sub>Gothenburg, Sweden</sub> |
@@ -1207,14 +1207,14 @@
 | 557 | [Jacob Alzén](https://github.com/Jacalz) <sub>&#64;Jacalz</sub> | **161** | 41 | <sub>Linköping, Sweden</sub> |
 | 558 | [Yaël Dillies](https://github.com/YaelDillies) <sub>&#64;YaelDillies</sub> | **161** | 30 | <sub>Stockholm</sub> |
 | 559 | [renard314](https://github.com/renard314) <sub>&#64;renard314</sub> | **161** | 21 | <sub>Stockholm</sub> |
-| 560 | [Gonçalo Fontoura](https://github.com/gesfon) <sub>&#64;gesfon</sub> | **161** | 2 | <sub>Stockholm, Sweden</sub> |
-| 561 | [gnebbia](https://github.com/gnebbia) <sub>&#64;gnebbia</sub> | **160** | 669 | <sub>Sweden</sub> |
-| 562 | [Sina Sheikholeslami](https://github.com/ssheikholeslami) <sub>&#64;ssheikholeslami</sub> | **160** | 76 | <sub>Stockholm</sub> |
-| 563 | [Elias Stråvik](https://github.com/eliasstravik) <sub>&#64;eliasstravik</sub> | **160** | 26 | <sub>Sweden</sub> |
-| 564 | [sim0n](https://github.com/sim0n) <sub>&#64;sim0n</sub> | **160** | 24 | <sub>Sweden</sub> |
+| 560 | [gnebbia](https://github.com/gnebbia) <sub>&#64;gnebbia</sub> | **160** | 669 | <sub>Sweden</sub> |
+| 561 | [Sina Sheikholeslami](https://github.com/ssheikholeslami) <sub>&#64;ssheikholeslami</sub> | **160** | 76 | <sub>Stockholm</sub> |
+| 562 | [Elias Stråvik](https://github.com/eliasstravik) <sub>&#64;eliasstravik</sub> | **160** | 26 | <sub>Sweden</sub> |
+| 563 | [sim0n](https://github.com/sim0n) <sub>&#64;sim0n</sub> | **160** | 24 | <sub>Sweden</sub> |
+| 564 | [Gonçalo Fontoura](https://github.com/gesfon) <sub>&#64;gesfon</sub> | **160** | 2 | <sub>Stockholm, Sweden</sub> |
 | 565 | [David](https://github.com/dvdplm) <sub>&#64;dvdplm</sub> | **159** | 119 | <sub>Stockholm, Sweden</sub> |
 | 566 | [Tomas Roos](https://github.com/ptomasroos) <sub>&#64;ptomasroos</sub> | **159** | 115 | <sub>Sweden</sub> |
-| 567 | [Jaime FH](https://github.com/jiwidi) <sub>&#64;jiwidi</sub> | **159** | 112 | <sub>Stockholm</sub> |
+| 567 | [Jaime FH](https://github.com/jiwidi) <sub>&#64;jiwidi</sub> | **159** | 111 | <sub>Stockholm</sub> |
 | 568 | [Maria Ferreira](https://github.com/Themarys24) <sub>&#64;Themarys24</sub> | **159** | 21 | <sub>Stockholm, Sweden</sub> |
 | 569 | [Iury Alves de Souza](https://github.com/IuryAlves) <sub>&#64;IuryAlves</sub> | **158** | 218 | <sub>Stockholm, Sweden</sub> |
 | 570 | [Andreas](https://github.com/ghostbear) <sub>&#64;ghostbear</sub> | **158** | 40 | <sub>Sweden</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

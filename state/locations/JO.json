@@ -6,9 +6,9 @@
 "terms": {"count":106,"fingerprint":"106:719e0fc9"},
 "termIndex": 14,
 "specIndex": 0,
-"active": {"term":"Amman","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:17:56.936Z","stats":{"splits":25,"leaves":24,"pages":46}},
+"active": {"term":"Amman","kind":"users","queue":[{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:17:56.936Z","stats":{"splits":25,"leaves":25,"pages":52}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":372,"pages":310,"accounts":11732},
+"stats": {"requests":378,"pages":316,"accounts":11994},
 "updatedAt": "2026-12-23T19:17:56.936Z"
 }

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Qoyyuum"><img src="https://avatars.githubusercontent.com/u/971309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoyyuum"><b>Abdul Qoyyuum</b></a><br><sub>&#64;Qoyyuum</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">143</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>

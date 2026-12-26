@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/laravel-ai-memory"><b>eznix86/laravel-ai-memory</b></a><br><sub>Make your Agent Remember Things</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">6</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Facerestore-Tensorrt"><b>yuvraj108c/ComfyUI-Facerestore-Tensorrt</b></a><br><sub>Tensorrt implementation for ultra fast face restoration inside ComfyUI</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/SwiftArchitect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SwiftArchitect/BezierCurveView"><b>SwiftArchitect/BezierCurveView</b></a><br><sub>iOS Bezier Curve View</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/laravel-ai-memory"><b>eznix86/laravel-ai-memory</b></a><br><sub>Make your Agent Remember Things</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">6</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -738,7 +738,7 @@
 | JavaScript | 8 | ██ | 777 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
 | C# | 7 | █▊ | 538 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
-| PHP | 6 | █▌ | 661 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
+| PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
 | Go | 4 | █ | 420 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
 | TypeScript | 3 | ▊ | 97 | #40 <a href="https://github.com/yuvraj108c/instagram-publisher">yuvraj108c/instagram-publisher</a> |
 | Swift | 2 | ▌ | 389 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |

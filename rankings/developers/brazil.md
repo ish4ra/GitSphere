@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 982</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 985</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>119,104</b></td>
+<td align="right"><b>119,110</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rafaballerini"><img src="https://avatars.githubusercontent.com/u/54322854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a><br><sub>&#64;rafaballerini</sub></td>
-<td align="right"><b>60,173</b></td>
+<td align="right"><b>60,175</b></td>
 <td align="right">62</td>
 <td><sub>Santa Catarina, Brasil</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,824</b></td>
+<td align="right"><b>23,827</b></td>
 <td align="right">225</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/arthurspk"><img src="https://avatars.githubusercontent.com/u/70382532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurspk"><b>Arthur Coutinho</b></a><br><sub>&#64;arthurspk</sub></td>
-<td align="right"><b>10,077</b></td>
+<td align="right"><b>10,078</b></td>
 <td align="right">176</td>
 <td><sub>Alagoas, Brazil</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,884</b></td>
+<td align="right"><b>5,886</b></td>
 <td align="right">330</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/brunodev85"><img src="https://avatars.githubusercontent.com/u/11407071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunodev85"><b>BrunoSX</b></a><br><sub>&#64;brunodev85</sub></td>
-<td align="right"><b>4,257</b></td>
+<td align="right"><b>4,258</b></td>
 <td align="right">14</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/rcaferati"><img src="https://avatars.githubusercontent.com/u/8358797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcaferati"><b>Rafael Caferati</b></a><br><sub>&#64;rcaferati</sub></td>
-<td align="right"><b>3,547</b></td>
+<td align="right"><b>3,548</b></td>
 <td align="right">10</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/pedronauck"><img src="https://avatars.githubusercontent.com/u/2029172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedronauck"><b>Pedro Nauck</b></a><br><sub>&#64;pedronauck</sub></td>
-<td align="right"><b>2,588</b></td>
+<td align="right"><b>2,587</b></td>
 <td align="right">133</td>
 <td><sub>Florianópolis</sub></td>
 </tr>
@@ -763,8 +763,8 @@
 | 129 | [Luis Novo](https://github.com/lfnovo) <sub>&#64;lfnovo</sub> | **1,704** | 43 | <sub>São Paulo, Brazil</sub> |
 | 130 | [Wanderson M. Pimenta](https://github.com/Wanderson-Magalhaes) <sub>&#64;Wanderson-Magalhaes</sub> | **1,702** | 30 | <sub>Brazil</sub> |
 | 131 | [André Luis Gomes](https://github.com/andrelugomes) <sub>&#64;andrelugomes</sub> | **1,696** | 65 | <sub>Ibaté</sub> |
-| 132 | [Paulo Gonçalves](https://github.com/PauloGoncalvesBH) <sub>&#64;PauloGoncalvesBH</sub> | **1,683** | 59 | <sub>Brasil</sub> |
-| 133 | [Vinicius Souza](https://github.com/vsouza) <sub>&#64;vsouza</sub> | **1,683** | 47 | <sub>Brazil</sub> |
+| 132 | [Vinicius Souza](https://github.com/vsouza) <sub>&#64;vsouza</sub> | **1,684** | 47 | <sub>Brazil</sub> |
+| 133 | [Paulo Gonçalves](https://github.com/PauloGoncalvesBH) <sub>&#64;PauloGoncalvesBH</sub> | **1,683** | 59 | <sub>Brasil</sub> |
 | 134 | [Wilson Freitas](https://github.com/wilsonfreitas) <sub>&#64;wilsonfreitas</sub> | **1,662** | 125 | <sub>São Paulo, Brazil</sub> |
 | 135 | [Waldemar Neto](https://github.com/waldemarnt) <sub>&#64;waldemarnt</sub> | **1,662** | 40 | <sub>Brazil</sub> |
 | 136 | [Jaydson Gomes](https://github.com/jaydson) <sub>&#64;jaydson</sub> | **1,660** | 123 | <sub>Porto Alegre, Brazil</sub> |
@@ -789,7 +789,7 @@
 | 155 | [Gabrielle Lima](https://github.com/gabrielle-lima) <sub>&#64;gabrielle-lima</sub> | **1,499** | 55 | <sub>São Paulo</sub> |
 | 156 | [Jacqueline Oliveira](https://github.com/jacqueline-oliveira) <sub>&#64;jacqueline-oliveira</sub> | **1,498** | 59 | <sub>Rio de Janeiro</sub> |
 | 157 | [Luciano Pellacani Franca](https://github.com/lucianopf) <sub>&#64;lucianopf</sub> | **1,484** | 51 | <sub>Vitória, Brazil</sub> |
-| 158 | [Ellison](https://github.com/ellisonleao) <sub>&#64;ellisonleao</sub> | **1,478** | 112 | <sub>Curitiba</sub> |
+| 158 | [Ellison](https://github.com/ellisonleao) <sub>&#64;ellisonleao</sub> | **1,477** | 112 | <sub>Curitiba</sub> |
 | 159 | [Adriana Saty](https://github.com/AdrianaSaty) <sub>&#64;AdrianaSaty</sub> | **1,469** | 83 | <sub>São Paulo</sub> |
 | 160 | [gafanhotos](https://github.com/gafanhotos) <sub>&#64;gafanhotos</sub> | **1,468** | 1 | <sub>Rio de Janeiro</sub> |
 | 161 | [Ramon Larcher](https://github.com/RamonLarcherRibeiro) <sub>&#64;RamonLarcherRibeiro</sub> | **1,466** | 11 | <sub>Brasil</sub> |
@@ -828,7 +828,7 @@
 | 194 | [Giuliana Silva Bezerra](https://github.com/giuliana-bezerra) <sub>&#64;giuliana-bezerra</sub> | **1,287** | 130 | <sub>Brazil, SC, Florianópolis</sub> |
 | 195 | [Elemar Rodrigues Severo Junior](https://github.com/ElemarJR) <sub>&#64;ElemarJR</sub> | **1,282** | 26 | <sub>Campo Bom, RS</sub> |
 | 196 | [Beatriz Milz](https://github.com/beatrizmilz) <sub>&#64;beatrizmilz</sub> | **1,281** | 283 | <sub>Osasco, São Paulo, Brasil</sub> |
-| 197 | [Matheus Felipe](https://github.com/matheusfelipeog) <sub>&#64;matheusfelipeog</sub> | **1,276** | 23 | <sub>São Paulo - Brazil</sub> |
+| 197 | [Matheus Felipe](https://github.com/matheusfelipeog) <sub>&#64;matheusfelipeog</sub> | **1,277** | 23 | <sub>São Paulo - Brazil</sub> |
 | 198 | [Cleiton Souza](https://github.com/cleitonsouza) <sub>&#64;cleitonsouza</sub> | **1,258** | 1 | <sub>Rio do Sul / SC ~ São Caetano d…</sub> |
 | 199 | [Alexandre Sanlim](https://github.com/alexandresanlim) <sub>&#64;alexandresanlim</sub> | **1,254** | 44 | <sub>Brazil</sub> |
 | 200 | [Mclaren Senna mp4/6](https://github.com/GuilhermeNobrega) <sub>&#64;GuilhermeNobrega</sub> | **1,247** | 48 | <sub>Brasil</sub> |
@@ -1056,7 +1056,7 @@
 | 414 | [Alison Pezzott](https://github.com/alisonpezzott) <sub>&#64;alisonpezzott</sub> | **723** | 134 | <sub>Brazil, São Paulo, Jundiaí</sub> |
 | 415 | [Gustavo Guanabara - ETEOT](https://github.com/guanabara-eteot) <sub>&#64;guanabara-eteot</sub> | **721** | 6 | <sub>Rio de Janeiro</sub> |
 | 416 | [Melissa Weber Mendonça](https://github.com/melissawm) <sub>&#64;melissawm</sub> | **719** | 239 | <sub>Florianópolis, Brazil</sub> |
-| 417 | [Antonio Leandro](https://github.com/tonhowtf) <sub>&#64;tonhowtf</sub> | **718** | 7 | <sub>Recife, Brazil</sub> |
+| 417 | [Antonio Leandro](https://github.com/tonhowtf) <sub>&#64;tonhowtf</sub> | **719** | 7 | <sub>Recife, Brazil</sub> |
 | 418 | [sabrina](https://github.com/mrsrina) <sub>&#64;mrsrina</sub> | **713** | 52 | <sub>Brazil</sub> |
 | 419 | [Leonardo Scorza](https://github.com/leonardoscorza) <sub>&#64;leonardoscorza</sub> | **711** | 75 | <sub>Brazil</sub> |
 | 420 | [Marcos Melo Ferreira](https://github.com/Marcos9868) <sub>&#64;Marcos9868</sub> | **710** | 115 | <sub>Brazil</sub> |
@@ -1467,10 +1467,10 @@
 | 809 | [Maria Clara Bezerra](https://github.com/clarabez) <sub>&#64;clarabez</sub> | **443** | 35 | <sub>Recife, Pernambuco, Brazil</sub> |
 | 810 | [Jefferson Chaves](https://github.com/jeffersonchaves) <sub>&#64;jeffersonchaves</sub> | **442** | 227 | <sub>Foz do Iguaçu - PR</sub> |
 | 811 | [Pedro Rogério](https://github.com/pinceladasdaweb) <sub>&#64;pinceladasdaweb</sub> | **442** | 152 | <sub>Brazil</sub> |
-| 812 | [nara](https://github.com/nrbrd) <sub>&#64;nrbrd</sub> | **442** | 20 | <sub>Brazil</sub> |
-| 813 | [lohjs](https://github.com/lohjs-0) <sub>&#64;lohjs-0</sub> | **442** | 19 | <sub>Brasil</sub> |
-| 814 | [Gustavo Pantuza](https://github.com/pantuza) <sub>&#64;pantuza</sub> | **441** | 112 | <sub>Belo Horizonte - Brazil</sub> |
-| 815 | [Luiza Vieira (vbluuiza)](https://github.com/vbluuiza) <sub>&#64;vbluuiza</sub> | **441** | 22 | <sub>Recife, Pernambuco</sub> |
+| 812 | [Luiza Vieira (vbluuiza)](https://github.com/vbluuiza) <sub>&#64;vbluuiza</sub> | **442** | 22 | <sub>Recife, Pernambuco</sub> |
+| 813 | [nara](https://github.com/nrbrd) <sub>&#64;nrbrd</sub> | **442** | 20 | <sub>Brazil</sub> |
+| 814 | [lohjs](https://github.com/lohjs-0) <sub>&#64;lohjs-0</sub> | **442** | 19 | <sub>Brasil</sub> |
+| 815 | [Gustavo Pantuza](https://github.com/pantuza) <sub>&#64;pantuza</sub> | **441** | 112 | <sub>Belo Horizonte - Brazil</sub> |
 | 816 | [Leandro Ferreira](https://github.com/leandrocfe) <sub>&#64;leandrocfe</sub> | **439** | 52 | <sub>Araraquara/SP - Brazil</sub> |
 | 817 | [Natan Valim](https://github.com/natanvalimcardoso) <sub>&#64;natanvalimcardoso</sub> | **438** | 54 | <sub>Praia Grande - SC</sub> |
 | 818 | [Italo José](https://github.com/italojs) <sub>&#64;italojs</sub> | **437** | 164 | <sub>Brazil</sub> |

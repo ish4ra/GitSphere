@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:18:44.445Z",
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
-"termIndex": 18,
+"termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Baghdad","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-12T17:47:38Z","2026-12-23T11:35:15Z"],"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T17:47:37Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:35:15.442Z","stats":{"splits":28,"leaves":27,"pages":56}},
+"active": {"term":"Basra","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T01:01:13.484Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":330,"pages":270,"accounts":9491},
-"updatedAt": "2026-12-23T09:30:57.550Z"
+"stats": {"requests":336,"pages":276,"accounts":9756},
+"updatedAt": "2026-12-26T01:01:13.484Z"
 }

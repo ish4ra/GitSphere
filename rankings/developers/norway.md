@@ -891,17 +891,17 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **161** | 163 | <sub>Bergen, Norway</sub> |
-| 252 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 154 | <sub>Norway</sub> |
+| 252 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 155 | <sub>Norway</sub> |
 | 253 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **161** | 64 | <sub>Oslo</sub> |
 | 254 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **161** | 62 | <sub>Oslo</sub> |
-| 255 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **160** | 56 | <sub>Oslo, Norway</sub> |
-| 256 | [Ronny Bergmann](https://github.com/kellertuer) <sub>&#64;kellertuer</sub> | **160** | 32 | <sub>Trondheim</sub> |
-| 257 | [Alfred Bratterud](https://github.com/alfreb) <sub>&#64;alfreb</sub> | **160** | 28 | <sub>Oslo, Norway</sub> |
-| 258 | [Anders Olsen Sandvik](https://github.com/Andersos) <sub>&#64;Andersos</sub> | **159** | 76 | <sub>Norway</sub> |
+| 255 | [Ronny Bergmann](https://github.com/kellertuer) <sub>&#64;kellertuer</sub> | **160** | 32 | <sub>Trondheim</sub> |
+| 256 | [Alfred Bratterud](https://github.com/alfreb) <sub>&#64;alfreb</sub> | **160** | 28 | <sub>Oslo, Norway</sub> |
+| 257 | [Anders Olsen Sandvik](https://github.com/Andersos) <sub>&#64;Andersos</sub> | **159** | 76 | <sub>Norway</sub> |
+| 258 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **159** | 56 | <sub>Oslo, Norway</sub> |
 | 259 | [Mustafa Gezen](https://github.com/mstg) <sub>&#64;mstg</sub> | **158** | 95 | <sub>Oslo, Norway</sub> |
-| 260 | [Sverre Nystad](https://github.com/SverreNystad) <sub>&#64;SverreNystad</sub> | **157** | 75 | <sub>Norway</sub> |
-| 261 | [Peter](https://github.com/bolgebrygg) <sub>&#64;bolgebrygg</sub> | **157** | 10 | <sub>Norway</sub> |
-| 262 | [J. Gambill](https://github.com/Thumbone1) <sub>&#64;Thumbone1</sub> | **157** | 7 | <sub>American in Norway</sub> |
+| 260 | [J. Gambill](https://github.com/Thumbone1) <sub>&#64;Thumbone1</sub> | **158** | 7 | <sub>American in Norway</sub> |
+| 261 | [Sverre Nystad](https://github.com/SverreNystad) <sub>&#64;SverreNystad</sub> | **157** | 75 | <sub>Norway</sub> |
+| 262 | [Peter](https://github.com/bolgebrygg) <sub>&#64;bolgebrygg</sub> | **157** | 10 | <sub>Norway</sub> |
 | 263 | [Ole Fredrik Lie](https://github.com/olefredrik) <sub>&#64;olefredrik</sub> | **157** | 6 | <sub>Stavanger, Norway</sub> |
 | 264 | [Knut Magnus Aasrud](https://github.com/kmaasrud) <sub>&#64;kmaasrud</sub> | **156** | 19 | <sub>Oslo, Norway</sub> |
 | 265 | [Fillipi](https://github.com/pfillipi) <sub>&#64;pfillipi</sub> | **154** | 53 | <sub>Oslo, Norway</sub> |
@@ -1637,8 +1637,8 @@
 | 979 | [TonyStr](https://github.com/tonystr) <sub>&#64;tonystr</sub> | **46** | 53 | <sub>Norway</sub> |
 | 980 | [Kristian Lein-Mathisen](https://github.com/kristianlm) <sub>&#64;kristianlm</sub> | **46** | 52 | <sub>Norway</sub> |
 | 981 | [Kristian Hovde Liland](https://github.com/khliland) <sub>&#64;khliland</sub> | **46** | 49 | <sub>Norway</sub> |
-| 982 | [Kenneth Fossen](https://github.com/spydx) <sub>&#64;spydx</sub> | **46** | 49 | <sub>Norway</sub> |
-| 983 | [Morten Lied Johansen](https://github.com/mortenlj) <sub>&#64;mortenlj</sub> | **46** | 48 | <sub>Oslo, Norway</sub> |
+| 982 | [Morten Lied Johansen](https://github.com/mortenlj) <sub>&#64;mortenlj</sub> | **46** | 49 | <sub>Oslo, Norway</sub> |
+| 983 | [Kenneth Fossen](https://github.com/spydx) <sub>&#64;spydx</sub> | **46** | 49 | <sub>Norway</sub> |
 | 984 | [Håkon Vågsether](https://github.com/haakov) <sub>&#64;haakov</sub> | **46** | 45 | <sub>Oslo, Norway</sub> |
 | 985 | [Max](https://github.com/MaximilianLloyd) <sub>&#64;MaximilianLloyd</sub> | **46** | 43 | <sub>Ski, Norway</sub> |
 | 986 | [İlker Furkan KAHYALAR](https://github.com/kahyalar) <sub>&#64;kahyalar</sub> | **46** | 41 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

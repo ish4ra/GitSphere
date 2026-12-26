@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/mayacoda"><img src="https://avatars.githubusercontent.com/u/6614995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayacoda"><b>Maya Nedeljković Batić</b></a><br><sub>&#64;mayacoda</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">50</td>
 <td><sub>Belgrade</sub></td>
 </tr>
@@ -1000,16 +1000,16 @@
 | 358 | [Vitaly Rybnikov](https://github.com/Frodox) <sub>&#64;Frodox</sub> | **49** | 76 | <sub>Serbia</sub> |
 | 359 | [Ivan Aracki](https://github.com/Aracki) <sub>&#64;Aracki</sub> | **49** | 62 | <sub>Belgrade</sub> |
 | 360 | [Nikola](https://github.com/dragstor) <sub>&#64;dragstor</sub> | **49** | 52 | <sub>Belgrade, Serbia</sub> |
-| 361 | [Filip Trivan](https://github.com/filiptrivan) <sub>&#64;filiptrivan</sub> | **49** | 37 | <sub>Belgrade, Serbia</sub> |
-| 362 | [Minela Ganovic](https://github.com/minelaganovic) <sub>&#64;minelaganovic</sub> | **49** | 37 | <sub>Sjenica, Serbia</sub> |
-| 363 | [David Praise Chukwuma Kalu](https://github.com/davidpraise45) <sub>&#64;davidpraise45</sub> | **49** | 28 | <sub>Belgrade, Serbia</sub> |
-| 364 | [Filip Petrović](https://github.com/filippetroviccc) <sub>&#64;filippetroviccc</sub> | **49** | 21 | <sub>Belgrade, Serbia</sub> |
-| 365 | [Umcaruje](https://github.com/Umcaruje) <sub>&#64;Umcaruje</sub> | **49** | 20 | <sub>Belgrade, Serbia</sub> |
-| 366 | [Nikola Antonić](https://github.com/antonic901) <sub>&#64;antonic901</sub> | **49** | 10 | <sub>Novi Sad, Serbia</sub> |
-| 367 | [Nikolay Tyulkin](https://github.com/Nikolay-Tyulkin) <sub>&#64;Nikolay-Tyulkin</sub> | **49** | 4 | <sub>Serbia, Beograde</sub> |
-| 368 | [Sam Shaplygin](https://github.com/sshaplygin) <sub>&#64;sshaplygin</sub> | **48** | 72 | <sub>Belgrade, Republic of Serbia</sub> |
-| 369 | [Ivan Novohatski](https://github.com/deseven) <sub>&#64;deseven</sub> | **48** | 70 | <sub>Serbia</sub> |
-| 370 | [danslapman](https://github.com/danslapman) <sub>&#64;danslapman</sub> | **48** | 49 | <sub>Novi Sad, Serbia</sub> |
+| 361 | [Minela Ganovic](https://github.com/minelaganovic) <sub>&#64;minelaganovic</sub> | **49** | 37 | <sub>Sjenica, Serbia</sub> |
+| 362 | [David Praise Chukwuma Kalu](https://github.com/davidpraise45) <sub>&#64;davidpraise45</sub> | **49** | 28 | <sub>Belgrade, Serbia</sub> |
+| 363 | [Filip Petrović](https://github.com/filippetroviccc) <sub>&#64;filippetroviccc</sub> | **49** | 21 | <sub>Belgrade, Serbia</sub> |
+| 364 | [Umcaruje](https://github.com/Umcaruje) <sub>&#64;Umcaruje</sub> | **49** | 20 | <sub>Belgrade, Serbia</sub> |
+| 365 | [Nikola Antonić](https://github.com/antonic901) <sub>&#64;antonic901</sub> | **49** | 10 | <sub>Novi Sad, Serbia</sub> |
+| 366 | [Nikolay Tyulkin](https://github.com/Nikolay-Tyulkin) <sub>&#64;Nikolay-Tyulkin</sub> | **49** | 4 | <sub>Serbia, Beograde</sub> |
+| 367 | [Sam Shaplygin](https://github.com/sshaplygin) <sub>&#64;sshaplygin</sub> | **48** | 72 | <sub>Belgrade, Republic of Serbia</sub> |
+| 368 | [Ivan Novohatski](https://github.com/deseven) <sub>&#64;deseven</sub> | **48** | 70 | <sub>Serbia</sub> |
+| 369 | [danslapman](https://github.com/danslapman) <sub>&#64;danslapman</sub> | **48** | 49 | <sub>Novi Sad, Serbia</sub> |
+| 370 | [Filip Trivan](https://github.com/filiptrivan) <sub>&#64;filiptrivan</sub> | **48** | 37 | <sub>Belgrade, Serbia</sub> |
 | 371 | [Boško Ivanišević](https://github.com/bosko) <sub>&#64;bosko</sub> | **48** | 34 | <sub>Belgrade, Serbia</sub> |
 | 372 | [peranovicc](https://github.com/peranovicc) <sub>&#64;peranovicc</sub> | **48** | 18 | <sub>Belgrade, Serbia</sub> |
 | 373 | [Nikola Dašić](https://github.com/nikdale) <sub>&#64;nikdale</sub> | **48** | 5 | <sub>Београд (Belgrade, Serbia)</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

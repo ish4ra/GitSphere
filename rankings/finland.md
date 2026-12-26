@@ -25,57 +25,57 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/iluwatar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iluwatar/java-design-patterns"><b>iluwatar/java-design-patterns</b></a><br><sub>Design patterns implemented in Java</sub></td>
-<td align="right"><b>94,999</b></td>
-<td align="right">27,274</td>
+<td align="right"><b>95,008</b></td>
+<td align="right">27,264</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-Python"><b>Asabeneh/30-Days-Of-Python</b></a><br><sub>The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days…</sub></td>
-<td align="right"><b>81,157</b></td>
-<td align="right">14,481</td>
+<td align="right"><b>81,333</b></td>
+<td align="right">14,503</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-JavaScript"><b>Asabeneh/30-Days-Of-JavaScript</b></a><br><sub>30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days…</sub></td>
-<td align="right"><b>47,066</b></td>
-<td align="right">10,449</td>
+<td align="right"><b>47,062</b></td>
+<td align="right">10,445</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-React"><b>Asabeneh/30-Days-Of-React</b></a><br><sub>30 Days of React challenge is a step by step guide to learn React in 30 days. These videos may help too: https://www.yo…</sub></td>
-<td align="right"><b>27,527</b></td>
-<td align="right">7,649</td>
+<td align="right"><b>27,532</b></td>
+<td align="right">7,642</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/mxgmn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxgmn/WaveFunctionCollapse"><b>mxgmn/WaveFunctionCollapse</b></a><br><sub>Bitmap &amp; tilemap generation from a single example with the help of ideas from quantum mechanics</sub></td>
-<td align="right"><b>25,657</b></td>
-<td align="right">1,381</td>
+<td align="right"><b>25,670</b></td>
+<td align="right">1,382</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/wekan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wekan/wekan"><b>wekan/wekan</b></a><br><sub>FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at ht…</sub></td>
-<td align="right"><b>21,197</b></td>
+<td align="right"><b>21,202</b></td>
 <td align="right">3,005</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/petkaantonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petkaantonov/bluebird"><b>petkaantonov/bluebird</b></a><br><sub>:bird: :zap: Bluebird is a full featured promise library with unmatched performance.</sub></td>
-<td align="right"><b>20,449</b></td>
+<td align="right"><b>20,446</b></td>
 <td align="right">2,296</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/amosblomqvist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amosblomqvist/learnharness"><b>amosblomqvist/learnharness</b></a><br><sub>Agent harness for learning difficult things.</sub></td>
-<td align="right"><b>18,924</b></td>
-<td align="right">2,200</td>
+<td align="right"><b>19,241</b></td>
+<td align="right">2,237</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Atarity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atarity/deploy-your-own-saas"><b>Atarity/deploy-your-own-saas</b></a><br><sub>List of &quot;only yours&quot; cloud services for everyday needs :black&#95;flag:</sub></td>
-<td align="right"><b>10,277</b></td>
-<td align="right">760</td>
+<td align="right"><b>10,281</b></td>
+<td align="right">761</td>
 <td>Python</td>
 </tr>
 <tr>

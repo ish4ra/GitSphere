@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟢 683</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/Abdulkader-Safi"><img src="https://avatars.githubusercontent.com/u/53955839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulkader-Safi"><b>Abdulkader Safi</b></a><br><sub>&#64;Abdulkader-Safi</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">255</td>
+<td align="right">259</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -402,23 +402,23 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/SiteQ8"><img src="https://avatars.githubusercontent.com/u/311682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiteQ8"><b>Ali AlEnezi</b></a><br><sub>&#64;SiteQ8</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">170</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/malthunayan"><img src="https://avatars.githubusercontent.com/u/53401880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malthunayan"><b>Mohammad Al-Thunayan</b></a><br><sub>&#64;malthunayan</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">71</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Jimmar"><img src="https://avatars.githubusercontent.com/u/1254082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jimmar"><b>Jafar Abdulrasoul</b></a><br><sub>&#64;Jimmar</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">17</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/SiteQ8"><img src="https://avatars.githubusercontent.com/u/311682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiteQ8"><b>Ali AlEnezi</b></a><br><sub>&#64;SiteQ8</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">170</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/BAWES"><img src="https://avatars.githubusercontent.com/u/5470101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAWES"><b>Khalid Al-Mutawa</b></a><br><sub>&#64;BAWES</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">216</td>
+<td align="right">218</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -1678,7 +1678,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,406 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,404 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 20 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

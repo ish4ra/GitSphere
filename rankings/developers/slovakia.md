@@ -297,16 +297,16 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/markub3327"><img src="https://avatars.githubusercontent.com/u/74611856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markub3327"><b>Martin Kubovčík</b></a><br><sub>&#64;markub3327</sub></td>
+<td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">47</td>
+<td align="right">7</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/markub3327"><img src="https://avatars.githubusercontent.com/u/74611856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markub3327"><b>Martin Kubovčík</b></a><br><sub>&#64;markub3327</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">47</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -332,16 +332,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Electry"><img src="https://avatars.githubusercontent.com/u/12598379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Electry"><b>Michal Chvila</b></a><br><sub>&#64;Electry</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">0</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td><a href="https://github.com/Electry"><img src="https://avatars.githubusercontent.com/u/12598379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Electry"><b>Michal Chvila</b></a><br><sub>&#64;Electry</sub></td>
 <td align="right"><b>156</b></td>
-<td align="right">0</td>
+<td align="right">50</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -876,12 +876,12 @@
 | 242 | [Nikita](https://github.com/CoolmixZero) <sub>&#64;CoolmixZero</sub> | **36** | 57 | <sub>Slovakia</sub> |
 | 243 | [Lubos Belak](https://github.com/httpstersk) <sub>&#64;httpstersk</sub> | **36** | 47 | <sub>Slovakia</sub> |
 | 244 | [Michal Gallovič](https://github.com/MichalGallovic) <sub>&#64;MichalGallovic</sub> | **36** | 40 | <sub>Slovakia</sub> |
-| 245 | [Ihor Zhuk](https://github.com/IhorZhuk) <sub>&#64;IhorZhuk</sub> | **36** | 20 | <sub>Bratislava, Slovakia</sub> |
-| 246 | [Vilém Kurz](https://github.com/VilemKurz) <sub>&#64;VilemKurz</sub> | **36** | 14 | <sub>Nová baňa, Slovakia</sub> |
-| 247 | [Martin Toma](https://github.com/martin-svk) <sub>&#64;martin-svk</sub> | **36** | 10 | <sub>Slovakia</sub> |
-| 248 | [Marian Boda](https://github.com/marianboda) <sub>&#64;marianboda</sub> | **35** | 42 | <sub>Bratislava, Slovakia</sub> |
-| 249 | [Andrej Badin](https://github.com/Andreyco) <sub>&#64;Andreyco</sub> | **35** | 36 | <sub>Slovakia</sub> |
-| 250 | [Jan Herich](https://github.com/janherich) <sub>&#64;janherich</sub> | **35** | 34 | <sub>Bratislava, Slovakia</sub> |
+| 245 | [Rastislav Kish](https://github.com/RastislavKish) <sub>&#64;RastislavKish</sub> | **36** | 34 | <sub>Slovakia</sub> |
+| 246 | [Ihor Zhuk](https://github.com/IhorZhuk) <sub>&#64;IhorZhuk</sub> | **36** | 20 | <sub>Bratislava, Slovakia</sub> |
+| 247 | [Vilém Kurz](https://github.com/VilemKurz) <sub>&#64;VilemKurz</sub> | **36** | 14 | <sub>Nová baňa, Slovakia</sub> |
+| 248 | [Martin Toma](https://github.com/martin-svk) <sub>&#64;martin-svk</sub> | **36** | 10 | <sub>Slovakia</sub> |
+| 249 | [Marian Boda](https://github.com/marianboda) <sub>&#64;marianboda</sub> | **35** | 42 | <sub>Bratislava, Slovakia</sub> |
+| 250 | [Andrej Badin](https://github.com/Andreyco) <sub>&#64;Andreyco</sub> | **35** | 36 | <sub>Slovakia</sub> |
 
 </details>
 
@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Rastislav Kish](https://github.com/RastislavKish) <sub>&#64;RastislavKish</sub> | **35** | 34 | <sub>Slovakia</sub> |
+| 251 | [Jan Herich](https://github.com/janherich) <sub>&#64;janherich</sub> | **35** | 34 | <sub>Bratislava, Slovakia</sub> |
 | 252 | [Vladimir Hrusovsky](https://github.com/wladimiiir) <sub>&#64;wladimiiir</sub> | **35** | 27 | <sub>Slovakia</sub> |
 | 253 | [Pavol Hluchý](https://github.com/Lopo) <sub>&#64;Lopo</sub> | **35** | 26 | <sub>Slovakia</sub> |
 | 254 | [Pavel Revak](https://github.com/pavelrevak) <sub>&#64;pavelrevak</sub> | **35** | 26 | <sub>Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,112 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

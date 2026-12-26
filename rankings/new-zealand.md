@@ -25,64 +25,64 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a><br><sub>Making Docker and Kubernetes management easy.</sub></td>
-<td align="right"><b>39,062</b></td>
-<td align="right">2,984</td>
+<td align="right"><b>39,068</b></td>
+<td align="right">2,987</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml2"><b>ageron/handson-ml2</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>29,944</b></td>
-<td align="right">13,087</td>
+<td align="right"><b>29,945</b></td>
+<td align="right">13,084</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml"><b>ageron/handson-ml</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>25,592</b></td>
-<td align="right">12,624</td>
+<td align="right"><b>25,591</b></td>
+<td align="right">12,622</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/deviantony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deviantony/docker-elk"><b>deviantony/docker-elk</b></a><br><sub>The Elastic stack (ELK) powered by Docker and Compose.</sub></td>
-<td align="right"><b>18,384</b></td>
-<td align="right">6,793</td>
+<td align="right"><b>18,382</b></td>
+<td align="right">6,790</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml3"><b>ageron/handson-ml3</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
-<td align="right"><b>14,723</b></td>
-<td align="right">5,445</td>
+<td align="right"><b>14,739</b></td>
+<td align="right">5,448</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/acaudwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acaudwell/Gource"><b>acaudwell/Gource</b></a><br><sub>software version control visualization</sub></td>
-<td align="right"><b>13,254</b></td>
+<td align="right"><b>13,255</b></td>
 <td align="right">802</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/axllent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axllent/mailpit"><b>axllent/mailpit</b></a><br><sub>An email and SMTP testing tool with API for developers</sub></td>
-<td align="right"><b>11,261</b></td>
+<td align="right"><b>11,286</b></td>
 <td align="right">408</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-langchain"><b>kyrolabs/awesome-langchain</b></a><br><sub>😎 Awesome list of tools and projects with the awesome LangChain framework</sub></td>
-<td align="right"><b>9,620</b></td>
-<td align="right">1,034</td>
+<td align="right"><b>9,625</b></td>
+<td align="right">1,042</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/iOSInterviewQuestions"><b>ChenYilong/iOSInterviewQuestions</b></a><br><sub>iOS interview questions;iOS面试题集锦（附答案）</sub></td>
 <td align="right"><b>9,552</b></td>
-<td align="right">2,775</td>
+<td align="right">2,774</td>
 <td>Swift</td>
 </tr>
 <tr>

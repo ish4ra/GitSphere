@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/AdminLTE"><b>ColorlibHQ/AdminLTE</b></a><br><sub>AdminLTE - Free admin dashboard template based on Bootstrap 5</sub></td>
-<td align="right"><b>45,718</b></td>
-<td align="right">18,052</td>
+<td align="right"><b>45,719</b></td>
+<td align="right">18,048</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/gentelella"><b>ColorlibHQ/gentelella</b></a><br><sub>Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.</sub></td>
-<td align="right"><b>21,602</b></td>
-<td align="right">6,812</td>
+<td align="right"><b>21,608</b></td>
+<td align="right">6,811</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/healthchecks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthchecks/healthchecks"><b>healthchecks/healthchecks</b></a><br><sub>Open-source cron job and background task monitoring service, written in Python &amp; Django</sub></td>
-<td align="right"><b>10,640</b></td>
+<td align="right"><b>10,655</b></td>
 <td align="right">1,074</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lauris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lauris/awesome-scala"><b>lauris/awesome-scala</b></a><br><sub>A community driven list of useful Scala libraries, frameworks and software.</sub></td>
-<td align="right"><b>9,269</b></td>
+<td align="right"><b>9,271</b></td>
 <td align="right">1,255</td>
 <td>Python</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/stanislav-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stanislav-web/OpenDoor"><b>stanislav-web/OpenDoor</b></a><br><sub>OWASP Web Recon &amp; Directory Discovery Platform</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">185</td>
 <td>Python</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
-<td align="right"><b>887</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
@@ -307,7 +307,7 @@
 <td><img src="https://github.com/yarlson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarlson/lnk"><b>yarlson/lnk</b></a><br><sub>🔗 Git-native dotfiles management that doesn&#39;t suck.</sub></td>
 <td align="right"><b>660</b></td>
 <td align="right">17</td>
-<td>Go</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/denis-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denis-g/steam-deck-optimization-guide"><b>denis-g/steam-deck-optimization-guide</b></a><br><sub>🎮 This guide contains descriptions of settings and utilities for safely improving the performance, and useful informat…</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
 <td align="right"><b>271</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -740,12 +740,12 @@
 | PHP | 7 | ███▊ | 6.0k | #15 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
 | C++ | 6 | ███▎ | 3.5k | #27 <a href="https://github.com/elnormous/ouzel">elnormous/ouzel</a> |
 | Swift | 5 | ██▋ | 4.7k | #9 <a href="https://github.com/ChiliLabs/CHIPageControl">ChiliLabs/CHIPageControl</a> |
-| Go | 5 | ██▋ | 2.9k | #19 <a href="https://github.com/joomcode/errorx">joomcode/errorx</a> |
+| Go | 4 | ██▏ | 2.2k | #19 <a href="https://github.com/joomcode/errorx">joomcode/errorx</a> |
+| Rust | 4 | ██▏ | 1.9k | #41 <a href="https://github.com/yarlson/lnk">yarlson/lnk</a> |
 | C | 3 | █▋ | 5.3k | #13 <a href="https://github.com/tostercx/GTAO_Booster_PoC">tostercx/GTAO&#95;Booster&#95;PoC</a> |
 | C# | 3 | █▋ | 4.5k | #10 <a href="https://github.com/ONLYOFFICE/CommunityServer">ONLYOFFICE/CommunityServer</a> |
 | TypeScript | 3 | █▋ | 1.8k | #29 <a href="https://github.com/Marcisbee/radi">Marcisbee/radi</a> |
 | Java | 3 | █▋ | 1.5k | #38 <a href="https://github.com/attenzione/android-ColorPickerPreference">attenzione/android-ColorPickerPreference</a> |
-| Rust | 3 | █▋ | 1.2k | #54 <a href="https://github.com/bakape/shamichan">bakape/shamichan</a> |
 | Astro | 1 | ▌ | 46k | #1 <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
 | GDScript | 1 | ▌ | 1.7k | #16 <a href="https://github.com/nezvers/Godot-GameTemplate">nezvers/Godot-GameTemplate</a> |
 | Smarty | 1 | ▌ | 716 | #37 <a href="https://github.com/containerum/containerum">containerum/containerum</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 261 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

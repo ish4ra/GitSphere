@@ -895,19 +895,19 @@
 | 253 | [Alberto Solino](https://github.com/asolino) <sub>&#64;asolino</sub> | **170** | 8 | <sub>Argentina</sub> |
 | 254 | [Andrés Nicolás Tonello](https://github.com/andreuscafe) <sub>&#64;andreuscafe</sub> | **168** | 57 | <sub>Buenos Aires, Argentina</sub> |
 | 255 | [Fermin Rodriguez Penelas](https://github.com/ferminrp) <sub>&#64;ferminrp</sub> | **168** | 24 | <sub>Buenos Aires, Argentina</sub> |
-| 256 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **167** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
-| 257 | [Arthur ITurres](https://github.com/ITurres) <sub>&#64;ITurres</sub> | **166** | 73 | <sub>Cordoba - Argentina</sub> |
-| 258 | [Federico Carles](https://github.com/fedecarles) <sub>&#64;fedecarles</sub> | **166** | 33 | <sub>Buenos Aires</sub> |
+| 256 | [Federico Carles](https://github.com/fedecarles) <sub>&#64;fedecarles</sub> | **167** | 33 | <sub>Buenos Aires</sub> |
+| 257 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **166** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
+| 258 | [Arthur ITurres](https://github.com/ITurres) <sub>&#64;ITurres</sub> | **166** | 73 | <sub>Cordoba - Argentina</sub> |
 | 259 | [Silvano Emanuel Roqués](https://github.com/sjlvanq) <sub>&#64;sjlvanq</sub> | **164** | 39 | <sub>Tucumán, Argentina</sub> |
 | 260 | [Caos binario](https://github.com/caosbinario) <sub>&#64;caosbinario</sub> | **164** | 10 | <sub>Buenos Aires, Argentina</sub> |
 | 261 | [Javier Balonga (MetalitoDev)](https://github.com/JavierBalonga) <sub>&#64;JavierBalonga</sub> | **163** | 37 | <sub>Buenos Aires - Argentina</sub> |
 | 262 | [Raul E. Lopez Briega](https://github.com/relopezbriega) <sub>&#64;relopezbriega</sub> | **163** | 12 | <sub>Buenos Aires, Argentina</sub> |
 | 263 | [Ramiro Olivencia](https://github.com/rolivencia) <sub>&#64;rolivencia</sub> | **162** | 31 | <sub>Santa Fe de la Vera Cruz, Argen…</sub> |
-| 264 | [Carolina](https://github.com/AstroCaro) <sub>&#64;AstroCaro</sub> | **161** | 28 | <sub>Argentina</sub> |
-| 265 | [Martín Lucas Golini](https://github.com/SpartanJ) <sub>&#64;SpartanJ</sub> | **161** | 20 | <sub>Argentina</sub> |
-| 266 | [DaniLlano](https://github.com/DaniLlano) <sub>&#64;DaniLlano</sub> | **161** | 19 | <sub>Buenos Aires, Argentina</sub> |
-| 267 | [Ignacio Amatt](https://github.com/nachoamatt) <sub>&#64;nachoamatt</sub> | **161** | 13 | <sub>Buenos Aires</sub> |
-| 268 | [ꔫㅤㅤׄㅤㅤノㅤㅤ 13 : 13 ୧](https://github.com/spawnlovrr) <sub>&#64;spawnlovrr</sub> | **161** | 1 | <sub>◞◟ I&#39;m from Argentina, Spanish…</sub> |
+| 264 | [Martín Lucas Golini](https://github.com/SpartanJ) <sub>&#64;SpartanJ</sub> | **161** | 20 | <sub>Argentina</sub> |
+| 265 | [DaniLlano](https://github.com/DaniLlano) <sub>&#64;DaniLlano</sub> | **161** | 19 | <sub>Buenos Aires, Argentina</sub> |
+| 266 | [Ignacio Amatt](https://github.com/nachoamatt) <sub>&#64;nachoamatt</sub> | **161** | 13 | <sub>Buenos Aires</sub> |
+| 267 | [ꔫㅤㅤׄㅤㅤノㅤㅤ 13 : 13 ୧](https://github.com/spawnlovrr) <sub>&#64;spawnlovrr</sub> | **161** | 1 | <sub>◞◟ I&#39;m from Argentina, Spanish…</sub> |
+| 268 | [Carolina](https://github.com/AstroCaro) <sub>&#64;AstroCaro</sub> | **160** | 28 | <sub>Argentina</sub> |
 | 269 | [Jordan Iralde](https://github.com/Jordan-Iralde) <sub>&#64;Jordan-Iralde</sub> | **160** | 28 | <sub>Cordoba, Argentina</sub> |
 | 270 | [Ernesto A. Cevasco](https://github.com/Not1Kairos) <sub>&#64;Not1Kairos</sub> | **159** | 25 | <sub>Argentina</sub> |
 | 271 | [Lucas Zarandón](https://github.com/lucaszhh) <sub>&#64;lucaszhh</sub> | **158** | 12 | <sub>Mendoza, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

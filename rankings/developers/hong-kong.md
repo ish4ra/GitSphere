@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>10,828</b></td>
+<td align="right"><b>10,829</b></td>
 <td align="right">153</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yujincheng08"><b>LoveSy</b></a><br><sub>&#64;yujincheng08</sub></td>
-<td align="right"><b>5,877</b></td>
+<td align="right"><b>5,878</b></td>
 <td align="right">124</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/louislam"><img src="https://avatars.githubusercontent.com/u/1336778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louislam"><b>Louis Lam</b></a><br><sub>&#64;louislam</sub></td>
-<td align="right"><b>3,749</b></td>
+<td align="right"><b>3,750</b></td>
 <td align="right">61</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Anduin2017"><img src="https://avatars.githubusercontent.com/u/19531547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anduin2017"><b>Anduin Xue</b></a><br><sub>&#64;Anduin2017</sub></td>
-<td align="right"><b>3,585</b></td>
+<td align="right"><b>3,586</b></td>
 <td align="right">131</td>
 <td><sub>Hong Kong SAR</sub></td>
 </tr>
@@ -868,10 +868,10 @@
 | 234 | [Optimajet Limited](https://github.com/optimajet) <sub>&#64;optimajet</sub> | **168** | 19 | <sub>Hong Kong</sub> |
 | 235 | [sum2012](https://github.com/sum2012) <sub>&#64;sum2012</sub> | **167** | 108 | <sub>Hong Kong</sub> |
 | 236 | [Kuma](https://github.com/KumapowerLIU) <sub>&#64;KumapowerLIU</sub> | **167** | 87 | <sub>HongKong</sub> |
-| 237 | [Gaozih](https://github.com/Gzh0821) <sub>&#64;Gzh0821</sub> | **167** | 17 | <sub>Hong Kong</sub> |
-| 238 | [KooFrank](https://github.com/phpmaple) <sub>&#64;phpmaple</sub> | **166** | 71 | <sub>HKG</sub> |
-| 239 | [Wenjia Wang](https://github.com/WenjiaWang0312) <sub>&#64;WenjiaWang0312</sub> | **166** | 50 | <sub>Hong Kong</sub> |
-| 240 | [Sharky Wang](https://github.com/rponeawa) <sub>&#64;rponeawa</sub> | **166** | 38 | <sub>Hong Kong</sub> |
+| 237 | [Sharky Wang](https://github.com/rponeawa) <sub>&#64;rponeawa</sub> | **167** | 38 | <sub>Hong Kong</sub> |
+| 238 | [Gaozih](https://github.com/Gzh0821) <sub>&#64;Gzh0821</sub> | **167** | 18 | <sub>Hong Kong</sub> |
+| 239 | [KooFrank](https://github.com/phpmaple) <sub>&#64;phpmaple</sub> | **166** | 71 | <sub>HKG</sub> |
+| 240 | [Wenjia Wang](https://github.com/WenjiaWang0312) <sub>&#64;WenjiaWang0312</sub> | **166** | 50 | <sub>Hong Kong</sub> |
 | 241 | [TheCreation](https://github.com/thecreation) <sub>&#64;thecreation</sub> | **165** | 58 | <sub>hongkong</sub> |
 | 242 | [Vincent So](https://github.com/outsmartchad) <sub>&#64;outsmartchad</sub> | **163** | 148 | <sub>Hong Kong</sub> |
 | 243 | [Xiaogang Xu](https://github.com/xiaogang00) <sub>&#64;xiaogang00</sub> | **163** | 52 | <sub>Hong Kong</sub> |
@@ -895,10 +895,10 @@
 | 253 | [Xixi Wu](https://github.com/WxxShirley) <sub>&#64;WxxShirley</sub> | **159** | 22 | <sub>Hong Kong</sub> |
 | 254 | [Hagrid29](https://github.com/Hagrid29) <sub>&#64;Hagrid29</sub> | **159** | 19 | <sub>Hong Kong</sub> |
 | 255 | [Yihua](https://github.com/yihua7) <sub>&#64;yihua7</sub> | **159** | 15 | <sub>Hong Kong</sub> |
-| 256 | [速冻饺子](https://github.com/shuakami) <sub>&#64;shuakami</sub> | **157** | 106 | <sub>Hong Kong</sub> |
+| 256 | [速冻饺子](https://github.com/shuakami) <sub>&#64;shuakami</sub> | **157** | 107 | <sub>Hong Kong</sub> |
 | 257 | [Teddy Chan](https://github.com/teddychan) <sub>&#64;teddychan</sub> | **157** | 48 | <sub>Hong Kong</sub> |
 | 258 | [Delong Chen (陈德龙)](https://github.com/ChenDelong1999) <sub>&#64;ChenDelong1999</sub> | **157** | 20 | <sub>Hong Kong SAR</sub> |
-| 259 | [DA1](https://github.com/DA1OOO) <sub>&#64;DA1OOO</sub> | **157** | 19 | <sub>Hong Kong</sub> |
+| 259 | [DA1](https://github.com/DA1OOO) <sub>&#64;DA1OOO</sub> | **157** | 20 | <sub>Hong Kong</sub> |
 | 260 | [PikachuEXE](https://github.com/PikachuEXE) <sub>&#64;PikachuEXE</sub> | **155** | 222 | <sub>Hong Kong</sub> |
 | 261 | [neozeed](https://github.com/neozeed) <sub>&#64;neozeed</sub> | **155** | 161 | <sub>Hong Kong</sub> |
 | 262 | [Roman S.](https://github.com/neurogen-dev) <sub>&#64;neurogen-dev</sub> | **155** | 60 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,377 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

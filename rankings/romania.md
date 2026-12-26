@@ -25,64 +25,64 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/app-ideas"><b>florinpop17/app-ideas</b></a><br><sub>A Collection of application ideas which can be used to improve your coding skills.</sub></td>
-<td align="right"><b>99,022</b></td>
+<td align="right"><b>99,038</b></td>
 <td align="right">10,667</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/react-bits"><b>DavidHDev/react-bits</b></a><br><sub>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building stan…</sub></td>
-<td align="right"><b>54,857</b></td>
-<td align="right">2,816</td>
+<td align="right"><b>55,072</b></td>
+<td align="right">2,833</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/eugenp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eugenp/tutorials"><b>eugenp/tutorials</b></a><br><sub>Getting Started with Spring Boot 3:</sub></td>
-<td align="right"><b>37,295</b></td>
-<td align="right">52,913</td>
+<td align="right"><b>37,290</b></td>
+<td align="right">52,902</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/ExplorerPatcher"><b>valinet/ExplorerPatcher</b></a><br><sub>This project aims to enhance the working environment on Windows</sub></td>
-<td align="right"><b>34,611</b></td>
-<td align="right">1,405</td>
+<td align="right"><b>34,623</b></td>
+<td align="right">1,409</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/tiny11builder"><b>ntdevlabs/tiny11builder</b></a><br><sub>WinUI app for building smaller, customized Windows 11 images.</sub></td>
-<td align="right"><b>23,145</b></td>
-<td align="right">1,749</td>
+<td align="right"><b>23,244</b></td>
+<td align="right">1,759</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/kleampa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleampa/not-paid"><b>kleampa/not-paid</b></a><br><sub>Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away</sub></td>
-<td align="right"><b>15,693</b></td>
-<td align="right">1,028</td>
+<td align="right"><b>15,691</b></td>
+<td align="right">1,027</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/mishoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishoo/UglifyJS"><b>mishoo/UglifyJS</b></a><br><sub>JavaScript parser / mangler / compressor / beautifier toolkit</sub></td>
-<td align="right"><b>13,361</b></td>
+<td align="right"><b>13,360</b></td>
 <td align="right">1,221</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/serbanghita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serbanghita/Mobile-Detect"><b>serbanghita/Mobile-Detect</b></a><br><sub>Mobile&#95;Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent strin…</sub></td>
-<td align="right"><b>10,686</b></td>
-<td align="right">2,577</td>
+<td align="right"><b>10,684</b></td>
+<td align="right">2,575</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,892</b></td>
-<td align="right">554</td>
+<td align="right"><b>8,901</b></td>
+<td align="right">555</td>
 <td>Batchfile</td>
 </tr>
 <tr>

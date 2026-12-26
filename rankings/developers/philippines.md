@@ -803,8 +803,8 @@
 | 169 | [Simon Degala Campos](https://github.com/simoncampos1022) <sub>&#64;simoncampos1022</sub> | **172** | 41 | <sub>Tanay, Philippines</sub> |
 | 170 | [Andrei Jiroh Halili](https://github.com/ajhalili2006) <sub>&#64;ajhalili2006</sub> | **171** | 123 | <sub>The Philippines</sub> |
 | 171 | [Ting](https://github.com/ting-prado) <sub>&#64;ting-prado</sub> | **171** | 30 | <sub>Gingoog City, Philippines</sub> |
-| 172 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **171** | 28 | <sub>New bataan Davao de oro</sub> |
-| 173 | [Aj Dumanhug](https://github.com/ajdumanhug) <sub>&#64;ajdumanhug</sub> | **169** | 41 | <sub>Manila, Philippines</sub> |
+| 172 | [Aj Dumanhug](https://github.com/ajdumanhug) <sub>&#64;ajdumanhug</sub> | **169** | 41 | <sub>Manila, Philippines</sub> |
+| 173 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **169** | 28 | <sub>New bataan Davao de oro</sub> |
 | 174 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **168** | 94 | <sub>Davao City</sub> |
 | 175 | [Martin](https://github.com/JM-creater) <sub>&#64;JM-creater</sub> | **166** | 26 | <sub>Cebu City</sub> |
 | 176 | [Pochi](https://github.com/starkfire) <sub>&#64;starkfire</sub> | **164** | 30 | <sub>Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

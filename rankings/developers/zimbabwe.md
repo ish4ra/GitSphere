@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1328,10 +1328,10 @@
 | 678 | [Farai Leboho](https://github.com/fleboho) <sub>&#64;fleboho</sub> | **5** | 11 | <sub>Harare</sub> |
 | 679 | [Trevlyin Muzinda](https://github.com/Trevlyin) <sub>&#64;Trevlyin</sub> | **5** | 11 | <sub>Harare, Zimbabwe</sub> |
 | 680 | [Elinah](https://github.com/ElinahMoyo) <sub>&#64;ElinahMoyo</sub> | **5** | 10 | <sub>Harare, Zimbabwe</sub> |
-| 681 | [Zvikomborero Kasvosve](https://github.com/KasvDollaer) <sub>&#64;KasvDollaer</sub> | **5** | 10 | <sub>ZIMBABWE</sub> |
-| 682 | [Simbarashe M.A Takafakare](https://github.com/SmatCreative) <sub>&#64;SmatCreative</sub> | **5** | 10 | <sub>Zimbabwe</sub> |
-| 683 | [Elisha Norman Urombo](https://github.com/TRUDER735) <sub>&#64;TRUDER735</sub> | **5** | 10 | <sub>harare, Zimbabwe</sub> |
-| 684 | [Joshua Kassim](https://github.com/joshuakassim) <sub>&#64;joshuakassim</sub> | **5** | 9 | <sub>Harare, Zimbabwe</sub> |
+| 681 | [Joshua Kassim](https://github.com/joshuakassim) <sub>&#64;joshuakassim</sub> | **5** | 10 | <sub>Harare, Zimbabwe</sub> |
+| 682 | [Zvikomborero Kasvosve](https://github.com/KasvDollaer) <sub>&#64;KasvDollaer</sub> | **5** | 10 | <sub>ZIMBABWE</sub> |
+| 683 | [Simbarashe M.A Takafakare](https://github.com/SmatCreative) <sub>&#64;SmatCreative</sub> | **5** | 10 | <sub>Zimbabwe</sub> |
+| 684 | [Elisha Norman Urombo](https://github.com/TRUDER735) <sub>&#64;TRUDER735</sub> | **5** | 10 | <sub>harare, Zimbabwe</sub> |
 | 685 | [Elisha Chtsenga &#124;CISA](https://github.com/Chitsenga) <sub>&#64;Chitsenga</sub> | **5** | 8 | <sub>Zimbabwe</sub> |
 | 686 | [Moses Marimo](https://github.com/mosesmarimo) <sub>&#64;mosesmarimo</sub> | **5** | 8 | <sub>Harare, Zimbabwe</sub> |
 | 687 | [Richard Mutero](https://github.com/mutero263) <sub>&#64;mutero263</sub> | **5** | 8 | <sub>Harare</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,236 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,227 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 47 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

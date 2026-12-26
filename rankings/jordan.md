@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,185 +171,185 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/forgwe958.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/forgwe958/claude-code-cli"><b>forgwe958/claude-code-cli</b></a><br><sub>For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on…</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/zrashwani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zrashwani/arachnid"><b>zrashwani/arachnid</b></a><br><sub>Crawl all unique internal links found on a given website, and extract SEO related information - supports javascript bas…</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">59</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/tamerthamoqa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k"><b>tamerthamoqa/facenet-pytorch-glint360k</b></a><br><sub>A PyTorch implementation of the &#39;FaceNet&#39; paper for training a facial recognition model with Triplet Loss using the gli…</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/DominoKit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DominoKit/domino-ui"><b>DominoKit/domino-ui</b></a><br><sub>Domino-ui</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">46</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/datacamp-downloader"><b>TRoboto/datacamp-downloader</b></a><br><sub>Download your completed courses on Datacamp easily!</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/Maha"><b>TRoboto/Maha</b></a><br><sub>Maha is a text processing library specially developed to deal with Arabic text.</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Adel-Nasim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adel-Nasim/Data-Structures"><b>Adel-Nasim/Data-Structures</b></a><br><sub>data structure code files</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/AppIndex"><b>NSAntoine/AppIndex</b></a><br><sub>Analyze &amp; Backup applications on your device</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">21</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/eLearning.WebAPI"><b>tjoudeh/eLearning.WebAPI</b></a><br><sub>Tutorial for building eLearning Management RESTFul Service using ASP.Net Web API</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">182</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/m-adawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-adawi/swarm-cd"><b>m-adawi/swarm-cd</b></a><br><sub>SwarmCD: Declarative GitOps and Continuous Deployment tool for Docker Swarm.</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">28</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/WebApiHMACAuthentication"><b>tjoudeh/WebApiHMACAuthentication</b></a><br><sub>Project shows how to implement HMAC Authentication is ASP.NET Web API 2</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">109</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Ahmadalsofi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmadalsofi/SOPullUpView"><b>Ahmadalsofi/SOPullUpView</b></a><br><sub>SOPullUpView library for iOS, with pull up gesture 📱🖐️↕️</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">18</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/al-swaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al-swaiti/ComfyUI-OllamaGemini"><b>al-swaiti/ComfyUI-OllamaGemini</b></a><br><sub>AI-api text generation</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Sandeepruiz1986.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandeepruiz1986/dmitry-sches-diversion"><b>Sandeepruiz1986/dmitry-sches-diversion</b></a><br><sub>Dmitry Sches Diversion is a software synthesizer for Windows that builds layered leads, basses, and pads from four osci…</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Ti-03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ti-03/MacDirStat"><b>Ti-03/MacDirStat</b></a><br><sub>See where your disk space went</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/scheduler"><b>rakanalh/scheduler</b></a> <sub>archived</sub><br><sub>Task scheduler for Golang</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/bilalsammour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilalsammour/DobList"><b>bilalsammour/DobList</b></a><br><sub>DobLis is an Open Source Android library that provides to ListView adding ProgressBar (or any view) to the footer of Li…</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">35</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/saleh2001k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saleh2001k/react-native-nitro-theme-transition"><b>saleh2001k/react-native-nitro-theme-transition</b></a><br><sub>Native theme transitions for React Native with Nitro Modules</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Antoine"><b>NSAntoine/Antoine</b></a><br><sub>System Log UI for iOS</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">17</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/pocket-cli"><b>rakanalh/pocket-cli</b></a> <sub>archived</sub><br><sub>A terminal application for Pocket</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/rakanalh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakanalh/django-pushy"><b>rakanalh/django-pushy</b></a> <sub>archived</sub><br><sub>Your push notifications handled at scale.</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/hsen-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsen-dev/vscode-elastic"><b>hsen-dev/vscode-elastic</b></a><br><sub>Elasticsearch for VSCode</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">30</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/OpenSooq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSooq/Gligar"><b>OpenSooq/Gligar</b></a><br><sub>📸Image Picker for Android, Pick an image from Gallery or Capture a new image with Camera.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/ahmada3mar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmada3mar/BYD"><b>ahmada3mar/BYD</b></a><br><sub>this repo will contain all Tips and tricks of BYD</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">25</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/forgwe958.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/forgwe958/claude-code-cli"><b>forgwe958/claude-code-cli</b></a><br><sub>For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on…</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -733,21 +733,21 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Swift | 16 | ████████ | 4.3k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
-| Python | 16 | ████████ | 2.2k | #23 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
+| Python | 16 | ████████ | 2.2k | #24 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
 | TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 10 | █████ | 1.8k | #9 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
-| Rust | 6 | ███ | 1.6k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| Rust | 6 | ███ | 1.7k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | No language detected | 6 | ███ | 925 | #16 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Java | 5 | ██▌ | 1.4k | #14 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #65 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
-| Go | 3 | █▌ | 455 | #32 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
+| Go | 3 | █▌ | 455 | #33 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | C++ | 2 | █ | 273 | #51 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
-| Kotlin | 2 | █ | 267 | #45 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
+| Kotlin | 2 | █ | 267 | #46 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #57 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #73 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 290 | #18 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
-| PHP | 1 | ▌ | 254 | #22 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
+| PHP | 1 | ▌ | 254 | #23 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | PowerShell | 1 | ▌ | 127 | #55 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #64 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
 | VHDL | 1 | ▌ | 93 | #67 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 60 stars; 150 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

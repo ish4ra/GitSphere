@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/edouard-claude"><img src="https://avatars.githubusercontent.com/u/1480035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edouard-claude"><b>Edouard CLAUDE</b></a><br><sub>&#64;edouard-claude · 39 followers</sub></td>
+<td><a href="https://github.com/edouard-claude"><img src="https://avatars.githubusercontent.com/u/1480035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edouard-claude"><b>Edouard CLAUDE</b></a><br><sub>&#64;edouard-claude · 37 followers</sub></td>
 <td align="right"><b>3,024</b></td>
 <td align="right">2,306</td>
 <td align="right">268</td>

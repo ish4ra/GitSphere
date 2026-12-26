@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 69 followers</sub></td>
+<td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 70 followers</sub></td>
 <td align="right"><b>4,550</b></td>
 <td align="right">2,979</td>
 <td align="right">807</td>

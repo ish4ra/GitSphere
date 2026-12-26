@@ -744,7 +744,7 @@
 | 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **173** | 317 | <sub>Sri Lanka</sub> |
 | 111 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **170** | 325 | <sub>Colombo, Sri Lanka</sub> |
 | 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
-| 113 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **167** | 13 | <sub>Colombo Sri Lanka</sub> |
+| 113 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **168** | 13 | <sub>Colombo Sri Lanka</sub> |
 | 114 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **166** | 23 | <sub>Sri Lanka</sub> |
 | 115 | [MohomedFarhan07](https://github.com/MohomedFarhan07) <sub>&#64;MohomedFarhan07</sub> | **164** | 19 | <sub>Sri Lanka</sub> |
 | 116 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **159** | 78 | <sub>Sri Lanka</sub> |
@@ -752,14 +752,14 @@
 | 118 | [Loki](https://github.com/Loki-TheGodOfMischief) <sub>&#64;Loki-TheGodOfMischief</sub> | **158** | 9 | <sub>Sri Lanka</sub> |
 | 119 | [Maneesha Gunawardhana](https://github.com/mgunawardhana) <sub>&#64;mgunawardhana</sub> | **157** | 103 | <sub>Sri Lanka</sub> |
 | 120 | [Wickramaranga Abeygunawardhana](https://github.com/umstek) <sub>&#64;umstek</sub> | **157** | 88 | <sub>Sri Lanka</sub> |
-| 121 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **156** | 105 | <sub>Colombo, Sri Lanka</sub> |
-| 122 | [Malisha A.P.D.](https://github.com/Malisha4065) <sub>&#64;Malisha4065</sub> | **155** | 97 | <sub>Galle, Sri Lanka</sub> |
-| 123 | [Suhas Dissanayake](https://github.com/SuhasDissa) <sub>&#64;SuhasDissa</sub> | **155** | 79 | <sub>Sri Lanka</sub> |
-| 124 | [Dulana Chathurma](https://github.com/dulanachathurma) <sub>&#64;dulanachathurma</sub> | **155** | 66 | <sub>Colombo,SriLanka</sub> |
-| 125 | [Tharindu N. Madhusanka](https://github.com/truethari) <sub>&#64;truethari</sub> | **155** | 57 | <sub>Sri Lanka</sub> |
-| 126 | [Nimsara De Zoysa](https://github.com/nimdz) <sub>&#64;nimdz</sub> | **154** | 65 | <sub>Sri Lanka</sub> |
-| 127 | [Kavinda Dissanayake](https://github.com/kavinda44) <sub>&#64;kavinda44</sub> | **154** | 25 | <sub>Sri Lanka, Kandy</sub> |
-| 128 | [Madhushika Jayawansa](https://github.com/MadhushikaJayawansa) <sub>&#64;MadhushikaJayawansa</sub> | **154** | 8 | <sub>Sri Lanka</sub> |
+| 121 | [Madhushika Jayawansa](https://github.com/MadhushikaJayawansa) <sub>&#64;MadhushikaJayawansa</sub> | **157** | 8 | <sub>Sri Lanka</sub> |
+| 122 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **156** | 105 | <sub>Colombo, Sri Lanka</sub> |
+| 123 | [Malisha A.P.D.](https://github.com/Malisha4065) <sub>&#64;Malisha4065</sub> | **155** | 97 | <sub>Galle, Sri Lanka</sub> |
+| 124 | [Suhas Dissanayake](https://github.com/SuhasDissa) <sub>&#64;SuhasDissa</sub> | **155** | 79 | <sub>Sri Lanka</sub> |
+| 125 | [Dulana Chathurma](https://github.com/dulanachathurma) <sub>&#64;dulanachathurma</sub> | **155** | 66 | <sub>Colombo,SriLanka</sub> |
+| 126 | [Tharindu N. Madhusanka](https://github.com/truethari) <sub>&#64;truethari</sub> | **155** | 57 | <sub>Sri Lanka</sub> |
+| 127 | [Nimsara De Zoysa](https://github.com/nimdz) <sub>&#64;nimdz</sub> | **154** | 65 | <sub>Sri Lanka</sub> |
+| 128 | [Kavinda Dissanayake](https://github.com/kavinda44) <sub>&#64;kavinda44</sub> | **154** | 25 | <sub>Sri Lanka, Kandy</sub> |
 | 129 | [kalana kt](https://github.com/kalanakt) <sub>&#64;kalanakt</sub> | **153** | 29 | <sub>Sri Lanka</sub> |
 | 130 | [Madhawa Lakshan](https://github.com/MadhawaRathnayaka) <sub>&#64;MadhawaRathnayaka</sub> | **153** | 12 | <sub>Dankotuwa,sri Lanka</sub> |
 | 131 | [Sasitha Ruvin](https://github.com/Sasitha-Ruvin) <sub>&#64;Sasitha-Ruvin</sub> | **151** | 55 | <sub>Kandy, Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

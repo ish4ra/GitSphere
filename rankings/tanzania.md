@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/MegaJoctan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MegaJoctan/StrategyTester5"><b>MegaJoctan/StrategyTester5</b></a><br><sub>A strategy tester for MetaTrader5 in Python language</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>

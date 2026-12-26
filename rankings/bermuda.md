@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/android-studio-aarch64-install"><b>DesktopECHO/android-studio-aarch64-install</b></a><br><sub>Unofficial Android Studio install for AArch64 Linux (ARM64)</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">5</td>
 <td>Shell</td>
 </tr>

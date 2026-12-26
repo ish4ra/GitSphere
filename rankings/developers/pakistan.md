@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AhmadHassan-BTed"><img src="https://avatars.githubusercontent.com/u/123323526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHassan-BTed"><b>Ahmad Hassan (B-Ted)</b></a><br><sub>&#64;AhmadHassan-BTed</sub></td>
-<td align="right"><b>10,795</b></td>
+<td align="right"><b>10,794</b></td>
 <td align="right">85</td>
 <td><sub>Islamabad, Pakistan</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/farhanashrafdev"><img src="https://avatars.githubusercontent.com/u/53370109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farhanashrafdev"><b>Farhan Ashraf</b></a><br><sub>&#64;farhanashrafdev</sub></td>
-<td align="right"><b>2,330</b></td>
+<td align="right"><b>2,332</b></td>
 <td align="right">26</td>
 <td><sub>Lahore, Pakistan</sub></td>
 </tr>
@@ -1040,17 +1040,17 @@
 | 398 | [Shahzeb Naqvi](https://github.com/shahzebnaqvi) <sub>&#64;shahzebnaqvi</sub> | **161** | 145 | <sub>Karachi , Pakistan</sub> |
 | 399 | [Ahmed Khan](https://github.com/ahmedkhan1) <sub>&#64;ahmedkhan1</sub> | **161** | 71 | <sub>Karachi, Pakistan</sub> |
 | 400 | [Sohaib khan](https://github.com/Sohaibkhan100) <sub>&#64;Sohaibkhan100</sub> | **161** | 48 | <sub>karachi,pakistan</sub> |
-| 401 | [Faisal](https://github.com/FaisalQ05) <sub>&#64;FaisalQ05</sub> | **160** | 35 | <sub>Pakistan</sub> |
-| 402 | [Abdul Waheed](https://github.com/abdulwaheed-dev) <sub>&#64;abdulwaheed-dev</sub> | **160** | 34 | <sub>Sindh, Pakistan</sub> |
-| 403 | [Hanzla](https://github.com/1hanzla100) <sub>&#64;1hanzla100</sub> | **160** | 24 | <sub>Lahore, Pakistan</sub> |
-| 404 | [Bilal Haider](https://github.com/bilalhaider-ds) <sub>&#64;bilalhaider-ds</sub> | **160** | 17 | <sub>Lahore, Punjab, Pakistan</sub> |
+| 401 | [Bilal Haider](https://github.com/bilalhaider-ds) <sub>&#64;bilalhaider-ds</sub> | **161** | 17 | <sub>Lahore, Punjab, Pakistan</sub> |
+| 402 | [Faisal](https://github.com/FaisalQ05) <sub>&#64;FaisalQ05</sub> | **160** | 35 | <sub>Pakistan</sub> |
+| 403 | [Abdul Waheed](https://github.com/abdulwaheed-dev) <sub>&#64;abdulwaheed-dev</sub> | **160** | 34 | <sub>Sindh, Pakistan</sub> |
+| 404 | [Hanzla](https://github.com/1hanzla100) <sub>&#64;1hanzla100</sub> | **160** | 24 | <sub>Lahore, Pakistan</sub> |
 | 405 | [Hina Naseer](https://github.com/hinanaseer) <sub>&#64;hinanaseer</sub> | **159** | 91 | <sub>karachi Pakistan</sub> |
-| 406 | [Rutaab Ali](https://github.com/rutaabali3) <sub>&#64;rutaabali3</sub> | **159** | 52 | <sub>Karachi, Pakistan</sub> |
-| 407 | [Faizan Amin](https://github.com/faizan170) <sub>&#64;faizan170</sub> | **159** | 49 | <sub>Pakistan</sub> |
-| 408 | [Sarmad Qadir](https://github.com/khalilamina) <sub>&#64;khalilamina</sub> | **159** | 30 | <sub>Lahore, Pakistan</sub> |
-| 409 | [Fahad Shahbaz](https://github.com/fahadshahbaz) <sub>&#64;fahadshahbaz</sub> | **159** | 21 | <sub>Pakistan</sub> |
-| 410 | [RabeesHussain](https://github.com/RabeesHussain) <sub>&#64;RabeesHussain</sub> | **159** | 10 | <sub>Taxila, Rawalpindi, Punjab, Pak…</sub> |
-| 411 | [Aamir khan](https://github.com/aamirkhan2478) <sub>&#64;aamirkhan2478</sub> | **158** | 77 | <sub>Pakistan</sub> |
+| 406 | [Faizan Amin](https://github.com/faizan170) <sub>&#64;faizan170</sub> | **159** | 49 | <sub>Pakistan</sub> |
+| 407 | [Sarmad Qadir](https://github.com/khalilamina) <sub>&#64;khalilamina</sub> | **159** | 30 | <sub>Lahore, Pakistan</sub> |
+| 408 | [Fahad Shahbaz](https://github.com/fahadshahbaz) <sub>&#64;fahadshahbaz</sub> | **159** | 22 | <sub>Pakistan</sub> |
+| 409 | [RabeesHussain](https://github.com/RabeesHussain) <sub>&#64;RabeesHussain</sub> | **159** | 10 | <sub>Taxila, Rawalpindi, Punjab, Pak…</sub> |
+| 410 | [Aamir khan](https://github.com/aamirkhan2478) <sub>&#64;aamirkhan2478</sub> | **158** | 77 | <sub>Pakistan</sub> |
+| 411 | [Rutaab Ali](https://github.com/rutaabali3) <sub>&#64;rutaabali3</sub> | **158** | 52 | <sub>Karachi, Pakistan</sub> |
 | 412 | [Bandah-E-Ali](https://github.com/Bandah-E-Ali) <sub>&#64;Bandah-E-Ali</sub> | **158** | 15 | <sub>pakistan/sindh/Nawabshah</sub> |
 | 413 | [Hassan Raza](https://github.com/Dev-HassanRaza) <sub>&#64;Dev-HassanRaza</sub> | **157** | 43 | <sub>Pakistan</sub> |
 | 414 | [Shahzeb Alam](https://github.com/shahzeb-227-khan) <sub>&#64;shahzeb-227-khan</sub> | **157** | 30 | <sub>Karachi , Pakistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

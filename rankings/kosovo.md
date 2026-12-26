@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/Eltion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eltion/Messenger-SSL-Pinning-Bypass"><b>Eltion/Messenger-SSL-Pinning-Bypass</b></a><br><sub>Bypass Messenger SSL pinning on Android devices.</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>

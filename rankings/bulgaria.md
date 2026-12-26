@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/open-source-games"><b>bobeff/open-source-games</b></a><br><sub>A list of open source games.</sub></td>
-<td align="right"><b>19,171</b></td>
-<td align="right">1,939</td>
+<td align="right"><b>19,192</b></td>
+<td align="right">1,948</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/erusev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erusev/parsedown"><b>erusev/parsedown</b></a><br><sub>Better Markdown Parser in PHP</sub></td>
-<td align="right"><b>15,047</b></td>
+<td align="right"><b>15,046</b></td>
 <td align="right">1,133</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/react-in-patterns"><b>krasimir/react-in-patterns</b></a><br><sub>A free book that talks about design patterns/techniques used while developing with React.</sub></td>
-<td align="right"><b>13,573</b></td>
+<td align="right"><b>13,571</b></td>
 <td align="right">975</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/kbd-audio"><b>ggerganov/kbd-audio</b></a><br><sub>🎤⌨️ Acoustic keyboard eavesdropping</sub></td>
-<td align="right"><b>9,089</b></td>
-<td align="right">607</td>
+<td align="right"><b>9,091</b></td>
+<td align="right">608</td>
 <td>C++</td>
 </tr>
 <tr>

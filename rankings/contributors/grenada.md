@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 671</sub> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 672</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>671</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>672</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–671
+### Ranks 101–672
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–671</b></summary>
+<summary><b>Ranks 501–672</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1507,20 +1507,21 @@
 | 655 | [Alejandro Chica](https://github.com/Alejandroochica) <sub>&#64;Alejandroochica</sub> | **1** | 0 | 0 | 0 | 0 |
 | 656 | [Antonio Martos (Work)](https://github.com/AntonioMartosE) <sub>&#64;AntonioMartosE</sub> | **1** | 0 | 0 | 0 | 0 |
 | 657 | [David](https://github.com/dfuentesr1) <sub>&#64;dfuentesr1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 658 | [lgiraldor](https://github.com/lgiraldor) <sub>&#64;lgiraldor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 659 | [Manu](https://github.com/manugutito) <sub>&#64;manugutito</sub> | **1** | 0 | 0 | 0 | 1 |
-| 660 | [Samuel Cantarero](https://github.com/Samuel-Cantarero) <sub>&#64;Samuel-Cantarero</sub> | **1** | 0 | 0 | 0 | 0 |
-| 661 | [Adrian Figueroa Sanchez](https://github.com/adrian4563) <sub>&#64;adrian4563</sub> | **1** | 0 | 0 | 0 | 0 |
-| 662 | [Amish Patel](https://github.com/apate108) <sub>&#64;apate108</sub> | **1** | 0 | 0 | 0 | 0 |
-| 663 | [Francisco Borja Mazo Estebanez](https://github.com/borjamazo) <sub>&#64;borjamazo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 664 | [Adán Martin](https://github.com/disadamsdsdnts) <sub>&#64;disadamsdsdnts</sub> | **1** | 0 | 0 | 0 | 1 |
-| 665 | [Francisco Arrabal Luján](https://github.com/FranciscoAL-byte) <sub>&#64;FranciscoAL-byte</sub> | **1** | 0 | 0 | 0 | 0 |
-| 666 | [Alvaro](https://github.com/Garsii) <sub>&#64;Garsii</sub> | **1** | 0 | 0 | 1 | 0 |
-| 667 | [Kevin Parke](https://github.com/kevinjparke) <sub>&#64;kevinjparke</sub> | **1** | 0 | 0 | 0 | 0 |
-| 668 | [Miguel Angel Cerrailo Valle](https://github.com/macv89) <sub>&#64;macv89</sub> | **1** | 0 | 0 | 0 | 0 |
-| 669 | [premium autogrenada](https://github.com/premiumautogrenada-bit) <sub>&#64;premiumautogrenada-bit</sub> | **1** | 0 | 0 | 0 | 0 |
-| 670 | [Arturo Molina](https://github.com/smallPingu) <sub>&#64;smallPingu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 671 | [TropiqX](https://github.com/tropiqx9-svg) <sub>&#64;tropiqx9-svg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 658 | [Felipe Jose Toledano Escudero](https://github.com/FelipeToledanoQIA) <sub>&#64;FelipeToledanoQIA</sub> | **1** | 0 | 0 | 0 | 0 |
+| 659 | [lgiraldor](https://github.com/lgiraldor) <sub>&#64;lgiraldor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 660 | [Manu](https://github.com/manugutito) <sub>&#64;manugutito</sub> | **1** | 0 | 0 | 0 | 1 |
+| 661 | [Samuel Cantarero](https://github.com/Samuel-Cantarero) <sub>&#64;Samuel-Cantarero</sub> | **1** | 0 | 0 | 0 | 0 |
+| 662 | [Adrian Figueroa Sanchez](https://github.com/adrian4563) <sub>&#64;adrian4563</sub> | **1** | 0 | 0 | 0 | 0 |
+| 663 | [Amish Patel](https://github.com/apate108) <sub>&#64;apate108</sub> | **1** | 0 | 0 | 0 | 0 |
+| 664 | [Francisco Borja Mazo Estebanez](https://github.com/borjamazo) <sub>&#64;borjamazo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 665 | [Adán Martin](https://github.com/disadamsdsdnts) <sub>&#64;disadamsdsdnts</sub> | **1** | 0 | 0 | 0 | 1 |
+| 666 | [Francisco Arrabal Luján](https://github.com/FranciscoAL-byte) <sub>&#64;FranciscoAL-byte</sub> | **1** | 0 | 0 | 0 | 0 |
+| 667 | [Alvaro](https://github.com/Garsii) <sub>&#64;Garsii</sub> | **1** | 0 | 0 | 1 | 0 |
+| 668 | [Kevin Parke](https://github.com/kevinjparke) <sub>&#64;kevinjparke</sub> | **1** | 0 | 0 | 0 | 0 |
+| 669 | [Miguel Angel Cerrailo Valle](https://github.com/macv89) <sub>&#64;macv89</sub> | **1** | 0 | 0 | 0 | 0 |
+| 670 | [premium autogrenada](https://github.com/premiumautogrenada-bit) <sub>&#64;premiumautogrenada-bit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 671 | [Arturo Molina](https://github.com/smallPingu) <sub>&#64;smallPingu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 672 | [TropiqX](https://github.com/tropiqx9-svg) <sub>&#64;tropiqx9-svg</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1584,7 +1585,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,355 of 1,391 discovered developers (36 awaiting measurement).
+- **Measured:** 1,360 of 1,387 discovered developers (27 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Qoyyuum"><img src="https://avatars.githubusercontent.com/u/971309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoyyuum"><b>Abdul Qoyyuum</b></a><br><sub>&#64;Qoyyuum · 53 followers</sub></td>
+<td><a href="https://github.com/Qoyyuum"><img src="https://avatars.githubusercontent.com/u/971309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoyyuum"><b>Abdul Qoyyuum</b></a><br><sub>&#64;Qoyyuum · 54 followers</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">284</td>
 <td align="right">38</td>

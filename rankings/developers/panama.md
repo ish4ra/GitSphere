@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/Elb1to"><img src="https://avatars.githubusercontent.com/u/50537641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elb1to"><b>Víctor Abrego</b></a><br><sub>&#64;Elb1to</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">0</td>
+<td align="right">24</td>
 <td><sub>Panamá</sub></td>
 </tr>
 <tr>
@@ -577,24 +577,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/Oil3"><img src="https://avatars.githubusercontent.com/u/22565084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oil3"><b>Quet Almahdi Morris</b></a><br><sub>&#64;Oil3</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">22</td>
+<td><sub>Panamá</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/di3gopa"><img src="https://avatars.githubusercontent.com/u/222506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/di3gopa"><b>Diego Tejera</b></a><br><sub>&#64;di3gopa</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/atourino"><img src="https://avatars.githubusercontent.com/u/13043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atourino"><b>Antonio Touriño</b></a><br><sub>&#64;atourino</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">2</td>
 <td><sub>Panama City, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Oil3"><img src="https://avatars.githubusercontent.com/u/22565084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oil3"><b>Quet Almahdi Morris</b></a><br><sub>&#64;Oil3</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>Panamá</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,465 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,461 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

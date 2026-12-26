@@ -465,262 +465,262 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/R-Pax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-Pax/gravity-nixos"><b>R-Pax/gravity-nixos</b></a><br><sub>nixOS on Gravity Linux</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><img src="https://github.com/R-Pax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-Pax/mac.hm"><b>R-Pax/mac.hm</b></a><br><sub>website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Remotix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remotix/.github"><b>Remotix/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Remotix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remotix/request"><b>Remotix/request</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/android_device_noname_h982"><b>sdm845team/android&#95;device&#95;noname&#95;h982</b></a><br><sub>Device tree for bootleg W2019 on MSM8917 called H982</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/android_device_samsung_lykanlte"><b>sdm845team/android&#95;device&#95;samsung&#95;lykanlte</b></a><br><sub>Device tree for Samsung W2019 (lykanlte, lykanltechn)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/android_kernel_samsung_sdm845"><b>sdm845team/android&#95;kernel&#95;samsung&#95;sdm845</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/android_packages_apps_PhhIms"><b>sdm845team/android&#95;packages&#95;apps&#95;PhhIms</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/firmware_h982"><b>sdm845team/firmware&#95;h982</b></a><br><sub>Modern firmware for bootleg W2019 on MSM8917 called H982</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/kernel_devicetree_bootleg-w2019"><b>sdm845team/kernel&#95;devicetree&#95;bootleg-w2019</b></a><br><sub>DT for bootleg W2019 on MSM8917 called H982</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/kernel_techpack_bootleg-w2019"><b>sdm845team/kernel&#95;techpack&#95;bootleg-w2019</b></a><br><sub>MiThorium kernel modules for bootleg W2019 on MSM8917 called H982</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/lk1st_h982"><b>sdm845team/lk1st&#95;h982</b></a><br><sub>Custom aboot for H982-W2019 bootleg on MSM8917 w/o secure boot. Flashable as the main one.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/local_manifests"><b>sdm845team/local&#95;manifests</b></a><br><sub>Local manifests for devices maintained by us</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/proprietary_vendor_noname_h982"><b>sdm845team/proprietary&#95;vendor&#95;noname&#95;h982</b></a><br><sub>Proprietary files for bootleg W2019 on MSM8917 called H982.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/proprietary_vendor_samsung_lykanlte"><b>sdm845team/proprietary&#95;vendor&#95;samsung&#95;lykanlte</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/sdm845team.github.io"><b>sdm845team/sdm845team.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/sdm845team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdm845team/twrp_device_samsung_lykanlte"><b>sdm845team/twrp&#95;device&#95;samsung&#95;lykanlte</b></a><br><sub>TWRP device tree for Samsung Galaxy W2019 (lykanlte / lykanltechn)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/sgorbietto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgorbietto/sgorbietto"><b>sgorbietto/sgorbietto</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/A51"><b>SHOGGOTH-SECTOR/A51</b></a><br><sub>Secret DevOps</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/ApexComputerUse"><b>SHOGGOTH-SECTOR/ApexComputerUse</b></a><br><sub>ApexComputerUse reads the Windows accessibility tree (the same data the OS exposes to screen readers) and serves it ove…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/ESP32-USB-HID-Advanced-Control"><b>SHOGGOTH-SECTOR/ESP32-USB-HID-Advanced-Control</b></a><br><sub>A powerful ESP32-based HID (Human Interface Device) controller with web interface, AI integration, and Ducky Script sup…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/F11-compiler-0"><b>SHOGGOTH-SECTOR/F11-compiler-0</b></a><br><sub>Boostrap compiler for the 𝔽₁₁ language</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/gigwerks"><b>SHOGGOTH-SECTOR/gigwerks</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/USBArmyKnife"><b>SHOGGOTH-SECTOR/USBArmyKnife</b></a><br><sub>USB Army Knife – the ultimate close access tool for penetration testers and red teamers.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/shruubsspoons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shruubsspoons/.github"><b>shruubsspoons/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/shruubsspoons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shruubsspoons/do-not-use-byet-host"><b>shruubsspoons/do-not-use-byet-host</b></a><br><sub>yes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/.github"><b>Simon-s-trash-pile/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/.Heimdall-Vis-UI"><b>Simon-s-trash-pile/.Heimdall-Vis-UI</b></a> <sub>archived</sub><br><sub>Side repo for Heimdall.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/babelpaste"><b>Simon-s-trash-pile/babelpaste</b></a> <sub>archived</sub><br><sub>Paste Service using https://libraryofbabel.info/</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/CExtractor"><b>Simon-s-trash-pile/CExtractor</b></a> <sub>archived</sub><br><sub>Python library to extract captchas from headless Browser Sessions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/CGOLTOP"><b>Simon-s-trash-pile/CGOLTOP</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/goFile-Crawler"><b>Simon-s-trash-pile/goFile-Crawler</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/Heimdall"><b>Simon-s-trash-pile/Heimdall</b></a> <sub>archived</sub><br><sub>Dead &#124; No real world use case</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/infinibot"><b>Simon-s-trash-pile/infinibot</b></a> <sub>archived</sub><br><sub>Webhook url is outdated, im not that stupid lol</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/LS-Crawler"><b>Simon-s-trash-pile/LS-Crawler</b></a> <sub>archived</sub><br><sub>To be edited</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/nmc-scraper"><b>Simon-s-trash-pile/nmc-scraper</b></a> <sub>archived</sub><br><sub>NameMC Scraper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Simon-s-trash-pile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Simon-s-trash-pile/susbot-v1-but-better"><b>Simon-s-trash-pile/susbot-v1-but-better</b></a> <sub>archived</sub><br><sub>susbot for pixelplace.io</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/SuperDubious-SmallLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuperDubious-SmallLabs/Luma3DS-MC-CPU80"><b>SuperDubious-SmallLabs/Luma3DS-MC-CPU80</b></a><br><sub>o3ds only</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -737,21 +737,21 @@
 | C++ | 9 | ██▋ | 147 | #2 <a href="https://github.com/4wi/php_server_mapper">4wi/php&#95;server&#95;mapper</a> |
 | TypeScript | 8 | ██▎ | 129 | #1 <a href="https://github.com/WildChickenUniversity/WildChickenUniversity">WildChickenUniversity/WildChickenUniver…</a> |
 | JavaScript | 8 | ██▎ | 2 | #14 <a href="https://github.com/sgorbietto/0effort_tail">sgorbietto/0effort&#95;tail</a> |
-| C | 6 | █▊ | 8 | #4 <a href="https://github.com/SuperDubious-SmallLabs/GridLauncher">SuperDubious-SmallLabs/GridLauncher</a> |
+| C | 7 | ██ | 8 | #4 <a href="https://github.com/SuperDubious-SmallLabs/GridLauncher">SuperDubious-SmallLabs/GridLauncher</a> |
 | Java | 6 | █▊ | 2 | #8 <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi">B9JagoNgadpro/PencarianFiltrasi</a> |
 | HTML | 6 | █▊ | 0 | #18 <a href="https://github.com/MM-Industries/MedMera.se">MM-Industries/MedMera.se</a> |
-| Makefile | 4 | █▏ | 0 | #73 <a href="https://github.com/sdm845team/kernel_devicetree_bootleg-w2019">sdm845team/kernel&#95;devicetree&#95;bootleg-w2…</a> |
-| Shell | 2 | ▋ | 0 | #63 <a href="https://github.com/R-Pax/dev">R-Pax/dev</a> |
+| Makefile | 4 | █▏ | 0 | #72 <a href="https://github.com/sdm845team/kernel_devicetree_bootleg-w2019">sdm845team/kernel&#95;devicetree&#95;bootleg-w2…</a> |
 | Dart | 1 | ▎ | 2 | #7 <a href="https://github.com/ygbnocap/HEAR-ME-">ygbnocap/HEAR-ME-</a> |
 | R | 1 | ▎ | 1 | #9 <a href="https://github.com/SHOGGOTH-SECTOR/sica-fondt">SHOGGOTH-SECTOR/sica-fondt</a> |
-| C# | 1 | ▎ | 0 | #83 <a href="https://github.com/SHOGGOTH-SECTOR/ApexComputerUse">SHOGGOTH-SECTOR/ApexComputerUse</a> |
-| CSS | 1 | ▎ | 0 | #94 <a href="https://github.com/Simon-s-trash-pile/CGOLTOP">Simon-s-trash-pile/CGOLTOP</a> |
+| C# | 1 | ▎ | 0 | #82 <a href="https://github.com/SHOGGOTH-SECTOR/ApexComputerUse">SHOGGOTH-SECTOR/ApexComputerUse</a> |
+| CSS | 1 | ▎ | 0 | #93 <a href="https://github.com/Simon-s-trash-pile/CGOLTOP">Simon-s-trash-pile/CGOLTOP</a> |
 | Jupyter Notebook | 1 | ▎ | 0 | #53 <a href="https://github.com/Iguana-Team/data-related">Iguana-Team/data-related</a> |
-| Kotlin | 1 | ▎ | 0 | #71 <a href="https://github.com/sdm845team/android_packages_apps_PhhIms">sdm845team/android&#95;packages&#95;apps&#95;PhhIms</a> |
-| OCaml | 1 | ▎ | 0 | #86 <a href="https://github.com/SHOGGOTH-SECTOR/gigwerks">SHOGGOTH-SECTOR/gigwerks</a> |
+| Kotlin | 1 | ▎ | 0 | #70 <a href="https://github.com/sdm845team/android_packages_apps_PhhIms">sdm845team/android&#95;packages&#95;apps&#95;PhhIms</a> |
+| OCaml | 1 | ▎ | 0 | #85 <a href="https://github.com/SHOGGOTH-SECTOR/gigwerks">SHOGGOTH-SECTOR/gigwerks</a> |
 | PHP | 1 | ▎ | 0 | #42 <a href="https://github.com/DuLeGroup/DuLeVibeCord">DuLeGroup/DuLeVibeCord</a> |
 | PLpgSQL | 1 | ▎ | 0 | #45 <a href="https://github.com/full-restore/fullrestore-database">full-restore/fullrestore-database</a> |
 | Rust | 1 | ▎ | 0 | #26 <a href="https://github.com/B9JagoNgadpro/gametime_riwayat">B9JagoNgadpro/gametime&#95;riwayat</a> |
+| Shell | 1 | ▎ | 0 | #63 <a href="https://github.com/R-Pax/dev">R-Pax/dev</a> |
 | Svelte | 1 | ▎ | 0 | #48 <a href="https://github.com/full-restore/super-potion">full-restore/super-potion</a> |
 
 </details>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 109 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 108 attributed candidates are tracked.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

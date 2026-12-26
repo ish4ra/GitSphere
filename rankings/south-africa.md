@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/cobusgreyling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobusgreyling/loop-engineering"><b>cobusgreyling/loop-engineering</b></a><br><sub>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc…</sub></td>
-<td align="right"><b>11,957</b></td>
-<td align="right">1,593</td>
+<td align="right"><b>11,960</b></td>
+<td align="right">1,591</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/olivernn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivernn/lunr.js"><b>olivernn/lunr.js</b></a><br><sub>A bit like Solr, but much smaller and not as bright</sub></td>
-<td align="right"><b>9,197</b></td>
+<td align="right"><b>9,194</b></td>
 <td align="right">555</td>
 <td>JavaScript</td>
 </tr>

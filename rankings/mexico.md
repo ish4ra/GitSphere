@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/FavioVazquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FavioVazquez/ds-cheatsheets"><b>FavioVazquez/ds-cheatsheets</b></a><br><sub>List of Data Science Cheatsheets to rule the world</sub></td>
-<td align="right"><b>16,388</b></td>
-<td align="right">4,011</td>
+<td align="right"><b>16,391</b></td>
+<td align="right">4,007</td>
 <td>—</td>
 </tr>
 <tr>

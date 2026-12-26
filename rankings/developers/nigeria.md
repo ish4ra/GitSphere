@@ -916,7 +916,7 @@
 | 274 | [ABASIUBONG ESINWO](https://github.com/codewithesinwo) <sub>&#64;codewithesinwo</sub> | **167** | 14 | <sub>NIGERIA</sub> |
 | 275 | [Akinola Femi](https://github.com/Famzy077) <sub>&#64;Famzy077</sub> | **166** | 69 | <sub>Lagos, Nigeria</sub> |
 | 276 | [Certsoftt](https://github.com/Certsoftt) <sub>&#64;Certsoftt</sub> | **166** | 56 | <sub>Nigeria</sub> |
-| 277 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **164** | 145 | <sub>Nigeria</sub> |
+| 277 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **165** | 145 | <sub>Nigeria</sub> |
 | 278 | [David Segun](https://github.com/segundavid-dev) <sub>&#64;segundavid-dev</sub> | **164** | 98 | <sub>Lagos, Nigeria</sub> |
 | 279 | [Precious Imoniakemu](https://github.com/preciousimo) <sub>&#64;preciousimo</sub> | **164** | 73 | <sub>Lagos, Nigeria</sub> |
 | 280 | [Daniel Folorunso](https://github.com/randomlee101) <sub>&#64;randomlee101</sub> | **164** | 44 | <sub>Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

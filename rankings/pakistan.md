@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;394k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;395k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
 
 </div>
 
@@ -25,49 +25,49 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub></td>
-<td align="right"><b>75,182</b></td>
-<td align="right">7,273</td>
+<td align="right"><b>75,907</b></td>
+<td align="right">7,335</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/farhanashrafdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity"><b>farhanashrafdev/90DaysOfCyberSecurity</b></a><br><sub>This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cyb…</sub></td>
-<td align="right"><b>22,324</b></td>
-<td align="right">2,689</td>
+<td align="right"><b>22,356</b></td>
+<td align="right">2,698</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook"><b>streetwriters/notesnook</b></a><br><sub>A fully open source &amp; end-to-end encrypted note taking alternative to Evernote.</sub></td>
-<td align="right"><b>15,109</b></td>
-<td align="right">1,064</td>
+<td align="right"><b>15,117</b></td>
+<td align="right">1,066</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch"><b>FareedKhan-dev/train-llm-from-scratch</b></a><br><sub>A straightforward method for training your LLM, from downloading data to generating text.</sub></td>
-<td align="right"><b>13,648</b></td>
-<td align="right">1,890</td>
+<td align="right"><b>13,909</b></td>
+<td align="right">1,931</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c"><b>FareedKhan-dev/kimi-k3-in-c</b></a><br><sub>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framew…</sub></td>
-<td align="right"><b>13,450</b></td>
-<td align="right">2,089</td>
+<td align="right"><b>13,687</b></td>
+<td align="right">2,128</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer"><b>AhmadHassan-BTed/Turnitout-Humanizer</b></a><br><sub>FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover &amp; Similarity Evader. Bypass Turnitin, iThenticate…</sub></td>
-<td align="right"><b>13,243</b></td>
+<td align="right"><b>13,271</b></td>
 <td align="right">398</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Fractal-Compute-Orchestrations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace"><b>Fractal-Compute-Orchestrations/FractalWorkspace</b></a><br><sub>A unified ecosystem and workspace for large-scale federated learning of Large Models &amp; LLMS. Store compute as Wifi</sub></td>
-<td align="right"><b>9,101</b></td>
+<td align="right"><b>9,092</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
@@ -741,9 +741,9 @@
 | Jupyter Notebook | 5 | █▌ | 12k | #19 <a href="https://github.com/FareedKhan-dev/all-agentic-architectures">FareedKhan-dev/all-agentic-architectures</a> |
 | PHP | 4 | █▏ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
 | Swift | 4 | █▏ | 3.7k | #68 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
-| HTML | 3 | ▉ | 90k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
+| HTML | 3 | ▉ | 91k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
 | Java | 3 | ▉ | 2.9k | #61 <a href="https://github.com/wajahatkarim3/EasyFlipView">wajahatkarim3/EasyFlipView</a> |
-| C | 2 | ▋ | 14k | #5 <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">FareedKhan-dev/kimi-k3-in-c</a> |
+| C | 2 | ▋ | 15k | #5 <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">FareedKhan-dev/kimi-k3-in-c</a> |
 | CSS | 2 | ▋ | 4.8k | #37 <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite">AhmadHassan-BTed/PortfolioWebsite</a> |
 | C# | 2 | ▋ | 3.7k | #45 <a href="https://github.com/AhmadHassan-BTed/AuraEconomy">AhmadHassan-BTed/AuraEconomy</a> |
 | Rust | 1 | ▎ | 5.9k | #10 <a href="https://github.com/AhmadHassan-BTed/OpenHeart">AhmadHassan-BTed/OpenHeart</a> |

@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
-<td align="right"><b>123,930</b></td>
-<td align="right">13,986</td>
+<td align="right"><b>124,278</b></td>
+<td align="right">14,025</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
-<td align="right"><b>47,441</b></td>
-<td align="right">2,466</td>
+<td align="right"><b>47,589</b></td>
+<td align="right">2,482</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
-<td align="right"><b>29,925</b></td>
-<td align="right">852</td>
+<td align="right"><b>29,928</b></td>
+<td align="right">853</td>
 <td>C</td>
 </tr>
 <tr>
@@ -53,43 +53,43 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AndyMik90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyMik90/Aperant"><b>AndyMik90/Aperant</b></a><br><sub>Autonomous multi-session AI coding</sub></td>
-<td align="right"><b>14,635</b></td>
-<td align="right">1,864</td>
+<td align="right"><b>14,640</b></td>
+<td align="right">1,860</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unleash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unleash/unleash"><b>Unleash/unleash</b></a><br><sub>Open-source feature management platform</sub></td>
-<td align="right"><b>14,406</b></td>
-<td align="right">938</td>
+<td align="right"><b>14,409</b></td>
+<td align="right">937</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/remark"><b>gnab/remark</b></a><br><sub>A simple, in-browser, markdown-driven slideshow tool.</sub></td>
-<td align="right"><b>12,996</b></td>
+<td align="right"><b>12,992</b></td>
 <td align="right">867</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/highcharts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highcharts/highcharts"><b>highcharts/highcharts</b></a><br><sub>Highcharts JS, the JavaScript charting framework</sub></td>
-<td align="right"><b>12,508</b></td>
-<td align="right">3,878</td>
+<td align="right"><b>12,509</b></td>
+<td align="right">3,881</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
-<td align="right"><b>9,608</b></td>
-<td align="right">440</td>
+<td align="right"><b>9,614</b></td>
+<td align="right">442</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/prasmussen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prasmussen/gdrive"><b>prasmussen/gdrive</b></a> <sub>archived</sub><br><sub>Google Drive CLI Client</sub></td>
 <td align="right"><b>8,930</b></td>
-<td align="right">1,149</td>
+<td align="right">1,148</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Python | 12 | ████████ | 155k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
 | JavaScript | 12 | ████████ | 56k | #7 <a href="https://github.com/gnab/remark">gnab/remark</a> |
 | Swift | 12 | ████████ | 35k | #27 <a href="https://github.com/hyperoslo/ImagePicker">hyperoslo/ImagePicker</a> |
-| TypeScript | 11 | ███████▍ | 112k | #2 <a href="https://github.com/mifi/lossless-cut">mifi/lossless-cut</a> |
+| TypeScript | 11 | ███████▍ | 113k | #2 <a href="https://github.com/mifi/lossless-cut">mifi/lossless-cut</a> |
 | No language detected | 8 | █████▍ | 26k | #23 <a href="https://github.com/onmyway133/awesome-ios-animation">onmyway133/awesome-ios-animation</a> |
 | C | 7 | ████▋ | 55k | #3 <a href="https://github.com/asmvik/yabai">asmvik/yabai</a> |
 | Rust | 6 | ████ | 24k | #12 <a href="https://github.com/bensadeh/tailspin">bensadeh/tailspin</a> |

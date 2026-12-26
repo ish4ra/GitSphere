@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-trimble-localization-challenge-2027"><b>Hilti-Research/hilti-trimble-localization-challenge-2027</b></a><br><sub>Hilti x Trimble Localization Challenge 2027: Benchmark for Phone-to-360 Re-localization</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aepp-blockchain-explorer"><b>aeternity/aepp-blockchain-explorer</b></a> <sub>archived</sub><br><sub>Official blockchain explorer for Aeternity Blockchain</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">16</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-trimble-localization-challenge-2027"><b>Hilti-Research/hilti-trimble-localization-challenge-2027</b></a><br><sub>Hilti x Trimble Localization Challenge 2027: Benchmark for Phone-to-360 Re-localization</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>

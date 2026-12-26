@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet"><b>audreyfeldroy/favicon-cheat-sheet</b></a><br><sub>Obsessive cheat sheet to favicon sizes/types.</sub></td>
-<td align="right"><b>9,908</b></td>
+<td align="right"><b>9,909</b></td>
 <td align="right">395</td>
 <td>—</td>
 </tr>

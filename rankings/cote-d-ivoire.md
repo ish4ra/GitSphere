@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/address-book"><b>catchain/address-book</b></a><br><sub>Tonscan.org addresses repository</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">32</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/gram-vanity"><b>catchain/gram-vanity</b></a><br><sub>Local vanity address miner for Telegram Wallet</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">17</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/gram-vanity"><b>catchain/gram-vanity</b></a><br><sub>Local vanity address miner for Telegram Wallet</sub></td>
+<td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/address-book"><b>catchain/address-book</b></a><br><sub>Tonscan.org addresses repository</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">15</td>
-<td>C</td>
+<td align="right">33</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -747,7 +747,7 @@
 | C++ | 3 | █▉ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
 | Shell | 3 | █▉ | 29 | #46 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
 | Vue | 2 | █▎ | 281 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
-| C | 2 | █▎ | 217 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
+| C | 2 | █▎ | 218 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | MDX | 2 | █▎ | 55 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | V | 2 | █▎ | 22 | #42 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |

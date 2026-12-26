@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/qwen-image-local"><b>Mats2208/qwen-image-local</b></a><br><sub>Type a prompt or drop up to 10 photos: Qwen-Image-2.1 renders it on your 12 GB GPU in ~35 s. Desktop app + CLI, honest…</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td>Rust</td>
 </tr>
 <tr>

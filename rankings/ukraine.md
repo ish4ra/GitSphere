@@ -25,99 +25,99 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/serhii-londar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhii-londar/open-source-mac-os-apps"><b>serhii-londar/open-source-mac-os-apps</b></a><br><sub>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://…</sub></td>
-<td align="right"><b>52,480</b></td>
-<td align="right">3,890</td>
+<td align="right"><b>52,536</b></td>
+<td align="right">3,950</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/ink"><b>vadimdemedes/ink</b></a><br><sub>🌈 React for interactive command-line apps</sub></td>
-<td align="right"><b>40,414</b></td>
-<td align="right">1,082</td>
+<td align="right"><b>40,420</b></td>
+<td align="right">1,083</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/denysdovhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denysdovhan/wtfjs"><b>denysdovhan/wtfjs</b></a><br><sub>🤪 A list of funny and tricky JavaScript examples</sub></td>
-<td align="right"><b>37,683</b></td>
-<td align="right">2,662</td>
+<td align="right"><b>37,681</b></td>
+<td align="right">2,661</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/dimsemenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimsemenov/PhotoSwipe"><b>dimsemenov/PhotoSwipe</b></a><br><sub>JavaScript image gallery for mobile and desktop, modular, framework independent</sub></td>
-<td align="right"><b>25,326</b></td>
-<td align="right">3,256</td>
+<td align="right"><b>25,328</b></td>
+<td align="right">3,255</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/spaceship-prompt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spaceship-prompt/spaceship-prompt"><b>spaceship-prompt/spaceship-prompt</b></a><br><sub>🚀✨ Minimalistic, powerful and extremely customizable Zsh prompt</sub></td>
-<td align="right"><b>20,620</b></td>
-<td align="right">967</td>
+<td align="right"><b>20,619</b></td>
+<td align="right">968</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeDownloader"><b>Tyrrrz/YoutubeDownloader</b></a><br><sub>Downloads videos and playlists from YouTube</sub></td>
-<td align="right"><b>16,954</b></td>
-<td align="right">2,129</td>
+<td align="right"><b>16,970</b></td>
+<td align="right">2,131</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openchamber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openchamber/openchamber"><b>openchamber/openchamber</b></a><br><sub>Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your o…</sub></td>
-<td align="right"><b>13,973</b></td>
-<td align="right">1,685</td>
+<td align="right"><b>14,030</b></td>
+<td align="right">1,708</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/DiscordChatExporter"><b>Tyrrrz/DiscordChatExporter</b></a><br><sub>Saves Discord chat logs to a file</sub></td>
-<td align="right"><b>12,589</b></td>
-<td align="right">1,055</td>
+<td align="right"><b>12,593</b></td>
+<td align="right">1,054</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/retejs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/retejs/rete"><b>retejs/rete</b></a><br><sub>JavaScript framework for visual programming</sub></td>
-<td align="right"><b>12,337</b></td>
-<td align="right">763</td>
+<td align="right"><b>12,341</b></td>
+<td align="right">761</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/xgrommx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xgrommx/awesome-redux"><b>xgrommx/awesome-redux</b></a><br><sub>Awesome list of Redux examples and middlewares</sub></td>
-<td align="right"><b>12,309</b></td>
+<td align="right"><b>12,306</b></td>
 <td align="right">986</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/uCrop"><b>Yalantis/uCrop</b></a><br><sub>Image Cropping Library for Android</sub></td>
-<td align="right"><b>12,071</b></td>
+<td align="right"><b>12,069</b></td>
 <td align="right">2,221</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/dimsemenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimsemenov/Magnific-Popup"><b>dimsemenov/Magnific-Popup</b></a><br><sub>Light and responsive lightbox script with focus on performance.</sub></td>
-<td align="right"><b>11,290</b></td>
+<td align="right"><b>11,289</b></td>
 <td align="right">3,322</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/platformio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platformio/platformio-core"><b>platformio/platformio-core</b></a><br><sub>Your Gateway to Embedded Software Development Excellence :alien:</sub></td>
-<td align="right"><b>9,718</b></td>
-<td align="right">932</td>
+<td align="right"><b>9,730</b></td>
+<td align="right">934</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vitalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitalik/django-ninja"><b>vitalik/django-ninja</b></a><br><sub>💨 Fast, Async-ready, Openapi, type hints based framework for building APIs</sub></td>
-<td align="right"><b>9,269</b></td>
-<td align="right">632</td>
+<td align="right"><b>9,268</b></td>
+<td align="right">640</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 176k | #1 <a href="https://github.com/serhii-londar/open-source-mac-os-apps">serhii-londar/open-source-mac-os-apps</a> |
-| TypeScript | 16 | ███████▌ | 108k | #2 <a href="https://github.com/vadimdemedes/ink">vadimdemedes/ink</a> |
+| TypeScript | 16 | ███████▌ | 109k | #2 <a href="https://github.com/vadimdemedes/ink">vadimdemedes/ink</a> |
 | Java | 13 | ██████▏ | 55k | #11 <a href="https://github.com/Yalantis/uCrop">Yalantis/uCrop</a> |
 | Swift | 13 | ██████▏ | 51k | #16 <a href="https://github.com/glushchenko/fsnotes">glushchenko/fsnotes</a> |
 | No language detected | 9 | ████▎ | 45k | #10 <a href="https://github.com/xgrommx/awesome-redux">xgrommx/awesome-redux</a> |

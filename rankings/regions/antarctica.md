@@ -23,9 +23,9 @@
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a> | <b>17,715</b> | C++ | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 🥈 | <img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a> | <b>10,049</b> | — | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 🥉 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a> | <b>9,522</b> | Just | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥇 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a> | <b>17,716</b> | C++ | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥈 | <img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a> | <b>10,048</b> | — | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥉 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a> | <b>9,533</b> | Just | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 4 | <img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a> | <b>6,415</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 5 | <img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub> | <b>6,138</b> | Rust | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 6 | <img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a> | <b>4,045</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |

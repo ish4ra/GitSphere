@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/nopSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nopSolutions/nopCommerce"><b>nopSolutions/nopCommerce</b></a><br><sub>ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.</sub></td>
 <td align="right"><b>10,192</b></td>
-<td align="right">6,046</td>
+<td align="right">6,044</td>
 <td>C#</td>
 </tr>
 <tr>

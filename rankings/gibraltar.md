@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/pdf-to-html"><b>miohtama/pdf-to-html</b></a><br><sub>PDF to JPEG images + HTML with &lt;img&gt; alt text converter</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
@@ -563,38 +563,38 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/id_effect"><b>Industrial/id&#95;effect</b></a><br><sub>Rust Effect&lt;A, E, R&gt; — sync and async functional effects with context/layers and pipe, interpreter-style, no bundled ex…</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/holo-cache"><b>Holo-Host/holo-cache</b></a><br><sub>Cloudflare Worker that sets up max TTL for Nix binary cache artifacts at https://cache.holo.host</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/objectpool.js"><b>miohtama/objectpool.js</b></a><br><sub>Object pool allocator for JavaScript</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/mfabrik.zoho"><b>miohtama/mfabrik.zoho</b></a><br><sub>Zoho API integration for Python</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/quedexnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quedexnet/java-market-maker"><b>quedexnet/java-market-maker</b></a><br><sub>Simple Market Making bot for Quedex Bitcoin Derivatives Exchange.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/id_effect"><b>Industrial/id&#95;effect</b></a><br><sub>Rust Effect&lt;A, E, R&gt; — sync and async functional effects with context/layers and pipe, interpreter-style, no bundled ex…</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">6</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 26 | ████████ | 3.0k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
 | TypeScript | 12 | ███▊ | 1.0k | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
-| Rust | 12 | ███▊ | 444 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
+| Rust | 12 | ███▊ | 445 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Python | 10 | ███▏ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
 | Vue | 6 | █▉ | 314 | #17 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
 | Go | 4 | █▎ | 743 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
@@ -751,7 +751,7 @@
 | Dart | 1 | ▎ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
 | C++ | 1 | ▎ | 46 | #52 <a href="https://github.com/gnosis/dex-zksnarks">gnosis/dex-zksnarks</a> |
 | Nix | 1 | ▎ | 34 | #69 <a href="https://github.com/Holo-Host/hds-releases">Holo-Host/hds-releases</a> |
-| Java | 1 | ▎ | 28 | #81 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |
+| Java | 1 | ▎ | 28 | #82 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |
 | HTML | 1 | ▎ | 23 | #92 <a href="https://github.com/Holo-Host/holojs-sample-app">Holo-Host/holojs-sample-app</a> |
 | Assembly | 1 | ▎ | 22 | #94 <a href="https://github.com/miohtama/DRGNSRC">miohtama/DRGNSRC</a> |
 | Svelte | 1 | ▎ | 21 | #98 <a href="https://github.com/Holo-Host/talking-stickies">Holo-Host/talking-stickies</a> |

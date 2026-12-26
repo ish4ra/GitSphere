@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1092,8 +1092,8 @@
 | 450 | [Jesus Roman](https://github.com/jesusromanm99) <sub>&#64;jesusromanm99</sub> | **14** | 9 | <sub>Asuncion</sub> |
 | 451 | [ProvingChill](https://github.com/provingch) <sub>&#64;provingch</sub> | **14** | 9 | <sub>Asuncion</sub> |
 | 452 | [Magaly Suchecki](https://github.com/magalysuchecki) <sub>&#64;magalysuchecki</sub> | **14** | 8 | <sub>Paraguay</sub> |
-| 453 | [Eze](https://github.com/Eze234) <sub>&#64;Eze234</sub> | **14** | 7 | <sub>Paraguay</sub> |
-| 454 | [martin lego](https://github.com/martin-lego) <sub>&#64;martin-lego</sub> | **14** | 7 | <sub>asuncion, paraguay</sub> |
+| 453 | [martin lego](https://github.com/martin-lego) <sub>&#64;martin-lego</sub> | **14** | 7 | <sub>asuncion, paraguay</sub> |
+| 454 | [Eze](https://github.com/Eze234) <sub>&#64;Eze234</sub> | **14** | 5 | <sub>Paraguay</sub> |
 | 455 | [xfunex](https://github.com/JonathanFunes) <sub>&#64;JonathanFunes</sub> | **14** | 5 | <sub>San Lorenzo, Paraguay</sub> |
 | 456 | [Liz](https://github.com/lizj) <sub>&#64;lizj</sub> | **14** | 3 | <sub>Paraguay</sub> |
 | 457 | [Junior Meza](https://github.com/jrmezafig) <sub>&#64;jrmezafig</sub> | **14** | 2 | <sub>Paraguay</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,733 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 100 of 113 in round 1.
+- Organizations are excluded. 1,725 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 102 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

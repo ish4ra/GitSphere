@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/Abdughafur"><img src="https://avatars.githubusercontent.com/u/215494004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdughafur"><b>Abdughafur Khujzoda</b></a><br><sub>&#64;Abdughafur</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">16</td>
+<td align="right">11</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>

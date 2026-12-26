@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/rocksky"><b>tsirysndr/rocksky</b></a><br><sub>A decentralized music tracking and discovery platform built on AT Protocol 🎵</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 76 of 174 in round 1.
+- **Location discovery:** term 79 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

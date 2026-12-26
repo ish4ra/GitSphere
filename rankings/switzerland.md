@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;845k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;846k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CH.json">JSON</a>
 
 </div>
 
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/docling-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docling-project/docling"><b>docling-project/docling</b></a><br><sub>Get your documents ready for gen AI</sub></td>
-<td align="right"><b>72,310</b></td>
-<td align="right">5,698</td>
+<td align="right"><b>72,442</b></td>
+<td align="right">5,766</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/WerWolv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WerWolv/ImHex"><b>WerWolv/ImHex</b></a><br><sub>🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.</sub></td>
-<td align="right"><b>56,417</b></td>
-<td align="right">2,679</td>
+<td align="right"><b>56,454</b></td>
+<td align="right">2,682</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -46,56 +46,56 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FujiwaraChoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FujiwaraChoki/MoneyPrinterV2"><b>FujiwaraChoki/MoneyPrinterV2</b></a><br><sub>Automate the process of making money online.</sub></td>
-<td align="right"><b>32,764</b></td>
-<td align="right">3,490</td>
+<td align="right"><b>32,780</b></td>
+<td align="right">3,488</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/twpayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twpayne/chezmoi"><b>twpayne/chezmoi</b></a><br><sub>Manage your dotfiles across multiple diverse machines, securely.</sub></td>
-<td align="right"><b>22,661</b></td>
-<td align="right">711</td>
+<td align="right"><b>22,688</b></td>
+<td align="right">709</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Seldaek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Seldaek/monolog"><b>Seldaek/monolog</b></a><br><sub>Sends your logs to files, sockets, inboxes, databases and various web services</sub></td>
-<td align="right"><b>21,390</b></td>
-<td align="right">1,932</td>
+<td align="right"><b>21,395</b></td>
+<td align="right">1,935</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/antonmedv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonmedv/fx"><b>antonmedv/fx</b></a><br><sub>Terminal JSON viewer &amp; processor</sub></td>
-<td align="right"><b>20,754</b></td>
+<td align="right"><b>20,757</b></td>
 <td align="right">516</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/paperjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paperjs/paper.js"><b>paperjs/paper.js</b></a><br><sub>The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Ca…</sub></td>
-<td align="right"><b>15,272</b></td>
-<td align="right">1,275</td>
+<td align="right"><b>15,277</b></td>
+<td align="right">1,273</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/scala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scala/scala"><b>scala/scala</b></a><br><sub>Scala 2 compiler and standard library. Scala 2 bugs at https://github.com/scala/bug; Scala 3 at https://github.com/scal…</sub></td>
-<td align="right"><b>14,512</b></td>
-<td align="right">3,125</td>
+<td align="right"><b>14,508</b></td>
+<td align="right">3,099</td>
 <td>Scala</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/FujiwaraChoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FujiwaraChoki/MoneyPrinter"><b>FujiwaraChoki/MoneyPrinter</b></a><br><sub>Automate Creation of YouTube Shorts using MoviePy.</sub></td>
-<td align="right"><b>14,342</b></td>
-<td align="right">1,850</td>
+<td align="right"><b>14,359</b></td>
+<td align="right">1,852</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/chartist-js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chartist-js/chartist"><b>chartist-js/chartist</b></a><br><sub>Simple responsive charts</sub></td>
-<td align="right"><b>13,474</b></td>
+<td align="right"><b>13,471</b></td>
 <td align="right">2,467</td>
 <td>TypeScript</td>
 </tr>
@@ -109,63 +109,63 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/CyberTimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberTimon/RapidRAW"><b>CyberTimon/RapidRAW</b></a><br><sub>A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.</sub></td>
-<td align="right"><b>11,633</b></td>
-<td align="right">738</td>
+<td align="right"><b>11,703</b></td>
+<td align="right">744</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/SonarSource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SonarSource/sonarqube"><b>SonarSource/sonarqube</b></a><br><sub>Continuous Inspection</sub></td>
-<td align="right"><b>11,284</b></td>
-<td align="right">2,257</td>
-<td>Java</td>
+<td><img src="https://github.com/jonathanmuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathanmuller/NoModem"><b>jonathanmuller/NoModem</b></a><br><sub>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…</sub></td>
+<td align="right"><b>11,681</b></td>
+<td align="right">1,572</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/SonarSource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SonarSource/sonarqube"><b>SonarSource/sonarqube</b></a><br><sub>Continuous Inspection</sub></td>
+<td align="right"><b>11,288</b></td>
+<td align="right">2,259</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/django-cms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/django-cms/django-cms"><b>django-cms/django-cms</b></a><br><sub>The easy-to-use and developer-friendly enterprise CMS powered by Django</sub></td>
-<td align="right"><b>10,680</b></td>
+<td align="right"><b>10,679</b></td>
 <td align="right">3,186</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/jonathanmuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathanmuller/NoModem"><b>jonathanmuller/NoModem</b></a><br><sub>LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM,…</sub></td>
-<td align="right"><b>10,600</b></td>
-<td align="right">1,361</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ghostfolio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghostfolio/ghostfolio"><b>ghostfolio/ghostfolio</b></a><br><sub>Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍</sub></td>
-<td align="right"><b>9,892</b></td>
-<td align="right">1,478</td>
+<td align="right"><b>9,900</b></td>
+<td align="right">1,480</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/unit8co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unit8co/darts"><b>unit8co/darts</b></a><br><sub>A python library for user-friendly forecasting and anomaly detection on time series.</sub></td>
-<td align="right"><b>9,634</b></td>
+<td align="right"><b>9,637</b></td>
 <td align="right">1,127</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/klaudiosinani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klaudiosinani/taskbook"><b>klaudiosinani/taskbook</b></a><br><sub>Tasks, boards &amp; notes for the command-line habitat</sub></td>
-<td align="right"><b>9,352</b></td>
+<td align="right"><b>9,351</b></td>
 <td align="right">394</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/anyproto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anyproto/anytype-ts"><b>anyproto/anytype-ts</b></a><br><sub>Official Anytype client for MacOS, Linux, and Windows</sub></td>
-<td align="right"><b>9,241</b></td>
-<td align="right">619</td>
+<td align="right"><b>9,244</b></td>
+<td align="right">620</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/klaudiosinani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klaudiosinani/signale"><b>klaudiosinani/signale</b></a><br><sub>Highly configurable logging library</sub></td>
-<td align="right"><b>9,166</b></td>
+<td align="right"><b>9,167</b></td>
 <td align="right">235</td>
 <td>JavaScript</td>
 </tr>
@@ -173,13 +173,13 @@
 <td align="right">22</td>
 <td><img src="https://github.com/MrNeRF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrNeRF/awesome-3D-gaussian-splatting"><b>MrNeRF/awesome-3D-gaussian-splatting</b></a><br><sub>Curated list of papers and resources focused on 3D Gaussian Splatting, intended to keep pace with the anticipated surge…</sub></td>
 <td align="right"><b>9,048</b></td>
-<td align="right">570</td>
+<td align="right">572</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/progschj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/progschj/ThreadPool"><b>progschj/ThreadPool</b></a><br><sub>A simple C++11 Thread Pool implementation</sub></td>
-<td align="right"><b>8,835</b></td>
+<td align="right"><b>8,834</b></td>
 <td align="right">2,331</td>
 <td>C++</td>
 </tr>
@@ -737,11 +737,11 @@
 | C++ | 11 | █████▌ | 106k | #2 <a href="https://github.com/WerWolv/ImHex">WerWolv/ImHex</a> |
 | JavaScript | 9 | ████▌ | 65k | #12 <a href="https://github.com/jwagner/smartcrop.js">jwagner/smartcrop.js</a> |
 | Rust | 8 | ████ | 57k | #13 <a href="https://github.com/CyberTimon/RapidRAW">CyberTimon/RapidRAW</a> |
-| Go | 5 | ██▌ | 55k | #5 <a href="https://github.com/twpayne/chezmoi">twpayne/chezmoi</a> |
-| C | 5 | ██▌ | 30k | #16 <a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a> |
+| Go | 5 | ██▌ | 56k | #5 <a href="https://github.com/twpayne/chezmoi">twpayne/chezmoi</a> |
+| C | 5 | ██▌ | 32k | #14 <a href="https://github.com/jonathanmuller/NoModem">jonathanmuller/NoModem</a> |
 | No language detected | 5 | ██▌ | 26k | #43 <a href="https://github.com/hobby-kube/guide">hobby-kube/guide</a> |
 | Shell | 4 | ██ | 68k | #3 <a href="https://github.com/romkatv/powerlevel10k">romkatv/powerlevel10k</a> |
-| Java | 4 | ██ | 26k | #14 <a href="https://github.com/SonarSource/sonarqube">SonarSource/sonarqube</a> |
+| Java | 4 | ██ | 26k | #15 <a href="https://github.com/SonarSource/sonarqube">SonarSource/sonarqube</a> |
 | HTML | 3 | █▌ | 13k | #48 <a href="https://github.com/datarhei/restreamer">datarhei/restreamer</a> |
 | Scala | 2 | █ | 21k | #9 <a href="https://github.com/scala/scala">scala/scala</a> |
 | Objective-C | 2 | █ | 12k | #27 <a href="https://github.com/nst/iOS-Runtime-Headers">nst/iOS-Runtime-Headers</a> |

@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/PrivacySafeDocs"><b>kaku2015/PrivacySafeDocs</b></a><br><sub>The documents of Sgallery.</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">235</td>
+<td align="right">236</td>
 <td>HTML</td>
 </tr>
 <tr>

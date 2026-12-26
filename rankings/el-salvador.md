@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/pyspider"><b>binux/pyspider</b></a> <sub>archived</sub><br><sub>A Powerful Spider(Web Crawler) System in Python.</sub></td>
-<td align="right"><b>16,733</b></td>
+<td align="right"><b>16,730</b></td>
 <td align="right">3,597</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/pgweb"><b>sosedoff/pgweb</b></a><br><sub>Cross-platform client for PostgreSQL databases</sub></td>
-<td align="right"><b>9,570</b></td>
-<td align="right">879</td>
+<td align="right"><b>9,573</b></td>
+<td align="right">878</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/PathPlanning"><b>zhm-real/PathPlanning</b></a><br><sub>Common used path planning algorithms with animations.</sub></td>
-<td align="right"><b>9,397</b></td>
-<td align="right">1,765</td>
+<td align="right"><b>9,399</b></td>
+<td align="right">1,764</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/malnuxstarck"><img src="https://avatars.githubusercontent.com/u/18685366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malnuxstarck"><b>Abdoul Malik</b></a><br><sub>&#64;malnuxstarck</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">15</td>
 <td><sub>Niamey , Niger</sub></td>
 </tr>

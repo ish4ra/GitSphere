@@ -5,7 +5,7 @@
 "country": {"code":"MW","name":"Malawi","slug":"malawi"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1504,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1501,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCZoFig","login":"Iankulani","name":"Ian Carter Kulani","url":"https://github.com/Iankulani","avatarUrl":"https://avatars.githubusercontent.com/u/161088906?s=80&v=4","followers":2886,"publicRepos":727,"location":"Mzimba, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDQ6VXNlcjQ4MDg0Nzg3","login":"StevenKamwaza","name":"Steven Kamwaza","url":"https://github.com/StevenKamwaza","avatarUrl":"https://avatars.githubusercontent.com/u/48084787?s=80&v=4","followers":1448,"publicRepos":51,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEHiYjw","login":"OKasowanjete","name":"Oscar P. Kasowanjete","url":"https://github.com/OKasowanjete","avatarUrl":"https://avatars.githubusercontent.com/u/276338831?s=80&v=4","followers":1,"publicRepos":0,"location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDODHM4cg","login":"penjani-kaluwa","name":"Penjani (Funani) Kaluwa","url":"https://github.com/penjani-kaluwa","avatarUrl":"https://avatars.githubusercontent.com/u/208877682?s=80&v=4","followers":1,"publicRepos":0,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "8c50143ff18577d8",
-"updatedAt": "2026-12-26T00:45:48.054Z",
+"contentHash": "ed09d9cb2f0db3f8",
+"updatedAt": "2026-12-26T01:25:29.233Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T00:45:48.054Z"
+"generatedAt": "2026-12-26T01:25:29.233Z"
 }

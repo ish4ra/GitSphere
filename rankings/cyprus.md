@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
 
 </div>
 
@@ -25,9 +25,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
-<td align="right"><b>39,480</b></td>
-<td align="right">2,685</td>
-<td>TypeScript</td>
+<td align="right"><b>39,557</b></td>
+<td align="right">2,689</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -46,22 +46,22 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,134</b></td>
-<td align="right">773</td>
+<td align="right"><b>11,145</b></td>
+<td align="right">775</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/pikvm"><b>pikvm/pikvm</b></a><br><sub>Open and inexpensive DIY IP-KVM based on Raspberry Pi</sub></td>
-<td align="right"><b>10,660</b></td>
-<td align="right">592</td>
+<td align="right"><b>10,672</b></td>
+<td align="right">594</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and rev…</sub></td>
-<td align="right"><b>8,924</b></td>
-<td align="right">1,427</td>
+<td align="right"><b>8,990</b></td>
+<td align="right">1,437</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -733,10 +733,10 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 13 | ████████ | 38k | #3 <a href="https://github.com/zakirullin/cognitive-load">zakirullin/cognitive-load</a> |
+| Go | 12 | ███████▍ | 74k | #1 <a href="https://github.com/AdguardTeam/AdGuardHome">AdguardTeam/AdGuardHome</a> |
 | JavaScript | 12 | ███████▍ | 33k | #2 <a href="https://github.com/zloirock/core-js">zloirock/core-js</a> |
-| Go | 11 | ██████▊ | 35k | #4 <a href="https://github.com/centrifugal/centrifugo">centrifugal/centrifugo</a> |
-| TypeScript | 9 | █████▌ | 49k | #1 <a href="https://github.com/AdguardTeam/AdGuardHome">AdguardTeam/AdGuardHome</a> |
 | Python | 9 | █████▌ | 5.8k | #26 <a href="https://github.com/TezRomacH/python-package-template">TezRomacH/python-package-template</a> |
+| TypeScript | 8 | ████▉ | 9.6k | #9 <a href="https://github.com/AdguardTeam/AdguardBrowserExtension">AdguardTeam/AdguardBrowserExtension</a> |
 | Emacs Lisp | 7 | ████▎ | 4.8k | #25 <a href="https://github.com/dgutov/diff-hl">dgutov/diff-hl</a> |
 | C++ | 6 | ███▊ | 3.1k | #39 <a href="https://github.com/stachenov/quazip">stachenov/quazip</a> |
 | C | 4 | ██▌ | 3.7k | #13 <a href="https://github.com/pikvm/ustreamer">pikvm/ustreamer</a> |

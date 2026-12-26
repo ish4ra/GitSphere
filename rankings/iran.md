@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/amir1376.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amir1376/ab-download-manager"><b>amir1376/ab-download-manager</b></a><br><sub>A Download Manager that speeds up your downloads</sub></td>
-<td align="right"><b>20,012</b></td>
-<td align="right">1,062</td>
+<td align="right"><b>20,072</b></td>
+<td align="right">1,069</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/MHDDoS"><b>MatrixTM/MHDDoS</b></a><br><sub>Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods</sub></td>
-<td align="right"><b>17,183</b></td>
-<td align="right">3,665</td>
+<td align="right"><b>17,198</b></td>
+<td align="right">3,671</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/rzashakeri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rzashakeri/beautify-github-profile"><b>rzashakeri/beautify-github-profile</b></a><br><sub>This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to…</sub></td>
-<td align="right"><b>12,650</b></td>
-<td align="right">696</td>
+<td align="right"><b>12,656</b></td>
+<td align="right">699</td>
 <td>—</td>
 </tr>
 <tr>

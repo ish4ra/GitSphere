@@ -5,7 +5,7 @@
 "country": {"code":"NA","name":"Namibia","slug":"namibia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1554,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":91,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1553,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":91,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjEzMTQ3OTM=","login":"dolotech","name":"photo","url":"https://github.com/dolotech","avatarUrl":"https://avatars.githubusercontent.com/u/1314793?s=80&v=4","followers":185,"publicRepos":94,"location":"photo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDQ6VXNlcjY0MTc5MTQy","login":"Justin-sketch","name":"Gabriel Kambinda Justinu","url":"https://github.com/Justin-sketch","avatarUrl":"https://avatars.githubusercontent.com/u/64179142?s=80&v=4","followers":174,"publicRepos":2,"location":"windhoek,namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -534,7 +534,7 @@
   {"rank":525,"id":"MDQ6VXNlcjY3NTQzMzY=","login":"Carthbert","name":"Carthbert Mufahore","url":"https://github.com/Carthbert","avatarUrl":"https://avatars.githubusercontent.com/u/6754336?s=80&v=4","followers":1,"publicRepos":1,"location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":526,"id":"MDQ6VXNlcjQ5OTYxNDkx","login":"crYpto-bits","name":"Marthinus Koekemoer","url":"https://github.com/crYpto-bits","avatarUrl":"https://avatars.githubusercontent.com/u/49961491?s=80&v=4","followers":1,"publicRepos":1,"location":"Okahanjda, Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":527,"id":"MDQ6VXNlcjY4NDkwNjM2","login":"EatingSouls-cmd","name":"EatingSouls","url":"https://github.com/EatingSouls-cmd","avatarUrl":"https://avatars.githubusercontent.com/u/68490636?s=80&v=4","followers":1,"publicRepos":1,"location":"Aus","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
-  {"rank":528,"id":"U_kgDOEz44sg","login":"francoleff","name":"franco","url":"https://github.com/francoleff","avatarUrl":"https://avatars.githubusercontent.com/u/322844850?s=80&v=4","followers":1,"publicRepos":1,"location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":528,"id":"U_kgDOEz44sg","login":"francoleff","name":"franco","url":"https://github.com/francoleff","avatarUrl":"https://avatars.githubusercontent.com/u/322844850?s=80&v=4","followers":1,"publicRepos":1,"location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":529,"id":"U_kgDOBusMRQ","login":"garandnounours","name":"Tashinga Ryan Manunure","url":"https://github.com/garandnounours","avatarUrl":"https://avatars.githubusercontent.com/u/116067397?s=80&v=4","followers":1,"publicRepos":1,"location":"Windhoek Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":530,"id":"U_kgDOCWLpaw","login":"geraldomindsinaction","name":"Geraldo Kandonga Fillipus","url":"https://github.com/geraldomindsinaction","avatarUrl":"https://avatars.githubusercontent.com/u/157477227?s=80&v=4","followers":1,"publicRepos":1,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":531,"id":"MDQ6VXNlcjE3OTA5NTk2","login":"git4greg","name":"Gregory","url":"https://github.com/git4greg","avatarUrl":"https://avatars.githubusercontent.com/u/17909596?s=80&v=4","followers":1,"publicRepos":1,"location":"Aus","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ3MDY3MDQ=","login":"boeran","name":"Sneeu Storm","url":"https://github.com/boeran","avatarUrl":"https://avatars.githubusercontent.com/u/4706704?s=80&v=4","followers":0,"publicRepos":1,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjEyOTM0MTI0","login":"BrainyMonkeyTuts","name":"BrainyMonkey","url":"https://github.com/BrainyMonkeyTuts","avatarUrl":"https://avatars.githubusercontent.com/u/12934124?s=80&v=4","followers":0,"publicRepos":1,"location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "b8b6db0998233335",
-"updatedAt": "2026-12-26T00:45:48.054Z",
+"contentHash": "0358affa859ea68a",
+"updatedAt": "2026-12-26T01:25:29.233Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-26T00:45:48.054Z"
+"generatedAt": "2026-12-26T01:25:29.233Z"
 }
