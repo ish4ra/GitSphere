@@ -466,21 +466,21 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/hamzahjamad"><img src="https://avatars.githubusercontent.com/u/16928309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamzahjamad"><b>Hamzah Jamad</b></a><br><sub>&#64;hamzahjamad</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">40</td>
 <td><sub>Kota Kinabalu, Sabah</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ihatezlp"><img src="https://avatars.githubusercontent.com/u/298579201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihatezlp"><b>ZLP</b></a><br><sub>&#64;ihatezlp</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">19</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">17</td>
 <td><sub>Mompracem, Malaysia</sub></td>
 </tr>
@@ -493,31 +493,31 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/samtarmizi"><img src="https://avatars.githubusercontent.com/u/48077864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samtarmizi"><b>TARMIZI SANUSI</b></a><br><sub>&#64;samtarmizi</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">106</td>
-<td><sub>Kuala Lumpur, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/AliCharper"><img src="https://avatars.githubusercontent.com/u/12136692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliCharper"><b>AliKolahdoozan</b></a><br><sub>&#64;AliCharper</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">18</td>
 <td><sub>KUL/Malaysia</sub></td>
 </tr>
 <tr>
+<td align="right">69</td>
+<td><a href="https://github.com/samtarmizi"><img src="https://avatars.githubusercontent.com/u/48077864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samtarmizi"><b>TARMIZI SANUSI</b></a><br><sub>&#64;samtarmizi</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">106</td>
+<td><sub>Kuala Lumpur, Malaysia</sub></td>
+</tr>
+<tr>
 <td align="right">70</td>
+<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">4</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/fahidattique55"><img src="https://avatars.githubusercontent.com/u/12518061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahidattique55"><b>Fahid Attique</b></a><br><sub>&#64;fahidattique55</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">60</td>
 <td><sub>Kuala lumpur, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">4</td>
-<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -843,9 +843,9 @@
 | 209 | [Dabi](https://github.com/g3nj1z) <sub>&#64;g3nj1z</sub> | **97** | 4 | <sub>Malaysia</sub> |
 | 210 | [Christopher Hu](https://github.com/christopher192) <sub>&#64;christopher192</sub> | **96** | 16 | <sub>Malaysia</sub> |
 | 211 | [(Holloway) Chew, Kean Ho](https://github.com/hollowaykeanho) <sub>&#64;hollowaykeanho</sub> | **96** | 13 | <sub>Malaysia, South East Asia</sub> |
-| 212 | [Amirul Asyraf](https://github.com/asyraffff) <sub>&#64;asyraffff</sub> | **94** | 54 | <sub>Malaysia</sub> |
-| 213 | [Gan Jun Kai](https://github.com/jk-gan) <sub>&#64;jk-gan</sub> | **93** | 116 | <sub>Malaysia</sub> |
-| 214 | [Oyster Lee](https://github.com/OysterD3) <sub>&#64;OysterD3</sub> | **93** | 60 | <sub>Melaka, Malaysia</sub> |
+| 212 | [Gan Jun Kai](https://github.com/jk-gan) <sub>&#64;jk-gan</sub> | **93** | 116 | <sub>Malaysia</sub> |
+| 213 | [Oyster Lee](https://github.com/OysterD3) <sub>&#64;OysterD3</sub> | **93** | 60 | <sub>Melaka, Malaysia</sub> |
+| 214 | [Amirul Asyraf](https://github.com/asyraffff) <sub>&#64;asyraffff</sub> | **93** | 54 | <sub>Malaysia</sub> |
 | 215 | [shadany7824](https://github.com/shadany7824) <sub>&#64;shadany7824</sub> | **93** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 216 | [Chee-Yang, Chau](https://github.com/ccy) <sub>&#64;ccy</sub> | **92** | 36 | <sub>Malaysia</sub> |
 | 217 | [Teo Bee Guan](https://github.com/teobeeguan) <sub>&#64;teobeeguan</sub> | **92** | 21 | <sub>Selangor, Malaysia</sub> |
@@ -1680,7 +1680,7 @@
 | Kedah | 3 | ▏ | #2 <a href="https://github.com/huseinzol05">&#64;huseinzol05</a> |
 | KL | 3 | ▏ | #39 <a href="https://github.com/yennhi95zz">&#64;yennhi95zz</a> |
 | Kuala Lumpur Malaysia | 3 | ▏ | #56 <a href="https://github.com/dennismagno">&#64;dennismagno</a> |
-| Melaka | 3 | ▏ | #214 <a href="https://github.com/OysterD3">&#64;OysterD3</a> |
+| Melaka | 3 | ▏ | #213 <a href="https://github.com/OysterD3">&#64;OysterD3</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,338 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,329 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

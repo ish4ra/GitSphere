@@ -1200,8 +1200,8 @@
 | 550 | [skai-dev](https://github.com/skai-shiroe) <sub>&#64;skai-shiroe</sub> | **1** | 48 | <sub>Togo-Lomé</sub> |
 | 551 | [CharloKom](https://github.com/charlesmagnus93) <sub>&#64;charlesmagnus93</sub> | **1** | 43 | <sub>Lomé/Togo</sub> |
 | 552 | [Juniorleriche27](https://github.com/Juniorleriche27) <sub>&#64;Juniorleriche27</sub> | **1** | 43 | <sub>Lome, Togo</sub> |
-| 553 | [Emmanuel Youma Zoubinnaba](https://github.com/zoubinnaba) <sub>&#64;zoubinnaba</sub> | **1** | 42 | <sub>Lomé</sub> |
-| 554 | [Josué Marcus LASSEY-ASSIAKOLEY](https://github.com/Josiskino) <sub>&#64;Josiskino</sub> | **1** | 40 | <sub>TOGO</sub> |
+| 553 | [Josué Marcus LASSEY-ASSIAKOLEY](https://github.com/Josiskino) <sub>&#64;Josiskino</sub> | **1** | 42 | <sub>TOGO</sub> |
+| 554 | [Emmanuel Youma Zoubinnaba](https://github.com/zoubinnaba) <sub>&#64;zoubinnaba</sub> | **1** | 42 | <sub>Lomé</sub> |
 | 555 | [Nathan Akpawu](https://github.com/natho19) <sub>&#64;natho19</sub> | **1** | 40 | <sub>Lome, Togo</sub> |
 | 556 | [Kamal](https://github.com/leneon) <sub>&#64;leneon</sub> | **1** | 38 | <sub>Lomé</sub> |
 | 557 | [KOUASSI Ahlonkoba Arielle Kephira](https://github.com/kephira-07) <sub>&#64;kephira-07</sub> | **1** | 37 | <sub>Togo ,Lome</sub> |

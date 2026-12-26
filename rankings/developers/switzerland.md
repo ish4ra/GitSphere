@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;396k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;396k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CH.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonnyBurger"><b>Jonny Burger</b></a><br><sub>&#64;JonnyBurger</sub></td>
-<td align="right"><b>3,401</b></td>
+<td align="right"><b>3,402</b></td>
 <td align="right">268</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/antonmedv"><img src="https://avatars.githubusercontent.com/u/141232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonmedv"><b>Anton Medvedev</b></a><br><sub>&#64;antonmedv</sub></td>
-<td align="right"><b>3,249</b></td>
+<td align="right"><b>3,250</b></td>
 <td align="right">71</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Siguza"><img src="https://avatars.githubusercontent.com/u/1659374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siguza"><b>Siguza</b></a><br><sub>&#64;Siguza</sub></td>
-<td align="right"><b>2,125</b></td>
+<td align="right"><b>2,126</b></td>
 <td align="right">62</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -1093,10 +1093,10 @@
 | 451 | [LotteryAi.app](https://github.com/CorvusCodex) <sub>&#64;CorvusCodex</sub> | **183** | 74 | <sub>Root</sub> |
 | 452 | [Yushuo Xiao](https://github.com/Dev-XYS) <sub>&#64;Dev-XYS</sub> | **182** | 35 | <sub>Zürich, Switzerland</sub> |
 | 453 | [Chang Xu](https://github.com/Chasel-Tsui) <sub>&#64;Chasel-Tsui</sub> | **182** | 18 | <sub>Lausanne</sub> |
-| 454 | [Robin Hahling](https://github.com/rolinh) <sub>&#64;rolinh</sub> | **182** | 14 | <sub>Switzerland</sub> |
-| 455 | [Thomas Guillod](https://github.com/otvam) <sub>&#64;otvam</sub> | **181** | 36 | <sub>Switzerland</sub> |
-| 456 | [modlab (Computer-Assisted Drug Design g…](https://github.com/ETHmodlab) <sub>&#64;ETHmodlab</sub> | **181** | 25 | <sub>Switzerland</sub> |
-| 457 | [Davide Franco](https://github.com/dfranco) <sub>&#64;dfranco</sub> | **181** | 16 | <sub>Switzerland</sub> |
+| 454 | [Davide Franco](https://github.com/dfranco) <sub>&#64;dfranco</sub> | **182** | 16 | <sub>Switzerland</sub> |
+| 455 | [Robin Hahling](https://github.com/rolinh) <sub>&#64;rolinh</sub> | **182** | 14 | <sub>Switzerland</sub> |
+| 456 | [Thomas Guillod](https://github.com/otvam) <sub>&#64;otvam</sub> | **181** | 36 | <sub>Switzerland</sub> |
+| 457 | [modlab (Computer-Assisted Drug Design g…](https://github.com/ETHmodlab) <sub>&#64;ETHmodlab</sub> | **181** | 25 | <sub>Switzerland</sub> |
 | 458 | [Jimmy Kromann](https://github.com/charnley) <sub>&#64;charnley</sub> | **180** | 77 | <sub>Switzerland</sub> |
 | 459 | [Badr AlKhamissi](https://github.com/BKHMSI) <sub>&#64;BKHMSI</sub> | **180** | 72 | <sub>Lausanne, Switzerland</sub> |
 | 460 | [Ben Hambrecht](https://github.com/bhbr) <sub>&#64;bhbr</sub> | **180** | 28 | <sub>Zurich, Switzerland</sub> |
@@ -1104,9 +1104,9 @@
 | 462 | [Matteo Demicheli](https://github.com/matteodem) <sub>&#64;matteodem</sub> | **179** | 108 | <sub>Zurich, Schweiz</sub> |
 | 463 | [Dieter Werthmüller](https://github.com/prisae) <sub>&#64;prisae</sub> | **179** | 86 | <sub>Zurich, CH</sub> |
 | 464 | [Gabriel Gambetta](https://github.com/ggambetta) <sub>&#64;ggambetta</sub> | **179** | 4 | <sub>Zürich, Switzerland</sub> |
-| 465 | [Sadullah&#95;David&#95;Moses&#95;TANRIKULU](https://github.com/Sadullah-TANRIKULU) <sub>&#64;Sadullah-TANRIKULU</sub> | **178** | 197 | <sub>Zurich, SWITZERLAND</sub> |
-| 466 | [Anselm Hahn](https://github.com/Anselmoo) <sub>&#64;Anselmoo</sub> | **178** | 142 | <sub>Switzerland</sub> |
-| 467 | [Yufeng Zheng](https://github.com/zhengyuf) <sub>&#64;zhengyuf</sub> | **178** | 4 | <sub>Zurich, Switzerland</sub> |
+| 465 | [Anselm Hahn](https://github.com/Anselmoo) <sub>&#64;Anselmoo</sub> | **178** | 142 | <sub>Switzerland</sub> |
+| 466 | [Yufeng Zheng](https://github.com/zhengyuf) <sub>&#64;zhengyuf</sub> | **178** | 4 | <sub>Zurich, Switzerland</sub> |
+| 467 | [Sadullah&#95;David&#95;Moses&#95;TANRIKULU](https://github.com/Sadullah-TANRIKULU) <sub>&#64;Sadullah-TANRIKULU</sub> | **177** | 197 | <sub>Zurich, SWITZERLAND</sub> |
 | 468 | [Jose Luis Latorre Millas](https://github.com/joslat) <sub>&#64;joslat</sub> | **177** | 148 | <sub>Zurich, Switzerland</sub> |
 | 469 | [Guillaume Fraux](https://github.com/Luthaf) <sub>&#64;Luthaf</sub> | **177** | 68 | <sub>Lausanne, Switzerland</sub> |
 | 470 | [Gianni](https://github.com/mms-gianni) <sub>&#64;mms-gianni</sub> | **176** | 78 | <sub>Zurich / Switzerland</sub> |
@@ -1119,11 +1119,11 @@
 | 477 | [Lukas Killian](https://github.com/KillianAkanjiDev) <sub>&#64;KillianAkanjiDev</sub> | **174** | 3 | <sub>St.Gallen</sub> |
 | 478 | [Vincent Emonet](https://github.com/vemonet) <sub>&#64;vemonet</sub> | **173** | 247 | <sub>Switzerland</sub> |
 | 479 | [Peter Stöckli](https://github.com/p-) <sub>&#64;p-</sub> | **173** | 172 | <sub>Switzerland</sub> |
-| 480 | [Michele Ceriotti](https://github.com/ceriottm) <sub>&#64;ceriottm</sub> | **173** | 11 | <sub>Lausanne - Switzerland</sub> |
-| 481 | [Yuri Katkov](https://github.com/ganqqwerty) <sub>&#64;ganqqwerty</sub> | **172** | 63 | <sub>Lausanne, Switzerland</sub> |
-| 482 | [LudovicoBessi](https://github.com/ludoro) <sub>&#64;ludoro</sub> | **172** | 44 | <sub>Zurich, Switzerland</sub> |
-| 483 | [Mario Deluna](https://github.com/mario-deluna) <sub>&#64;mario-deluna</sub> | **172** | 43 | <sub>Zürich, Switzerland</sub> |
-| 484 | [KalmanNet](https://github.com/KalmanNet) <sub>&#64;KalmanNet</sub> | **172** | 20 | <sub>Switzerland</sub> |
+| 480 | [KalmanNet](https://github.com/KalmanNet) <sub>&#64;KalmanNet</sub> | **173** | 20 | <sub>Switzerland</sub> |
+| 481 | [Michele Ceriotti](https://github.com/ceriottm) <sub>&#64;ceriottm</sub> | **173** | 11 | <sub>Lausanne - Switzerland</sub> |
+| 482 | [Yuri Katkov](https://github.com/ganqqwerty) <sub>&#64;ganqqwerty</sub> | **172** | 63 | <sub>Lausanne, Switzerland</sub> |
+| 483 | [LudovicoBessi](https://github.com/ludoro) <sub>&#64;ludoro</sub> | **172** | 44 | <sub>Zurich, Switzerland</sub> |
+| 484 | [Mario Deluna](https://github.com/mario-deluna) <sub>&#64;mario-deluna</sub> | **172** | 43 | <sub>Zürich, Switzerland</sub> |
 | 485 | [Karl Kurzer](https://github.com/karlkurzer) <sub>&#64;karlkurzer</sub> | **172** | 12 | <sub>Zurich, Switzerland</sub> |
 | 486 | [Clientcentric-tech](https://github.com/Magic-Glove) <sub>&#64;Magic-Glove</sub> | **172** | 8 | <sub>Switzerland</sub> |
 | 487 | [syzer](https://github.com/syzer) <sub>&#64;syzer</sub> | **171** | 674 | <sub>Basel/Zurich</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

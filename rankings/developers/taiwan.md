@@ -987,11 +987,11 @@
 | 345 | [ChaosAttractor](https://github.com/LostAttractor) <sub>&#64;LostAttractor</sub> | **189** | 89 | <sub>Shanghai, Republic of China</sub> |
 | 346 | [Hans Chiu](https://github.com/chiuhans111) <sub>&#64;chiuhans111</sub> | **188** | 64 | <sub>Taipei</sub> |
 | 347 | [日下部 詩](https://github.com/KusakabeShi) <sub>&#64;KusakabeShi</sub> | **188** | 56 | <sub>Taiwan</sub> |
-| 348 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **187** | 663 | <sub>Taiwan</sub> |
+| 348 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **187** | 664 | <sub>Taiwan</sub> |
 | 349 | [lulalala](https://github.com/lulalala) <sub>&#64;lulalala</sub> | **187** | 118 | <sub>Taiwan</sub> |
-| 350 | [Guillaume Chereau](https://github.com/guillaumechereau) <sub>&#64;guillaumechereau</sub> | **187** | 14 | <sub>Taipei, Taiwan</sub> |
-| 351 | [WeiWei](https://github.com/WeiYun0912) <sub>&#64;WeiYun0912</sub> | **186** | 150 | <sub>Kaohsiung, TW</sub> |
-| 352 | [JingShing](https://github.com/JingShing) <sub>&#64;JingShing</sub> | **186** | 44 | <sub>Taiwan</sub> |
+| 350 | [JingShing](https://github.com/JingShing) <sub>&#64;JingShing</sub> | **187** | 44 | <sub>Taiwan</sub> |
+| 351 | [Guillaume Chereau](https://github.com/guillaumechereau) <sub>&#64;guillaumechereau</sub> | **187** | 14 | <sub>Taipei, Taiwan</sub> |
+| 352 | [WeiWei](https://github.com/WeiYun0912) <sub>&#64;WeiYun0912</sub> | **186** | 150 | <sub>Kaohsiung, TW</sub> |
 | 353 | [whats2000](https://github.com/whats2000) <sub>&#64;whats2000</sub> | **185** | 150 | <sub>Taiwan</sub> |
 | 354 | [Youjun Yu(余佑駿)](https://github.com/littlefish0331) <sub>&#64;littlefish0331</sub> | **184** | 53 | <sub>Taiwan, Taipei</sub> |
 | 355 | [Tai An Su](https://github.com/taiansu) <sub>&#64;taiansu</sub> | **183** | 91 | <sub>Taiwan</sub> |
@@ -1294,12 +1294,12 @@
 | 644 | [Josh Hsieh](https://github.com/jtr860830) <sub>&#64;jtr860830</sub> | **106** | 70 | <sub>Taiwan</sub> |
 | 645 | [廖健](https://github.com/colorhook) <sub>&#64;colorhook</sub> | **106** | 66 | <sub>YuHang Taiwan</sub> |
 | 646 | [Chun-Ping (Jeremy) Chang](https://github.com/mrmoneyc) <sub>&#64;mrmoneyc</sub> | **106** | 51 | <sub>Taipei, Taiwan</sub> |
-| 647 | [Juliana Praxedes](https://github.com/praxeds) <sub>&#64;praxeds</sub> | **106** | 39 | <sub>Taiwan</sub> |
-| 648 | [Chun-Ying Huang](https://github.com/chunying) <sub>&#64;chunying</sub> | **106** | 19 | <sub>Hsinchu, Taiwan</sub> |
-| 649 | [Alan Tseng](https://github.com/alanhc) <sub>&#64;alanhc</sub> | **105** | 197 | <sub>Taipei, Taiwan</sub> |
-| 650 | [Alfons Hwu](https://github.com/Alfons0329) <sub>&#64;Alfons0329</sub> | **105** | 57 | <sub>Taiwan</sub> |
-| 651 | [roy4801](https://github.com/roy4801) <sub>&#64;roy4801</sub> | **105** | 43 | <sub>Taipei, Taiwan</sub> |
-| 652 | [ChickenBenny](https://github.com/ChickenBenny) <sub>&#64;ChickenBenny</sub> | **105** | 39 | <sub>Taipei, Taiwan</sub> |
+| 647 | [ChickenBenny](https://github.com/ChickenBenny) <sub>&#64;ChickenBenny</sub> | **106** | 39 | <sub>Taipei, Taiwan</sub> |
+| 648 | [Juliana Praxedes](https://github.com/praxeds) <sub>&#64;praxeds</sub> | **106** | 39 | <sub>Taiwan</sub> |
+| 649 | [Chun-Ying Huang](https://github.com/chunying) <sub>&#64;chunying</sub> | **106** | 19 | <sub>Hsinchu, Taiwan</sub> |
+| 650 | [Alan Tseng](https://github.com/alanhc) <sub>&#64;alanhc</sub> | **105** | 197 | <sub>Taipei, Taiwan</sub> |
+| 651 | [Alfons Hwu](https://github.com/Alfons0329) <sub>&#64;Alfons0329</sub> | **105** | 57 | <sub>Taiwan</sub> |
+| 652 | [roy4801](https://github.com/roy4801) <sub>&#64;roy4801</sub> | **105** | 43 | <sub>Taipei, Taiwan</sub> |
 | 653 | [CK Chuang](https://github.com/ckchuang-dev) <sub>&#64;ckchuang-dev</sub> | **105** | 11 | <sub>Taiwan</sub> |
 | 654 | [SU MIN-SIAN](https://github.com/siansiansu) <sub>&#64;siansiansu</sub> | **104** | 145 | <sub>Taipei, Taiwan</sub> |
 | 655 | [Nebiyu](https://github.com/nebiyuelias1) <sub>&#64;nebiyuelias1</sub> | **104** | 121 | <sub>Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

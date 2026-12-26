@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><a href="https://github.com/hiranthaR"><img src="https://avatars.githubusercontent.com/u/27926576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiranthaR"><b>нιяαитнα</b></a><br><sub>&#64;hiranthaR</sub></td>
 <td align="right"><b>180</b></td>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><sub>Colombo,Sri lanka</sub></td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | 107 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **176** | 21 | <sub>Sri Lanka</sub> |
 | 108 | [Theekshana Jayasinghe](https://github.com/DaVe-Smith-89) <sub>&#64;DaVe-Smith-89</sub> | **176** | 16 | <sub>Kurunegala, Sri lanka</sub> |
 | 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **174** | 33 | <sub>Matara, Sri Lanka</sub> |
-| 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 317 | <sub>Sri Lanka</sub> |
+| 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **173** | 317 | <sub>Sri Lanka</sub> |
 | 111 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **170** | 325 | <sub>Colombo, Sri Lanka</sub> |
 | 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
 | 113 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **167** | 13 | <sub>Colombo Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

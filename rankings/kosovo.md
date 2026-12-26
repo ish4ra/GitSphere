@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/XK.json">JSON</a>
 
 </div>
 
@@ -241,24 +241,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/BetimShala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BetimShala/quran-images-api"><b>BetimShala/quran-images-api</b></a><br><sub>This API is built to fetch Holy Quran pages. The code is written on NodeJS and ExpressJS</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">15</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><img src="https://github.com/arditbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arditbe/UltronAI"><b>arditbe/UltronAI</b></a><br><sub>ULTRON: an AI that lives in your Mac. It hears you, watches through your webcam, takes over your apps and unlocks your…</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><img src="https://github.com/egzonpllana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egzonpllana/interactive-image-view-ios"><b>egzonpllana/interactive-image-view-ios</b></a><br><sub>Simple UIView to interact with an Image view like scroll, zoom, pinch and crop.</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">3</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/BetimShala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BetimShala/quran-images-api"><b>BetimShala/quran-images-api</b></a><br><sub>This API is built to fetch Holy Quran pages. The code is written on NodeJS and ExpressJS</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -735,10 +735,10 @@
 | Python | 19 | ████████ | 1.3k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
 | TypeScript | 11 | ████▋ | 583 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
 | PHP | 9 | ███▊ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
-| JavaScript | 8 | ███▍ | 483 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| JavaScript | 8 | ███▍ | 481 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 7 | ███ | 283 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | Java | 6 | ██▌ | 242 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
-| Swift | 6 | ██▌ | 195 | #34 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
+| Swift | 6 | ██▌ | 195 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | CSS | 6 | ██▌ | 150 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |
 | Go | 5 | ██▏ | 984 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
 | No language detected | 4 | █▋ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |

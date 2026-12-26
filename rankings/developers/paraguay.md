@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,9 +780,9 @@
 | 146 | [Mateo Fidabel](https://github.com/mfidabel) <sub>&#64;mfidabel</sub> | **33** | 34 | <sub>Asunción, Paraguay</sub> |
 | 147 | [Angel Morinigo](https://github.com/angelmorinigo) <sub>&#64;angelmorinigo</sub> | **33** | 33 | <sub>Paraguay</sub> |
 | 148 | [Eldon Victor Ratzlaff Koop](https://github.com/Eldonratzlaff) <sub>&#64;Eldonratzlaff</sub> | **33** | 27 | <sub>San Lorenzo ,Paraguay</sub> |
-| 149 | [Junior Gutiérrez](https://github.com/jg2kpy) <sub>&#64;jg2kpy</sub> | **33** | 24 | <sub>Asunción, Paraguay</sub> |
-| 150 | [Esteban Encina](https://github.com/eeeds) <sub>&#64;eeeds</sub> | **32** | 54 | <sub>Paraguay</sub> |
-| 151 | [Matías González](https://github.com/MatiasLGonzalez) <sub>&#64;MatiasLGonzalez</sub> | **32** | 29 | <sub>Luque, Central, Paraguay</sub> |
+| 149 | [Esteban Encina](https://github.com/eeeds) <sub>&#64;eeeds</sub> | **32** | 54 | <sub>Paraguay</sub> |
+| 150 | [Matías González](https://github.com/MatiasLGonzalez) <sub>&#64;MatiasLGonzalez</sub> | **32** | 29 | <sub>Luque, Central, Paraguay</sub> |
+| 151 | [Junior Gutiérrez](https://github.com/jg2kpy) <sub>&#64;jg2kpy</sub> | **32** | 24 | <sub>Asunción, Paraguay</sub> |
 | 152 | [MatiSamudio](https://github.com/MatiSamudio) <sub>&#64;MatiSamudio</sub> | **32** | 19 | <sub>Asuncion, Paraguay</sub> |
 | 153 | [Fernando V. Rodas R.](https://github.com/fvrodas) <sub>&#64;fvrodas</sub> | **32** | 9 | <sub>Paraguay</sub> |
 | 154 | [Nicolas Mendoza](https://github.com/nicomendoza94) <sub>&#64;nicomendoza94</sub> | **32** | 9 | <sub>Paraguay</sub> |
@@ -1672,7 +1672,7 @@
 | Ciudad del Este | 20 | █ | #29 <a href="https://github.com/leodufer">&#64;leodufer</a> |
 | Encarnación | 16 | ▉ | #49 <a href="https://github.com/carloslugoo">&#64;carloslugoo</a> |
 | Cosmos | 11 | ▋ | #2 <a href="https://github.com/PavelDoGreat">&#64;PavelDoGreat</a> |
-| Luque | 11 | ▋ | #151 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
+| Luque | 11 | ▋ | #150 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
 | Asuncion - Paraguay | 10 | ▌ | #102 <a href="https://github.com/PyCeciliaReyes">&#64;PyCeciliaReyes</a> |
 | Encarnación - Paraguay | 9 | ▌ | #26 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
 | Ciudad del Este - Paraguay | 9 | ▌ | #60 <a href="https://github.com/rorogarcete">&#64;rorogarcete</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,741 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,733 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 100 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

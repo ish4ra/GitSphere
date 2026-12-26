@@ -1178,7 +1178,7 @@
 | 528 | [Matúš Kalaš](https://github.com/matuskalas) <sub>&#64;matuskalas</sub> | **79** | 78 | <sub>Bergen, Norway</sub> |
 | 529 | [Odin Hørthe-Omdal Urdland](https://github.com/odinho) <sub>&#64;odinho</sub> | **79** | 67 | <sub>Stavanger / Norway</sub> |
 | 530 | [Asgeir](https://github.com/asgeir-s) <sub>&#64;asgeir-s</sub> | **79** | 61 | <sub>Norway</sub> |
-| 531 | [codetrotter](https://github.com/ctsrc) <sub>&#64;ctsrc</sub> | **79** | 48 | <sub>Norway</sub> |
+| 531 | [codetrotter](https://github.com/ctsrc) <sub>&#64;ctsrc</sub> | **79** | 51 | <sub>Norway</sub> |
 | 532 | [Daniel Mahal](https://github.com/danielmahal) <sub>&#64;danielmahal</sub> | **79** | 34 | <sub>Oslo</sub> |
 | 533 | [polyfjord](https://github.com/polyfjord) <sub>&#64;polyfjord</sub> | **79** | 7 | <sub>Norway</sub> |
 | 534 | [Bjorn Munch](https://github.com/bjornmu) <sub>&#64;bjornmu</sub> | **79** | 0 | <sub>Trondheim, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -54,7 +54,7 @@
 | # | Developer | Contributions | Country |
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/25751709?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ethicnology"><b>Azad</b></a> <sub>&#64;ethicnology</sub> | <b>10,593</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/26460879?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnChristianD"><b>John Christian Domingo</b></a> <sub>&#64;JohnChristianD</sub> | <b>6,006</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/26460879?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnChristianD"><b>John Christian Domingo</b></a> <sub>&#64;JohnChristianD</sub> | <b>6,025</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/102817779?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a> <sub>&#64;Sup2point0</sub> | <b>4,841</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/36997863?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a> <sub>&#64;FreezingSnail</sub> | <b>4,123</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/91963632?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/morgaesis"><b>Mörgæsis</b></a> <sub>&#64;morgaesis</sub> | <b>3,624</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |

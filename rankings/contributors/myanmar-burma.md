@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 982</sub> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 987</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>982</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;165k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>987</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;166k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MM.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–982
+### Ranks 101–987
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1523,323 +1523,328 @@
 | 671 | [Kaung Satt Hein](https://github.com/kaungsatthein) <sub>&#64;kaungsatthein</sub> | **15** | 13 | 0 | 0 | 0 |
 | 672 | [Soe Minn Minn](https://github.com/soeminnminn) <sub>&#64;soeminnminn</sub> | **15** | 12 | 0 | 0 | 0 |
 | 673 | [Kaung Myat Thu](https://github.com/EthanPeddie) <sub>&#64;EthanPeddie</sub> | **15** | 12 | 0 | 0 | 0 |
-| 674 | [Win Lwin](https://github.com/Ko-Win-Lwin) <sub>&#64;Ko-Win-Lwin</sub> | **15** | 12 | 0 | 0 | 0 |
-| 675 | [Nyi Nyi Htun Lwin](https://github.com/nyinyihtunlwin-dev) <sub>&#64;nyinyihtunlwin-dev</sub> | **15** | 11 | 0 | 0 | 0 |
-| 676 | [hwaung](https://github.com/kokim2022) <sub>&#64;kokim2022</sub> | **15** | 10 | 0 | 0 | 1 |
-| 677 | [Nay Min San](https://github.com/nayminsan123) <sub>&#64;nayminsan123</sub> | **15** | 10 | 0 | 0 | 0 |
-| 678 | [Hsu Zarni Maung](https://github.com/Hsuzarnimaung) <sub>&#64;Hsuzarnimaung</sub> | **15** | 9 | 0 | 0 | 0 |
-| 679 | [Htein Lin Aung](https://github.com/hteinlinaung-t42) <sub>&#64;hteinlinaung-t42</sub> | **15** | 8 | 1 | 0 | 0 |
-| 680 | [KayDev](https://github.com/kyawzaythant360) <sub>&#64;kyawzaythant360</sub> | **15** | 6 | 0 | 0 | 0 |
-| 681 | [Travis Deane Ashworth](https://github.com/TravisA9) <sub>&#64;TravisA9</sub> | **15** | 2 | 9 | 0 | 3 |
-| 682 | [Thiha Htet Zaw](https://github.com/Kal-T) <sub>&#64;Kal-T</sub> | **15** | 0 | 0 | 0 | 0 |
-| 683 | [Ye Yint Ko Ko](https://github.com/yeyintkoko) <sub>&#64;yeyintkoko</sub> | **14** | 13 | 0 | 0 | 0 |
-| 684 | [aunghtetmyatoo](https://github.com/aunghtetmyatoo) <sub>&#64;aunghtetmyatoo</sub> | **14** | 12 | 0 | 0 | 0 |
-| 685 | [Hein Htet Aung](https://github.com/hnhtag) <sub>&#64;hnhtag</sub> | **14** | 12 | 0 | 0 | 0 |
-| 686 | [HeinHtet405](https://github.com/HeinHtet405) <sub>&#64;HeinHtet405</sub> | **14** | 12 | 0 | 0 | 0 |
-| 687 | [Wai Yan Tun Oo](https://github.com/WaiYanTunOo) <sub>&#64;WaiYanTunOo</sub> | **14** | 11 | 0 | 0 | 0 |
-| 688 | [Ast&#95;Zinmoag](https://github.com/Zinmoeag) <sub>&#64;Zinmoeag</sub> | **14** | 10 | 0 | 0 | 0 |
-| 689 | [HTETTHU](https://github.com/HtetThuYaAungg) <sub>&#64;HtetThuYaAungg</sub> | **14** | 10 | 0 | 0 | 0 |
-| 690 | [Ko Pyae](https://github.com/ppa1985) <sub>&#64;ppa1985</sub> | **14** | 8 | 0 | 0 | 0 |
-| 691 | [Min Su Wai](https://github.com/minsuwai) <sub>&#64;minsuwai</sub> | **14** | 6 | 4 | 0 | 0 |
-| 692 | [Htin Aung Lu](https://github.com/htinaunglu) <sub>&#64;htinaunglu</sub> | **14** | 4 | 2 | 0 | 0 |
-| 693 | [Soe Moe Thu](https://github.com/thafanseid) <sub>&#64;thafanseid</sub> | **13** | 13 | 0 | 0 | 0 |
-| 694 | [Win Hlaing Htun](https://github.com/WinHlaingHtun94) <sub>&#64;WinHlaingHtun94</sub> | **13** | 12 | 0 | 0 | 0 |
-| 695 | [lamaungSengnuaung](https://github.com/lamaungsengnuaung) <sub>&#64;lamaungsengnuaung</sub> | **13** | 12 | 0 | 0 | 0 |
-| 696 | [Thet Hmuu](https://github.com/thethmuu) <sub>&#64;thethmuu</sub> | **13** | 11 | 1 | 0 | 0 |
-| 697 | [Hein Zar Ne](https://github.com/HeinZarNe) <sub>&#64;HeinZarNe</sub> | **13** | 11 | 0 | 0 | 0 |
-| 698 | [Min Thit Tun](https://github.com/minthittun) <sub>&#64;minthittun</sub> | **13** | 10 | 0 | 0 | 0 |
-| 699 | [valen](https://github.com/sailay1996) <sub>&#64;sailay1996</sub> | **13** | 9 | 0 | 0 | 2 |
-| 700 | [htunlinnkyaw](https://github.com/htunlinnkyaw) <sub>&#64;htunlinnkyaw</sub> | **13** | 9 | 1 | 0 | 0 |
-| 701 | [Khin Thandar Tun](https://github.com/KhinThandarTun) <sub>&#64;KhinThandarTun</sub> | **13** | 8 | 0 | 0 | 0 |
-| 702 | [Nyaine Chan Myint](https://github.com/NyaineChanMyint) <sub>&#64;NyaineChanMyint</sub> | **13** | 1 | 0 | 0 | 2 |
-| 703 | [FelixMin](https://github.com/felixmin111) <sub>&#64;felixmin111</sub> | **13** | 0 | 0 | 0 | 0 |
-| 704 | [tayzarkyaw](https://github.com/tayzarkyaw) <sub>&#64;tayzarkyaw</sub> | **13** | 0 | 0 | 0 | 0 |
-| 705 | [pancake](https://github.com/ppzh0) <sub>&#64;ppzh0</sub> | **12** | 12 | 0 | 0 | 0 |
-| 706 | [Aung Ko Oo](https://github.com/aungk000) <sub>&#64;aungk000</sub> | **12** | 10 | 0 | 0 | 0 |
-| 707 | [Ryan](https://github.com/Ryan-Athan) <sub>&#64;Ryan-Athan</sub> | **12** | 10 | 0 | 0 | 0 |
-| 708 | [Arkar Min](https://github.com/MehnArkar) <sub>&#64;MehnArkar</sub> | **12** | 10 | 0 | 0 | 0 |
-| 709 | [Yan Paing](https://github.com/Leon-Paing) <sub>&#64;Leon-Paing</sub> | **12** | 10 | 0 | 0 | 0 |
-| 710 | [Zeno](https://github.com/KoHeinHtetNaung) <sub>&#64;KoHeinHtetNaung</sub> | **12** | 9 | 0 | 0 | 1 |
-| 711 | [Phyo Htet Arkar](https://github.com/phyohtetarkar) <sub>&#64;phyohtetarkar</sub> | **12** | 8 | 3 | 0 | 0 |
-| 712 | [Nyi Nyi Hmue Aung](https://github.com/nnha19) <sub>&#64;nnha19</sub> | **12** | 8 | 4 | 0 | 0 |
-| 713 | [BhoneMyat](https://github.com/bhone121212) <sub>&#64;bhone121212</sub> | **12** | 7 | 1 | 0 | 0 |
-| 714 | [Zaw Min Tun](https://github.com/zawmorntwan) <sub>&#64;zawmorntwan</sub> | **12** | 7 | 0 | 0 | 0 |
-| 715 | [Kyaw Myo Thant](https://github.com/kaungthant-w) <sub>&#64;kaungthant-w</sub> | **12** | 7 | 0 | 0 | 0 |
-| 716 | [Wai Minn Aung](https://github.com/waiminn) <sub>&#64;waiminn</sub> | **12** | 1 | 1 | 0 | 0 |
-| 717 | [Kyaw Myo Hlaing](https://github.com/kyawmyohlaing) <sub>&#64;kyawmyohlaing</sub> | **12** | 1 | 0 | 0 | 0 |
-| 718 | [ztp.mdy](https://github.com/Z-mdy) <sub>&#64;Z-mdy</sub> | **12** | 1 | 0 | 0 | 0 |
-| 719 | [Aung Ko Ko](https://github.com/aungkoko-coding) <sub>&#64;aungkoko-coding</sub> | **11** | 9 | 0 | 0 | 0 |
-| 720 | [Mya Than Htet](https://github.com/MyaThanHtet) <sub>&#64;MyaThanHtet</sub> | **11** | 9 | 0 | 0 | 0 |
-| 721 | [Khun Zin Shine](https://github.com/khunzinshine) <sub>&#64;khunzinshine</sub> | **11** | 9 | 0 | 0 | 0 |
-| 722 | [Ma Su Mon Hlaing](https://github.com/SuMonHlaing) <sub>&#64;SuMonHlaing</sub> | **11** | 9 | 0 | 0 | 0 |
-| 723 | [Thar Htet](https://github.com/kotharthar) <sub>&#64;kotharthar</sub> | **11** | 8 | 0 | 0 | 0 |
-| 724 | [NCK](https://github.com/Trion) <sub>&#64;Trion</sub> | **11** | 5 | 0 | 0 | 0 |
-| 725 | [SoeHtetAung](https://github.com/SHA85) <sub>&#64;SHA85</sub> | **11** | 5 | 2 | 0 | 1 |
-| 726 | [Win Than Htike](https://github.com/win-than-htike) <sub>&#64;win-than-htike</sub> | **11** | 4 | 0 | 2 | 0 |
-| 727 | [Han](https://github.com/zhan14676-art) <sub>&#64;zhan14676-art</sub> | **11** | 4 | 0 | 0 | 0 |
-| 728 | [Sai Yan Naing ( Leon )](https://github.com/SaiYanNaing23) <sub>&#64;SaiYanNaing23</sub> | **11** | 3 | 0 | 0 | 0 |
-| 729 | [Myo Ko](https://github.com/MyoMinKo1011) <sub>&#64;MyoMinKo1011</sub> | **11** | 1 | 1 | 0 | 0 |
-| 730 | [Than Htike Aung](https://github.com/thanhitkeaung09) <sub>&#64;thanhitkeaung09</sub> | **10** | 10 | 0 | 0 | 0 |
-| 731 | [Nikobaby](https://github.com/yekokozaw) <sub>&#64;yekokozaw</sub> | **10** | 10 | 0 | 0 | 0 |
-| 732 | [Kyaw Moe Han](https://github.com/kyawmoehan) <sub>&#64;kyawmoehan</sub> | **10** | 10 | 0 | 0 | 0 |
-| 733 | [Thar Htet San](https://github.com/tharhtetsan) <sub>&#64;tharhtetsan</sub> | **10** | 8 | 0 | 0 | 0 |
-| 734 | [Shin Thant](https://github.com/Shin-Thant) <sub>&#64;Shin-Thant</sub> | **10** | 8 | 0 | 0 | 0 |
-| 735 | [Kaung Khant](https://github.com/kksmiles) <sub>&#64;kksmiles</sub> | **10** | 8 | 0 | 0 | 0 |
-| 736 | [Thiha](https://github.com/Thiha112) <sub>&#64;Thiha112</sub> | **10** | 8 | 0 | 0 | 0 |
-| 737 | [Win Win Htet](https://github.com/Win-maker) <sub>&#64;Win-maker</sub> | **10** | 8 | 0 | 0 | 0 |
-| 738 | [May Thu Han](https://github.com/maythu-maythuhan) <sub>&#64;maythu-maythuhan</sub> | **10** | 8 | 0 | 0 | 0 |
-| 739 | [Su Latt Phyu](https://github.com/sulattphyu) <sub>&#64;sulattphyu</sub> | **10** | 8 | 0 | 0 | 0 |
-| 740 | [Tun Tun Aung](https://github.com/tunaung22) <sub>&#64;tunaung22</sub> | **10** | 8 | 1 | 0 | 0 |
-| 741 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **10** | 7 | 0 | 0 | 0 |
-| 742 | [Zin Wai Aung](https://github.com/zin-wai-aung) <sub>&#64;zin-wai-aung</sub> | **10** | 7 | 0 | 0 | 0 |
-| 743 | [Phyo Maung Maung](https://github.com/phyomaungmaung) <sub>&#64;phyomaungmaung</sub> | **10** | 7 | 0 | 0 | 0 |
-| 744 | [yymn](https://github.com/yinyinminnaing) <sub>&#64;yinyinminnaing</sub> | **10** | 6 | 0 | 0 | 0 |
-| 745 | [Min Than Htike](https://github.com/MINTHANHTIKE25) <sub>&#64;MINTHANHTIKE25</sub> | **10** | 5 | 0 | 0 | 0 |
-| 746 | [Wai Phyo Maung](https://github.com/waiphyoMaung1990) <sub>&#64;waiphyoMaung1990</sub> | **10** | 5 | 0 | 0 | 0 |
-| 747 | [Data Land Technology](https://github.com/datalandtechnology) <sub>&#64;datalandtechnology</sub> | **9** | 8 | 0 | 0 | 0 |
-| 748 | [Wai Hlaing Oo](https://github.com/waihlaingoo16) <sub>&#64;waihlaingoo16</sub> | **9** | 8 | 0 | 0 | 0 |
-| 749 | [Thet Zaw Win](https://github.com/ygnthetzaw) <sub>&#64;ygnthetzaw</sub> | **9** | 7 | 0 | 0 | 0 |
-| 750 | [Thantphyoe](https://github.com/ThantSPhyoe) <sub>&#64;ThantSPhyoe</sub> | **9** | 7 | 0 | 0 | 0 |
+| 674 | [chittun](https://github.com/ChitTun1810) <sub>&#64;ChitTun1810</sub> | **15** | 12 | 0 | 0 | 0 |
+| 675 | [Win Lwin](https://github.com/Ko-Win-Lwin) <sub>&#64;Ko-Win-Lwin</sub> | **15** | 12 | 0 | 0 | 0 |
+| 676 | [Nyi Nyi Htun Lwin](https://github.com/nyinyihtunlwin-dev) <sub>&#64;nyinyihtunlwin-dev</sub> | **15** | 11 | 0 | 0 | 0 |
+| 677 | [hwaung](https://github.com/kokim2022) <sub>&#64;kokim2022</sub> | **15** | 10 | 0 | 0 | 1 |
+| 678 | [Nay Min San](https://github.com/nayminsan123) <sub>&#64;nayminsan123</sub> | **15** | 10 | 0 | 0 | 0 |
+| 679 | [Hsu Zarni Maung](https://github.com/Hsuzarnimaung) <sub>&#64;Hsuzarnimaung</sub> | **15** | 9 | 0 | 0 | 0 |
+| 680 | [Htein Lin Aung](https://github.com/hteinlinaung-t42) <sub>&#64;hteinlinaung-t42</sub> | **15** | 8 | 1 | 0 | 0 |
+| 681 | [KayDev](https://github.com/kyawzaythant360) <sub>&#64;kyawzaythant360</sub> | **15** | 6 | 0 | 0 | 0 |
+| 682 | [Travis Deane Ashworth](https://github.com/TravisA9) <sub>&#64;TravisA9</sub> | **15** | 2 | 9 | 0 | 3 |
+| 683 | [Thiha Htet Zaw](https://github.com/Kal-T) <sub>&#64;Kal-T</sub> | **15** | 0 | 0 | 0 | 0 |
+| 684 | [Ye Yint Ko Ko](https://github.com/yeyintkoko) <sub>&#64;yeyintkoko</sub> | **14** | 13 | 0 | 0 | 0 |
+| 685 | [aunghtetmyatoo](https://github.com/aunghtetmyatoo) <sub>&#64;aunghtetmyatoo</sub> | **14** | 12 | 0 | 0 | 0 |
+| 686 | [Hein Htet Aung](https://github.com/hnhtag) <sub>&#64;hnhtag</sub> | **14** | 12 | 0 | 0 | 0 |
+| 687 | [HeinHtet405](https://github.com/HeinHtet405) <sub>&#64;HeinHtet405</sub> | **14** | 12 | 0 | 0 | 0 |
+| 688 | [Wai Yan Tun Oo](https://github.com/WaiYanTunOo) <sub>&#64;WaiYanTunOo</sub> | **14** | 11 | 0 | 0 | 0 |
+| 689 | [Ast&#95;Zinmoag](https://github.com/Zinmoeag) <sub>&#64;Zinmoeag</sub> | **14** | 10 | 0 | 0 | 0 |
+| 690 | [HTETTHU](https://github.com/HtetThuYaAungg) <sub>&#64;HtetThuYaAungg</sub> | **14** | 10 | 0 | 0 | 0 |
+| 691 | [Ko Pyae](https://github.com/ppa1985) <sub>&#64;ppa1985</sub> | **14** | 8 | 0 | 0 | 0 |
+| 692 | [Min Su Wai](https://github.com/minsuwai) <sub>&#64;minsuwai</sub> | **14** | 6 | 4 | 0 | 0 |
+| 693 | [Htin Aung Lu](https://github.com/htinaunglu) <sub>&#64;htinaunglu</sub> | **14** | 4 | 2 | 0 | 0 |
+| 694 | [Soe Moe Thu](https://github.com/thafanseid) <sub>&#64;thafanseid</sub> | **13** | 13 | 0 | 0 | 0 |
+| 695 | [Win Hlaing Htun](https://github.com/WinHlaingHtun94) <sub>&#64;WinHlaingHtun94</sub> | **13** | 12 | 0 | 0 | 0 |
+| 696 | [lamaungSengnuaung](https://github.com/lamaungsengnuaung) <sub>&#64;lamaungsengnuaung</sub> | **13** | 12 | 0 | 0 | 0 |
+| 697 | [Thet Hmuu](https://github.com/thethmuu) <sub>&#64;thethmuu</sub> | **13** | 11 | 1 | 0 | 0 |
+| 698 | [Hein Zar Ne](https://github.com/HeinZarNe) <sub>&#64;HeinZarNe</sub> | **13** | 11 | 0 | 0 | 0 |
+| 699 | [Min Thit Tun](https://github.com/minthittun) <sub>&#64;minthittun</sub> | **13** | 10 | 0 | 0 | 0 |
+| 700 | [valen](https://github.com/sailay1996) <sub>&#64;sailay1996</sub> | **13** | 9 | 0 | 0 | 2 |
+| 701 | [htunlinnkyaw](https://github.com/htunlinnkyaw) <sub>&#64;htunlinnkyaw</sub> | **13** | 9 | 1 | 0 | 0 |
+| 702 | [Khin Thandar Tun](https://github.com/KhinThandarTun) <sub>&#64;KhinThandarTun</sub> | **13** | 8 | 0 | 0 | 0 |
+| 703 | [Nyaine Chan Myint](https://github.com/NyaineChanMyint) <sub>&#64;NyaineChanMyint</sub> | **13** | 1 | 0 | 0 | 2 |
+| 704 | [FelixMin](https://github.com/felixmin111) <sub>&#64;felixmin111</sub> | **13** | 0 | 0 | 0 | 0 |
+| 705 | [tayzarkyaw](https://github.com/tayzarkyaw) <sub>&#64;tayzarkyaw</sub> | **13** | 0 | 0 | 0 | 0 |
+| 706 | [pancake](https://github.com/ppzh0) <sub>&#64;ppzh0</sub> | **12** | 12 | 0 | 0 | 0 |
+| 707 | [Aung Ko Oo](https://github.com/aungk000) <sub>&#64;aungk000</sub> | **12** | 10 | 0 | 0 | 0 |
+| 708 | [Ryan](https://github.com/Ryan-Athan) <sub>&#64;Ryan-Athan</sub> | **12** | 10 | 0 | 0 | 0 |
+| 709 | [Arkar Min](https://github.com/MehnArkar) <sub>&#64;MehnArkar</sub> | **12** | 10 | 0 | 0 | 0 |
+| 710 | [Yan Paing](https://github.com/Leon-Paing) <sub>&#64;Leon-Paing</sub> | **12** | 10 | 0 | 0 | 0 |
+| 711 | [Zeno](https://github.com/KoHeinHtetNaung) <sub>&#64;KoHeinHtetNaung</sub> | **12** | 9 | 0 | 0 | 1 |
+| 712 | [Phyo Htet Arkar](https://github.com/phyohtetarkar) <sub>&#64;phyohtetarkar</sub> | **12** | 8 | 3 | 0 | 0 |
+| 713 | [Nyi Nyi Hmue Aung](https://github.com/nnha19) <sub>&#64;nnha19</sub> | **12** | 8 | 4 | 0 | 0 |
+| 714 | [BhoneMyat](https://github.com/bhone121212) <sub>&#64;bhone121212</sub> | **12** | 7 | 1 | 0 | 0 |
+| 715 | [Zaw Min Tun](https://github.com/zawmorntwan) <sub>&#64;zawmorntwan</sub> | **12** | 7 | 0 | 0 | 0 |
+| 716 | [Kyaw Myo Thant](https://github.com/kaungthant-w) <sub>&#64;kaungthant-w</sub> | **12** | 7 | 0 | 0 | 0 |
+| 717 | [Wai Minn Aung](https://github.com/waiminn) <sub>&#64;waiminn</sub> | **12** | 1 | 1 | 0 | 0 |
+| 718 | [Kyaw Myo Hlaing](https://github.com/kyawmyohlaing) <sub>&#64;kyawmyohlaing</sub> | **12** | 1 | 0 | 0 | 0 |
+| 719 | [ztp.mdy](https://github.com/Z-mdy) <sub>&#64;Z-mdy</sub> | **12** | 1 | 0 | 0 | 0 |
+| 720 | [Aung Ko Ko](https://github.com/aungkoko-coding) <sub>&#64;aungkoko-coding</sub> | **11** | 9 | 0 | 0 | 0 |
+| 721 | [Mya Than Htet](https://github.com/MyaThanHtet) <sub>&#64;MyaThanHtet</sub> | **11** | 9 | 0 | 0 | 0 |
+| 722 | [Khun Zin Shine](https://github.com/khunzinshine) <sub>&#64;khunzinshine</sub> | **11** | 9 | 0 | 0 | 0 |
+| 723 | [Ma Su Mon Hlaing](https://github.com/SuMonHlaing) <sub>&#64;SuMonHlaing</sub> | **11** | 9 | 0 | 0 | 0 |
+| 724 | [Thar Htet](https://github.com/kotharthar) <sub>&#64;kotharthar</sub> | **11** | 8 | 0 | 0 | 0 |
+| 725 | [NCK](https://github.com/Trion) <sub>&#64;Trion</sub> | **11** | 5 | 0 | 0 | 0 |
+| 726 | [SoeHtetAung](https://github.com/SHA85) <sub>&#64;SHA85</sub> | **11** | 5 | 2 | 0 | 1 |
+| 727 | [Win Than Htike](https://github.com/win-than-htike) <sub>&#64;win-than-htike</sub> | **11** | 4 | 0 | 2 | 0 |
+| 728 | [Han](https://github.com/zhan14676-art) <sub>&#64;zhan14676-art</sub> | **11** | 4 | 0 | 0 | 0 |
+| 729 | [Sai Yan Naing ( Leon )](https://github.com/SaiYanNaing23) <sub>&#64;SaiYanNaing23</sub> | **11** | 3 | 0 | 0 | 0 |
+| 730 | [Myo Ko](https://github.com/MyoMinKo1011) <sub>&#64;MyoMinKo1011</sub> | **11** | 1 | 1 | 0 | 0 |
+| 731 | [Than Htike Aung](https://github.com/thanhitkeaung09) <sub>&#64;thanhitkeaung09</sub> | **10** | 10 | 0 | 0 | 0 |
+| 732 | [Nikobaby](https://github.com/yekokozaw) <sub>&#64;yekokozaw</sub> | **10** | 10 | 0 | 0 | 0 |
+| 733 | [Kyaw Moe Han](https://github.com/kyawmoehan) <sub>&#64;kyawmoehan</sub> | **10** | 10 | 0 | 0 | 0 |
+| 734 | [Thar Htet San](https://github.com/tharhtetsan) <sub>&#64;tharhtetsan</sub> | **10** | 8 | 0 | 0 | 0 |
+| 735 | [Shin Thant](https://github.com/Shin-Thant) <sub>&#64;Shin-Thant</sub> | **10** | 8 | 0 | 0 | 0 |
+| 736 | [Kaung Khant](https://github.com/kksmiles) <sub>&#64;kksmiles</sub> | **10** | 8 | 0 | 0 | 0 |
+| 737 | [Thiha](https://github.com/Thiha112) <sub>&#64;Thiha112</sub> | **10** | 8 | 0 | 0 | 0 |
+| 738 | [Win Win Htet](https://github.com/Win-maker) <sub>&#64;Win-maker</sub> | **10** | 8 | 0 | 0 | 0 |
+| 739 | [May Thu Han](https://github.com/maythu-maythuhan) <sub>&#64;maythu-maythuhan</sub> | **10** | 8 | 0 | 0 | 0 |
+| 740 | [Su Latt Phyu](https://github.com/sulattphyu) <sub>&#64;sulattphyu</sub> | **10** | 8 | 0 | 0 | 0 |
+| 741 | [Tun Tun Aung](https://github.com/tunaung22) <sub>&#64;tunaung22</sub> | **10** | 8 | 1 | 0 | 0 |
+| 742 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **10** | 7 | 0 | 0 | 0 |
+| 743 | [Zin Wai Aung](https://github.com/zin-wai-aung) <sub>&#64;zin-wai-aung</sub> | **10** | 7 | 0 | 0 | 0 |
+| 744 | [Phyo Maung Maung](https://github.com/phyomaungmaung) <sub>&#64;phyomaungmaung</sub> | **10** | 7 | 0 | 0 | 0 |
+| 745 | [yymn](https://github.com/yinyinminnaing) <sub>&#64;yinyinminnaing</sub> | **10** | 6 | 0 | 0 | 0 |
+| 746 | [Min Than Htike](https://github.com/MINTHANHTIKE25) <sub>&#64;MINTHANHTIKE25</sub> | **10** | 5 | 0 | 0 | 0 |
+| 747 | [Wai Phyo Maung](https://github.com/waiphyoMaung1990) <sub>&#64;waiphyoMaung1990</sub> | **10** | 5 | 0 | 0 | 0 |
+| 748 | [Data Land Technology](https://github.com/datalandtechnology) <sub>&#64;datalandtechnology</sub> | **9** | 8 | 0 | 0 | 0 |
+| 749 | [Wai Hlaing Oo](https://github.com/waihlaingoo16) <sub>&#64;waihlaingoo16</sub> | **9** | 8 | 0 | 0 | 0 |
+| 750 | [Thet Zaw Win](https://github.com/ygnthetzaw) <sub>&#64;ygnthetzaw</sub> | **9** | 7 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 751–982</b></summary>
+<summary><b>Ranks 751–987</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Kyaw Zay Ya](https://github.com/KyawZayYa2222) <sub>&#64;KyawZayYa2222</sub> | **9** | 6 | 0 | 0 | 0 |
-| 752 | [PyaePhyo1999](https://github.com/PyaePhyo1999) <sub>&#64;PyaePhyo1999</sub> | **9** | 6 | 0 | 0 | 0 |
-| 753 | [Ye Htun (hENRY)](https://github.com/yehtunaung) <sub>&#64;yehtunaung</sub> | **9** | 5 | 0 | 0 | 0 |
-| 754 | [Nanda Kyaw Win](https://github.com/Nandakyawwin) <sub>&#64;Nandakyawwin</sub> | **9** | 4 | 0 | 0 | 0 |
-| 755 | [Chit Ko Ko Win](https://github.com/chitkokowin) <sub>&#64;chitkokowin</sub> | **9** | 4 | 0 | 0 | 0 |
-| 756 | [Taymyinl](https://github.com/Taymyinl) <sub>&#64;Taymyinl</sub> | **9** | 4 | 0 | 0 | 0 |
-| 757 | [Naing Naing Tun](https://github.com/developerNaingTun) <sub>&#64;developerNaingTun</sub> | **9** | 3 | 0 | 0 | 0 |
-| 758 | [Ruby Sparks](https://github.com/sparksruby) <sub>&#64;sparksruby</sub> | **9** | 0 | 0 | 0 | 0 |
-| 759 | [Kaung Myat Kyaw](https://github.com/inhibitor255) <sub>&#64;inhibitor255</sub> | **8** | 7 | 0 | 0 | 0 |
-| 760 | [Thura Sitt Naing](https://github.com/thurasittnaing-dev) <sub>&#64;thurasittnaing-dev</sub> | **8** | 7 | 0 | 0 | 0 |
-| 761 | [Zaw Hlaing Bwar](https://github.com/zaw-hlaing-bwar) <sub>&#64;zaw-hlaing-bwar</sub> | **8** | 7 | 0 | 0 | 0 |
-| 762 | [naingminhtetoo](https://github.com/naingminhtetoo) <sub>&#64;naingminhtetoo</sub> | **8** | 7 | 0 | 0 | 0 |
-| 763 | [Ank Maw Khon](https://github.com/Nick4833) <sub>&#64;Nick4833</sub> | **8** | 7 | 0 | 0 | 0 |
-| 764 | [Pyae Phone Kyaw](https://github.com/pkphone) <sub>&#64;pkphone</sub> | **8** | 7 | 0 | 0 | 0 |
-| 765 | [Heinn Thant Sin](https://github.com/heinnthantsin) <sub>&#64;heinnthantsin</sub> | **8** | 7 | 0 | 0 | 0 |
-| 766 | [Kaung Zin Lin](https://github.com/KaungZinLin) <sub>&#64;KaungZinLin</sub> | **8** | 7 | 0 | 0 | 0 |
-| 767 | [Yan Myo Kyaw](https://github.com/yanmyokyaw) <sub>&#64;yanmyokyaw</sub> | **8** | 7 | 0 | 0 | 0 |
-| 768 | [kaung-san-hein](https://github.com/kaung-san-hein) <sub>&#64;kaung-san-hein</sub> | **8** | 7 | 0 | 0 | 0 |
-| 769 | [Kyi Phyu Hnin Lwin](https://github.com/kyiphyuhninlwin) <sub>&#64;kyiphyuhninlwin</sub> | **8** | 6 | 0 | 0 | 0 |
-| 770 | [YuNLT](https://github.com/YuNLT) <sub>&#64;YuNLT</sub> | **8** | 6 | 0 | 0 | 0 |
-| 771 | [G3nius&#95;Gery](https://github.com/geniusgery) <sub>&#64;geniusgery</sub> | **8** | 6 | 0 | 0 | 0 |
-| 772 | [Kyaw Kyaw Hein](https://github.com/KyawKyawHein) <sub>&#64;KyawKyawHein</sub> | **8** | 6 | 0 | 0 | 0 |
-| 773 | [Myo Set Paing](https://github.com/KraftReport) <sub>&#64;KraftReport</sub> | **8** | 5 | 2 | 0 | 0 |
-| 774 | [Shane Khant Aung (roxorz)](https://github.com/shanekhantaun9) <sub>&#64;shanekhantaun9</sub> | **8** | 5 | 0 | 0 | 0 |
-| 775 | [KaungMinKhant](https://github.com/MinKhant21) <sub>&#64;MinKhant21</sub> | **8** | 5 | 1 | 0 | 0 |
-| 776 | [Linux Pinux](https://github.com/linux-pinux12) <sub>&#64;linux-pinux12</sub> | **8** | 5 | 0 | 0 | 0 |
-| 777 | [Wai Yan Myo](https://github.com/waiyanmyodev) <sub>&#64;waiyanmyodev</sub> | **8** | 4 | 0 | 0 | 0 |
-| 778 | [Pyae Sone Nyein](https://github.com/PyaesoneNyein96) <sub>&#64;PyaesoneNyein96</sub> | **8** | 4 | 2 | 0 | 0 |
-| 779 | [Hnin Yu Yu Lwin](https://github.com/hninyuyulwin) <sub>&#64;hninyuyulwin</sub> | **8** | 3 | 0 | 0 | 0 |
-| 780 | [Zaw Min Aung](https://github.com/suenwe) <sub>&#64;suenwe</sub> | **8** | 0 | 0 | 0 | 0 |
-| 781 | [May Mon Hnin](https://github.com/maymonhnin) <sub>&#64;maymonhnin</sub> | **7** | 7 | 0 | 0 | 0 |
-| 782 | [Khant Sithu Aung](https://github.com/SiThu34297) <sub>&#64;SiThu34297</sub> | **7** | 6 | 0 | 0 | 0 |
-| 783 | [Pyae Phyo Zan](https://github.com/Pyae41) <sub>&#64;Pyae41</sub> | **7** | 6 | 0 | 0 | 0 |
-| 784 | [Thura Aung](https://github.com/thuraaung-dev) <sub>&#64;thuraaung-dev</sub> | **7** | 6 | 0 | 0 | 0 |
-| 785 | [NyanKaungSet](https://github.com/NyanKaungSet) <sub>&#64;NyanKaungSet</sub> | **7** | 6 | 0 | 0 | 0 |
-| 786 | [Kaung Khant Lin](https://github.com/KoKhant02) <sub>&#64;KoKhant02</sub> | **7** | 6 | 0 | 0 | 0 |
-| 787 | [ZarNi](https://github.com/zarniye) <sub>&#64;zarniye</sub> | **7** | 6 | 0 | 0 | 0 |
-| 788 | [Zaw Ye Htet](https://github.com/Zai-52) <sub>&#64;Zai-52</sub> | **7** | 5 | 0 | 0 | 1 |
-| 789 | [Myat Naing Oo (Rikzil)](https://github.com/mratnaingoo-coding) <sub>&#64;mratnaingoo-coding</sub> | **7** | 5 | 0 | 0 | 0 |
-| 790 | [Phone Khaing Hein](https://github.com/Phone-Khaing-Hein) <sub>&#64;Phone-Khaing-Hein</sub> | **7** | 5 | 0 | 0 | 0 |
-| 791 | [Rar Zar Min Khant](https://github.com/RarZarMinKhant) <sub>&#64;RarZarMinKhant</sub> | **7** | 5 | 0 | 0 | 0 |
-| 792 | [Hein Htet Aung](https://github.com/PiCarODD) <sub>&#64;PiCarODD</sub> | **7** | 5 | 0 | 0 | 0 |
-| 793 | [Nay Nyein Chan](https://github.com/naynyeinchan) <sub>&#64;naynyeinchan</sub> | **7** | 5 | 1 | 0 | 0 |
-| 794 | [Win Cho Tun](https://github.com/winchotun) <sub>&#64;winchotun</sub> | **7** | 5 | 0 | 0 | 0 |
-| 795 | [yuyalwinoo](https://github.com/yuyalwinoo) <sub>&#64;yuyalwinoo</sub> | **7** | 4 | 0 | 0 | 0 |
-| 796 | [Linn Lat Htun](https://github.com/LinnLatHtun-MM) <sub>&#64;LinnLatHtun-MM</sub> | **7** | 4 | 1 | 0 | 0 |
-| 797 | [Ahrkar kyaw](https://github.com/ahrkar864) <sub>&#64;ahrkar864</sub> | **7** | 3 | 0 | 0 | 0 |
-| 798 | [Pyae Phyo Kyaw](https://github.com/pyaephyo23) <sub>&#64;pyaephyo23</sub> | **7** | 3 | 0 | 0 | 0 |
-| 799 | [Aung Khant Soe](https://github.com/Aung-KhantSoe) <sub>&#64;Aung-KhantSoe</sub> | **7** | 3 | 0 | 0 | 0 |
-| 800 | [Mr. Khant Zwe Htet](https://github.com/khantzwehtet27-cell) <sub>&#64;khantzwehtet27-cell</sub> | **7** | 3 | 0 | 0 | 0 |
-| 801 | [Ko Win Kyaw](https://github.com/De-Phoenix) <sub>&#64;De-Phoenix</sub> | **7** | 2 | 0 | 0 | 1 |
-| 802 | [Kan Hein](https://github.com/DeveloperKanHein) <sub>&#64;DeveloperKanHein</sub> | **7** | 1 | 0 | 0 | 0 |
-| 803 | [htetwaiyan](https://github.com/htetwaiyan) <sub>&#64;htetwaiyan</sub> | **7** | 0 | 0 | 0 | 6 |
-| 804 | [Myo Thu](https://github.com/zacksitt) <sub>&#64;zacksitt</sub> | **7** | 0 | 0 | 0 | 0 |
-| 805 | [Ko Ko Kyaw](https://github.com/kokokyaw-dev) <sub>&#64;kokokyaw-dev</sub> | **7** | 0 | 0 | 0 | 0 |
-| 806 | [Shein Myint Aung](https://github.com/sheinmyintaung) <sub>&#64;sheinmyintaung</sub> | **7** | 0 | 0 | 0 | 0 |
-| 807 | [Khine Lin](https://github.com/KhineKhineLin) <sub>&#64;KhineKhineLin</sub> | **6** | 6 | 0 | 0 | 0 |
-| 808 | [Zin Thant Win](https://github.com/ZinThantWin) <sub>&#64;ZinThantWin</sub> | **6** | 6 | 0 | 0 | 0 |
-| 809 | [Khant Min Thu](https://github.com/khant-min) <sub>&#64;khant-min</sub> | **6** | 5 | 0 | 0 | 0 |
-| 810 | [Phone Myat Pyae Sone](https://github.com/PhoneMyatPyaeSone) <sub>&#64;PhoneMyatPyaeSone</sub> | **6** | 5 | 0 | 0 | 0 |
-| 811 | [Nayzaw](https://github.com/ahnge) <sub>&#64;ahnge</sub> | **6** | 5 | 0 | 0 | 0 |
-| 812 | [La Win Ko](https://github.com/lawinko) <sub>&#64;lawinko</sub> | **6** | 5 | 0 | 0 | 0 |
-| 813 | [Lin Htet Zaw](https://github.com/linnhtetzaw09) <sub>&#64;linnhtetzaw09</sub> | **6** | 5 | 0 | 0 | 0 |
-| 814 | [WinHtut](https://github.com/winhtut) <sub>&#64;winhtut</sub> | **6** | 4 | 0 | 0 | 0 |
-| 815 | [Min Phone Aung](https://github.com/PeterHyperAung) <sub>&#64;PeterHyperAung</sub> | **6** | 4 | 0 | 0 | 0 |
-| 816 | [Khant Lin Tun](https://github.com/Kay-El-41) <sub>&#64;Kay-El-41</sub> | **6** | 4 | 0 | 0 | 0 |
-| 817 | [Kyaw Thurain](https://github.com/kyawthurain) <sub>&#64;kyawthurain</sub> | **6** | 4 | 0 | 0 | 0 |
-| 818 | [Bate Thar](https://github.com/Kaung-Myat-Hun) <sub>&#64;Kaung-Myat-Hun</sub> | **6** | 3 | 0 | 0 | 0 |
-| 819 | [PiiN](https://github.com/piinsec) <sub>&#64;piinsec</sub> | **6** | 3 | 0 | 0 | 0 |
-| 820 | [Delaram Poudel](https://github.com/Delarram) <sub>&#64;Delarram</sub> | **6** | 2 | 0 | 0 | 0 |
-| 821 | [Nay Htet Lynn](https://github.com/nhlynn) <sub>&#64;nhlynn</sub> | **6** | 2 | 0 | 0 | 0 |
-| 822 | [Ko Ko Zin](https://github.com/ko2in) <sub>&#64;ko2in</sub> | **6** | 1 | 1 | 0 | 2 |
-| 823 | [faerylay](https://github.com/faerylay) <sub>&#64;faerylay</sub> | **6** | 1 | 1 | 0 | 0 |
-| 824 | [Khant Maw Hein](https://github.com/neykhant) <sub>&#64;neykhant</sub> | **6** | 1 | 0 | 0 | 0 |
-| 825 | [jj](https://github.com/laynat290-art) <sub>&#64;laynat290-art</sub> | **6** | 0 | 0 | 0 | 2 |
-| 826 | [Sai Myo Myat](https://github.com/Sai-Myo-Myat) <sub>&#64;Sai-Myo-Myat</sub> | **5** | 4 | 0 | 0 | 0 |
-| 827 | [Hsu](https://github.com/sumyataung20) <sub>&#64;sumyataung20</sub> | **5** | 4 | 0 | 0 | 0 |
-| 828 | [Hein Min Htet](https://github.com/bolheinmin) <sub>&#64;bolheinmin</sub> | **5** | 4 | 0 | 0 | 0 |
-| 829 | [Moon-Seng](https://github.com/Moon-Seng) <sub>&#64;Moon-Seng</sub> | **5** | 4 | 0 | 0 | 0 |
-| 830 | [Si Thu Kyaw](https://github.com/chenlibaron) <sub>&#64;chenlibaron</sub> | **5** | 4 | 0 | 0 | 0 |
-| 831 | [Naing Htet Wai](https://github.com/NHWai) <sub>&#64;NHWai</sub> | **5** | 3 | 1 | 0 | 0 |
-| 832 | [Naing Myo Thaw](https://github.com/NaingMyoThawNMYT) <sub>&#64;NaingMyoThawNMYT</sub> | **5** | 3 | 0 | 0 | 0 |
-| 833 | [Phyo Ei Kyaw](https://github.com/phy097) <sub>&#64;phy097</sub> | **5** | 3 | 0 | 0 | 0 |
-| 834 | [Yan Paing Phyo](https://github.com/Remus-git) <sub>&#64;Remus-git</sub> | **5** | 3 | 0 | 0 | 0 |
-| 835 | [PAIZAY](https://github.com/PaingZay) <sub>&#64;PaingZay</sub> | **5** | 3 | 0 | 0 | 0 |
-| 836 | [Wah Wah May Phu](https://github.com/wahwahmayphu) <sub>&#64;wahwahmayphu</sub> | **5** | 3 | 0 | 0 | 0 |
-| 837 | [PHIX](https://github.com/PHIX103) <sub>&#64;PHIX103</sub> | **5** | 3 | 0 | 0 | 0 |
-| 838 | [Nyi Nyi Aung](https://github.com/nnatastysoft) <sub>&#64;nnatastysoft</sub> | **5** | 2 | 0 | 0 | 0 |
-| 839 | [Kyaw Kyaw Lin](https://github.com/KyawKyawLin19) <sub>&#64;KyawKyawLin19</sub> | **5** | 2 | 0 | 0 | 0 |
-| 840 | [Htet Myat Soe](https://github.com/hms-19) <sub>&#64;hms-19</sub> | **5** | 1 | 0 | 0 | 0 |
-| 841 | [Way Yan Tun](https://github.com/Wayyan) <sub>&#64;Wayyan</sub> | **5** | 1 | 1 | 0 | 0 |
-| 842 | [Khaing Htoo Ko](https://github.com/Khainghk) <sub>&#64;Khainghk</sub> | **5** | 1 | 0 | 0 | 0 |
-| 843 | [Nay Win](https://github.com/naywin-programmer) <sub>&#64;naywin-programmer</sub> | **5** | 0 | 0 | 0 | 1 |
-| 844 | [SoeThiHanKyaw](https://github.com/soethihankyaw) <sub>&#64;soethihankyaw</sub> | **4** | 4 | 0 | 0 | 0 |
-| 845 | [Brilliance Osprey(MyatSoe)](https://github.com/BrillianceOsprey) <sub>&#64;BrillianceOsprey</sub> | **4** | 3 | 0 | 0 | 0 |
-| 846 | [Aung Sitt Khaing](https://github.com/Aungsittkhaing) <sub>&#64;Aungsittkhaing</sub> | **4** | 3 | 0 | 0 | 0 |
-| 847 | [Moh Moh Thein Zaw](https://github.com/mohmohtheinzaw) <sub>&#64;mohmohtheinzaw</sub> | **4** | 3 | 0 | 0 | 0 |
-| 848 | [Hein Zaw Aung](https://github.com/heinzawaung-hack) <sub>&#64;heinzawaung-hack</sub> | **4** | 3 | 0 | 0 | 0 |
-| 849 | [Thiha Soe Htet](https://github.com/thihas0ehtet) <sub>&#64;thihas0ehtet</sub> | **4** | 3 | 0 | 0 | 0 |
-| 850 | [Myo Khant Kyaw](https://github.com/MyKhant) <sub>&#64;MyKhant</sub> | **4** | 3 | 0 | 0 | 0 |
-| 851 | [Wai Yan Soe](https://github.com/wys-dev) <sub>&#64;wys-dev</sub> | **4** | 3 | 0 | 0 | 0 |
-| 852 | [Pyae Aung](https://github.com/drpyae) <sub>&#64;drpyae</sub> | **4** | 3 | 0 | 0 | 0 |
-| 853 | [THET PAING SOE](https://github.com/OO-PAING) <sub>&#64;OO-PAING</sub> | **4** | 3 | 0 | 0 | 0 |
-| 854 | [Htet Aung Lin](https://github.com/htetaunglin) <sub>&#64;htetaunglin</sub> | **4** | 2 | 0 | 0 | 0 |
-| 855 | [Ye Kyaw Aung](https://github.com/yekyawaung91) <sub>&#64;yekyawaung91</sub> | **4** | 2 | 0 | 0 | 0 |
-| 856 | [Maung Shine](https://github.com/maungshine) <sub>&#64;maungshine</sub> | **4** | 2 | 0 | 0 | 1 |
-| 857 | [Pyae Phyo Hein](https://github.com/LionelPyae) <sub>&#64;LionelPyae</sub> | **4** | 2 | 2 | 0 | 0 |
-| 858 | [Stewie](https://github.com/nyinyibo-ui) <sub>&#64;nyinyibo-ui</sub> | **4** | 2 | 0 | 0 | 0 |
-| 859 | [AyeKyawMin](https://github.com/ayekyawmin) <sub>&#64;ayekyawmin</sub> | **4** | 2 | 0 | 0 | 0 |
-| 860 | [Phyo Thant Ko](https://github.com/PhyoThantKo123) <sub>&#64;PhyoThantKo123</sub> | **4** | 2 | 0 | 0 | 0 |
-| 861 | [Kaung San Kyaw](https://github.com/kskthedeveloper) <sub>&#64;kskthedeveloper</sub> | **4** | 1 | 0 | 0 | 0 |
-| 862 | [Zeyar Min](https://github.com/zeyarmin10) <sub>&#64;zeyarmin10</sub> | **4** | 1 | 0 | 0 | 0 |
-| 863 | [Myint Htay Aung](https://github.com/myinthtayaung) <sub>&#64;myinthtayaung</sub> | **4** | 1 | 0 | 0 | 0 |
-| 864 | [Sithura Myo](https://github.com/sithuramyo) <sub>&#64;sithuramyo</sub> | **4** | 0 | 0 | 0 | 0 |
-| 865 | [Aung Myo Lwin](https://github.com/amlwin) <sub>&#64;amlwin</sub> | **4** | 0 | 2 | 0 | 0 |
-| 866 | [Than Htut](https://github.com/thanhtutoo) <sub>&#64;thanhtutoo</sub> | **4** | 0 | 3 | 0 | 0 |
-| 867 | [mamamoe3579](https://github.com/uchitwai) <sub>&#64;uchitwai</sub> | **4** | 0 | 1 | 1 | 0 |
-| 868 | [Tun Win Naing](https://github.com/twnaing) <sub>&#64;twnaing</sub> | **4** | 0 | 0 | 0 | 3 |
-| 869 | [Zaw Naing Oo](https://github.com/zaw9oo) <sub>&#64;zaw9oo</sub> | **3** | 3 | 0 | 0 | 0 |
-| 870 | [Rustcrab](https://github.com/rustcrab) <sub>&#64;rustcrab</sub> | **3** | 3 | 0 | 0 | 0 |
-| 871 | [Zaw min htut](https://github.com/zaw-min-htut001) <sub>&#64;zaw-min-htut001</sub> | **3** | 3 | 0 | 0 | 0 |
-| 872 | [Swan Yee Tun](https://github.com/developedBySwan) <sub>&#64;developedBySwan</sub> | **3** | 2 | 1 | 0 | 0 |
-| 873 | [Dev MK](https://github.com/DEV-Sithu) <sub>&#64;DEV-Sithu</sub> | **3** | 2 | 0 | 0 | 0 |
-| 874 | [ThaungHan](https://github.com/30m3e) <sub>&#64;30m3e</sub> | **3** | 2 | 0 | 0 | 0 |
-| 875 | [Zaw Myo Latt](https://github.com/zawmyolatt) <sub>&#64;zawmyolatt</sub> | **3** | 2 | 0 | 0 | 0 |
-| 876 | [PAN SU NADI](https://github.com/pan-su-2004) <sub>&#64;pan-su-2004</sub> | **3** | 2 | 0 | 0 | 0 |
-| 877 | [Go Goal](https://github.com/GoGoal92) <sub>&#64;GoGoal92</sub> | **3** | 2 | 0 | 0 | 0 |
-| 878 | [Thwet Thwet Mar](https://github.com/thwet5595) <sub>&#64;thwet5595</sub> | **3** | 2 | 0 | 0 | 0 |
-| 879 | [Nay Lin Aung](https://github.com/HapiSpidey) <sub>&#64;HapiSpidey</sub> | **3** | 2 | 0 | 0 | 0 |
-| 880 | [Tin Ko Ko Win](https://github.com/tikkwi) <sub>&#64;tikkwi</sub> | **3** | 2 | 0 | 0 | 0 |
-| 881 | [Han Htet Win](https://github.com/qweryhuin) <sub>&#64;qweryhuin</sub> | **3** | 2 | 0 | 0 | 0 |
-| 882 | [Than Htut Zaw](https://github.com/thanhtutzaw) <sub>&#64;thanhtutzaw</sub> | **3** | 1 | 0 | 0 | 1 |
-| 883 | [Vladimir Zawinski](https://github.com/VladZawinski) <sub>&#64;VladZawinski</sub> | **3** | 1 | 1 | 0 | 0 |
-| 884 | [Ko Phyo](https://github.com/myohanhtet) <sub>&#64;myohanhtet</sub> | **3** | 1 | 1 | 0 | 0 |
-| 885 | [Pyae Phyo Kyaw](https://github.com/netDinger) <sub>&#64;netDinger</sub> | **3** | 1 | 0 | 0 | 0 |
-| 886 | [Kyaw Zin Htet](https://github.com/kyawe1) <sub>&#64;kyawe1</sub> | **3** | 1 | 0 | 0 | 0 |
-| 887 | [Coding Foxie](https://github.com/Coding-Foxie) <sub>&#64;Coding-Foxie</sub> | **3** | 1 | 0 | 0 | 0 |
-| 888 | [Ei Zar Phyo](https://github.com/eizarphyo) <sub>&#64;eizarphyo</sub> | **3** | 1 | 0 | 0 | 0 |
-| 889 | [Mg Htet Aung Khant](https://github.com/htetaungkhant) <sub>&#64;htetaungkhant</sub> | **3** | 1 | 1 | 0 | 0 |
-| 890 | [Kaung Myat Kyaw](https://github.com/kaung18199) <sub>&#64;kaung18199</sub> | **3** | 1 | 0 | 0 | 0 |
-| 891 | [Thet Naung](https://github.com/Thet-Naung) <sub>&#64;Thet-Naung</sub> | **3** | 1 | 0 | 0 | 0 |
-| 892 | [joe1349](https://github.com/joephyu) <sub>&#64;joephyu</sub> | **3** | 0 | 0 | 0 | 0 |
-| 893 | [Hein Htet Htoo](https://github.com/heinhtethtoo) <sub>&#64;heinhtethtoo</sub> | **3** | 0 | 0 | 0 | 0 |
-| 894 | [SOETHIHAKYAW](https://github.com/SOETHIHAKYAW) <sub>&#64;SOETHIHAKYAW</sub> | **3** | 0 | 0 | 0 | 0 |
-| 895 | [Bo Aung](https://github.com/boaung) <sub>&#64;boaung</sub> | **3** | 0 | 0 | 0 | 0 |
-| 896 | [Pyae Phyo Hein](https://github.com/pphein) <sub>&#64;pphein</sub> | **3** | 0 | 0 | 0 | 0 |
-| 897 | [k-4T](https://github.com/k-4T) <sub>&#64;k-4T</sub> | **2** | 2 | 0 | 0 | 0 |
-| 898 | [Saw Maine K](https://github.com/SawMaineK) <sub>&#64;SawMaineK</sub> | **2** | 2 | 0 | 0 | 0 |
-| 899 | [Aung Kyaw Htay](https://github.com/rable-akh) <sub>&#64;rable-akh</sub> | **2** | 2 | 0 | 0 | 0 |
-| 900 | [Nay Yaung Lin Lakk](https://github.com/thenayjourney) <sub>&#64;thenayjourney</sub> | **2** | 1 | 1 | 0 | 0 |
-| 901 | [Seo Min](https://github.com/jhon-Min) <sub>&#64;jhon-Min</sub> | **2** | 1 | 0 | 0 | 0 |
-| 902 | [Brainwave Data Co., Ltd.](https://github.com/BDATA-YGN) <sub>&#64;BDATA-YGN</sub> | **2** | 1 | 0 | 0 | 0 |
-| 903 | [TunSawThant](https://github.com/TunSawThant) <sub>&#64;TunSawThant</sub> | **2** | 1 | 0 | 0 | 0 |
-| 904 | [June Moe Nyi Nyi](https://github.com/Juneict) <sub>&#64;Juneict</sub> | **2** | 1 | 0 | 0 | 0 |
-| 905 | [Myo Set Paing](https://github.com/MyoSetPaing) <sub>&#64;MyoSetPaing</sub> | **2** | 1 | 0 | 0 | 0 |
-| 906 | [Kyawminn Khant](https://github.com/kyawminnkhant) <sub>&#64;kyawminnkhant</sub> | **2** | 1 | 0 | 0 | 0 |
-| 907 | [Sai Hlaing](https://github.com/SaiHLu) <sub>&#64;SaiHLu</sub> | **2** | 1 | 0 | 0 | 0 |
-| 908 | [Hein Thu Ya](https://github.com/Hein-Thu-Ya) <sub>&#64;Hein-Thu-Ya</sub> | **2** | 1 | 0 | 0 | 0 |
-| 909 | [Kaung Htet Lin](https://github.com/KaungHtetLin) <sub>&#64;KaungHtetLin</sub> | **2** | 1 | 0 | 0 | 0 |
-| 910 | [Than Thar Hnin Ei](https://github.com/thantharhnin17) <sub>&#64;thantharhnin17</sub> | **2** | 1 | 0 | 0 | 0 |
-| 911 | [U Htin Linn](https://github.com/htikelinn) <sub>&#64;htikelinn</sub> | **2** | 1 | 0 | 0 | 0 |
-| 912 | [PoeHut](https://github.com/PoeHut) <sub>&#64;PoeHut</sub> | **2** | 1 | 0 | 0 | 0 |
-| 913 | [Lwin Maung Maung](https://github.com/LwinMaungMaungDev) <sub>&#64;LwinMaungMaungDev</sub> | **2** | 1 | 0 | 0 | 0 |
-| 914 | [Michael Jangma](https://github.com/michaeljangmarel) <sub>&#64;michaeljangmarel</sub> | **2** | 1 | 0 | 0 | 0 |
-| 915 | [Dr.404](https://github.com/Dr-404) <sub>&#64;Dr-404</sub> | **2** | 0 | 0 | 0 | 0 |
-| 916 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **2** | 0 | 0 | 0 | 0 |
-| 917 | [Han Moe Htet](https://github.com/HanMoeHtet) <sub>&#64;HanMoeHtet</sub> | **2** | 0 | 1 | 0 | 0 |
-| 918 | [Shinn Thant Swam Ye](https://github.com/Pi1998) <sub>&#64;Pi1998</sub> | **2** | 0 | 0 | 0 | 0 |
-| 919 | [Thein Htay](https://github.com/theinhtay-coding) <sub>&#64;theinhtay-coding</sub> | **2** | 0 | 0 | 0 | 0 |
-| 920 | [Pyae Sone Khant](https://github.com/zeroboycoder) <sub>&#64;zeroboycoder</sub> | **2** | 0 | 0 | 0 | 0 |
-| 921 | [Yan Linn Aung](https://github.com/yladev) <sub>&#64;yladev</sub> | **2** | 0 | 0 | 0 | 0 |
-| 922 | [Kayzin-Lama25](https://github.com/Kayzin-Lama25) <sub>&#64;Kayzin-Lama25</sub> | **2** | 0 | 0 | 0 | 0 |
-| 923 | [Hacker Mg Pyone](https://github.com/ArkarMinnMyat) <sub>&#64;ArkarMinnMyat</sub> | **2** | 0 | 0 | 0 | 0 |
-| 924 | [Sithu](https://github.com/sithu-ab) <sub>&#64;sithu-ab</sub> | **2** | 0 | 0 | 0 | 0 |
-| 925 | [Aung Thu Aye](https://github.com/aungthuaye) <sub>&#64;aungthuaye</sub> | **2** | 0 | 0 | 0 | 0 |
-| 926 | [Thaw zin oo](https://github.com/thawzinoomyanmar) <sub>&#64;thawzinoomyanmar</sub> | **2** | 0 | 0 | 0 | 0 |
-| 927 | [DeeDee](https://github.com/ThinnThazinWin) <sub>&#64;ThinnThazinWin</sub> | **2** | 0 | 0 | 0 | 0 |
-| 928 | [Mya Phoo Thwe](https://github.com/myaphoothwe) <sub>&#64;myaphoothwe</sub> | **1** | 1 | 0 | 0 | 0 |
-| 929 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **1** | 1 | 0 | 0 | 0 |
-| 930 | [Larry](https://github.com/LarryPinicola) <sub>&#64;LarryPinicola</sub> | **1** | 1 | 0 | 0 | 0 |
-| 931 | [Myint Myat Pyae Sone](https://github.com/Myatty) <sub>&#64;Myatty</sub> | **1** | 1 | 0 | 0 | 0 |
-| 932 | [Theingi Shwe Sin](https://github.com/theingishwesin) <sub>&#64;theingishwesin</sub> | **1** | 1 | 0 | 0 | 0 |
-| 933 | [Han Cho Thar](https://github.com/HanChoThar) <sub>&#64;HanChoThar</sub> | **1** | 1 | 0 | 0 | 0 |
-| 934 | [channelmingalar](https://github.com/HlaChoHtut) <sub>&#64;HlaChoHtut</sub> | **1** | 1 | 0 | 0 | 0 |
-| 935 | [Bhone Myat Kyaw](https://github.com/BhoneMrattKyaw) <sub>&#64;BhoneMrattKyaw</sub> | **1** | 1 | 0 | 0 | 0 |
-| 936 | [Sai Htun Lu](https://github.com/saihtunlu) <sub>&#64;saihtunlu</sub> | **1** | 1 | 0 | 0 | 0 |
-| 937 | [Leo Zhang](https://github.com/aammlj2002) <sub>&#64;aammlj2002</sub> | **1** | 1 | 0 | 0 | 0 |
-| 938 | [Aye Thandar Win](https://github.com/ayethandar07) <sub>&#64;ayethandar07</sub> | **1** | 1 | 0 | 0 | 0 |
-| 939 | [Soe Arkar Kyaw](https://github.com/soearkar) <sub>&#64;soearkar</sub> | **1** | 1 | 0 | 0 | 0 |
-| 940 | [Thet Lwin Lwin](https://github.com/thetlwinlwin) <sub>&#64;thetlwinlwin</sub> | **1** | 1 | 0 | 0 | 0 |
-| 941 | [Shoon](https://github.com/ShoonLeiNaing) <sub>&#64;ShoonLeiNaing</sub> | **1** | 0 | 1 | 0 | 0 |
-| 942 | [Naing Aung Luu](https://github.com/NaingAungLuu) <sub>&#64;NaingAungLuu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 943 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **1** | 0 | 0 | 0 | 0 |
-| 944 | [Nay Lin Tun](https://github.com/naylin-dev) <sub>&#64;naylin-dev</sub> | **1** | 0 | 0 | 0 | 1 |
-| 945 | [Kyaw Linn Thant](https://github.com/kyawlinnthant) <sub>&#64;kyawlinnthant</sub> | **1** | 0 | 0 | 0 | 0 |
-| 946 | [Phone Myat Khine](https://github.com/phonemyatkhine) <sub>&#64;phonemyatkhine</sub> | **1** | 0 | 0 | 0 | 0 |
-| 947 | [Aung Paing](https://github.com/aungpaing98) <sub>&#64;aungpaing98</sub> | **1** | 0 | 0 | 0 | 0 |
-| 948 | [hako &#64;Saimon](https://github.com/mghako) <sub>&#64;mghako</sub> | **1** | 0 | 0 | 0 | 0 |
-| 949 | [Kyaw Ko Ko Oo](https://github.com/TripleKay) <sub>&#64;TripleKay</sub> | **1** | 0 | 0 | 0 | 0 |
-| 950 | [Arkar Moe](https://github.com/arkarmoe17) <sub>&#64;arkarmoe17</sub> | **1** | 0 | 0 | 0 | 0 |
-| 951 | [eizinhtay](https://github.com/eizinhtay) <sub>&#64;eizinhtay</sub> | **1** | 0 | 0 | 0 | 0 |
-| 952 | [Khant Bhone Naing](https://github.com/noahkhant) <sub>&#64;noahkhant</sub> | **1** | 0 | 0 | 0 | 0 |
-| 953 | [Justin Thein Kyaw](https://github.com/PyiTheinKyaw) <sub>&#64;PyiTheinKyaw</sub> | **1** | 0 | 0 | 0 | 0 |
-| 954 | [Aung Myat Thu](https://github.com/aungmyatthuw01f) <sub>&#64;aungmyatthuw01f</sub> | **1** | 0 | 0 | 0 | 0 |
-| 955 | [Shin Min Thant](https://github.com/Shin-Min-Thant) <sub>&#64;Shin-Min-Thant</sub> | **1** | 0 | 0 | 0 | 0 |
-| 956 | [Wai Yan Phyo](https://github.com/Willan0) <sub>&#64;Willan0</sub> | **1** | 0 | 0 | 0 | 0 |
-| 957 | [Phyoe Zaw Aung](https://github.com/PhyoeZawAung) <sub>&#64;PhyoeZawAung</sub> | **1** | 0 | 0 | 0 | 0 |
-| 958 | [Wai Yan Htet](https://github.com/wa1yan) <sub>&#64;wa1yan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 959 | [WaiPhyo](https://github.com/WaiPhyoNinja) <sub>&#64;WaiPhyoNinja</sub> | **1** | 0 | 0 | 0 | 0 |
-| 960 | [Aung Myint Lwin](https://github.com/aungmyintlwin) <sub>&#64;aungmyintlwin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 961 | [SAi Hein Min LAtt](https://github.com/heinminlatt611517) <sub>&#64;heinminlatt611517</sub> | **1** | 0 | 0 | 0 | 0 |
-| 962 | [SAI KWRN KHAM](https://github.com/kwarnkham) <sub>&#64;kwarnkham</sub> | **1** | 0 | 0 | 0 | 1 |
-| 963 | [Mung Htun(max)](https://github.com/MungHtun) <sub>&#64;MungHtun</sub> | **1** | 0 | 0 | 0 | 0 |
-| 964 | [Kieko](https://github.com/MyatTheingi) <sub>&#64;MyatTheingi</sub> | **1** | 0 | 0 | 0 | 1 |
-| 965 | [Phyoe Maung Maung Htun](https://github.com/phyoemaungmaunghtun) <sub>&#64;phyoemaungmaunghtun</sub> | **1** | 0 | 0 | 0 | 0 |
-| 966 | [Pyae Sone Aung](https://github.com/PyaeSone99) <sub>&#64;PyaeSone99</sub> | **1** | 0 | 0 | 0 | 0 |
-| 967 | [Yamnaing Kyaw](https://github.com/YamNaingKyaw) <sub>&#64;YamNaingKyaw</sub> | **1** | 0 | 0 | 0 | 0 |
-| 968 | [Yu Thandar](https://github.com/YuThandar) <sub>&#64;YuThandar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 969 | [dev.demi](https://github.com/zinminphyo) <sub>&#64;zinminphyo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 970 | [Bhone Myint Thu](https://github.com/BhoneMyint-Thu) <sub>&#64;BhoneMyint-Thu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 971 | [Min Thant Htet](https://github.com/dghub-founder) <sub>&#64;dghub-founder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 972 | [Kyaw Kyaw Khaing](https://github.com/kyawkyawkhaing) <sub>&#64;kyawkyawkhaing</sub> | **1** | 0 | 0 | 0 | 0 |
-| 973 | [Tint Ko KO](https://github.com/TintKoKo) <sub>&#64;TintKoKo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 974 | [Htet Htet Wai&#96;](https://github.com/wai-htet) <sub>&#64;wai-htet</sub> | **1** | 0 | 0 | 0 | 0 |
-| 975 | [Yan Myoe Aung](https://github.com/yanmyoe) <sub>&#64;yanmyoe</sub> | **1** | 0 | 0 | 0 | 0 |
-| 976 | [Yarzar Tin Shwe](https://github.com/Yarzar49) <sub>&#64;Yarzar49</sub> | **1** | 0 | 0 | 0 | 0 |
-| 977 | [Su Thet Hnin](https://github.com/Zahra13s) <sub>&#64;Zahra13s</sub> | **1** | 0 | 0 | 0 | 0 |
-| 978 | [Phone Min Khant](https://github.com/ZiG-Z) <sub>&#64;ZiG-Z</sub> | **1** | 0 | 0 | 0 | 0 |
-| 979 | [MyoThetNaing](https://github.com/Myo97) <sub>&#64;Myo97</sub> | **1** | 0 | 0 | 0 | 0 |
-| 980 | [Kaung Htet Naing](https://github.com/Kaung-Htet-Naing) <sub>&#64;Kaung-Htet-Naing</sub> | **1** | 0 | 0 | 0 | 0 |
-| 981 | [Kyaw Min Oo](https://github.com/KyawMinOo123-cyber) <sub>&#64;KyawMinOo123-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
-| 982 | [Min Set Aung](https://github.com/minsetaung1995) <sub>&#64;minsetaung1995</sub> | **1** | 0 | 0 | 0 | 0 |
+| 751 | [Thantphyoe](https://github.com/ThantSPhyoe) <sub>&#64;ThantSPhyoe</sub> | **9** | 7 | 0 | 0 | 0 |
+| 752 | [Kyaw Zay Ya](https://github.com/KyawZayYa2222) <sub>&#64;KyawZayYa2222</sub> | **9** | 6 | 0 | 0 | 0 |
+| 753 | [PyaePhyo1999](https://github.com/PyaePhyo1999) <sub>&#64;PyaePhyo1999</sub> | **9** | 6 | 0 | 0 | 0 |
+| 754 | [Minn Khant Ko](https://github.com/Mackio0) <sub>&#64;Mackio0</sub> | **9** | 6 | 0 | 0 | 0 |
+| 755 | [Ye Htun (hENRY)](https://github.com/yehtunaung) <sub>&#64;yehtunaung</sub> | **9** | 5 | 0 | 0 | 0 |
+| 756 | [Nanda Kyaw Win](https://github.com/Nandakyawwin) <sub>&#64;Nandakyawwin</sub> | **9** | 4 | 0 | 0 | 0 |
+| 757 | [Chit Ko Ko Win](https://github.com/chitkokowin) <sub>&#64;chitkokowin</sub> | **9** | 4 | 0 | 0 | 0 |
+| 758 | [Taymyinl](https://github.com/Taymyinl) <sub>&#64;Taymyinl</sub> | **9** | 4 | 0 | 0 | 0 |
+| 759 | [Naing Naing Tun](https://github.com/developerNaingTun) <sub>&#64;developerNaingTun</sub> | **9** | 3 | 0 | 0 | 0 |
+| 760 | [Ruby Sparks](https://github.com/sparksruby) <sub>&#64;sparksruby</sub> | **9** | 0 | 0 | 0 | 0 |
+| 761 | [Kaung Myat Kyaw](https://github.com/inhibitor255) <sub>&#64;inhibitor255</sub> | **8** | 7 | 0 | 0 | 0 |
+| 762 | [Thura Sitt Naing](https://github.com/thurasittnaing-dev) <sub>&#64;thurasittnaing-dev</sub> | **8** | 7 | 0 | 0 | 0 |
+| 763 | [Zaw Hlaing Bwar](https://github.com/zaw-hlaing-bwar) <sub>&#64;zaw-hlaing-bwar</sub> | **8** | 7 | 0 | 0 | 0 |
+| 764 | [naingminhtetoo](https://github.com/naingminhtetoo) <sub>&#64;naingminhtetoo</sub> | **8** | 7 | 0 | 0 | 0 |
+| 765 | [Ank Maw Khon](https://github.com/Nick4833) <sub>&#64;Nick4833</sub> | **8** | 7 | 0 | 0 | 0 |
+| 766 | [Pyae Phone Kyaw](https://github.com/pkphone) <sub>&#64;pkphone</sub> | **8** | 7 | 0 | 0 | 0 |
+| 767 | [Heinn Thant Sin](https://github.com/heinnthantsin) <sub>&#64;heinnthantsin</sub> | **8** | 7 | 0 | 0 | 0 |
+| 768 | [Kaung Zin Lin](https://github.com/KaungZinLin) <sub>&#64;KaungZinLin</sub> | **8** | 7 | 0 | 0 | 0 |
+| 769 | [Yan Myo Kyaw](https://github.com/yanmyokyaw) <sub>&#64;yanmyokyaw</sub> | **8** | 7 | 0 | 0 | 0 |
+| 770 | [kaung-san-hein](https://github.com/kaung-san-hein) <sub>&#64;kaung-san-hein</sub> | **8** | 7 | 0 | 0 | 0 |
+| 771 | [Kyi Phyu Hnin Lwin](https://github.com/kyiphyuhninlwin) <sub>&#64;kyiphyuhninlwin</sub> | **8** | 6 | 0 | 0 | 0 |
+| 772 | [YuNLT](https://github.com/YuNLT) <sub>&#64;YuNLT</sub> | **8** | 6 | 0 | 0 | 0 |
+| 773 | [G3nius&#95;Gery](https://github.com/geniusgery) <sub>&#64;geniusgery</sub> | **8** | 6 | 0 | 0 | 0 |
+| 774 | [Kyaw Kyaw Hein](https://github.com/KyawKyawHein) <sub>&#64;KyawKyawHein</sub> | **8** | 6 | 0 | 0 | 0 |
+| 775 | [Myo Set Paing](https://github.com/KraftReport) <sub>&#64;KraftReport</sub> | **8** | 5 | 2 | 0 | 0 |
+| 776 | [Shane Khant Aung (roxorz)](https://github.com/shanekhantaun9) <sub>&#64;shanekhantaun9</sub> | **8** | 5 | 0 | 0 | 0 |
+| 777 | [KaungMinKhant](https://github.com/MinKhant21) <sub>&#64;MinKhant21</sub> | **8** | 5 | 1 | 0 | 0 |
+| 778 | [Linux Pinux](https://github.com/linux-pinux12) <sub>&#64;linux-pinux12</sub> | **8** | 5 | 0 | 0 | 0 |
+| 779 | [Wai Yan Myo](https://github.com/waiyanmyodev) <sub>&#64;waiyanmyodev</sub> | **8** | 4 | 0 | 0 | 0 |
+| 780 | [Pyae Sone Nyein](https://github.com/PyaesoneNyein96) <sub>&#64;PyaesoneNyein96</sub> | **8** | 4 | 2 | 0 | 0 |
+| 781 | [Hnin Yu Yu Lwin](https://github.com/hninyuyulwin) <sub>&#64;hninyuyulwin</sub> | **8** | 3 | 0 | 0 | 0 |
+| 782 | [Zaw Min Aung](https://github.com/suenwe) <sub>&#64;suenwe</sub> | **8** | 0 | 0 | 0 | 0 |
+| 783 | [May Mon Hnin](https://github.com/maymonhnin) <sub>&#64;maymonhnin</sub> | **7** | 7 | 0 | 0 | 0 |
+| 784 | [Khant Sithu Aung](https://github.com/SiThu34297) <sub>&#64;SiThu34297</sub> | **7** | 6 | 0 | 0 | 0 |
+| 785 | [Pyae Phyo Zan](https://github.com/Pyae41) <sub>&#64;Pyae41</sub> | **7** | 6 | 0 | 0 | 0 |
+| 786 | [Thura Aung](https://github.com/thuraaung-dev) <sub>&#64;thuraaung-dev</sub> | **7** | 6 | 0 | 0 | 0 |
+| 787 | [NyanKaungSet](https://github.com/NyanKaungSet) <sub>&#64;NyanKaungSet</sub> | **7** | 6 | 0 | 0 | 0 |
+| 788 | [Kaung Khant Lin](https://github.com/KoKhant02) <sub>&#64;KoKhant02</sub> | **7** | 6 | 0 | 0 | 0 |
+| 789 | [tunminlatt](https://github.com/tunminlatt) <sub>&#64;tunminlatt</sub> | **7** | 6 | 0 | 0 | 0 |
+| 790 | [ZarNi](https://github.com/zarniye) <sub>&#64;zarniye</sub> | **7** | 6 | 0 | 0 | 0 |
+| 791 | [Zaw Ye Htet](https://github.com/Zai-52) <sub>&#64;Zai-52</sub> | **7** | 5 | 0 | 0 | 1 |
+| 792 | [Myat Naing Oo (Rikzil)](https://github.com/mratnaingoo-coding) <sub>&#64;mratnaingoo-coding</sub> | **7** | 5 | 0 | 0 | 0 |
+| 793 | [Phone Khaing Hein](https://github.com/Phone-Khaing-Hein) <sub>&#64;Phone-Khaing-Hein</sub> | **7** | 5 | 0 | 0 | 0 |
+| 794 | [Rar Zar Min Khant](https://github.com/RarZarMinKhant) <sub>&#64;RarZarMinKhant</sub> | **7** | 5 | 0 | 0 | 0 |
+| 795 | [Hein Htet Aung](https://github.com/PiCarODD) <sub>&#64;PiCarODD</sub> | **7** | 5 | 0 | 0 | 0 |
+| 796 | [Nay Nyein Chan](https://github.com/naynyeinchan) <sub>&#64;naynyeinchan</sub> | **7** | 5 | 1 | 0 | 0 |
+| 797 | [Win Cho Tun](https://github.com/winchotun) <sub>&#64;winchotun</sub> | **7** | 5 | 0 | 0 | 0 |
+| 798 | [yuyalwinoo](https://github.com/yuyalwinoo) <sub>&#64;yuyalwinoo</sub> | **7** | 4 | 0 | 0 | 0 |
+| 799 | [Linn Lat Htun](https://github.com/LinnLatHtun-MM) <sub>&#64;LinnLatHtun-MM</sub> | **7** | 4 | 1 | 0 | 0 |
+| 800 | [Ahrkar kyaw](https://github.com/ahrkar864) <sub>&#64;ahrkar864</sub> | **7** | 3 | 0 | 0 | 0 |
+| 801 | [Pyae Phyo Kyaw](https://github.com/pyaephyo23) <sub>&#64;pyaephyo23</sub> | **7** | 3 | 0 | 0 | 0 |
+| 802 | [Aung Khant Soe](https://github.com/Aung-KhantSoe) <sub>&#64;Aung-KhantSoe</sub> | **7** | 3 | 0 | 0 | 0 |
+| 803 | [Mr. Khant Zwe Htet](https://github.com/khantzwehtet27-cell) <sub>&#64;khantzwehtet27-cell</sub> | **7** | 3 | 0 | 0 | 0 |
+| 804 | [Ko Win Kyaw](https://github.com/De-Phoenix) <sub>&#64;De-Phoenix</sub> | **7** | 2 | 0 | 0 | 1 |
+| 805 | [Kan Hein](https://github.com/DeveloperKanHein) <sub>&#64;DeveloperKanHein</sub> | **7** | 1 | 0 | 0 | 0 |
+| 806 | [htetwaiyan](https://github.com/htetwaiyan) <sub>&#64;htetwaiyan</sub> | **7** | 0 | 0 | 0 | 6 |
+| 807 | [Myo Thu](https://github.com/zacksitt) <sub>&#64;zacksitt</sub> | **7** | 0 | 0 | 0 | 0 |
+| 808 | [Ko Ko Kyaw](https://github.com/kokokyaw-dev) <sub>&#64;kokokyaw-dev</sub> | **7** | 0 | 0 | 0 | 0 |
+| 809 | [Shein Myint Aung](https://github.com/sheinmyintaung) <sub>&#64;sheinmyintaung</sub> | **7** | 0 | 0 | 0 | 0 |
+| 810 | [Khine Lin](https://github.com/KhineKhineLin) <sub>&#64;KhineKhineLin</sub> | **6** | 6 | 0 | 0 | 0 |
+| 811 | [Zin Thant Win](https://github.com/ZinThantWin) <sub>&#64;ZinThantWin</sub> | **6** | 6 | 0 | 0 | 0 |
+| 812 | [Khant Min Thu](https://github.com/khant-min) <sub>&#64;khant-min</sub> | **6** | 5 | 0 | 0 | 0 |
+| 813 | [Phone Myat Pyae Sone](https://github.com/PhoneMyatPyaeSone) <sub>&#64;PhoneMyatPyaeSone</sub> | **6** | 5 | 0 | 0 | 0 |
+| 814 | [Nayzaw](https://github.com/ahnge) <sub>&#64;ahnge</sub> | **6** | 5 | 0 | 0 | 0 |
+| 815 | [La Win Ko](https://github.com/lawinko) <sub>&#64;lawinko</sub> | **6** | 5 | 0 | 0 | 0 |
+| 816 | [Lin Htet Zaw](https://github.com/linnhtetzaw09) <sub>&#64;linnhtetzaw09</sub> | **6** | 5 | 0 | 0 | 0 |
+| 817 | [WinHtut](https://github.com/winhtut) <sub>&#64;winhtut</sub> | **6** | 4 | 0 | 0 | 0 |
+| 818 | [Min Phone Aung](https://github.com/PeterHyperAung) <sub>&#64;PeterHyperAung</sub> | **6** | 4 | 0 | 0 | 0 |
+| 819 | [Khant Lin Tun](https://github.com/Kay-El-41) <sub>&#64;Kay-El-41</sub> | **6** | 4 | 0 | 0 | 0 |
+| 820 | [Kyaw Thurain](https://github.com/kyawthurain) <sub>&#64;kyawthurain</sub> | **6** | 4 | 0 | 0 | 0 |
+| 821 | [Bate Thar](https://github.com/Kaung-Myat-Hun) <sub>&#64;Kaung-Myat-Hun</sub> | **6** | 3 | 0 | 0 | 0 |
+| 822 | [PiiN](https://github.com/piinsec) <sub>&#64;piinsec</sub> | **6** | 3 | 0 | 0 | 0 |
+| 823 | [Delaram Poudel](https://github.com/Delarram) <sub>&#64;Delarram</sub> | **6** | 2 | 0 | 0 | 0 |
+| 824 | [Nay Htet Lynn](https://github.com/nhlynn) <sub>&#64;nhlynn</sub> | **6** | 2 | 0 | 0 | 0 |
+| 825 | [Ko Ko Zin](https://github.com/ko2in) <sub>&#64;ko2in</sub> | **6** | 1 | 1 | 0 | 2 |
+| 826 | [faerylay](https://github.com/faerylay) <sub>&#64;faerylay</sub> | **6** | 1 | 1 | 0 | 0 |
+| 827 | [Khant Maw Hein](https://github.com/neykhant) <sub>&#64;neykhant</sub> | **6** | 1 | 0 | 0 | 0 |
+| 828 | [jj](https://github.com/laynat290-art) <sub>&#64;laynat290-art</sub> | **6** | 0 | 0 | 0 | 2 |
+| 829 | [Sai Myo Myat](https://github.com/Sai-Myo-Myat) <sub>&#64;Sai-Myo-Myat</sub> | **5** | 4 | 0 | 0 | 0 |
+| 830 | [Hsu](https://github.com/sumyataung20) <sub>&#64;sumyataung20</sub> | **5** | 4 | 0 | 0 | 0 |
+| 831 | [Hein Min Htet](https://github.com/bolheinmin) <sub>&#64;bolheinmin</sub> | **5** | 4 | 0 | 0 | 0 |
+| 832 | [Moon-Seng](https://github.com/Moon-Seng) <sub>&#64;Moon-Seng</sub> | **5** | 4 | 0 | 0 | 0 |
+| 833 | [Si Thu Kyaw](https://github.com/chenlibaron) <sub>&#64;chenlibaron</sub> | **5** | 4 | 0 | 0 | 0 |
+| 834 | [Naing Htet Wai](https://github.com/NHWai) <sub>&#64;NHWai</sub> | **5** | 3 | 1 | 0 | 0 |
+| 835 | [Naing Myo Thaw](https://github.com/NaingMyoThawNMYT) <sub>&#64;NaingMyoThawNMYT</sub> | **5** | 3 | 0 | 0 | 0 |
+| 836 | [Phyo Ei Kyaw](https://github.com/phy097) <sub>&#64;phy097</sub> | **5** | 3 | 0 | 0 | 0 |
+| 837 | [Yan Paing Phyo](https://github.com/Remus-git) <sub>&#64;Remus-git</sub> | **5** | 3 | 0 | 0 | 0 |
+| 838 | [Kaung Min Khant](https://github.com/ChrisMinKhant) <sub>&#64;ChrisMinKhant</sub> | **5** | 3 | 0 | 0 | 0 |
+| 839 | [PAIZAY](https://github.com/PaingZay) <sub>&#64;PaingZay</sub> | **5** | 3 | 0 | 0 | 0 |
+| 840 | [Wah Wah May Phu](https://github.com/wahwahmayphu) <sub>&#64;wahwahmayphu</sub> | **5** | 3 | 0 | 0 | 0 |
+| 841 | [PHIX](https://github.com/PHIX103) <sub>&#64;PHIX103</sub> | **5** | 3 | 0 | 0 | 0 |
+| 842 | [Nyi Nyi Aung](https://github.com/nnatastysoft) <sub>&#64;nnatastysoft</sub> | **5** | 2 | 0 | 0 | 0 |
+| 843 | [Kyaw Kyaw Lin](https://github.com/KyawKyawLin19) <sub>&#64;KyawKyawLin19</sub> | **5** | 2 | 0 | 0 | 0 |
+| 844 | [Htet Myat Soe](https://github.com/hms-19) <sub>&#64;hms-19</sub> | **5** | 1 | 0 | 0 | 0 |
+| 845 | [Way Yan Tun](https://github.com/Wayyan) <sub>&#64;Wayyan</sub> | **5** | 1 | 1 | 0 | 0 |
+| 846 | [Khaing Htoo Ko](https://github.com/Khainghk) <sub>&#64;Khainghk</sub> | **5** | 1 | 0 | 0 | 0 |
+| 847 | [Nay Win](https://github.com/naywin-programmer) <sub>&#64;naywin-programmer</sub> | **5** | 0 | 0 | 0 | 1 |
+| 848 | [SoeThiHanKyaw](https://github.com/soethihankyaw) <sub>&#64;soethihankyaw</sub> | **4** | 4 | 0 | 0 | 0 |
+| 849 | [Brilliance Osprey(MyatSoe)](https://github.com/BrillianceOsprey) <sub>&#64;BrillianceOsprey</sub> | **4** | 3 | 0 | 0 | 0 |
+| 850 | [Aung Sitt Khaing](https://github.com/Aungsittkhaing) <sub>&#64;Aungsittkhaing</sub> | **4** | 3 | 0 | 0 | 0 |
+| 851 | [Moh Moh Thein Zaw](https://github.com/mohmohtheinzaw) <sub>&#64;mohmohtheinzaw</sub> | **4** | 3 | 0 | 0 | 0 |
+| 852 | [Hein Zaw Aung](https://github.com/heinzawaung-hack) <sub>&#64;heinzawaung-hack</sub> | **4** | 3 | 0 | 0 | 0 |
+| 853 | [Thiha Soe Htet](https://github.com/thihas0ehtet) <sub>&#64;thihas0ehtet</sub> | **4** | 3 | 0 | 0 | 0 |
+| 854 | [Myo Khant Kyaw](https://github.com/MyKhant) <sub>&#64;MyKhant</sub> | **4** | 3 | 0 | 0 | 0 |
+| 855 | [Wai Yan Soe](https://github.com/wys-dev) <sub>&#64;wys-dev</sub> | **4** | 3 | 0 | 0 | 0 |
+| 856 | [Pyae Aung](https://github.com/drpyae) <sub>&#64;drpyae</sub> | **4** | 3 | 0 | 0 | 0 |
+| 857 | [THET PAING SOE](https://github.com/OO-PAING) <sub>&#64;OO-PAING</sub> | **4** | 3 | 0 | 0 | 0 |
+| 858 | [Htet Aung Lin](https://github.com/htetaunglin) <sub>&#64;htetaunglin</sub> | **4** | 2 | 0 | 0 | 0 |
+| 859 | [Ye Kyaw Aung](https://github.com/yekyawaung91) <sub>&#64;yekyawaung91</sub> | **4** | 2 | 0 | 0 | 0 |
+| 860 | [Maung Shine](https://github.com/maungshine) <sub>&#64;maungshine</sub> | **4** | 2 | 0 | 0 | 1 |
+| 861 | [Pyae Phyo Hein](https://github.com/LionelPyae) <sub>&#64;LionelPyae</sub> | **4** | 2 | 2 | 0 | 0 |
+| 862 | [Stewie](https://github.com/nyinyibo-ui) <sub>&#64;nyinyibo-ui</sub> | **4** | 2 | 0 | 0 | 0 |
+| 863 | [AyeKyawMin](https://github.com/ayekyawmin) <sub>&#64;ayekyawmin</sub> | **4** | 2 | 0 | 0 | 0 |
+| 864 | [Phyo Thant Ko](https://github.com/PhyoThantKo123) <sub>&#64;PhyoThantKo123</sub> | **4** | 2 | 0 | 0 | 0 |
+| 865 | [Kaung San Kyaw](https://github.com/kskthedeveloper) <sub>&#64;kskthedeveloper</sub> | **4** | 1 | 0 | 0 | 0 |
+| 866 | [Zeyar Min](https://github.com/zeyarmin10) <sub>&#64;zeyarmin10</sub> | **4** | 1 | 0 | 0 | 0 |
+| 867 | [Myint Htay Aung](https://github.com/myinthtayaung) <sub>&#64;myinthtayaung</sub> | **4** | 1 | 0 | 0 | 0 |
+| 868 | [Sithura Myo](https://github.com/sithuramyo) <sub>&#64;sithuramyo</sub> | **4** | 0 | 0 | 0 | 0 |
+| 869 | [Aung Myo Lwin](https://github.com/amlwin) <sub>&#64;amlwin</sub> | **4** | 0 | 2 | 0 | 0 |
+| 870 | [Than Htut](https://github.com/thanhtutoo) <sub>&#64;thanhtutoo</sub> | **4** | 0 | 3 | 0 | 0 |
+| 871 | [mamamoe3579](https://github.com/uchitwai) <sub>&#64;uchitwai</sub> | **4** | 0 | 1 | 1 | 0 |
+| 872 | [Tun Win Naing](https://github.com/twnaing) <sub>&#64;twnaing</sub> | **4** | 0 | 0 | 0 | 3 |
+| 873 | [Zaw Naing Oo](https://github.com/zaw9oo) <sub>&#64;zaw9oo</sub> | **3** | 3 | 0 | 0 | 0 |
+| 874 | [Rustcrab](https://github.com/rustcrab) <sub>&#64;rustcrab</sub> | **3** | 3 | 0 | 0 | 0 |
+| 875 | [Zaw min htut](https://github.com/zaw-min-htut001) <sub>&#64;zaw-min-htut001</sub> | **3** | 3 | 0 | 0 | 0 |
+| 876 | [Swan Yee Tun](https://github.com/developedBySwan) <sub>&#64;developedBySwan</sub> | **3** | 2 | 1 | 0 | 0 |
+| 877 | [Dev MK](https://github.com/DEV-Sithu) <sub>&#64;DEV-Sithu</sub> | **3** | 2 | 0 | 0 | 0 |
+| 878 | [ThaungHan](https://github.com/30m3e) <sub>&#64;30m3e</sub> | **3** | 2 | 0 | 0 | 0 |
+| 879 | [Zaw Myo Latt](https://github.com/zawmyolatt) <sub>&#64;zawmyolatt</sub> | **3** | 2 | 0 | 0 | 0 |
+| 880 | [PAN SU NADI](https://github.com/pan-su-2004) <sub>&#64;pan-su-2004</sub> | **3** | 2 | 0 | 0 | 0 |
+| 881 | [Go Goal](https://github.com/GoGoal92) <sub>&#64;GoGoal92</sub> | **3** | 2 | 0 | 0 | 0 |
+| 882 | [Thwet Thwet Mar](https://github.com/thwet5595) <sub>&#64;thwet5595</sub> | **3** | 2 | 0 | 0 | 0 |
+| 883 | [Nay Lin Aung](https://github.com/HapiSpidey) <sub>&#64;HapiSpidey</sub> | **3** | 2 | 0 | 0 | 0 |
+| 884 | [Tin Ko Ko Win](https://github.com/tikkwi) <sub>&#64;tikkwi</sub> | **3** | 2 | 0 | 0 | 0 |
+| 885 | [Han Htet Win](https://github.com/qweryhuin) <sub>&#64;qweryhuin</sub> | **3** | 2 | 0 | 0 | 0 |
+| 886 | [Than Htut Zaw](https://github.com/thanhtutzaw) <sub>&#64;thanhtutzaw</sub> | **3** | 1 | 0 | 0 | 1 |
+| 887 | [Vladimir Zawinski](https://github.com/VladZawinski) <sub>&#64;VladZawinski</sub> | **3** | 1 | 1 | 0 | 0 |
+| 888 | [Ko Phyo](https://github.com/myohanhtet) <sub>&#64;myohanhtet</sub> | **3** | 1 | 1 | 0 | 0 |
+| 889 | [Pyae Phyo Kyaw](https://github.com/netDinger) <sub>&#64;netDinger</sub> | **3** | 1 | 0 | 0 | 0 |
+| 890 | [Kyaw Zin Htet](https://github.com/kyawe1) <sub>&#64;kyawe1</sub> | **3** | 1 | 0 | 0 | 0 |
+| 891 | [Coding Foxie](https://github.com/Coding-Foxie) <sub>&#64;Coding-Foxie</sub> | **3** | 1 | 0 | 0 | 0 |
+| 892 | [Ei Zar Phyo](https://github.com/eizarphyo) <sub>&#64;eizarphyo</sub> | **3** | 1 | 0 | 0 | 0 |
+| 893 | [Mg Htet Aung Khant](https://github.com/htetaungkhant) <sub>&#64;htetaungkhant</sub> | **3** | 1 | 1 | 0 | 0 |
+| 894 | [Kaung Myat Kyaw](https://github.com/kaung18199) <sub>&#64;kaung18199</sub> | **3** | 1 | 0 | 0 | 0 |
+| 895 | [Thet Naung](https://github.com/Thet-Naung) <sub>&#64;Thet-Naung</sub> | **3** | 1 | 0 | 0 | 0 |
+| 896 | [joe1349](https://github.com/joephyu) <sub>&#64;joephyu</sub> | **3** | 0 | 0 | 0 | 0 |
+| 897 | [Hein Htet Htoo](https://github.com/heinhtethtoo) <sub>&#64;heinhtethtoo</sub> | **3** | 0 | 0 | 0 | 0 |
+| 898 | [SOETHIHAKYAW](https://github.com/SOETHIHAKYAW) <sub>&#64;SOETHIHAKYAW</sub> | **3** | 0 | 0 | 0 | 0 |
+| 899 | [Bo Aung](https://github.com/boaung) <sub>&#64;boaung</sub> | **3** | 0 | 0 | 0 | 0 |
+| 900 | [Pyae Phyo Hein](https://github.com/pphein) <sub>&#64;pphein</sub> | **3** | 0 | 0 | 0 | 0 |
+| 901 | [k-4T](https://github.com/k-4T) <sub>&#64;k-4T</sub> | **2** | 2 | 0 | 0 | 0 |
+| 902 | [Saw Maine K](https://github.com/SawMaineK) <sub>&#64;SawMaineK</sub> | **2** | 2 | 0 | 0 | 0 |
+| 903 | [Aung Kyaw Htay](https://github.com/rable-akh) <sub>&#64;rable-akh</sub> | **2** | 2 | 0 | 0 | 0 |
+| 904 | [Nay Yaung Lin Lakk](https://github.com/thenayjourney) <sub>&#64;thenayjourney</sub> | **2** | 1 | 1 | 0 | 0 |
+| 905 | [Seo Min](https://github.com/jhon-Min) <sub>&#64;jhon-Min</sub> | **2** | 1 | 0 | 0 | 0 |
+| 906 | [Brainwave Data Co., Ltd.](https://github.com/BDATA-YGN) <sub>&#64;BDATA-YGN</sub> | **2** | 1 | 0 | 0 | 0 |
+| 907 | [TunSawThant](https://github.com/TunSawThant) <sub>&#64;TunSawThant</sub> | **2** | 1 | 0 | 0 | 0 |
+| 908 | [June Moe Nyi Nyi](https://github.com/Juneict) <sub>&#64;Juneict</sub> | **2** | 1 | 0 | 0 | 0 |
+| 909 | [Myo Set Paing](https://github.com/MyoSetPaing) <sub>&#64;MyoSetPaing</sub> | **2** | 1 | 0 | 0 | 0 |
+| 910 | [Kyawminn Khant](https://github.com/kyawminnkhant) <sub>&#64;kyawminnkhant</sub> | **2** | 1 | 0 | 0 | 0 |
+| 911 | [Sai Hlaing](https://github.com/SaiHLu) <sub>&#64;SaiHLu</sub> | **2** | 1 | 0 | 0 | 0 |
+| 912 | [Hein Thu Ya](https://github.com/Hein-Thu-Ya) <sub>&#64;Hein-Thu-Ya</sub> | **2** | 1 | 0 | 0 | 0 |
+| 913 | [Kaung Htet Lin](https://github.com/KaungHtetLin) <sub>&#64;KaungHtetLin</sub> | **2** | 1 | 0 | 0 | 0 |
+| 914 | [Than Thar Hnin Ei](https://github.com/thantharhnin17) <sub>&#64;thantharhnin17</sub> | **2** | 1 | 0 | 0 | 0 |
+| 915 | [U Htin Linn](https://github.com/htikelinn) <sub>&#64;htikelinn</sub> | **2** | 1 | 0 | 0 | 0 |
+| 916 | [PoeHut](https://github.com/PoeHut) <sub>&#64;PoeHut</sub> | **2** | 1 | 0 | 0 | 0 |
+| 917 | [Htut Aung Linn](https://github.com/htut-aung-linn) <sub>&#64;htut-aung-linn</sub> | **2** | 1 | 0 | 0 | 0 |
+| 918 | [Lwin Maung Maung](https://github.com/LwinMaungMaungDev) <sub>&#64;LwinMaungMaungDev</sub> | **2** | 1 | 0 | 0 | 0 |
+| 919 | [Michael Jangma](https://github.com/michaeljangmarel) <sub>&#64;michaeljangmarel</sub> | **2** | 1 | 0 | 0 | 0 |
+| 920 | [Dr.404](https://github.com/Dr-404) <sub>&#64;Dr-404</sub> | **2** | 0 | 0 | 0 | 0 |
+| 921 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **2** | 0 | 0 | 0 | 0 |
+| 922 | [Han Moe Htet](https://github.com/HanMoeHtet) <sub>&#64;HanMoeHtet</sub> | **2** | 0 | 1 | 0 | 0 |
+| 923 | [Shinn Thant Swam Ye](https://github.com/Pi1998) <sub>&#64;Pi1998</sub> | **2** | 0 | 0 | 0 | 0 |
+| 924 | [Thein Htay](https://github.com/theinhtay-coding) <sub>&#64;theinhtay-coding</sub> | **2** | 0 | 0 | 0 | 0 |
+| 925 | [Pyae Sone Khant](https://github.com/zeroboycoder) <sub>&#64;zeroboycoder</sub> | **2** | 0 | 0 | 0 | 0 |
+| 926 | [Yan Linn Aung](https://github.com/yladev) <sub>&#64;yladev</sub> | **2** | 0 | 0 | 0 | 0 |
+| 927 | [Kayzin-Lama25](https://github.com/Kayzin-Lama25) <sub>&#64;Kayzin-Lama25</sub> | **2** | 0 | 0 | 0 | 0 |
+| 928 | [Hacker Mg Pyone](https://github.com/ArkarMinnMyat) <sub>&#64;ArkarMinnMyat</sub> | **2** | 0 | 0 | 0 | 0 |
+| 929 | [Sithu](https://github.com/sithu-ab) <sub>&#64;sithu-ab</sub> | **2** | 0 | 0 | 0 | 0 |
+| 930 | [Aung Thu Aye](https://github.com/aungthuaye) <sub>&#64;aungthuaye</sub> | **2** | 0 | 0 | 0 | 0 |
+| 931 | [Thaw zin oo](https://github.com/thawzinoomyanmar) <sub>&#64;thawzinoomyanmar</sub> | **2** | 0 | 0 | 0 | 0 |
+| 932 | [DeeDee](https://github.com/ThinnThazinWin) <sub>&#64;ThinnThazinWin</sub> | **2** | 0 | 0 | 0 | 0 |
+| 933 | [Mya Phoo Thwe](https://github.com/myaphoothwe) <sub>&#64;myaphoothwe</sub> | **1** | 1 | 0 | 0 | 0 |
+| 934 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **1** | 1 | 0 | 0 | 0 |
+| 935 | [Larry](https://github.com/LarryPinicola) <sub>&#64;LarryPinicola</sub> | **1** | 1 | 0 | 0 | 0 |
+| 936 | [Myint Myat Pyae Sone](https://github.com/Myatty) <sub>&#64;Myatty</sub> | **1** | 1 | 0 | 0 | 0 |
+| 937 | [Theingi Shwe Sin](https://github.com/theingishwesin) <sub>&#64;theingishwesin</sub> | **1** | 1 | 0 | 0 | 0 |
+| 938 | [Han Cho Thar](https://github.com/HanChoThar) <sub>&#64;HanChoThar</sub> | **1** | 1 | 0 | 0 | 0 |
+| 939 | [channelmingalar](https://github.com/HlaChoHtut) <sub>&#64;HlaChoHtut</sub> | **1** | 1 | 0 | 0 | 0 |
+| 940 | [Bhone Myat Kyaw](https://github.com/BhoneMrattKyaw) <sub>&#64;BhoneMrattKyaw</sub> | **1** | 1 | 0 | 0 | 0 |
+| 941 | [Sai Htun Lu](https://github.com/saihtunlu) <sub>&#64;saihtunlu</sub> | **1** | 1 | 0 | 0 | 0 |
+| 942 | [Leo Zhang](https://github.com/aammlj2002) <sub>&#64;aammlj2002</sub> | **1** | 1 | 0 | 0 | 0 |
+| 943 | [Aye Thandar Win](https://github.com/ayethandar07) <sub>&#64;ayethandar07</sub> | **1** | 1 | 0 | 0 | 0 |
+| 944 | [Soe Arkar Kyaw](https://github.com/soearkar) <sub>&#64;soearkar</sub> | **1** | 1 | 0 | 0 | 0 |
+| 945 | [Thet Lwin Lwin](https://github.com/thetlwinlwin) <sub>&#64;thetlwinlwin</sub> | **1** | 1 | 0 | 0 | 0 |
+| 946 | [Shoon](https://github.com/ShoonLeiNaing) <sub>&#64;ShoonLeiNaing</sub> | **1** | 0 | 1 | 0 | 0 |
+| 947 | [Naing Aung Luu](https://github.com/NaingAungLuu) <sub>&#64;NaingAungLuu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 948 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **1** | 0 | 0 | 0 | 0 |
+| 949 | [Nay Lin Tun](https://github.com/naylin-dev) <sub>&#64;naylin-dev</sub> | **1** | 0 | 0 | 0 | 1 |
+| 950 | [Kyaw Linn Thant](https://github.com/kyawlinnthant) <sub>&#64;kyawlinnthant</sub> | **1** | 0 | 0 | 0 | 0 |
+| 951 | [Phone Myat Khine](https://github.com/phonemyatkhine) <sub>&#64;phonemyatkhine</sub> | **1** | 0 | 0 | 0 | 0 |
+| 952 | [Aung Paing](https://github.com/aungpaing98) <sub>&#64;aungpaing98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 953 | [hako &#64;Saimon](https://github.com/mghako) <sub>&#64;mghako</sub> | **1** | 0 | 0 | 0 | 0 |
+| 954 | [Kyaw Ko Ko Oo](https://github.com/TripleKay) <sub>&#64;TripleKay</sub> | **1** | 0 | 0 | 0 | 0 |
+| 955 | [Arkar Moe](https://github.com/arkarmoe17) <sub>&#64;arkarmoe17</sub> | **1** | 0 | 0 | 0 | 0 |
+| 956 | [eizinhtay](https://github.com/eizinhtay) <sub>&#64;eizinhtay</sub> | **1** | 0 | 0 | 0 | 0 |
+| 957 | [Khant Bhone Naing](https://github.com/noahkhant) <sub>&#64;noahkhant</sub> | **1** | 0 | 0 | 0 | 0 |
+| 958 | [Justin Thein Kyaw](https://github.com/PyiTheinKyaw) <sub>&#64;PyiTheinKyaw</sub> | **1** | 0 | 0 | 0 | 0 |
+| 959 | [Aung Myat Thu](https://github.com/aungmyatthuw01f) <sub>&#64;aungmyatthuw01f</sub> | **1** | 0 | 0 | 0 | 0 |
+| 960 | [Shin Min Thant](https://github.com/Shin-Min-Thant) <sub>&#64;Shin-Min-Thant</sub> | **1** | 0 | 0 | 0 | 0 |
+| 961 | [Wai Yan Phyo](https://github.com/Willan0) <sub>&#64;Willan0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 962 | [Phyoe Zaw Aung](https://github.com/PhyoeZawAung) <sub>&#64;PhyoeZawAung</sub> | **1** | 0 | 0 | 0 | 0 |
+| 963 | [Wai Yan Htet](https://github.com/wa1yan) <sub>&#64;wa1yan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 964 | [WaiPhyo](https://github.com/WaiPhyoNinja) <sub>&#64;WaiPhyoNinja</sub> | **1** | 0 | 0 | 0 | 0 |
+| 965 | [Aung Myint Lwin](https://github.com/aungmyintlwin) <sub>&#64;aungmyintlwin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 966 | [SAi Hein Min LAtt](https://github.com/heinminlatt611517) <sub>&#64;heinminlatt611517</sub> | **1** | 0 | 0 | 0 | 0 |
+| 967 | [SAI KWRN KHAM](https://github.com/kwarnkham) <sub>&#64;kwarnkham</sub> | **1** | 0 | 0 | 0 | 1 |
+| 968 | [Mung Htun(max)](https://github.com/MungHtun) <sub>&#64;MungHtun</sub> | **1** | 0 | 0 | 0 | 0 |
+| 969 | [Kieko](https://github.com/MyatTheingi) <sub>&#64;MyatTheingi</sub> | **1** | 0 | 0 | 0 | 1 |
+| 970 | [Phyoe Maung Maung Htun](https://github.com/phyoemaungmaunghtun) <sub>&#64;phyoemaungmaunghtun</sub> | **1** | 0 | 0 | 0 | 0 |
+| 971 | [Pyae Sone Aung](https://github.com/PyaeSone99) <sub>&#64;PyaeSone99</sub> | **1** | 0 | 0 | 0 | 0 |
+| 972 | [Yamnaing Kyaw](https://github.com/YamNaingKyaw) <sub>&#64;YamNaingKyaw</sub> | **1** | 0 | 0 | 0 | 0 |
+| 973 | [Yu Thandar](https://github.com/YuThandar) <sub>&#64;YuThandar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 974 | [dev.demi](https://github.com/zinminphyo) <sub>&#64;zinminphyo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 975 | [Bhone Myint Thu](https://github.com/BhoneMyint-Thu) <sub>&#64;BhoneMyint-Thu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 976 | [Min Thant Htet](https://github.com/dghub-founder) <sub>&#64;dghub-founder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 977 | [Kyaw Kyaw Khaing](https://github.com/kyawkyawkhaing) <sub>&#64;kyawkyawkhaing</sub> | **1** | 0 | 0 | 0 | 0 |
+| 978 | [Tint Ko KO](https://github.com/TintKoKo) <sub>&#64;TintKoKo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 979 | [Htet Htet Wai&#96;](https://github.com/wai-htet) <sub>&#64;wai-htet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 980 | [Yan Myoe Aung](https://github.com/yanmyoe) <sub>&#64;yanmyoe</sub> | **1** | 0 | 0 | 0 | 0 |
+| 981 | [Yarzar Tin Shwe](https://github.com/Yarzar49) <sub>&#64;Yarzar49</sub> | **1** | 0 | 0 | 0 | 0 |
+| 982 | [Su Thet Hnin](https://github.com/Zahra13s) <sub>&#64;Zahra13s</sub> | **1** | 0 | 0 | 0 | 0 |
+| 983 | [Phone Min Khant](https://github.com/ZiG-Z) <sub>&#64;ZiG-Z</sub> | **1** | 0 | 0 | 0 | 0 |
+| 984 | [MyoThetNaing](https://github.com/Myo97) <sub>&#64;Myo97</sub> | **1** | 0 | 0 | 0 | 0 |
+| 985 | [Kaung Htet Naing](https://github.com/Kaung-Htet-Naing) <sub>&#64;Kaung-Htet-Naing</sub> | **1** | 0 | 0 | 0 | 0 |
+| 986 | [Kyaw Min Oo](https://github.com/KyawMinOo123-cyber) <sub>&#64;KyawMinOo123-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
+| 987 | [Min Set Aung](https://github.com/minsetaung1995) <sub>&#64;minsetaung1995</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1903,7 +1908,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,417 discovered developers (1,117 awaiting measurement).
+- **Measured:** 1,300 of 2,408 discovered developers (1,108 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 27 of 161 in round 1.

@@ -1338,23 +1338,23 @@
 | 688 | [saidjafar](https://github.com/saidjannnnnnnn) <sub>&#64;saidjannnnnnnn</sub> | **1** | 10 | <sub>Таджикистан</sub> |
 | 689 | [Sulaimon Ghanizoda](https://github.com/sulaimon-du) <sub>&#64;sulaimon-du</sub> | **1** | 10 | <sub>Tajikistan</sub> |
 | 690 | [Abdullozoda Behzod](https://github.com/abdullozodabehzod-beep) <sub>&#64;abdullozodabehzod-beep</sub> | **1** | 9 | <sub>Dushanbe, Tajikistan</sub> |
-| 691 | [The fronted - developer](https://github.com/ibragimovusmon) <sub>&#64;ibragimovusmon</sub> | **1** | 9 | <sub>Dushanbe. Tajikistan.</sub> |
-| 692 | [Ibrahim Mamadov](https://github.com/ibrahim20o9) <sub>&#64;ibrahim20o9</sub> | **1** | 9 | <sub>dushanbe</sub> |
-| 693 | [Khurshed](https://github.com/KhurshedID) <sub>&#64;KhurshedID</sub> | **1** | 9 | <sub>Tajikistan, Khujand</sub> |
-| 694 | [mehrubon nabiev](https://github.com/mehrubon2008) <sub>&#64;mehrubon2008</sub> | **1** | 9 | <sub>Tajikistan</sub> |
-| 695 | [KOSIMBEK KOSIMOV](https://github.com/seem17) <sub>&#64;seem17</sub> | **1** | 9 | <sub>Tajikistan, Dushanbe</sub> |
-| 696 | [Volk](https://github.com/Volkvvvvvv) <sub>&#64;Volkvvvvvv</sub> | **1** | 9 | <sub>Таджикистан</sub> |
-| 697 | [Abdukahhor](https://github.com/Vu1canR) <sub>&#64;Vu1canR</sub> | **1** | 9 | <sub>Tajikistan</sub> |
-| 698 | [X.Y](https://github.com/Abdulaz1z-Avezov) <sub>&#64;Abdulaz1z-Avezov</sub> | **1** | 8 | <sub>Tajikistan</sub> |
-| 699 | [Dmitrii Gaidukov](https://github.com/DmitriiGaidukov) <sub>&#64;DmitriiGaidukov</sub> | **1** | 8 | <sub>Dushanbe, Tajikistan</sub> |
-| 700 | [Хуршед](https://github.com/khurshed-shavkatzhonovich) <sub>&#64;khurshed-shavkatzhonovich</sub> | **1** | 8 | <sub>Таджикистан, Худжанд</sub> |
-| 701 | [Umar](https://github.com/my-great-day) <sub>&#64;my-great-day</sub> | **1** | 8 | <sub>Tajikistan, Dushanbe</sub> |
-| 702 | [Navik](https://github.com/Navik0391) <sub>&#64;Navik0391</sub> | **1** | 8 | <sub>Tajikistan, Dushanbe</sub> |
-| 703 | [Aminjon Azizov](https://github.com/aminyx) <sub>&#64;aminyx</sub> | **1** | 7 | <sub>Tajikistan · Remote</sub> |
-| 704 | [CoderBoy14](https://github.com/CoderBoy14) <sub>&#64;CoderBoy14</sub> | **1** | 7 | <sub>Tajikistan</sub> |
-| 705 | [Otabek Mansurov](https://github.com/devmansurov) <sub>&#64;devmansurov</sub> | **1** | 7 | <sub>Michurin, B. Gafurov, Tajikistan</sub> |
-| 706 | [Dilnoza Nugmanova](https://github.com/dilnozanugmanova03-glitch) <sub>&#64;dilnozanugmanova03-glitch</sub> | **1** | 7 | <sub>Tajikistan</sub> |
-| 707 | [Shodiev-21](https://github.com/FVShodiev) <sub>&#64;FVShodiev</sub> | **1** | 7 | <sub>Таджикистан, поселок мехнатабад</sub> |
+| 691 | [Shodiev-21](https://github.com/FVShodiev) <sub>&#64;FVShodiev</sub> | **1** | 9 | <sub>Таджикистан, поселок мехнатабад</sub> |
+| 692 | [The fronted - developer](https://github.com/ibragimovusmon) <sub>&#64;ibragimovusmon</sub> | **1** | 9 | <sub>Dushanbe. Tajikistan.</sub> |
+| 693 | [Ibrahim Mamadov](https://github.com/ibrahim20o9) <sub>&#64;ibrahim20o9</sub> | **1** | 9 | <sub>dushanbe</sub> |
+| 694 | [Khurshed](https://github.com/KhurshedID) <sub>&#64;KhurshedID</sub> | **1** | 9 | <sub>Tajikistan, Khujand</sub> |
+| 695 | [mehrubon nabiev](https://github.com/mehrubon2008) <sub>&#64;mehrubon2008</sub> | **1** | 9 | <sub>Tajikistan</sub> |
+| 696 | [KOSIMBEK KOSIMOV](https://github.com/seem17) <sub>&#64;seem17</sub> | **1** | 9 | <sub>Tajikistan, Dushanbe</sub> |
+| 697 | [Volk](https://github.com/Volkvvvvvv) <sub>&#64;Volkvvvvvv</sub> | **1** | 9 | <sub>Таджикистан</sub> |
+| 698 | [Abdukahhor](https://github.com/Vu1canR) <sub>&#64;Vu1canR</sub> | **1** | 9 | <sub>Tajikistan</sub> |
+| 699 | [X.Y](https://github.com/Abdulaz1z-Avezov) <sub>&#64;Abdulaz1z-Avezov</sub> | **1** | 8 | <sub>Tajikistan</sub> |
+| 700 | [Dmitrii Gaidukov](https://github.com/DmitriiGaidukov) <sub>&#64;DmitriiGaidukov</sub> | **1** | 8 | <sub>Dushanbe, Tajikistan</sub> |
+| 701 | [Хуршед](https://github.com/khurshed-shavkatzhonovich) <sub>&#64;khurshed-shavkatzhonovich</sub> | **1** | 8 | <sub>Таджикистан, Худжанд</sub> |
+| 702 | [Umar](https://github.com/my-great-day) <sub>&#64;my-great-day</sub> | **1** | 8 | <sub>Tajikistan, Dushanbe</sub> |
+| 703 | [Navik](https://github.com/Navik0391) <sub>&#64;Navik0391</sub> | **1** | 8 | <sub>Tajikistan, Dushanbe</sub> |
+| 704 | [Aminjon Azizov](https://github.com/aminyx) <sub>&#64;aminyx</sub> | **1** | 7 | <sub>Tajikistan · Remote</sub> |
+| 705 | [CoderBoy14](https://github.com/CoderBoy14) <sub>&#64;CoderBoy14</sub> | **1** | 7 | <sub>Tajikistan</sub> |
+| 706 | [Otabek Mansurov](https://github.com/devmansurov) <sub>&#64;devmansurov</sub> | **1** | 7 | <sub>Michurin, B. Gafurov, Tajikistan</sub> |
+| 707 | [Dilnoza Nugmanova](https://github.com/dilnozanugmanova03-glitch) <sub>&#64;dilnozanugmanova03-glitch</sub> | **1** | 7 | <sub>Tajikistan</sub> |
 | 708 | [Umedjon](https://github.com/kitobhona) <sub>&#64;kitobhona</sub> | **1** | 7 | <sub>TAJIKISTAN</sub> |
 | 709 | [Sunatullo](https://github.com/qurbonovsunatullo546-del) <sub>&#64;qurbonovsunatullo546-del</sub> | **1** | 7 | <sub>Vahdat, Tajikistan</sub> |
 | 710 | [Shuhrat Sharifjonov](https://github.com/sh-sharifjonov) <sub>&#64;sh-sharifjonov</sub> | **1** | 7 | <sub>Khujand, Tajikistan</sub> |

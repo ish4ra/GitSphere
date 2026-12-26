@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/k3ii"><img src="https://avatars.githubusercontent.com/u/48174999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k3ii"><b>Jain Ramchurn</b></a><br><sub>&#64;k3ii</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>40</b></td>
 <td align="right">38</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -746,7 +746,7 @@
 | 112 | [Raza Pirbhai](https://github.com/lazyrayza) <sub>&#64;lazyrayza</sub> | **17** | 22 | <sub>Mauritius, Dubai, London &amp; Dar-…</sub> |
 | 113 | [Hyder B](https://github.com/youhackme) <sub>&#64;youhackme</sub> | **17** | 21 | <sub>Mauritius</sub> |
 | 114 | [Alexandre Anseline](https://github.com/Xlander11) <sub>&#64;Xlander11</sub> | **17** | 11 | <sub>Mauritius</sub> |
-| 115 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **16** | 186 | <sub>Mauritius</sub> |
+| 115 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **16** | 187 | <sub>Mauritius</sub> |
 | 116 | [Dubs](https://github.com/masterdubs) <sub>&#64;masterdubs</sub> | **16** | 148 | <sub>Mauritius</sub> |
 | 117 | [Francis Kikulwe](https://github.com/Franc15) <sub>&#64;Franc15</sub> | **16** | 116 | <sub>Pamplemousses, Mauritius</sub> |
 | 118 | [Anubhavsingh Sawdagur](https://github.com/Anu-bhav) <sub>&#64;Anu-bhav</sub> | **16** | 59 | <sub>Mauritius</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"HR","name":"Croatia","slug":"croatia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":775,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":145,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":775,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":145,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOWZowmg","name":"mitnc","nameWithOwner":"the-shop/mitnc","url":"https://github.com/the-shop/mitnc","description":"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC","stars":23275,"forks":648,"primaryLanguage":null,"license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-19T13:24:49Z","pushedAt":"2026-12-23T15:41:27Z","archived":false,"owner":{"login":"the-shop","name":"The Shop","type":"Organization","url":"https://github.com/the-shop","location":"Osijek, Croatia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzU2MTEwMg==","name":"maltrail","nameWithOwner":"stamparm/maltrail","url":"https://github.com/stamparm/maltrail","description":"Malicious traffic detection system","stars":8695,"forks":1277,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2014-12-04T21:33:46Z","pushedAt":"2026-12-22T23:55:14Z","archived":false,"owner":{"login":"stamparm","name":"Miroslav Stampar","type":"User","url":"https://github.com/stamparm","location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIlkBWg","name":"project_crowdfunding","nameWithOwner":"adrianhajdin/project_crowdfunding","url":"https://github.com/adrianhajdin/project_crowdfunding","description":"With a stunning design, connected to the blockchain, metamask pairing, interaction with smart contracts, sending Ethereum through the blockchain network, and w…","stars":778,"forks":394,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-12-09T11:46:37Z","pushedAt":"2024-06-22T04:06:48Z","archived":false,"owner":{"login":"adrianhajdin","name":"Adrian Hajdin - JS Mastery","type":"User","url":"https://github.com/adrianhajdin","location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":100,"id":"R_kgDOMDG3fg","name":"podcastr","nameWithOwner":"adrianhajdin/podcastr","url":"https://github.com/adrianhajdin/podcastr","description":null,"stars":775,"forks":150,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-05-31T10:30:32Z","pushedAt":"2024-06-01T19:33:24Z","archived":false,"owner":{"login":"adrianhajdin","name":"Adrian Hajdin - JS Mastery","type":"User","url":"https://github.com/adrianhajdin","location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "d54a2083ffa854b9",
-"updatedAt": "2026-12-25T23:28:46.225Z",
+"contentHash": "7be169be1a100e70",
+"updatedAt": "2026-12-26T00:45:48.054Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-25T23:28:46.225Z"
+"generatedAt": "2026-12-26T00:45:48.054Z"
 }

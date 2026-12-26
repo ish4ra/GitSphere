@@ -1085,7 +1085,7 @@
 | 443 | [Dominik Znidar](https://github.com/dominikznidar) <sub>&#64;dominikznidar</sub> | **18** | 34 | <sub>Kranj, Slovenia</sub> |
 | 444 | [Zoran Bošnjak](https://github.com/zoranbosnjak) <sub>&#64;zoranbosnjak</sub> | **18** | 32 | <sub>Ljubljana, Slovenia</sub> |
 | 445 | [Irenej Marc](https://github.com/IrenejMarc) <sub>&#64;IrenejMarc</sub> | **18** | 31 | <sub>Slovenia</sub> |
-| 446 | [Gal Jakič](https://github.com/morpheus7CS) <sub>&#64;morpheus7CS</sub> | **18** | 30 | <sub>Ljubljana (Slovenia)</sub> |
+| 446 | [Gal Jakič](https://github.com/morpheus7CS) <sub>&#64;morpheus7CS</sub> | **18** | 31 | <sub>Ljubljana (Slovenia)</sub> |
 | 447 | [Jure Speh](https://github.com/spehj) <sub>&#64;spehj</sub> | **18** | 30 | <sub>Slovenia, Europe</sub> |
 | 448 | [Jan Sernec](https://github.com/JanHuntersi) <sub>&#64;JanHuntersi</sub> | **18** | 29 | <sub>Maribor, Slovenia</sub> |
 | 449 | [Fredi Pevcin](https://github.com/fredipevcin) <sub>&#64;fredipevcin</sub> | **18** | 25 | <sub>Ljubljana, Slovenia</sub> |
@@ -1355,11 +1355,11 @@
 | 705 | [Jure Stepišnik](https://github.com/Sahtair) <sub>&#64;Sahtair</sub> | **11** | 14 | <sub>Slovenia</sub> |
 | 706 | [Matic Vrenko](https://github.com/vrenko007) <sub>&#64;vrenko007</sub> | **11** | 14 | <sub>Ljubljana, Slovenia</sub> |
 | 707 | [Dejan Skledar](https://github.com/dejanskledar) <sub>&#64;dejanskledar</sub> | **11** | 13 | <sub>Maribor, Slovenia</sub> |
-| 708 | [Andraž Juvan](https://github.com/aJuvan) <sub>&#64;aJuvan</sub> | **11** | 12 | <sub>Slovenia</sub> |
-| 709 | [David Panzalović](https://github.com/LouDk) <sub>&#64;LouDk</sub> | **11** | 12 | <sub>Slovenia</sub> |
-| 710 | [Domen Koder](https://github.com/domenkoder) <sub>&#64;domenkoder</sub> | **11** | 10 | <sub>Tolmin, Slovenia</sub> |
-| 711 | [Neža Bizjak](https://github.com/nezabelej) <sub>&#64;nezabelej</sub> | **11** | 10 | <sub>Ljubljana, Slovenija</sub> |
-| 712 | [Anže Šavli](https://github.com/AnzeSavli) <sub>&#64;AnzeSavli</sub> | **11** | 9 | <sub>Ljubljana, Slovenia</sub> |
+| 708 | [David Panzalović](https://github.com/LouDk) <sub>&#64;LouDk</sub> | **11** | 12 | <sub>Slovenia</sub> |
+| 709 | [Domen Koder](https://github.com/domenkoder) <sub>&#64;domenkoder</sub> | **11** | 10 | <sub>Tolmin, Slovenia</sub> |
+| 710 | [Neža Bizjak](https://github.com/nezabelej) <sub>&#64;nezabelej</sub> | **11** | 10 | <sub>Ljubljana, Slovenija</sub> |
+| 711 | [Anže Šavli](https://github.com/AnzeSavli) <sub>&#64;AnzeSavli</sub> | **11** | 9 | <sub>Ljubljana, Slovenia</sub> |
+| 712 | [Andraž Juvan](https://github.com/aJuvan) <sub>&#64;aJuvan</sub> | **11** | 8 | <sub>Slovenia</sub> |
 | 713 | [Anja](https://github.com/Anja159) <sub>&#64;Anja159</sub> | **11** | 8 | <sub>Slovenia</sub> |
 | 714 | [Tea Tušar](https://github.com/ttusar) <sub>&#64;ttusar</sub> | **11** | 8 | <sub>Ljubljana, Slovenia</sub> |
 | 715 | [Glavić](https://github.com/Glavic) <sub>&#64;Glavic</sub> | **11** | 6 | <sub>Slovenia</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,934 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,926 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 71 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

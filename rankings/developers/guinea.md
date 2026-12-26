@@ -754,7 +754,7 @@
 | 120 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **2** | 8 | <sub>Guinea conakry</sub> |
 | 121 | [Manké KANTE](https://github.com/manke012) <sub>&#64;manke012</sub> | **2** | 8 | <sub>CONAKRY</sub> |
 | 122 | [Paul Fata](https://github.com/PaulFata) <sub>&#64;PaulFata</sub> | **2** | 8 | <sub>Conakry</sub> |
-| 123 | [Ernest Cece Peguita](https://github.com/Peguitha90) <sub>&#64;Peguitha90</sub> | **2** | 7 | <sub>Guinea</sub> |
+| 123 | [Ernest Cece Peguita](https://github.com/Peguitha90) <sub>&#64;Peguitha90</sub> | **2** | 8 | <sub>Guinea</sub> |
 | 124 | [Mamadou Dian Sow](https://github.com/Diansow) <sub>&#64;Diansow</sub> | **2** | 6 | <sub>Conakry</sub> |
 | 125 | [ISSIAGA CONDE](https://github.com/ISSIAGA-CONDE224) <sub>&#64;ISSIAGA-CONDE224</sub> | **2** | 6 | <sub>GUINEA CONAKRY</sub> |
 | 126 | [DANA](https://github.com/NDONGANDEME) <sub>&#64;NDONGANDEME</sub> | **2** | 6 | <sub>Djibloho-EQUATORIAL GUINEA</sub> |

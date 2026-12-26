@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:01:20.081Z",
 "terms": {"count":58,"fingerprint":"58:ac17d7be"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Costa Rica","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T05:30:20Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:20.081Z","stats":{"splits":45,"leaves":45,"pages":327}},
+"specIndex": 1,
+"active": {"term":"Costa Rica","kind":"organizations","queue":[{"metric":[12500001,25000000],"created":null,"cursor":null,"page":1},{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T00:25:04.133Z","stats":{"splits":3,"leaves":2,"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":372,"pages":327,"accounts":14823},
-"updatedAt": "2026-11-22T22:01:20.081Z"
+"stats": {"requests":378,"pages":330,"accounts":14829},
+"updatedAt": "2026-12-26T00:25:04.133Z"
 }

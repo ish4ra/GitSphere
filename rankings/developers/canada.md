@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/himself65"><img src="https://avatars.githubusercontent.com/u/14026360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himself65"><b>Alex Yang</b></a><br><sub>&#64;himself65</sub></td>
-<td align="right"><b>6,392</b></td>
+<td align="right"><b>6,393</b></td>
 <td align="right">416</td>
 <td><sub>Toronto, Canada</sub></td>
 </tr>
@@ -1459,9 +1459,9 @@
 | 801 | [Patrick Gaskin](https://github.com/pgaskin) <sub>&#64;pgaskin</sub> | **311** | 106 | <sub>Ottawa, Canada</sub> |
 | 802 | [Filipa MV](https://github.com/filipamv) <sub>&#64;filipamv</sub> | **311** | 53 | <sub>Toronto</sub> |
 | 803 | [Christina Moulton](https://github.com/cmoulton) <sub>&#64;cmoulton</sub> | **311** | 41 | <sub>Kitchener, Ontario, Canada</sub> |
-| 804 | [Jack Harrhy](https://github.com/jackharrhy) <sub>&#64;jackharrhy</sub> | **310** | 218 | <sub>St. John&#39;s, Newfoundland, Canada</sub> |
-| 805 | [Ken Nickerson](https://github.com/kcnickerson) <sub>&#64;kcnickerson</sub> | **310** | 3 | <sub>Toronto, ON</sub> |
-| 806 | [Robin Millette](https://github.com/millette) <sub>&#64;millette</sub> | **309** | 3,687 | <sub>Lac-aux-Sables, Québec, Canada</sub> |
+| 804 | [Robin Millette](https://github.com/millette) <sub>&#64;millette</sub> | **310** | 3,687 | <sub>Lac-aux-Sables, Québec, Canada</sub> |
+| 805 | [Jack Harrhy](https://github.com/jackharrhy) <sub>&#64;jackharrhy</sub> | **310** | 218 | <sub>St. John&#39;s, Newfoundland, Canada</sub> |
+| 806 | [Ken Nickerson](https://github.com/kcnickerson) <sub>&#64;kcnickerson</sub> | **310** | 3 | <sub>Toronto, ON</sub> |
 | 807 | [Filipe Oliveira](https://github.com/fmoliveira) <sub>&#64;fmoliveira</sub> | **309** | 191 | <sub>Toronto</sub> |
 | 808 | [ricky](https://github.com/rickycodes) <sub>&#64;rickycodes</sub> | **309** | 98 | <sub>Canada</sub> |
 | 809 | [makeworld](https://github.com/makew0rld) <sub>&#64;makew0rld</sub> | **309** | 78 | <sub>Toronto, Canada</sub> |

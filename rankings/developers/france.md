@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,943</b></td>
+<td align="right"><b>25,946</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/StanGirard"><img src="https://avatars.githubusercontent.com/u/19614572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StanGirard"><b>Stan Girard</b></a><br><sub>&#64;StanGirard</sub></td>
-<td align="right"><b>2,380</b></td>
+<td align="right"><b>2,381</b></td>
 <td align="right">84</td>
 <td><sub>Paris</sub></td>
 </tr>

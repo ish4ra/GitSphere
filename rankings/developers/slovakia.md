@@ -786,9 +786,9 @@
 | 152 | [Randy Bias](https://github.com/randybias) <sub>&#64;randybias</sub> | **53** | 66 | <sub>Slovakia</sub> |
 | 153 | [Pavel Struhar](https://github.com/pavestru) <sub>&#64;pavestru</sub> | **53** | 63 | <sub>Bratislava, Slovakia</sub> |
 | 154 | [Peter Výboch](https://github.com/petereon) <sub>&#64;petereon</sub> | **53** | 54 | <sub>Slovakia</sub> |
-| 155 | [Filip Seman](https://github.com/xseman) <sub>&#64;xseman</sub> | **53** | 51 | <sub>Slovakia - Bratislava</sub> |
-| 156 | [Stano Peťko](https://github.com/satano) <sub>&#64;satano</sub> | **53** | 40 | <sub>Žilina, Slovakia</sub> |
-| 157 | [Dmytro Cheshun](https://github.com/dmytro-ch) <sub>&#64;dmytro-ch</sub> | **53** | 24 | <sub>Slovakia</sub> |
+| 155 | [Stano Peťko](https://github.com/satano) <sub>&#64;satano</sub> | **53** | 40 | <sub>Žilina, Slovakia</sub> |
+| 156 | [Dmytro Cheshun](https://github.com/dmytro-ch) <sub>&#64;dmytro-ch</sub> | **53** | 24 | <sub>Slovakia</sub> |
+| 157 | [Filip Seman](https://github.com/xseman) <sub>&#64;xseman</sub> | **52** | 51 | <sub>Slovakia - Bratislava</sub> |
 | 158 | [Michal Dorner](https://github.com/dorny) <sub>&#64;dorny</sub> | **52** | 42 | <sub>Bratislava, Slovakia</sub> |
 | 159 | [Milan Pikula](https://github.com/milankowww) <sub>&#64;milankowww</sub> | **52** | 38 | <sub>Bratislava, Slovakia</sub> |
 | 160 | [Fero Volar](https://github.com/FeroVolar) <sub>&#64;FeroVolar</sub> | **52** | 32 | <sub>Slovakia</sub> |
@@ -1510,8 +1510,8 @@
 | 852 | [Marian Ban](https://github.com/marianban) <sub>&#64;marianban</sub> | **9** | 37 | <sub>Bratislava, Slovakia</sub> |
 | 853 | [Matus Ivanecky](https://github.com/maty535) <sub>&#64;maty535</sub> | **9** | 37 | <sub>Presov, Slovakia, EU</sub> |
 | 854 | [Michal Repčík](https://github.com/rm-a0) <sub>&#64;rm-a0</sub> | **9** | 36 | <sub>Slovakia</sub> |
-| 855 | [Miroslav Rúčka](https://github.com/miroRucka) <sub>&#64;miroRucka</sub> | **9** | 34 | <sub>Slovakia, Zilina</sub> |
-| 856 | [Markofwitch](https://github.com/SirPigari) <sub>&#64;SirPigari</sub> | **9** | 34 | <sub>Považská Bystrica, Slovakia</sub> |
+| 855 | [Markofwitch](https://github.com/SirPigari) <sub>&#64;SirPigari</sub> | **9** | 35 | <sub>Považská Bystrica, Slovakia</sub> |
+| 856 | [Miroslav Rúčka](https://github.com/miroRucka) <sub>&#64;miroRucka</sub> | **9** | 34 | <sub>Slovakia, Zilina</sub> |
 | 857 | [Dusan Bartos](https://github.com/dusanbartos) <sub>&#64;dusanbartos</sub> | **9** | 33 | <sub>Slovakia</sub> |
 | 858 | [Peter Miľovčík](https://github.com/PeterMilovcik) <sub>&#64;PeterMilovcik</sub> | **9** | 33 | <sub>Zilina, Slovakia</sub> |
 | 859 | [Daniel Harcek](https://github.com/harcek) <sub>&#64;harcek</sub> | **9** | 29 | <sub>Zilina, Slovakia</sub> |
@@ -1669,7 +1669,7 @@
 | Bratislava | 258 | ████████ | #3 <a href="https://github.com/MartinHeinz">&#64;MartinHeinz</a> |
 | Košice | 28 | ▉ | #4 <a href="https://github.com/ResoDev">&#64;ResoDev</a> |
 | Kosice | 20 | ▋ | #22 <a href="https://github.com/mareksuscak">&#64;mareksuscak</a> |
-| Žilina | 9 | ▎ | #156 <a href="https://github.com/satano">&#64;satano</a> |
+| Žilina | 9 | ▎ | #155 <a href="https://github.com/satano">&#64;satano</a> |
 | Trnava | 8 | ▎ | #64 <a href="https://github.com/michalkvasnicak">&#64;michalkvasnicak</a> |
 | Zilina | 7 | ▎ | #262 <a href="https://github.com/martinadamek">&#64;martinadamek</a> |
 | Nitra | 6 | ▏ | #389 <a href="https://github.com/Gmod4phun">&#64;Gmod4phun</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,128 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

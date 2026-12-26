@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1379,7 +1379,7 @@
 | 729 | [Abdulaziz](https://github.com/atwebuz) <sub>&#64;atwebuz</sub> | **23** | 96 | <sub>Uzbekistan</sub> |
 | 730 | [CybernatiC](https://github.com/Fayozjon) <sub>&#64;Fayozjon</sub> | **23** | 87 | <sub>Uzbekistan, Samarkand</sub> |
 | 731 | [MrUmmataliyev](https://github.com/MrUmmataliyev) <sub>&#64;MrUmmataliyev</sub> | **23** | 73 | <sub>Uzbekistan</sub> |
-| 732 | [Abdulqosim](https://github.com/AbdulqosimAzizovich) <sub>&#64;AbdulqosimAzizovich</sub> | **23** | 67 | <sub>Tashkent, Uzbekistan</sub> |
+| 732 | [Abdulqosim](https://github.com/AbdulqosimAzizovich) <sub>&#64;AbdulqosimAzizovich</sub> | **23** | 68 | <sub>Tashkent, Uzbekistan</sub> |
 | 733 | [Alisher Abdimuminov](https://github.com/alisherabdimuminov) <sub>&#64;alisherabdimuminov</sub> | **23** | 58 | <sub>Uzbekistan/Samarkand</sub> |
 | 734 | [HunterDev](https://github.com/Xayrulloh) <sub>&#64;Xayrulloh</sub> | **23** | 58 | <sub>Uzbekistan</sub> |
 | 735 | [Jahongir Murodboyev](https://github.com/jahongirdev) <sub>&#64;jahongirdev</sub> | **23** | 50 | <sub>Uzbekistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cosmohacker"><img src="https://avatars.githubusercontent.com/u/25702402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmohacker"><b>Yagizcan Yevgeny Yavuz</b></a><br><sub>&#64;cosmohacker</sub></td>
-<td align="right"><b>3,376</b></td>
+<td align="right"><b>3,377</b></td>
 <td align="right">42</td>
 <td><sub>Ukraine, Lviv</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/LimerBoy"><img src="https://avatars.githubusercontent.com/u/43149460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LimerBoy"><b>Imperator Vladimir</b></a><br><sub>&#64;LimerBoy</sub></td>
-<td align="right"><b>1,368</b></td>
+<td align="right"><b>1,369</b></td>
 <td align="right">17</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msoedov"><b>Alexander Myasoedov</b></a><br><sub>&#64;msoedov</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">65</td>
+<td><sub>Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/koorchik"><img src="https://avatars.githubusercontent.com/u/189374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koorchik"><b>Viktor Turskyi</b></a><br><sub>&#64;koorchik</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">121</td>
 <td><sub>Kyiv, Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msoedov"><b>Alexander Myasoedov</b></a><br><sub>&#64;msoedov</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">65</td>
-<td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [krikzz](https://github.com/krikzz) <sub>&#64;krikzz</sub> | **391** | 19 | <sub>Ukraine</sub> |
+| 101 | [krikzz](https://github.com/krikzz) <sub>&#64;krikzz</sub> | **392** | 19 | <sub>Ukraine</sub> |
 | 102 | [Andrey Nikishaev](https://github.com/creotiv) <sub>&#64;creotiv</sub> | **390** | 188 | <sub>Ukraine, Kiev UTC +03:00</sub> |
 | 103 | [Yuriy Guts](https://github.com/YuriyGuts) <sub>&#64;YuriyGuts</sub> | **386** | 47 | <sub>Lviv, Ukraine</sub> |
 | 104 | [Dmitri](https://github.com/DK22Pac) <sub>&#64;DK22Pac</sub> | **383** | 22 | <sub>Ukraine</sub> |
@@ -858,11 +858,11 @@
 | 224 | [Vladyslav Batyrenko](https://github.com/vladbat00) <sub>&#64;vladbat00</sub> | **187** | 98 | <sub>Kyiv, Ukraine</sub> |
 | 225 | [Pavlo Golub](https://github.com/pashagolub) <sub>&#64;pashagolub</sub> | **187** | 35 | <sub>Ukraine</sub> |
 | 226 | [Volodymyr Tsukur](https://github.com/vtsukur) <sub>&#64;vtsukur</sub> | **187** | 22 | <sub>Kyiv, Ukraine</sub> |
-| 227 | [Yuriy Kulakovskyi](https://github.com/yuriy-kulakovskyi) <sub>&#64;yuriy-kulakovskyi</sub> | **185** | 135 | <sub>Ukraine</sub> |
-| 228 | [Bohdan Ivashko](https://github.com/arriven) <sub>&#64;arriven</sub> | **185** | 38 | <sub>Kyiv, Ukraine</sub> |
-| 229 | [Anatoliy Guskov](https://github.com/retspen) <sub>&#64;retspen</sub> | **185** | 26 | <sub>Ukraine</sub> |
-| 230 | [Andrey Koryagin (Avislab)](https://github.com/avislab) <sub>&#64;avislab</sub> | **185** | 8 | <sub>Ukraine</sub> |
-| 231 | [0xK1](https://github.com/kbachnik) <sub>&#64;kbachnik</sub> | **185** | 0 | <sub>Ukraine</sub> |
+| 227 | [Bohdan Ivashko](https://github.com/arriven) <sub>&#64;arriven</sub> | **185** | 38 | <sub>Kyiv, Ukraine</sub> |
+| 228 | [Anatoliy Guskov](https://github.com/retspen) <sub>&#64;retspen</sub> | **185** | 26 | <sub>Ukraine</sub> |
+| 229 | [Andrey Koryagin (Avislab)](https://github.com/avislab) <sub>&#64;avislab</sub> | **185** | 8 | <sub>Ukraine</sub> |
+| 230 | [0xK1](https://github.com/kbachnik) <sub>&#64;kbachnik</sub> | **185** | 0 | <sub>Ukraine</sub> |
+| 231 | [Yuriy Kulakovskyi](https://github.com/yuriy-kulakovskyi) <sub>&#64;yuriy-kulakovskyi</sub> | **184** | 135 | <sub>Ukraine</sub> |
 | 232 | [Yurii Karabas](https://github.com/uriyyo) <sub>&#64;uriyyo</sub> | **184** | 69 | <sub>Ukraine</sub> |
 | 233 | [Dmytro Kryvoruchko](https://github.com/dkrivoruchko) <sub>&#64;dkrivoruchko</sub> | **184** | 3 | <sub>Kyiv</sub> |
 | 234 | [Maksym Dombrov](https://github.com/mdombrov-33) <sub>&#64;mdombrov-33</sub> | **183** | 84 | <sub>Odesa, Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

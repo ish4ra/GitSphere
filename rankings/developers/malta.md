@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 800</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1526,24 +1526,24 @@
 | 868 | [Peter Korsten](https://github.com/SeverityOne) <sub>&#64;SeverityOne</sub> | **2** | 3 | <sub>Malta</sub> |
 | 869 | [Clement Vaillant](https://github.com/VaillantClement) <sub>&#64;VaillantClement</sub> | **2** | 3 | <sub>Malta</sub> |
 | 870 | [David Vozar](https://github.com/529EB1) <sub>&#64;529EB1</sub> | **2** | 2 | <sub>Malta</sub> |
-| 871 | [Bakhtiyar](https://github.com/Bakhtiyar1789) <sub>&#64;Bakhtiyar1789</sub> | **2** | 2 | <sub>Malta</sub> |
-| 872 | [Leon](https://github.com/BoomPlays) <sub>&#64;BoomPlays</sub> | **2** | 2 | <sub>Malta</sub> |
-| 873 | [Boris Mihov](https://github.com/exlbrs) <sub>&#64;exlbrs</sub> | **2** | 2 | <sub>Sliema, Malta / Anywhere</sub> |
-| 874 | [Fahd Svensson](https://github.com/Fahd-Svensson) <sub>&#64;Fahd-Svensson</sub> | **2** | 2 | <sub>Malta</sub> |
-| 875 | [Jason Bugeja](https://github.com/JasonBugeja) <sub>&#64;JasonBugeja</sub> | **2** | 2 | <sub>Malta</sub> |
-| 876 | [Jennifer Bellizzi](https://github.com/jennifer-bellizzi) <sub>&#64;jennifer-bellizzi</sub> | **2** | 2 | <sub>Malta</sub> |
-| 877 | [Mark Pellicano](https://github.com/markpelli) <sub>&#64;markpelli</sub> | **2** | 2 | <sub>Malta</sub> |
-| 878 | [Martin Ivanov](https://github.com/martin-catena) <sub>&#64;martin-catena</sub> | **2** | 2 | <sub>Malta</sub> |
-| 879 | [Mark Farrugia](https://github.com/MEK783) <sub>&#64;MEK783</sub> | **2** | 2 | <sub>Malta</sub> |
-| 880 | [neocopy](https://github.com/neocopy) <sub>&#64;neocopy</sub> | **2** | 2 | <sub>Malta</sub> |
-| 881 | [Nick Ruisi](https://github.com/NickRuisi) <sub>&#64;NickRuisi</sub> | **2** | 2 | <sub>Malta, NY</sub> |
-| 882 | [Obi](https://github.com/obaidfatah) <sub>&#64;obaidfatah</sub> | **2** | 2 | <sub>Malta</sub> |
-| 883 | [Liam](https://github.com/RipBob) <sub>&#64;RipBob</sub> | **2** | 2 | <sub>Malta</sub> |
-| 884 | [Threls Ltd.](https://github.com/threls-user) <sub>&#64;threls-user</sub> | **2** | 2 | <sub>Xaghra, Gozo, Malta</sub> |
-| 885 | [Tom Gouder](https://github.com/Tom-RakeTech) <sub>&#64;Tom-RakeTech</sub> | **2** | 2 | <sub>Malta</sub> |
-| 886 | [TWLJ2S](https://github.com/TWLJ2S) <sub>&#64;TWLJ2S</sub> | **2** | 2 | <sub>马耳他</sub> |
-| 887 | [Abel Garcia](https://github.com/abelgc-cleverbit) <sub>&#64;abelgc-cleverbit</sub> | **2** | 1 | <sub>Malta</sub> |
-| 888 | [Aaron Galea](https://github.com/agale031176) <sub>&#64;agale031176</sub> | **2** | 1 | <sub>Malta</sub> |
+| 871 | [Aaron Galea](https://github.com/agale031176) <sub>&#64;agale031176</sub> | **2** | 2 | <sub>Malta</sub> |
+| 872 | [Bakhtiyar](https://github.com/Bakhtiyar1789) <sub>&#64;Bakhtiyar1789</sub> | **2** | 2 | <sub>Malta</sub> |
+| 873 | [Leon](https://github.com/BoomPlays) <sub>&#64;BoomPlays</sub> | **2** | 2 | <sub>Malta</sub> |
+| 874 | [Boris Mihov](https://github.com/exlbrs) <sub>&#64;exlbrs</sub> | **2** | 2 | <sub>Sliema, Malta / Anywhere</sub> |
+| 875 | [Fahd Svensson](https://github.com/Fahd-Svensson) <sub>&#64;Fahd-Svensson</sub> | **2** | 2 | <sub>Malta</sub> |
+| 876 | [Jason Bugeja](https://github.com/JasonBugeja) <sub>&#64;JasonBugeja</sub> | **2** | 2 | <sub>Malta</sub> |
+| 877 | [Jennifer Bellizzi](https://github.com/jennifer-bellizzi) <sub>&#64;jennifer-bellizzi</sub> | **2** | 2 | <sub>Malta</sub> |
+| 878 | [Mark Pellicano](https://github.com/markpelli) <sub>&#64;markpelli</sub> | **2** | 2 | <sub>Malta</sub> |
+| 879 | [Martin Ivanov](https://github.com/martin-catena) <sub>&#64;martin-catena</sub> | **2** | 2 | <sub>Malta</sub> |
+| 880 | [Mark Farrugia](https://github.com/MEK783) <sub>&#64;MEK783</sub> | **2** | 2 | <sub>Malta</sub> |
+| 881 | [neocopy](https://github.com/neocopy) <sub>&#64;neocopy</sub> | **2** | 2 | <sub>Malta</sub> |
+| 882 | [Nick Ruisi](https://github.com/NickRuisi) <sub>&#64;NickRuisi</sub> | **2** | 2 | <sub>Malta, NY</sub> |
+| 883 | [Obi](https://github.com/obaidfatah) <sub>&#64;obaidfatah</sub> | **2** | 2 | <sub>Malta</sub> |
+| 884 | [Liam](https://github.com/RipBob) <sub>&#64;RipBob</sub> | **2** | 2 | <sub>Malta</sub> |
+| 885 | [Threls Ltd.](https://github.com/threls-user) <sub>&#64;threls-user</sub> | **2** | 2 | <sub>Xaghra, Gozo, Malta</sub> |
+| 886 | [Tom Gouder](https://github.com/Tom-RakeTech) <sub>&#64;Tom-RakeTech</sub> | **2** | 2 | <sub>Malta</sub> |
+| 887 | [TWLJ2S](https://github.com/TWLJ2S) <sub>&#64;TWLJ2S</sub> | **2** | 2 | <sub>马耳他</sub> |
+| 888 | [Abel Garcia](https://github.com/abelgc-cleverbit) <sub>&#64;abelgc-cleverbit</sub> | **2** | 1 | <sub>Malta</sub> |
 | 889 | [Andrés BM](https://github.com/andresbm05) <sub>&#64;andresbm05</sub> | **2** | 1 | <sub>Malta</sub> |
 | 890 | [Andrius](https://github.com/AndriusCareers) <sub>&#64;AndriusCareers</sub> | **2** | 1 | <sub>Malta</sub> |
 | 891 | [4Sight Group](https://github.com/Bus-Sol) <sub>&#64;Bus-Sol</sub> | **2** | 1 | <sub>Malta</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,628 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,619 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/Senzenjani"><img src="https://avatars.githubusercontent.com/u/22612518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Senzenjani"><b>Senzenjani Manjawira</b></a><br><sub>&#64;Senzenjani</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">7</td>
 <td><sub>Malawi, Lilongwe, Chilinde Newlines</sub></td>
 </tr>
@@ -766,16 +766,16 @@
 | 132 | [chimwemwe chawinga](https://github.com/seanlunar) <sub>&#64;seanlunar</sub> | **25** | 38 | <sub>Lilongwe</sub> |
 | 133 | [Martin Suleman](https://github.com/sulemartin87) <sub>&#64;sulemartin87</sub> | **25** | 18 | <sub>Malawi</sub> |
 | 134 | [Pistone Junior Sanjama](https://github.com/Pistone45) <sub>&#64;Pistone45</sub> | **25** | 13 | <sub>Lilongwe</sub> |
-| 135 | [Lusayo Nyondo](https://github.com/lusayo-nyondo) <sub>&#64;lusayo-nyondo</sub> | **24** | 55 | <sub>Blantyre, Malawi</sub> |
-| 136 | [Itec ICT Hub](https://github.com/Itecrom) <sub>&#64;Itecrom</sub> | **24** | 51 | <sub>Zomba, Malawi</sub> |
-| 137 | [Tonny2wo6ix5ive](https://github.com/Tonny2wo6ix5ive) <sub>&#64;Tonny2wo6ix5ive</sub> | **24** | 49 | <sub>Blantyre, Malawi</sub> |
-| 138 | [Chawer Kamanga](https://github.com/ChawerKamanga) <sub>&#64;ChawerKamanga</sub> | **24** | 38 | <sub>Malawi</sub> |
-| 139 | [Dave Gamphani Phiri](https://github.com/gamphani) <sub>&#64;gamphani</sub> | **24** | 27 | <sub>Lilongwe - Malawi</sub> |
-| 140 | [Maath Mphepo](https://github.com/MMphepo) <sub>&#64;MMphepo</sub> | **24** | 23 | <sub>Malawi</sub> |
-| 141 | [kaponda mulambia](https://github.com/kmulambia) <sub>&#64;kmulambia</sub> | **24** | 17 | <sub>Lilongwe</sub> |
-| 142 | [Donnex Thyolera Kamsonga](https://github.com/dthyolerak) <sub>&#64;dthyolerak</sub> | **24** | 14 | <sub>Malawi</sub> |
-| 143 | [Yamie Nyirenda](https://github.com/yamienyirenda) <sub>&#64;yamienyirenda</sub> | **24** | 12 | <sub>Malawi, Lilongwe</sub> |
-| 144 | [Simeon Mataka](https://github.com/SimeonMataka) <sub>&#64;SimeonMataka</sub> | **24** | 7 | <sub>Blantyre,Malawi</sub> |
+| 135 | [Simeon Mataka](https://github.com/SimeonMataka) <sub>&#64;SimeonMataka</sub> | **25** | 7 | <sub>Blantyre,Malawi</sub> |
+| 136 | [Lusayo Nyondo](https://github.com/lusayo-nyondo) <sub>&#64;lusayo-nyondo</sub> | **24** | 55 | <sub>Blantyre, Malawi</sub> |
+| 137 | [Itec ICT Hub](https://github.com/Itecrom) <sub>&#64;Itecrom</sub> | **24** | 51 | <sub>Zomba, Malawi</sub> |
+| 138 | [Tonny2wo6ix5ive](https://github.com/Tonny2wo6ix5ive) <sub>&#64;Tonny2wo6ix5ive</sub> | **24** | 49 | <sub>Blantyre, Malawi</sub> |
+| 139 | [Chawer Kamanga](https://github.com/ChawerKamanga) <sub>&#64;ChawerKamanga</sub> | **24** | 38 | <sub>Malawi</sub> |
+| 140 | [Dave Gamphani Phiri](https://github.com/gamphani) <sub>&#64;gamphani</sub> | **24** | 27 | <sub>Lilongwe - Malawi</sub> |
+| 141 | [Maath Mphepo](https://github.com/MMphepo) <sub>&#64;MMphepo</sub> | **24** | 23 | <sub>Malawi</sub> |
+| 142 | [kaponda mulambia](https://github.com/kmulambia) <sub>&#64;kmulambia</sub> | **24** | 17 | <sub>Lilongwe</sub> |
+| 143 | [Donnex Thyolera Kamsonga](https://github.com/dthyolerak) <sub>&#64;dthyolerak</sub> | **24** | 14 | <sub>Malawi</sub> |
+| 144 | [Yamie Nyirenda](https://github.com/yamienyirenda) <sub>&#64;yamienyirenda</sub> | **24** | 12 | <sub>Malawi, Lilongwe</sub> |
 | 145 | [Jairos Nyirenda](https://github.com/jairosnyirenda19) <sub>&#64;jairosnyirenda19</sub> | **23** | 45 | <sub>Blantyre, Malawi</sub> |
 | 146 | [Chimwemwe Chamangwana](https://github.com/cchamangwana) <sub>&#64;cchamangwana</sub> | **23** | 42 | <sub>Blantyre, Malawi</sub> |
 | 147 | [Yambanso](https://github.com/yambanso) <sub>&#64;yambanso</sub> | **23** | 21 | <sub>Lilongwe,Malawi</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,511 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,504 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

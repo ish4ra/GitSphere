@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/AhmetNishefci"><img src="https://avatars.githubusercontent.com/u/85228867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmetNishefci"><b>Ahmet</b></a><br><sub>&#64;AhmetNishefci · 1 followers</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">284</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/erdonakadriolli"><img src="https://avatars.githubusercontent.com/u/95415767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdonakadriolli"><b>Erdona Kadriolli</b></a><br><sub>&#64;erdonakadriolli · 5 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">263</td>
@@ -394,19 +403,10 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><a href="https://github.com/AhmetNishefci"><img src="https://avatars.githubusercontent.com/u/85228867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmetNishefci"><b>Ahmet</b></a><br><sub>&#64;AhmetNishefci · 1 followers</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">280</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">43</td>
 <td><a href="https://github.com/melosshabi"><img src="https://avatars.githubusercontent.com/u/84845228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melosshabi"><b>Melos Shabi</b></a><br><sub>&#64;melosshabi · 7 followers</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">253</td>
+<td align="right"><b>288</b></td>
+<td align="right">254</td>
 <td align="right">29</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -449,21 +449,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/eddashkurti"><img src="https://avatars.githubusercontent.com/u/77439498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddashkurti"><b>Edda Shkurti</b></a><br><sub>&#64;eddashkurti · 7 followers</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">236</td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/Xprim3"><img src="https://avatars.githubusercontent.com/u/129306389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xprim3"><b>Denis Januzi</b></a><br><sub>&#64;Xprim3 · 2 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">211</td>
 <td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/eddashkurti"><img src="https://avatars.githubusercontent.com/u/77439498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddashkurti"><b>Edda Shkurti</b></a><br><sub>&#64;eddashkurti · 7 followers</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">236</td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -476,15 +476,6 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujtimiihoxha"><b>Kujtim Hoxha</b></a><br><sub>&#64;kujtimiihoxha · 598 followers</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">134</td>
-<td align="right">74</td>
-<td align="right">57</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/gegedobruna"><img src="https://avatars.githubusercontent.com/u/153127699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gegedobruna"><b>Gegë Dobruna</b></a><br><sub>&#64;gegedobruna · 9 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">174</td>
@@ -493,16 +484,16 @@
 <td align="right">64</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/TopazTK"><img src="https://avatars.githubusercontent.com/u/95656963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopazTK"><b>Topaz Whitelock</b></a><br><sub>&#64;TopazTK · 50 followers</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">243</td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td align="right">1</td>
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/LatifKovani"><img src="https://avatars.githubusercontent.com/u/151386211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LatifKovani"><b>Latif</b></a><br><sub>&#64;LatifKovani · 4 followers</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">222</td>
@@ -511,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/fgash1"><img src="https://avatars.githubusercontent.com/u/133712577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgash1"><b>Fatjon Gashi</b></a><br><sub>&#64;fgash1 · 5 followers</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">248</td>
@@ -520,12 +511,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Leka74"><img src="https://avatars.githubusercontent.com/u/791494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leka74"><b>Lekë Dobruna</b></a><br><sub>&#64;Leka74 · 14 followers</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">213</td>
-<td align="right">23</td>
+<td align="right"><b>251</b></td>
+<td align="right">215</td>
+<td align="right">25</td>
 <td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujtimiihoxha"><b>Kujtim Hoxha</b></a><br><sub>&#64;kujtimiihoxha · 598 followers</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">117</td>
+<td align="right">64</td>
+<td align="right">49</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -1593,7 +1593,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **824** | #4 |
 | 🥈 | [Vegim Çarkaxhija](https://github.com/vegimcarkaxhija) <sub>&#64;vegimcarkaxhija</sub> | **290** | #5 |
-| 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **57** | #51 |
+| 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **49** | #56 |
 | 4 | [Bashkim](https://github.com/bashkimhashani) <sub>&#64;bashkimhashani</sub> | **33** | #16 |
 | 5 | [Meriton Pylla](https://github.com/MeritonPylla) <sub>&#64;MeritonPylla</sub> | **30** | #228 |
 | 6 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **29** | #3 |
@@ -1614,7 +1614,7 @@
 | 🥉 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **152** | #10 |
 | 4 | [Defrim Hasani](https://github.com/defrimhasani) <sub>&#64;defrimhasani</sub> | **78** | #104 |
 | 5 | [DiellFazliu](https://github.com/DiellFazliu) <sub>&#64;DiellFazliu</sub> | **77** | #28 |
-| 6 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #52 |
+| 6 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #51 |
 | 7 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **60** | #17 |
 | 8 | [Rexhep Krasniqi](https://github.com/xhepi6) <sub>&#64;xhepi6</sub> | **52** | #39 |
 | 9 | [Ebrar Dushullovci](https://github.com/ebrardushullovcii) <sub>&#64;ebrardushullovcii</sub> | **43** | #1 |

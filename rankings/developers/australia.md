@@ -736,7 +736,7 @@
 | 102 | [Tim &#39;mithro&#39; Ansell](https://github.com/mithro) <sub>&#64;mithro</sub> | **1,017** | 709 | <sub>Adelaide, Australia</sub> |
 | 103 | [Kitson Kelly](https://github.com/kitsonk) <sub>&#64;kitsonk</sub> | **1,007** | 182 | <sub>Melbourne, Australia</sub> |
 | 104 | [Daniel Martinez Formoso](https://github.com/dformoso) <sub>&#64;dformoso</sub> | **1,006** | 8 | <sub>Sydney, Australia</sub> |
-| 105 | [Pixegami](https://github.com/pixegami) <sub>&#64;pixegami</sub> | **989** | 69 | <sub>Sydney, Australia</sub> |
+| 105 | [Pixegami](https://github.com/pixegami) <sub>&#64;pixegami</sub> | **990** | 69 | <sub>Sydney, Australia</sub> |
 | 106 | [Ian Mckay](https://github.com/iann0036) <sub>&#64;iann0036</sub> | **988** | 180 | <sub>Sydney, NSW</sub> |
 | 107 | [iancoleman](https://github.com/iancoleman) <sub>&#64;iancoleman</sub> | **987** | 88 | <sub>Melbourne</sub> |
 | 108 | [Leah Nguyen](https://github.com/ndleah) <sub>&#64;ndleah</sub> | **987** | 40 | <sub>Sydney NSW, Australia</sub> |
@@ -1450,18 +1450,18 @@
 | 792 | [Bevan Kay](https://github.com/bevanjkay) <sub>&#64;bevanjkay</sub> | **187** | 77 | <sub>Geelong, Victoria, Australia</sub> |
 | 793 | [Rhyse Simpson](https://github.com/skittles9823) <sub>&#64;skittles9823</sub> | **187** | 41 | <sub>Australia</sub> |
 | 794 | [Hallam Roberts](https://github.com/MysteryPancake) <sub>&#64;MysteryPancake</sub> | **187** | 40 | <sub>Australia</sub> |
-| 795 | [Ben Sabic](https://github.com/bensabic) <sub>&#64;bensabic</sub> | **187** | 22 | <sub>Melbourne, Australia</sub> |
-| 796 | [Blender Sushi](https://github.com/enzyme69) <sub>&#64;enzyme69</sub> | **187** | 10 | <sub>Sydney, Australia</sub> |
-| 797 | [Thomas Marrec](https://github.com/Gomah) <sub>&#64;Gomah</sub> | **186** | 105 | <sub>Sydney, Australia</sub> |
-| 798 | [Hesam Asadollahzadeh](https://github.com/HesamAsad) <sub>&#64;HesamAsad</sub> | **186** | 71 | <sub>Melbourne, VIC, Australia</sub> |
+| 795 | [Blender Sushi](https://github.com/enzyme69) <sub>&#64;enzyme69</sub> | **187** | 10 | <sub>Sydney, Australia</sub> |
+| 796 | [Thomas Marrec](https://github.com/Gomah) <sub>&#64;Gomah</sub> | **186** | 105 | <sub>Sydney, Australia</sub> |
+| 797 | [Hesam Asadollahzadeh](https://github.com/HesamAsad) <sub>&#64;HesamAsad</sub> | **186** | 71 | <sub>Melbourne, VIC, Australia</sub> |
+| 798 | [Ben Sabic](https://github.com/bensabic) <sub>&#64;bensabic</sub> | **186** | 22 | <sub>Melbourne, Australia</sub> |
 | 799 | [Tayyab R.](https://github.com/Ifera) <sub>&#64;Ifera</sub> | **186** | 19 | <sub>Adelaide</sub> |
 | 800 | [Amit Saha](https://github.com/amitsaha) <sub>&#64;amitsaha</sub> | **185** | 455 | <sub>Sydney, Australia</sub> |
 | 801 | [Neekey](https://github.com/neekey) <sub>&#64;neekey</sub> | **185** | 167 | <sub>Melbourne, Australia</sub> |
-| 802 | [Ben Swift](https://github.com/benswift) <sub>&#64;benswift</sub> | **185** | 105 | <sub>Ngunnuwal Country (Canberra)</sub> |
+| 802 | [Ben Swift](https://github.com/benswift) <sub>&#64;benswift</sub> | **185** | 106 | <sub>Ngunnuwal Country (Canberra)</sub> |
 | 803 | [Danny Thomas](https://github.com/DanielThomas) <sub>&#64;DanielThomas</sub> | **185** | 78 | <sub>Melbourne, Australia</sub> |
-| 804 | [DeFi Vandelay](https://github.com/defi-vandelay) <sub>&#64;defi-vandelay</sub> | **185** | 17 | <sub>Perth, Australia</sub> |
-| 805 | [Jin Wang](https://github.com/KelvinJin) <sub>&#64;KelvinJin</sub> | **184** | 68 | <sub>Melbourne</sub> |
-| 806 | [Thien Nguyen](https://github.com/thien94) <sub>&#64;thien94</sub> | **184** | 47 | <sub>Australia</sub> |
+| 804 | [Jin Wang](https://github.com/KelvinJin) <sub>&#64;KelvinJin</sub> | **184** | 68 | <sub>Melbourne</sub> |
+| 805 | [Thien Nguyen](https://github.com/thien94) <sub>&#64;thien94</sub> | **184** | 47 | <sub>Australia</sub> |
+| 806 | [DeFi Vandelay](https://github.com/defi-vandelay) <sub>&#64;defi-vandelay</sub> | **184** | 17 | <sub>Perth, Australia</sub> |
 | 807 | [Hanu](https://github.com/HorridHanu) <sub>&#64;HorridHanu</sub> | **184** | 9 | <sub>Melbourne, Australia</sub> |
 | 808 | [James Lee](https://github.com/jamesdplee) <sub>&#64;jamesdplee</sub> | **184** | 5 | <sub>Australia</sub> |
 | 809 | [Natraj Yegnaraman](https://github.com/rajyraman) <sub>&#64;rajyraman</sub> | **183** | 111 | <sub>Melbourne, Australia</sub> |
@@ -1487,16 +1487,16 @@
 | 829 | [Jeromy Anglim](https://github.com/jeromyanglim) <sub>&#64;jeromyanglim</sub> | **181** | 48 | <sub>Melbourne, Australia</sub> |
 | 830 | [Cra0](https://github.com/cra0kalo) <sub>&#64;cra0kalo</sub> | **181** | 14 | <sub>Australia</sub> |
 | 831 | [Gavin Clayton](https://github.com/Interkarma) <sub>&#64;Interkarma</sub> | **181** | 5 | <sub>Australia</sub> |
-| 832 | [Hugh Lashbrooke](https://github.com/hlashbrooke) <sub>&#64;hlashbrooke</sub> | **180** | 42 | <sub>Sydney, Asutralia</sub> |
-| 833 | [Andrew Pollock](https://github.com/andrewpollock) <sub>&#64;andrewpollock</sub> | **180** | 38 | <sub>Brisbane</sub> |
-| 834 | [Christopher Hunt](https://github.com/huntc) <sub>&#64;huntc</sub> | **179** | 217 | <sub>Bulli, NSW, Australia</sub> |
-| 835 | [Simon Shields](https://github.com/fourkbomb) <sub>&#64;fourkbomb</sub> | **179** | 186 | <sub>Sydney, Australia</sub> |
-| 836 | [Theo Julienne](https://github.com/theojulienne) <sub>&#64;theojulienne</sub> | **179** | 153 | <sub>Sydney, Australia</sub> |
-| 837 | [Anish Shrestha](https://github.com/Anyesh) <sub>&#64;Anyesh</sub> | **179** | 145 | <sub>Sydney</sub> |
-| 838 | [Nick Whyte](https://github.com/nickw444) <sub>&#64;nickw444</sub> | **179** | 132 | <sub>Sydney, Australia</sub> |
-| 839 | [Isuru Rajapakse](https://github.com/xxfast) <sub>&#64;xxfast</sub> | **179** | 77 | <sub>Melbourne, Australia</sub> |
-| 840 | [ajfisher](https://github.com/ajfisher) <sub>&#64;ajfisher</sub> | **179** | 71 | <sub>Melbourne, Australia</sub> |
-| 841 | [Nilu Kulasingham](https://github.com/NiluK) <sub>&#64;NiluK</sub> | **179** | 58 | <sub>Aartamon, Sydney, NSW</sub> |
+| 832 | [Nilu Kulasingham](https://github.com/NiluK) <sub>&#64;NiluK</sub> | **180** | 58 | <sub>Aartamon, Sydney, NSW</sub> |
+| 833 | [Hugh Lashbrooke](https://github.com/hlashbrooke) <sub>&#64;hlashbrooke</sub> | **180** | 42 | <sub>Sydney, Asutralia</sub> |
+| 834 | [Andrew Pollock](https://github.com/andrewpollock) <sub>&#64;andrewpollock</sub> | **180** | 38 | <sub>Brisbane</sub> |
+| 835 | [Christopher Hunt](https://github.com/huntc) <sub>&#64;huntc</sub> | **179** | 217 | <sub>Bulli, NSW, Australia</sub> |
+| 836 | [Simon Shields](https://github.com/fourkbomb) <sub>&#64;fourkbomb</sub> | **179** | 186 | <sub>Sydney, Australia</sub> |
+| 837 | [Theo Julienne](https://github.com/theojulienne) <sub>&#64;theojulienne</sub> | **179** | 153 | <sub>Sydney, Australia</sub> |
+| 838 | [Anish Shrestha](https://github.com/Anyesh) <sub>&#64;Anyesh</sub> | **179** | 145 | <sub>Sydney</sub> |
+| 839 | [Nick Whyte](https://github.com/nickw444) <sub>&#64;nickw444</sub> | **179** | 132 | <sub>Sydney, Australia</sub> |
+| 840 | [Isuru Rajapakse](https://github.com/xxfast) <sub>&#64;xxfast</sub> | **179** | 77 | <sub>Melbourne, Australia</sub> |
+| 841 | [ajfisher](https://github.com/ajfisher) <sub>&#64;ajfisher</sub> | **179** | 71 | <sub>Melbourne, Australia</sub> |
 | 842 | [Peter Prevos](https://github.com/pprevos) <sub>&#64;pprevos</sub> | **179** | 44 | <sub>Kangaroo Flat, Australia</sub> |
 | 843 | [Zenarchist](https://github.com/ZenarchistCode) <sub>&#64;ZenarchistCode</sub> | **178** | 89 | <sub>Australia</sub> |
 | 844 | [Guilherme J. Tramontina](https://github.com/gtramontina) <sub>&#64;gtramontina</sub> | **178** | 70 | <sub>Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

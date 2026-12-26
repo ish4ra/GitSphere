@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JohnChristianD"><img src="https://avatars.githubusercontent.com/u/26460879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnChristianD"><b>John Christian Domingo</b></a><br><sub>&#64;JohnChristianD · 5 followers</sub></td>
-<td align="right"><b>6,006</b></td>
-<td align="right">5,619</td>
-<td align="right">381</td>
+<td align="right"><b>6,025</b></td>
+<td align="right">5,629</td>
+<td align="right">390</td>
 <td align="right">2</td>
 <td align="right">3</td>
 </tr>
@@ -1017,9 +1017,9 @@
 | 181 | [Charity](https://github.com/charitea) <sub>&#64;charitea</sub> | **36** | 24 | 9 | 0 | 1 |
 | 182 | [yustier](https://github.com/yustier) <sub>&#64;yustier</sub> | **35** | 26 | 2 | 2 | 2 |
 | 183 | [crse](https://github.com/crse) <sub>&#64;crse</sub> | **35** | 14 | 1 | 0 | 20 |
-| 184 | [xRappy](https://github.com/xialight) <sub>&#64;xialight</sub> | **33** | 30 | 0 | 0 | 0 |
-| 185 | [Emre](https://github.com/emre1393) <sub>&#64;emre1393</sub> | **33** | 28 | 1 | 0 | 0 |
-| 186 | [Clark Kent](https://github.com/Clark-Kent-thereporter) <sub>&#64;Clark-Kent-thereporter</sub> | **32** | 30 | 0 | 0 | 0 |
+| 184 | [Clark Kent](https://github.com/Clark-Kent-thereporter) <sub>&#64;Clark-Kent-thereporter</sub> | **33** | 31 | 0 | 0 | 0 |
+| 185 | [xRappy](https://github.com/xialight) <sub>&#64;xialight</sub> | **33** | 30 | 0 | 0 | 0 |
+| 186 | [Emre](https://github.com/emre1393) <sub>&#64;emre1393</sub> | **33** | 28 | 1 | 0 | 0 |
 | 187 | [mf-qedk](https://github.com/mf-qedk) <sub>&#64;mf-qedk</sub> | **32** | 12 | 12 | 5 | 0 |
 | 188 | [Lett4s](https://github.com/Lett4s) <sub>&#64;Lett4s</sub> | **31** | 31 | 0 | 0 | 0 |
 | 189 | [Caleb H](https://github.com/PenguinWizard) <sub>&#64;PenguinWizard</sub> | **31** | 29 | 0 | 0 | 0 |
@@ -1372,7 +1372,7 @@
 | 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **965** | #7 |
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **727** | #8 |
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **516** | #1 |
-| 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **381** | #2 |
+| 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **232** | #6 |
 | 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **168** | #11 |
 | 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #18 |

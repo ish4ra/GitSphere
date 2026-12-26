@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1269,7 +1269,7 @@
 | 619 | [Anas Chaabane](https://github.com/ChaabaneAnas) <sub>&#64;ChaabaneAnas</sub> | **25** | 70 | <sub>Sousse,Tunisia</sub> |
 | 620 | [Ramy Chargui](https://github.com/Ramy99-dev) <sub>&#64;Ramy99-dev</sub> | **25** | 69 | <sub>Tunisia</sub> |
 | 621 | [Mohamed Amine Hajltaief](https://github.com/AmineHLub) <sub>&#64;AmineHLub</sub> | **25** | 54 | <sub>Tunisia</sub> |
-| 622 | [Chater Marzougui](https://github.com/chater-marzougui) <sub>&#64;chater-marzougui</sub> | **25** | 51 | <sub>Tunisia - Ariana</sub> |
+| 622 | [Chater Marzougui](https://github.com/chater-marzougui) <sub>&#64;chater-marzougui</sub> | **25** | 52 | <sub>Tunisia - Ariana</sub> |
 | 623 | [Le Khairi](https://github.com/hammamikhairi) <sub>&#64;hammamikhairi</sub> | **25** | 46 | <sub>Tunisia</sub> |
 | 624 | [Ahmed Klabi](https://github.com/ahmedkltn) <sub>&#64;ahmedkltn</sub> | **25** | 40 | <sub>tunisia</sub> |
 | 625 | [bouajilaProg](https://github.com/bouajilaProg) <sub>&#64;bouajilaProg</sub> | **25** | 37 | <sub>Bizerte ,Tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,369 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,361 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

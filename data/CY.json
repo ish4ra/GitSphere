@@ -5,7 +5,7 @@
 "country": {"code":"CY","name":"Cyprus","slug":"cyprus"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":331,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":105,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":331,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":105,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MjcxMjg5OQ==","name":"AdGuardHome","nameWithOwner":"AdguardTeam/AdGuardHome","url":"https://github.com/AdguardTeam/AdGuardHome","description":"Network-wide ads & trackers blocking DNS server","stars":39480,"forks":2685,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-07-06T10:31:47Z","pushedAt":"2026-12-22T17:11:37Z","archived":false,"owner":{"login":"AdguardTeam","name":"AdGuard","type":"Organization","url":"https://github.com/AdguardTeam","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTQ4MTMzOA==","name":"core-js","nameWithOwner":"zloirock/core-js","url":"https://github.com/zloirock/core-js","description":"Standard Library","stars":25509,"forks":1668,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-07-17T16:32:27Z","pushedAt":"2026-12-25T17:10:14Z","archived":false,"owner":{"login":"zloirock","name":"Denis Pushkarev","type":"User","url":"https://github.com/zloirock","location":"Cyprus, Larnaca","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOI4Np0g","name":"TerminatorZ","nameWithOwner":"blackhatethicalhacking/TerminatorZ","url":"https://github.com/blackhatethicalhacking/TerminatorZ","description":"TerminatorZ is a highly sophisticated and efficient Offensive CVE Exploitation Framework that scans for top potential vulnerabilities with known CVEs in your w…","stars":333,"forks":45,"primaryLanguage":"Shell","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-01-31T21:33:14Z","pushedAt":"2026-07-23T12:32:18Z","archived":false,"owner":{"login":"blackhatethicalhacking","name":"Black Hat Ethical Hacking","type":"User","url":"https://github.com/blackhatethicalhacking","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTQwNTAxOTY=","name":"backendinterview","nameWithOwner":"arturpanteleev/backendinterview","url":"https://github.com/arturpanteleev/backendinterview","description":"Памятка Backend разработчика по прохождению собеседованй","stars":331,"forks":59,"primaryLanguage":"CSS","license":null,"createdAt":"2017-12-12T23:31:48Z","pushedAt":"2025-03-16T11:08:17Z","archived":false,"owner":{"login":"arturpanteleev","name":"Artur Panteleev","type":"User","url":"https://github.com/arturpanteleev","location":"Limassol","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "828bf30a2c1f0482",
-"updatedAt": "2026-12-25T20:56:33.875Z",
+"contentHash": "338ae8aabbd071b6",
+"updatedAt": "2026-12-26T00:45:48.054Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-25T20:56:33.875Z"
+"generatedAt": "2026-12-26T00:45:48.054Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 584</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟢 211</sub></a> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 584</sub> | <a href="../contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟢 210</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/back2era"><img src="https://avatars.githubusercontent.com/u/252774063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/back2era"><b>back2era</b></a><br><sub>&#64;back2era</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">9</td>
+<td><sub>north korea</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/theslycat"><img src="https://avatars.githubusercontent.com/u/102894611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theslycat"><b>sly</b></a><br><sub>&#64;theslycat</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">8</td>
 <td><sub>DPRK</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/back2era"><img src="https://avatars.githubusercontent.com/u/252774063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/back2era"><b>back2era</b></a><br><sub>&#64;back2era</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>north korea</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -874,14 +874,14 @@
 | 240 | [Koalaity](https://github.com/Koalaity) <sub>&#64;Koalaity</sub> | **0** | 6 | <sub>Pyongyang, DPRK</sub> |
 | 241 | [ltecoin](https://github.com/lietcoin) <sub>&#64;lietcoin</sub> | **0** | 6 | <sub>North Korea</sub> |
 | 242 | [Spaghet-Ti](https://github.com/Spaghet-Ti) <sub>&#64;Spaghet-Ti</sub> | **0** | 6 | <sub>Yongbyon Nuclear Scientific Res…</sub> |
-| 243 | [7984578459u34rfugyhocfjh83492c n7092837…](https://github.com/34r90i342iwefnwd) <sub>&#64;34r90i342iwefnwd</sub> | **0** | 5 | <sub>North Korea</sub> |
-| 244 | [Hyyped](https://github.com/Hyyped) <sub>&#64;Hyyped</sub> | **0** | 5 | <sub>Pyongyang, North Korea</sub> |
-| 245 | [kjj07dev](https://github.com/kjj07dev) <sub>&#64;kjj07dev</sub> | **0** | 5 | <sub>Democratic People&#39;s Republic of…</sub> |
-| 246 | [marixyanatoncon](https://github.com/marixyanatoncon) <sub>&#64;marixyanatoncon</sub> | **0** | 5 | <sub>Noord-Korea (KP)</sub> |
-| 247 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **0** | 5 | <sub>North Korea</sub> |
-| 248 | [레드 스타 조인트, 2026](https://github.com/redstarkp) <sub>&#64;redstarkp</sub> | **0** | 5 | <sub>NORTH KOREA</sub> |
-| 249 | [Rhys Sands](https://github.com/RhysSands) <sub>&#64;RhysSands</sub> | **0** | 5 | <sub>Pyongyang, North Korea</sub> |
-| 250 | [放空](https://github.com/sdcuibin) <sub>&#64;sdcuibin</sub> | **0** | 5 | <sub>Shan Dong</sub> |
+| 243 | [stupiddev](https://github.com/stupiddev23) <sub>&#64;stupiddev23</sub> | **0** | 6 | <sub>North Korea</sub> |
+| 244 | [7984578459u34rfugyhocfjh83492c n7092837…](https://github.com/34r90i342iwefnwd) <sub>&#64;34r90i342iwefnwd</sub> | **0** | 5 | <sub>North Korea</sub> |
+| 245 | [Hyyped](https://github.com/Hyyped) <sub>&#64;Hyyped</sub> | **0** | 5 | <sub>Pyongyang, North Korea</sub> |
+| 246 | [kjj07dev](https://github.com/kjj07dev) <sub>&#64;kjj07dev</sub> | **0** | 5 | <sub>Democratic People&#39;s Republic of…</sub> |
+| 247 | [marixyanatoncon](https://github.com/marixyanatoncon) <sub>&#64;marixyanatoncon</sub> | **0** | 5 | <sub>Noord-Korea (KP)</sub> |
+| 248 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **0** | 5 | <sub>North Korea</sub> |
+| 249 | [레드 스타 조인트, 2026](https://github.com/redstarkp) <sub>&#64;redstarkp</sub> | **0** | 5 | <sub>NORTH KOREA</sub> |
+| 250 | [Rhys Sands](https://github.com/RhysSands) <sub>&#64;RhysSands</sub> | **0** | 5 | <sub>Pyongyang, North Korea</sub> |
 
 </details>
 
@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [stupiddev](https://github.com/stupiddev23) <sub>&#64;stupiddev23</sub> | **0** | 5 | <sub>North Korea</sub> |
+| 251 | [放空](https://github.com/sdcuibin) <sub>&#64;sdcuibin</sub> | **0** | 5 | <sub>Shan Dong</sub> |
 | 252 | [torpschezov](https://github.com/torpschezov) <sub>&#64;torpschezov</sub> | **0** | 5 | <sub>Pyongyang, North Korea</sub> |
 | 253 | [Vital](https://github.com/VeryVital) <sub>&#64;VeryVital</sub> | **0** | 5 | <sub>Pyongyang</sub> |
 | 254 | [mtrzk](https://github.com/whoismtrzk) <sub>&#64;whoismtrzk</sub> | **0** | 5 | <sub>Pyongyang, DPRK</sub> |

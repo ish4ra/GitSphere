@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ilyamiro"><img src="https://avatars.githubusercontent.com/u/142908366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyamiro"><b>Illia Miroshnichenko</b></a><br><sub>&#64;ilyamiro</sub></td>
-<td align="right"><b>943</b></td>
+<td align="right"><b>944</b></td>
 <td align="right">30</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -840,17 +840,17 @@
 | 206 | [Martin Bengtsson](https://github.com/imabdk) <sub>&#64;imabdk</sub> | **186** | 21 | <sub>Denmark</sub> |
 | 207 | [Henrik Hauge Bjørnskov](https://github.com/henrikbjorn) <sub>&#64;henrikbjorn</sub> | **185** | 22 | <sub>Copenhagen, Denmark</sub> |
 | 208 | [Mads Ynddal](https://github.com/Baekalfen) <sub>&#64;Baekalfen</sub> | **182** | 60 | <sub>Denmark</sub> |
-| 209 | [Daniel Tran](https://github.com/0xdanieltran) <sub>&#64;0xdanieltran</sub> | **181** | 91 | <sub>Copenhagen, Denmark</sub> |
-| 210 | [Vinicius Rossado](https://github.com/vinirossado) <sub>&#64;vinirossado</sub> | **181** | 61 | <sub>Aarhus</sub> |
-| 211 | [Kræn Hansen](https://github.com/kraenhansen) <sub>&#64;kraenhansen</sub> | **180** | 149 | <sub>Roskilde, Denmark</sub> |
+| 209 | [Vinicius Rossado](https://github.com/vinirossado) <sub>&#64;vinirossado</sub> | **181** | 61 | <sub>Aarhus</sub> |
+| 210 | [Kræn Hansen](https://github.com/kraenhansen) <sub>&#64;kraenhansen</sub> | **180** | 149 | <sub>Roskilde, Denmark</sub> |
+| 211 | [Daniel Tran](https://github.com/0xdanieltran) <sub>&#64;0xdanieltran</sub> | **180** | 91 | <sub>Copenhagen, Denmark</sub> |
 | 212 | [nietras](https://github.com/nietras) <sub>&#64;nietras</sub> | **178** | 87 | <sub>Denmark</sub> |
 | 213 | [Thomas Mailund](https://github.com/mailund) <sub>&#64;mailund</sub> | **176** | 113 | <sub>Denmark</sub> |
 | 214 | [Jakob Botsch Nielsen](https://github.com/jakobbotsch) <sub>&#64;jakobbotsch</sub> | **176** | 59 | <sub>Aarhus, Denmark</sub> |
 | 215 | [Jacob Seidelin](https://github.com/jseidelin) <sub>&#64;jseidelin</sub> | **176** | 13 | <sub>Copenhagen, Denmark</sub> |
 | 216 | [Klaus Laube](https://github.com/kplaube) <sub>&#64;kplaube</sub> | **176** | 9 | <sub>Copenhagen, Denmark</sub> |
-| 217 | [Mathias Stearn](https://github.com/RedBeard0531) <sub>&#64;RedBeard0531</sub> | **174** | 77 | <sub>Copenhagen</sub> |
-| 218 | [Paris Nakita Kejser](https://github.com/parisnakitakejser) <sub>&#64;parisnakitakejser</sub> | **174** | 39 | <sub>Denmark</sub> |
-| 219 | [Manjaro](https://github.com/kalachbeg) <sub>&#64;kalachbeg</sub> | **174** | 10 | <sub>Denmark</sub> |
+| 217 | [Manjaro](https://github.com/kalachbeg) <sub>&#64;kalachbeg</sub> | **175** | 10 | <sub>Denmark</sub> |
+| 218 | [Mathias Stearn](https://github.com/RedBeard0531) <sub>&#64;RedBeard0531</sub> | **174** | 77 | <sub>Copenhagen</sub> |
+| 219 | [Paris Nakita Kejser](https://github.com/parisnakitakejser) <sub>&#64;parisnakitakejser</sub> | **174** | 39 | <sub>Denmark</sub> |
 | 220 | [Eduard Kyvenko](https://github.com/halfzebra) <sub>&#64;halfzebra</sub> | **171** | 193 | <sub>Copenhagen, Denmark</sub> |
 | 221 | [João Pedro Fonseca](https://github.com/Jpfonseca) <sub>&#64;Jpfonseca</sub> | **170** | 28 | <sub>Copenhagen</sub> |
 | 222 | [Robert Larsen](https://github.com/RobertLarsen) <sub>&#64;RobertLarsen</sub> | **170** | 22 | <sub>Aalborg, Denmark</sub> |
@@ -1672,7 +1672,7 @@
 | Odense | 20 | ▍ | #165 <a href="https://github.com/SimonLarsen">&#64;SimonLarsen</a> |
 | København | 8 | ▏ | #6 <a href="https://github.com/yoshuawuyts">&#64;yoshuawuyts</a> |
 | Copenhagen - Denmark | 5 | ▏ | #104 <a href="https://github.com/neoneye">&#64;neoneye</a> |
-| Roskilde | 5 | ▏ | #211 <a href="https://github.com/kraenhansen">&#64;kraenhansen</a> |
+| Roskilde | 5 | ▏ | #210 <a href="https://github.com/kraenhansen">&#64;kraenhansen</a> |
 | Kolding | 4 | ▏ | #134 <a href="https://github.com/nachogentile">&#64;nachogentile</a> |
 | Horsens | 4 | ▏ | #174 <a href="https://github.com/mookid8000">&#64;mookid8000</a> |
 | Kgs. Lyngby | 4 | ▏ | #331 <a href="https://github.com/zerothi">&#64;zerothi</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

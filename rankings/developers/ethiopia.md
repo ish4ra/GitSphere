@@ -920,14 +920,14 @@
 | 278 | [Aklilu Mandefro](https://github.com/Aklilu-Mandefro) <sub>&#64;Aklilu-Mandefro</sub> | **52** | 66 | <sub>Ethiopia</sub> |
 | 279 | [Bereket Lemma](https://github.com/Bereky) <sub>&#64;Bereky</sub> | **52** | 53 | <sub>Ethiopia</sub> |
 | 280 | [Fahami Jemal Harun](https://github.com/fahamijemal) <sub>&#64;fahamijemal</sub> | **52** | 49 | <sub>Adama,oromia,ethiopia</sub> |
-| 281 | [elias&#95;sisay](https://github.com/eliassisay) <sub>&#64;eliassisay</sub> | **52** | 38 | <sub>Addis Ababa,Ethiopia</sub> |
-| 282 | [DaniDPX](https://github.com/DaniDPX) <sub>&#64;DaniDPX</sub> | **52** | 35 | <sub>Addis Ababa, Ethiopia</sub> |
-| 283 | [kalkidan Daniel](https://github.com/kal2944) <sub>&#64;kal2944</sub> | **52** | 33 | <sub>A.A , Ethiopia</sub> |
-| 284 | [Tsedniya Frezewed](https://github.com/Tsedniya) <sub>&#64;Tsedniya</sub> | **52** | 33 | <sub>Ethiopia</sub> |
-| 285 | [Mekdelawit-21](https://github.com/Mekdelawit-21) <sub>&#64;Mekdelawit-21</sub> | **52** | 14 | <sub>Addis Ababa, Ethiopia</sub> |
-| 286 | [D&#64;VE&#95;HR](https://github.com/DaveHR1998) <sub>&#64;DaveHR1998</sub> | **52** | 6 | <sub>Addis Ababa, Ethiopia</sub> |
-| 287 | [edenWerke](https://github.com/edenWerke) <sub>&#64;edenWerke</sub> | **51** | 72 | <sub>Ethiopia</sub> |
-| 288 | [Mikias Yonas](https://github.com/mikiasyonas) <sub>&#64;mikiasyonas</sub> | **51** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
+| 281 | [DaniDPX](https://github.com/DaniDPX) <sub>&#64;DaniDPX</sub> | **52** | 35 | <sub>Addis Ababa, Ethiopia</sub> |
+| 282 | [kalkidan Daniel](https://github.com/kal2944) <sub>&#64;kal2944</sub> | **52** | 33 | <sub>A.A , Ethiopia</sub> |
+| 283 | [Tsedniya Frezewed](https://github.com/Tsedniya) <sub>&#64;Tsedniya</sub> | **52** | 33 | <sub>Ethiopia</sub> |
+| 284 | [Mekdelawit-21](https://github.com/Mekdelawit-21) <sub>&#64;Mekdelawit-21</sub> | **52** | 14 | <sub>Addis Ababa, Ethiopia</sub> |
+| 285 | [D&#64;VE&#95;HR](https://github.com/DaveHR1998) <sub>&#64;DaveHR1998</sub> | **52** | 6 | <sub>Addis Ababa, Ethiopia</sub> |
+| 286 | [edenWerke](https://github.com/edenWerke) <sub>&#64;edenWerke</sub> | **51** | 72 | <sub>Ethiopia</sub> |
+| 287 | [Mikias Yonas](https://github.com/mikiasyonas) <sub>&#64;mikiasyonas</sub> | **51** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
+| 288 | [elias&#95;sisay](https://github.com/eliassisay) <sub>&#64;eliassisay</sub> | **51** | 38 | <sub>Addis Ababa,Ethiopia</sub> |
 | 289 | [Ermias Amare](https://github.com/Ermias5869) <sub>&#64;Ermias5869</sub> | **51** | 36 | <sub>bahir dar ethiopia</sub> |
 | 290 | [Ermiyas Abate](https://github.com/ermiyasabate) <sub>&#64;ermiyasabate</sub> | **51** | 18 | <sub>Addis Ababa, Ethiopia</sub> |
 | 291 | [Rhobot Mulatu](https://github.com/roobiwebdev) <sub>&#64;roobiwebdev</sub> | **50** | 139 | <sub>Ethiopia</sub> |

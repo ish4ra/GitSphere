@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/K3ysTr0K3R"><img src="https://avatars.githubusercontent.com/u/70909693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3ysTr0K3R"><b>Jared Brits</b></a><br><sub>&#64;K3ysTr0K3R</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">109</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -741,8 +741,8 @@
 | 107 | [Ako Atem](https://github.com/Akoatem) <sub>&#64;Akoatem</sub> | **177** | 80 | <sub>Cape Town</sub> |
 | 108 | [Sebastian Annies](https://github.com/sannies) <sub>&#64;sannies</sub> | **177** | 41 | <sub>Cape Town</sub> |
 | 109 | [Louis Van Der Walt](https://github.com/Louisvdw) <sub>&#64;Louisvdw</sub> | **174** | 2 | <sub>George, South Africa</sub> |
-| 110 | [Govert van Drimmelen](https://github.com/govert) <sub>&#64;govert</sub> | **173** | 118 | <sub>Johannesburg, South Africa</sub> |
-| 111 | [Adrian Hope-Bailie](https://github.com/adrianhopebailie) <sub>&#64;adrianhopebailie</sub> | **172** | 120 | <sub>South Africa</sub> |
+| 110 | [Adrian Hope-Bailie](https://github.com/adrianhopebailie) <sub>&#64;adrianhopebailie</sub> | **173** | 120 | <sub>South Africa</sub> |
+| 111 | [Govert van Drimmelen](https://github.com/govert) <sub>&#64;govert</sub> | **173** | 118 | <sub>Johannesburg, South Africa</sub> |
 | 112 | [Jade Abbott](https://github.com/jaderabbit) <sub>&#64;jaderabbit</sub> | **172** | 47 | <sub>Gauteng, South Africa</sub> |
 | 113 | [Ubikron](https://github.com/ubikron) <sub>&#64;ubikron</sub> | **168** | 12 | <sub>South Africa</sub> |
 | 114 | [NjabuloT.dev](https://github.com/PyBack-end) <sub>&#64;PyBack-end</sub> | **167** | 25 | <sub>South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

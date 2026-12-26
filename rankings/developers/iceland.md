@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -734,24 +734,24 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [MadMax](https://github.com/MadMaxMangos) <sub>&#64;MadMaxMangos</sub> | **98** | 10 | <sub>GM Island, Azeroth</sub> |
 | 102 | [Phil Cockfield](https://github.com/philcockfield) <sub>&#64;philcockfield</sub> | **96** | 145 | <sub>island( waiheke( nz ))</sub> |
-| 103 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **94** | 73 | <sub>Maryland or Long Island</sub> |
-| 104 | [Haukur Páll Hallvarðsson](https://github.com/hph) <sub>&#64;hph</sub> | **93** | 76 | <sub>Reykjavík, Iceland</sub> |
-| 105 | [Zai Santillan](https://github.com/plskz) <sub>&#64;plskz</sub> | **93** | 34 | <sub>Raccoon Island</sub> |
-| 106 | [(●’∇’)](https://github.com/architectfishh) <sub>&#64;architectfishh</sub> | **93** | 1 | <sub>mostly on mcyt area , my island…</sub> |
-| 107 | [Amele](https://github.com/Amealdeal) <sub>&#64;Amealdeal</sub> | **92** | 1 | <sub>➤perpetually at the SP area or…</sub> |
+| 103 | [Amele](https://github.com/Amealdeal) <sub>&#64;Amealdeal</sub> | **95** | 1 | <sub>➤perpetually at the SP area or…</sub> |
+| 104 | [(●’∇’)](https://github.com/architectfishh) <sub>&#64;architectfishh</sub> | **94** | 1 | <sub>mostly on mcyt area , my island…</sub> |
+| 105 | [Haukur Páll Hallvarðsson](https://github.com/hph) <sub>&#64;hph</sub> | **93** | 76 | <sub>Reykjavík, Iceland</sub> |
+| 106 | [Zai Santillan](https://github.com/plskz) <sub>&#64;plskz</sub> | **93** | 34 | <sub>Raccoon Island</sub> |
+| 107 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **92** | 73 | <sub>Maryland or Long Island</sub> |
 | 108 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **91** | 70 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
 | 109 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **90** | 157 | <sub>On the byte-sized island</sub> |
 | 110 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **89** | 76 | <sub>Iceland</sub> |
 | 111 | [Nukeeater6968](https://github.com/Nukeeater6968) <sub>&#64;Nukeeater6968</sub> | **88** | 2 | <sub>Most mainly, 1st and 2nd forsak…</sub> |
-| 112 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **87** | 137 | <sub>Monkey Island</sub> |
-| 113 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **87** | 45 | <sub>Iceland</sub> |
-| 114 | [໒ : SAM / SCOUT](https://github.com/c00lkiddr) <sub>&#64;c00lkiddr</sub> | **87** | 1 | <sub>︔・ ︵ roblox / forsaken / old p!…</sub> |
+| 112 | [໒ : SAM / SCOUT](https://github.com/c00lkiddr) <sub>&#64;c00lkiddr</sub> | **88** | 1 | <sub>︔・ ︵ roblox / forsaken / old p!…</sub> |
+| 113 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **87** | 137 | <sub>Monkey Island</sub> |
+| 114 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **87** | 45 | <sub>Iceland</sub> |
 | 115 | [songbird . dizzy](https://github.com/rottingfox) <sub>&#64;rottingfox</sub> | **87** | 0 | <sub>Hermit hill . Tree . Island</sub> |
-| 116 | [FollowMeYouDo](https://github.com/followfemale) <sub>&#64;followfemale</sub> | **85** | 0 | <sub>The Territory of Christmas Isla…</sub> |
+| 116 | [FollowMeYouDo](https://github.com/followfemale) <sub>&#64;followfemale</sub> | **86** | 0 | <sub>The Territory of Christmas Isla…</sub> |
 | 117 | [Anthony Clark](https://github.com/driftingly) <sub>&#64;driftingly</sub> | **84** | 5 | <sub>Vancouver Island</sub> |
 | 118 | [sean](https://github.com/dragondudes3-productions) <sub>&#64;dragondudes3-productions</sub> | **83** | 1 | <sub>either wandering around, bakery…</sub> |
-| 119 | [YourSpacedOutIdiot &#124; Iida&amp;MonomaKisser](https://github.com/Jassy-NerdObsessedSimp) <sub>&#64;Jassy-NerdObsessedSimp</sub> | **83** | 1 | <sub>In PonyTown: BNHA Area, Below s…</sub> |
-| 120 | [Hobert Desager](https://github.com/cryptodiamond) <sub>&#64;cryptodiamond</sub> | **82** | 1 | <sub>iceland</sub> |
+| 119 | [Hobert Desager](https://github.com/cryptodiamond) <sub>&#64;cryptodiamond</sub> | **82** | 1 | <sub>iceland</sub> |
+| 120 | [YourSpacedOutIdiot &#124; Iida&amp;MonomaKisser](https://github.com/Jassy-NerdObsessedSimp) <sub>&#64;Jassy-NerdObsessedSimp</sub> | **82** | 1 | <sub>In PonyTown: BNHA Area, Below s…</sub> |
 | 121 | [Gamithra Marga](https://github.com/Gamithra) <sub>&#64;Gamithra</sub> | **81** | 26 | <sub>Iceland</sub> |
 | 122 | [Bruno Ghisi](https://github.com/brunogh) <sub>&#64;brunogh</sub> | **81** | 19 | <sub>Florianópolis - Silicon Island</sub> |
 | 123 | [🇾🇺🇮 !](https://github.com/SaiharawrX3) <sub>&#64;SaiharawrX3</sub> | **81** | 4 | <sub>Dr / Bsd / Island / Near Ch Are…</sub> |
@@ -760,18 +760,18 @@
 | 126 | [🐾](https://github.com/RANDOMLEEUH) <sub>&#64;RANDOMLEEUH</sub> | **80** | 4 | <sub>roblox spot, near bakery / lake…</sub> |
 | 127 | [⸝⸝ GUEST 666](https://github.com/666s-World) <sub>&#64;666s-World</sub> | **80** | 0 | <sub>forsaken area , if not there ei…</sub> |
 | 128 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **79** | 43 | <sub>Reykjavik, Iceland</sub> |
-| 129 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **78** | 45 | <sub>Reykjavík, Iceland</sub> |
-| 130 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
-| 131 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **76** | 83 | <sub>Reykjavik, Iceland</sub> |
-| 132 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
-| 133 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **75** | 82 | <sub>Iceland</sub> |
-| 134 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |
-| 135 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **74** | 15 | <sub>Reykjavik, Iceland</sub> |
-| 136 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **74** | 10 | <sub>Reykjavik, Iceland</sub> |
-| 137 | [♡《 Nerd](https://github.com/Nerd-1plus1) <sub>&#64;Nerd-1plus1</sub> | **74** | 0 | <sub>Mostly above docks or on Island…</sub> |
-| 138 | [Arie Brainware](https://github.com/ariebrainware) <sub>&#64;ariebrainware</sub> | **73** | 149 | <sub>Riau Island</sub> |
-| 139 | [katana&#39;s left toe](https://github.com/shoto-azot-chen) <sub>&#64;shoto-azot-chen</sub> | **73** | 3 | <sub>island, docks, bakery or wherev…</sub> |
-| 140 | [wadi / V / Vee](https://github.com/w4div) <sub>&#64;w4div</sub> | **73** | 2 | <sub>safe 1 - dw / fsk / aph area ,…</sub> |
+| 129 | [wadi / V / Vee](https://github.com/w4div) <sub>&#64;w4div</sub> | **79** | 2 | <sub>safe 1 - dw / fsk / aph area ,…</sub> |
+| 130 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **78** | 45 | <sub>Reykjavík, Iceland</sub> |
+| 131 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
+| 132 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **76** | 83 | <sub>Reykjavik, Iceland</sub> |
+| 133 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
+| 134 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **75** | 82 | <sub>Iceland</sub> |
+| 135 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |
+| 136 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **74** | 15 | <sub>Reykjavik, Iceland</sub> |
+| 137 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **74** | 10 | <sub>Reykjavik, Iceland</sub> |
+| 138 | [♡《 Nerd](https://github.com/Nerd-1plus1) <sub>&#64;Nerd-1plus1</sub> | **74** | 0 | <sub>Mostly above docks or on Island…</sub> |
+| 139 | [Arie Brainware](https://github.com/ariebrainware) <sub>&#64;ariebrainware</sub> | **73** | 152 | <sub>Riau Island</sub> |
+| 140 | [katana&#39;s left toe](https://github.com/shoto-azot-chen) <sub>&#64;shoto-azot-chen</sub> | **73** | 3 | <sub>island, docks, bakery or wherev…</sub> |
 | 141 | [Ibrahim Almalki](https://github.com/theiphoner) <sub>&#64;theiphoner</sub> | **72** | 104 | <sub>Vancouver Island</sub> |
 | 142 | [Eugene Mamin](https://github.com/TheDZhon) <sub>&#64;TheDZhon</sub> | **71** | 26 | <sub>Null island</sub> |
 | 143 | [Ramu / pip .](https://github.com/G00DN1IGHT) <sub>&#64;G00DN1IGHT</sub> | **71** | 5 | <sub>safe server btw &#124; bakery , MD a…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,221 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,212 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 19 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

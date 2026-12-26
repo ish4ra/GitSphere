@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/chenghoutang"><img src="https://avatars.githubusercontent.com/u/318570654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenghoutang"><b>Chenghou Tang</b></a><br><sub>&#64;chenghoutang · 1 followers</sub></td>
+<td align="right"><b>492</b></td>
+<td align="right">489</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/LunchBox"><img src="https://avatars.githubusercontent.com/u/37430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LunchBox"><b>Daniel</b></a><br><sub>&#64;LunchBox · 18 followers</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">464</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/chenghoutang"><img src="https://avatars.githubusercontent.com/u/318570654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenghoutang"><b>Chenghou Tang</b></a><br><sub>&#64;chenghoutang · 1 followers</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">463</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>

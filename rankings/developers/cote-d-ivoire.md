@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/detygon"><img src="https://avatars.githubusercontent.com/u/25983025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detygon"><b>Salomon Dion</b></a><br><sub>&#64;detygon</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">5</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/Sedrickgael"><img src="https://avatars.githubusercontent.com/u/36696703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedrickgael"><b>Sédrick Gael KOUAGNI</b></a><br><sub>&#64;Sedrickgael</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">93</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yaya12085"><b>Yaya Mohamed</b></a><br><sub>&#64;Yaya12085</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">45</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/detygon"><img src="https://avatars.githubusercontent.com/u/25983025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detygon"><b>Salomon Dion</b></a><br><sub>&#64;detygon</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">5</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1690,8 +1690,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,855 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 91 of 151 in round 1.
+- Organizations are excluded. 1,848 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 94 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

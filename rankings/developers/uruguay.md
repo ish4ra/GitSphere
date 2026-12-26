@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 946</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -867,16 +867,16 @@
 | 233 | [Esmerlin Joel Mieses](https://github.com/EsmerlinJM) <sub>&#64;EsmerlinJM</sub> | **35** | 54 | <sub>Montevideo, Uruguay</sub> |
 | 234 | [DarilRT](https://github.com/darilrt) <sub>&#64;darilrt</sub> | **35** | 48 | <sub>Uruguay</sub> |
 | 235 | [Martin Rodriguez](https://github.com/merodriguezblanco) <sub>&#64;merodriguezblanco</sub> | **35** | 42 | <sub>Montevideo, Uruguay</sub> |
-| 236 | [Wachu985](https://github.com/Wachu985) <sub>&#64;Wachu985</sub> | **35** | 37 | <sub>Uruguay</sub> |
-| 237 | [Facundo Espinosa](https://github.com/faqndo97) <sub>&#64;faqndo97</sub> | **35** | 30 | <sub>Montevideo, Uruguay</sub> |
-| 238 | [juanpex](https://github.com/juanpex) <sub>&#64;juanpex</sub> | **35** | 28 | <sub>Montevideo, Uruguay</sub> |
-| 239 | [Nicolas Erlichman](https://github.com/nerlichman) <sub>&#64;nerlichman</sub> | **35** | 15 | <sub>Uruguay</sub> |
-| 240 | [Pablo Ifrán](https://github.com/elpic) <sub>&#64;elpic</sub> | **35** | 13 | <sub>Montevideo Uruguay</sub> |
-| 241 | [Lautaro Umpiérrez](https://github.com/lautaumpierrez) <sub>&#64;lautaumpierrez</sub> | **35** | 11 | <sub>Punta del Este, Uruguay</sub> |
-| 242 | [Luis Eduardo Fagúndez](https://github.com/profeluisfagundez) <sub>&#64;profeluisfagundez</sub> | **35** | 10 | <sub>Montevideo - Uruguay</sub> |
-| 243 | [Martín D&#39;Uva](https://github.com/martinduva) <sub>&#64;martinduva</sub> | **35** | 7 | <sub>Uruguay</sub> |
-| 244 | [Maximiliano José Sorribas](https://github.com/mjsorribas) <sub>&#64;mjsorribas</sub> | **34** | 1,091 | <sub>Montevideo, Uruguay</sub> |
-| 245 | [Joaquin Vigna](https://github.com/BRJoaquin) <sub>&#64;BRJoaquin</sub> | **34** | 47 | <sub>Montevideo, Uruguay</sub> |
+| 236 | [Facundo Espinosa](https://github.com/faqndo97) <sub>&#64;faqndo97</sub> | **35** | 30 | <sub>Montevideo, Uruguay</sub> |
+| 237 | [juanpex](https://github.com/juanpex) <sub>&#64;juanpex</sub> | **35** | 28 | <sub>Montevideo, Uruguay</sub> |
+| 238 | [Nicolas Erlichman](https://github.com/nerlichman) <sub>&#64;nerlichman</sub> | **35** | 15 | <sub>Uruguay</sub> |
+| 239 | [Pablo Ifrán](https://github.com/elpic) <sub>&#64;elpic</sub> | **35** | 13 | <sub>Montevideo Uruguay</sub> |
+| 240 | [Lautaro Umpiérrez](https://github.com/lautaumpierrez) <sub>&#64;lautaumpierrez</sub> | **35** | 11 | <sub>Punta del Este, Uruguay</sub> |
+| 241 | [Luis Eduardo Fagúndez](https://github.com/profeluisfagundez) <sub>&#64;profeluisfagundez</sub> | **35** | 10 | <sub>Montevideo - Uruguay</sub> |
+| 242 | [Martín D&#39;Uva](https://github.com/martinduva) <sub>&#64;martinduva</sub> | **35** | 7 | <sub>Uruguay</sub> |
+| 243 | [Maximiliano José Sorribas](https://github.com/mjsorribas) <sub>&#64;mjsorribas</sub> | **34** | 1,091 | <sub>Montevideo, Uruguay</sub> |
+| 244 | [Joaquin Vigna](https://github.com/BRJoaquin) <sub>&#64;BRJoaquin</sub> | **34** | 47 | <sub>Montevideo, Uruguay</sub> |
+| 245 | [Wachu985](https://github.com/Wachu985) <sub>&#64;Wachu985</sub> | **34** | 37 | <sub>Uruguay</sub> |
 | 246 | [Litoxperaloca (Pablo Pignolo)](https://github.com/litoxperaloca) <sub>&#64;litoxperaloca</sub> | **34** | 32 | <sub>Montevideo, Uruguay</sub> |
 | 247 | [Jeremias Erba](https://github.com/JeremiasInCode) <sub>&#64;JeremiasInCode</sub> | **34** | 30 | <sub>Uruguay.</sub> |
 | 248 | [Adrian De León](https://github.com/adriandleon) <sub>&#64;adriandleon</sub> | **34** | 27 | <sub>Montevideo, Uruguay</sub> |
@@ -1672,7 +1672,7 @@
 | Montevideo - Uruguay | 11 | ▏ | #36 <a href="https://github.com/blorenzo10">&#64;blorenzo10</a> |
 | Maldonado | 7 | ▏ | #278 <a href="https://github.com/raxelo">&#64;raxelo</a> |
 | Colonia del Sacramento | 6 | ▏ | #3 <a href="https://github.com/ElMassimo">&#64;ElMassimo</a> |
-| Montevideo Uruguay | 5 | ▏ | #240 <a href="https://github.com/elpic">&#64;elpic</a> |
+| Montevideo Uruguay | 5 | ▏ | #239 <a href="https://github.com/elpic">&#64;elpic</a> |
 | La Paloma | 3 | ▏ | #8 <a href="https://github.com/dangra">&#64;dangra</a> |
 | Montevideo-Uruguay | 3 | ▏ | #42 <a href="https://github.com/natydasilva">&#64;natydasilva</a> |
 | Paysandú | 3 | ▏ | #553 <a href="https://github.com/LucasFur7ado">&#64;LucasFur7ado</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,289 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,281 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 6 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

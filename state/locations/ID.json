@@ -6,9 +6,9 @@
 "terms": {"count":183,"fingerprint":"183:10d8cb5e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Indonesia","kind":"users","queue":[{"metric":[11,11],"created":["2017-04-27T13:30:28Z","2026-11-23T03:00:55Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[11,11],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:27Z"],"cursor":null,"page":1},{"metric":[9,10],"created":null,"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:55.748Z","stats":{"splits":45,"leaves":41,"pages":327}},
+"active": {"term":"Indonesia","kind":"users","queue":[{"metric":[11,11],"created":["2017-04-27T13:30:28Z","2026-11-23T03:00:55Z"],"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0},{"metric":[11,11],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:27Z"],"cursor":null,"page":1},{"metric":[9,10],"created":null,"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:55.748Z","stats":{"splits":45,"leaves":41,"pages":333}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":372,"pages":327,"accounts":14946},
+"stats": {"requests":378,"pages":333,"accounts":15246},
 "updatedAt": "2026-11-23T03:00:55.748Z"
 }

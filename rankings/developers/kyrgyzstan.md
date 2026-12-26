@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 821</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1186,9 +1186,9 @@
 | 536 | [Eldos](https://github.com/zholbolduev) <sub>&#64;zholbolduev</sub> | **10** | 29 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 537 | [Aktan](https://github.com/aktan228) <sub>&#64;aktan228</sub> | **10** | 28 | <sub>Bishkek</sub> |
 | 538 | [Dmitrii Khristoforidi](https://github.com/DimitriosKhristoforidi) <sub>&#64;DimitriosKhristoforidi</sub> | **10** | 28 | <sub>Bishkek</sub> |
-| 539 | [Omurzak Keldibekov](https://github.com/omiaow) <sub>&#64;omiaow</sub> | **10** | 27 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 540 | [Tattybubu Talantbekova](https://github.com/TattybubuT) <sub>&#64;TattybubuT</sub> | **10** | 26 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 541 | [Amirhan Ordobaev](https://github.com/Heartspell) <sub>&#64;Heartspell</sub> | **10** | 25 | <sub>Kyrgyzstan</sub> |
+| 539 | [Amirhan Ordobaev](https://github.com/Heartspell) <sub>&#64;Heartspell</sub> | **10** | 27 | <sub>Kyrgyzstan</sub> |
+| 540 | [Omurzak Keldibekov](https://github.com/omiaow) <sub>&#64;omiaow</sub> | **10** | 27 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 541 | [Tattybubu Talantbekova](https://github.com/TattybubuT) <sub>&#64;TattybubuT</sub> | **10** | 26 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 542 | [Bekbol](https://github.com/askerovvvv) <sub>&#64;askerovvvv</sub> | **10** | 22 | <sub>Bishkek/Kyrgyzstan</sub> |
 | 543 | [Nurdin](https://github.com/nurd11n) <sub>&#64;nurd11n</sub> | **10** | 22 | <sub>Bishkek</sub> |
 | 544 | [Zhoodarbeshim](https://github.com/Zhoodarbeshim312) <sub>&#64;Zhoodarbeshim312</sub> | **10** | 21 | <sub>Bishkek, Kyrgyzstan</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,169 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,160 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 67 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
