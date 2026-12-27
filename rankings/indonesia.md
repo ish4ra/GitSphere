@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/soheilpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soheilpro/mailwind"><b>soheilpro/mailwind</b></a><br><sub>Use Tailwind CSS to design HTML emails.</sub></td>
-<td align="right"><b>3,179</b></td>
+<td align="right"><b>3,178</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/zuramai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuramai/mazer"><b>zuramai/mazer</b></a><br><sub>Free and Open-source Bootstrap 5 Admin Dashboard Template and Landing Page</sub></td>
-<td align="right"><b>3,114</b></td>
+<td align="right"><b>3,113</b></td>
 <td align="right">987</td>
 <td>HTML</td>
 </tr>
@@ -207,15 +207,15 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
-<td align="right"><b>2,983</b></td>
-<td align="right">573</td>
+<td align="right"><b>2,985</b></td>
+<td align="right">572</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/mubeng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mubeng/mubeng"><b>mubeng/mubeng</b></a><br><sub>An incredibly fast proxy checker &amp; IP rotator with ease.</sub></td>
-<td align="right"><b>2,825</b></td>
-<td align="right">282</td>
+<td align="right"><b>2,827</b></td>
+<td align="right">283</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,403</b></td>
-<td align="right">328</td>
+<td align="right"><b>2,409</b></td>
+<td align="right">332</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
 <td align="right"><b>1,987</b></td>
-<td align="right">1,435</td>
+<td align="right">1,438</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,975</b></td>
-<td align="right">222</td>
+<td align="right"><b>1,978</b></td>
+<td align="right">224</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/null2264.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/null2264/yokai"><b>null2264/yokai</b></a><br><sub>Free and open source manga reader for Android</sub></td>
-<td align="right"><b>1,940</b></td>
-<td align="right">154</td>
+<td align="right"><b>1,943</b></td>
+<td align="right">155</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/gloeyisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloeyisk/universal-gms-doze"><b>gloeyisk/universal-gms-doze</b></a><br><sub>Patches Google Play services app and certain processes/services to be able to use battery optimization</sub></td>
-<td align="right"><b>1,896</b></td>
+<td align="right"><b>1,897</b></td>
 <td align="right">42</td>
 <td>Shell</td>
 </tr>

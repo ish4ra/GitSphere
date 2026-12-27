@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ayoisaiah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoisaiah/f2"><b>ayoisaiah/f2</b></a><br><sub>F2 is a cross-platform command-line tool for batch renaming files and directories quickly and safely. Written in Go!</sub></td>
-<td align="right"><b>2,468</b></td>
-<td align="right">74</td>
+<td align="right"><b>2,467</b></td>
+<td align="right">73</td>
 <td>Go</td>
 </tr>
 <tr>

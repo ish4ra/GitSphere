@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/carlosal1015"><img src="https://avatars.githubusercontent.com/u/21283014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosal1015"><b>Oromion</b></a><br><sub>&#64;carlosal1015</sub></td>
-<td align="right"><b>437</b></td>
+<td align="right"><b>436</b></td>
 <td align="right">644</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -1088,21 +1088,21 @@
 | 446 | [Luis Fernando Ch R](https://github.com/Luis3Fernando) <sub>&#64;Luis3Fernando</sub> | **25** | 44 | <sub>Peru</sub> |
 | 447 | [Bryan Horna](https://github.com/bryanjhv) <sub>&#64;bryanjhv</sub> | **25** | 35 | <sub>Lima, Peru</sub> |
 | 448 | [Henry Chavez](https://github.com/henrychavez) <sub>&#64;henrychavez</sub> | **25** | 33 | <sub>Peru</sub> |
-| 449 | [Programing Team Peru](https://github.com/cryohydromettools) <sub>&#64;cryohydromettools</sub> | **25** | 31 | <sub>Peru</sub> |
-| 450 | [James Noria](https://github.com/jamesnoria) <sub>&#64;jamesnoria</sub> | **25** | 31 | <sub>Peru</sub> |
-| 451 | [Jose Francisco Arce Gonzalez](https://github.com/blurrybytez) <sub>&#64;blurrybytez</sub> | **25** | 23 | <sub>Trujillo, Peru · UTC-5</sub> |
-| 452 | [Gonzalo Gianmarco Gutiérrez de la Rosa](https://github.com/Gonzalogdlr) <sub>&#64;Gonzalogdlr</sub> | **25** | 22 | <sub>Ica, Peru</sub> |
-| 453 | [Jonathan Rosas](https://github.com/JonathanRosasV) <sub>&#64;JonathanRosasV</sub> | **25** | 20 | <sub>Iquitos, Peru</sub> |
-| 454 | [Cristhian Apaza](https://github.com/cristhian-apaza) <sub>&#64;cristhian-apaza</sub> | **25** | 17 | <sub>Peru</sub> |
-| 455 | [Juan C Rodriguez Salas](https://github.com/jcyber2017) <sub>&#64;jcyber2017</sub> | **25** | 15 | <sub>Lima, Peru</sub> |
-| 456 | [Jose Esparza](https://github.com/pebeto) <sub>&#64;pebeto</sub> | **25** | 0 | <sub>Trujillo, Perú</sub> |
-| 457 | [Afu Tse](https://github.com/r3xakead0) <sub>&#64;r3xakead0</sub> | **24** | 117 | <sub>Lima, Peru</sub> |
-| 458 | [leo2105](https://github.com/leo2105) <sub>&#64;leo2105</sub> | **24** | 68 | <sub>Lima, Peru</sub> |
-| 459 | [Erick Tucto](https://github.com/ericktucto) <sub>&#64;ericktucto</sub> | **24** | 65 | <sub>Lima, Peru</sub> |
-| 460 | [Gino Quispe Calixto](https://github.com/GinoQuispe21) <sub>&#64;GinoQuispe21</sub> | **24** | 47 | <sub>Lima, Peru</sub> |
-| 461 | [Grecia Azucena Delgado Muñoz](https://github.com/AzucenaGrecia) <sub>&#64;AzucenaGrecia</sub> | **24** | 41 | <sub>Peru, Lima</sub> |
-| 462 | [JeremiTC](https://github.com/Jeremitc) <sub>&#64;Jeremitc</sub> | **24** | 37 | <sub>Callao Lima Peru</sub> |
-| 463 | [Luis Arellano](https://github.com/indobits) <sub>&#64;indobits</sub> | **24** | 35 | <sub>Lima, Peru</sub> |
+| 449 | [James Noria](https://github.com/jamesnoria) <sub>&#64;jamesnoria</sub> | **25** | 31 | <sub>Peru</sub> |
+| 450 | [Jose Francisco Arce Gonzalez](https://github.com/blurrybytez) <sub>&#64;blurrybytez</sub> | **25** | 23 | <sub>Trujillo, Peru · UTC-5</sub> |
+| 451 | [Gonzalo Gianmarco Gutiérrez de la Rosa](https://github.com/Gonzalogdlr) <sub>&#64;Gonzalogdlr</sub> | **25** | 22 | <sub>Ica, Peru</sub> |
+| 452 | [Jonathan Rosas](https://github.com/JonathanRosasV) <sub>&#64;JonathanRosasV</sub> | **25** | 20 | <sub>Iquitos, Peru</sub> |
+| 453 | [Cristhian Apaza](https://github.com/cristhian-apaza) <sub>&#64;cristhian-apaza</sub> | **25** | 17 | <sub>Peru</sub> |
+| 454 | [Juan C Rodriguez Salas](https://github.com/jcyber2017) <sub>&#64;jcyber2017</sub> | **25** | 15 | <sub>Lima, Peru</sub> |
+| 455 | [Jose Esparza](https://github.com/pebeto) <sub>&#64;pebeto</sub> | **25** | 0 | <sub>Trujillo, Perú</sub> |
+| 456 | [Afu Tse](https://github.com/r3xakead0) <sub>&#64;r3xakead0</sub> | **24** | 117 | <sub>Lima, Peru</sub> |
+| 457 | [leo2105](https://github.com/leo2105) <sub>&#64;leo2105</sub> | **24** | 68 | <sub>Lima, Peru</sub> |
+| 458 | [Erick Tucto](https://github.com/ericktucto) <sub>&#64;ericktucto</sub> | **24** | 65 | <sub>Lima, Peru</sub> |
+| 459 | [Gino Quispe Calixto](https://github.com/GinoQuispe21) <sub>&#64;GinoQuispe21</sub> | **24** | 47 | <sub>Lima, Peru</sub> |
+| 460 | [Grecia Azucena Delgado Muñoz](https://github.com/AzucenaGrecia) <sub>&#64;AzucenaGrecia</sub> | **24** | 41 | <sub>Peru, Lima</sub> |
+| 461 | [JeremiTC](https://github.com/Jeremitc) <sub>&#64;Jeremitc</sub> | **24** | 37 | <sub>Callao Lima Peru</sub> |
+| 462 | [Luis Arellano](https://github.com/indobits) <sub>&#64;indobits</sub> | **24** | 35 | <sub>Lima, Peru</sub> |
+| 463 | [Programing Team Peru](https://github.com/cryohydromettools) <sub>&#64;cryohydromettools</sub> | **24** | 31 | <sub>Peru</sub> |
 | 464 | [Luis Arpasi](https://github.com/Luiggi370z) <sub>&#64;Luiggi370z</sub> | **24** | 31 | <sub>Lima - Peru</sub> |
 | 465 | [Camilo Torre](https://github.com/Camilo-J) <sub>&#64;Camilo-J</sub> | **24** | 30 | <sub>Lima,Peru</sub> |
 | 466 | [Alan Galavis](https://github.com/alanegd) <sub>&#64;alanegd</sub> | **24** | 29 | <sub>Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,296 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,286 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

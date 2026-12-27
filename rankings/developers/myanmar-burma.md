@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">50</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -967,7 +967,7 @@
 | 325 | [Zaw Naing Oo](https://github.com/Zaw-Naing-Oo) <sub>&#64;Zaw-Naing-Oo</sub> | **22** | 48 | <sub>Yangon</sub> |
 | 326 | [Thit Lwin](https://github.com/thitlwincoder) <sub>&#64;thitlwincoder</sub> | **22** | 42 | <sub>Yangon, Myanmar(Burma)</sub> |
 | 327 | [Ei Swe](https://github.com/eiswe) <sub>&#64;eiswe</sub> | **22** | 40 | <sub>Yangon, Myanmar</sub> |
-| 328 | [Bro Cyclone](https://github.com/BroCyclone) <sub>&#64;BroCyclone</sub> | **22** | 31 | <sub>Myanmar, Taungoo</sub> |
+| 328 | [Bro Cyclone](https://github.com/BroCyclone) <sub>&#64;BroCyclone</sub> | **22** | 34 | <sub>Myanmar, Taungoo</sub> |
 | 329 | [dammyorion](https://github.com/Arkarhein-dev) <sub>&#64;Arkarhein-dev</sub> | **22** | 30 | <sub>Yangon,Myanmar</sub> |
 | 330 | [Kam Khan Sang](https://github.com/Hawk0p) <sub>&#64;Hawk0p</sub> | **22** | 28 | <sub>Yangon, Myanmar</sub> |
 | 331 | [Aung Myo Lwin](https://github.com/amlwin) <sub>&#64;amlwin</sub> | **22** | 24 | <sub>Yangon, Myanmar</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 34 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

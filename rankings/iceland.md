@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 967</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jeremybarbet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeremybarbet/react-native-modalize"><b>jeremybarbet/react-native-modalize</b></a><br><sub>A highly customizable modal/bottom sheet that loves scrolling content.</sub></td>
-<td align="right"><b>2,869</b></td>
+<td align="right"><b>2,868</b></td>
 <td align="right">293</td>
 <td>TypeScript</td>
 </tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,443</b></td>
-<td align="right">439</td>
+<td align="right"><b>2,446</b></td>
+<td align="right">440</td>
 <td>C</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 203 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 31 of 107 in round 1.
+- **Location discovery:** term 34 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

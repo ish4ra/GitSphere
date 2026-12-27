@@ -369,20 +369,20 @@
 <td align="right">50</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/awesome-nodejs-security"><b>lirantal/awesome-nodejs-security</b></a><br><sub>Awesome Node.js Security resources</sub></td>
 <td align="right"><b>3,071</b></td>
-<td align="right">348</td>
+<td align="right">352</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/tomerfiliba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomerfiliba/plumbum"><b>tomerfiliba/plumbum</b></a><br><sub>Plumbum: Shell Combinators</sub></td>
-<td align="right"><b>3,066</b></td>
-<td align="right">222</td>
+<td align="right"><b>3,067</b></td>
+<td align="right">223</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/sagiegurari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagiegurari/cargo-make"><b>sagiegurari/cargo-make</b></a><br><sub>Rust task runner and build tool.</sub></td>
-<td align="right"><b>2,969</b></td>
+<td align="right"><b>2,970</b></td>
 <td align="right">149</td>
 <td>Rust</td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/assafdori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assafdori/bypass-mdm"><b>assafdori/bypass-mdm</b></a><br><sub>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</sub></td>
-<td align="right"><b>2,780</b></td>
+<td align="right"><b>2,784</b></td>
 <td align="right">639</td>
 <td>Shell</td>
 </tr>
@@ -411,13 +411,13 @@
 <td align="right">56</td>
 <td><img src="https://github.com/liiight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liiight/notifiers"><b>liiight/notifiers</b></a><br><sub>The easy way to send notifications</sub></td>
 <td align="right"><b>2,737</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/kuchin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuchin/awesome-ceo"><b>kuchin/awesome-ceo</b></a><br><sub>A curated and opinionated list of resources for startup founders and leaders of high-growth companies</sub></td>
-<td align="right"><b>2,699</b></td>
+<td align="right"><b>2,701</b></td>
 <td align="right">302</td>
 <td>—</td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/oxsecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxsecurity/megalinter"><b>oxsecurity/megalinter</b></a><br><sub>🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and secur…</sub></td>
 <td align="right"><b>2,685</b></td>
-<td align="right">335</td>
+<td align="right">336</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/driftctl"><b>snyk/driftctl</b></a><br><sub>Detect, track and alert on infrastructure drift</sub></td>
-<td align="right"><b>2,660</b></td>
+<td align="right"><b>2,661</b></td>
 <td align="right">188</td>
 <td>Go</td>
 </tr>
@@ -452,8 +452,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Desktop"><b>Lightricks/LTX-Desktop</b></a><br><sub>An open-source desktop app for generating videos with LTX models</sub></td>
-<td align="right"><b>2,581</b></td>
-<td align="right">495</td>
+<td align="right"><b>2,584</b></td>
+<td align="right">496</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -495,20 +495,20 @@
 <td align="right">68</td>
 <td><img src="https://github.com/jsverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsverse/transloco"><b>jsverse/transloco</b></a><br><sub>🚀 😍 The internationalization (i18n) library for Angular</sub></td>
 <td align="right"><b>2,289</b></td>
-<td align="right">235</td>
+<td align="right">236</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/LIJI32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LIJI32/SameBoy"><b>LIJI32/SameBoy</b></a><br><sub>Game Boy and Game Boy Color emulator written in C</sub></td>
-<td align="right"><b>2,270</b></td>
+<td align="right"><b>2,271</b></td>
 <td align="right">308</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/wusimpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wusimpl/AntigravityQuotaWatcher"><b>wusimpl/AntigravityQuotaWatcher</b></a><br><sub>Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)</sub></td>
-<td align="right"><b>2,270</b></td>
+<td align="right"><b>2,271</b></td>
 <td align="right">108</td>
 <td>TypeScript</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/livecycle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livecycle/preevy"><b>livecycle/preevy</b></a><br><sub>Quickly deploy preview environments to the cloud!</sub></td>
-<td align="right"><b>2,242</b></td>
+<td align="right"><b>2,241</b></td>
 <td align="right">91</td>
 <td>TypeScript</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/MorDavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MorDavid/BruteForceAI"><b>MorDavid/BruteForceAI</b></a><br><sub>Advanced LLM-powered brute-force tool combining AI intelligence with automated login attacks</sub></td>
-<td align="right"><b>1,961</b></td>
+<td align="right"><b>1,963</b></td>
 <td align="right">391</td>
 <td>Python</td>
 </tr>

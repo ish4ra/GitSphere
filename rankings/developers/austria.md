@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>26,969</b></td>
+<td align="right"><b>26,968</b></td>
 <td align="right">355</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HazAT"><b>Daniel Griesser</b></a><br><sub>&#64;HazAT</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>492</b></td>
 <td align="right">83</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/HedonisticOpportunist"><img src="https://avatars.githubusercontent.com/u/11170254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HedonisticOpportunist"><b>HedonisticOpportunist</b></a><br><sub>&#64;HedonisticOpportunist</sub></td>
-<td align="right"><b>486</b></td>
-<td align="right">27</td>
-<td><sub>Port Talbot, Neath &amp; Vienna, Austria</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/Swatinem"><img src="https://avatars.githubusercontent.com/u/580492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swatinem"><b>Arpad Borsos</b></a><br><sub>&#64;Swatinem</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">171</td>
 <td><sub>Vienna, Austria</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/HedonisticOpportunist"><img src="https://avatars.githubusercontent.com/u/11170254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HedonisticOpportunist"><b>HedonisticOpportunist</b></a><br><sub>&#64;HedonisticOpportunist</sub></td>
+<td align="right"><b>485</b></td>
+<td align="right">27</td>
+<td><sub>Port Talbot, Neath &amp; Vienna, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/igalata"><img src="https://avatars.githubusercontent.com/u/20659278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalata"><b>Irina Galata</b></a><br><sub>&#64;igalata</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">11</td>
 <td><sub>Austria, Linz</sub></td>
 </tr>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/tosh"><img src="https://avatars.githubusercontent.com/u/14825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tosh"><b>Thomas Schranz</b></a><br><sub>&#64;tosh</sub></td>
+<td align="right"><b>402</b></td>
+<td align="right">84</td>
+<td><sub>Vienna, Europe</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/GraxCode"><img src="https://avatars.githubusercontent.com/u/24767548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GraxCode"><b>GraxCode</b></a><br><sub>&#64;GraxCode</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">19</td>
 <td><sub>Austria</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/tosh"><img src="https://avatars.githubusercontent.com/u/14825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tosh"><b>Thomas Schranz</b></a><br><sub>&#64;tosh</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">84</td>
-<td><sub>Vienna, Europe</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -758,8 +758,8 @@
 | 124 | [Nicolas Haunold](https://github.com/westbaer) <sub>&#64;westbaer</sub> | **326** | 28 | <sub>Vienna, Austria</sub> |
 | 125 | [Christoph](https://github.com/ich777) <sub>&#64;ich777</sub> | **324** | 236 | <sub>Austria - Lunz</sub> |
 | 126 | [Sebastian Lorenz](https://github.com/fubhy) <sub>&#64;fubhy</sub> | **323** | 39 | <sub>Vienna, Austria</sub> |
-| 127 | [Nikolai](https://github.com/njanakiev) <sub>&#64;njanakiev</sub> | **318** | 52 | <sub>Austria</sub> |
-| 128 | [Thomas Perl](https://github.com/thp) <sub>&#64;thp</sub> | **318** | 26 | <sub>Vienna, Austria</sub> |
+| 127 | [Thomas Perl](https://github.com/thp) <sub>&#64;thp</sub> | **319** | 26 | <sub>Vienna, Austria</sub> |
+| 128 | [Nikolai](https://github.com/njanakiev) <sub>&#64;njanakiev</sub> | **318** | 52 | <sub>Austria</sub> |
 | 129 | [Krypton](https://github.com/kkrypt0nn) <sub>&#64;kkrypt0nn</sub> | **317** | 35 | <sub>$rax</sub> |
 | 130 | [Heinrich Fenkart](https://github.com/hnrch02) <sub>&#64;hnrch02</sub> | **317** | 23 | <sub>Vienna, Austria</sub> |
 | 131 | [Mario Zupan](https://github.com/zupzup) <sub>&#64;zupzup</sub> | **316** | 157 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

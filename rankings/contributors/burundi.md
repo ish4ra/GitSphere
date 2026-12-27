@@ -809,6 +809,15 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/Souverain08"><img src="https://avatars.githubusercontent.com/u/158466435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Souverain08"><b>Souverain joseph</b></a><br><sub>&#64;Souverain08 · 5 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">26</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/diegoBgd"><img src="https://avatars.githubusercontent.com/u/67633148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegoBgd"><b>Dieudonné Nizigiyimana</b></a><br><sub>&#64;diegoBgd · 2 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">34</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/wilirambona-byte"><img src="https://avatars.githubusercontent.com/u/243224035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilirambona-byte"><b>Wilfried Irambona</b></a><br><sub>&#64;wilirambona-byte · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">30</td>
@@ -826,21 +835,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Wilfrid-Web-Pro"><img src="https://avatars.githubusercontent.com/u/84922003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfrid-Web-Pro"><b>Wilfrid CUBAHIRO</b></a><br><sub>&#64;Wilfrid-Web-Pro · 4 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">26</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/Souverain08"><img src="https://avatars.githubusercontent.com/u/158466435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Souverain08"><b>Souverain joseph</b></a><br><sub>&#64;Souverain08 · 5 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">25</td>
-<td align="right">2</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -941,7 +941,7 @@
 | 105 | [Aaron Ndihokubwayo](https://github.com/Aarondiho) <sub>&#64;Aarondiho</sub> | **29** | 23 | 0 | 0 | 0 |
 | 106 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **28** | 24 | 0 | 0 | 2 |
 | 107 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **28** | 21 | 1 | 0 | 0 |
-| 108 | [Daniel Matondo Lenzo](https://github.com/djdan123) <sub>&#64;djdan123</sub> | **28** | 19 | 0 | 0 | 0 |
+| 108 | [Daniel Matondo Lenzo](https://github.com/djdan123) <sub>&#64;djdan123</sub> | **28** | 18 | 0 | 0 | 0 |
 | 109 | [Anzoiid](https://github.com/Anzoiid) <sub>&#64;Anzoiid</sub> | **27** | 19 | 0 | 0 | 0 |
 | 110 | [Devtech](https://github.com/DEVTECH-KR) <sub>&#64;DEVTECH-KR</sub> | **26** | 23 | 0 | 0 | 0 |
 | 111 | [schammahmuhizi](https://github.com/schammahmuhizi) <sub>&#64;schammahmuhizi</sub> | **26** | 22 | 0 | 0 | 0 |
@@ -1207,7 +1207,7 @@
 | 7 | [Vital Zagabe Neophite](https://github.com/Ir-vital) <sub>&#64;Ir-vital</sub> | **2** | #119 |
 | 8 | [Lionel Arnaud Niyondiko](https://github.com/Lionel-Niyondiko) <sub>&#64;Lionel-Niyondiko</sub> | **1** | #70 |
 | 9 | [morialouange](https://github.com/morialouange) <sub>&#64;morialouange</sub> | **1** | #73 |
-| 10 | [Souverain joseph](https://github.com/Souverain08) <sub>&#64;Souverain08</sub> | **1** | #91 |
+| 10 | [Souverain joseph](https://github.com/Souverain08) <sub>&#64;Souverain08</sub> | **1** | #88 |
 
 </details>
 

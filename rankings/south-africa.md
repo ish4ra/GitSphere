@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,899</b></td>
+<td align="right"><b>2,900</b></td>
 <td align="right">112</td>
 <td>HTML</td>
 </tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,433</b></td>
-<td align="right">168</td>
+<td align="right"><b>2,435</b></td>
+<td align="right">169</td>
 <td>Go</td>
 </tr>
 <tr>

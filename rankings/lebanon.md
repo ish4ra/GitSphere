@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
-<td align="right"><b>2,051</b></td>
+<td align="right"><b>2,052</b></td>
 <td align="right">188</td>
 <td>—</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 15 | ████████ | 5.9k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
 | JavaScript | 14 | ███████▌ | 1.1k | #16 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
 | TypeScript | 9 | ████▊ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
-| No language detected | 8 | ████▎ | 3.0k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
+| No language detected | 8 | ████▎ | 3.1k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
 | C++ | 7 | ███▊ | 693 | #11 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
 | PHP | 6 | ███▎ | 850 | #12 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |

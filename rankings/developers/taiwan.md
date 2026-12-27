@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topjohnwu"><b>John Wu</b></a><br><sub>&#64;topjohnwu</sub></td>
-<td align="right"><b>12,484</b></td>
+<td align="right"><b>12,486</b></td>
 <td align="right">51</td>
 <td><sub>US / Taiwan</sub></td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/jrycw"><img src="https://avatars.githubusercontent.com/u/67060418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrycw"><b>Jerry Wu</b></a><br><sub>&#64;jrycw</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">142</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/z-huang"><img src="https://avatars.githubusercontent.com/u/39427017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z-huang"><b>Zion Huang</b></a><br><sub>&#64;z-huang</sub></td>
 <td align="right"><b>476</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/gyoridavid"><img src="https://avatars.githubusercontent.com/u/912459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gyoridavid"><b>David Gyori</b></a><br><sub>&#64;gyoridavid</sub></td>
 <td align="right"><b>470</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -742,8 +742,8 @@
 | 108 | [ErhWen Kuo](https://github.com/erhwenkuo) <sub>&#64;erhwenkuo</sub> | **434** | 93 | <sub>Taipei, Taiwan</sub> |
 | 109 | [陳宜昌 Yi-Chang Chen (YC)](https://github.com/GitYCC) <sub>&#64;GitYCC</sub> | **433** | 45 | <sub>Taipei, Taiwan</sub> |
 | 110 | [Pei-Chen Lee (Dennis Lee) &#124; 李沛宸](https://github.com/dennislee928) <sub>&#64;dennislee928</sub> | **432** | 216 | <sub>taipei</sub> |
-| 111 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **424** | 248 | <sub>Taiwan</sub> |
-| 112 | [Maxence Charriere](https://github.com/maxence-charriere) <sub>&#64;maxence-charriere</sub> | **424** | 21 | <sub>Taipei</sub> |
+| 111 | [Maxence Charriere](https://github.com/maxence-charriere) <sub>&#64;maxence-charriere</sub> | **424** | 21 | <sub>Taipei</sub> |
+| 112 | [hydai](https://github.com/hydai) <sub>&#64;hydai</sub> | **423** | 248 | <sub>Taiwan</sub> |
 | 113 | [Tzerjen Wei](https://github.com/tjwei) <sub>&#64;tjwei</sub> | **419** | 100 | <sub>Taipei, Taiwan</sub> |
 | 114 | [Md Sadman Sakib](https://github.com/Sadman007) <sub>&#64;Sadman007</sub> | **419** | 19 | <sub>Taiwan</sub> |
 | 115 | [Recca Tsai](https://github.com/recca0120) <sub>&#64;recca0120</sub> | **416** | 200 | <sub>taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

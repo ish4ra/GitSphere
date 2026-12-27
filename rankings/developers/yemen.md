@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">36</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">507</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/ahmedsalah-tech"><img src="https://avatars.githubusercontent.com/u/219439781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedsalah-tech"><b>Ahmed Salah</b></a><br><sub>&#64;ahmedsalah-tech</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">15</td>
-<td><sub>Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/Bahraq"><img src="https://avatars.githubusercontent.com/u/34341704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bahraq"><b>Mohammad A. Bahraq</b></a><br><sub>&#64;Bahraq</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">6</td>
 <td><sub>Yemen - Hadramout - Mukalla</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/m-alghobary"><img src="https://avatars.githubusercontent.com/u/50049626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-alghobary"><b>Mohamed Alghobary</b></a><br><sub>&#64;m-alghobary</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">34</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/ahmedsalah-tech"><img src="https://avatars.githubusercontent.com/u/219439781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedsalah-tech"><b>Ahmed Salah</b></a><br><sub>&#64;ahmedsalah-tech</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">15</td>
+<td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,743 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,736 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 121 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

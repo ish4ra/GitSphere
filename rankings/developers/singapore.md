@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/yyx990803"><img src="https://avatars.githubusercontent.com/u/499550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyx990803"><b>Evan You</b></a><br><sub>&#64;yyx990803</sub></td>
-<td align="right"><b>111,222</b></td>
+<td align="right"><b>111,219</b></td>
 <td align="right">198</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/yzddmr6"><img src="https://avatars.githubusercontent.com/u/46088090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yzddmr6"><b>yzddmr6</b></a><br><sub>&#64;yzddmr6</sub></td>
-<td align="right"><b>1,803</b></td>
+<td align="right"><b>1,808</b></td>
 <td align="right">126</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -815,7 +815,7 @@
 | 181 | [Yifan Zhou](https://github.com/SingleZombie) <sub>&#64;SingleZombie</sub> | **429** | 32 | <sub>Singapore</sub> |
 | 182 | [Zhao Xiaoqi (赵骁骐, Jackie)](https://github.com/Xiaoqi-Zhao-DLUT) <sub>&#64;Xiaoqi-Zhao-DLUT</sub> | **426** | 34 | <sub>Singapore</sub> |
 | 183 | [Raghu S](https://github.com/raghu-007) <sub>&#64;raghu-007</sub> | **420** | 94 | <sub>Bengaluru &#124; Singapore</sub> |
-| 184 | [Joshen Lim](https://github.com/joshenlim) <sub>&#64;joshenlim</sub> | **417** | 24 | <sub>Singapore</sub> |
+| 184 | [Joshen Lim](https://github.com/joshenlim) <sub>&#64;joshenlim</sub> | **418** | 24 | <sub>Singapore</sub> |
 | 185 | [Thien Tran](https://github.com/gau-nernst) <sub>&#64;gau-nernst</sub> | **414** | 79 | <sub>Singapore</sub> |
 | 186 | [Jay Meistrich](https://github.com/jmeistrich) <sub>&#64;jmeistrich</sub> | **414** | 28 | <sub>Singapore</sub> |
 | 187 | [Trung Nguyen](https://github.com/ngthanhtrung23) <sub>&#64;ngthanhtrung23</sub> | **413** | 78 | <sub>Singapore</sub> |
@@ -823,14 +823,14 @@
 | 189 | [Haodong Duan](https://github.com/kennymckormick) <sub>&#64;kennymckormick</sub> | **412** | 41 | <sub>Singapore</sub> |
 | 190 | [Xeno Sun](https://github.com/xeno-sun) <sub>&#64;xeno-sun</sub> | **412** | 0 | <sub>Singapore</sub> |
 | 191 | [RiverRay](https://github.com/Leizhenpeng) <sub>&#64;Leizhenpeng</sub> | **411** | 212 | <sub>Singapore</sub> |
-| 192 | [Yongkang He](https://github.com/yongkanghe) <sub>&#64;yongkanghe</sub> | **410** | 126 | <sub>Singapore</sub> |
+| 192 | [Yongkang He](https://github.com/yongkanghe) <sub>&#64;yongkanghe</sub> | **411** | 126 | <sub>Singapore</sub> |
 | 193 | [Juan Miguel Jimeno](https://github.com/grassjelly) <sub>&#64;grassjelly</sub> | **407** | 110 | <sub>Singapore</sub> |
-| 194 | [Arunkumar](https://github.com/arunkumar9t2) <sub>&#64;arunkumar9t2</sub> | **406** | 56 | <sub>Singapore</sub> |
-| 195 | [dzuizz](https://github.com/dzuizz) <sub>&#64;dzuizz</sub> | **406** | 39 | <sub>Singapore</sub> |
-| 196 | [Melvin Ng, RPh 黄成伟东奕](https://github.com/melvincwng) <sub>&#64;melvincwng</sub> | **405** | 76 | <sub>Singapore</sub> |
+| 194 | [dzuizz](https://github.com/dzuizz) <sub>&#64;dzuizz</sub> | **407** | 39 | <sub>Singapore</sub> |
+| 195 | [Melvin Ng, RPh 黄成伟东奕](https://github.com/melvincwng) <sub>&#64;melvincwng</sub> | **406** | 77 | <sub>Singapore</sub> |
+| 196 | [Arunkumar](https://github.com/arunkumar9t2) <sub>&#64;arunkumar9t2</sub> | **406** | 56 | <sub>Singapore</sub> |
 | 197 | [Wei Cao](https://github.com/weicao) <sub>&#64;weicao</sub> | **404** | 29 | <sub>Singapore</sub> |
-| 198 | [Dung Duc Huynh (Kaka)](https://github.com/jellydn) <sub>&#64;jellydn</sub> | **400** | 391 | <sub>Singapore</sub> |
-| 199 | [Benedict Jin](https://github.com/asdf2014) <sub>&#64;asdf2014</sub> | **400** | 18 | <sub>Singapore</sub> |
+| 198 | [Benedict Jin](https://github.com/asdf2014) <sub>&#64;asdf2014</sub> | **401** | 18 | <sub>Singapore</sub> |
+| 199 | [Dung Duc Huynh (Kaka)](https://github.com/jellydn) <sub>&#64;jellydn</sub> | **400** | 391 | <sub>Singapore</sub> |
 | 200 | [Matias Singers](https://github.com/matiassingers) <sub>&#64;matiassingers</sub> | **395** | 48 | <sub>Singapore</sub> |
 | 201 | [Jingles](https://github.com/jinglescode) <sub>&#64;jinglescode</sub> | **389** | 27 | <sub>Singapore</sub> |
 | 202 | [王奥(OX)](https://github.com/wsgzao) <sub>&#64;wsgzao</sub> | **389** | 26 | <sub>Singapore</sub> |
@@ -838,8 +838,8 @@
 | 204 | [Be One](https://github.com/beonespecial112) <sub>&#64;beonespecial112</sub> | **388** | 18 | <sub>Singapore</sub> |
 | 205 | [Kyle](https://github.com/HalloKyle) <sub>&#64;HalloKyle</sub> | **388** | 4 | <sub>Singapore</sub> |
 | 206 | [Wei Gao](https://github.com/wgao19) <sub>&#64;wgao19</sub> | **387** | 92 | <sub>Singapore</sub> |
-| 207 | [Timothy Liu](https://github.com/tlkh) <sub>&#64;tlkh</sub> | **386** | 121 | <sub>Singapore</sub> |
-| 208 | [Sajith Warnasooriya](https://github.com/sajithrw) <sub>&#64;sajithrw</sub> | **386** | 15 | <sub>Singapore</sub> |
+| 207 | [Sajith Warnasooriya](https://github.com/sajithrw) <sub>&#64;sajithrw</sub> | **387** | 15 | <sub>Singapore</sub> |
+| 208 | [Timothy Liu](https://github.com/tlkh) <sub>&#64;tlkh</sub> | **386** | 121 | <sub>Singapore</sub> |
 | 209 | [U-Zyn Chua](https://github.com/uzyn) <sub>&#64;uzyn</sub> | **383** | 109 | <sub>Singapore</sub> |
 | 210 | [Hrishi Olickel](https://github.com/hrishioa) <sub>&#64;hrishioa</sub> | **382** | 68 | <sub>San Francisco / Singapore</sub> |
 | 211 | [DarkSky](https://github.com/darkskygit) <sub>&#64;darkskygit</sub> | **382** | 58 | <sub>Guangzhou / Singapore</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 90 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 90 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

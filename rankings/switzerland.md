@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mrcjkb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrcjkb/rustaceanvim"><b>mrcjkb/rustaceanvim</b></a><br><sub>🦀 Supercharge your Rust experience in Neovim! A heavily modified fork of rust-tools.nvim</sub></td>
-<td align="right"><b>3,199</b></td>
+<td align="right"><b>3,200</b></td>
 <td align="right">137</td>
 <td>Lua</td>
 </tr>

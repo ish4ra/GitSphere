@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Nordic"><b>EliverLara/Nordic</b></a><br><sub>:snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.</sub></td>
-<td align="right"><b>2,756</b></td>
+<td align="right"><b>2,757</b></td>
 <td align="right">133</td>
 <td>CSS</td>
 </tr>

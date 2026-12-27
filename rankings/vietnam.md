@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/blockads-android"><b>pass-with-high-score/blockads-android</b></a><br><sub>Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.</sub></td>
-<td align="right"><b>3,146</b></td>
-<td align="right">200</td>
+<td align="right"><b>3,151</b></td>
+<td align="right">201</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/hungps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungps/flutter_pokedex"><b>hungps/flutter&#95;pokedex</b></a><br><sub>Pokedex app built with Flutter (with lots of animations) using Clean Architecture</sub></td>
-<td align="right"><b>2,526</b></td>
+<td align="right"><b>2,525</b></td>
 <td align="right">562</td>
 <td>Dart</td>
 </tr>
@@ -250,20 +250,20 @@
 <td align="right">33</td>
 <td><img src="https://github.com/khang-nd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khang-nd/7.css"><b>khang-nd/7.css</b></a><br><sub>A JS-independent, tree-shakeable CSS framework for building faithful recreations of the Windows 7 UI.</sub></td>
 <td align="right"><b>2,512</b></td>
-<td align="right">126</td>
+<td align="right">125</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
-<td align="right"><b>2,471</b></td>
-<td align="right">333</td>
+<td align="right"><b>2,479</b></td>
+<td align="right">334</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/ncdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncdai/chanhdai.com"><b>ncdai/chanhdai.com</b></a><br><sub>A pixel-perfect dev portfolio and shadcn registry.</sub></td>
-<td align="right"><b>2,466</b></td>
+<td align="right"><b>2,469</b></td>
 <td align="right">333</td>
 <td>TypeScript</td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
-<td align="right"><b>2,263</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">416</td>
 <td>Python</td>
 </tr>
@@ -299,35 +299,35 @@
 <td align="right">40</td>
 <td><img src="https://github.com/tuandm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuandm/laravue"><b>tuandm/laravue</b></a><br><sub>Admin dashboard for enterprise Laravel applications built by VueJS and Element UI https://laravue.dev</sub></td>
 <td align="right"><b>2,190</b></td>
-<td align="right">622</td>
+<td align="right">621</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-ts-autotag"><b>windwp/nvim-ts-autotag</b></a><br><sub>Use treesitter to auto close and auto rename html tag</sub></td>
-<td align="right"><b>2,136</b></td>
+<td align="right"><b>2,137</b></td>
 <td align="right">115</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
-<td align="right"><b>2,076</b></td>
-<td align="right">429</td>
-<td>Python</td>
+<td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
+<td align="right"><b>2,083</b></td>
+<td align="right">115</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
-<td align="right"><b>2,073</b></td>
-<td align="right">113</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
+<td align="right"><b>2,080</b></td>
+<td align="right">428</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/loda-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loda-kun/spring-boot-learning"><b>loda-kun/spring-boot-learning</b></a><br><sub>🍀 Hướng dẫn tất tần tật về Spring Boot, Spring Cloud ☘️ Code mẫu tiếng việt, có bài viết hướng dẫn đi kèm hình ảnh dễ…</sub></td>
 <td align="right"><b>2,072</b></td>
-<td align="right">1,212</td>
+<td align="right">1,210</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -340,23 +340,23 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/nashtech-garage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashtech-garage/yas"><b>nashtech-garage/yas</b></a><br><sub>YAS: Yet Another Shop, a sample microservices project in Java</sub></td>
-<td align="right"><b>1,989</b></td>
+<td align="right"><b>1,988</b></td>
 <td align="right">744</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
-<td align="right"><b>1,900</b></td>
-<td align="right">439</td>
-<td>PLpgSQL</td>
+<td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
+<td align="right"><b>1,907</b></td>
+<td align="right">211</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
-<td align="right"><b>1,894</b></td>
-<td align="right">210</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
+<td align="right"><b>1,902</b></td>
+<td align="right">439</td>
+<td>PLpgSQL</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -752,7 +752,7 @@
 | Rust | 1 | ▌ | 4.9k | #17 <a href="https://github.com/nguyenphutrong/quotio">nguyenphutrong/quotio</a> |
 | SCSS | 1 | ▌ | 2.5k | #33 <a href="https://github.com/khang-nd/7.css">khang-nd/7.css</a> |
 | Vue | 1 | ▌ | 2.2k | #40 <a href="https://github.com/tuandm/laravue">tuandm/laravue</a> |
-| PLpgSQL | 1 | ▌ | 1.9k | #47 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
+| PLpgSQL | 1 | ▌ | 1.9k | #48 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
 | Elixir | 1 | ▌ | 1.1k | #92 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
 | Svelte | 1 | ▌ | 1.0k | #96 <a href="https://github.com/vnphanquang/svelte-put">vnphanquang/svelte-put</a> |
 

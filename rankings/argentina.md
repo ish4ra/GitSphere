@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/google-play-scraper"><b>facundoolano/google-play-scraper</b></a><br><sub>Node.js scraper to get data from Google Play</sub></td>
-<td align="right"><b>3,024</b></td>
+<td align="right"><b>3,023</b></td>
 <td align="right">731</td>
 <td>JavaScript</td>
 </tr>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/js"><b>bevacqua/js</b></a><br><sub>:art: A JavaScript Quality Guide</sub></td>
 <td align="right"><b>2,980</b></td>
-<td align="right">523</td>
+<td align="right">522</td>
 <td>—</td>
 </tr>
 <tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/gmoral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmoral/Books"><b>gmoral/Books</b></a></td>
-<td align="right"><b>2,266</b></td>
-<td align="right">634</td>
+<td align="right"><b>2,265</b></td>
+<td align="right">635</td>
 <td>—</td>
 </tr>
 <tr>
@@ -193,14 +193,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>A complete desktop shell for Linux.</sub></td>
-<td align="right"><b>2,097</b></td>
-<td align="right">130</td>
+<td align="right"><b>2,099</b></td>
+<td align="right">132</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,934</b></td>
+<td align="right"><b>1,937</b></td>
 <td align="right">135</td>
 <td>QML</td>
 </tr>

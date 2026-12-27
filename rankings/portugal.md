@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/yasnippet"><b>joaotavora/yasnippet</b></a><br><sub>A template system for Emacs</sub></td>
-<td align="right"><b>2,976</b></td>
+<td align="right"><b>2,978</b></td>
 <td align="right">324</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -257,13 +257,13 @@
 <td align="right">34</td>
 <td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
 <td align="right"><b>2,968</b></td>
-<td align="right">762</td>
+<td align="right">759</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/elizabetdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elizabetdev/react-kawaii"><b>elizabetdev/react-kawaii</b></a><br><sub>Cute SVG React Components</sub></td>
-<td align="right"><b>2,964</b></td>
+<td align="right"><b>2,963</b></td>
 <td align="right">109</td>
 <td>TypeScript</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/eglot"><b>joaotavora/eglot</b></a><br><sub>A client for Language Server Protocol servers</sub></td>
-<td align="right"><b>2,577</b></td>
+<td align="right"><b>2,576</b></td>
 <td align="right">212</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,480</b></td>
+<td align="right"><b>2,484</b></td>
 <td align="right">168</td>
 <td>Python</td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/justdjango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justdjango/django-ecommerce"><b>justdjango/django-ecommerce</b></a><br><sub>An e-commerce website built with Django</sub></td>
 <td align="right"><b>2,365</b></td>
-<td align="right">1,719</td>
+<td align="right">1,718</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -389,21 +389,21 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/tentone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tentone/nunuStudio"><b>tentone/nunuStudio</b></a><br><sub>Web powered cross-platform 3D, WebXR game engine.</sub></td>
-<td align="right"><b>2,246</b></td>
+<td align="right"><b>2,247</b></td>
 <td align="right">344</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,188</b></td>
-<td align="right">431</td>
+<td align="right"><b>2,192</b></td>
+<td align="right">433</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
-<td align="right"><b>2,186</b></td>
+<td align="right"><b>2,187</b></td>
 <td align="right">286</td>
 <td>JavaScript</td>
 </tr>

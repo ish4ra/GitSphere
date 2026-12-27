@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/mogery"><img src="https://avatars.githubusercontent.com/u/66118807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mogery"><b>Gergő Móricz</b></a><br><sub>&#64;mogery</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">64</td>
 <td><sub>Budapest</sub></td>
 </tr>
@@ -1551,7 +1551,7 @@
 | 893 | [Zsolt Botykai](https://github.com/zsoltika) <sub>&#64;zsoltika</sub> | **19** | 80 | <sub>Budapest, Hungary</sub> |
 | 894 | [Rogerio Pontual](https://github.com/opragmatico) <sub>&#64;opragmatico</sub> | **19** | 71 | <sub>Hungary</sub> |
 | 895 | [Kex (David)](https://github.com/Kex1016) <sub>&#64;Kex1016</sub> | **19** | 58 | <sub>Hungary</sub> |
-| 896 | [Yelshat Duskaliyev](https://github.com/Semior001) <sub>&#64;Semior001</sub> | **19** | 47 | <sub>Budapest, Hungary</sub> |
+| 896 | [Yelshat Duskaliyev](https://github.com/Semior001) <sub>&#64;Semior001</sub> | **19** | 48 | <sub>Budapest, Hungary</sub> |
 | 897 | [Tibor Lipusz](https://github.com/lipusz) <sub>&#64;lipusz</sub> | **19** | 43 | <sub>Budapest, Hungary</sub> |
 | 898 | [Terkál Róbert](https://github.com/terkalma) <sub>&#64;terkalma</sub> | **19** | 37 | <sub>Budapest, Hungary</sub> |
 | 899 | [Norbert Bátfai](https://github.com/nbatfai) <sub>&#64;nbatfai</sub> | **19** | 36 | <sub>Debrecen, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

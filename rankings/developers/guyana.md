@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sp2ke"><img src="https://avatars.githubusercontent.com/u/292654603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sp2ke"><b>sp2ke</b></a><br><sub>&#64;sp2ke</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">1</td>
 <td><sub>⠀⠀⠀⠀⠀⠀⠀iweeec ⠀bro lowk been a ⠀⠀⠀⠀⠀⠀⠀total dic…</sub></td>
 </tr>

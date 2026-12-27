@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 819</sub> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 820</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>819</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;135k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>820</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;135k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–819
+### Ranks 101–820
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1604,7 +1604,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–819</b></summary>
+<summary><b>Ranks 751–820</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1656,27 +1656,28 @@
 | 796 | [Fernando Cordero](https://github.com/darkblitzrc) <sub>&#64;darkblitzrc</sub> | **1** | 0 | 0 | 0 | 1 |
 | 797 | [Punky Bruiser](https://github.com/Dr-Drive) <sub>&#64;Dr-Drive</sub> | **1** | 0 | 0 | 0 | 0 |
 | 798 | [Edwin Araque](https://github.com/earaque) <sub>&#64;earaque</sub> | **1** | 0 | 0 | 0 | 1 |
-| 799 | [Guajardo Pandiella](https://github.com/guajardo1990) <sub>&#64;guajardo1990</sub> | **1** | 0 | 0 | 0 | 0 |
-| 800 | [Jose Morris](https://github.com/jmorrispa) <sub>&#64;jmorrispa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 801 | [Luis Fanovich](https://github.com/lui-ab-fs) <sub>&#64;lui-ab-fs</sub> | **1** | 0 | 0 | 0 | 1 |
-| 802 | [Rolando Riley](https://github.com/riley-3523) <sub>&#64;riley-3523</sub> | **1** | 0 | 0 | 0 | 0 |
-| 803 | [Steven Lum](https://github.com/stevenova) <sub>&#64;stevenova</sub> | **1** | 0 | 0 | 0 | 0 |
-| 804 | [Luis Yao](https://github.com/Yaito) <sub>&#64;Yaito</sub> | **1** | 0 | 0 | 0 | 0 |
-| 805 | [Alejandro Rodriguez Martinez](https://github.com/arodmar) <sub>&#64;arodmar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 806 | [Benjamin Campos](https://github.com/bcampos19) <sub>&#64;bcampos19</sub> | **1** | 0 | 0 | 0 | 0 |
-| 807 | [Cesar Navarro](https://github.com/cesarjnavarroc) <sub>&#64;cesarjnavarroc</sub> | **1** | 0 | 0 | 0 | 0 |
-| 808 | [Edgardo Vaca](https://github.com/edgvac22) <sub>&#64;edgvac22</sub> | **1** | 0 | 0 | 0 | 0 |
-| 809 | [Christopher H. Rodriguez P.](https://github.com/HaldRO20) <sub>&#64;HaldRO20</sub> | **1** | 0 | 1 | 0 | 0 |
-| 810 | [Javier Gómez](https://github.com/Javier-03) <sub>&#64;Javier-03</sub> | **1** | 0 | 0 | 0 | 0 |
-| 811 | [Mireya Avila](https://github.com/Jobyta-avila) <sub>&#64;Jobyta-avila</sub> | **1** | 0 | 0 | 0 | 0 |
-| 812 | [Pimentel, Johan](https://github.com/JohanPime) <sub>&#64;JohanPime</sub> | **1** | 0 | 0 | 0 | 0 |
-| 813 | [kevin](https://github.com/k2ra) <sub>&#64;k2ra</sub> | **1** | 0 | 0 | 0 | 0 |
-| 814 | [Oscar Villamarin](https://github.com/lordom7) <sub>&#64;lordom7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 815 | [Nícolas Anel Villarreal H.](https://github.com/nicolasvillah) <sub>&#64;nicolasvillah</sub> | **1** | 0 | 0 | 0 | 0 |
-| 816 | [TEMBOK Dev](https://github.com/tembok-dev) <sub>&#64;tembok-dev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 817 | [Raúl Millán](https://github.com/theraulmillan) <sub>&#64;theraulmillan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 818 | [Jose Vallarino](https://github.com/vallarinoj) <sub>&#64;vallarinoj</sub> | **1** | 0 | 0 | 0 | 1 |
-| 819 | [Victor Diaz](https://github.com/VictorSSN) <sub>&#64;VictorSSN</sub> | **1** | 0 | 0 | 0 | 0 |
+| 799 | [Gabriel Alejandro](https://github.com/gagp2703) <sub>&#64;gagp2703</sub> | **1** | 0 | 0 | 0 | 0 |
+| 800 | [Guajardo Pandiella](https://github.com/guajardo1990) <sub>&#64;guajardo1990</sub> | **1** | 0 | 0 | 0 | 0 |
+| 801 | [Jose Morris](https://github.com/jmorrispa) <sub>&#64;jmorrispa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 802 | [Luis Fanovich](https://github.com/lui-ab-fs) <sub>&#64;lui-ab-fs</sub> | **1** | 0 | 0 | 0 | 1 |
+| 803 | [Rolando Riley](https://github.com/riley-3523) <sub>&#64;riley-3523</sub> | **1** | 0 | 0 | 0 | 0 |
+| 804 | [Steven Lum](https://github.com/stevenova) <sub>&#64;stevenova</sub> | **1** | 0 | 0 | 0 | 0 |
+| 805 | [Luis Yao](https://github.com/Yaito) <sub>&#64;Yaito</sub> | **1** | 0 | 0 | 0 | 0 |
+| 806 | [Alejandro Rodriguez Martinez](https://github.com/arodmar) <sub>&#64;arodmar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 807 | [Benjamin Campos](https://github.com/bcampos19) <sub>&#64;bcampos19</sub> | **1** | 0 | 0 | 0 | 0 |
+| 808 | [Cesar Navarro](https://github.com/cesarjnavarroc) <sub>&#64;cesarjnavarroc</sub> | **1** | 0 | 0 | 0 | 0 |
+| 809 | [Edgardo Vaca](https://github.com/edgvac22) <sub>&#64;edgvac22</sub> | **1** | 0 | 0 | 0 | 0 |
+| 810 | [Christopher H. Rodriguez P.](https://github.com/HaldRO20) <sub>&#64;HaldRO20</sub> | **1** | 0 | 1 | 0 | 0 |
+| 811 | [Javier Gómez](https://github.com/Javier-03) <sub>&#64;Javier-03</sub> | **1** | 0 | 0 | 0 | 0 |
+| 812 | [Mireya Avila](https://github.com/Jobyta-avila) <sub>&#64;Jobyta-avila</sub> | **1** | 0 | 0 | 0 | 0 |
+| 813 | [Pimentel, Johan](https://github.com/JohanPime) <sub>&#64;JohanPime</sub> | **1** | 0 | 0 | 0 | 0 |
+| 814 | [kevin](https://github.com/k2ra) <sub>&#64;k2ra</sub> | **1** | 0 | 0 | 0 | 0 |
+| 815 | [Oscar Villamarin](https://github.com/lordom7) <sub>&#64;lordom7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 816 | [Nícolas Anel Villarreal H.](https://github.com/nicolasvillah) <sub>&#64;nicolasvillah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 817 | [TEMBOK Dev](https://github.com/tembok-dev) <sub>&#64;tembok-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 818 | [Raúl Millán](https://github.com/theraulmillan) <sub>&#64;theraulmillan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 819 | [Jose Vallarino](https://github.com/vallarinoj) <sub>&#64;vallarinoj</sub> | **1** | 0 | 0 | 0 | 1 |
+| 820 | [Victor Diaz](https://github.com/VictorSSN) <sub>&#64;VictorSSN</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1740,7 +1741,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,384 of 1,432 discovered developers (48 awaiting measurement).
+- **Measured:** 1,387 of 1,425 discovered developers (38 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

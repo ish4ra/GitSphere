@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">66</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/JasonKhew96"><img src="https://avatars.githubusercontent.com/u/29531167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonKhew96"><b>Js0n</b></a><br><sub>&#64;JasonKhew96</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">109</td>
 <td><sub>Malaysia, Negeri Sembilan</sub></td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/RamadhanAmizudin"><img src="https://avatars.githubusercontent.com/u/2631784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamadhanAmizudin"><b>Ramadhan Amizudin</b></a><br><sub>&#64;RamadhanAmizudin</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">55</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/farhan-helmy"><img src="https://avatars.githubusercontent.com/u/59960562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farhan-helmy"><b>Farhan Helmy</b></a><br><sub>&#64;farhan-helmy</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">132</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,345 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,341 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

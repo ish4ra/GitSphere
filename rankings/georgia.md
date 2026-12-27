@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>2,023</b></td>
+<td align="right"><b>2,025</b></td>
 <td align="right">94</td>
 <td>Rust</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 198 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 47 of 166 in round 2.
+- **Location discovery:** term 50 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/SanAndreasUnity"><b>in0finite/SanAndreasUnity</b></a><br><sub>Open source reimplementation of GTA San Andreas game engine in Unity</sub></td>
-<td align="right"><b>2,754</b></td>
-<td align="right">493</td>
+<td align="right"><b>2,755</b></td>
+<td align="right">494</td>
 <td>C#</td>
 </tr>
 <tr>

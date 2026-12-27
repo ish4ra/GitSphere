@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Phonbopit"><img src="https://avatars.githubusercontent.com/u/1855019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phonbopit"><b>Chai Phonbopit</b></a><br><sub>&#64;Phonbopit</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>476</b></td>
 <td align="right">802</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -292,21 +292,21 @@
 <td align="right">39</td>
 <td><a href="https://github.com/liruqi"><img src="https://avatars.githubusercontent.com/u/244492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liruqi"><b>Ruqi</b></a><br><sub>&#64;liruqi</sub></td>
 <td align="right"><b>464</b></td>
-<td align="right">332</td>
+<td align="right">333</td>
 <td><sub>Bangkok</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/abc3dz"><img src="https://avatars.githubusercontent.com/u/36600317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abc3dz"><b>ABC3Dz</b></a><br><sub>&#64;abc3dz</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">12</td>
 <td><sub>Maesai, Chiangrai, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mightyiam"><b>Shahar &quot;Dawn&quot; Or</b></a><br><sub>&#64;mightyiam</sub></td>
-<td align="right"><b>446</b></td>
-<td align="right">202</td>
+<td align="right"><b>445</b></td>
+<td align="right">203</td>
 <td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/kittinan"><img src="https://avatars.githubusercontent.com/u/144775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kittinan"><b>Kittinan</b></a><br><sub>&#64;kittinan</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">111</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,406 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

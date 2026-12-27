@@ -5,7 +5,7 @@
 "country": {"code":"CX","name":"Christmas Island","slug":"christmas-island"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0MDA3MTEwNTM=","name":"OpenCord","nameWithOwner":"MateriiApps/OpenCord","url":"https://github.com/MateriiApps/OpenCord","description":"An open-source Material You implementation of the Discord Android app","stars":1298,"forks":103,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-08-28T05:34:31Z","pushedAt":"2025-08-22T10:05:02Z","archived":true,"owner":{"login":"MateriiApps","name":"Materii","type":"Organization","url":"https://github.com/MateriiApps","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOHQaIYg","name":"Gloom","nameWithOwner":"MateriiApps/Gloom","url":"https://github.com/MateriiApps/Gloom","description":"GitHub reimagined with Material You","stars":791,"forks":37,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-04-29T12:39:50Z","pushedAt":"2026-06-13T00:07:40Z","archived":false,"owner":{"login":"MateriiApps","name":"Materii","type":"Organization","url":"https://github.com/MateriiApps","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMpRAFw","name":"e-commerce-app","nameWithOwner":"Altidias/e-commerce-app","url":"https://github.com/Altidias/e-commerce-app","description":null,"stars":0,"forks":0,"primaryLanguage":"EJS","license":{"spdxId":"MIT"},"createdAt":"2024-08-28T02:39:15Z","pushedAt":"2024-09-12T23:20:46Z","archived":false,"owner":{"login":"Altidias","name":"Jakob","type":"User","url":"https://github.com/Altidias","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOK8438A","name":"imguiclientserver","nameWithOwner":"Altidias/imguiclientserver","url":"https://github.com/Altidias/imguiclientserver","description":null,"stars":0,"forks":0,"primaryLanguage":"C++","license":null,"createdAt":"2023-12-23T04:34:37Z","pushedAt":"2025-04-08T06:27:57Z","archived":false,"owner":{"login":"Altidias","name":"Jakob","type":"User","url":"https://github.com/Altidias","location":"Christmas Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "c89bc8206461e9c7",
-"updatedAt": "2026-12-26T22:12:55.173Z",
+"contentHash": "db714f7cf0c59b7d",
+"updatedAt": "2026-12-27T01:18:38.677Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-26T22:12:55.173Z"
+"generatedAt": "2026-12-27T01:18:38.677Z"
 }

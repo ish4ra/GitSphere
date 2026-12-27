@@ -430,30 +430,30 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/EngrJamesbardi"><img src="https://avatars.githubusercontent.com/u/188727145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngrJamesbardi"><b>James Bardi</b></a><br><sub>&#64;EngrJamesbardi</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">6</td>
-<td><sub>kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/moinnn"><img src="https://avatars.githubusercontent.com/u/1264980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moinnn"><b>Mohammed Moin</b></a><br><sub>&#64;moinnn</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">307</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/uusa35"><img src="https://avatars.githubusercontent.com/u/3815504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uusa35"><b>Usama.Ahmed</b></a><br><sub>&#64;uusa35</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">40</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Retajalotaibi"><img src="https://avatars.githubusercontent.com/u/63907341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Retajalotaibi"><b>Retaj Alotaibi</b></a><br><sub>&#64;Retajalotaibi</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">35</td>
+<td><sub>kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/EngrJamesbardi"><img src="https://avatars.githubusercontent.com/u/188727145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngrJamesbardi"><b>James Bardi</b></a><br><sub>&#64;EngrJamesbardi</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">6</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | 107 | [Ahmed Safaa](https://github.com/Mello21century) <sub>&#64;Mello21century</sub> | **14** | 39 | <sub>Kuwait</sub> |
 | 108 | [Naser Alqimlas](https://github.com/NaserAlqimlas) <sub>&#64;NaserAlqimlas</sub> | **14** | 36 | <sub>Kuwait</sub> |
 | 109 | [Ehtesham](https://github.com/Ehtesham599) <sub>&#64;Ehtesham599</sub> | **14** | 16 | <sub>Kuwait</sub> |
-| 110 | [Adel Ak](https://github.com/adel-ak) <sub>&#64;adel-ak</sub> | **14** | 6 | <sub>kuwait</sub> |
+| 110 | [Adel Ak](https://github.com/adel-ak) <sub>&#64;adel-ak</sub> | **14** | 7 | <sub>kuwait</sub> |
 | 111 | [Mohammad Khajah](https://github.com/mmkhajah) <sub>&#64;mmkhajah</sub> | **14** | 4 | <sub>Kuwait</sub> |
 | 112 | [Adnan Ebrahimi](https://github.com/adnanebrahimi) <sub>&#64;adnanebrahimi</sub> | **13** | 60 | <sub>Kuwait</sub> |
 | 113 | [Muhammedh Shadir](https://github.com/muhammedh-shadir) <sub>&#64;muhammedh-shadir</sub> | **13** | 36 | <sub>Kuwait</sub> |

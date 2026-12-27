@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/saminiir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saminiir/level-ip"><b>saminiir/level-ip</b></a><br><sub>A hacker&#39;s userspace TCP/IP stack</sub></td>
-<td align="right"><b>3,145</b></td>
-<td align="right">426</td>
+<td align="right"><b>3,146</b></td>
+<td align="right">427</td>
 <td>C</td>
 </tr>
 <tr>
@@ -431,21 +431,21 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/dalathegreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalathegreat/Battery-Emulator"><b>dalathegreat/Battery-Emulator</b></a><br><sub>This revolutionary software enables EV battery packs to be easily reused for stationary storage in combination with sol…</sub></td>
-<td align="right"><b>3,096</b></td>
-<td align="right">452</td>
+<td align="right"><b>3,097</b></td>
+<td align="right">453</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/mstorsjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstorsjo/llvm-mingw"><b>mstorsjo/llvm-mingw</b></a><br><sub>An LLVM/Clang/LLD based mingw-w64 toolchain</sub></td>
-<td align="right"><b>3,095</b></td>
+<td align="right"><b>3,094</b></td>
 <td align="right">281</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Metabolix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Metabolix/HackBGRT"><b>Metabolix/HackBGRT</b></a><br><sub>Windows boot logo changer for UEFI systems</sub></td>
-<td align="right"><b>3,017</b></td>
+<td align="right"><b>3,018</b></td>
 <td align="right">293</td>
 <td>C#</td>
 </tr>
@@ -466,8 +466,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/henki-robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henki-robotics/robotics_essentials_ros2"><b>henki-robotics/robotics&#95;essentials&#95;ros2</b></a><br><sub>Learn the basics of robotics through hands-on experience using ROS 2 and Gazebo simulation.</sub></td>
-<td align="right"><b>2,744</b></td>
-<td align="right">306</td>
+<td align="right"><b>2,745</b></td>
+<td align="right">307</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -488,14 +488,14 @@
 <td align="right">67</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/anyio"><b>agronholm/anyio</b></a><br><sub>High level asynchronous concurrency and networking framework that works on top of either Trio or asyncio</sub></td>
 <td align="right"><b>2,591</b></td>
-<td align="right">405</td>
+<td align="right">406</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/tphakala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tphakala/birdnet-go"><b>tphakala/birdnet-go</b></a><br><sub>Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7…</sub></td>
-<td align="right"><b>2,559</b></td>
-<td align="right">227</td>
+<td align="right"><b>2,564</b></td>
+<td align="right">228</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -523,14 +523,14 @@
 <td align="right">72</td>
 <td><img src="https://github.com/sharetribe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sharetribe/sharetribe"><b>sharetribe/sharetribe</b></a><br><sub>Sharetribe Go is Sharetribe&#39;s old source-available marketplace software, which was also available as a hosted SaaS prod…</sub></td>
 <td align="right"><b>2,451</b></td>
-<td align="right">1,321</td>
+<td align="right">1,320</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/sqlacodegen"><b>agronholm/sqlacodegen</b></a><br><sub>Automatic model code generator for SQLAlchemy</sub></td>
 <td align="right"><b>2,374</b></td>
-<td align="right">288</td>
+<td align="right">289</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Matoking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matoking/protontricks"><b>Matoking/protontricks</b></a><br><sub>A wrapper that does winetricks things for Proton enabled games, requires Winetricks.</sub></td>
-<td align="right"><b>2,366</b></td>
+<td align="right"><b>2,367</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
-<td align="right"><b>2,217</b></td>
+<td align="right"><b>2,218</b></td>
 <td align="right">235</td>
 <td>C++</td>
 </tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/jarikomppa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarikomppa/soloud"><b>jarikomppa/soloud</b></a><br><sub>Free, easy, portable audio engine for games</sub></td>
 <td align="right"><b>2,211</b></td>
-<td align="right">359</td>
+<td align="right">358</td>
 <td>C</td>
 </tr>
 <tr>

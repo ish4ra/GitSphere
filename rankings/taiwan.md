@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/allenk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allenk/GeminiWatermarkTool"><b>allenk/GeminiWatermarkTool</b></a><br><sub>Offline Gemini image watermark restoration with reverse alpha blending. Native C++ GUI/CLI, batch processing, and optio…</sub></td>
-<td align="right"><b>3,149</b></td>
+<td align="right"><b>3,148</b></td>
 <td align="right">271</td>
 <td>C++</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/pionxzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pionxzh/chatgpt-exporter"><b>pionxzh/chatgpt-exporter</b></a><br><sub>Export and Share your ChatGPT conversation history</sub></td>
-<td align="right"><b>2,995</b></td>
+<td align="right"><b>2,997</b></td>
 <td align="right">293</td>
 <td>TypeScript</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/orangetw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orangetw/My-CTF-Web-Challenges"><b>orangetw/My-CTF-Web-Challenges</b></a><br><sub>Collection of CTF Web challenges I made</sub></td>
-<td align="right"><b>2,867</b></td>
+<td align="right"><b>2,868</b></td>
 <td align="right">479</td>
 <td>PHP</td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/KohakuBlueleaf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KohakuBlueleaf/LyCORIS"><b>KohakuBlueleaf/LyCORIS</b></a><br><sub>Lora beYond Conventional methods, Other Rank adaptation Implementations for Stable diffusion.</sub></td>
-<td align="right"><b>2,542</b></td>
+<td align="right"><b>2,543</b></td>
 <td align="right">191</td>
 <td>Python</td>
 </tr>
@@ -522,8 +522,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/shanliuling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanliuling/dsh-image-gen"><b>shanliuling/dsh-image-gen</b></a><br><sub>可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit &amp; compare image…</sub></td>
-<td align="right"><b>2,227</b></td>
-<td align="right">209</td>
+<td align="right"><b>2,234</b></td>
+<td align="right">211</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/ButTaiwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ButTaiwan/iansui"><b>ButTaiwan/iansui</b></a><br><sub>芫荽，基於 Klee One 改造的學習用台灣繁體字型</sub></td>
-<td align="right"><b>2,196</b></td>
+<td align="right"><b>2,197</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/AWeirdDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AWeirdDev/flights"><b>AWeirdDev/flights</b></a><br><sub>Fast, robust Google Flights scraper (API) for Python. (Probably)</sub></td>
-<td align="right"><b>2,149</b></td>
+<td align="right"><b>2,150</b></td>
 <td align="right">265</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/libsu"><b>topjohnwu/libsu</b></a><br><sub>A complete solution for apps using root permissions</sub></td>
-<td align="right"><b>2,139</b></td>
+<td align="right"><b>2,141</b></td>
 <td align="right">418</td>
 <td>Java</td>
 </tr>
@@ -585,15 +585,15 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/plateaukao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plateaukao/einkbro"><b>plateaukao/einkbro</b></a><br><sub>A small, fast web browser based on Android WebView. It&#39;s tailored for E-Ink devices but also works great on normal andr…</sub></td>
-<td align="right"><b>2,110</b></td>
+<td align="right"><b>2,111</b></td>
 <td align="right">139</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/edenfunf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenfunf/reelmimic"><b>edenfunf/reelmimic</b></a><br><sub>Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex ag…</sub></td>
-<td align="right"><b>2,096</b></td>
-<td align="right">149</td>
+<td align="right"><b>2,099</b></td>
+<td align="right">150</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR.Pro"><b>miaomiaosoft/PandaOCR.Pro</b></a><br><sub>多功能多引擎OCR文字识别、翻译、朗读、语音合成、日漫游戏机翻汉化、验证码识别、图床上传、以图搜图、扫码工具</sub></td>
+<td align="right"><b>1,938</b></td>
+<td align="right">131</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/Yvictor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yvictor/TradingGym"><b>Yvictor/TradingGym</b></a><br><sub>Trading and Backtesting environment for training reinforcement learning agent or simple rule base algo.</sub></td>
 <td align="right"><b>1,937</b></td>
 <td align="right">370</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR.Pro"><b>miaomiaosoft/PandaOCR.Pro</b></a><br><sub>多功能多引擎OCR文字识别、翻译、朗读、语音合成、日漫游戏机翻汉化、验证码识别、图床上传、以图搜图、扫码工具</sub></td>
-<td align="right"><b>1,937</b></td>
-<td align="right">131</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>

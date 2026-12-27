@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MelvinAguilar"><img src="https://avatars.githubusercontent.com/u/90595158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelvinAguilar"><b>Melvin Aguilar</b></a><br><sub>&#64;MelvinAguilar</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>487</b></td>
 <td align="right">52</td>
 <td><sub>El Salvador</sub></td>
 </tr>
@@ -778,7 +778,7 @@
 | 144 | [Franklin Rony Cortez](https://github.com/franklinrony) <sub>&#64;franklinrony</sub> | **29** | 153 | <sub>El Salvador</sub> |
 | 145 | [Ezequiel Campos](https://github.com/kyxent-Immortal-Dev) <sub>&#64;kyxent-Immortal-Dev</sub> | **29** | 128 | <sub>El Salvador</sub> |
 | 146 | [Andoni Uzquiano](https://github.com/Juakata) <sub>&#64;Juakata</sub> | **29** | 61 | <sub>El Salvador, San Salvador</sub> |
-| 147 | [Bryan Galdámez](https://github.com/JosueGalRe) <sub>&#64;JosueGalRe</sub> | **29** | 32 | <sub>El Salvador</sub> |
+| 147 | [Bryan Galdámez](https://github.com/JosueGalRe) <sub>&#64;JosueGalRe</sub> | **29** | 34 | <sub>El Salvador</sub> |
 | 148 | [Samuel Bran](https://github.com/samuelbran) <sub>&#64;samuelbran</sub> | **29** | 29 | <sub>El Salvador</sub> |
 | 149 | [Andy Amaya](https://github.com/aamay001) <sub>&#64;aamay001</sub> | **29** | 7 | <sub>California, US</sub> |
 | 150 | [Lakshya Kapoor](https://github.com/kapoorlakshya) <sub>&#64;kapoorlakshya</sub> | **29** | 0 | <sub>California, US</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,783 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,782 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

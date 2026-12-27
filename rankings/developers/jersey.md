@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/acjay"><img src="https://avatars.githubusercontent.com/u/1256382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acjay"><b>Alan Johnson</b></a><br><sub>&#64;acjay</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><sub>Central Jersey</sub></td>
 </tr>
 <tr>
@@ -1408,7 +1408,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 724 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 0 of 17 in round 1.
+- **Location discovery:** term 1 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

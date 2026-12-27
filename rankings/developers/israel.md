@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/puzrin"><img src="https://avatars.githubusercontent.com/u/319465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puzrin"><b>Vitaly Puzrin</b></a><br><sub>&#64;puzrin</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">9</td>
 <td><sub>Israel, Nof haGalil</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/giko"><img src="https://avatars.githubusercontent.com/u/408908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giko"><b>Nikita Chudakov</b></a><br><sub>&#64;giko</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">27</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/barzik"><img src="https://avatars.githubusercontent.com/u/3284313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barzik"><b>Ran Bar-Zik</b></a><br><sub>&#64;barzik</sub></td>
 <td align="right"><b>433</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -333,15 +333,15 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/roman-shneer"><img src="https://avatars.githubusercontent.com/u/313599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman-shneer"><b>Roman Shneer</b></a><br><sub>&#64;roman-shneer</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">17</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/barakplasma"><img src="https://avatars.githubusercontent.com/u/62937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barakplasma"><b>Michael Salaverry</b></a><br><sub>&#64;barakplasma</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">268</td>
+<td align="right"><b>401</b></td>
+<td align="right">269</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/tebeka"><img src="https://avatars.githubusercontent.com/u/87697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tebeka"><b>Miki Tebeka</b></a><br><sub>&#64;tebeka</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">95</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

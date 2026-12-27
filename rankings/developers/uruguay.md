@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/damiansire"><img src="https://avatars.githubusercontent.com/u/32693792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damiansire"><b>Damian Sire</b></a><br><sub>&#64;damiansire</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">25</td>
+<td align="right"><b>471</b></td>
+<td align="right">22</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus</sub></td>
 <td align="right"><b>395</b></td>
-<td align="right">529</td>
+<td align="right">530</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,218 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,209 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

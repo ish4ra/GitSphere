@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/sdushantha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdushantha/wifi-password"><b>sdushantha/wifi-password</b></a><br><sub>Quickly fetch your WiFi password and if needed, generate a QR code of your WiFi to allow phones to easily connect</sub></td>
-<td align="right"><b>3,169</b></td>
+<td align="right"><b>3,172</b></td>
 <td align="right">364</td>
 <td>Python</td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/HansKristian-Work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HansKristian-Work/vkd3d-proton"><b>HansKristian-Work/vkd3d-proton</b></a><br><sub>Fork of VKD3D. Development branches for Proton&#39;s Direct3D 12 implementation.</sub></td>
 <td align="right"><b>3,116</b></td>
-<td align="right">433</td>
+<td align="right">435</td>
 <td>C</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Flangvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Flangvik/SharpCollection"><b>Flangvik/SharpCollection</b></a><br><sub>Nightly builds of common C# offensive tools, fresh from their respective master branches built and released in a CDI fa…</sub></td>
-<td align="right"><b>3,023</b></td>
+<td align="right"><b>3,022</b></td>
 <td align="right">398</td>
 <td>—</td>
 </tr>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/didriksg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/didriksg/Crisp"><b>didriksg/Crisp</b></a><br><sub>Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC b…</sub></td>
-<td align="right"><b>2,827</b></td>
-<td align="right">151</td>
+<td align="right"><b>2,837</b></td>
+<td align="right">152</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Codehagen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codehagen/Badget"><b>Codehagen/Badget</b></a><br><sub>Badget aims to simplify financial management with a user-friendly interface and robust backend</sub></td>
-<td align="right"><b>2,768</b></td>
+<td align="right"><b>2,769</b></td>
 <td align="right">299</td>
 <td>TypeScript</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/mathialo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathialo/bython"><b>mathialo/bython</b></a><br><sub>Python with braces. Because python is awesome, but whitespace is awful.</sub></td>
-<td align="right"><b>2,717</b></td>
+<td align="right"><b>2,718</b></td>
 <td align="right">109</td>
 <td>Python</td>
 </tr>
@@ -466,8 +466,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/sanderland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanderland/katrain"><b>sanderland/katrain</b></a><br><sub>Improve your Baduk skills by training with KataGo!</sub></td>
-<td align="right"><b>2,584</b></td>
-<td align="right">334</td>
+<td align="right"><b>2,586</b></td>
+<td align="right">333</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -494,14 +494,14 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/oleeskild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleeskild/obsidian-digital-garden"><b>oleeskild/obsidian-digital-garden</b></a></td>
-<td align="right"><b>2,555</b></td>
-<td align="right">232</td>
+<td align="right"><b>2,557</b></td>
+<td align="right">231</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/antonbabenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonbabenko/terraform-skill"><b>antonbabenko/terraform-skill</b></a><br><sub>Terraform &amp; OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns</sub></td>
-<td align="right"><b>2,546</b></td>
+<td align="right"><b>2,549</b></td>
 <td align="right">234</td>
 <td>—</td>
 </tr>
@@ -522,8 +522,8 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/geoman-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geoman-io/leaflet-geoman"><b>geoman-io/leaflet-geoman</b></a><br><sub>🍂🗺️ The most powerful leaflet plugin for drawing and editing geometry layers</sub></td>
-<td align="right"><b>2,440</b></td>
-<td align="right">449</td>
+<td align="right"><b>2,439</b></td>
+<td align="right">450</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/0Chencc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0Chencc/clawgod"><b>0Chencc/clawgod</b></a><br><sub>ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.</sub></td>
-<td align="right"><b>2,389</b></td>
+<td align="right"><b>2,388</b></td>
 <td align="right">385</td>
 <td>JavaScript</td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/iver56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iver56/audiomentations"><b>iver56/audiomentations</b></a><br><sub>A Python library for audio data augmentation. Useful for making audio ML models work well in the real world, not just i…</sub></td>
 <td align="right"><b>2,346</b></td>
-<td align="right">237</td>
+<td align="right">238</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -558,20 +558,20 @@
 <td align="right">77</td>
 <td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/left-right"><b>jonhoo/left-right</b></a><br><sub>A lock-free, read-optimized, concurrency primitive.</sub></td>
 <td align="right"><b>2,311</b></td>
-<td align="right">117</td>
+<td align="right">118</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Foxboron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foxboron/sbctl"><b>Foxboron/sbctl</b></a><br><sub>:computer: :lock: :key: Secure Boot key manager</sub></td>
-<td align="right"><b>2,304</b></td>
+<td align="right"><b>2,305</b></td>
 <td align="right">117</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/zenangst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zenangst/KeyboardCowboy"><b>zenangst/KeyboardCowboy</b></a><br><sub>:keyboard: The missing keyboard shortcut utility for macOS</sub></td>
-<td align="right"><b>2,264</b></td>
+<td align="right"><b>2,263</b></td>
 <td align="right">39</td>
 <td>Swift</td>
 </tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/inferno"><b>jonhoo/inferno</b></a><br><sub>A Rust port of FlameGraph</sub></td>
 <td align="right"><b>2,186</b></td>
-<td align="right">163</td>
+<td align="right">164</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/thebjorn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebjorn/pydeps"><b>thebjorn/pydeps</b></a><br><sub>Python Module Dependency graphs</sub></td>
-<td align="right"><b>2,126</b></td>
+<td align="right"><b>2,127</b></td>
 <td align="right">133</td>
 <td>Python</td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/shcherbak-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shcherbak-ai/contextgem"><b>shcherbak-ai/contextgem</b></a><br><sub>Extract structured data and insights from documents using LLMs and decision models</sub></td>
-<td align="right"><b>2,110</b></td>
+<td align="right"><b>2,111</b></td>
 <td align="right">190</td>
 <td>Python</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Themaister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Themaister/Granite"><b>Themaister/Granite</b></a><br><sub>My personal Vulkan renderer</sub></td>
-<td align="right"><b>1,973</b></td>
+<td align="right"><b>1,974</b></td>
 <td align="right">178</td>
 <td>C++</td>
 </tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
+<td align="right"><b>1,907</b></td>
+<td align="right">115</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/notro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notro/fbtft"><b>notro/fbtft</b></a> <sub>archived</sub><br><sub>Linux Framebuffer drivers for small TFT LCD display modules. Development has moved to https://git.kernel.org/cgit/linux…</sub></td>
 <td align="right"><b>1,871</b></td>
 <td align="right">486</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
-<td align="right"><b>1,869</b></td>
-<td align="right">112</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">95</td>

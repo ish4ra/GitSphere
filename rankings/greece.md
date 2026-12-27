@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/trickster0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trickster0/OffensiveRust"><b>trickster0/OffensiveRust</b></a><br><sub>Rust Weaponization for Red Team Engagements.</sub></td>
-<td align="right"><b>3,044</b></td>
+<td align="right"><b>3,045</b></td>
 <td align="right">339</td>
 <td>Rust</td>
 </tr>
@@ -249,14 +249,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ggozad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggozad/oterm"><b>ggozad/oterm</b></a><br><sub>the terminal client for LLMs</sub></td>
-<td align="right"><b>2,454</b></td>
+<td align="right"><b>2,453</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Achno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Achno/gowall"><b>Achno/gowall</b></a><br><sub>A tool to convert a Wallpaper&#39;s color scheme / palette, OCR with VLM&#39;s Traditional &amp; Hybrid, Image Compression ,color p…</sub></td>
-<td align="right"><b>2,352</b></td>
+<td align="right"><b>2,353</b></td>
 <td align="right">40</td>
 <td>Go</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
-<td align="right"><b>2,255</b></td>
+<td align="right"><b>2,256</b></td>
 <td align="right">252</td>
 <td>Python</td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/MFDGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MFDGaming/ubuntu-in-termux"><b>MFDGaming/ubuntu-in-termux</b></a><br><sub>This is a script by which you can install Ubuntu in your termux application without a rooted device</sub></td>
 <td align="right"><b>1,968</b></td>
-<td align="right">426</td>
+<td align="right">425</td>
 <td>Shell</td>
 </tr>
 <tr>

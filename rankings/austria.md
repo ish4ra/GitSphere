@@ -453,41 +453,41 @@
 <td align="right">62</td>
 <td><img src="https://github.com/thp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thp/urlwatch"><b>thp/urlwatch</b></a><br><sub>Watch (parts of) webpages and get notified when something changes via e-mail, on your phone or via other means. Highly…</sub></td>
 <td align="right"><b>3,154</b></td>
-<td align="right">357</td>
+<td align="right">361</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/sebhildebrandt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebhildebrandt/systeminformation"><b>sebhildebrandt/systeminformation</b></a><br><sub>System Information Library for Node.JS</sub></td>
-<td align="right"><b>3,152</b></td>
+<td align="right"><b>3,153</b></td>
 <td align="right">352</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Gamua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gamua/Starling-Framework"><b>Gamua/Starling-Framework</b></a><br><sub>The Cross Platform Game Engine</sub></td>
-<td align="right"><b>3,143</b></td>
+<td align="right"><b>3,144</b></td>
 <td align="right">811</td>
 <td>ActionScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/bitfireAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitfireAT/davx5-ose"><b>bitfireAT/davx5-ose</b></a><br><sub>DAVx⁵ is an open-source CalDAV/CardDAV suite and sync app for Android. You can also access your online files (WebDAV) w…</sub></td>
-<td align="right"><b>3,128</b></td>
-<td align="right">158</td>
+<td align="right"><b>3,131</b></td>
+<td align="right">159</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Dpro-at.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dpro-at/Girru"><b>Dpro-at/Girru</b></a><br><sub>Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.</sub></td>
-<td align="right"><b>3,075</b></td>
-<td align="right">151</td>
+<td align="right"><b>3,078</b></td>
+<td align="right">157</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/insta"><b>mitsuhiko/insta</b></a><br><sub>A snapshot testing library for rust</sub></td>
-<td align="right"><b>3,007</b></td>
+<td align="right"><b>3,008</b></td>
 <td align="right">191</td>
 <td>Rust</td>
 </tr>
@@ -501,14 +501,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/open-saas-directory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-saas-directory/awesome-native-macosx-apps"><b>open-saas-directory/awesome-native-macosx-apps</b></a><br><sub>Discover the best mac apps</sub></td>
-<td align="right"><b>2,970</b></td>
-<td align="right">383</td>
+<td align="right"><b>2,976</b></td>
+<td align="right">384</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/bbernhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbernhard/signal-cli-rest-api"><b>bbernhard/signal-cli-rest-api</b></a><br><sub>Dockerized Signal Messenger REST API</sub></td>
-<td align="right"><b>2,967</b></td>
+<td align="right"><b>2,966</b></td>
 <td align="right">321</td>
 <td>Go</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/cocur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cocur/slugify"><b>cocur/slugify</b></a><br><sub>Converts a string to a slug. Includes integrations for Symfony, Silex, Laravel, Zend Framework 2, Twig, Nette and Latte.</sub></td>
-<td align="right"><b>2,891</b></td>
+<td align="right"><b>2,890</b></td>
 <td align="right">249</td>
 <td>PHP</td>
 </tr>
@@ -536,8 +536,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/minijinja"><b>mitsuhiko/minijinja</b></a><br><sub>MiniJinja is a powerful but minimal dependency template engine for Rust compatible with Jinja/Jinja2</sub></td>
-<td align="right"><b>2,871</b></td>
-<td align="right">242</td>
+<td align="right"><b>2,872</b></td>
+<td align="right">246</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/patrickfav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrickfav/uber-apk-signer"><b>patrickfav/uber-apk-signer</b></a><br><sub>A cli tool that helps signing and zip aligning single or multiple Android application packages (APKs) with either debug…</sub></td>
-<td align="right"><b>2,836</b></td>
+<td align="right"><b>2,837</b></td>
 <td align="right">271</td>
 <td>Java</td>
 </tr>
@@ -558,14 +558,14 @@
 <td align="right">77</td>
 <td><img src="https://github.com/authpass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/authpass/authpass"><b>authpass/authpass</b></a><br><sub>AuthPass - Password Manager based on Flutter for all platforms. Keepass 2.x (KDBX 3 and KDBX 4) compatible.</sub></td>
 <td align="right"><b>2,822</b></td>
-<td align="right">298</td>
+<td align="right">297</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/tkem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkem/cachetools"><b>tkem/cachetools</b></a><br><sub>Extensible memoizing collections and decorators</sub></td>
 <td align="right"><b>2,801</b></td>
-<td align="right">263</td>
+<td align="right">262</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Syslifters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syslifters/sysreptor"><b>Syslifters/sysreptor</b></a><br><sub>A customizable and powerful penetration testing reporting platform for offensive security professionals. Simplify, cust…</sub></td>
-<td align="right"><b>2,690</b></td>
-<td align="right">311</td>
+<td align="right"><b>2,696</b></td>
+<td align="right">312</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -600,34 +600,34 @@
 <td align="right">83</td>
 <td><img src="https://github.com/altmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/altmann/FluentResults"><b>altmann/FluentResults</b></a><br><sub>A generalised Result object implementation for .NET/C#</sub></td>
 <td align="right"><b>2,646</b></td>
-<td align="right">134</td>
+<td align="right">133</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/atong01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atong01/conditional-flow-matching"><b>atong01/conditional-flow-matching</b></a><br><sub>TorchCFM: a Conditional Flow Matching library</sub></td>
-<td align="right"><b>2,630</b></td>
+<td align="right"><b>2,629</b></td>
 <td align="right">231</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/absurd"><b>earendil-works/absurd</b></a><br><sub>An experiment in durability</sub></td>
-<td align="right"><b>2,626</b></td>
+<td align="right"><b>2,627</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/gondolin"><b>earendil-works/gondolin</b></a><br><sub>Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox</sub></td>
-<td align="right"><b>2,611</b></td>
+<td align="right"><b>2,616</b></td>
 <td align="right">173</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cksystemsteaching.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cksystemsteaching/selfie"><b>cksystemsteaching/selfie</b></a><br><sub>An educational software system of a tiny self-compiling C compiler, a tiny self-executing RISC-V emulator, and a tiny s…</sub></td>
-<td align="right"><b>2,536</b></td>
+<td align="right"><b>2,535</b></td>
 <td align="right">357</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -676,14 +676,14 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/skalesapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skalesapp/skales"><b>skalesapp/skales</b></a><br><sub>Personal AI agent harness for macOS, Windows, Linux, Android &amp; iOS. New: Skales Scout, lasting AI agents that keep work…</sub></td>
-<td align="right"><b>2,259</b></td>
+<td align="right"><b>2,258</b></td>
 <td align="right">303</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/fr3ts0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fr3ts0n/AndrOBD"><b>fr3ts0n/AndrOBD</b></a><br><sub>Android OBD diagnostics with any ELM327 adapter</sub></td>
-<td align="right"><b>2,240</b></td>
+<td align="right"><b>2,241</b></td>
 <td align="right">438</td>
 <td>Java</td>
 </tr>

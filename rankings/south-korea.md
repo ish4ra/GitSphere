@@ -669,22 +669,22 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
-<td align="right"><b>3,204</b></td>
+<td align="right"><b>3,203</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,203</b></td>
-<td align="right">475</td>
+<td align="right"><b>3,202</b></td>
+<td align="right">476</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,182</b></td>
-<td align="right">240</td>
+<td align="right"><b>3,186</b></td>
+<td align="right">242</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/korean-law-mcp"><b>chrisryugj/korean-law-mcp</b></a><br><sub>⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 &#124; MCP serve…</sub></td>
+<td align="right"><b>3,084</b></td>
+<td align="right">619</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/mahlernim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahlernim/google-timeline-visualizer"><b>mahlernim/google-timeline-visualizer</b></a><br><sub>Visualize your year in travel using your Google Location History (Timeline) data</sub></td>
-<td align="right"><b>3,080</b></td>
+<td align="right"><b>3,083</b></td>
 <td align="right">418</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
 <td align="right"><b>3,076</b></td>
 <td align="right">170</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/qwopqwop200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qwopqwop200/GPTQ-for-LLaMa"><b>qwopqwop200/GPTQ-for-LLaMa</b></a><br><sub>4 bits quantization of LLaMA using GPTQ</sub></td>
-<td align="right"><b>3,068</b></td>
-<td align="right">444</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (29 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (28 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 29 | ████████ | 263k | #2 <a href="https://github.com/mingrammer/diagrams">mingrammer/diagrams</a> |
-| TypeScript | 17 | ████▊ | 259k | #1 <a href="https://github.com/code-yeongyu/oh-my-openagent">code-yeongyu/oh-my-openagent</a> |
-| No language detected | 16 | ████▍ | 114k | #15 <a href="https://github.com/public-api-lists/public-api-lists">public-api-lists/public-api-lists</a> |
-| JavaScript | 9 | ██▌ | 77k | #18 <a href="https://github.com/davidshimjs/qrcodejs">davidshimjs/qrcodejs</a> |
+| Python | 28 | ████████ | 260k | #2 <a href="https://github.com/mingrammer/diagrams">mingrammer/diagrams</a> |
+| TypeScript | 18 | █████▏ | 262k | #1 <a href="https://github.com/code-yeongyu/oh-my-openagent">code-yeongyu/oh-my-openagent</a> |
+| No language detected | 16 | ████▋ | 114k | #15 <a href="https://github.com/public-api-lists/public-api-lists">public-api-lists/public-api-lists</a> |
+| JavaScript | 9 | ██▋ | 77k | #18 <a href="https://github.com/davidshimjs/qrcodejs">davidshimjs/qrcodejs</a> |
 | Rust | 5 | █▍ | 26k | #43 <a href="https://github.com/junhoyeo/tokscale">junhoyeo/tokscale</a> |
 | Go | 4 | █▏ | 20k | #37 <a href="https://github.com/jiwoochris/artex-global">jiwoochris/artex-global</a> |
 | Swift | 3 | ▉ | 11k | #65 <a href="https://github.com/devxoul/Then">devxoul/Then</a> |
-| TeX | 2 | ▌ | 55k | #8 <a href="https://github.com/posquit0/Awesome-CV">posquit0/Awesome-CV</a> |
-| Java | 2 | ▌ | 49k | #7 <a href="https://github.com/opendataloader-project/opendataloader-pdf">opendataloader-project/opendataloader-p…</a> |
-| Jupyter Notebook | 2 | ▌ | 19k | #17 <a href="https://github.com/graykode/nlp-tutorial">graykode/nlp-tutorial</a> |
-| Shell | 2 | ▌ | 11k | #31 <a href="https://github.com/Dhghomon/easy_rust">Dhghomon/easy&#95;rust</a> |
-| C++ | 2 | ▌ | 11k | #35 <a href="https://github.com/ipkn/crow">ipkn/crow</a> |
-| Kotlin | 2 | ▌ | 6.3k | #95 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
+| TeX | 2 | ▋ | 55k | #8 <a href="https://github.com/posquit0/Awesome-CV">posquit0/Awesome-CV</a> |
+| Java | 2 | ▋ | 49k | #7 <a href="https://github.com/opendataloader-project/opendataloader-pdf">opendataloader-project/opendataloader-p…</a> |
+| Jupyter Notebook | 2 | ▋ | 19k | #17 <a href="https://github.com/graykode/nlp-tutorial">graykode/nlp-tutorial</a> |
+| Shell | 2 | ▋ | 11k | #31 <a href="https://github.com/Dhghomon/easy_rust">Dhghomon/easy&#95;rust</a> |
+| C++ | 2 | ▋ | 11k | #35 <a href="https://github.com/ipkn/crow">ipkn/crow</a> |
+| Kotlin | 2 | ▋ | 6.3k | #95 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
 | C# | 1 | ▎ | 40k | #4 <a href="https://github.com/KnifeLemon/Filee">KnifeLemon/Filee</a> |
 | SCSS | 1 | ▎ | 6.0k | #47 <a href="https://github.com/black7375/Firefox-UI-Fix">black7375/Firefox-UI-Fix</a> |
 | Handlebars | 1 | ▎ | 5.6k | #49 <a href="https://github.com/yeun/open-color">yeun/open-color</a> |
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,068 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,076 stars; 150 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

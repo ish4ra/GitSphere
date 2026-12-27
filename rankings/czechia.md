@@ -354,15 +354,15 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneytoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneytoo/Player"><b>moneytoo/Player</b></a><br><sub>▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer</sub></td>
-<td align="right"><b>2,869</b></td>
-<td align="right">328</td>
+<td align="right"><b>2,871</b></td>
+<td align="right">329</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your…</sub></td>
-<td align="right"><b>2,758</b></td>
-<td align="right">293</td>
+<td align="right"><b>2,777</b></td>
+<td align="right">299</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -396,15 +396,15 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
-<td align="right"><b>2,511</b></td>
-<td align="right">294</td>
+<td align="right"><b>2,524</b></td>
+<td align="right">300</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/openid-client"><b>panva/openid-client</b></a><br><sub>OAuth 2 / OpenID Connect Client API for JavaScript Runtimes</sub></td>
-<td align="right"><b>2,461</b></td>
-<td align="right">408</td>
+<td align="right"><b>2,462</b></td>
+<td align="right">407</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -480,23 +480,23 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/yaqwsx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaqwsx/KiKit"><b>yaqwsx/KiKit</b></a><br><sub>Automation tools for KiCAD</sub></td>
-<td align="right"><b>2,094</b></td>
-<td align="right">267</td>
+<td align="right"><b>2,095</b></td>
+<td align="right">268</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/poedit"><b>vslavik/poedit</b></a><br><sub>Simple translation editor for PO, XLIFF, JSON etc. for Mac/Windows/Unix</sub></td>
+<td align="right"><b>2,068</b></td>
+<td align="right">309</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/xotahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xotahal/react-native-motion"><b>xotahal/react-native-motion</b></a><br><sub>Animate it! Easily!</sub></td>
 <td align="right"><b>2,068</b></td>
 <td align="right">131</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/poedit"><b>vslavik/poedit</b></a><br><sub>Simple translation editor for PO, XLIFF, JSON etc. for Mac/Windows/Unix</sub></td>
-<td align="right"><b>2,067</b></td>
-<td align="right">309</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -515,28 +515,28 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/sakalond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sakalond/StableGen"><b>sakalond/StableGen</b></a><br><sub>Transform your 3D texturing workflow with the power of generative AI, directly within Blender!</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,955</b></td>
 <td align="right">196</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Chleba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chleba/netscanner"><b>Chleba/netscanner</b></a><br><sub>Terminal Network scanner &amp; diagnostic tool with modern TUI</sub></td>
-<td align="right"><b>1,924</b></td>
+<td align="right"><b>1,925</b></td>
 <td align="right">64</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/Mimino666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mimino666/langdetect"><b>Mimino666/langdetect</b></a><br><sub>Port of Google&#39;s language-detection library to Python.</sub></td>
-<td align="right"><b>1,907</b></td>
+<td align="right"><b>1,906</b></td>
 <td align="right">215</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/trezor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trezor/trezor-firmware"><b>trezor/trezor-firmware</b></a><br><sub>:lock: Trezor Firmware Monorepo</sub></td>
-<td align="right"><b>1,899</b></td>
+<td align="right"><b>1,901</b></td>
 <td align="right">849</td>
 <td>C</td>
 </tr>

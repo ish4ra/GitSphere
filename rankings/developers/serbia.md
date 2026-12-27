@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/valignatev"><img src="https://avatars.githubusercontent.com/u/7038954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valignatev"><b>Valentin Ignatev</b></a><br><sub>&#64;valignatev</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>424</b></td>
 <td align="right">85</td>
 <td><sub>Serbia</sub></td>
 </tr>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/davidivkovic"><img src="https://avatars.githubusercontent.com/u/16724395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidivkovic"><b>David Ivkovic</b></a><br><sub>&#64;davidivkovic</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>389</b></td>
 <td align="right">23</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/namishh"><img src="https://avatars.githubusercontent.com/u/68964499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/namishh"><b>nam</b></a><br><sub>&#64;namishh</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">92</td>
 <td><sub>Nix</sub></td>
 </tr>
@@ -912,9 +912,9 @@
 | 270 | [Vuk Perović](https://github.com/vuk1011) <sub>&#64;vuk1011</sub> | **64** | 10 | <sub>Belgrade, Serbia</sub> |
 | 271 | [Nemanja Tomic](https://github.com/Nemzy) <sub>&#64;Nemzy</sub> | **64** | 6 | <sub>Belgrade, Serbia</sub> |
 | 272 | [Hamza Muric](https://github.com/hamzamuric) <sub>&#64;hamzamuric</sub> | **63** | 64 | <sub>Novi Pazar, Serbia</sub> |
-| 273 | [Mileta Cekovic](https://github.com/mcekovic) <sub>&#64;mcekovic</sub> | **63** | 23 | <sub>Belgrade, Serbia</sub> |
-| 274 | [Yasha Borevich](https://github.com/jkb0o) <sub>&#64;jkb0o</sub> | **62** | 64 | <sub>Belgrade, Serbia</sub> |
-| 275 | [Nikola Mircic](https://github.com/Nikola-Mircic) <sub>&#64;Nikola-Mircic</sub> | **62** | 44 | <sub>Serbia</sub> |
+| 273 | [Nikola Mircic](https://github.com/Nikola-Mircic) <sub>&#64;Nikola-Mircic</sub> | **63** | 44 | <sub>Serbia</sub> |
+| 274 | [Mileta Cekovic](https://github.com/mcekovic) <sub>&#64;mcekovic</sub> | **63** | 23 | <sub>Belgrade, Serbia</sub> |
+| 275 | [Yasha Borevich](https://github.com/jkb0o) <sub>&#64;jkb0o</sub> | **62** | 64 | <sub>Belgrade, Serbia</sub> |
 | 276 | [Nikola Kušlaković](https://github.com/nkusla) <sub>&#64;nkusla</sub> | **62** | 42 | <sub>Novi Sad, Serbia</sub> |
 | 277 | [Vranac Srdjan](https://github.com/vranac) <sub>&#64;vranac</sub> | **62** | 31 | <sub>Novi Sad, Vojvodina, Serbia</sub> |
 | 278 | [Luka Ignjatović](https://github.com/LukaIgnjatovic) <sub>&#64;LukaIgnjatovic</sub> | **62** | 21 | <sub>Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

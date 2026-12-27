@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,380</b></td>
+<td align="right"><b>2,386</b></td>
 <td align="right">472</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
-<td align="right"><b>2,250</b></td>
+<td align="right"><b>2,249</b></td>
 <td align="right">274</td>
 <td>JavaScript</td>
 </tr>

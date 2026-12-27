@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,127</b></td>
+<td align="right"><b>3,126</b></td>
 <td align="right">147</td>
 <td>TypeScript</td>
 </tr>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,886</b></td>
+<td align="right"><b>2,887</b></td>
 <td align="right">203</td>
 <td>—</td>
 </tr>

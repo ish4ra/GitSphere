@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/abernix"><img src="https://avatars.githubusercontent.com/u/841294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abernix"><b>Jesse Rosenberger</b></a><br><sub>&#64;abernix</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">142</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/saminiir"><img src="https://avatars.githubusercontent.com/u/2574493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saminiir"><b>Sami Niiranen</b></a><br><sub>&#64;saminiir</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>417</b></td>
 <td align="right">21</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahma"><b>Marko Lahma</b></a><br><sub>&#64;lahma</sub></td>
 <td align="right"><b>385</b></td>
-<td align="right">164</td>
+<td align="right">165</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raine"><b>Raine Virta</b></a><br><sub>&#64;raine</sub></td>
+<td align="right"><b>365</b></td>
+<td align="right">283</td>
+<td><sub>Helsinki, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/sudarshan-koirala"><img src="https://avatars.githubusercontent.com/u/14214659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudarshan-koirala"><b>Sudarshan Koirala</b></a><br><sub>&#64;sudarshan-koirala</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">126</td>
 <td><sub>Espoo, Finland</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raine"><b>Raine Virta</b></a><br><sub>&#64;raine</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">283</td>
-<td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

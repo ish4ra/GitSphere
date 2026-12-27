@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/a1batross"><img src="https://avatars.githubusercontent.com/u/3213697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a1batross"><b>Alibek Omarov</b></a><br><sub>&#64;a1batross</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">142</td>
+<td align="right"><b>430</b></td>
+<td align="right">145</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
 <tr>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/SapphoSys"><img src="https://avatars.githubusercontent.com/u/22654782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SapphoSys"><b>Chloe</b></a><br><sub>&#64;SapphoSys</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">21</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">50</td>
 <td><sub>Kazakhstan, Atyrau</sub></td>
 </tr>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">14</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/godz1llla"><img src="https://avatars.githubusercontent.com/u/150043338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godz1llla"><b>Gubaidulla Orynbekov</b></a><br><sub>&#64;godz1llla</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">3</td>
 <td><sub>Kazakhstan, Kyzylorda</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">14</td>
-<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1118,7 +1118,7 @@
 | 476 | [Andrei Simonov](https://github.com/2web) <sub>&#64;2web</sub> | **20** | 84 | <sub>Kazakhstan, Almaty</sub> |
 | 477 | [Tauyekel Kunzhol](https://github.com/Tauka) <sub>&#64;Tauka</sub> | **20** | 65 | <sub>Astana, Kazakhstan</sub> |
 | 478 | [Daulet Kareneyev](https://github.com/Headsman-4899) <sub>&#64;Headsman-4899</sub> | **20** | 47 | <sub>Kazakhstan, Almaty</sub> |
-| 479 | [Dmitry Mityushin](https://github.com/Mityushin) <sub>&#64;Mityushin</sub> | **20** | 41 | <sub>Kazakhstan</sub> |
+| 479 | [Dmitry Mityushin](https://github.com/Mityushin) <sub>&#64;Mityushin</sub> | **20** | 44 | <sub>Kazakhstan</sub> |
 | 480 | [Makhanov Madiyar](https://github.com/makhanovable) <sub>&#64;makhanovable</sub> | **20** | 40 | <sub>Almaty, Kazakhstan</sub> |
 | 481 | [Nurzhan Kozhanov](https://github.com/lightSoulDev) <sub>&#64;lightSoulDev</sub> | **20** | 33 | <sub>Kazakhstan, Abay</sub> |
 | 482 | [Ilyas](https://github.com/Silentdesu) <sub>&#64;Silentdesu</sub> | **20** | 33 | <sub>Kazakhstan, Almaty</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,359 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,349 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

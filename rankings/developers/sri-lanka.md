@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/SasadaSaumya"><img src="https://avatars.githubusercontent.com/u/125494417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SasadaSaumya"><b>Sasanda Saumya Jayasekara</b></a><br><sub>&#64;SasadaSaumya</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">20</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -263,23 +263,23 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/SE-LAPS"><img src="https://avatars.githubusercontent.com/u/87580847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SE-LAPS"><b>Lahiru Senavirathna</b></a><br><sub>&#64;SE-LAPS</sub></td>
-<td align="right"><b>448</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">176</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Dilshan-hesara"><img src="https://avatars.githubusercontent.com/u/175910605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilshan-hesara"><b>Dilshan Hesara</b></a><br><sub>&#64;Dilshan-hesara</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">60</td>
-<td><sub>Sri Lanka</sub></td>
+<td><a href="https://github.com/Buddhikanip"><img src="https://avatars.githubusercontent.com/u/98378758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buddhikanip"><b>Buddhika Senanayake</b></a><br><sub>&#64;Buddhikanip</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">15</td>
+<td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Buddhikanip"><img src="https://avatars.githubusercontent.com/u/98378758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buddhikanip"><b>Buddhika Senanayake</b></a><br><sub>&#64;Buddhikanip</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">15</td>
-<td><sub>Colombo, Sri Lanka</sub></td>
+<td><a href="https://github.com/Dilshan-hesara"><img src="https://avatars.githubusercontent.com/u/175910605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilshan-hesara"><b>Dilshan Hesara</b></a><br><sub>&#64;Dilshan-hesara</sub></td>
+<td align="right"><b>442</b></td>
+<td align="right">60</td>
+<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/dilshankarunarathne"><img src="https://avatars.githubusercontent.com/u/45087212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dilshankarunarathne"><b>Dilshan Wadutanthree</b></a><br><sub>&#64;dilshankarunarathne</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">130</td>
 <td><sub>Nawalapitiya, Sri Lanka</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/cusaldmsr"><img src="https://avatars.githubusercontent.com/u/93433729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cusaldmsr"><b>Kusal Damsara</b></a><br><sub>&#64;cusaldmsr</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">59</td>
 <td><sub>Matara , Sri Lanka</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

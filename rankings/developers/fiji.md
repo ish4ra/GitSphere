@@ -388,66 +388,66 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/luis1232005"><img src="https://avatars.githubusercontent.com/u/1481086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luis1232005"><b>luis</b></a><br><sub>&#64;luis1232005</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">30</td>
-<td><sub>emelia rest,Marceleneport,ldaho,Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/Geekmaxxer"><img src="https://avatars.githubusercontent.com/u/83255316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geekmaxxer"><b>Pew</b></a><br><sub>&#64;Geekmaxxer</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/solomonirailoa"><img src="https://avatars.githubusercontent.com/u/90390564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonirailoa"><b>Solomoni Railoa</b></a><br><sub>&#64;solomonirailoa</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>Nadi City, Western Division, Fiji Islands</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/beingSbr"><img src="https://avatars.githubusercontent.com/u/128787202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beingSbr"><b>beingSbr</b></a><br><sub>&#64;beingSbr</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>0578 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Counterpoint-Group"><img src="https://avatars.githubusercontent.com/u/243224946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Counterpoint-Group"><b>Counterpoint Group</b></a><br><sub>&#64;Counterpoint-Group</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/SALAD001"><img src="https://avatars.githubusercontent.com/u/79113402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SALAD001"><b>CAPO</b></a><br><sub>&#64;SALAD001</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>FIJI</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/molombitoh1ck3r"><img src="https://avatars.githubusercontent.com/u/114370253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molombitoh1ck3r"><b>molombitoh1ck3r</b></a><br><sub>&#64;molombitoh1ck3r</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">116</td>
 <td><sub>FIJI</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Amdeo"><img src="https://avatars.githubusercontent.com/u/30571182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amdeo"><b>Cooper</b></a><br><sub>&#64;Amdeo</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">37</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/langfan94"><img src="https://avatars.githubusercontent.com/u/28293414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/langfan94"><b>Ed Xiao</b></a><br><sub>&#64;langfan94</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">36</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/luis1232005"><img src="https://avatars.githubusercontent.com/u/1481086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luis1232005"><b>luis</b></a><br><sub>&#64;luis1232005</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">30</td>
+<td><sub>emelia rest,Marceleneport,ldaho,Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1671,7 +1671,7 @@
 | TianJin0588 | 22 | ▍ | #181 <a href="https://github.com/lemonylm">&#64;lemonylm</a> |
 | Nadi | 10 | ▏ | #3 <a href="https://github.com/eastwardnew">&#64;eastwardnew</a> |
 | 0589 | 8 | ▏ | #107 <a href="https://github.com/MHao008">&#64;MHao008</a> |
-| Emelia Rest | 7 | ▏ | #53 <a href="https://github.com/luis1232005">&#64;luis1232005</a> |
+| Emelia Rest | 7 | ▏ | #61 <a href="https://github.com/luis1232005">&#64;luis1232005</a> |
 | Fiji Islands | 7 | ▏ | #63 <a href="https://github.com/zamceaser">&#64;zamceaser</a> |
 | Lautoka | 7 | ▏ | #204 <a href="https://github.com/Avi-Shek007">&#64;Avi-Shek007</a> |
 | Suva Fiji | 6 | ▏ | #110 <a href="https://github.com/amenavadei">&#64;amenavadei</a> |

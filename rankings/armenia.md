@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky-2"><b>ai-forever/Kandinsky-2</b></a><br><sub>Kandinsky 2 — multilingual text2image latent diffusion model</sub></td>
-<td align="right"><b>2,815</b></td>
+<td align="right"><b>2,814</b></td>
 <td align="right">318</td>
 <td>Jupyter Notebook</td>
 </tr>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>10,884</b></td>
+<td align="right"><b>10,891</b></td>
 <td align="right">154</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -578,14 +578,14 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/dirkarnez"><img src="https://avatars.githubusercontent.com/u/26408605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkarnez"><b>Dirk Arnez</b></a><br><sub>&#64;dirkarnez</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">3,149</td>
+<td align="right"><b>404</b></td>
+<td align="right">3,150</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/hupili"><img src="https://avatars.githubusercontent.com/u/1227160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hupili"><b>HU, Pili</b></a><br><sub>&#64;hupili</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">168</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,401 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,412 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

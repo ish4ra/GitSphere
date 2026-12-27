@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/artichokeee"><img src="https://avatars.githubusercontent.com/u/110253971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artichokeee"><b>Artsiom Rusau</b></a><br><sub>&#64;artichokeee</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">52</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Mamaduka"><img src="https://avatars.githubusercontent.com/u/240569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamaduka"><b>George Mamadashvili</b></a><br><sub>&#64;Mamaduka</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">51</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -1022,7 +1022,7 @@
 | 380 | [Mishiko Okropiridze](https://github.com/namper) <sub>&#64;namper</sub> | **26** | 80 | <sub>Tbilisi, Georgia (საქართველო)</sub> |
 | 381 | [Nikita Hismatov](https://github.com/nskeip) <sub>&#64;nskeip</sub> | **26** | 60 | <sub>Tbilisi</sub> |
 | 382 | [Artur Babichev](https://github.com/softartdev) <sub>&#64;softartdev</sub> | **26** | 57 | <sub>Tbilisi</sub> |
-| 383 | [Nikoloz Gochiashvili](https://github.com/ngoch) <sub>&#64;ngoch</sub> | **26** | 54 | <sub>Tbilisi, Georgia</sub> |
+| 383 | [Nikoloz Gochiashvili](https://github.com/ngoch) <sub>&#64;ngoch</sub> | **26** | 55 | <sub>Tbilisi, Georgia</sub> |
 | 384 | [Nika Jorjoliani](https://github.com/nikajorjika) <sub>&#64;nikajorjika</sub> | **26** | 52 | <sub>Tbilisi, Georgia</sub> |
 | 385 | [Timofei Larkin](https://github.com/lllamnyp) <sub>&#64;lllamnyp</sub> | **26** | 50 | <sub>Tbilisi, Georgia</sub> |
 | 386 | [Sandro Tushurashvili](https://github.com/Tusho7) <sub>&#64;Tusho7</sub> | **26** | 37 | <sub>Tbilisi, Georgia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,413 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 47 of 166 in round 2.
+- Organizations are excluded. 2,403 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 50 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Graphics"><b>Unity-Technologies/Graphics</b></a><br><sub>Unity Graphics - Including Scriptable Render Pipeline</sub></td>
 <td align="right"><b>3,049</b></td>
-<td align="right">887</td>
+<td align="right">886</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/syv-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syv-ai/HyperQwen"><b>syv-ai/HyperQwen</b></a><br><sub>Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s sing…</sub></td>
 <td align="right"><b>2,900</b></td>
-<td align="right">371</td>
+<td align="right">370</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/sepandhaghighi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepandhaghighi/art"><b>sepandhaghighi/art</b></a><br><sub>🎨 ASCII art library for Python</sub></td>
 <td align="right"><b>2,539</b></td>
-<td align="right">180</td>
+<td align="right">181</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/chhoumann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chhoumann/quickadd"><b>chhoumann/quickadd</b></a><br><sub>QuickAdd for Obsidian</sub></td>
-<td align="right"><b>2,431</b></td>
-<td align="right">201</td>
+<td align="right"><b>2,434</b></td>
+<td align="right">202</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/mikker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikker/LeaderKey"><b>mikker/LeaderKey</b></a><br><sub>The &#42;faster than your launcher&#42; launcher</sub></td>
-<td align="right"><b>2,321</b></td>
-<td align="right">104</td>
+<td align="right"><b>2,319</b></td>
+<td align="right">103</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/MarcSkovMadsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarcSkovMadsen/awesome-streamlit"><b>MarcSkovMadsen/awesome-streamlit</b></a><br><sub>The purpose of this project is to share knowledge on how awesome Streamlit is and can be</sub></td>
-<td align="right"><b>2,281</b></td>
+<td align="right"><b>2,280</b></td>
 <td align="right">357</td>
 <td>HTML</td>
 </tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/tyilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyilo/insert_dylib"><b>tyilo/insert&#95;dylib</b></a><br><sub>Command line utility for inserting a dylib load command into a Mach-O binary</sub></td>
 <td align="right"><b>2,114</b></td>
-<td align="right">380</td>
+<td align="right">381</td>
 <td>C</td>
 </tr>
 <tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop"><b>Unity-Technologies/com.unity.multiplayer.samples.coop</b></a><br><sub>A small-scale cooperative game sample built on the new, Unity networking framework to teach developers about creating a…</sub></td>
 <td align="right"><b>2,018</b></td>
-<td align="right">607</td>
+<td align="right">608</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -648,8 +648,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/DanielLavrushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielLavrushin/b4"><b>DanielLavrushin/b4</b></a><br><sub>Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.</sub></td>
-<td align="right"><b>1,971</b></td>
-<td align="right">93</td>
+<td align="right"><b>1,974</b></td>
+<td align="right">94</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -662,21 +662,21 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/PhilipK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilipK/BoilR"><b>PhilipK/BoilR</b></a><br><sub>Synchronize games from other platforms into your Steam library</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,954</b></td>
 <td align="right">81</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Inochi2D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Inochi2D/inochi2d"><b>Inochi2D/inochi2d</b></a><br><sub>Inochi2D SDK - Bring your characters to life</sub></td>
-<td align="right"><b>1,941</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,944</b></td>
+<td align="right">87</td>
 <td>D</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/maragudk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maragudk/gomponents"><b>maragudk/gomponents</b></a><br><sub>HTML components in pure Go.</sub></td>
-<td align="right"><b>1,932</b></td>
+<td align="right"><b>1,931</b></td>
 <td align="right">63</td>
 <td>Go</td>
 </tr>

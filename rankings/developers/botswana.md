@@ -756,7 +756,7 @@
 | 122 | [Thabo Malete](https://github.com/quantamc) <sub>&#64;quantamc</sub> | **7** | 23 | <sub>Gaborone, Botswana Africa</sub> |
 | 123 | [Tapiwa Pitso](https://github.com/Tapiwap) <sub>&#64;Tapiwap</sub> | **7** | 17 | <sub>Gaborone</sub> |
 | 124 | [Edgar Kealeboga](https://github.com/Ed1ezac) <sub>&#64;Ed1ezac</sub> | **7** | 13 | <sub>Gaborone, Botswana</sub> |
-| 125 | [Otumiseng Tsotlhe Letebele](https://github.com/codinggeeked) <sub>&#64;codinggeeked</sub> | **7** | 11 | <sub>CBD, Gaborone</sub> |
+| 125 | [Otumiseng Tsotlhe Letebele](https://github.com/codinggeeked) <sub>&#64;codinggeeked</sub> | **7** | 12 | <sub>CBD, Gaborone</sub> |
 | 126 | [Jason Seretse &#124; BI &amp; Data Analytics](https://github.com/JasonSeretse) <sub>&#64;JasonSeretse</sub> | **7** | 11 | <sub>Gaborone, Botswana</sub> |
 | 127 | [Reph&#95;193](https://github.com/vingvolten-ux) <sub>&#64;vingvolten-ux</sub> | **7** | 11 | <sub>Botswana</sub> |
 | 128 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **7** | 6 | <sub>Gaborone</sub> |

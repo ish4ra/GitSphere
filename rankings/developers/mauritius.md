@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/legenie1"><img src="https://avatars.githubusercontent.com/u/72471055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legenie1"><b>Moffo Sergeo</b></a><br><sub>&#64;legenie1</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">59</td>
+<td align="right">53</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

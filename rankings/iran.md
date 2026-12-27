@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Hameds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hameds/APIs-made-in-Iran"><b>Hameds/APIs-made-in-Iran</b></a><br><sub>A list of APIs from Iran</sub></td>
-<td align="right"><b>2,173</b></td>
+<td align="right"><b>2,174</b></td>
 <td align="right">229</td>
 <td>—</td>
 </tr>

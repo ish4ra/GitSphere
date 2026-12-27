@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/supergateway"><b>supercorp-ai/supergateway</b></a><br><sub>MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP server…</sub></td>
-<td align="right"><b>3,100</b></td>
+<td align="right"><b>3,101</b></td>
 <td align="right">283</td>
 <td>TypeScript</td>
 </tr>
@@ -96,13 +96,13 @@
 <td align="right">11</td>
 <td><img src="https://github.com/LiveHelperChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiveHelperChat/livehelperchat"><b>LiveHelperChat/livehelperchat</b></a><br><sub>Live Helper Chat - live support for your website. Featuring web and mobile apps, Voice &amp; Video &amp; ScreenShare. Supports…</sub></td>
 <td align="right"><b>2,263</b></td>
-<td align="right">744</td>
+<td align="right">745</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/sauliusgrigaitis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sauliusgrigaitis/Swifton"><b>sauliusgrigaitis/Swifton</b></a><br><sub>A Ruby on Rails inspired Web Framework for Swift that runs on Linux and OS X</sub></td>
-<td align="right"><b>1,943</b></td>
+<td align="right"><b>1,942</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>

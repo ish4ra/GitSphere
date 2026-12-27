@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/Fido"><b>pbatard/Fido</b></a><br><sub>A PowerShell script to download Windows or UEFI Shell ISOs</sub></td>
-<td align="right"><b>2,946</b></td>
+<td align="right"><b>2,947</b></td>
 <td align="right">256</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
-<td align="right"><b>2,839</b></td>
+<td align="right"><b>2,840</b></td>
 <td align="right">263</td>
 <td>—</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/mrdavidlaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrdavidlaing/javascript-koans"><b>mrdavidlaing/javascript-koans</b></a><br><sub>Koans to learn Javascript</sub></td>
-<td align="right"><b>2,412</b></td>
+<td align="right"><b>2,411</b></td>
 <td align="right">3,456</td>
 <td>JavaScript</td>
 </tr>
@@ -354,14 +354,14 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneymanagerex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneymanagerex/moneymanagerex"><b>moneymanagerex/moneymanagerex</b></a><br><sub>Money Manager Ex is an easy to use, money management application built with wxWidgets</sub></td>
-<td align="right"><b>2,311</b></td>
-<td align="right">361</td>
+<td align="right"><b>2,312</b></td>
+<td align="right">360</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,288</b></td>
+<td align="right"><b>2,292</b></td>
 <td align="right">121</td>
 <td>Swift</td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,164</b></td>
+<td align="right"><b>2,170</b></td>
 <td align="right">125</td>
 <td>JavaScript</td>
 </tr>
@@ -438,14 +438,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/rbanffy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbanffy/3270font"><b>rbanffy/3270font</b></a><br><sub>A 3270 font in a modern format</sub></td>
-<td align="right"><b>2,026</b></td>
-<td align="right">81</td>
+<td align="right"><b>2,025</b></td>
+<td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/mp3guy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mp3guy/ElasticFusion"><b>mp3guy/ElasticFusion</b></a><br><sub>Real-time dense visual SLAM system</sub></td>
-<td align="right"><b>1,932</b></td>
+<td align="right"><b>1,933</b></td>
 <td align="right">593</td>
 <td>C++</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/walterhiggins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterhiggins/ScriptCraft"><b>walterhiggins/ScriptCraft</b></a><br><sub>Write Minecraft Plugins in JavaScript.</sub></td>
-<td align="right"><b>1,902</b></td>
+<td align="right"><b>1,901</b></td>
 <td align="right">377</td>
 <td>JavaScript</td>
 </tr>
@@ -739,7 +739,7 @@
 | Go | 7 | ██▊ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |
 | Java | 7 | ██▊ | 13k | #37 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
 | No language detected | 6 | ██▍ | 107k | #1 <a href="https://github.com/MunGell/awesome-for-beginners">MunGell/awesome-for-beginners</a> |
-| Swift | 4 | █▋ | 7.7k | #46 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
+| Swift | 4 | █▋ | 7.8k | #46 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
 | C++ | 3 | █▎ | 5.7k | #48 <a href="https://github.com/moneymanagerex/moneymanagerex">moneymanagerex/moneymanagerex</a> |
 | Kotlin | 2 | ▊ | 8.9k | #16 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
 | Emacs Lisp | 2 | ▊ | 8.7k | #11 <a href="https://github.com/purcell/emacs.d">purcell/emacs.d</a> |

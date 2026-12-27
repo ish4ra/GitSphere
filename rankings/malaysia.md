@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/pluk-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pluk-inc/markdown-preview"><b>pluk-inc/markdown-preview</b></a><br><sub>A simple Markdown viewer for reading .md files</sub></td>
-<td align="right"><b>3,201</b></td>
+<td align="right"><b>3,208</b></td>
 <td align="right">159</td>
 <td>Odin</td>
 </tr>
@@ -81,28 +81,28 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene"><b>MoonTechLab/Selene</b></a><br><sub>一个以 MoonTV v100 版本 / Helios 为后端的客户端，支持 iOS、Android、MacOS 和 Windows，并针对各端体验优化</sub></td>
-<td align="right"><b>2,691</b></td>
+<td align="right"><b>2,693</b></td>
 <td align="right">429</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-App"><b>EXALAB/AnLinux-App</b></a><br><sub>AnLinux allow you to run Linux on Android without root access.</sub></td>
-<td align="right"><b>2,384</b></td>
+<td align="right"><b>2,385</b></td>
 <td align="right">356</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/testbench"><b>orchestral/testbench</b></a><br><sub>Laravel Testing Helper for Packages Development</sub></td>
-<td align="right"><b>2,242</b></td>
+<td align="right"><b>2,241</b></td>
 <td align="right">140</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
-<td align="right"><b>2,020</b></td>
+<td align="right"><b>2,021</b></td>
 <td align="right">255</td>
 <td>Java</td>
 </tr>

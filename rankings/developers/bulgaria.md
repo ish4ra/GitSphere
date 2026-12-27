@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,908</b></td>
+<td align="right"><b>21,905</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/braboj"><img src="https://avatars.githubusercontent.com/u/66906831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braboj"><b>Branimir Georgiev</b></a><br><sub>&#64;braboj</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">11</td>
 <td><sub>Varna, Bulgaria</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/elenadimitrova"><img src="https://avatars.githubusercontent.com/u/703848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elenadimitrova"><b>Elena</b></a><br><sub>&#64;elenadimitrova</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">21</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/spytheman"><img src="https://avatars.githubusercontent.com/u/26967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spytheman"><b>Delyan Angelov</b></a><br><sub>&#64;spytheman</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">205</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -986,19 +986,19 @@
 | 344 | [Grant Totinov, M.Eng.](https://github.com/GrantTotinov) <sub>&#64;GrantTotinov</sub> | **64** | 29 | <sub>Bulgaria</sub> |
 | 345 | [Viktor Kazakov](https://github.com/Innos) <sub>&#64;Innos</sub> | **64** | 20 | <sub>Sofia, Bulgaria</sub> |
 | 346 | [Aleksandar Angelov](https://github.com/Deirror) <sub>&#64;Deirror</sub> | **64** | 18 | <sub>Sofia, Bulgaria</sub> |
-| 347 | [Julian Popov](https://github.com/ju-popov) <sub>&#64;ju-popov</sub> | **64** | 12 | <sub>Sofia, Bulgaria</sub> |
-| 348 | [Kiril Tolev](https://github.com/Kiril95) <sub>&#64;Kiril95</sub> | **64** | 10 | <sub>Sofia, Bulgaria</sub> |
-| 349 | [Marina Kolova](https://github.com/marinakolova) <sub>&#64;marinakolova</sub> | **64** | 9 | <sub>Sofia, Bulgaria</sub> |
-| 350 | [Kristiyan Stoimenov](https://github.com/boki1) <sub>&#64;boki1</sub> | **63** | 57 | <sub>Sofia, Bulgaria</sub> |
-| 351 | [Sergey Sobko](https://github.com/profitware) <sub>&#64;profitware</sub> | **63** | 50 | <sub>Sofia, Bulgaria</sub> |
-| 352 | [Georgi Serev](https://github.com/hawkgs) <sub>&#64;hawkgs</sub> | **63** | 43 | <sub>Bulgaria</sub> |
-| 353 | [Stefan Peev](https://github.com/StefanPeev) <sub>&#64;StefanPeev</sub> | **63** | 43 | <sub>Bulgaria, Plovdiv</sub> |
-| 354 | [Mihail Mikov](https://github.com/debel) <sub>&#64;debel</sub> | **63** | 42 | <sub>Sofia, Bulgaria</sub> |
-| 355 | [Jessica](https://github.com/augusthottie) <sub>&#64;augusthottie</sub> | **63** | 29 | <sub>Bulgaria</sub> |
-| 356 | [Vasil Dininski](https://github.com/dininski) <sub>&#64;dininski</sub> | **63** | 24 | <sub>Sofia, Bulgaria</sub> |
-| 357 | [Bonka Tsvetanova](https://github.com/espinoza81) <sub>&#64;espinoza81</sub> | **63** | 18 | <sub>Varna, Bulgaria</sub> |
-| 358 | [Fanka Adamova](https://github.com/fanitaadamova) <sub>&#64;fanitaadamova</sub> | **63** | 18 | <sub>Bulgaria, Sofia</sub> |
-| 359 | [Yaroslav Pogrebnyak](https://github.com/yyyar) <sub>&#64;yyyar</sub> | **63** | 18 | <sub>Varna, Bulgaria</sub> |
+| 347 | [Yaroslav Pogrebnyak](https://github.com/yyyar) <sub>&#64;yyyar</sub> | **64** | 18 | <sub>Varna, Bulgaria</sub> |
+| 348 | [Julian Popov](https://github.com/ju-popov) <sub>&#64;ju-popov</sub> | **64** | 12 | <sub>Sofia, Bulgaria</sub> |
+| 349 | [Kiril Tolev](https://github.com/Kiril95) <sub>&#64;Kiril95</sub> | **64** | 10 | <sub>Sofia, Bulgaria</sub> |
+| 350 | [Marina Kolova](https://github.com/marinakolova) <sub>&#64;marinakolova</sub> | **64** | 9 | <sub>Sofia, Bulgaria</sub> |
+| 351 | [Kristiyan Stoimenov](https://github.com/boki1) <sub>&#64;boki1</sub> | **63** | 57 | <sub>Sofia, Bulgaria</sub> |
+| 352 | [Sergey Sobko](https://github.com/profitware) <sub>&#64;profitware</sub> | **63** | 50 | <sub>Sofia, Bulgaria</sub> |
+| 353 | [Georgi Serev](https://github.com/hawkgs) <sub>&#64;hawkgs</sub> | **63** | 43 | <sub>Bulgaria</sub> |
+| 354 | [Stefan Peev](https://github.com/StefanPeev) <sub>&#64;StefanPeev</sub> | **63** | 43 | <sub>Bulgaria, Plovdiv</sub> |
+| 355 | [Mihail Mikov](https://github.com/debel) <sub>&#64;debel</sub> | **63** | 42 | <sub>Sofia, Bulgaria</sub> |
+| 356 | [Jessica](https://github.com/augusthottie) <sub>&#64;augusthottie</sub> | **63** | 29 | <sub>Bulgaria</sub> |
+| 357 | [Vasil Dininski](https://github.com/dininski) <sub>&#64;dininski</sub> | **63** | 24 | <sub>Sofia, Bulgaria</sub> |
+| 358 | [Bonka Tsvetanova](https://github.com/espinoza81) <sub>&#64;espinoza81</sub> | **63** | 18 | <sub>Varna, Bulgaria</sub> |
+| 359 | [Fanka Adamova](https://github.com/fanitaadamova) <sub>&#64;fanitaadamova</sub> | **63** | 18 | <sub>Bulgaria, Sofia</sub> |
 | 360 | [Kamen Mladenov](https://github.com/Syndamia) <sub>&#64;Syndamia</sub> | **63** | 17 | <sub>Sofia, Bulgaria</sub> |
 | 361 | [Ivan Shopov](https://github.com/IvanShopov) <sub>&#64;IvanShopov</sub> | **63** | 2 | <sub>Sofia, Bulgaria</sub> |
 | 362 | [Polina](https://github.com/PolinaStamenova) <sub>&#64;PolinaStamenova</sub> | **62** | 68 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

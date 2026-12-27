@@ -74,15 +74,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fnc12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fnc12/sqlite_orm"><b>fnc12/sqlite&#95;orm</b></a><br><sub>❤️ SQLite ORM light header only library for modern C++</sub></td>
-<td align="right"><b>2,705</b></td>
+<td align="right"><b>2,706</b></td>
 <td align="right">341</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/HmnDev-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HmnDev-Tech/shevery"><b>HmnDev-Tech/shevery</b></a><br><sub>Shevery - Modernized Android manager with Jetpack Compose, Material 3, and compatibility enhancements.</sub></td>
-<td align="right"><b>2,050</b></td>
-<td align="right">74</td>
+<td align="right"><b>2,063</b></td>
+<td align="right">75</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Python | 16 | ████████ | 42k | #1 <a href="https://github.com/0xAX/linux-insides">0xAX/linux-insides</a> |
 | No language detected | 14 | ███████ | 9.6k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
 | JavaScript | 11 | █████▌ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
-| Kotlin | 9 | ████▌ | 7.2k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
+| Kotlin | 9 | ████▌ | 7.3k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
 | Shell | 6 | ███ | 8.2k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
 | Rust | 5 | ██▌ | 2.8k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/chatify"><b>munafio/chatify</b></a><br><sub>Laravel’s #1 real-time chat package. Direct messages, groups, voice notes, and much more, with a full messenger UI — pl…</sub></td>
-<td align="right"><b>2,466</b></td>
+<td align="right"><b>2,467</b></td>
 <td align="right">479</td>
 <td>PHP</td>
 </tr>

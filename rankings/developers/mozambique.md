@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 931</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/DandelionSprout"><img src="https://avatars.githubusercontent.com/u/22780683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DandelionSprout"><b>Imre Eilertsen</b></a><br><sub>&#64;DandelionSprout</sub></td>
 <td align="right"><b>459</b></td>
-<td align="right">224</td>
+<td align="right">226</td>
 <td><sub>A chair.</sub></td>
 </tr>
 <tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Mirona-96"><img src="https://avatars.githubusercontent.com/u/99737578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirona-96"><b>Elton Mirona</b></a><br><sub>&#64;Mirona-96</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">33</td>
-<td><sub>Maputo</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/emjunior258"><img src="https://avatars.githubusercontent.com/u/7803333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emjunior258"><b>Mário Júnior</b></a><br><sub>&#64;emjunior258</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">22</td>
 <td><sub>Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/RichaldoElias"><img src="https://avatars.githubusercontent.com/u/33977992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichaldoElias"><b>Richaldo Elias</b></a><br><sub>&#64;RichaldoElias</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">4</td>
 <td><sub>Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">84</td>
 <td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/ReneMuala"><img src="https://avatars.githubusercontent.com/u/64354602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReneMuala"><b>René Descartes Muala</b></a><br><sub>&#64;ReneMuala</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">72</td>
 <td><sub>Africa / Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Uss-Momas"><img src="https://avatars.githubusercontent.com/u/89344441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uss-Momas"><b>Ussumane Momade</b></a><br><sub>&#64;Uss-Momas</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">65</td>
 <td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Mirona-96"><img src="https://avatars.githubusercontent.com/u/99737578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirona-96"><b>Elton Mirona</b></a><br><sub>&#64;Mirona-96</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">33</td>
+<td><sub>Maputo</sub></td>
 </tr>
 </tbody>
 </table>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,716 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,706 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 26 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420</sub></td>
-<td align="right"><b>474</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">9</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo9a7i"><b>Mohannad Faihan Otaibi</b></a><br><sub>&#64;mo9a7i</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">53</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
@@ -861,12 +861,12 @@
 | 227 | [Mohamed Sabil](https://github.com/mohamedsabil83) <sub>&#64;mohamedsabil83</sub> | **65** | 81 | <sub>Saudi Arabia</sub> |
 | 228 | [Saud bin Mohammed](https://github.com/samaphp) <sub>&#64;samaphp</sub> | **65** | 74 | <sub>Riyadh, Saudi Arabia</sub> |
 | 229 | [Sumer Ahmed](https://github.com/sumer5020) <sub>&#64;sumer5020</sub> | **65** | 34 | <sub>Jeddah, Saudi Arabia</sub> |
-| 230 | [Ahmed Khalid](https://github.com/ahmedroa) <sub>&#64;ahmedroa</sub> | **64** | 48 | <sub>Riyadh - Saudi Arabia</sub> |
-| 231 | [Fabian Caba H.](https://github.com/cabaf) <sub>&#64;cabaf</sub> | **64** | 23 | <sub>Kingdom of Saudi Arabia</sub> |
-| 232 | [Ibrahim Beladi](https://github.com/ibeladi-mrsool) <sub>&#64;ibeladi-mrsool</sub> | **64** | 6 | <sub>Saudi Arabia, Al-Hulaylah</sub> |
-| 233 | [Abdulrahman Alotaibi](https://github.com/abdulrahmanAlotaibi) <sub>&#64;abdulrahmanAlotaibi</sub> | **64** | 0 | <sub>Riyadh, KSA</sub> |
-| 234 | [Syed Syab Ahmad](https://github.com/SyabAhmad) <sub>&#64;SyabAhmad</sub> | **63** | 306 | <sub>Al-Riyadh, Saudi Arabia</sub> |
-| 235 | [Temesgen Gebregorgis](https://github.com/TEMESGEN-G25) <sub>&#64;TEMESGEN-G25</sub> | **63** | 64 | <sub>Jeddah, Saudi Arabia</sub> |
+| 230 | [Fabian Caba H.](https://github.com/cabaf) <sub>&#64;cabaf</sub> | **64** | 23 | <sub>Kingdom of Saudi Arabia</sub> |
+| 231 | [Ibrahim Beladi](https://github.com/ibeladi-mrsool) <sub>&#64;ibeladi-mrsool</sub> | **64** | 6 | <sub>Saudi Arabia, Al-Hulaylah</sub> |
+| 232 | [Abdulrahman Alotaibi](https://github.com/abdulrahmanAlotaibi) <sub>&#64;abdulrahmanAlotaibi</sub> | **64** | 0 | <sub>Riyadh, KSA</sub> |
+| 233 | [Syed Syab Ahmad](https://github.com/SyabAhmad) <sub>&#64;SyabAhmad</sub> | **63** | 306 | <sub>Al-Riyadh, Saudi Arabia</sub> |
+| 234 | [Temesgen Gebregorgis](https://github.com/TEMESGEN-G25) <sub>&#64;TEMESGEN-G25</sub> | **63** | 64 | <sub>Jeddah, Saudi Arabia</sub> |
+| 235 | [Ahmed Khalid](https://github.com/ahmedroa) <sub>&#64;ahmedroa</sub> | **63** | 48 | <sub>Riyadh - Saudi Arabia</sub> |
 | 236 | [mohammed sharaki](https://github.com/MohammedSharaki) <sub>&#64;MohammedSharaki</sub> | **63** | 40 | <sub>saudi arabia</sub> |
 | 237 | [DrFx](https://github.com/iDrFx) <sub>&#64;iDrFx</sub> | **63** | 1 | <sub>Saudi Arabia</sub> |
 | 238 | [Xiangjun Tang](https://github.com/yuyujunjun) <sub>&#64;yuyujunjun</sub> | **62** | 60 | <sub>Saudi Arabia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,455 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

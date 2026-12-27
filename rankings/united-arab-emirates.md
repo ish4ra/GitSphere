@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/wa0x6e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wa0x6e/cal-heatmap"><b>wa0x6e/cal-heatmap</b></a><br><sub>Cal-Heatmap is a javascript charting library to create a time-series calendar heatmap</sub></td>
 <td align="right"><b>3,130</b></td>
-<td align="right">303</td>
+<td align="right">305</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/morethanwords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morethanwords/tweb"><b>morethanwords/tweb</b></a><br><sub>Telegram Web K, GPL v3</sub></td>
-<td align="right"><b>2,772</b></td>
-<td align="right">1,078</td>
+<td align="right"><b>2,773</b></td>
+<td align="right">1,081</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Dive-into-Claude-Code"><b>VILA-Lab/Dive-into-Claude-Code</b></a><br><sub>A Systematic Analysis and Discussion of Claude Code for Designing Today&#39;s and Future AI Agent Systems</sub></td>
-<td align="right"><b>2,298</b></td>
+<td align="right"><b>2,299</b></td>
 <td align="right">342</td>
 <td>—</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Native Ghostty.</sub></td>
-<td align="right"><b>1,932</b></td>
+<td align="right"><b>1,936</b></td>
 <td align="right">162</td>
 <td>Rust</td>
 </tr>

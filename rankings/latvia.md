@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/CommunityServer"><b>ONLYOFFICE/CommunityServer</b></a><br><sub>Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.</sub></td>
-<td align="right"><b>3,192</b></td>
+<td align="right"><b>3,193</b></td>
 <td align="right">673</td>
 <td>C#</td>
 </tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
-<td align="right"><b>2,599</b></td>
+<td align="right"><b>2,600</b></td>
 <td align="right">717</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/YahnisElsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahnisElsts/plugin-update-checker"><b>YahnisElsts/plugin-update-checker</b></a><br><sub>A custom update checker for WordPress plugins. Useful if you don&#39;t want to host your project in the official WP reposit…</sub></td>
-<td align="right"><b>2,590</b></td>
+<td align="right"><b>2,591</b></td>
 <td align="right">436</td>
 <td>PHP</td>
 </tr>

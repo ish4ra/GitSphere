@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/android-about-page"><b>medyo/android-about-page</b></a><br><sub>Create an awesome About Page for your Android App in 2 minutes</sub></td>
-<td align="right"><b>2,021</b></td>
+<td align="right"><b>2,020</b></td>
 <td align="right">280</td>
 <td>Java</td>
 </tr>

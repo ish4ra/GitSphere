@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/easymodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easymodo/qimgv"><b>easymodo/qimgv</b></a><br><sub>Image viewer. Fast, easy to use. Optional video support.</sub></td>
 <td align="right"><b>3,189</b></td>
-<td align="right">229</td>
+<td align="right">230</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/rashevskyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rashevskyv/dbi"><b>rashevskyv/dbi</b></a><br><sub>Author is duckbill</sub></td>
-<td align="right"><b>3,035</b></td>
+<td align="right"><b>3,036</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/kozakdenys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozakdenys/qr-code-styling"><b>kozakdenys/qr-code-styling</b></a><br><sub>Automaticly generate your styled QR code in your web app.</sub></td>
-<td align="right"><b>3,008</b></td>
+<td align="right"><b>3,009</b></td>
 <td align="right">697</td>
 <td>TypeScript</td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/MacPaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MacPaw/OpenAI"><b>MacPaw/OpenAI</b></a><br><sub>Swift community driven package for OpenAI public API</sub></td>
-<td align="right"><b>2,972</b></td>
+<td align="right"><b>2,971</b></td>
 <td align="right">524</td>
 <td>Swift</td>
 </tr>
@@ -537,13 +537,13 @@
 <td align="right">74</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-faker"><b>APIs-guru/graphql-faker</b></a><br><sub>🎲 Mock or extend your GraphQL API with faked data. No coding required.</sub></td>
 <td align="right"><b>2,704</b></td>
-<td align="right">227</td>
+<td align="right">226</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/GuillotineMenu-Android"><b>Yalantis/GuillotineMenu-Android</b></a><br><sub>Neat library, that provides a simple way to implement guillotine-styled animation</sub></td>
-<td align="right"><b>2,690</b></td>
+<td align="right"><b>2,689</b></td>
 <td align="right">484</td>
 <td>Java</td>
 </tr>
@@ -551,14 +551,14 @@
 <td align="right">76</td>
 <td><img src="https://github.com/SnosMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SnosMe/awakened-poe-trade"><b>SnosMe/awakened-poe-trade</b></a><br><sub>:heavy&#95;dollar&#95;sign: :hammer: Path of Exile app for price checking</sub></td>
 <td align="right"><b>2,651</b></td>
-<td align="right">871</td>
+<td align="right">877</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dkrivoruchko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkrivoruchko/ScreenStream"><b>dkrivoruchko/ScreenStream</b></a><br><sub>ScreenStream Android App</sub></td>
-<td align="right"><b>2,631</b></td>
-<td align="right">523</td>
+<td align="right"><b>2,632</b></td>
+<td align="right">525</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
-<td align="right"><b>2,335</b></td>
+<td align="right"><b>2,343</b></td>
 <td align="right">152</td>
 <td>TypeScript</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/ukrbublik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ukrbublik/react-awesome-query-builder"><b>ukrbublik/react-awesome-query-builder</b></a><br><sub>User-friendly query builder for React</sub></td>
 <td align="right"><b>2,271</b></td>
-<td align="right">532</td>
+<td align="right">533</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/galetahub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galetahub/ckeditor"><b>galetahub/ckeditor</b></a><br><sub>Ckeditor 4.x integration gem for rails</sub></td>
 <td align="right"><b>2,220</b></td>
-<td align="right">855</td>
+<td align="right">854</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -682,24 +682,24 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
+<td align="right"><b>2,206</b></td>
+<td align="right">288</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Euclid"><b>Yalantis/Euclid</b></a><br><sub>User Profile Interface Animation</sub></td>
 <td align="right"><b>2,204</b></td>
 <td align="right">542</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Devlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlight/NavigationTabStrip"><b>Devlight/NavigationTabStrip</b></a><br><sub>Navigation tab strip with smooth interaction.</sub></td>
 <td align="right"><b>2,204</b></td>
 <td align="right">309</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
-<td align="right"><b>2,203</b></td>
-<td align="right">287</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/VolodymyrBaydalka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VolodymyrBaydalka/docxjs"><b>VolodymyrBaydalka/docxjs</b></a><br><sub>Docx rendering library</sub></td>
-<td align="right"><b>2,176</b></td>
-<td align="right">310</td>
+<td align="right"><b>2,174</b></td>
+<td align="right">311</td>
 <td>TypeScript</td>
 </tr>
 <tr>

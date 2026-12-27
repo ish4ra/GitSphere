@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTube"><b>reisxd/TizenTube</b></a><br><sub>A TizenBrew module to remove ads and add support for SponsorBlock for your Tizen TV.</sub></td>
-<td align="right"><b>2,718</b></td>
-<td align="right">314</td>
+<td align="right"><b>2,725</b></td>
+<td align="right">317</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/sarperavci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarperavci/CloudflareBypassForScraping"><b>sarperavci/CloudflareBypassForScraping</b></a><br><sub>A cloudflare verification bypass script for webscraping</sub></td>
-<td align="right"><b>2,702</b></td>
+<td align="right"><b>2,704</b></td>
 <td align="right">388</td>
 <td>Python</td>
 </tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/ReaLTaiizor"><b>Taiizor/ReaLTaiizor</b></a><br><sub>ReaLTaiizor is a .NET WinForms control library that offers a wide range of components and is user-friendly and design-f…</sub></td>
 <td align="right"><b>2,451</b></td>
-<td align="right">361</td>
+<td align="right">360</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/Tasshack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tasshack/dreame-vacuum"><b>Tasshack/dreame-vacuum</b></a><br><sub>Home Assistant integration for Dreame robot vacuums with map support</sub></td>
 <td align="right"><b>2,397</b></td>
-<td align="right">353</td>
+<td align="right">354</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/gokayfem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokayfem/glsl-studies"><b>gokayfem/glsl-studies</b></a><br><sub>1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atm…</sub></td>
-<td align="right"><b>2,352</b></td>
-<td align="right">251</td>
+<td align="right"><b>2,367</b></td>
+<td align="right">256</td>
 <td>GLSL</td>
 </tr>
 <tr>
@@ -472,136 +472,136 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/aliumutidiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliumutidiz/frame-rust"><b>aliumutidiz/frame-rust</b></a><br><sub>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), vide…</sub></td>
+<td align="right"><b>2,287</b></td>
+<td align="right">97</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/huseyinbabal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseyinbabal/taws"><b>huseyinbabal/taws</b></a><br><sub>Terminal UI for AWS (taws) - A terminal-based AWS resource viewer and manager</sub></td>
 <td align="right"><b>2,272</b></td>
 <td align="right">72</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/TolgaTatli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TolgaTatli/Moon"><b>TolgaTatli/Moon</b></a><br><sub>🌓 Moon is a minimal, one column jekyll theme.</sub></td>
 <td align="right"><b>2,259</b></td>
 <td align="right">1,930</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/graphql.js"><b>f/graphql.js</b></a><br><sub>A Simple and Isomorphic GraphQL Client for JavaScript</sub></td>
 <td align="right"><b>2,255</b></td>
 <td align="right">86</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ozgrozer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozgrozer/ai-renamer"><b>ozgrozer/ai-renamer</b></a><br><sub>A Node.js CLI that uses Ollama and LM Studio models (Llava, Gemma, Llama etc.) to intelligently rename files by their c…</sub></td>
-<td align="right"><b>2,144</b></td>
+<td align="right"><b>2,146</b></td>
 <td align="right">146</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
+<td><img src="https://github.com/Kopuz-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kopuz-org/kopuz"><b>Kopuz-org/kopuz</b></a><br><sub>Your next music player</sub></td>
+<td align="right"><b>2,087</b></td>
+<td align="right">128</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/fatih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatih/vim-go-tutorial"><b>fatih/vim-go-tutorial</b></a> <sub>archived</sub><br><sub>Tutorial for vim-go</sub></td>
 <td align="right"><b>2,084</b></td>
 <td align="right">176</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><img src="https://github.com/Kopuz-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kopuz-org/kopuz"><b>Kopuz-org/kopuz</b></a><br><sub>Your next music player</sub></td>
-<td align="right"><b>2,083</b></td>
-<td align="right">127</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ibrahimsn98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimsn98/SmoothBottomBar"><b>ibrahimsn98/SmoothBottomBar</b></a><br><sub>A lightweight Android material bottom navigation bar library</sub></td>
 <td align="right"><b>2,067</b></td>
 <td align="right">253</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/asciidocfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciidocfx/AsciidocFX"><b>asciidocfx/AsciidocFX</b></a><br><sub>Asciidoc Editor and Toolchain written with JavaFX 21 (Build PDF, Epub, Mobi and HTML books, documents and slides)</sub></td>
 <td align="right"><b>2,062</b></td>
 <td align="right">300</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/helallao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helallao/perplexity-ai"><b>helallao/perplexity-ai</b></a><br><sub>Unofficial API Wrapper for Perplexity.ai + Account Generator with Web Interface</sub></td>
 <td align="right"><b>2,047</b></td>
 <td align="right">352</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/faruktoptas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faruktoptas/FancyShowCaseView"><b>faruktoptas/FancyShowCaseView</b></a><br><sub>An easy-to-use customisable show case view with circular reveal animation.</sub></td>
 <td align="right"><b>1,996</b></td>
 <td align="right">274</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/mustafamuratcoskun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustafamuratcoskun/Sifirdan-Ileri-Seviyeye-Python-Programlama"><b>mustafamuratcoskun/Sifirdan-Ileri-Seviyeye-Python-Programlama</b></a><br><sub>Udemy üzerindeki Python kurslarında kullanılan materyaller</sub></td>
-<td align="right"><b>1,982</b></td>
+<td align="right"><b>1,981</b></td>
 <td align="right">751</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/xdan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xdan/jodit"><b>xdan/jodit</b></a><br><sub>Jodit - Best WYSIWYG Editor for You</sub></td>
 <td align="right"><b>1,981</b></td>
-<td align="right">390</td>
+<td align="right">392</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mewebstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mewebstudio/Purifier"><b>mewebstudio/Purifier</b></a><br><sub>HTMLPurifier for Laravel 5+</sub></td>
 <td align="right"><b>1,971</b></td>
 <td align="right">239</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/vue-wait"><b>f/vue-wait</b></a><br><sub>Complex Loader and Progress Management for Vue/Vuex and Nuxt Applications</sub></td>
 <td align="right"><b>1,969</b></td>
 <td align="right">97</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/primefaces.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/primefaces/primefaces"><b>primefaces/primefaces</b></a><br><sub>Ultimate Component Suite for Jakarta Faces</sub></td>
 <td align="right"><b>1,952</b></td>
 <td align="right">803</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/onokumus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onokumus/metismenu"><b>onokumus/metismenu</b></a><br><sub>A collapsible jQuery menu plugin</sub></td>
 <td align="right"><b>1,945</b></td>
-<td align="right">471</td>
+<td align="right">470</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/kadirnar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirnar/whisper-plus"><b>kadirnar/whisper-plus</b></a><br><sub>WhisperPlus: Faster, Smarter, and More Capable 🚀</sub></td>
-<td align="right"><b>1,944</b></td>
+<td align="right"><b>1,943</b></td>
 <td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/sarperavci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarperavci/GoogleRecaptchaBypass"><b>sarperavci/GoogleRecaptchaBypass</b></a><br><sub>Solve Google reCAPTCHA in less than 5 seconds! 🚀</sub></td>
-<td align="right"><b>1,930</b></td>
+<td align="right"><b>1,931</b></td>
 <td align="right">292</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/aliumutidiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliumutidiz/frame-rust"><b>aliumutidiz/frame-rust</b></a><br><sub>Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), vide…</sub></td>
-<td align="right"><b>1,909</b></td>
-<td align="right">87</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/mstrYoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstrYoda/kubernetes-kitap"><b>mstrYoda/kubernetes-kitap</b></a></td>
-<td align="right"><b>1,892</b></td>
+<td align="right"><b>1,891</b></td>
 <td align="right">198</td>
 <td>—</td>
 </tr>
@@ -739,7 +739,7 @@
 | No language detected | 7 | ██▋ | 55k | #4 <a href="https://github.com/academic/awesome-datascience">academic/awesome-datascience</a> |
 | C# | 5 | █▉ | 17k | #18 <a href="https://github.com/sharpemu/sharpemu">sharpemu/sharpemu</a> |
 | Java | 5 | █▉ | 11k | #42 <a href="https://github.com/iammert/ScalingLayout">iammert/ScalingLayout</a> |
-| Rust | 4 | █▌ | 9.6k | #38 <a href="https://github.com/athasdev/athas">athasdev/athas</a> |
+| Rust | 4 | █▌ | 10k | #38 <a href="https://github.com/athasdev/athas">athasdev/athas</a> |
 | HTML | 3 | █▏ | 30k | #5 <a href="https://github.com/hasaneyldrm/exercises-dataset">hasaneyldrm/exercises-dataset</a> |
 | Kotlin | 3 | █▏ | 8.9k | #26 <a href="https://github.com/frknkrc44/HMA-OSS">frknkrc44/HMA-OSS</a> |
 | Vim Script | 2 | ▊ | 18k | #6 <a href="https://github.com/fatih/vim-go">fatih/vim-go</a> |

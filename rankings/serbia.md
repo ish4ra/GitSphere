@@ -123,28 +123,28 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>2,089</b></td>
-<td align="right">95</td>
+<td align="right"><b>2,090</b></td>
+<td align="right">96</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/luka0x12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luka0x12/Lyra"><b>luka0x12/Lyra</b></a><br><sub>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…</sub></td>
-<td align="right"><b>2,078</b></td>
-<td align="right">270</td>
+<td align="right"><b>2,082</b></td>
+<td align="right">271</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-ui"><b>kristijanhusak/vim-dadbod-ui</b></a><br><sub>Simple UI for https://github.com/tpope/vim-dadbod</sub></td>
 <td align="right"><b>2,064</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/toorshia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toorshia/justgage"><b>toorshia/justgage</b></a><br><sub>JustGage is a handy JavaScript plugin for generating and animating nice &amp; clean dashboard gauges. It is based on Raphaë…</sub></td>
-<td align="right"><b>1,890</b></td>
+<td align="right"><b>1,889</b></td>
 <td align="right">451</td>
 <td>JavaScript</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 933</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/fitimvata"><img src="https://avatars.githubusercontent.com/u/12052390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitimvata"><b>Fitim Vata</b></a><br><sub>&#64;fitimvata</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">7</td>
-<td><sub>Tirane, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/klajdicaushi"><img src="https://avatars.githubusercontent.com/u/76052877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klajdicaushi"><b>Klajdi Çaushi</b></a><br><sub>&#64;klajdicaushi</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td><sub>Tirana</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/elfat-py"><img src="https://avatars.githubusercontent.com/u/104862141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfat-py"><b>Elfat M</b></a><br><sub>&#64;elfat-py</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">54</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Korabi123"><img src="https://avatars.githubusercontent.com/u/95239172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korabi123"><b>Korab Imeri</b></a><br><sub>&#64;Korabi123</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">26</td>
 <td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/GentBajko"><img src="https://avatars.githubusercontent.com/u/59751573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GentBajko"><b>Gent Bajko</b></a><br><sub>&#64;GentBajko</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">10</td>
+<td><sub>Tirana, Albania</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Gent Bajko](https://github.com/GentBajko) <sub>&#64;GentBajko</sub> | **25** | 10 | <sub>Tirana, Albania</sub> |
+| 101 | [Fitim Vata](https://github.com/fitimvata) <sub>&#64;fitimvata</sub> | **25** | 7 | <sub>Tirane, Albania</sub> |
 | 102 | [Amarildo Gjeçaj](https://github.com/Amarildoo) <sub>&#64;Amarildoo</sub> | **25** | 1 | <sub>Albania</sub> |
 | 103 | [hisuic](https://github.com/hisuic) <sub>&#64;hisuic</sub> | **24** | 65 | <sub>Tirana, Albania</sub> |
 | 104 | [A Brahaj](https://github.com/abrahaj) <sub>&#64;abrahaj</sub> | **24** | 29 | <sub>Tirana, Albania</sub> |
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Arbër Mustafa](https://github.com/arbermustafa) <sub>&#64;arbermustafa</sub> | **11** | 8 | <sub>Tirana, Albania</sub> |
-| 252 | [Samir Vllaço](https://github.com/samirvllaco) <sub>&#64;samirvllaco</sub> | **11** | 7 | <sub>Albania</sub> |
+| 251 | [Samir Vllaço](https://github.com/samirvllaco) <sub>&#64;samirvllaco</sub> | **11** | 10 | <sub>Albania</sub> |
+| 252 | [Arbër Mustafa](https://github.com/arbermustafa) <sub>&#64;arbermustafa</sub> | **11** | 8 | <sub>Tirana, Albania</sub> |
 | 253 | [Ennio Sinanaj](https://github.com/dreameral) <sub>&#64;dreameral</sub> | **11** | 6 | <sub>Albania, Tirane</sub> |
 | 254 | [Eden Kollçinaku](https://github.com/edenkollcinaku) <sub>&#64;edenkollcinaku</sub> | **11** | 5 | <sub>Albania</sub> |
 | 255 | [Joel Bollo](https://github.com/joelbollo97) <sub>&#64;joelbollo97</sub> | **11** | 5 | <sub>Tirana, Albania</sub> |

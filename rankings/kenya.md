@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition"><b>st3v3nmw/obsidian-spaced-repetition</b></a><br><sub>Fight the forgetting curve by reviewing flashcards &amp; entire notes on Obsidian</sub></td>
-<td align="right"><b>2,648</b></td>
-<td align="right">342</td>
+<td align="right"><b>2,650</b></td>
+<td align="right">345</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Njengah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njengah/claude-code-cheat-sheet"><b>Njengah/claude-code-cheat-sheet</b></a><br><sub>Ultimate collection of Claude Code tips, tricks, hacks, and workflows that you can use to master Claude Code in minutes</sub></td>
-<td align="right"><b>2,005</b></td>
+<td align="right"><b>2,004</b></td>
 <td align="right">279</td>
 <td>—</td>
 </tr>

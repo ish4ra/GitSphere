@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/shana"><img src="https://avatars.githubusercontent.com/u/310137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shana"><b>Andreia Gaita</b></a><br><sub>&#64;shana</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">195</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -600,22 +600,22 @@
 <td align="right">83</td>
 <td><a href="https://github.com/niquola"><img src="https://avatars.githubusercontent.com/u/32066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niquola"><b>Nikolai Ryzhikov</b></a><br><sub>&#64;niquola</sub></td>
 <td align="right"><b>440</b></td>
-<td align="right">268</td>
+<td align="right">269</td>
 <td><sub>Portugal, Lisboa</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">23</td>
-<td><sub>Porto, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/bgcngm"><img src="https://avatars.githubusercontent.com/u/1696148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgcngm"><b>Bruno Martins</b></a><br><sub>&#64;bgcngm</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">40</td>
 <td><sub>Lisbon, Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">23</td>
+<td><sub>Porto, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/MotionPlanning"><b>zhm-real/MotionPlanning</b></a><br><sub>Motion planning algorithms commonly used on autonomous vehicles. (path planning + path tracking)</sub></td>
-<td align="right"><b>2,767</b></td>
+<td align="right"><b>2,768</b></td>
 <td align="right">637</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/yaaw"><b>binux/yaaw</b></a><br><sub>Yet Another Aria2 Webui in pure HTML/CSS/Javascirpt</sub></td>
-<td align="right"><b>2,351</b></td>
+<td align="right"><b>2,352</b></td>
 <td align="right">397</td>
 <td>JavaScript</td>
 </tr>

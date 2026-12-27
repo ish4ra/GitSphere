@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/KOP-XIAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KOP-XIAO/QuantumultX"><b>KOP-XIAO/QuantumultX</b></a></td>
 <td align="right"><b>3,031</b></td>
-<td align="right">631</td>
+<td align="right">632</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/CordysCRM"><b>1Panel-dev/CordysCRM</b></a><br><sub>🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。</sub></td>
-<td align="right"><b>2,913</b></td>
+<td align="right"><b>2,914</b></td>
 <td align="right">599</td>
 <td>Java</td>
 </tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/Saiyan-World.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saiyan-World/goku"><b>Saiyan-World/goku</b></a><br><sub>&#91;CVPR2025 Highlight&#93; Video Generation Foundation Models: https://saiyan-world.github.io/goku/</sub></td>
 <td align="right"><b>2,909</b></td>
-<td align="right">307</td>
+<td align="right">306</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -683,14 +683,14 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/nolangz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolangz/pixel2motion"><b>nolangz/pixel2motion</b></a><br><sub>AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and moti…</sub></td>
-<td align="right"><b>2,828</b></td>
+<td align="right"><b>2,834</b></td>
 <td align="right">231</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
-<td align="right"><b>2,787</b></td>
+<td align="right"><b>2,790</b></td>
 <td align="right">462</td>
 <td>Python</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
-<td align="right"><b>2,681</b></td>
+<td align="right"><b>2,682</b></td>
 <td align="right">372</td>
 <td>Python</td>
 </tr>

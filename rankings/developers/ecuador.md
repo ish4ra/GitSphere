@@ -948,7 +948,7 @@
 | 306 | [Jeremy ☁](https://github.com/jeremyjsx) <sub>&#64;jeremyjsx</sub> | **23** | 60 | <sub>Ecuador</sub> |
 | 307 | [Flor María Labanda Puchaicela](https://github.com/Mariq12) <sub>&#64;Mariq12</sub> | **23** | 60 | <sub>Ecuador</sub> |
 | 308 | [Anderson Eduardo Jimenez Prieto](https://github.com/anderson-0812) <sub>&#64;anderson-0812</sub> | **23** | 56 | <sub>Loja - Ecuador</sub> |
-| 309 | [David Elias Sandoval Bernitta](https://github.com/davexat) <sub>&#64;davexat</sub> | **23** | 51 | <sub>Ecuador</sub> |
+| 309 | [David Elias Sandoval Bernitta](https://github.com/davexat) <sub>&#64;davexat</sub> | **23** | 52 | <sub>Ecuador</sub> |
 | 310 | [Bryan Estuardo Chacha Morocho](https://github.com/CapiDeveloper) <sub>&#64;CapiDeveloper</sub> | **23** | 50 | <sub>Macas, Ecuador</sub> |
 | 311 | [Mauricio Leiton Lázaro](https://github.com/mdleiton) <sub>&#64;mdleiton</sub> | **23** | 49 | <sub>Guayaquil, Ecuador</sub> |
 | 312 | [Joel Rodriguez](https://github.com/joelerll) <sub>&#64;joelerll</sub> | **23** | 46 | <sub>Guayaquil,Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,322 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
-<td align="right"><b>2,594</b></td>
-<td align="right">450</td>
+<td align="right"><b>2,595</b></td>
+<td align="right">451</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
-<td align="right"><b>1,988</b></td>
+<td align="right"><b>1,991</b></td>
 <td align="right">362</td>
 <td>JavaScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 27 | ████████ | 9.1k | #1 <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS">NASA-AMMOS/3DTilesRendererJS</a> |
+| JavaScript | 27 | ████████ | 9.2k | #1 <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS">NASA-AMMOS/3DTilesRendererJS</a> |
 | Python | 27 | ████████ | 4.0k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
 | Go | 13 | ███▉ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
 | Java | 6 | █▊ | 344 | #34 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |

@@ -87,8 +87,8 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/orkhan-muradov-dev"><img src="https://avatars.githubusercontent.com/u/182366040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orkhan-muradov-dev"><b>Orkhan</b></a><br><sub>&#64;orkhan-muradov-dev</sub></td>
-<td align="right"><b>487</b></td>
+<td><a href="https://github.com/orkhan-muradov-dev"><img src="https://avatars.githubusercontent.com/u/182366040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orkhan-muradov-dev"><b>Orkhan Muradov</b></a><br><sub>&#64;orkhan-muradov-dev</sub></td>
+<td align="right"><b>486</b></td>
 <td align="right">3</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,888 attributed developers are tracked; the cutoff is 13 followers.
+- Organizations are excluded. 1,883 attributed developers are tracked; the cutoff is 13 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Headless email client</sub></td>
-<td align="right"><b>2,263</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,138</b></td>
+<td align="right"><b>2,139</b></td>
 <td align="right">61</td>
 <td>Go</td>
 </tr>
@@ -173,13 +173,13 @@
 <td align="right">22</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/wildduck"><b>zone-eu/wildduck</b></a><br><sub>Opinionated email server</sub></td>
 <td align="right"><b>2,114</b></td>
-<td align="right">290</td>
+<td align="right">291</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/bxcodec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bxcodec/faker"><b>bxcodec/faker</b></a> <sub>archived</sub><br><sub>Go (Golang) Fake Data Generator for Struct. &#91;Notes&#93;This repository is archived, moved to the new repository https://git…</sub></td>
-<td align="right"><b>2,072</b></td>
+<td align="right"><b>2,071</b></td>
 <td align="right">144</td>
 <td>Go</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 505 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 142 in round 1.
+- **Location discovery:** term 32 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

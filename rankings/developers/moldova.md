@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 952</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1114,8 +1114,8 @@
 | 472 | [Mikhail Vedernikov](https://github.com/Smertos) <sub>&#64;Smertos</sub> | **7** | 27 | <sub>Moldova, Chișinău</sub> |
 | 473 | [Daniel Ras](https://github.com/thedanielras) <sub>&#64;thedanielras</sub> | **7** | 26 | <sub>Chisinau, Moldova</sub> |
 | 474 | [Ina Vivdici](https://github.com/InagoesIT) <sub>&#64;InagoesIT</sub> | **7** | 23 | <sub>Chisinau, Moldova</sub> |
-| 475 | [skstef](https://github.com/skstef) <sub>&#64;skstef</sub> | **7** | 22 | <sub>Moldova</sub> |
-| 476 | [David Aganov](https://github.com/davidaganov) <sub>&#64;davidaganov</sub> | **7** | 21 | <sub>Moldova, Chisinau</sub> |
+| 475 | [David Aganov](https://github.com/davidaganov) <sub>&#64;davidaganov</sub> | **7** | 22 | <sub>Moldova, Chisinau</sub> |
+| 476 | [skstef](https://github.com/skstef) <sub>&#64;skstef</sub> | **7** | 22 | <sub>Moldova</sub> |
 | 477 | [Soryn](https://github.com/50rayn) <sub>&#64;50rayn</sub> | **7** | 20 | <sub>Moldova</sub> |
 | 478 | [Doru Furtuna](https://github.com/dorufurtuna) <sub>&#64;dorufurtuna</sub> | **7** | 20 | <sub>Chisinau, Moldova</sub> |
 | 479 | [Vitaly Bicov](https://github.com/himaster) <sub>&#64;himaster</sub> | **7** | 20 | <sub>Chisinau, Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,777 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,767 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 102 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

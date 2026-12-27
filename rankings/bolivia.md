@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/qobuz-dl"><b>vitiko98/qobuz-dl</b></a><br><sub>A complete Lossless and Hi-Res music downloader for Qobuz</sub></td>
-<td align="right"><b>2,455</b></td>
+<td align="right"><b>2,456</b></td>
 <td align="right">319</td>
 <td>Python</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 900</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -881,7 +881,7 @@
 | 247 | [Linda Sarahi Carranza Discua](https://github.com/LscDiscua) <sub>&#64;LscDiscua</sub> | **10** | 9 | <sub>Taulabe, Comayagua, Honduras</sub> |
 | 248 | [Kenneth Daniel Reyes Reyes](https://github.com/dan29reyes) <sub>&#64;dan29reyes</sub> | **10** | 7 | <sub>Honduras, San Pedro Sula</sub> |
 | 249 | [Franklin Méndez](https://github.com/fjosue4) <sub>&#64;fjosue4</sub> | **10** | 7 | <sub>Honduras</sub> |
-| 250 | [Elking Gómez](https://github.com/elkingsalvatore) <sub>&#64;elkingsalvatore</sub> | **10** | 4 | <sub>Tegucigalpa, Honduras</sub> |
+| 250 | [Noé Olivera](https://github.com/Nolivera007) <sub>&#64;Nolivera007</sub> | **10** | 5 | <sub>Honduras.</sub> |
 
 </details>
 
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Natalia Robredo](https://github.com/nataliarbdo20) <sub>&#64;nataliarbdo20</sub> | **10** | 4 | <sub>Honduras</sub> |
-| 252 | [Noé Olivera](https://github.com/Nolivera007) <sub>&#64;Nolivera007</sub> | **10** | 3 | <sub>Honduras.</sub> |
+| 251 | [Elking Gómez](https://github.com/elkingsalvatore) <sub>&#64;elkingsalvatore</sub> | **10** | 4 | <sub>Tegucigalpa, Honduras</sub> |
+| 252 | [Natalia Robredo](https://github.com/nataliarbdo20) <sub>&#64;nataliarbdo20</sub> | **10** | 4 | <sub>Honduras</sub> |
 | 253 | [Raúl José Palma Mendoza](https://github.com/rauljosepalma) <sub>&#64;rauljosepalma</sub> | **10** | 2 | <sub>Honduras</sub> |
 | 254 | [Roberto Castillo](https://github.com/robert-virtual) <sub>&#64;robert-virtual</sub> | **9** | 406 | <sub>Honduras</sub> |
 | 255 | [Jose V](https://github.com/jocvegar) <sub>&#64;jocvegar</sub> | **9** | 140 | <sub>Tegucigalpa, Honduras</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,537 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,533 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

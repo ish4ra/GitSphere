@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/hypersistence-utils"><b>vladmihalcea/hypersistence-utils</b></a><br><sub>The Hypersistence Utils library (previously known as Hibernate Types) gives you Spring and Hibernate utilities that can…</sub></td>
 <td align="right"><b>2,676</b></td>
-<td align="right">399</td>
+<td align="right">400</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,328</b></td>
+<td align="right"><b>2,329</b></td>
 <td align="right">165</td>
 <td>TypeScript</td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,071</b></td>
+<td align="right"><b>2,072</b></td>
 <td align="right">154</td>
 <td>Rust</td>
 </tr>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/filipdutescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipdutescu/modern-cpp-template"><b>filipdutescu/modern-cpp-template</b></a><br><sub>A template for modern C++ projects using CMake, Clang-Format, CI, unit testing and more, with support for downstream in…</sub></td>
-<td align="right"><b>1,925</b></td>
-<td align="right">222</td>
-<td>CMake</td>
+<td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
+<td align="right"><b>1,926</b></td>
+<td align="right">87</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
+<td><img src="https://github.com/filipdutescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipdutescu/modern-cpp-template"><b>filipdutescu/modern-cpp-template</b></a><br><sub>A template for modern C++ projects using CMake, Clang-Format, CI, unit testing and more, with support for downstream in…</sub></td>
 <td align="right"><b>1,924</b></td>
-<td align="right">87</td>
-<td>Swift</td>
+<td align="right">222</td>
+<td>CMake</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -751,7 +751,7 @@
 | CSS | 1 | ▎ | 5.4k | #14 <a href="https://github.com/froala/wysiwyg-editor">froala/wysiwyg-editor</a> |
 | Markdown | 1 | ▎ | 3.2k | #26 <a href="https://github.com/Bogdanp/awesome-advent-of-code">Bogdanp/awesome-advent-of-code</a> |
 | Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
-| CMake | 1 | ▎ | 1.9k | #39 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
+| CMake | 1 | ▎ | 1.9k | #40 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
 | Assembly | 1 | ▎ | 936 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
 | Shell | 1 | ▎ | 792 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
 

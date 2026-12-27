@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
-<td align="right"><b>2,764</b></td>
+<td align="right"><b>2,763</b></td>
 <td align="right">454</td>
 <td>TypeScript</td>
 </tr>
@@ -82,14 +82,14 @@
 <td align="right">9</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a><br><sub>Configurations for Marlin Firmware</sub></td>
 <td align="right"><b>2,298</b></td>
-<td align="right">3,437</td>
+<td align="right">3,438</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/BestSub"><b>bestruirui/BestSub</b></a><br><sub>Best Sub, Best for Your Net</sub></td>
-<td align="right"><b>2,139</b></td>
-<td align="right">1,425</td>
+<td align="right"><b>2,138</b></td>
+<td align="right">1,426</td>
 <td>TypeScript</td>
 </tr>
 <tr>

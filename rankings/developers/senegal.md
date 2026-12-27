@@ -1575,9 +1575,9 @@
 | 917 | [Abdou Aziz Kane](https://github.com/keane-kane) <sub>&#64;keane-kane</sub> | **2** | 47 | <sub>Dakar</sub> |
 | 918 | [Magueye Gueye](https://github.com/Magueye717) <sub>&#64;Magueye717</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |
 | 919 | [Pappa laity](https://github.com/PappaLaity) <sub>&#64;PappaLaity</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |
-| 920 | [Papa Seydou WANE](https://github.com/SeydouWane) <sub>&#64;SeydouWane</sub> | **2** | 46 | <sub>Dakar</sub> |
-| 921 | [MAMFOUMBI FALL Doudou](https://github.com/Doudousmyle42) <sub>&#64;Doudousmyle42</sub> | **2** | 45 | <sub>Dakar, Sénégal</sub> |
-| 922 | [Mouhamadou Moustapha DIAW](https://github.com/mustefff) <sub>&#64;mustefff</sub> | **2** | 45 | <sub>Dakar/Sénégal</sub> |
+| 920 | [MAMFOUMBI FALL Doudou](https://github.com/Doudousmyle42) <sub>&#64;Doudousmyle42</sub> | **2** | 45 | <sub>Dakar, Sénégal</sub> |
+| 921 | [Mouhamadou Moustapha DIAW](https://github.com/mustefff) <sub>&#64;mustefff</sub> | **2** | 45 | <sub>Dakar/Sénégal</sub> |
+| 922 | [Papa Seydou WANE](https://github.com/SeydouWane) <sub>&#64;SeydouWane</sub> | **2** | 45 | <sub>Dakar</sub> |
 | 923 | [Bassirou KANE](https://github.com/kanebassirou) <sub>&#64;kanebassirou</sub> | **2** | 44 | <sub>Dakar</sub> |
 | 924 | [SAS&#95;DEV](https://github.com/SalifAbdoulSow18) <sub>&#64;SalifAbdoulSow18</sub> | **2** | 43 | <sub>Senegal</sub> |
 | 925 | [Daouda Sanogo](https://github.com/dsanogo) <sub>&#64;dsanogo</sub> | **2** | 42 | <sub>Dakar, Senegal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,762 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,760 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 101 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
