@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal</sub></td>
-<td align="right"><b>2,587</b></td>
+<td align="right"><b>2,588</b></td>
 <td align="right">485</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/gkorland"><img src="https://avatars.githubusercontent.com/u/753206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkorland"><b>Guy Korland</b></a><br><sub>&#64;gkorland</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">245</td>
+<td align="right">244</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -605,16 +605,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/rootux"><img src="https://avatars.githubusercontent.com/u/1032526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rootux"><b>Gal Bracha</b></a><br><sub>&#64;rootux</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">75</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5</sub></td>
+<td><a href="https://github.com/rootux"><img src="https://avatars.githubusercontent.com/u/1032526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rootux"><b>Gal Bracha</b></a><br><sub>&#64;rootux</sub></td>
 <td align="right"><b>249</b></td>
-<td align="right">75</td>
+<td align="right">105</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>

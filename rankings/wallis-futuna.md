@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 19</sub> | <a href="./developers/wallis-futuna.md">👥<br><sub>Developers</sub><br><sub>🟢 9</sub></a> | <a href="./contributors/wallis-futuna.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 20</sub> | <a href="./developers/wallis-futuna.md">👥<br><sub>Developers</sub><br><sub>🟢 9</sub></a> | <a href="./contributors/wallis-futuna.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WF.json">JSON</a>
 
 </div>
 
@@ -155,21 +155,28 @@
 <td align="right">0</td>
 <td>Python</td>
 </tr>
+<tr>
+<td align="right">20</td>
+<td><img src="https://github.com/techfut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techfut/techfut"><b>techfut/techfut</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
 ## 🧩 By language
 
 <details>
-<summary><b>5 languages</b> — led by No language detected (14 repositories)</summary>
+<summary><b>5 languages</b> — led by No language detected (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 14 | ████████ | 1 | #1 <a href="https://github.com/marcas1/cbw-tools">marcas1/cbw-tools</a> |
+| No language detected | 15 | ████████ | 1 | #1 <a href="https://github.com/marcas1/cbw-tools">marcas1/cbw-tools</a> |
 | Python | 2 | █▏ | 0 | #16 <a href="https://github.com/strategos-nzr/onedrive-excel-logger">strategos-nzr/onedrive-excel-logger</a> |
-| Shell | 1 | ▋ | 1 | #2 <a href="https://github.com/marcas1/my-lnk-tools">marcas1/my-lnk-tools</a> |
-| C++ | 1 | ▋ | 0 | #4 <a href="https://github.com/csaraiba/TAIS">csaraiba/TAIS</a> |
-| HTML | 1 | ▋ | 0 | #5 <a href="https://github.com/csaraiba/web">csaraiba/web</a> |
+| Shell | 1 | ▌ | 1 | #2 <a href="https://github.com/marcas1/my-lnk-tools">marcas1/my-lnk-tools</a> |
+| C++ | 1 | ▌ | 0 | #4 <a href="https://github.com/csaraiba/TAIS">csaraiba/TAIS</a> |
+| HTML | 1 | ▌ | 0 | #5 <a href="https://github.com/csaraiba/web">csaraiba/web</a> |
 
 </details>
 
@@ -178,7 +185,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 19 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 20 attributed candidates are tracked.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

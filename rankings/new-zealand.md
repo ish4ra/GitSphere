@@ -634,14 +634,14 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/liamcottle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liamcottle/reticulum-meshchat"><b>liamcottle/reticulum-meshchat</b></a><br><sub>A simple mesh network communications app powered by the Reticulum Network Stack.</sub></td>
-<td align="right"><b>1,354</b></td>
+<td align="right"><b>1,355</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/BigBadaboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BigBadaboom/androidsvg"><b>BigBadaboom/androidsvg</b></a><br><sub>SVG rendering library for Android</sub></td>
-<td align="right"><b>1,324</b></td>
+<td align="right"><b>1,325</b></td>
 <td align="right">252</td>
 <td>HTML</td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/jaedb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaedb/Iris"><b>jaedb/Iris</b></a><br><sub>Discover, explore and manage your music library across multiple sources with this beautiful web-based interface. Iris i…</sub></td>
-<td align="right"><b>1,240</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">156</td>
 <td>JavaScript</td>
 </tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/aizhimou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aizhimou/pigeon-pod"><b>aizhimou/pigeon-pod</b></a><br><sub>Listen to YouTube &amp; Bilibili. Anywhere.</sub></td>
 <td align="right"><b>1,222</b></td>
-<td align="right">107</td>
+<td align="right">106</td>
 <td>Java</td>
 </tr>
 <tr>

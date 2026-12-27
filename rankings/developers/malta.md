@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar</sub></td>
-<td align="right"><b>4,150</b></td>
+<td align="right"><b>4,152</b></td>
 <td align="right">138</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -1623,10 +1623,10 @@
 | 965 | [Pietro L. Carotenuto](https://github.com/pietrolc) <sub>&#64;pietrolc</sub> | **1** | 12 | <sub>Naxxar, Malta</sub> |
 | 966 | [roomem](https://github.com/roomem) <sub>&#64;roomem</sub> | **1** | 12 | <sub>Malta</sub> |
 | 967 | [Isaacthebomb360](https://github.com/Isaacthebomb360) <sub>&#64;Isaacthebomb360</sub> | **1** | 11 | <sub>Malta</sub> |
-| 968 | [Marlon A. Peron Generoso](https://github.com/marlonbsi) <sub>&#64;marlonbsi</sub> | **1** | 11 | <sub>Malta</sub> |
-| 969 | [Pashaqwe](https://github.com/Pashaqwe) <sub>&#64;Pashaqwe</sub> | **1** | 11 | <sub>malta</sub> |
-| 970 | [Muhammad Farhan Akram](https://github.com/FarhanMehran) <sub>&#64;FarhanMehran</sub> | **1** | 10 | <sub>Mosta, Malta</sub> |
-| 971 | [Kelvin Dsouza](https://github.com/keludso) <sub>&#64;keludso</sub> | **1** | 10 | <sub>Malta, NY</sub> |
+| 968 | [Kelvin Dsouza](https://github.com/keludso) <sub>&#64;keludso</sub> | **1** | 11 | <sub>Malta, NY</sub> |
+| 969 | [Marlon A. Peron Generoso](https://github.com/marlonbsi) <sub>&#64;marlonbsi</sub> | **1** | 11 | <sub>Malta</sub> |
+| 970 | [Pashaqwe](https://github.com/Pashaqwe) <sub>&#64;Pashaqwe</sub> | **1** | 11 | <sub>malta</sub> |
+| 971 | [Muhammad Farhan Akram](https://github.com/FarhanMehran) <sub>&#64;FarhanMehran</sub> | **1** | 10 | <sub>Mosta, Malta</sub> |
 | 972 | [José](https://github.com/kra0s22) <sub>&#64;kra0s22</sub> | **1** | 10 | <sub>Malta</sub> |
 | 973 | [Jazzzz](https://github.com/ManaComm) <sub>&#64;ManaComm</sub> | **1** | 10 | <sub>Malta</sub> |
 | 974 | [Marwen El Badri](https://github.com/marwenba) <sub>&#64;marwenba</sub> | **1** | 10 | <sub>Malta</sub> |

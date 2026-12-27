@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/culori"><b>danburzo/culori</b></a><br><sub>A comprehensive color library for JavaScript.</sub></td>
-<td align="right"><b>1,278</b></td>
+<td align="right"><b>1,279</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
 </tr>
@@ -452,8 +452,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">171</td>
+<td align="right"><b>1,260</b></td>
+<td align="right">172</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Codeinwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codeinwp/Nivo-Slider-jQuery"><b>Codeinwp/Nivo-Slider-jQuery</b></a> <sub>archived</sub><br><sub>Nivo Slider - The Most Awesome jQuery Image Slider</sub></td>
-<td align="right"><b>1,231</b></td>
+<td align="right"><b>1,230</b></td>
 <td align="right">580</td>
 <td>JavaScript</td>
 </tr>
@@ -508,14 +508,14 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
-<td align="right"><b>1,109</b></td>
+<td align="right"><b>1,110</b></td>
 <td align="right">176</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
-<td align="right"><b>1,099</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">129</td>
 <td>C</td>
 </tr>

@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rafaballerini"><img src="https://avatars.githubusercontent.com/u/54322854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a><br><sub>&#64;rafaballerini</sub></td>
-<td align="right"><b>60,176</b></td>
+<td align="right"><b>60,177</b></td>
 <td align="right">62</td>
 <td><sub>Santa Catarina, Brasil</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/filipedeschamps"><img src="https://avatars.githubusercontent.com/u/4248081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filipedeschamps"><b>Filipe Deschamps</b></a><br><sub>&#64;filipedeschamps</sub></td>
-<td align="right"><b>40,802</b></td>
+<td align="right"><b>40,801</b></td>
 <td align="right">22</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,888</b></td>
+<td align="right"><b>5,889</b></td>
 <td align="right">330</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/dunossauro"><img src="https://avatars.githubusercontent.com/u/6801122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunossauro"><b>Eduardo Mendes</b></a><br><sub>&#64;dunossauro</sub></td>
-<td align="right"><b>4,627</b></td>
+<td align="right"><b>4,628</b></td>
 <td align="right">195</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
@@ -1167,10 +1167,10 @@
 | 517 | [Pablo Henrique](https://github.com/pablohdev) <sub>&#64;pablohdev</sub> | **618** | 88 | <sub>Jaboticabal, SP</sub> |
 | 518 | [Leandro de O. Sibim](https://github.com/Defmc) <sub>&#64;Defmc</sub> | **617** | 27 | <sub>Brazil</sub> |
 | 519 | [Melissa Palhano](https://github.com/melissapalhano) <sub>&#64;melissapalhano</sub> | **617** | 14 | <sub>Maranhão, Brazil</sub> |
-| 520 | [Elvis Leite da Silva](https://github.com/elvis7t) <sub>&#64;elvis7t</sub> | **616** | 10 | <sub>Guarulhos - São Paulo - Brasil</sub> |
-| 521 | [Augusto Pascutti](https://github.com/augustohp) <sub>&#64;augustohp</sub> | **615** | 85 | <sub>São Paulo, Sp / Brazil</sub> |
-| 522 | [Isabella Leal](https://github.com/thevelvetsnow) <sub>&#64;thevelvetsnow</sub> | **615** | 76 | <sub>São Paulo, Brazil</sub> |
-| 523 | [Weslley Araújo](https://github.com/wellwelwel) <sub>&#64;wellwelwel</sub> | **615** | 61 | <sub>São Paulo, Brazil</sub> |
+| 520 | [Weslley Araújo](https://github.com/wellwelwel) <sub>&#64;wellwelwel</sub> | **616** | 61 | <sub>São Paulo, Brazil</sub> |
+| 521 | [Elvis Leite da Silva](https://github.com/elvis7t) <sub>&#64;elvis7t</sub> | **616** | 10 | <sub>Guarulhos - São Paulo - Brasil</sub> |
+| 522 | [Augusto Pascutti](https://github.com/augustohp) <sub>&#64;augustohp</sub> | **615** | 85 | <sub>São Paulo, Sp / Brazil</sub> |
+| 523 | [Isabella Leal](https://github.com/thevelvetsnow) <sub>&#64;thevelvetsnow</sub> | **615** | 76 | <sub>São Paulo, Brazil</sub> |
 | 524 | [Andre](https://github.com/andredelima92) <sub>&#64;andredelima92</sub> | **613** | 61 | <sub>Marilia - SP</sub> |
 | 525 | [Arthur Fiorette](https://github.com/arthurfiorette) <sub>&#64;arthurfiorette</sub> | **612** | 80 | <sub>Santa Catarina, Brazil ✈️</sub> |
 | 526 | [Leandro Ugioni](https://github.com/ugioni) <sub>&#64;ugioni</sub> | **612** | 9 | <sub>Brazil</sub> |

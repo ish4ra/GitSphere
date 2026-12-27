@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai · 699 followers</sub></td>
-<td align="right"><b>1,514</b></td>
-<td align="right">1,502</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/abdurrahmanoori"><img src="https://avatars.githubusercontent.com/u/66649907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdurrahmanoori"><b>Abdurrahman Noori</b></a><br><sub>&#64;abdurrahmanoori · 8 followers</sub></td>
 <td align="right"><b>1,505</b></td>
 <td align="right">1,134</td>
 <td align="right">321</td>
 <td align="right">0</td>
 <td align="right">42</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai · 698 followers</sub></td>
+<td align="right"><b>1,454</b></td>
+<td align="right">1,444</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1871,7 +1871,7 @@
 | 🥇 | [Nasratullah Shafiq](https://github.com/Nasratullah-Shafiq) <sub>&#64;Nasratullah-Shafiq</sub> | **2,566** | #3 |
 | 🥈 | [Ahmadullah Mukhlis](https://github.com/ahmadullahmukhlis) <sub>&#64;ahmadullahmukhlis</sub> | **1,836** | #1 |
 | 🥉 | [Alisina Sarwari](https://github.com/Alisina137) <sub>&#64;Alisina137</sub> | **668** | #2 |
-| 4 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **321** | #13 |
+| 4 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **321** | #12 |
 | 5 | [Jamshid Khaksaar](https://github.com/jamshidkhaksaar) <sub>&#64;jamshidkhaksaar</sub> | **214** | #31 |
 | 6 | [Mahdi Hassani](https://github.com/mahdihassani12) <sub>&#64;mahdihassani12</sub> | **187** | #36 |
 | 7 | [Fida Muhammad Rahmani](https://github.com/fidatech) <sub>&#64;fidatech</sub> | **162** | #32 |
@@ -1912,7 +1912,7 @@
 | 6 | [Forkoz](https://github.com/Ph0rk0z) <sub>&#64;Ph0rk0z</sub> | **62** | #221 |
 | 7 | [Hamidullah hamidi](https://github.com/hamidullah-hamidi) <sub>&#64;hamidullah-hamidi</sub> | **46** | #29 |
 | 8 | [Hedayatullah Bakhshi](https://github.com/Hedayatbakhshi) <sub>&#64;Hedayatbakhshi</sub> | **45** | #35 |
-| 9 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **42** | #13 |
+| 9 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **42** | #12 |
 | 10 | [Rafe Ahmad Khatebi](https://github.com/RafeKhatebi) <sub>&#64;RafeKhatebi</sub> | **38** | #67 |
 
 </details>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,408 of 2,087 discovered developers (679 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 72 of 171 in round 1.
+- **Location discovery:** term 75 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

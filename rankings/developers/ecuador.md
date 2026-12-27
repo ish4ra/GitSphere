@@ -912,17 +912,17 @@
 | 270 | [Jipson Murillo](https://github.com/Jobzi) <sub>&#64;Jobzi</sub> | **26** | 70 | <sub>Ecuador, Quito</sub> |
 | 271 | [Carlos Carvajal](https://github.com/cxcarvaj) <sub>&#64;cxcarvaj</sub> | **26** | 67 | <sub>Ecuador</sub> |
 | 272 | [Jorge Alexander Rios](https://github.com/Alexr16) <sub>&#64;Alexr16</sub> | **26** | 53 | <sub>Quito-Ecuador</sub> |
-| 273 | [Jorge Padilla](https://github.com/jorgeepc) <sub>&#64;jorgeepc</sub> | **26** | 50 | <sub>Ecuador</sub> |
-| 274 | [Bryan Menoscal](https://github.com/StevSant) <sub>&#64;StevSant</sub> | **26** | 48 | <sub>Ecuador, Manabi, Manta</sub> |
-| 275 | [Roberto Poveda Páez](https://github.com/RobertoPovedaP) <sub>&#64;RobertoPovedaP</sub> | **26** | 39 | <sub>Guayaquil, Ecuador</sub> |
-| 276 | [Adrián Delgado](https://github.com/adriandelgado) <sub>&#64;adriandelgado</sub> | **26** | 32 | <sub>Ecuador</sub> |
-| 277 | [Tyrone Pilay](https://github.com/Tyrone073) <sub>&#64;Tyrone073</sub> | **26** | 22 | <sub>Ecuador</sub> |
-| 278 | [M](https://github.com/lmiguelvargasf) <sub>&#64;lmiguelvargasf</sub> | **26** | 21 | <sub>Quito, Ecuador</sub> |
-| 279 | [Francisco Pérez Mogollón](https://github.com/franperezec) <sub>&#64;franperezec</sub> | **26** | 18 | <sub>Quito, Ecuador</sub> |
-| 280 | [Walter Rosero](https://github.com/walterroseroec) <sub>&#64;walterroseroec</sub> | **26** | 14 | <sub>Ecuador, Guayaquil</sub> |
-| 281 | [Michael Moncayo](https://github.com/Moncayo1329) <sub>&#64;Moncayo1329</sub> | **25** | 117 | <sub>Ecuador</sub> |
-| 282 | [Kevin David](https://github.com/Asuskf) <sub>&#64;Asuskf</sub> | **25** | 107 | <sub>Ecuador</sub> |
-| 283 | [Emill Logroño](https://github.com/Lemito66) <sub>&#64;Lemito66</sub> | **25** | 77 | <sub>Ecuador</sub> |
+| 273 | [Bryan Menoscal](https://github.com/StevSant) <sub>&#64;StevSant</sub> | **26** | 48 | <sub>Ecuador, Manabi, Manta</sub> |
+| 274 | [Roberto Poveda Páez](https://github.com/RobertoPovedaP) <sub>&#64;RobertoPovedaP</sub> | **26** | 39 | <sub>Guayaquil, Ecuador</sub> |
+| 275 | [Adrián Delgado](https://github.com/adriandelgado) <sub>&#64;adriandelgado</sub> | **26** | 32 | <sub>Ecuador</sub> |
+| 276 | [Tyrone Pilay](https://github.com/Tyrone073) <sub>&#64;Tyrone073</sub> | **26** | 22 | <sub>Ecuador</sub> |
+| 277 | [M](https://github.com/lmiguelvargasf) <sub>&#64;lmiguelvargasf</sub> | **26** | 21 | <sub>Quito, Ecuador</sub> |
+| 278 | [Francisco Pérez Mogollón](https://github.com/franperezec) <sub>&#64;franperezec</sub> | **26** | 18 | <sub>Quito, Ecuador</sub> |
+| 279 | [Walter Rosero](https://github.com/walterroseroec) <sub>&#64;walterroseroec</sub> | **26** | 14 | <sub>Ecuador, Guayaquil</sub> |
+| 280 | [Michael Moncayo](https://github.com/Moncayo1329) <sub>&#64;Moncayo1329</sub> | **25** | 117 | <sub>Ecuador</sub> |
+| 281 | [Kevin David](https://github.com/Asuskf) <sub>&#64;Asuskf</sub> | **25** | 107 | <sub>Ecuador</sub> |
+| 282 | [Emill Logroño](https://github.com/Lemito66) <sub>&#64;Lemito66</sub> | **25** | 77 | <sub>Ecuador</sub> |
+| 283 | [Jorge Padilla](https://github.com/jorgeepc) <sub>&#64;jorgeepc</sub> | **25** | 50 | <sub>Ecuador</sub> |
 | 284 | [Andres Coello Goyes](https://github.com/GandresCoello18) <sub>&#64;GandresCoello18</sub> | **25** | 43 | <sub>Ambato, Ecuador</sub> |
 | 285 | [Viny Flores](https://github.com/Xfirepc) <sub>&#64;Xfirepc</sub> | **25** | 34 | <sub>Quito, Ecuador</sub> |
 | 286 | [AngelJC](https://github.com/Angel17jc) <sub>&#64;Angel17jc</sub> | **25** | 19 | <sub>Ecuador, Manta</sub> |

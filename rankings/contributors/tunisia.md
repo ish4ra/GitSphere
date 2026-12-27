@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anas1412"><b>Anas B.</b></a><br><sub>&#64;anas1412 · 263 followers</sub></td>
+<td><a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anas1412"><b>Anas B.</b></a><br><sub>&#64;anas1412 · 262 followers</sub></td>
 <td align="right"><b>3,776</b></td>
 <td align="right">3,720</td>
 <td align="right">7</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,292 followers</sub></td>
+<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,293 followers</sub></td>
 <td align="right"><b>1,001</b></td>
 <td align="right">934</td>
 <td align="right">63</td>

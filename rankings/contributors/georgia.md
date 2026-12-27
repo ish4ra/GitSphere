@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman · 260 followers</sub></td>
+<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman · 262 followers</sub></td>
 <td align="right"><b>1,403</b></td>
 <td align="right">1,316</td>
 <td align="right">42</td>

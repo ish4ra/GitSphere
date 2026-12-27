@@ -997,10 +997,10 @@
 | 161 | [Ender Bonnet](https://github.com/enBonnet) <sub>&#64;enBonnet</sub> | **604** | 526 | 49 | 1 | 4 |
 | 162 | [Marcelo Bravo](https://github.com/MarceloBravo) <sub>&#64;MarceloBravo</sub> | **602** | 576 | 0 | 0 | 0 |
 | 163 | [Gerson Aponte](https://github.com/3xor18) <sub>&#64;3xor18</sub> | **601** | 588 | 6 | 0 | 0 |
-| 164 | [Guillermo Puente Sandoval](https://github.com/gpuente) <sub>&#64;gpuente</sub> | **584** | 423 | 121 | 9 | 30 |
-| 165 | [fmenesesg](https://github.com/fmenesesg) <sub>&#64;fmenesesg</sub> | **583** | 208 | 228 | 24 | 104 |
-| 166 | [Brian Guzmán](https://github.com/bguzmanm) <sub>&#64;bguzmanm</sub> | **580** | 529 | 6 | 1 | 0 |
-| 167 | [Marcelo Rovai](https://github.com/Mjrovai) <sub>&#64;Mjrovai</sub> | **578** | 550 | 12 | 0 | 0 |
+| 164 | [Marcelo Rovai](https://github.com/Mjrovai) <sub>&#64;Mjrovai</sub> | **600** | 572 | 12 | 0 | 0 |
+| 165 | [Guillermo Puente Sandoval](https://github.com/gpuente) <sub>&#64;gpuente</sub> | **584** | 423 | 121 | 9 | 30 |
+| 166 | [fmenesesg](https://github.com/fmenesesg) <sub>&#64;fmenesesg</sub> | **583** | 208 | 228 | 24 | 104 |
+| 167 | [Brian Guzmán](https://github.com/bguzmanm) <sub>&#64;bguzmanm</sub> | **580** | 529 | 6 | 1 | 0 |
 | 168 | [Edmundo Spohr](https://github.com/edspohr) <sub>&#64;edspohr</sub> | **578** | 535 | 16 | 0 | 0 |
 | 169 | [Eric Martinez](https://github.com/ericmartinezr) <sub>&#64;ericmartinezr</sub> | **577** | 537 | 3 | 0 | 2 |
 | 170 | [Riva Quiroga](https://github.com/rivaquiroga) <sub>&#64;rivaquiroga</sub> | **573** | 399 | 78 | 57 | 30 |
@@ -1482,27 +1482,27 @@
 | 630 | [Lys Ivonne](https://github.com/Lyss2120) <sub>&#64;Lyss2120</sub> | **71** | 60 | 0 | 0 | 0 |
 | 631 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **71** | 57 | 0 | 0 | 12 |
 | 632 | [Francisco González](https://github.com/fcojaviergon) <sub>&#64;fcojaviergon</sub> | **71** | 13 | 6 | 0 | 2 |
-| 633 | [Harpuia](https://github.com/Zero23ku) <sub>&#64;Zero23ku</sub> | **70** | 44 | 19 | 1 | 2 |
-| 634 | [Rodrigo Basoalto](https://github.com/rbasoalto) <sub>&#64;rbasoalto</sub> | **69** | 63 | 0 | 0 | 2 |
-| 635 | [Javier Tognarelli](https://github.com/javiertognarelli) <sub>&#64;javiertognarelli</sub> | **69** | 37 | 0 | 0 | 1 |
-| 636 | [Benjamín Ubilla](https://github.com/MathItYT) <sub>&#64;MathItYT</sub> | **69** | 17 | 41 | 0 | 1 |
-| 637 | [Orlando Nahuel Vázquez](https://github.com/OrlandoVazquez) <sub>&#64;OrlandoVazquez</sub> | **69** | 2 | 0 | 0 | 1 |
-| 638 | [Rodrigo Machado](https://github.com/rmachado) <sub>&#64;rmachado</sub> | **68** | 59 | 1 | 0 | 1 |
-| 639 | [Valeria Fariña Rebolledo](https://github.com/ValeriaPFR) <sub>&#64;ValeriaPFR</sub> | **68** | 56 | 0 | 0 | 0 |
-| 640 | [Fabián Villena](https://github.com/fvillena) <sub>&#64;fvillena</sub> | **67** | 62 | 0 | 0 | 0 |
-| 641 | [Leonardo Luarte González](https://github.com/lomefin) <sub>&#64;lomefin</sub> | **67** | 58 | 4 | 0 | 1 |
-| 642 | [Matías Hermosilla](https://github.com/matiasah) <sub>&#64;matiasah</sub> | **67** | 57 | 2 | 0 | 4 |
-| 643 | [Ruben Eduardo Tejeda Roa](https://github.com/rbntejeda) <sub>&#64;rbntejeda</sub> | **67** | 56 | 8 | 0 | 0 |
-| 644 | [José Galaz Mora](https://github.com/jgalazm) <sub>&#64;jgalazm</sub> | **67** | 49 | 5 | 1 | 1 |
-| 645 | [Pablo Barrales](https://github.com/psbarrales) <sub>&#64;psbarrales</sub> | **67** | 49 | 15 | 0 | 0 |
-| 646 | [Javier Muñoz](https://github.com/jemd15) <sub>&#64;jemd15</sub> | **67** | 49 | 16 | 0 | 0 |
-| 647 | [Juan Andres](https://github.com/djtrance) <sub>&#64;djtrance</sub> | **67** | 5 | 0 | 0 | 0 |
-| 648 | [Hugo Morales](https://github.com/hugazo) <sub>&#64;hugazo</sub> | **66** | 56 | 6 | 0 | 1 |
-| 649 | [Joaquín Núñez](https://github.com/joaquinnunez) <sub>&#64;joaquinnunez</sub> | **65** | 62 | 1 | 0 | 0 |
-| 650 | [Benjamín Miranda](https://github.com/bxnjadev) <sub>&#64;bxnjadev</sub> | **64** | 54 | 2 | 0 | 0 |
-| 651 | [Eduardo Hernández Villa](https://github.com/ehernandezvilla) <sub>&#64;ehernandezvilla</sub> | **64** | 51 | 0 | 0 | 1 |
-| 652 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **64** | 40 | 12 | 0 | 0 |
-| 653 | [bluuweb](https://github.com/bluuweb) <sub>&#64;bluuweb</sub> | **63** | 54 | 0 | 0 | 0 |
+| 633 | [bluuweb](https://github.com/bluuweb) <sub>&#64;bluuweb</sub> | **70** | 56 | 0 | 0 | 0 |
+| 634 | [Harpuia](https://github.com/Zero23ku) <sub>&#64;Zero23ku</sub> | **70** | 44 | 19 | 1 | 2 |
+| 635 | [Rodrigo Basoalto](https://github.com/rbasoalto) <sub>&#64;rbasoalto</sub> | **69** | 63 | 0 | 0 | 2 |
+| 636 | [Javier Tognarelli](https://github.com/javiertognarelli) <sub>&#64;javiertognarelli</sub> | **69** | 37 | 0 | 0 | 1 |
+| 637 | [Benjamín Ubilla](https://github.com/MathItYT) <sub>&#64;MathItYT</sub> | **69** | 17 | 41 | 0 | 1 |
+| 638 | [Orlando Nahuel Vázquez](https://github.com/OrlandoVazquez) <sub>&#64;OrlandoVazquez</sub> | **69** | 2 | 0 | 0 | 1 |
+| 639 | [Rodrigo Machado](https://github.com/rmachado) <sub>&#64;rmachado</sub> | **68** | 59 | 1 | 0 | 1 |
+| 640 | [Valeria Fariña Rebolledo](https://github.com/ValeriaPFR) <sub>&#64;ValeriaPFR</sub> | **68** | 56 | 0 | 0 | 0 |
+| 641 | [Fabián Villena](https://github.com/fvillena) <sub>&#64;fvillena</sub> | **67** | 62 | 0 | 0 | 0 |
+| 642 | [Leonardo Luarte González](https://github.com/lomefin) <sub>&#64;lomefin</sub> | **67** | 58 | 4 | 0 | 1 |
+| 643 | [Matías Hermosilla](https://github.com/matiasah) <sub>&#64;matiasah</sub> | **67** | 57 | 2 | 0 | 4 |
+| 644 | [Ruben Eduardo Tejeda Roa](https://github.com/rbntejeda) <sub>&#64;rbntejeda</sub> | **67** | 56 | 8 | 0 | 0 |
+| 645 | [José Galaz Mora](https://github.com/jgalazm) <sub>&#64;jgalazm</sub> | **67** | 49 | 5 | 1 | 1 |
+| 646 | [Pablo Barrales](https://github.com/psbarrales) <sub>&#64;psbarrales</sub> | **67** | 49 | 15 | 0 | 0 |
+| 647 | [Javier Muñoz](https://github.com/jemd15) <sub>&#64;jemd15</sub> | **67** | 49 | 16 | 0 | 0 |
+| 648 | [Juan Andres](https://github.com/djtrance) <sub>&#64;djtrance</sub> | **67** | 5 | 0 | 0 | 0 |
+| 649 | [Hugo Morales](https://github.com/hugazo) <sub>&#64;hugazo</sub> | **66** | 56 | 6 | 0 | 1 |
+| 650 | [Joaquín Núñez](https://github.com/joaquinnunez) <sub>&#64;joaquinnunez</sub> | **65** | 62 | 1 | 0 | 0 |
+| 651 | [Benjamín Miranda](https://github.com/bxnjadev) <sub>&#64;bxnjadev</sub> | **64** | 54 | 2 | 0 | 0 |
+| 652 | [Eduardo Hernández Villa](https://github.com/ehernandezvilla) <sub>&#64;ehernandezvilla</sub> | **64** | 51 | 0 | 0 | 1 |
+| 653 | [Iván Olivares Rojas](https://github.com/ivolivares) <sub>&#64;ivolivares</sub> | **64** | 40 | 12 | 0 | 0 |
 | 654 | [Ricardo Vega M.](https://github.com/ricardovv) <sub>&#64;ricardovv</sub> | **63** | 50 | 2 | 0 | 3 |
 | 655 | [Sergio Galaz](https://github.com/ga1az) <sub>&#64;ga1az</sub> | **63** | 44 | 9 | 0 | 0 |
 | 656 | [Alvaro Diaz Valenzuela](https://github.com/alvaro-diaz-valenzuela) <sub>&#64;alvaro-diaz-valenzuela</sub> | **62** | 59 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,307 of 2,477 discovered developers (1,170 awaiting measurement).
+- **Measured:** 1,307 of 2,500 discovered developers (1,193 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

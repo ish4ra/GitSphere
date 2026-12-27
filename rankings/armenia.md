@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,284</b></td>
+<td align="right"><b>1,285</b></td>
 <td align="right">93</td>
 <td>C</td>
 </tr>

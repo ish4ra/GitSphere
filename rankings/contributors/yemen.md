@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/suaad997"><img src="https://avatars.githubusercontent.com/u/78461539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suaad997"><b>SuadAljuaid</b></a><br><sub>&#64;suaad997 · 272 followers</sub></td>
+<td><a href="https://github.com/suaad997"><img src="https://avatars.githubusercontent.com/u/78461539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suaad997"><b>SuadAljuaid</b></a><br><sub>&#64;suaad997 · 273 followers</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">119</td>
 <td align="right">0</td>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,308 of 1,733 discovered developers (425 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 121 of 131 in round 1.
+- **Location discovery:** term 124 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

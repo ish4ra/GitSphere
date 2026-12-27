@@ -1076,7 +1076,7 @@
 | 240 | [tsitohaina razafindrajoa](https://github.com/tsitohainaraz) <sub>&#64;tsitohainaraz</sub> | **246** | 232 | 2 | 0 | 0 |
 | 241 | [Sitraka](https://github.com/razafindrakoto518) <sub>&#64;razafindrakoto518</sub> | **245** | 239 | 2 | 0 | 0 |
 | 242 | [Razafindralambo Izakatsimba Herana](https://github.com/razherana) <sub>&#64;razherana</sub> | **244** | 227 | 9 | 0 | 0 |
-| 243 | [RAVELOMANANA Mahasoa Kelly](https://github.com/Kenainy-aizen) <sub>&#64;Kenainy-aizen</sub> | **243** | 197 | 3 | 0 | 2 |
+| 243 | [RAVELOMANANA Mahasoa Kelly](https://github.com/Kenainy-aizen) <sub>&#64;Kenainy-aizen</sub> | **243** | 198 | 3 | 0 | 2 |
 | 244 | [Diary Herinandrasana](https://github.com/Diary-tech) <sub>&#64;Diary-tech</sub> | **243** | 189 | 42 | 0 | 0 |
 | 245 | [Loick Emadisson](https://github.com/KiritoEM) <sub>&#64;KiritoEM</sub> | **242** | 220 | 16 | 0 | 0 |
 | 246 | [Rabary17](https://github.com/Rabary17) <sub>&#64;Rabary17</sub> | **241** | 209 | 22 | 0 | 1 |

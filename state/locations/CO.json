@@ -6,9 +6,9 @@
 "terms": {"count":119,"fingerprint":"119:3a81d156"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Colombia","kind":"users","queue":[{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:34Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:09.044Z","stats":{"splits":47,"leaves":46,"pages":355}},
+"active": {"term":"Colombia","kind":"users","queue":[{"metric":[2,2],"created":["2017-04-27T11:00:35Z","2026-11-22T22:01:09Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:34Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:09.044Z","stats":{"splits":49,"leaves":47,"pages":359}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":402,"pages":355,"accounts":16178},
+"stats": {"requests":408,"pages":359,"accounts":16359},
 "updatedAt": "2026-11-22T22:01:09.044Z"
 }

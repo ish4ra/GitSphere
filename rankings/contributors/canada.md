@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Amey-Thakur"><img src="https://avatars.githubusercontent.com/u/54937357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amey-Thakur"><b>Amey Thakur</b></a><br><sub>&#64;Amey-Thakur · 264 followers</sub></td>
+<td><a href="https://github.com/Amey-Thakur"><img src="https://avatars.githubusercontent.com/u/54937357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amey-Thakur"><b>Amey Thakur</b></a><br><sub>&#64;Amey-Thakur · 265 followers</sub></td>
 <td align="right"><b>31,140</b></td>
 <td align="right">27,488</td>
 <td align="right">313</td>
@@ -116,12 +116,12 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic · 34,818 followers</sub></td>
-<td align="right"><b>29,024</b></td>
-<td align="right">28,844</td>
+<td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic · 34,850 followers</sub></td>
+<td align="right"><b>29,574</b></td>
+<td align="right">29,393</td>
 <td align="right">36</td>
 <td align="right">0</td>
-<td align="right">42</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/DjDeveloperr"><img src="https://avatars.githubusercontent.com/u/43033058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DjDeveloperr"><b>Dj</b></a><br><sub>&#64;DjDeveloperr · 278 followers</sub></td>
+<td><a href="https://github.com/DjDeveloperr"><img src="https://avatars.githubusercontent.com/u/43033058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DjDeveloperr"><b>Dj</b></a><br><sub>&#64;DjDeveloperr · 277 followers</sub></td>
 <td align="right"><b>20,042</b></td>
 <td align="right">12,563</td>
 <td align="right">3,417</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/leandrocp"><img src="https://avatars.githubusercontent.com/u/36407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandrocp"><b>Leandro Pereira</b></a><br><sub>&#64;leandrocp · 287 followers</sub></td>
+<td><a href="https://github.com/leandrocp"><img src="https://avatars.githubusercontent.com/u/36407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandrocp"><b>Leandro Pereira</b></a><br><sub>&#64;leandrocp · 288 followers</sub></td>
 <td align="right"><b>5,300</b></td>
 <td align="right">2,759</td>
 <td align="right">2,122</td>
@@ -675,11 +675,11 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/ingydotnet"><img src="https://avatars.githubusercontent.com/u/21826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingydotnet"><b>Ingy döt Net</b></a><br><sub>&#64;ingydotnet · 1,022 followers</sub></td>
-<td align="right"><b>4,777</b></td>
-<td align="right">4,406</td>
-<td align="right">142</td>
+<td align="right"><b>4,769</b></td>
+<td align="right">4,414</td>
+<td align="right">128</td>
 <td align="right">137</td>
-<td align="right">56</td>
+<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">74</td>

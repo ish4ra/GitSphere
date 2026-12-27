@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>373</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;643 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>373</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;644 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
 
 </div>
 
@@ -171,24 +171,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/alexanderrivera96"><img src="https://avatars.githubusercontent.com/u/28688447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderrivera96"><b>ciacx007</b></a><br><sub>&#64;alexanderrivera96</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">45</td>
+<td><sub>Belize City, Belize</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/Levy35"><img src="https://avatars.githubusercontent.com/u/89715360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Levy35"><b>Levi</b></a><br><sub>&#64;Levy35</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">40</td>
 <td><sub>Maya Mopan Stann Creek Belize</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/superfantasticawesome"><img src="https://avatars.githubusercontent.com/u/1958900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/superfantasticawesome"><b>Gerard Ryan</b></a><br><sub>&#64;superfantasticawesome</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Belize</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/alexanderrivera96"><img src="https://avatars.githubusercontent.com/u/28688447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderrivera96"><b>ciacx007</b></a><br><sub>&#64;alexanderrivera96</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">45</td>
-<td><sub>Belize City, Belize</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

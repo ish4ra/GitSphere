@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/xautiik"><img src="https://avatars.githubusercontent.com/u/185494575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xautiik"><b>Olyad T.</b></a><br><sub>&#64;xautiik</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">77</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Rabo27"><img src="https://avatars.githubusercontent.com/u/248130636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabo27"><b>REBIRA</b></a><br><sub>&#64;Rabo27</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">4</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -1479,7 +1479,7 @@
 | 821 | [Dema Amano](https://github.com/demamano) <sub>&#64;demamano</sub> | **21** | 63 | <sub>Ethiopia , Addis Ababa</sub> |
 | 822 | [Natnael Girma](https://github.com/NathyG2524) <sub>&#64;NathyG2524</sub> | **21** | 63 | <sub>Addis Ababa, Ethiopia</sub> |
 | 823 | [Hiruy Legesse Adane](https://github.com/hiruy72) <sub>&#64;hiruy72</sub> | **21** | 60 | <sub>Addis Ababa, Ethiopia</sub> |
-| 824 | [Yididya andualem](https://github.com/Jeyididya) <sub>&#64;Jeyididya</sub> | **21** | 57 | <sub>Addis Abeba, Ethiopia</sub> |
+| 824 | [Yididya andualem](https://github.com/Jeyididya) <sub>&#64;Jeyididya</sub> | **21** | 58 | <sub>Addis Abeba, Ethiopia</sub> |
 | 825 | [Yoseph Addisu](https://github.com/yosaddis) <sub>&#64;yosaddis</sub> | **21** | 57 | <sub>Addis Ababa , Ethiopia</sub> |
 | 826 | [Demes Abera Ameneshoa](https://github.com/demesameneshoa) <sub>&#64;demesameneshoa</sub> | **21** | 55 | <sub>Addis Ababa, Ethiopia</sub> |
 | 827 | [Tinsae Shemalise](https://github.com/WildCayote) <sub>&#64;WildCayote</sub> | **21** | 54 | <sub>Ethiopia</sub> |

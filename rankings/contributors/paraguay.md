@@ -233,15 +233,6 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde · 2,062 followers</sub></td>
-<td align="right"><b>1,051</b></td>
-<td align="right">459</td>
-<td align="right">345</td>
-<td align="right">165</td>
-<td align="right">13</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/LucasAzevedoTheDev"><img src="https://avatars.githubusercontent.com/u/220524775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucasAzevedoTheDev"><b>Lucas Azevedo</b></a><br><sub>&#64;LucasAzevedoTheDev · 3 followers</sub></td>
 <td align="right"><b>1,048</b></td>
 <td align="right">1,006</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/HecVelaz"><img src="https://avatars.githubusercontent.com/u/81876809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HecVelaz"><b>HecVelaz</b></a><br><sub>&#64;HecVelaz · 3 followers</sub></td>
 <td align="right"><b>1,038</b></td>
 <td align="right">1,022</td>
@@ -259,13 +250,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/silvia-mov"><img src="https://avatars.githubusercontent.com/u/282944682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvia-mov"><b>silvia-mov</b></a><br><sub>&#64;silvia-mov · 0 followers</sub></td>
 <td align="right"><b>1,025</b></td>
 <td align="right">1,013</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/matiasinsaurralde"><img src="https://avatars.githubusercontent.com/u/20110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiasinsaurralde"><b>Matías Insaurralde</b></a><br><sub>&#64;matiasinsaurralde · 2,062 followers</sub></td>
+<td align="right"><b>1,015</b></td>
+<td align="right">426</td>
+<td align="right">340</td>
+<td align="right">166</td>
+<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1874,7 +1874,7 @@
 | 4 | [zot24](https://github.com/zot24) <sub>&#64;zot24</sub> | **616** | #10 |
 | 5 | [Kevin](https://github.com/gsmkev) <sub>&#64;gsmkev</sub> | **389** | #17 |
 | 6 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **379** | #32 |
-| 7 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **345** | #24 |
+| 7 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **340** | #27 |
 | 8 | [Steven Ayala](https://github.com/stevenayal) <sub>&#64;stevenayal</sub> | **331** | #15 |
 | 9 | [Rolando Strahm](https://github.com/rastrahm) <sub>&#64;rastrahm</sub> | **327** | #22 |
 | 10 | [Ciro Iriarte](https://github.com/ciroiriarte) <sub>&#64;ciroiriarte</sub> | **285** | #5 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Carlitos Vargas](https://github.com/vargascarlitos) <sub>&#64;vargascarlitos</sub> | **1,452** | #2 |
-| 🥈 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **165** | #24 |
+| 🥈 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **166** | #27 |
 | 🥉 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **108** | #32 |
 | 4 | [Clara Berendsen](https://github.com/claraberendsen) <sub>&#64;claraberendsen</sub> | **108** | #99 |
 | 5 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **103** | #87 |

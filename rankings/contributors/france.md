@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/GaetanLepage"><img src="https://avatars.githubusercontent.com/u/33058747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaetanLepage"><b>Gaétan Lepage</b></a><br><sub>&#64;GaetanLepage · 274 followers</sub></td>
+<td><a href="https://github.com/GaetanLepage"><img src="https://avatars.githubusercontent.com/u/33058747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaetanLepage"><b>Gaétan Lepage</b></a><br><sub>&#64;GaetanLepage · 275 followers</sub></td>
 <td align="right"><b>10,264</b></td>
 <td align="right">5,669</td>
 <td align="right">1,809</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/mremond"><img src="https://avatars.githubusercontent.com/u/86736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mremond"><b>Mickaël Rémond</b></a><br><sub>&#64;mremond · 259 followers</sub></td>
+<td><a href="https://github.com/mremond"><img src="https://avatars.githubusercontent.com/u/86736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mremond"><b>Mickaël Rémond</b></a><br><sub>&#64;mremond · 260 followers</sub></td>
 <td align="right"><b>7,055</b></td>
 <td align="right">4,278</td>
 <td align="right">2,578</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Sigmanificient"><img src="https://avatars.githubusercontent.com/u/53050011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sigmanificient"><b>Yohann Boniface</b></a><br><sub>&#64;Sigmanificient · 258 followers</sub></td>
+<td><a href="https://github.com/Sigmanificient"><img src="https://avatars.githubusercontent.com/u/53050011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sigmanificient"><b>Yohann Boniface</b></a><br><sub>&#64;Sigmanificient · 259 followers</sub></td>
 <td align="right"><b>6,817</b></td>
 <td align="right">4,108</td>
 <td align="right">701</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/fabpot"><img src="https://avatars.githubusercontent.com/u/47313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabpot"><b>Fabien Potencier</b></a><br><sub>&#64;fabpot · 14,192 followers</sub></td>
+<td><a href="https://github.com/fabpot"><img src="https://avatars.githubusercontent.com/u/47313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabpot"><b>Fabien Potencier</b></a><br><sub>&#64;fabpot · 14,189 followers</sub></td>
 <td align="right"><b>6,527</b></td>
 <td align="right">5,781</td>
 <td align="right">470</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/sebastiencs"><img src="https://avatars.githubusercontent.com/u/5273820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastiencs"><b>Sebastien Chapuis</b></a><br><sub>&#64;sebastiencs · 217 followers</sub></td>
+<td><a href="https://github.com/sebastiencs"><img src="https://avatars.githubusercontent.com/u/5273820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastiencs"><b>Sebastien Chapuis</b></a><br><sub>&#64;sebastiencs · 216 followers</sub></td>
 <td align="right"><b>6,060</b></td>
 <td align="right">5,608</td>
 <td align="right">407</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/caugner"><img src="https://avatars.githubusercontent.com/u/495429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caugner"><b>Claas Augner</b></a><br><sub>&#64;caugner · 270 followers</sub></td>
+<td><a href="https://github.com/caugner"><img src="https://avatars.githubusercontent.com/u/495429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caugner"><b>Claas Augner</b></a><br><sub>&#64;caugner · 271 followers</sub></td>
 <td align="right"><b>5,256</b></td>
 <td align="right">1,560</td>
 <td align="right">1,359</td>
@@ -1276,9 +1276,9 @@
 | 432 | [Aiekick](https://github.com/aiekick) <sub>&#64;aiekick</sub> | **900** | 869 | 4 | 0 | 10 |
 | 433 | [Guillaume Chau](https://github.com/Akryum) <sub>&#64;Akryum</sub> | **897** | 863 | 7 | 12 | 8 |
 | 434 | [EDM115](https://github.com/EDM115) <sub>&#64;EDM115</sub> | **890** | 734 | 45 | 17 | 44 |
-| 435 | [Pierre Tondereau](https://github.com/ptondereau) <sub>&#64;ptondereau</sub> | **886** | 547 | 226 | 38 | 42 |
-| 436 | [Julien Jerphanion](https://github.com/jjerphan) <sub>&#64;jjerphan</sub> | **885** | 337 | 319 | 178 | 14 |
-| 437 | [Alexandre ZANNI](https://github.com/noraj) <sub>&#64;noraj</sub> | **884** | 452 | 108 | 212 | 89 |
+| 435 | [Alexandre ZANNI](https://github.com/noraj) <sub>&#64;noraj</sub> | **888** | 459 | 104 | 214 | 89 |
+| 436 | [Pierre Tondereau](https://github.com/ptondereau) <sub>&#64;ptondereau</sub> | **886** | 547 | 226 | 38 | 42 |
+| 437 | [Julien Jerphanion](https://github.com/jjerphan) <sub>&#64;jjerphan</sub> | **885** | 337 | 319 | 178 | 14 |
 | 438 | [Eric BREHAULT](https://github.com/ebrehault) <sub>&#64;ebrehault</sub> | **882** | 200 | 139 | 537 | 5 |
 | 439 | [Romain Guillemot](https://github.com/rocambille) <sub>&#64;rocambille</sub> | **881** | 825 | 44 | 1 | 1 |
 | 440 | [Adrien Bertrand](https://github.com/adriweb) <sub>&#64;adriweb</sub> | **878** | 838 | 14 | 13 | 1 |

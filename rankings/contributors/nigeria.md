@@ -1104,11 +1104,11 @@
 | 260 | [Adewale Orotayo](https://github.com/didymus707) <sub>&#64;didymus707</sub> | **561** | 480 | 73 | 0 | 0 |
 | 261 | [Kehinde Ridwan Onifade](https://github.com/kendoriddy) <sub>&#64;kendoriddy</sub> | **557** | 483 | 38 | 2 | 7 |
 | 262 | [Ifeora Okechukwu Patrick](https://github.com/isocroft) <sub>&#64;isocroft</sub> | **554** | 527 | 3 | 0 | 0 |
-| 263 | [Bolaji Ayodeji](https://github.com/BolajiAyodeji) <sub>&#64;BolajiAyodeji</sub> | **553** | 442 | 42 | 32 | 1 |
-| 264 | [Inyang Kpongette](https://github.com/dtekluva) <sub>&#64;dtekluva</sub> | **551** | 539 | 1 | 0 | 0 |
-| 265 | [Ahmad Yakubu Ahmad](https://github.com/engraya) <sub>&#64;engraya</sub> | **549** | 520 | 13 | 0 | 0 |
-| 266 | [Engr. Ipaye Babatunde](https://github.com/engripaye) <sub>&#64;engripaye</sub> | **547** | 491 | 18 | 0 | 8 |
-| 267 | [Chukwuka Ryan Favour](https://github.com/ryanfavour4) <sub>&#64;ryanfavour4</sub> | **544** | 519 | 6 | 0 | 0 |
+| 263 | [Inyang Kpongette](https://github.com/dtekluva) <sub>&#64;dtekluva</sub> | **551** | 539 | 1 | 0 | 0 |
+| 264 | [Ahmad Yakubu Ahmad](https://github.com/engraya) <sub>&#64;engraya</sub> | **549** | 520 | 13 | 0 | 0 |
+| 265 | [Engr. Ipaye Babatunde](https://github.com/engripaye) <sub>&#64;engripaye</sub> | **547** | 491 | 18 | 0 | 8 |
+| 266 | [Chukwuka Ryan Favour](https://github.com/ryanfavour4) <sub>&#64;ryanfavour4</sub> | **544** | 519 | 6 | 0 | 0 |
+| 267 | [Bolaji Ayodeji](https://github.com/BolajiAyodeji) <sub>&#64;BolajiAyodeji</sub> | **544** | 437 | 41 | 31 | 1 |
 | 268 | [Promise Pius Obi](https://github.com/Promise278) <sub>&#64;Promise278</sub> | **544** | 376 | 88 | 1 | 10 |
 | 269 | [Akinniranye Samuel Tomiwa](https://github.com/samuel-asleep) <sub>&#64;samuel-asleep</sub> | **544** | 219 | 257 | 1 | 4 |
 | 270 | [Akanbi Bello Temidayo](https://github.com/Themydee) <sub>&#64;Themydee</sub> | **542** | 436 | 59 | 1 | 4 |

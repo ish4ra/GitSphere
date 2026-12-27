@@ -180,20 +180,20 @@
 <td align="right">23</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
 <td align="right"><b>1,207</b></td>
-<td align="right">159</td>
+<td align="right">160</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
-<td align="right"><b>1,192</b></td>
+<td align="right"><b>1,191</b></td>
 <td align="right">251</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,145</b></td>
+<td align="right"><b>1,148</b></td>
 <td align="right">382</td>
 <td>—</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/learn-github"><b>drshahizan/learn-github</b></a><br><sub>A step-by-step guide to getting started with Git and GitHub for beginners.</sub></td>
-<td align="right"><b>1,050</b></td>
+<td align="right"><b>1,051</b></td>
 <td align="right">690</td>
 <td>—</td>
 </tr>

@@ -1377,16 +1377,16 @@
 | 525 | [Amine Hmidouche](https://github.com/AmineDevF) <sub>&#64;AmineDevF</sub> | **93** | 68 | 3 | 0 | 0 |
 | 526 | [ER-RAKIBI Anas](https://github.com/anas-er25) <sub>&#64;anas-er25</sub> | **93** | 64 | 19 | 0 | 0 |
 | 527 | [Abdelmalek Ennani](https://github.com/abdelmalek-ennani) <sub>&#64;abdelmalek-ennani</sub> | **91** | 73 | 15 | 0 | 0 |
-| 528 | [Youssouf EL AZIZI](https://github.com/yjose) <sub>&#64;yjose</sub> | **90** | 77 | 9 | 2 | 1 |
-| 529 | [Anass Nabil](https://github.com/Anass-NB) <sub>&#64;Anass-NB</sub> | **90** | 72 | 6 | 0 | 6 |
-| 530 | [Haitam Elgharras](https://github.com/Haitam-Elgharras) <sub>&#64;Haitam-Elgharras</sub> | **89** | 72 | 15 | 0 | 0 |
-| 531 | [YOUNESS AIT M&#39;BAREK](https://github.com/YNS-JNS) <sub>&#64;YNS-JNS</sub> | **88** | 62 | 15 | 0 | 0 |
-| 532 | [Othmane N.](https://github.com/iietmoon) <sub>&#64;iietmoon</sub> | **87** | 76 | 4 | 0 | 0 |
-| 533 | [Azedine Ouhadou](https://github.com/azedineouhadou) <sub>&#64;azedineouhadou</sub> | **87** | 57 | 26 | 0 | 1 |
-| 534 | [Wadi3](https://github.com/EL-OUARDY) <sub>&#64;EL-OUARDY</sub> | **86** | 77 | 2 | 0 | 1 |
-| 535 | [Abderrahman DAKIR ALLAH](https://github.com/black-purple) <sub>&#64;black-purple</sub> | **86** | 76 | 1 | 1 | 2 |
-| 536 | [lahoucine bathoum](https://github.com/lahoucinebathoum) <sub>&#64;lahoucinebathoum</sub> | **86** | 65 | 0 | 0 | 1 |
-| 537 | [Généreux AKOTENOU](https://github.com/Genereux-akotenou) <sub>&#64;Genereux-akotenou</sub> | **85** | 75 | 2 | 0 | 2 |
+| 528 | [Anass Nabil](https://github.com/Anass-NB) <sub>&#64;Anass-NB</sub> | **90** | 72 | 6 | 0 | 6 |
+| 529 | [Haitam Elgharras](https://github.com/Haitam-Elgharras) <sub>&#64;Haitam-Elgharras</sub> | **89** | 72 | 15 | 0 | 0 |
+| 530 | [YOUNESS AIT M&#39;BAREK](https://github.com/YNS-JNS) <sub>&#64;YNS-JNS</sub> | **88** | 62 | 15 | 0 | 0 |
+| 531 | [Othmane N.](https://github.com/iietmoon) <sub>&#64;iietmoon</sub> | **87** | 76 | 4 | 0 | 0 |
+| 532 | [Azedine Ouhadou](https://github.com/azedineouhadou) <sub>&#64;azedineouhadou</sub> | **87** | 57 | 26 | 0 | 1 |
+| 533 | [Wadi3](https://github.com/EL-OUARDY) <sub>&#64;EL-OUARDY</sub> | **86** | 77 | 2 | 0 | 1 |
+| 534 | [Abderrahman DAKIR ALLAH](https://github.com/black-purple) <sub>&#64;black-purple</sub> | **86** | 76 | 1 | 1 | 2 |
+| 535 | [lahoucine bathoum](https://github.com/lahoucinebathoum) <sub>&#64;lahoucinebathoum</sub> | **86** | 65 | 0 | 0 | 1 |
+| 536 | [Généreux AKOTENOU](https://github.com/Genereux-akotenou) <sub>&#64;Genereux-akotenou</sub> | **85** | 75 | 2 | 0 | 2 |
+| 537 | [Youssouf EL AZIZI](https://github.com/yjose) <sub>&#64;yjose</sub> | **85** | 74 | 8 | 2 | 0 |
 | 538 | [Elias](https://github.com/eliasluimeme) <sub>&#64;eliasluimeme</sub> | **85** | 67 | 0 | 0 | 0 |
 | 539 | [charaf hamidi](https://github.com/charaf19) <sub>&#64;charaf19</sub> | **84** | 73 | 1 | 0 | 0 |
 | 540 | [Elallaoui Faysal](https://github.com/l3allawi) <sub>&#64;l3allawi</sub> | **84** | 68 | 0 | 0 | 0 |

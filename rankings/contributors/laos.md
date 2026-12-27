@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/thaypanyasak"><img src="https://avatars.githubusercontent.com/u/59501651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thaypanyasak"><b>Thay19</b></a><br><sub>&#64;thaypanyasak · 5 followers</sub></td>
+<td><a href="https://github.com/thaypanyasak"><img src="https://avatars.githubusercontent.com/u/59501651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thaypanyasak"><b>Thay19</b></a><br><sub>&#64;thaypanyasak · 4 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">45</td>
 <td align="right">1</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/itstaeyig"><img src="https://avatars.githubusercontent.com/u/176885528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itstaeyig"><b>ㅤㅤㅤㅤㅤ𝖙aey</b></a><br><sub>&#64;itstaeyig · 261 followers</sub></td>
+<td><a href="https://github.com/itstaeyig"><img src="https://avatars.githubusercontent.com/u/176885528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itstaeyig"><b>ㅤㅤㅤㅤㅤ𝖙aey</b></a><br><sub>&#64;itstaeyig · 260 followers</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">51</td>
 <td align="right">0</td>

@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/arcanite24"><img src="https://avatars.githubusercontent.com/u/3642929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanite24"><b>Brandon G. Neri</b></a><br><sub>&#64;arcanite24 · 123 followers</sub></td>
+<td><a href="https://github.com/arcanite24"><img src="https://avatars.githubusercontent.com/u/3642929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanite24"><b>Brandon G. Neri</b></a><br><sub>&#64;arcanite24 · 124 followers</sub></td>
 <td align="right"><b>4,900</b></td>
 <td align="right">3,815</td>
 <td align="right">820</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/abimaelmartell"><img src="https://avatars.githubusercontent.com/u/1450169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abimaelmartell"><b>Abimael Martell</b></a><br><sub>&#64;abimaelmartell · 289 followers</sub></td>
+<td><a href="https://github.com/abimaelmartell"><img src="https://avatars.githubusercontent.com/u/1450169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abimaelmartell"><b>Abimael Martell</b></a><br><sub>&#64;abimaelmartell · 291 followers</sub></td>
 <td align="right"><b>2,232</b></td>
 <td align="right">1,226</td>
 <td align="right">921</td>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/holasoymalva"><img src="https://avatars.githubusercontent.com/u/13058234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holasoymalva"><b>Leon Martin</b></a><br><sub>&#64;holasoymalva · 2,261 followers</sub></td>
-<td align="right"><b>2,055</b></td>
-<td align="right">1,474</td>
+<td align="right"><b>2,050</b></td>
+<td align="right">1,470</td>
 <td align="right">516</td>
 <td align="right">4</td>
 <td align="right">0</td>

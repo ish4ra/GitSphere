@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/alexanderrivera96"><img src="https://avatars.githubusercontent.com/u/28688447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderrivera96"><b>ciacx007</b></a><br><sub>&#64;alexanderrivera96 · 5 followers</sub></td>
+<td><a href="https://github.com/alexanderrivera96"><img src="https://avatars.githubusercontent.com/u/28688447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderrivera96"><b>ciacx007</b></a><br><sub>&#64;alexanderrivera96 · 6 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td align="right">1</td>

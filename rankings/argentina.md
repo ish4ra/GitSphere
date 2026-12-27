@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/marcosnils.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosnils/bin"><b>marcosnils/bin</b></a><br><sub>Effortless binary manager</sub></td>
-<td align="right"><b>1,345</b></td>
+<td align="right"><b>1,346</b></td>
 <td align="right">82</td>
 <td>Go</td>
 </tr>
@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/enumerate-iam"><b>andresriancho/enumerate-iam</b></a><br><sub>Enumerate the permissions associated with AWS credential set</sub></td>
-<td align="right"><b>1,267</b></td>
+<td align="right"><b>1,265</b></td>
 <td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/codedgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedgar/Puppertino"><b>codedgar/Puppertino</b></a><br><sub>A CSS framework based on Human Guidelines from apple</sub></td>
-<td align="right"><b>1,229</b></td>
+<td align="right"><b>1,230</b></td>
 <td align="right">48</td>
 <td>MDX</td>
 </tr>
@@ -368,8 +368,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/mlomb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlomb/chat-analytics"><b>mlomb/chat-analytics</b></a><br><sub>Generate interactive, beautiful and insightful chat analysis reports</sub></td>
-<td align="right"><b>1,208</b></td>
-<td align="right">83</td>
+<td align="right"><b>1,206</b></td>
+<td align="right">84</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/asternic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asternic/wuzapi"><b>asternic/wuzapi</b></a><br><sub>Simple RESTful API for WhatsApp in Golang (using the Whatsmeow multi device library)</sub></td>
-<td align="right"><b>1,088</b></td>
-<td align="right">512</td>
+<td align="right"><b>1,089</b></td>
+<td align="right">513</td>
 <td>Go</td>
 </tr>
 <tr>

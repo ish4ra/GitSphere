@@ -976,15 +976,15 @@
 | 140 | [Md Jihanur Rahman](https://github.com/jihanurrahman33) <sub>&#64;jihanurrahman33</sub> | **1,039** | 892 | 92 | 0 | 6 |
 | 141 | [Dhrupo](https://github.com/dhrupo) <sub>&#64;dhrupo</sub> | **1,039** | 709 | 197 | 8 | 26 |
 | 142 | [Rakesh Biswas](https://github.com/Rakesh01999) <sub>&#64;Rakesh01999</sub> | **1,028** | 1,007 | 0 | 0 | 0 |
-| 143 | [Hasin Hayder](https://github.com/hasinhayder) <sub>&#64;hasinhayder</sub> | **1,012** | 994 | 2 | 0 | 1 |
-| 144 | [Asibul Alam](https://github.com/asifalam515) <sub>&#64;asifalam515</sub> | **995** | 877 | 82 | 0 | 0 |
-| 145 | [Mahin Ahmed](https://github.com/XenonTheInertG) <sub>&#64;XenonTheInertG</sub> | **988** | 973 | 0 | 0 | 0 |
-| 146 | [IQBAL HASAN](https://github.com/iqbalhasandev) <sub>&#64;iqbalhasandev</sub> | **979** | 770 | 177 | 5 | 1 |
-| 147 | [Md Raihan](https://github.com/kingRayhan) <sub>&#64;kingRayhan</sub> | **970** | 835 | 45 | 6 | 56 |
-| 148 | [Amadul Haque](https://github.com/AmadulHaque) <sub>&#64;AmadulHaque</sub> | **965** | 888 | 39 | 0 | 0 |
-| 149 | [Tamal Chowdhury](https://github.com/tamalchowdhury) <sub>&#64;tamalchowdhury</sub> | **965** | 765 | 113 | 70 | 1 |
-| 150 | [Adib Mohsin](https://github.com/pacifio) <sub>&#64;pacifio</sub> | **959** | 833 | 53 | 1 | 31 |
-| 151 | [Mahmud Ridwan](https://github.com/hjr265) <sub>&#64;hjr265</sub> | **949** | 938 | 3 | 3 | 0 |
+| 143 | [Asibul Alam](https://github.com/asifalam515) <sub>&#64;asifalam515</sub> | **995** | 877 | 82 | 0 | 0 |
+| 144 | [Mahin Ahmed](https://github.com/XenonTheInertG) <sub>&#64;XenonTheInertG</sub> | **988** | 973 | 0 | 0 | 0 |
+| 145 | [IQBAL HASAN](https://github.com/iqbalhasandev) <sub>&#64;iqbalhasandev</sub> | **979** | 770 | 177 | 5 | 1 |
+| 146 | [Md Raihan](https://github.com/kingRayhan) <sub>&#64;kingRayhan</sub> | **970** | 835 | 45 | 6 | 56 |
+| 147 | [Amadul Haque](https://github.com/AmadulHaque) <sub>&#64;AmadulHaque</sub> | **965** | 888 | 39 | 0 | 0 |
+| 148 | [Tamal Chowdhury](https://github.com/tamalchowdhury) <sub>&#64;tamalchowdhury</sub> | **965** | 765 | 113 | 70 | 1 |
+| 149 | [Adib Mohsin](https://github.com/pacifio) <sub>&#64;pacifio</sub> | **959** | 833 | 53 | 1 | 31 |
+| 150 | [Mahmud Ridwan](https://github.com/hjr265) <sub>&#64;hjr265</sub> | **949** | 938 | 3 | 3 | 0 |
+| 151 | [Hasin Hayder](https://github.com/hasinhayder) <sub>&#64;hasinhayder</sub> | **947** | 932 | 2 | 0 | 1 |
 | 152 | [Shuaib Hasan Akib](https://github.com/MeAkib) <sub>&#64;MeAkib</sub> | **946** | 352 | 498 | 28 | 34 |
 | 153 | [Md Asif Iqbal](https://github.com/asifdotpy) <sub>&#64;asifdotpy</sub> | **936** | 636 | 197 | 13 | 75 |
 | 154 | [Ashis Kumar Paul](https://github.com/Asionsolver) <sub>&#64;Asionsolver</sub> | **933** | 908 | 8 | 0 | 0 |
@@ -1354,11 +1354,11 @@
 | 502 | [MOHAMMAD SUMON](https://github.com/sumu9897) <sub>&#64;sumu9897</sub> | **256** | 225 | 0 | 0 | 1 |
 | 503 | [Mehedi Hasan Sarkar](https://github.com/mehedisarkar2k) <sub>&#64;mehedisarkar2k</sub> | **256** | 219 | 0 | 0 | 0 |
 | 504 | [Md. Jahidul Islam](https://github.com/Jahid458) <sub>&#64;Jahid458</sub> | **255** | 234 | 0 | 0 | 0 |
-| 505 | [Abdul Mazid Akash](https://github.com/abdulmazidakash) <sub>&#64;abdulmazidakash</sub> | **254** | 239 | 0 | 0 | 0 |
-| 506 | [Sakhawat Hossain](https://github.com/shakiz) <sub>&#64;shakiz</sub> | **253** | 209 | 36 | 0 | 0 |
-| 507 | [Md Nozib Ud Dowla](https://github.com/nozibuddowla) <sub>&#64;nozibuddowla</sub> | **251** | 241 | 0 | 0 | 0 |
-| 508 | [Manjurul Hoque Rumi](https://github.com/manjurulhoque) <sub>&#64;manjurulhoque</sub> | **251** | 237 | 7 | 0 | 1 |
-| 509 | [H. M. Mehedi Hasan](https://github.com/Mehedi26696) <sub>&#64;Mehedi26696</sub> | **250** | 210 | 23 | 0 | 0 |
+| 505 | [Sakhawat Hossain](https://github.com/shakiz) <sub>&#64;shakiz</sub> | **253** | 209 | 36 | 0 | 0 |
+| 506 | [Md Nozib Ud Dowla](https://github.com/nozibuddowla) <sub>&#64;nozibuddowla</sub> | **251** | 241 | 0 | 0 | 0 |
+| 507 | [Manjurul Hoque Rumi](https://github.com/manjurulhoque) <sub>&#64;manjurulhoque</sub> | **251** | 237 | 7 | 0 | 1 |
+| 508 | [H. M. Mehedi Hasan](https://github.com/Mehedi26696) <sub>&#64;Mehedi26696</sub> | **250** | 210 | 23 | 0 | 0 |
+| 509 | [Abdul Mazid Akash](https://github.com/abdulmazidakash) <sub>&#64;abdulmazidakash</sub> | **249** | 236 | 0 | 0 | 0 |
 | 510 | [Noor Mohammad](https://github.com/noorjsdivs) <sub>&#64;noorjsdivs</sub> | **248** | 225 | 0 | 0 | 0 |
 | 511 | [Owali Ullah Shawon](https://github.com/OwaliShawon) <sub>&#64;OwaliShawon</sub> | **247** | 210 | 15 | 0 | 0 |
 | 512 | [Md.Mizanur Rahman](https://github.com/MHMIZAN09) <sub>&#64;MHMIZAN09</sub> | **247** | 204 | 7 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,364 of 2,473 discovered developers (1,109 awaiting measurement).
+- **Measured:** 1,364 of 2,500 discovered developers (1,136 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 172 in round 2.

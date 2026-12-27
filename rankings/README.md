@@ -9,9 +9,9 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,244** repositories ranked
+**250** countries and territories · **24,245** repositories ranked
 
-<sub>🟢 141 published · 🟡 109 provisional</sub>
+<sub>🟢 140 published · 🟡 109 provisional · 🟠 1 stale</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -70,7 +70,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 17 | 🇦🇴 [Angola](./angola.md) | 🟡 100 | 8.7k | <sub>kurogai/100-redteam-projects · ★ 3.0k</sub> |
 | 18 | 🇲🇬 [Madagascar](./madagascar.md) | 🟡 100 | 8.7k | <sub>RivoLink/leaf · ★ 2.6k</sub> |
 | 19 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 100 | 8.4k | <sub>blockcypher/explorer · ★ 1.2k</sub> |
-| 20 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 8.1k | <sub>DivinPrince/quickinbox · ★ 449</sub> |
+| 20 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 7.9k | <sub>DivinPrince/quickinbox · ★ 449</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.7k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
 | 22 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 100 | 7.5k | <sub>MalvinTechInfo/MALVIN-XD · ★ 1.6k</sub> |
 | 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.7k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
@@ -171,7 +171,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 ### 🌍 Europe
 
-<sub>52 countries and territories · 52 with results · 🟢 37 published · 🟡 15 provisional · <a href="./regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>52 countries and territories · 52 with results · 🟢 36 published · 🟡 15 provisional · 🟠 1 stale · <a href="./regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -209,7 +209,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 32 | 🇸🇰 [Slovakia](./slovakia.md) | 🟢 100 | 114k | <sub>haad/proxychains · ★ 8.0k</sub> |
 | 33 | 🇱🇹 [Lithuania](./lithuania.md) | 🟢 100 | 107k | <sub>epicmaxco/vuestic-admin · ★ 11k</sub> |
 | 34 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟢 100 | 106k | <sub>RunaCapital/awesome-oss-alternatives · ★ 20k</sub> |
-| 35 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟢 100 | 60k | <sub>adnanh/webhook · ★ 12k</sub> |
+| 35 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟠 100 | 60k | <sub>adnanh/webhook · ★ 12k</sub> |
 | 36 | 🇲🇩 [Moldova](./moldova.md) | 🟢 100 | 41k | <sub>uptrace/bun · ★ 5.0k</sub> |
 | 37 | 🇦🇱 [Albania](./albania.md) | 🟡 100 | 32k | <sub>deniscerri/ytdlnis · ★ 12k</sub> |
 | 38 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟡 100 | 30k | <sub>braydie/HowToBeAProgrammer · ★ 16k</sub> |
@@ -254,7 +254,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.8k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
 | 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 412</sub> |
 | 20 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
-| 21 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.3k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
+| 21 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 3.4k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.4k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
 | 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 950 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
@@ -330,7 +330,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 25 | 🇳🇷 [Nauru](./nauru.md) | 🟢 73 | 22 | <sub>Melonbwead/lucky-zsh-theme · ★ 11</sub> |
 | 26 | 🇳🇺 [Niue](./niue.md) | 🟢 40 | 12 | <sub>ggai3/contrib-pool-3-346 · ★ 5</sub> |
 | 27 | 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟢 21 | 11 | <sub>FoxerMoxer/Helltaker-PSP · ★ 6</sub> |
-| 28 | 🇼🇫 [Wallis &amp; Futuna](./wallis-futuna.md) | 🟢 19 | 2 | <sub>marcas1/cbw-tools · ★ 1</sub> |
+| 28 | 🇼🇫 [Wallis &amp; Futuna](./wallis-futuna.md) | 🟢 20 | 2 | <sub>marcas1/cbw-tools · ★ 1</sub> |
 
 ### 🧊 Antarctica
 

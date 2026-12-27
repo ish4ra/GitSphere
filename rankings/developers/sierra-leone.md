@@ -122,16 +122,16 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/IshmaelKargbo"><img src="https://avatars.githubusercontent.com/u/68370070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshmaelKargbo"><b>Ishmael Kargbo</b></a><br><sub>&#64;IshmaelKargbo</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">32</td>
+<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">20</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Macpernamcfarna"><img src="https://avatars.githubusercontent.com/u/175408018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macpernamcfarna"><b>Macperna Mcfarna</b></a><br><sub>&#64;Macpernamcfarna</sub></td>
+<td><a href="https://github.com/IshmaelKargbo"><img src="https://avatars.githubusercontent.com/u/68370070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshmaelKargbo"><b>Ishmael Kargbo</b></a><br><sub>&#64;IshmaelKargbo</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">20</td>
+<td align="right">32</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
 <tr>

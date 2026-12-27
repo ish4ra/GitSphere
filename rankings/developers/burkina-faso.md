@@ -507,45 +507,45 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafik226"><b>Oumar Abdoul Rafik Sawadogo</b></a><br><sub>&#64;Rafik226</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">16</td>
+<td><sub>Burkina Faso, Kadiogo, Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/Zeh-Eox"><img src="https://avatars.githubusercontent.com/u/181515642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeh-Eox"><b>Arnold Jonas CONVOLBO</b></a><br><sub>&#64;Zeh-Eox</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">14</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/anagalo23"><img src="https://avatars.githubusercontent.com/u/9287831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anagalo23"><b>NAGALO Alexis</b></a><br><sub>&#64;anagalo23</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
 <td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/syounoussa"><img src="https://avatars.githubusercontent.com/u/70523872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syounoussa"><b>SIDIBE YOUNOUSSA</b></a><br><sub>&#64;syounoussa</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td><sub>Bobo Dioulasso</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ouedraogo-ousmane"><img src="https://avatars.githubusercontent.com/u/79582881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedraogo-ousmane"><b>Ousmane OUEDRAOGO</b></a><br><sub>&#64;ouedraogo-ousmane</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">33</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/yamsaid"><img src="https://avatars.githubusercontent.com/u/166255316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamsaid"><b>Saïdou YAMEOGO</b></a><br><sub>&#64;yamsaid</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">20</td>
 <td><sub>Ouagadougou</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafik226"><b>Oumar Abdoul Rafik Sawadogo</b></a><br><sub>&#64;Rafik226</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">16</td>
-<td><sub>Burkina Faso, Kadiogo, Ouagadougou</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Ouagadougou | 437 | ████████ | #14 <a href="https://github.com/spwoodcock">&#64;spwoodcock</a> |
 | Bobo-Dioulasso | 18 | ▍ | #146 <a href="https://github.com/SergeAlain96">&#64;SergeAlain96</a> |
-| Bobo Dioulasso | 12 | ▎ | #72 <a href="https://github.com/syounoussa">&#64;syounoussa</a> |
+| Bobo Dioulasso | 12 | ▎ | #73 <a href="https://github.com/syounoussa">&#64;syounoussa</a> |
 | Ouagadougou Burkina Faso | 11 | ▎ | #89 <a href="https://github.com/Miracle-Zidouemba">&#64;Miracle-Zidouemba</a> |
 | Koudougou | 10 | ▏ | #16 <a href="https://github.com/Zangafigue">&#64;Zangafigue</a> |
 | Burkina-Faso | 7 | ▏ | #9 <a href="https://github.com/faso-dev">&#64;faso-dev</a> |

@@ -495,10 +495,10 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frectonz"><b>Fraol Lemecha</b></a><br><sub>&#64;frectonz · 685 followers</sub></td>
-<td align="right"><b>1,580</b></td>
-<td align="right">1,513</td>
+<td align="right"><b>1,585</b></td>
+<td align="right">1,518</td>
 <td align="right">22</td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td align="right">7</td>
 </tr>
 <tr>

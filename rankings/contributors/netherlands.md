@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenck"><b>Franck Nijhof</b></a><br><sub>&#64;frenck · 5,288 followers</sub></td>
-<td align="right"><b>19,377</b></td>
-<td align="right">2,512</td>
-<td align="right">6,297</td>
-<td align="right">9,491</td>
-<td align="right">650</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/jorenham"><img src="https://avatars.githubusercontent.com/u/6208662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorenham"><b>Joren Hammudoglu</b></a><br><sub>&#64;jorenham · 198 followers</sub></td>
 <td align="right"><b>19,143</b></td>
 <td align="right">10,824</td>
 <td align="right">6,241</td>
 <td align="right">387</td>
 <td align="right">1,597</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenck"><b>Franck Nijhof</b></a><br><sub>&#64;frenck · 5,288 followers</sub></td>
+<td align="right"><b>19,133</b></td>
+<td align="right">2,723</td>
+<td align="right">6,507</td>
+<td align="right">8,804</td>
+<td align="right">651</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/asizikov"><img src="https://avatars.githubusercontent.com/u/819053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asizikov"><b>Anton Sizikov</b></a><br><sub>&#64;asizikov · 299 followers</sub></td>
+<td><a href="https://github.com/asizikov"><img src="https://avatars.githubusercontent.com/u/819053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asizikov"><b>Anton Sizikov</b></a><br><sub>&#64;asizikov · 301 followers</sub></td>
 <td align="right"><b>3,869</b></td>
 <td align="right">3,031</td>
 <td align="right">618</td>
@@ -1869,8 +1869,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ryan Kes](https://github.com/alrayyes) <sub>&#64;alrayyes</sub> | **7,984** | #3 |
-| 🥈 | [Franck Nijhof](https://github.com/frenck) <sub>&#64;frenck</sub> | **6,297** | #6 |
-| 🥉 | [Joren Hammudoglu](https://github.com/jorenham) <sub>&#64;jorenham</sub> | **6,241** | #7 |
+| 🥈 | [Franck Nijhof](https://github.com/frenck) <sub>&#64;frenck</sub> | **6,507** | #7 |
+| 🥉 | [Joren Hammudoglu](https://github.com/jorenham) <sub>&#64;jorenham</sub> | **6,241** | #6 |
 | 4 | [Alexey Milovidov](https://github.com/alexey-milovidov) <sub>&#64;alexey-milovidov</sub> | **4,885** | #2 |
 | 5 | [Andre Brait](https://github.com/andrebrait) <sub>&#64;andrebrait</sub> | **3,890** | #9 |
 | 6 | [Miguel Eduardo Gil Biraud](https://github.com/mgilbir) <sub>&#64;mgilbir</sub> | **3,490** | #11 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Kjeld Schouten](https://github.com/Crow-Control) <sub>&#64;Crow-Control</sub> | **9,982** | #13 |
-| 🥈 | [Franck Nijhof](https://github.com/frenck) <sub>&#64;frenck</sub> | **9,491** | #6 |
+| 🥈 | [Franck Nijhof](https://github.com/frenck) <sub>&#64;frenck</sub> | **8,804** | #7 |
 | 🥉 | [Joost Lekkerkerker](https://github.com/joostlek) <sub>&#64;joostlek</sub> | **6,791** | #19 |
 | 4 | [Alexey Milovidov](https://github.com/alexey-milovidov) <sub>&#64;alexey-milovidov</sub> | **6,683** | #2 |
 | 5 | [Sean Molenaar](https://github.com/SMillerDev) <sub>&#64;SMillerDev</sub> | **3,745** | #55 |
@@ -1908,7 +1908,7 @@
 | 🥈 | [Johnny Willemsen](https://github.com/jwillemsen) <sub>&#64;jwillemsen</sub> | **4,452** | #27 |
 | 🥉 | [Andre Brait](https://github.com/andrebrait) <sub>&#64;andrebrait</sub> | **2,569** | #9 |
 | 4 | [Sander Bos](https://github.com/MyNameIsTrez) <sub>&#64;MyNameIsTrez</sub> | **1,934** | #23 |
-| 5 | [Joren Hammudoglu](https://github.com/jorenham) <sub>&#64;jorenham</sub> | **1,597** | #7 |
+| 5 | [Joren Hammudoglu](https://github.com/jorenham) <sub>&#64;jorenham</sub> | **1,597** | #6 |
 | 6 | [Chuck &#124; Blockdaemon](https://github.com/maestroi) <sub>&#64;maestroi</sub> | **1,527** | #53 |
 | 7 | [Bart](https://github.com/crypt0rr) <sub>&#64;crypt0rr</sub> | **1,511** | #74 |
 | 8 | [Norbert de Langen](https://github.com/ndelangen) <sub>&#64;ndelangen</sub> | **1,493** | #12 |

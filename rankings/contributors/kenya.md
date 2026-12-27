@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/fbiego"><img src="https://avatars.githubusercontent.com/u/45796740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fbiego"><b>Felix Biego</b></a><br><sub>&#64;fbiego · 1,639 followers</sub></td>
-<td align="right"><b>4,832</b></td>
-<td align="right">4,777</td>
-<td align="right">13</td>
+<td align="right"><b>4,521</b></td>
+<td align="right">4,468</td>
+<td align="right">14</td>
 <td align="right">11</td>
 <td align="right">4</td>
 </tr>

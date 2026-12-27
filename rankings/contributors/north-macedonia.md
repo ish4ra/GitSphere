@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/imperatormk"><img src="https://avatars.githubusercontent.com/u/23061008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imperatormk"><b>Darko</b></a><br><sub>&#64;imperatormk · 85 followers</sub></td>
+<td><a href="https://github.com/imperatormk"><img src="https://avatars.githubusercontent.com/u/23061008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imperatormk"><b>Darko</b></a><br><sub>&#64;imperatormk · 94 followers</sub></td>
 <td align="right"><b>443</b></td>
 <td align="right">328</td>
 <td align="right">67</td>

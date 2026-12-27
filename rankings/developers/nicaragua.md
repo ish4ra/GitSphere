@@ -129,16 +129,16 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/alexxandraSalazar"><img src="https://avatars.githubusercontent.com/u/138623509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexxandraSalazar"><b>Alexandra Salazar</b></a><br><sub>&#64;alexxandraSalazar</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">27</td>
+<td><a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JezerM"><b>Jezer Mejía</b></a><br><sub>&#64;JezerM</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">50</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JezerM"><b>Jezer Mejía</b></a><br><sub>&#64;JezerM</sub></td>
+<td><a href="https://github.com/alexxandraSalazar"><img src="https://avatars.githubusercontent.com/u/138623509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexxandraSalazar"><b>Alexandra Salazar</b></a><br><sub>&#64;alexxandraSalazar</sub></td>
 <td align="right"><b>76</b></td>
-<td align="right">50</td>
+<td align="right">27</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/amosrivera"><img src="https://avatars.githubusercontent.com/u/548232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosrivera"><b>Amós Rivera</b></a><br><sub>&#64;amosrivera</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">25</td>
-<td><sub>Managua, Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/AlvisonHunterArnuero"><img src="https://avatars.githubusercontent.com/u/54810071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlvisonHunterArnuero"><b>Alvison Hunter</b></a><br><sub>&#64;AlvisonHunterArnuero</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">77</td>
 <td><sub>Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/amosrivera"><img src="https://avatars.githubusercontent.com/u/548232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosrivera"><b>Amós Rivera</b></a><br><sub>&#64;amosrivera</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">25</td>
+<td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>

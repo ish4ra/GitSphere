@@ -45,10 +45,10 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tortuvshin"><b>Turtuvshin Byambaa</b></a><br><sub>&#64;tortuvshin · 1,660 followers</sub></td>
-<td align="right"><b>3,335</b></td>
-<td align="right">3,032</td>
+<td align="right"><b>3,354</b></td>
+<td align="right">3,039</td>
 <td align="right">221</td>
-<td align="right">28</td>
+<td align="right">40</td>
 <td align="right">49</td>
 </tr>
 <tr>

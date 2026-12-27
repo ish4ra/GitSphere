@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/mtjikuzu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtjikuzu/hermes-osint-skill"><b>mtjikuzu/hermes-osint-skill</b></a><br><sub>OSINT Due Diligence skill for Hermes Agent — company DD, individual background checks, vendor cyber risk &amp; data protect…</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 244 | #19 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
 | TypeScript | 16 | ███████▏ | 228 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 12 | █████▍ | 618 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Python | 12 | █████▍ | 619 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 10 | ████▌ | 81 | #45 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 8 | ███▌ | 245 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███▌ | 102 | #14 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |

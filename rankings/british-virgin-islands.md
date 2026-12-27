@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/british-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | <a href="./contributors/british-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 18</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/british-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 87</sub></a> | <a href="./contributors/british-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/galxe-contracts"><b>Galxe/galxe-contracts</b></a><br><sub>Galxe smart contracts</sub></td>
 <td align="right"><b>163</b></td>
-<td align="right">102</td>
+<td align="right">101</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/flayerlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flayerlabs/flaunchgg-contracts"><b>flayerlabs/flaunchgg-contracts</b></a><br><sub>The ƒlaunch protocol is an innovative platform designed to revolutionize the way memecoins are launched and traded.</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -668,59 +668,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/chintai-platform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chintai-platform/chexchexchex"><b>chintai-platform/chexchexchex</b></a><br><sub>The CHEX token contract</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/BAB-SBT-Subgraph"><b>Galxe/BAB-SBT-Subgraph</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/galxe-starknet-contracts"><b>Galxe/galxe-starknet-contracts</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Cairo</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/top-developers-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/top-developers-group/words"><b>top-developers-group/words</b></a><br><sub>Commit a file but the file name is a word that exists somewhere probably.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/staking-contract"><b>Galxe/staking-contract</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/Guilded-Joiner"><b>Tokens404/Guilded-Joiner</b></a><br><sub>🤖 &#124; The Best And Fastest Guilded Joiner</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/UserNameScraper"><b>Tokens404/UserNameScraper</b></a><br><sub>🤖 &#124; The Best And Fastest Username Scraper</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/abracadabra"><b>a3mc/abracadabra</b></a><br><sub>Eye protection screen for Solana Alpenglow validator logs - terminal UI</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/xpladev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xpladev/academy"><b>xpladev/academy</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by TypeScript (26 repositories)</summary>
+<summary><b>21 languages</b> — led by TypeScript (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 26 | ████████ | 415 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
-| JavaScript | 16 | ████▉ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
-| Rust | 14 | ████▎ | 330 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
-| No language detected | 9 | ██▊ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
-| Solidity | 7 | ██▏ | 279 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
+| TypeScript | 25 | ████████ | 411 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
+| JavaScript | 16 | █████▏ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
+| Rust | 14 | ████▌ | 330 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
+| No language detected | 9 | ██▉ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
+| Solidity | 7 | ██▎ | 279 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
+| Shell | 5 | █▋ | 101 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
 | Go | 4 | █▎ | 102 | #12 <a href="https://github.com/OmniFlix/omniflixhub">OmniFlix/omniflixhub</a> |
-| Shell | 4 | █▎ | 97 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
 | Python | 4 | █▎ | 52 | #17 <a href="https://github.com/OmniFlix/docs">OmniFlix/docs</a> |
 | Java | 2 | ▋ | 30 | #27 <a href="https://github.com/Shadow-Government/MinestomLauncher">Shadow-Government/MinestomLauncher</a> |
 | C++ | 2 | ▋ | 17 | #40 <a href="https://github.com/justmoon/curvebench">justmoon/curvebench</a> |
 | C | 2 | ▋ | 11 | #70 <a href="https://github.com/justmoon/bzing">justmoon/bzing</a> |
-| C# | 1 | ▎ | 83 | #7 <a href="https://github.com/Dener1111/LowRes">Dener1111/LowRes</a> |
-| Dockerfile | 1 | ▎ | 32 | #21 <a href="https://github.com/overliner/ocash-mining-pool">overliner/ocash-mining-pool</a> |
-| Circom | 1 | ▎ | 25 | #24 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
-| MDX | 1 | ▎ | 16 | #33 <a href="https://github.com/Galxe/docs">Galxe/docs</a> |
-| PHP | 1 | ▎ | 9 | #48 <a href="https://github.com/justmoon/krumo">justmoon/krumo</a> |
-| Rhai | 1 | ▎ | 8 | #53 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
-| HTML | 1 | ▎ | 7 | #54 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
-| Move | 1 | ▎ | 5 | #81 <a href="https://github.com/kgen-protocol/smartcontracts">kgen-protocol/smartcontracts</a> |
-| SCSS | 1 | ▎ | 5 | #75 <a href="https://github.com/0xHashstack/open-ui">0xHashstack/open-ui</a> |
-| Cairo | 1 | ▎ | 4 | #94 <a href="https://github.com/Galxe/galxe-starknet-contracts">Galxe/galxe-starknet-contracts</a> |
+| C# | 1 | ▍ | 83 | #7 <a href="https://github.com/Dener1111/LowRes">Dener1111/LowRes</a> |
+| Dockerfile | 1 | ▍ | 32 | #21 <a href="https://github.com/overliner/ocash-mining-pool">overliner/ocash-mining-pool</a> |
+| Circom | 1 | ▍ | 25 | #24 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
+| MDX | 1 | ▍ | 16 | #33 <a href="https://github.com/Galxe/docs">Galxe/docs</a> |
+| PHP | 1 | ▍ | 9 | #48 <a href="https://github.com/justmoon/krumo">justmoon/krumo</a> |
+| Rhai | 1 | ▍ | 8 | #53 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
+| HTML | 1 | ▍ | 7 | #54 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
+| Move | 1 | ▍ | 5 | #81 <a href="https://github.com/kgen-protocol/smartcontracts">kgen-protocol/smartcontracts</a> |
+| SCSS | 1 | ▍ | 5 | #75 <a href="https://github.com/0xHashstack/open-ui">0xHashstack/open-ui</a> |
+| Cairo | 1 | ▍ | 4 | #95 <a href="https://github.com/Galxe/galxe-starknet-contracts">Galxe/galxe-starknet-contracts</a> |
 
 </details>
 

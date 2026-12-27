@@ -1013,17 +1013,17 @@
 | 177 | [Georg Kaasik](https://github.com/PuuRaidur) <sub>&#64;PuuRaidur</sub> | **473** | 463 | 0 | 0 | 0 |
 | 178 | [Tauno Erik](https://github.com/taunoe) <sub>&#64;taunoe</sub> | **471** | 358 | 101 | 0 | 2 |
 | 179 | [Andrei Monkin](https://github.com/monkin) <sub>&#64;monkin</sub> | **468** | 463 | 0 | 1 | 0 |
-| 180 | [Dmitri Gornakov](https://github.com/visualGravitySense) <sub>&#64;visualGravitySense</sub> | **468** | 323 | 100 | 1 | 0 |
-| 181 | [Jaan Jahilo](https://github.com/jaanjah) <sub>&#64;jaanjah</sub> | **467** | 358 | 78 | 0 | 29 |
-| 182 | [afds](https://github.com/afds) <sub>&#64;afds</sub> | **460** | 398 | 42 | 6 | 0 |
-| 183 | [Janne Hietamäki](https://github.com/jannehietamaki) <sub>&#64;jannehietamaki</sub> | **458** | 457 | 0 | 0 | 0 |
-| 184 | [Sreekanth Harigovindan](https://github.com/aiqualitylab) <sub>&#64;aiqualitylab</sub> | **455** | 310 | 53 | 75 | 11 |
-| 185 | [Sander Tamm](https://github.com/TheBighi) <sub>&#64;TheBighi</sub> | **448** | 396 | 25 | 6 | 1 |
-| 186 | [Vitali Brunovski](https://github.com/vbrunovski) <sub>&#64;vbrunovski</sub> | **445** | 134 | 0 | 0 | 261 |
-| 187 | [Andres](https://github.com/mgstr) <sub>&#64;mgstr</sub> | **440** | 329 | 75 | 0 | 29 |
-| 188 | [Martin Sookael](https://github.com/martinsookael) <sub>&#64;martinsookael</sub> | **437** | 434 | 0 | 0 | 3 |
-| 189 | [kalleolum](https://github.com/asiaat) <sub>&#64;asiaat</sub> | **434** | 375 | 42 | 0 | 0 |
-| 190 | [Jevgeni Kiski](https://github.com/yozik04) <sub>&#64;yozik04</sub> | **433** | 353 | 61 | 14 | 4 |
+| 180 | [Jaan Jahilo](https://github.com/jaanjah) <sub>&#64;jaanjah</sub> | **467** | 358 | 78 | 0 | 29 |
+| 181 | [afds](https://github.com/afds) <sub>&#64;afds</sub> | **460** | 398 | 42 | 6 | 0 |
+| 182 | [Janne Hietamäki](https://github.com/jannehietamaki) <sub>&#64;jannehietamaki</sub> | **458** | 457 | 0 | 0 | 0 |
+| 183 | [Sreekanth Harigovindan](https://github.com/aiqualitylab) <sub>&#64;aiqualitylab</sub> | **455** | 310 | 53 | 75 | 11 |
+| 184 | [Sander Tamm](https://github.com/TheBighi) <sub>&#64;TheBighi</sub> | **448** | 396 | 25 | 6 | 1 |
+| 185 | [Vitali Brunovski](https://github.com/vbrunovski) <sub>&#64;vbrunovski</sub> | **445** | 134 | 0 | 0 | 261 |
+| 186 | [Andres](https://github.com/mgstr) <sub>&#64;mgstr</sub> | **440** | 329 | 75 | 0 | 29 |
+| 187 | [Martin Sookael](https://github.com/martinsookael) <sub>&#64;martinsookael</sub> | **437** | 434 | 0 | 0 | 3 |
+| 188 | [kalleolum](https://github.com/asiaat) <sub>&#64;asiaat</sub> | **434** | 375 | 42 | 0 | 0 |
+| 189 | [Jevgeni Kiski](https://github.com/yozik04) <sub>&#64;yozik04</sub> | **433** | 353 | 61 | 14 | 4 |
+| 190 | [Dmitri Gornakov](https://github.com/visualGravitySense) <sub>&#64;visualGravitySense</sub> | **431** | 299 | 91 | 1 | 0 |
 | 191 | [Eva-Liisa Aibast](https://github.com/EvaLiisaAibast) <sub>&#64;EvaLiisaAibast</sub> | **429** | 404 | 0 | 0 | 0 |
 | 192 | [Balamurali Pandranki](https://github.com/itsbalamurali) <sub>&#64;itsbalamurali</sub> | **428** | 294 | 52 | 0 | 39 |
 | 193 | [Karmen Ott](https://github.com/inugami-dev64) <sub>&#64;inugami-dev64</sub> | **427** | 424 | 0 | 0 | 0 |

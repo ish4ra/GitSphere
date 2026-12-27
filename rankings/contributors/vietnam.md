@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon · 1,172 followers</sub></td>
+<td align="right"><b>4,860</b></td>
+<td align="right">4,524</td>
+<td align="right">71</td>
+<td align="right">27</td>
+<td align="right">186</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/hta218"><img src="https://avatars.githubusercontent.com/u/24975260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hta218"><b>Tuan Anh (Leo) Huynh</b></a><br><sub>&#64;hta218 · 217 followers</sub></td>
 <td align="right"><b>4,850</b></td>
 <td align="right">3,964</td>
@@ -232,22 +241,13 @@
 <td align="right">311</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/juliuss1907"><img src="https://avatars.githubusercontent.com/u/198539142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliuss1907"><b>Julius</b></a><br><sub>&#64;juliuss1907 · 3 followers</sub></td>
 <td align="right"><b>4,813</b></td>
 <td align="right">4,716</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon · 1,172 followers</sub></td>
-<td align="right"><b>4,738</b></td>
-<td align="right">4,402</td>
-<td align="right">71</td>
-<td align="right">26</td>
-<td align="right">186</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1892,7 +1892,7 @@
 | 4 | [Duy /zuey/](https://github.com/mrgoonie) <sub>&#64;mrgoonie</sub> | **301** | #5 |
 | 5 | [Nguyễn Huỳnh Minh Tiến](https://github.com/TienNHM) <sub>&#64;TienNHM</sub> | **262** | #57 |
 | 6 | [Khanh Tran](https://github.com/khanhtc1202) <sub>&#64;khanhtc1202</sub> | **249** | #304 |
-| 7 | [Tuan Anh (Leo) Huynh](https://github.com/hta218) <sub>&#64;hta218</sub> | **201** | #23 |
+| 7 | [Tuan Anh (Leo) Huynh](https://github.com/hta218) <sub>&#64;hta218</sub> | **201** | #24 |
 | 8 | [Thinh Le](https://github.com/thinhlpg) <sub>&#64;thinhlpg</sub> | **186** | #109 |
 | 9 | [Hans Vu](https://github.com/hungvu193) <sub>&#64;hungvu193</sub> | **157** | #126 |
 | 10 | [Giau Tran Minh](https://github.com/giautm) <sub>&#64;giautm</sub> | **130** | #290 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,473 discovered developers (1,173 awaiting measurement).
+- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

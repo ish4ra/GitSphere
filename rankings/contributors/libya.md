@@ -1094,15 +1094,15 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 251 | [Alendmag](https://github.com/Alendmag) <sub>&#64;Alendmag</sub> | **26** | 21 | 0 | 0 | 0 |
 | 252 | [Mohammed O. Salih](https://github.com/Mohammed-Salih-TheThird) <sub>&#64;Mohammed-Salih-TheThird</sub> | **26** | 21 | 0 | 0 | 0 |
-| 253 | [Mohammed Al-Gamody](https://github.com/algamody) <sub>&#64;algamody</sub> | **26** | 16 | 9 | 0 | 0 |
-| 254 | [Badriya Haddad](https://github.com/badriyahaddad) <sub>&#64;badriyahaddad</sub> | **25** | 23 | 0 | 0 | 0 |
-| 255 | [Omar Rwemi](https://github.com/omsharp) <sub>&#64;omsharp</sub> | **25** | 21 | 1 | 0 | 0 |
-| 256 | [Ali](https://github.com/AlgmatyAli) <sub>&#64;AlgmatyAli</sub> | **25** | 21 | 0 | 0 | 0 |
-| 257 | [Mohey Asluz](https://github.com/3sluz) <sub>&#64;3sluz</sub> | **25** | 20 | 0 | 0 | 0 |
-| 258 | [Mr. 1110111](https://github.com/Wesam-1110111) <sub>&#64;Wesam-1110111</sub> | **25** | 19 | 0 | 0 | 0 |
-| 259 | [Moayed jalal](https://github.com/moayed-jalal) <sub>&#64;moayed-jalal</sub> | **25** | 19 | 2 | 0 | 0 |
-| 260 | [Aya Alsaity](https://github.com/AyaAlsaity) <sub>&#64;AyaAlsaity</sub> | **24** | 23 | 0 | 0 | 0 |
-| 261 | [Adnan Aljafri](https://github.com/00Adnan00) <sub>&#64;00Adnan00</sub> | **24** | 16 | 2 | 0 | 4 |
+| 253 | [Adnan Aljafri](https://github.com/00Adnan00) <sub>&#64;00Adnan00</sub> | **26** | 17 | 2 | 0 | 4 |
+| 254 | [Mohammed Al-Gamody](https://github.com/algamody) <sub>&#64;algamody</sub> | **26** | 16 | 9 | 0 | 0 |
+| 255 | [Badriya Haddad](https://github.com/badriyahaddad) <sub>&#64;badriyahaddad</sub> | **25** | 23 | 0 | 0 | 0 |
+| 256 | [Omar Rwemi](https://github.com/omsharp) <sub>&#64;omsharp</sub> | **25** | 21 | 1 | 0 | 0 |
+| 257 | [Ali](https://github.com/AlgmatyAli) <sub>&#64;AlgmatyAli</sub> | **25** | 21 | 0 | 0 | 0 |
+| 258 | [Mohey Asluz](https://github.com/3sluz) <sub>&#64;3sluz</sub> | **25** | 20 | 0 | 0 | 0 |
+| 259 | [Mr. 1110111](https://github.com/Wesam-1110111) <sub>&#64;Wesam-1110111</sub> | **25** | 19 | 0 | 0 | 0 |
+| 260 | [Moayed jalal](https://github.com/moayed-jalal) <sub>&#64;moayed-jalal</sub> | **25** | 19 | 2 | 0 | 0 |
+| 261 | [Aya Alsaity](https://github.com/AyaAlsaity) <sub>&#64;AyaAlsaity</sub> | **24** | 23 | 0 | 0 | 0 |
 | 262 | [Abdussalam Khasheba](https://github.com/Abdu5Hussein) <sub>&#64;Abdu5Hussein</sub> | **24** | 16 | 0 | 0 | 0 |
 | 263 | [Mohammed Z. SAEID](https://github.com/MoZayedSaeid) <sub>&#64;MoZayedSaeid</sub> | **24** | 13 | 2 | 1 | 1 |
 | 264 | [Omar Bara](https://github.com/OmarBara) <sub>&#64;OmarBara</sub> | **23** | 21 | 0 | 0 | 0 |

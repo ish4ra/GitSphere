@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding · 1,091 followers</sub></td>
-<td align="right"><b>2,711</b></td>
-<td align="right">2,593</td>
+<td align="right"><b>2,719</b></td>
+<td align="right">2,597</td>
 <td align="right">36</td>
 <td align="right">2</td>
 <td align="right">0</td>

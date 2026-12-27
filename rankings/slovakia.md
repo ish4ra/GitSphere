@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
-<td align="right"><b>1,188</b></td>
+<td align="right"><b>1,189</b></td>
 <td align="right">324</td>
 <td>TypeScript</td>
 </tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/EasyNotes"><b>Kin69/EasyNotes</b></a><br><sub>EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.</sub></td>
 <td align="right"><b>1,113</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td>Kotlin</td>
 </tr>
 <tr>

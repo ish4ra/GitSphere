@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/zubir2k"><img src="https://avatars.githubusercontent.com/u/1905339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubir2k"><b>Zubir Jamal</b></a><br><sub>&#64;zubir2k · 56 followers</sub></td>
+<td><a href="https://github.com/zubir2k"><img src="https://avatars.githubusercontent.com/u/1905339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubir2k"><b>Zubir Jamal</b></a><br><sub>&#64;zubir2k · 55 followers</sub></td>
 <td align="right"><b>1,146</b></td>
 <td align="right">1,056</td>
 <td align="right">44</td>
@@ -791,21 +791,21 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah · 1,789 followers</sub></td>
-<td align="right"><b>1,117</b></td>
-<td align="right">724</td>
-<td align="right">169</td>
-<td align="right">18</td>
-<td align="right">105</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/arisyasyahirah"><img src="https://avatars.githubusercontent.com/u/205541833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arisyasyahirah"><b>arisyasyahirah</b></a><br><sub>&#64;arisyasyahirah · 5 followers</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">1,092</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah · 1,788 followers</sub></td>
+<td align="right"><b>1,102</b></td>
+<td align="right">718</td>
+<td align="right">160</td>
+<td align="right">20</td>
+<td align="right">103</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,334 of 2,356 discovered developers (1,022 awaiting measurement).
+- **Measured:** 1,334 of 2,357 discovered developers (1,023 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

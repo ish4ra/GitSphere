@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/YTvictorworld"><img src="https://avatars.githubusercontent.com/u/86000807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YTvictorworld"><b>VictorG</b></a><br><sub>&#64;YTvictorworld · 8 followers</sub></td>
+<td><a href="https://github.com/YTvictorworld"><img src="https://avatars.githubusercontent.com/u/86000807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YTvictorworld"><b>VictorG</b></a><br><sub>&#64;YTvictorworld · 9 followers</sub></td>
 <td align="right"><b>872</b></td>
 <td align="right">452</td>
 <td align="right">166</td>
@@ -1290,20 +1290,20 @@
 | 446 | [Sterling Díaz](https://github.com/sterlingdiazd) <sub>&#64;sterlingdiazd</sub> | **65** | 45 | 14 | 0 | 1 |
 | 447 | [Alfredo Luzón](https://github.com/allfre2) <sub>&#64;allfre2</sub> | **64** | 55 | 0 | 0 | 0 |
 | 448 | [GNU Jesus](https://github.com/gnujesus) <sub>&#64;gnujesus</sub> | **64** | 54 | 0 | 0 | 0 |
-| 449 | [Hector Aristy](https://github.com/hectoraristy) <sub>&#64;hectoraristy</sub> | **64** | 48 | 15 | 0 | 0 |
-| 450 | [edouard weed kerwing](https://github.com/weedappcreator) <sub>&#64;weedappcreator</sub> | **64** | 40 | 1 | 0 | 0 |
-| 451 | [Lukas Gómez](https://github.com/lvkz) <sub>&#64;lvkz</sub> | **64** | 35 | 18 | 0 | 3 |
-| 452 | [Luis Adolfo Pimentel](https://github.com/lapc18) <sub>&#64;lapc18</sub> | **63** | 61 | 0 | 0 | 0 |
-| 453 | [Luis Eduardo](https://github.com/LuisEduardoFrias) <sub>&#64;LuisEduardoFrias</sub> | **63** | 58 | 0 | 0 | 1 |
-| 454 | [Carlos Arias](https://github.com/CarlosWAriasA) <sub>&#64;CarlosWAriasA</sub> | **63** | 58 | 0 | 0 | 0 |
-| 455 | [Braulio Almonte](https://github.com/braulioalmonte) <sub>&#64;braulioalmonte</sub> | **63** | 56 | 1 | 0 | 0 |
-| 456 | [Omar Bautista](https://github.com/CatLanguaga) <sub>&#64;CatLanguaga</sub> | **63** | 54 | 0 | 0 | 0 |
-| 457 | [Jose Brache Garcia](https://github.com/jose-automates) <sub>&#64;jose-automates</sub> | **63** | 49 | 1 | 0 | 0 |
-| 458 | [Orbis Alonzo Gutierrez](https://github.com/Orbis25) <sub>&#64;Orbis25</sub> | **62** | 53 | 6 | 0 | 1 |
-| 459 | [Jesús Manuel Juma Martínez](https://github.com/jumaster23) <sub>&#64;jumaster23</sub> | **62** | 36 | 9 | 0 | 0 |
-| 460 | [Luis Felipe Muñoz Flores](https://github.com/ingluisfelipemunoz) <sub>&#64;ingluisfelipemunoz</sub> | **62** | 21 | 2 | 0 | 0 |
-| 461 | [Daniel E. Cabrera R.](https://github.com/mandarinoazul) <sub>&#64;mandarinoazul</sub> | **61** | 53 | 0 | 0 | 0 |
-| 462 | [Felipe Gavilán](https://github.com/gavilanch) <sub>&#64;gavilanch</sub> | **61** | 50 | 0 | 0 | 0 |
+| 449 | [Felipe Gavilán](https://github.com/gavilanch) <sub>&#64;gavilanch</sub> | **64** | 53 | 0 | 0 | 0 |
+| 450 | [Hector Aristy](https://github.com/hectoraristy) <sub>&#64;hectoraristy</sub> | **64** | 48 | 15 | 0 | 0 |
+| 451 | [edouard weed kerwing](https://github.com/weedappcreator) <sub>&#64;weedappcreator</sub> | **64** | 40 | 1 | 0 | 0 |
+| 452 | [Lukas Gómez](https://github.com/lvkz) <sub>&#64;lvkz</sub> | **64** | 35 | 18 | 0 | 3 |
+| 453 | [Luis Adolfo Pimentel](https://github.com/lapc18) <sub>&#64;lapc18</sub> | **63** | 61 | 0 | 0 | 0 |
+| 454 | [Luis Eduardo](https://github.com/LuisEduardoFrias) <sub>&#64;LuisEduardoFrias</sub> | **63** | 58 | 0 | 0 | 1 |
+| 455 | [Carlos Arias](https://github.com/CarlosWAriasA) <sub>&#64;CarlosWAriasA</sub> | **63** | 58 | 0 | 0 | 0 |
+| 456 | [Braulio Almonte](https://github.com/braulioalmonte) <sub>&#64;braulioalmonte</sub> | **63** | 56 | 1 | 0 | 0 |
+| 457 | [Omar Bautista](https://github.com/CatLanguaga) <sub>&#64;CatLanguaga</sub> | **63** | 54 | 0 | 0 | 0 |
+| 458 | [Jose Brache Garcia](https://github.com/jose-automates) <sub>&#64;jose-automates</sub> | **63** | 49 | 1 | 0 | 0 |
+| 459 | [Orbis Alonzo Gutierrez](https://github.com/Orbis25) <sub>&#64;Orbis25</sub> | **62** | 53 | 6 | 0 | 1 |
+| 460 | [Jesús Manuel Juma Martínez](https://github.com/jumaster23) <sub>&#64;jumaster23</sub> | **62** | 36 | 9 | 0 | 0 |
+| 461 | [Luis Felipe Muñoz Flores](https://github.com/ingluisfelipemunoz) <sub>&#64;ingluisfelipemunoz</sub> | **62** | 21 | 2 | 0 | 0 |
+| 462 | [Daniel E. Cabrera R.](https://github.com/mandarinoazul) <sub>&#64;mandarinoazul</sub> | **61** | 53 | 0 | 0 | 0 |
 | 463 | [erickmosh](https://github.com/erickmosh) <sub>&#64;erickmosh</sub> | **61** | 37 | 0 | 0 | 0 |
 | 464 | [Carlos Garcia](https://github.com/carlosgm128) <sub>&#64;carlosgm128</sub> | **61** | 36 | 1 | 0 | 0 |
 | 465 | [Bruno Beltre](https://github.com/BrunoBeltreGuzman) <sub>&#64;BrunoBeltreGuzman</sub> | **60** | 57 | 1 | 0 | 0 |

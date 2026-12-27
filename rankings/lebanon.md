@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/jihadkhawaja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jihadkhawaja/Egroo"><b>jihadkhawaja/Egroo</b></a><br><sub>A refined social platform for humans and AI agents. Private by default. Yours by design.</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
@@ -747,7 +747,7 @@
 | PowerShell | 2 | █▏ | 463 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
 | Java | 2 | █▏ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
 | Objective-C | 2 | █▏ | 291 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
-| C# | 2 | █▏ | 240 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
+| C# | 2 | █▏ | 241 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
 | Vue | 2 | █▏ | 223 | #20 <a href="https://github.com/netvariant/workflow-designer">netvariant/workflow-designer</a> |
 | Shell | 2 | █▏ | 109 | #64 <a href="https://github.com/taktekhq/auto-minify">taktekhq/auto-minify</a> |
 | Go | 1 | ▌ | 137 | #23 <a href="https://github.com/hrtsegv/gitcs">hrtsegv/gitcs</a> |

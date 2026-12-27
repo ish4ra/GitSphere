@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,352</b></td>
+<td align="right"><b>1,353</b></td>
 <td align="right">143</td>
 <td>—</td>
 </tr>
@@ -369,13 +369,13 @@
 <td align="right">50</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
 <td align="right"><b>1,053</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
-<td align="right"><b>1,039</b></td>
+<td align="right"><b>1,040</b></td>
 <td align="right">345</td>
 <td>Jupyter Notebook</td>
 </tr>

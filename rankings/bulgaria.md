@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/NikolayIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikolayIT/ASP.NET-Core-Template"><b>NikolayIT/ASP.NET-Core-Template</b></a><br><sub>A ready-to-use, layered ASP.NET Core 10 MVC solution template with Identity, EF Core, the repository pattern, Mapster m…</sub></td>
-<td align="right"><b>1,192</b></td>
+<td align="right"><b>1,193</b></td>
 <td align="right">173</td>
 <td>C#</td>
 </tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/UI-For-UWP"><b>telerik/UI-For-UWP</b></a> <sub>archived</sub><br><sub>Telerik UI for Universal Windows Platform (UWP) is no longer supported.</sub></td>
-<td align="right"><b>1,136</b></td>
-<td align="right">224</td>
-<td>C#</td>
+<td><img src="https://github.com/npocmaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npocmaka/batch.scripts"><b>npocmaka/batch.scripts</b></a><br><sub>batch script utils and examples by npocmaka -</sub></td>
+<td align="right"><b>1,135</b></td>
+<td align="right">868</td>
+<td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/npocmaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npocmaka/batch.scripts"><b>npocmaka/batch.scripts</b></a><br><sub>batch script utils and examples by npocmaka -</sub></td>
+<td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/UI-For-UWP"><b>telerik/UI-For-UWP</b></a> <sub>archived</sub><br><sub>Telerik UI for Universal Windows Platform (UWP) is no longer supported.</sub></td>
 <td align="right"><b>1,135</b></td>
-<td align="right">869</td>
-<td>Batchfile</td>
+<td align="right">224</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
-<td align="right"><b>1,050</b></td>
+<td align="right"><b>1,051</b></td>
 <td align="right">66</td>
 <td>GDScript</td>
 </tr>
@@ -751,7 +751,7 @@
 | PowerShell | 1 | ▌ | 2.2k | #33 <a href="https://github.com/Tavris1/ComfyUI-Easy-Install">Tavris1/ComfyUI-Easy-Install</a> |
 | C | 1 | ▌ | 1.5k | #44 <a href="https://github.com/OLIMEX/OLINUXINO">OLIMEX/OLINUXINO</a> |
 | Nim | 1 | ▌ | 1.3k | #54 <a href="https://github.com/metacraft-labs/codetracer">metacraft-labs/codetracer</a> |
-| Batchfile | 1 | ▌ | 1.1k | #66 <a href="https://github.com/npocmaka/batch.scripts">npocmaka/batch.scripts</a> |
+| Batchfile | 1 | ▌ | 1.1k | #65 <a href="https://github.com/npocmaka/batch.scripts">npocmaka/batch.scripts</a> |
 | GDScript | 1 | ▌ | 1.1k | #72 <a href="https://github.com/Whimfoome/godot-FirstPersonStarter">Whimfoome/godot-FirstPersonStarter</a> |
 | Shell | 1 | ▌ | 818 | #87 <a href="https://github.com/hkdobrev/cleanmac">hkdobrev/cleanmac</a> |
 

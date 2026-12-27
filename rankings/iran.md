@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/barnamenevisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnamenevisi/free-resources"><b>barnamenevisi/free-resources</b></a><br><sub>آرشیو منابع رایگان آموزش برنامه نویسی به زبان فارسی ( هر کسی باید بتونه برنامه نویسی رو یاد بگیره، مهم نیست پول داره یا…</sub></td>
-<td align="right"><b>1,315</b></td>
+<td align="right"><b>1,316</b></td>
 <td align="right">119</td>
 <td>—</td>
 </tr>
@@ -130,21 +130,21 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/HirbodBehnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller"><b>HirbodBehnam/MTProtoProxyInstaller</b></a><br><sub>One-click script to install MTProto Proxy server on CentOS, Ubuntu and Debian</sub></td>
-<td align="right"><b>1,213</b></td>
+<td align="right"><b>1,212</b></td>
 <td align="right">219</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/FDX100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FDX100/Auto_Tor_IP_changer"><b>FDX100/Auto&#95;Tor&#95;IP&#95;changer</b></a><br><sub>change your Ip address automatically This tool based on tor project</sub></td>
-<td align="right"><b>1,188</b></td>
+<td align="right"><b>1,189</b></td>
 <td align="right">306</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xRadikal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRadikal/Free-v2ray-Configs"><b>0xRadikal/Free-v2ray-Configs</b></a><br><sub>🔒 Free V2Ray configs auto-updated every 15m &#124; VLESS, VMess, Trojan, Shadowsocks, Hysteria2, Reality &#124; subscription lin…</sub></td>
-<td align="right"><b>1,042</b></td>
+<td align="right"><b>1,049</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>

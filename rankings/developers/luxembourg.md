@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sn0wAlice"><b>Alice Snow</b></a><br><sub>&#64;Sn0wAlice</sub></td>
 <td align="right"><b>259</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -1438,9 +1438,9 @@
 | 780 | [Tim Strasser](https://github.com/timstrasser) <sub>&#64;timstrasser</sub> | **7** | 29 | <sub>Luxembourg</sub> |
 | 781 | [Kevin Kraemer](https://github.com/krake747) <sub>&#64;krake747</sub> | **7** | 28 | <sub>Luxembourg</sub> |
 | 782 | [Prashanth Rajasekaran](https://github.com/rprashanthatwork) <sub>&#64;rprashanthatwork</sub> | **7** | 27 | <sub>Luxembourg</sub> |
-| 783 | [Pit Wenkin](https://github.com/PitWenkin) <sub>&#64;PitWenkin</sub> | **7** | 23 | <sub>Luxembourg</sub> |
-| 784 | [Sharadindu ADHIKARI](https://github.com/shar107) <sub>&#64;shar107</sub> | **7** | 23 | <sub>luxembourg</sub> |
-| 785 | [Kevin Rosamont](https://github.com/krosamont) <sub>&#64;krosamont</sub> | **7** | 22 | <sub>Luxembourg</sub> |
+| 783 | [Kevin Rosamont](https://github.com/krosamont) <sub>&#64;krosamont</sub> | **7** | 23 | <sub>Luxembourg</sub> |
+| 784 | [Pit Wenkin](https://github.com/PitWenkin) <sub>&#64;PitWenkin</sub> | **7** | 23 | <sub>Luxembourg</sub> |
+| 785 | [Sharadindu ADHIKARI](https://github.com/shar107) <sub>&#64;shar107</sub> | **7** | 23 | <sub>luxembourg</sub> |
 | 786 | [Marco L. Abreu](https://github.com/marcolabreu) <sub>&#64;marcolabreu</sub> | **7** | 22 | <sub>Luxembourg</sub> |
 | 787 | [Luis Nascimento](https://github.com/luisfn) <sub>&#64;luisfn</sub> | **7** | 21 | <sub>Luxembourg</sub> |
 | 788 | [Raghuwansh Raj](https://github.com/turyam4) <sub>&#64;turyam4</sub> | **7** | 21 | <sub>Esch Sur Alzette</sub> |

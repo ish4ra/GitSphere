@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mgutu"><img src="https://avatars.githubusercontent.com/u/40714249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgutu"><b>Maria Gutu</b></a><br><sub>&#64;mgutu</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">45</td>
 <td><sub>Republica Moldova</sub></td>
 </tr>

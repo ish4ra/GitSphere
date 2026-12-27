@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 275</sub></a> | <a href="./contributors/bermuda.md">🔥<br><sub>Contributors</sub><br><sub>🟢 86</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bermuda.md">👥<br><sub>Developers</sub><br><sub>🟢 281</sub></a> | <a href="./contributors/bermuda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/EmptyLicensesLicx"><b>augustoproiete/EmptyLicensesLicx</b></a><br><sub>Easy continuous integration of apps using third-party controls that rely on licenses.licx files</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">19</td>
+<td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/pocketoption-python-auto-trading-bot"><b>reddy-eimann/pocketoption-python-auto-trading-bot</b></a><br><sub>pocketoption python automated trading bot</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/colinbate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colinbate/mithril-redux-starter"><b>colinbate/mithril-redux-starter</b></a><br><sub>A starter project for working with Mithril and Redux</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/pocketoption-python-auto-trading-bot"><b>reddy-eimann/pocketoption-python-auto-trading-bot</b></a><br><sub>pocketoption python automated trading bot</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">7</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 13 | ████████ | 339 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
 | Ruby | 12 | ███████▍ | 695 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
-| No language detected | 11 | ██████▊ | 842 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
+| No language detected | 11 | ██████▊ | 843 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 8 | ████▉ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Java | 6 | ███▊ | 566 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

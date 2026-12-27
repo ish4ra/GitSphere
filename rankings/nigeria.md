@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;137k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;137k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
 
 </div>
 
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/FeezyHendrix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator"><b>FeezyHendrix/Insta-mass-account-creator</b></a> <sub>archived</sub><br><sub>Instagram Account Creator 2024 - Not Maintained</sub></td>
 <td align="right"><b>1,199</b></td>
-<td align="right">365</td>
+<td align="right">366</td>
 <td>Python</td>
 </tr>
 <tr>

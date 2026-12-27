@@ -388,87 +388,87 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/amcollie"><img src="https://avatars.githubusercontent.com/u/1966219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amcollie"><b>Alexandros Collie</b></a><br><sub>&#64;amcollie</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">103</td>
+<td><sub>Nassau, Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayRKyd"><b>Jay Knowles</b></a><br><sub>&#64;JayRKyd</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">69</td>
 <td><sub>Grand Bahama, The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/balasubramanian-rengasamy"><img src="https://avatars.githubusercontent.com/u/12533223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balasubramanian-rengasamy"><b>Bala</b></a><br><sub>&#64;balasubramanian-rengasamy</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">68</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtsbahamas"><b>Ty Wells</b></a><br><sub>&#64;gtsbahamas</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">42</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Kris-Cy"><img src="https://avatars.githubusercontent.com/u/47043263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kris-Cy"><b>Kris Cy</b></a><br><sub>&#64;Kris-Cy</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">18</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Ancilleno"><img src="https://avatars.githubusercontent.com/u/35229500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ancilleno"><b>Ancilleno Orlando Davis, PhD</b></a><br><sub>&#64;Ancilleno</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Wraami"><img src="https://avatars.githubusercontent.com/u/83980439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wraami"><b>Wraami</b></a><br><sub>&#64;Wraami</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">10</td>
 <td><sub>Cat Island, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlswann"><b>Carl Swann</b></a><br><sub>&#64;carlswann</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Freeport, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/evilcore29"><img src="https://avatars.githubusercontent.com/u/37900445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilcore29"><b>Dmitry</b></a><br><sub>&#64;evilcore29</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/MrEgs"><img src="https://avatars.githubusercontent.com/u/4146086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrEgs"><b>Marcus Eggenberger</b></a><br><sub>&#64;MrEgs</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td><sub>Not the Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Rh0d0dendr0n"><img src="https://avatars.githubusercontent.com/u/90791117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rh0d0dendr0n"><b>Lucky Luke</b></a><br><sub>&#64;Rh0d0dendr0n</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/po8coin"><img src="https://avatars.githubusercontent.com/u/37667828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/po8coin"><b>PO8</b></a><br><sub>&#64;po8coin</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/amcollie"><img src="https://avatars.githubusercontent.com/u/1966219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amcollie"><b>Alexandros Collie</b></a><br><sub>&#64;amcollie</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">102</td>
-<td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1070,7 +1070,7 @@
 | The Bahamas | 72 | ██████▍ | #2 <a href="https://github.com/steveWDamesJr">&#64;steveWDamesJr</a> |
 | Cat Island | 16 | █▍ | #6 <a href="https://github.com/meruw">&#64;meruw</a> |
 | Nassau Bahamas | 12 | █ | #45 <a href="https://github.com/dorson755">&#64;dorson755</a> |
-| Freeport | 5 | ▌ | #59 <a href="https://github.com/carlswann">&#64;carlswann</a> |
+| Freeport | 5 | ▌ | #60 <a href="https://github.com/carlswann">&#64;carlswann</a> |
 | Bahamas (BS) | 4 | ▍ | #289 <a href="https://github.com/dwertipyhappynight">&#64;dwertipyhappynight</a> |
 | Las Bahamas | 3 | ▎ | #52 <a href="https://github.com/Gnombo">&#64;Gnombo</a> |
 | New Providence | 3 | ▎ | #66 <a href="https://github.com/Jace-Mc">&#64;Jace-Mc</a> |

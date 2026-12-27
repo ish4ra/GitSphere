@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,487 followers</sub></td>
+<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,493 followers</sub></td>
 <td align="right"><b>22,307</b></td>
 <td align="right">13,117</td>
 <td align="right">8,559</td>
@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/LinusU"><img src="https://avatars.githubusercontent.com/u/189580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinusU"><b>Linus Unnebäck</b></a><br><sub>&#64;LinusU · 1,059 followers</sub></td>
+<td align="right"><b>11,091</b></td>
+<td align="right">10,722</td>
+<td align="right">329</td>
+<td align="right">6</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/dbosk"><img src="https://avatars.githubusercontent.com/u/237222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbosk"><b>Daniel Bosk</b></a><br><sub>&#64;dbosk · 47 followers</sub></td>
 <td align="right"><b>11,035</b></td>
 <td align="right">8,339</td>
@@ -151,22 +160,13 @@
 <td align="right">1,374</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/vadi2"><img src="https://avatars.githubusercontent.com/u/110988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadi2"><b>Vadim Peretokin</b></a><br><sub>&#64;vadi2 · 123 followers</sub></td>
 <td align="right"><b>10,619</b></td>
 <td align="right">4,505</td>
 <td align="right">3,827</td>
 <td align="right">1,109</td>
 <td align="right">1,149</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/LinusU"><img src="https://avatars.githubusercontent.com/u/189580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinusU"><b>Linus Unnebäck</b></a><br><sub>&#64;LinusU · 1,059 followers</sub></td>
-<td align="right"><b>10,379</b></td>
-<td align="right">10,313</td>
-<td align="right">28</td>
-<td align="right">4</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/emilk"><img src="https://avatars.githubusercontent.com/u/1148717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilk"><b>Emil Ernerfeldt</b></a><br><sub>&#64;emilk · 8,365 followers</sub></td>
+<td><a href="https://github.com/emilk"><img src="https://avatars.githubusercontent.com/u/1148717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilk"><b>Emil Ernerfeldt</b></a><br><sub>&#64;emilk · 8,366 followers</sub></td>
 <td align="right"><b>4,652</b></td>
 <td align="right">3,321</td>
 <td align="right">679</td>
@@ -1871,7 +1871,7 @@
 | 🥇 | [Max](https://github.com/onmax) <sub>&#64;onmax</sub> | **9,403** | #3 |
 | 🥈 | [Julius Marminge](https://github.com/juliusmarminge) <sub>&#64;juliusmarminge</sub> | **8,559** | #5 |
 | 🥉 | [Johan Kjölhede](https://github.com/GiGurra) <sub>&#64;GiGurra</sub> | **5,200** | #8 |
-| 4 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **3,827** | #15 |
+| 4 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **3,827** | #16 |
 | 5 | [Nico](https://github.com/D3SOX) <sub>&#64;D3SOX</sub> | **3,793** | #24 |
 | 6 | [Mattias Karlsson](https://github.com/devlead) <sub>&#64;devlead</sub> | **3,769** | #17 |
 | 7 | [Fredrik Ahlgren](https://github.com/frahlg) <sub>&#64;frahlg</sub> | **2,833** | #22 |
@@ -1891,7 +1891,7 @@
 | 🥉 | [Matthias Hörtenhuber](https://github.com/mashehu) <sub>&#64;mashehu</sub> | **2,061** | #58 |
 | 4 | [zmstone](https://github.com/zmstone) <sub>&#64;zmstone</sub> | **1,553** | #19 |
 | 5 | [Lukas Klingsbo](https://github.com/spydon) <sub>&#64;spydon</sub> | **1,234** | #28 |
-| 6 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,109** | #15 |
+| 6 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,109** | #16 |
 | 7 | [Johan Andrén](https://github.com/johanandren) <sub>&#64;johanandren</sub> | **934** | #142 |
 | 8 | [Patrik Oldsberg](https://github.com/Rugvip) <sub>&#64;Rugvip</sub> | **893** | #65 |
 | 9 | [David Sveningsson](https://github.com/ext) <sub>&#64;ext</sub> | **847** | #41 |
@@ -1908,8 +1908,8 @@
 | 🥈 | [Oktay Bahceci](https://github.com/o4k741x) <sub>&#64;o4k741x</sub> | **1,689** | #124 |
 | 🥉 | [Johan Ljunggren](https://github.com/johlju) <sub>&#64;johlju</sub> | **1,473** | #82 |
 | 4 | [Magnus Sälgö](https://github.com/salgo60) <sub>&#64;salgo60</sub> | **1,377** | #104 |
-| 5 | [Daniel Bosk](https://github.com/dbosk) <sub>&#64;dbosk</sub> | **1,374** | #14 |
-| 6 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,149** | #15 |
+| 5 | [Daniel Bosk](https://github.com/dbosk) <sub>&#64;dbosk</sub> | **1,374** | #15 |
+| 6 | [Vadim Peretokin](https://github.com/vadi2) <sub>&#64;vadi2</sub> | **1,149** | #16 |
 | 7 | [David Veszelovszki](https://github.com/vdavid) <sub>&#64;vdavid</sub> | **1,023** | #6 |
 | 8 | [Johan Haleby](https://github.com/johanhaleby) <sub>&#64;johanhaleby</sub> | **897** | #44 |
 | 9 | [Marcus Ekwall](https://github.com/mekwall) <sub>&#64;mekwall</sub> | **835** | #132 |

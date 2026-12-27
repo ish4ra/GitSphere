@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/ihabunek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihabunek/toot"><b>ihabunek/toot</b></a><br><sub>toot - Mastodon CLI &amp; TUI</sub></td>
 <td align="right"><b>1,334</b></td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/jurkovic-nikola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jurkovic-nikola/OpenLinkHub"><b>jurkovic-nikola/OpenLinkHub</b></a><br><sub>Open source interface for iCUE LINK Hub and other Corsair AIOs, Hubs for Linux. Manage RGB lighting, fan speeds, system…</sub></td>
-<td align="right"><b>1,307</b></td>
+<td align="right"><b>1,308</b></td>
 <td align="right">149</td>
 <td>Go</td>
 </tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/award-winning-website"><b>adrianhajdin/award-winning-website</b></a><br><sub>A step-by-step course teaching you how to build an award-winning animated website that became an Awwwards Site Of The M…</sub></td>
+<td align="right"><b>1,154</b></td>
+<td align="right">332</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/zoom-clone"><b>adrianhajdin/zoom-clone</b></a><br><sub>Learn to develop a professional enterprise-ready video conferencing app in hours using Next.js 14, Stream, and Tailwind…</sub></td>
 <td align="right"><b>1,153</b></td>
 <td align="right">454</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/award-winning-website"><b>adrianhajdin/award-winning-website</b></a><br><sub>A step-by-step course teaching you how to build an award-winning animated website that became an Awwwards Site Of The M…</sub></td>
-<td align="right"><b>1,153</b></td>
-<td align="right">332</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/karlomikus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlomikus/bar-assistant"><b>karlomikus/bar-assistant</b></a><br><sub>Bar assistant is a all-in-one solution for managing your home bar</sub></td>
-<td align="right"><b>1,131</b></td>
+<td align="right"><b>1,133</b></td>
 <td align="right">60</td>
 <td>PHP</td>
 </tr>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/tkrajina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkrajina/gpxpy"><b>tkrajina/gpxpy</b></a><br><sub>gpx-py is a python GPX parser. GPX (GPS eXchange Format) is an XML based file format for GPS tracks.</sub></td>
 <td align="right"><b>1,110</b></td>
-<td align="right">259</td>
+<td align="right">260</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">194</td>
 <td>Java</td>
 </tr>
@@ -556,16 +556,16 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/niksy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niksy/throttle-debounce"><b>niksy/throttle-debounce</b></a><br><sub>Throttle and debounce functions.</sub></td>
-<td align="right"><b>1,043</b></td>
-<td align="right">108</td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threejs-portfolio"><b>adrianhajdin/threejs-portfolio</b></a><br><sub>Learn how to build 3D websites from scratch with the Three.js Crash Course. It&#39;s a fun and practical way to create a po…</sub></td>
+<td align="right"><b>1,042</b></td>
+<td align="right">232</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/threejs-portfolio"><b>adrianhajdin/threejs-portfolio</b></a><br><sub>Learn how to build 3D websites from scratch with the Three.js Crash Course. It&#39;s a fun and practical way to create a po…</sub></td>
-<td align="right"><b>1,041</b></td>
-<td align="right">232</td>
+<td><img src="https://github.com/niksy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niksy/throttle-debounce"><b>niksy/throttle-debounce</b></a><br><sub>Throttle and debounce functions.</sub></td>
+<td align="right"><b>1,042</b></td>
+<td align="right">108</td>
 <td>JavaScript</td>
 </tr>
 <tr>

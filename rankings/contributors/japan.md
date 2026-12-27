@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/harehare"><img src="https://avatars.githubusercontent.com/u/533078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harehare"><b>Takahiro Sato</b></a><br><sub>&#64;harehare · 62 followers</sub></td>
+<td><a href="https://github.com/harehare"><img src="https://avatars.githubusercontent.com/u/533078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harehare"><b>Takahiro Sato</b></a><br><sub>&#64;harehare · 61 followers</sub></td>
 <td align="right"><b>11,747</b></td>
 <td align="right">9,748</td>
 <td align="right">1,636</td>
@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn · 13,539 followers</sub></td>
+<td align="right"><b>8,308</b></td>
+<td align="right">6,175</td>
+<td align="right">1,963</td>
+<td align="right">56</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/bootjp"><img src="https://avatars.githubusercontent.com/u/1306365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bootjp"><b>Yoshiaki Ueda (bootjp)</b></a><br><sub>&#64;bootjp · 196 followers</sub></td>
 <td align="right"><b>8,270</b></td>
 <td align="right">7,192</td>
@@ -709,7 +718,7 @@
 <td align="right">32</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/ShinoharaTa"><img src="https://avatars.githubusercontent.com/u/23314412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShinoharaTa"><b>T.Shinohara</b></a><br><sub>&#64;ShinoharaTa · 75 followers</sub></td>
 <td align="right"><b>8,268</b></td>
 <td align="right">4,881</td>
@@ -718,22 +727,13 @@
 <td align="right">1,525</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/dceoy"><img src="https://avatars.githubusercontent.com/u/1938249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dceoy"><b>Daichi Narushima</b></a><br><sub>&#64;dceoy · 55 followers</sub></td>
 <td align="right"><b>8,232</b></td>
 <td align="right">4,096</td>
 <td align="right">2,553</td>
 <td align="right">963</td>
 <td align="right">577</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn · 13,539 followers</sub></td>
-<td align="right"><b>8,173</b></td>
-<td align="right">6,117</td>
-<td align="right">1,889</td>
-<td align="right">52</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,267 of 2,500 discovered developers (1,233 awaiting measurement).
+- **Measured:** 1,267 of 2,499 discovered developers (1,232 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 162 in round 1.

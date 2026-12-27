@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ClangBuildAnalyzer"><b>aras-p/ClangBuildAnalyzer</b></a><br><sub>Clang build analysis tool using -ftime-trace</sub></td>
-<td align="right"><b>1,263</b></td>
+<td align="right"><b>1,264</b></td>
 <td align="right">78</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/palaima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palaima/DebugDrawer"><b>palaima/DebugDrawer</b></a><br><sub>Android Debug Drawer for faster development</sub></td>
-<td align="right"><b>1,192</b></td>
+<td align="right"><b>1,191</b></td>
 <td align="right">121</td>
 <td>Java</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/razzmatazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razzmatazz/csharp-language-server"><b>razzmatazz/csharp-language-server</b></a><br><sub>Roslyn-based LSP server for C#</sub></td>
-<td align="right"><b>1,032</b></td>
+<td align="right"><b>1,033</b></td>
 <td align="right">78</td>
 <td>F#</td>
 </tr>

@@ -261,11 +261,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Kobzol"><img src="https://avatars.githubusercontent.com/u/4539057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kobzol"><b>Jakub Beránek</b></a><br><sub>&#64;Kobzol · 1,149 followers</sub></td>
-<td align="right"><b>6,685</b></td>
-<td align="right">3,968</td>
-<td align="right">1,736</td>
-<td align="right">862</td>
-<td align="right">54</td>
+<td align="right"><b>6,613</b></td>
+<td align="right">3,904</td>
+<td align="right">1,716</td>
+<td align="right">878</td>
+<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">28</td>

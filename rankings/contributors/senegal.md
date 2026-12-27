@@ -99,10 +99,10 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iib0011"><b>Ibrahima G. Coulibaly</b></a><br><sub>&#64;iib0011 · 121 followers</sub></td>
-<td align="right"><b>1,900</b></td>
-<td align="right">1,821</td>
-<td align="right">10</td>
-<td align="right">28</td>
+<td align="right"><b>1,871</b></td>
+<td align="right">1,783</td>
+<td align="right">11</td>
+<td align="right">36</td>
 <td align="right">35</td>
 </tr>
 <tr>
@@ -1890,7 +1890,7 @@
 | 🥈 | [Elias Waly Ba](https://github.com/elias-ba) <sub>&#64;elias-ba</sub> | **105** | #38 |
 | 🥉 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **62** | #194 |
 | 4 | [Ndeye Penda Sarr](https://github.com/NdeyePendaSarr) <sub>&#64;NdeyePendaSarr</sub> | **57** | #19 |
-| 5 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **28** | #9 |
+| 5 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **36** | #9 |
 | 6 | [MDDSALL](https://github.com/mmesall) <sub>&#64;mmesall</sub> | **20** | #55 |
 | 7 | [Gana FAYE](https://github.com/ganafaye) <sub>&#64;ganafaye</sub> | **20** | #67 |
 | 8 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **15** | #190 |

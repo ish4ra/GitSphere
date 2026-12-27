@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/gutogalego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gutogalego/roadmap-dev"><b>gutogalego/roadmap-dev</b></a></td>
 <td align="right"><b>176</b></td>
-<td align="right">38</td>
+<td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 109 of 141 in round 1.
+- **Location discovery:** term 112 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

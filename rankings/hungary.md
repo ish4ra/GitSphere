@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,186</b></td>
+<td align="right"><b>1,187</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>

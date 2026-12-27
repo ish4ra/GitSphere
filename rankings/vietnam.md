@@ -551,22 +551,22 @@
 <td align="right">76</td>
 <td><img src="https://github.com/wpmetabox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wpmetabox/meta-box"><b>wpmetabox/meta-box</b></a><br><sub>The best plugin for WordPress custom fields and custom meta boxes</sub></td>
 <td align="right"><b>1,249</b></td>
-<td align="right">406</td>
+<td align="right">405</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/dungngminh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungngminh/simutil"><b>dungngminh/simutil</b></a><br><sub>Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them fro…</sub></td>
+<td align="right"><b>1,249</b></td>
+<td align="right">143</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>An open optimized 3D engine you run in your own pages</sub></td>
 <td align="right"><b>1,249</b></td>
 <td align="right">127</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/dungngminh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungngminh/simutil"><b>dungngminh/simutil</b></a><br><sub>Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them fro…</sub></td>
-<td align="right"><b>1,248</b></td>
-<td align="right">143</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -592,29 +592,29 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
-<td align="right"><b>1,200</b></td>
+<td align="right"><b>1,201</b></td>
 <td align="right">222</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
+<td align="right"><b>1,183</b></td>
+<td align="right">345</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/tuanpmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuanpmt/esp_mqtt"><b>tuanpmt/esp&#95;mqtt</b></a><br><sub>MQTT client library for ESP8266</sub></td>
 <td align="right"><b>1,169</b></td>
 <td align="right">394</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>1,169</b></td>
-<td align="right">345</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
 <td align="right"><b>1,160</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/bluzky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluzky/salad_ui"><b>bluzky/salad&#95;ui</b></a><br><sub>Phoenix Liveview component library inspired by shadcn UI</sub></td>
 <td align="right"><b>1,059</b></td>
-<td align="right">73</td>
+<td align="right">72</td>
 <td>Elixir</td>
 </tr>
 <tr>
@@ -704,8 +704,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/lumtekvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lumtekvn/lumreels"><b>lumtekvn/lumreels</b></a><br><sub>Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/…</sub></td>
-<td align="right"><b>1,011</b></td>
-<td align="right">303</td>
+<td align="right"><b>1,028</b></td>
+<td align="right">307</td>
 <td>JavaScript</td>
 </tr>
 <tr>

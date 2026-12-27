@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: b…</sub></td>
-<td align="right"><b>1,187</b></td>
-<td align="right">346</td>
+<td align="right"><b>1,199</b></td>
+<td align="right">351</td>
 <td>Rust</td>
 </tr>
 <tr>

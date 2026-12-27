@@ -315,11 +315,11 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth · 2,158 followers</sub></td>
-<td align="right"><b>3,739</b></td>
-<td align="right">3,315</td>
-<td align="right">186</td>
-<td align="right">60</td>
-<td align="right">96</td>
+<td align="right"><b>3,836</b></td>
+<td align="right">3,380</td>
+<td align="right">220</td>
+<td align="right">58</td>
+<td align="right">95</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/marttp"><img src="https://avatars.githubusercontent.com/u/34801905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marttp"><b>Thanaphoom Babparn</b></a><br><sub>&#64;marttp · 280 followers</sub></td>
+<td><a href="https://github.com/marttp"><img src="https://avatars.githubusercontent.com/u/34801905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marttp"><b>Thanaphoom Babparn</b></a><br><sub>&#64;marttp · 279 followers</sub></td>
 <td align="right"><b>2,337</b></td>
 <td align="right">2,122</td>
 <td align="right">178</td>

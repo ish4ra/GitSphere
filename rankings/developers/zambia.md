@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
 
 </div>
 
@@ -619,31 +619,31 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/ArnoldFromancius"><img src="https://avatars.githubusercontent.com/u/40474427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnoldFromancius"><b>Arnold Fromancius. Tembo</b></a><br><sub>&#64;ArnoldFromancius</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">13</td>
-<td><sub>Ndola, Zambia.</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/timnasax"><img src="https://avatars.githubusercontent.com/u/209082902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timnasax"><b>timnasax</b></a><br><sub>&#64;timnasax</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">62</td>
 <td><sub>Tunduma south zambia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Mulubwa17"><img src="https://avatars.githubusercontent.com/u/47817952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mulubwa17"><b>Mulubwa Chungu</b></a><br><sub>&#64;Mulubwa17</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">47</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/wazabanda"><img src="https://avatars.githubusercontent.com/u/65979616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wazabanda"><b>Waza Banda</b></a><br><sub>&#64;wazabanda</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">47</td>
 <td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/ArnoldFromancius"><img src="https://avatars.githubusercontent.com/u/40474427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnoldFromancius"><b>Arnold Fromancius. Tembo</b></a><br><sub>&#64;ArnoldFromancius</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">13</td>
+<td><sub>Ndola, Zambia.</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1686,10 +1686,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,858 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 82 of 83 in round 1.
+- **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/gmonce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmonce/scikit-learn-book"><b>gmonce/scikit-learn-book</b></a><br><sub>Source code for the &quot;Learning scikit-learn: Machine Learning in Python&quot;</sub></td>
-<td align="right"><b>1,021</b></td>
-<td align="right">342</td>
+<td align="right"><b>1,030</b></td>
+<td align="right">343</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

@@ -881,15 +881,6 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith · 15,671 followers</sub></td>
-<td align="right"><b>760</b></td>
-<td align="right">665</td>
-<td align="right">66</td>
-<td align="right">2</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/elpuas"><img src="https://avatars.githubusercontent.com/u/3707088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpuas"><b>Alfredo Navas Fernandini</b></a><br><sub>&#64;elpuas · 67 followers</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">571</td>
@@ -898,7 +889,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/felipe-del"><img src="https://avatars.githubusercontent.com/u/130116499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipe-del"><b>Isaac Brenes</b></a><br><sub>&#64;felipe-del · 3 followers</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">519</td>
@@ -907,7 +898,7 @@
 <td align="right">109</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/NewGreivin"><img src="https://avatars.githubusercontent.com/u/212428759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NewGreivin"><b>NewGreivin</b></a><br><sub>&#64;NewGreivin · 0 followers</sub></td>
 <td align="right"><b>745</b></td>
 <td align="right">469</td>
@@ -916,13 +907,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Ariel-GonzAguer"><img src="https://avatars.githubusercontent.com/u/103292223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ariel-GonzAguer"><b>Ariel</b></a><br><sub>&#64;Ariel-GonzAguer · 13 followers</sub></td>
 <td align="right"><b>742</b></td>
 <td align="right">712</td>
 <td align="right">2</td>
 <td align="right">2</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith · 15,672 followers</sub></td>
+<td align="right"><b>736</b></td>
+<td align="right">641</td>
+<td align="right">66</td>
+<td align="right">2</td>
+<td align="right">8</td>
 </tr>
 </tbody>
 </table>
@@ -1895,7 +1895,7 @@
 | 7 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **305** | #36 |
 | 8 | [Gilberto Bermúdez Garro](https://github.com/curiosumcoder) <sub>&#64;curiosumcoder</sub> | **240** | #146 |
 | 9 | [Jefferson](https://github.com/xJeffx23) <sub>&#64;xJeffx23</sub> | **188** | #91 |
-| 10 | [NewGreivin](https://github.com/NewGreivin) <sub>&#64;NewGreivin</sub> | **186** | #99 |
+| 10 | [NewGreivin](https://github.com/NewGreivin) <sub>&#64;NewGreivin</sub> | **186** | #98 |
 
 </details>
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../bermuda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 275</sub> | <a href="../contributors/bermuda.md">🔥<br><sub>Contributors</sub><br><sub>🟢 86</sub></a> |
+| <a href="../bermuda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 281</sub> | <a href="../contributors/bermuda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 86</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>275</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>281</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BM.json">JSON</a>
 
 </div>
 
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/Dauriel"><img src="https://avatars.githubusercontent.com/u/16428925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dauriel"><b>Dauriel</b></a><br><sub>&#64;Dauriel</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
@@ -129,30 +129,30 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">27</td>
+<td><sub>Bermuda Triangle</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/DukeWF"><img src="https://avatars.githubusercontent.com/u/26487327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DukeWF"><b>Fan WANG</b></a><br><sub>&#64;DukeWF</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">19</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/dsokol"><img src="https://avatars.githubusercontent.com/u/133998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsokol"><b>David J. Sokol</b></a><br><sub>&#64;dsokol</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/aryrk"><img src="https://avatars.githubusercontent.com/u/74758565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryrk"><b>aryrk</b></a><br><sub>&#64;aryrk</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">27</td>
-<td><sub>Bermuda Triangle</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">23</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
@@ -269,24 +269,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/nahoskins"><img src="https://avatars.githubusercontent.com/u/3333792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahoskins"><b>Nick Hoskins</b></a><br><sub>&#64;nahoskins</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">21</td>
-<td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/gchiaramonte"><img src="https://avatars.githubusercontent.com/u/416412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gchiaramonte"><b>Gene Chiaramonte</b></a><br><sub>&#64;gchiaramonte</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">12</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/ThomasBatistaidk"><img src="https://avatars.githubusercontent.com/u/260696448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasBatistaidk"><b>Thomas</b></a><br><sub>&#64;ThomasBatistaidk</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">29</td>
 <td><sub>Bermudas</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/nahoskins"><img src="https://avatars.githubusercontent.com/u/3333792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahoskins"><b>Nick Hoskins</b></a><br><sub>&#64;nahoskins</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">21</td>
+<td><sub>Bermuda</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -360,73 +360,73 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/lbrgriffith"><img src="https://avatars.githubusercontent.com/u/16267420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbrgriffith"><b>L. B. Ricardo Griffith</b></a><br><sub>&#64;lbrgriffith</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">24</td>
+<td><sub>Hamilton, Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/brianerdelyi"><img src="https://avatars.githubusercontent.com/u/10991944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianerdelyi"><b>Brian Erdelyi</b></a><br><sub>&#64;brianerdelyi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">21</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/emmatrain"><img src="https://avatars.githubusercontent.com/u/74253143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmatrain"><b>Emma Train</b></a><br><sub>&#64;emmatrain</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/rickyno"><img src="https://avatars.githubusercontent.com/u/12403902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickyno"><b>Richard Naud</b></a><br><sub>&#64;rickyno</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/tinashe404"><img src="https://avatars.githubusercontent.com/u/69275762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinashe404"><b>Tinashe</b></a><br><sub>&#64;tinashe404</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/jianwei1123"><img src="https://avatars.githubusercontent.com/u/52775771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jianwei1123"><b>Javce V</b></a><br><sub>&#64;jianwei1123</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Inkiy"><img src="https://avatars.githubusercontent.com/u/32448767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Inkiy"><b>Inkiy</b></a><br><sub>&#64;Inkiy</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/etothepii"><img src="https://avatars.githubusercontent.com/u/2609402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etothepii"><b>James Robinson</b></a><br><sub>&#64;etothepii</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">53</td>
 <td><sub>Pembroke, Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/DenisPitcher"><img src="https://avatars.githubusercontent.com/u/1757400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenisPitcher"><b>Denis Pitcher</b></a><br><sub>&#64;DenisPitcher</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">36</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/RuneDance"><img src="https://avatars.githubusercontent.com/u/12854586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuneDance"><b>V™</b></a><br><sub>&#64;RuneDance</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">25</td>
 <td><sub>百慕大</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/lbrgriffith"><img src="https://avatars.githubusercontent.com/u/16267420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbrgriffith"><b>L. B. Ricardo Griffith</b></a><br><sub>&#64;lbrgriffith</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">24</td>
-<td><sub>Hamilton, Bermuda</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/DiamondGo"><img src="https://avatars.githubusercontent.com/u/8674856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiamondGo"><b>Master Coder</b></a><br><sub>&#64;DiamondGo</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">42</td>
+<td align="right">47</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
@@ -577,14 +577,14 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/abbyex"><img src="https://avatars.githubusercontent.com/u/72809224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbyex"><b>Abigail Exon</b></a><br><sub>&#64;abbyex</sub></td>
+<td><a href="https://github.com/djrarky"><img src="https://avatars.githubusercontent.com/u/10834935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djrarky"><b>djrarky</b></a><br><sub>&#64;djrarky</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/djrarky"><img src="https://avatars.githubusercontent.com/u/10834935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djrarky"><b>djrarky</b></a><br><sub>&#64;djrarky</sub></td>
+<td><a href="https://github.com/abbyex"><img src="https://avatars.githubusercontent.com/u/72809224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbyex"><b>Abigail Exon</b></a><br><sub>&#64;abbyex</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td><sub>Bermuda</sub></td>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–275
+### Ranks 101–281
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -774,147 +774,153 @@
 | 140 | [anisonsupernitro](https://github.com/anisonsupernitro) <sub>&#64;anisonsupernitro</sub> | **0** | 5 | <sub>Bermuda (BM)</sub> |
 | 141 | [You Can Call Me &quot;J&quot;](https://github.com/CatLearning) <sub>&#64;CatLearning</sub> | **0** | 5 | <sub>Bermuda Triangle</sub> |
 | 142 | [IndiAnime Bots](https://github.com/indianimebots) <sub>&#64;indianimebots</sub> | **0** | 5 | <sub>Bermuda Triangle</sub> |
-| 143 | [David](https://github.com/s7davidj) <sub>&#64;s7davidj</sub> | **0** | 5 | <sub>Bermuda Triangle</sub> |
-| 144 | [zigzaggernemar](https://github.com/zigzaggernemar) <sub>&#64;zigzaggernemar</sub> | **0** | 5 | <sub>Bermuda (BM)</sub> |
-| 145 | [Mark N](https://github.com/louie1066) <sub>&#64;louie1066</sub> | **0** | 4 | <sub>Bermuda</sub> |
-| 146 | [Adrian Lodge](https://github.com/lp4ever) <sub>&#64;lp4ever</sub> | **0** | 4 | <sub>Bermuda</sub> |
-| 147 | [Brother Rehan](https://github.com/REHAN2791) <sub>&#64;REHAN2791</sub> | **0** | 4 | <sub>Bermuda way</sub> |
-| 148 | [Harry Matthie](https://github.com/TopShelfTech) <sub>&#64;TopShelfTech</sub> | **0** | 4 | <sub>Bermuda</sub> |
-| 149 | [Yulia](https://github.com/Yulia751) <sub>&#64;Yulia751</sub> | **0** | 4 | <sub>Hamilton, Bermuda</sub> |
-| 150 | [Coral Chew](https://github.com/cpchew98) <sub>&#64;cpchew98</sub> | **0** | 3 | <sub>Bermuda</sub> |
-| 151 | [Jaire](https://github.com/Jaire1099) <sub>&#64;Jaire1099</sub> | **0** | 3 | <sub>Bermuda</sub> |
-| 152 | [werdavpapeno](https://github.com/werdavpapeno) <sub>&#64;werdavpapeno</sub> | **0** | 3 | <sub>Hamilton, Bermuda</sub> |
-| 153 | [Alberto](https://github.com/albertfracea) <sub>&#64;albertfracea</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 154 | [Amal Hashim](https://github.com/amalhashim) <sub>&#64;amalhashim</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 155 | [James](https://github.com/assiniboine-james) <sub>&#64;assiniboine-james</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
-| 156 | [AtanoK Si](https://github.com/AtanoKSi) <sub>&#64;AtanoKSi</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
-| 157 | [Britt](https://github.com/BWalbaum) <sub>&#64;BWalbaum</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 158 | [Casa dos Açores da Bermuda](https://github.com/CasaDosAcoresBDA) <sub>&#64;CasaDosAcoresBDA</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 159 | [galhals](https://github.com/galhals) <sub>&#64;galhals</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 160 | [Huw Rogers](https://github.com/hrogers-psilabs) <sub>&#64;hrogers-psilabs</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 161 | [CodeChevalier](https://github.com/Hydroly) <sub>&#64;Hydroly</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
-| 162 | [Noah Bate](https://github.com/noah-bate) <sub>&#64;noah-bate</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 163 | [Ozhu](https://github.com/OzhuWiz) <sub>&#64;OzhuWiz</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 164 | [Full-Stack Scientist](https://github.com/Polymath2603) <sub>&#64;Polymath2603</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
-| 165 | [Cyberspace](https://github.com/saicyberspace) <sub>&#64;saicyberspace</sub> | **0** | 2 | <sub>Bermuda</sub> |
-| 166 | [yyds云吞吞](https://github.com/2Bue2) <sub>&#64;2Bue2</sub> | **0** | 1 | <sub>百慕大</sub> |
-| 167 | [Antione Dillas Jr.](https://github.com/Adillas91) <sub>&#64;Adillas91</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 168 | [Bermuda Island Games](https://github.com/adrianlodge) <sub>&#64;adrianlodge</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 169 | [Athanasius Mahachi Mpofu](https://github.com/Athanasius-max) <sub>&#64;Athanasius-max</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 170 | [Naxov Ecraks](https://github.com/BackAtItLikeACrackAddict) <sub>&#64;BackAtItLikeACrackAddict</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
-| 171 | [Birjot Walia](https://github.com/birjotwalia) <sub>&#64;birjotwalia</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
-| 172 | [Chris](https://github.com/Chris1E) <sub>&#64;Chris1E</sub> | **0** | 1 | <sub>Hamilton, Bermuda</sub> |
-| 173 | [Curium Isotope](https://github.com/curiumisotope) <sub>&#64;curiumisotope</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 174 | [dennis correia](https://github.com/dcorreia52) <sub>&#64;dcorreia52</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 175 | [David DeSouza](https://github.com/DeSouza-David) <sub>&#64;DeSouza-David</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 176 | [DGAFfeinated](https://github.com/DGAFfeinated) <sub>&#64;DGAFfeinated</sub> | **0** | 1 | <sub>Bermuda Triangle (Imprisoned by…</sub> |
-| 177 | [WhyDiz](https://github.com/dizzzahay-dev) <sub>&#64;dizzzahay-dev</sub> | **0** | 1 | <sub>bermuda</sub> |
-| 178 | [Eddy Ground](https://github.com/eddy-ground03) <sub>&#64;eddy-ground03</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 179 | [Elektra Smith](https://github.com/esmithbda1) <sub>&#64;esmithbda1</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 180 | [JerkKids](https://github.com/Jerkkidsjr) <sub>&#64;Jerkkidsjr</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
-| 181 | [jasmine scaife](https://github.com/jscaifebda) <sub>&#64;jscaifebda</sub> | **0** | 1 | <sub>bermuda</sub> |
-| 182 | [Julia Slade](https://github.com/juliaslade) <sub>&#64;juliaslade</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 183 | [Krypto](https://github.com/kryptodeveloper) <sub>&#64;kryptodeveloper</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
-| 184 | [Larry Breau](https://github.com/lbreau) <sub>&#64;lbreau</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 185 | [MoonFlower](https://github.com/M0onie948) <sub>&#64;M0onie948</sub> | **0** | 1 | <sub>Bermuda triangle</sub> |
-| 186 | [Merlin](https://github.com/Merlijnzelf) <sub>&#64;Merlijnzelf</sub> | **0** | 1 | <sub>Bermuda triangle</sub> |
-| 187 | [Syler Night](https://github.com/mo1061863424) <sub>&#64;mo1061863424</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 188 | [Maurice Bailey](https://github.com/moebda) <sub>&#64;moebda</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 189 | [Maurico symons](https://github.com/Msymons123) <sub>&#64;Msymons123</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 190 | [Arthur](https://github.com/mu-png) <sub>&#64;mu-png</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 191 | [Noreco Burgess](https://github.com/nhburgess) <sub>&#64;nhburgess</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 192 | [N&#39;Zahrie Thomas](https://github.com/nzahriethomas) <sub>&#64;nzahriethomas</sub> | **0** | 1 | <sub>Bermuda,</sub> |
-| 193 | [Peter James](https://github.com/pjamesbma) <sub>&#64;pjamesbma</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 194 | [PTIX Bermuda](https://github.com/ptixbm) <sub>&#64;ptixbm</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 195 | [ケルビン・ムリャワン](https://github.com/Ridiculouslit) <sub>&#64;Ridiculouslit</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
-| 196 | [Jordan](https://github.com/Sirquinton) <sub>&#64;Sirquinton</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
-| 197 | [Aubert Hadaway](https://github.com/SkidBurn) <sub>&#64;SkidBurn</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 198 | [Sparo](https://github.com/Sparo54) <sub>&#64;Sparo54</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
-| 199 | [Mr SJD](https://github.com/stephansjdw) <sub>&#64;stephansjdw</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 200 | [steventoews](https://github.com/steventoews) <sub>&#64;steventoews</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 201 | [Thaddeus Murdoch](https://github.com/ThadMurdoch) <sub>&#64;ThadMurdoch</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 202 | [Velocity Ledger Technology](https://github.com/velocityledger) <sub>&#64;velocityledger</sub> | **0** | 1 | <sub>Bermuda</sub> |
-| 203 | [1V4N69](https://github.com/1V4N69) <sub>&#64;1V4N69</sub> | **0** | 0 | <sub>Bermuda trekanten</sub> |
-| 204 | [Andrew F Butterworth](https://github.com/abutterworth-fm) <sub>&#64;abutterworth-fm</sub> | **0** | 0 | <sub>Hamimlton, Bermuda</sub> |
-| 205 | [Bowman](https://github.com/AdamBowman7) <sub>&#64;AdamBowman7</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 206 | [Andreaz Glasgow](https://github.com/aglasgow) <sub>&#64;aglasgow</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 207 | [allairaxx](https://github.com/allairaxx) <sub>&#64;allairaxx</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 208 | [Andre Barbier](https://github.com/andreargus) <sub>&#64;andreargus</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 209 | [Andrew Haak](https://github.com/AndrewHaak) <sub>&#64;AndrewHaak</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 210 | [Andy Reading](https://github.com/areading-fm) <sub>&#64;areading-fm</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 211 | [Henoch Morgan](https://github.com/bermigold-svg) <sub>&#64;bermigold-svg</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 212 | [bermudanode](https://github.com/bermudanode) <sub>&#64;bermudanode</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 213 | [boo](https://github.com/blueplanetz) <sub>&#64;blueplanetz</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
-| 214 | [Buckman Capital Management, Ltd.](https://github.com/buckmancapital) <sub>&#64;buckmancapital</sub> | **0** | 0 | <sub>Hamilton, Bermuda</sub> |
-| 215 | [Isaiah Williams](https://github.com/CampingForCoders) <sub>&#64;CampingForCoders</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 216 | [ChawzDeal](https://github.com/ChawzDlr) <sub>&#64;ChawzDlr</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 217 | [杜杜子腾](https://github.com/CheesesSausage) <sub>&#64;CheesesSausage</sub> | **0** | 0 | <sub>百慕大</sub> |
-| 218 | [clodgebma](https://github.com/clodgebma) <sub>&#64;clodgebma</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 219 | [Colin Bate](https://github.com/colinorbis) <sub>&#64;colinorbis</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 220 | [Definite Mupazviriwo](https://github.com/deeatheart) <sub>&#64;deeatheart</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 221 | [Teddy&#64;Nova](https://github.com/DeveloperMatrix) <sub>&#64;DeveloperMatrix</sub> | **0** | 0 | <sub>Hamilton,Bermuda</sub> |
-| 222 | [David Mallon](https://github.com/dpmallon) <sub>&#64;dpmallon</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 223 | [Dr Brown Hair Clinic](https://github.com/Drbrownhairclinic) <sub>&#64;Drbrownhairclinic</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 224 | [Maciej](https://github.com/dudacris) <sub>&#64;dudacris</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 225 | [eisenbsmd](https://github.com/eisenbsmd) <sub>&#64;eisenbsmd</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 226 | [ezrapogoda](https://github.com/ezrapogoda) <sub>&#64;ezrapogoda</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 227 | [Allahkhan Fashala](https://github.com/Fashalacrypt) <sub>&#64;Fashalacrypt</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 228 | [Fred Crigger](https://github.com/fcrigger) <sub>&#64;fcrigger</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 229 | [Fritz Olson](https://github.com/FRO26) <sub>&#64;FRO26</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 230 | [GelzWilson1](https://github.com/GelzWilson1) <sub>&#64;GelzWilson1</sub> | **0** | 0 | <sub>bermuda</sub> |
-| 231 | [Geocash Bermuda](https://github.com/Geocash) <sub>&#64;Geocash</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 232 | [Graham Dick](https://github.com/grahamdick-embassyfunds) <sub>&#64;grahamdick-embassyfunds</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 233 | [green man](https://github.com/green-man-git) <sub>&#64;green-man-git</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
-| 234 | [dex](https://github.com/iDrown) <sub>&#64;iDrown</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 235 | [ImAnTr4X](https://github.com/ImAnTr4X) <sub>&#64;ImAnTr4X</sub> | **0** | 0 | <sub>Triangles Des Bermudes</sub> |
-| 236 | [itprobm](https://github.com/itprobm) <sub>&#64;itprobm</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 237 | [jaden](https://github.com/jadenbda) <sub>&#64;jadenbda</sub> | **0** | 0 | <sub>triangle of bermudas</sub> |
-| 238 | [Dekxter](https://github.com/JerkJr) <sub>&#64;JerkJr</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 239 | [Grace](https://github.com/jgracemarkham) <sub>&#64;jgracemarkham</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 240 | [Jonathan Cassidy](https://github.com/jkcassidy) <sub>&#64;jkcassidy</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 241 | [Kate Barry](https://github.com/KB2025-08) <sub>&#64;KB2025-08</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 242 | [Kimberly Davis](https://github.com/kddifferent90) <sub>&#64;kddifferent90</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 243 | [Alana Burchell](https://github.com/lanaboo) <sub>&#64;lanaboo</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 244 | [Miss Snowy](https://github.com/LareinaJiang) <sub>&#64;LareinaJiang</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 245 | [Louis B Griffith](https://github.com/lbricardogriffith) <sub>&#64;lbricardogriffith</sub> | **0** | 0 | <sub>Pembroke, Bermuda</sub> |
-| 246 | [LegacyBusinessSolutions](https://github.com/LegacyBusinessSolutions) <sub>&#64;LegacyBusinessSolutions</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 247 | [Dennis Suhanovs](https://github.com/lgrbdsuhanovs) <sub>&#64;lgrbdsuhanovs</sub> | **0** | 0 | <sub>Hamilton, Bermuda</sub> |
-| 248 | [Lee McArthur](https://github.com/lmcarthur-natrinsic) <sub>&#64;lmcarthur-natrinsic</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 249 | [Matt Harling (Nova)](https://github.com/mattharlingnova) <sub>&#64;mattharlingnova</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 250 | [mazza0015](https://github.com/mazza0015) <sub>&#64;mazza0015</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 143 | [khafidtahtaa-code](https://github.com/khafidtahtaa-code) <sub>&#64;khafidtahtaa-code</sub> | **0** | 5 | <sub>Segitiga Bermuda</sub> |
+| 144 | [David](https://github.com/s7davidj) <sub>&#64;s7davidj</sub> | **0** | 5 | <sub>Bermuda Triangle</sub> |
+| 145 | [zigzaggernemar](https://github.com/zigzaggernemar) <sub>&#64;zigzaggernemar</sub> | **0** | 5 | <sub>Bermuda (BM)</sub> |
+| 146 | [Mark N](https://github.com/louie1066) <sub>&#64;louie1066</sub> | **0** | 4 | <sub>Bermuda</sub> |
+| 147 | [Adrian Lodge](https://github.com/lp4ever) <sub>&#64;lp4ever</sub> | **0** | 4 | <sub>Bermuda</sub> |
+| 148 | [Brother Rehan](https://github.com/REHAN2791) <sub>&#64;REHAN2791</sub> | **0** | 4 | <sub>Bermuda way</sub> |
+| 149 | [Harry Matthie](https://github.com/TopShelfTech) <sub>&#64;TopShelfTech</sub> | **0** | 4 | <sub>Bermuda</sub> |
+| 150 | [Yulia](https://github.com/Yulia751) <sub>&#64;Yulia751</sub> | **0** | 4 | <sub>Hamilton, Bermuda</sub> |
+| 151 | [Coral Chew](https://github.com/cpchew98) <sub>&#64;cpchew98</sub> | **0** | 3 | <sub>Bermuda</sub> |
+| 152 | [Jaire](https://github.com/Jaire1099) <sub>&#64;Jaire1099</sub> | **0** | 3 | <sub>Bermuda</sub> |
+| 153 | [werdavpapeno](https://github.com/werdavpapeno) <sub>&#64;werdavpapeno</sub> | **0** | 3 | <sub>Hamilton, Bermuda</sub> |
+| 154 | [Alberto](https://github.com/albertfracea) <sub>&#64;albertfracea</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 155 | [Amal Hashim](https://github.com/amalhashim) <sub>&#64;amalhashim</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 156 | [James](https://github.com/assiniboine-james) <sub>&#64;assiniboine-james</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
+| 157 | [AtanoK Si](https://github.com/AtanoKSi) <sub>&#64;AtanoKSi</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
+| 158 | [Britt](https://github.com/BWalbaum) <sub>&#64;BWalbaum</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 159 | [Casa dos Açores da Bermuda](https://github.com/CasaDosAcoresBDA) <sub>&#64;CasaDosAcoresBDA</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 160 | [galhals](https://github.com/galhals) <sub>&#64;galhals</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 161 | [Huw Rogers](https://github.com/hrogers-psilabs) <sub>&#64;hrogers-psilabs</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 162 | [CodeChevalier](https://github.com/Hydroly) <sub>&#64;Hydroly</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
+| 163 | [Iryna Yaroshyk](https://github.com/irayaroshyk) <sub>&#64;irayaroshyk</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 164 | [Noah Bate](https://github.com/noah-bate) <sub>&#64;noah-bate</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 165 | [Ozhu](https://github.com/OzhuWiz) <sub>&#64;OzhuWiz</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 166 | [Full-Stack Scientist](https://github.com/Polymath2603) <sub>&#64;Polymath2603</sub> | **0** | 2 | <sub>Bermuda Triangle</sub> |
+| 167 | [Cyberspace](https://github.com/saicyberspace) <sub>&#64;saicyberspace</sub> | **0** | 2 | <sub>Bermuda</sub> |
+| 168 | [yyds云吞吞](https://github.com/2Bue2) <sub>&#64;2Bue2</sub> | **0** | 1 | <sub>百慕大</sub> |
+| 169 | [Antione Dillas Jr.](https://github.com/Adillas91) <sub>&#64;Adillas91</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 170 | [Bermuda Island Games](https://github.com/adrianlodge) <sub>&#64;adrianlodge</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 171 | [Athanasius Mahachi Mpofu](https://github.com/Athanasius-max) <sub>&#64;Athanasius-max</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 172 | [Naxov Ecraks](https://github.com/BackAtItLikeACrackAddict) <sub>&#64;BackAtItLikeACrackAddict</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
+| 173 | [Birjot Walia](https://github.com/birjotwalia) <sub>&#64;birjotwalia</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
+| 174 | [Chris](https://github.com/Chris1E) <sub>&#64;Chris1E</sub> | **0** | 1 | <sub>Hamilton, Bermuda</sub> |
+| 175 | [Curium Isotope](https://github.com/curiumisotope) <sub>&#64;curiumisotope</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 176 | [dennis correia](https://github.com/dcorreia52) <sub>&#64;dcorreia52</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 177 | [David DeSouza](https://github.com/DeSouza-David) <sub>&#64;DeSouza-David</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 178 | [DGAFfeinated](https://github.com/DGAFfeinated) <sub>&#64;DGAFfeinated</sub> | **0** | 1 | <sub>Bermuda Triangle (Imprisoned by…</sub> |
+| 179 | [WhyDiz](https://github.com/dizzzahay-dev) <sub>&#64;dizzzahay-dev</sub> | **0** | 1 | <sub>bermuda</sub> |
+| 180 | [Eddy Ground](https://github.com/eddy-ground03) <sub>&#64;eddy-ground03</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 181 | [Elektra Smith](https://github.com/esmithbda1) <sub>&#64;esmithbda1</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 182 | [JerkKids](https://github.com/Jerkkidsjr) <sub>&#64;Jerkkidsjr</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
+| 183 | [jmandersonbm](https://github.com/jmandersonbm) <sub>&#64;jmandersonbm</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 184 | [jasmine scaife](https://github.com/jscaifebda) <sub>&#64;jscaifebda</sub> | **0** | 1 | <sub>bermuda</sub> |
+| 185 | [Julia Slade](https://github.com/juliaslade) <sub>&#64;juliaslade</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 186 | [Krypto](https://github.com/kryptodeveloper) <sub>&#64;kryptodeveloper</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
+| 187 | [Larry Breau](https://github.com/lbreau) <sub>&#64;lbreau</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 188 | [MoonFlower](https://github.com/M0onie948) <sub>&#64;M0onie948</sub> | **0** | 1 | <sub>Bermuda triangle</sub> |
+| 189 | [Merlin](https://github.com/Merlijnzelf) <sub>&#64;Merlijnzelf</sub> | **0** | 1 | <sub>Bermuda triangle</sub> |
+| 190 | [Syler Night](https://github.com/mo1061863424) <sub>&#64;mo1061863424</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 191 | [Maurice Bailey](https://github.com/moebda) <sub>&#64;moebda</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 192 | [Maurico symons](https://github.com/Msymons123) <sub>&#64;Msymons123</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 193 | [Arthur](https://github.com/mu-png) <sub>&#64;mu-png</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 194 | [Noreco Burgess](https://github.com/nhburgess) <sub>&#64;nhburgess</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 195 | [N&#39;Zahrie Thomas](https://github.com/nzahriethomas) <sub>&#64;nzahriethomas</sub> | **0** | 1 | <sub>Bermuda,</sub> |
+| 196 | [Peter James](https://github.com/pjamesbma) <sub>&#64;pjamesbma</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 197 | [PTIX Bermuda](https://github.com/ptixbm) <sub>&#64;ptixbm</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 198 | [ケルビン・ムリャワン](https://github.com/Ridiculouslit) <sub>&#64;Ridiculouslit</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
+| 199 | [Jordan](https://github.com/Sirquinton) <sub>&#64;Sirquinton</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
+| 200 | [Aubert Hadaway](https://github.com/SkidBurn) <sub>&#64;SkidBurn</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 201 | [Sparo](https://github.com/Sparo54) <sub>&#64;Sparo54</sub> | **0** | 1 | <sub>Bermuda Triangle</sub> |
+| 202 | [Mr SJD](https://github.com/stephansjdw) <sub>&#64;stephansjdw</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 203 | [steventoews](https://github.com/steventoews) <sub>&#64;steventoews</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 204 | [Thaddeus Murdoch](https://github.com/ThadMurdoch) <sub>&#64;ThadMurdoch</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 205 | [Velocity Ledger Technology](https://github.com/velocityledger) <sub>&#64;velocityledger</sub> | **0** | 1 | <sub>Bermuda</sub> |
+| 206 | [Weldon Wade](https://github.com/weldonwade) <sub>&#64;weldonwade</sub> | **0** | 1 | <sub>Georgia / Bermuda</sub> |
+| 207 | [1V4N69](https://github.com/1V4N69) <sub>&#64;1V4N69</sub> | **0** | 0 | <sub>Bermuda trekanten</sub> |
+| 208 | [Andrew F Butterworth](https://github.com/abutterworth-fm) <sub>&#64;abutterworth-fm</sub> | **0** | 0 | <sub>Hamimlton, Bermuda</sub> |
+| 209 | [Bowman](https://github.com/AdamBowman7) <sub>&#64;AdamBowman7</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 210 | [Andreaz Glasgow](https://github.com/aglasgow) <sub>&#64;aglasgow</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 211 | [allairaxx](https://github.com/allairaxx) <sub>&#64;allairaxx</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 212 | [Andre Barbier](https://github.com/andreargus) <sub>&#64;andreargus</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 213 | [Andrew Haak](https://github.com/AndrewHaak) <sub>&#64;AndrewHaak</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 214 | [Andy Reading](https://github.com/areading-fm) <sub>&#64;areading-fm</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 215 | [Henoch Morgan](https://github.com/bermigold-svg) <sub>&#64;bermigold-svg</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 216 | [bermudanode](https://github.com/bermudanode) <sub>&#64;bermudanode</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 217 | [boo](https://github.com/blueplanetz) <sub>&#64;blueplanetz</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
+| 218 | [Buckman Capital Management, Ltd.](https://github.com/buckmancapital) <sub>&#64;buckmancapital</sub> | **0** | 0 | <sub>Hamilton, Bermuda</sub> |
+| 219 | [Isaiah Williams](https://github.com/CampingForCoders) <sub>&#64;CampingForCoders</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 220 | [ChawzDeal](https://github.com/ChawzDlr) <sub>&#64;ChawzDlr</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 221 | [杜杜子腾](https://github.com/CheesesSausage) <sub>&#64;CheesesSausage</sub> | **0** | 0 | <sub>百慕大</sub> |
+| 222 | [clodgebma](https://github.com/clodgebma) <sub>&#64;clodgebma</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 223 | [Colin Bate](https://github.com/colinorbis) <sub>&#64;colinorbis</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 224 | [Definite Mupazviriwo](https://github.com/deeatheart) <sub>&#64;deeatheart</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 225 | [Teddy&#64;Nova](https://github.com/DeveloperMatrix) <sub>&#64;DeveloperMatrix</sub> | **0** | 0 | <sub>Hamilton,Bermuda</sub> |
+| 226 | [David Mallon](https://github.com/dpmallon) <sub>&#64;dpmallon</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 227 | [Dr Brown Hair Clinic](https://github.com/Drbrownhairclinic) <sub>&#64;Drbrownhairclinic</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 228 | [Maciej](https://github.com/dudacris) <sub>&#64;dudacris</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 229 | [eisenbsmd](https://github.com/eisenbsmd) <sub>&#64;eisenbsmd</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 230 | [ezrapogoda](https://github.com/ezrapogoda) <sub>&#64;ezrapogoda</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 231 | [Allahkhan Fashala](https://github.com/Fashalacrypt) <sub>&#64;Fashalacrypt</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 232 | [Fred Crigger](https://github.com/fcrigger) <sub>&#64;fcrigger</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 233 | [Fritz Olson](https://github.com/FRO26) <sub>&#64;FRO26</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 234 | [GelzWilson1](https://github.com/GelzWilson1) <sub>&#64;GelzWilson1</sub> | **0** | 0 | <sub>bermuda</sub> |
+| 235 | [Geocash Bermuda](https://github.com/Geocash) <sub>&#64;Geocash</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 236 | [Graham Dick](https://github.com/grahamdick-embassyfunds) <sub>&#64;grahamdick-embassyfunds</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 237 | [green man](https://github.com/green-man-git) <sub>&#64;green-man-git</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
+| 238 | [Dennis](https://github.com/gunty99) <sub>&#64;gunty99</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 239 | [dex](https://github.com/iDrown) <sub>&#64;iDrown</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 240 | [ImAnTr4X](https://github.com/ImAnTr4X) <sub>&#64;ImAnTr4X</sub> | **0** | 0 | <sub>Triangles Des Bermudes</sub> |
+| 241 | [itprobm](https://github.com/itprobm) <sub>&#64;itprobm</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 242 | [jaden](https://github.com/jadenbda) <sub>&#64;jadenbda</sub> | **0** | 0 | <sub>triangle of bermudas</sub> |
+| 243 | [Dekxter](https://github.com/JerkJr) <sub>&#64;JerkJr</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 244 | [Grace](https://github.com/jgracemarkham) <sub>&#64;jgracemarkham</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 245 | [Jonathan Cassidy](https://github.com/jkcassidy) <sub>&#64;jkcassidy</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 246 | [Kate Barry](https://github.com/KB2025-08) <sub>&#64;KB2025-08</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 247 | [Kimberly Davis](https://github.com/kddifferent90) <sub>&#64;kddifferent90</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 248 | [Alana Burchell](https://github.com/lanaboo) <sub>&#64;lanaboo</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 249 | [Miss Snowy](https://github.com/LareinaJiang) <sub>&#64;LareinaJiang</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 250 | [Louis B Griffith](https://github.com/lbricardogriffith) <sub>&#64;lbricardogriffith</sub> | **0** | 0 | <sub>Pembroke, Bermuda</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–275</b></summary>
+<summary><b>Ranks 251–281</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Mischa](https://github.com/MF-PRApprover) <sub>&#64;MF-PRApprover</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 252 | [Mike Cranberry](https://github.com/MrBiltong) <sub>&#64;MrBiltong</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 253 | [MyPrompt Hub](https://github.com/myprompthub) <sub>&#64;myprompthub</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 254 | [Nivra](https://github.com/Nivraaa) <sub>&#64;Nivraaa</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 255 | [Ethan Langley](https://github.com/olliemillie) <sub>&#64;olliemillie</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
-| 256 | [Phillip Wells](https://github.com/philwells) <sub>&#64;philwells</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 257 | [srPM](https://github.com/PMstudio) <sub>&#64;PMstudio</sub> | **0** | 0 | <sub>Triangulo de las bermudas</sub> |
-| 258 | [ace](https://github.com/ponitu) <sub>&#64;ponitu</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 259 | [pseudycus](https://github.com/pseudycus) <sub>&#64;pseudycus</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 260 | [Robert Acres](https://github.com/Robert-BlockInsure) <sub>&#64;Robert-BlockInsure</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 261 | [Ruth Cutler](https://github.com/ruthycat) <sub>&#64;ruthycat</sub> | **0** | 0 | <sub>Devonshire</sub> |
-| 262 | [Sarah Ryan](https://github.com/sarahlryan) <sub>&#64;sarahlryan</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 263 | [savagebot](https://github.com/savagebot) <sub>&#64;savagebot</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 264 | [Shannon Cartwright](https://github.com/ScTheMonk) <sub>&#64;ScTheMonk</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 265 | [shakesmilk](https://github.com/shakesmilk) <sub>&#64;shakesmilk</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
-| 266 | [Sheldon Jones](https://github.com/sheljones) <sub>&#64;sheljones</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 267 | [Dr. (HC) R. Sheridan K. Smth](https://github.com/Sheridan-BMA) <sub>&#64;Sheridan-BMA</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 268 | [Shieldbda](https://github.com/Shieldbda) <sub>&#64;Shieldbda</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 269 | [Oláh bermudai simon dan indiai cigány g…](https://github.com/SimonDanGusztav) <sub>&#64;SimonDanGusztav</sub> | **0** | 0 | <sub>bermuda</sub> |
-| 270 | [George](https://github.com/simpatico1) <sub>&#64;simpatico1</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 271 | [Stacy Peltier](https://github.com/sixthmoon) <sub>&#64;sixthmoon</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 272 | [Sreesanth&#95;354479](https://github.com/Sree-007Amfl) <sub>&#64;Sree-007Amfl</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
-| 273 | [Baljit Saini](https://github.com/Tijlab321) <sub>&#64;Tijlab321</sub> | **0** | 0 | <sub>Bermuda</sub> |
-| 274 | [WarwickCapital](https://github.com/WarwickCapital) <sub>&#64;WarwickCapital</sub> | **0** | 0 | <sub>The Swan Building, 26 Victoria…</sub> |
-| 275 | [WhimTheRaven](https://github.com/WhimTheRaven) <sub>&#64;WhimTheRaven</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
+| 251 | [LegacyBusinessSolutions](https://github.com/LegacyBusinessSolutions) <sub>&#64;LegacyBusinessSolutions</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 252 | [Dennis Suhanovs](https://github.com/lgrbdsuhanovs) <sub>&#64;lgrbdsuhanovs</sub> | **0** | 0 | <sub>Hamilton, Bermuda</sub> |
+| 253 | [Lee McArthur](https://github.com/lmcarthur-natrinsic) <sub>&#64;lmcarthur-natrinsic</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 254 | [Matt Harling (Nova)](https://github.com/mattharlingnova) <sub>&#64;mattharlingnova</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 255 | [mazza0015](https://github.com/mazza0015) <sub>&#64;mazza0015</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 256 | [Mischa](https://github.com/MF-PRApprover) <sub>&#64;MF-PRApprover</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 257 | [Mike Cranberry](https://github.com/MrBiltong) <sub>&#64;MrBiltong</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 258 | [MyPrompt Hub](https://github.com/myprompthub) <sub>&#64;myprompthub</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 259 | [Nivra](https://github.com/Nivraaa) <sub>&#64;Nivraaa</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 260 | [Ethan Langley](https://github.com/olliemillie) <sub>&#64;olliemillie</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
+| 261 | [Phillip Wells](https://github.com/philwells) <sub>&#64;philwells</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 262 | [srPM](https://github.com/PMstudio) <sub>&#64;PMstudio</sub> | **0** | 0 | <sub>Triangulo de las bermudas</sub> |
+| 263 | [ace](https://github.com/ponitu) <sub>&#64;ponitu</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 264 | [pseudycus](https://github.com/pseudycus) <sub>&#64;pseudycus</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 265 | [Robert Acres](https://github.com/Robert-BlockInsure) <sub>&#64;Robert-BlockInsure</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 266 | [Ruth Cutler](https://github.com/ruthycat) <sub>&#64;ruthycat</sub> | **0** | 0 | <sub>Devonshire</sub> |
+| 267 | [Sarah Ryan](https://github.com/sarahlryan) <sub>&#64;sarahlryan</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 268 | [savagebot](https://github.com/savagebot) <sub>&#64;savagebot</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 269 | [Shannon Cartwright](https://github.com/ScTheMonk) <sub>&#64;ScTheMonk</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 270 | [shakesmilk](https://github.com/shakesmilk) <sub>&#64;shakesmilk</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
+| 271 | [Sheldon Jones](https://github.com/sheljones) <sub>&#64;sheljones</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 272 | [Dr. (HC) R. Sheridan K. Smth](https://github.com/Sheridan-BMA) <sub>&#64;Sheridan-BMA</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 273 | [Shieldbda](https://github.com/Shieldbda) <sub>&#64;Shieldbda</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 274 | [Oláh bermudai simon dan indiai cigány g…](https://github.com/SimonDanGusztav) <sub>&#64;SimonDanGusztav</sub> | **0** | 0 | <sub>bermuda</sub> |
+| 275 | [George](https://github.com/simpatico1) <sub>&#64;simpatico1</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 276 | [Stacy Peltier](https://github.com/sixthmoon) <sub>&#64;sixthmoon</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 277 | [Sreesanth&#95;354479](https://github.com/Sree-007Amfl) <sub>&#64;Sree-007Amfl</sub> | **0** | 0 | <sub>Bermuda Triangle</sub> |
+| 278 | [Baljit Saini](https://github.com/Tijlab321) <sub>&#64;Tijlab321</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 279 | [David](https://github.com/Tradewave-hub) <sub>&#64;Tradewave-hub</sub> | **0** | 0 | <sub>Bermuda</sub> |
+| 280 | [WarwickCapital](https://github.com/WarwickCapital) <sub>&#64;WarwickCapital</sub> | **0** | 0 | <sub>The Swan Building, 26 Victoria…</sub> |
+| 281 | [WhimTheRaven](https://github.com/WhimTheRaven) <sub>&#64;WhimTheRaven</sub> | **0** | 0 | <sub>bermuda triangle</sub> |
 
 </details>
 
@@ -928,7 +934,7 @@
 | Bermuda Triangle | 63 | ████████ | #2 <a href="https://github.com/OwshenNetwork">&#64;OwshenNetwork</a> |
 | Hamilton | 17 | ██▏ | #4 <a href="https://github.com/DesktopECHO">&#64;DesktopECHO</a> |
 | 百慕大 | 4 | ▌ | #30 <a href="https://github.com/Lemonjay">&#64;Lemonjay</a> |
-| Bermudas | 3 | ▍ | #38 <a href="https://github.com/ThomasBatistaidk">&#64;ThomasBatistaidk</a> |
+| Bermudas | 3 | ▍ | #37 <a href="https://github.com/ThomasBatistaidk">&#64;ThomasBatistaidk</a> |
 | Bermuda (BM) | 3 | ▍ | #129 <a href="https://github.com/binvitaminekcz">&#64;binvitaminekcz</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -940,7 +946,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 275 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 281 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

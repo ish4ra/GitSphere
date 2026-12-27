@@ -656,21 +656,21 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/JJ"><img src="https://avatars.githubusercontent.com/u/500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JJ"><b>Juan Julián Merelo Guervós</b></a><br><sub>&#64;JJ · 1,042 followers</sub></td>
+<td align="right"><b>4,049</b></td>
+<td align="right">3,490</td>
+<td align="right">43</td>
+<td align="right">219</td>
+<td align="right">275</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/CPerezz"><img src="https://avatars.githubusercontent.com/u/37264926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CPerezz"><b>CPerezz</b></a><br><sub>&#64;CPerezz · 226 followers</sub></td>
 <td align="right"><b>3,931</b></td>
 <td align="right">1,162</td>
 <td align="right">1,289</td>
 <td align="right">59</td>
 <td align="right">1,385</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/JJ"><img src="https://avatars.githubusercontent.com/u/500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JJ"><b>Juan Julián Merelo Guervós</b></a><br><sub>&#64;JJ · 1,042 followers</sub></td>
-<td align="right"><b>3,901</b></td>
-<td align="right">3,359</td>
-<td align="right">44</td>
-<td align="right">207</td>
-<td align="right">272</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1912,7 +1912,7 @@
 | 6 | [Mánu Fosela](https://github.com/manufosela) <sub>&#64;manufosela</sub> | **1,509** | #5 |
 | 7 | [Microck](https://github.com/Microck) <sub>&#64;Microck</sub> | **1,461** | #11 |
 | 8 | [Sergio Valverde](https://github.com/svg153) <sub>&#64;svg153</sub> | **1,445** | #51 |
-| 9 | [CPerezz](https://github.com/CPerezz) <sub>&#64;CPerezz</sub> | **1,385** | #71 |
+| 9 | [CPerezz](https://github.com/CPerezz) <sub>&#64;CPerezz</sub> | **1,385** | #72 |
 | 10 | [Guillem Poy](https://github.com/guplem) <sub>&#64;guplem</sub> | **1,334** | #22 |
 
 </details>

@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/andrewheiss"><img src="https://avatars.githubusercontent.com/u/73663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewheiss"><b>Andrew Heiss</b></a><br><sub>&#64;andrewheiss · 1,233 followers</sub></td>
-<td align="right"><b>743</b></td>
-<td align="right">673</td>
+<td align="right"><b>737</b></td>
+<td align="right">669</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">17</td>

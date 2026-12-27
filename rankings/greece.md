@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/hardpixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardpixel/unite-shell"><b>hardpixel/unite-shell</b></a><br><sub>Unite is an extension that makes GNOME Shell look like Ubuntu Unity Shell.</sub></td>
-<td align="right"><b>1,093</b></td>
+<td align="right"><b>1,092</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">122</td>
 <td>—</td>
 </tr>

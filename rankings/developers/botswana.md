@@ -1006,14 +1006,14 @@
 | 364 | [Eric Makwati](https://github.com/ntebogang123) <sub>&#64;ntebogang123</sub> | **2** | 5 | <sub>Botswana</sub> |
 | 365 | [Tamtonkhe Nkambule](https://github.com/Tami75) <sub>&#64;Tami75</sub> | **2** | 5 | <sub>Gaborone</sub> |
 | 366 | [Phenyo Othusitse](https://github.com/0221PHENYO) <sub>&#64;0221PHENYO</sub> | **2** | 4 | <sub>Gaborone</sub> |
-| 367 | [Bixente Motheo Mooketsi](https://github.com/Bixente290) <sub>&#64;Bixente290</sub> | **2** | 4 | <sub>Botswana</sub> |
-| 368 | [Hailey&#95;Makane](https://github.com/HaileyMakane) <sub>&#64;HaileyMakane</sub> | **2** | 4 | <sub>Gaborone, Botswana</sub> |
-| 369 | [Loritta Gaogane](https://github.com/IAMLOTS) <sub>&#64;IAMLOTS</sub> | **2** | 4 | <sub>Gaborone</sub> |
-| 370 | [Kaone Thobega](https://github.com/KaoneThobega) <sub>&#64;KaoneThobega</sub> | **2** | 4 | <sub>Botswana, Africa</sub> |
-| 371 | [Ontiretse Ishmael](https://github.com/Ntizah) <sub>&#64;Ntizah</sub> | **2** | 4 | <sub>Botswana, Gaborone</sub> |
-| 372 | [Oarabile Tome](https://github.com/seragasebonwe) <sub>&#64;seragasebonwe</sub> | **2** | 4 | <sub>Gaborone</sub> |
-| 373 | [Thato Pearl](https://github.com/ThatoPearl) <sub>&#64;ThatoPearl</sub> | **2** | 4 | <sub>Palapye, Botswana</sub> |
-| 374 | [Mopati](https://github.com/24blac) <sub>&#64;24blac</sub> | **2** | 3 | <sub>Botswana</sub> |
+| 367 | [Mopati](https://github.com/24blac) <sub>&#64;24blac</sub> | **2** | 4 | <sub>Botswana</sub> |
+| 368 | [Bixente Motheo Mooketsi](https://github.com/Bixente290) <sub>&#64;Bixente290</sub> | **2** | 4 | <sub>Botswana</sub> |
+| 369 | [Hailey&#95;Makane](https://github.com/HaileyMakane) <sub>&#64;HaileyMakane</sub> | **2** | 4 | <sub>Gaborone, Botswana</sub> |
+| 370 | [Loritta Gaogane](https://github.com/IAMLOTS) <sub>&#64;IAMLOTS</sub> | **2** | 4 | <sub>Gaborone</sub> |
+| 371 | [Kaone Thobega](https://github.com/KaoneThobega) <sub>&#64;KaoneThobega</sub> | **2** | 4 | <sub>Botswana, Africa</sub> |
+| 372 | [Ontiretse Ishmael](https://github.com/Ntizah) <sub>&#64;Ntizah</sub> | **2** | 4 | <sub>Botswana, Gaborone</sub> |
+| 373 | [Oarabile Tome](https://github.com/seragasebonwe) <sub>&#64;seragasebonwe</sub> | **2** | 4 | <sub>Gaborone</sub> |
+| 374 | [Thato Pearl](https://github.com/ThatoPearl) <sub>&#64;ThatoPearl</sub> | **2** | 4 | <sub>Palapye, Botswana</sub> |
 | 375 | [Balalau Prost](https://github.com/BalalauProst) <sub>&#64;BalalauProst</sub> | **2** | 3 | <sub>Botswana</sub> |
 | 376 | [Katlego Baits](https://github.com/katlegobaits) <sub>&#64;katlegobaits</sub> | **2** | 3 | <sub>Gaborone,Botswana</sub> |
 | 377 | [bokamoso](https://github.com/skyedes) <sub>&#64;skyedes</sub> | **2** | 3 | <sub>Block 9, Gaborone</sub> |

@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/hugo-themes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo-themes/toha"><b>hugo-themes/toha</b></a><br><sub>A Hugo theme for personal portfolio</sub></td>
-<td align="right"><b>1,247</b></td>
-<td align="right">717</td>
+<td align="right"><b>1,248</b></td>
+<td align="right">718</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
-<td align="right"><b>1,165</b></td>
-<td align="right">1,005</td>
-<td>Blade</td>
+<td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
+<td align="right"><b>1,167</b></td>
+<td align="right">253</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/abubakarsiddik31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abubakarsiddik31/claude-skills-collection"><b>abubakarsiddik31/claude-skills-collection</b></a><br><sub>A curated collection of official and community-built Claude Skills – extend Anthropic&#39;s Claude with powerful, modular c…</sub></td>
+<td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
 <td align="right"><b>1,165</b></td>
-<td align="right">252</td>
-<td>—</td>
+<td align="right">1,004</td>
+<td>Blade</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/devsonket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsonket/devsonket.github.io"><b>devsonket/devsonket.github.io</b></a><br><sub>🎨🛠📌 সম্পূর্ণ বাংলায় ডেভেলপার চিটশিট 🎨🛠📌</sub></td>
-<td align="right"><b>1,036</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">599</td>
 <td>JavaScript</td>
 </tr>

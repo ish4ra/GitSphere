@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Elteoremadebeethoven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elteoremadebeethoven/AnimationsWithManim"><b>Elteoremadebeethoven/AnimationsWithManim</b></a><br><sub>Animation course with Manim</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,237</b></td>
 <td align="right">216</td>
 <td>Python</td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
 <td align="right"><b>1,133</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>

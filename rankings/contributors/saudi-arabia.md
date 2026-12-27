@@ -675,9 +675,9 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju · 1,385 followers</sub></td>
-<td align="right"><b>741</b></td>
-<td align="right">708</td>
-<td align="right">28</td>
+<td align="right"><b>749</b></td>
+<td align="right">715</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Azizbek432"><img src="https://avatars.githubusercontent.com/u/217930423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azizbek432"><b>Azizbek Abdullayev</b></a><br><sub>&#64;Azizbek432 · 267 followers</sub></td>
+<td><a href="https://github.com/Azizbek432"><img src="https://avatars.githubusercontent.com/u/217930423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azizbek432"><b>Azizbek Abdullayev</b></a><br><sub>&#64;Azizbek432 · 264 followers</sub></td>
 <td align="right"><b>774</b></td>
 <td align="right">652</td>
 <td align="right">62</td>
@@ -959,11 +959,11 @@
 | 123 | [Obloqulov Shoyim](https://github.com/shoyim) <sub>&#64;shoyim</sub> | **490** | 441 | 21 | 0 | 0 |
 | 124 | [Mukhammad Bobur Pakhriev](https://github.com/Bobstyle23) <sub>&#64;Bobstyle23</sub> | **485** | 470 | 4 | 0 | 0 |
 | 125 | [Asilbek Bekmurodov](https://github.com/Asilbek-Bekmurodov) <sub>&#64;Asilbek-Bekmurodov</sub> | **479** | 413 | 22 | 0 | 18 |
-| 126 | [Iqbolshoh Ilhomjonov](https://github.com/Iqbolshoh) <sub>&#64;Iqbolshoh</sub> | **476** | 410 | 0 | 0 | 0 |
-| 127 | [Ahmadjon Qudratov](https://github.com/sisharpchi) <sub>&#64;sisharpchi</sub> | **476** | 296 | 83 | 0 | 79 |
-| 128 | [Okiljon Dadakhonov](https://github.com/OkiljonDadakhanov) <sub>&#64;OkiljonDadakhanov</sub> | **468** | 445 | 16 | 0 | 0 |
-| 129 | [Ziyodullo Aliyev](https://github.com/Ziyodullodev) <sub>&#64;Ziyodullodev</sub> | **466** | 445 | 4 | 0 | 0 |
-| 130 | [Raheem](https://github.com/raheemadamboev) <sub>&#64;raheemadamboev</sub> | **466** | 405 | 28 | 0 | 6 |
+| 126 | [Ahmadjon Qudratov](https://github.com/sisharpchi) <sub>&#64;sisharpchi</sub> | **476** | 296 | 83 | 0 | 79 |
+| 127 | [Okiljon Dadakhonov](https://github.com/OkiljonDadakhanov) <sub>&#64;OkiljonDadakhanov</sub> | **468** | 445 | 16 | 0 | 0 |
+| 128 | [Ziyodullo Aliyev](https://github.com/Ziyodullodev) <sub>&#64;Ziyodullodev</sub> | **466** | 445 | 4 | 0 | 0 |
+| 129 | [Raheem](https://github.com/raheemadamboev) <sub>&#64;raheemadamboev</sub> | **466** | 405 | 28 | 0 | 6 |
+| 130 | [Iqbolshoh Ilhomjonov](https://github.com/Iqbolshoh) <sub>&#64;Iqbolshoh</sub> | **466** | 401 | 0 | 0 | 0 |
 | 131 | [Akbarshoh](https://github.com/Akbarshoh404) <sub>&#64;Akbarshoh404</sub> | **463** | 417 | 19 | 0 | 0 |
 | 132 | [bunyod-abdulloh](https://github.com/bunyod-abdulloh) <sub>&#64;bunyod-abdulloh</sub> | **462** | 432 | 0 | 0 | 0 |
 | 133 | [Islom Pardaboyev](https://github.com/islom-pardaboyev) <sub>&#64;islom-pardaboyev</sub> | **458** | 436 | 15 | 0 | 0 |

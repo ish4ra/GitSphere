@@ -430,31 +430,31 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/JoshNzighali"><img src="https://avatars.githubusercontent.com/u/79741804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshNzighali"><b>Nzighali</b></a><br><sub>&#64;JoshNzighali</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">12</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/emmadiblo"><img src="https://avatars.githubusercontent.com/u/141231760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmadiblo"><b>Emmadiblo uwizeyimana</b></a><br><sub>&#64;emmadiblo</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/TedJoyeux"><img src="https://avatars.githubusercontent.com/u/94108102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TedJoyeux"><b>IMPUNDU Joyeux-Thévenin</b></a><br><sub>&#64;TedJoyeux</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">18</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/cincotech"><img src="https://avatars.githubusercontent.com/u/32266558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cincotech"><b>cincotech</b></a><br><sub>&#64;cincotech</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td><sub>Gitega, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/JoshNzighali"><img src="https://avatars.githubusercontent.com/u/79741804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshNzighali"><b>Nzighali</b></a><br><sub>&#64;JoshNzighali</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">12</td>
+<td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -924,7 +924,7 @@
 | 282 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **1** | 18 | <sub>Burundi</sub> |
 | 283 | [Léon corazón](https://github.com/132737li) <sub>&#64;132737li</sub> | **1** | 15 | <sub>Bujumbura Burundi</sub> |
 | 284 | [Matenga Grace](https://github.com/matengagrace) <sub>&#64;matengagrace</sub> | **1** | 14 | <sub>Bujumbura</sub> |
-| 285 | [Nick Baptiste](https://github.com/NickBa257) <sub>&#64;NickBa257</sub> | **1** | 13 | <sub>Burundi</sub> |
+| 285 | [Nick Baptiste](https://github.com/NickBa257) <sub>&#64;NickBa257</sub> | **1** | 14 | <sub>Burundi</sub> |
 | 286 | [ISABWE Béni Rayson](https://github.com/BeniRayson) <sub>&#64;BeniRayson</sub> | **1** | 11 | <sub>Nyakabiga - Mukaza - Bujumbura…</sub> |
 | 287 | [Ndagano](https://github.com/darcyndagano) <sub>&#64;darcyndagano</sub> | **1** | 11 | <sub>Bujumbura</sub> |
 | 288 | [MUGISHA Elvis](https://github.com/Mugishaelvi) <sub>&#64;Mugishaelvi</sub> | **1** | 10 | <sub>Burundi</sub> |
@@ -1341,7 +1341,7 @@
 | Bujumbura | 304 | ████████ | #1 <a href="https://github.com/JovinMtl">&#64;JovinMtl</a> |
 | Bujumbura-Burundi | 32 | ▉ | #13 <a href="https://github.com/Ahmadfils">&#64;Ahmadfils</a> |
 | Bujumbura Burundi | 25 | ▋ | #2 <a href="https://github.com/liberatricebaizer">&#64;liberatricebaizer</a> |
-| Gitega | 9 | ▎ | #62 <a href="https://github.com/cincotech">&#64;cincotech</a> |
+| Gitega | 9 | ▎ | #61 <a href="https://github.com/cincotech">&#64;cincotech</a> |
 | Burundi-Bujumbura | 7 | ▏ | #56 <a href="https://github.com/irakoze1">&#64;irakoze1</a> |
 | Bujumbura - Burundi | 5 | ▏ | #104 <a href="https://github.com/bennywiz">&#64;bennywiz</a> |
 | Gitega-Burundi | 4 | ▏ | #50 <a href="https://github.com/Advaxe">&#64;Advaxe</a> |

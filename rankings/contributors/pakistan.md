@@ -603,9 +603,9 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/syed-ghufran-hassan"><img src="https://avatars.githubusercontent.com/u/20126545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syed-ghufran-hassan"><b>Syed Ghufran Hassan</b></a><br><sub>&#64;syed-ghufran-hassan · 1,429 followers</sub></td>
-<td align="right"><b>1,347</b></td>
-<td align="right">579</td>
-<td align="right">632</td>
+<td align="right"><b>1,366</b></td>
+<td align="right">601</td>
+<td align="right">629</td>
 <td align="right">11</td>
 <td align="right">26</td>
 </tr>
@@ -1873,8 +1873,8 @@
 | 🥉 | [Syed Ahmer Shah](https://github.com/ahmershahdev) <sub>&#64;ahmershahdev</sub> | **1,011** | #17 |
 | 4 | [Saim Shafique](https://github.com/sx4im) <sub>&#64;sx4im</sub> | **757** | #44 |
 | 5 | [Muawiya Amir](https://github.com/Muawiya-contact) <sub>&#64;Muawiya-contact</sub> | **750** | #7 |
-| 6 | [Syed Ghufran Hassan](https://github.com/syed-ghufran-hassan) <sub>&#64;syed-ghufran-hassan</sub> | **632** | #65 |
-| 7 | [Zeeshan Adil](https://github.com/ZeeshanAdilButt) <sub>&#64;ZeeshanAdilButt</sub> | **630** | #16 |
+| 6 | [Zeeshan Adil](https://github.com/ZeeshanAdilButt) <sub>&#64;ZeeshanAdilButt</sub> | **630** | #16 |
+| 7 | [Syed Ghufran Hassan](https://github.com/syed-ghufran-hassan) <sub>&#64;syed-ghufran-hassan</sub> | **629** | #65 |
 | 8 | [Muhammad Saad Amin](https://github.com/SENODROOM) <sub>&#64;SENODROOM</sub> | **603** | #3 |
 | 9 | [Ahmad Luqman](https://github.com/ahmad-luqman) <sub>&#64;ahmad-luqman</sub> | **538** | #13 |
 | 10 | [Hashim Khan](https://github.com/Hashim1999164) <sub>&#64;Hashim1999164</sub> | **503** | #45 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,491 discovered developers (1,146 awaiting measurement).
+- **Measured:** 1,345 of 2,492 discovered developers (1,147 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

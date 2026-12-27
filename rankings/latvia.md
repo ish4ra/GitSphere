@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/email-templates"><b>ColorlibHQ/email-templates</b></a><br><sub>Free HTML email templates for Mailchimp and other emails services</sub></td>
 <td align="right"><b>1,254</b></td>
-<td align="right">2,673</td>
+<td align="right">2,672</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/CoolAdmin"><b>puikinsh/CoolAdmin</b></a><br><sub>Free Bootstrap 5 based admin dashboard template - open source and licensed under MIT license</sub></td>
 <td align="right"><b>1,142</b></td>
-<td align="right">655</td>
+<td align="right">654</td>
 <td>HTML</td>
 </tr>
 <tr>

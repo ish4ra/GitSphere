@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,323</b></td>
-<td align="right">131</td>
+<td align="right"><b>1,325</b></td>
+<td align="right">132</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/rnfbdemo"><b>mikehardy/rnfbdemo</b></a><br><sub>Demonstrator App for react-native-firebase</sub></td>
 <td align="right"><b>179</b></td>
-<td align="right">135</td>
+<td align="right">134</td>
 <td>Shell</td>
 </tr>
 <tr>

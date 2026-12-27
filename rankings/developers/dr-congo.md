@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">23</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
@@ -791,20 +791,20 @@
 | 157 | [Victoire Mupikano](https://github.com/victoiremupikano) <sub>&#64;victoiremupikano</sub> | **19** | 36 | <sub>Butembo, DRC</sub> |
 | 158 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
 | 159 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
-| 160 | [menonxz](https://github.com/andyMusiyer) <sub>&#64;andyMusiyer</sub> | **19** | 12 | <sub>RDC/kinshasa</sub> |
-| 161 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
-| 162 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 113 | <sub>DRC/Lubumbashi</sub> |
-| 163 | [Francis Nduba Numbi](https://github.com/francisnnumbi) <sub>&#64;francisnnumbi</sub> | **18** | 80 | <sub>Lubumbashi</sub> |
-| 164 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 61 | <sub>Kinshasa</sub> |
-| 165 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
-| 166 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
-| 167 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 36 | <sub>Lemba-Kinshasa</sub> |
-| 168 | [Archimede Body](https://github.com/Abarchibody) <sub>&#64;Abarchibody</sub> | **18** | 32 | <sub>Kinshasa, DRC</sub> |
-| 169 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **18** | 32 | <sub>RD Congo</sub> |
-| 170 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **18** | 27 | <sub>DRC, Bukavu</sub> |
-| 171 | [Alvin BAUMA](https://github.com/alvinBM) <sub>&#64;alvinBM</sub> | **18** | 25 | <sub>Goma DRC</sub> |
-| 172 | [joel Ambu](https://github.com/jambu43) <sub>&#64;jambu43</sub> | **18** | 25 | <sub>Kinshasa</sub> |
-| 173 | [elsa.m](https://github.com/elsamanang) <sub>&#64;elsamanang</sub> | **18** | 22 | <sub>lubumbashi</sub> |
+| 160 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
+| 161 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 113 | <sub>DRC/Lubumbashi</sub> |
+| 162 | [Francis Nduba Numbi](https://github.com/francisnnumbi) <sub>&#64;francisnnumbi</sub> | **18** | 80 | <sub>Lubumbashi</sub> |
+| 163 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 61 | <sub>Kinshasa</sub> |
+| 164 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
+| 165 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
+| 166 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 36 | <sub>Lemba-Kinshasa</sub> |
+| 167 | [Archimede Body](https://github.com/Abarchibody) <sub>&#64;Abarchibody</sub> | **18** | 32 | <sub>Kinshasa, DRC</sub> |
+| 168 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **18** | 32 | <sub>RD Congo</sub> |
+| 169 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **18** | 27 | <sub>DRC, Bukavu</sub> |
+| 170 | [Alvin BAUMA](https://github.com/alvinBM) <sub>&#64;alvinBM</sub> | **18** | 25 | <sub>Goma DRC</sub> |
+| 171 | [joel Ambu](https://github.com/jambu43) <sub>&#64;jambu43</sub> | **18** | 25 | <sub>Kinshasa</sub> |
+| 172 | [elsa.m](https://github.com/elsamanang) <sub>&#64;elsamanang</sub> | **18** | 22 | <sub>lubumbashi</sub> |
+| 173 | [menonxz](https://github.com/andyMusiyer) <sub>&#64;andyMusiyer</sub> | **18** | 12 | <sub>RDC/kinshasa</sub> |
 | 174 | [Jehovanny MBENGA](https://github.com/JehovannyMb) <sub>&#64;JehovannyMb</sub> | **18** | 10 | <sub>République Démocratique du Congo</sub> |
 | 175 | [Dom&#39;s](https://github.com/dommi10) <sub>&#64;dommi10</sub> | **17** | 120 | <sub>DRC</sub> |
 | 176 | [Sudi David](https://github.com/SudiDav) <sub>&#64;SudiDav</sub> | **17** | 109 | <sub>Lubumbashi-DRC</sub> |
@@ -1679,7 +1679,7 @@
 | Kolwezi | 11 | ▎ | #57 <a href="https://github.com/frida-magola">&#64;frida-magola</a> |
 | Kinshasa - DRC | 8 | ▏ | #64 <a href="https://github.com/Joelfioti">&#64;Joelfioti</a> |
 | Kisangani | 6 | ▏ | #118 <a href="https://github.com/JeMaMokuma">&#64;JeMaMokuma</a> |
-| Goma DRC | 6 | ▏ | #171 <a href="https://github.com/alvinBM">&#64;alvinBM</a> |
+| Goma DRC | 6 | ▏ | #170 <a href="https://github.com/alvinBM">&#64;alvinBM</a> |
 | CD | 5 | ▏ | #12 <a href="https://github.com/Y5neKO">&#64;Y5neKO</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

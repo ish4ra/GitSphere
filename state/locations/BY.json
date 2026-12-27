@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T10:53:26.126Z",
 "terms": {"count":159,"fingerprint":"159:26efe37e"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Belarus","kind":"users","queue":[{"metric":[0,0],"created":["2012-07-14T02:43:22Z","2014-12-05T04:05:02Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T02:43:21Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:53:26.126Z","stats":{"splits":47,"leaves":46,"pages":355}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":402,"pages":355,"accounts":16153},
-"updatedAt": "2026-11-22T10:53:26.126Z"
+"stats": {"requests":408,"pages":361,"accounts":16404},
+"updatedAt": "2026-12-27T07:27:32.554Z"
 }

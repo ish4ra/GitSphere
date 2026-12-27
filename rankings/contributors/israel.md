@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,588 followers</sub></td>
+<td align="right"><b>8,287</b></td>
+<td align="right">6,755</td>
+<td align="right">1,195</td>
+<td align="right">162</td>
+<td align="right">124</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/moshloop"><img src="https://avatars.githubusercontent.com/u/1489660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moshloop"><b>Moshe Immerman</b></a><br><sub>&#64;moshloop · 83 followers</sub></td>
 <td align="right"><b>7,779</b></td>
 <td align="right">6,404</td>
@@ -205,17 +214,8 @@
 <td align="right">229</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/lirantal"><img src="https://avatars.githubusercontent.com/u/316371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lirantal"><b>Liran Tal</b></a><br><sub>&#64;lirantal · 2,587 followers</sub></td>
-<td align="right"><b>7,767</b></td>
-<td align="right">6,365</td>
-<td align="right">1,100</td>
-<td align="right">145</td>
-<td align="right">107</td>
-</tr>
-<tr>
 <td align="right">22</td>
-<td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5 · 249 followers</sub></td>
+<td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5 · 251 followers</sub></td>
 <td align="right"><b>7,512</b></td>
 <td align="right">3,542</td>
 <td align="right">3,321</td>

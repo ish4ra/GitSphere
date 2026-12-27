@@ -444,45 +444,45 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">48</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/grtcdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grtcdr/startpages"><b>grtcdr/startpages</b></a> <sub>archived</sub><br><sub>A collection of startpages for your favorite browser.</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/harounchebbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harounchebbi/Mern-Stack-Crud-App"><b>harounchebbi/Mern-Stack-Crud-App</b></a><br><sub>Starter project using the MERN Stack. ⚛️</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/becem-gharbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/becem-gharbi/nuxt-naiveui"><b>becem-gharbi/nuxt-naiveui</b></a><br><sub>Unofficial Naive UI module for Nuxt</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">20</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/anis-marrouchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anis-marrouchi/chatpdf-gpt"><b>anis-marrouchi/chatpdf-gpt</b></a><br><sub>ChatPDF-GPT is an innovative chat interface application powered by LangChain and OpenAI, allowing users to upload and c…</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/MohamedNourTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedNourTN/Terminator"><b>MohamedNourTN/Terminator</b></a><br><sub>Terminator metasploit payload generator</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">62</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/node-api-postgres"><b>JawherKl/node-api-postgres</b></a><br><sub>This is a modern RESTful API built with Node.js and Express, designed to interact with a PostgreSQL database.</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">47</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -752,7 +752,7 @@
 | Visual Basic .NET | 1 | ▋ | 376 | #37 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
 | CSS | 1 | ▋ | 350 | #40 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
 | C++ | 1 | ▋ | 319 | #41 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
-| Vue | 1 | ▋ | 185 | #63 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
+| Vue | 1 | ▋ | 185 | #64 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 155 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 | Astro | 1 | ▋ | 126 | #97 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 

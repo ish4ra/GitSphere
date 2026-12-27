@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit.js"><b>benweet/stackedit.js</b></a><br><sub>Add StackEdit to any website</sub></td>
-<td align="right"><b>1,165</b></td>
+<td align="right"><b>1,166</b></td>
 <td align="right">127</td>
 <td>JavaScript</td>
 </tr>
@@ -124,14 +124,14 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Akramz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"><b>Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow</b></a><br><sub>Notes &amp; exercise solutions of Part I from the book: &quot;Hands-On ML with Scikit-Learn, Keras &amp; TensorFlow: Concepts, Tools…</sub></td>
 <td align="right"><b>1,083</b></td>
-<td align="right">423</td>
+<td align="right">422</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Chaos-Rootkit"><b>ZeroMemoryEx/Chaos-Rootkit</b></a><br><sub>Now You See Me, Now You Don&#39;t</sub></td>
 <td align="right"><b>1,081</b></td>
-<td align="right">161</td>
+<td align="right">162</td>
 <td>C++</td>
 </tr>
 <tr>

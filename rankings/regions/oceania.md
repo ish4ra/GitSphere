@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <b>🌏 Oceania</b> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,399 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,159 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,153 ranked · 28 countries</sub></a> |
+| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,400 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,159 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,153 ranked · 28 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -114,7 +114,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | 🇨🇰 <a href="../cook-islands.md">Cook Islands</a> | 🟢 <a href="../cook-islands.md">100</a> | 62 | 🟢 <a href="../developers/cook-islands.md">34</a> | 🟢 <a href="../contributors/cook-islands.md">11</a> |
 | 🇹🇻 <a href="../tuvalu.md">Tuvalu</a> | 🟢 <a href="../tuvalu.md">96</a> | 56 | 🟢 <a href="../developers/tuvalu.md">25</a> | 🟢 <a href="../contributors/tuvalu.md">7</a> |
 | 🇳🇺 <a href="../niue.md">Niue</a> | 🟢 <a href="../niue.md">40</a> | 12 | 🟢 <a href="../developers/niue.md">15</a> | 🟢 <a href="../contributors/niue.md">1</a> |
-| 🇼🇫 <a href="../wallis-futuna.md">Wallis &amp; Futuna</a> | 🟢 <a href="../wallis-futuna.md">19</a> | 2 | 🟢 <a href="../developers/wallis-futuna.md">9</a> | 🟢 <a href="../contributors/wallis-futuna.md">1</a> |
+| 🇼🇫 <a href="../wallis-futuna.md">Wallis &amp; Futuna</a> | 🟢 <a href="../wallis-futuna.md">20</a> | 2 | 🟢 <a href="../developers/wallis-futuna.md">9</a> | 🟢 <a href="../contributors/wallis-futuna.md">1</a> |
 
 
 ---

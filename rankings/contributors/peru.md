@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;359k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;361k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PE.json">JSON</a>
 
 </div>
 
@@ -53,6 +53,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiodxa"><b>Sergio Xalambrí</b></a><br><sub>&#64;sergiodxa · 2,199 followers</sub></td>
+<td align="right"><b>9,038</b></td>
+<td align="right">8,821</td>
+<td align="right">165</td>
+<td align="right">28</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/csdev19"><img src="https://avatars.githubusercontent.com/u/32802631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csdev19"><b>Cristian Sotomayor ⚡</b></a><br><sub>&#64;csdev19 · 21 followers</sub></td>
 <td align="right"><b>8,152</b></td>
 <td align="right">5,894</td>
@@ -61,22 +70,13 @@
 <td align="right">76</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Duvet05"><img src="https://avatars.githubusercontent.com/u/69012359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duvet05"><b>Gonzalo Galvez Cortez</b></a><br><sub>&#64;Duvet05 · 17 followers</sub></td>
 <td align="right"><b>7,696</b></td>
 <td align="right">5,253</td>
 <td align="right">2,334</td>
 <td align="right">21</td>
 <td align="right">34</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiodxa"><b>Sergio Xalambrí</b></a><br><sub>&#64;sergiodxa · 2,199 followers</sub></td>
-<td align="right"><b>6,953</b></td>
-<td align="right">6,763</td>
-<td align="right">144</td>
-<td align="right">28</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1868,8 +1868,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Gonzalo Galvez Cortez](https://github.com/Duvet05) <sub>&#64;Duvet05</sub> | **2,334** | #5 |
-| 🥈 | [Cristian Sotomayor ⚡](https://github.com/csdev19) <sub>&#64;csdev19</sub> | **2,134** | #4 |
+| 🥇 | [Gonzalo Galvez Cortez](https://github.com/Duvet05) <sub>&#64;Duvet05</sub> | **2,334** | #6 |
+| 🥈 | [Cristian Sotomayor ⚡](https://github.com/csdev19) <sub>&#64;csdev19</sub> | **2,134** | #5 |
 | 🥉 | [makubexD](https://github.com/makubexD) <sub>&#64;makubexD</sub> | **1,229** | #3 |
 | 4 | [Sebastian Marat Urdanegui Bisalaya](https://github.com/SebastianUrdaneguiBisalaya) <sub>&#64;SebastianUrdaneguiBisalaya</sub> | **1,107** | #7 |
 | 5 | [Nikolas Pinon](https://github.com/NikolasP98) <sub>&#64;NikolasP98</sub> | **890** | #14 |

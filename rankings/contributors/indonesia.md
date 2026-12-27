@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendisantika"><b>Hendi Santika</b></a><br><sub>&#64;hendisantika · 2,080 followers</sub></td>
-<td align="right"><b>38,253</b></td>
-<td align="right">36,628</td>
-<td align="right">57</td>
+<td align="right"><b>39,131</b></td>
+<td align="right">37,214</td>
+<td align="right">68</td>
 <td align="right">0</td>
-<td align="right">1,487</td>
+<td align="right">1,766</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/DeryFerd"><img src="https://avatars.githubusercontent.com/u/114888155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeryFerd"><b>Dery Ferdika</b></a><br><sub>&#64;DeryFerd · 263 followers</sub></td>
+<td><a href="https://github.com/DeryFerd"><img src="https://avatars.githubusercontent.com/u/114888155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeryFerd"><b>Dery Ferdika</b></a><br><sub>&#64;DeryFerd · 264 followers</sub></td>
 <td align="right"><b>12,060</b></td>
 <td align="right">2,349</td>
 <td align="right">2,576</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/bagasstrongman"><img src="https://avatars.githubusercontent.com/u/54809734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagasstrongman"><b>Bagas Satria</b></a><br><sub>&#64;bagasstrongman · 263 followers</sub></td>
+<td><a href="https://github.com/bagasstrongman"><img src="https://avatars.githubusercontent.com/u/54809734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagasstrongman"><b>Bagas Satria</b></a><br><sub>&#64;bagasstrongman · 264 followers</sub></td>
 <td align="right"><b>1,991</b></td>
 <td align="right">1,987</td>
 <td align="right">0</td>
@@ -1906,8 +1906,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dery Ferdika](https://github.com/DeryFerd) <sub>&#64;DeryFerd</sub> | **7,054** | #6 |
 | 🥈 | [Anaz S. Aji](https://github.com/ajianaz) <sub>&#64;ajianaz</sub> | **2,689** | #5 |
-| 🥉 | [Alfi Maulana](https://github.com/threeal) <sub>&#64;threeal</sub> | **1,594** | #10 |
-| 4 | [Hendi Santika](https://github.com/hendisantika) <sub>&#64;hendisantika</sub> | **1,487** | #2 |
+| 🥉 | [Hendi Santika](https://github.com/hendisantika) <sub>&#64;hendisantika</sub> | **1,766** | #2 |
+| 4 | [Alfi Maulana](https://github.com/threeal) <sub>&#64;threeal</sub> | **1,594** | #10 |
 | 5 | [Wardi](https://github.com/wardix) <sub>&#64;wardix</sub> | **991** | #34 |
 | 6 | [Naufaldi](https://github.com/naufaldi) <sub>&#64;naufaldi</sub> | **946** | #32 |
 | 7 | [dw1](https://github.com/dwisiswant0) <sub>&#64;dwisiswant0</sub> | **636** | #33 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,355 of 2,482 discovered developers (1,127 awaiting measurement).
+- **Measured:** 1,355 of 2,481 discovered developers (1,126 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 183 in round 1.

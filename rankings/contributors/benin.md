@@ -1504,7 +1504,7 @@
 | 652 | [Miramar ALINGO](https://github.com/alingom) <sub>&#64;alingom</sub> | **19** | 11 | 0 | 0 | 0 |
 | 653 | [AKM](https://github.com/pnj6s5yx96-a11y) <sub>&#64;pnj6s5yx96-a11y</sub> | **19** | 0 | 0 | 0 | 0 |
 | 654 | [GBADENON Desnos](https://github.com/GDESNOS) <sub>&#64;GDESNOS</sub> | **18** | 17 | 0 | 0 | 0 |
-| 655 | [Mr SASTRE](https://github.com/Sastreexauce01) <sub>&#64;Sastreexauce01</sub> | **18** | 17 | 0 | 0 | 0 |
+| 655 | [Exaucé SASTRE](https://github.com/Sastreexauce01) <sub>&#64;Sastreexauce01</sub> | **18** | 17 | 0 | 0 | 0 |
 | 656 | [Arthur ASSOGBA](https://github.com/AdminSemdOr) <sub>&#64;AdminSemdOr</sub> | **18** | 16 | 0 | 0 | 0 |
 | 657 | [BIO MOUROU OROU BOUYAGUI](https://github.com/comete97) <sub>&#64;comete97</sub> | **18** | 16 | 0 | 0 | 0 |
 | 658 | [Abel DOSSOU](https://github.com/abeldossou22) <sub>&#64;abeldossou22</sub> | **18** | 16 | 0 | 0 | 0 |

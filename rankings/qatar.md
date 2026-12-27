@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/sageteamorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sageteamorg/django-iranian-cities"><b>sageteamorg/django-iranian-cities</b></a><br><sub>django model admin for iranian cities</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">10</td>
+<td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>

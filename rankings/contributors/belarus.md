@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 265 followers</sub></td>
+<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 264 followers</sub></td>
 <td align="right"><b>1,599</b></td>
 <td align="right">1,134</td>
 <td align="right">444</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 29,013 followers</sub></td>
+<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 29,016 followers</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">363</td>
 <td align="right">0</td>
@@ -975,9 +975,9 @@
 | 139 | [Vladislav TS](https://github.com/hacker2023beginer) <sub>&#64;hacker2023beginer</sub> | **264** | 213 | 35 | 1 | 0 |
 | 140 | [Uladzimir](https://github.com/airled) <sub>&#64;airled</sub> | **257** | 246 | 1 | 0 | 0 |
 | 141 | [Yura](https://github.com/Odinson137) <sub>&#64;Odinson137</sub> | **255** | 250 | 0 | 0 | 0 |
-| 142 | [Pan&#39;kov Sergey](https://github.com/trapwalker) <sub>&#64;trapwalker</sub> | **254** | 243 | 1 | 0 | 0 |
-| 143 | [Anastasia Stepuk](https://github.com/yuyuu-8) <sub>&#64;yuyuu-8</sub> | **253** | 175 | 23 | 1 | 45 |
-| 144 | [Yauhen Kavalchuk](https://github.com/YauhenKavalchuk) <sub>&#64;YauhenKavalchuk</sub> | **250** | 249 | 0 | 0 | 1 |
+| 142 | [Yauhen Kavalchuk](https://github.com/YauhenKavalchuk) <sub>&#64;YauhenKavalchuk</sub> | **254** | 251 | 1 | 0 | 1 |
+| 143 | [Pan&#39;kov Sergey](https://github.com/trapwalker) <sub>&#64;trapwalker</sub> | **254** | 243 | 1 | 0 | 0 |
+| 144 | [Anastasia Stepuk](https://github.com/yuyuu-8) <sub>&#64;yuyuu-8</sub> | **253** | 175 | 23 | 1 | 45 |
 | 145 | [Dionisiu Brovka](https://github.com/DionisiuBrovka) <sub>&#64;DionisiuBrovka</sub> | **250** | 200 | 14 | 0 | 4 |
 | 146 | [Alexander Ruliov](https://github.com/Rulexec) <sub>&#64;Rulexec</sub> | **249** | 231 | 5 | 0 | 3 |
 | 147 | [Vitaliy](https://github.com/fufaev) <sub>&#64;fufaev</sub> | **249** | 225 | 7 | 5 | 0 |
@@ -1782,7 +1782,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,470 discovered developers (1,170 awaiting measurement).
+- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

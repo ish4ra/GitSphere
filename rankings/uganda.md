@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/error27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/error27/smatch"><b>error27/smatch</b></a><br><sub>Static Analyser for C</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">29</td>
 <td>C</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 14 | ███▍ | 820 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | PHP | 11 | ██▋ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | TypeScript | 9 | ██▏ | 327 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
-| C | 4 | █ | 306 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
+| C | 4 | █ | 307 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | HTML | 4 | █ | 231 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | No language detected | 4 | █ | 178 | #40 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | Go | 3 | ▊ | 326 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |

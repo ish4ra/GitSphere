@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/anastr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anastr/SpeedView"><b>anastr/SpeedView</b></a><br><sub>Dynamic Speedometer and Gauge for Android. amazing, powerful, and multi shape :zap:</sub></td>
-<td align="right"><b>1,351</b></td>
+<td align="right"><b>1,350</b></td>
 <td align="right">333</td>
 <td>Kotlin</td>
 </tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Price-Tracking-Web-Scraper"><b>techwithtim/Price-Tracking-Web-Scraper</b></a><br><sub>An automated price tracker that uses bright data, playwright, react and flask.</sub></td>
 <td align="right"><b>1,295</b></td>
-<td align="right">508</td>
+<td align="right">507</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/AdvisoryGuard"><b>zuhairhalawa/AdvisoryGuard</b></a><br><sub>Catch accidental data loss and risky metadata changes in security advisories before publication.</sub></td>
+<td align="right"><b>1,253</b></td>
+<td align="right">236</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/responsive-elements"><b>kumailht/responsive-elements</b></a><br><sub>Responsive elements makes it possible for any element to adapt and respond to the area they occupy. It&#39;s a tiny javascr…</sub></td>
 <td align="right"><b>1,252</b></td>
 <td align="right">100</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
 <td align="right"><b>1,252</b></td>
 <td align="right">67</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/AdvisoryGuard"><b>zuhairhalawa/AdvisoryGuard</b></a><br><sub>Catch accidental data loss and risky metadata changes in security advisories before publication.</sub></td>
-<td align="right"><b>1,226</b></td>
-<td align="right">230</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
-<td align="right"><b>1,205</b></td>
+<td align="right"><b>1,206</b></td>
 <td align="right">204</td>
 <td>C#</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/njpatel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njpatel/grpcc"><b>njpatel/grpcc</b></a> <sub>archived</sub><br><sub>A gRPC cli interface for easy testing against gRPC servers</sub></td>
-<td align="right"><b>1,130</b></td>
+<td align="right"><b>1,129</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/tryAGI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tryAGI/LangChain"><b>tryAGI/LangChain</b></a><br><sub>C# implementation of LangChain. We try to be as close to the original as possible in terms of abstractions, but are ope…</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">159</td>
 <td>C#</td>
 </tr>

@@ -753,7 +753,7 @@
 | 119 | [Cheikh Ahmedou Enaha](https://github.com/enaha76) <sub>&#64;enaha76</sub> | **4** | 40 | <sub>Nouakchott, Mauritania</sub> |
 | 120 | [Mohamed Hafedh](https://github.com/Zaki3284) <sub>&#64;Zaki3284</sub> | **4** | 36 | <sub>nouakchott</sub> |
 | 121 | [Abdoullah Sidi Aly](https://github.com/abdoul22) <sub>&#64;abdoul22</sub> | **4** | 26 | <sub>Mauritania</sub> |
-| 122 | [Abdallahi](https://github.com/AB-060) <sub>&#64;AB-060</sub> | **4** | 20 | <sub>Mauritania</sub> |
+| 122 | [Abdallahi](https://github.com/AB-060) <sub>&#64;AB-060</sub> | **4** | 21 | <sub>Mauritania</sub> |
 | 123 | [secret-moctar](https://github.com/secret-moctar) <sub>&#64;secret-moctar</sub> | **4** | 20 | <sub>Mauritania</sub> |
 | 124 | [Khalil Khalef](https://github.com/khalef-khalil) <sub>&#64;khalef-khalil</sub> | **4** | 19 | <sub>Mauritania</sub> |
 | 125 | [bahamodou](https://github.com/hamodouba) <sub>&#64;hamodouba</sub> | **4** | 16 | <sub>Nouakchott, Mauritanie</sub> |
@@ -802,7 +802,7 @@
 | 168 | [Toulfih](https://github.com/Toulfih-dev) <sub>&#64;Toulfih-dev</sub> | **3** | 1 | <sub>Nouadhibou, Mauritania</sub> |
 | 169 | [Khalil Khalef](https://github.com/Khalil-khalef) <sub>&#64;Khalil-khalef</sub> | **3** | 0 | <sub>Mauritania</sub> |
 | 170 | [SIDI HMETY](https://github.com/sidihmety) <sub>&#64;sidihmety</sub> | **3** | 0 | <sub>Nouakchott</sub> |
-| 171 | [ahmed ismail](https://github.com/12ahm-c) <sub>&#64;12ahm-c</sub> | **2** | 52 | <sub>Mauritania</sub> |
+| 171 | [ahmed ismail](https://github.com/12ahm-c) <sub>&#64;12ahm-c</sub> | **2** | 53 | <sub>Mauritania</sub> |
 | 172 | [FamaDev](https://github.com/FatimataAliouSall) <sub>&#64;FatimataAliouSall</sub> | **2** | 52 | <sub>Nouakchott</sub> |
 | 173 | [Hamady](https://github.com/H7amady) <sub>&#64;H7amady</sub> | **2** | 41 | <sub>Mauritania</sub> |
 | 174 | [hamoud-md](https://github.com/Hamoud-md) <sub>&#64;Hamoud-md</sub> | **2** | 21 | <sub>nouakchott</sub> |

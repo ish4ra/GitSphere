@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahednasser"><b>Shahed Nasser</b></a><br><sub>&#64;shahednasser · 2,912 followers</sub></td>
+<td align="right"><b>3,752</b></td>
+<td align="right">1,607</td>
+<td align="right">1,179</td>
+<td align="right">952</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/RaphaelFakhri"><img src="https://avatars.githubusercontent.com/u/153192858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaphaelFakhri"><b>Raphael Fakhri</b></a><br><sub>&#64;RaphaelFakhri · 23 followers</sub></td>
 <td align="right"><b>3,742</b></td>
 <td align="right">900</td>
 <td align="right">1,684</td>
 <td align="right">37</td>
 <td align="right">1,007</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/shahednasser"><img src="https://avatars.githubusercontent.com/u/27354907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahednasser"><b>Shahed Nasser</b></a><br><sub>&#64;shahednasser · 2,912 followers</sub></td>
-<td align="right"><b>3,435</b></td>
-<td align="right">1,486</td>
-<td align="right">1,137</td>
-<td align="right">798</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1870,8 +1870,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **2,561** | #1 |
 | 🥈 | [Ali mazloum](https://github.com/aliscco) <sub>&#64;aliscco</sub> | **2,114** | #13 |
-| 🥉 | [Raphael Fakhri](https://github.com/RaphaelFakhri) <sub>&#64;RaphaelFakhri</sub> | **1,684** | #7 |
-| 4 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **1,137** | #8 |
+| 🥉 | [Raphael Fakhri](https://github.com/RaphaelFakhri) <sub>&#64;RaphaelFakhri</sub> | **1,684** | #8 |
+| 4 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **1,179** | #7 |
 | 5 | [Abed El-Fattah Amouneh](https://github.com/AbedAmouneh) <sub>&#64;AbedAmouneh</sub> | **945** | #2 |
 | 6 | [Mohammad Rostom](https://github.com/MohammadRstm) <sub>&#64;MohammadRstm</sub> | **854** | #3 |
 | 7 | [Mohammad Farhat](https://github.com/mcfarhat) <sub>&#64;mcfarhat</sub> | **678** | #10 |
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **798** | #8 |
+| 🥇 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **952** | #7 |
 | 🥈 | [Raghd Hamzeh](https://github.com/rhamzeh) <sub>&#64;rhamzeh</sub> | **480** | #55 |
 | 🥉 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **143** | #132 |
 | 4 | [Mahmoud Chaer](https://github.com/mahmoudchaer) <sub>&#64;mahmoudchaer</sub> | **102** | #88 |
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Raphael Fakhri](https://github.com/RaphaelFakhri) <sub>&#64;RaphaelFakhri</sub> | **1,007** | #7 |
+| 🥇 | [Raphael Fakhri](https://github.com/RaphaelFakhri) <sub>&#64;RaphaelFakhri</sub> | **1,007** | #8 |
 | 🥈 | [Abed El-Fattah Amouneh](https://github.com/AbedAmouneh) <sub>&#64;AbedAmouneh</sub> | **606** | #2 |
 | 🥉 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **557** | #1 |
 | 4 | [Hassan Shamseddine](https://github.com/HassanMSh) <sub>&#64;HassanMSh</sub> | **298** | #73 |

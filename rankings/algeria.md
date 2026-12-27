@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
 <td align="right"><b>1,338</b></td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/Leaked-Credentials"><b>h4x0r-dz/Leaked-Credentials</b></a><br><sub>how to look for Leaked Credentials !</sub></td>
-<td align="right"><b>1,174</b></td>
+<td align="right"><b>1,173</b></td>
 <td align="right">153</td>
 <td>—</td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/aissat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aissat/easy_localization"><b>aissat/easy&#95;localization</b></a><br><sub>Easy and Fast internationalizing your Flutter Apps</sub></td>
 <td align="right"><b>1,050</b></td>
-<td align="right">377</td>
+<td align="right">376</td>
 <td>Dart</td>
 </tr>
 <tr>

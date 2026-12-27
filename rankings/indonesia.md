@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/go-dork"><b>dwisiswant0/go-dork</b></a><br><sub>The fastest dork scanner written in Go.</sub></td>
-<td align="right"><b>1,312</b></td>
+<td align="right"><b>1,311</b></td>
 <td align="right">139</td>
 <td>Go</td>
 </tr>
@@ -536,112 +536,112 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/uasoft-indonesia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uasoft-indonesia/badaso"><b>uasoft-indonesia/badaso</b></a><br><sub>Laravel Vue headless CMS / admin panel / dashboard / builder / API CRUD generator, anything !</sub></td>
-<td align="right"><b>1,254</b></td>
+<td align="right"><b>1,253</b></td>
 <td align="right">225</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/breakdowns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breakdowns/slam-mirrorbot"><b>breakdowns/slam-mirrorbot</b></a> <sub>archived</sub><br><sub>Aria/qBittorrent Telegram Mirror/Leech Bot.</sub></td>
-<td align="right"><b>1,252</b></td>
-<td align="right">4,120</td>
+<td align="right"><b>1,250</b></td>
+<td align="right">4,119</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/khairul169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khairul169/garage-webui"><b>khairul169/garage-webui</b></a> <sub>archived</sub><br><sub>WebUI for Garage Object Storage Service</sub></td>
 <td align="right"><b>1,245</b></td>
-<td align="right">95</td>
+<td align="right">94</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/OpenSID.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSID/OpenSID"><b>OpenSID/OpenSID</b></a><br><sub>Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas pedu…</sub></td>
 <td align="right"><b>1,244</b></td>
-<td align="right">1,200</td>
+<td align="right">1,201</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/wustho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wustho/epy"><b>wustho/epy</b></a><br><sub>CLI Ebook (epub2, epub3, fb2, mobi) Reader</sub></td>
-<td align="right"><b>1,236</b></td>
+<td align="right"><b>1,237</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/raymondchins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raymondchins/Bridgeplay"><b>raymondchins/Bridgeplay</b></a><br><sub>Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#39; Wine and Apple&#39;s Game Porting Toolkit</sub></td>
-<td align="right"><b>1,215</b></td>
+<td align="right"><b>1,219</b></td>
 <td align="right">172</td>
 <td>Scala</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Mafifrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mafifrizi/ARES"><b>Mafifrizi/ARES</b></a><br><sub>ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestration, OPSEC controls,…</sub></td>
-<td align="right"><b>1,193</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">274</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
-<td align="right"><b>1,151</b></td>
-<td align="right">323</td>
+<td><img src="https://github.com/fahniazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahniazz/shorts-studio-skills"><b>fahniazz/shorts-studio-skills</b></a><br><sub>Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and w…</sub></td>
+<td align="right"><b>1,166</b></td>
+<td align="right">158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
+<td align="right"><b>1,152</b></td>
+<td align="right">323</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/tokotype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokotype/PlusJakartaSans"><b>tokotype/PlusJakartaSans</b></a><br><sub>+Jakarta Sans is a open-source fonts. Designed for Jakarta &quot;City of collaboration&quot; program in 2020.</sub></td>
 <td align="right"><b>1,148</b></td>
 <td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/parlay96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parlay96/pl-table"><b>parlay96/pl-table</b></a><br><sub>A table based on element, Perfectly solve the problem of lag in rendering data of tens of thousands of levels</sub></td>
 <td align="right"><b>1,147</b></td>
 <td align="right">231</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mdmsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdmsoft/yii2-admin"><b>mdmsoft/yii2-admin</b></a><br><sub>Auth manager for Yii2 (RBAC Manager)</sub></td>
 <td align="right"><b>1,146</b></td>
 <td align="right">580</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/esafirm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esafirm/android-image-picker"><b>esafirm/android-image-picker</b></a> <sub>archived</sub><br><sub>Image Picker for Android 🤖</sub></td>
 <td align="right"><b>1,137</b></td>
 <td align="right">327</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/dimartarmizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimartarmizi/map-to-poster"><b>dimartarmizi/map-to-poster</b></a><br><sub>MapToPoster JS is a client-side web app that turns any location into a high-resolution, customizable map poster with va…</sub></td>
 <td align="right"><b>1,137</b></td>
 <td align="right">171</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Waifu-Vtuber"><b>ardha27/AI-Waifu-Vtuber</b></a><br><sub>AI Vtuber for Streaming on Youtube/Twitch</sub></td>
 <td align="right"><b>1,132</b></td>
-<td align="right">179</td>
+<td align="right">178</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/fahniazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahniazz/shorts-studio-skills"><b>fahniazz/shorts-studio-skills</b></a><br><sub>Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and w…</sub></td>
-<td align="right"><b>1,132</b></td>
-<td align="right">153</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Zyrexnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zyrexnn/Cybermes"><b>Zyrexnn/Cybermes</b></a><br><sub>Autonomous Offensive Security, Bug Bounty &amp; Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning…</sub></td>
-<td align="right"><b>1,125</b></td>
+<td align="right"><b>1,126</b></td>
 <td align="right">195</td>
 <td>Python</td>
 </tr>

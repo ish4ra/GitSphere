@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7 · 1,274 followers</sub></td>
-<td align="right"><b>2,217</b></td>
-<td align="right">2,161</td>
-<td align="right">21</td>
+<td align="right"><b>2,269</b></td>
+<td align="right">2,216</td>
+<td align="right">20</td>
 <td align="right">0</td>
-<td align="right">5</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah · 272 followers</sub></td>
+<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah · 271 followers</sub></td>
 <td align="right"><b>1,612</b></td>
 <td align="right">1,216</td>
 <td align="right">178</td>
@@ -1029,8 +1029,8 @@
 | 193 | [Durrell Gemuh](https://github.com/durrello) <sub>&#64;durrello</sub> | **351** | 287 | 19 | 0 | 1 |
 | 194 | [NJIECHEU RAPHAËL](https://github.com/Njiecheu) <sub>&#64;Njiecheu</sub> | **344** | 321 | 0 | 19 | 0 |
 | 195 | [VOUKENG DONGMO FRANKY STEVE](https://github.com/voukengdongmofrankysteve) <sub>&#64;voukengdongmofrankysteve</sub> | **344** | 272 | 48 | 0 | 0 |
-| 196 | [Elliott Minns](https://github.com/elliottminns) <sub>&#64;elliottminns</sub> | **341** | 332 | 5 | 0 | 0 |
-| 197 | [Irch Defluviaire](https://github.com/irchhjc) <sub>&#64;irchhjc</sub> | **341** | 312 | 0 | 0 | 0 |
+| 196 | [Irch Defluviaire](https://github.com/irchhjc) <sub>&#64;irchhjc</sub> | **341** | 312 | 0 | 0 | 0 |
+| 197 | [Elliott Minns](https://github.com/elliottminns) <sub>&#64;elliottminns</sub> | **339** | 330 | 5 | 0 | 0 |
 | 198 | [Regis Christian Cheukap](https://github.com/Christianregis) <sub>&#64;Christianregis</sub> | **339** | 306 | 1 | 1 | 0 |
 | 199 | [Ida](https://github.com/Idadelveloper) <sub>&#64;Idadelveloper</sub> | **335** | 269 | 29 | 11 | 13 |
 | 200 | [MAZWEWOH JOHN BRINDI NWOSOH](https://github.com/johnbrindi) <sub>&#64;johnbrindi</sub> | **334** | 306 | 3 | 0 | 2 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,429 of 2,422 discovered developers (993 awaiting measurement).
+- **Measured:** 1,425 of 2,449 discovered developers (1,024 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 17 of 115 in round 1.
+- **Location discovery:** term 18 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

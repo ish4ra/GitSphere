@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Christian Clauss](https://github.com/cclauss) <sub>&#64;cclauss</sub> | **2,980** | 1,167 | 610 | 1,028 | 73 |
+| 101 | [Christian Clauss](https://github.com/cclauss) <sub>&#64;cclauss</sub> | **2,947** | 1,145 | 593 | 1,033 | 74 |
 | 102 | [Lukas Kahwe Smith](https://github.com/lsmith77) <sub>&#64;lsmith77</sub> | **2,941** | 2,337 | 341 | 13 | 219 |
 | 103 | [Phil Schatzmann](https://github.com/pschatzmann) <sub>&#64;pschatzmann</sub> | **2,923** | 2,676 | 24 | 0 | 5 |
 | 104 | [Martin Aeschlimann](https://github.com/aeschli) <sub>&#64;aeschli</sub> | **2,922** | 792 | 596 | 1,202 | 324 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,341 of 2,484 discovered developers (1,143 awaiting measurement).
+- **Measured:** 1,341 of 2,494 discovered developers (1,153 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

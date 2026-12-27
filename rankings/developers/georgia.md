@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">139</td>
+<td><sub>Georgia, Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/tatocaster"><img src="https://avatars.githubusercontent.com/u/5938893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatocaster"><b>Merab Tato Kutalia</b></a><br><sub>&#64;tatocaster</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">56</td>
 <td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">139</td>
-<td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

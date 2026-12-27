@@ -115,16 +115,16 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">61</td>
+<td><a href="https://github.com/shaha-nah"><img src="https://avatars.githubusercontent.com/u/34187197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaha-nah"><b>Shahanah</b></a><br><sub>&#64;shaha-nah</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">32</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/shaha-nah"><img src="https://avatars.githubusercontent.com/u/34187197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaha-nah"><b>Shahanah</b></a><br><sub>&#64;shaha-nah</sub></td>
+<td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">32</td>
+<td align="right">61</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/0x15F9"><img src="https://avatars.githubusercontent.com/u/17203172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x15F9"><b>Goomany M. Isfaaq</b></a><br><sub>&#64;0x15F9</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">112</td>
 <td><sub>Mauritius</sub></td>
 </tr>

@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/amro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amro/gibbon"><b>amro/gibbon</b></a><br><sub>Gibbon is an API wrapper for MailChimp&#39;s API</sub></td>
-<td align="right"><b>1,064</b></td>
+<td align="right"><b>1,065</b></td>
 <td align="right">162</td>
 <td>Ruby</td>
 </tr>

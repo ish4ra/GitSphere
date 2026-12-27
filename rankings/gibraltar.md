@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/smart-contracts"><b>TokenMarketNet/smart-contracts</b></a><br><sub>Ethereum smart contracts for security and utility tokens</sub></td>
 <td align="right"><b>1,318</b></td>
-<td align="right">555</td>
+<td align="right">554</td>
 <td>Python</td>
 </tr>
 <tr>

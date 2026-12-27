@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/driftingly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driftingly/rector-laravel"><b>driftingly/rector-laravel</b></a><br><sub>Rector upgrades rules for Laravel</sub></td>
 <td align="right"><b>1,302</b></td>
-<td align="right">125</td>
+<td align="right">124</td>
 <td>PHP</td>
 </tr>
 <tr>

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/marchof"><img src="https://avatars.githubusercontent.com/u/1936262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marchof"><b>Marc R. Hoffmann</b></a><br><sub>&#64;marchof</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">48</td>
 <td><sub>Alps</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/helium876"><img src="https://avatars.githubusercontent.com/u/11053983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helium876"><b>Agyei Masters</b></a><br><sub>&#64;helium876</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">83</td>
 <td><sub>Jamaica</sub></td>
 </tr>
