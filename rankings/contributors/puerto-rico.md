@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>749</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;142k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>749</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;143k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
 
 </div>
 
@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator · 2,205 followers</sub></td>
+<td align="right"><b>1,955</b></td>
+<td align="right">1,943</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/marcosstgo"><img src="https://avatars.githubusercontent.com/u/50328367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosstgo"><b>Marcos Santiago</b></a><br><sub>&#64;marcosstgo · 7 followers</sub></td>
 <td align="right"><b>1,874</b></td>
 <td align="right">1,845</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/ricardojuanmorales"><img src="https://avatars.githubusercontent.com/u/180411925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardojuanmorales"><b>Ricardo Juan Morales De Jesús</b></a><br><sub>&#64;ricardojuanmorales · 2 followers</sub></td>
 <td align="right"><b>1,871</b></td>
 <td align="right">1,705</td>
@@ -133,22 +142,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/rebelinux"><img src="https://avatars.githubusercontent.com/u/1002783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelinux"><b>Jonathan Colon</b></a><br><sub>&#64;rebelinux · 45 followers</sub></td>
 <td align="right"><b>1,871</b></td>
 <td align="right">1,589</td>
 <td align="right">202</td>
 <td align="right">12</td>
 <td align="right">38</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator · 2,205 followers</sub></td>
-<td align="right"><b>1,693</b></td>
-<td align="right">1,682</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>

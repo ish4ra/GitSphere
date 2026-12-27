@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/sheltonliu"><img src="https://avatars.githubusercontent.com/u/7193287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheltonliu"><b>Jack L</b></a><br><sub>&#64;sheltonliu</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">26</td>
-<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/Sade10k"><img src="https://avatars.githubusercontent.com/u/61434827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sade10k"><b>John Sade</b></a><br><sub>&#64;Sade10k</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">20</td>
 <td><sub>Suva, Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/yukichou"><img src="https://avatars.githubusercontent.com/u/26737350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yukichou"><b>Wingkit-Chou</b></a><br><sub>&#64;yukichou</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">18</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/leeyuanzhang"><img src="https://avatars.githubusercontent.com/u/22285205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leeyuanzhang"><b>Sammy</b></a><br><sub>&#64;leeyuanzhang</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">13</td>
 <td><sub>Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/navinesh"><img src="https://avatars.githubusercontent.com/u/11845025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navinesh"><b>Navinesh Chand</b></a><br><sub>&#64;navinesh</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">11</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/kikyo20"><img src="https://avatars.githubusercontent.com/u/23587509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikyo20"><b>kikyou</b></a><br><sub>&#64;kikyo20</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Akrish-io"><img src="https://avatars.githubusercontent.com/u/191825854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akrish-io"><b>Akrish</b></a><br><sub>&#64;Akrish-io</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Amanimal"><img src="https://avatars.githubusercontent.com/u/91171855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amanimal"><b>Abhishek Swamy</b></a><br><sub>&#64;Amanimal</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/ShellBeen"><img src="https://avatars.githubusercontent.com/u/21292232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShellBeen"><b>Hubert</b></a><br><sub>&#64;ShellBeen</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">144</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/iloveruning"><img src="https://avatars.githubusercontent.com/u/24653236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iloveruning"><b>Wilflired</b></a><br><sub>&#64;iloveruning</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">105</td>
 <td><sub>92562 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/rahulduttt"><img src="https://avatars.githubusercontent.com/u/5867838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulduttt"><b>Rahul Dutt</b></a><br><sub>&#64;rahulduttt</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">99</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">62</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/nibabadebababa"><img src="https://avatars.githubusercontent.com/u/90967799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibabadebababa"><b>Liu WenFeng</b></a><br><sub>&#64;nibabadebababa</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">37</td>
 <td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/shaineshnand"><img src="https://avatars.githubusercontent.com/u/147680064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaineshnand"><b>Shainesh Nand</b></a><br><sub>&#64;shaineshnand</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">27</td>
+<td><sub>Suva,Fiji</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Shainesh Nand](https://github.com/shaineshnand) <sub>&#64;shaineshnand</sub> | **4** | 27 | <sub>Suva,Fiji</sub> |
-| 102 | [Krish](https://github.com/krishneelkamalsingh) <sub>&#64;krishneelkamalsingh</sub> | **4** | 26 | <sub>Fiji</sub> |
+| 101 | [Krish](https://github.com/krishneelkamalsingh) <sub>&#64;krishneelkamalsingh</sub> | **4** | 26 | <sub>Fiji</sub> |
+| 102 | [Jack L](https://github.com/sheltonliu) <sub>&#64;sheltonliu</sub> | **4** | 26 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 103 | [Ian Yi](https://github.com/IanIsMyUsername) <sub>&#64;IanIsMyUsername</sub> | **4** | 22 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 104 | [Langford](https://github.com/LangfordKuo) <sub>&#64;LangfordKuo</sub> | **4** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 105 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **4** | 16 | <sub>Fiji, Suva</sub> |

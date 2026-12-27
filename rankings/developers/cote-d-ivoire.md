@@ -781,7 +781,7 @@
 | 147 | [Yaya HC](https://github.com/yayahc) <sub>&#64;yayahc</sub> | **15** | 8 | <sub>Ivory Coast</sub> |
 | 148 | [WeCode](https://github.com/WeCode-CI) <sub>&#64;WeCode-CI</sub> | **15** | 0 | <sub>Abidjan</sub> |
 | 149 | [Samuel Japhet Agoua](https://github.com/JaphetSamuel) <sub>&#64;JaphetSamuel</sub> | **14** | 70 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 150 | [Goli Yao Hugues](https://github.com/huguescodeur) <sub>&#64;huguescodeur</sub> | **14** | 53 | <sub>Abidjan</sub> |
+| 150 | [Goli Yao Hugues](https://github.com/huguescodeur) <sub>&#64;huguescodeur</sub> | **14** | 55 | <sub>Abidjan</sub> |
 | 151 | [Corentin All](https://github.com/corentinalcoy) <sub>&#64;corentinalcoy</sub> | **14** | 42 | <sub>Côte d&#39;ivoire, Abidjan</sub> |
 | 152 | [Ouattara Katina](https://github.com/Kaji17) <sub>&#64;Kaji17</sub> | **14** | 42 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 153 | [Oumar Kouassi](https://github.com/2ok-k) <sub>&#64;2ok-k</sub> | **14** | 35 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |

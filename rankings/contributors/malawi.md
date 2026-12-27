@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22 · 243 followers</sub></td>
+<td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22 · 244 followers</sub></td>
 <td align="right"><b>682</b></td>
 <td align="right">676</td>
 <td align="right">0</td>
@@ -1061,14 +1061,14 @@
 | 225 | [Innocent Shammy Banda](https://github.com/ShammyIII) <sub>&#64;ShammyIII</sub> | **74** | 42 | 2 | 30 | 0 |
 | 226 | [Tawina Chaposa](https://github.com/TawinaChaposa) <sub>&#64;TawinaChaposa</sub> | **73** | 71 | 0 | 0 | 0 |
 | 227 | [Zione Kamtambe](https://github.com/Zionie111) <sub>&#64;Zionie111</sub> | **73** | 68 | 0 | 0 | 0 |
-| 228 | [Hastings Chitenje](https://github.com/Hastings2004) <sub>&#64;Hastings2004</sub> | **72** | 48 | 16 | 0 | 0 |
-| 229 | [Awalu Levison](https://github.com/Awalu-Levison) <sub>&#64;Awalu-Levison</sub> | **71** | 69 | 0 | 0 | 0 |
-| 230 | [Jason Mloza](https://github.com/jasonmloza) <sub>&#64;jasonmloza</sub> | **71** | 63 | 0 | 0 | 0 |
-| 231 | [Computer wizard](https://github.com/exvin01) <sub>&#64;exvin01</sub> | **71** | 62 | 0 | 0 | 0 |
-| 232 | [Paul Napoleon Phiri](https://github.com/MustbePaul) <sub>&#64;MustbePaul</sub> | **71** | 61 | 5 | 0 | 0 |
-| 233 | [Mwixa](https://github.com/bed-com-25-24) <sub>&#64;bed-com-25-24</sub> | **71** | 53 | 11 | 0 | 1 |
-| 234 | [Jairos Nyirenda](https://github.com/jairosnyirenda19) <sub>&#64;jairosnyirenda19</sub> | **70** | 69 | 0 | 0 | 0 |
-| 235 | [Steven Kamwaza](https://github.com/StevenKamwaza) <sub>&#64;StevenKamwaza</sub> | **70** | 62 | 0 | 0 | 0 |
+| 228 | [Steven Kamwaza](https://github.com/StevenKamwaza) <sub>&#64;StevenKamwaza</sub> | **73** | 65 | 0 | 0 | 0 |
+| 229 | [Hastings Chitenje](https://github.com/Hastings2004) <sub>&#64;Hastings2004</sub> | **72** | 48 | 16 | 0 | 0 |
+| 230 | [Awalu Levison](https://github.com/Awalu-Levison) <sub>&#64;Awalu-Levison</sub> | **71** | 69 | 0 | 0 | 0 |
+| 231 | [Jason Mloza](https://github.com/jasonmloza) <sub>&#64;jasonmloza</sub> | **71** | 63 | 0 | 0 | 0 |
+| 232 | [Computer wizard](https://github.com/exvin01) <sub>&#64;exvin01</sub> | **71** | 62 | 0 | 0 | 0 |
+| 233 | [Paul Napoleon Phiri](https://github.com/MustbePaul) <sub>&#64;MustbePaul</sub> | **71** | 61 | 5 | 0 | 0 |
+| 234 | [Mwixa](https://github.com/bed-com-25-24) <sub>&#64;bed-com-25-24</sub> | **71** | 53 | 11 | 0 | 1 |
+| 235 | [Jairos Nyirenda](https://github.com/jairosnyirenda19) <sub>&#64;jairosnyirenda19</sub> | **70** | 69 | 0 | 0 | 0 |
 | 236 | [Elton Chirambo](https://github.com/Elton726) <sub>&#64;Elton726</sub> | **69** | 66 | 1 | 1 | 0 |
 | 237 | [Rodlick Ndovie](https://github.com/rodlick-ndovie) <sub>&#64;rodlick-ndovie</sub> | **69** | 66 | 0 | 0 | 0 |
 | 238 | [Jimmy Edward Matewere](https://github.com/Jimmy-JayJay) <sub>&#64;Jimmy-JayJay</sub> | **69** | 62 | 0 | 0 | 0 |
@@ -1244,8 +1244,8 @@
 | 400 | [Ahmed twabi](https://github.com/twabi) <sub>&#64;twabi</sub> | **31** | 24 | 0 | 0 | 0 |
 | 401 | [Happy Lakudzala](https://github.com/iam-hq) <sub>&#64;iam-hq</sub> | **31** | 19 | 7 | 0 | 0 |
 | 402 | [Alex Imani](https://github.com/alexdev2001) <sub>&#64;alexdev2001</sub> | **30** | 29 | 0 | 0 | 0 |
-| 403 | [AllanKantombera](https://github.com/AllanKantombera) <sub>&#64;AllanKantombera</sub> | **30** | 26 | 0 | 0 | 0 |
-| 404 | [Jabulani William Polokera](https://github.com/polokera) <sub>&#64;polokera</sub> | **30** | 26 | 1 | 0 | 0 |
+| 403 | [Jabulani William Polokera](https://github.com/polokera) <sub>&#64;polokera</sub> | **30** | 26 | 1 | 0 | 0 |
+| 404 | [AllanKantombera](https://github.com/AllanKantombera) <sub>&#64;AllanKantombera</sub> | **30** | 26 | 0 | 0 | 0 |
 | 405 | [Esky](https://github.com/ekstar-ai) <sub>&#64;ekstar-ai</sub> | **30** | 26 | 0 | 0 | 0 |
 | 406 | [Ben Malunga](https://github.com/ben041) <sub>&#64;ben041</sub> | **30** | 25 | 0 | 0 | 0 |
 | 407 | [christopher rayan kuchawo](https://github.com/ChristopherRayan) <sub>&#64;ChristopherRayan</sub> | **30** | 25 | 0 | 0 | 0 |

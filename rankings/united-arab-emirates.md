@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/finom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finom/matreshka"><b>finom/matreshka</b></a><br><sub>An old-school framework, maintained since 2013: two-way data binding for the HTML you already have.</sub></td>
-<td align="right"><b>897</b></td>
+<td align="right"><b>896</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/hieuvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hieuvp/react-native-fingerprint-scanner"><b>hieuvp/react-native-fingerprint-scanner</b></a><br><sub>Provide Fingerprint, Touch ID, and Face ID Scanner for React Native (Compatible with both Android and iOS)</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">297</td>
 <td>Java</td>
 </tr>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
 <td align="right"><b>857</b></td>
-<td align="right">82</td>
+<td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/idorbite"><b>zuhairhalawa/idorbite</b></a><br><sub>Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backen…</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>849</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>

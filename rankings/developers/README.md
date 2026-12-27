@@ -11,7 +11,7 @@ Discover GitHub users ranked by followers.
 
 **250** countries and territories · **168,365** developers ranked
 
-<sub>🟢 155 published · 🟡 95 provisional</sub>
+<sub>🟢 156 published · 🟡 94 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -79,7 +79,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.8k | <sub>&#64;sealsoro · 442</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 5.4k | <sub>&#64;Langageneo · 406</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 376</sub> |
-| 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.3k | <sub>&#64;tahaelfitouri · 236</sub> |
+| 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.3k | <sub>&#64;tahaelfitouri · 235</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 388 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
 | 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 825 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟢 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
@@ -94,7 +94,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 468</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 442 | 1.6k | <sub>&#64;pquentin · 191</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 362 | 1.4k | <sub>&#64;yvan-ngoahitsi · 125</sub> |
-| 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 256</sub> |
+| 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 255</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 89</sub> |
 | 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 943 | <sub>&#64;Helionux · 225</sub> |
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 369 | 824 | <sub>&#64;wandilemawelela · 197</sub> |
@@ -113,7 +113,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌏 Asia
 
-<sub>51 countries and territories · 51 with results · 🟢 20 published · 🟡 31 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>51 countries and territories · 51 with results · 🟢 21 published · 🟡 30 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -147,7 +147,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 28 | 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟡 1,000 | 23k | <sub>&#64;eimg · 4.4k</sub> |
 | 29 | 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 1,000 | 23k | <sub>&#64;martian56 · 2.1k</sub> |
 | 30 | 🇾🇪 [Yemen](./yemen.md) | 🟡 1,000 | 20k | <sub>&#64;mbahomaid · 7.5k</sub> |
-| 31 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 1,000 | 18k | <sub>&#64;SaraSoueidan · 4.4k</sub> |
+| 31 | 🇱🇧 [Lebanon](./lebanon.md) | 🟢 1,000 | 18k | <sub>&#64;SaraSoueidan · 4.4k</sub> |
 | 32 | 🇯🇴 [Jordan](./jordan.md) | 🟡 1,000 | 16k | <sub>&#64;waelodeh98 · 1.1k</sub> |
 | 33 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 1,000 | 15k | <sub>&#64;afgprogrammer · 3.5k</sub> |
 | 34 | 🇵🇸 [Palestine](./palestine.md) | 🟡 1,000 | 13k | <sub>&#64;shadeed · 1.9k</sub> |
@@ -209,7 +209,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 32 | 🇱🇹 [Lithuania](./lithuania.md) | 🟡 1,000 | 21k | <sub>&#64;PovilasKorop · 2.8k</sub> |
 | 33 | 🇦🇱 [Albania](./albania.md) | 🟡 1,000 | 16k | <sub>&#64;vasilirigels · 3.8k</sub> |
 | 34 | 🇲🇹 [Malta](./malta.md) | 🟢 1,000 | 15k | <sub>&#64;ripienaar · 4.2k</sub> |
-| 35 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 861</sub> |
+| 35 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 862</sub> |
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
 | 38 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 10.0k | <sub>&#64;marjanovicbrane · 967</sub> |

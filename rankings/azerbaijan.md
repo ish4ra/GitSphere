@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mail"><b>sabuhish/fastapi-mail</b></a><br><sub>Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk)</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">114</td>
 <td>Python</td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Theyka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Theyka/Turnstile-Solver"><b>Theyka/Turnstile-Solver</b></a><br><sub>Python-based turnstile solver using the patchright library, featuring multi-threaded execution, API integration, and su…</sub></td>
 <td align="right"><b>1,007</b></td>
-<td align="right">243</td>
+<td align="right">244</td>
 <td>Python</td>
 </tr>
 <tr>

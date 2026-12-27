@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>964</b></td>
 <td align="right">162</td>
 <td>Go</td>
 </tr>

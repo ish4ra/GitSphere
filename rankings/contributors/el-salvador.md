@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;210k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;211k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
 
 </div>
 
@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa · 635 followers</sub></td>
-<td align="right"><b>3,913</b></td>
-<td align="right">1,472</td>
-<td align="right">1,042</td>
-<td align="right">1,306</td>
-<td align="right">71</td>
+<td align="right"><b>4,548</b></td>
+<td align="right">1,796</td>
+<td align="right">1,286</td>
+<td align="right">1,362</td>
+<td align="right">80</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Androz2091"><img src="https://avatars.githubusercontent.com/u/42497995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Androz2091"><b>Simon</b></a><br><sub>&#64;Androz2091 · 1,258 followers</sub></td>
+<td align="right"><b>1,387</b></td>
+<td align="right">697</td>
+<td align="right">515</td>
+<td align="right">14</td>
+<td align="right">148</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/adibis"><img src="https://avatars.githubusercontent.com/u/219119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibis"><b>Aditya Shevade</b></a><br><sub>&#64;adibis · 76 followers</sub></td>
 <td align="right"><b>1,376</b></td>
 <td align="right">1,307</td>
@@ -259,22 +268,13 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/wxlter97"><img src="https://avatars.githubusercontent.com/u/26148836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wxlter97"><b>Walter Castillo</b></a><br><sub>&#64;wxlter97 · 0 followers</sub></td>
 <td align="right"><b>1,368</b></td>
 <td align="right">942</td>
 <td align="right">413</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/Androz2091"><img src="https://avatars.githubusercontent.com/u/42497995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Androz2091"><b>Simon</b></a><br><sub>&#64;Androz2091 · 1,258 followers</sub></td>
-<td align="right"><b>1,350</b></td>
-<td align="right">688</td>
-<td align="right">487</td>
-<td align="right">14</td>
-<td align="right">148</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1869,15 +1869,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Roberto Flores](https://github.com/robert-flo) <sub>&#64;robert-flo</sub> | **1,524** | #4 |
-| 🥈 | [sovtech](https://github.com/SovereignTechnology) <sub>&#64;SovereignTechnology</sub> | **1,147** | #5 |
-| 🥉 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,042** | #7 |
+| 🥈 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,286** | #7 |
+| 🥉 | [sovtech](https://github.com/SovereignTechnology) <sub>&#64;SovereignTechnology</sub> | **1,147** | #5 |
 | 4 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **1,029** | #3 |
 | 5 | [Bryan Villafuerte](https://github.com/sthbryan) <sub>&#64;sthbryan</sub> | **889** | #1 |
 | 6 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **760** | #16 |
-| 7 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **487** | #28 |
+| 7 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **515** | #26 |
 | 8 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **468** | #11 |
 | 9 | [Marvin Amador Campos](https://github.com/MarvinAmador7) <sub>&#64;MarvinAmador7</sub> | **460** | #18 |
-| 10 | [Walter Castillo](https://github.com/wxlter97) <sub>&#64;wxlter97</sub> | **413** | #27 |
+| 10 | [Walter Castillo](https://github.com/wxlter97) <sub>&#64;wxlter97</sub> | **413** | #28 |
 
 </details>
 
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,306** | #7 |
+| 🥇 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,362** | #7 |
 | 🥈 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **558** | #20 |
 | 🥉 | [Rodrigo López](https://github.com/rodrigofez) <sub>&#64;rodrigofez</sub> | **552** | #38 |
 | 4 | [Alfredo España](https://github.com/alfespa17) <sub>&#64;alfespa17</sub> | **334** | #32 |
@@ -1911,7 +1911,7 @@
 | 5 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **239** | #3 |
 | 6 | [sovtech](https://github.com/SovereignTechnology) <sub>&#64;SovereignTechnology</sub> | **228** | #5 |
 | 7 | [Ever Morales](https://github.com/TheBlackBit) <sub>&#64;TheBlackBit</sub> | **157** | #89 |
-| 8 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **148** | #28 |
+| 8 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **148** | #26 |
 | 9 | [Javier Villatoro](https://github.com/JVillator0) <sub>&#64;JVillator0</sub> | **120** | #132 |
 | 10 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **108** | #29 |
 

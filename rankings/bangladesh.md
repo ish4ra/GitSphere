@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/FahimAnzamDip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FahimAnzamDip/triangle-pos"><b>FahimAnzamDip/triangle-pos</b></a><br><sub>Triangle POS is an open source Inventory Management with POS System. Developed with Laravel 10, Bootstrap 4 &amp; Livewire…</sub></td>
 <td align="right"><b>877</b></td>
-<td align="right">295</td>
+<td align="right">294</td>
 <td>Blade</td>
 </tr>
 <tr>

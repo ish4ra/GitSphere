@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-GeorgesW"><b>El Georges William</b></a><br><sub>&#64;El-GeorgesW · 32 followers</sub></td>
+<td><a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-GeorgesW"><b>El Georges William</b></a><br><sub>&#64;El-GeorgesW · 30 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td align="right">1</td>

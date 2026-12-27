@@ -602,6 +602,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemnovichkov"><b>Artem Novichkov</b></a><br><sub>&#64;artemnovichkov · 619 followers</sub></td>
+<td align="right"><b>1,178</b></td>
+<td align="right">1,071</td>
+<td align="right">46</td>
+<td align="right">3</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/qwertukg"><img src="https://avatars.githubusercontent.com/u/4414230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qwertukg"><b>Daniil Rakhmatulin</b></a><br><sub>&#64;qwertukg · 17 followers</sub></td>
 <td align="right"><b>1,160</b></td>
 <td align="right">287</td>
@@ -610,7 +619,7 @@
 <td align="right">853</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Lazynx"><img src="https://avatars.githubusercontent.com/u/101097952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lazynx"><b>Vladislav</b></a><br><sub>&#64;Lazynx · 42 followers</sub></td>
 <td align="right"><b>1,139</b></td>
 <td align="right">910</td>
@@ -619,7 +628,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/ulacoder"><img src="https://avatars.githubusercontent.com/u/156928215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulacoder"><b>Nurtas Ulagat</b></a><br><sub>&#64;ulacoder · 4 followers</sub></td>
 <td align="right"><b>1,087</b></td>
 <td align="right">1,043</td>
@@ -628,7 +637,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/mathalama"><img src="https://avatars.githubusercontent.com/u/187959189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathalama"><b>Aikyn Sagyntai</b></a><br><sub>&#64;mathalama · 17 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">908</td>
@@ -637,22 +646,13 @@
 <td align="right">58</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/wladbelsky"><img src="https://avatars.githubusercontent.com/u/24498396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wladbelsky"><b>wladbelsky</b></a><br><sub>&#64;wladbelsky · 3 followers</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">979</td>
 <td align="right">74</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemnovichkov"><b>Artem Novichkov</b></a><br><sub>&#64;artemnovichkov · 619 followers</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">966</td>
-<td align="right">36</td>
-<td align="right">3</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **1,237** | #1 |
-| 🥈 | [Daniil Rakhmatulin](https://github.com/qwertukg) <sub>&#64;qwertukg</sub> | **853** | #65 |
+| 🥈 | [Daniil Rakhmatulin](https://github.com/qwertukg) <sub>&#64;qwertukg</sub> | **853** | #66 |
 | 🥉 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **793** | #8 |
 | 4 | [Said](https://github.com/skulmakov-oss) <sub>&#64;skulmakov-oss</sub> | **571** | #12 |
 | 5 | [Yam Borodetsky](https://github.com/yamcodes) <sub>&#64;yamcodes</sub> | **482** | #21 |

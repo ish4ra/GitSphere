@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/jamescherti"><img src="https://avatars.githubusercontent.com/u/60946298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamescherti"><b>James Cherti</b></a><br><sub>&#64;jamescherti · 368 followers</sub></td>
+<td><a href="https://github.com/jamescherti"><img src="https://avatars.githubusercontent.com/u/60946298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamescherti"><b>James Cherti</b></a><br><sub>&#64;jamescherti · 369 followers</sub></td>
 <td align="right"><b>7,316</b></td>
 <td align="right">7,169</td>
 <td align="right">51</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire · 8,506 followers</sub></td>
+<td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire · 8,511 followers</sub></td>
 <td align="right"><b>4,281</b></td>
 <td align="right">3,204</td>
 <td align="right">816</td>
@@ -890,15 +890,6 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/jsoref"><img src="https://avatars.githubusercontent.com/u/2119212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsoref"><b>Josh Soref</b></a><br><sub>&#64;jsoref · 824 followers</sub></td>
-<td align="right"><b>3,750</b></td>
-<td align="right">2,741</td>
-<td align="right">385</td>
-<td align="right">132</td>
-<td align="right">257</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/gewenyu99"><img src="https://avatars.githubusercontent.com/u/29069505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gewenyu99"><b>Vincent (Wen Yu) Ge</b></a><br><sub>&#64;gewenyu99 · 107 followers</sub></td>
 <td align="right"><b>3,746</b></td>
 <td align="right">1,899</td>
@@ -907,7 +898,7 @@
 <td align="right">86</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Zeitsperre"><img src="https://avatars.githubusercontent.com/u/10819524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeitsperre"><b>Trevor James Smith</b></a><br><sub>&#64;Zeitsperre · 90 followers</sub></td>
 <td align="right"><b>3,743</b></td>
 <td align="right">2,693</td>
@@ -916,13 +907,22 @@
 <td align="right">79</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/markstory"><img src="https://avatars.githubusercontent.com/u/24086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markstory"><b>Mark Story</b></a><br><sub>&#64;markstory · 1,326 followers</sub></td>
 <td align="right"><b>3,728</b></td>
 <td align="right">1,968</td>
 <td align="right">429</td>
 <td align="right">1,326</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/cablehead"><img src="https://avatars.githubusercontent.com/u/1394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cablehead"><b>Andy Gayton</b></a><br><sub>&#64;cablehead · 205 followers</sub></td>
+<td align="right"><b>3,637</b></td>
+<td align="right">3,402</td>
+<td align="right">186</td>
+<td align="right">0</td>
+<td align="right">10</td>
 </tr>
 </tbody>
 </table>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Andy Gayton](https://github.com/cablehead) <sub>&#64;cablehead</sub> | **3,637** | 3,402 | 186 | 0 | 10 |
+| 101 | [Josh Soref](https://github.com/jsoref) <sub>&#64;jsoref</sub> | **3,620** | 2,635 | 380 | 130 | 253 |
 | 102 | [Kohei](https://github.com/axross) <sub>&#64;axross</sub> | **3,566** | 1,320 | 1,052 | 84 | 1,097 |
 | 103 | [Tom Rochette](https://github.com/tomzx) <sub>&#64;tomzx</sub> | **3,535** | 3,202 | 84 | 11 | 226 |
 | 104 | [Shahadah&#95;Studios](https://github.com/Shahadah-studs) <sub>&#64;Shahadah-studs</sub> | **3,534** | 3,374 | 48 | 0 | 9 |

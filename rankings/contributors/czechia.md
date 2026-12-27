@@ -216,11 +216,11 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/kvaps"><img src="https://avatars.githubusercontent.com/u/7556217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvaps"><b>Andrei Kvapil</b></a><br><sub>&#64;kvaps · 658 followers</sub></td>
-<td align="right"><b>7,914</b></td>
-<td align="right">6,153</td>
-<td align="right">1,113</td>
-<td align="right">500</td>
-<td align="right">119</td>
+<td align="right"><b>8,180</b></td>
+<td align="right">6,255</td>
+<td align="right">1,186</td>
+<td align="right">590</td>
+<td align="right">120</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1304,33 +1304,33 @@
 | 460 | [Ivan Necas](https://github.com/iNecas) <sub>&#64;iNecas</sub> | **459** | 297 | 22 | 125 | 5 |
 | 461 | [Lukáš Karas](https://github.com/Karry) <sub>&#64;Karry</sub> | **458** | 305 | 74 | 69 | 7 |
 | 462 | [Martin Gencur](https://github.com/mgencur) <sub>&#64;mgencur</sub> | **456** | 173 | 187 | 91 | 1 |
-| 463 | [Sangha](https://github.com/naingseiha) <sub>&#64;naingseiha</sub> | **453** | 377 | 67 | 0 | 0 |
-| 464 | [Vojtech Jasny](https://github.com/voy) <sub>&#64;voy</sub> | **449** | 437 | 3 | 0 | 1 |
-| 465 | [Milan Tichavský](https://github.com/mtichavsky) <sub>&#64;mtichavsky</sub> | **448** | 319 | 86 | 22 | 17 |
-| 466 | [Kryštof Korb](https://github.com/krystof-k) <sub>&#64;krystof-k</sub> | **443** | 214 | 212 | 0 | 12 |
-| 467 | [Martin Gabrhel](https://github.com/Chuck3CZ) <sub>&#64;Chuck3CZ</sub> | **442** | 378 | 9 | 0 | 28 |
-| 468 | [Evgenii Utkin](https://github.com/thewulf7) <sub>&#64;thewulf7</sub> | **441** | 395 | 18 | 1 | 6 |
-| 469 | [Petr Václavek](https://github.com/RispyCZ) <sub>&#64;RispyCZ</sub> | **439** | 329 | 81 | 0 | 12 |
-| 470 | [Ondrej Novak](https://github.com/ondra-novak) <sub>&#64;ondra-novak</sub> | **437** | 433 | 0 | 0 | 1 |
-| 471 | [Ondrej Synacek](https://github.com/comatory) <sub>&#64;comatory</sub> | **436** | 205 | 96 | 121 | 6 |
-| 472 | [Martin Majlis](https://github.com/martin-majlis) <sub>&#64;martin-majlis</sub> | **436** | 189 | 176 | 66 | 3 |
-| 473 | [Standa Láznička](https://github.com/stlaz) <sub>&#64;stlaz</sub> | **434** | 218 | 104 | 90 | 12 |
-| 474 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **431** | 386 | 0 | 0 | 0 |
-| 475 | [Vlastimil Novotný](https://github.com/VlastikYoutubeKo) <sub>&#64;VlastikYoutubeKo</sub> | **430** | 369 | 48 | 0 | 2 |
-| 476 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **426** | 233 | 85 | 20 | 60 |
-| 477 | [Petr Leo Compel](https://github.com/petrleocompel) <sub>&#64;petrleocompel</sub> | **424** | 372 | 20 | 8 | 5 |
-| 478 | [Shakhzod Kholikov](https://github.com/shkholikov) <sub>&#64;shkholikov</sub> | **424** | 369 | 47 | 0 | 0 |
-| 479 | [Ivanna Shchokalo](https://github.com/ivannashchokalo) <sub>&#64;ivannashchokalo</sub> | **422** | 366 | 26 | 2 | 0 |
-| 480 | [Jindřich Mynarz](https://github.com/jindrichmynarz) <sub>&#64;jindrichmynarz</sub> | **417** | 415 | 1 | 0 | 0 |
-| 481 | [Josef Gajdusek](https://github.com/atx) <sub>&#64;atx</sub> | **417** | 389 | 11 | 0 | 11 |
-| 482 | [Bohuslav Šimek](https://github.com/kambo-1st) <sub>&#64;kambo-1st</sub> | **417** | 383 | 27 | 0 | 1 |
-| 483 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **416** | 398 | 3 | 3 | 3 |
-| 484 | [Josef Šlerka](https://github.com/josefslerka) <sub>&#64;josefslerka</sub> | **416** | 397 | 1 | 0 | 0 |
-| 485 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **415** | 249 | 111 | 42 | 5 |
-| 486 | [David](https://github.com/daveomri) <sub>&#64;daveomri</sub> | **415** | 209 | 170 | 21 | 7 |
-| 487 | [David Kouřil](https://github.com/dvdkouril) <sub>&#64;dvdkouril</sub> | **414** | 253 | 139 | 5 | 8 |
-| 488 | [Petr Kulhanek](https://github.com/kulhanek) <sub>&#64;kulhanek</sub> | **413** | 407 | 0 | 0 | 0 |
-| 489 | [Luis Beltran](https://github.com/icebeam7) <sub>&#64;icebeam7</sub> | **412** | 334 | 1 | 1 | 3 |
+| 463 | [Luis Beltran](https://github.com/icebeam7) <sub>&#64;icebeam7</sub> | **454** | 365 | 5 | 1 | 3 |
+| 464 | [Sangha](https://github.com/naingseiha) <sub>&#64;naingseiha</sub> | **453** | 377 | 67 | 0 | 0 |
+| 465 | [Vojtech Jasny](https://github.com/voy) <sub>&#64;voy</sub> | **449** | 437 | 3 | 0 | 1 |
+| 466 | [Milan Tichavský](https://github.com/mtichavsky) <sub>&#64;mtichavsky</sub> | **448** | 319 | 86 | 22 | 17 |
+| 467 | [Kryštof Korb](https://github.com/krystof-k) <sub>&#64;krystof-k</sub> | **443** | 214 | 212 | 0 | 12 |
+| 468 | [Martin Gabrhel](https://github.com/Chuck3CZ) <sub>&#64;Chuck3CZ</sub> | **442** | 378 | 9 | 0 | 28 |
+| 469 | [Evgenii Utkin](https://github.com/thewulf7) <sub>&#64;thewulf7</sub> | **441** | 395 | 18 | 1 | 6 |
+| 470 | [Petr Václavek](https://github.com/RispyCZ) <sub>&#64;RispyCZ</sub> | **439** | 329 | 81 | 0 | 12 |
+| 471 | [Ondrej Novak](https://github.com/ondra-novak) <sub>&#64;ondra-novak</sub> | **437** | 433 | 0 | 0 | 1 |
+| 472 | [Ondrej Synacek](https://github.com/comatory) <sub>&#64;comatory</sub> | **436** | 205 | 96 | 121 | 6 |
+| 473 | [Martin Majlis](https://github.com/martin-majlis) <sub>&#64;martin-majlis</sub> | **436** | 189 | 176 | 66 | 3 |
+| 474 | [Standa Láznička](https://github.com/stlaz) <sub>&#64;stlaz</sub> | **434** | 218 | 104 | 90 | 12 |
+| 475 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **431** | 386 | 0 | 0 | 0 |
+| 476 | [Vlastimil Novotný](https://github.com/VlastikYoutubeKo) <sub>&#64;VlastikYoutubeKo</sub> | **430** | 369 | 48 | 0 | 2 |
+| 477 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **426** | 233 | 85 | 20 | 60 |
+| 478 | [Petr Leo Compel](https://github.com/petrleocompel) <sub>&#64;petrleocompel</sub> | **424** | 372 | 20 | 8 | 5 |
+| 479 | [Shakhzod Kholikov](https://github.com/shkholikov) <sub>&#64;shkholikov</sub> | **424** | 369 | 47 | 0 | 0 |
+| 480 | [Ivanna Shchokalo](https://github.com/ivannashchokalo) <sub>&#64;ivannashchokalo</sub> | **422** | 366 | 26 | 2 | 0 |
+| 481 | [Jindřich Mynarz](https://github.com/jindrichmynarz) <sub>&#64;jindrichmynarz</sub> | **417** | 415 | 1 | 0 | 0 |
+| 482 | [Josef Gajdusek](https://github.com/atx) <sub>&#64;atx</sub> | **417** | 389 | 11 | 0 | 11 |
+| 483 | [Bohuslav Šimek](https://github.com/kambo-1st) <sub>&#64;kambo-1st</sub> | **417** | 383 | 27 | 0 | 1 |
+| 484 | [Vladimír Urík](https://github.com/Vladimir-Urik) <sub>&#64;Vladimir-Urik</sub> | **416** | 398 | 3 | 3 | 3 |
+| 485 | [Josef Šlerka](https://github.com/josefslerka) <sub>&#64;josefslerka</sub> | **416** | 397 | 1 | 0 | 0 |
+| 486 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **415** | 249 | 111 | 42 | 5 |
+| 487 | [David](https://github.com/daveomri) <sub>&#64;daveomri</sub> | **415** | 209 | 170 | 21 | 7 |
+| 488 | [David Kouřil](https://github.com/dvdkouril) <sub>&#64;dvdkouril</sub> | **414** | 253 | 139 | 5 | 8 |
+| 489 | [Petr Kulhanek](https://github.com/kulhanek) <sub>&#64;kulhanek</sub> | **413** | 407 | 0 | 0 | 0 |
 | 490 | [Jakub Rak](https://github.com/KrabCode) <sub>&#64;KrabCode</sub> | **410** | 404 | 0 | 0 | 3 |
 | 491 | [Radek Novotný](https://github.com/novotnyradekcz) <sub>&#64;novotnyradekcz</sub> | **410** | 332 | 16 | 5 | 29 |
 | 492 | [Ivan Šachov](https://github.com/van800) <sub>&#64;van800</sub> | **409** | 296 | 78 | 11 | 12 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 2,436 discovered developers (1,047 awaiting measurement).
+- **Measured:** 1,389 of 2,444 discovered developers (1,055 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.

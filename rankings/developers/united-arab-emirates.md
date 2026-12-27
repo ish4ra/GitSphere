@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/techwithtim"><img src="https://avatars.githubusercontent.com/u/35348871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a><br><sub>&#64;techwithtim</sub></td>
-<td align="right"><b>25,335</b></td>
+<td align="right"><b>25,336</b></td>
 <td align="right">234</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/zuhairhalawa"><img src="https://avatars.githubusercontent.com/u/71436209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuhairhalawa"><b>Zuhair Halawa</b></a><br><sub>&#64;zuhairhalawa</sub></td>
-<td align="right"><b>3,962</b></td>
+<td align="right"><b>3,975</b></td>
 <td align="right">40</td>
 <td><sub>Dubai</sub></td>
 </tr>

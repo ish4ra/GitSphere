@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Danaxar"><img src="https://avatars.githubusercontent.com/u/74688364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danaxar"><b>Daniel</b></a><br><sub>&#64;Danaxar</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">32</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/tiagofabian"><img src="https://avatars.githubusercontent.com/u/76975965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagofabian"><b>Tiago Alcázar</b></a><br><sub>&#64;tiagofabian</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">35</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>

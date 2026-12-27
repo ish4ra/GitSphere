@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">1,230</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/sumanashrestha"><img src="https://avatars.githubusercontent.com/u/166157818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sumanashrestha"><b>Sumana Shrestha</b></a><br><sub>&#64;sumanashrestha</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">0</td>
 <td><sub>Kathmandu</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">1,230</td>
-<td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

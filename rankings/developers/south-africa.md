@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/stevedonovan"><img src="https://avatars.githubusercontent.com/u/218893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevedonovan"><b>Steve J Donovan</b></a><br><sub>&#64;stevedonovan</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">74</td>
+<td><sub>Johannesburg, South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/qawemlilo"><img src="https://avatars.githubusercontent.com/u/363359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qawemlilo"><b>Qawelesizwe Mlilo</b></a><br><sub>&#64;qawemlilo</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">290</td>
 <td><sub>Cape Town, Durban, Interwebs</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/stevedonovan"><img src="https://avatars.githubusercontent.com/u/218893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevedonovan"><b>Steve J Donovan</b></a><br><sub>&#64;stevedonovan</sub></td>
-<td align="right"><b>457</b></td>
-<td align="right">74</td>
-<td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/TebogoYungMercykay"><img src="https://avatars.githubusercontent.com/u/91455209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TebogoYungMercykay"><b>Sello Selepe</b></a><br><sub>&#64;TebogoYungMercykay</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">65</td>
 <td><sub>Midrand, Johannesburg</sub></td>
 </tr>

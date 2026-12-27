@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/alirezarezvani"><img src="https://avatars.githubusercontent.com/u/5697919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alirezarezvani"><b>Alireza Rezvani</b></a><br><sub>&#64;alirezarezvani</sub></td>
-<td align="right"><b>3,069</b></td>
+<td align="right"><b>3,068</b></td>
 <td align="right">34</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -833,7 +833,7 @@
 | 199 | [Junus Ergin](https://github.com/JunusErgin) <sub>&#64;JunusErgin</sub> | **1,220** | 81 | <sub>Munich, Germany</sub> |
 | 200 | [Guilherme Samora](https://github.com/guipsamora) <sub>&#64;guipsamora</sub> | **1,218** | 41 | <sub>Munich - Germany</sub> |
 | 201 | [Alexander Farkas](https://github.com/aFarkas) <sub>&#64;aFarkas</sub> | **1,215** | 71 | <sub>Berlin</sub> |
-| 202 | [Stephan Raabe](https://github.com/mylinuxforwork) <sub>&#64;mylinuxforwork</sub> | **1,211** | 36 | <sub>Germany</sub> |
+| 202 | [Stephan Raabe](https://github.com/mylinuxforwork) <sub>&#64;mylinuxforwork</sub> | **1,210** | 36 | <sub>Germany</sub> |
 | 203 | [Jan Oberhauser](https://github.com/janober) <sub>&#64;janober</sub> | **1,210** | 28 | <sub>Berlin, Germany</sub> |
 | 204 | [James Munns](https://github.com/jamesmunns) <sub>&#64;jamesmunns</sub> | **1,188** | 351 | <sub>Berlin, DE</sub> |
 | 205 | [LEDGER Team](https://github.com/ledgerhubteam) <sub>&#64;ledgerhubteam</sub> | **1,183** | 58 | <sub>Berlin</sub> |
@@ -1054,10 +1054,10 @@
 | 412 | [Janosh Riebesell](https://github.com/janosh) <sub>&#64;janosh</sub> | **714** | 23 | <sub>Mainz, Germany</sub> |
 | 413 | [Tobias Bieniek](https://github.com/Turbo87) <sub>&#64;Turbo87</sub> | **713** | 460 | <sub>Aachen, Germany</sub> |
 | 414 | [Özgür ÖZTÜRK](https://github.com/ozgurozturknet) <sub>&#64;ozgurozturknet</sub> | **713** | 37 | <sub>Berlin</sub> |
-| 415 | [Simon Schmid](https://github.com/sschmid) <sub>&#64;sschmid</sub> | **711** | 62 | <sub>Berlin</sub> |
-| 416 | [Ivan K.](https://github.com/katspaugh) <sub>&#64;katspaugh</sub> | **710** | 53 | <sub>Berlin</sub> |
-| 417 | [Wolf Vollprecht](https://github.com/wolfv) <sub>&#64;wolfv</sub> | **709** | 845 | <sub>Berlin</sub> |
-| 418 | [Lukas Wirth](https://github.com/Veykril) <sub>&#64;Veykril</sub> | **709** | 133 | <sub>Germany</sub> |
+| 415 | [Lukas Wirth](https://github.com/Veykril) <sub>&#64;Veykril</sub> | **711** | 133 | <sub>Germany</sub> |
+| 416 | [Simon Schmid](https://github.com/sschmid) <sub>&#64;sschmid</sub> | **711** | 62 | <sub>Berlin</sub> |
+| 417 | [Ivan K.](https://github.com/katspaugh) <sub>&#64;katspaugh</sub> | **710** | 53 | <sub>Berlin</sub> |
+| 418 | [Wolf Vollprecht](https://github.com/wolfv) <sub>&#64;wolfv</sub> | **709** | 845 | <sub>Berlin</sub> |
 | 419 | [Philip Riecks](https://github.com/rieckpil) <sub>&#64;rieckpil</sub> | **709** | 88 | <sub>Germany</sub> |
 | 420 | [Khalil Hasan](https://github.com/khalilhasan23) <sub>&#64;khalilhasan23</sub> | **706** | 3 | <sub>Saarland, Germany</sub> |
 | 421 | [Philipp Rudiger](https://github.com/philippjfr) <sub>&#64;philippjfr</sub> | **701** | 119 | <sub>Berlin, Germany</sub> |
@@ -1223,7 +1223,7 @@
 | 573 | [Hans Reinl](https://github.com/drublic) <sub>&#64;drublic</sub> | **549** | 113 | <sub>Cologne, Germany</sub> |
 | 574 | [Laurenz](https://github.com/laurmaedje) <sub>&#64;laurmaedje</sub> | **549** | 37 | <sub>Berlin</sub> |
 | 575 | [Koki Ibukuro](https://github.com/asus4) <sub>&#64;asus4</sub> | **548** | 161 | <sub>Berlin</sub> |
-| 576 | [Bastian Bloessl](https://github.com/bastibl) <sub>&#64;bastibl</sub> | **547** | 95 | <sub>Darmstadt, Germany</sub> |
+| 576 | [Bastian Bloessl](https://github.com/bastibl) <sub>&#64;bastibl</sub> | **548** | 95 | <sub>Darmstadt, Germany</sub> |
 | 577 | [Adrien Barbaresi](https://github.com/adbar) <sub>&#64;adbar</sub> | **547** | 34 | <sub>Berlin</sub> |
 | 578 | [Arnob](https://github.com/dev-alihasan) <sub>&#64;dev-alihasan</sub> | **546** | 110 | <sub>germany</sub> |
 | 579 | [Boopathi Rajaa](https://github.com/boopathi) <sub>&#64;boopathi</sub> | **545** | 174 | <sub>Berlin</sub> |

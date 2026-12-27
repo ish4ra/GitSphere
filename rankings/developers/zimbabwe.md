@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk</sub></td>
 <td align="right"><b>626</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamngoni"><b>Ngonidzashe Mangudya</b></a><br><sub>&#64;iamngoni</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">291</td>
 <td><sub>Harare</sub></td>
 </tr>

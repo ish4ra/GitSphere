@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/adrianmihalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianmihalko/raspberrypiwireguard"><b>adrianmihalko/raspberrypiwireguard</b></a><br><sub>Install and configure WireGuard on Raspberry Pi (and others)</sub></td>
 <td align="right"><b>854</b></td>
-<td align="right">75</td>
+<td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>

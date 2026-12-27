@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,318 followers</sub></td>
+<td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc · 1,319 followers</sub></td>
 <td align="right"><b>51,453</b></td>
 <td align="right">46,556</td>
 <td align="right">4,285</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/pavel-kirienko"><img src="https://avatars.githubusercontent.com/u/3298404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavel-kirienko"><b>Pavel Kirienko</b></a><br><sub>&#64;pavel-kirienko · 251 followers</sub></td>
+<td><a href="https://github.com/pavel-kirienko"><img src="https://avatars.githubusercontent.com/u/3298404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavel-kirienko"><b>Pavel Kirienko</b></a><br><sub>&#64;pavel-kirienko · 252 followers</sub></td>
 <td align="right"><b>1,052</b></td>
 <td align="right">764</td>
 <td align="right">145</td>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,319 of 2,026 discovered developers (707 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 142 in round 1.
+- **Location discovery:** term 35 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/stanislav-web"><img src="https://avatars.githubusercontent.com/u/5216760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanislav-web"><b>Stanislav WEB</b></a><br><sub>&#64;stanislav-web</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">41</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>

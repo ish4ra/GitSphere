@@ -288,11 +288,11 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugovk"><b>Hugo van Kemenade</b></a><br><sub>&#64;hugovk · 1,227 followers</sub></td>
-<td align="right"><b>5,428</b></td>
-<td align="right">2,846</td>
-<td align="right">1,270</td>
-<td align="right">1,110</td>
-<td align="right">117</td>
+<td align="right"><b>5,368</b></td>
+<td align="right">2,800</td>
+<td align="right">1,259</td>
+<td align="right">1,104</td>
+<td align="right">122</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1894,7 +1894,7 @@
 | 6 | [Jussi Kukkonen](https://github.com/jku) <sub>&#64;jku</sub> | **1,458** | #56 |
 | 7 | [Lari Hotari](https://github.com/lhotari) <sub>&#64;lhotari</sub> | **1,113** | #46 |
 | 8 | [Tulir Asokan](https://github.com/tulir) <sub>&#64;tulir</sub> | **1,111** | #34 |
-| 9 | [Hugo van Kemenade](https://github.com/hugovk) <sub>&#64;hugovk</sub> | **1,110** | #30 |
+| 9 | [Hugo van Kemenade](https://github.com/hugovk) <sub>&#64;hugovk</sub> | **1,104** | #30 |
 | 10 | [Tomi Turtiainen](https://github.com/tomi) <sub>&#64;tomi</sub> | **847** | #94 |
 
 </details>

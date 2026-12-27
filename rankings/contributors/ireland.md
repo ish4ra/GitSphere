@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/ChiragAgg5k"><img src="https://avatars.githubusercontent.com/u/110609663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChiragAgg5k"><b>Chirag Aggarwal</b></a><br><sub>&#64;ChiragAgg5k · 255 followers</sub></td>
+<td><a href="https://github.com/ChiragAgg5k"><img src="https://avatars.githubusercontent.com/u/110609663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChiragAgg5k"><b>Chirag Aggarwal</b></a><br><sub>&#64;ChiragAgg5k · 256 followers</sub></td>
 <td align="right"><b>22,571</b></td>
 <td align="right">16,622</td>
 <td align="right">5,013</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/v0l"><img src="https://avatars.githubusercontent.com/u/1172179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0l"><b>Kieran</b></a><br><sub>&#64;v0l · 230 followers</sub></td>
+<td><a href="https://github.com/v0l"><img src="https://avatars.githubusercontent.com/u/1172179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0l"><b>Kieran</b></a><br><sub>&#64;v0l · 229 followers</sub></td>
 <td align="right"><b>16,928</b></td>
 <td align="right">15,849</td>
 <td align="right">373</td>
@@ -1134,10 +1134,10 @@
 | 290 | [John Henry Donovan](https://github.com/john-henry) <sub>&#64;john-henry</sub> | **439** | 382 | 7 | 0 | 33 |
 | 291 | [Opeyemi Adeniji](https://github.com/OpeyemiAdeniji) <sub>&#64;OpeyemiAdeniji</sub> | **433** | 256 | 122 | 0 | 45 |
 | 292 | [Keith Byrne](https://github.com/kmjbyrne) <sub>&#64;kmjbyrne</sub> | **430** | 259 | 18 | 137 | 0 |
-| 293 | [Luciano Mammino](https://github.com/lmammino) <sub>&#64;lmammino</sub> | **427** | 272 | 96 | 20 | 16 |
-| 294 | [Aris](https://github.com/Arisamiga) <sub>&#64;Arisamiga</sub> | **426** | 284 | 82 | 32 | 16 |
-| 295 | [Glen Keane](https://github.com/GlenTiki) <sub>&#64;GlenTiki</sub> | **425** | 366 | 45 | 0 | 12 |
-| 296 | [John Ryan](https://github.com/jnyryan) <sub>&#64;jnyryan</sub> | **424** | 251 | 70 | 0 | 99 |
+| 293 | [Aris](https://github.com/Arisamiga) <sub>&#64;Arisamiga</sub> | **426** | 284 | 82 | 32 | 16 |
+| 294 | [Glen Keane](https://github.com/GlenTiki) <sub>&#64;GlenTiki</sub> | **425** | 366 | 45 | 0 | 12 |
+| 295 | [John Ryan](https://github.com/jnyryan) <sub>&#64;jnyryan</sub> | **424** | 251 | 70 | 0 | 99 |
+| 296 | [Luciano Mammino](https://github.com/lmammino) <sub>&#64;lmammino</sub> | **423** | 270 | 95 | 20 | 15 |
 | 297 | [George Sokianos](https://github.com/walkero-gr) <sub>&#64;walkero-gr</sub> | **422** | 319 | 64 | 10 | 14 |
 | 298 | [nashid](https://github.com/nashid) <sub>&#64;nashid</sub> | **420** | 260 | 120 | 0 | 32 |
 | 299 | [Brian McGee](https://github.com/brianmcgee) <sub>&#64;brianmcgee</sub> | **413** | 340 | 34 | 28 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,337 of 2,495 discovered developers (1,158 awaiting measurement).
+- **Measured:** 1,337 of 2,500 discovered developers (1,163 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

@@ -521,21 +521,21 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ospfranco"><b>Oscar Franco</b></a><br><sub>&#64;ospfranco · 582 followers</sub></td>
-<td align="right"><b>722</b></td>
-<td align="right">612</td>
-<td align="right">86</td>
-<td align="right">5</td>
-<td align="right">11</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/SaulChoque"><img src="https://avatars.githubusercontent.com/u/85711498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaulChoque"><b>BaluChop</b></a><br><sub>&#64;SaulChoque · 10 followers</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">524</td>
 <td align="right">36</td>
 <td align="right">5</td>
 <td align="right">126</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/ospfranco"><img src="https://avatars.githubusercontent.com/u/1634213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ospfranco"><b>Oscar Franco</b></a><br><sub>&#64;ospfranco · 582 followers</sub></td>
+<td align="right"><b>716</b></td>
+<td align="right">607</td>
+<td align="right">85</td>
+<td align="right">5</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">58</td>

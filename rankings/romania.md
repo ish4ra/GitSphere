@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/cristipufu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristipufu/strata-files"><b>cristipufu/strata-files</b></a><br><sub>Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder…</sub></td>
+<td align="right"><b>870</b></td>
+<td align="right">66</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/cubedro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubedro/eth-netstats"><b>cubedro/eth-netstats</b></a><br><sub>Ethereum Network Stats</sub></td>
 <td align="right"><b>858</b></td>
 <td align="right">543</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/cristipufu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristipufu/strata-files"><b>cristipufu/strata-files</b></a><br><sub>Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder…</sub></td>
-<td align="right"><b>856</b></td>
-<td align="right">66</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -683,8 +683,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/CanciuCostin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CanciuCostin/android-spyware"><b>CanciuCostin/android-spyware</b></a><br><sub>Rails c&amp;c web application for spying Android devices</sub></td>
-<td align="right"><b>838</b></td>
-<td align="right">191</td>
+<td align="right"><b>839</b></td>
+<td align="right">192</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -189,11 +189,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/vic"><img src="https://avatars.githubusercontent.com/u/331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vic"><b>Victor Borja</b></a><br><sub>&#64;vic · 759 followers</sub></td>
-<td align="right"><b>3,621</b></td>
-<td align="right">2,663</td>
-<td align="right">577</td>
-<td align="right">124</td>
-<td align="right">163</td>
+<td align="right"><b>3,604</b></td>
+<td align="right">2,665</td>
+<td align="right">572</td>
+<td align="right">117</td>
+<td align="right">161</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/AngelMunoz"><img src="https://avatars.githubusercontent.com/u/8684875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelMunoz"><b>Angel D. Munoz</b></a><br><sub>&#64;AngelMunoz · 225 followers</sub></td>
+<td><a href="https://github.com/AngelMunoz"><img src="https://avatars.githubusercontent.com/u/8684875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelMunoz"><b>Angel D. Munoz</b></a><br><sub>&#64;AngelMunoz · 226 followers</sub></td>
 <td align="right"><b>2,131</b></td>
 <td align="right">1,711</td>
 <td align="right">294</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/juliosuas"><img src="https://avatars.githubusercontent.com/u/5745504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliosuas"><b>Julio César Suástegui</b></a><br><sub>&#64;juliosuas · 251 followers</sub></td>
+<td><a href="https://github.com/juliosuas"><img src="https://avatars.githubusercontent.com/u/5745504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliosuas"><b>Julio César Suástegui</b></a><br><sub>&#64;juliosuas · 250 followers</sub></td>
 <td align="right"><b>1,076</b></td>
 <td align="right">620</td>
 <td align="right">364</td>

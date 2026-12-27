@@ -466,8 +466,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-fgng"><b>Swordpdf/ps5-fgng</b></a><br><sub>FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game…</sub></td>
-<td align="right"><b>977</b></td>
-<td align="right">83</td>
+<td align="right"><b>987</b></td>
+<td align="right">86</td>
 <td>C</td>
 </tr>
 <tr>
@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
+<td align="right"><b>835</b></td>
+<td align="right">79</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/gakonst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gakonst/solidity-book"><b>gakonst/solidity-book</b></a><br><sub>The Senior Solidity Engineer&#39;s Book is a resource meant to transform you into a Senior Solidity Engineer.</sub></td>
 <td align="right"><b>835</b></td>
 <td align="right">54</td>
 <td>Makefile</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>834</b></td>
-<td align="right">79</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -753,7 +753,7 @@
 | MDX | 1 | ▌ | 2.8k | #27 <a href="https://github.com/vorillaz/devicons">vorillaz/devicons</a> |
 | Visual Basic .NET | 1 | ▌ | 2.3k | #35 <a href="https://github.com/AAndyProgram/SCrawler">AAndyProgram/SCrawler</a> |
 | TeX | 1 | ▌ | 1.3k | #48 <a href="https://github.com/dspinellis/latex-advice">dspinellis/latex-advice</a> |
-| Makefile | 1 | ▌ | 835 | #76 <a href="https://github.com/gakonst/solidity-book">gakonst/solidity-book</a> |
+| Makefile | 1 | ▌ | 835 | #77 <a href="https://github.com/gakonst/solidity-book">gakonst/solidity-book</a> |
 | R | 1 | ▌ | 816 | #78 <a href="https://github.com/Mcompetitions/M4-methods">Mcompetitions/M4-methods</a> |
 | Vala | 1 | ▌ | 767 | #86 <a href="https://github.com/GeopJr/Tuba">GeopJr/Tuba</a> |
 | Vim Script | 1 | ▌ | 764 | #87 <a href="https://github.com/z4p5a9/blamer.nvim">z4p5a9/blamer.nvim</a> |

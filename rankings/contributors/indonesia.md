@@ -968,9 +968,9 @@
 | 132 | [Bando Mega Kusuma](https://github.com/bando9) <sub>&#64;bando9</sub> | **1,537** | 1,436 | 6 | 0 | 4 |
 | 133 | [ibrahim](https://github.com/ibrahimalanshor) <sub>&#64;ibrahimalanshor</sub> | **1,509** | 1,429 | 78 | 0 | 0 |
 | 134 | [Wign](https://github.com/wignn) <sub>&#64;wignn</sub> | **1,505** | 1,363 | 100 | 1 | 0 |
-| 135 | [Listiananda Apriliawan](https://github.com/Naandalist) <sub>&#64;Naandalist</sub> | **1,496** | 1,265 | 149 | 1 | 53 |
-| 136 | [Rizky Haksono](https://github.com/rizkyhaksono) <sub>&#64;rizkyhaksono</sub> | **1,496** | 935 | 52 | 0 | 476 |
-| 137 | [KOSASIH](https://github.com/KOSASIH) <sub>&#64;KOSASIH</sub> | **1,494** | 1,441 | 10 | 0 | 29 |
+| 135 | [KOSASIH](https://github.com/KOSASIH) <sub>&#64;KOSASIH</sub> | **1,499** | 1,447 | 10 | 0 | 29 |
+| 136 | [Listiananda Apriliawan](https://github.com/Naandalist) <sub>&#64;Naandalist</sub> | **1,496** | 1,265 | 149 | 1 | 53 |
+| 137 | [Rizky Haksono](https://github.com/rizkyhaksono) <sub>&#64;rizkyhaksono</sub> | **1,496** | 935 | 52 | 0 | 476 |
 | 138 | [cumulus13](https://github.com/cumulus13) <sub>&#64;cumulus13</sub> | **1,472** | 1,395 | 5 | 0 | 3 |
 | 139 | [naranyala](https://github.com/naranyala) <sub>&#64;naranyala</sub> | **1,468** | 1,360 | 7 | 0 | 2 |
 | 140 | [Erfandi Maula Yusnu, Lalu](https://github.com/nunenuh) <sub>&#64;nunenuh</sub> | **1,467** | 848 | 312 | 0 | 296 |
@@ -1911,7 +1911,7 @@
 | 5 | [Wardi](https://github.com/wardix) <sub>&#64;wardix</sub> | **991** | #34 |
 | 6 | [Naufaldi](https://github.com/naufaldi) <sub>&#64;naufaldi</sub> | **946** | #32 |
 | 7 | [dw1](https://github.com/dwisiswant0) <sub>&#64;dwisiswant0</sub> | **636** | #33 |
-| 8 | [Rizky Haksono](https://github.com/rizkyhaksono) <sub>&#64;rizkyhaksono</sub> | **476** | #136 |
+| 8 | [Rizky Haksono](https://github.com/rizkyhaksono) <sub>&#64;rizkyhaksono</sub> | **476** | #137 |
 | 9 | [Adryan Eka Vandra](https://github.com/adryanev) <sub>&#64;adryanev</sub> | **458** | #122 |
 | 10 | [Binsar Dwi Jasuma](https://github.com/binsarjr) <sub>&#64;binsarjr</sub> | **439** | #147 |
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,355 of 2,481 discovered developers (1,126 awaiting measurement).
+- **Measured:** 1,355 of 2,500 discovered developers (1,145 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 183 in round 1.

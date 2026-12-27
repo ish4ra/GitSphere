@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/smmariquit"><img src="https://avatars.githubusercontent.com/u/137183321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smmariquit"><b>Stimmie</b></a><br><sub>&#64;smmariquit · 246 followers</sub></td>
+<td><a href="https://github.com/smmariquit"><img src="https://avatars.githubusercontent.com/u/137183321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smmariquit"><b>Stimmie</b></a><br><sub>&#64;smmariquit · 248 followers</sub></td>
 <td align="right"><b>11,316</b></td>
 <td align="right">8,336</td>
 <td align="right">1,856</td>
@@ -548,21 +548,21 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macalinao"><b>Ian Macalinao</b></a><br><sub>&#64;macalinao · 789 followers</sub></td>
-<td align="right"><b>2,687</b></td>
-<td align="right">2,059</td>
-<td align="right">511</td>
-<td align="right">0</td>
-<td align="right">80</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/joemarct"><img src="https://avatars.githubusercontent.com/u/907605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joemarct"><b>Joemar Taganna</b></a><br><sub>&#64;joemarct · 48 followers</sub></td>
 <td align="right"><b>2,649</b></td>
 <td align="right">2,449</td>
 <td align="right">173</td>
 <td align="right">23</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macalinao"><b>Ian Macalinao</b></a><br><sub>&#64;macalinao · 789 followers</sub></td>
+<td align="right"><b>2,625</b></td>
+<td align="right">2,002</td>
+<td align="right">503</td>
+<td align="right">0</td>
+<td align="right">83</td>
 </tr>
 <tr>
 <td align="right">61</td>

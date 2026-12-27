@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/khauta"><img src="https://avatars.githubusercontent.com/u/32849264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khauta"><b>Khauta Maliehe</b></a><br><sub>&#64;khauta · 41 followers</sub></td>
+<td><a href="https://github.com/khauta"><img src="https://avatars.githubusercontent.com/u/32849264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khauta"><b>Khauta Maliehe</b></a><br><sub>&#64;khauta · 40 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">80</td>
 <td align="right">6</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/KamoheloKoali"><img src="https://avatars.githubusercontent.com/u/152155388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoheloKoali"><b>Kamohelo Koali</b></a><br><sub>&#64;KamoheloKoali · 256 followers</sub></td>
+<td><a href="https://github.com/KamoheloKoali"><img src="https://avatars.githubusercontent.com/u/152155388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoheloKoali"><b>Kamohelo Koali</b></a><br><sub>&#64;KamoheloKoali · 255 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">21</td>
 <td align="right">3</td>

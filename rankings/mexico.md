@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Monogatari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Monogatari/Monogatari"><b>Monogatari/Monogatari</b></a><br><sub>Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web.</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">129</td>
 <td>TypeScript</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/BrunoSobrino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD"><b>BrunoSobrino/TheMystic-Bot-MD</b></a><br><sub>Version 2027 · 𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞í 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿…</sub></td>
 <td align="right"><b>904</b></td>
-<td align="right">1,962</td>
+<td align="right">1,963</td>
 <td>JavaScript</td>
 </tr>
 <tr>

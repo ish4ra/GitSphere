@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>A customizable community-made Stremio desktop client with embedded libmpv, built-in plugin &amp; theme marketplace, upscali…</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">55</td>
 <td>TypeScript</td>
 </tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-Instagram-2025"><b>0xfff0800/Brute-force-Instagram-2025</b></a><br><sub>Brute force Instagram 2025 insTof 8.4v</sub></td>
 <td align="right"><b>917</b></td>
-<td align="right">224</td>
+<td align="right">223</td>
 <td>Python</td>
 </tr>
 <tr>

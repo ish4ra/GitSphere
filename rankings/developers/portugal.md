@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarmo"><b>Rui Carmo</b></a><br><sub>&#64;rcarmo</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">446</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -794,14 +794,14 @@
 | 160 | [Jhoni Pereira](https://github.com/jhonipereira) <sub>&#64;jhonipereira</sub> | **251** | 37 | <sub>Portugal</sub> |
 | 161 | [Afonso Coutinho](https://github.com/afonsopc) <sub>&#64;afonsopc</sub> | **250** | 50 | <sub>Lisbon, Portugal</sub> |
 | 162 | [Pedro Rijo](https://github.com/pedrorijo91) <sub>&#64;pedrorijo91</sub> | **247** | 32 | <sub>Lisbon, Portugal</sub> |
-| 163 | [Lance Fetters](https://github.com/ashikase) <sub>&#64;ashikase</sub> | **246** | 31 | <sub>Porto, Portugal</sub> |
-| 164 | [Demetre Metreveli](https://github.com/rawfilejson) <sub>&#64;rawfilejson</sub> | **246** | 10 | <sub>Portugal</sub> |
+| 163 | [Demetre Metreveli](https://github.com/rawfilejson) <sub>&#64;rawfilejson</sub> | **247** | 10 | <sub>Portugal</sub> |
+| 164 | [Lance Fetters](https://github.com/ashikase) <sub>&#64;ashikase</sub> | **246** | 31 | <sub>Porto, Portugal</sub> |
 | 165 | [Hugo Dias](https://github.com/hugomrdias) <sub>&#64;hugomrdias</sub> | **242** | 124 | <sub>Porto, Portugal</sub> |
 | 166 | [Renato Marinho](https://github.com/renatomarinho) <sub>&#64;renatomarinho</sub> | **240** | 10 | <sub>Portugal</sub> |
 | 167 | [Miguel Palhas](https://github.com/naps62) <sub>&#64;naps62</sub> | **238** | 243 | <sub>Braga, Portugal</sub> |
 | 168 | [Rodrigo Castro](https://github.com/NotZeetaa) <sub>&#64;NotZeetaa</sub> | **238** | 143 | <sub>Portugal</sub> |
 | 169 | [Douglas Ramalho Motta](https://github.com/douglasramalho) <sub>&#64;douglasramalho</sub> | **235** | 63 | <sub>Porto - Portugal</sub> |
-| 170 | [César Augusto Nogueira](https://github.com/CesarNog) <sub>&#64;CesarNog</sub> | **234** | 177 | <sub>Vila Real, Portugal</sub> |
+| 170 | [César Augusto Nogueira](https://github.com/CesarNog) <sub>&#64;CesarNog</sub> | **233** | 177 | <sub>Vila Real, Portugal</sub> |
 | 171 | [Bruno Gaspar](https://github.com/brunogaspar) <sub>&#64;brunogaspar</sub> | **233** | 5 | <sub>Aveiro, Portugal</sub> |
 | 172 | [Pedro Minatel](https://github.com/pedrominatel) <sub>&#64;pedrominatel</sub> | **228** | 137 | <sub>Portugal</sub> |
 | 173 | [Bruno Bernardino](https://github.com/BrunoBernardino) <sub>&#64;BrunoBernardino</sub> | **227** | 59 | <sub>Porto, Portugal</sub> |

@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/marcelo-earth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelo-earth/generative-manim"><b>marcelo-earth/generative-manim</b></a><br><sub>🎨 LLM for video generation ⚡️</sub></td>
-<td align="right"><b>954</b></td>
+<td align="right"><b>955</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>

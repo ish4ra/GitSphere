@@ -995,20 +995,20 @@
 | 159 | [Emmanuel Ogah](https://github.com/Emmy-github-webdev) <sub>&#64;Emmy-github-webdev</sub> | **2,288** | 1,714 | 564 | 0 | 0 |
 | 160 | [Devon Burriss](https://github.com/dburriss) <sub>&#64;dburriss</sub> | **2,285** | 2,247 | 8 | 0 | 13 |
 | 161 | [Robin](https://github.com/RobinBoers) <sub>&#64;RobinBoers</sub> | **2,284** | 2,272 | 2 | 0 | 2 |
-| 162 | [Pascal Baljet](https://github.com/pascalbaljet) <sub>&#64;pascalbaljet</sub> | **2,216** | 1,535 | 669 | 5 | 0 |
-| 163 | [Hugo van Rijswijk](https://github.com/hugo-vrijswijk) <sub>&#64;hugo-vrijswijk</sub> | **2,196** | 1,417 | 555 | 202 | 4 |
-| 164 | [Daan Verstraten](https://github.com/DaanV2) <sub>&#64;DaanV2</sub> | **2,184** | 1,219 | 245 | 620 | 86 |
-| 165 | [Mark IJbema](https://github.com/markijbema) <sub>&#64;markijbema</sub> | **2,179** | 338 | 771 | 991 | 76 |
-| 166 | [Fatih Mehmet ARSLAN](https://github.com/fmarslan) <sub>&#64;fmarslan</sub> | **2,167** | 1,111 | 502 | 181 | 359 |
-| 167 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **2,154** | 968 | 553 | 544 | 75 |
-| 168 | [Hirad Emamialagha](https://github.com/HiradEmami) <sub>&#64;HiradEmami</sub> | **2,152** | 2,051 | 35 | 0 | 1 |
-| 169 | [Ahmed El Gabri](https://github.com/ahmedelgabri) <sub>&#64;ahmedelgabri</sub> | **2,131** | 2,019 | 44 | 5 | 48 |
-| 170 | [Christoph Kieslich](https://github.com/chrisdoc) <sub>&#64;chrisdoc</sub> | **2,119** | 1,143 | 516 | 39 | 409 |
-| 171 | [Jelle Spijker](https://github.com/jellespijker) <sub>&#64;jellespijker</sub> | **2,094** | 1,398 | 133 | 3 | 532 |
-| 172 | [Barry vd. Heuvel](https://github.com/barryvdh) <sub>&#64;barryvdh</sub> | **2,087** | 1,388 | 639 | 15 | 16 |
-| 173 | [Izmar Verhage](https://github.com/izzyreal) <sub>&#64;izzyreal</sub> | **2,081** | 1,958 | 3 | 0 | 111 |
-| 174 | [Jean Mertz](https://github.com/JeanMertz) <sub>&#64;JeanMertz</sub> | **2,081** | 999 | 1,054 | 8 | 13 |
-| 175 | [Uri Shaked](https://github.com/urish) <sub>&#64;urish</sub> | **2,051** | 1,969 | 19 | 5 | 29 |
+| 162 | [Uri Shaked](https://github.com/urish) <sub>&#64;urish</sub> | **2,220** | 2,137 | 19 | 5 | 29 |
+| 163 | [Pascal Baljet](https://github.com/pascalbaljet) <sub>&#64;pascalbaljet</sub> | **2,216** | 1,535 | 669 | 5 | 0 |
+| 164 | [Hugo van Rijswijk](https://github.com/hugo-vrijswijk) <sub>&#64;hugo-vrijswijk</sub> | **2,196** | 1,417 | 555 | 202 | 4 |
+| 165 | [Daan Verstraten](https://github.com/DaanV2) <sub>&#64;DaanV2</sub> | **2,184** | 1,219 | 245 | 620 | 86 |
+| 166 | [Mark IJbema](https://github.com/markijbema) <sub>&#64;markijbema</sub> | **2,179** | 338 | 771 | 991 | 76 |
+| 167 | [Fatih Mehmet ARSLAN](https://github.com/fmarslan) <sub>&#64;fmarslan</sub> | **2,167** | 1,111 | 502 | 181 | 359 |
+| 168 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **2,154** | 968 | 553 | 544 | 75 |
+| 169 | [Hirad Emamialagha](https://github.com/HiradEmami) <sub>&#64;HiradEmami</sub> | **2,152** | 2,051 | 35 | 0 | 1 |
+| 170 | [Ahmed El Gabri](https://github.com/ahmedelgabri) <sub>&#64;ahmedelgabri</sub> | **2,131** | 2,019 | 44 | 5 | 48 |
+| 171 | [Christoph Kieslich](https://github.com/chrisdoc) <sub>&#64;chrisdoc</sub> | **2,119** | 1,143 | 516 | 39 | 409 |
+| 172 | [Jelle Spijker](https://github.com/jellespijker) <sub>&#64;jellespijker</sub> | **2,094** | 1,398 | 133 | 3 | 532 |
+| 173 | [Barry vd. Heuvel](https://github.com/barryvdh) <sub>&#64;barryvdh</sub> | **2,087** | 1,388 | 639 | 15 | 16 |
+| 174 | [Izmar Verhage](https://github.com/izzyreal) <sub>&#64;izzyreal</sub> | **2,081** | 1,958 | 3 | 0 | 111 |
+| 175 | [Jean Mertz](https://github.com/JeanMertz) <sub>&#64;JeanMertz</sub> | **2,081** | 999 | 1,054 | 8 | 13 |
 | 176 | [Lars de Ridder](https://github.com/larsderidder) <sub>&#64;larsderidder</sub> | **2,039** | 1,913 | 50 | 0 | 15 |
 | 177 | [Pere Gomila](https://github.com/Pegoku) <sub>&#64;Pegoku</sub> | **2,030** | 1,963 | 20 | 0 | 10 |
 | 178 | [Jos Verlinde](https://github.com/Josverl) <sub>&#64;Josverl</sub> | **2,028** | 1,704 | 85 | 79 | 117 |

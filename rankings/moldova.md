@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/rurre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rurre/PumkinsAvatarTools"><b>rurre/PumkinsAvatarTools</b></a><br><sub>A toolbox for easily setting up VRChat avatars in Unity. Adds functionality to the editor and automates some of the ted…</sub></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">51</td>
 <td>C#</td>
 </tr>
@@ -738,7 +738,7 @@
 | TypeScript | 8 | ███▊ | 1.7k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
 | D | 7 | ███▎ | 2.5k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
 | PHP | 7 | ███▎ | 1.1k | #22 <a href="https://github.com/matiaspub/bxApiDocs">matiaspub/bxApiDocs</a> |
-| C# | 5 | ██▍ | 2.3k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
+| C# | 5 | ██▍ | 2.4k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
 | Rust | 4 | █▉ | 2.4k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
 | Swift | 3 | █▍ | 448 | #40 <a href="https://github.com/andrei-zgirvaci/expo-stable-diffusion">andrei-zgirvaci/expo-stable-diffusion</a> |
 | Ruby | 2 | █ | 389 | #19 <a href="https://github.com/alisnic/nyny">alisnic/nyny</a> |

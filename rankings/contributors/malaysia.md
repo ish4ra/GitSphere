@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;451k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;452k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
 
 </div>
 
@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crynobone"><b>Mior Muhammad Zaki</b></a><br><sub>&#64;crynobone · 1,793 followers</sub></td>
+<td align="right"><b>2,324</b></td>
+<td align="right">1,686</td>
+<td align="right">550</td>
+<td align="right">81</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/Light2Dark"><img src="https://avatars.githubusercontent.com/u/19585239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Light2Dark"><b>Shahmir Varqha</b></a><br><sub>&#64;Light2Dark · 76 followers</sub></td>
 <td align="right"><b>2,242</b></td>
 <td align="right">767</td>
@@ -403,7 +412,7 @@
 <td align="right">65</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/raj-khan"><img src="https://avatars.githubusercontent.com/u/27042520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raj-khan"><b>Meher Ullah Khan Raj</b></a><br><sub>&#64;raj-khan · 29 followers</sub></td>
 <td align="right"><b>2,057</b></td>
 <td align="right">1,527</td>
@@ -412,7 +421,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/C-Fu"><img src="https://avatars.githubusercontent.com/u/6426597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C-Fu"><b>Adri &#39;C-Fu&#39; Mansor</b></a><br><sub>&#64;C-Fu · 16 followers</sub></td>
 <td align="right"><b>2,012</b></td>
 <td align="right">1,968</td>
@@ -421,7 +430,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/raditzfarhan"><img src="https://avatars.githubusercontent.com/u/1203676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raditzfarhan"><b>Raditz Farhan</b></a><br><sub>&#64;raditzfarhan · 4 followers</sub></td>
 <td align="right"><b>2,010</b></td>
 <td align="right">2,004</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/c4lyp5o"><img src="https://avatars.githubusercontent.com/u/87253997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4lyp5o"><b>Mohammad Aimaan</b></a><br><sub>&#64;c4lyp5o · 50 followers</sub></td>
 <td align="right"><b>1,930</b></td>
 <td align="right">1,444</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/sureshapps"><img src="https://avatars.githubusercontent.com/u/193232044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sureshapps"><b>Suresh Kaleyannan</b></a><br><sub>&#64;sureshapps · 18 followers</sub></td>
 <td align="right"><b>1,907</b></td>
 <td align="right">1,808</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/c2pig"><img src="https://avatars.githubusercontent.com/u/147064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c2pig"><b>c2pig</b></a><br><sub>&#64;c2pig · 16 followers</sub></td>
 <td align="right"><b>1,890</b></td>
 <td align="right">973</td>
@@ -457,7 +466,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/edwardtay"><img src="https://avatars.githubusercontent.com/u/4763902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardtay"><b>Edward Tay</b></a><br><sub>&#64;edwardtay · 25 followers</sub></td>
 <td align="right"><b>1,876</b></td>
 <td align="right">1,842</td>
@@ -466,7 +475,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/timothylee58"><img src="https://avatars.githubusercontent.com/u/58978970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timothylee58"><b>Timothy Lee</b></a><br><sub>&#64;timothylee58 · 4 followers</sub></td>
 <td align="right"><b>1,872</b></td>
 <td align="right">1,222</td>
@@ -475,22 +484,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/faizkhairi"><img src="https://avatars.githubusercontent.com/u/22365665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faizkhairi"><b>Faiz Khairi</b></a><br><sub>&#64;faizkhairi · 40 followers</sub></td>
 <td align="right"><b>1,836</b></td>
 <td align="right">1,444</td>
 <td align="right">232</td>
 <td align="right">80</td>
 <td align="right">24</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crynobone"><b>Mior Muhammad Zaki</b></a><br><sub>&#64;crynobone · 1,793 followers</sub></td>
-<td align="right"><b>1,794</b></td>
-<td align="right">1,308</td>
-<td align="right">397</td>
-<td align="right">80</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1869,8 +1869,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohd Elfie Nieshaem Juferi](https://github.com/menj) <sub>&#64;menj</sub> | **1,446** | #26 |
-| 🥈 | [c2pig](https://github.com/c2pig) <sub>&#64;c2pig</sub> | **892** | #48 |
-| 🥉 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **866** | #42 |
+| 🥈 | [c2pig](https://github.com/c2pig) <sub>&#64;c2pig</sub> | **892** | #49 |
+| 🥉 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **866** | #43 |
 | 4 | [wms2537](https://github.com/wms2537) <sub>&#64;wms2537</sub> | **775** | #20 |
 | 5 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **755** | #24 |
 | 6 | [Ang Chin Han](https://github.com/angch) <sub>&#64;angch</sub> | **744** | #71 |
@@ -1890,7 +1890,7 @@
 | 🥈 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **943** | #24 |
 | 🥉 | [kosiew](https://github.com/kosiew) <sub>&#64;kosiew</sub> | **665** | #60 |
 | 4 | [Bjorn Lu](https://github.com/bluwy) <sub>&#64;bluwy</sub> | **585** | #58 |
-| 5 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **528** | #42 |
+| 5 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **528** | #43 |
 | 6 | [cheeyanglee](https://github.com/cheeyanglee) <sub>&#64;cheeyanglee</sub> | **168** | #241 |
 | 7 | [Mohammed Yasin](https://github.com/Y-T-G) <sub>&#64;Y-T-G</sub> | **106** | #143 |
 | 8 | [Jens Tirsvad Nielsen](https://github.com/Tirsvad) <sub>&#64;Tirsvad</sub> | **105** | #9 |

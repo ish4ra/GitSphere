@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sondosaabed"><img src="https://avatars.githubusercontent.com/u/65151701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondosaabed"><b>Sondos Ahmad Aabed</b></a><br><sub>&#64;sondosaabed</sub></td>
-<td align="right"><b>820</b></td>
+<td align="right"><b>819</b></td>
 <td align="right">127</td>
 <td><sub>Code for Palestine, Al-Bireh</sub></td>
 </tr>

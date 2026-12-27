@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/soyHenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyHenry/Python-Prep"><b>soyHenry/Python-Prep</b></a></td>
-<td align="right"><b>1,011</b></td>
+<td align="right"><b>1,012</b></td>
 <td align="right">15,197</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -508,8 +508,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
-<td align="right"><b>943</b></td>
-<td align="right">279</td>
+<td align="right"><b>945</b></td>
+<td align="right">280</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -530,14 +530,14 @@
 <td align="right">73</td>
 <td><img src="https://github.com/atralice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atralice/Curso.Prep.Henry"><b>atralice/Curso.Prep.Henry</b></a><br><sub>Curso de Preparación para Ingresar a Henry.</sub></td>
 <td align="right"><b>927</b></td>
-<td align="right">23,560</td>
+<td align="right">23,558</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/efsw"><b>SpartanJ/efsw</b></a><br><sub>efsw is a C++ cross-platform file system watcher and notifier.</sub></td>
 <td align="right"><b>924</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/reingart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reingart/pyfpdf"><b>reingart/pyfpdf</b></a><br><sub>Simple PDF generation for Python (FPDF PHP port)</sub></td>
 <td align="right"><b>912</b></td>
-<td align="right">693</td>
+<td align="right">698</td>
 <td>Python</td>
 </tr>
 <tr>

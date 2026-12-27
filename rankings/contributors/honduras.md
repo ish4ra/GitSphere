@@ -943,14 +943,14 @@
 | 107 | [Jose Daniel Nuñez](https://github.com/jdnunez-10) <sub>&#64;jdnunez-10</sub> | **270** | 228 | 36 | 1 | 0 |
 | 108 | [AE9](https://github.com/SevenDogsNTwoCats) <sub>&#64;SevenDogsNTwoCats</sub> | **264** | 263 | 0 | 0 | 0 |
 | 109 | [Samuel Oviedo](https://github.com/SamuelOviedo) <sub>&#64;SamuelOviedo</sub> | **264** | 216 | 39 | 0 | 3 |
-| 110 | [Ahmed Castro](https://github.com/Turupawn) <sub>&#64;Turupawn</sub> | **264** | 162 | 77 | 0 | 2 |
-| 111 | [Franklin Méndez](https://github.com/fjosue4) <sub>&#64;fjosue4</sub> | **263** | 212 | 31 | 0 | 18 |
-| 112 | [Marcelo Molina](https://github.com/MirhallM) <sub>&#64;MirhallM</sub> | **260** | 170 | 38 | 9 | 37 |
-| 113 | [Ángel René Álvarez](https://github.com/aalvarezb9) <sub>&#64;aalvarezb9</sub> | **259** | 257 | 0 | 0 | 0 |
-| 114 | [Oscar](https://github.com/OsqY) <sub>&#64;OsqY</sub> | **255** | 233 | 8 | 0 | 3 |
-| 115 | [Saul Leiva](https://github.com/DarknesCloud) <sub>&#64;DarknesCloud</sub> | **253** | 243 | 7 | 0 | 0 |
-| 116 | [Bryan Martínez](https://github.com/thebryanmartinez) <sub>&#64;thebryanmartinez</sub> | **252** | 186 | 47 | 0 | 16 |
-| 117 | [Keyci Mariela Padilla Martinez](https://github.com/keyci1113) <sub>&#64;keyci1113</sub> | **249** | 190 | 58 | 0 | 0 |
+| 110 | [Franklin Méndez](https://github.com/fjosue4) <sub>&#64;fjosue4</sub> | **263** | 212 | 31 | 0 | 18 |
+| 111 | [Marcelo Molina](https://github.com/MirhallM) <sub>&#64;MirhallM</sub> | **260** | 170 | 38 | 9 | 37 |
+| 112 | [Ángel René Álvarez](https://github.com/aalvarezb9) <sub>&#64;aalvarezb9</sub> | **259** | 257 | 0 | 0 | 0 |
+| 113 | [Oscar](https://github.com/OsqY) <sub>&#64;OsqY</sub> | **255** | 233 | 8 | 0 | 3 |
+| 114 | [Saul Leiva](https://github.com/DarknesCloud) <sub>&#64;DarknesCloud</sub> | **253** | 243 | 7 | 0 | 0 |
+| 115 | [Bryan Martínez](https://github.com/thebryanmartinez) <sub>&#64;thebryanmartinez</sub> | **252** | 186 | 47 | 0 | 16 |
+| 116 | [Keyci Mariela Padilla Martinez](https://github.com/keyci1113) <sub>&#64;keyci1113</sub> | **249** | 190 | 58 | 0 | 0 |
+| 117 | [Ahmed Castro](https://github.com/Turupawn) <sub>&#64;Turupawn</sub> | **242** | 151 | 70 | 0 | 0 |
 | 118 | [William Eduardo Banegas Cruz](https://github.com/williambanegas) <sub>&#64;williambanegas</sub> | **230** | 203 | 17 | 0 | 0 |
 | 119 | [Kener Cartagena](https://github.com/Kener-Cartagena) <sub>&#64;Kener-Cartagena</sub> | **228** | 183 | 38 | 0 | 0 |
 | 120 | [Victor Peralta](https://github.com/victormekk) <sub>&#64;victormekk</sub> | **227** | 223 | 1 | 0 | 0 |

@@ -1480,18 +1480,18 @@
 | 628 | [Muhammad Dawood Moria](https://github.com/muhammadmoria) <sub>&#64;muhammadmoria</sub> | **93** | 78 | 0 | 0 | 0 |
 | 629 | [Najam-Us-Saqib](https://github.com/Saqib92) <sub>&#64;Saqib92</sub> | **93** | 70 | 9 | 1 | 11 |
 | 630 | [Meraj Ali](https://github.com/MerajAli1) <sub>&#64;MerajAli1</sub> | **93** | 67 | 23 | 0 | 0 |
-| 631 | [Syed Hassan Askri](https://github.com/shasherazi) <sub>&#64;shasherazi</sub> | **92** | 85 | 0 | 0 | 1 |
-| 632 | [Muhammad Zohaib](https://github.com/MuhammadZohaib28) <sub>&#64;MuhammadZohaib28</sub> | **92** | 80 | 1 | 0 | 0 |
-| 633 | [Khalil Ahmad](https://github.com/OG-GY) <sub>&#64;OG-GY</sub> | **92** | 78 | 3 | 0 | 0 |
-| 634 | [Umer MiB](https://github.com/UmerMIB) <sub>&#64;UmerMIB</sub> | **92** | 49 | 29 | 0 | 0 |
-| 635 | [Muhammad Rafi Ali](https://github.com/therafiali) <sub>&#64;therafiali</sub> | **91** | 82 | 0 | 1 | 0 |
-| 636 | [Tahira Batool](https://github.com/imtahirabatool) <sub>&#64;imtahirabatool</sub> | **91** | 71 | 14 | 1 | 0 |
-| 637 | [Muhammad Asif Javed](https://github.com/maxifjaved) <sub>&#64;maxifjaved</sub> | **90** | 90 | 0 | 0 | 0 |
-| 638 | [Rehan Aziz](https://github.com/rehankapaya) <sub>&#64;rehankapaya</sub> | **90** | 84 | 1 | 0 | 0 |
-| 639 | [Sheikh Haris Zahid](https://github.com/Sheikhharis50) <sub>&#64;Sheikhharis50</sub> | **90** | 83 | 1 | 0 | 0 |
-| 640 | [Habib Qureshi](https://github.com/MRHABIBQURESHI) <sub>&#64;MRHABIBQURESHI</sub> | **90** | 64 | 15 | 0 | 0 |
-| 641 | [Talha Asghar](https://github.com/iamtalhaasghar) <sub>&#64;iamtalhaasghar</sub> | **90** | 57 | 21 | 0 | 7 |
-| 642 | [Hamza Ali](https://github.com/hamzaali81) <sub>&#64;hamzaali81</sub> | **90** | 49 | 6 | 0 | 0 |
+| 631 | [Hamza Ali](https://github.com/hamzaali81) <sub>&#64;hamzaali81</sub> | **93** | 49 | 6 | 0 | 0 |
+| 632 | [Syed Hassan Askri](https://github.com/shasherazi) <sub>&#64;shasherazi</sub> | **92** | 85 | 0 | 0 | 1 |
+| 633 | [Muhammad Zohaib](https://github.com/MuhammadZohaib28) <sub>&#64;MuhammadZohaib28</sub> | **92** | 80 | 1 | 0 | 0 |
+| 634 | [Khalil Ahmad](https://github.com/OG-GY) <sub>&#64;OG-GY</sub> | **92** | 78 | 3 | 0 | 0 |
+| 635 | [Umer MiB](https://github.com/UmerMIB) <sub>&#64;UmerMIB</sub> | **92** | 49 | 29 | 0 | 0 |
+| 636 | [Muhammad Rafi Ali](https://github.com/therafiali) <sub>&#64;therafiali</sub> | **91** | 82 | 0 | 1 | 0 |
+| 637 | [Tahira Batool](https://github.com/imtahirabatool) <sub>&#64;imtahirabatool</sub> | **91** | 71 | 14 | 1 | 0 |
+| 638 | [Muhammad Asif Javed](https://github.com/maxifjaved) <sub>&#64;maxifjaved</sub> | **90** | 90 | 0 | 0 | 0 |
+| 639 | [Rehan Aziz](https://github.com/rehankapaya) <sub>&#64;rehankapaya</sub> | **90** | 84 | 1 | 0 | 0 |
+| 640 | [Sheikh Haris Zahid](https://github.com/Sheikhharis50) <sub>&#64;Sheikhharis50</sub> | **90** | 83 | 1 | 0 | 0 |
+| 641 | [Habib Qureshi](https://github.com/MRHABIBQURESHI) <sub>&#64;MRHABIBQURESHI</sub> | **90** | 64 | 15 | 0 | 0 |
+| 642 | [Talha Asghar](https://github.com/iamtalhaasghar) <sub>&#64;iamtalhaasghar</sub> | **90** | 57 | 21 | 0 | 7 |
 | 643 | [Abyaz](https://github.com/MuhammadAbyaz) <sub>&#64;MuhammadAbyaz</sub> | **90** | 41 | 41 | 0 | 0 |
 | 644 | [Anum Kamal](https://github.com/Anum-2017) <sub>&#64;Anum-2017</sub> | **89** | 86 | 0 | 0 | 0 |
 | 645 | [Muhammad Shakir](https://github.com/MuhammadShakir-dev) <sub>&#64;MuhammadShakir-dev</sub> | **89** | 81 | 1 | 0 | 0 |

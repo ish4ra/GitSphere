@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/shetabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shetabit/payment"><b>shetabit/payment</b></a><br><sub>simple laravel payment package , supports multiple drivers</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">155</td>
 <td>PHP</td>
 </tr>
@@ -193,14 +193,14 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ramtinak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramtinak/InstagramApiSharp"><b>ramtinak/InstagramApiSharp</b></a><br><sub>A complete Private Instagram API for .NET (C#, VB.NET).</sub></td>
-<td align="right"><b>896</b></td>
+<td align="right"><b>897</b></td>
 <td align="right">243</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/IRNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNova/Nova-Proxy-App"><b>IRNova/Nova-Proxy-App</b></a><br><sub>نوا پروکسی - ابزار پروکسی محلی قدرتمند با قابلیتهای GSA (Google Apps Script) با Domain Fronting، تکهتکهسازی TLS، تزریق…</sub></td>
-<td align="right"><b>864</b></td>
+<td align="right"><b>865</b></td>
 <td align="right">131</td>
 <td>Go</td>
 </tr>

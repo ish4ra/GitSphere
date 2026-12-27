@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Klemen1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klemen1337/node-thermal-printer"><b>Klemen1337/node-thermal-printer</b></a><br><sub>Node.js module for Epson, Star, Tanca, Drauma, Custom and Brother thermal printers command line printing.</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>919</b></td>
 <td align="right">256</td>
 <td>JavaScript</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action-2nd-edition"><b>luksa/kubernetes-in-action-2nd-edition</b></a><br><sub>Code from the Kubernetes in Action 2nd Edition book</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>861</b></td>
 <td align="right">398</td>
 <td>JavaScript</td>
 </tr>

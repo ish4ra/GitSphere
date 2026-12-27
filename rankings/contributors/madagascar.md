@@ -19,28 +19,28 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>27 Dec 2025</b> to <b>27 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr · 615 followers</sub></td>
+<td align="right"><b>8,673</b></td>
+<td align="right">8,372</td>
+<td align="right">168</td>
+<td align="right">19</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/josoavj"><img src="https://avatars.githubusercontent.com/u/76913187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoavj"><b>Josoa Vonjiniaina</b></a><br><sub>&#64;josoavj · 54 followers</sub></td>
 <td align="right"><b>8,641</b></td>
 <td align="right">8,193</td>
 <td align="right">430</td>
 <td align="right">10</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr · 615 followers</sub></td>
-<td align="right"><b>8,442</b></td>
-<td align="right">8,140</td>
-<td align="right">169</td>
-<td align="right">20</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -1871,7 +1871,7 @@
 | 🥇 | [Andrianarisoa Daniel](https://github.com/radandevist) <sub>&#64;radandevist</sub> | **1,361** | #4 |
 | 🥈 | [Tafita Mathieu](https://github.com/Mathieu-bot) <sub>&#64;Mathieu-bot</sub> | **553** | #12 |
 | 🥉 | [Antsa Malala RANIRIAMANJAKA](https://github.com/raantss18) <sub>&#64;raantss18</sub> | **436** | #13 |
-| 4 | [Josoa Vonjiniaina](https://github.com/josoavj) <sub>&#64;josoavj</sub> | **430** | #1 |
+| 4 | [Josoa Vonjiniaina](https://github.com/josoavj) <sub>&#64;josoavj</sub> | **430** | #2 |
 | 5 | [Lova Andriarimalala](https://github.com/Xpirix) <sub>&#64;Xpirix</sub> | **423** | #6 |
 | 6 | [COCO](https://github.com/colombefioren) <sub>&#64;colombefioren</sub> | **420** | #8 |
 | 7 | [Antonio](https://github.com/MamitianaAntonio) <sub>&#64;MamitianaAntonio</sub> | **414** | #29 |

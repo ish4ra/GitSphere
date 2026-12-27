@@ -908,19 +908,19 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/martinjr97"><img src="https://avatars.githubusercontent.com/u/72124109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinjr97"><b>Martin Mwale</b></a><br><sub>&#64;martinjr97 · 2 followers</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">229</td>
-<td align="right">0</td>
+<td><a href="https://github.com/076024"><img src="https://avatars.githubusercontent.com/u/188593749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/076024"><b>Jackson</b></a><br><sub>&#64;076024 · 3 followers</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">219</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/mercyXp"><img src="https://avatars.githubusercontent.com/u/165831481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mercyXp"><b>Mercy</b></a><br><sub>&#64;mercyXp · 16 followers</sub></td>
+<td><a href="https://github.com/martinjr97"><img src="https://avatars.githubusercontent.com/u/72124109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinjr97"><b>Martin Mwale</b></a><br><sub>&#64;martinjr97 · 2 followers</sub></td>
 <td align="right"><b>230</b></td>
-<td align="right">193</td>
-<td align="right">11</td>
+<td align="right">229</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Niza Silwamba](https://github.com/niza-codes) <sub>&#64;niza-codes</sub> | **229** | 223 | 0 | 0 | 0 |
-| 102 | [SimonMulenga](https://github.com/SimonMulenga) <sub>&#64;SimonMulenga</sub> | **229** | 207 | 15 | 0 | 0 |
-| 103 | [John Mambwe](https://github.com/jayderb) <sub>&#64;jayderb</sub> | **229** | 203 | 23 | 0 | 0 |
-| 104 | [Jackson](https://github.com/076024) <sub>&#64;076024</sub> | **228** | 217 | 6 | 0 | 0 |
+| 101 | [Mercy](https://github.com/mercyXp) <sub>&#64;mercyXp</sub> | **230** | 193 | 11 | 0 | 0 |
+| 102 | [Niza Silwamba](https://github.com/niza-codes) <sub>&#64;niza-codes</sub> | **229** | 223 | 0 | 0 | 0 |
+| 103 | [SimonMulenga](https://github.com/SimonMulenga) <sub>&#64;SimonMulenga</sub> | **229** | 207 | 15 | 0 | 0 |
+| 104 | [John Mambwe](https://github.com/jayderb) <sub>&#64;jayderb</sub> | **229** | 203 | 23 | 0 | 0 |
 | 105 | [Bubenshi Mike](https://github.com/Bubenshi-Mike) <sub>&#64;Bubenshi-Mike</sub> | **228** | 191 | 28 | 1 | 5 |
 | 106 | [The LazyCoder](https://github.com/malvernbright) <sub>&#64;malvernbright</sub> | **228** | 161 | 0 | 0 | 1 |
 | 107 | [Mutumwenu Yeta](https://github.com/Yetaaa222) <sub>&#64;Yetaaa222</sub> | **227** | 209 | 1 | 0 | 0 |

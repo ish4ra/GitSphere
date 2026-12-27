@@ -1060,9 +1060,9 @@
 | 224 | [iqumorus](https://github.com/iqumorus) <sub>&#64;iqumorus</sub> | **70** | 66 | 0 | 0 | 0 |
 | 225 | [Telmen Enkhtuvshin](https://github.com/telmen87) <sub>&#64;telmen87</sub> | **70** | 65 | 1 | 0 | 1 |
 | 226 | [Sam S](https://github.com/memoriesadrift) <sub>&#64;memoriesadrift</sub> | **70** | 64 | 0 | 4 | 0 |
-| 227 | [Lkhagvasuren](https://github.com/Lhagvaa0102) <sub>&#64;Lhagvaa0102</sub> | **70** | 61 | 7 | 0 | 0 |
-| 228 | [Bilguun Bayarsaikhan](https://github.com/PULEC755) <sub>&#64;PULEC755</sub> | **70** | 56 | 0 | 0 | 0 |
-| 229 | [Orchlon](https://github.com/0Orchlon) <sub>&#64;0Orchlon</sub> | **69** | 64 | 3 | 0 | 0 |
+| 227 | [Orchlon](https://github.com/0Orchlon) <sub>&#64;0Orchlon</sub> | **70** | 64 | 3 | 0 | 0 |
+| 228 | [Lkhagvasuren](https://github.com/Lhagvaa0102) <sub>&#64;Lhagvaa0102</sub> | **70** | 61 | 7 | 0 | 0 |
+| 229 | [Bilguun Bayarsaikhan](https://github.com/PULEC755) <sub>&#64;PULEC755</sub> | **70** | 56 | 0 | 0 | 0 |
 | 230 | [Ebo](https://github.com/ebokoo) <sub>&#64;ebokoo</sub> | **68** | 54 | 7 | 0 | 0 |
 | 231 | [Munkhbat.E](https://github.com/Mattbillion) <sub>&#64;Mattbillion</sub> | **68** | 51 | 16 | 1 | 0 |
 | 232 | [BG](https://github.com/gbatkhuyag) <sub>&#64;gbatkhuyag</sub> | **68** | 30 | 27 | 0 | 8 |

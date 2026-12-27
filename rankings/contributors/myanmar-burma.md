@@ -1538,15 +1538,15 @@
 | 686 | [Hein Aung Htet](https://github.com/Heinaunghtet) <sub>&#64;Heinaunghtet</sub> | **17** | 10 | 0 | 0 | 0 |
 | 687 | [Aung Myint Ko Annamalai](https://github.com/aung-myint-ko-annamalai) <sub>&#64;aung-myint-ko-annamalai</sub> | **17** | 10 | 0 | 0 | 0 |
 | 688 | [Leo](https://github.com/LaPyaeOo) <sub>&#64;LaPyaeOo</sub> | **17** | 5 | 4 | 2 | 2 |
-| 689 | [Hlaing Min Than(Faizal)](https://github.com/HlaingMinThan) <sub>&#64;HlaingMinThan</sub> | **17** | 4 | 4 | 0 | 0 |
-| 690 | [Aunk Htoo](https://github.com/aunthtoo) <sub>&#64;aunthtoo</sub> | **16** | 15 | 0 | 0 | 0 |
-| 691 | [Thet Zaw Hein](https://github.com/koheinthurako) <sub>&#64;koheinthurako</sub> | **16** | 15 | 0 | 0 | 0 |
-| 692 | [Pai Thet Kyaw](https://github.com/Ko-pai) <sub>&#64;Ko-pai</sub> | **16** | 13 | 1 | 0 | 0 |
-| 693 | [Aung Thet Khaing](https://github.com/khaing17) <sub>&#64;khaing17</sub> | **16** | 11 | 0 | 0 | 2 |
-| 694 | [May](https://github.com/Tr-May) <sub>&#64;Tr-May</sub> | **16** | 10 | 0 | 0 | 0 |
-| 695 | [Miracle](https://github.com/WaiYanMoeMyintt) <sub>&#64;WaiYanMoeMyintt</sub> | **16** | 10 | 0 | 0 | 0 |
-| 696 | [D Ther Htun](https://github.com/dtherhtun) <sub>&#64;dtherhtun</sub> | **16** | 6 | 5 | 0 | 2 |
-| 697 | [htunlinnaung](https://github.com/budalin) <sub>&#64;budalin</sub> | **16** | 5 | 2 | 0 | 0 |
+| 689 | [Aunk Htoo](https://github.com/aunthtoo) <sub>&#64;aunthtoo</sub> | **16** | 15 | 0 | 0 | 0 |
+| 690 | [Thet Zaw Hein](https://github.com/koheinthurako) <sub>&#64;koheinthurako</sub> | **16** | 15 | 0 | 0 | 0 |
+| 691 | [Pai Thet Kyaw](https://github.com/Ko-pai) <sub>&#64;Ko-pai</sub> | **16** | 13 | 1 | 0 | 0 |
+| 692 | [Aung Thet Khaing](https://github.com/khaing17) <sub>&#64;khaing17</sub> | **16** | 11 | 0 | 0 | 2 |
+| 693 | [May](https://github.com/Tr-May) <sub>&#64;Tr-May</sub> | **16** | 10 | 0 | 0 | 0 |
+| 694 | [Miracle](https://github.com/WaiYanMoeMyintt) <sub>&#64;WaiYanMoeMyintt</sub> | **16** | 10 | 0 | 0 | 0 |
+| 695 | [D Ther Htun](https://github.com/dtherhtun) <sub>&#64;dtherhtun</sub> | **16** | 6 | 5 | 0 | 2 |
+| 696 | [htunlinnaung](https://github.com/budalin) <sub>&#64;budalin</sub> | **16** | 5 | 2 | 0 | 0 |
+| 697 | [Hlaing Min Than(Faizal)](https://github.com/HlaingMinThan) <sub>&#64;HlaingMinThan</sub> | **16** | 4 | 4 | 0 | 0 |
 | 698 | [Ye Myo Aung](https://github.com/YeMyoAung) <sub>&#64;YeMyoAung</sub> | **15** | 13 | 0 | 0 | 0 |
 | 699 | [Kyaw Ye Lwin](https://github.com/kyawyea92) <sub>&#64;kyawyea92</sub> | **15** | 13 | 0 | 0 | 0 |
 | 700 | [Kaung Satt Hein](https://github.com/kaungsatthein) <sub>&#64;kaungsatthein</sub> | **15** | 13 | 0 | 0 | 0 |

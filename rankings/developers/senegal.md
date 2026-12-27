@@ -965,9 +965,9 @@
 | 323 | [Sidy Diop](https://github.com/Sidydiop2580) <sub>&#64;Sidydiop2580</sub> | **14** | 3 | <sub>Dakar</sub> |
 | 324 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **13** | 79 | <sub>Dakar, senegal</sub> |
 | 325 | [Baye Fily](https://github.com/baayfily) <sub>&#64;baayfily</sub> | **13** | 43 | <sub>Dakar, Sénégal</sub> |
-| 326 | [Ramata KA](https://github.com/kumbissk) <sub>&#64;kumbissk</sub> | **13** | 42 | <sub>Dakar, SN</sub> |
-| 327 | [Dame Gaye](https://github.com/dgthegeek) <sub>&#64;dgthegeek</sub> | **13** | 41 | <sub>Senegal</sub> |
-| 328 | [Sidy Mohamed SAIZONOU](https://github.com/sidymohamed12) <sub>&#64;sidymohamed12</sub> | **13** | 41 | <sub>Dakar, Sénégal</sub> |
+| 326 | [Sidy Mohamed SAIZONOU](https://github.com/sidymohamed12) <sub>&#64;sidymohamed12</sub> | **13** | 43 | <sub>Dakar, Sénégal</sub> |
+| 327 | [Ramata KA](https://github.com/kumbissk) <sub>&#64;kumbissk</sub> | **13** | 42 | <sub>Dakar, SN</sub> |
+| 328 | [Dame Gaye](https://github.com/dgthegeek) <sub>&#64;dgthegeek</sub> | **13** | 41 | <sub>Senegal</sub> |
 | 329 | [Mouhamadou Bamba DIOP](https://github.com/BambaSpoid) <sub>&#64;BambaSpoid</sub> | **13** | 32 | <sub>Dakar, Senegal</sub> |
 | 330 | [Abdoul](https://github.com/mbodj01) <sub>&#64;mbodj01</sub> | **13** | 32 | <sub>Dakar</sub> |
 | 331 | [Baye Mbaye Badiane](https://github.com/dessteyu) <sub>&#64;dessteyu</sub> | **13** | 28 | <sub>Dakar</sub> |

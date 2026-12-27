@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt</sub></td>
-<td align="right"><b>3,557</b></td>
+<td align="right"><b>3,558</b></td>
 <td align="right">817</td>
 <td><sub>Pōneke Wellington, Aotearoa New Zealand</sub></td>
 </tr>
@@ -738,7 +738,7 @@
 | 104 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **271** | 92 | <sub>New Zealand</sub> |
 | 105 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **269** | 266 | <sub>Nelson, New Zealand</sub> |
 | 106 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **260** | 158 | <sub>Auckland</sub> |
-| 107 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **259** | 14 | <sub>New Zealand</sub> |
+| 107 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **258** | 14 | <sub>New Zealand</sub> |
 | 108 | [Robert Pearce](https://github.com/rpearce) <sub>&#64;rpearce</sub> | **252** | 98 | <sub>Auckland, NZ</sub> |
 | 109 | [Mohamed Noor](https://github.com/MohamedHNoor) <sub>&#64;MohamedHNoor</sub> | **251** | 136 | <sub>Wellington New Zealand</sub> |
 | 110 | [Robert O&#39;Callahan](https://github.com/rocallahan) <sub>&#64;rocallahan</sub> | **251** | 33 | <sub>Auckland, New Zealand</sub> |
@@ -749,7 +749,7 @@
 | 115 | [Brendan Hay](https://github.com/brendanhay) <sub>&#64;brendanhay</sub> | **242** | 67 | <sub>Christchurch, New Zealand</sub> |
 | 116 | [Natalia Panferova](https://github.com/nataliapanferova) <sub>&#64;nataliapanferova</sub> | **242** | 7 | <sub>Alexandra, New Zealand</sub> |
 | 117 | [Sébastien Pierre](https://github.com/sebastien) <sub>&#64;sebastien</sub> | **240** | 119 | <sub>Wellington, New Zealand</sub> |
-| 118 | [Douglas Minnaar](https://github.com/drminnaar) <sub>&#64;drminnaar</sub> | **228** | 42 | <sub>New Zealand</sub> |
+| 118 | [Douglas Minnaar](https://github.com/drminnaar) <sub>&#64;drminnaar</sub> | **227** | 42 | <sub>New Zealand</sub> |
 | 119 | [Cameron Hart](https://github.com/bitshifter) <sub>&#64;bitshifter</sub> | **225** | 48 | <sub>Wellington, New Zealand</sub> |
 | 120 | [Jeremy Cook](https://github.com/jeremycook123) <sub>&#64;jeremycook123</sub> | **224** | 124 | <sub>New Zealand</sub> |
 | 121 | [Kesara Rathnayake](https://github.com/kesara) <sub>&#64;kesara</sub> | **223** | 140 | <sub>Wellington, New Zealand</sub> |

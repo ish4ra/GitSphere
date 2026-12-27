@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/BYTEDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BYTEDz/PCLink"><b>BYTEDz/PCLink</b></a><br><sub>Cross-platform desktop app for secure remote PC control and management, featuring a lightweight built-in WebUI and API…</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>957</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 154 in round 1.
+- **Location discovery:** term 15 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -62,12 +62,12 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu · 711 followers</sub></td>
-<td align="right"><b>6,351</b></td>
-<td align="right">5,737</td>
-<td align="right">208</td>
-<td align="right">177</td>
-<td align="right">204</td>
+<td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu · 710 followers</sub></td>
+<td align="right"><b>6,324</b></td>
+<td align="right">5,689</td>
+<td align="right">217</td>
+<td align="right">185</td>
+<td align="right">205</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -215,12 +215,12 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 535 followers</sub></td>
-<td align="right"><b>1,692</b></td>
-<td align="right">1,185</td>
-<td align="right">203</td>
-<td align="right">99</td>
-<td align="right">171</td>
+<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 537 followers</sub></td>
+<td align="right"><b>1,662</b></td>
+<td align="right">1,169</td>
+<td align="right">196</td>
+<td align="right">97</td>
+<td align="right">167</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,409 followers</sub></td>
+<td align="right"><b>1,505</b></td>
+<td align="right">1,241</td>
+<td align="right">132</td>
+<td align="right">46</td>
+<td align="right">78</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/pythonbrad"><img src="https://avatars.githubusercontent.com/u/45305909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pythonbrad"><b>Brady Fomegne</b></a><br><sub>&#64;pythonbrad · 57 followers</sub></td>
 <td align="right"><b>1,471</b></td>
 <td align="right">1,282</td>
@@ -286,7 +295,7 @@
 <td align="right">65</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/aubin-pierre7"><img src="https://avatars.githubusercontent.com/u/192308233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aubin-pierre7"><b>Aubin Pierre</b></a><br><sub>&#64;aubin-pierre7 · 8 followers</sub></td>
 <td align="right"><b>1,431</b></td>
 <td align="right">1,403</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/kiri1101"><img src="https://avatars.githubusercontent.com/u/69108668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiri1101"><b>Jordan Tukum Folem</b></a><br><sub>&#64;kiri1101 · 5 followers</sub></td>
 <td align="right"><b>1,387</b></td>
 <td align="right">928</td>
@@ -304,7 +313,7 @@
 <td align="right">291</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Ngha-Boris"><img src="https://avatars.githubusercontent.com/u/148923719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngha-Boris"><b>Ngha Boris</b></a><br><sub>&#64;Ngha-Boris · 26 followers</sub></td>
 <td align="right"><b>1,387</b></td>
 <td align="right">786</td>
@@ -313,7 +322,7 @@
 <td align="right">182</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/na2axl"><img src="https://avatars.githubusercontent.com/u/14062034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/na2axl"><b>Nana Axel</b></a><br><sub>&#64;na2axl · 65 followers</sub></td>
 <td align="right"><b>1,385</b></td>
 <td align="right">1,267</td>
@@ -322,22 +331,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Koufan-De-King"><img src="https://avatars.githubusercontent.com/u/148069250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koufan-De-King"><b>King-Koufan</b></a><br><sub>&#64;Koufan-De-King · 34 followers</sub></td>
 <td align="right"><b>1,385</b></td>
 <td align="right">889</td>
 <td align="right">161</td>
 <td align="right">120</td>
 <td align="right">201</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,410 followers</sub></td>
-<td align="right"><b>1,368</b></td>
-<td align="right">1,196</td>
-<td align="right">99</td>
-<td align="right">42</td>
-<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1887,11 +1887,11 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Christian Yemele](https://github.com/Christiantyemele) <sub>&#64;Christiantyemele</sub> | **237** | #12 |
-| 🥈 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **216** | #32 |
+| 🥈 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **216** | #33 |
 | 🥉 | [Maxime NGOE](https://github.com/mngoe) <sub>&#64;mngoe</sub> | **210** | #142 |
 | 4 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **194** | #40 |
-| 5 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **177** | #5 |
-| 6 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **120** | #34 |
+| 5 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **185** | #5 |
+| 6 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **120** | #35 |
 | 7 | [Boris Gautier](https://github.com/BorisGautier) <sub>&#64;BorisGautier</sub> | **116** | #77 |
 | 8 | [Tardzenyuy Desmond](https://github.com/t-desmond) <sub>&#64;t-desmond</sub> | **114** | #37 |
 | 9 | [Arthur Ndefokou](https://github.com/ndefokou) <sub>&#64;ndefokou</sub> | **108** | #112 |
@@ -1906,14 +1906,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [TENEKEU MODJOU TOSCANI](https://github.com/toscani-tenekeu) <sub>&#64;toscani-tenekeu</sub> | **347** | #18 |
 | 🥈 | [Christian Yemele](https://github.com/Christiantyemele) <sub>&#64;Christiantyemele</sub> | **330** | #12 |
-| 🥉 | [Jordan Tukum Folem](https://github.com/kiri1101) <sub>&#64;kiri1101</sub> | **291** | #31 |
+| 🥉 | [Jordan Tukum Folem](https://github.com/kiri1101) <sub>&#64;kiri1101</sub> | **291** | #32 |
 | 4 | [Steve](https://github.com/steve-237) <sub>&#64;steve-237</sub> | **209** | #54 |
-| 5 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **204** | #5 |
-| 6 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **201** | #34 |
+| 5 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **205** | #5 |
+| 6 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **201** | #35 |
 | 7 | [Modjo Victor](https://github.com/Devmodjo) <sub>&#64;Devmodjo</sub> | **187** | #91 |
-| 8 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **182** | #32 |
+| 8 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **182** | #33 |
 | 9 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **180** | #61 |
-| 10 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **171** | #22 |
+| 10 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **167** | #22 |
 
 </details>
 

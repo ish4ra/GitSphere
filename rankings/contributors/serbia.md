@@ -965,13 +965,13 @@
 | 129 | [Sara Stojkov](https://github.com/sara-stojkov) <sub>&#64;sara-stojkov</sub> | **810** | 554 | 80 | 77 | 90 |
 | 130 | [Jovan Popovic (MSFT)](https://github.com/jovanpop-msft) <sub>&#64;jovanpop-msft</sub> | **807** | 507 | 278 | 2 | 10 |
 | 131 | [Kerry](https://github.com/kerryjanes) <sub>&#64;kerryjanes</sub> | **803** | 684 | 61 | 0 | 0 |
-| 132 | [Aleksandar Djorik](https://github.com/alexd725) <sub>&#64;alexd725</sub> | **786** | 726 | 60 | 0 | 0 |
-| 133 | [Pavle012](https://github.com/Pavle012) <sub>&#64;Pavle012</sub> | **772** | 656 | 39 | 1 | 36 |
-| 134 | [Vasilj Milošević](https://github.com/eboye) <sub>&#64;eboye</sub> | **769** | 701 | 31 | 0 | 9 |
-| 135 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **769** | 538 | 135 | 1 | 4 |
-| 136 | [Stefan Bogdanović](https://github.com/CerealKiller97) <sub>&#64;CerealKiller97</sub> | **767** | 649 | 69 | 21 | 18 |
-| 137 | [Luka Klacar](https://github.com/lklacar) <sub>&#64;lklacar</sub> | **761** | 720 | 34 | 0 | 1 |
-| 138 | [Alexey Cluster](https://github.com/ClusterM) <sub>&#64;ClusterM</sub> | **758** | 682 | 42 | 4 | 15 |
+| 132 | [Alexey Cluster](https://github.com/ClusterM) <sub>&#64;ClusterM</sub> | **790** | 693 | 51 | 5 | 25 |
+| 133 | [Aleksandar Djorik](https://github.com/alexd725) <sub>&#64;alexd725</sub> | **786** | 726 | 60 | 0 | 0 |
+| 134 | [Pavle012](https://github.com/Pavle012) <sub>&#64;Pavle012</sub> | **772** | 656 | 39 | 1 | 36 |
+| 135 | [Vasilj Milošević](https://github.com/eboye) <sub>&#64;eboye</sub> | **769** | 701 | 31 | 0 | 9 |
+| 136 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **769** | 538 | 135 | 1 | 4 |
+| 137 | [Stefan Bogdanović](https://github.com/CerealKiller97) <sub>&#64;CerealKiller97</sub> | **767** | 649 | 69 | 21 | 18 |
+| 138 | [Luka Klacar](https://github.com/lklacar) <sub>&#64;lklacar</sub> | **761** | 720 | 34 | 0 | 1 |
 | 139 | [Dmitry Sergeev](https://github.com/SergeevDmitry) <sub>&#64;SergeevDmitry</sub> | **737** | 326 | 110 | 20 | 196 |
 | 140 | [ilkenza.dev](https://github.com/Ilkenza) <sub>&#64;Ilkenza</sub> | **734** | 710 | 4 | 16 | 0 |
 | 141 | [Jaroslav Nesterov](https://github.com/atomofiron) <sub>&#64;atomofiron</sub> | **731** | 727 | 0 | 0 | 0 |

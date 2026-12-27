@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/buyaka"><img src="https://avatars.githubusercontent.com/u/36476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buyaka"><b>buyaka</b></a><br><sub>&#64;buyaka</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">1,339</td>
+<td align="right"><b>47</b></td>
+<td align="right">1,349</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>

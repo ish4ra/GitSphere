@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
 </tr>
@@ -783,7 +783,7 @@
 | 149 | [Marcel Senga](https://github.com/sengawasenga) <sub>&#64;sengawasenga</sub> | **20** | 49 | <sub>Kinshasa</sub> |
 | 150 | [chrinore Esambu](https://github.com/chrinoreEsambu) <sub>&#64;chrinoreEsambu</sub> | **20** | 32 | <sub>Congo Drc</sub> |
 | 151 | [James Badibanga (Criho James)](https://github.com/CrihoJamesB) <sub>&#64;CrihoJamesB</sub> | **20** | 14 | <sub>DRC / Kinshasa</sub> |
-| 152 | [Kevin Armache](https://github.com/KevinArmache) <sub>&#64;KevinArmache</sub> | **20** | 11 | <sub>Kinshasa</sub> |
+| 152 | [Kevin Armache](https://github.com/KevinArmache) <sub>&#64;KevinArmache</sub> | **20** | 12 | <sub>Kinshasa</sub> |
 | 153 | [minganda](https://github.com/jeereq) <sub>&#64;jeereq</sub> | **19** | 68 | <sub>rdc/kinshasa</sub> |
 | 154 | [Valentin Nasibu](https://github.com/ItVal) <sub>&#64;ItVal</sub> | **19** | 52 | <sub>Goma, DR Congo</sub> |
 | 155 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **19** | 49 | <sub>Butembo, DRC</sub> |

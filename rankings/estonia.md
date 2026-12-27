@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/x86CSS"><b>rebane2001/x86CSS</b></a><br><sub>x86CSS is a working CSS-only x86 CPU/emulator/computer. No JavaScript required.</sub></td>
 <td align="right"><b>945</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -381,23 +381,23 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
+<td align="right"><b>907</b></td>
+<td align="right">105</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/jpmml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpmml/jpmml-evaluator"><b>jpmml/jpmml-evaluator</b></a><br><sub>Java Evaluator API for PMML</sub></td>
 <td align="right"><b>905</b></td>
 <td align="right">252</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>905</b></td>
-<td align="right">105</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>894</b></td>
-<td align="right">142</td>
+<td align="right"><b>896</b></td>
+<td align="right">143</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 505 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 32 of 142 in round 1.
+- **Location discovery:** term 35 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

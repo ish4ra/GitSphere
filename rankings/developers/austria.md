@@ -799,13 +799,13 @@
 | 165 | [Priscila Oliveira](https://github.com/priscilawebdev) <sub>&#64;priscilawebdev</sub> | **256** | 6 | <sub>Vienna, Austria</sub> |
 | 166 | [Mehmet Akif Cifci](https://github.com/themanoftalent) <sub>&#64;themanoftalent</sub> | **255** | 54 | <sub>Wien</sub> |
 | 167 | [Miklós Koren](https://github.com/korenmiklos) <sub>&#64;korenmiklos</sub> | **251** | 151 | <sub>Vienna</sub> |
-| 168 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **250** | 35 | <sub>Graz, Austria</sub> |
-| 169 | [Markus Wein](https://github.com/cypher) <sub>&#64;cypher</sub> | **250** | 34 | <sub>Austria</sub> |
-| 170 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **249** | 134 | <sub>Vienna, Austria</sub> |
+| 168 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **251** | 134 | <sub>Vienna, Austria</sub> |
+| 169 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **251** | 35 | <sub>Graz, Austria</sub> |
+| 170 | [Markus Wein](https://github.com/cypher) <sub>&#64;cypher</sub> | **250** | 34 | <sub>Austria</sub> |
 | 171 | [Senior Full Stack Engineer](https://github.com/ericlewis966) <sub>&#64;ericlewis966</sub> | **248** | 69 | <sub>Viallch, Carinthia</sub> |
 | 172 | [Oskar Lang](https://github.com/rxsto) <sub>&#64;rxsto</sub> | **248** | 16 | <sub>Kufstein</sub> |
 | 173 | [Christoph Falta](https://github.com/cfalta) <sub>&#64;cfalta</sub> | **247** | 16 | <sub>Austria</sub> |
-| 174 | [Harald Pretl](https://github.com/hpretl) <sub>&#64;hpretl</sub> | **245** | 10 | <sub>Linz, Austria</sub> |
+| 174 | [Harald Pretl](https://github.com/hpretl) <sub>&#64;hpretl</sub> | **246** | 10 | <sub>Linz, Austria</sub> |
 | 175 | [Pamphile Roy](https://github.com/tupui) <sub>&#64;tupui</sub> | **244** | 84 | <sub>Graz, Austria</sub> |
 | 176 | [Manuel Matuzovic](https://github.com/matuzo) <sub>&#64;matuzo</sub> | **244** | 70 | <sub>Vienna</sub> |
 | 177 | [Christian Nagel](https://github.com/christiannagel) <sub>&#64;christiannagel</sub> | **243** | 93 | <sub>Austria</sub> |
@@ -824,7 +824,7 @@
 | 190 | [Chris](https://github.com/NullDev) <sub>&#64;NullDev</sub> | **230** | 66 | <sub>Austria</sub> |
 | 191 | [Sergey Alexandrov](https://github.com/taketwo) <sub>&#64;taketwo</sub> | **229** | 53 | <sub>Vienna, Austria</sub> |
 | 192 | [Alex Kirk](https://github.com/akirk) <sub>&#64;akirk</sub> | **228** | 245 | <sub>Vienna, Austria</sub> |
-| 193 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **227** | 44 | <sub>Austria</sub> |
+| 193 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **227** | 46 | <sub>Austria</sub> |
 | 194 | [Alexander Schuch](https://github.com/aschuch) <sub>&#64;aschuch</sub> | **226** | 19 | <sub>Vienna, Austria</sub> |
 | 195 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **225** | 102 | <sub>Vienna, Austria</sub> |
 | 196 | [Gregor Mitscha-Baude](https://github.com/mitschabaude) <sub>&#64;mitschabaude</sub> | **225** | 43 | <sub>Vienna, Austria</sub> |

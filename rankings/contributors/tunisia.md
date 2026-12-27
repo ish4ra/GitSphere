@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Zephkek"><img src="https://avatars.githubusercontent.com/u/76183331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zephkek"><b>Mohamed Maatallah</b></a><br><sub>&#64;Zephkek · 132 followers</sub></td>
+<td><a href="https://github.com/Zephkek"><img src="https://avatars.githubusercontent.com/u/76183331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zephkek"><b>Mohamed Maatallah</b></a><br><sub>&#64;Zephkek · 133 followers</sub></td>
 <td align="right"><b>1,426</b></td>
 <td align="right">1,369</td>
 <td align="right">46</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosrikhiari"><b>Yosri Khiari</b></a><br><sub>&#64;yosrikhiari · 258 followers</sub></td>
+<td><a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosrikhiari"><b>Yosri Khiari</b></a><br><sub>&#64;yosrikhiari · 256 followers</sub></td>
 <td align="right"><b>1,287</b></td>
 <td align="right">1,154</td>
 <td align="right">94</td>
@@ -350,15 +350,6 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/AzizBenIsmail"><img src="https://avatars.githubusercontent.com/u/61393700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzizBenIsmail"><b>Mohamed Aziz Ben Ismail</b></a><br><sub>&#64;AzizBenIsmail · 571 followers</sub></td>
-<td align="right"><b>1,284</b></td>
-<td align="right">1,251</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/Ghorbel37"><img src="https://avatars.githubusercontent.com/u/44169654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghorbel37"><b>Mahdi Ghorbel</b></a><br><sub>&#64;Ghorbel37 · 1 followers</sub></td>
 <td align="right"><b>1,261</b></td>
 <td align="right">1,238</td>
@@ -367,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ACHRAF-YOUSSEF"><img src="https://avatars.githubusercontent.com/u/100535820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACHRAF-YOUSSEF"><b>ACHRAF YOUSSEF</b></a><br><sub>&#64;ACHRAF-YOUSSEF · 12 followers</sub></td>
 <td align="right"><b>1,258</b></td>
 <td align="right">1,204</td>
@@ -376,13 +367,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/blacksoxx"><img src="https://avatars.githubusercontent.com/u/106540583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blacksoxx"><b>Youssef Omar Bouden</b></a><br><sub>&#64;blacksoxx · 26 followers</sub></td>
 <td align="right"><b>1,208</b></td>
 <td align="right">383</td>
 <td align="right">315</td>
 <td align="right">271</td>
 <td align="right">140</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/AzizBenIsmail"><img src="https://avatars.githubusercontent.com/u/61393700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzizBenIsmail"><b>Mohamed Aziz Ben Ismail</b></a><br><sub>&#64;AzizBenIsmail · 571 followers</sub></td>
+<td align="right"><b>1,205</b></td>
+<td align="right">1,171</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1877,7 +1877,7 @@
 | 7 | [mohamedboukari](https://github.com/mohamedboukari) <sub>&#64;mohamedboukari</sub> | **341** | #35 |
 | 8 | [Karim Masmoudi](https://github.com/Kernel-Hunter) <sub>&#64;Kernel-Hunter</sub> | **339** | #23 |
 | 9 | [Rayen Sbai](https://github.com/SectionTN) <sub>&#64;SectionTN</sub> | **320** | #17 |
-| 10 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **315** | #40 |
+| 10 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **315** | #39 |
 
 </details>
 
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ali HAMDI](https://github.com/ahamdi) <sub>&#64;ahamdi</sub> | **1,667** | #21 |
-| 🥈 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **271** | #40 |
+| 🥈 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **271** | #39 |
 | 🥉 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **263** | #7 |
 | 4 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **254** | #6 |
 | 5 | [Hivie](https://github.com/Hiviexd) <sub>&#64;Hiviexd</sub> | **204** | #20 |

@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/Top-AI-Tools"><b>ghimiresunil/Top-AI-Tools</b></a><br><sub>Curated list of AI Tools</sub></td>
 <td align="right"><b>966</b></td>
-<td align="right">835</td>
+<td align="right">844</td>
 <td>—</td>
 </tr>
 <tr>

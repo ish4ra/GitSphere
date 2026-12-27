@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/waters33637.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waters33637/nodogsplash"><b>waters33637/nodogsplash</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/light-bootstrap-4-theme"><b>yuptune/light-bootstrap-4-theme</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/lun.gay"><b>yuptune/lun.gay</b></a><br><sub>the official lun.gay website 🐇</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/MenuForScientists"><b>yuptune/MenuForScientists</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/omgitsiwn.github.io"><b>yuptune/omgitsiwn.github.io</b></a><br><sub>RAHHHHHHHHHHHHHH</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/SlideServer"><b>yuptune/SlideServer</b></a><br><sub>fart</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/yuptune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuptune/verbose-waddle"><b>yuptune/verbose-waddle</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,14 +728,14 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by No language detected (36 repositories)</summary>
+<summary><b>20 languages</b> — led by No language detected (35 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 36 | ████████ | 15 | #11 <a href="https://github.com/zukijourney/api-docs">zukijourney/api-docs</a> |
-| HTML | 24 | █████▍ | 12 | #13 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
+| No language detected | 35 | ████████ | 15 | #11 <a href="https://github.com/zukijourney/api-docs">zukijourney/api-docs</a> |
+| HTML | 25 | █████▊ | 12 | #13 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
 | Python | 10 | ██▎ | 407 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
-| PHP | 7 | █▌ | 4 | #14 <a href="https://github.com/CGHMN/Signup">CGHMN/Signup</a> |
+| PHP | 7 | █▋ | 4 | #14 <a href="https://github.com/CGHMN/Signup">CGHMN/Signup</a> |
 | TypeScript | 2 | ▌ | 3 | #16 <a href="https://github.com/zukijourney/archives">zukijourney/archives</a> |
 | JavaScript | 2 | ▌ | 2 | #20 <a href="https://github.com/Voblit/Population_weatherscan">Voblit/Population&#95;weatherscan</a> |
 | Shell | 2 | ▌ | 1 | #21 <a href="https://github.com/CGHMN/openwrt-scripts">CGHMN/openwrt-scripts</a> |
@@ -760,7 +760,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 101 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 102 attributed candidates are tracked.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

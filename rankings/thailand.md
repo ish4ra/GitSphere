@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/PrithivirajDamodaran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrithivirajDamodaran/FlashRank"><b>PrithivirajDamodaran/FlashRank</b></a><br><sub>Lite &amp; Super-fast re-ranking for your search &amp; retrieval pipelines. Supports SoTA Listwise and Pairwise reranking based…</sub></td>
-<td align="right"><b>1,018</b></td>
+<td align="right"><b>1,019</b></td>
 <td align="right">77</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/xan105.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xan105/Achievement-Watcher"><b>xan105/Achievement-Watcher</b></a> <sub>archived</sub><br><sub>A sexy achievement file parser with real-time notification, automatic screenshot and playtime tracking. View every achi…</sub></td>
-<td align="right"><b>986</b></td>
+<td align="right"><b>985</b></td>
 <td align="right">101</td>
 <td>JavaScript</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/Saramagrean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saramagrean/CWCheat-Database-Plus-"><b>Saramagrean/CWCheat-Database-Plus-</b></a><br><sub>Cheat Database for PPSSPP/PSP</sub></td>
-<td align="right"><b>878</b></td>
+<td align="right"><b>879</b></td>
 <td align="right">111</td>
 <td>—</td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-cicd-security"><b>myugan/awesome-cicd-security</b></a><br><sub>:books: A curated list of awesome CI CD security resources</sub></td>
 <td align="right"><b>876</b></td>
-<td align="right">137</td>
+<td align="right">139</td>
 <td>—</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/markusmoenig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markusmoenig/Eldiron"><b>markusmoenig/Eldiron</b></a> <sub>archived</sub><br><sub>Create cross-platform classic RPGs in 2D and 3D with powerful built-in world editing tools.</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">43</td>
 <td>Rust</td>
 </tr>

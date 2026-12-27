@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit</sub></td>
 <td align="right"><b>252</b></td>
-<td align="right">208</td>
+<td align="right">216</td>
 <td><sub>296/9 Ban Aram Mongkhon, Yang Talat Subdistrict…</sub></td>
 </tr>
 <tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/phumoonlight"><img src="https://avatars.githubusercontent.com/u/40911687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phumoonlight"><b>phumoonlight</b></a><br><sub>&#64;phumoonlight</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">13</td>
 <td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
@@ -775,9 +775,9 @@
 | 141 | [Kittipod Lambangchang](https://github.com/Kittonn) <sub>&#64;Kittonn</sub> | **173** | 70 | <sub>Bangkok, Thailand</sub> |
 | 142 | [Ruchida](https://github.com/Fai) <sub>&#64;Fai</sub> | **172** | 47 | <sub>Bangkok</sub> |
 | 143 | [Sitinut Waisara](https://github.com/maxmacstn) <sub>&#64;maxmacstn</sub> | **171** | 73 | <sub>Bangkok, TH</sub> |
-| 144 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **170** | 261 | <sub>Bangkok</sub> |
-| 145 | [Chanchana Sornsoontorn](https://github.com/offchan42) <sub>&#64;offchan42</sub> | **170** | 62 | <sub>Thailand</sub> |
-| 146 | [Benjamin Benda Gates](https://github.com/Saramagrean) <sub>&#64;Saramagrean</sub> | **170** | 21 | <sub>Thailand</sub> |
+| 144 | [Benjamin Benda Gates](https://github.com/Saramagrean) <sub>&#64;Saramagrean</sub> | **171** | 21 | <sub>Thailand</sub> |
+| 145 | [Allen Day](https://github.com/allenday) <sub>&#64;allenday</sub> | **170** | 261 | <sub>Bangkok</sub> |
+| 146 | [Chanchana Sornsoontorn](https://github.com/offchan42) <sub>&#64;offchan42</sub> | **170** | 62 | <sub>Thailand</sub> |
 | 147 | [Nattee Niparnan](https://github.com/nattee) <sub>&#64;nattee</sub> | **170** | 20 | <sub>Bangkok, THAILAND</sub> |
 | 148 | [Kongpon Charanwattanakit](https://github.com/kykungz) <sub>&#64;kykungz</sub> | **169** | 120 | <sub>Bangkok, Thailand</sub> |
 | 149 | [Chanin Nantasenamat](https://github.com/chaninn) <sub>&#64;chaninn</sub> | **167** | 26 | <sub>Thailand</sub> |

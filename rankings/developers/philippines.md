@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><a href="https://github.com/iceyio"><img src="https://avatars.githubusercontent.com/u/136171343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iceyio"><b>Immanuel Isaiah</b></a><br><sub>&#64;iceyio</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -733,11 +733,11 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **254** | 72 | <sub>Philippines</sub> |
-| 102 | [Eidref Jake](https://github.com/edrfjk) <sub>&#64;edrfjk</sub> | **254** | 23 | <sub>Philippines</sub> |
-| 103 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **253** | 65 | <sub>Manila, Philippines</sub> |
-| 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **246** | 185 | <sub>Philippines</sub> |
-| 105 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **245** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
-| 106 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **240** | 71 | <sub>Philippines</sub> |
+| 102 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **253** | 65 | <sub>Manila, Philippines</sub> |
+| 103 | [Eidref Jake](https://github.com/edrfjk) <sub>&#64;edrfjk</sub> | **252** | 23 | <sub>Philippines</sub> |
+| 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **248** | 188 | <sub>Philippines</sub> |
+| 105 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **244** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
+| 106 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **239** | 71 | <sub>Philippines</sub> |
 | 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **237** | 106 | <sub>Manila, Philippines</sub> |
 | 108 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **235** | 52 | <sub>Philippines, Cavite</sub> |
 | 109 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **232** | 25 | <sub>Pangasinan, Philippines</sub> |

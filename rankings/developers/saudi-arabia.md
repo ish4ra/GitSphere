@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/smashah"><img src="https://avatars.githubusercontent.com/u/5903821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smashah"><b>smashah</b></a><br><sub>&#64;smashah</sub></td>
 <td align="right"><b>241</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><sub>LHR/JED</sub></td>
 </tr>
 <tr>

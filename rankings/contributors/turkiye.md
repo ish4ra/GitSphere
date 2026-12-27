@@ -978,36 +978,36 @@
 | 142 | [Ezgin Akyürek](https://github.com/Aeztrest) <sub>&#64;Aeztrest</sub> | **1,180** | 820 | 325 | 0 | 4 |
 | 143 | [Cahit Karahan](https://github.com/theomgdev) <sub>&#64;theomgdev</sub> | **1,157** | 1,057 | 58 | 1 | 7 |
 | 144 | [Enis Necipoglu](https://github.com/enisn) <sub>&#64;enisn</sub> | **1,136** | 801 | 153 | 153 | 12 |
-| 145 | [Zaher Ghaibeh](https://github.com/zaherg) <sub>&#64;zaherg</sub> | **1,110** | 1,023 | 14 | 2 | 49 |
-| 146 | [AegeanWorks](https://github.com/AegeanWorks) <sub>&#64;AegeanWorks</sub> | **1,110** | 921 | 96 | 0 | 8 |
-| 147 | [Said Sürücü](https://github.com/saidsurucu) <sub>&#64;saidsurucu</sub> | **1,102** | 1,062 | 6 | 0 | 0 |
-| 148 | [Mertcan Sağlam](https://github.com/DurthVadr) <sub>&#64;DurthVadr</sub> | **1,098** | 794 | 273 | 0 | 6 |
-| 149 | [Furkan Köykıran](https://github.com/furkankoykiran) <sub>&#64;furkankoykiran</sub> | **1,078** | 736 | 247 | 1 | 39 |
-| 150 | [Alpcan Aydın](https://github.com/alpcanaydin) <sub>&#64;alpcanaydin</sub> | **1,076** | 612 | 391 | 1 | 59 |
-| 151 | [Barış Keser](https://github.com/barkeser2002) <sub>&#64;barkeser2002</sub> | **1,074** | 725 | 320 | 2 | 1 |
-| 152 | [Selim Aytaç](https://github.com/selimaytac) <sub>&#64;selimaytac</sub> | **1,072** | 499 | 416 | 1 | 139 |
-| 153 | [Erdal ALTIN](https://github.com/damalis) <sub>&#64;damalis</sub> | **1,066** | 1,057 | 0 | 0 | 1 |
-| 154 | [Ozgur Ozer](https://github.com/ozgrozer) <sub>&#64;ozgrozer</sub> | **1,065** | 1,059 | 1 | 0 | 1 |
-| 155 | [Faruk](https://github.com/farukerdem34) <sub>&#64;farukerdem34</sub> | **1,064** | 999 | 19 | 0 | 28 |
-| 156 | [Kaleab Abayneh](https://github.com/kaleababayneh) <sub>&#64;kaleababayneh</sub> | **1,060** | 1,006 | 21 | 1 | 0 |
-| 157 | [Muhammed](https://github.com/0xmthan) <sub>&#64;0xmthan</sub> | **1,059** | 897 | 23 | 14 | 88 |
-| 158 | [ArtisanXL](https://github.com/ArtisanXL) <sub>&#64;ArtisanXL</sub> | **1,056** | 696 | 231 | 1 | 115 |
-| 159 | [Dogukan](https://github.com/dknalp) <sub>&#64;dknalp</sub> | **1,037** | 892 | 100 | 0 | 12 |
-| 160 | [Onyedika Christopher Agada](https://github.com/Techris93) <sub>&#64;Techris93</sub> | **1,026** | 802 | 208 | 0 | 1 |
-| 161 | [ibrahim agrud](https://github.com/ibrahimAgrud-2) <sub>&#64;ibrahimAgrud-2</sub> | **1,020** | 993 | 2 | 0 | 0 |
-| 162 | [Mutlu Polatcan](https://github.com/mpolatcan) <sub>&#64;mpolatcan</sub> | **992** | 905 | 75 | 0 | 2 |
-| 163 | [Zekeriya Koc](https://github.com/zekzekus) <sub>&#64;zekzekus</sub> | **987** | 934 | 14 | 0 | 37 |
-| 164 | [Olcay Taner Yıldız](https://github.com/olcaytaner) <sub>&#64;olcaytaner</sub> | **986** | 970 | 1 | 1 | 1 |
-| 165 | [Eren KIRMIZI](https://github.com/Eren-KIRMIZI) <sub>&#64;Eren-KIRMIZI</sub> | **980** | 936 | 0 | 0 | 0 |
-| 166 | [Özkan Sezer](https://github.com/sezero) <sub>&#64;sezero</sub> | **977** | 675 | 91 | 175 | 30 |
-| 167 | [Mustafa Özkan](https://github.com/leongrphc) <sub>&#64;leongrphc</sub> | **945** | 896 | 11 | 0 | 0 |
-| 168 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **935** | 396 | 55 | 17 | 416 |
-| 169 | [Burak](https://github.com/burakbehlull) <sub>&#64;burakbehlull</sub> | **924** | 907 | 8 | 0 | 0 |
-| 170 | [Yusuf Efe](https://github.com/yuefdev) <sub>&#64;yuefdev</sub> | **924** | 394 | 420 | 1 | 13 |
-| 171 | [Riaz Mirzaianov](https://github.com/mirzaianov) <sub>&#64;mirzaianov</sub> | **921** | 763 | 150 | 1 | 0 |
-| 172 | [Ali Ok](https://github.com/aliok) <sub>&#64;aliok</sub> | **921** | 519 | 122 | 101 | 150 |
-| 173 | [Murat Mirgün ERCAN](https://github.com/muratmirgun) <sub>&#64;muratmirgun</sub> | **919** | 758 | 62 | 26 | 51 |
-| 174 | [Bilgehan Zeki ÖZAYTAÇ](https://github.com/WildGenie) <sub>&#64;WildGenie</sub> | **913** | 898 | 1 | 0 | 0 |
+| 145 | [Bilgehan Zeki ÖZAYTAÇ](https://github.com/WildGenie) <sub>&#64;WildGenie</sub> | **1,113** | 1,093 | 1 | 0 | 0 |
+| 146 | [Zaher Ghaibeh](https://github.com/zaherg) <sub>&#64;zaherg</sub> | **1,110** | 1,023 | 14 | 2 | 49 |
+| 147 | [AegeanWorks](https://github.com/AegeanWorks) <sub>&#64;AegeanWorks</sub> | **1,110** | 921 | 96 | 0 | 8 |
+| 148 | [Said Sürücü](https://github.com/saidsurucu) <sub>&#64;saidsurucu</sub> | **1,102** | 1,062 | 6 | 0 | 0 |
+| 149 | [Mertcan Sağlam](https://github.com/DurthVadr) <sub>&#64;DurthVadr</sub> | **1,098** | 794 | 273 | 0 | 6 |
+| 150 | [Furkan Köykıran](https://github.com/furkankoykiran) <sub>&#64;furkankoykiran</sub> | **1,078** | 736 | 247 | 1 | 39 |
+| 151 | [Alpcan Aydın](https://github.com/alpcanaydin) <sub>&#64;alpcanaydin</sub> | **1,076** | 612 | 391 | 1 | 59 |
+| 152 | [Barış Keser](https://github.com/barkeser2002) <sub>&#64;barkeser2002</sub> | **1,074** | 725 | 320 | 2 | 1 |
+| 153 | [Selim Aytaç](https://github.com/selimaytac) <sub>&#64;selimaytac</sub> | **1,072** | 499 | 416 | 1 | 139 |
+| 154 | [Erdal ALTIN](https://github.com/damalis) <sub>&#64;damalis</sub> | **1,066** | 1,057 | 0 | 0 | 1 |
+| 155 | [Ozgur Ozer](https://github.com/ozgrozer) <sub>&#64;ozgrozer</sub> | **1,065** | 1,059 | 1 | 0 | 1 |
+| 156 | [Faruk](https://github.com/farukerdem34) <sub>&#64;farukerdem34</sub> | **1,064** | 999 | 19 | 0 | 28 |
+| 157 | [Kaleab Abayneh](https://github.com/kaleababayneh) <sub>&#64;kaleababayneh</sub> | **1,060** | 1,006 | 21 | 1 | 0 |
+| 158 | [Muhammed](https://github.com/0xmthan) <sub>&#64;0xmthan</sub> | **1,059** | 897 | 23 | 14 | 88 |
+| 159 | [ArtisanXL](https://github.com/ArtisanXL) <sub>&#64;ArtisanXL</sub> | **1,056** | 696 | 231 | 1 | 115 |
+| 160 | [Dogukan](https://github.com/dknalp) <sub>&#64;dknalp</sub> | **1,037** | 892 | 100 | 0 | 12 |
+| 161 | [Onyedika Christopher Agada](https://github.com/Techris93) <sub>&#64;Techris93</sub> | **1,026** | 802 | 208 | 0 | 1 |
+| 162 | [ibrahim agrud](https://github.com/ibrahimAgrud-2) <sub>&#64;ibrahimAgrud-2</sub> | **1,020** | 993 | 2 | 0 | 0 |
+| 163 | [Mutlu Polatcan](https://github.com/mpolatcan) <sub>&#64;mpolatcan</sub> | **992** | 905 | 75 | 0 | 2 |
+| 164 | [Zekeriya Koc](https://github.com/zekzekus) <sub>&#64;zekzekus</sub> | **987** | 934 | 14 | 0 | 37 |
+| 165 | [Olcay Taner Yıldız](https://github.com/olcaytaner) <sub>&#64;olcaytaner</sub> | **986** | 970 | 1 | 1 | 1 |
+| 166 | [Eren KIRMIZI](https://github.com/Eren-KIRMIZI) <sub>&#64;Eren-KIRMIZI</sub> | **980** | 936 | 0 | 0 | 0 |
+| 167 | [Özkan Sezer](https://github.com/sezero) <sub>&#64;sezero</sub> | **977** | 675 | 91 | 175 | 30 |
+| 168 | [Mustafa Özkan](https://github.com/leongrphc) <sub>&#64;leongrphc</sub> | **945** | 896 | 11 | 0 | 0 |
+| 169 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **935** | 396 | 55 | 17 | 416 |
+| 170 | [Burak](https://github.com/burakbehlull) <sub>&#64;burakbehlull</sub> | **924** | 907 | 8 | 0 | 0 |
+| 171 | [Yusuf Efe](https://github.com/yuefdev) <sub>&#64;yuefdev</sub> | **924** | 394 | 420 | 1 | 13 |
+| 172 | [Riaz Mirzaianov](https://github.com/mirzaianov) <sub>&#64;mirzaianov</sub> | **921** | 763 | 150 | 1 | 0 |
+| 173 | [Ali Ok](https://github.com/aliok) <sub>&#64;aliok</sub> | **921** | 519 | 122 | 101 | 150 |
+| 174 | [Murat Mirgün ERCAN](https://github.com/muratmirgun) <sub>&#64;muratmirgun</sub> | **919** | 758 | 62 | 26 | 51 |
 | 175 | [Engincan VESKE](https://github.com/EngincanV) <sub>&#64;EngincanV</sub> | **911** | 527 | 72 | 308 | 3 |
 | 176 | [Kıraç Armağan Önal](https://github.com/TheArmagan) <sub>&#64;TheArmagan</sub> | **900** | 871 | 4 | 0 | 1 |
 | 177 | [osman - オスマン](https://github.com/osbm) <sub>&#64;osbm</sub> | **891** | 787 | 0 | 8 | 93 |

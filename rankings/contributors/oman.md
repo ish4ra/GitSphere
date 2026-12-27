@@ -1057,12 +1057,12 @@
 | 221 | [Omair Al Nasseri](https://github.com/PiouV2) <sub>&#64;PiouV2</sub> | **106** | 100 | 3 | 0 | 0 |
 | 222 | [smartboy223](https://github.com/smartboy223) <sub>&#64;smartboy223</sub> | **105** | 87 | 1 | 0 | 0 |
 | 223 | [Faisal Al Busaidi](https://github.com/Faisal-Abdo) <sub>&#64;Faisal-Abdo</sub> | **104** | 102 | 0 | 0 | 0 |
-| 224 | [Muhammad Kamran](https://github.com/pdfifyonline) <sub>&#64;pdfifyonline</sub> | **102** | 95 | 0 | 0 | 0 |
-| 225 | [Salwa Yaqoob](https://github.com/Salwa36S) <sub>&#64;Salwa36S</sub> | **102** | 80 | 0 | 0 | 0 |
-| 226 | [Shatha AlKharusi](https://github.com/shathaalkharusi) <sub>&#64;shathaalkharusi</sub> | **102** | 73 | 2 | 0 | 0 |
-| 227 | [Ibrahim Al Balushi](https://github.com/fxuae277-cloud) <sub>&#64;fxuae277-cloud</sub> | **101** | 93 | 2 | 0 | 0 |
-| 228 | [ABHAY A](https://github.com/ABHAY1937) <sub>&#64;ABHAY1937</sub> | **100** | 79 | 0 | 0 | 5 |
-| 229 | [Mohammad Bagher Abiyat](https://github.com/Aslemammad) <sub>&#64;Aslemammad</sub> | **100** | 46 | 7 | 46 | 0 |
+| 224 | [Mohammad Bagher Abiyat](https://github.com/Aslemammad) <sub>&#64;Aslemammad</sub> | **104** | 47 | 7 | 49 | 0 |
+| 225 | [Muhammad Kamran](https://github.com/pdfifyonline) <sub>&#64;pdfifyonline</sub> | **102** | 95 | 0 | 0 | 0 |
+| 226 | [Salwa Yaqoob](https://github.com/Salwa36S) <sub>&#64;Salwa36S</sub> | **102** | 80 | 0 | 0 | 0 |
+| 227 | [Shatha AlKharusi](https://github.com/shathaalkharusi) <sub>&#64;shathaalkharusi</sub> | **102** | 73 | 2 | 0 | 0 |
+| 228 | [Ibrahim Al Balushi](https://github.com/fxuae277-cloud) <sub>&#64;fxuae277-cloud</sub> | **101** | 93 | 2 | 0 | 0 |
+| 229 | [ABHAY A](https://github.com/ABHAY1937) <sub>&#64;ABHAY1937</sub> | **100** | 79 | 0 | 0 | 5 |
 | 230 | [Sujayram Prasad](https://github.com/ProWiddan) <sub>&#64;ProWiddan</sub> | **99** | 94 | 0 | 0 | 0 |
 | 231 | [Ali Atashinbar](https://github.com/atashinbar) <sub>&#64;atashinbar</sub> | **99** | 73 | 23 | 0 | 0 |
 | 232 | [Manar Mohammed Albreiki](https://github.com/manar-albreiki) <sub>&#64;manar-albreiki</sub> | **99** | 61 | 6 | 0 | 0 |

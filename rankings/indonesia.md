@@ -683,14 +683,14 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/MrSanZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSanZz/KawaiiGPT"><b>MrSanZz/KawaiiGPT</b></a><br><sub>WormGPT kawaii ver</sub></td>
-<td align="right"><b>984</b></td>
-<td align="right">267</td>
+<td align="right"><b>986</b></td>
+<td align="right">266</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/sunarya-thito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunarya-thito/shadcn_flutter"><b>sunarya-thito/shadcn&#95;flutter</b></a><br><sub>A cohesive shadcn/ui ecosystem for Flutter</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">130</td>
 <td>Dart</td>
 </tr>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/mansuf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansuf/mangadex-downloader"><b>mansuf/mangadex-downloader</b></a><br><sub>A command-line tool to download manga from MangaDex, written in Python.</sub></td>
-<td align="right"><b>950</b></td>
+<td align="right"><b>949</b></td>
 <td align="right">86</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/lakasir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakasir/lakasir"><b>lakasir/lakasir</b></a><br><sub>POS open-source, simple things only need simple solutions</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">352</td>
 <td>PHP</td>
 </tr>
@@ -753,7 +753,7 @@
 | Jupyter Notebook | 1 | ▌ | 1.3k | #73 <a href="https://github.com/ardha27/AI-Song-Cover-RVC">ardha27/AI-Song-Cover-RVC</a> |
 | Scala | 1 | ▌ | 1.2k | #79 <a href="https://github.com/raymondchins/Bridgeplay">raymondchins/Bridgeplay</a> |
 | SCSS | 1 | ▌ | 1.1k | #92 <a href="https://github.com/piharpi/jekyll-klise">piharpi/jekyll-klise</a> |
-| Dart | 1 | ▌ | 960 | #96 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
+| Dart | 1 | ▌ | 961 | #96 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 935 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 936 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

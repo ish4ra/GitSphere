@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>861</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;191k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>861</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;192k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,808 followers</sub></td>
+<td align="right"><b>3,845</b></td>
+<td align="right">3,722</td>
+<td align="right">86</td>
+<td align="right">10</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/sunpole"><img src="https://avatars.githubusercontent.com/u/13759759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunpole"><b>ANTON MAGOMEDOV</b></a><br><sub>&#64;sunpole · 0 followers</sub></td>
 <td align="right"><b>3,784</b></td>
 <td align="right">3,363</td>
@@ -79,22 +88,13 @@
 <td align="right">38</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/Bayselonarrend"><img src="https://avatars.githubusercontent.com/u/105596284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayselonarrend"><b>Anton Titovets</b></a><br><sub>&#64;Bayselonarrend · 150 followers</sub></td>
 <td align="right"><b>3,726</b></td>
 <td align="right">3,704</td>
 <td align="right">6</td>
 <td align="right">1</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,807 followers</sub></td>
-<td align="right"><b>3,645</b></td>
-<td align="right">3,541</td>
-<td align="right">70</td>
-<td align="right">10</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">9</td>

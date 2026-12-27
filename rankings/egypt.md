@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/Tiramisu-Compiler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tiramisu-Compiler/tiramisu"><b>Tiramisu-Compiler/tiramisu</b></a><br><sub>A polyhedral compiler for expressing fast and portable data parallel algorithms</sub></td>
 <td align="right"><b>970</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">90</td>
 <td>Rust</td>
 </tr>

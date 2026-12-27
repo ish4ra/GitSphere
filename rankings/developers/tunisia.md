@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/VargaDot"><img src="https://avatars.githubusercontent.com/u/110741996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VargaDot"><b>Varga</b></a><br><sub>&#64;VargaDot</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">34</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosrikhiari"><b>Yosri Khiari</b></a><br><sub>&#64;yosrikhiari</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">10</td>
 <td><sub>Kelibia, Tunisia</sub></td>
 </tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loukious"><b>Loukious</b></a><br><sub>&#64;Loukious</sub></td>
 <td align="right"><b>253</b></td>
-<td align="right">115</td>
+<td align="right">119</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/ZIEDSAGGUEM"><img src="https://avatars.githubusercontent.com/u/139626311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZIEDSAGGUEM"><b>ZIEDSGM</b></a><br><sub>&#64;ZIEDSAGGUEM</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">65</td>
 <td><sub>Sfax-Tunisie</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/m2l33k"><img src="https://avatars.githubusercontent.com/u/147231338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m2l33k"><b>malek aziz hassayoun</b></a><br><sub>&#64;m2l33k</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">26</td>
 <td><sub>TUNISIA , ELGHEZALA</sub></td>
 </tr>
@@ -736,7 +736,7 @@
 | 102 | [Atef Ben Ali](https://github.com/atefBB) <sub>&#64;atefBB</sub> | **136** | 792 | <sub>Douz, Tunisia</sub> |
 | 103 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **134** | 109 | <sub>Ariana, Tunisia</sub> |
 | 104 | [B0u3Zizi](https://github.com/B0u3Zizi) <sub>&#64;B0u3Zizi</sub> | **134** | 0 | <sub>Tunisia</sub> |
-| 105 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **132** | 26 | <sub>Tunisia</sub> |
+| 105 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **133** | 26 | <sub>Tunisia</sub> |
 | 106 | [Hadil Ben Abdallah](https://github.com/Hadil-Ben-Abdallah) <sub>&#64;Hadil-Ben-Abdallah</sub> | **131** | 36 | <sub>Tunisia</sub> |
 | 107 | [Firas Melliti](https://github.com/firasmlt) <sub>&#64;firasmlt</sub> | **131** | 10 | <sub>Tunisia</sub> |
 | 108 | [Ons Hafi](https://github.com/onyxvail) <sub>&#64;onyxvail</sub> | **130** | 25 | <sub>Tunisia</sub> |

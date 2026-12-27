@@ -777,21 +777,21 @@
 | 143 | [Meredith L. Patterson](https://github.com/abiggerhammer) <sub>&#64;abiggerhammer</sub> | **262** | 43 | <sub>Belgium</sub> |
 | 144 | [kasper](https://github.com/azumarilled) <sub>&#64;azumarilled</sub> | **261** | 0 | <sub>spa / port servers - safe serve…</sub> |
 | 145 | [Jeroen Desloovere](https://github.com/jeroendesloovere) <sub>&#64;jeroendesloovere</sub> | **258** | 142 | <sub>Belgium / Waregem</sub> |
-| 146 | [Frédéric Descamps](https://github.com/lefred) <sub>&#64;lefred</sub> | **256** | 193 | <sub>Belgium</sub> |
+| 146 | [Frédéric Descamps](https://github.com/lefred) <sub>&#64;lefred</sub> | **257** | 193 | <sub>Belgium</sub> |
 | 147 | [Bert Jansen](https://github.com/jansenbe) <sub>&#64;jansenbe</sub> | **256** | 12 | <sub>Belgium</sub> |
 | 148 | [Plancke](https://github.com/Plancke) <sub>&#64;Plancke</sub> | **255** | 9 | <sub>Belgium</sub> |
 | 149 | [Xander Steenbrugge](https://github.com/aiXander) <sub>&#64;aiXander</sub> | **251** | 49 | <sub>Ghent, Belgium</sub> |
 | 150 | [Sebastien Dubois](https://github.com/dsebastien) <sub>&#64;dsebastien</sub> | **250** | 212 | <sub>Belgium</sub> |
 | 151 | [norswap](https://github.com/norswap) <sub>&#64;norswap</sub> | **249** | 48 | <sub>Belgium</sub> |
-| 152 | [Igor K](https://github.com/Laymer) <sub>&#64;Laymer</sub> | **248** | 512 | <sub>Belgium</sub> |
-| 153 | [Frederik De Bleser](https://github.com/fdb) <sub>&#64;fdb</sub> | **247** | 237 | <sub>Belgium</sub> |
-| 154 | [Steffest](https://github.com/steffest) <sub>&#64;steffest</sub> | **247** | 45 | <sub>Antwerp - Belgium</sub> |
+| 152 | [Igor K](https://github.com/Laymer) <sub>&#64;Laymer</sub> | **248** | 513 | <sub>Belgium</sub> |
+| 153 | [Steffest](https://github.com/steffest) <sub>&#64;steffest</sub> | **247** | 45 | <sub>Antwerp - Belgium</sub> |
+| 154 | [Frederik De Bleser](https://github.com/fdb) <sub>&#64;fdb</sub> | **246** | 237 | <sub>Belgium</sub> |
 | 155 | [Chris Browet](https://github.com/koying) <sub>&#64;koying</sub> | **244** | 181 | <sub>Brussels, Belgium</sub> |
 | 156 | [Gilles De Mey](https://github.com/gillesdemey) <sub>&#64;gillesdemey</sub> | **241** | 202 | <sub>Ghent, Belgium</sub> |
 | 157 | [Kris Buytaert](https://github.com/KrisBuytaert) <sub>&#64;KrisBuytaert</sub> | **240** | 157 | <sub>Belgium</sub> |
 | 158 | [Jeremy Lainé](https://github.com/jlaine) <sub>&#64;jlaine</sub> | **239** | 88 | <sub>Brussels</sub> |
 | 159 | [Adriaan Marain](https://github.com/AdrianMrn) <sub>&#64;AdrianMrn</sub> | **239** | 65 | <sub>Antwerp, Belgium</sub> |
-| 160 | [Quentin Kaiser](https://github.com/qkaiser) <sub>&#64;qkaiser</sub> | **238** | 38 | <sub>Belgium</sub> |
+| 160 | [Quentin Kaiser](https://github.com/qkaiser) <sub>&#64;qkaiser</sub> | **239** | 38 | <sub>Belgium</sub> |
 | 161 | [Johan Vos](https://github.com/johanvos) <sub>&#64;johanvos</sub> | **237** | 165 | <sub>Belgium</sub> |
 | 162 | [Stephane Delcroix](https://github.com/StephaneDelcroix) <sub>&#64;StephaneDelcroix</sub> | **237** | 46 | <sub>Belgium</sub> |
 | 163 | [Suzan](https://github.com/suzanbaert) <sub>&#64;suzanbaert</sub> | **237** | 24 | <sub>Belgium</sub> |

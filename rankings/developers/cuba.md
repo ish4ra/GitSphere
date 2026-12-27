@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SolAriass"><img src="https://avatars.githubusercontent.com/u/152441341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolAriass"><b>Sol Macarena Arias</b></a><br><sub>&#64;SolAriass</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">6</td>
 <td><sub>Ramos Mejía, Buenos Aires</sub></td>
 </tr>

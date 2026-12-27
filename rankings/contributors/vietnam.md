@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Khang-NT"><img src="https://avatars.githubusercontent.com/u/13332950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khang-NT"><b>Nguyễn Triết Khang</b></a><br><sub>&#64;Khang-NT · 235 followers</sub></td>
+<td><a href="https://github.com/Khang-NT"><img src="https://avatars.githubusercontent.com/u/13332950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khang-NT"><b>Nguyễn Triết Khang</b></a><br><sub>&#64;Khang-NT · 236 followers</sub></td>
 <td align="right"><b>4,558</b></td>
 <td align="right">4,494</td>
 <td align="right">0</td>
@@ -1076,14 +1076,14 @@
 | 240 | [Kristen T. Tran](https://github.com/kristentr) <sub>&#64;kristentr</sub> | **667** | 152 | 430 | 28 | 11 |
 | 241 | [Nhật Minh(OnTop)](https://github.com/ontopcommunity) <sub>&#64;ontopcommunity</sub> | **666** | 606 | 0 | 0 | 0 |
 | 242 | [Bang Nguyen](https://github.com/khanhbang03) <sub>&#64;khanhbang03</sub> | **661** | 560 | 0 | 0 | 0 |
-| 243 | [Em Dinh](https://github.com/ace53thntu) <sub>&#64;ace53thntu</sub> | **658** | 330 | 324 | 0 | 0 |
-| 244 | [Tuan Nguyen](https://github.com/pluginmd) <sub>&#64;pluginmd</sub> | **654** | 56 | 468 | 0 | 29 |
-| 245 | [Tín Phạm](https://github.com/tinspham209) <sub>&#64;tinspham209</sub> | **652** | 552 | 45 | 46 | 0 |
-| 246 | [Hung Dev](https://github.com/Hung1510) <sub>&#64;Hung1510</sub> | **652** | 538 | 44 | 0 | 1 |
-| 247 | [Nhat Bui](https://github.com/nhat117) <sub>&#64;nhat117</sub> | **651** | 637 | 5 | 0 | 0 |
-| 248 | [QuanTrieuPCYT](https://github.com/QuanTrieuPCYT) <sub>&#64;QuanTrieuPCYT</sub> | **649** | 563 | 29 | 15 | 10 |
-| 249 | [Thuyen Code](https://github.com/thuyencode) <sub>&#64;thuyencode</sub> | **645** | 616 | 7 | 0 | 1 |
-| 250 | [Tyler Nguyen](https://github.com/tylern91) <sub>&#64;tylern91</sub> | **645** | 436 | 164 | 5 | 25 |
+| 243 | [Tuan Anh Tran](https://github.com/tuananh) <sub>&#64;tuananh</sub> | **660** | 618 | 6 | 0 | 6 |
+| 244 | [Em Dinh](https://github.com/ace53thntu) <sub>&#64;ace53thntu</sub> | **658** | 330 | 324 | 0 | 0 |
+| 245 | [Tuan Nguyen](https://github.com/pluginmd) <sub>&#64;pluginmd</sub> | **654** | 56 | 468 | 0 | 29 |
+| 246 | [Tín Phạm](https://github.com/tinspham209) <sub>&#64;tinspham209</sub> | **652** | 552 | 45 | 46 | 0 |
+| 247 | [Hung Dev](https://github.com/Hung1510) <sub>&#64;Hung1510</sub> | **652** | 538 | 44 | 0 | 1 |
+| 248 | [Nhat Bui](https://github.com/nhat117) <sub>&#64;nhat117</sub> | **651** | 637 | 5 | 0 | 0 |
+| 249 | [QuanTrieuPCYT](https://github.com/QuanTrieuPCYT) <sub>&#64;QuanTrieuPCYT</sub> | **649** | 563 | 29 | 15 | 10 |
+| 250 | [Thuyen Code](https://github.com/thuyencode) <sub>&#64;thuyencode</sub> | **645** | 616 | 7 | 0 | 1 |
 
 </details>
 
@@ -1092,10 +1092,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Jack Phat](https://github.com/PhatJack) <sub>&#64;PhatJack</sub> | **643** | 496 | 121 | 4 | 0 |
-| 252 | [Hai Duong Tran](https://github.com/fuisl) <sub>&#64;fuisl</sub> | **637** | 359 | 105 | 3 | 146 |
-| 253 | [Harley Trung](https://github.com/harley) <sub>&#64;harley</sub> | **635** | 306 | 208 | 0 | 101 |
-| 254 | [Tuan Anh Tran](https://github.com/tuananh) <sub>&#64;tuananh</sub> | **629** | 586 | 6 | 0 | 6 |
+| 251 | [Tyler Nguyen](https://github.com/tylern91) <sub>&#64;tylern91</sub> | **645** | 436 | 164 | 5 | 25 |
+| 252 | [Jack Phat](https://github.com/PhatJack) <sub>&#64;PhatJack</sub> | **643** | 496 | 121 | 4 | 0 |
+| 253 | [Hai Duong Tran](https://github.com/fuisl) <sub>&#64;fuisl</sub> | **637** | 359 | 105 | 3 | 146 |
+| 254 | [Harley Trung](https://github.com/harley) <sub>&#64;harley</sub> | **635** | 306 | 208 | 0 | 101 |
 | 255 | [JAYDEV225](https://github.com/Jaytran2205) <sub>&#64;Jaytran2205</sub> | **628** | 528 | 0 | 0 | 2 |
 | 256 | [Brixton Pham](https://github.com/brixtonpham) <sub>&#64;brixtonpham</sub> | **628** | 317 | 216 | 0 | 10 |
 | 257 | [KindaLazy](https://github.com/LuongHaMinhVy) <sub>&#64;LuongHaMinhVy</sub> | **626** | 590 | 7 | 0 | 0 |

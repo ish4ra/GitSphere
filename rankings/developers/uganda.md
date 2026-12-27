@@ -1513,7 +1513,7 @@
 | 855 | [Sekiranda Hamza](https://github.com/Zanda256) <sub>&#64;Zanda256</sub> | **10** | 63 | <sub>Uganda</sub> |
 | 856 | [Andrew kezy](https://github.com/kezyandrew) <sub>&#64;kezyandrew</sub> | **10** | 62 | <sub>Uganda</sub> |
 | 857 | [Maurice Bagalwa](https://github.com/mbagalwa) <sub>&#64;mbagalwa</sub> | **10** | 61 | <sub>kampala, Uganda</sub> |
-| 858 | [leomuko](https://github.com/leomuko) <sub>&#64;leomuko</sub> | **10** | 55 | <sub>Kampala Uganda</sub> |
+| 858 | [leomuko](https://github.com/leomuko) <sub>&#64;leomuko</sub> | **10** | 57 | <sub>Kampala Uganda</sub> |
 | 859 | [Edith Naisanga](https://github.com/nedith) <sub>&#64;nedith</sub> | **10** | 53 | <sub>Kampala, Uganda</sub> |
 | 860 | [Denish Jackson Komakech](https://github.com/denishjackson1) <sub>&#64;denishjackson1</sub> | **10** | 52 | <sub>Kampala, Uganda</sub> |
 | 861 | [Denise Priscila](https://github.com/PriscilaDenise) <sub>&#64;PriscilaDenise</sub> | **10** | 47 | <sub>Kampala- Uganda</sub> |

@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/iglocska"><img src="https://avatars.githubusercontent.com/u/3668672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglocska"><b>Andras Iklody</b></a><br><sub>&#64;iglocska · 231 followers</sub></td>
+<td><a href="https://github.com/iglocska"><img src="https://avatars.githubusercontent.com/u/3668672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglocska"><b>Andras Iklody</b></a><br><sub>&#64;iglocska · 232 followers</sub></td>
 <td align="right"><b>2,922</b></td>
 <td align="right">2,897</td>
 <td align="right">10</td>
@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12 · 862 followers</sub></td>
+<td align="right"><b>1,078</b></td>
+<td align="right">854</td>
+<td align="right">22</td>
+<td align="right">167</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/bartlomiejmarszal"><img src="https://avatars.githubusercontent.com/u/16231681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartlomiejmarszal"><b>Bartłomiej Marszał</b></a><br><sub>&#64;bartlomiejmarszal · 3 followers</sub></td>
 <td align="right"><b>1,074</b></td>
 <td align="right">535</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/hutchx86"><img src="https://avatars.githubusercontent.com/u/38889018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hutchx86"><b>hutchx86</b></a><br><sub>&#64;hutchx86 · 5 followers</sub></td>
 <td align="right"><b>1,060</b></td>
 <td align="right">1,011</td>
@@ -538,7 +547,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/SebRunNature"><img src="https://avatars.githubusercontent.com/u/269757227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebRunNature"><b>Seb Run Nature</b></a><br><sub>&#64;SebRunNature · 0 followers</sub></td>
 <td align="right"><b>1,052</b></td>
 <td align="right">939</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/schnellerhase"><img src="https://avatars.githubusercontent.com/u/56360279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schnellerhase"><b>Paul T. Kühner</b></a><br><sub>&#64;schnellerhase · 13 followers</sub></td>
 <td align="right"><b>1,031</b></td>
 <td align="right">611</td>
@@ -556,22 +565,13 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/kimwalisch"><img src="https://avatars.githubusercontent.com/u/4656219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimwalisch"><b>Kim Walisch</b></a><br><sub>&#64;kimwalisch · 279 followers</sub></td>
 <td align="right"><b>1,009</b></td>
 <td align="right">913</td>
 <td align="right">86</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12 · 861 followers</sub></td>
-<td align="right"><b>1,000</b></td>
-<td align="right">818</td>
-<td align="right">22</td>
-<td align="right">130</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1892,10 +1892,10 @@
 | 4 | [Jason Rebelo](https://github.com/igotinfected) <sub>&#64;igotinfected</sub> | **467** | #68 |
 | 5 | [Hameer Abbasi](https://github.com/hameerabbasi) <sub>&#64;hameerabbasi</sub> | **284** | #108 |
 | 6 | [Bruno Pacheco](https://github.com/brunopacheco1) <sub>&#64;brunopacheco1</sub> | **202** | #15 |
-| 7 | [Julien Antony](https://github.com/SeriousJul) <sub>&#64;SeriousJul</sub> | **145** | #30 |
-| 8 | [Bartłomiej Marszał](https://github.com/bartlomiejmarszal) <sub>&#64;bartlomiejmarszal</sub> | **133** | #56 |
-| 9 | [Quentin McGaw](https://github.com/qdm12) <sub>&#64;qdm12</sub> | **130** | #61 |
-| 10 | [Paul T. Kühner](https://github.com/schnellerhase) <sub>&#64;schnellerhase</sub> | **128** | #59 |
+| 7 | [Quentin McGaw](https://github.com/qdm12) <sub>&#64;qdm12</sub> | **167** | #56 |
+| 8 | [Julien Antony](https://github.com/SeriousJul) <sub>&#64;SeriousJul</sub> | **145** | #30 |
+| 9 | [Bartłomiej Marszał](https://github.com/bartlomiejmarszal) <sub>&#64;bartlomiejmarszal</sub> | **133** | #57 |
+| 10 | [Paul T. Kühner](https://github.com/schnellerhase) <sub>&#64;schnellerhase</sub> | **128** | #60 |
 
 </details>
 

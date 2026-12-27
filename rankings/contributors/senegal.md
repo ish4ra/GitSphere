@@ -1577,14 +1577,14 @@
 | 725 | [Assane Dione](https://github.com/as199) <sub>&#64;as199</sub> | **16** | 14 | 1 | 0 | 0 |
 | 726 | [Sokhna Magné MBOUP](https://github.com/magneiTIC) <sub>&#64;magneiTIC</sub> | **16** | 14 | 0 | 0 | 0 |
 | 727 | [ATTOISSE Mohamed](https://github.com/ATTOISSE) <sub>&#64;ATTOISSE</sub> | **16** | 13 | 0 | 0 | 0 |
-| 728 | [Mbaye Babou](https://github.com/134130U) <sub>&#64;134130U</sub> | **16** | 11 | 0 | 0 | 0 |
-| 729 | [Koffi Emmanuel Martin GAMISSO](https://github.com/GAMISSO) <sub>&#64;GAMISSO</sub> | **16** | 9 | 1 | 0 | 0 |
-| 730 | [Mamadou Diouf](https://github.com/MAMADOU12-max) <sub>&#64;MAMADOU12-max</sub> | **16** | 9 | 4 | 0 | 0 |
-| 731 | [Moussa Djibril Tegama](https://github.com/tegamamoussa-devops) <sub>&#64;tegamamoussa-devops</sub> | **16** | 8 | 0 | 0 | 0 |
-| 732 | [Pape Malick DIOP](https://github.com/YunoGr) <sub>&#64;YunoGr</sub> | **16** | 6 | 1 | 0 | 0 |
-| 733 | [Bachir Ndiaye](https://github.com/bachirNdiaye) <sub>&#64;bachirNdiaye</sub> | **15** | 14 | 0 | 0 | 0 |
-| 734 | [THIANDOUM Jr](https://github.com/thiandoumJr) <sub>&#64;thiandoumJr</sub> | **15** | 12 | 0 | 0 | 0 |
-| 735 | [Mouhamadou Moustapha CAMARA](https://github.com/mmkmou) <sub>&#64;mmkmou</sub> | **15** | 11 | 0 | 0 | 0 |
+| 728 | [Koffi Emmanuel Martin GAMISSO](https://github.com/GAMISSO) <sub>&#64;GAMISSO</sub> | **16** | 9 | 1 | 0 | 0 |
+| 729 | [Mamadou Diouf](https://github.com/MAMADOU12-max) <sub>&#64;MAMADOU12-max</sub> | **16** | 9 | 4 | 0 | 0 |
+| 730 | [Moussa Djibril Tegama](https://github.com/tegamamoussa-devops) <sub>&#64;tegamamoussa-devops</sub> | **16** | 8 | 0 | 0 | 0 |
+| 731 | [Pape Malick DIOP](https://github.com/YunoGr) <sub>&#64;YunoGr</sub> | **16** | 6 | 1 | 0 | 0 |
+| 732 | [Bachir Ndiaye](https://github.com/bachirNdiaye) <sub>&#64;bachirNdiaye</sub> | **15** | 14 | 0 | 0 | 0 |
+| 733 | [THIANDOUM Jr](https://github.com/thiandoumJr) <sub>&#64;thiandoumJr</sub> | **15** | 12 | 0 | 0 | 0 |
+| 734 | [Mouhamadou Moustapha CAMARA](https://github.com/mmkmou) <sub>&#64;mmkmou</sub> | **15** | 11 | 0 | 0 | 0 |
+| 735 | [Mbaye Babou](https://github.com/134130U) <sub>&#64;134130U</sub> | **15** | 11 | 0 | 0 | 0 |
 | 736 | [Baba NGOM](https://github.com/alameenjr7) <sub>&#64;alameenjr7</sub> | **15** | 11 | 4 | 0 | 0 |
 | 737 | [noahmedra](https://github.com/oscarmedra) <sub>&#64;oscarmedra</sub> | **15** | 8 | 1 | 0 | 0 |
 | 738 | [Mamadou LOUM](https://github.com/mamadouloum) <sub>&#64;mamadouloum</sub> | **15** | 7 | 6 | 0 | 0 |

@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/titoBouzout"><img src="https://avatars.githubusercontent.com/u/64156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titoBouzout"><b>Tito</b></a><br><sub>&#64;titoBouzout</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>

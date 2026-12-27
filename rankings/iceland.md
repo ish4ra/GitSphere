@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/SuprDewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuprDewd/T-414-AFLV"><b>SuprDewd/T-414-AFLV</b></a><br><sub>T-414-ÁFLV: A Competitive Programming Course</sub></td>
-<td align="right"><b>922</b></td>
-<td align="right">251</td>
+<td align="right"><b>923</b></td>
+<td align="right">252</td>
 <td>TeX</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Kotlin | 2 | █ | 4.4k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
 | C | 2 | █ | 2.9k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
 | SCSS | 1 | ▌ | 1.8k | #13 <a href="https://github.com/jh3y/whirl">jh3y/whirl</a> |
-| TeX | 1 | ▌ | 922 | #21 <a href="https://github.com/SuprDewd/T-414-AFLV">SuprDewd/T-414-AFLV</a> |
+| TeX | 1 | ▌ | 923 | #21 <a href="https://github.com/SuprDewd/T-414-AFLV">SuprDewd/T-414-AFLV</a> |
 | Vue | 1 | ▌ | 410 | #50 <a href="https://github.com/penguin-statistics/frontend-v2">penguin-statistics/frontend-v2</a> |
 | Mathematica | 1 | ▌ | 403 | #52 <a href="https://github.com/szhorvat/MaTeX">szhorvat/MaTeX</a> |
 | C# | 1 | ▌ | 371 | #56 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 203 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 34 of 107 in round 1.
+- **Location discovery:** term 37 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeyBiryukov"><b>Sergey Biryukov</b></a><br><sub>&#64;SergeyBiryukov</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>690</b></td>
 <td align="right">40</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
@@ -1684,7 +1684,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,068 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 82 of 89 in round 1.
+- **Location discovery:** term 85 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

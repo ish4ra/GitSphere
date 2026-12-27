@@ -63,10 +63,10 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood · 609 followers</sub></td>
-<td align="right"><b>1,138</b></td>
-<td align="right">627</td>
-<td align="right">12</td>
-<td align="right">469</td>
+<td align="right"><b>1,174</b></td>
+<td align="right">645</td>
+<td align="right">13</td>
+<td align="right">486</td>
 <td align="right">16</td>
 </tr>
 <tr>
@@ -1780,7 +1780,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Omar Tood](https://github.com/omartood) <sub>&#64;omartood</sub> | **469** | #5 |
+| 🥇 | [Omar Tood](https://github.com/omartood) <sub>&#64;omartood</sub> | **486** | #5 |
 | 🥈 | [Mohamed Aweys Iman](https://github.com/MaxamedAweis90) <sub>&#64;MaxamedAweis90</sub> | **34** | #19 |
 | 🥉 | [Mohamed Osman](https://github.com/Mo-Osm-Dev774) <sub>&#64;Mo-Osm-Dev774</sub> | **9** | #80 |
 | 4 | [Hamda Mouhoumed](https://github.com/xamdoo) <sub>&#64;xamdoo</sub> | **9** | #180 |

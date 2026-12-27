@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-GeorgesW"><b>El Georges William</b></a><br><sub>&#64;El-GeorgesW</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">96</td>
-<td><sub>Libreville, Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ggboykxz"><b>Mr. ROBOT</b></a><br><sub>&#64;Ggboykxz</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">62</td>
 <td><sub>Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-GeorgesW"><b>El Georges William</b></a><br><sub>&#64;El-GeorgesW</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">96</td>
+<td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>

@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/gusthavosouza"><img src="https://avatars.githubusercontent.com/u/2455276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusthavosouza"><b>Gustavo De Souza</b></a><br><sub>&#64;gusthavosouza · 68 followers</sub></td>
+<td><a href="https://github.com/gusthavosouza"><img src="https://avatars.githubusercontent.com/u/2455276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusthavosouza"><b>Gustavo De Souza</b></a><br><sub>&#64;gusthavosouza · 67 followers</sub></td>
 <td align="right"><b>3,987</b></td>
 <td align="right">2,188</td>
 <td align="right">669</td>
@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/koddsson"><img src="https://avatars.githubusercontent.com/u/318208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koddsson"><b>Kristján Oddsson</b></a><br><sub>&#64;koddsson · 483 followers</sub></td>
+<td align="right"><b>1,020</b></td>
+<td align="right">536</td>
+<td align="right">241</td>
+<td align="right">26</td>
+<td align="right">209</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/omg-xtao"><img src="https://avatars.githubusercontent.com/u/100690902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omg-xtao"><b>omg-xtao</b></a><br><sub>&#64;omg-xtao · 182 followers</sub></td>
 <td align="right"><b>1,016</b></td>
 <td align="right">853</td>
@@ -502,7 +511,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/jalaldev1122"><img src="https://avatars.githubusercontent.com/u/191895485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalaldev1122"><b>Jalal Khan</b></a><br><sub>&#64;jalaldev1122 · 0 followers</sub></td>
 <td align="right"><b>1,008</b></td>
 <td align="right">1,005</td>
@@ -511,22 +520,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/vthorsteinsson"><img src="https://avatars.githubusercontent.com/u/8191848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vthorsteinsson"><b>Vilhjalmur Thorsteinsson</b></a><br><sub>&#64;vthorsteinsson · 74 followers</sub></td>
 <td align="right"><b>1,008</b></td>
 <td align="right">809</td>
 <td align="right">175</td>
 <td align="right">20</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/koddsson"><img src="https://avatars.githubusercontent.com/u/318208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koddsson"><b>Kristján Oddsson</b></a><br><sub>&#64;koddsson · 483 followers</sub></td>
-<td align="right"><b>1,006</b></td>
-<td align="right">541</td>
-<td align="right">240</td>
-<td align="right">27</td>
-<td align="right">191</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1893,7 +1893,7 @@
 - **Measured:** 1,300 of 2,143 discovered developers (843 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 34 of 107 in round 1.
+- **Location discovery:** term 37 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

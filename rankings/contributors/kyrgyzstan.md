@@ -296,11 +296,11 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeyBiryukov"><b>Sergey Biryukov</b></a><br><sub>&#64;SergeyBiryukov · 689 followers</sub></td>
-<td align="right"><b>836</b></td>
+<td><a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeyBiryukov"><b>Sergey Biryukov</b></a><br><sub>&#64;SergeyBiryukov · 690 followers</sub></td>
+<td align="right"><b>843</b></td>
 <td align="right">779</td>
 <td align="right">7</td>
-<td align="right">50</td>
+<td align="right">57</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1763,8 +1763,8 @@
 | 🥈 | [Daniyar Chambylov](https://github.com/daniyarchambylov) <sub>&#64;daniyarchambylov</sub> | **125** | #14 |
 | 🥉 | [Ivan Stakhov](https://github.com/left-try) <sub>&#64;left-try</sub> | **115** | #4 |
 | 4 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **111** | #72 |
-| 5 | [Rambo](https://github.com/ramilsalihar) <sub>&#64;ramilsalihar</sub> | **52** | #25 |
-| 6 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **50** | #31 |
+| 5 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **57** | #31 |
+| 6 | [Rambo](https://github.com/ramilsalihar) <sub>&#64;ramilsalihar</sub> | **52** | #25 |
 | 7 | [Ikymuco](https://github.com/kymuco) <sub>&#64;kymuco</sub> | **45** | #3 |
 | 8 | [Andrew Ivanov](https://github.com/F1ameX) <sub>&#64;F1ameX</sub> | **43** | #153 |
 | 9 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **36** | #10 |
@@ -1797,7 +1797,7 @@
 - **Measured:** 1,300 of 2,068 discovered developers (768 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 82 of 89 in round 1.
+- **Location discovery:** term 85 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

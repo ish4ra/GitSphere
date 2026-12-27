@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/gabrielmjr"><img src="https://avatars.githubusercontent.com/u/89402675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielmjr"><b>Gabriel Mucacho Júnior</b></a><br><sub>&#64;gabrielmjr</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">7</td>
 <td><sub>Maputo/Mozambique</sub></td>
 </tr>
@@ -786,14 +786,14 @@
 | 152 | [Célio Cumba](https://github.com/CelioJoaquimCumba) <sub>&#64;CelioJoaquimCumba</sub> | **23** | 25 | <sub>Maputo, Mozambique</sub> |
 | 153 | [Tatenda](https://github.com/ProlificCoder17) <sub>&#64;ProlificCoder17</sub> | **23** | 23 | <sub>Maputo, Mozambique</sub> |
 | 154 | [Ergito Vilanculos](https://github.com/realrgt) <sub>&#64;realrgt</sub> | **23** | 21 | <sub>Mozambique, Maputo</sub> |
-| 155 | [Anisio Mandlate](https://github.com/AnisioMandlate) <sub>&#64;AnisioMandlate</sub> | **23** | 9 | <sub>Maputo, Mozambique</sub> |
-| 156 | [Jose Machava](https://github.com/josesmachava) <sub>&#64;josesmachava</sub> | **23** | 7 | <sub>Mozambique</sub> |
-| 157 | [Francisco Inoque](https://github.com/frantchessico) <sub>&#64;frantchessico</sub> | **22** | 291 | <sub>Moçambique</sub> |
-| 158 | [Edson Macamo](https://github.com/EdsonMacamo) <sub>&#64;EdsonMacamo</sub> | **22** | 57 | <sub>Maputo, Mozambique</sub> |
-| 159 | [M1ngos](https://github.com/M1ngos) <sub>&#64;M1ngos</sub> | **22** | 44 | <sub>Maputo, Mozambique</sub> |
-| 160 | [Júlio Rafael](https://github.com/juliomrafael) <sub>&#64;juliomrafael</sub> | **22** | 41 | <sub>Maputo - Moçambique</sub> |
-| 161 | [Luzídio Rafael](https://github.com/Luzidio) <sub>&#64;Luzidio</sub> | **22** | 29 | <sub>Maputo, Moçambique</sub> |
-| 162 | [Mardel J. Juma](https://github.com/MardelJ) <sub>&#64;MardelJ</sub> | **22** | 20 | <sub>Maputo</sub> |
+| 155 | [Mardel J. Juma](https://github.com/MardelJ) <sub>&#64;MardelJ</sub> | **23** | 20 | <sub>Maputo</sub> |
+| 156 | [Anisio Mandlate](https://github.com/AnisioMandlate) <sub>&#64;AnisioMandlate</sub> | **23** | 9 | <sub>Maputo, Mozambique</sub> |
+| 157 | [Jose Machava](https://github.com/josesmachava) <sub>&#64;josesmachava</sub> | **23** | 7 | <sub>Mozambique</sub> |
+| 158 | [Francisco Inoque](https://github.com/frantchessico) <sub>&#64;frantchessico</sub> | **22** | 291 | <sub>Moçambique</sub> |
+| 159 | [Edson Macamo](https://github.com/EdsonMacamo) <sub>&#64;EdsonMacamo</sub> | **22** | 57 | <sub>Maputo, Mozambique</sub> |
+| 160 | [M1ngos](https://github.com/M1ngos) <sub>&#64;M1ngos</sub> | **22** | 44 | <sub>Maputo, Mozambique</sub> |
+| 161 | [Júlio Rafael](https://github.com/juliomrafael) <sub>&#64;juliomrafael</sub> | **22** | 41 | <sub>Maputo - Moçambique</sub> |
+| 162 | [Luzídio Rafael](https://github.com/Luzidio) <sub>&#64;Luzidio</sub> | **22** | 29 | <sub>Maputo, Moçambique</sub> |
 | 163 | [Edson Uamusse](https://github.com/Uamusse) <sub>&#64;Uamusse</sub> | **22** | 12 | <sub>Maputo, Mozambique</sub> |
 | 164 | [Edmilton Leonel](https://github.com/Edmilton-Leonel) <sub>&#64;Edmilton-Leonel</sub> | **22** | 2 | <sub>Moçambique, Inhambane, Vilancul…</sub> |
 | 165 | [Maizer Aly de Oliveira Gomes](https://github.com/MaizerGomes) <sub>&#64;MaizerGomes</sub> | **21** | 135 | <sub>Moçambique</sub> |
@@ -1675,7 +1675,7 @@
 | Quelimane | 10 | ▎ | #9 <a href="https://github.com/jose-bone">&#64;jose-bone</a> |
 | Nampula | 9 | ▏ | #21 <a href="https://github.com/EMEDE2014">&#64;EMEDE2014</a> |
 | Tete | 6 | ▏ | #108 <a href="https://github.com/carlosmaemo">&#64;carlosmaemo</a> |
-| Maputo - Moçambique | 5 | ▏ | #160 <a href="https://github.com/juliomrafael">&#64;juliomrafael</a> |
+| Maputo - Moçambique | 5 | ▏ | #161 <a href="https://github.com/juliomrafael">&#64;juliomrafael</a> |
 | Maputo Mozambique | 5 | ▏ | #336 <a href="https://github.com/Denilson87">&#64;Denilson87</a> |
 | Mozambique - Maputo | 5 | ▏ | #575 <a href="https://github.com/CauaAlfa">&#64;CauaAlfa</a> |
 | Mozambique-Maputo | 4 | ▏ | #339 <a href="https://github.com/KelvenBango">&#64;KelvenBango</a> |

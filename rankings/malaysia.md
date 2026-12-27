@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/MoH-Malaysia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoH-Malaysia/covid19-public"><b>MoH-Malaysia/covid19-public</b></a><br><sub>Official data on the COVID-19 epidemic in Malaysia. Powered by CPRC, CPRC Hospital System, MKAK, and MySejahtera.</sub></td>
 <td align="right"><b>971</b></td>
-<td align="right">640</td>
+<td align="right">639</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

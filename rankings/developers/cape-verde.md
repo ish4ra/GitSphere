@@ -402,31 +402,31 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/Jerry-523"><img src="https://avatars.githubusercontent.com/u/92488227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry-523"><b>Péricles Borges</b></a><br><sub>&#64;Jerry-523</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">80</td>
+<td><sub>Mindelo, Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/Steravy"><img src="https://avatars.githubusercontent.com/u/116315400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steravy"><b>Stefan Victoria</b></a><br><sub>&#64;Steravy</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">69</td>
 <td><sub>Praia, Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/AlexsanderHamir"><img src="https://avatars.githubusercontent.com/u/98370540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexsanderHamir"><b>Alexsander Hamir</b></a><br><sub>&#64;AlexsanderHamir</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">63</td>
 <td><sub>CA, SF</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/B1NT0N"><img src="https://avatars.githubusercontent.com/u/71524789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B1NT0N"><b>Kleiton Andrade</b></a><br><sub>&#64;B1NT0N</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">23</td>
 <td><sub>Praia, Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/Jerry-523"><img src="https://avatars.githubusercontent.com/u/92488227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jerry-523"><b>Péricles Borges</b></a><br><sub>&#64;Jerry-523</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">80</td>
-<td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>

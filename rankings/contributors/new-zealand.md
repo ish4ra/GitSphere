@@ -692,12 +692,12 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt · 3,557 followers</sub></td>
-<td align="right"><b>2,099</b></td>
-<td align="right">1,476</td>
-<td align="right">433</td>
+<td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt · 3,558 followers</sub></td>
+<td align="right"><b>2,078</b></td>
+<td align="right">1,461</td>
+<td align="right">431</td>
 <td align="right">1</td>
-<td align="right">169</td>
+<td align="right">167</td>
 </tr>
 <tr>
 <td align="right">76</td>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/papapitufo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/papapitufo/atlas"><b>papapitufo/atlas</b></a><br><sub>Claude Code plugin: see a codebase as nested boxes, and what changed</sub></td>
-<td align="right"><b>997</b></td>
+<td align="right"><b>1,004</b></td>
 <td align="right">78</td>
 <td>JavaScript</td>
 </tr>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
 - 68 multi-repository owners are queued for expansion.
-- **Location discovery:** term 1 of 17 in round 1.
+- **Location discovery:** term 4 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

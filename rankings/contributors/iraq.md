@@ -978,19 +978,19 @@
 | 142 | [ENZO](https://github.com/enzo963) <sub>&#64;enzo963</sub> | **205** | 182 | 3 | 0 | 0 |
 | 143 | [Hayder .](https://github.com/PROG-ALONE) <sub>&#64;PROG-ALONE</sub> | **204** | 191 | 2 | 0 | 0 |
 | 144 | [BAQIR](https://github.com/broksil) <sub>&#64;broksil</sub> | **203** | 191 | 0 | 0 | 0 |
-| 145 | [Pawan Osman](https://github.com/PawanOsman) <sub>&#64;PawanOsman</sub> | **197** | 193 | 0 | 0 | 1 |
-| 146 | [Wathiq Zeyad](https://github.com/wathiq-iq) <sub>&#64;wathiq-iq</sub> | **196** | 181 | 7 | 0 | 0 |
-| 147 | [Salam Alta&#39;ey](https://github.com/TheOnlyySam) <sub>&#64;TheOnlyySam</sub> | **195** | 164 | 5 | 0 | 0 |
-| 148 | [Ali Ahmed Al-Zaidi](https://github.com/ali-ahmed-dev) <sub>&#64;ali-ahmed-dev</sub> | **192** | 180 | 0 | 0 | 0 |
-| 149 | [HyderYuri](https://github.com/HyderHadi) <sub>&#64;HyderHadi</sub> | **190** | 179 | 1 | 0 | 0 |
-| 150 | [Tholfikar Mohammed](https://github.com/Zolfikaar) <sub>&#64;Zolfikaar</sub> | **190** | 178 | 5 | 0 | 0 |
-| 151 | [mohammed ali almaliky](https://github.com/mhmdali98) <sub>&#64;mhmdali98</sub> | **190** | 97 | 80 | 1 | 0 |
-| 152 | [Taha Nawfal](https://github.com/tahanawfal) <sub>&#64;tahanawfal</sub> | **189** | 176 | 4 | 0 | 1 |
-| 153 | [Hussein Shoqanebi](https://github.com/theshoqanebi) <sub>&#64;theshoqanebi</sub> | **187** | 172 | 1 | 0 | 0 |
-| 154 | [Saad Natiq Nori Nori](https://github.com/SaadNatiqNori) <sub>&#64;SaadNatiqNori</sub> | **187** | 147 | 36 | 0 | 0 |
-| 155 | [OmarAlesharie](https://github.com/OmarAlesharie) <sub>&#64;OmarAlesharie</sub> | **184** | 179 | 0 | 0 | 0 |
-| 156 | [ISMAIL ALKHALAF](https://github.com/ismailssmmss) <sub>&#64;ismailssmmss</sub> | **184** | 169 | 0 | 0 | 0 |
-| 157 | [sajjad&#95;salam](https://github.com/sajjad-salam) <sub>&#64;sajjad-salam</sub> | **184** | 135 | 25 | 0 | 13 |
+| 145 | [sajjad&#95;salam](https://github.com/sajjad-salam) <sub>&#64;sajjad-salam</sub> | **199** | 148 | 26 | 0 | 13 |
+| 146 | [Pawan Osman](https://github.com/PawanOsman) <sub>&#64;PawanOsman</sub> | **197** | 193 | 0 | 0 | 1 |
+| 147 | [Wathiq Zeyad](https://github.com/wathiq-iq) <sub>&#64;wathiq-iq</sub> | **196** | 181 | 7 | 0 | 0 |
+| 148 | [Salam Alta&#39;ey](https://github.com/TheOnlyySam) <sub>&#64;TheOnlyySam</sub> | **195** | 164 | 5 | 0 | 0 |
+| 149 | [Ali Ahmed Al-Zaidi](https://github.com/ali-ahmed-dev) <sub>&#64;ali-ahmed-dev</sub> | **192** | 180 | 0 | 0 | 0 |
+| 150 | [HyderYuri](https://github.com/HyderHadi) <sub>&#64;HyderHadi</sub> | **190** | 179 | 1 | 0 | 0 |
+| 151 | [Tholfikar Mohammed](https://github.com/Zolfikaar) <sub>&#64;Zolfikaar</sub> | **190** | 178 | 5 | 0 | 0 |
+| 152 | [mohammed ali almaliky](https://github.com/mhmdali98) <sub>&#64;mhmdali98</sub> | **190** | 97 | 80 | 1 | 0 |
+| 153 | [Taha Nawfal](https://github.com/tahanawfal) <sub>&#64;tahanawfal</sub> | **189** | 176 | 4 | 0 | 1 |
+| 154 | [Hussein Shoqanebi](https://github.com/theshoqanebi) <sub>&#64;theshoqanebi</sub> | **187** | 172 | 1 | 0 | 0 |
+| 155 | [Saad Natiq Nori Nori](https://github.com/SaadNatiqNori) <sub>&#64;SaadNatiqNori</sub> | **187** | 147 | 36 | 0 | 0 |
+| 156 | [OmarAlesharie](https://github.com/OmarAlesharie) <sub>&#64;OmarAlesharie</sub> | **184** | 179 | 0 | 0 | 0 |
+| 157 | [ISMAIL ALKHALAF](https://github.com/ismailssmmss) <sub>&#64;ismailssmmss</sub> | **184** | 169 | 0 | 0 | 0 |
 | 158 | [Mahdi K.](https://github.com/m2k7m) <sub>&#64;m2k7m</sub> | **184** | 130 | 34 | 1 | 5 |
 | 159 | [Nariman Gardi](https://github.com/NarimanGardi) <sub>&#64;NarimanGardi</sub> | **182** | 165 | 2 | 0 | 0 |
 | 160 | [Samad Shukr](https://github.com/SamadDev) <sub>&#64;SamadDev</sub> | **180** | 177 | 0 | 0 | 0 |
