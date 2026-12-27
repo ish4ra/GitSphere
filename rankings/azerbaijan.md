@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;25k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AZ.json">JSON</a>
 
 </div>
 
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/redcell"><b>martian56/redcell</b></a><br><sub>AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the rep…</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">140</td>
+<td align="right"><b>545</b></td>
+<td align="right">148</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -101,156 +101,156 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/logicclient9921.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logicclient9921/valhalla-ubermod"><b>logicclient9921/valhalla-ubermod</b></a><br><sub>Valhalla Ubermod is a multi-effects plugin for Windows audio production. Includes modulated delay, chorus and reverb al…</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/Adelcarvalho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adelcarvalho/u-he-zebra-2"><b>Adelcarvalho/u-he-zebra-2</b></a><br><sub>u-he Zebra 2 is the German company&#39;s modular synthesiser for sound designers, pairing wired comb-based oscillators with…</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/qiangc3lik16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qiangc3lik16/waves-abbey-road-chambers"><b>qiangc3lik16/waves-abbey-road-chambers</b></a><br><sub>Waves Abbey Road Chambers; convolution reverb plugin for the Windows desktop; Studio Two echo chamber impulse response,…</sub></td>
+<td align="right"><b>436</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/reporockgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reporockgrey/izotope-rx-11-elements"><b>reporockgrey/izotope-rx-11-elements</b></a><br><sub>iZotope Rx 11 Elements is an audio repair toolkit for Windows editors. Includes Breath Control, Repair Assistant and Mu…</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/JianWijaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JianWijaya/heavyocity-gravity-pack-2"><b>JianWijaya/heavyocity-gravity-pack-2</b></a><br><sub>Heavyocity Gravity Pack 2 is a cinematic sound library for Kontakt that layers evolving pads, pulses, and textures into…</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">17</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mqtt"><b>sabuhish/fastapi-mqtt</b></a><br><sub>fastapi-mqtt is extension for MQTT protocol</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">18</td>
 <td><img src="https://github.com/azerioid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azerioid/azerioid-stack-manager"><b>azerioid/azerioid-stack-manager</b></a></td>
 <td align="right"><b>384</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">19</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/bunpod"><b>kamranbekirovyz/bunpod</b></a><br><sub>🎙️ Podcast player with Material 3 Expressive &amp; Flutter</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">35</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">20</td>
 <td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture"><b>TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture</b></a><br><sub>A real-world example of a shopping basket API built with C#, showcasing Domain-Driven Design (DDD), Clean Architecture,…</sub></td>
 <td align="right"><b>330</b></td>
 <td align="right">59</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">21</td>
 <td><img src="https://github.com/tomipiriyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomipiriyev/Loko"><b>tomipiriyev/Loko</b></a><br><sub>Tiny GPS tracker with LoraWAN</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">50</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">22</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax"><b>AfigAliyev/Cinemax</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android.</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">30</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack"><b>Kenan2000/CDDA-Structured-Kenan-Modpack</b></a><br><sub>Kenan&#39;s personal modpack for Cataclysm - Dark Days Ahead</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">24</td>
 <td><img src="https://github.com/EminYahyayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EminYahyayev/udacity-popular-movies"><b>EminYahyayev/udacity-popular-movies</b></a><br><sub>Android developer nanodegree, Projects 1 &amp; 2: Popular Movies app</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">111</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/Otopack-Mods-Updates"><b>Kenan2000/Otopack-Mods-Updates</b></a><br><sub>The Otopack soundpack for Cataclysm - Dark Days Ahead that i will try to maintain from now on and make some new small u…</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">26</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/vector"><b>theahmadov/vector</b></a><br><sub>Open source osint project.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">27</td>
 <td><img src="https://github.com/telman03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telman03/gocraft"><b>telman03/gocraft</b></a><br><sub>Create Go projects faster → Auth, DB, gRPC, Docker, Swagger, and monitoring included.</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Devlaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlaner/devlane"><b>Devlaner/devlane</b></a><br><sub>Open-source Jira, Linear, Monday, ClickUp and Plane alternative. Devlane is a modern project management platform to man…</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">69</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">29</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/DataNova"><b>mearashadowfax/DataNova</b></a><br><sub>Open-source Astro website template with TailwindCSS, Keystatic CMS, and Astro DB support</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">29</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">30</td>
 <td><img src="https://github.com/nicefaa6waa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicefaa6waa/genshin-sddm-theme"><b>nicefaa6waa/genshin-sddm-theme</b></a><br><sub>Animated Genshin Log in screen theme for SDMM</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">12</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">31</td>
 <td><img src="https://github.com/aghayeffemin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aghayeffemin/aspnetcore.ntier"><b>aghayeffemin/aspnetcore.ntier</b></a><br><sub>.NET Core N-Tier architecture Web Api sample project.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/reporockgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reporockgrey/izotope-rx-11-elements"><b>reporockgrey/izotope-rx-11-elements</b></a><br><sub>iZotope Rx 11 Elements is an audio repair toolkit for Windows editors. Includes Breath Control, Repair Assistant and Mu…</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/qiangc3lik16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qiangc3lik16/waves-abbey-road-chambers"><b>qiangc3lik16/waves-abbey-road-chambers</b></a><br><sub>Waves Abbey Road Chambers; convolution reverb plugin for the Windows desktop; Studio Two echo chamber impulse response,…</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/Adelcarvalho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adelcarvalho/u-he-zebra-2"><b>Adelcarvalho/u-he-zebra-2</b></a><br><sub>u-he Zebra 2 is the German company&#39;s modular synthesiser for sound designers, pairing wired comb-based oscillators with…</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/logicclient9921.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logicclient9921/valhalla-ubermod"><b>logicclient9921/valhalla-ubermod</b></a><br><sub>Valhalla Ubermod is a multi-effects plugin for Windows audio production. Includes modulated delay, chorus and reverb al…</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">32</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/skills"><b>kamranbekirovyz/skills</b></a><br><sub>🤖 Agentic skills for building beautiful Flutter apps</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">150</td>
+<td align="right"><b>145</b></td>
+<td align="right">156</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -733,21 +733,21 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| Rust | 9 | ███ | 2.9k | #7 <a href="https://github.com/lopezgalina21/sqlwave-12">lopezgalina21/sqlwave-12</a> |
+| Rust | 9 | ███ | 4.0k | #7 <a href="https://github.com/lopezgalina21/sqlwave-12">lopezgalina21/sqlwave-12</a> |
 | TypeScript | 8 | ██▋ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
-| No language detected | 8 | ██▋ | 872 | #19 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
-| Dart | 8 | ██▋ | 817 | #15 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| No language detected | 8 | ██▋ | 873 | #23 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
+| Dart | 8 | ██▋ | 817 | #19 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 8 | ██▋ | 413 | #54 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| C# | 7 | ██▍ | 807 | #16 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| C# | 7 | ██▍ | 807 | #20 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Swift | 5 | █▋ | 431 | #36 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | Go | 4 | █▍ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | C | 4 | █▍ | 283 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
-| Kotlin | 3 | █ | 479 | #18 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
-| Java | 3 | █ | 319 | #20 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
-| PHP | 1 | ▍ | 384 | #14 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
-| HTML | 1 | ▍ | 299 | #17 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
-| QML | 1 | ▍ | 165 | #26 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
+| Kotlin | 3 | █ | 479 | #22 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
+| Java | 3 | █ | 319 | #24 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
+| PHP | 1 | ▍ | 384 | #18 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
+| HTML | 1 | ▍ | 299 | #21 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
+| QML | 1 | ▍ | 165 | #30 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #66 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 58 | #72 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #86 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |

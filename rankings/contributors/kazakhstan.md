@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemnovichkov"><b>Artem Novichkov</b></a><br><sub>&#64;artemnovichkov · 619 followers</sub></td>
+<td><a href="https://github.com/artemnovichkov"><img src="https://avatars.githubusercontent.com/u/5051597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemnovichkov"><b>Artem Novichkov</b></a><br><sub>&#64;artemnovichkov · 620 followers</sub></td>
 <td align="right"><b>1,178</b></td>
 <td align="right">1,071</td>
 <td align="right">46</td>
@@ -1025,7 +1025,7 @@
 | 189 | [purrfect](https://github.com/nurislamaibekuly) <sub>&#64;nurislamaibekuly</sub> | **381** | 349 | 7 | 0 | 1 |
 | 190 | [miko](https://github.com/mikonyaa) <sub>&#64;mikonyaa</sub> | **380** | 324 | 34 | 0 | 0 |
 | 191 | [Leon Kazaryan](https://github.com/LeonKazaryan) <sub>&#64;LeonKazaryan</sub> | **377** | 352 | 9 | 0 | 0 |
-| 192 | [Erzhan](https://github.com/kekland) <sub>&#64;kekland</sub> | **377** | 346 | 3 | 3 | 15 |
+| 192 | [Erzhan](https://github.com/kekland) <sub>&#64;kekland</sub> | **376** | 345 | 3 | 3 | 15 |
 | 193 | [Rinnnnnn&#95;](https://github.com/Uranury) <sub>&#64;Uranury</sub> | **372** | 255 | 88 | 0 | 2 |
 | 194 | [Mikhail Novoseltsev](https://github.com/Sameri11) <sub>&#64;Sameri11</sub> | **370** | 241 | 110 | 7 | 3 |
 | 195 | [Nurislam Aliyev](https://github.com/nursoulqxw) <sub>&#64;nursoulqxw</sub> | **366** | 326 | 14 | 0 | 0 |

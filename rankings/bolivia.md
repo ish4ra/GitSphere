@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Pericena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pericena/Droidjack"><b>Pericena/Droidjack</b></a><br><sub>Educational Android RAT - Authorized use only in controlled environments.</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">56</td>
+<td align="right"><b>156</b></td>
+<td align="right">57</td>
 <td>Smali</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/sss"><b>SergioRibera/sss</b></a><br><sub>SSS (Super ScreenShot): CLI/Lib to take amazing screenshot of code or screen with selector ui and OCR built-in</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
 | No language detected | 9 | ███▏ | 849 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
-| Rust | 8 | ██▊ | 462 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
+| Rust | 8 | ██▊ | 463 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██▏ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | Dart | 5 | █▊ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
@@ -750,7 +750,7 @@
 | CSS | 2 | ▊ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |
 | HTML | 2 | ▊ | 60 | #48 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
 | Java | 2 | ▊ | 60 | #49 <a href="https://github.com/fundacionjala/enforce-sonarqube-plugin">fundacionjala/enforce-sonarqube-plugin</a> |
-| Smali | 1 | ▍ | 155 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
+| Smali | 1 | ▍ | 156 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
 | Typst | 1 | ▍ | 54 | #33 <a href="https://github.com/jassielof/typst-templates">jassielof/typst-templates</a> |
 | Jupyter Notebook | 1 | ▍ | 48 | #37 <a href="https://github.com/gmendozah/AWS-Machine-Learning-Scholarship-Program">gmendozah/AWS-Machine-Learning-Scholars…</a> |
 | TeX | 1 | ▍ | 41 | #45 <a href="https://github.com/cr0wg4n/plantilla-latex-tesis-proyecto-de-grado">cr0wg4n/plantilla-latex-tesis-proyecto-…</a> |

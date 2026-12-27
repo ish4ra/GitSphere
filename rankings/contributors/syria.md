@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke · 223 followers</sub></td>
+<td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke · 225 followers</sub></td>
 <td align="right"><b>1,286</b></td>
 <td align="right">1,248</td>
 <td align="right">11</td>
@@ -936,7 +936,7 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Majd Kassem](https://github.com/majd-j-kassem) <sub>&#64;majd-j-kassem</sub> | **297** | 220 | 55 | 1 | 3 |
 | 102 | [Wajd Heshme](https://github.com/WajdMHeshme) <sub>&#64;WajdMHeshme</sub> | **296** | 253 | 36 | 0 | 0 |
-| 103 | [Wael Tarabishi](https://github.com/WaelTarabishi) <sub>&#64;WaelTarabishi</sub> | **293** | 244 | 16 | 0 | 0 |
+| 103 | [Wael Tarabishi](https://github.com/WaelTarabishi) <sub>&#64;WaelTarabishi</sub> | **294** | 244 | 16 | 0 | 0 |
 | 104 | [bayan&#95;ar](https://github.com/baya0) <sub>&#64;baya0</sub> | **291** | 190 | 96 | 0 | 0 |
 | 105 | [Abdallah&#95;Hjazi](https://github.com/AbdallahHijazi) <sub>&#64;AbdallahHijazi</sub> | **290** | 283 | 2 | 0 | 0 |
 | 106 | [Rashed Klo](https://github.com/RashedKlo) <sub>&#64;RashedKlo</sub> | **290** | 281 | 3 | 0 | 0 |

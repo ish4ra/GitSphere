@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/wangkanai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wangkanai/wangkanai"><b>wangkanai/wangkanai</b></a><br><sub>Wangkanai is a collection of ASP.NET Core libraries that was developed internally over time and share common usage that…</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>594</b></td>
 <td align="right">82</td>
 <td>C#</td>
 </tr>

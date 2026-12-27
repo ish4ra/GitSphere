@@ -13,25 +13,25 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;854k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;864k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VN.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>27 Dec 2025</b> to <b>27 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamnd"><b>Tam Nguyen Duc</b></a><br><sub>&#64;tamnd · 385 followers</sub></td>
-<td align="right"><b>91,679</b></td>
-<td align="right">75,760</td>
-<td align="right">8,821</td>
+<td><a href="https://github.com/tamnd"><img src="https://avatars.githubusercontent.com/u/1218621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamnd"><b>Tam Nguyen Duc</b></a><br><sub>&#64;tamnd · 392 followers</sub></td>
+<td align="right"><b>102,263</b></td>
+<td align="right">84,315</td>
+<td align="right">9,216</td>
 <td align="right">16</td>
-<td align="right">6,995</td>
+<td align="right">8,632</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrgoonie"><b>Duy /zuey/</b></a><br><sub>&#64;mrgoonie · 1,076 followers</sub></td>
+<td><a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrgoonie"><b>Duy /zuey/</b></a><br><sub>&#64;mrgoonie · 1,077 followers</sub></td>
 <td align="right"><b>15,692</b></td>
 <td align="right">7,444</td>
 <td align="right">4,286</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/TienNHM"><img src="https://avatars.githubusercontent.com/u/33385777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TienNHM"><b>Nguyễn Huỳnh Minh Tiến</b></a><br><sub>&#64;TienNHM · 170 followers</sub></td>
+<td><a href="https://github.com/TienNHM"><img src="https://avatars.githubusercontent.com/u/33385777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TienNHM"><b>Nguyễn Huỳnh Minh Tiến</b></a><br><sub>&#64;TienNHM · 169 followers</sub></td>
 <td align="right"><b>2,690</b></td>
 <td align="right">1,670</td>
 <td align="right">427</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/minhhungit"><img src="https://avatars.githubusercontent.com/u/2279508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minhhungit"><b>Jin</b></a><br><sub>&#64;minhhungit · 123 followers</sub></td>
+<td><a href="https://github.com/minhhungit"><img src="https://avatars.githubusercontent.com/u/2279508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minhhungit"><b>Jin</b></a><br><sub>&#64;minhhungit · 124 followers</sub></td>
 <td align="right"><b>1,875</b></td>
 <td align="right">1,815</td>
 <td align="right">0</td>
@@ -1689,20 +1689,20 @@
 | 829 | [xuanthinh2612](https://github.com/xuanthinh2612) <sub>&#64;xuanthinh2612</sub> | **33** | 28 | 0 | 0 | 0 |
 | 830 | [Lê Mạnh Niên](https://github.com/vtproduction) <sub>&#64;vtproduction</sub> | **33** | 20 | 5 | 0 | 0 |
 | 831 | [Phong Kaster](https://github.com/Phong-Kaster) <sub>&#64;Phong-Kaster</sub> | **33** | 13 | 1 | 0 | 0 |
-| 832 | [An Minh Hùng](https://github.com/anminhhung) <sub>&#64;anminhhung</sub> | **33** | 10 | 0 | 0 | 0 |
-| 833 | [Zin Myo Maung](https://github.com/phoelapyae) <sub>&#64;phoelapyae</sub> | **33** | 6 | 0 | 0 | 0 |
-| 834 | [Kai](https://github.com/codecrack3) <sub>&#64;codecrack3</sub> | **32** | 26 | 0 | 0 | 0 |
-| 835 | [7wilight](https://github.com/7wilightxdev) <sub>&#64;7wilightxdev</sub> | **32** | 18 | 3 | 0 | 1 |
-| 836 | [Hung Doan](https://github.com/hung-doan) <sub>&#64;hung-doan</sub> | **32** | 8 | 3 | 0 | 0 |
-| 837 | [Nguoi An Phu](https://github.com/nguoianphu) <sub>&#64;nguoianphu</sub> | **32** | 3 | 0 | 0 | 0 |
-| 838 | [Lan Phan](https://github.com/lanphan) <sub>&#64;lanphan</sub> | **32** | 0 | 0 | 0 | 0 |
-| 839 | [Courtlin Holt-Nguyen](https://github.com/courtlin-holt-nguyen) <sub>&#64;courtlin-holt-nguyen</sub> | **32** | 0 | 1 | 0 | 0 |
-| 840 | [Tuan Nguyen](https://github.com/toniqhz) <sub>&#64;toniqhz</sub> | **31** | 28 | 0 | 0 | 0 |
-| 841 | [Tâm Võ](https://github.com/vovantamvn) <sub>&#64;vovantamvn</sub> | **31** | 28 | 0 | 0 | 1 |
-| 842 | [Hoàng Dương](https://github.com/hoangduongit1997) <sub>&#64;hoangduongit1997</sub> | **31** | 25 | 0 | 0 | 0 |
-| 843 | [Bao Bui](https://github.com/quocbao238) <sub>&#64;quocbao238</sub> | **31** | 24 | 0 | 0 | 0 |
-| 844 | [Tien Huy Huynh](https://github.com/TienHuyIoT) <sub>&#64;TienHuyIoT</sub> | **31** | 14 | 0 | 0 | 0 |
-| 845 | [Jimmy](https://github.com/minhdangoz) <sub>&#64;minhdangoz</sub> | **30** | 10 | 0 | 0 | 0 |
+| 832 | [Zin Myo Maung](https://github.com/phoelapyae) <sub>&#64;phoelapyae</sub> | **33** | 6 | 0 | 0 | 0 |
+| 833 | [Kai](https://github.com/codecrack3) <sub>&#64;codecrack3</sub> | **32** | 26 | 0 | 0 | 0 |
+| 834 | [7wilight](https://github.com/7wilightxdev) <sub>&#64;7wilightxdev</sub> | **32** | 18 | 3 | 0 | 1 |
+| 835 | [Hung Doan](https://github.com/hung-doan) <sub>&#64;hung-doan</sub> | **32** | 8 | 3 | 0 | 0 |
+| 836 | [Nguoi An Phu](https://github.com/nguoianphu) <sub>&#64;nguoianphu</sub> | **32** | 3 | 0 | 0 | 0 |
+| 837 | [Lan Phan](https://github.com/lanphan) <sub>&#64;lanphan</sub> | **32** | 0 | 0 | 0 | 0 |
+| 838 | [Courtlin Holt-Nguyen](https://github.com/courtlin-holt-nguyen) <sub>&#64;courtlin-holt-nguyen</sub> | **32** | 0 | 1 | 0 | 0 |
+| 839 | [Tuan Nguyen](https://github.com/toniqhz) <sub>&#64;toniqhz</sub> | **31** | 28 | 0 | 0 | 0 |
+| 840 | [Tâm Võ](https://github.com/vovantamvn) <sub>&#64;vovantamvn</sub> | **31** | 28 | 0 | 0 | 1 |
+| 841 | [Hoàng Dương](https://github.com/hoangduongit1997) <sub>&#64;hoangduongit1997</sub> | **31** | 25 | 0 | 0 | 0 |
+| 842 | [Bao Bui](https://github.com/quocbao238) <sub>&#64;quocbao238</sub> | **31** | 24 | 0 | 0 | 0 |
+| 843 | [Tien Huy Huynh](https://github.com/TienHuyIoT) <sub>&#64;TienHuyIoT</sub> | **31** | 14 | 0 | 0 | 0 |
+| 844 | [Jimmy](https://github.com/minhdangoz) <sub>&#64;minhdangoz</sub> | **30** | 10 | 0 | 0 | 0 |
+| 845 | [An Minh Hùng](https://github.com/anminhhung) <sub>&#64;anminhhung</sub> | **30** | 6 | 0 | 0 | 0 |
 | 846 | [Nguyễn Trọng Tấn](https://github.com/TrongTan124) <sub>&#64;TrongTan124</sub> | **29** | 28 | 0 | 0 | 0 |
 | 847 | [Tuan Nguyen](https://github.com/anhtuan98) <sub>&#64;anhtuan98</sub> | **29** | 24 | 1 | 0 | 1 |
 | 848 | [Le Anh Duc](https://github.com/ladcva) <sub>&#64;ladcva</sub> | **28** | 27 | 0 | 0 | 0 |
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tam Nguyen Duc](https://github.com/tamnd) <sub>&#64;tamnd</sub> | **8,821** | #1 |
+| 🥇 | [Tam Nguyen Duc](https://github.com/tamnd) <sub>&#64;tamnd</sub> | **9,216** | #1 |
 | 🥈 | [Ngô Quốc Đạt](https://github.com/datlechin) <sub>&#64;datlechin</sub> | **6,823** | #3 |
 | 🥉 | [Duy /zuey/](https://github.com/mrgoonie) <sub>&#64;mrgoonie</sub> | **4,286** | #5 |
 | 4 | [Alan Nguyen](https://github.com/nguyenbinhanltv) <sub>&#64;nguyenbinhanltv</sub> | **2,977** | #10 |
@@ -1904,7 +1904,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Tam Nguyen Duc](https://github.com/tamnd) <sub>&#64;tamnd</sub> | **6,995** | #1 |
+| 🥇 | [Tam Nguyen Duc](https://github.com/tamnd) <sub>&#64;tamnd</sub> | **8,632** | #1 |
 | 🥈 | [Duy /zuey/](https://github.com/mrgoonie) <sub>&#64;mrgoonie</sub> | **3,618** | #5 |
 | 🥉 | [David Nguyen](https://github.com/hoangsvit) <sub>&#64;hoangsvit</sub> | **1,792** | #2 |
 | 4 | [Jang Trịnh](https://github.com/jangtrinh) <sub>&#64;jangtrinh</sub> | **1,490** | #17 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;321k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;322k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AM.json">JSON</a>
 
 </div>
 
@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivbeg"><b>Ivan Begtin</b></a><br><sub>&#64;ivbeg · 336 followers</sub></td>
+<td align="right"><b>5,559</b></td>
+<td align="right">4,201</td>
+<td align="right">1,162</td>
+<td align="right">2</td>
+<td align="right">186</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/anatoly-scherbakov"><img src="https://avatars.githubusercontent.com/u/2282888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anatoly-scherbakov"><b>Anatoly Scherbakov</b></a><br><sub>&#64;anatoly-scherbakov · 35 followers</sub></td>
 <td align="right"><b>4,894</b></td>
 <td align="right">4,442</td>
 <td align="right">240</td>
 <td align="right">126</td>
 <td align="right">82</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/ivbeg"><img src="https://avatars.githubusercontent.com/u/203209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivbeg"><b>Ivan Begtin</b></a><br><sub>&#64;ivbeg · 336 followers</sub></td>
-<td align="right"><b>4,866</b></td>
-<td align="right">3,681</td>
-<td align="right">989</td>
-<td align="right">2</td>
-<td align="right">186</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -999,15 +999,15 @@
 | 163 | [Davit Sahakyan](https://github.com/dsahakyan15) <sub>&#64;dsahakyan15</sub> | **385** | 311 | 29 | 0 | 28 |
 | 164 | [Vjattich](https://github.com/Vjattich) <sub>&#64;Vjattich</sub> | **383** | 346 | 25 | 0 | 0 |
 | 165 | [Ashod Nakashian](https://github.com/Ashod) <sub>&#64;Ashod</sub> | **379** | 284 | 65 | 30 | 0 |
-| 166 | [Alexander Petrov](https://github.com/meanmail) <sub>&#64;meanmail</sub> | **377** | 236 | 99 | 24 | 15 |
-| 167 | [Anton Vlasov](https://github.com/druidvav) <sub>&#64;druidvav</sub> | **372** | 337 | 27 | 0 | 1 |
-| 168 | [Narek](https://github.com/melixetian) <sub>&#64;melixetian</sub> | **371** | 256 | 27 | 47 | 30 |
-| 169 | [Pavel Konyakhin](https://github.com/solidados) <sub>&#64;solidados</sub> | **369** | 274 | 54 | 36 | 0 |
-| 170 | [Garik Petrosyan](https://github.com/garikpetrosyan00) <sub>&#64;garikpetrosyan00</sub> | **367** | 350 | 0 | 0 | 0 |
-| 171 | [Andranik Grigoryan](https://github.com/andranikasd) <sub>&#64;andranikasd</sub> | **362** | 264 | 86 | 0 | 0 |
-| 172 | [Vladimir Mazunin](https://github.com/mazunin-v-jb) <sub>&#64;mazunin-v-jb</sub> | **362** | 64 | 99 | 198 | 0 |
-| 173 | [Kiumars Sezavar](https://github.com/kiumars609) <sub>&#64;kiumars609</sub> | **361** | 360 | 0 | 0 | 0 |
-| 174 | [Mehdi Rezaei](https://github.com/mehdiraized) <sub>&#64;mehdiraized</sub> | **358** | 255 | 53 | 0 | 1 |
+| 166 | [Anton Vlasov](https://github.com/druidvav) <sub>&#64;druidvav</sub> | **372** | 337 | 27 | 0 | 1 |
+| 167 | [Narek](https://github.com/melixetian) <sub>&#64;melixetian</sub> | **371** | 256 | 27 | 47 | 30 |
+| 168 | [Pavel Konyakhin](https://github.com/solidados) <sub>&#64;solidados</sub> | **369** | 274 | 54 | 36 | 0 |
+| 169 | [Garik Petrosyan](https://github.com/garikpetrosyan00) <sub>&#64;garikpetrosyan00</sub> | **367** | 350 | 0 | 0 | 0 |
+| 170 | [Andranik Grigoryan](https://github.com/andranikasd) <sub>&#64;andranikasd</sub> | **362** | 264 | 86 | 0 | 0 |
+| 171 | [Vladimir Mazunin](https://github.com/mazunin-v-jb) <sub>&#64;mazunin-v-jb</sub> | **362** | 64 | 99 | 198 | 0 |
+| 172 | [Kiumars Sezavar](https://github.com/kiumars609) <sub>&#64;kiumars609</sub> | **361** | 360 | 0 | 0 | 0 |
+| 173 | [Mehdi Rezaei](https://github.com/mehdiraized) <sub>&#64;mehdiraized</sub> | **358** | 255 | 53 | 0 | 1 |
+| 174 | [Alexander Petrov](https://github.com/meanmail) <sub>&#64;meanmail</sub> | **358** | 217 | 99 | 24 | 15 |
 | 175 | [Dmitry Groza](https://github.com/boxfrommars) <sub>&#64;boxfrommars</sub> | **357** | 352 | 0 | 0 | 1 |
 | 176 | [Rud](https://github.com/rudolf1118) <sub>&#64;rudolf1118</sub> | **355** | 315 | 36 | 0 | 0 |
 | 177 | [Azat Davliatshin](https://github.com/azatdavliatshin) <sub>&#64;azatdavliatshin</sub> | **353** | 302 | 34 | 1 | 3 |
@@ -1871,7 +1871,7 @@
 | 🥇 | [Aaron Yordanyan](https://github.com/diazoxide) <sub>&#64;diazoxide</sub> | **4,019** | #2 |
 | 🥈 | [Danila Poyarkov](https://github.com/dannote) <sub>&#64;dannote</sub> | **2,111** | #1 |
 | 🥉 | [Alexander Tupavov](https://github.com/tauinbox) <sub>&#64;tauinbox</sub> | **1,225** | #10 |
-| 4 | [Ivan Begtin](https://github.com/ivbeg) <sub>&#64;ivbeg</sub> | **989** | #9 |
+| 4 | [Ivan Begtin](https://github.com/ivbeg) <sub>&#64;ivbeg</sub> | **1,162** | #8 |
 | 5 | [EugeniyKiyashko](https://github.com/EugeniyKiyashko) <sub>&#64;EugeniyKiyashko</sub> | **963** | #30 |
 | 6 | [Leonid Svyatov](https://github.com/svyatov) <sub>&#64;svyatov</sub> | **934** | #17 |
 | 7 | [Dmitrii Safronov](https://github.com/disafronov) <sub>&#64;disafronov</sub> | **900** | #11 |
@@ -1891,11 +1891,11 @@
 | 🥉 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **403** | #63 |
 | 4 | [EugeniyKiyashko](https://github.com/EugeniyKiyashko) <sub>&#64;EugeniyKiyashko</sub> | **336** | #30 |
 | 5 | [Aliullov Vlad](https://github.com/GoodDayForSurf) <sub>&#64;GoodDayForSurf</sub> | **207** | #82 |
-| 6 | [Vladimir Mazunin](https://github.com/mazunin-v-jb) <sub>&#64;mazunin-v-jb</sub> | **198** | #172 |
+| 6 | [Vladimir Mazunin](https://github.com/mazunin-v-jb) <sub>&#64;mazunin-v-jb</sub> | **198** | #171 |
 | 7 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **179** | #39 |
 | 8 | [karennik98](https://github.com/karennik98) <sub>&#64;karennik98</sub> | **151** | #162 |
 | 9 | [Vlad Serebrennikov](https://github.com/Endilll) <sub>&#64;Endilll</sub> | **140** | #183 |
-| 10 | [Anatoly Scherbakov](https://github.com/anatoly-scherbakov) <sub>&#64;anatoly-scherbakov</sub> | **126** | #8 |
+| 10 | [Anatoly Scherbakov](https://github.com/anatoly-scherbakov) <sub>&#64;anatoly-scherbakov</sub> | **126** | #9 |
 
 </details>
 
@@ -1910,7 +1910,7 @@
 | 4 | [Hamed](https://github.com/hamedniroomand) <sub>&#64;hamedniroomand</sub> | **358** | #19 |
 | 5 | [Alexey Murz Korepov](https://github.com/MurzNN) <sub>&#64;MurzNN</sub> | **307** | #69 |
 | 6 | [Leonid Svyatov](https://github.com/svyatov) <sub>&#64;svyatov</sub> | **261** | #17 |
-| 7 | [Ivan Begtin](https://github.com/ivbeg) <sub>&#64;ivbeg</sub> | **186** | #9 |
+| 7 | [Ivan Begtin](https://github.com/ivbeg) <sub>&#64;ivbeg</sub> | **186** | #8 |
 | 8 | [Vladimir Frunze](https://github.com/umonkey) <sub>&#64;umonkey</sub> | **183** | #35 |
 | 9 | [Alex](https://github.com/gutnikov) <sub>&#64;gutnikov</sub> | **182** | #78 |
 | 10 | [Yuuki Wesp](https://github.com/0xF6) <sub>&#64;0xF6</sub> | **176** | #13 |

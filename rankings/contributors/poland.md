@@ -359,21 +359,21 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/piecioshka"><img src="https://avatars.githubusercontent.com/u/244935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piecioshka"><b>Piotr Kowalski</b></a><br><sub>&#64;piecioshka · 551 followers</sub></td>
+<td align="right"><b>4,925</b></td>
+<td align="right">3,813</td>
+<td align="right">1,001</td>
+<td align="right">24</td>
+<td align="right">55</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/padcom"><img src="https://avatars.githubusercontent.com/u/553994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padcom"><b>Matthias Hryniszak</b></a><br><sub>&#64;padcom · 50 followers</sub></td>
 <td align="right"><b>4,845</b></td>
 <td align="right">3,587</td>
 <td align="right">673</td>
 <td align="right">0</td>
 <td align="right">559</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/piecioshka"><img src="https://avatars.githubusercontent.com/u/244935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piecioshka"><b>Piotr Kowalski</b></a><br><sub>&#64;piecioshka · 551 followers</sub></td>
-<td align="right"><b>4,828</b></td>
-<td align="right">3,715</td>
-<td align="right">1,001</td>
-<td align="right">24</td>
-<td align="right">55</td>
 </tr>
 <tr>
 <td align="right">40</td>

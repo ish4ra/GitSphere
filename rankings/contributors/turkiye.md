@@ -134,12 +134,12 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/alerque"><img src="https://avatars.githubusercontent.com/u/173595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alerque"><b>Caleb Maclennan</b></a><br><sub>&#64;alerque · 490 followers</sub></td>
-<td align="right"><b>7,354</b></td>
-<td align="right">6,924</td>
-<td align="right">120</td>
-<td align="right">120</td>
-<td align="right">133</td>
+<td><a href="https://github.com/alerque"><img src="https://avatars.githubusercontent.com/u/173595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alerque"><b>Caleb Maclennan</b></a><br><sub>&#64;alerque · 491 followers</sub></td>
+<td align="right"><b>7,470</b></td>
+<td align="right">7,041</td>
+<td align="right">117</td>
+<td align="right">118</td>
+<td align="right">138</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/AtaCanYmc"><img src="https://avatars.githubusercontent.com/u/78666296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtaCanYmc"><b>Ata Can Yaymacı</b></a><br><sub>&#64;AtaCanYmc · 169 followers</sub></td>
+<td><a href="https://github.com/AtaCanYmc"><img src="https://avatars.githubusercontent.com/u/78666296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtaCanYmc"><b>Ata Can Yaymacı</b></a><br><sub>&#64;AtaCanYmc · 165 followers</sub></td>
 <td align="right"><b>4,706</b></td>
 <td align="right">4,436</td>
 <td align="right">202</td>
@@ -1320,11 +1320,11 @@
 | 476 | [Zainab Lawal](https://github.com/Zeesky-code) <sub>&#64;Zeesky-code</sub> | **185** | 165 | 6 | 0 | 0 |
 | 477 | [Burak Kutbay](https://github.com/BrkSe) <sub>&#64;BrkSe</sub> | **182** | 171 | 1 | 0 | 2 |
 | 478 | [Atakan Gesmeli](https://github.com/ages2001) <sub>&#64;ages2001</sub> | **182** | 148 | 1 | 0 | 9 |
-| 479 | [Batuhan Apaydın](https://github.com/developer-guy) <sub>&#64;developer-guy</sub> | **181** | 169 | 6 | 0 | 5 |
-| 480 | [Selim Akl](https://github.com/CodingSelim) <sub>&#64;CodingSelim</sub> | **181** | 86 | 33 | 23 | 5 |
-| 481 | [Salih](https://github.com/salihdev0) <sub>&#64;salihdev0</sub> | **180** | 110 | 49 | 5 | 5 |
-| 482 | [Emir Özbir](https://github.com/WoodProgrammer) <sub>&#64;WoodProgrammer</sub> | **180** | 89 | 79 | 0 | 5 |
-| 483 | [Ali Yilmaz](https://github.com/aliyilmazco) <sub>&#64;aliyilmazco</sub> | **179** | 153 | 17 | 1 | 0 |
+| 479 | [Selim Akl](https://github.com/CodingSelim) <sub>&#64;CodingSelim</sub> | **181** | 86 | 33 | 23 | 5 |
+| 480 | [Salih](https://github.com/salihdev0) <sub>&#64;salihdev0</sub> | **180** | 110 | 49 | 5 | 5 |
+| 481 | [Emir Özbir](https://github.com/WoodProgrammer) <sub>&#64;WoodProgrammer</sub> | **180** | 89 | 79 | 0 | 5 |
+| 482 | [Ali Yilmaz](https://github.com/aliyilmazco) <sub>&#64;aliyilmazco</sub> | **179** | 153 | 17 | 1 | 0 |
+| 483 | [Batuhan Apaydın](https://github.com/developer-guy) <sub>&#64;developer-guy</sub> | **177** | 164 | 5 | 0 | 6 |
 | 484 | [Emir Kaan Özdemir](https://github.com/emirkaanozdemr) <sub>&#64;emirkaanozdemr</sub> | **177** | 157 | 5 | 0 | 1 |
 | 485 | [Emre Yılmaz](https://github.com/emreylmaz) <sub>&#64;emreylmaz</sub> | **177** | 152 | 12 | 0 | 2 |
 | 486 | [Mehmet Mutlu](https://github.com/MhmtMutlu) <sub>&#64;MhmtMutlu</sub> | **176** | 167 | 0 | 0 | 0 |

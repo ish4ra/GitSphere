@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/xSavitar"><img src="https://avatars.githubusercontent.com/u/4872561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSavitar"><b>Derick Alangi</b></a><br><sub>&#64;xSavitar</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">26</td>
+<td><sub>Buea, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/yunweneric"><img src="https://avatars.githubusercontent.com/u/57493613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunweneric"><b>Yunweneric</b></a><br><sub>&#64;yunweneric</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">56</td>
 <td><sub>Douala, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/xSavitar"><img src="https://avatars.githubusercontent.com/u/4872561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSavitar"><b>Derick Alangi</b></a><br><sub>&#64;xSavitar</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">26</td>
-<td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">83</td>
 <td><sub>Cmeroon,Bangante</sub></td>
 </tr>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Douala | 161 | ████████ | #22 <a href="https://github.com/yunweneric">&#64;yunweneric</a> |
+| Douala | 161 | ████████ | #23 <a href="https://github.com/yunweneric">&#64;yunweneric</a> |
 | Buea | 78 | ███▉ | #12 <a href="https://github.com/wisdom2608">&#64;wisdom2608</a> |
 | Yaounde | 76 | ███▊ | #31 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
 | Yaoundé | 73 | ███▋ | #9 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |

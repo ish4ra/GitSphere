@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jrohitofficial"><img src="https://avatars.githubusercontent.com/u/84499372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrohitofficial"><b>Rohit Jha</b></a><br><sub>&#64;jrohitofficial</sub></td>
-<td align="right"><b>12,374</b></td>
+<td align="right"><b>12,373</b></td>
 <td align="right">134</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/dipeshdulal"><img src="https://avatars.githubusercontent.com/u/8201857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshdulal"><b>Dipesh Dulal</b></a><br><sub>&#64;dipeshdulal</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">84</td>
 <td><sub>Budhanilkantha, Nepal</sub></td>
 </tr>
@@ -839,8 +839,8 @@
 | 205 | [Sudip Parajuli](https://github.com/sudipnext) <sub>&#64;sudipnext</sub> | **94** | 67 | <sub>Nepal</sub> |
 | 206 | [Sahil Khadka](https://github.com/sahilxkhadka) <sub>&#64;sahilxkhadka</sub> | **94** | 35 | <sub>Kathmandu, Nepal</sub> |
 | 207 | [peshal](https://github.com/curtainteddy) <sub>&#64;curtainteddy</sub> | **94** | 17 | <sub>Kathmandu, Nepal</sub> |
-| 208 | [Bibek Pandey](https://github.com/bewakes) <sub>&#64;bewakes</sub> | **93** | 66 | <sub>Lalitpur, Nepal</sub> |
-| 209 | [Biplab Dutta](https://github.com/Biplab-Dutta) <sub>&#64;Biplab-Dutta</sub> | **92** | 77 | <sub>Kathmandu, Nepal</sub> |
+| 208 | [Biplab Dutta](https://github.com/Biplab-Dutta) <sub>&#64;Biplab-Dutta</sub> | **92** | 77 | <sub>Kathmandu, Nepal</sub> |
+| 209 | [Bibek Pandey](https://github.com/bewakes) <sub>&#64;bewakes</sub> | **92** | 66 | <sub>Lalitpur, Nepal</sub> |
 | 210 | [Joon Shakya](https://github.com/joonshakya) <sub>&#64;joonshakya</sub> | **92** | 32 | <sub>Nepal</sub> |
 | 211 | [Sanju Shrestha](https://github.com/Sanju-Shrestha) <sub>&#64;Sanju-Shrestha</sub> | **92** | 13 | <sub>Kathmandu, Nepal</sub> |
 | 212 | [Nabin Thapa](https://github.com/Nabeen-Thapa) <sub>&#64;Nabeen-Thapa</sub> | **91** | 42 | <sub>Kathmandu, Nepal</sub> |

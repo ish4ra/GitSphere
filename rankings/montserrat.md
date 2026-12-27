@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/linux-tools"><b>xiralinux-lab/linux-tools</b></a><br><sub>Small, practical Linux shell tools by Ben Santora, maker of xiralinux</sub></td>
+<td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/xiralinux"><b>xiralinux-lab/xiralinux</b></a><br><sub>xiralinux: lightweight Debian 12 + Openbox live ISO for older PCs. Full build recipe.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/xiralinux"><b>xiralinux-lab/xiralinux</b></a><br><sub>xiralinux: lightweight Debian 12 + Openbox live ISO for older PCs. Full build recipe.</sub></td>
+<td><img src="https://github.com/xiralinux-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiralinux-lab/xiralinux-lab"><b>xiralinux-lab/xiralinux-lab</b></a><br><sub>Profile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Shell</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>13 languages</b> — led by No language detected (35 repositories)</summary>
+<summary><b>13 languages</b> — led by No language detected (36 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 35 | ████████ | 11 | #9 <a href="https://github.com/gtgbr6t/contrib-pool-3-844">gtgbr6t/contrib-pool-3-844</a> |
-| MoonScript | 24 | █████▌ | 13 | #7 <a href="https://github.com/Belkworks/quick">Belkworks/quick</a> |
+| No language detected | 36 | ████████ | 11 | #9 <a href="https://github.com/gtgbr6t/contrib-pool-3-844">gtgbr6t/contrib-pool-3-844</a> |
+| MoonScript | 24 | █████▍ | 13 | #7 <a href="https://github.com/Belkworks/quick">Belkworks/quick</a> |
 | TypeScript | 15 | ███▍ | 15 | #4 <a href="https://github.com/Belkworks/tape">Belkworks/tape</a> |
 | Ruby | 6 | █▍ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
 | Python | 4 | ▉ | 54 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
 | HTML | 4 | ▉ | 0 | #25 <a href="https://github.com/SpicePayne/set08801">SpicePayne/set08801</a> |
-| Shell | 3 | ▋ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
 | JavaScript | 3 | ▋ | 0 | #61 <a href="https://github.com/crd-project/tanks-2020-client">crd-project/tanks-2020-client</a> |
+| Shell | 2 | ▌ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
 | Java | 2 | ▌ | 0 | #24 <a href="https://github.com/SpicePayne/devops-group18">SpicePayne/devops-group18</a> |
 | Rust | 1 | ▎ | 109 | #1 <a href="https://github.com/m3f157O/combine_harvester">m3f157O/combine&#95;harvester</a> |
 | Astro | 1 | ▎ | 1 | #15 <a href="https://github.com/Become-Trainsgender-today/blog">Become-Trainsgender-today/blog</a> |
@@ -753,7 +753,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 101 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/WaelTarabishi"><img src="https://avatars.githubusercontent.com/u/110033974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelTarabishi"><b>Wael Tarabishi</b></a><br><sub>&#64;WaelTarabishi</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">62</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SedrAlex"><img src="https://avatars.githubusercontent.com/u/145951659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedrAlex"><b>Sedra Mhanna</b></a><br><sub>&#64;SedrAlex</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">49</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">65</td>
 <td><sub>Aleppo, Syria</sub></td>
 </tr>

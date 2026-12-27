@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AUNaseef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AUNaseef/protonup"><b>AUNaseef/protonup</b></a><br><sub>Install and Update Proton-GE</sub></td>
-<td align="right"><b>599</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>

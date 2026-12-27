@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">7</td>
 <td><sub>Slovakia</sub></td>
 </tr>

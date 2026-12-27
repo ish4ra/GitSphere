@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams · 1,480 followers</sub></td>
+<td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams · 1,481 followers</sub></td>
 <td align="right"><b>470</b></td>
 <td align="right">373</td>
 <td align="right">69</td>

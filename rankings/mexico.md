@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a> <sub>archived</sub><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>574</b></td>
 <td align="right">36</td>
 <td>Ruby</td>
 </tr>

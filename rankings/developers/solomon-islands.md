@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;133 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;134 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
 
 </div>
 
@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/b-tupiti"><img src="https://avatars.githubusercontent.com/u/36353023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-tupiti"><b>Brandon Ryan Tupiti</b></a><br><sub>&#64;b-tupiti</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">12</td>
+<td><sub>Honiara, Solomon Islands</sub></td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/bryanrscott"><img src="https://avatars.githubusercontent.com/u/4473505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryanrscott"><b>Bryan</b></a><br><sub>&#64;bryanrscott</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td><sub>Honiara</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/b-tupiti"><img src="https://avatars.githubusercontent.com/u/36353023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-tupiti"><b>Brandon Ryan Tupiti</b></a><br><sub>&#64;b-tupiti</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">12</td>
-<td><sub>Honiara, Solomon Islands</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -704,7 +704,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Honiara | 39 | ████████ | #3 <a href="https://github.com/bryanrscott">&#64;bryanrscott</a> |
+| Honiara | 39 | ████████ | #3 <a href="https://github.com/b-tupiti">&#64;b-tupiti</a> |
 | Salomonseilanden (SB) | 4 | ▉ | #28 <a href="https://github.com/crazyladyleon">&#64;crazyladyleon</a> |
 | Solomon Islands (SB) | 3 | ▋ | #30 <a href="https://github.com/sweetypiesnoxj">&#64;sweetypiesnoxj</a> |
 | Honiara Solomon Islands | 3 | ▋ | #45 <a href="https://github.com/ace-real-property">&#64;ace-real-property</a> |

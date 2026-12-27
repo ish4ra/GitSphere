@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/AlexGoOn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexGoOn/the-most-vulnerable-dotnet-app"><b>AlexGoOn/the-most-vulnerable-dotnet-app</b></a><br><sub>This educational repository showcases the most common vulnerabilities found in .NET applications</sub></td>
 <td align="right"><b>533</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td>HTML</td>
 </tr>
 <tr>

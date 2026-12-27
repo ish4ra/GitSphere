@@ -829,7 +829,7 @@
 | 195 | [Aidaiym](https://github.com/aidaiym) <sub>&#64;aidaiym</sub> | **21** | 43 | <sub>Bishkek</sub> |
 | 196 | [Saifullakh](https://github.com/Saifullakh1) <sub>&#64;Saifullakh1</sub> | **21** | 40 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 197 | [Antol](https://github.com/Antol) <sub>&#64;Antol</sub> | **21** | 32 | <sub>Bishkek</sub> |
-| 198 | [Nurbek](https://github.com/nurbek-b) <sub>&#64;nurbek-b</sub> | **21** | 21 | <sub>Bishek/Kyrgyzstan</sub> |
+| 198 | [Nurbek](https://github.com/nurbek-b) <sub>&#64;nurbek-b</sub> | **21** | 22 | <sub>Bishek/Kyrgyzstan</sub> |
 | 199 | [Islambek Shamshiev](https://github.com/SakeXYZ) <sub>&#64;SakeXYZ</sub> | **21** | 21 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 200 | [Zarylbek](https://github.com/demo1222) <sub>&#64;demo1222</sub> | **21** | 19 | <sub>Kyrgyzstan</sub> |
 | 201 | [Belek](https://github.com/belek) <sub>&#64;belek</sub> | **21** | 13 | <sub>Kyrgyzstan</sub> |
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,068 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 85 of 89 in round 1.
+- Organizations are excluded. 2,072 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 88 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -670,13 +670,13 @@
 <td align="right">93</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
 <td align="right"><b>580</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Zverik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zverik/every_door"><b>Zverik/every&#95;door</b></a><br><sub>A dedicated app for collecting thousands of POI for OpenStreetMap</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>573</b></td>
 <td align="right">59</td>
 <td>Dart</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
-<td align="right"><b>529</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">148</td>
 <td>Python</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 523 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 142 in round 1.
+- **Location discovery:** term 38 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

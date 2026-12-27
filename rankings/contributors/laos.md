@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Vongsi"><img src="https://avatars.githubusercontent.com/u/1546091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vongsi"><b>Vongsi</b></a><br><sub>&#64;Vongsi · 10 followers</sub></td>
+<td><a href="https://github.com/Vongsi"><img src="https://avatars.githubusercontent.com/u/1546091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vongsi"><b>Vongsi</b></a><br><sub>&#64;Vongsi · 8 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">96</td>
 <td align="right">46</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Tedev555"><img src="https://avatars.githubusercontent.com/u/10378565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tedev555"><b>Thanongsine Chanthakham</b></a><br><sub>&#64;Tedev555 · 22 followers</sub></td>
+<td><a href="https://github.com/Tedev555"><img src="https://avatars.githubusercontent.com/u/10378565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tedev555"><b>Thanongsine Chanthakham</b></a><br><sub>&#64;Tedev555 · 21 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">93</td>
 <td align="right">23</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Thitphavanh"><img src="https://avatars.githubusercontent.com/u/90147661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thitphavanh"><b>Phenomenal Studio</b></a><br><sub>&#64;Thitphavanh · 6 followers</sub></td>
+<td><a href="https://github.com/Thitphavanh"><img src="https://avatars.githubusercontent.com/u/90147661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thitphavanh"><b>Phenomenal Studio</b></a><br><sub>&#64;Thitphavanh · 5 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">76</td>
 <td align="right">0</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/joxaysavanh"><img src="https://avatars.githubusercontent.com/u/208892557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joxaysavanh"><b>Jo Xaysavanh</b></a><br><sub>&#64;joxaysavanh · 2 followers</sub></td>
+<td><a href="https://github.com/joxaysavanh"><img src="https://avatars.githubusercontent.com/u/208892557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joxaysavanh"><b>Jo Xaysavanh</b></a><br><sub>&#64;joxaysavanh · 1 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">82</td>
 <td align="right">0</td>

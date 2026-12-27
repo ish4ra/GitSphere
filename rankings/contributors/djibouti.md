@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Obelisk999"><img src="https://avatars.githubusercontent.com/u/127316981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obelisk999"><b>Abdoulrazak</b></a><br><sub>&#64;Obelisk999 · 11 followers</sub></td>
+<td><a href="https://github.com/Obelisk999"><img src="https://avatars.githubusercontent.com/u/127316981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obelisk999"><b>Abdoulrazak</b></a><br><sub>&#64;Obelisk999 · 10 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">149</td>
 <td align="right">1</td>

@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarisHijazi"><b>Faris Hijazi</b></a><br><sub>&#64;FarisHijazi · 163 followers</sub></td>
+<td><a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarisHijazi"><b>Faris Hijazi</b></a><br><sub>&#64;FarisHijazi · 164 followers</sub></td>
 <td align="right"><b>1,218</b></td>
 <td align="right">1,069</td>
 <td align="right">119</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlmnxp"><b>Salem Yaslem</b></a><br><sub>&#64;xlmnxp · 166 followers</sub></td>
+<td><a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlmnxp"><b>Salem Yaslem</b></a><br><sub>&#64;xlmnxp · 167 followers</sub></td>
 <td align="right"><b>565</b></td>
 <td align="right">537</td>
 <td align="right">14</td>

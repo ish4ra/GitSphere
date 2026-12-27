@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/machinelearningzuu"><img src="https://avatars.githubusercontent.com/u/41842488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/machinelearningzuu"><b>Isuru Alagiyawanna</b></a><br><sub>&#64;machinelearningzuu</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">239</td>
 <td><sub>colombo, srilanka</sub></td>
 </tr>
@@ -738,13 +738,13 @@
 | 104 | [Hasitha Lakshan](https://github.com/Hasitha-Lakshan404) <sub>&#64;Hasitha-Lakshan404</sub> | **178** | 32 | <sub>Bandaragama, Sri Lanka</sub> |
 | 105 | [K.Prabhasha](https://github.com/prabhasha2006) <sub>&#64;prabhasha2006</sub> | **178** | 23 | <sub>Sri Lanka</sub> |
 | 106 | [Srinesh Nisala](https://github.com/s1n7ax) <sub>&#64;s1n7ax</sub> | **177** | 160 | <sub>Sri Lanka</sub> |
-| 107 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **176** | 21 | <sub>Sri Lanka</sub> |
+| 107 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **177** | 21 | <sub>Sri Lanka</sub> |
 | 108 | [Theekshana Jayasinghe](https://github.com/DaVe-Smith-89) <sub>&#64;DaVe-Smith-89</sub> | **176** | 16 | <sub>Kurunegala, Sri lanka</sub> |
-| 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **174** | 33 | <sub>Matara, Sri Lanka</sub> |
-| 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **173** | 317 | <sub>Sri Lanka</sub> |
-| 111 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **170** | 325 | <sub>Colombo, Sri Lanka</sub> |
-| 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
-| 113 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **168** | 13 | <sub>Colombo Sri Lanka</sub> |
+| 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 33 | <sub>Matara, Sri Lanka</sub> |
+| 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 317 | <sub>Sri Lanka</sub> |
+| 111 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **172** | 13 | <sub>Colombo Sri Lanka</sub> |
+| 112 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **171** | 325 | <sub>Colombo, Sri Lanka</sub> |
+| 113 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
 | 114 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **166** | 23 | <sub>Sri Lanka</sub> |
 | 115 | [MohomedFarhan07](https://github.com/MohomedFarhan07) <sub>&#64;MohomedFarhan07</sub> | **164** | 19 | <sub>Sri Lanka</sub> |
 | 116 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **159** | 78 | <sub>Sri Lanka</sub> |

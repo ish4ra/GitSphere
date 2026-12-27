@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/mostafasoufi"><img src="https://avatars.githubusercontent.com/u/701520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafasoufi"><b>Mostafa Soufi</b></a><br><sub>&#64;mostafasoufi · 176 followers</sub></td>
+<td><a href="https://github.com/mostafasoufi"><img src="https://avatars.githubusercontent.com/u/701520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafasoufi"><b>Mostafa Soufi</b></a><br><sub>&#64;mostafasoufi · 177 followers</sub></td>
 <td align="right"><b>1,868</b></td>
 <td align="right">1,422</td>
 <td align="right">344</td>
@@ -1595,11 +1595,11 @@
 | 743 | [Armando Cifuentes](https://github.com/ArCiGo) <sub>&#64;ArCiGo</sub> | **23** | 20 | 1 | 0 | 0 |
 | 744 | [unclesaint](https://github.com/Saintt410) <sub>&#64;Saintt410</sub> | **23** | 20 | 0 | 0 | 0 |
 | 745 | [Kristjan Mustkivi](https://github.com/Kr1ss22) <sub>&#64;Kr1ss22</sub> | **23** | 18 | 0 | 0 | 0 |
-| 746 | [eeak](https://github.com/eeak) <sub>&#64;eeak</sub> | **23** | 0 | 0 | 0 | 1 |
-| 747 | [Andrin Riiet](https://github.com/syko) <sub>&#64;syko</sub> | **22** | 17 | 2 | 3 | 0 |
-| 748 | [Anatoli Ivanov](https://github.com/Mettje69) <sub>&#64;Mettje69</sub> | **22** | 16 | 0 | 0 | 0 |
-| 749 | [Maksym Del](https://github.com/MaksymDel) <sub>&#64;MaksymDel</sub> | **22** | 14 | 0 | 0 | 0 |
-| 750 | [Aleksei R](https://github.com/alexjs-dev) <sub>&#64;alexjs-dev</sub> | **22** | 12 | 3 | 0 | 0 |
+| 746 | [Tomi Alagbe](https://github.com/tomialagbe) <sub>&#64;tomialagbe</sub> | **23** | 9 | 4 | 0 | 0 |
+| 747 | [eeak](https://github.com/eeak) <sub>&#64;eeak</sub> | **23** | 0 | 0 | 0 | 1 |
+| 748 | [Andrin Riiet](https://github.com/syko) <sub>&#64;syko</sub> | **22** | 17 | 2 | 3 | 0 |
+| 749 | [Anatoli Ivanov](https://github.com/Mettje69) <sub>&#64;Mettje69</sub> | **22** | 16 | 0 | 0 | 0 |
+| 750 | [Maksym Del](https://github.com/MaksymDel) <sub>&#64;MaksymDel</sub> | **22** | 14 | 0 | 0 | 0 |
 
 </details>
 
@@ -1608,7 +1608,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Tomi Alagbe](https://github.com/tomialagbe) <sub>&#64;tomialagbe</sub> | **22** | 9 | 4 | 0 | 0 |
+| 751 | [Aleksei R](https://github.com/alexjs-dev) <sub>&#64;alexjs-dev</sub> | **22** | 12 | 3 | 0 | 0 |
 | 752 | [Stanislav Deviatykh](https://github.com/stdevi) <sub>&#64;stdevi</sub> | **22** | 8 | 11 | 3 | 0 |
 | 753 | [Calion](https://github.com/ZakChrom) <sub>&#64;ZakChrom</sub> | **21** | 21 | 0 | 0 | 0 |
 | 754 | [Zaphod Beeblebrox](https://github.com/zaphodthebeebs) <sub>&#64;zaphodthebeebs</sub> | **21** | 20 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,319 of 2,026 discovered developers (707 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 35 of 142 in round 1.
+- **Location discovery:** term 38 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

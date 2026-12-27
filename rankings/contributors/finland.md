@@ -1306,35 +1306,35 @@
 | 462 | [Jeff Hammond](https://github.com/jeffhammond) <sub>&#64;jeffhammond</sub> | **295** | 198 | 44 | 11 | 33 |
 | 463 | [Juha Hinkula](https://github.com/juhahinkula) <sub>&#64;juhahinkula</sub> | **294** | 280 | 2 | 2 | 0 |
 | 464 | [Duc Thai](https://github.com/vvduth) <sub>&#64;vvduth</sub> | **293** | 281 | 2 | 0 | 0 |
-| 465 | [Varya Stepanova](https://github.com/varya) <sub>&#64;varya</sub> | **291** | 205 | 79 | 0 | 1 |
-| 466 | [Rifat Bin Monsur](https://github.com/rifatshampod) <sub>&#64;rifatshampod</sub> | **289** | 273 | 7 | 0 | 0 |
-| 467 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **289** | 190 | 58 | 1 | 26 |
-| 468 | [Jari Jääskelä](https://github.com/Jarijaas) <sub>&#64;Jarijaas</sub> | **286** | 171 | 111 | 0 | 1 |
-| 469 | [Tatu Lahtela](https://github.com/TatuLahtela) <sub>&#64;TatuLahtela</sub> | **285** | 276 | 0 | 1 | 0 |
-| 470 | [Elena Chebannaya](https://github.com/MirtlBu) <sub>&#64;MirtlBu</sub> | **283** | 274 | 0 | 0 | 0 |
-| 471 | [Navindu Amerasinghe (Software Engineer)](https://github.com/NavinduAmerasinghe) <sub>&#64;NavinduAmerasinghe</sub> | **282** | 245 | 18 | 0 | 4 |
-| 472 | [Dentosal](https://github.com/Dentosal) <sub>&#64;Dentosal</sub> | **281** | 215 | 36 | 19 | 6 |
-| 473 | [Inga Divra](https://github.com/inga-divra) <sub>&#64;inga-divra</sub> | **280** | 270 | 1 | 0 | 2 |
-| 474 | [Leif Åstrand](https://github.com/Legioth) <sub>&#64;Legioth</sub> | **279** | 46 | 35 | 128 | 68 |
-| 475 | [miikaoskari](https://github.com/miikaoskari) <sub>&#64;miikaoskari</sub> | **277** | 249 | 13 | 0 | 0 |
-| 476 | [Mika Hänninen](https://github.com/mikahanninen) <sub>&#64;mikahanninen</sub> | **275** | 203 | 55 | 2 | 9 |
-| 477 | [Roland Bengtsson](https://github.com/bero) <sub>&#64;bero</sub> | **274** | 69 | 16 | 0 | 173 |
-| 478 | [Prakirth Govardhanam](https://github.com/prakgov) <sub>&#64;prakgov</sub> | **273** | 185 | 32 | 7 | 34 |
-| 479 | [Andy Sammalmaa](https://github.com/Pondidum) <sub>&#64;Pondidum</sub> | **271** | 268 | 0 | 0 | 0 |
-| 480 | [Alexey Vyskubov](https://github.com/avysk) <sub>&#64;avysk</sub> | **271** | 234 | 5 | 1 | 12 |
-| 481 | [Moazam](https://github.com/mzmmoazam) <sub>&#64;mzmmoazam</sub> | **269** | 258 | 5 | 0 | 0 |
-| 482 | [Pauli Jokela](https://github.com/Dids) <sub>&#64;Dids</sub> | **269** | 244 | 12 | 4 | 3 |
-| 483 | [Mikael Sand](https://github.com/msand) <sub>&#64;msand</sub> | **266** | 238 | 24 | 1 | 1 |
-| 484 | [Karri (Tapio) Partanen](https://github.com/karripar) <sub>&#64;karripar</sub> | **265** | 249 | 0 | 0 | 0 |
-| 485 | [Turkka Mannila](https://github.com/Turee) <sub>&#64;Turee</sub> | **264** | 228 | 15 | 0 | 7 |
-| 486 | [joonas.fi](https://github.com/joonas-fi) <sub>&#64;joonas-fi</sub> | **263** | 221 | 0 | 0 | 39 |
-| 487 | [Julius Ikkala](https://github.com/juliusikkala) <sub>&#64;juliusikkala</sub> | **263** | 151 | 48 | 31 | 25 |
-| 488 | [Jani Kinnunen](https://github.com/jkinnunen) <sub>&#64;jkinnunen</sub> | **262** | 106 | 111 | 0 | 4 |
-| 489 | [Kalle](https://github.com/eioo) <sub>&#64;eioo</sub> | **261** | 233 | 13 | 0 | 4 |
-| 490 | [Alexander Sergeev](https://github.com/Surtt) <sub>&#64;Surtt</sub> | **261** | 176 | 73 | 0 | 0 |
-| 491 | [Mahee Gamage](https://github.com/MaheeGamage) <sub>&#64;MaheeGamage</sub> | **258** | 217 | 32 | 4 | 1 |
-| 492 | [MV](https://github.com/villivald) <sub>&#64;villivald</sub> | **257** | 255 | 1 | 0 | 0 |
-| 493 | [Boriss Jerjomkin](https://github.com/wesenbergg) <sub>&#64;wesenbergg</sub> | **254** | 192 | 41 | 11 | 6 |
+| 465 | [Rifat Bin Monsur](https://github.com/rifatshampod) <sub>&#64;rifatshampod</sub> | **289** | 273 | 7 | 0 | 0 |
+| 466 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **289** | 190 | 58 | 1 | 26 |
+| 467 | [Jari Jääskelä](https://github.com/Jarijaas) <sub>&#64;Jarijaas</sub> | **286** | 171 | 111 | 0 | 1 |
+| 468 | [Tatu Lahtela](https://github.com/TatuLahtela) <sub>&#64;TatuLahtela</sub> | **285** | 276 | 0 | 1 | 0 |
+| 469 | [Elena Chebannaya](https://github.com/MirtlBu) <sub>&#64;MirtlBu</sub> | **283** | 274 | 0 | 0 | 0 |
+| 470 | [Navindu Amerasinghe (Software Engineer)](https://github.com/NavinduAmerasinghe) <sub>&#64;NavinduAmerasinghe</sub> | **282** | 245 | 18 | 0 | 4 |
+| 471 | [Dentosal](https://github.com/Dentosal) <sub>&#64;Dentosal</sub> | **281** | 215 | 36 | 19 | 6 |
+| 472 | [Inga Divra](https://github.com/inga-divra) <sub>&#64;inga-divra</sub> | **280** | 270 | 1 | 0 | 2 |
+| 473 | [Leif Åstrand](https://github.com/Legioth) <sub>&#64;Legioth</sub> | **279** | 46 | 35 | 128 | 68 |
+| 474 | [miikaoskari](https://github.com/miikaoskari) <sub>&#64;miikaoskari</sub> | **277** | 249 | 13 | 0 | 0 |
+| 475 | [Mika Hänninen](https://github.com/mikahanninen) <sub>&#64;mikahanninen</sub> | **275** | 203 | 55 | 2 | 9 |
+| 476 | [Roland Bengtsson](https://github.com/bero) <sub>&#64;bero</sub> | **274** | 69 | 16 | 0 | 173 |
+| 477 | [Prakirth Govardhanam](https://github.com/prakgov) <sub>&#64;prakgov</sub> | **273** | 185 | 32 | 7 | 34 |
+| 478 | [Andy Sammalmaa](https://github.com/Pondidum) <sub>&#64;Pondidum</sub> | **271** | 268 | 0 | 0 | 0 |
+| 479 | [Alexey Vyskubov](https://github.com/avysk) <sub>&#64;avysk</sub> | **271** | 234 | 5 | 1 | 12 |
+| 480 | [Moazam](https://github.com/mzmmoazam) <sub>&#64;mzmmoazam</sub> | **269** | 258 | 5 | 0 | 0 |
+| 481 | [Pauli Jokela](https://github.com/Dids) <sub>&#64;Dids</sub> | **269** | 244 | 12 | 4 | 3 |
+| 482 | [Mikael Sand](https://github.com/msand) <sub>&#64;msand</sub> | **266** | 238 | 24 | 1 | 1 |
+| 483 | [Karri (Tapio) Partanen](https://github.com/karripar) <sub>&#64;karripar</sub> | **265** | 249 | 0 | 0 | 0 |
+| 484 | [Turkka Mannila](https://github.com/Turee) <sub>&#64;Turee</sub> | **264** | 228 | 15 | 0 | 7 |
+| 485 | [joonas.fi](https://github.com/joonas-fi) <sub>&#64;joonas-fi</sub> | **263** | 221 | 0 | 0 | 39 |
+| 486 | [Julius Ikkala](https://github.com/juliusikkala) <sub>&#64;juliusikkala</sub> | **263** | 151 | 48 | 31 | 25 |
+| 487 | [Jani Kinnunen](https://github.com/jkinnunen) <sub>&#64;jkinnunen</sub> | **262** | 106 | 111 | 0 | 4 |
+| 488 | [Kalle](https://github.com/eioo) <sub>&#64;eioo</sub> | **261** | 233 | 13 | 0 | 4 |
+| 489 | [Alexander Sergeev](https://github.com/Surtt) <sub>&#64;Surtt</sub> | **261** | 176 | 73 | 0 | 0 |
+| 490 | [Mahee Gamage](https://github.com/MaheeGamage) <sub>&#64;MaheeGamage</sub> | **258** | 217 | 32 | 4 | 1 |
+| 491 | [MV](https://github.com/villivald) <sub>&#64;villivald</sub> | **257** | 255 | 1 | 0 | 0 |
+| 492 | [Boriss Jerjomkin](https://github.com/wesenbergg) <sub>&#64;wesenbergg</sub> | **254** | 192 | 41 | 11 | 6 |
+| 493 | [Varya Stepanova](https://github.com/varya) <sub>&#64;varya</sub> | **254** | 192 | 55 | 0 | 1 |
 | 494 | [Eero Helenius](https://github.com/eerohele) <sub>&#64;eerohele</sub> | **251** | 247 | 1 | 0 | 2 |
 | 495 | [Edwin Samar](https://github.com/edwinsamar) <sub>&#64;edwinsamar</sub> | **251** | 219 | 25 | 3 | 1 |
 | 496 | [Adam Kapos](https://github.com/Nezz) <sub>&#64;Nezz</sub> | **251** | 125 | 27 | 5 | 68 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,369 of 2,471 discovered developers (1,102 awaiting measurement).
+- **Measured:** 1,369 of 2,473 discovered developers (1,104 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

@@ -1148,7 +1148,7 @@
 | 304 | [Miro Hrončok](https://github.com/hroncok) <sub>&#64;hroncok</sub> | **769** | 539 | 82 | 47 | 71 |
 | 305 | [Matej Sirovatka](https://github.com/S1ro1) <sub>&#64;S1ro1</sub> | **767** | 306 | 258 | 147 | 35 |
 | 306 | [Tomas Tomecek](https://github.com/TomasTomecek) <sub>&#64;TomasTomecek</sub> | **766** | 434 | 107 | 191 | 27 |
-| 307 | [Jakub Jirutka](https://github.com/jirutka) <sub>&#64;jirutka</sub> | **764** | 706 | 18 | 1 | 25 |
+| 307 | [Jakub Jirutka](https://github.com/jirutka) <sub>&#64;jirutka</sub> | **765** | 705 | 18 | 1 | 25 |
 | 308 | [Jan Kratochvíl](https://github.com/jankratochvilcz) <sub>&#64;jankratochvilcz</sub> | **761** | 144 | 287 | 194 | 126 |
 | 309 | [Miloš Kozák](https://github.com/lejmr) <sub>&#64;lejmr</sub> | **760** | 597 | 137 | 0 | 15 |
 | 310 | [Dmitry Misharov](https://github.com/quarckster) <sub>&#64;quarckster</sub> | **760** | 470 | 141 | 60 | 78 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 2,444 discovered developers (1,055 awaiting measurement).
+- **Measured:** 1,389 of 2,449 discovered developers (1,060 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>26,980</b></td>
+<td align="right"><b>26,985</b></td>
 <td align="right">355</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/KrauseFx"><img src="https://avatars.githubusercontent.com/u/869950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrauseFx"><b>Felix Krause</b></a><br><sub>&#64;KrauseFx</sub></td>
-<td align="right"><b>5,639</b></td>
+<td align="right"><b>5,640</b></td>
 <td align="right">153</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -898,11 +898,11 @@
 | 256 | [Sofiya](https://github.com/kulchankas) <sub>&#64;kulchankas</sub> | **180** | 12 | <sub>Vienna</sub> |
 | 257 | [Christoph Oberhofer](https://github.com/serratus) <sub>&#64;serratus</sub> | **179** | 19 | <sub>Vienna, Austria</sub> |
 | 258 | [Rainer Simon](https://github.com/rsimon) <sub>&#64;rsimon</sub> | **178** | 25 | <sub>Vienna, Austria</sub> |
-| 259 | [Daniel Blanco](https://github.com/danielblanco96) <sub>&#64;danielblanco96</sub> | **178** | 11 | <sub>Vienna, Austria</sub> |
-| 260 | [Sebastian Falbesoner](https://github.com/theStack) <sub>&#64;theStack</sub> | **177** | 109 | <sub>Austria</sub> |
-| 261 | [Mario Ranftl](https://github.com/majodev) <sub>&#64;majodev</sub> | **177** | 48 | <sub>Austria</sub> |
-| 262 | [Stefan Pölz](https://github.com/Flash0ver) <sub>&#64;Flash0ver</sub> | **177** | 36 | <sub>Vienna, Austria</sub> |
-| 263 | [&#64;AI-Engineering-at](https://github.com/LEEI1337) <sub>&#64;LEEI1337</sub> | **177** | 15 | <sub>Eisenstadt, Austria 🇦🇹</sub> |
+| 259 | [&#64;AI-Engineering-at](https://github.com/LEEI1337) <sub>&#64;LEEI1337</sub> | **178** | 15 | <sub>Eisenstadt, Austria 🇦🇹</sub> |
+| 260 | [Daniel Blanco](https://github.com/danielblanco96) <sub>&#64;danielblanco96</sub> | **178** | 11 | <sub>Vienna, Austria</sub> |
+| 261 | [Sebastian Falbesoner](https://github.com/theStack) <sub>&#64;theStack</sub> | **177** | 109 | <sub>Austria</sub> |
+| 262 | [Mario Ranftl](https://github.com/majodev) <sub>&#64;majodev</sub> | **177** | 48 | <sub>Austria</sub> |
+| 263 | [Stefan Pölz](https://github.com/Flash0ver) <sub>&#64;Flash0ver</sub> | **177** | 36 | <sub>Vienna, Austria</sub> |
 | 264 | [Gerhard Brueckl](https://github.com/gbrueckl) <sub>&#64;gbrueckl</sub> | **176** | 38 | <sub>Austria</sub> |
 | 265 | [Marcus D. Bloice](https://github.com/mdbloice) <sub>&#64;mdbloice</sub> | **176** | 28 | <sub>Graz, Austria</sub> |
 | 266 | [Wolfgang Kulhanek](https://github.com/wkulhanek) <sub>&#64;wkulhanek</sub> | **176** | 21 | <sub>Vienna, Austria</sub> |
@@ -911,13 +911,13 @@
 | 269 | [Simon](https://github.com/Quillraven) <sub>&#64;Quillraven</sub> | **175** | 30 | <sub>Austria</sub> |
 | 270 | [stan](https://github.com/stanuwu) <sub>&#64;stanuwu</sub> | **174** | 66 | <sub>Austria</sub> |
 | 271 | [Peter Niederwieser](https://github.com/pniederw) <sub>&#64;pniederw</sub> | **174** | 44 | <sub>Austria</sub> |
-| 272 | [Franz](https://github.com/fjp) <sub>&#64;fjp</sub> | **173** | 121 | <sub>Austria</sub> |
-| 273 | [winston](https://github.com/nekowinston) <sub>&#64;nekowinston</sub> | **173** | 34 | <sub>Graz, Austria</sub> |
-| 274 | [Alexander Köhle](https://github.com/akoehle) <sub>&#64;akoehle</sub> | **173** | 2 | <sub>Austria</sub> |
-| 275 | [DX](https://github.com/DanielcoderX) <sub>&#64;DanielcoderX</sub> | **172** | 36 | <sub>Austria</sub> |
-| 276 | [Sven](https://github.com/sushi2k) <sub>&#64;sushi2k</sub> | **171** | 60 | <sub>Austria</sub> |
-| 277 | [Dominik Guzei](https://github.com/DominikGuzei) <sub>&#64;DominikGuzei</sub> | **171** | 57 | <sub>Vienna, Austria</sub> |
-| 278 | [hama3254](https://github.com/hama3254) <sub>&#64;hama3254</sub> | **171** | 9 | <sub>Bavaria,Austria</sub> |
+| 272 | [winston](https://github.com/nekowinston) <sub>&#64;nekowinston</sub> | **173** | 34 | <sub>Graz, Austria</sub> |
+| 273 | [Alexander Köhle](https://github.com/akoehle) <sub>&#64;akoehle</sub> | **173** | 2 | <sub>Austria</sub> |
+| 274 | [Franz](https://github.com/fjp) <sub>&#64;fjp</sub> | **171** | 121 | <sub>Austria</sub> |
+| 275 | [Sven](https://github.com/sushi2k) <sub>&#64;sushi2k</sub> | **171** | 60 | <sub>Austria</sub> |
+| 276 | [Dominik Guzei](https://github.com/DominikGuzei) <sub>&#64;DominikGuzei</sub> | **171** | 57 | <sub>Vienna, Austria</sub> |
+| 277 | [hama3254](https://github.com/hama3254) <sub>&#64;hama3254</sub> | **171** | 9 | <sub>Bavaria,Austria</sub> |
+| 278 | [DX](https://github.com/DanielcoderX) <sub>&#64;DanielcoderX</sub> | **170** | 36 | <sub>Austria</sub> |
 | 279 | [FOEX Open Source](https://github.com/foex-open-source) <sub>&#64;foex-open-source</sub> | **170** | 27 | <sub>Vienna, Austria</sub> |
 | 280 | [Ahmed Abouelkheir](https://github.com/AhmedAbouelkher) <sub>&#64;AhmedAbouelkher</sub> | **169** | 194 | <sub>Linz, Austria</sub> |
 | 281 | [Oliver Zehentleitner](https://github.com/oliver-zehentleitner) <sub>&#64;oliver-zehentleitner</sub> | **169** | 31 | <sub>Vienna, Austria</sub> |
@@ -927,9 +927,9 @@
 | 285 | [Dhruv Thakur](https://github.com/dhth) <sub>&#64;dhth</sub> | **166** | 147 | <sub>Vienna, Austria</sub> |
 | 286 | [Clemens Brunner](https://github.com/cbrnr) <sub>&#64;cbrnr</sub> | **166** | 62 | <sub>Graz, Austria</sub> |
 | 287 | [Thomas Allmer](https://github.com/daKmoR) <sub>&#64;daKmoR</sub> | **165** | 157 | <sub>Vienna, Austria</sub> |
-| 288 | [Patrick Obermeier](https://github.com/Pobermeier) <sub>&#64;Pobermeier</sub> | **165** | 42 | <sub>Vienna, Austria</sub> |
-| 289 | [Martin Zimmermann](https://github.com/posativ) <sub>&#64;posativ</sub> | **165** | 42 | <sub>Klagenfurt am Wörthersee</sub> |
-| 290 | [Hannes Wallnoefer](https://github.com/hns) <sub>&#64;hns</sub> | **164** | 47 | <sub>Austria</sub> |
+| 288 | [Martin Zimmermann](https://github.com/posativ) <sub>&#64;posativ</sub> | **165** | 42 | <sub>Klagenfurt am Wörthersee</sub> |
+| 289 | [Hannes Wallnoefer](https://github.com/hns) <sub>&#64;hns</sub> | **164** | 47 | <sub>Austria</sub> |
+| 290 | [Patrick Obermeier](https://github.com/Pobermeier) <sub>&#64;Pobermeier</sub> | **164** | 42 | <sub>Vienna, Austria</sub> |
 | 291 | [Hamed Nikzad](https://github.com/hamednikzad) <sub>&#64;hamednikzad</sub> | **164** | 19 | <sub>Linz, Austria</sub> |
 | 292 | [Robert Gründler](https://github.com/pulse00) <sub>&#64;pulse00</sub> | **163** | 70 | <sub>Vienna / Austria</sub> |
 | 293 | [Noah](https://github.com/Curve) <sub>&#64;Curve</sub> | **163** | 47 | <sub>Vienna</sub> |

@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
 <td align="right"><b>550</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>

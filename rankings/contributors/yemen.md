@@ -180,10 +180,10 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/hishamco"><img src="https://avatars.githubusercontent.com/u/3237266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hishamco"><b>Hisham Bin Ateya</b></a><br><sub>&#64;hishamco · 335 followers</sub></td>
-<td align="right"><b>1,226</b></td>
-<td align="right">624</td>
-<td align="right">355</td>
-<td align="right">160</td>
+<td align="right"><b>1,230</b></td>
+<td align="right">622</td>
+<td align="right">352</td>
+<td align="right">168</td>
 <td align="right">79</td>
 </tr>
 <tr>
@@ -1872,7 +1872,7 @@
 | 🥈 | [ken00H](https://github.com/ken00H) <sub>&#64;ken00H</sub> | **1,051** | #5 |
 | 🥉 | [Ameen Al-Qershi](https://github.com/ameenalqershi) <sub>&#64;ameenalqershi</sub> | **665** | #3 |
 | 4 | [safwt](https://github.com/safwt771754091s-crypto) <sub>&#64;safwt771754091s-crypto</sub> | **432** | #11 |
-| 5 | [Hisham Bin Ateya](https://github.com/hishamco) <sub>&#64;hishamco</sub> | **355** | #18 |
+| 5 | [Hisham Bin Ateya](https://github.com/hishamco) <sub>&#64;hishamco</sub> | **352** | #18 |
 | 6 | [Mohammad Alhnani](https://github.com/WWW-Alhnani-COM) <sub>&#64;WWW-Alhnani-COM</sub> | **313** | #7 |
 | 7 | [Fathi Mohammed Saeed AlQadasi](https://github.com/islamux) <sub>&#64;islamux</sub> | **295** | #14 |
 | 8 | [Abdulrhman Muneer Khamees Al-Jaeeidi &#124;…](https://github.com/ENG-BXI) <sub>&#64;ENG-BXI</sub> | **234** | #24 |
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Hisham Bin Ateya](https://github.com/hishamco) <sub>&#64;hishamco</sub> | **160** | #18 |
+| 🥇 | [Hisham Bin Ateya](https://github.com/hishamco) <sub>&#64;hishamco</sub> | **168** | #18 |
 | 🥈 | [AJ Wolski](https://github.com/taihen) <sub>&#64;taihen</sub> | **120** | #79 |
 | 🥉 | [Osama Mabkhot](https://github.com/O2sa) <sub>&#64;O2sa</sub> | **110** | #20 |
 | 4 | [Mohammed Noman](https://github.com/mohammedabdullahnomanqaid-maker) <sub>&#64;mohammedabdullahnomanqaid-maker</sub> | **76** | #19 |

@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/codingWithElias"><img src="https://avatars.githubusercontent.com/u/53183015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codingWithElias"><b>Elias Yasin</b></a><br><sub>&#64;codingWithElias</sub></td>
-<td align="right"><b>799</b></td>
+<td align="right"><b>798</b></td>
 <td align="right">74</td>
 <td><sub>Alem Gena, Ethiopia</sub></td>
 </tr>
@@ -820,10 +820,10 @@
 | 186 | [Heiliger](https://github.com/Heiliger4) <sub>&#64;Heiliger4</sub> | **73** | 30 | <sub>Addis Ababa, Ethiopia</sub> |
 | 187 | [Yisacor Dereje](https://github.com/Issachar01) <sub>&#64;Issachar01</sub> | **73** | 8 | <sub>Ethiopia</sub> |
 | 188 | [Miliyon Ayalew](https://github.com/Miliyonayalew) <sub>&#64;Miliyonayalew</sub> | **72** | 113 | <sub>Addis Ababa, Ethiopia</sub> |
-| 189 | [Dagim Assefa](https://github.com/Dagimassefa) <sub>&#64;Dagimassefa</sub> | **72** | 55 | <sub>Ethiopia, Addis Ababa</sub> |
-| 190 | [Fraol T](https://github.com/Fraol123) <sub>&#64;Fraol123</sub> | **72** | 42 | <sub>Ethiopia</sub> |
-| 191 | [Yeabsra Andnet](https://github.com/Eliphaz21) <sub>&#64;Eliphaz21</sub> | **72** | 30 | <sub>Ethiopia</sub> |
-| 192 | [Mistire](https://github.com/Mistire) <sub>&#64;Mistire</sub> | **71** | 105 | <sub>Addsi Ababa, Ethiopia</sub> |
+| 189 | [Fraol T](https://github.com/Fraol123) <sub>&#64;Fraol123</sub> | **72** | 42 | <sub>Ethiopia</sub> |
+| 190 | [Yeabsra Andnet](https://github.com/Eliphaz21) <sub>&#64;Eliphaz21</sub> | **72** | 30 | <sub>Ethiopia</sub> |
+| 191 | [Mistire](https://github.com/Mistire) <sub>&#64;Mistire</sub> | **71** | 105 | <sub>Addsi Ababa, Ethiopia</sub> |
+| 192 | [Dagim Assefa](https://github.com/Dagimassefa) <sub>&#64;Dagimassefa</sub> | **71** | 55 | <sub>Ethiopia, Addis Ababa</sub> |
 | 193 | [Biruk Solomon](https://github.com/Infinidrix) <sub>&#64;Infinidrix</sub> | **71** | 30 | <sub>Addis Ababa, Ethiopia</sub> |
 | 194 | [Yodit Abebe Ayalew](https://github.com/yodit93) <sub>&#64;yodit93</sub> | **70** | 113 | <sub>Ethiopia</sub> |
 | 195 | [Yonathan Dejene](https://github.com/yonaries) <sub>&#64;yonaries</sub> | **70** | 85 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,239 attributed developers are tracked; the cutoff is 17 followers.
-- **Location discovery:** term 12 of 142 in round 1.
+- Organizations are excluded. 2,243 attributed developers are tracked; the cutoff is 17 followers.
+- **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/subterfuge"><b>face-hh/subterfuge</b></a><br><sub>A CLI tool designed to gamify your TypeScript learning.</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>

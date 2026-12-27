@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KY.json">JSON</a>
 
 </div>
 
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/smart-contracts"><b>etherfi-protocol/smart-contracts</b></a><br><sub>ether.fi protocol smart contracts</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">67</td>
 <td>Solidity</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 17 | ██████▊ | 2.6k | #1 <a href="https://github.com/gitcoinco/web">gitcoinco/web</a> |
 | No language detected | 16 | ██████▍ | 2.2k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
 | TypeScript | 16 | ██████▍ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
-| Solidity | 8 | ███▎ | 616 | #18 <a href="https://github.com/etherfi-protocol/smart-contracts">etherfi-protocol/smart-contracts</a> |
+| Solidity | 8 | ███▎ | 617 | #18 <a href="https://github.com/etherfi-protocol/smart-contracts">etherfi-protocol/smart-contracts</a> |
 | Python | 6 | ██▍ | 681 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
 | Rust | 4 | █▋ | 1.3k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
 | C++ | 2 | ▊ | 498 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |

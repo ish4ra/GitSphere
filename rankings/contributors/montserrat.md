@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/xiralinux-lab"><img src="https://avatars.githubusercontent.com/u/366005705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiralinux-lab"><b>xiralinux</b></a><br><sub>&#64;xiralinux-lab · 0 followers</sub></td>
+<td><a href="https://github.com/xiralinux-lab"><img src="https://avatars.githubusercontent.com/u/366005705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiralinux-lab"><b>Ben Santora</b></a><br><sub>&#64;xiralinux-lab · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -80,7 +80,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Magic](https://github.com/MagicStarTrace) <sub>&#64;MagicStarTrace</sub> | **11** | #2 |
-| 🥈 | [xiralinux](https://github.com/xiralinux-lab) <sub>&#64;xiralinux-lab</sub> | **1** | #3 |
+| 🥈 | [Ben Santora](https://github.com/xiralinux-lab) <sub>&#64;xiralinux-lab</sub> | **1** | #3 |
 
 </details>
 

@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/mad808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot"><b>mad808/Gold-Scalper-mt5-Bot</b></a><br><sub>An aggressive MQL5 scalping robot designed for XAUUSD (Gold) utilizing ADX trend strength and EMA pullback confluence.</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/c10udburst-discord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/c10udburst-discord/discord-rn-patcher"><b>c10udburst-discord/discord-rn-patcher</b></a> <sub>archived</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">29</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/mad808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot"><b>mad808/Gold-Scalper-mt5-Bot</b></a><br><sub>An aggressive MQL5 scalping robot designed for XAUUSD (Gold) utilizing ADX trend strength and EMA pullback confluence.</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">4</td>
-<td>MQL5</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -743,13 +743,13 @@
 | Swift | 4 | ██▎ | 29 | #45 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
 | CSS | 3 | █▊ | 32 | #22 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |
 | Rust | 2 | █▏ | 23 | #31 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
-| Shell | 2 | █▏ | 18 | #29 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
+| Shell | 2 | █▏ | 18 | #30 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
 | C++ | 1 | ▋ | 8.6k | #1 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
 | C | 1 | ▋ | 1.7k | #3 <a href="https://github.com/mxhm11cr/LinuxRunner">mxhm11cr/LinuxRunner</a> |
 | Kotlin | 1 | ▋ | 27 | #16 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
 | C# | 1 | ▋ | 19 | #20 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
 | Vim Script | 1 | ▋ | 19 | #21 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
-| MQL5 | 1 | ▋ | 13 | #30 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
+| MQL5 | 1 | ▋ | 14 | #29 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
 | AppleScript | 1 | ▋ | 12 | #38 <a href="https://github.com/apuokenas/allow-unsigned-extensions">apuokenas/allow-unsigned-extensions</a> |
 | Vue | 1 | ▋ | 10 | #44 <a href="https://github.com/Atamyrat2005/v-app">Atamyrat2005/v-app</a> |
 | KakouneScript | 1 | ▋ | 6 | #64 <a href="https://github.com/vbauerster/wezterm.kak">vbauerster/wezterm.kak</a> |

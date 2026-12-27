@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;236k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;237k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
 
 </div>
 
@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind · 313 followers</sub></td>
+<td align="right"><b>4,597</b></td>
+<td align="right">4,308</td>
+<td align="right">114</td>
+<td align="right">1</td>
+<td align="right">143</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/AbdallahCoptan"><img src="https://avatars.githubusercontent.com/u/12183681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdallahCoptan"><b>Abdallah IBRAHIM</b></a><br><sub>&#64;AbdallahCoptan · 7 followers</sub></td>
 <td align="right"><b>4,424</b></td>
 <td align="right">29</td>
@@ -70,7 +79,7 @@
 <td align="right">4,394</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/EuphoriaLux"><img src="https://avatars.githubusercontent.com/u/63148133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EuphoriaLux"><b>Twisto</b></a><br><sub>&#64;EuphoriaLux · 7 followers</sub></td>
 <td align="right"><b>4,144</b></td>
 <td align="right">2,820</td>
@@ -79,22 +88,13 @@
 <td align="right">191</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/Sashimee"><img src="https://avatars.githubusercontent.com/u/60114079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sashimee"><b>Alex</b></a><br><sub>&#64;Sashimee · 12 followers</sub></td>
 <td align="right"><b>4,071</b></td>
 <td align="right">1,315</td>
 <td align="right">992</td>
 <td align="right">799</td>
 <td align="right">956</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind · 313 followers</sub></td>
-<td align="right"><b>4,055</b></td>
-<td align="right">3,775</td>
-<td align="right">110</td>
-<td align="right">1</td>
-<td align="right">143</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1870,8 +1870,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Eugeniu Costetchi](https://github.com/costezki) <sub>&#64;costezki</sub> | **1,529** | #4 |
 | 🥈 | [CedricHerzog](https://github.com/CedricHerzog) <sub>&#64;CedricHerzog</sub> | **1,336** | #2 |
-| 🥉 | [Twisto](https://github.com/EuphoriaLux) <sub>&#64;EuphoriaLux</sub> | **1,124** | #6 |
-| 4 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **992** | #7 |
+| 🥉 | [Twisto](https://github.com/EuphoriaLux) <sub>&#64;EuphoriaLux</sub> | **1,124** | #7 |
+| 4 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **992** | #8 |
 | 5 | [François-Xavier Martin](https://github.com/fxmartin) <sub>&#64;fxmartin</sub> | **774** | #12 |
 | 6 | [ArmenSL](https://github.com/ArmenSl) <sub>&#64;ArmenSl</sub> | **726** | #3 |
 | 7 | [Didier Barzin](https://github.com/dbarzin) <sub>&#64;dbarzin</sub> | **682** | #9 |
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **799** | #7 |
+| 🥇 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **799** | #8 |
 | 🥈 | [Christophe Kamphaus](https://github.com/kamphaus) <sub>&#64;kamphaus</sub> | **766** | #51 |
 | 🥉 | [Bob Weinand](https://github.com/bwoebi) <sub>&#64;bwoebi</sub> | **516** | #48 |
 | 4 | [Jason Rebelo](https://github.com/igotinfected) <sub>&#64;igotinfected</sub> | **467** | #68 |
@@ -1904,8 +1904,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdallah IBRAHIM](https://github.com/AbdallahCoptan) <sub>&#64;AbdallahCoptan</sub> | **4,394** | #5 |
-| 🥈 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **956** | #7 |
+| 🥇 | [Abdallah IBRAHIM](https://github.com/AbdallahCoptan) <sub>&#64;AbdallahCoptan</sub> | **4,394** | #6 |
+| 🥈 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **956** | #8 |
 | 🥉 | [CedricHerzog](https://github.com/CedricHerzog) <sub>&#64;CedricHerzog</sub> | **556** | #2 |
 | 4 | [François-Xavier Martin](https://github.com/fxmartin) <sub>&#64;fxmartin</sub> | **538** | #12 |
 | 5 | [Eugeniu Costetchi](https://github.com/costezki) <sub>&#64;costezki</sub> | **532** | #4 |

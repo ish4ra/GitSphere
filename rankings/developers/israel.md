@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/barakplasma"><img src="https://avatars.githubusercontent.com/u/62937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barakplasma"><b>Michael Salaverry</b></a><br><sub>&#64;barakplasma</sub></td>
-<td align="right"><b>401</b></td>
-<td align="right">269</td>
+<td align="right"><b>400</b></td>
+<td align="right">270</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
+<td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton</sub></td>
 <td align="right"><b>333</b></td>
-<td align="right">49</td>
+<td align="right">80</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">80</td>
+<td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">49</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -757,12 +757,12 @@
 | 123 | [Haim Cohen](https://github.com/sk3pp3r) <sub>&#64;sk3pp3r</sub> | **177** | 102 | <sub>Israel</sub> |
 | 124 | [Rotem Yaari](https://github.com/vmalloc) <sub>&#64;vmalloc</sub> | **175** | 151 | <sub>Israel</sub> |
 | 125 | [Nitay Neeman](https://github.com/nitayneeman) <sub>&#64;nitayneeman</sub> | **174** | 53 | <sub>Israel</sub> |
-| 126 | [Eli Ben-Sasson](https://github.com/elibensasson) <sub>&#64;elibensasson</sub> | **174** | 4 | <sub>Israel</sub> |
-| 127 | [Evgenii Zheltonozhskii](https://github.com/Randl) <sub>&#64;Randl</sub> | **173** | 152 | <sub>Haifa, Israel</sub> |
-| 128 | [Alon Schwartzblat](https://github.com/Schwartzblat) <sub>&#64;Schwartzblat</sub> | **173** | 50 | <sub>Israel</sub> |
+| 126 | [Alon Schwartzblat](https://github.com/Schwartzblat) <sub>&#64;Schwartzblat</sub> | **174** | 50 | <sub>Israel</sub> |
+| 127 | [Eli Ben-Sasson](https://github.com/elibensasson) <sub>&#64;elibensasson</sub> | **174** | 4 | <sub>Israel</sub> |
+| 128 | [Evgenii Zheltonozhskii](https://github.com/Randl) <sub>&#64;Randl</sub> | **173** | 152 | <sub>Haifa, Israel</sub> |
 | 129 | [Yuri Slobodyanyuk](https://github.com/yuriskinfo) <sub>&#64;yuriskinfo</sub> | **173** | 17 | <sub>Israel</sub> |
-| 130 | [saar-IL](https://github.com/saarors) <sub>&#64;saarors</sub> | **172** | 68 | <sub>israel</sub> |
-| 131 | [Ofek Ashery](https://github.com/ofekashery) <sub>&#64;ofekashery</sub> | **172** | 50 | <sub>Israel</sub> |
+| 130 | [Ofek Ashery](https://github.com/ofekashery) <sub>&#64;ofekashery</sub> | **172** | 51 | <sub>Israel</sub> |
+| 131 | [saar-IL](https://github.com/saarors) <sub>&#64;saarors</sub> | **170** | 68 | <sub>israel</sub> |
 | 132 | [weizman](https://github.com/weizman) <sub>&#64;weizman</sub> | **169** | 77 | <sub>Israel</sub> |
 | 133 | [Shaked Zychlinski](https://github.com/shakedzy) <sub>&#64;shakedzy</sub> | **169** | 57 | <sub>Tel Aviv, Israel</sub> |
 | 134 | [Rotem Tamir](https://github.com/rotemtam) <sub>&#64;rotemtam</sub> | **168** | 62 | <sub>Israel</sub> |
@@ -1669,7 +1669,7 @@
 | Tel Aviv | 192 | ████████ | #3 <a href="https://github.com/elie222">&#64;elie222</a> |
 | Tel-Aviv | 31 | █▎ | #20 <a href="https://github.com/eladb">&#64;eladb</a> |
 | Jerusalem | 27 | █▏ | #59 <a href="https://github.com/bennypowers">&#64;bennypowers</a> |
-| Haifa | 24 | █ | #127 <a href="https://github.com/Randl">&#64;Randl</a> |
+| Haifa | 24 | █ | #128 <a href="https://github.com/Randl">&#64;Randl</a> |
 | Rehovot | 5 | ▎ | #403 <a href="https://github.com/alexcohn">&#64;alexcohn</a> |
 | Kfar Saba | 4 | ▏ | #29 <a href="https://github.com/goldshtn">&#64;goldshtn</a> |
 | Ramat Gan | 4 | ▏ | #54 <a href="https://github.com/zsuraski">&#64;zsuraski</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,459 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

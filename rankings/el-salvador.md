@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;92k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;92k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SV.json">JSON</a>
 
 </div>
 
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/JCarterJohnson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JCarterJohnson/vibecoded-design-tells"><b>JCarterJohnson/vibecoded-design-tells</b></a><br><sub>Reddit-mined data ranking the visual tells of vibe-coded (AI-built) sites: 3.2M posts scanned across 47 subreddits, wit…</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>565</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/hherzl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hherzl/EntityFrameworkCoreForTheEnterprise"><b>hherzl/EntityFrameworkCoreForTheEnterprise</b></a><br><sub>Entity Framework Core 2 for the Enterprise</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">89</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">15</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/NewWorldComingSoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NewWorldComingSoon/llvm-msvc-build"><b>NewWorldComingSoon/llvm-msvc-build</b></a><br><sub>This project migrated to https://github.com/backengineering/llvm-msvc</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/dumpus-app"><b>Androz2091/dumpus-app</b></a><br><sub>Get detailed insights and stats for your Discord account</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/jesseward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseward/discogs-oauth-example"><b>jesseward/discogs-oauth-example</b></a><br><sub>discogs-oauth-example was created to provide a very basic but functioning example of how a developer may utilize the py…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">28</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/dumpus-app"><b>Androz2091/dumpus-app</b></a><br><sub>Get detailed insights and stats for your Discord account</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">13</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>

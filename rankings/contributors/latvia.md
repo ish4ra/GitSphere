@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd · 301 followers</sub></td>
-<td align="right"><b>3,192</b></td>
-<td align="right">2,695</td>
-<td align="right">378</td>
-<td align="right">70</td>
-<td align="right">35</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/mjasnikovs"><img src="https://avatars.githubusercontent.com/u/12757881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjasnikovs"><b>Edgars Mjasnikovs</b></a><br><sub>&#64;mjasnikovs · 8 followers</sub></td>
 <td align="right"><b>3,099</b></td>
 <td align="right">3,044</td>
 <td align="right">20</td>
 <td align="right">1</td>
 <td align="right">17</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd · 300 followers</sub></td>
+<td align="right"><b>2,991</b></td>
+<td align="right">2,479</td>
+<td align="right">407</td>
+<td align="right">66</td>
+<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezvers"><b>Agnis Aldiņš &quot;NeZvērs&quot;</b></a><br><sub>&#64;nezvers · 166 followers</sub></td>
+<td><a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezvers"><b>Agnis Aldiņš &quot;NeZvērs&quot;</b></a><br><sub>&#64;nezvers · 167 followers</sub></td>
 <td align="right"><b>1,924</b></td>
 <td align="right">1,869</td>
 <td align="right">40</td>
@@ -1874,8 +1874,8 @@
 | 4 | [Ervins Strauhmanis](https://github.com/resoltico) <sub>&#64;resoltico</sub> | **659** | #3 |
 | 5 | [Edgars Eglītis](https://github.com/eglitise) <sub>&#64;eglitise</sub> | **526** | #24 |
 | 6 | [Vadim Gedz](https://github.com/shini4i) <sub>&#64;shini4i</sub> | **427** | #50 |
-| 7 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **404** | #10 |
-| 8 | [Kaspars Dambis](https://github.com/kasparsd) <sub>&#64;kasparsd</sub> | **378** | #6 |
+| 7 | [Kaspars Dambis](https://github.com/kasparsd) <sub>&#64;kasparsd</sub> | **407** | #7 |
+| 8 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **404** | #10 |
 | 9 | [Yar Kravtsov](https://github.com/yarlson) <sub>&#64;yarlson</sub> | **356** | #12 |
 | 10 | [Toms Zvirbulis](https://github.com/tomszir) <sub>&#64;tomszir</sub> | **336** | #59 |
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/anvarnarz"><img src="https://avatars.githubusercontent.com/u/24692667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anvarnarz"><b>Anvar Narzullaev</b></a><br><sub>&#64;anvarnarz</sub></td>
-<td align="right"><b>2,633</b></td>
+<td align="right"><b>2,634</b></td>
 <td align="right">37</td>
 <td><sub>Tashkent</sub></td>
 </tr>
@@ -738,9 +738,9 @@
 | 104 | [UMIDBEK](https://github.com/Matyoqubov2010) <sub>&#64;Matyoqubov2010</sub> | **118** | 83 | <sub>Uzbekistan</sub> |
 | 105 | [Jumabek Alikhan](https://github.com/Jumabek) <sub>&#64;Jumabek</sub> | **118** | 38 | <sub>Namangan, Uzbekistan</sub> |
 | 106 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **118** | 6 | <sub>Uzbekistan</sub> |
-| 107 | [Keylase](https://github.com/keylase) <sub>&#64;keylase</sub> | **117** | 64 | <sub>Tashkent</sub> |
-| 108 | [Arslan Khadjibudinov](https://github.com/arsLan4k1390) <sub>&#64;arsLan4k1390</sub> | **116** | 10 | <sub>Samarkand, Uzbekistan</sub> |
-| 109 | [asad](https://github.com/Acadbek) <sub>&#64;Acadbek</sub> | **115** | 91 | <sub>Fergana, Uzbekistan</sub> |
+| 107 | [asad](https://github.com/Acadbek) <sub>&#64;Acadbek</sub> | **117** | 91 | <sub>Fergana, Uzbekistan</sub> |
+| 108 | [Keylase](https://github.com/keylase) <sub>&#64;keylase</sub> | **117** | 64 | <sub>Tashkent</sub> |
+| 109 | [Arslan Khadjibudinov](https://github.com/arsLan4k1390) <sub>&#64;arsLan4k1390</sub> | **116** | 10 | <sub>Samarkand, Uzbekistan</sub> |
 | 110 | [Kamran Pulatov](https://github.com/WrldEngine) <sub>&#64;WrldEngine</sub> | **115** | 32 | <sub>Tashkent, Uzbekistan</sub> |
 | 111 | [Botir](https://github.com/Botir) <sub>&#64;Botir</sub> | **115** | 10 | <sub>Uzbekistan Tashkent</sub> |
 | 112 | [Azizbek Nayimov](https://github.com/nayimov717) <sub>&#64;nayimov717</sub> | **114** | 4 | <sub>Bukhara, Uzbekistan</sub> |
@@ -1176,7 +1176,7 @@
 | 526 | [Jaloliddin Mamatmusayev](https://github.com/jaloliddin1006) <sub>&#64;jaloliddin1006</sub> | **30** | 83 | <sub>Toshkent, Uzbekistan</sub> |
 | 527 | [Jamshidbek Makhmudov](https://github.com/Jamshidbek-Makhmudov) <sub>&#64;Jamshidbek-Makhmudov</sub> | **30** | 77 | <sub>Tashkent, Uzbekistan</sub> |
 | 528 | [Abror](https://github.com/abboskhonov) <sub>&#64;abboskhonov</sub> | **30** | 75 | <sub>Tashkent, Uzbekistan</sub> |
-| 529 | [Abdulaziz Komilov](https://github.com/abdulazizkomilov) <sub>&#64;abdulazizkomilov</sub> | **30** | 63 | <sub>Tashkent Uzbekistan</sub> |
+| 529 | [Abdulaziz Komilov](https://github.com/abdulazizkomilov) <sub>&#64;abdulazizkomilov</sub> | **30** | 64 | <sub>Tashkent Uzbekistan</sub> |
 | 530 | [Turgunov Dostonbek](https://github.com/TurgunovDostonbek) <sub>&#64;TurgunovDostonbek</sub> | **30** | 62 | <sub>Uzbekistan Namangan</sub> |
 | 531 | [Esanov Otabek](https://github.com/EsanovOtabek) <sub>&#64;EsanovOtabek</sub> | **30** | 57 | <sub>city Kattakurgan, Uzbekistan</sub> |
 | 532 | [Izzatbek Abdusharipov](https://github.com/IncridableAcuman) <sub>&#64;IncridableAcuman</sub> | **30** | 54 | <sub>Kharezm Uzbekistan</sub> |

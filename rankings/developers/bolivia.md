@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">28</td>
 <td><sub>Bolivia</sub></td>
 </tr>

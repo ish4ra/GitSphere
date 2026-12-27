@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;157 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;158 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DJ.json">JSON</a>
 
 </div>
 
@@ -192,136 +192,136 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/djama77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djama77/DjibotChat-9eme"><b>djama77/DjibotChat-9eme</b></a><br><sub>Chatbot éducatif IA pour les élèves de 9ᵉ année : résolution expliquée d&#39;exercices à partir de photos et recherche docu…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/DrPower01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DrPower01/Ravenbooks"><b>DrPower01/Ravenbooks</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Ismael9-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ismael9-web/ALPR"><b>Ismael9-web/ALPR</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Ismael9-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ismael9-web/mayan-reactjs"><b>Ismael9-web/mayan-reactjs</b></a><br><sub>mayan-reactjs-app</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Ismael9-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ismael9-web/reactjs-mayan"><b>Ismael9-web/reactjs-mayan</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Filsan648.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Filsan648/HOOM"><b>Filsan648/HOOM</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/inamkhosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inamkhosa/msrpstack"><b>inamkhosa/msrpstack</b></a><br><sub>Message Session Relay Protocol Message Builder and Parser. Uses SIP as Payload carrier. Example uses JAIN SIP stack to…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/kassimoussa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kassimoussa/dtappmobile"><b>kassimoussa/dtappmobile</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/1991Abdoulfatah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1991Abdoulfatah/1991Abdoulfatah"><b>1991Abdoulfatah/1991Abdoulfatah</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/AbassO71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbassO71/AbassO71"><b>AbassO71/AbassO71</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Abdi1962.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdi1962/AKA"><b>Abdi1962/AKA</b></a><br><sub>Hi my visitors</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/-Anonymous-Message-Board"><b>abdibogor/-Anonymous-Message-Board</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/30-days-html-and-css"><b>abdibogor/30-days-html-and-css</b></a><br><sub>Hypertext Markup Language and Cascading style sheets</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Abdallah-YuSuf"><b>abdibogor/Abdallah-YuSuf</b></a><br><sub>Front-End Web Developer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/programmingKnowledge"><b>abdibogor/programmingKnowledge</b></a><br><sub>infrond end and backend</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/AbdiR-pixel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdiR-pixel/Data-Structure-Project"><b>AbdiR-pixel/Data-Structure-Project</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/adena977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adena977/gestion-depenses-laravel"><b>adena977/gestion-depenses-laravel</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/amino0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amino0/pass-sanitaire"><b>amino0/pass-sanitaire</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Captain-iiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Captain-iiro/Barrede-navigation-html-scss"><b>Captain-iiro/Barrede-navigation-html-scss</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/djama77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djama77/DjibotChat-9eme"><b>djama77/DjibotChat-9eme</b></a><br><sub>Chatbot éducatif IA pour les élèves de 9ᵉ année : résolution expliquée d&#39;exercices à partir de photos et recherche docu…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -736,15 +736,15 @@
 | PHP | 15 | ████▌ | 23 | #4 <a href="https://github.com/moustapha-aden/Assiatant-virtuel">moustapha-aden/Assiatant-virtuel</a> |
 | HTML | 13 | ███▉ | 17 | #6 <a href="https://github.com/nabolitains/plasma">nabolitains/plasma</a> |
 | JavaScript | 12 | ███▌ | 31 | #3 <a href="https://github.com/moustapha-aden/moustapha_aden_Portefolio">moustapha-aden/moustapha&#95;aden&#95;Portefolio</a> |
-| TypeScript | 10 | ███ | 24 | #1 <a href="https://github.com/moustapha-aden/sakinah">moustapha-aden/sakinah</a> |
+| TypeScript | 10 | ███ | 25 | #1 <a href="https://github.com/moustapha-aden/sakinah">moustapha-aden/sakinah</a> |
 | C | 5 | █▌ | 8 | #16 <a href="https://github.com/inamkhosa/imsdiameterstack">inamkhosa/imsdiameterstack</a> |
 | Blade | 4 | █▏ | 8 | #15 <a href="https://github.com/moustapha-aden/todobackend">moustapha-aden/todobackend</a> |
 | Python | 4 | █▏ | 6 | #22 <a href="https://github.com/waafipay/sdk-python">waafipay/sdk-python</a> |
-| Dart | 3 | ▉ | 3 | #31 <a href="https://github.com/kassimoussa/dtappmobile">kassimoussa/dtappmobile</a> |
-| CSS | 3 | ▉ | 2 | #36 <a href="https://github.com/abdibogor/30-days-html-and-css">abdibogor/30-days-html-and-css</a> |
+| Dart | 3 | ▉ | 3 | #32 <a href="https://github.com/kassimoussa/dtappmobile">kassimoussa/dtappmobile</a> |
+| CSS | 3 | ▉ | 2 | #37 <a href="https://github.com/abdibogor/30-days-html-and-css">abdibogor/30-days-html-and-css</a> |
 | C# | 1 | ▎ | 5 | #5 <a href="https://github.com/inamkhosa/csharpdiameterstack">inamkhosa/csharpdiameterstack</a> |
 | Astro | 1 | ▎ | 1 | #46 <a href="https://github.com/djiboutix/id-day">djiboutix/id-day</a> |
-| Java | 1 | ▎ | 1 | #30 <a href="https://github.com/inamkhosa/msrpstack">inamkhosa/msrpstack</a> |
+| Java | 1 | ▎ | 1 | #31 <a href="https://github.com/inamkhosa/msrpstack">inamkhosa/msrpstack</a> |
 | Shell | 1 | ▎ | 0 | #97 <a href="https://github.com/abdibogor/advanced-node1">abdibogor/advanced-node1</a> |
 
 </details>

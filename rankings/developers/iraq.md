@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/tatsumoto-ren"><img src="https://avatars.githubusercontent.com/u/69171671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatsumoto-ren"><b>Ren Tatsumoto</b></a><br><sub>&#64;tatsumoto-ren</sub></td>
-<td align="right"><b>794</b></td>
+<td align="right"><b>795</b></td>
 <td align="right">13</td>
 <td><sub>Baghdad</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosratdev"><b>Kosrat Ahmed</b></a><br><sub>&#64;kosratdev</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">58</td>
 <td><sub>Erbil, Iraq</sub></td>
 </tr>
@@ -339,24 +339,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/en-taha-saad"><img src="https://avatars.githubusercontent.com/u/59686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-taha-saad"><b>Taha Saad</b></a><br><sub>&#64;en-taha-saad</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">90</td>
+<td><sub>Iraq, Baghdad</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/makwanbarzan"><img src="https://avatars.githubusercontent.com/u/42608332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makwanbarzan"><b>Makwan Barzan</b></a><br><sub>&#64;makwanbarzan</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">59</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/rebaz36"><img src="https://avatars.githubusercontent.com/u/66506429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebaz36"><b>Rebaz Farid</b></a><br><sub>&#64;rebaz36</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">56</td>
 <td><sub>As sulaymaniyah, Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/en-taha-saad"><img src="https://avatars.githubusercontent.com/u/59686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-taha-saad"><b>Taha Saad</b></a><br><sub>&#64;en-taha-saad</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">90</td>
-<td><sub>Iraq, Baghdad</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

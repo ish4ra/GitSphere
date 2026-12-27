@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">126</td>
 <td>Python</td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/katbinaris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/katbinaris/nanofoc_devkit"><b>katbinaris/nanofoc&#95;devkit</b></a><br><sub>Compact All-In-One BLDC Controler featuiring ESP32-S3, TMC6300 and Magalpha sensors. Small 35x35mm footprint.</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">18</td>
 <td>C++</td>
 </tr>

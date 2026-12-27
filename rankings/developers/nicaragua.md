@@ -1193,9 +1193,9 @@
 | 543 | [Ronald Lopez](https://github.com/CodeRLopez) <sub>&#64;CodeRLopez</sub> | **5** | 21 | <sub>Nicaragua</sub> |
 | 544 | [Julio Solis](https://github.com/juliosolis) <sub>&#64;juliosolis</sub> | **5** | 18 | <sub>Nicaragua</sub> |
 | 545 | [Mynor Osmar Briones Silva](https://github.com/Mynor-Briones) <sub>&#64;Mynor-Briones</sub> | **5** | 18 | <sub>León-Nicaragua</sub> |
-| 546 | [William Martinez](https://github.com/wmartinez79) <sub>&#64;wmartinez79</sub> | **5** | 17 | <sub>Nicaragua</sub> |
-| 547 | [Elie Herrera](https://github.com/eliements) <sub>&#64;eliements</sub> | **5** | 16 | <sub>Nicaragua</sub> |
-| 548 | [Enoc Nehemías García Alcántara](https://github.com/enocgarciadev) <sub>&#64;enocgarciadev</sub> | **5** | 16 | <sub>Nicaragua</sub> |
+| 546 | [Enoc Nehemías García Alcántara](https://github.com/enocgarciadev) <sub>&#64;enocgarciadev</sub> | **5** | 17 | <sub>Nicaragua</sub> |
+| 547 | [William Martinez](https://github.com/wmartinez79) <sub>&#64;wmartinez79</sub> | **5** | 17 | <sub>Nicaragua</sub> |
+| 548 | [Elie Herrera](https://github.com/eliements) <sub>&#64;eliements</sub> | **5** | 16 | <sub>Nicaragua</sub> |
 | 549 | [Johan Godinez](https://github.com/JohanGodinez) <sub>&#64;JohanGodinez</sub> | **5** | 16 | <sub>Managua, Nicaragua</sub> |
 | 550 | [Danny Narvaez](https://github.com/ingdanni) <sub>&#64;ingdanni</sub> | **5** | 15 | <sub>Managua, Nicaragua</sub> |
 | 551 | [Kat Gonzalez](https://github.com/kathe92) <sub>&#64;kathe92</sub> | **5** | 15 | <sub>Managua, Nicaragua</sub> |

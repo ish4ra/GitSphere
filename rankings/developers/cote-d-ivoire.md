@@ -1439,8 +1439,8 @@
 | 781 | [ANDRIAMAHEFA Andoniaina Nikki](https://github.com/nickand0) <sub>&#64;nickand0</sub> | **1** | 50 | <sub>Abidjan</sub> |
 | 782 | [Cyrille YAO](https://github.com/cyaoyapi) <sub>&#64;cyaoyapi</sub> | **1** | 47 | <sub>Ivory Coast</sub> |
 | 783 | [Aka Konin](https://github.com/konin84) <sub>&#64;konin84</sub> | **1** | 47 | <sub>Abidjan</sub> |
-| 784 | [sylla ibrahim](https://github.com/sylla156) <sub>&#64;sylla156</sub> | **1** | 42 | <sub>Abidjan</sub> |
-| 785 | [EdzonMX](https://github.com/ymalickcode) <sub>&#64;ymalickcode</sub> | **1** | 42 | <sub>Abidjan</sub> |
+| 784 | [EdzonMX](https://github.com/ymalickcode) <sub>&#64;ymalickcode</sub> | **1** | 44 | <sub>Abidjan</sub> |
+| 785 | [sylla ibrahim](https://github.com/sylla156) <sub>&#64;sylla156</sub> | **1** | 42 | <sub>Abidjan</sub> |
 | 786 | [Ayémou Essoubo Loïc-Yvan](https://github.com/Beloproto) <sub>&#64;Beloproto</sub> | **1** | 38 | <sub>Côte D&#39;Ivoire, Abidjan</sub> |
 | 787 | [Theo Mosis](https://github.com/blacktermi) <sub>&#64;blacktermi</sub> | **1** | 38 | <sub>Abidjan</sub> |
 | 788 | [Sacko BA](https://github.com/sackoba11) <sub>&#64;sackoba11</sub> | **1** | 35 | <sub>Abidjan ( Côte d&#39;Ivoire )</sub> |

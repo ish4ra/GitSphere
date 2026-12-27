@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/sweko"><img src="https://avatars.githubusercontent.com/u/1137872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweko"><b>Wekoslav Stefanovski</b></a><br><sub>&#64;sweko</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">136</td>
 <td><sub>Skopje</sub></td>
 </tr>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tino097"><b>Konstantin Sivakov</b></a><br><sub>&#64;tino097</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">89</td>
+<td><sub>Bitola, North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/bor0"><img src="https://avatars.githubusercontent.com/u/1620929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bor0"><b>Boro Sitnikovski</b></a><br><sub>&#64;bor0</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">40</td>
 <td><sub>Skopje, North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tino097"><b>Konstantin Sivakov</b></a><br><sub>&#64;tino097</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">89</td>
-<td><sub>Bitola, North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>

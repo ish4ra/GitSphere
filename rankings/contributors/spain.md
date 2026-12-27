@@ -1063,7 +1063,7 @@
 | 227 | [Toprak](https://github.com/yagcioglutoprak) <sub>&#64;yagcioglutoprak</sub> | **1,331** | 785 | 413 | 0 | 68 |
 | 228 | [Quique Fdez Guerra](https://github.com/CKGrafico) <sub>&#64;CKGrafico</sub> | **1,323** | 981 | 230 | 7 | 91 |
 | 229 | [jimenezcarrero](https://github.com/jimenezcarrero) <sub>&#64;jimenezcarrero</sub> | **1,322** | 1,042 | 132 | 94 | 2 |
-| 230 | [Noah Tran](https://github.com/NghiaTranUIT) <sub>&#64;NghiaTranUIT</sub> | **1,319** | 963 | 164 | 4 | 183 |
+| 230 | [Noah Tran](https://github.com/NghiaTranUIT) <sub>&#64;NghiaTranUIT</sub> | **1,317** | 965 | 166 | 4 | 178 |
 | 231 | [José Ignacio Escribano](https://github.com/jiep) <sub>&#64;jiep</sub> | **1,305** | 692 | 68 | 515 | 19 |
 | 232 | [Giuseppe Turitto](https://github.com/GTuritto) <sub>&#64;GTuritto</sub> | **1,295** | 1,086 | 184 | 0 | 0 |
 | 233 | [JOTEGO](https://github.com/jotego) <sub>&#64;jotego</sub> | **1,290** | 1,173 | 30 | 22 | 57 |

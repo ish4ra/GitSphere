@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">647</td>
 <td><sub>Kampala</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/has2k1"><b>Hassan Kibirige</b></a><br><sub>&#64;has2k1</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">104</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -207,28 +207,28 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/KATUMBA-ANDREW-FELIX"><img src="https://avatars.githubusercontent.com/u/217988961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KATUMBA-ANDREW-FELIX"><b>KATUMBA-ANDREW-FELIX</b></a><br><sub>&#64;KATUMBA-ANDREW-FELIX</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">23</td>
 <td><sub>UGANDA</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Wanderajonah"><img src="https://avatars.githubusercontent.com/u/91031148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wanderajonah"><b>wanderajonah</b></a><br><sub>&#64;Wanderajonah</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">25</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/innocentmukjr"><img src="https://avatars.githubusercontent.com/u/230938414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmukjr"><b>Mukwaya Innocent Junior</b></a><br><sub>&#64;innocentmukjr</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">19</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/Wanderajonah"><img src="https://avatars.githubusercontent.com/u/91031148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wanderajonah"><b>wanderajonah</b></a><br><sub>&#64;Wanderajonah</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">25</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
 <td align="right">30</td>
 <td><a href="https://github.com/iamtutumo"><img src="https://avatars.githubusercontent.com/u/7942491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtutumo"><b>Tutu Moses</b></a><br><sub>&#64;iamtutumo</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">460</td>
 <td><sub>Uganda</sub></td>
 </tr>

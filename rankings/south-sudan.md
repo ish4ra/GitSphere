@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
 
 </div>
 
@@ -82,14 +82,14 @@
 <td align="right">9</td>
 <td><img src="https://github.com/TamilanBotsZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro"><b>TamilanBotsZ/AwesomeFilterPro</b></a><br><sub>💌 AutoFilter Bot With Url Shortner Repo 🤑 Not Like Other Repo&#39;s 🤪 This Is Different 😇 Atleast Use One Time This Rep…</sub></td>
 <td align="right"><b>149</b></td>
-<td align="right">328</td>
+<td align="right">326</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/TamilanBotsZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TamilanBotsZ/PremiumFilter"><b>TamilanBotsZ/PremiumFilter</b></a><br><sub>💎 An Advanced Auto Filter Bot Repo ♥️ With Epic Features 🧨 Try Now ! Coded By &#64;Tamilan&#95;BotsZ</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">321</td>
+<td align="right"><b>134</b></td>
+<td align="right">320</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | C | 10 | ████▎ | 153 | #20 <a href="https://github.com/naurissteins/Matuwall">naurissteins/Matuwall</a> |
 | TypeScript | 9 | ███▊ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
 | C# | 7 | ███ | 2.9k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |
-| Python | 7 | ███ | 338 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |
+| Python | 7 | ███ | 339 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |
 | Shell | 5 | ██▏ | 130 | #13 <a href="https://github.com/cmd2001/build-edk2-gvtd">cmd2001/build-edk2-gvtd</a> |
 | HTML | 5 | ██▏ | 18 | #42 <a href="https://github.com/cmd2001/market.sjtu.edu.cn">cmd2001/market.sjtu.edu.cn</a> |
 | CSS | 4 | █▋ | 10 | #55 <a href="https://github.com/AlierPM/myFirstCapstoneProject">AlierPM/myFirstCapstoneProject</a> |

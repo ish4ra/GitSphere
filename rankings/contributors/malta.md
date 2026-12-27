@@ -957,7 +957,7 @@
 | 121 | [LionTech](https://github.com/TykoDev) <sub>&#64;TykoDev</sub> | **208** | 142 | 50 | 0 | 3 |
 | 122 | [Black Scientist](https://github.com/DevelopmentScientist420) <sub>&#64;DevelopmentScientist420</sub> | **207** | 191 | 9 | 0 | 0 |
 | 123 | [Quentin Falzon](https://github.com/qjstuart) <sub>&#64;qjstuart</sub> | **206** | 186 | 0 | 0 | 17 |
-| 124 | [Mathias LANG](https://github.com/Geod24) <sub>&#64;Geod24</sub> | **204** | 96 | 79 | 7 | 17 |
+| 124 | [Mathias LANG](https://github.com/Geod24) <sub>&#64;Geod24</sub> | **205** | 96 | 79 | 9 | 16 |
 | 125 | [Mantas Valantinavičius](https://github.com/mantas123456) <sub>&#64;mantas123456</sub> | **202** | 171 | 23 | 0 | 0 |
 | 126 | [David Farrugia](https://github.com/DavidF-22) <sub>&#64;DavidF-22</sub> | **197** | 194 | 0 | 0 | 0 |
 | 127 | [Trevor Grech](https://github.com/PhantomBlackOP) <sub>&#64;PhantomBlackOP</sub> | **193** | 189 | 4 | 0 | 0 |

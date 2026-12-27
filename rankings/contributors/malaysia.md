@@ -1430,15 +1430,15 @@
 | 578 | [Muhammad Najid](https://github.com/Najidnadri) <sub>&#64;Najidnadri</sub> | **81** | 78 | 0 | 0 | 0 |
 | 579 | [SoNik](https://github.com/wolfsoldier47) <sub>&#64;wolfsoldier47</sub> | **81** | 77 | 0 | 0 | 0 |
 | 580 | [EASIN ARAFAT](https://github.com/arafateasin) <sub>&#64;arafateasin</sub> | **81** | 70 | 0 | 0 | 0 |
-| 581 | [Ehsan Momeni Bashusqeh](https://github.com/emomeni) <sub>&#64;emomeni</sub> | **81** | 68 | 7 | 0 | 0 |
-| 582 | [Hazwan](https://github.com/hazwanjaafar) <sub>&#64;hazwanjaafar</sub> | **81** | 65 | 3 | 0 | 0 |
-| 583 | [Jerry Chong](https://github.com/jerrychong25) <sub>&#64;jerrychong25</sub> | **81** | 64 | 17 | 0 | 0 |
-| 584 | [Stefaan](https://github.com/safwbdev) <sub>&#64;safwbdev</sub> | **81** | 64 | 0 | 0 | 0 |
-| 585 | [Muhammad Nurunnabi](https://github.com/mnjbold) <sub>&#64;mnjbold</sub> | **81** | 19 | 18 | 0 | 0 |
-| 586 | [Jason Hiew](https://github.com/JasonHiew) <sub>&#64;JasonHiew</sub> | **80** | 71 | 1 | 0 | 0 |
-| 587 | [Abdul Muhaimin](https://github.com/abdulmuhaimin-work) <sub>&#64;abdulmuhaimin-work</sub> | **80** | 61 | 12 | 0 | 0 |
-| 588 | [Md Tayeb Himel](https://github.com/md-tayeb-himel) <sub>&#64;md-tayeb-himel</sub> | **80** | 0 | 0 | 0 | 0 |
-| 589 | [Terrence Chan](https://github.com/EpicCrisis) <sub>&#64;EpicCrisis</sub> | **79** | 74 | 0 | 0 | 0 |
+| 581 | [Hazwan](https://github.com/hazwanjaafar) <sub>&#64;hazwanjaafar</sub> | **81** | 65 | 3 | 0 | 0 |
+| 582 | [Jerry Chong](https://github.com/jerrychong25) <sub>&#64;jerrychong25</sub> | **81** | 64 | 17 | 0 | 0 |
+| 583 | [Stefaan](https://github.com/safwbdev) <sub>&#64;safwbdev</sub> | **81** | 64 | 0 | 0 | 0 |
+| 584 | [Muhammad Nurunnabi](https://github.com/mnjbold) <sub>&#64;mnjbold</sub> | **81** | 19 | 18 | 0 | 0 |
+| 585 | [Jason Hiew](https://github.com/JasonHiew) <sub>&#64;JasonHiew</sub> | **80** | 71 | 1 | 0 | 0 |
+| 586 | [Abdul Muhaimin](https://github.com/abdulmuhaimin-work) <sub>&#64;abdulmuhaimin-work</sub> | **80** | 61 | 12 | 0 | 0 |
+| 587 | [Md Tayeb Himel](https://github.com/md-tayeb-himel) <sub>&#64;md-tayeb-himel</sub> | **80** | 0 | 0 | 0 | 0 |
+| 588 | [Terrence Chan](https://github.com/EpicCrisis) <sub>&#64;EpicCrisis</sub> | **79** | 74 | 0 | 0 | 0 |
+| 589 | [Ehsan Momeni Bashusqeh](https://github.com/emomeni) <sub>&#64;emomeni</sub> | **79** | 66 | 7 | 0 | 0 |
 | 590 | [Harshal Bhavsar](https://github.com/hb2708) <sub>&#64;hb2708</sub> | **79** | 23 | 25 | 3 | 20 |
 | 591 | [Zulfa Juniadi](https://github.com/zulfajuniadi) <sub>&#64;zulfajuniadi</sub> | **78** | 75 | 1 | 0 | 0 |
 | 592 | [MobileDv](https://github.com/JahongirmirzoDv) <sub>&#64;JahongirmirzoDv</sub> | **77** | 75 | 0 | 0 | 0 |

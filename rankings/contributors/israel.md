@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton · 332 followers</sub></td>
+<td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton · 333 followers</sub></td>
 <td align="right"><b>3,735</b></td>
 <td align="right">2,679</td>
 <td align="right">531</td>
@@ -982,10 +982,10 @@
 | 146 | [Aviad Shiber](https://github.com/aviadshiber) <sub>&#64;aviadshiber</sub> | **1,234** | 533 | 466 | 46 | 175 |
 | 147 | [Amir Grozki](https://github.com/GeReV) <sub>&#64;GeReV</sub> | **1,226** | 1,211 | 1 | 0 | 6 |
 | 148 | [Omer Zamir](https://github.com/omerzamir) <sub>&#64;omerzamir</sub> | **1,226** | 636 | 394 | 124 | 41 |
-| 149 | [David Goldfarb](https://github.com/deg) <sub>&#64;deg</sub> | **1,197** | 1,167 | 0 | 0 | 20 |
-| 150 | [Hidai Bar-Mor](https://github.com/hidai25) <sub>&#64;hidai25</sub> | **1,191** | 890 | 210 | 0 | 75 |
-| 151 | [Vlad Tansky](https://github.com/vltansky) <sub>&#64;vltansky</sub> | **1,185** | 909 | 199 | 22 | 25 |
-| 152 | [Michael Salaverry](https://github.com/barakplasma) <sub>&#64;barakplasma</sub> | **1,175** | 684 | 398 | 3 | 13 |
+| 149 | [Michael Salaverry](https://github.com/barakplasma) <sub>&#64;barakplasma</sub> | **1,209** | 685 | 430 | 3 | 14 |
+| 150 | [David Goldfarb](https://github.com/deg) <sub>&#64;deg</sub> | **1,197** | 1,167 | 0 | 0 | 20 |
+| 151 | [Hidai Bar-Mor](https://github.com/hidai25) <sub>&#64;hidai25</sub> | **1,191** | 890 | 210 | 0 | 75 |
+| 152 | [Vlad Tansky](https://github.com/vltansky) <sub>&#64;vltansky</sub> | **1,185** | 909 | 199 | 22 | 25 |
 | 153 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **1,160** | 264 | 840 | 15 | 36 |
 | 154 | [Ella Shulman](https://github.com/eshulman2) <sub>&#64;eshulman2</sub> | **1,149** | 761 | 243 | 79 | 46 |
 | 155 | [Ruslan Migirov](https://github.com/cozycactus) <sub>&#64;cozycactus</sub> | **1,148** | 1,086 | 40 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,358 of 2,457 discovered developers (1,099 awaiting measurement).
+- **Measured:** 1,358 of 2,459 discovered developers (1,101 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

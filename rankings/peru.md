@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
@@ -668,24 +668,24 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/DeepSecurity-Pe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeepSecurity-Pe/GoGhost"><b>DeepSecurity-Pe/GoGhost</b></a><br><sub>High Performance, lightweight, portable Open Source tool for mass SMBGhost Scan</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">28</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ernestorivero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestorivero/Ubigeo-Peru"><b>ernestorivero/Ubigeo-Peru</b></a><br><sub>Base de datos de departamentos, provincias y distritos del Perú (UBIGEO) actualizada al 2019 (El INEI ha actualizado ha…</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">137</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">96</td>

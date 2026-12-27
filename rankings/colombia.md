@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/JesusChapman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JesusChapman/termux-desktop-xfce"><b>JesusChapman/termux-desktop-xfce</b></a> <sub>archived</sub><br><sub>Set up a beautiful xfce desktop in termux</sub></td>
 <td align="right"><b>587</b></td>
-<td align="right">68</td>
+<td align="right">67</td>
 <td>Shell</td>
 </tr>
 <tr>

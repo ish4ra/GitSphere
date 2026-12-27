@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Nedal-Esrar"><img src="https://avatars.githubusercontent.com/u/113736086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedal-Esrar"><b>Nedal-Esrar Ahmad</b></a><br><sub>&#64;Nedal-Esrar</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">19</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/NasriLadaa"><img src="https://avatars.githubusercontent.com/u/43908020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NasriLadaa"><b>Nasri S. Ladaa</b></a><br><sub>&#64;NasriLadaa</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">13</td>
 <td><sub>Palestine, Ramallah</sub></td>
 </tr>

@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/lalinsky"><img src="https://avatars.githubusercontent.com/u/220839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalinsky"><b>Lukáš Lalinský</b></a><br><sub>&#64;lalinsky · 392 followers</sub></td>
-<td align="right"><b>4,356</b></td>
-<td align="right">2,879</td>
-<td align="right">1,104</td>
+<td align="right"><b>4,400</b></td>
+<td align="right">2,882</td>
+<td align="right">1,121</td>
 <td align="right">34</td>
-<td align="right">307</td>
+<td align="right">329</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1875,7 +1875,7 @@
 | 5 | [Martin Ambrus](https://github.com/martinambrus) <sub>&#64;martinambrus</sub> | **1,542** | #7 |
 | 6 | [Randy Bias](https://github.com/randybias) <sub>&#64;randybias</sub> | **1,513** | #5 |
 | 7 | [Tosin Amuda](https://github.com/tosinamuda) <sub>&#64;tosinamuda</sub> | **1,336** | #1 |
-| 8 | [Lukáš Lalinský](https://github.com/lalinsky) <sub>&#64;lalinsky</sub> | **1,104** | #10 |
+| 8 | [Lukáš Lalinský](https://github.com/lalinsky) <sub>&#64;lalinsky</sub> | **1,121** | #10 |
 | 9 | [Jan Dubovsky](https://github.com/jan-tdy) <sub>&#64;jan-tdy</sub> | **995** | #19 |
 | 10 | [Adam Chmara](https://github.com/ChmaraX) <sub>&#64;ChmaraX</sub> | **725** | #30 |
 
@@ -1908,8 +1908,8 @@
 | 🥈 | [Randy Bias](https://github.com/randybias) <sub>&#64;randybias</sub> | **683** | #5 |
 | 🥉 | [Jan Dubovsky](https://github.com/jan-tdy) <sub>&#64;jan-tdy</sub> | **497** | #19 |
 | 4 | [Nazar Faustyn](https://github.com/Faustynn) <sub>&#64;Faustynn</sub> | **330** | #132 |
-| 5 | [Jakub Dubec](https://github.com/Sibyx) <sub>&#64;Sibyx</sub> | **329** | #74 |
-| 6 | [Lukáš Lalinský](https://github.com/lalinsky) <sub>&#64;lalinsky</sub> | **307** | #10 |
+| 5 | [Lukáš Lalinský](https://github.com/lalinsky) <sub>&#64;lalinsky</sub> | **329** | #10 |
+| 6 | [Jakub Dubec](https://github.com/Sibyx) <sub>&#64;Sibyx</sub> | **329** | #74 |
 | 7 | [Miňo Martiniak](https://github.com/Burgyn) <sub>&#64;Burgyn</sub> | **307** | #17 |
 | 8 | [Ilyar](https://github.com/ilyar) <sub>&#64;ilyar</sub> | **301** | #27 |
 | 9 | [Tomas Majer](https://github.com/tomaj) <sub>&#64;tomaj</sub> | **273** | #64 |

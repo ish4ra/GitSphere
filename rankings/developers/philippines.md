@@ -796,16 +796,16 @@
 | 162 | [Bernd Giesecke](https://github.com/beegee-tokyo) <sub>&#64;beegee-tokyo</sub> | **177** | 178 | <sub>Manila</sub> |
 | 163 | [Jordan Aiko Deja](https://github.com/jrdndj) <sub>&#64;jrdndj</sub> | **177** | 92 | <sub>Manila, Philippines</sub> |
 | 164 | [Froilan Aquino](https://github.com/aquinofroilan) <sub>&#64;aquinofroilan</sub> | **177** | 7 | <sub>Makati City, Metro Manila, Phil…</sub> |
-| 165 | [Fyke](https://github.com/ultraelectronica) <sub>&#64;ultraelectronica</sub> | **176** | 42 | <sub>Manila, Philippines</sub> |
+| 165 | [Fyke](https://github.com/ultraelectronica) <sub>&#64;ultraelectronica</sub> | **175** | 42 | <sub>Manila, Philippines</sub> |
 | 166 | [Kevin Lee Cardoza](https://github.com/Kiboot) <sub>&#64;Kiboot</sub> | **173** | 100 | <sub>Philippines</sub> |
-| 167 | [jpxlz](https://github.com/johnpaullazaro) <sub>&#64;johnpaullazaro</sub> | **173** | 1 | <sub>Philippines</sub> |
-| 168 | [Gabriel Mendoza](https://github.com/GabTheGreat25) <sub>&#64;GabTheGreat25</sub> | **172** | 97 | <sub>Philippines, Taguig City</sub> |
-| 169 | [Simon Degala Campos](https://github.com/simoncampos1022) <sub>&#64;simoncampos1022</sub> | **172** | 41 | <sub>Tanay, Philippines</sub> |
-| 170 | [Andrei Jiroh Halili](https://github.com/ajhalili2006) <sub>&#64;ajhalili2006</sub> | **171** | 123 | <sub>The Philippines</sub> |
-| 171 | [Ting](https://github.com/ting-prado) <sub>&#64;ting-prado</sub> | **171** | 30 | <sub>Gingoog City, Philippines</sub> |
+| 167 | [Gabriel Mendoza](https://github.com/GabTheGreat25) <sub>&#64;GabTheGreat25</sub> | **173** | 97 | <sub>Philippines, Taguig City</sub> |
+| 168 | [Ting](https://github.com/ting-prado) <sub>&#64;ting-prado</sub> | **173** | 30 | <sub>Gingoog City, Philippines</sub> |
+| 169 | [jpxlz](https://github.com/johnpaullazaro) <sub>&#64;johnpaullazaro</sub> | **173** | 1 | <sub>Philippines</sub> |
+| 170 | [Simon Degala Campos](https://github.com/simoncampos1022) <sub>&#64;simoncampos1022</sub> | **172** | 41 | <sub>Tanay, Philippines</sub> |
+| 171 | [Andrei Jiroh Halili](https://github.com/ajhalili2006) <sub>&#64;ajhalili2006</sub> | **171** | 123 | <sub>The Philippines</sub> |
 | 172 | [Aj Dumanhug](https://github.com/ajdumanhug) <sub>&#64;ajdumanhug</sub> | **169** | 41 | <sub>Manila, Philippines</sub> |
-| 173 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **169** | 28 | <sub>New bataan Davao de oro</sub> |
-| 174 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **168** | 94 | <sub>Davao City</sub> |
+| 173 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **167** | 95 | <sub>Davao City</sub> |
+| 174 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **166** | 28 | <sub>New bataan Davao de oro</sub> |
 | 175 | [Martin](https://github.com/JM-creater) <sub>&#64;JM-creater</sub> | **166** | 26 | <sub>Cebu City</sub> |
 | 176 | [Pochi](https://github.com/starkfire) <sub>&#64;starkfire</sub> | **164** | 30 | <sub>Philippines</sub> |
 | 177 | [Erna-kristi Martinez](https://github.com/emartinezUBaguio) <sub>&#64;emartinezUBaguio</sub> | **164** | 7 | <sub>Baguio City, Philippines</sub> |
@@ -1092,7 +1092,7 @@
 | 450 | [Dorell James](https://github.com/dorelljames) <sub>&#64;dorelljames</sub> | **76** | 180 | <sub>Cebu, Philippines</sub> |
 | 451 | [Rohi](https://github.com/noelrohi) <sub>&#64;noelrohi</sub> | **76** | 102 | <sub>Philippines</sub> |
 | 452 | [Gabriel Arazas](https://github.com/foo-dogsquared) <sub>&#64;foo-dogsquared</sub> | **76** | 79 | <sub>Philippines</sub> |
-| 453 | [JC Diamante](https://github.com/Zeraphim) <sub>&#64;Zeraphim</sub> | **76** | 70 | <sub>Philippines</sub> |
+| 453 | [JC Diamante](https://github.com/Zeraphim) <sub>&#64;Zeraphim</sub> | **76** | 71 | <sub>Philippines</sub> |
 | 454 | [sethonne](https://github.com/sethonne) <sub>&#64;sethonne</sub> | **76** | 68 | <sub>Cebu City, Philippines</sub> |
 | 455 | [yev](https://github.com/yvhr) <sub>&#64;yvhr</sub> | **76** | 49 | <sub>Manila, Philippines</sub> |
 | 456 | [Analyn Cajocson Concepcion](https://github.com/analyn-cajocson) <sub>&#64;analyn-cajocson</sub> | **76** | 45 | <sub>Philippines</sub> |

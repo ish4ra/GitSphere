@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;17k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
 
 </div>
 
@@ -87,157 +87,157 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/ahmedpatterson2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedpatterson2000/eventide-fission"><b>ahmedpatterson2000/eventide-fission</b></a><br><sub>Eventide Fission; audio plug-in for the Windows desktop; transient splitting, envelope reshaping and stereo field contr…</sub></td>
+<td align="right"><b>436</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/Final-Senior-Year-Project-"><b>Williano/Final-Senior-Year-Project-</b></a><br><sub>My College Final(Senior) Year Project</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/frankodoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankodoom/Vehicle-In-Motion"><b>frankodoom/Vehicle-In-Motion</b></a><br><sub>This is a basic implementation of location listener using Google Maps Api</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">114</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/Tasky-Mobile-App"><b>iamEtornam/Tasky-Mobile-App</b></a><br><sub>A task manager built with Flutter, Serverless, Postgres, Firebase</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">61</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/Ahurein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahurein/rein_player"><b>Ahurein/rein&#95;player</b></a><br><sub>A fast and intuitive video player with a clean UI, inspired by PotPlayer, designed for Linux and macOS.</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">27</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/finixbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finixbit/elf-parser"><b>finixbit/elf-parser</b></a><br><sub>Lightweight elf binary parser with no external dependencies - Sections, Symbols, Relocations, Segments</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr"><b>MusheAbdulHakim/Laravel-Smarthr</b></a><br><sub>A complete hr management system developed with the laravel framework.</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">123</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">141</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp"><b>heyOnuoha/Free-Fintech-Engineering-Bootcamp</b></a><br><sub>Free learning materials on Fintech Engineering!</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/mcofie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcofie/Tik-Tok-App-Clone-Flutter"><b>mcofie/Tik-Tok-App-Clone-Flutter</b></a><br><sub>A clone of the TikTok App using Flutter.</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">102</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/donjajo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donjajo/php-jsondb"><b>donjajo/php-jsondb</b></a><br><sub>A PHP Class that reads JSON file as a database. Use for sample DBs</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">52</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/urdadx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urdadx/librelinks"><b>urdadx/librelinks</b></a><br><sub>an opensource link in bio platform for everyone 🪄</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Pharmacy-management-system"><b>MusheAbdulHakim/Pharmacy-management-system</b></a><br><sub>A complete pharmacy management system with Laravel 8 for small businesses.</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">97</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Mupati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mupati/laravel-video-chat"><b>Mupati/laravel-video-chat</b></a><br><sub>A Collection of Demo Applications with Laravel + WebRTC - &lt;&lt;Just for Learning and Experimentation&gt;&gt;&gt;</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">89</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/actioncable-vue"><b>mclintprojects/actioncable-vue</b></a><br><sub>A Vue plugin that makes integrating Rails Action Cable dead-easy.</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/otatechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otatechie/guacpanel-tailwind"><b>otatechie/guacpanel-tailwind</b></a><br><sub>An opinionated Laravel starter kit built with Vue.js, Inertia.js, and Tailwind CSS including authentication, admin dash…</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/saviour123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saviour123/japa-or-remote"><b>saviour123/japa-or-remote</b></a><br><sub>This repository house companies who are known to hire directly from Africa and support remote culture or relocation</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/django-bona-blog"><b>Williano/django-bona-blog</b></a><br><sub>A Django blog app with features of a standard blogging platform.</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">54</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/locationpicker"><b>blackmann/locationpicker</b></a><br><sub>Location picker for Flutter.</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">171</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/Flet-todo-app-Tutorials"><b>1mrnewton/Flet-todo-app-Tutorials</b></a></td>
 <td align="right"><b>170</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/fortharris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fortharris/Pcode"><b>fortharris/Pcode</b></a><br><sub>Python 3 IDE</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/EtornamVpnFlutter"><b>iamEtornam/EtornamVpnFlutter</b></a><br><sub>A UI implementation of a VPN app in Flutter</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">52</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/ahmedpatterson2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedpatterson2000/eventide-fission"><b>ahmedpatterson2000/eventide-fission</b></a><br><sub>Eventide Fission; audio plug-in for the Windows desktop; transient splitting, envelope reshaping and stereo field contr…</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/laudarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laudarch/ANDRAX-Mobile-Pentest"><b>laudarch/ANDRAX-Mobile-Pentest</b></a><br><sub>ANDRAX The first and unique Penetration Testing platform for Android smartphones</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">138</td>
 <td>JavaScript</td>
 </tr>
@@ -733,19 +733,19 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 14 | ████████ | 2.2k | #8 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
-| JavaScript | 14 | ████████ | 1.6k | #20 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
+| JavaScript | 14 | ████████ | 1.6k | #21 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
 | TypeScript | 12 | ██████▉ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
-| PHP | 11 | ██████▎ | 1.5k | #15 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| No language detected | 8 | ████▋ | 892 | #17 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
-| Rust | 7 | ████ | 2.6k | #4 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
+| PHP | 11 | ██████▎ | 1.5k | #16 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
+| No language detected | 8 | ████▋ | 892 | #18 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| Rust | 7 | ████ | 2.9k | #4 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
 | Python | 7 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| Java | 7 | ████ | 828 | #11 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| C++ | 4 | ██▎ | 461 | #14 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
+| Java | 7 | ████ | 828 | #12 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| C++ | 4 | ██▎ | 461 | #15 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | CSS | 4 | ██▎ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | Go | 3 | █▊ | 317 | #33 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | HTML | 2 | █▏ | 182 | #41 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #36 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
-| Lua | 1 | ▋ | 247 | #16 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
+| Lua | 1 | ▋ | 247 | #17 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
 | Jupyter Notebook | 1 | ▋ | 106 | #44 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Shell | 1 | ▋ | 90 | #56 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Crystal | 1 | ▋ | 57 | #78 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |

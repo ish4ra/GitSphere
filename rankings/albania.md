@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/eneajaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneajaho/ngx-isr"><b>eneajaho/ngx-isr</b></a> <sub>archived</sub><br><sub>Incremental Static Regeneration for Angular</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>

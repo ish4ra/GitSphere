@@ -969,15 +969,15 @@
 | 133 | [Francisco Colmenarez](https://github.com/Francisco-V98) <sub>&#64;Francisco-V98</sub> | **413** | 329 | 78 | 0 | 0 |
 | 134 | [Eduardo Frank](https://github.com/eduardofrank) <sub>&#64;eduardofrank</sub> | **412** | 400 | 0 | 0 | 0 |
 | 135 | [Erik Mota Galindo](https://github.com/kenshimota) <sub>&#64;kenshimota</sub> | **412** | 183 | 99 | 0 | 123 |
-| 136 | [Joaco L.](https://github.com/joakor89) <sub>&#64;joakor89</sub> | **410** | 407 | 0 | 0 | 0 |
-| 137 | [Ricardo Bravo N.](https://github.com/RicardoBravo92) <sub>&#64;RicardoBravo92</sub> | **409** | 396 | 0 | 0 | 0 |
-| 138 | [Miguel Ángel Peña](https://github.com/mikecolangelo) <sub>&#64;mikecolangelo</sub> | **406** | 192 | 201 | 0 | 2 |
-| 139 | [Rafael Guzman](https://github.com/rega1237) <sub>&#64;rega1237</sub> | **405** | 380 | 16 | 0 | 0 |
-| 140 | [xxracer](https://github.com/xxracer) <sub>&#64;xxracer</sub> | **403** | 358 | 21 | 0 | 0 |
-| 141 | [Juan Vargas](https://github.com/ElAdagioDeJP) <sub>&#64;ElAdagioDeJP</sub> | **402** | 370 | 19 | 1 | 0 |
-| 142 | [Arístides José Molina Pérez](https://github.com/aristides1000) <sub>&#64;aristides1000</sub> | **398** | 352 | 2 | 0 | 0 |
-| 143 | [Ing. Christopher Medina](https://github.com/ImChriis) <sub>&#64;ImChriis</sub> | **396** | 382 | 0 | 0 | 0 |
-| 144 | [Gabriel González](https://github.com/GaboInsane6489) <sub>&#64;GaboInsane6489</sub> | **389** | 370 | 5 | 1 | 0 |
+| 136 | [Ricardo Bravo N.](https://github.com/RicardoBravo92) <sub>&#64;RicardoBravo92</sub> | **409** | 396 | 0 | 0 | 0 |
+| 137 | [Miguel Ángel Peña](https://github.com/mikecolangelo) <sub>&#64;mikecolangelo</sub> | **406** | 192 | 201 | 0 | 2 |
+| 138 | [Rafael Guzman](https://github.com/rega1237) <sub>&#64;rega1237</sub> | **405** | 380 | 16 | 0 | 0 |
+| 139 | [xxracer](https://github.com/xxracer) <sub>&#64;xxracer</sub> | **403** | 358 | 21 | 0 | 0 |
+| 140 | [Juan Vargas](https://github.com/ElAdagioDeJP) <sub>&#64;ElAdagioDeJP</sub> | **402** | 370 | 19 | 1 | 0 |
+| 141 | [Arístides José Molina Pérez](https://github.com/aristides1000) <sub>&#64;aristides1000</sub> | **398** | 352 | 2 | 0 | 0 |
+| 142 | [Ing. Christopher Medina](https://github.com/ImChriis) <sub>&#64;ImChriis</sub> | **396** | 382 | 0 | 0 | 0 |
+| 143 | [Gabriel González](https://github.com/GaboInsane6489) <sub>&#64;GaboInsane6489</sub> | **389** | 370 | 5 | 1 | 0 |
+| 144 | [Joaco L.](https://github.com/joakor89) <sub>&#64;joakor89</sub> | **381** | 378 | 0 | 0 | 0 |
 | 145 | [Alberto José Gutiérrez](https://github.com/albrtwors) <sub>&#64;albrtwors</sub> | **380** | 344 | 0 | 0 | 0 |
 | 146 | [Daniel Quiaro](https://github.com/Quiarom) <sub>&#64;Quiarom</sub> | **371** | 312 | 44 | 0 | 5 |
 | 147 | [Enilio Sarcos](https://github.com/eniliosarcos) <sub>&#64;eniliosarcos</sub> | **368** | 344 | 22 | 0 | 0 |

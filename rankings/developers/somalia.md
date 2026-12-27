@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ugaazka"><img src="https://avatars.githubusercontent.com/u/135448976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugaazka"><b>UgaaskaInTech</b></a><br><sub>&#64;ugaazka</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">13</td>
 <td><sub>Somalia</sub></td>
 </tr>

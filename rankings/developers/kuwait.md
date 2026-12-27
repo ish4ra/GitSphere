@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/selmux"><img src="https://avatars.githubusercontent.com/u/73164386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selmux"><b>Sulaiman Alhasawi</b></a><br><sub>&#64;selmux</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>

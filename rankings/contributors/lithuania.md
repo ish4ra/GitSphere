@@ -711,11 +711,11 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/mgedmin"><img src="https://avatars.githubusercontent.com/u/159967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgedmin"><b>Marius Gedminas</b></a><br><sub>&#64;mgedmin · 222 followers</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">638</td>
+<td align="right"><b>706</b></td>
+<td align="right">636</td>
 <td align="right">29</td>
 <td align="right">6</td>
-<td align="right">30</td>
+<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aras-p"><b>Aras Pranckevičius</b></a><br><sub>&#64;aras-p · 2,558 followers</sub></td>
+<td><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aras-p"><b>Aras Pranckevičius</b></a><br><sub>&#64;aras-p · 2,559 followers</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">479</td>
 <td align="right">18</td>

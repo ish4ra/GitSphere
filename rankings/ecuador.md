@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;55k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;55k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
 
 </div>
 
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SETSMS"><b>Darkmux/SETSMS</b></a><br><sub>Es una herramienta de automatización de spam de mensajes de texto a un número telefónico de manera gratuita y anónima.…</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/AngeloBarzolaVillamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloBarzolaVillamar/open-api-facturacion-sri"><b>AngeloBarzolaVillamar/open-api-facturacion-sri</b></a><br><sub>API REST open source NestJS para facturacion electronica Ecuador SRI. Facturas, NC, ND, Retenciones, Guias de Remision.…</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">78</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/JErazo7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JErazo7/flutter-crypto-wallet"><b>JErazo7/flutter-crypto-wallet</b></a><br><sub>A multiplatform (Android, iOS, Web and macOS) crypto-wallet example created with Flutter and CoinGecko API.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">58</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/AngeloBarzolaVillamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloBarzolaVillamar/open-api-facturacion-sri"><b>AngeloBarzolaVillamar/open-api-facturacion-sri</b></a><br><sub>API REST open source NestJS para facturacion electronica Ecuador SRI. Facturas, NC, ND, Retenciones, Guias de Remision.…</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">78</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -481,13 +481,13 @@
 <td align="right">66</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBot-MD1"><b>GataNina-Li/GataBot-MD1</b></a><br><sub>¡𝙃𝙤𝙡𝙖! 😸 𝙏𝙚 𝙥𝙧𝙚𝙨𝙚𝙣𝙩𝙤 𝙚𝙡 𝙧𝙚𝙥𝙤𝙨𝙞𝙩𝙤𝙧𝙞𝙤 ✅ 𝙊𝙛𝙞𝙘𝙞𝙖𝙡 𝙙𝙚 𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿 💖 𝙖𝙦𝙪𝙞 �…</sub></td>
 <td align="right"><b>134</b></td>
-<td align="right">238</td>
+<td align="right">237</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>

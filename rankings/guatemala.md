@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
 
 </div>
 
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/SHAdd0WTAka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHAdd0WTAka/Zen-Ai-Pentest"><b>SHAdd0WTAka/Zen-Ai-Pentest</b></a><br><sub>🛡⚔️AI-Powered Penetration Testing Framework with automated vulnerability scanning, multi-agent system, and compliance…</sub></td>
 <td align="right"><b>552</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -479,38 +479,38 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/cesartevisual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesartevisual/threejs-skills"><b>cesartevisual/threejs-skills</b></a><br><sub>26 Three.js agent skills for Claude Code, Cursor, and Codex. Build 3D websites with R3F, WebGPU, shaders, and productio…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/sagastume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagastume/boltx"><b>sagastume/boltx</b></a><br><sub>Neo4j driver for Elixir</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">17</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/AntaresGT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntaresGT/lenguaje-quetzal"><b>AntaresGT/lenguaje-quetzal</b></a><br><sub>Prueba de concepto de un interprete en español</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/lvasquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lvasquez/sb-admin-2-bootstrap-template-asp-mvc"><b>lvasquez/sb-admin-2-bootstrap-template-asp-mvc</b></a><br><sub>sb admin 2 bootstrap template with asp mvc 5</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/luisespino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisespino/data-structures"><b>luisespino/data-structures</b></a><br><sub>Examples of Data Structures Programming in Various Programming Languages</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">9</td>
 <td>Pascal</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/cesartevisual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesartevisual/threejs-skills"><b>cesartevisual/threejs-skills</b></a><br><sub>26 Three.js agent skills for Claude Code, Cursor, and Codex. Build 3D websites with R3F, WebGPU, shaders, and productio…</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 4.0k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
 | JavaScript | 10 | █████ | 971 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
-| No language detected | 9 | ████▌ | 773 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
+| No language detected | 9 | ████▌ | 775 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
 | Java | 6 | ███ | 240 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 5 | ██▌ | 291 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
@@ -758,7 +758,7 @@
 | Lua | 1 | ▌ | 43 | #51 <a href="https://github.com/wuelnerdotexe/nvim">wuelnerdotexe/nvim</a> |
 | TeX | 1 | ▌ | 40 | #57 <a href="https://github.com/oschrenk/moderncv-template">oschrenk/moderncv-template</a> |
 | Dockerfile | 1 | ▌ | 39 | #59 <a href="https://github.com/sergioarmgpl/taller-docker">sergioarmgpl/taller-docker</a> |
-| Elixir | 1 | ▌ | 36 | #66 <a href="https://github.com/sagastume/boltx">sagastume/boltx</a> |
+| Elixir | 1 | ▌ | 36 | #67 <a href="https://github.com/sagastume/boltx">sagastume/boltx</a> |
 | MDX | 1 | ▌ | 27 | #91 <a href="https://github.com/albizures/ThisWeekInGodot">albizures/ThisWeekInGodot</a> |
 | C | 1 | ▌ | 24 | #100 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
 
@@ -771,7 +771,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 82 of 115 in round 1.
+- **Location discovery:** term 85 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

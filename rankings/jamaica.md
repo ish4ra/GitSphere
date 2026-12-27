@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;21k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;21k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JM.json">JSON</a>
 
 </div>
 
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/immersive-go-course"><b>CodeYourFuture/immersive-go-course</b></a><br><sub>An immersive, introductory course to backend software engineering using go.</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">107</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/syllabus"><b>CodeYourFuture/syllabus</b></a> <sub>archived</sub><br><sub>Old Syllabus Website for CodeYourFuture</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">118</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/immersive-go-course"><b>CodeYourFuture/immersive-go-course</b></a><br><sub>An immersive, introductory course to backend software engineering using go.</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">106</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -739,7 +739,7 @@
 | TypeScript | 7 | ███ | 1.2k | #6 <a href="https://github.com/SIsilicon/WorldEdit-BE">SIsilicon/WorldEdit-BE</a> |
 | Jupyter Notebook | 6 | ██▌ | 546 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
 | HTML | 4 | █▋ | 1.4k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |
-| Go | 4 | █▋ | 551 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
+| Go | 4 | █▋ | 552 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
 | Shell | 3 | █▎ | 703 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
 | No language detected | 3 | █▎ | 375 | #10 <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio">tiannaparris/Data-Analysis-Portfolio</a> |
 | C | 3 | █▎ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |

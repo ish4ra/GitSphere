@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/rygelouv"><img src="https://avatars.githubusercontent.com/u/7549316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rygelouv"><b>Rygel Louv</b></a><br><sub>&#64;rygelouv</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">21</td>
 <td><sub>Dakar</sub></td>
 </tr>
@@ -458,45 +458,45 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/makhtardiouf"><img src="https://avatars.githubusercontent.com/u/6615396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makhtardiouf"><b>Makhtar</b></a><br><sub>&#64;makhtardiouf</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">15</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/Diatemba99"><img src="https://avatars.githubusercontent.com/u/58808297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diatemba99"><b>Diatemba99</b></a><br><sub>&#64;Diatemba99</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">165</td>
 <td><sub>Sénégal,Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Jukoo"><img src="https://avatars.githubusercontent.com/u/34043000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jukoo"><b>Jukoo</b></a><br><sub>&#64;Jukoo</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">72</td>
 <td><sub>Thies , Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/bayethiernodiop"><img src="https://avatars.githubusercontent.com/u/11850258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayethiernodiop"><b>Thierno Ibrahima DIOP</b></a><br><sub>&#64;bayethiernodiop</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">67</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/SSMM0498"><img src="https://avatars.githubusercontent.com/u/45408444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SSMM0498"><b>Serigne Saliou Mbacké Mbaye</b></a><br><sub>&#64;SSMM0498</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">27</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/superMass14"><img src="https://avatars.githubusercontent.com/u/150387702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/superMass14"><b>Masseck THIAW</b></a><br><sub>&#64;superMass14</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">16</td>
 <td><sub>Dakar, Sénégal</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/makhtardiouf"><img src="https://avatars.githubusercontent.com/u/6615396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makhtardiouf"><b>Makhtar</b></a><br><sub>&#64;makhtardiouf</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">15</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

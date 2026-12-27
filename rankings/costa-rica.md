@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
 
 </div>
 
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/labexp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labexp/osmtracker-android"><b>labexp/osmtracker-android</b></a><br><sub>GPS tracking tool for OpenStreetMap</sub></td>
 <td align="right"><b>564</b></td>
-<td align="right">262</td>
+<td align="right">261</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -304,31 +304,31 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/ixpantia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ixpantia/faucet"><b>ixpantia/faucet</b></a><br><sub>Fast and scalable R application deployment and orchestration</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">18</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/legion-del-mal"><b>Klerith/legion-del-mal</b></a><br><sub>Un repositorio para conquistar el mundo</sub></td>
 <td align="right"><b>138</b></td>
-<td align="right">5,223</td>
+<td align="right">5,222</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/CodingAleCR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodingAleCR/http_interceptor"><b>CodingAleCR/http&#95;interceptor</b></a><br><sub>A lightweight, simple plugin that allows you to intercept request and response objects and modify them if desired.</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">69</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/rylexr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rylexr/android-show-hide-toolbar"><b>rylexr/android-show-hide-toolbar</b></a></td>
 <td align="right"><b>137</b></td>
 <td align="right">25</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/ixpantia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ixpantia/faucet"><b>ixpantia/faucet</b></a><br><sub>Fast and scalable R application deployment and orchestration</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">18</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/rbadillap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbadillap/pastecn"><b>rbadillap/pastecn</b></a><br><sub>pastebin + shadcn = pastecn. Paste your code and get a shadcn-compatible registry URL instantly.</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
@@ -743,7 +743,7 @@
 | C++ | 3 | █▎ | 738 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
 | PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
 | Ruby | 3 | █▎ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
-| Rust | 3 | █▎ | 305 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
+| Rust | 3 | █▎ | 303 | #44 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
 | Jupyter Notebook | 2 | ▉ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
 | Go | 2 | ▉ | 435 | #28 <a href="https://github.com/ctreminiom/go-atlassian">ctreminiom/go-atlassian</a> |
 | CSS | 2 | ▉ | 387 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |

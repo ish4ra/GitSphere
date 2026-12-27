@@ -290,24 +290,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/mamour-dx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamour-dx/NoteMaster"><b>mamour-dx/NoteMaster</b></a></td>
-<td align="right"><b>34</b></td>
-<td align="right">18</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><img src="https://github.com/VolkenoMakers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VolkenoMakers/react-native-drag-drop"><b>VolkenoMakers/react-native-drag-drop</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><img src="https://github.com/GalsenDev221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GalsenDev221/galsen.ui"><b>GalsenDev221/galsen.ui</b></a><br><sub>🎨 Galsen UI is a library of reusable components based on Tailwind (pure CSS coming soon), designed to accelerate the d…</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">23</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/mamour-dx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamour-dx/NoteMaster"><b>mamour-dx/NoteMaster</b></a></td>
+<td align="right"><b>33</b></td>
+<td align="right">18</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -735,7 +735,7 @@
 | TypeScript | 19 | ████████ | 12k | #1 <a href="https://github.com/iib0011/omni-tools">iib0011/omni-tools</a> |
 | No language detected | 15 | ██████▍ | 1.8k | #2 <a href="https://github.com/aimerou/awesome-ai-papers">aimerou/awesome-ai-papers</a> |
 | JavaScript | 15 | ██████▍ | 890 | #4 <a href="https://github.com/ibrahima92/pwa-with-vanilla-js">ibrahima92/pwa-with-vanilla-js</a> |
-| Python | 15 | ██████▍ | 546 | #11 <a href="https://github.com/donsolo-khalifa/FootballKeyPointsExtraction">donsolo-khalifa/FootballKeyPointsExtrac…</a> |
+| Python | 15 | ██████▍ | 545 | #11 <a href="https://github.com/donsolo-khalifa/FootballKeyPointsExtraction">donsolo-khalifa/FootballKeyPointsExtrac…</a> |
 | Go | 6 | ██▌ | 181 | #17 <a href="https://github.com/cheikhshift/cleo">cheikhshift/cleo</a> |
 | Jupyter Notebook | 4 | █▋ | 89 | #50 <a href="https://github.com/eliaswalyba/2021-deep-learning-gift-course">eliaswalyba/2021-deep-learning-gift-cou…</a> |
 | C++ | 3 | █▎ | 146 | #10 <a href="https://github.com/Moussa-Ball/BorderlessWindowQt-Modern-Gui">Moussa-Ball/BorderlessWindowQt-Modern-G…</a> |
@@ -746,7 +746,7 @@
 | Kotlin | 2 | ▉ | 87 | #14 <a href="https://github.com/rygelouv/networkcall-sample">rygelouv/networkcall-sample</a> |
 | Astro | 2 | ▉ | 70 | #21 <a href="https://github.com/takanome-dev/astro.go.blog">takanome-dev/astro.go.blog</a> |
 | PHP | 2 | ▉ | 55 | #31 <a href="https://github.com/ngorseckframework/samanemvc">ngorseckframework/samanemvc</a> |
-| HTML | 2 | ▉ | 49 | #41 <a href="https://github.com/GalsenDev221/galsen.ui">GalsenDev221/galsen.ui</a> |
+| HTML | 2 | ▉ | 49 | #40 <a href="https://github.com/GalsenDev221/galsen.ui">GalsenDev221/galsen.ui</a> |
 | Dart | 1 | ▍ | 64 | #15 <a href="https://github.com/babstrap/babstrap_settings_screen">babstrap/babstrap&#95;settings&#95;screen</a> |
 | Svelte | 1 | ▍ | 31 | #45 <a href="https://github.com/MedouneSGB/Waxtane">MedouneSGB/Waxtane</a> |
 | PostScript | 1 | ▍ | 27 | #54 <a href="https://github.com/makhtardiouf/d2d">makhtardiouf/d2d</a> |

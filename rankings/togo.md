@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HACKER2025998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HACKER2025998/cvedeck"><b>HACKER2025998/cvedeck</b></a><br><sub>Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV,…</sub></td>
-<td align="right"><b>553</b></td>
-<td align="right">128</td>
+<td align="right"><b>557</b></td>
+<td align="right">129</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -220,24 +220,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/frus-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frus-rs/frus"><b>frus-rs/frus</b></a><br><sub>Frus — a Rust-native, mobile-first and declarative UI framework</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">3</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/nyawuwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyawuwe/williams"><b>nyawuwe/williams</b></a><br><sub>Williams : un buste lumineux qui donne un visage à vos conversations. Page statique, sans dépendance.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Paskod121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paskod121/C2P-Python-Essentiel"><b>Paskod121/C2P-Python-Essentiel</b></a><br><sub>&gt; Un espace ouvert pour apprendre Python à partir de zéro, avec des projets, des défis, des cours et des ressources pra…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">9</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/frus-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frus-rs/frus"><b>frus-rs/frus</b></a><br><sub>Frus — a Rust-native, mobile-first and declarative UI framework</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">3</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -742,7 +742,7 @@
 | HTML | 4 | █▉ | 99 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | Kotlin | 4 | █▉ | 60 | #14 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
 | Go | 4 | █▉ | 47 | #44 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
-| Rust | 3 | █▍ | 588 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
+| Rust | 3 | █▍ | 593 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
 | PHP | 3 | █▍ | 28 | #57 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | CSS | 3 | █▍ | 27 | #69 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | C | 2 | █ | 249 | #2 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |

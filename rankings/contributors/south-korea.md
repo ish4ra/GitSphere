@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-yeongyu"><b>YeonGyu-Kim</b></a><br><sub>&#64;code-yeongyu · 4,431 followers</sub></td>
+<td><a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-yeongyu"><b>YeonGyu-Kim</b></a><br><sub>&#64;code-yeongyu · 4,433 followers</sub></td>
 <td align="right"><b>83,907</b></td>
 <td align="right">74,290</td>
 <td align="right">4,477</td>
@@ -1579,14 +1579,14 @@
 | 727 | [Myukang](https://github.com/koreanddinghwan) <sub>&#64;koreanddinghwan</sub> | **115** | 109 | 2 | 1 | 0 |
 | 728 | [Taeho Kim (Tedd)](https://github.com/dittos) <sub>&#64;dittos</sub> | **115** | 105 | 1 | 1 | 4 |
 | 729 | [Hamza Kyamanywa](https://github.com/untilhamza) <sub>&#64;untilhamza</sub> | **115** | 45 | 25 | 0 | 4 |
-| 730 | [Jung Yeon Lee](https://github.com/curieuxjy) <sub>&#64;curieuxjy</sub> | **114** | 93 | 6 | 0 | 3 |
-| 731 | [haenara.shin](https://github.com/haenara-shin) <sub>&#64;haenara-shin</sub> | **113** | 102 | 8 | 0 | 0 |
-| 732 | [Han Gyoung-Su](https://github.com/caromdreamer) <sub>&#64;caromdreamer</sub> | **113** | 99 | 9 | 0 | 0 |
-| 733 | [Syed Muhammad Raza](https://github.com/SMRaza1009) <sub>&#64;SMRaza1009</sub> | **113** | 20 | 0 | 0 | 0 |
-| 734 | [Subhin Hwang](https://github.com/Surihub) <sub>&#64;Surihub</sub> | **112** | 89 | 5 | 0 | 0 |
-| 735 | [Hojin Yang](https://github.com/tnraro) <sub>&#64;tnraro</sub> | **111** | 105 | 1 | 0 | 0 |
-| 736 | [Hanjun Kim](https://github.com/hallazzang) <sub>&#64;hallazzang</sub> | **110** | 96 | 3 | 1 | 0 |
-| 737 | [leechoohyoung](https://github.com/leechoohyoung) <sub>&#64;leechoohyoung</sub> | **110** | 19 | 2 | 0 | 0 |
+| 730 | [haenara.shin](https://github.com/haenara-shin) <sub>&#64;haenara-shin</sub> | **113** | 102 | 8 | 0 | 0 |
+| 731 | [Han Gyoung-Su](https://github.com/caromdreamer) <sub>&#64;caromdreamer</sub> | **113** | 99 | 9 | 0 | 0 |
+| 732 | [Syed Muhammad Raza](https://github.com/SMRaza1009) <sub>&#64;SMRaza1009</sub> | **113** | 20 | 0 | 0 | 0 |
+| 733 | [Subhin Hwang](https://github.com/Surihub) <sub>&#64;Surihub</sub> | **112** | 89 | 5 | 0 | 0 |
+| 734 | [Hojin Yang](https://github.com/tnraro) <sub>&#64;tnraro</sub> | **111** | 105 | 1 | 0 | 0 |
+| 735 | [Hanjun Kim](https://github.com/hallazzang) <sub>&#64;hallazzang</sub> | **110** | 96 | 3 | 1 | 0 |
+| 736 | [leechoohyoung](https://github.com/leechoohyoung) <sub>&#64;leechoohyoung</sub> | **110** | 19 | 2 | 0 | 0 |
+| 737 | [Jung Yeon Lee](https://github.com/curieuxjy) <sub>&#64;curieuxjy</sub> | **109** | 89 | 5 | 0 | 3 |
 | 738 | [Daniel](https://github.com/buskingsue) <sub>&#64;buskingsue</sub> | **109** | 88 | 9 | 0 | 4 |
 | 739 | [Ordi](https://github.com/DaehunGwak) <sub>&#64;DaehunGwak</sub> | **108** | 105 | 0 | 0 | 0 |
 | 740 | [Dilshodbek / Daniel](https://github.com/MDilshodbek) <sub>&#64;MDilshodbek</sub> | **108** | 100 | 0 | 0 | 0 |

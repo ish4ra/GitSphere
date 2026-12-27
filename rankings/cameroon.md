@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">83</td>
 <td>TypeScript</td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/nkanven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections"><b>nkanven/MT4-MT5-Trading-EA-Collections</b></a><br><sub>This repository is about some of my various MT4/MT5 EA you everyone can use for free. I implemented various strategies…</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">67</td>
 <td>MQL5</td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/unique-transition-between-grid-and-list-views"><b>ln-dev7/unique-transition-between-grid-and-list-views</b></a><br><sub>Funny Grid Animation</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">9</td>
 <td>HTML</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 13 | ████▊ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
 | Dart | 10 | ███▋ | 652 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
 | PHP | 6 | ██▏ | 1.8k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
-| HTML | 6 | ██▏ | 679 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
+| HTML | 6 | ██▏ | 678 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
 | Java | 3 | █▏ | 358 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
 | C# | 3 | █▏ | 145 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
 | No language detected | 3 | █▏ | 131 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |
@@ -748,7 +748,7 @@
 | CSS | 1 | ▍ | 377 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 247 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
 | HCL | 1 | ▍ | 167 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
-| MQL5 | 1 | ▍ | 149 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
+| MQL5 | 1 | ▍ | 150 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
 | VHDL | 1 | ▍ | 78 | #39 <a href="https://github.com/douggilliland/MultiComp">douggilliland/MultiComp</a> |
 | Go | 1 | ▍ | 51 | #54 <a href="https://github.com/yayolande/go-template-lsp">yayolande/go-template-lsp</a> |
 | GDScript | 1 | ▍ | 35 | #67 <a href="https://github.com/rich1richard/StoryTeller-Engine">rich1richard/StoryTeller-Engine</a> |

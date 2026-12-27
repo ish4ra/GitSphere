@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AD.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jmpsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmpsec/osctrl"><b>jmpsec/osctrl</b></a><br><sub>Fast and efficient osquery management</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>559</b></td>
 <td align="right">79</td>
 <td>Go</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/viewstools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viewstools/yarn-workspaces-cra-crna"><b>viewstools/yarn-workspaces-cra-crna</b></a><br><sub>How to use yarn workspaces with Create React App and Create React Native App (Expo) to share common code across</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
@@ -748,7 +748,7 @@
 | Groovy | 2 | ▉ | 108 | #43 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
 | Pascal | 2 | ▉ | 60 | #71 <a href="https://github.com/cadetill/gmlib_v1">cadetill/gmlib&#95;v1</a> |
 | Shell | 2 | ▉ | 51 | #70 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
-| Go | 1 | ▍ | 558 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
+| Go | 1 | ▍ | 559 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
 | CSS | 1 | ▍ | 302 | #15 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
 | Rust | 1 | ▍ | 140 | #23 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |
 | Arduino | 1 | ▍ | 118 | #26 <a href="https://github.com/XaviTorello/mifare-classic-toolkit">XaviTorello/mifare-classic-toolkit</a> |

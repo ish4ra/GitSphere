@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm</sub></td>
-<td align="right"><b>2,962</b></td>
+<td align="right"><b>2,963</b></td>
 <td align="right">24</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/tkrajina"><img src="https://avatars.githubusercontent.com/u/379243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkrajina"><b>Tomo Krajina</b></a><br><sub>&#64;tkrajina</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">103</td>
 <td><sub>Višnjan, Istra, Croatia, Europe</sub></td>
 </tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/zeljkofilipin"><img src="https://avatars.githubusercontent.com/u/23927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeljkofilipin"><b>Željko Filipin</b></a><br><sub>&#64;zeljkofilipin</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">63</td>
+<td><sub>Zagreb, Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/tjakopec"><img src="https://avatars.githubusercontent.com/u/7893782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjakopec"><b>Tomislav Jakopec</b></a><br><sub>&#64;tjakopec</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">33</td>
 <td><sub>Hrvatska</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/zeljkofilipin"><img src="https://avatars.githubusercontent.com/u/23927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeljkofilipin"><b>Željko Filipin</b></a><br><sub>&#64;zeljkofilipin</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">63</td>
-<td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpavlin"><b>Dobrica Pavlinušić</b></a><br><sub>&#64;dpavlin</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">156</td>
+<td align="right"><b>164</b></td>
+<td align="right">157</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/im-luka"><img src="https://avatars.githubusercontent.com/u/46372998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/im-luka"><b>Luka Dušak</b></a><br><sub>&#64;im-luka</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">43</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -1673,7 +1673,7 @@
 | Zadar | 15 | ▍ | #141 <a href="https://github.com/jurajhilje">&#64;jurajhilje</a> |
 | Pula | 11 | ▎ | #171 <a href="https://github.com/elvanja">&#64;elvanja</a> |
 | Šibenik | 6 | ▏ | #257 <a href="https://github.com/TAOcroatia">&#64;TAOcroatia</a> |
-| Hrvatska | 5 | ▏ | #48 <a href="https://github.com/tjakopec">&#64;tjakopec</a> |
+| Hrvatska | 5 | ▏ | #49 <a href="https://github.com/tjakopec">&#64;tjakopec</a> |
 | Varaždin | 5 | ▏ | #92 <a href="https://github.com/mariosasko">&#64;mariosasko</a> |
 | Europe | 4 | ▏ | #94 <a href="https://github.com/kheruc">&#64;kheruc</a> |
 | Križevci | 3 | ▏ | #155 <a href="https://github.com/mdimjasevic">&#64;mdimjasevic</a> |

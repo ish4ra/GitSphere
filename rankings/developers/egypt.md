@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;232k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;232k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EG.json">JSON</a>
 
 </div>
 
@@ -937,25 +937,25 @@
 | 295 | [Retaj Mahmoud](https://github.com/RetajSameh) <sub>&#64;RetajSameh</sub> | **180** | 20 | <sub>Egypt</sub> |
 | 296 | [Mohamed Magdy](https://github.com/mohamedmagdy) <sub>&#64;mohamedmagdy</sub> | **180** | 19 | <sub>Egypt</sub> |
 | 297 | [Shawky Ebrahim](https://github.com/shawkyebrahim2514) <sub>&#64;shawkyebrahim2514</sub> | **179** | 36 | <sub>Cairo, Egypt</sub> |
-| 298 | [Ahmed Naseem](https://github.com/anaseem80) <sub>&#64;anaseem80</sub> | **178** | 44 | <sub>Egypt, Giza</sub> |
-| 299 | [Ahmed Moorsy](https://github.com/7AM7) <sub>&#64;7AM7</sub> | **177** | 77 | <sub>Egypt</sub> |
+| 298 | [Ahmed Moorsy](https://github.com/7AM7) <sub>&#64;7AM7</sub> | **177** | 77 | <sub>Egypt</sub> |
+| 299 | [Ahmed Naseem](https://github.com/anaseem80) <sub>&#64;anaseem80</sub> | **177** | 44 | <sub>Egypt, Giza</sub> |
 | 300 | [Abdelrahman Saed](https://github.com/binSaed) <sub>&#64;binSaed</sub> | **176** | 89 | <sub>Egypt</sub> |
 | 301 | [Ahmed Shahwan](https://github.com/shahwan42) <sub>&#64;shahwan42</sub> | **176** | 56 | <sub>Egypt</sub> |
 | 302 | [Ali-elnoby](https://github.com/Ali-elnopy) <sub>&#64;Ali-elnopy</sub> | **176** | 36 | <sub>Egypt, Luxor</sub> |
-| 303 | [Abdallah Ebied](https://github.com/A-Ebied) <sub>&#64;A-Ebied</sub> | **176** | 20 | <sub>Cairo,Egypt</sub> |
-| 304 | [Kyrillos Hany](https://github.com/Bondok6) <sub>&#64;Bondok6</sub> | **175** | 138 | <sub>Portsaid, Egypt</sub> |
-| 305 | [Maha Amin](https://github.com/MahaAmin) <sub>&#64;MahaAmin</sub> | **175** | 47 | <sub>Cairo</sub> |
-| 306 | [Khaled Al-Shamaa](https://github.com/khaled-alshamaa) <sub>&#64;khaled-alshamaa</sub> | **175** | 29 | <sub>Cairo, Egypt</sub> |
-| 307 | [Mohamed Elsherbiny](https://github.com/MoElsherbiny) <sub>&#64;MoElsherbiny</sub> | **175** | 14 | <sub>Egypt</sub> |
-| 308 | [Mohamed Abdelrahman](https://github.com/mo7amed4a) <sub>&#64;mo7amed4a</sub> | **175** | 8 | <sub>Mallawi , Elminya , Egypt</sub> |
-| 309 | [Ziad](https://github.com/ziadibrahim200) <sub>&#64;ziadibrahim200</sub> | **175** | 3 | <sub>Alexandria, Egypt</sub> |
-| 310 | [Marwa Eltayeb](https://github.com/marwa-eltayeb) <sub>&#64;marwa-eltayeb</sub> | **174** | 52 | <sub>Alexandria, Egypt</sub> |
-| 311 | [Shaimaa Elbadrawy](https://github.com/xShaimaa) <sub>&#64;xShaimaa</sub> | **173** | 19 | <sub>Mansoura, Egypt</sub> |
-| 312 | [Amr Hossam](https://github.com/amrhossam96) <sub>&#64;amrhossam96</sub> | **173** | 17 | <sub>Egypt</sub> |
-| 313 | [Mohammed ragab ali](https://github.com/ragoob) <sub>&#64;ragoob</sub> | **172** | 54 | <sub>Egypt</sub> |
-| 314 | [Mahmoud Adel Mansour](https://github.com/MahmoudAdelMansour) <sub>&#64;MahmoudAdelMansour</sub> | **172** | 52 | <sub>Egypt - Cairo</sub> |
-| 315 | [Mina Magdy](https://github.com/MiinaMagdy) <sub>&#64;MiinaMagdy</sub> | **172** | 45 | <sub>Suez, Egypt</sub> |
-| 316 | [Kareem](https://github.com/kareem-Ahmed25) <sub>&#64;kareem-Ahmed25</sub> | **172** | 9 | <sub>Alexandria, Egypt</sub> |
+| 303 | [Khaled Al-Shamaa](https://github.com/khaled-alshamaa) <sub>&#64;khaled-alshamaa</sub> | **176** | 29 | <sub>Cairo, Egypt</sub> |
+| 304 | [Abdallah Ebied](https://github.com/A-Ebied) <sub>&#64;A-Ebied</sub> | **176** | 20 | <sub>Cairo,Egypt</sub> |
+| 305 | [Mohamed Elsherbiny](https://github.com/MoElsherbiny) <sub>&#64;MoElsherbiny</sub> | **176** | 16 | <sub>Egypt</sub> |
+| 306 | [Kyrillos Hany](https://github.com/Bondok6) <sub>&#64;Bondok6</sub> | **175** | 138 | <sub>Portsaid, Egypt</sub> |
+| 307 | [Maha Amin](https://github.com/MahaAmin) <sub>&#64;MahaAmin</sub> | **175** | 47 | <sub>Cairo</sub> |
+| 308 | [Kareem](https://github.com/kareem-Ahmed25) <sub>&#64;kareem-Ahmed25</sub> | **175** | 9 | <sub>Alexandria, Egypt</sub> |
+| 309 | [Mohamed Abdelrahman](https://github.com/mo7amed4a) <sub>&#64;mo7amed4a</sub> | **175** | 8 | <sub>Mallawi , Elminya , Egypt</sub> |
+| 310 | [Ziad](https://github.com/ziadibrahim200) <sub>&#64;ziadibrahim200</sub> | **175** | 3 | <sub>Alexandria, Egypt</sub> |
+| 311 | [Mahmoud Adel Mansour](https://github.com/MahmoudAdelMansour) <sub>&#64;MahmoudAdelMansour</sub> | **174** | 52 | <sub>Egypt - Cairo</sub> |
+| 312 | [Marwa Eltayeb](https://github.com/marwa-eltayeb) <sub>&#64;marwa-eltayeb</sub> | **174** | 52 | <sub>Alexandria, Egypt</sub> |
+| 313 | [Shaimaa Elbadrawy](https://github.com/xShaimaa) <sub>&#64;xShaimaa</sub> | **173** | 19 | <sub>Mansoura, Egypt</sub> |
+| 314 | [Amr Hossam](https://github.com/amrhossam96) <sub>&#64;amrhossam96</sub> | **173** | 17 | <sub>Egypt</sub> |
+| 315 | [Mohammed ragab ali](https://github.com/ragoob) <sub>&#64;ragoob</sub> | **172** | 54 | <sub>Egypt</sub> |
+| 316 | [Mina Magdy](https://github.com/MiinaMagdy) <sub>&#64;MiinaMagdy</sub> | **172** | 45 | <sub>Suez, Egypt</sub> |
 | 317 | [Farah Ibrahim](https://github.com/Farah-Ibrahim1405) <sub>&#64;Farah-Ibrahim1405</sub> | **172** | 6 | <sub>Alexandria, Egypt</sub> |
 | 318 | [Rowida Nagah Mohamed](https://github.com/rowidanagah) <sub>&#64;rowidanagah</sub> | **171** | 64 | <sub>Egypt</sub> |
 | 319 | [Tawfik Shalash](https://github.com/tawfik-s) <sub>&#64;tawfik-s</sub> | **171** | 58 | <sub>Egypt</sub> |
@@ -965,11 +965,11 @@
 | 323 | [Mahmoud Ashraf](https://github.com/mashrafdev) <sub>&#64;mashrafdev</sub> | **170** | 64 | <sub>Alexandria, Egypt</sub> |
 | 324 | [abdulla wagih](https://github.com/abdullawagih1) <sub>&#64;abdullawagih1</sub> | **170** | 55 | <sub>New Cairo, Cairo</sub> |
 | 325 | [Alhussein Mostafa Abdelrahman](https://github.com/hosseinmostafa) <sub>&#64;hosseinmostafa</sub> | **170** | 29 | <sub>Cairo-Egypt</sub> |
-| 326 | [omarfathy111](https://github.com/omarfathy111) <sub>&#64;omarfathy111</sub> | **170** | 12 | <sub>cairo</sub> |
-| 327 | [Mahmmoud Mahdi](https://github.com/qursaan) <sub>&#64;qursaan</sub> | **169** | 161 | <sub>Egypt</sub> |
-| 328 | [MRX7014](https://github.com/mrx7014) <sub>&#64;mrx7014</sub> | **169** | 56 | <sub>Egypt</sub> |
-| 329 | [sharaf eldien ehab](https://github.com/sharafabacery) <sub>&#64;sharafabacery</sub> | **168** | 51 | <sub>Alexandria, Egypt</sub> |
-| 330 | [Mahmoud Yasser](https://github.com/Braineanear) <sub>&#64;Braineanear</sub> | **168** | 42 | <sub>Cairo, Egypt</sub> |
+| 326 | [Mahmmoud Mahdi](https://github.com/qursaan) <sub>&#64;qursaan</sub> | **169** | 161 | <sub>Egypt</sub> |
+| 327 | [sharaf eldien ehab](https://github.com/sharafabacery) <sub>&#64;sharafabacery</sub> | **169** | 51 | <sub>Alexandria, Egypt</sub> |
+| 328 | [MRX7014](https://github.com/mrx7014) <sub>&#64;mrx7014</sub> | **168** | 56 | <sub>Egypt</sub> |
+| 329 | [Mahmoud Yasser](https://github.com/Braineanear) <sub>&#64;Braineanear</sub> | **168** | 42 | <sub>Cairo, Egypt</sub> |
+| 330 | [omarfathy111](https://github.com/omarfathy111) <sub>&#64;omarfathy111</sub> | **168** | 12 | <sub>cairo</sub> |
 | 331 | [Salah Mostafa](https://github.com/ZulaMostafa) <sub>&#64;ZulaMostafa</sub> | **168** | 11 | <sub>Alexandria, Egypt</sub> |
 | 332 | [Ahmed Ashraf](https://github.com/aashrafh) <sub>&#64;aashrafh</sub> | **167** | 60 | <sub>Cairo, Egypt</sub> |
 | 333 | [Ameen Essa](https://github.com/AmeenAhmed1) <sub>&#64;AmeenAhmed1</sub> | **167** | 60 | <sub>Egypt</sub> |
@@ -981,9 +981,9 @@
 | 339 | [Abdelrhman Allam](https://github.com/sl4x0) <sub>&#64;sl4x0</sub> | **165** | 72 | <sub>Egypt</sub> |
 | 340 | [Omar Farouq](https://github.com/Ofarouq310) <sub>&#64;Ofarouq310</sub> | **165** | 46 | <sub>Cairo, Egypt</sub> |
 | 341 | [MAIADA&#95;MUHAMMED](https://github.com/MaiadaMuhammed) <sub>&#64;MaiadaMuhammed</sub> | **165** | 35 | <sub>Giza - Egypt</sub> |
-| 342 | [Habiba Gadalla](https://github.com/HabibaGadalla) <sub>&#64;HabibaGadalla</sub> | **164** | 8 | <sub>Egypt</sub> |
-| 343 | [Magdy Moustafa](https://github.com/reb311ion) <sub>&#64;reb311ion</sub> | **163** | 33 | <sub>cairo,egypt</sub> |
-| 344 | [Mohamed Khamis](https://github.com/MohamedKhamisMostafa) <sub>&#64;MohamedKhamisMostafa</sub> | **163** | 25 | <sub>Giza, Egypt</sub> |
+| 342 | [Mohamed Khamis](https://github.com/MohamedKhamisMostafa) <sub>&#64;MohamedKhamisMostafa</sub> | **164** | 25 | <sub>Giza, Egypt</sub> |
+| 343 | [Habiba Gadalla](https://github.com/HabibaGadalla) <sub>&#64;HabibaGadalla</sub> | **164** | 8 | <sub>Egypt</sub> |
+| 344 | [Magdy Moustafa](https://github.com/reb311ion) <sub>&#64;reb311ion</sub> | **163** | 33 | <sub>cairo,egypt</sub> |
 | 345 | [Khaled Taha](https://github.com/KTaha0) <sub>&#64;KTaha0</sub> | **163** | 9 | <sub>Egypt</sub> |
 | 346 | [Ahmed Nasser](https://github.com/ahmednasserzaza) <sub>&#64;ahmednasserzaza</sub> | **162** | 59 | <sub>Cairo,Egypt</sub> |
 | 347 | [Youssef Bazina](https://github.com/Bazina) <sub>&#64;Bazina</sub> | **162** | 25 | <sub>Alexandria, Egypt</sub> |
@@ -1649,13 +1649,13 @@
 | 991 | [Mariam M. Elelidy](https://github.com/mariam-elelidy) <sub>&#64;mariam-elelidy</sub> | **79** | 12 | <sub>Egypt</sub> |
 | 992 | [Mohamed Gaber](https://github.com/moohammed-gaber) <sub>&#64;moohammed-gaber</sub> | **78** | 82 | <sub>Egypt, Alexanderia, Agamy</sub> |
 | 993 | [Hamdy Saad](https://github.com/Hamdysaad20) <sub>&#64;Hamdysaad20</sub> | **78** | 71 | <sub>Egypt</sub> |
-| 994 | [Aya Ragab](https://github.com/ayaarragab) <sub>&#64;ayaarragab</sub> | **78** | 70 | <sub>Giza, Egypt</sub> |
-| 995 | [Mohamed Badr](https://github.com/mob2dr) <sub>&#64;mob2dr</sub> | **78** | 60 | <sub>Egypt , Damietta</sub> |
-| 996 | [Just Mahmoud](https://github.com/justmahmoud31) <sub>&#64;justmahmoud31</sub> | **78** | 52 | <sub>Cairo,Egypt</sub> |
-| 997 | [Ahmed Algrgawy](https://github.com/ahmedalgrgawy) <sub>&#64;ahmedalgrgawy</sub> | **78** | 50 | <sub>Egypt - Damnhour</sub> |
-| 998 | [Jack Lham](https://github.com/jacklham) <sub>&#64;jacklham</sub> | **78** | 48 | <sub>Cairo, Egypt</sub> |
-| 999 | [Abdelrahman Farid](https://github.com/bytesiz3d) <sub>&#64;bytesiz3d</sub> | **78** | 47 | <sub>Maadi, Cairo, Egypt</sub> |
-| 1000 | [Ahmed Barakat](https://github.com/ahmedbarakat2007) <sub>&#64;ahmedbarakat2007</sub> | **78** | 41 | <sub>Egypt</sub> |
+| 994 | [Mohamed Badr](https://github.com/mob2dr) <sub>&#64;mob2dr</sub> | **78** | 60 | <sub>Egypt , Damietta</sub> |
+| 995 | [Just Mahmoud](https://github.com/justmahmoud31) <sub>&#64;justmahmoud31</sub> | **78** | 52 | <sub>Cairo,Egypt</sub> |
+| 996 | [Ahmed Algrgawy](https://github.com/ahmedalgrgawy) <sub>&#64;ahmedalgrgawy</sub> | **78** | 50 | <sub>Egypt - Damnhour</sub> |
+| 997 | [Jack Lham](https://github.com/jacklham) <sub>&#64;jacklham</sub> | **78** | 48 | <sub>Cairo, Egypt</sub> |
+| 998 | [Abdelrahman Farid](https://github.com/bytesiz3d) <sub>&#64;bytesiz3d</sub> | **78** | 47 | <sub>Maadi, Cairo, Egypt</sub> |
+| 999 | [Ahmed Barakat](https://github.com/ahmedbarakat2007) <sub>&#64;ahmedbarakat2007</sub> | **78** | 41 | <sub>Egypt</sub> |
+| 1000 | [Ahmed Adel](https://github.com/Deffo0) <sub>&#64;Deffo0</sub> | **78** | 40 | <sub>Alexandria, Egypt</sub> |
 
 </details>
 
@@ -1667,8 +1667,8 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Cairo | 287 | ████████ | #1 <a href="https://github.com/AbdeenM">&#64;AbdeenM</a> |
-| Alexandria | 60 | █▋ | #11 <a href="https://github.com/YoussefMoHlemyAlpha">&#64;YoussefMoHlemyAlpha</a> |
-| Giza | 36 | █ | #55 <a href="https://github.com/SaraKhamisMostafa">&#64;SaraKhamisMostafa</a> |
+| Alexandria | 61 | █▊ | #11 <a href="https://github.com/YoussefMoHlemyAlpha">&#64;YoussefMoHlemyAlpha</a> |
+| Giza | 35 | █ | #55 <a href="https://github.com/SaraKhamisMostafa">&#64;SaraKhamisMostafa</a> |
 | Mansoura | 12 | ▍ | #33 <a href="https://github.com/SaadAbdElGhaffar">&#64;SaadAbdElGhaffar</a> |
 | Ismailia | 11 | ▎ | #285 <a href="https://github.com/3bsalam-1">&#64;3bsalam-1</a> |
 | Cairo-Egypt | 8 | ▎ | #155 <a href="https://github.com/mokhtarmramadan">&#64;mokhtarmramadan</a> |
@@ -1678,7 +1678,7 @@
 | Egypt - Cairo | 4 | ▏ | #229 <a href="https://github.com/TutTrue">&#64;TutTrue</a> |
 | New Cairo | 4 | ▏ | #243 <a href="https://github.com/Mu-selim">&#64;Mu-selim</a> |
 | Giza - Egypt | 3 | ▏ | #207 <a href="https://github.com/mmsaeed509">&#64;mmsaeed509</a> |
-| Portsaid | 3 | ▏ | #304 <a href="https://github.com/Bondok6">&#64;Bondok6</a> |
+| Portsaid | 3 | ▏ | #306 <a href="https://github.com/Bondok6">&#64;Bondok6</a> |
 | Aswan | 3 | ▏ | #349 <a href="https://github.com/YoussifAKhairy2005">&#64;YoussifAKhairy2005</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

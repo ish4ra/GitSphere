@@ -449,21 +449,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/webmakaka"><img src="https://avatars.githubusercontent.com/u/10372159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webmakaka"><b>Marley</b></a><br><sub>&#64;webmakaka · 309 followers</sub></td>
+<td align="right"><b>2,237</b></td>
+<td align="right">2,162</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/vadv"><img src="https://avatars.githubusercontent.com/u/539450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vadv"><b>vadv</b></a><br><sub>&#64;vadv · 81 followers</sub></td>
 <td align="right"><b>2,177</b></td>
 <td align="right">1,544</td>
 <td align="right">562</td>
 <td align="right">27</td>
 <td align="right">19</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/webmakaka"><img src="https://avatars.githubusercontent.com/u/10372159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webmakaka"><b>Marley</b></a><br><sub>&#64;webmakaka · 309 followers</sub></td>
-<td align="right"><b>2,164</b></td>
-<td align="right">2,098</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">50</td>

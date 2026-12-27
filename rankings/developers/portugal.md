@@ -787,8 +787,8 @@
 | 153 | [David Sopas](https://github.com/dsopas) <sub>&#64;dsopas</sub> | **260** | 22 | <sub>Portugal</sub> |
 | 154 | [Derick Florencio](https://github.com/thederickff) <sub>&#64;thederickff</sub> | **258** | 52 | <sub>Portugal</sub> |
 | 155 | [Wallace Camargo](https://github.com/wlcamargo) <sub>&#64;wlcamargo</sub> | **257** | 102 | <sub>Aveiro - Portugal</sub> |
-| 156 | [Nelson Estevão](https://github.com/nelsonmestevao) <sub>&#64;nelsonmestevao</sub> | **256** | 135 | <sub>Portugal</sub> |
-| 157 | [Rodrigo Mesquita](https://github.com/alt-romes) <sub>&#64;alt-romes</sub> | **255** | 147 | <sub>Portugal</sub> |
+| 156 | [Rodrigo Mesquita](https://github.com/alt-romes) <sub>&#64;alt-romes</sub> | **256** | 147 | <sub>Portugal</sub> |
+| 157 | [Nelson Estevão](https://github.com/nelsonmestevao) <sub>&#64;nelsonmestevao</sub> | **256** | 135 | <sub>Portugal</sub> |
 | 158 | [Filipe Cruz](https://github.com/psenough) <sub>&#64;psenough</sub> | **255** | 147 | <sub>Almada, Portugal</sub> |
 | 159 | [Eduardo Pinho](https://github.com/Enet4) <sub>&#64;Enet4</sub> | **252** | 154 | <sub>Portugal</sub> |
 | 160 | [Jhoni Pereira](https://github.com/jhonipereira) <sub>&#64;jhonipereira</sub> | **251** | 37 | <sub>Portugal</sub> |
@@ -879,9 +879,9 @@
 | 245 | [Jhonatas Matos](https://github.com/jhonatasmatos) <sub>&#64;jhonatasmatos</sub> | **174** | 58 | <sub>Porto - PT</sub> |
 | 246 | [Fernando Mendes](https://github.com/frm) <sub>&#64;frm</sub> | **173** | 100 | <sub>Porto, Portugal</sub> |
 | 247 | [Daniela Borges Matos de Carvalho](https://github.com/sericaia) <sub>&#64;sericaia</sub> | **173** | 98 | <sub>Lisbon, Portugal</sub> |
-| 248 | [Luís Oliveira](https://github.com/luismbo) <sub>&#64;luismbo</sub> | **173** | 80 | <sub>Portugal</sub> |
-| 249 | [Miguel Borges de Freitas](https://github.com/enen92) <sub>&#64;enen92</sub> | **171** | 129 | <sub>Portugal</sub> |
-| 250 | [Leandro Damascena](https://github.com/leandrodamascena) <sub>&#64;leandrodamascena</sub> | **171** | 97 | <sub>Portugal</sub> |
+| 248 | [Luís Oliveira](https://github.com/luismbo) <sub>&#64;luismbo</sub> | **173** | 81 | <sub>Portugal</sub> |
+| 249 | [Leandro Damascena](https://github.com/leandrodamascena) <sub>&#64;leandrodamascena</sub> | **172** | 97 | <sub>Portugal</sub> |
+| 250 | [Miguel Borges de Freitas](https://github.com/enen92) <sub>&#64;enen92</sub> | **171** | 129 | <sub>Portugal</sub> |
 
 </details>
 
@@ -896,9 +896,9 @@
 | 254 | [Lucas Simas](https://github.com/lucassklp) <sub>&#64;lucassklp</sub> | **168** | 43 | <sub>Lisbon, Portugal</sub> |
 | 255 | [Filipe Oliveira (Personal)](https://github.com/filipecosta90) <sub>&#64;filipecosta90</sub> | **167** | 228 | <sub>Portugal</sub> |
 | 256 | [Lucas Monstro](https://github.com/lucasmonstrox) <sub>&#64;lucasmonstrox</sub> | **167** | 37 | <sub>Gaia, Portugal</sub> |
-| 257 | [James Campbell](https://github.com/jcampbell05) <sub>&#64;jcampbell05</sub> | **166** | 115 | <sub>Lisbon, Portugal</sub> |
-| 258 | [Sofia Silva](https://github.com/literallysofia) <sub>&#64;literallysofia</sub> | **166** | 36 | <sub>Porto, Portugal</sub> |
-| 259 | [Rui Antunes](https://github.com/ruiantunes) <sub>&#64;ruiantunes</sub> | **166** | 9 | <sub>Aveiro, Portugal</sub> |
+| 257 | [Rui Antunes](https://github.com/ruiantunes) <sub>&#64;ruiantunes</sub> | **167** | 9 | <sub>Aveiro, Portugal</sub> |
+| 258 | [James Campbell](https://github.com/jcampbell05) <sub>&#64;jcampbell05</sub> | **166** | 115 | <sub>Lisbon, Portugal</sub> |
+| 259 | [Sofia Silva](https://github.com/literallysofia) <sub>&#64;literallysofia</sub> | **166** | 36 | <sub>Porto, Portugal</sub> |
 | 260 | [Joaquim Rocha](https://github.com/joaquimrocha) <sub>&#64;joaquimrocha</sub> | **165** | 55 | <sub>Portugal</sub> |
 | 261 | [David Alves de Souza](https://github.com/davidalves1) <sub>&#64;davidalves1</sub> | **164** | 252 | <sub>Porto - PT</sub> |
 | 262 | [José Carneiro](https://github.com/josecarneiro) <sub>&#64;josecarneiro</sub> | **164** | 167 | <sub>Lisbon, Portugal</sub> |

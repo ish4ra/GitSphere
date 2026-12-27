@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa · 311 followers</sub></td>
-<td align="right"><b>786</b></td>
-<td align="right">735</td>
-<td align="right">36</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/cath365"><img src="https://avatars.githubusercontent.com/u/230852992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cath365"><b>Emmanuel inambao</b></a><br><sub>&#64;cath365 · 0 followers</sub></td>
 <td align="right"><b>767</b></td>
 <td align="right">672</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksikaundi"><b>Mark Sikaundi</b></a><br><sub>&#64;marksikaundi · 219 followers</sub></td>
 <td align="right"><b>764</b></td>
 <td align="right">744</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/wmweemba"><img src="https://avatars.githubusercontent.com/u/46213105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wmweemba"><b>William .S. Mweemba</b></a><br><sub>&#64;wmweemba · 2 followers</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">698</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/SilasChalwe"><img src="https://avatars.githubusercontent.com/u/176147815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SilasChalwe"><b>Silas Chalwe</b></a><br><sub>&#64;SilasChalwe · 16 followers</sub></td>
 <td align="right"><b>700</b></td>
 <td align="right">608</td>
@@ -250,7 +241,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/alessandrosenterprises-debug"><img src="https://avatars.githubusercontent.com/u/293405120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessandrosenterprises-debug"><b>Alessandro Enterprises</b></a><br><sub>&#64;alessandrosenterprises-debug · 0 followers</sub></td>
 <td align="right"><b>691</b></td>
 <td align="right">679</td>
@@ -259,7 +250,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/phemia-builds"><img src="https://avatars.githubusercontent.com/u/103880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phemia-builds"><b>Euphemia Chikungulu</b></a><br><sub>&#64;phemia-builds · 89 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">659</td>
@@ -268,13 +259,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/chrimztech"><img src="https://avatars.githubusercontent.com/u/78407321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrimztech"><b>Chrishent</b></a><br><sub>&#64;chrimztech · 2 followers</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">639</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa · 311 followers</sub></td>
+<td align="right"><b>652</b></td>
+<td align="right">614</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">29</td>

@@ -207,11 +207,11 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/rgl"><img src="https://avatars.githubusercontent.com/u/43356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgl"><b>Rui Lopes</b></a><br><sub>&#64;rgl · 310 followers</sub></td>
-<td align="right"><b>4,603</b></td>
-<td align="right">4,444</td>
+<td align="right"><b>4,560</b></td>
+<td align="right">4,395</td>
 <td align="right">9</td>
 <td align="right">1</td>
-<td align="right">103</td>
+<td align="right">107</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/leandrodamascena"><img src="https://avatars.githubusercontent.com/u/4295173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandrodamascena"><b>Leandro Damascena</b></a><br><sub>&#64;leandrodamascena · 171 followers</sub></td>
+<td><a href="https://github.com/leandrodamascena"><img src="https://avatars.githubusercontent.com/u/4295173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandrodamascena"><b>Leandro Damascena</b></a><br><sub>&#64;leandrodamascena · 172 followers</sub></td>
 <td align="right"><b>3,139</b></td>
 <td align="right">1,171</td>
 <td align="right">455</td>

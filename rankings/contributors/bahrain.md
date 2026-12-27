@@ -1099,7 +1099,7 @@
 | 255 | [MOHSEN MAITHAM HAMEED ISA](https://github.com/mg2524) <sub>&#64;mg2524</sub> | **49** | 42 | 0 | 0 | 0 |
 | 256 | [عبـــــــدالله خلـــــــيفة كاتب وروائي](https://github.com/abdullakhalifaalbuflasa) <sub>&#64;abdullakhalifaalbuflasa</sub> | **48** | 35 | 1 | 0 | 5 |
 | 257 | [Husain Hanoon](https://github.com/h-hanoon) <sub>&#64;h-hanoon</sub> | **47** | 42 | 0 | 0 | 0 |
-| 258 | [Abdulla&#95;Tarek](https://github.com/dtarek41) <sub>&#64;dtarek41</sub> | **47** | 42 | 1 | 0 | 0 |
+| 258 | [Abdulla Tarek](https://github.com/dtarek41) <sub>&#64;dtarek41</sub> | **47** | 42 | 1 | 0 | 0 |
 | 259 | [نواف الرميحي](https://github.com/nawafalrumaihi) <sub>&#64;nawafalrumaihi</sub> | **47** | 37 | 8 | 0 | 0 |
 | 260 | [Ghassan Yusuf](https://github.com/GhassanYusuf) <sub>&#64;GhassanYusuf</sub> | **47** | 34 | 8 | 0 | 0 |
 | 261 | [Mark](https://github.com/markandeyuluenjam) <sub>&#64;markandeyuluenjam</sub> | **47** | 8 | 0 | 0 | 1 |

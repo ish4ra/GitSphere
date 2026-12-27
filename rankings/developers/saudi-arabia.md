@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlmnxp"><b>Salem Yaslem</b></a><br><sub>&#64;xlmnxp</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">134</td>
 <td><sub>Saudi Arabia, Riyadh</sub></td>
 </tr>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarisHijazi"><b>Faris Hijazi</b></a><br><sub>&#64;FarisHijazi</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">146</td>
+<td><sub>Riyadh, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/mzaien"><img src="https://avatars.githubusercontent.com/u/43112535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mzaien"><b>Abdullah Mzaien</b></a><br><sub>&#64;mzaien</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">80</td>
 <td><sub>Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarisHijazi"><b>Faris Hijazi</b></a><br><sub>&#64;FarisHijazi</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">146</td>
-<td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

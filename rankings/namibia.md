@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NA.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/longsizhuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/longsizhuo/openInvest"><b>longsizhuo/openInvest</b></a><br><sub>Research-grade investment decision engine for AI agents: isolated multi-agent committee, auditable verdicts, backtests…</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>151</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
@@ -199,23 +199,23 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/keyRGB"><b>Rainexn0b/keyRGB</b></a><br><sub>Linux tray app + per-key RGB editor for mostly tongfang/ITE-based laptop keyboards/chassis lighting</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Awesome_Book"><b>Lucas-Erkana/Awesome&#95;Book</b></a><br><sub>This is education project that allow user to add desire books to the list and also delete books. It makes use of local…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/rigred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rigred/lithosphere-fork"><b>rigred/lithosphere-fork</b></a><br><sub>Lithosphere GPU driven Terrain Generator</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">7</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/keyRGB"><b>Rainexn0b/keyRGB</b></a><br><sub>Linux tray app + per-key RGB editor for mostly tongfang/ITE-based laptop keyboards/chassis lighting</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 244 | #19 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
 | TypeScript | 16 | ███████▏ | 228 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 12 | █████▍ | 619 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Python | 12 | █████▍ | 622 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 10 | ████▌ | 81 | #45 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 8 | ███▌ | 245 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
 | CSS | 8 | ███▌ | 102 | #14 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |

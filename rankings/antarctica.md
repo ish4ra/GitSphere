@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
 
 </div>
 
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">271</td>
 <td>JavaScript</td>
 </tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">215</td>
+<td align="right"><b>158</b></td>
+<td align="right">217</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/Zena-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zena-Linux/Zena"><b>Zena-Linux/Zena</b></a><br><sub>Zena is a bootc-based, immutable Linux desktop focused on performance and modern Wayland workflows. It ships with the C…</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">10</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><img src="https://github.com/bootcrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bootcrew/mono"><b>bootcrew/mono</b></a><br><sub>Mono repository for all bootcrew images</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">23</td>
 <td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/Zena-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zena-Linux/Zena"><b>Zena-Linux/Zena</b></a><br><sub>Zena is a bootc-based, immutable Linux desktop focused on performance and modern Wayland workflows. It ships with the C…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">10</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/PlayGreg6Web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlayGreg6Web/playGreg6web"><b>PlayGreg6Web/playGreg6web</b></a></td>
+<td align="right"><b>140</b></td>
+<td align="right">30</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/Rivers"><b>Washi1337/Rivers</b></a> <sub>archived</sub><br><sub>A fast graphing library that allows for constructing, importing, exporting, and analysing graph structures in .NET.</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">25</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/PlayGreg6Web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlayGreg6Web/playGreg6web"><b>PlayGreg6Web/playGreg6web</b></a></td>
-<td align="right"><b>138</b></td>
-<td align="right">30</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -585,23 +585,23 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AvaloniaHex"><b>Washi1337/AvaloniaHex</b></a><br><sub>A hex editor control for Avalonia.</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">17</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/finpilot"><b>projectbluefin/finpilot</b></a><br><sub>Build your own custom Bluefin</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">33</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/touero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/touero/easier-docker"><b>touero/easier-docker</b></a><br><sub>A library that facilitates easier usage of Docker in Python.</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/finpilot"><b>projectbluefin/finpilot</b></a><br><sub>Build your own custom Bluefin</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">32</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/0x92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x92/G.A.T.E-Research"><b>0x92/G.A.T.E-Research</b></a><br><sub>a research study dedicated about the G.A.T.E program and its occult connections</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
@@ -621,14 +621,14 @@
 <td align="right">86</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/walletsrecovery.org"><b>nvk/walletsrecovery.org</b></a><br><sub>Information about wallet defaults for external recovery</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/SevenworksDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SevenworksDev/stop-using-this"><b>SevenworksDev/stop-using-this</b></a><br><sub>🚀 tProxy &#124; Working unblocker for schools worldwide.</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">858</td>
+<td align="right">859</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
-| HTML | 2 | █▎ | 295 | #68 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
+| HTML | 2 | █▎ | 297 | #68 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 322 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |

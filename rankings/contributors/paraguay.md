@@ -764,6 +764,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchx84"><b>Martin Abente Lahaye</b></a><br><sub>&#64;tchx84 · 266 followers</sub></td>
+<td align="right"><b>378</b></td>
+<td align="right">174</td>
+<td align="right">81</td>
+<td align="right">105</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/carlitosfigueredo"><img src="https://avatars.githubusercontent.com/u/73946203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlitosfigueredo"><b>Carlos Figueredo</b></a><br><sub>&#64;carlitosfigueredo · 4 followers</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">341</td>
@@ -772,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmelgarejo"><b>Christian Melgarejo</b></a><br><sub>&#64;cmelgarejo · 86 followers</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">308</td>
@@ -781,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/sosa-marcelo"><img src="https://avatars.githubusercontent.com/u/41240001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sosa-marcelo"><b>Marcelo Sosa</b></a><br><sub>&#64;sosa-marcelo · 37 followers</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">239</td>
@@ -790,22 +799,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/fabianskier"><img src="https://avatars.githubusercontent.com/u/15128101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabianskier"><b>Oscar Fabián Cristaldo Guzmán</b></a><br><sub>&#64;fabianskier · 20 followers</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">356</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchx84"><b>Martin Abente Lahaye</b></a><br><sub>&#64;tchx84 · 266 followers</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">165</td>
-<td align="right">79</td>
-<td align="right">103</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -1889,7 +1889,7 @@
 | 🥇 | [Carlitos Vargas](https://github.com/vargascarlitos) <sub>&#64;vargascarlitos</sub> | **1,452** | #2 |
 | 🥈 | [Matías Insaurralde](https://github.com/matiasinsaurralde) <sub>&#64;matiasinsaurralde</sub> | **166** | #28 |
 | 🥉 | [Clara Berendsen](https://github.com/claraberendsen) <sub>&#64;claraberendsen</sub> | **108** | #99 |
-| 4 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **103** | #87 |
+| 4 | [Martin Abente Lahaye](https://github.com/tchx84) <sub>&#64;tchx84</sub> | **105** | #83 |
 | 5 | [Marcelo Elizeche Landó](https://github.com/melizeche) <sub>&#64;melizeche</sub> | **101** | #23 |
 | 6 | [Gary Servin](https://github.com/garyservin) <sub>&#64;garyservin</sub> | **78** | #211 |
 | 7 | [Mauro Stettler](https://github.com/replay) <sub>&#64;replay</sub> | **70** | #193 |

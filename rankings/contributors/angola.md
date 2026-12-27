@@ -413,15 +413,6 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adyllsxn"><b>Domingos Nascimento</b></a><br><sub>&#64;Adyllsxn · 287 followers</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">298</td>
-<td align="right">247</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/AntonioSebastiaoPedro"><img src="https://avatars.githubusercontent.com/u/102255428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntonioSebastiaoPedro"><b>António Sebastião Pedro</b></a><br><sub>&#64;AntonioSebastiaoPedro · 33 followers</sub></td>
 <td align="right"><b>546</b></td>
 <td align="right">505</td>
@@ -430,7 +421,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/dedaldinodev4"><img src="https://avatars.githubusercontent.com/u/73763999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dedaldinodev4"><b>Dedaldino Daniel</b></a><br><sub>&#64;dedaldinodev4 · 22 followers</sub></td>
 <td align="right"><b>537</b></td>
 <td align="right">511</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/leonel-the13"><img src="https://avatars.githubusercontent.com/u/156475815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonel-the13"><b>leonel&#95;the13</b></a><br><sub>&#64;leonel-the13 · 17 followers</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">481</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/JustinoSoares"><img src="https://avatars.githubusercontent.com/u/122325896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinoSoares"><b>Justino Soares</b></a><br><sub>&#64;JustinoSoares · 18 followers</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">507</td>
@@ -457,11 +448,20 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/greciodiogo"><img src="https://avatars.githubusercontent.com/u/54104409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greciodiogo"><b>Grécio Diogo</b></a><br><sub>&#64;greciodiogo · 0 followers</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">527</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/Adyllsxn"><img src="https://avatars.githubusercontent.com/u/193728652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adyllsxn"><b>Domingos Nascimento</b></a><br><sub>&#64;Adyllsxn · 287 followers</sub></td>
+<td align="right"><b>527</b></td>
+<td align="right">294</td>
+<td align="right">230</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1873,7 +1873,7 @@
 | 🥉 | [Alexandre Landa](https://github.com/CreadorLanda) <sub>&#64;CreadorLanda</sub> | **331** | #8 |
 | 4 | [Ndonda Daniel](https://github.com/NdondaDaniel2020) <sub>&#64;NdondaDaniel2020</sub> | **277** | #3 |
 | 5 | [Edivaldo Jorge](https://github.com/jorgeedvaldo) <sub>&#64;jorgeedvaldo</sub> | **247** | #24 |
-| 6 | [Domingos Nascimento](https://github.com/Adyllsxn) <sub>&#64;Adyllsxn</sub> | **247** | #44 |
+| 6 | [Domingos Nascimento](https://github.com/Adyllsxn) <sub>&#64;Adyllsxn</sub> | **230** | #49 |
 | 7 | [Eduardo Mena](https://github.com/edu-mena) <sub>&#64;edu-mena</sub> | **180** | #23 |
 | 8 | [João Tambue](https://github.com/joao-tambue) <sub>&#64;joao-tambue</sub> | **169** | #14 |
 | 9 | [Sebastião Dias Lutonda](https://github.com/lutonda) <sub>&#64;lutonda</sub> | **154** | #40 |

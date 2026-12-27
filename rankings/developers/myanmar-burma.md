@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/SaPhyoThuHtet"><img src="https://avatars.githubusercontent.com/u/71957964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaPhyoThuHtet"><b>Sa Phyo Thu Htet</b></a><br><sub>&#64;SaPhyoThuHtet</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">13</td>
+<td><sub>Mandalay, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ROM-robotics"><b>ROM Robotics</b></a><br><sub>&#64;ROM-robotics</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">464</td>
 <td><sub>Yangon , Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/SaPhyoThuHtet"><img src="https://avatars.githubusercontent.com/u/71957964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaPhyoThuHtet"><b>Sa Phyo Thu Htet</b></a><br><sub>&#64;SaPhyoThuHtet</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">13</td>
-<td><sub>Mandalay, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -753,8 +753,8 @@
 | 119 | [Ye Htun (hENRY)](https://github.com/yehtunaung) <sub>&#64;yehtunaung</sub> | **52** | 39 | <sub>Yangon</sub> |
 | 120 | [Win Ko Ko](https://github.com/WinKoKo91) <sub>&#64;WinKoKo91</sub> | **52** | 35 | <sub>Yangon</sub> |
 | 121 | [Phone Wint Tun](https://github.com/phonewinttun-dev) <sub>&#64;phonewinttun-dev</sub> | **51** | 68 | <sub>Yangon</sub> |
-| 122 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **51** | 46 | <sub>Mandalay, Myanmar</sub> |
-| 123 | [Than Myo Htet](https://github.com/YoutLone) <sub>&#64;YoutLone</sub> | **50** | 67 | <sub>Yangon, Myanmar</sub> |
+| 122 | [Than Myo Htet](https://github.com/YoutLone) <sub>&#64;YoutLone</sub> | **50** | 67 | <sub>Yangon, Myanmar</sub> |
+| 123 | [Kaung Zin Hein](https://github.com/K4UNG) <sub>&#64;K4UNG</sub> | **50** | 46 | <sub>Mandalay, Myanmar</sub> |
 | 124 | [Ye Thu Soe](https://github.com/yethusoe91) <sub>&#64;yethusoe91</sub> | **50** | 5 | <sub>Yangon</sub> |
 | 125 | [Thaw Lwin Htun](https://github.com/SuThaw) <sub>&#64;SuThaw</sub> | **49** | 70 | <sub>Yangon, Myanmar</sub> |
 | 126 | [Shin Thant](https://github.com/Shin-Thant) <sub>&#64;Shin-Thant</sub> | **49** | 60 | <sub>Yangon</sub> |

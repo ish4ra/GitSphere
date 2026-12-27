@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/berbicanes"><img src="https://avatars.githubusercontent.com/u/259765224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berbicanes"><b>Anes Berbic</b></a><br><sub>&#64;berbicanes · 36 followers</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">519</td>
+<td align="right"><b>540</b></td>
+<td align="right">524</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

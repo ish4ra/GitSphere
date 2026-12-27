@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,081</b></td>
+<td align="right"><b>2,080</b></td>
 <td align="right">134</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuradIsazade777"><img src="https://avatars.githubusercontent.com/u/202436042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuradIsazade777"><b>Murad</b></a><br><sub>&#64;MuradIsazade777</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">38</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/elvintaghizade14"><img src="https://avatars.githubusercontent.com/u/38504175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvintaghizade14"><b>Elvin Taghizade</b></a><br><sub>&#64;elvintaghizade14</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">62</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -803,13 +803,13 @@
 | 169 | [Rafael Salimov](https://github.com/thesaintraphael) <sub>&#64;thesaintraphael</sub> | **57** | 83 | <sub>Baku, Azerbaijan</sub> |
 | 170 | [Tural Novruzov](https://github.com/tural777) <sub>&#64;tural777</sub> | **57** | 38 | <sub>Baku Azerbaijan</sub> |
 | 171 | [Subhan Gadirli](https://github.com/subhangadirli) <sub>&#64;subhangadirli</sub> | **57** | 36 | <sub>Sumgayit, Azerbaijan</sub> |
-| 172 | [Javid Aliyev](https://github.com/cavid-aliyev) <sub>&#64;cavid-aliyev</sub> | **56** | 46 | <sub>Baku Azerbaijan</sub> |
-| 173 | [Telman H.](https://github.com/telmanhaji) <sub>&#64;telmanhaji</sub> | **56** | 12 | <sub>Baku, Azerbaijan</sub> |
-| 174 | [Jahana Sultan](https://github.com/JahanaSultan) <sub>&#64;JahanaSultan</sub> | **55** | 59 | <sub>Baku, Azerbaijan</sub> |
-| 175 | [Swenzy](https://github.com/Swenzyim) <sub>&#64;Swenzyim</sub> | **55** | 21 | <sub>Azerbaijan</sub> |
-| 176 | [Abdulaziz Karimli](https://github.com/Abdulaziz930) <sub>&#64;Abdulaziz930</sub> | **55** | 12 | <sub>Baku, Azerbaijan</sub> |
-| 177 | [Könül](https://github.com/konulguliyeva) <sub>&#64;konulguliyeva</sub> | **55** | 0 | <sub>Baku, Azerbaijan</sub> |
-| 178 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **55** | 0 | <sub>Baku</sub> |
+| 172 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **57** | 0 | <sub>Baku</sub> |
+| 173 | [Javid Aliyev](https://github.com/cavid-aliyev) <sub>&#64;cavid-aliyev</sub> | **56** | 46 | <sub>Baku Azerbaijan</sub> |
+| 174 | [Telman H.](https://github.com/telmanhaji) <sub>&#64;telmanhaji</sub> | **56** | 12 | <sub>Baku, Azerbaijan</sub> |
+| 175 | [Jahana Sultan](https://github.com/JahanaSultan) <sub>&#64;JahanaSultan</sub> | **55** | 59 | <sub>Baku, Azerbaijan</sub> |
+| 176 | [Swenzy](https://github.com/Swenzyim) <sub>&#64;Swenzyim</sub> | **55** | 21 | <sub>Azerbaijan</sub> |
+| 177 | [Abdulaziz Karimli](https://github.com/Abdulaziz930) <sub>&#64;Abdulaziz930</sub> | **55** | 12 | <sub>Baku, Azerbaijan</sub> |
+| 178 | [Könül](https://github.com/konulguliyeva) <sub>&#64;konulguliyeva</sub> | **55** | 0 | <sub>Baku, Azerbaijan</sub> |
 | 179 | [Karam K. Afandi](https://github.com/karamlyy) <sub>&#64;karamlyy</sub> | **54** | 102 | <sub>Azerbaijan</sub> |
 | 180 | [Ləman Miriyeva](https://github.com/lemanmiriyeva) <sub>&#64;lemanmiriyeva</sub> | **54** | 56 | <sub>Baku,Azerbaijan</sub> |
 | 181 | [Aphar Magaramova](https://github.com/aaphar) <sub>&#64;aaphar</sub> | **54** | 26 | <sub>Azerbaijan, Baku</sub> |

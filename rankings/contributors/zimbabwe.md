@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonnC"><b>Donald Chinhuru</b></a><br><sub>&#64;DonnC · 168 followers</sub></td>
+<td><a href="https://github.com/DonnC"><img src="https://avatars.githubusercontent.com/u/47761288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonnC"><b>Donald Chinhuru</b></a><br><sub>&#64;DonnC · 167 followers</sub></td>
 <td align="right"><b>1,045</b></td>
 <td align="right">830</td>
 <td align="right">184</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YE.json">JSON</a>
 
 </div>
 
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/hetari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hetari/portfolio"><b>hetari/portfolio</b></a><br><sub>My portfolio website, I clone the UI/UX from Huy Nguyen, awwwards</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">30</td>
+<td align="right"><b>143</b></td>
+<td align="right">29</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Blade | 2 | ▋ | 90 | #23 <a href="https://github.com/YemenOpenSource/blade-realtime-input">YemenOpenSource/blade-realtime-input</a> |
 | CSS | 2 | ▋ | 55 | #51 <a href="https://github.com/Al-shwaib/OSENT-Search">Al-shwaib/OSENT-Search</a> |
 | QML | 1 | ▍ | 790 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
-| Vue | 1 | ▍ | 141 | #5 <a href="https://github.com/hetari/portfolio">hetari/portfolio</a> |
+| Vue | 1 | ▍ | 143 | #5 <a href="https://github.com/hetari/portfolio">hetari/portfolio</a> |
 | Lua | 1 | ▍ | 49 | #27 <a href="https://github.com/AhmedSaadi0/MyAwesomeConfig">AhmedSaadi0/MyAwesomeConfig</a> |
 | Shell | 1 | ▍ | 39 | #42 <a href="https://github.com/hnjm/WhatsApp-Noob-Hackers-Help">hnjm/WhatsApp-Noob-Hackers-Help</a> |
 | C++ | 1 | ▍ | 32 | #58 <a href="https://github.com/tareq-alomari/ArabicCompiler">tareq-alomari/ArabicCompiler</a> |

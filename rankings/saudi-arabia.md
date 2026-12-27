@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/KarimEbrahemAbdelaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu"><b>KarimEbrahemAbdelaziz/SwiftyMenu</b></a><br><sub>Simple and Elegant Drop down menu for iOS 🔥💥</sub></td>
-<td align="right"><b>581</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">57</td>
 <td>Swift</td>
 </tr>
@@ -747,7 +747,7 @@
 | Dart | 3 | █▍ | 850 | #31 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
 | C++ | 3 | █▍ | 830 | #50 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
 | Objective-C | 2 | █ | 933 | #21 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
-| Swift | 2 | █ | 751 | #20 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
+| Swift | 2 | █ | 750 | #20 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
 | Ruby | 1 | ▌ | 503 | #26 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 421 | #34 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |
 | Astro | 1 | ▌ | 345 | #47 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |

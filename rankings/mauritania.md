@@ -59,24 +59,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">2</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/dotfiles"><b>Ziyadsk/dotfiles</b></a><br><sub>Configuration for Arch Linux, i3, bash, vim, urxvt and more .</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/Mohamed-94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-"><b>Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-</b></a><br><sub>A large group of assembly language programs &amp; samples ..with different topics and levels..from Ascci to Stack - assembl…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Assembly</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">2</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -241,56 +241,56 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/medbbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbbh/vizo"><b>medbbh/vizo</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/IHSAN_PLATFORM"><b>LeminEly/IHSAN&#95;PLATFORM</b></a><br><sub>IHSAN est une infrastructure de confiance entre donneurs et bénéficiaires, avec la communauté comme garant.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/mern_crud"><b>LeminEly/mern&#95;crud</b></a><br><sub>This project is a full MERN CRUD application (MongoDB, Express, React, Node.js). I built it as part of a practical Git…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/mon-projet-git"><b>LeminEly/mon-projet-git</b></a><br><sub>TP complet Git et GitHub</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/mr-news"><b>LeminEly/mr-news</b></a><br><sub>Actualités Mauritanie est une application mobile développée avec Flutter qui a pour objectif de centraliser et diffuser…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/Projet-SMART-MSSA"><b>LeminEly/Projet-SMART-MSSA</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Mauritania-Programmers-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mauritania-Programmers-Community/demo-repository"><b>Mauritania-Programmers-Community/demo-repository</b></a><br><sub>A code repository designed to show the best GitHub has to offer.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Amzo2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amzo2000/Joystick"><b>Amzo2000/Joystick</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/medbbh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medbbh/vizo"><b>medbbh/vizo</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -732,24 +732,24 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 19 | ████████ | 190 | #11 <a href="https://github.com/SidA7MD/Sayke">SidA7MD/Sayke</a> |
+| JavaScript | 19 | ████████ | 189 | #11 <a href="https://github.com/SidA7MD/Sayke">SidA7MD/Sayke</a> |
 | No language detected | 17 | ███████▏ | 114 | #13 <a href="https://github.com/SidA7MD/blabla">SidA7MD/blabla</a> |
 | Python | 11 | ████▋ | 160 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
 | PHP | 7 | ███ | 145 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
 | Shell | 6 | ██▌ | 100 | #4 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
 | CSS | 5 | ██▏ | 37 | #21 <a href="https://github.com/Ziyadsk/relaxCSS">Ziyadsk/relaxCSS</a> |
 | Jupyter Notebook | 5 | ██▏ | 33 | #20 <a href="https://github.com/Mohamed-94/SalesPrediction_For_SupplyChain">Mohamed-94/SalesPrediction&#95;For&#95;SupplyCh…</a> |
-| Dart | 5 | ██▏ | 25 | #36 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |
+| Dart | 5 | ██▏ | 25 | #35 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |
 | C | 4 | █▋ | 28 | #10 <a href="https://github.com/OussamaTeyib/HelloWorld">OussamaTeyib/HelloWorld</a> |
 | TypeScript | 4 | █▋ | 14 | #52 <a href="https://github.com/iyehah/leetcode-status">iyehah/leetcode-status</a> |
 | C# | 3 | █▎ | 11 | #58 <a href="https://github.com/Mohamed-94/Mega-Number">Mohamed-94/Mega-Number</a> |
 | Rust | 2 | ▉ | 27 | #9 <a href="https://github.com/LeminEly/supnum-scan">LeminEly/supnum-scan</a> |
-| HTML | 2 | ▉ | 12 | #38 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
+| HTML | 2 | ▉ | 12 | #37 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
 | Jinja | 2 | ▉ | 9 | #48 <a href="https://github.com/mbareck7/server_hardening">mbareck7/server&#95;hardening</a> |
 | Go | 1 | ▍ | 51 | #3 <a href="https://github.com/1set/starlet">1set/starlet</a> |
-| Vim Script | 1 | ▍ | 18 | #6 <a href="https://github.com/Ziyadsk/dotfiles">Ziyadsk/dotfiles</a> |
-| Assembly | 1 | ▍ | 16 | #7 <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-">Mohamed-94/Group-of-Assembly-Programs-S…</a> |
-| Kotlin | 1 | ▍ | 16 | #8 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
+| Kotlin | 1 | ▍ | 19 | #6 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
+| Vim Script | 1 | ▍ | 18 | #7 <a href="https://github.com/Ziyadsk/dotfiles">Ziyadsk/dotfiles</a> |
+| Assembly | 1 | ▍ | 16 | #8 <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-">Mohamed-94/Group-of-Assembly-Programs-S…</a> |
 | Java | 1 | ▍ | 4 | #68 <a href="https://github.com/LeminEly/BootSpring">LeminEly/BootSpring</a> |
 | Typst | 1 | ▍ | 4 | #63 <a href="https://github.com/aziz0x00/master-dissertation">aziz0x00/master-dissertation</a> |
 | Bro | 1 | ▍ | 3 | #75 <a href="https://github.com/binorassocies/bro-scripts">binorassocies/bro-scripts</a> |

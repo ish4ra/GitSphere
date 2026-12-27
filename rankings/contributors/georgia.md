@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman · 262 followers</sub></td>
+<td align="right"><b>1,509</b></td>
+<td align="right">1,393</td>
+<td align="right">58</td>
+<td align="right">4</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/vitali-kurlovich"><img src="https://avatars.githubusercontent.com/u/1456578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitali-kurlovich"><b>vitali-kurlovich</b></a><br><sub>&#64;vitali-kurlovich · 9 followers</sub></td>
 <td align="right"><b>1,495</b></td>
 <td align="right">1,456</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/IrakliJani"><img src="https://avatars.githubusercontent.com/u/962095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrakliJani"><b>Irakli Janiashvili</b></a><br><sub>&#64;IrakliJani · 151 followers</sub></td>
 <td align="right"><b>1,490</b></td>
 <td align="right">667</td>
@@ -448,7 +457,7 @@
 <td align="right">61</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/bumbeishvili"><img src="https://avatars.githubusercontent.com/u/6873202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bumbeishvili"><b>David Bumbeishvili</b></a><br><sub>&#64;bumbeishvili · 413 followers</sub></td>
 <td align="right"><b>1,486</b></td>
 <td align="right">1,460</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/GeorgeShani"><img src="https://avatars.githubusercontent.com/u/121453590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeorgeShani"><b>George Shanidze</b></a><br><sub>&#64;GeorgeShani · 34 followers</sub></td>
 <td align="right"><b>1,479</b></td>
 <td align="right">1,316</td>
@@ -466,7 +475,7 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/sadensmol"><img src="https://avatars.githubusercontent.com/u/1025087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadensmol"><b>Denis Sazonov</b></a><br><sub>&#64;sadensmol · 32 followers</sub></td>
 <td align="right"><b>1,477</b></td>
 <td align="right">1,241</td>
@@ -475,7 +484,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/okradze"><img src="https://avatars.githubusercontent.com/u/22216909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okradze"><b>Mirian Okradze</b></a><br><sub>&#64;okradze · 41 followers</sub></td>
 <td align="right"><b>1,472</b></td>
 <td align="right">1,357</td>
@@ -484,7 +493,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/ttodua"><img src="https://avatars.githubusercontent.com/u/7117978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttodua"><b>T. Todua</b></a><br><sub>&#64;ttodua · 164 followers</sub></td>
 <td align="right"><b>1,471</b></td>
 <td align="right">642</td>
@@ -493,7 +502,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/gekh"><img src="https://avatars.githubusercontent.com/u/2000000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gekh"><b>German Khokhlov</b></a><br><sub>&#64;gekh · 66 followers</sub></td>
 <td align="right"><b>1,459</b></td>
 <td align="right">1,358</td>
@@ -502,22 +511,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">54</td>
-<td><a href="https://github.com/AveryOn"><img src="https://avatars.githubusercontent.com/u/113202934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AveryOn"><b>Vladislav Everi</b></a><br><sub>&#64;AveryOn · 25 followers</sub></td>
+<td align="right">55</td>
+<td><a href="https://github.com/AveryOn"><img src="https://avatars.githubusercontent.com/u/113202934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AveryOn"><b>Vladislav Everi</b></a><br><sub>&#64;AveryOn · 24 followers</sub></td>
 <td align="right"><b>1,453</b></td>
 <td align="right">1,428</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman · 262 followers</sub></td>
-<td align="right"><b>1,403</b></td>
-<td align="right">1,316</td>
-<td align="right">42</td>
-<td align="right">0</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,300 of 2,395 discovered developers (1,095 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 53 of 166 in round 2.
+- **Location discovery:** term 56 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

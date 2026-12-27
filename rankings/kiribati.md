@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
 
 </div>
 
@@ -38,7 +38,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO"><b>bekarakaranabutae-oss/MY-PORTFOLIO</b></a></td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-biodata"><b>bekarakaranabutae-oss/kevin-taake-biodata</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
@@ -83,7 +83,7 @@
 <td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY"><b>bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -206,290 +206,290 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/mof-bandgap"><b>Lambdius/mof-bandgap</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/Noorus"><b>lepatriinukast/Noorus</b></a><br><sub>Website for mixed choir Noorus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse121b"><b>Aj-Kazza/cse121b</b></a><br><sub>cse121b javascript course projects</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210"><b>Aj-Kazza/cse210</b></a><br><sub>another thing to do the thing so that i can do the thing to do the thing that makes the thing work to accomplish the th…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-cycle"><b>Aj-Kazza/cse210-cycle</b></a><br><sub>the cycle game!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-greed"><b>Aj-Kazza/cse210-greed</b></a><br><sub>cse210 greed project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-hw"><b>Aj-Kazza/cse210-hw</b></a><br><sub>cse210-homeworkstuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-jumper"><b>Aj-Kazza/cse210-jumper</b></a><br><sub>the jumper code for the cse210 course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-rps2d"><b>Aj-Kazza/cse210-rps2d</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse212-hw"><b>Aj-Kazza/cse212-hw</b></a><br><sub>cse212 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/CSE340"><b>Aj-Kazza/CSE340</b></a><br><sub>cse340 stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/skills-introduction-to-github"><b>Aj-Kazza/skills-introduction-to-github</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd130"><b>Aj-Kazza/wdd130</b></a><br><sub>wdd130 homework git</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd131"><b>Aj-Kazza/wdd131</b></a><br><sub>wdd131 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd230"><b>Aj-Kazza/wdd230</b></a><br><sub>wdd230 stuff for the block semester</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd230a"><b>Aj-Kazza/wdd230a</b></a><br><sub>the thing for the thing that is required for the thing to pass the thing to get the thing... accurate</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd231"><b>Aj-Kazza/wdd231</b></a><br><sub>wdd231 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd330SleepO"><b>Aj-Kazza/wdd330SleepO</b></a><br><sub>wdd330 stuff for the sleepoutside project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/byui-riben.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byui-riben/dw130"><b>byui-riben/dw130</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/cl6x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cl6x/6vhda"><b>cl6x/6vhda</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/cl6x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cl6x/roblox-chill-server"><b>cl6x/roblox-chill-server</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/entrejambe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/entrejambe/branlitox"><b>entrejambe/branlitox</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/hellopir2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellopir2/cc-seed-calculator"><b>hellopir2/cc-seed-calculator</b></a><br><sub>stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/hellopir2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellopir2/ctf"><b>hellopir2/ctf</b></a><br><sub>ctf stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/hellopir2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellopir2/hellopir2"><b>hellopir2/hellopir2</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/hakerfile"><b>hola2005kaikai/hakerfile</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/hola2005kaikai.github.io"><b>hola2005kaikai/hola2005kaikai.github.io</b></a><br><sub>Kiribati.dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/KayShade.dev"><b>hola2005kaikai/KayShade.dev</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Kiribati01"><b>hola2005kaikai/Kiribati01</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Profile"><b>hola2005kaikai/Profile</b></a><br><sub>Kiribati.dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/project02kay"><b>hola2005kaikai/project02kay</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Tabokai"><b>hola2005kaikai/Tabokai</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Visitme"><b>hola2005kaikai/Visitme</b></a><br><sub>Web</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/Web"><b>hola2005kaikai/Web</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/James1348.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/James1348/me"><b>James1348/me</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/jinxing150.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinxing150/Standard-Data-For-Normal-Population-I-Luminosity-Class-V-Stars"><b>jinxing150/Standard-Data-For-Normal-Population-I-Luminosity-Class-V-Stars</b></a><br><sub>A small segment of Hertzsprung-Russel Diagram</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jojoramarsexypanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarsexypanda/jojoramarsexypanda"><b>jojoramarsexypanda/jojoramarsexypanda</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/lagerredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lagerredzilla/lagerredzilla"><b>lagerredzilla/lagerredzilla</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/Combinatorial-algorithms"><b>Lambdius/Combinatorial-algorithms</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/Data-structures"><b>Lambdius/Data-structures</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/JSuck"><b>Lambdius/JSuck</b></a><br><sub>My personal fun challenge like JSFuck.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/Lambdius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lambdius/mof-bandgap"><b>Lambdius/mof-bandgap</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by HTML (27 repositories)</summary>
+<summary><b>14 languages</b> — led by HTML (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| HTML | 27 | ████████ | 13 | #3 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
-| No language detected | 22 | ██████▌ | 1 | #8 <a href="https://github.com/bekarakaranabutae-oss/BAAUA-RINIKARAWA-">bekarakaranabutae-oss/BAAUA-RINIKARAWA-</a> |
-| Python | 11 | ███▎ | 0 | #29 <a href="https://github.com/Aj-Kazza/cse210">Aj-Kazza/cse210</a> |
-| C | 9 | ██▋ | 4 | #19 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
-| TypeScript | 8 | ██▍ | 1 | #11 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
-| JavaScript | 8 | ██▍ | 0 | #26 <a href="https://github.com/hellopir2/cc-mods">hellopir2/cc-mods</a> |
+| HTML | 26 | ████████ | 12 | #3 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-biodata">bekarakaranabutae-oss/kevin-taake-bioda…</a> |
+| No language detected | 22 | ██████▊ | 1 | #8 <a href="https://github.com/bekarakaranabutae-oss/BAAUA-RINIKARAWA-">bekarakaranabutae-oss/BAAUA-RINIKARAWA-</a> |
+| Python | 11 | ███▍ | 0 | #27 <a href="https://github.com/Lambdius/mof-bandgap">Lambdius/mof-bandgap</a> |
+| C | 9 | ██▊ | 4 | #19 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
+| JavaScript | 9 | ██▊ | 1 | #9 <a href="https://github.com/bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY">bekarakaranabutae-oss/KEVIN-ADMIN-PANEL…</a> |
+| TypeScript | 8 | ██▌ | 1 | #11 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
 | CMake | 5 | █▌ | 0 | #79 <a href="https://github.com/Minecraft-COMiC/-byteorder">Minecraft-COMiC/-byteorder</a> |
 | C# | 3 | ▉ | 4 | #2 <a href="https://github.com/PAJO-egg/ancient_defense">PAJO-egg/ancient&#95;defense</a> |
 | Assembly | 2 | ▋ | 2 | #22 <a href="https://github.com/truneosprinter/snakeboot2">truneosprinter/snakeboot2</a> |
 | ShaderLab | 1 | ▎ | 4 | #1 <a href="https://github.com/PAJO-egg/Line22_gamejam-team-01">PAJO-egg/Line22&#95;gamejam-team-01</a> |
 | CSS | 1 | ▎ | 1 | #24 <a href="https://github.com/xcctsu/dotfiles">xcctsu/dotfiles</a> |
 | Jupyter Notebook | 1 | ▎ | 1 | #18 <a href="https://github.com/jinxing150/urbanSoundsCnn">jinxing150/urbanSoundsCnn</a> |
-| EJS | 1 | ▎ | 0 | #36 <a href="https://github.com/Aj-Kazza/CSE340">Aj-Kazza/CSE340</a> |
-| Java | 1 | ▎ | 0 | #64 <a href="https://github.com/Lambdius/Combinatorial-algorithms">Lambdius/Combinatorial-algorithms</a> |
+| EJS | 1 | ▎ | 0 | #37 <a href="https://github.com/Aj-Kazza/CSE340">Aj-Kazza/CSE340</a> |
+| Java | 1 | ▎ | 0 | #65 <a href="https://github.com/Lambdius/Combinatorial-algorithms">Lambdius/Combinatorial-algorithms</a> |
 
 </details>
 

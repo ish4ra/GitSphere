@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JO.json">JSON</a>
 
 </div>
 
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Mohammed-jalamneh"><img src="https://avatars.githubusercontent.com/u/234012929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-jalamneh"><b>Mohammed jalamneh</b></a><br><sub>&#64;Mohammed-jalamneh</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">11</td>
 <td><sub>Irbid , Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/mhassanqjlh"><img src="https://avatars.githubusercontent.com/u/321391915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhassanqjlh"><b>Rami Khalil</b></a><br><sub>&#64;mhassanqjlh</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>164</b></td>
 <td align="right">31</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
@@ -766,8 +766,8 @@
 | 132 | [Ahmad AlSofi](https://github.com/Ahmadalsofi) <sub>&#64;Ahmadalsofi</sub> | **52** | 14 | <sub>Amman, Jordan</sub> |
 | 133 | [Mohammad Al Jadallah](https://github.com/mohammadjadallah) <sub>&#64;mohammadjadallah</sub> | **51** | 58 | <sub>Amman,Jordan</sub> |
 | 134 | [Ammar Al-Khawaldeh](https://github.com/ammardev) <sub>&#64;ammardev</sub> | **51** | 30 | <sub>Amman, Jordan</sub> |
-| 135 | [Qutibah Ananzeh](https://github.com/Ti-03) <sub>&#64;Ti-03</sub> | **51** | 14 | <sub>Amman, Jordan</sub> |
-| 136 | [Saria Mirza](https://github.com/sariamirza) <sub>&#64;sariamirza</sub> | **51** | 3 | <sub>Jordan</sub> |
+| 135 | [Saria Mirza](https://github.com/sariamirza) <sub>&#64;sariamirza</sub> | **51** | 3 | <sub>Jordan</sub> |
+| 136 | [Qutibah Ananzeh](https://github.com/Ti-03) <sub>&#64;Ti-03</sub> | **50** | 14 | <sub>Amman, Jordan</sub> |
 | 137 | [Rania Abdullah](https://github.com/RaniaAbdullahh) <sub>&#64;RaniaAbdullahh</sub> | **49** | 131 | <sub>Amman/jordan</sub> |
 | 138 | [Shatha Faisal](https://github.com/shathasmadi) <sub>&#64;shathasmadi</sub> | **49** | 45 | <sub>Amman -Jordan</sub> |
 | 139 | [Sara Alnairat](https://github.com/saraalnairat22-dev) <sub>&#64;saraalnairat22-dev</sub> | **49** | 11 | <sub>Amman, Jordan</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

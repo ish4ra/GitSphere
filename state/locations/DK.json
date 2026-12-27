@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:999ce02b"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Denmark","kind":"users","queue":[{"metric":[0,0],"created":["2026-08-05T15:42:18Z","2026-09-29T06:52:37Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2026-04-18T09:21:38Z","2026-08-05T15:42:17Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-11T20:40:17Z","2026-04-18T09:21:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T19:17:36Z","2025-09-11T20:40:16Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:14Z","2024-07-01T19:17:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:29Z","2022-02-08T16:32:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:28Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:57.834Z","stats":{"splits":51,"leaves":45,"pages":357}},
+"active": {"term":"Denmark","kind":"users","queue":[{"metric":[0,0],"created":["2026-08-05T15:42:18Z","2026-09-29T06:52:37Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,0],"created":["2026-04-18T09:21:38Z","2026-08-05T15:42:17Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-11T20:40:17Z","2026-04-18T09:21:37Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T19:17:36Z","2025-09-11T20:40:16Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:14Z","2024-07-01T19:17:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:29Z","2022-02-08T16:32:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:28Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:57.834Z","stats":{"splits":51,"leaves":45,"pages":363}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":408,"pages":357,"accounts":16448},
+"stats": {"requests":414,"pages":363,"accounts":16748},
 "updatedAt": "2026-11-22T22:02:57.834Z"
 }

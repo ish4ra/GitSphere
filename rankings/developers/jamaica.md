@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,481</b></td>
 <td align="right">98</td>
 <td><sub>Jamaica</sub></td>
 </tr>

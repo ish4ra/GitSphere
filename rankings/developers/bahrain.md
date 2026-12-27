@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kelvindecosta"><img src="https://avatars.githubusercontent.com/u/38982451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvindecosta"><b>Kelvin DeCosta</b></a><br><sub>&#64;kelvindecosta</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>92</b></td>
 <td align="right">21</td>
 <td><sub>Bahrain</sub></td>
 </tr>
@@ -1652,7 +1652,7 @@
 | 994 | [canvasbh](https://github.com/canvasbh) <sub>&#64;canvasbh</sub> | **0** | 4 | <sub>Bahrain</sub> |
 | 995 | [coinhasyou](https://github.com/coinhasyou) <sub>&#64;coinhasyou</sub> | **0** | 4 | <sub>Bahrain</sub> |
 | 996 | [commandobumagorez](https://github.com/commandobumagorez) <sub>&#64;commandobumagorez</sub> | **0** | 4 | <sub>Bahrein (BH)</sub> |
-| 997 | [Abdulla&#95;Tarek](https://github.com/dtarek41) <sub>&#64;dtarek41</sub> | **0** | 4 | <sub>Bahrain</sub> |
+| 997 | [Abdulla Tarek](https://github.com/dtarek41) <sub>&#64;dtarek41</sub> | **0** | 4 | <sub>Bahrain</sub> |
 | 998 | [Hasan Alqbitiy](https://github.com/Edogawa-APTX4869) <sub>&#64;Edogawa-APTX4869</sub> | **0** | 4 | <sub>Bahrain</sub> |
 | 999 | [Eltonlobo](https://github.com/eltonlobo2-hub) <sub>&#64;eltonlobo2-hub</sub> | **0** | 4 | <sub>Bahrain</sub> |
 | 1000 | [Fatima Alsubait](https://github.com/FatimaAlsubait) <sub>&#64;FatimaAlsubait</sub> | **0** | 4 | <sub>Bahrain</sub> |

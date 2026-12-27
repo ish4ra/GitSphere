@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/lyz05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lyz05/danmaku"><b>lyz05/danmaku</b></a><br><sub>在线视频网站弹幕解析工具，支持 B站， 芒果TV， 腾讯视频， 优酷， 爱奇艺， 巴哈姆特動畫瘋</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td>JavaScript</td>
 </tr>
 <tr>

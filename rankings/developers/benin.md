@@ -1182,8 +1182,8 @@
 | 532 | [Elonm](https://github.com/elonmj) <sub>&#64;elonmj</sub> | **2** | 28 | <sub>Benin</sub> |
 | 533 | [Sydney DOSSOU](https://github.com/Sydney-D0SSOU) <sub>&#64;Sydney-D0SSOU</sub> | **2** | 28 | <sub>Benin</sub> |
 | 534 | [AZA Expédit](https://github.com/Arslan23) <sub>&#64;Arslan23</sub> | **2** | 27 | <sub>Cotonou, Bénin</sub> |
-| 535 | [Codjo Ulrich Expéra AKAKPO](https://github.com/Expera-Akakpo) <sub>&#64;Expera-Akakpo</sub> | **2** | 27 | <sub>Bohicon, Bénin</sub> |
-| 536 | [BOSSOU Emmanuel](https://github.com/emmanuelromeobossou) <sub>&#64;emmanuelromeobossou</sub> | **2** | 26 | <sub>Cotonou, Bénin</sub> |
+| 535 | [BOSSOU Emmanuel](https://github.com/emmanuelromeobossou) <sub>&#64;emmanuelromeobossou</sub> | **2** | 27 | <sub>Cotonou, Bénin</sub> |
+| 536 | [Codjo Ulrich Expéra AKAKPO](https://github.com/Expera-Akakpo) <sub>&#64;Expera-Akakpo</sub> | **2** | 27 | <sub>Bohicon, Bénin</sub> |
 | 537 | [Bérenger SESSOU](https://github.com/Akashi05) <sub>&#64;Akashi05</sub> | **2** | 25 | <sub>Cotonou, Bénin</sub> |
 | 538 | [Auriol Edemessi](https://github.com/AuriolEdemessi) <sub>&#64;AuriolEdemessi</sub> | **2** | 25 | <sub>Cotonou</sub> |
 | 539 | [Souleymane Khaled](https://github.com/khaledabraham1-dot) <sub>&#64;khaledabraham1-dot</sub> | **2** | 24 | <sub>Cotonou, Benin 🇧🇯</sub> |

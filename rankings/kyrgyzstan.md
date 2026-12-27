@@ -640,31 +640,31 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/Maksbicoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maksbicoin/Pdebank"><b>Maksbicoin/Pdebank</b></a></td>
+<td><img src="https://github.com/d010b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d010b/custom_geoip"><b>d010b/custom&#95;geoip</b></a><br><sub>Russian mobile whitelist &amp; Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/Maksbicoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maksbicoin/Pdebank"><b>Maksbicoin/Pdebank</b></a></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/poul-kg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poul-kg/yii-app-engine"><b>poul-kg/yii-app-engine</b></a><br><sub>&#91;PHP&#93; Yii Framework skeleton which can work on Google App Engine PHP Platrofm</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/artur-shaik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artur-shaik/mutt2task"><b>artur-shaik/mutt2task</b></a><br><sub>Creates task in taskwarrior from email within mutt</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/d010b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d010b/custom_geoip"><b>d010b/custom&#95;geoip</b></a><br><sub>Russian whitelist &amp; Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary conten…</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 31 | ████████ | 3.0k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
-| No language detected | 13 | ███▍ | 351 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
+| No language detected | 13 | ███▍ | 352 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
 | JavaScript | 9 | ██▍ | 605 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▌ | 479 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Dart | 5 | █▎ | 166 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
 - 69 multi-repository owners are queued for expansion.
-- **Location discovery:** term 85 of 89 in round 1.
+- **Location discovery:** term 88 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

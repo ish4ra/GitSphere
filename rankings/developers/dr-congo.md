@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/Likeur"><img src="https://avatars.githubusercontent.com/u/102558960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Likeur"><b>Likeur</b></a><br><sub>&#64;Likeur</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">103</td>
+<td><sub>Lubumbashi</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/cosmas-webdev"><img src="https://avatars.githubusercontent.com/u/265793002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmas-webdev"><b>Cosmas MUSAFIRI MUGONGO</b></a><br><sub>&#64;cosmas-webdev</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">7</td>
 <td><sub>DRC</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/Likeur"><img src="https://avatars.githubusercontent.com/u/102558960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Likeur"><b>Likeur</b></a><br><sub>&#64;Likeur</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">103</td>
-<td><sub>Lubumbashi</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/verlaine-muhungu"><img src="https://avatars.githubusercontent.com/u/39829558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/verlaine-muhungu"><b>Verlaine&#95;Devnet</b></a><br><sub>&#64;verlaine-muhungu</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">12</td>
 <td><sub>Lubumbashi</sub></td>
 </tr>
@@ -1097,13 +1097,13 @@
 | 455 | [Nasser](https://github.com/NasserNgandu) <sub>&#64;NasserNgandu</sub> | **5** | 15 | <sub>RD. Congo, Lubumbashi</sub> |
 | 456 | [patheo-mwiko](https://github.com/patheomwiko) <sub>&#64;patheomwiko</sub> | **5** | 14 | <sub>lubumbashi</sub> |
 | 457 | [Roland Myaka](https://github.com/aksantimyakaroland) <sub>&#64;aksantimyakaroland</sub> | **5** | 12 | <sub>DRC/Bukavu</sub> |
-| 458 | [JOHN HESHIMA](https://github.com/JohnHeshima) <sub>&#64;JohnHeshima</sub> | **5** | 11 | <sub>DRC, Kinshasa</sub> |
-| 459 | [isaac bolili bakambala](https://github.com/isaacbolili2001-debug) <sub>&#64;isaacbolili2001-debug</sub> | **5** | 10 | <sub>kinshasa</sub> |
-| 460 | [Jacques Milenge](https://github.com/jacquesbedo) <sub>&#64;jacquesbedo</sub> | **5** | 10 | <sub>Lubumbashi / Haut-Katanga / RD…</sub> |
-| 461 | [JOSEPH MBIKI](https://github.com/JOSEPH19-cyber) <sub>&#64;JOSEPH19-cyber</sub> | **5** | 10 | <sub>RD Congo, Kinshasa</sub> |
-| 462 | [KEVIN VK OFF](https://github.com/Kevinvkoff) <sub>&#64;Kevinvkoff</sub> | **5** | 9 | <sub>Lubumbashi</sub> |
-| 463 | [Joel Syasi](https://github.com/joelsyasi03) <sub>&#64;joelsyasi03</sub> | **5** | 8 | <sub>Kinshasa</sub> |
-| 464 | [Shadex-Nyx](https://github.com/Shadex-Nyx) <sub>&#64;Shadex-Nyx</sub> | **5** | 8 | <sub>Kinshasa</sub> |
+| 458 | [Shadex-Nyx](https://github.com/Shadex-Nyx) <sub>&#64;Shadex-Nyx</sub> | **5** | 12 | <sub>Kinshasa</sub> |
+| 459 | [JOHN HESHIMA](https://github.com/JohnHeshima) <sub>&#64;JohnHeshima</sub> | **5** | 11 | <sub>DRC, Kinshasa</sub> |
+| 460 | [isaac bolili bakambala](https://github.com/isaacbolili2001-debug) <sub>&#64;isaacbolili2001-debug</sub> | **5** | 10 | <sub>kinshasa</sub> |
+| 461 | [Jacques Milenge](https://github.com/jacquesbedo) <sub>&#64;jacquesbedo</sub> | **5** | 10 | <sub>Lubumbashi / Haut-Katanga / RD…</sub> |
+| 462 | [JOSEPH MBIKI](https://github.com/JOSEPH19-cyber) <sub>&#64;JOSEPH19-cyber</sub> | **5** | 10 | <sub>RD Congo, Kinshasa</sub> |
+| 463 | [KEVIN VK OFF](https://github.com/Kevinvkoff) <sub>&#64;Kevinvkoff</sub> | **5** | 9 | <sub>Lubumbashi</sub> |
+| 464 | [Joel Syasi](https://github.com/joelsyasi03) <sub>&#64;joelsyasi03</sub> | **5** | 8 | <sub>Kinshasa</sub> |
 | 465 | [Stephen Mafole](https://github.com/themafole) <sub>&#64;themafole</sub> | **5** | 8 | <sub>Lubumbashi</sub> |
 | 466 | [BIMPEKU KANGELA Delphin](https://github.com/delphinkangela97) <sub>&#64;delphinkangela97</sub> | **5** | 7 | <sub>Goma/DR CONGO</sub> |
 | 467 | [ISRAEL MUKADI](https://github.com/Rais-Mr-X) <sub>&#64;Rais-Mr-X</sub> | **5** | 6 | <sub>Kinshasa</sub> |

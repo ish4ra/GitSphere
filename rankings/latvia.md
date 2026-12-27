@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/rsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsim/oracle-enhanced"><b>rsim/oracle-enhanced</b></a><br><sub>Oracle enhaced adapter for ActiveRecord</sub></td>
-<td align="right"><b>569</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">321</td>
 <td>Ruby</td>
 </tr>
@@ -749,7 +749,7 @@
 | Astro | 1 | ▌ | 46k | #1 <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
 | GDScript | 1 | ▌ | 1.7k | #16 <a href="https://github.com/nezvers/Godot-GameTemplate">nezvers/Godot-GameTemplate</a> |
 | Smarty | 1 | ▌ | 716 | #37 <a href="https://github.com/containerum/containerum">containerum/containerum</a> |
-| Ruby | 1 | ▌ | 569 | #49 <a href="https://github.com/rsim/oracle-enhanced">rsim/oracle-enhanced</a> |
+| Ruby | 1 | ▌ | 570 | #49 <a href="https://github.com/rsim/oracle-enhanced">rsim/oracle-enhanced</a> |
 | PowerShell | 1 | ▌ | 453 | #54 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
 | Kotlin | 1 | ▌ | 407 | #62 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
 | Batchfile | 1 | ▌ | 388 | #68 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |

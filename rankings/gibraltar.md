@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app"><b>ivpn/desktop-app</b></a><br><sub>Official IVPN Desktop app</sub></td>
+<td align="right"><b>567</b></td>
+<td align="right">71</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><img src="https://github.com/PeterKottas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PeterKottas/DotNetCore.WindowsService"><b>PeterKottas/DotNetCore.WindowsService</b></a><br><sub>Simple library that allows one to host dot net core application as windows services. Perfect solution to power micro-se…</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">144</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app"><b>ivpn/desktop-app</b></a><br><sub>Official IVPN Desktop app</sub></td>
-<td align="right"><b>566</b></td>
-<td align="right">71</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/conditional-tokens-market-makers"><b>gnosis/conditional-tokens-market-makers</b></a><br><sub>Automated Market Maker (AMM) smart contracts for Conditional Tokens Markets.</sub></td>
 <td align="right"><b>136</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -737,12 +737,12 @@
 | Rust | 12 | ███▊ | 445 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Python | 10 | ███▏ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
 | Vue | 6 | █▉ | 314 | #17 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
-| Go | 4 | █▎ | 745 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
+| Go | 4 | █▎ | 746 | #4 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
 | Swift | 3 | ▉ | 681 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
 | Shell | 3 | ▉ | 418 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
 | CSS | 3 | ▉ | 157 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
-| C# | 2 | ▋ | 591 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
+| C# | 2 | ▋ | 591 | #5 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
 | C | 2 | ▋ | 433 | #7 <a href="https://github.com/miohtama/python-Levenshtein">miohtama/python-Levenshtein</a> |
 | No language detected | 2 | ▋ | 162 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
 | Kotlin | 1 | ▎ | 525 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |

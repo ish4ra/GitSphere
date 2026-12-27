@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/stackrender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackrender/stackrender"><b>stackrender/stackrender</b></a><br><sub>StackRender is the next-gen database schema design and generation tool.</sub></td>
-<td align="right"><b>567</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/avoidz"><b>M4sc3r4n0/avoidz</b></a><br><sub>Avoidz tool to bypass most A.V softwares</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">39</td>
 <td>Ruby</td>
 </tr>
@@ -754,7 +754,7 @@
 | C++ | 1 | ▎ | 196 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 167 | #65 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
 | Lua | 1 | ▎ | 146 | #75 <a href="https://github.com/bkader/Skada-WoTLK">bkader/Skada-WoTLK</a> |
-| Ruby | 1 | ▎ | 139 | #80 <a href="https://github.com/M4sc3r4n0/avoidz">M4sc3r4n0/avoidz</a> |
+| Ruby | 1 | ▎ | 138 | #80 <a href="https://github.com/M4sc3r4n0/avoidz">M4sc3r4n0/avoidz</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 154 in round 1.
+- **Location discovery:** term 18 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

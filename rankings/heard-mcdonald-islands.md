@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/WildChickenUniversity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChickenUniversity/WildChickenUniversity"><b>WildChickenUniversity/WildChickenUniversity</b></a><br><sub>The official repo for Wild Chicken University</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>

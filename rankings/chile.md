@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">43</td>
 <td>PowerShell</td>
 </tr>
@@ -326,22 +326,22 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/t1code"><b>maria-rcks/t1code</b></a><br><sub>T3Code, but in your terminal</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">48</td>
+<td align="right"><b>574</b></td>
+<td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_iGate"><b>richonguzman/LoRa&#95;APRS&#95;iGate</b></a><br><sub>LoRa APRS iGATE for ESP32 Based Board with Rx + Tx capabilities</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">164</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_Tracker"><b>richonguzman/LoRa&#95;APRS&#95;Tracker</b></a><br><sub>LoRa APRS Tracker with Tx and Rx capabilities, Messages, Wx, Winlink and more...</sub></td>
-<td align="right"><b>533</b></td>
-<td align="right">157</td>
+<td align="right"><b>536</b></td>
+<td align="right">158</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | HTML | 2 | █▏ | 621 | #67 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
-| PowerShell | 1 | ▋ | 584 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
+| PowerShell | 1 | ▋ | 586 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Dart | 1 | ▋ | 350 | #69 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |

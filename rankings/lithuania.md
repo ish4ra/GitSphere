@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
+<td align="right"><b>591</b></td>
+<td align="right">26</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/ekvedaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekvedaras/redis-gui"><b>ekvedaras/redis-gui</b></a><br><sub>🔬 Modern graphical user interface to peek into redis database</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">39</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">26</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -752,7 +752,7 @@
 | Ruby | 2 | █▏ | 728 | #67 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
 | Shell | 1 | ▋ | 628 | #37 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
-| Zig | 1 | ▋ | 590 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
+| Zig | 1 | ▋ | 591 | #42 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
 | Kotlin | 1 | ▋ | 569 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 377 | #76 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |

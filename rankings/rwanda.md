@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
 
 </div>
 
@@ -45,108 +45,108 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><img src="https://github.com/NabilRojas6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NabilRojas6/soundtoys-filterfreak"><b>NabilRojas6/soundtoys-filterfreak</b></a><br><sub>Soundtoys FilterFreak; resonant filter plugin for the Windows desktop; analog-style lowpass and bandpass sweeps, tempo-…</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/epopov07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epopov07/refx-nexus-4"><b>epopov07/refx-nexus-4</b></a><br><sub>Refx Nexus 4 is a software synthesizer that generates and layers sounds from a large library of presets and oscillators…</sub></td>
+<td align="right"><b>433</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><img src="https://github.com/Gardner-zeynep06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear"><b>Gardner-zeynep06/telestream-wirecast-gear</b></a><br><sub>Captures and encodes multi-camera live streams for broadcast and events on the Windows hardware appliance Telestream Wi…</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">7</td>
 <td><img src="https://github.com/East-app-light.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/East-app-light/red-giant-keying-suite"><b>East-app-light/red-giant-keying-suite</b></a><br><sub>Red Giant Keying Suite; chroma key and matte extraction plugin set for Windows desktop; keying, spill suppression, edge…</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">8</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/foodybite"><b>david-legend/foodybite</b></a><br><sub>A beautiful restaurant app with great and exquisite UI for foodies.</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">87</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/muzika"><b>vixalien/muzika</b></a> <sub>archived</sub><br><sub>Elegant music streaming app</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">10</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/sticky"><b>vixalien/sticky</b></a><br><sub>A simple sticky notes app for GNOME</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">59</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">11</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/flutter_catalog"><b>david-legend/flutter&#95;catalog</b></a></td>
 <td align="right"><b>301</b></td>
 <td align="right">76</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">12</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/nimbus"><b>david-legend/nimbus</b></a><br><sub>Nimbus is a beautiful portfolio design built using flutter</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">114</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/david-legend.github.io"><b>david-legend/david-legend.github.io</b></a><br><sub>I present to you the version 2 of my portfolio website https://davidcobbina.com . The design is elegant, simple minimal…</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">67</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/kin-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kin-lang/kin"><b>kin-lang/kin</b></a><br><sub>The Kin Programming Language ( Write computer programs in Kinyarwanda - native language for Rwandans )</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/gasangw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers"><b>gasangw/NestJS-Interview-Questions-And-Answers</b></a><br><sub>This repository aims to be a comprehensive resource for NestJS developers preparing for interviews. Whether you&#39;re a be…</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">48</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/login_catalog"><b>david-legend/login&#95;catalog</b></a><br><sub>A catalog of beautiful login UI</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">50</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/NabilRojas6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NabilRojas6/soundtoys-filterfreak"><b>NabilRojas6/soundtoys-filterfreak</b></a><br><sub>Soundtoys FilterFreak; resonant filter plugin for the Windows desktop; analog-style lowpass and bandpass sweeps, tempo-…</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/epopov07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epopov07/refx-nexus-4"><b>epopov07/refx-nexus-4</b></a><br><sub>Refx Nexus 4 is a software synthesizer that generates and layers sounds from a large library of presets and oscillators…</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">17</td>
+<td><img src="https://github.com/gracelungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gracelungu/cosprite"><b>gracelungu/cosprite</b></a><br><sub>Cooperative sprite making with AI</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">16</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/aerium"><b>david-legend/aerium</b></a><br><sub>A beautifully crafted portfolio site build with flutter</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">65</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/gracelungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gracelungu/cosprite"><b>gracelungu/cosprite</b></a><br><sub>Cooperative sprite making with AI</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">16</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 30 | ████████ | 2.3k | #3 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
-| JavaScript | 19 | █████▏ | 564 | #18 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
+| JavaScript | 19 | █████▏ | 568 | #17 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
 | Python | 11 | ██▉ | 475 | #20 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
-| Dart | 10 | ██▋ | 1.8k | #6 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
-| Rust | 6 | █▋ | 2.3k | #1 <a href="https://github.com/Hawk-north-long/exoside-quad-remesher">Hawk-north-long/exoside-quad-remesher</a> |
+| Dart | 10 | ██▋ | 1.8k | #8 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
+| Rust | 6 | █▋ | 2.9k | #1 <a href="https://github.com/Hawk-north-long/exoside-quad-remesher">Hawk-north-long/exoside-quad-remesher</a> |
 | Kotlin | 4 | █▏ | 203 | #22 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | HTML | 3 | ▊ | 98 | #31 <a href="https://github.com/mugisha1555/Aeon-Flux-DeepSeek">mugisha1555/Aeon-Flux-DeepSeek</a> |
 | PHP | 3 | ▊ | 64 | #57 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
-| No language detected | 2 | ▌ | 216 | #13 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
+| No language detected | 2 | ▌ | 216 | #15 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | Go | 2 | ▌ | 99 | #26 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #29 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
 | C | 2 | ▌ | 44 | #71 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |

@@ -66,22 +66,22 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/toziuha-night-oota"><b>dannygaray60/toziuha-night-oota</b></a> <sub>archived</sub><br><sub>Opensource Metroidvania inspired on Castlevania Order of Ecclesia</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">34</td>
-<td>GDScript</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><img src="https://github.com/Crdzbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crdzbird/floaty_chathead"><b>Crdzbird/floaty&#95;chathead</b></a><br><sub>Flutter Plugin to create your own floating chathead</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
 <tr>
+<td align="right">8</td>
+<td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/toziuha-night-oota"><b>dannygaray60/toziuha-night-oota</b></a> <sub>archived</sub><br><sub>Opensource Metroidvania inspired on Castlevania Order of Ecclesia</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">34</td>
+<td>GDScript</td>
+</tr>
+<tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AgileShift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgileShift/cargo_management"><b>AgileShift/cargo&#95;management</b></a><br><sub>ERPNext Cargo Management is a fully-fledged ERPNext solution designed for freight forwarding companies.</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">88</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
 | TypeScript | 10 | █████ | 559 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
 | No language detected | 9 | ████▌ | 167 | #18 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
-| GDScript | 7 | ███▌ | 380 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
+| GDScript | 7 | ███▌ | 379 | #8 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
 | Dart | 4 | ██ | 144 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | Lua | 3 | █▌ | 99 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |
@@ -749,7 +749,7 @@
 | Astro | 2 | █ | 33 | #55 <a href="https://github.com/felixicaza/codepen-concept">felixicaza/codepen-concept</a> |
 | PHP | 2 | █ | 28 | #68 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
 | Rust | 2 | █ | 23 | #94 <a href="https://github.com/antonygiomarxdev/maverick">antonygiomarxdev/maverick</a> |
-| Kotlin | 1 | ▌ | 139 | #8 <a href="https://github.com/Crdzbird/floaty_chathead">Crdzbird/floaty&#95;chathead</a> |
+| Kotlin | 1 | ▌ | 139 | #7 <a href="https://github.com/Crdzbird/floaty_chathead">Crdzbird/floaty&#95;chathead</a> |
 | Solidity | 1 | ▌ | 55 | #19 <a href="https://github.com/Drakenwolf/Nft_Staking_System">Drakenwolf/Nft&#95;Staking&#95;System</a> |
 | C | 1 | ▌ | 32 | #29 <a href="https://github.com/JezerM/sea-greeter">JezerM/sea-greeter</a> |
 | Shell | 1 | ▌ | 19 | #46 <a href="https://github.com/UnknownDev2018/block-p2p-UDPGuard">UnknownDev2018/block-p2p-UDPGuard</a> |

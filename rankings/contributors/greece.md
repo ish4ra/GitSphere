@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Cranot"><img src="https://avatars.githubusercontent.com/u/44682693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cranot"><b>Dimitris</b></a><br><sub>&#64;Cranot · 129 followers</sub></td>
+<td><a href="https://github.com/Cranot"><img src="https://avatars.githubusercontent.com/u/44682693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cranot"><b>Dimitris</b></a><br><sub>&#64;Cranot · 130 followers</sub></td>
 <td align="right"><b>6,862</b></td>
 <td align="right">6,790</td>
 <td align="right">42</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/glogiotatidis"><img src="https://avatars.githubusercontent.com/u/584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glogiotatidis"><b>Giorgos Logiotatidis</b></a><br><sub>&#64;glogiotatidis · 177 followers</sub></td>
+<td><a href="https://github.com/glogiotatidis"><img src="https://avatars.githubusercontent.com/u/584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glogiotatidis"><b>Giorgos Logiotatidis</b></a><br><sub>&#64;glogiotatidis · 178 followers</sub></td>
 <td align="right"><b>1,080</b></td>
 <td align="right">1,042</td>
 <td align="right">11</td>
@@ -952,7 +952,7 @@
 | 116 | [Kardamitsis Evan](https://github.com/evankardamitsis) <sub>&#64;evankardamitsis</sub> | **873** | 479 | 386 | 0 | 0 |
 | 117 | [Christos Gkoros](https://github.com/christosgkoros) <sub>&#64;christosgkoros</sub> | **869** | 569 | 187 | 3 | 99 |
 | 118 | [Dave Hilditch](https://github.com/dhilditch) <sub>&#64;dhilditch</sub> | **865** | 803 | 1 | 0 | 58 |
-| 119 | [Berkus Decker](https://github.com/berkus) <sub>&#64;berkus</sub> | **848** | 735 | 45 | 19 | 31 |
+| 119 | [Berkus Decker](https://github.com/berkus) <sub>&#64;berkus</sub> | **846** | 731 | 44 | 22 | 30 |
 | 120 | [Sotirios Mantziaris](https://github.com/mantzas) <sub>&#64;mantzas</sub> | **830** | 134 | 141 | 287 | 267 |
 | 121 | [George Paterakis](https://github.com/CreaperLost) <sub>&#64;CreaperLost</sub> | **827** | 594 | 226 | 0 | 0 |
 | 122 | [Theoklitos Bampouris](https://github.com/theoklitosBam7) <sub>&#64;theoklitosBam7</sub> | **822** | 496 | 213 | 19 | 79 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,370 of 2,440 discovered developers (1,070 awaiting measurement).
+- **Measured:** 1,370 of 2,457 discovered developers (1,087 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

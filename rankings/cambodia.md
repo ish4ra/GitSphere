@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/amvstrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amvstrm/amvstrm"><b>amvstrm/amvstrm</b></a> <sub>archived</sub><br><sub>Open source anime streaming website</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">64</td>
+<td align="right">63</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/amvstrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amvstrm/api"><b>amvstrm/api</b></a> <sub>archived</sub><br><sub>Open source anime streaming provider API</sub></td>
 <td align="right"><b>145</b></td>
-<td align="right">70</td>
+<td align="right">69</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/uvr-mdx-infer"><b>seanghay/uvr-mdx-infer</b></a><br><sub>Ultimate Vocal Remover Inference CLI</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>129</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>

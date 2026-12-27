@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
 <td align="right"><b>599</b></td>
-<td align="right">4,673</td>
+<td align="right">4,672</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -473,15 +473,15 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/AngeloCasi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloCasi/FUGU-ARDUINO-MPPT-FIRMWARE"><b>AngeloCasi/FUGU-ARDUINO-MPPT-FIRMWARE</b></a><br><sub>An open source Arduino ESP32 MPPT Charger firmware equipped with charging algorithms, WiFi, LCD menus &amp; more!</sub></td>
-<td align="right"><b>592</b></td>
-<td align="right">177</td>
+<td align="right"><b>593</b></td>
+<td align="right">176</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ndycode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndycode/codex-multi-auth"><b>ndycode/codex-multi-auth</b></a><br><sub>Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recover…</sub></td>
-<td align="right"><b>587</b></td>
-<td align="right">77</td>
+<td align="right"><b>588</b></td>
+<td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/mixxorz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixxorz/slippers"><b>mixxorz/slippers</b></a><br><sub>A UI component framework for Django. Built on top of Django Template Language.</sub></td>
-<td align="right"><b>579</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>

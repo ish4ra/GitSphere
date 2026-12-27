@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/not-lain"><img src="https://avatars.githubusercontent.com/u/70411813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/not-lain"><b>Not Lain</b></a><br><sub>&#64;not-lain</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">128</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -563,22 +563,22 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzyzHm"><b>Mohammed Aziz Hammemi</b></a><br><sub>&#64;AzyzHm</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">51</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/omarabid"><img src="https://avatars.githubusercontent.com/u/909237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarabid"><b>Abid Omar</b></a><br><sub>&#64;omarabid</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">47</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><a href="https://github.com/AzyzHm"><img src="https://avatars.githubusercontent.com/u/128410730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzyzHm"><b>Mohammed Aziz Hammemi</b></a><br><sub>&#64;AzyzHm</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">51</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
 <td align="right">80</td>
 <td><a href="https://github.com/aychaall"><img src="https://avatars.githubusercontent.com/u/116449689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aychaall"><b>aicha allagui</b></a><br><sub>&#64;aychaall</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">21</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -761,11 +761,11 @@
 | 127 | [ammar mariam](https://github.com/Mariamamar) <sub>&#64;Mariamamar</sub> | **113** | 3 | <sub>tunis</sub> |
 | 128 | [Aliester](https://github.com/AliesterEroan) <sub>&#64;AliesterEroan</sub> | **112** | 21 | <sub>Tunisia</sub> |
 | 129 | [Exil](https://github.com/exil0867) <sub>&#64;exil0867</sub> | **111** | 44 | <sub>Monastir, Tunisia</sub> |
-| 130 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **110** | 120 | <sub>Tunisia</sub> |
-| 131 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
-| 132 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **110** | 50 | <sub>Tunisia</sub> |
-| 133 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **110** | 16 | <sub>Tunis</sub> |
-| 134 | [Miled](https://github.com/miled) <sub>&#64;miled</sub> | **110** | 9 | <sub>Tunisia, Tunis.</sub> |
+| 130 | [Baha chammakhi](https://github.com/bahachammakhi) <sub>&#64;bahachammakhi</sub> | **110** | 93 | <sub>Tunis</sub> |
+| 131 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **110** | 50 | <sub>Tunisia</sub> |
+| 132 | [Ali LABBENE](https://github.com/ALABSTM) <sub>&#64;ALABSTM</sub> | **110** | 16 | <sub>Tunis</sub> |
+| 133 | [Miled](https://github.com/miled) <sub>&#64;miled</sub> | **110** | 9 | <sub>Tunisia, Tunis.</sub> |
+| 134 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **109** | 120 | <sub>Tunisia</sub> |
 | 135 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **109** | 42 | <sub>Tunisia</sub> |
 | 136 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **108** | 25 | <sub>Tunisia</sub> |
 | 137 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
@@ -1655,7 +1655,7 @@
 | 997 | [Houssemeddine daoud](https://github.com/houssem85) <sub>&#64;houssem85</sub> | **15** | 17 | <sub>tunisia</sub> |
 | 998 | [seifeddinesaad&#95;01](https://github.com/seifeddinesaad01) <sub>&#64;seifeddinesaad01</sub> | **15** | 16 | <sub>sousse,tunisia</sub> |
 | 999 | [Ahmed Gannoun](https://github.com/AhmedGannoun) <sub>&#64;AhmedGannoun</sub> | **15** | 15 | <sub>Monastir, Tunisia</sub> |
-| 1000 | [Malik al-Zawari](https://github.com/mal1k-me) <sub>&#64;mal1k-me</sub> | **15** | 15 | <sub>Sfax, Tunisia</sub> |
+| 1000 | [Mouhib Sahbani](https://github.com/Mouhib777) <sub>&#64;Mouhib777</sub> | **15** | 15 | <sub>Tunis, Tunisia</sub> |
 
 </details>
 
@@ -1666,10 +1666,10 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Tunis | 139 | ████████ | #2 <a href="https://github.com/JawherKl">&#64;JawherKl</a> |
+| Tunis | 140 | ████████ | #2 <a href="https://github.com/JawherKl">&#64;JawherKl</a> |
 | Sousse | 24 | █▍ | #244 <a href="https://github.com/datalink747">&#64;datalink747</a> |
 | Ariana | 20 | █▏ | #16 <a href="https://github.com/ShaheenJawadi">&#64;ShaheenJawadi</a> |
-| Sfax | 18 | █ | #81 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
+| Sfax | 17 | █ | #81 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
 | Monastir | 14 | ▊ | #5 <a href="https://github.com/ahmnouira">&#64;ahmnouira</a> |
 | Nabeul | 7 | ▍ | #443 <a href="https://github.com/CHYou2Sef">&#64;CHYou2Sef</a> |
 | Hammamet | 5 | ▎ | #374 <a href="https://github.com/stoufa88">&#64;stoufa88</a> |

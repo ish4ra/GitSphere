@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea · 209 followers</sub></td>
+<td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea · 211 followers</sub></td>
 <td align="right"><b>5,678</b></td>
 <td align="right">5,542</td>
 <td align="right">8</td>
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/StevSant"><img src="https://avatars.githubusercontent.com/u/98051058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevSant"><b>Bryan Menoscal</b></a><br><sub>&#64;StevSant · 26 followers</sub></td>
+<td><a href="https://github.com/StevSant"><img src="https://avatars.githubusercontent.com/u/98051058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevSant"><b>Bryan Menoscal</b></a><br><sub>&#64;StevSant · 27 followers</sub></td>
 <td align="right"><b>4,031</b></td>
 <td align="right">3,615</td>
 <td align="right">184</td>

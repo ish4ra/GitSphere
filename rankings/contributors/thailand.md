@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;702k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;704k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/nazt"><img src="https://avatars.githubusercontent.com/u/89108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazt"><b>Nat</b></a><br><sub>&#64;nazt · 326 followers</sub></td>
-<td align="right"><b>22,131</b></td>
-<td align="right">14,114</td>
-<td align="right">5,332</td>
+<td align="right"><b>23,716</b></td>
+<td align="right">15,148</td>
+<td align="right">5,666</td>
 <td align="right">92</td>
-<td align="right">2,469</td>
+<td align="right">2,688</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1061,16 +1061,16 @@
 | 225 | [Korviakov Andrei](https://github.com/shurshun) <sub>&#64;shurshun</sub> | **627** | 451 | 166 | 0 | 1 |
 | 226 | [Anton Lysakov](https://github.com/tonymorony) <sub>&#64;tonymorony</sub> | **627** | 379 | 124 | 2 | 103 |
 | 227 | [halebop](https://github.com/halebop17) <sub>&#64;halebop17</sub> | **626** | 571 | 0 | 0 | 3 |
-| 228 | [Kan Ouivirach](https://github.com/zkan) <sub>&#64;zkan</sub> | **624** | 539 | 37 | 5 | 0 |
-| 229 | [Jeerasak Ananta](https://github.com/JeerasakAnanta) <sub>&#64;JeerasakAnanta</sub> | **621** | 554 | 38 | 0 | 15 |
-| 230 | [Decho Kocharin](https://github.com/xiaolin1579) <sub>&#64;xiaolin1579</sub> | **618** | 591 | 20 | 0 | 1 |
-| 231 | [akkradet](https://github.com/akkradet) <sub>&#64;akkradet</sub> | **617** | 614 | 0 | 0 | 0 |
-| 232 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **617** | 606 | 0 | 0 | 9 |
-| 233 | [Ilya Nemtsev](https://github.com/inemtsev) <sub>&#64;inemtsev</sub> | **617** | 321 | 96 | 19 | 153 |
-| 234 | [NonceBytes](https://github.com/NonBytes) <sub>&#64;NonBytes</sub> | **615** | 518 | 18 | 0 | 0 |
-| 235 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **613** | 405 | 120 | 23 | 33 |
-| 236 | [meangpu](https://github.com/meangpu) <sub>&#64;meangpu</sub> | **610** | 604 | 0 | 0 | 0 |
-| 237 | [Suphakit P.](https://github.com/dethMastery) <sub>&#64;dethMastery</sub> | **608** | 587 | 14 | 0 | 0 |
+| 228 | [Jeerasak Ananta](https://github.com/JeerasakAnanta) <sub>&#64;JeerasakAnanta</sub> | **621** | 554 | 38 | 0 | 15 |
+| 229 | [Decho Kocharin](https://github.com/xiaolin1579) <sub>&#64;xiaolin1579</sub> | **618** | 591 | 20 | 0 | 1 |
+| 230 | [akkradet](https://github.com/akkradet) <sub>&#64;akkradet</sub> | **617** | 614 | 0 | 0 | 0 |
+| 231 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **617** | 606 | 0 | 0 | 9 |
+| 232 | [Ilya Nemtsev](https://github.com/inemtsev) <sub>&#64;inemtsev</sub> | **617** | 321 | 96 | 19 | 153 |
+| 233 | [NonceBytes](https://github.com/NonBytes) <sub>&#64;NonBytes</sub> | **615** | 518 | 18 | 0 | 0 |
+| 234 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **613** | 405 | 120 | 23 | 33 |
+| 235 | [meangpu](https://github.com/meangpu) <sub>&#64;meangpu</sub> | **610** | 604 | 0 | 0 | 0 |
+| 236 | [Suphakit P.](https://github.com/dethMastery) <sub>&#64;dethMastery</sub> | **608** | 587 | 14 | 0 | 0 |
+| 237 | [Kan Ouivirach](https://github.com/zkan) <sub>&#64;zkan</sub> | **606** | 517 | 43 | 5 | 0 |
 | 238 | [Hakim Mudor](https://github.com/kimookpong) <sub>&#64;kimookpong</sub> | **605** | 559 | 8 | 0 | 0 |
 | 239 | [Tom Hale](https://github.com/HaleTom) <sub>&#64;HaleTom</sub> | **603** | 48 | 107 | 6 | 401 |
 | 240 | [Bachkukkik](https://github.com/bachkukkik) <sub>&#64;bachkukkik</sub> | **597** | 308 | 187 | 0 | 60 |
@@ -1870,7 +1870,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dmitrii Vasilev](https://github.com/gHashTag) <sub>&#64;gHashTag</sub> | **7,872** | #1 |
 | 🥈 | [Jiao Huifeng](https://github.com/jhfnetboy) <sub>&#64;jhfnetboy</sub> | **5,903** | #2 |
-| 🥉 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **5,332** | #3 |
+| 🥉 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **5,666** | #3 |
 | 4 | [cvsz](https://github.com/cvsz) <sub>&#64;cvsz</sub> | **3,746** | #7 |
 | 5 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **2,869** | #9 |
 | 6 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **2,022** | #6 |
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dmitrii Vasilev](https://github.com/gHashTag) <sub>&#64;gHashTag</sub> | **7,994** | #1 |
-| 🥈 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **2,469** | #3 |
+| 🥈 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **2,688** | #3 |
 | 🥉 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **2,278** | #6 |
 | 4 | [Athiwat Chunlakhan](https://github.com/athiwatc) <sub>&#64;athiwatc</sub> | **1,551** | #15 |
 | 5 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **1,530** | #12 |

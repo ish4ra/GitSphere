@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/honghaoz"><img src="https://avatars.githubusercontent.com/u/3926785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honghaoz"><b>Honghao</b></a><br><sub>&#64;honghaoz · 332 followers</sub></td>
+<td align="right"><b>1,505</b></td>
+<td align="right">890</td>
+<td align="right">458</td>
+<td align="right">12</td>
+<td align="right">144</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/guseducampos"><img src="https://avatars.githubusercontent.com/u/12926527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guseducampos"><b>Gustavo Campos</b></a><br><sub>&#64;guseducampos · 47 followers</sub></td>
 <td align="right"><b>1,465</b></td>
 <td align="right">1,456</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/JosueGalRe"><img src="https://avatars.githubusercontent.com/u/6238927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosueGalRe"><b>Bryan Galdámez</b></a><br><sub>&#64;JosueGalRe · 29 followers</sub></td>
 <td align="right"><b>1,422</b></td>
 <td align="right">1,281</td>
@@ -241,7 +250,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Thrumanshow"><img src="https://avatars.githubusercontent.com/u/179357123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thrumanshow"><b>Cristhiam Leonardo Hernández Quiñonez</b></a><br><sub>&#64;Thrumanshow · 2 followers</sub></td>
 <td align="right"><b>1,415</b></td>
 <td align="right">1,360</td>
@@ -250,7 +259,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Androz2091"><img src="https://avatars.githubusercontent.com/u/42497995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Androz2091"><b>Simon</b></a><br><sub>&#64;Androz2091 · 1,258 followers</sub></td>
 <td align="right"><b>1,387</b></td>
 <td align="right">697</td>
@@ -259,7 +268,7 @@
 <td align="right">148</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/adibis"><img src="https://avatars.githubusercontent.com/u/219119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibis"><b>Aditya Shevade</b></a><br><sub>&#64;adibis · 76 followers</sub></td>
 <td align="right"><b>1,376</b></td>
 <td align="right">1,307</td>
@@ -268,22 +277,13 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/wxlter97"><img src="https://avatars.githubusercontent.com/u/26148836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wxlter97"><b>Walter Castillo</b></a><br><sub>&#64;wxlter97 · 0 followers</sub></td>
 <td align="right"><b>1,368</b></td>
 <td align="right">942</td>
 <td align="right">413</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/honghaoz"><img src="https://avatars.githubusercontent.com/u/3926785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honghaoz"><b>Honghao</b></a><br><sub>&#64;honghaoz · 332 followers</sub></td>
-<td align="right"><b>1,305</b></td>
-<td align="right">812</td>
-<td align="right">375</td>
-<td align="right">9</td>
-<td align="right">108</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1874,10 +1874,10 @@
 | 4 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **1,029** | #3 |
 | 5 | [Bryan Villafuerte](https://github.com/sthbryan) <sub>&#64;sthbryan</sub> | **889** | #1 |
 | 6 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **760** | #16 |
-| 7 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **515** | #26 |
+| 7 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **515** | #27 |
 | 8 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **468** | #11 |
 | 9 | [Marvin Amador Campos](https://github.com/MarvinAmador7) <sub>&#64;MarvinAmador7</sub> | **460** | #18 |
-| 10 | [Walter Castillo](https://github.com/wxlter97) <sub>&#64;wxlter97</sub> | **413** | #28 |
+| 10 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **458** | #23 |
 
 </details>
 
@@ -1911,9 +1911,9 @@
 | 5 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **239** | #3 |
 | 6 | [sovtech](https://github.com/SovereignTechnology) <sub>&#64;SovereignTechnology</sub> | **228** | #5 |
 | 7 | [Ever Morales](https://github.com/TheBlackBit) <sub>&#64;TheBlackBit</sub> | **157** | #89 |
-| 8 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **148** | #26 |
-| 9 | [Javier Villatoro](https://github.com/JVillator0) <sub>&#64;JVillator0</sub> | **120** | #132 |
-| 10 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **108** | #29 |
+| 8 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **148** | #27 |
+| 9 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **144** | #23 |
+| 10 | [Javier Villatoro](https://github.com/JVillator0) <sub>&#64;JVillator0</sub> | **120** | #132 |
 
 </details>
 

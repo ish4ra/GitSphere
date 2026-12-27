@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;891 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;892 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SL.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/gokoururi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokoururi/homepage"><b>gokoururi/homepage</b></a><br><sub>Cute girls doing cute things (on my homepage)</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">45</td>
 <td>CSS</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 21 | █████▋ | 150 | #4 <a href="https://github.com/samuelmoiwa/Awesome-books-ES6">samuelmoiwa/Awesome-books-ES6</a> |
 | No language detected | 8 | ██▏ | 62 | #2 <a href="https://github.com/aempirei/LTSpice-IV-Models">aempirei/LTSpice-IV-Models</a> |
 | PHP | 7 | █▉ | 34 | #39 <a href="https://github.com/aempirei/256mediaplayer-server">aempirei/256mediaplayer-server</a> |
-| CSS | 6 | █▋ | 167 | #1 <a href="https://github.com/gokoururi/homepage">gokoururi/homepage</a> |
+| CSS | 6 | █▋ | 168 | #1 <a href="https://github.com/gokoururi/homepage">gokoururi/homepage</a> |
 | C | 6 | █▋ | 58 | #3 <a href="https://github.com/aempirei/Soundcard-RFID">aempirei/Soundcard-RFID</a> |
 | TypeScript | 6 | █▋ | 26 | #70 <a href="https://github.com/micheal-tucker/WebCalculatorPro">micheal-tucker/WebCalculatorPro</a> |
 | Python | 4 | █▏ | 29 | #33 <a href="https://github.com/joemrnice/nestJS.ai">joemrnice/nestJS.ai</a> |

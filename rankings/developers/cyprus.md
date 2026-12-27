@@ -283,23 +283,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">9</td>
-<td><sub>Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/AhmedELGAMMUDI"><img src="https://avatars.githubusercontent.com/u/60217749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedELGAMMUDI"><b>Ahmed BASET</b></a><br><sub>&#64;AhmedELGAMMUDI</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">42</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
+<td align="right">39</td>
+<td><a href="https://github.com/Ege-Deniz"><img src="https://avatars.githubusercontent.com/u/91334450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ege-Deniz"><b>Ege</b></a><br><sub>&#64;Ege-Deniz</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">7</td>
+<td><sub>Cyprus</sub></td>
+</tr>
+<tr>
 <td align="right">40</td>
 <td><a href="https://github.com/soarez"><img src="https://avatars.githubusercontent.com/u/1357510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soarez"><b>Igor Soarez</b></a><br><sub>&#64;soarez</sub></td>
 <td align="right"><b>167</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,240 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 41 of 105 in round 1.
+- **Location discovery:** term 44 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

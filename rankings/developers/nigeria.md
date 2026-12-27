@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/DavidCyrilTech"><img src="https://avatars.githubusercontent.com/u/207528589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidCyrilTech"><b>David Cyril</b></a><br><sub>&#64;DavidCyrilTech</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">20</td>
 <td><sub>Abuja, Nigeria</sub></td>
 </tr>
@@ -899,9 +899,9 @@
 | 257 | [Abdulkadir Usman](https://github.com/softClaws) <sub>&#64;softClaws</sub> | **173** | 35 | <sub>Jos, Nigeria</sub> |
 | 258 | [kehinde](https://github.com/kehindeBankole) <sub>&#64;kehindeBankole</sub> | **172** | 312 | <sub>lagos</sub> |
 | 259 | [Perfection Loveday](https://github.com/opensaucerer) <sub>&#64;opensaucerer</sub> | **172** | 85 | <sub>Nigeria</sub> |
-| 260 | [Asuwe Richard Wuese](https://github.com/AsuweRich) <sub>&#64;AsuweRich</sub> | **172** | 37 | <sub>Nigeria</sub> |
-| 261 | [Yazeed Lawal](https://github.com/morikee) <sub>&#64;morikee</sub> | **172** | 1 | <sub>Kaduna</sub> |
-| 262 | [Daniel U. Achilihu](https://github.com/Achilihudaniel07) <sub>&#64;Achilihudaniel07</sub> | **171** | 65 | <sub>Abuja</sub> |
+| 260 | [Daniel U. Achilihu](https://github.com/Achilihudaniel07) <sub>&#64;Achilihudaniel07</sub> | **172** | 65 | <sub>Abuja</sub> |
+| 261 | [Asuwe Richard Wuese](https://github.com/AsuweRich) <sub>&#64;AsuweRich</sub> | **172** | 37 | <sub>Nigeria</sub> |
+| 262 | [Yazeed Lawal](https://github.com/morikee) <sub>&#64;morikee</sub> | **172** | 1 | <sub>Kaduna</sub> |
 | 263 | [Nass Smith](https://github.com/Nssasmith) <sub>&#64;Nssasmith</sub> | **171** | 5 | <sub>No41 basin road, ilorin, kwara…</sub> |
 | 264 | [Chuks Festus](https://github.com/ChuksFestus) <sub>&#64;ChuksFestus</sub> | **170** | 58 | <sub>Lagos, Nigeria</sub> |
 | 265 | [ICDF Academy](https://github.com/icdfa) <sub>&#64;icdfa</sub> | **170** | 54 | <sub>Nigeria</sub> |
@@ -914,16 +914,16 @@
 | 272 | [Samuel Ogboye](https://github.com/samuelogboye) <sub>&#64;samuelogboye</sub> | **167** | 129 | <sub>Nigeria</sub> |
 | 273 | [Michael Victor](https://github.com/Yourmix0x) <sub>&#64;Yourmix0x</sub> | **167** | 86 | <sub>Nigeria</sub> |
 | 274 | [ABASIUBONG ESINWO](https://github.com/codewithesinwo) <sub>&#64;codewithesinwo</sub> | **167** | 14 | <sub>NIGERIA</sub> |
-| 275 | [Akinola Femi](https://github.com/Famzy077) <sub>&#64;Famzy077</sub> | **166** | 69 | <sub>Lagos, Nigeria</sub> |
-| 276 | [Certsoftt](https://github.com/Certsoftt) <sub>&#64;Certsoftt</sub> | **166** | 56 | <sub>Nigeria</sub> |
-| 277 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **165** | 145 | <sub>Nigeria</sub> |
+| 275 | [Certsoftt](https://github.com/Certsoftt) <sub>&#64;Certsoftt</sub> | **166** | 56 | <sub>Nigeria</sub> |
+| 276 | [Abdulmalik Muhammad](https://github.com/codeships) <sub>&#64;codeships</sub> | **165** | 145 | <sub>Nigeria</sub> |
+| 277 | [Akinola Femi](https://github.com/Famzy077) <sub>&#64;Famzy077</sub> | **165** | 69 | <sub>Lagos, Nigeria</sub> |
 | 278 | [David Segun](https://github.com/segundavid-dev) <sub>&#64;segundavid-dev</sub> | **164** | 98 | <sub>Lagos, Nigeria</sub> |
 | 279 | [Precious Imoniakemu](https://github.com/preciousimo) <sub>&#64;preciousimo</sub> | **164** | 73 | <sub>Lagos, Nigeria</sub> |
 | 280 | [Daniel Folorunso](https://github.com/randomlee101) <sub>&#64;randomlee101</sub> | **164** | 44 | <sub>Nigeria</sub> |
-| 281 | [GIGO](https://github.com/gospelin) <sub>&#64;gospelin</sub> | **164** | 32 | <sub>Aba, Abia State, Nigeria.</sub> |
-| 282 | [Olajide Samson yomi](https://github.com/sirYORMITH) <sub>&#64;sirYORMITH</sub> | **164** | 23 | <sub>Nigeria</sub> |
-| 283 | [Adeniyi Aderehinwo](https://github.com/Tuplea) <sub>&#64;Tuplea</sub> | **163** | 61 | <sub>Nigeria</sub> |
-| 284 | [Godbless Ikadoi](https://github.com/Tari0xSec) <sub>&#64;Tari0xSec</sub> | **163** | 37 | <sub>Nigeria</sub> |
+| 281 | [Godbless Ikadoi](https://github.com/Tari0xSec) <sub>&#64;Tari0xSec</sub> | **164** | 37 | <sub>Nigeria</sub> |
+| 282 | [GIGO](https://github.com/gospelin) <sub>&#64;gospelin</sub> | **164** | 32 | <sub>Aba, Abia State, Nigeria.</sub> |
+| 283 | [Olajide Samson yomi](https://github.com/sirYORMITH) <sub>&#64;sirYORMITH</sub> | **164** | 23 | <sub>Nigeria</sub> |
+| 284 | [Adeniyi Aderehinwo](https://github.com/Tuplea) <sub>&#64;Tuplea</sub> | **163** | 61 | <sub>Nigeria</sub> |
 | 285 | [mfonisoprogrammer](https://github.com/mfonisoprogrammer) <sub>&#64;mfonisoprogrammer</sub> | **163** | 16 | <sub>nigeria</sub> |
 | 286 | [Ayobami Alaran A.](https://github.com/Ayobami6) <sub>&#64;Ayobami6</sub> | **162** | 131 | <sub>Lagos, Nigeria</sub> |
 | 287 | [David Atat](https://github.com/daveeazi) <sub>&#64;daveeazi</sub> | **162** | 46 | <sub>Nigeria</sub> |

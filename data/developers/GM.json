@@ -57,7 +57,7 @@
   {"rank":48,"id":"MDQ6VXNlcjY0NDY2NjM=","login":"hassanjallow","name":"Hassan Y Jallow","url":"https://github.com/hassanjallow","avatarUrl":"https://avatars.githubusercontent.com/u/6446663?s=80&v=4","followers":6,"publicRepos":15,"location":"Kotu West Layout, The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":49,"id":"MDQ6VXNlcjU0NjkyNzI1","login":"AjiFama8","name":"Aji Fama Jobe","url":"https://github.com/AjiFama8","avatarUrl":"https://avatars.githubusercontent.com/u/54692725?s=80&v=4","followers":6,"publicRepos":12,"location":"Banjul, The Gambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":50,"id":"MDQ6VXNlcjYwMTk1NzY1","login":"Amadou-Jallow","name":"Amadou S Jallow","url":"https://github.com/Amadou-Jallow","avatarUrl":"https://avatars.githubusercontent.com/u/60195765?s=80&v=4","followers":6,"publicRepos":12,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
-  {"rank":51,"id":"MDQ6VXNlcjU0NDUwMzgw","login":"ebrimasamba","name":"Ebrima Samba","url":"https://github.com/ebrimasamba","avatarUrl":"https://avatars.githubusercontent.com/u/54450380?s=80&v=4","followers":5,"publicRepos":31,"location":"Manjai Kunda, The Gambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
+  {"rank":51,"id":"MDQ6VXNlcjU0NDUwMzgw","login":"ebrimasamba","name":"Ebrima Samba","url":"https://github.com/ebrimasamba","avatarUrl":"https://avatars.githubusercontent.com/u/54450380?s=80&v=4","followers":5,"publicRepos":31,"location":"Manjai Kunda, The Gambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":52,"id":"MDQ6VXNlcjEyNTAxMTQ=","login":"sansa","name":"Joofy JOOF","url":"https://github.com/sansa","avatarUrl":"https://avatars.githubusercontent.com/u/1250114?s=80&v=4","followers":5,"publicRepos":23,"location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":53,"id":"U_kgDOCf7cNA","login":"mustaphaDarbo","name":"Mustapha_Darboe","url":"https://github.com/mustaphaDarbo","avatarUrl":"https://avatars.githubusercontent.com/u/167697460?s=80&v=4","followers":5,"publicRepos":9,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":54,"id":"U_kgDODPJNlw","login":"turkbull","name":"RingoTheBeatle","url":"https://github.com/turkbull","avatarUrl":"https://avatars.githubusercontent.com/u/217206167?s=80&v=4","followers":5,"publicRepos":8,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
@@ -450,8 +450,8 @@
   {"rank":441,"id":"U_kgDOB0xejA","login":"yamzi88","name":"Yama","url":"https://github.com/yamzi88","avatarUrl":"https://avatars.githubusercontent.com/u/122445452?s=80&v=4","followers":0,"publicRepos":0,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":442,"id":"U_kgDODKUFWg","login":"YYatabarry","name":"Yusuf Yatabarry","url":"https://github.com/YYatabarry","avatarUrl":"https://avatars.githubusercontent.com/u/212141402?s=80&v=4","followers":0,"publicRepos":0,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "e7ce72d0efe6d82c",
-"updatedAt": "2026-12-27T15:12:28.050Z",
+"contentHash": "f51f168744bc7d44",
+"updatedAt": "2026-12-27T20:24:43.645Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-27T15:12:28.050Z"
+"generatedAt": "2026-12-27T20:24:43.645Z"
 }

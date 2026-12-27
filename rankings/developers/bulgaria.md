@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BG.json">JSON</a>
 
 </div>
 
@@ -735,14 +735,14 @@
 | 101 | [Ivo Stratev](https://github.com/NoHomey) <sub>&#64;NoHomey</sub> | **181** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 102 | [Ayat AKINCI](https://github.com/ayatakinci) <sub>&#64;ayatakinci</sub> | **181** | 67 | <sub>Sofia, Bulgaria</sub> |
 | 103 | [Timothy Z.](https://github.com/kKaskak) <sub>&#64;kKaskak</sub> | **180** | 59 | <sub>Bulgaria</sub> |
-| 104 | [Svetlozar Trifonov](https://github.com/Svetlozarko) <sub>&#64;Svetlozarko</sub> | **178** | 4 | <sub>Bulgaria</sub> |
-| 105 | [Slavi Dimitrov](https://github.com/sldimitrov) <sub>&#64;sldimitrov</sub> | **177** | 68 | <sub>Bulgaria</sub> |
+| 104 | [Slavi Dimitrov](https://github.com/sldimitrov) <sub>&#64;sldimitrov</sub> | **177** | 69 | <sub>Bulgaria</sub> |
+| 105 | [Svetlozar Trifonov](https://github.com/Svetlozarko) <sub>&#64;Svetlozarko</sub> | **177** | 4 | <sub>Bulgaria</sub> |
 | 106 | [Dimitar Dimitrov](https://github.com/MitkoVtori) <sub>&#64;MitkoVtori</sub> | **176** | 45 | <sub>Sofia, Bulgaria</sub> |
 | 107 | [Georgi Angelov](https://github.com/Wiz-IO) <sub>&#64;Wiz-IO</sub> | **174** | 62 | <sub>Bulgaria</sub> |
 | 108 | [Petar Ivaylov Ivanov](https://github.com/petarivanovv9) <sub>&#64;petarivanovv9</sub> | **174** | 44 | <sub>Sofia, Bulgaria</sub> |
 | 109 | [Dobromir Hristov](https://github.com/dobromir-hristov) <sub>&#64;dobromir-hristov</sub> | **171** | 67 | <sub>Bulgaria</sub> |
 | 110 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **170** | 126 | <sub>Bulgaria</sub> |
-| 111 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **169** | 124 | <sub>Sofia, Bulgaria</sub> |
+| 111 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **170** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 112 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **169** | 84 | <sub>Bulgaria</sub> |
 | 113 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 114 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **163** | 61 | <sub>Sofia, Bulgaria</sub> |
@@ -785,10 +785,10 @@
 | 151 | [Ivaylo Jelev](https://github.com/DCay) <sub>&#64;DCay</sub> | **132** | 14 | <sub>Sofia, Bulgaria</sub> |
 | 152 | [Georgi Hristov](https://github.com/georgidhristov) <sub>&#64;georgidhristov</sub> | **131** | 1 | <sub>Bulgaria, Sofia</sub> |
 | 153 | [Alexander Vakrilov](https://github.com/vakrilov) <sub>&#64;vakrilov</sub> | **130** | 101 | <sub>Sofia, Bulgaria</sub> |
-| 154 | [Andrey Stoev](https://github.com/andy489) <sub>&#64;andy489</sub> | **130** | 49 | <sub>Sofia, Bulgaria</sub> |
-| 155 | [Muksin Muksin](https://github.com/muki01) <sub>&#64;muki01</sub> | **130** | 35 | <sub>Haskovo, Bulgaria</sub> |
-| 156 | [Vladimir Enchev](https://github.com/enchev) <sub>&#64;enchev</sub> | **130** | 11 | <sub>Sofia, Bulgaria</sub> |
-| 157 | [Nikolay Tsenkov](https://github.com/nicroto) <sub>&#64;nicroto</sub> | **129** | 72 | <sub>Bulgaria</sub> |
+| 154 | [Nikolay Tsenkov](https://github.com/nicroto) <sub>&#64;nicroto</sub> | **130** | 72 | <sub>Bulgaria</sub> |
+| 155 | [Andrey Stoev](https://github.com/andy489) <sub>&#64;andy489</sub> | **130** | 49 | <sub>Sofia, Bulgaria</sub> |
+| 156 | [Muksin Muksin](https://github.com/muki01) <sub>&#64;muki01</sub> | **130** | 35 | <sub>Haskovo, Bulgaria</sub> |
+| 157 | [Vladimir Enchev](https://github.com/enchev) <sub>&#64;enchev</sub> | **130** | 11 | <sub>Sofia, Bulgaria</sub> |
 | 158 | [Vladimir Georgiev](https://github.com/VladiGGeorgiev) <sub>&#64;VladiGGeorgiev</sub> | **128** | 31 | <sub>Sofia, Bulgaria</sub> |
 | 159 | [Stoycho Kyosev](https://github.com/stoychoX) <sub>&#64;stoychoX</sub> | **125** | 21 | <sub>Sofia, Bulgaria</sub> |
 | 160 | [Nikola Dimitroff](https://github.com/nikoladimitroff) <sub>&#64;nikoladimitroff</sub> | **124** | 40 | <sub>Sofia, Bulgaria</sub> |
@@ -1584,8 +1584,8 @@
 | 926 | [Lyuboslav Tihomirov Lyubenov](https://github.com/LyuboslavLyubenov) <sub>&#64;LyuboslavLyubenov</sub> | **26** | 66 | <sub>Bulgaria, Burgas</sub> |
 | 927 | [Ivo Karaneshev](https://github.com/justivome) <sub>&#64;justivome</sub> | **26** | 62 | <sub>Sofia, Bulgaria</sub> |
 | 928 | [Valentin Kirilov](https://github.com/valkirilov) <sub>&#64;valkirilov</sub> | **26** | 59 | <sub>Sofia, Bulgaria</sub> |
-| 929 | [Teodor Dimitrov](https://github.com/TeodorDimitrov89) <sub>&#64;TeodorDimitrov89</sub> | **26** | 44 | <sub>Sofia, Bulgaria</sub> |
-| 930 | [Zhivko Draganov](https://github.com/zdraganov) <sub>&#64;zdraganov</sub> | **26** | 44 | <sub>Bulgaria</sub> |
+| 929 | [Zhivko Draganov](https://github.com/zdraganov) <sub>&#64;zdraganov</sub> | **26** | 45 | <sub>Bulgaria</sub> |
+| 930 | [Teodor Dimitrov](https://github.com/TeodorDimitrov89) <sub>&#64;TeodorDimitrov89</sub> | **26** | 44 | <sub>Sofia, Bulgaria</sub> |
 | 931 | [Vencislav Nachev](https://github.com/vbn94) <sub>&#64;vbn94</sub> | **26** | 36 | <sub>Bulgaria</sub> |
 | 932 | [Svetlozar Kostadinov](https://github.com/svkostadinoff) <sub>&#64;svkostadinoff</sub> | **26** | 35 | <sub>Bulgaria, Sofia</sub> |
 | 933 | [Viktor Dimitrov](https://github.com/viktor-dimitrov) <sub>&#64;viktor-dimitrov</sub> | **26** | 35 | <sub>Bulgaria</sub> |

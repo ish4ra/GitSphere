@@ -665,6 +665,15 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/germanescobar"><b>German Escobar</b></a><br><sub>&#64;germanescobar · 340 followers</sub></td>
+<td align="right"><b>1,272</b></td>
+<td align="right">521</td>
+<td align="right">476</td>
+<td align="right">3</td>
+<td align="right">264</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/pfkellogg"><img src="https://avatars.githubusercontent.com/u/380063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfkellogg"><b>pfkellogg</b></a><br><sub>&#64;pfkellogg · 4 followers</sub></td>
 <td align="right"><b>1,240</b></td>
 <td align="right">1,169</td>
@@ -673,7 +682,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ingcarlostello"><img src="https://avatars.githubusercontent.com/u/48301281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingcarlostello"><b>Carlos Tello</b></a><br><sub>&#64;ingcarlostello · 3 followers</sub></td>
 <td align="right"><b>1,237</b></td>
 <td align="right">964</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/yvalenta"><img src="https://avatars.githubusercontent.com/u/346231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvalenta"><b>Yonatan Valencia</b></a><br><sub>&#64;yvalenta · 34 followers</sub></td>
 <td align="right"><b>1,220</b></td>
 <td align="right">1,133</td>
@@ -691,7 +700,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Alorse"><img src="https://avatars.githubusercontent.com/u/2040873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alorse"><b>Alfredo Ortegón Sepúlveda</b></a><br><sub>&#64;Alorse · 50 followers</sub></td>
 <td align="right"><b>1,214</b></td>
 <td align="right">964</td>
@@ -700,7 +709,7 @@
 <td align="right">146</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/kevinz-08"><img src="https://avatars.githubusercontent.com/u/189859981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinz-08"><b>Santiago</b></a><br><sub>&#64;kevinz-08 · 14 followers</sub></td>
 <td align="right"><b>1,202</b></td>
 <td align="right">1,101</td>
@@ -709,22 +718,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/jhorman10"><img src="https://avatars.githubusercontent.com/u/42872738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhorman10"><b>Jhorman Orozco</b></a><br><sub>&#64;jhorman10 · 10 followers</sub></td>
 <td align="right"><b>1,201</b></td>
 <td align="right">1,013</td>
 <td align="right">140</td>
 <td align="right">31</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/germanescobar"><b>German Escobar</b></a><br><sub>&#64;germanescobar · 340 followers</sub></td>
-<td align="right"><b>1,200</b></td>
-<td align="right">492</td>
-<td align="right">447</td>
-<td align="right">3</td>
-<td align="right">250</td>
 </tr>
 <tr>
 <td align="right">79</td>

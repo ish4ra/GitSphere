@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">119</td>
 <td><sub>Ghana, Berekuso</sub></td>
 </tr>
@@ -402,22 +402,22 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/jakazzy"><img src="https://avatars.githubusercontent.com/u/22964028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakazzy"><b>Jakazzy</b></a><br><sub>&#64;jakazzy</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">171</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/thedumbtechguy"><img src="https://avatars.githubusercontent.com/u/923493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedumbtechguy"><b>TheDumbTechGuy</b></a><br><sub>&#64;thedumbtechguy</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">74</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><a href="https://github.com/jakazzy"><img src="https://avatars.githubusercontent.com/u/22964028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakazzy"><b>Jakazzy</b></a><br><sub>&#64;jakazzy</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">171</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Sonnysam"><img src="https://avatars.githubusercontent.com/u/80902426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sonnysam"><b>Samuel Agbenyo</b></a><br><sub>&#64;Sonnysam</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">99</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mrnewton"><b>Emmanuel Aidoo</b></a><br><sub>&#64;1mrnewton</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">117</td>
+<td align="right">118</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
@@ -466,14 +466,14 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Manuel2u"><img src="https://avatars.githubusercontent.com/u/99878100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manuel2u"><b>Emmanuel Dodoo</b></a><br><sub>&#64;Manuel2u</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">98</td>
 <td><sub>Accra,Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/frankodoom"><img src="https://avatars.githubusercontent.com/u/10815235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankodoom"><b>Frank Arkhurst Odoom</b></a><br><sub>&#64;frankodoom</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">287</td>
 <td><sub>Accra</sub></td>
 </tr>
@@ -767,7 +767,7 @@
 | 133 | [Michael Boateng](https://github.com/michaelboateng1) <sub>&#64;michaelboateng1</sub> | **110** | 69 | <sub>Kumasi,Ghana</sub> |
 | 134 | [Dominic Bluawofogbe](https://github.com/Dominic2000code) <sub>&#64;Dominic2000code</sub> | **110** | 57 | <sub>Accra, Ghana</sub> |
 | 135 | [Antwi Isaac Benoah](https://github.com/iykex) <sub>&#64;iykex</sub> | **109** | 312 | <sub>Accra-Ghana, Africa</sub> |
-| 136 | [Nonydev](https://github.com/nonydev27) <sub>&#64;nonydev27</sub> | **108** | 76 | <sub>Accra, Ghana</sub> |
+| 136 | [Nonydev](https://github.com/nonydev27) <sub>&#64;nonydev27</sub> | **107** | 76 | <sub>Accra, Ghana</sub> |
 | 137 | [Divine Niiquaye Ibok](https://github.com/divineniiquaye) <sub>&#64;divineniiquaye</sub> | **107** | 74 | <sub>Accra, Ghana.</sub> |
 | 138 | [Siaw A. Nicholas](https://github.com/ayequill) <sub>&#64;ayequill</sub> | **107** | 25 | <sub>Tema, Ghana</sub> |
 | 139 | [Racheal Kuranchie](https://github.com/Racheal777) <sub>&#64;Racheal777</sub> | **106** | 115 | <sub>Accra, Ghana</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

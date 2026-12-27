@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio · 251 followers</sub></td>
+<td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio · 252 followers</sub></td>
 <td align="right"><b>12,723</b></td>
 <td align="right">12,709</td>
 <td align="right">1</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 115 followers</sub></td>
+<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 114 followers</sub></td>
 <td align="right"><b>1,143</b></td>
 <td align="right">1,099</td>
 <td align="right">10</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/azamatos"><img src="https://avatars.githubusercontent.com/u/87179356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamatos"><b>Azamat Jorayev</b></a><br><sub>&#64;azamatos · 12 followers</sub></td>
+<td><a href="https://github.com/azamatos"><img src="https://avatars.githubusercontent.com/u/87179356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamatos"><b>Azamat Jorayev</b></a><br><sub>&#64;azamatos · 13 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">368</td>
 <td align="right">13</td>

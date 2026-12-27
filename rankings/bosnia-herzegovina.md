@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/NurudinImsirovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NurudinImsirovic/windows-cursors-modern"><b>NurudinImsirovic/windows-cursors-modern</b></a><br><sub>Windows Modern Cursors – Improved Aero for DPI and Dark Mode</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>

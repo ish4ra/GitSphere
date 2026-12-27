@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/nevillegrech"><img src="https://avatars.githubusercontent.com/u/4048285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevillegrech"><b>Neville Grech</b></a><br><sub>&#64;nevillegrech</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">23</td>
 <td><sub>Malta</sub></td>
 </tr>

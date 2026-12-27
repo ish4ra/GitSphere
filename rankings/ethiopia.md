@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;21k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
 
 </div>
 
@@ -94,157 +94,157 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/kernelbit35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernelbit35/ludwig-ai"><b>kernelbit35/ludwig-ai</b></a><br><sub>Trains and deploys custom ML models from tabular and text data with declarative config files in Ludwig AI.</sub></td>
+<td align="right"><b>438</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/Mervew2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mervew2003/langgraph"><b>Mervew2003/langgraph</b></a><br><sub>Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence an…</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/bestfree06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestfree06/otoy-octanerender-2025"><b>bestfree06/otoy-octanerender-2025</b></a><br><sub>Renders physically based GPU and hybrid path-traced scenes with AI denoising and OctaneMaterial workflows in the Window…</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/ellisvirginia115.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisvirginia115/skylum-noiseless-ai"><b>ellisvirginia115/skylum-noiseless-ai</b></a><br><sub>Skylum Noiseless Ai is a noise reduction plugin that removes digital noise from photos while preserving fine detail, fo…</sub></td>
 <td align="right"><b>394</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI"><b>devefy/Flutter-Adidas-Shoes-Ecommerce-App-UI</b></a></td>
 <td align="right"><b>374</b></td>
 <td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/jossephus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jossephus/chuchu"><b>jossephus/chuchu</b></a><br><sub>ssh client for android based on libghostty</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">32</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
 <td><img src="https://github.com/yohannesgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yohannesgk/blacksmith"><b>yohannesgk/blacksmith</b></a><br><sub>BlacksmithAI is an OPEN-SOURCE advanced penetration testing framework that leverages multiple AI agents to automate sec…</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Streaming-Service-App-UI"><b>devefy/Flutter-Streaming-Service-App-UI</b></a></td>
 <td align="right"><b>242</b></td>
 <td align="right">96</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><img src="https://github.com/37214728aaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/37214728aaa/android_key_logger"><b>37214728aaa/android&#95;key&#95;logger</b></a></td>
 <td align="right"><b>240</b></td>
 <td align="right">23</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><img src="https://github.com/BisratYalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BisratYalew/python-cheatsheet"><b>BisratYalew/python-cheatsheet</b></a><br><sub>Collection of Python code snippets and cheatsheets (made for humans)</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">28</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">21</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Login-Page-UI"><b>devefy/Flutter-Login-Page-UI</b></a></td>
 <td align="right"><b>193</b></td>
 <td align="right">110</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><img src="https://github.com/nabilhassen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabilhassen/laravel-usage-limiter"><b>nabilhassen/laravel-usage-limiter</b></a><br><sub>A Laravel package to track, limit, &amp; restrict usages of users, accounts, or any other model.</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Web-Landing-Page"><b>devefy/Flutter-Web-Landing-Page</b></a></td>
 <td align="right"><b>178</b></td>
 <td align="right">78</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Music-Player-UI"><b>devefy/Flutter-Music-Player-UI</b></a></td>
 <td align="right"><b>177</b></td>
 <td align="right">67</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Bereky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bereky/mern-ecommerce"><b>Bereky/mern-ecommerce</b></a><br><sub>Ecommerce application &#124; React &#124; Node &#124; Express &#124; MongoDB &#124; MERN</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Estifanos12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Estifanos12/OpenType"><b>Estifanos12/OpenType</b></a><br><sub>A minimalistic typing speed testing app</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pm3"><b>frectonz/pm3</b></a><br><sub>A process manager with TOML configuration.</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/betsha1830.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betsha1830/navispot"><b>betsha1830/navispot</b></a><br><sub>Export Spotify playlists to Navidrome.</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/Mervew2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mervew2003/langgraph"><b>Mervew2003/langgraph</b></a><br><sub>Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence an…</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/yilkalargaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yilkalargaw/org-auto-tangle"><b>yilkalargaw/org-auto-tangle</b></a><br><sub>a simple emacs package to allow org file tangling upon save</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">17</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><img src="https://github.com/kernelbit35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernelbit35/ludwig-ai"><b>kernelbit35/ludwig-ai</b></a><br><sub>Trains and deploys custom ML models from tabular and text data with declarative config files in Ludwig AI.</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td align="right">30</td>
+<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">16</td>
+<td>Dart</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/penny"><b>frectonz/penny</b></a><br><sub>Serverless for your servers.</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/Login-System-PHP-and-MYSQL"><b>codingWithElias/Login-System-PHP-and-MYSQL</b></a><br><sub>Login System Using PHP and MYSQL</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">119</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">16</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -734,18 +734,18 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 15 | ████████ | 3.0k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
 | C | 15 | ████████ | 1.1k | #40 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
-| Rust | 11 | █████▉ | 7.4k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
-| PHP | 11 | █████▉ | 995 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
+| Rust | 11 | █████▉ | 7.9k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| PHP | 11 | █████▉ | 995 | #22 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 10 | █████▍ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
-| TypeScript | 9 | ████▊ | 1.0k | #15 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
-| No language detected | 8 | ████▎ | 740 | #18 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| TypeScript | 9 | ████▊ | 1.0k | #17 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
+| No language detected | 8 | ████▎ | 740 | #20 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 316 | #74 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██▏ | 369 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| JavaScript | 4 | ██▏ | 369 | #25 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 952 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #38 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
-| Java | 1 | ▌ | 240 | #17 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
-| Emacs Lisp | 1 | ▌ | 156 | #28 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
+| Java | 1 | ▌ | 240 | #19 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
+| Emacs Lisp | 1 | ▌ | 156 | #29 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
 | Go | 1 | ▌ | 92 | #45 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #47 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #57 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
@@ -761,7 +761,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 58 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 142 in round 1.
+- **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

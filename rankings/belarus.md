@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
 
 </div>
 
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/ByMedion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByMedion/macos-wine-steam"><b>ByMedion/macos-wine-steam</b></a><br><sub>One-click solution to run Windows Steam games on Apple Silicon Mac (Wine + DXMT)</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">13</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/Semigradsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Semigradsky/fe-events-talks-meetups"><b>Semigradsky/fe-events-talks-meetups</b></a><br><sub>&#91;RU&#93; Frontend events, talks, meetups</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/yltsrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yltsrc/geocalc"><b>yltsrc/geocalc</b></a><br><sub>Geographic calculations for Elixir</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">23</td>
 <td>Elixir</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ByMedion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByMedion/macos-wine-steam"><b>ByMedion/macos-wine-steam</b></a><br><sub>One-click solution to run Windows Steam games on Apple Silicon Mac (Wine + DXMT)</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">13</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -761,7 +761,7 @@
 | Haskell | 1 | ▋ | 182 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #81 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
 | ASL | 1 | ▋ | 166 | #91 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
-| Elixir | 1 | ▋ | 156 | #99 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
+| Elixir | 1 | ▋ | 156 | #100 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 
 </details>
 
