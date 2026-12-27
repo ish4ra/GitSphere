@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/grit"><b>MUKE-coder/grit</b></a><br><sub>The Laravel + Filament experience for Go and React. One command scaffolds a production-ready monorepo (API, web, admin,…</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">26</td>
 <td>Go</td>
 </tr>
@@ -739,7 +739,7 @@
 | C | 4 | █ | 307 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | HTML | 4 | █ | 231 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | No language detected | 4 | █ | 178 | #40 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
-| Go | 3 | ▊ | 326 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
+| Go | 3 | ▊ | 327 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C# | 3 | ▊ | 241 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Shell | 3 | ▊ | 214 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | Java | 3 | ▊ | 147 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |

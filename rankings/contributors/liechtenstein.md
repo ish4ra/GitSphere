@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/FeeJai"><img src="https://avatars.githubusercontent.com/u/520214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FeeJai"><b>Felix Jankowski</b></a><br><sub>&#64;FeeJai · 32 followers</sub></td>
+<td><a href="https://github.com/FeeJai"><img src="https://avatars.githubusercontent.com/u/520214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FeeJai"><b>Felix Jankowski</b></a><br><sub>&#64;FeeJai · 31 followers</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">272</td>
 <td align="right">23</td>

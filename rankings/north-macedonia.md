@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdaptiveScale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdaptiveScale/lxdui"><b>AdaptiveScale/lxdui</b></a> <sub>archived</sub><br><sub>LXDUI is a web UI for the native Linux container technology LXD/LXC</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">148</td>
 <td>HTML</td>
 </tr>
@@ -744,7 +744,7 @@
 | Go | 3 | █▋ | 312 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
 | C# | 3 | █▋ | 135 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
 | Jupyter Notebook | 2 | █▏ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
-| HTML | 2 | █▏ | 857 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
+| HTML | 2 | █▏ | 858 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
 | CSS | 2 | █▏ | 429 | #12 <a href="https://github.com/ZoranPandovski/awesome-testing-tools">ZoranPandovski/awesome-testing-tools</a> |
 | Rust | 2 | █▏ | 68 | #60 <a href="https://github.com/kondinskis/hyperx-cloud-flight">kondinskis/hyperx-cloud-flight</a> |
 | Dart | 1 | ▌ | 168 | #19 <a href="https://github.com/webfactorymk/flutter-template">webfactorymk/flutter-template</a> |

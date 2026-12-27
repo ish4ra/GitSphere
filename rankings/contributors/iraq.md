@@ -1101,10 +1101,10 @@
 | 257 | [Hazem Ahmad](https://github.com/HazemAhmadHaz) <sub>&#64;HazemAhmadHaz</sub> | **101** | 82 | 0 | 0 | 0 |
 | 258 | [Tomato](https://github.com/ahmed-progra) <sub>&#64;ahmed-progra</sub> | **100** | 82 | 5 | 0 | 0 |
 | 259 | [Hussein](https://github.com/Husseinuahmedc) <sub>&#64;Husseinuahmedc</sub> | **100** | 66 | 6 | 0 | 13 |
-| 260 | [Qais Ali](https://github.com/UrNas) <sub>&#64;UrNas</sub> | **99** | 92 | 1 | 0 | 0 |
-| 261 | [Hussein Mahdi](https://github.com/Hu8MA) <sub>&#64;Hu8MA</sub> | **99** | 90 | 3 | 2 | 0 |
-| 262 | [Dr Azad Rasul](https://github.com/Azad77) <sub>&#64;Azad77</sub> | **99** | 85 | 2 | 0 | 1 |
-| 263 | [Ari Ahmed Ibrahim](https://github.com/aahmedahmed) <sub>&#64;aahmedahmed</sub> | **99** | 0 | 0 | 0 | 0 |
+| 260 | [Ari Ahmed Ibrahim](https://github.com/aahmedahmed) <sub>&#64;aahmedahmed</sub> | **100** | 0 | 0 | 0 | 0 |
+| 261 | [Qais Ali](https://github.com/UrNas) <sub>&#64;UrNas</sub> | **99** | 92 | 1 | 0 | 0 |
+| 262 | [Hussein Mahdi](https://github.com/Hu8MA) <sub>&#64;Hu8MA</sub> | **99** | 90 | 3 | 2 | 0 |
+| 263 | [Dr Azad Rasul](https://github.com/Azad77) <sub>&#64;Azad77</sub> | **99** | 85 | 2 | 0 | 1 |
 | 264 | [Abdul Ghani Yasir](https://github.com/Abdulghani99I) <sub>&#64;Abdulghani99I</sub> | **98** | 95 | 0 | 0 | 0 |
 | 265 | [Muzaffer Dler Rashad](https://github.com/jellywiz) <sub>&#64;jellywiz</sub> | **98** | 87 | 5 | 5 | 0 |
 | 266 | [SoldierPePe](https://github.com/SoldierPePe) <sub>&#64;SoldierPePe</sub> | **98** | 60 | 22 | 1 | 0 |

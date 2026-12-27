@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/pyte"><b>selectel/pyte</b></a><br><sub>Simple VTXXX-compatible linux terminal emulator</sub></td>
-<td align="right"><b>757</b></td>
+<td align="right"><b>758</b></td>
 <td align="right">124</td>
 <td>Python</td>
 </tr>
@@ -362,22 +362,22 @@
 <td align="right">49</td>
 <td><img src="https://github.com/DASAR-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DASAR-zz/ShiftColorPicker"><b>DASAR-zz/ShiftColorPicker</b></a><br><sub>Simple color picker view for Android</sub></td>
 <td align="right"><b>166</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/kugaevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kugaevsky/jquery-phoenix"><b>kugaevsky/jquery-phoenix</b></a><br><sub>Phoenix is a jQuery plugin that saves form state to Local Storage via HMTL5 Web Storage APIs</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">25</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">10</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">10</td>
-<td>Python</td>
+<td><img src="https://github.com/kugaevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kugaevsky/jquery-phoenix"><b>kugaevsky/jquery-phoenix</b></a><br><sub>Phoenix is a jQuery plugin that saves form state to Local Storage via HMTL5 Web Storage APIs</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">24</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>

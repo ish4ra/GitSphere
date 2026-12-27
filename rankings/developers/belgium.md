@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/plexus"><img src="https://avatars.githubusercontent.com/u/32212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plexus"><b>Arne Brasseur</b></a><br><sub>&#64;plexus</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">372</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -830,8 +830,8 @@
 | 196 | [Alexander Matern](https://github.com/Sn0wfreezeDev) <sub>&#64;Sn0wfreezeDev</sub> | **206** | 40 | <sub>Brussels, Belgium</sub> |
 | 197 | [Brecht Sanders](https://github.com/brechtsanders) <sub>&#64;brechtsanders</sub> | **206** | 35 | <sub>Belgium</sub> |
 | 198 | [jwijffels](https://github.com/jwijffels) <sub>&#64;jwijffels</sub> | **203** | 156 | <sub>Brussels, Belgium</sub> |
-| 199 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **201** | 183 | <sub>Belgium</sub> |
-| 200 | [RedByte](https://github.com/RedByte1337) <sub>&#64;RedByte1337</sub> | **201** | 8 | <sub>Belgium</sub> |
+| 199 | [RedByte](https://github.com/RedByte1337) <sub>&#64;RedByte1337</sub> | **201** | 8 | <sub>Belgium</sub> |
+| 200 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **200** | 183 | <sub>Belgium</sub> |
 | 201 | [Gijs Rogé](https://github.com/gijsroge) <sub>&#64;gijsroge</sub> | **200** | 79 | <sub>Belgium</sub> |
 | 202 | [Ignace Maes](https://github.com/IgnaceMaes) <sub>&#64;IgnaceMaes</sub> | **199** | 106 | <sub>Belgium</sub> |
 | 203 | [Philippe Modard](https://github.com/Philmod) <sub>&#64;Philmod</sub> | **199** | 104 | <sub>Brussels, Belgium</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"RW","name":"Rwanda","slug":"rwanda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":70,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":14,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":70,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTnF3FQ","name":"quickinbox","nameWithOwner":"DivinPrince/quickinbox","url":"https://github.com/DivinPrince/quickinbox","description":"Quickinbox — self-hosted web mail client on Cloudflare Workers.","stars":449,"forks":77,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-07-29T11:36:14Z","pushedAt":"2026-12-09T20:17:07Z","archived":false,"owner":{"login":"DivinPrince","name":"Divin Prince","type":"User","url":"https://github.com/DivinPrince","location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOWVB4KQ","name":"telestream-wirecast-gear","nameWithOwner":"Gardner-zeynep06/telestream-wirecast-gear","url":"https://github.com/Gardner-zeynep06/telestream-wirecast-gear","description":"Captures and encodes multi-camera live streams for broadcast and events on the Windows hardware appliance Telestream Wirecast Gear.","stars":392,"forks":0,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-15T22:41:40Z","pushedAt":"2026-12-24T15:29:40Z","archived":false,"owner":{"login":"Gardner-zeynep06","name":null,"type":"User","url":"https://github.com/Gardner-zeynep06","location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIwOZbQ","name":"chatBot","nameWithOwner":"cielo-b/chatBot","url":"https://github.com/cielo-b/chatBot","description":null,"stars":19,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2023-01-10T18:50:56Z","pushedAt":"2026-08-24T14:48:38Z","archived":false,"owner":{"login":"cielo-b","name":"D Regis","type":"User","url":"https://github.com/cielo-b","location":"Kigali - Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-25"},
   {"rank":100,"id":"R_kgDOSoTkvQ","name":"DAB_Solution","nameWithOwner":"CyizereDev/DAB_Solution","url":"https://github.com/CyizereDev/DAB_Solution","description":null,"stars":19,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-05-26T12:25:49Z","pushedAt":"2026-06-02T12:08:00Z","archived":false,"owner":{"login":"CyizereDev","name":"CyizereDev","type":"User","url":"https://github.com/CyizereDev","location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "b19de6e8baa9c593",
-"updatedAt": "2026-12-27T07:50:49.997Z",
+"contentHash": "d7d0f1a98a1ba2e8",
+"updatedAt": "2026-12-27T15:12:28.050Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-27T07:50:49.997Z"
+"generatedAt": "2026-12-27T15:12:28.050Z"
 }

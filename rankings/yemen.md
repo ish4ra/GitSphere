@@ -24,7 +24,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><img src="https://github.com/AhmedSaadi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSaadi0/NibrasShell"><b>AhmedSaadi0/NibrasShell</b></a><br><sub>AI‑integrated shell.</sub></td>
+<td><img src="https://github.com/AhmedSaadi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSaadi0/NibrasShell"><b>AhmedSaadi0/NibrasShell</b></a><br><sub>Fully customizable shell.</sub></td>
 <td align="right"><b>790</b></td>
 <td align="right">44</td>
 <td>QML</td>

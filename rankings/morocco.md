@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/hackertab.dev"><b>medyo/hackertab.dev</b></a><br><sub>A Chrome 🌐 &amp; Firefox 🦊 extension to discover the latest developer news and tools in one tab!</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>782</b></td>
 <td align="right">91</td>
 <td>TypeScript</td>
 </tr>
@@ -213,24 +213,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
+<td align="right"><b>736</b></td>
+<td align="right">165</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/SilentGhostX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilentGhostX/HT-WPS-Breaker"><b>SilentGhostX/HT-WPS-Breaker</b></a><br><sub>HT-WPS Breaker (High Touch WPS Breaker)</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">361</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/got"><b>melbahja/got</b></a><br><sub>Got: Simple golang package and CLI tool to download large files faster 🏃 than cURL and Wget!</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">49</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
-<td align="right"><b>711</b></td>
-<td align="right">159</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -741,7 +741,7 @@
 | No language detected | 6 | ███▎ | 2.5k | #26 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
 | Go | 5 | ██▋ | 6.0k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
 | Java | 5 | ██▋ | 5.0k | #7 <a href="https://github.com/medyo/android-about-page">medyo/android-about-page</a> |
-| Shell | 5 | ██▋ | 2.0k | #28 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |
+| Shell | 5 | ██▋ | 2.0k | #29 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |
 | Svelte | 2 | █▏ | 11k | #3 <a href="https://github.com/Abdenasser/neohtop">Abdenasser/neohtop</a> |
 | Jupyter Notebook | 2 | █▏ | 1.4k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
 | Vue | 2 | █▏ | 1.4k | #21 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |

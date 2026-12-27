@@ -1393,33 +1393,33 @@
 | 541 | [Michail Gnatenko](https://github.com/CAPGAGA) <sub>&#64;CAPGAGA</sub> | **3** | 1 | 1 | 0 | 0 |
 | 542 | [Artem Titov](https://github.com/atssk) <sub>&#64;atssk</sub> | **3** | 1 | 0 | 0 | 0 |
 | 543 | [Sergei Iurzin](https://github.com/CaballerosTeam) <sub>&#64;CaballerosTeam</sub> | **3** | 1 | 1 | 0 | 0 |
-| 544 | [Artem Eremin](https://github.com/1000001rtem) <sub>&#64;1000001rtem</sub> | **3** | 1 | 1 | 0 | 0 |
-| 545 | [Dušan Tomašević](https://github.com/duleenot) <sub>&#64;duleenot</sub> | **3** | 1 | 0 | 0 | 0 |
-| 546 | [Khufra Inc](https://github.com/Khufra-Inc) <sub>&#64;Khufra-Inc</sub> | **3** | 1 | 0 | 0 | 0 |
-| 547 | [Nikolay Vinogradov](https://github.com/NikVinogradov) <sub>&#64;NikVinogradov</sub> | **3** | 1 | 0 | 0 | 0 |
-| 548 | [Muhi](https://github.com/The-Great-Nothing) <sub>&#64;The-Great-Nothing</sub> | **3** | 1 | 1 | 0 | 0 |
-| 549 | [Çelik Mert Yalçınkaya](https://github.com/kedyjs) <sub>&#64;kedyjs</sub> | **3** | 0 | 0 | 0 | 1 |
-| 550 | [Miodrag Nikač](https://github.com/miodragnikac) <sub>&#64;miodragnikac</sub> | **3** | 0 | 2 | 0 | 0 |
-| 551 | [Oleg Kalashnikov](https://github.com/atuonufure) <sub>&#64;atuonufure</sub> | **3** | 0 | 0 | 3 | 0 |
-| 552 | [George Mishurovsky](https://github.com/gogent01) <sub>&#64;gogent01</sub> | **3** | 0 | 0 | 0 | 0 |
-| 553 | [Sergey Bespalov](https://github.com/serg-bs) <sub>&#64;serg-bs</sub> | **3** | 0 | 0 | 0 | 0 |
-| 554 | [Ognjen Piskulic](https://github.com/OgnjenPiskulic) <sub>&#64;OgnjenPiskulic</sub> | **3** | 0 | 0 | 0 | 0 |
-| 555 | [Mikhail Tabakaev](https://github.com/miktaba) <sub>&#64;miktaba</sub> | **2** | 2 | 0 | 0 | 0 |
-| 556 | [Roman Kostenko](https://github.com/romank-data) <sub>&#64;romank-data</sub> | **2** | 2 | 0 | 0 | 0 |
-| 557 | [Timofei Molokov](https://github.com/maffi44) <sub>&#64;maffi44</sub> | **2** | 2 | 0 | 0 | 0 |
-| 558 | [Egor Kirdyapin](https://github.com/loqumi) <sub>&#64;loqumi</sub> | **2** | 2 | 0 | 0 | 0 |
-| 559 | [Luka Spaic](https://github.com/lukaspaic) <sub>&#64;lukaspaic</sub> | **2** | 2 | 0 | 0 | 0 |
-| 560 | [Perpernet](https://github.com/Perpernet) <sub>&#64;Perpernet</sub> | **2** | 2 | 0 | 0 | 0 |
-| 561 | [Kirill Neruchev](https://github.com/neruchev) <sub>&#64;neruchev</sub> | **2** | 1 | 0 | 1 | 0 |
-| 562 | [Andrei](https://github.com/AndrewIvlev) <sub>&#64;AndrewIvlev</sub> | **2** | 1 | 0 | 0 | 0 |
-| 563 | [Vlada Filipova](https://github.com/vladaflo) <sub>&#64;vladaflo</sub> | **2** | 1 | 0 | 0 | 0 |
-| 564 | [Polina](https://github.com/shtnpd) <sub>&#64;shtnpd</sub> | **2** | 1 | 0 | 0 | 0 |
-| 565 | [Kaan Senol](https://github.com/kaansenol) <sub>&#64;kaansenol</sub> | **2** | 1 | 0 | 0 | 0 |
-| 566 | [Serge Liskovsky](https://github.com/prostosergik) <sub>&#64;prostosergik</sub> | **2** | 1 | 0 | 0 | 0 |
-| 567 | [ivan-pleskonjic](https://github.com/ivan-pleskonjic) <sub>&#64;ivan-pleskonjic</sub> | **2** | 1 | 0 | 0 | 0 |
-| 568 | [MaksM](https://github.com/MMozok) <sub>&#64;MMozok</sub> | **2** | 1 | 0 | 0 | 0 |
-| 569 | [Radule Bulatovic](https://github.com/Radule-Bulatovic) <sub>&#64;Radule-Bulatovic</sub> | **2** | 1 | 0 | 0 | 0 |
-| 570 | [Mike](https://github.com/0xO0O) <sub>&#64;0xO0O</sub> | **2** | 1 | 0 | 0 | 0 |
+| 544 | [Dušan Tomašević](https://github.com/duleenot) <sub>&#64;duleenot</sub> | **3** | 1 | 0 | 0 | 0 |
+| 545 | [Khufra Inc](https://github.com/Khufra-Inc) <sub>&#64;Khufra-Inc</sub> | **3** | 1 | 0 | 0 | 0 |
+| 546 | [Nikolay Vinogradov](https://github.com/NikVinogradov) <sub>&#64;NikVinogradov</sub> | **3** | 1 | 0 | 0 | 0 |
+| 547 | [Muhi](https://github.com/The-Great-Nothing) <sub>&#64;The-Great-Nothing</sub> | **3** | 1 | 1 | 0 | 0 |
+| 548 | [Çelik Mert Yalçınkaya](https://github.com/kedyjs) <sub>&#64;kedyjs</sub> | **3** | 0 | 0 | 0 | 1 |
+| 549 | [Miodrag Nikač](https://github.com/miodragnikac) <sub>&#64;miodragnikac</sub> | **3** | 0 | 2 | 0 | 0 |
+| 550 | [Oleg Kalashnikov](https://github.com/atuonufure) <sub>&#64;atuonufure</sub> | **3** | 0 | 0 | 3 | 0 |
+| 551 | [George Mishurovsky](https://github.com/gogent01) <sub>&#64;gogent01</sub> | **3** | 0 | 0 | 0 | 0 |
+| 552 | [Sergey Bespalov](https://github.com/serg-bs) <sub>&#64;serg-bs</sub> | **3** | 0 | 0 | 0 | 0 |
+| 553 | [Ognjen Piskulic](https://github.com/OgnjenPiskulic) <sub>&#64;OgnjenPiskulic</sub> | **3** | 0 | 0 | 0 | 0 |
+| 554 | [Mikhail Tabakaev](https://github.com/miktaba) <sub>&#64;miktaba</sub> | **2** | 2 | 0 | 0 | 0 |
+| 555 | [Roman Kostenko](https://github.com/romank-data) <sub>&#64;romank-data</sub> | **2** | 2 | 0 | 0 | 0 |
+| 556 | [Timofei Molokov](https://github.com/maffi44) <sub>&#64;maffi44</sub> | **2** | 2 | 0 | 0 | 0 |
+| 557 | [Egor Kirdyapin](https://github.com/loqumi) <sub>&#64;loqumi</sub> | **2** | 2 | 0 | 0 | 0 |
+| 558 | [Luka Spaic](https://github.com/lukaspaic) <sub>&#64;lukaspaic</sub> | **2** | 2 | 0 | 0 | 0 |
+| 559 | [Perpernet](https://github.com/Perpernet) <sub>&#64;Perpernet</sub> | **2** | 2 | 0 | 0 | 0 |
+| 560 | [Kirill Neruchev](https://github.com/neruchev) <sub>&#64;neruchev</sub> | **2** | 1 | 0 | 1 | 0 |
+| 561 | [Andrei](https://github.com/AndrewIvlev) <sub>&#64;AndrewIvlev</sub> | **2** | 1 | 0 | 0 | 0 |
+| 562 | [Vlada Filipova](https://github.com/vladaflo) <sub>&#64;vladaflo</sub> | **2** | 1 | 0 | 0 | 0 |
+| 563 | [Polina](https://github.com/shtnpd) <sub>&#64;shtnpd</sub> | **2** | 1 | 0 | 0 | 0 |
+| 564 | [Kaan Senol](https://github.com/kaansenol) <sub>&#64;kaansenol</sub> | **2** | 1 | 0 | 0 | 0 |
+| 565 | [Serge Liskovsky](https://github.com/prostosergik) <sub>&#64;prostosergik</sub> | **2** | 1 | 0 | 0 | 0 |
+| 566 | [ivan-pleskonjic](https://github.com/ivan-pleskonjic) <sub>&#64;ivan-pleskonjic</sub> | **2** | 1 | 0 | 0 | 0 |
+| 567 | [MaksM](https://github.com/MMozok) <sub>&#64;MMozok</sub> | **2** | 1 | 0 | 0 | 0 |
+| 568 | [Radule Bulatovic](https://github.com/Radule-Bulatovic) <sub>&#64;Radule-Bulatovic</sub> | **2** | 1 | 0 | 0 | 0 |
+| 569 | [Mike](https://github.com/0xO0O) <sub>&#64;0xO0O</sub> | **2** | 1 | 0 | 0 | 0 |
+| 570 | [Artem Eremin](https://github.com/1000001rtem) <sub>&#64;1000001rtem</sub> | **2** | 1 | 1 | 0 | 0 |
 | 571 | [Mr. Denis](https://github.com/denismuric) <sub>&#64;denismuric</sub> | **2** | 1 | 0 | 0 | 0 |
 | 572 | [Dr Mercury](https://github.com/drm3rcucy) <sub>&#64;drm3rcucy</sub> | **2** | 1 | 0 | 0 | 0 |
 | 573 | [Kseniya](https://github.com/Fentezi3) <sub>&#64;Fentezi3</sub> | **2** | 1 | 0 | 0 | 0 |

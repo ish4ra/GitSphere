@@ -277,14 +277,14 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/Athena"><b>Kin69/Athena</b></a><br><sub>Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devic…</sub></td>
-<td align="right"><b>765</b></td>
-<td align="right">45</td>
+<td align="right"><b>766</b></td>
+<td align="right">46</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/RobinCsl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobinCsl/awesome-js-tooling-not-in-js"><b>RobinCsl/awesome-js-tooling-not-in-js</b></a><br><sub>A curated list of JavaScript tooling not written in JavaScript</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>

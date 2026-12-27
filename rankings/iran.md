@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/junguler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junguler/m3u-radio-music-playlists"><b>junguler/m3u-radio-music-playlists</b></a><br><sub>m3u playlists for radio music, sorted by popularity</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">115</td>
 <td>HTML</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/webkiller"><b>ultrasecurity/webkiller</b></a><br><sub>agentic recon &amp; exploitation engine for bug bounty &amp; pentest.</sub></td>
-<td align="right"><b>757</b></td>
+<td align="right"><b>758</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/MatinGhanbari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatinGhanbari/v2ray-configs"><b>MatinGhanbari/v2ray-configs</b></a><br><sub>♾️ Free V2ray Configs, Updating Every 15 minutes.</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>733</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>

@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/lxsmnsyc"><img src="https://avatars.githubusercontent.com/u/4783372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lxsmnsyc"><b>Alexis H. Munsayac</b></a><br><sub>&#64;lxsmnsyc · 623 followers</sub></td>
+<td><a href="https://github.com/lxsmnsyc"><img src="https://avatars.githubusercontent.com/u/4783372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lxsmnsyc"><b>Alexis H. Munsayac</b></a><br><sub>&#64;lxsmnsyc · 624 followers</sub></td>
 <td align="right"><b>15,080</b></td>
 <td align="right">12,960</td>
 <td align="right">1,591</td>
@@ -341,10 +341,10 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiv3r"><b>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</b></a><br><sub>&#64;xiv3r · 840 followers</sub></td>
-<td align="right"><b>3,985</b></td>
-<td align="right">3,879</td>
-<td align="right">1</td>
+<td><a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiv3r"><b>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</b></a><br><sub>&#64;xiv3r · 842 followers</sub></td>
+<td align="right"><b>4,063</b></td>
+<td align="right">3,956</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/michaeljymsgutierrez"><img src="https://avatars.githubusercontent.com/u/19644179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljymsgutierrez"><b>Chael Gutierrez</b></a><br><sub>&#64;michaeljymsgutierrez · 209 followers</sub></td>
+<td><a href="https://github.com/michaeljymsgutierrez"><img src="https://avatars.githubusercontent.com/u/19644179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljymsgutierrez"><b>Chael Gutierrez</b></a><br><sub>&#64;michaeljymsgutierrez · 210 followers</sub></td>
 <td align="right"><b>1,788</b></td>
 <td align="right">651</td>
 <td align="right">416</td>

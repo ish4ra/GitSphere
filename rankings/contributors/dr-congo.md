@@ -791,21 +791,21 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH · 189 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">300</td>
-<td align="right">31</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/edouardkne"><img src="https://avatars.githubusercontent.com/u/251258533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edouardkne"><b>Edouard KIZA NDENGO</b></a><br><sub>&#64;edouardkne · 4 followers</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">239</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">76</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH · 188 followers</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">294</td>
+<td align="right">31</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -1910,7 +1910,7 @@
 | 4 | [Amina Zabona](https://github.com/Aminazabona) <sub>&#64;Aminazabona</sub> | **87** | #137 |
 | 5 | [Keran](https://github.com/KeranTyrinthe) <sub>&#64;KeranTyrinthe</sub> | **80** | #168 |
 | 6 | [Arnold Leonce](https://github.com/arnold722) <sub>&#64;arnold722</sub> | **76** | #36 |
-| 7 | [Edouard KIZA NDENGO](https://github.com/edouardkne) <sub>&#64;edouardkne</sub> | **76** | #87 |
+| 7 | [Edouard KIZA NDENGO](https://github.com/edouardkne) <sub>&#64;edouardkne</sub> | **76** | #86 |
 | 8 | [Theophile M.](https://github.com/THEOPHILEACHIZA) <sub>&#64;THEOPHILEACHIZA</sub> | **72** | #240 |
 | 9 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **62** | #73 |
 | 10 | [laurence1Mas](https://github.com/laurence1Mas) <sub>&#64;laurence1Mas</sub> | **62** | #79 |

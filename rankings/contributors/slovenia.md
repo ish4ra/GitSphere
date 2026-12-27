@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorpecovnik"><b>Igor</b></a><br><sub>&#64;igorpecovnik · 935 followers</sub></td>
-<td align="right"><b>8,396</b></td>
-<td align="right">4,486</td>
-<td align="right">2,103</td>
-<td align="right">1,757</td>
-<td align="right">42</td>
+<td align="right"><b>8,792</b></td>
+<td align="right">4,694</td>
+<td align="right">2,152</td>
+<td align="right">1,903</td>
+<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor · 164 followers</sub></td>
+<td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor · 165 followers</sub></td>
 <td align="right"><b>882</b></td>
 <td align="right">723</td>
 <td align="right">143</td>
@@ -963,7 +963,7 @@
 | 127 | [Timotej Avsec](https://github.com/tavsec) <sub>&#64;tavsec</sub> | **540** | 500 | 15 | 0 | 18 |
 | 128 | [Blaž Erzar](https://github.com/blazerzar) <sub>&#64;blazerzar</sub> | **538** | 487 | 37 | 0 | 10 |
 | 129 | [Nikolai Borzunov](https://github.com/nborzunov) <sub>&#64;nborzunov</sub> | **533** | 326 | 103 | 0 | 97 |
-| 130 | [Andrej Bauer](https://github.com/andrejbauer) <sub>&#64;andrejbauer</sub> | **530** | 522 | 0 | 0 | 0 |
+| 130 | [Andrej Bauer](https://github.com/andrejbauer) <sub>&#64;andrejbauer</sub> | **532** | 524 | 0 | 0 | 0 |
 | 131 | [Matej Janežič](https://github.com/janezicmatej) <sub>&#64;janezicmatej</sub> | **516** | 512 | 1 | 0 | 1 |
 | 132 | [Primož Gabrijelčič](https://github.com/gabr42) <sub>&#64;gabr42</sub> | **514** | 485 | 25 | 0 | 0 |
 | 133 | [David Hožič](https://github.com/davidhozic) <sub>&#64;davidhozic</sub> | **506** | 248 | 198 | 1 | 55 |
@@ -1870,7 +1870,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Tommy](https://github.com/AKzar1el) <sub>&#64;AKzar1el</sub> | **4,790** | #2 |
 | 🥈 | [Luka Pintarič](https://github.com/AtmaOVictu) <sub>&#64;AtmaOVictu</sub> | **3,380** | #1 |
-| 🥉 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **2,103** | #4 |
+| 🥉 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **2,152** | #4 |
 | 4 | [Matej Gomboc](https://github.com/MatejGomboc) <sub>&#64;MatejGomboc</sub> | **1,420** | #10 |
 | 5 | [Crt Ahlin](https://github.com/crtahlin) <sub>&#64;crtahlin</sub> | **1,372** | #5 |
 | 6 | [Jan Guth](https://github.com/fentas) <sub>&#64;fentas</sub> | **1,100** | #7 |
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rok Garbas](https://github.com/garbas) <sub>&#64;garbas</sub> | **9,481** | #3 |
 | 🥈 | [Štefan Baebler](https://github.com/stefanb) <sub>&#64;stefanb</sub> | **3,416** | #14 |
-| 🥉 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **1,757** | #4 |
+| 🥉 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **1,903** | #4 |
 | 4 | [Crt Ahlin](https://github.com/crtahlin) <sub>&#64;crtahlin</sub> | **692** | #5 |
 | 5 | [Matej Gomboc](https://github.com/MatejGomboc) <sub>&#64;MatejGomboc</sub> | **484** | #10 |
 | 6 | [Matic Jurglič](https://github.com/jurgenwerk) <sub>&#64;jurgenwerk</sub> | **471** | #21 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 1,936 discovered developers (636 awaiting measurement).
+- **Measured:** 1,300 of 1,944 discovered developers (644 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 86 of 220 in round 1.
+- **Location discovery:** term 89 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

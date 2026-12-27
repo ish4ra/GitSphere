@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/mithro"><img src="https://avatars.githubusercontent.com/u/21212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mithro"><b>Tim &#39;mithro&#39; Ansell</b></a><br><sub>&#64;mithro · 1,018 followers</sub></td>
+<td align="right"><b>35,196</b></td>
+<td align="right">30,825</td>
+<td align="right">2,954</td>
+<td align="right">37</td>
+<td align="right">1,299</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/arran4"><img src="https://avatars.githubusercontent.com/u/111667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arran4"><b>Arran Ubels</b></a><br><sub>&#64;arran4 · 105 followers</sub></td>
 <td align="right"><b>34,509</b></td>
 <td align="right">23,052</td>
 <td align="right">6,424</td>
 <td align="right">2,719</td>
 <td align="right">2,029</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/mithro"><img src="https://avatars.githubusercontent.com/u/21212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mithro"><b>Tim &#39;mithro&#39; Ansell</b></a><br><sub>&#64;mithro · 1,018 followers</sub></td>
-<td align="right"><b>29,995</b></td>
-<td align="right">26,362</td>
-<td align="right">2,409</td>
-<td align="right">37</td>
-<td align="right">1,101</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/SamG-Coder"><img src="https://avatars.githubusercontent.com/u/13449963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamG-Coder"><b>Sam</b></a><br><sub>&#64;SamG-Coder · 219 followers</sub></td>
+<td><a href="https://github.com/SamG-Coder"><img src="https://avatars.githubusercontent.com/u/13449963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamG-Coder"><b>Sam</b></a><br><sub>&#64;SamG-Coder · 223 followers</sub></td>
 <td align="right"><b>8,257</b></td>
 <td align="right">7,180</td>
 <td align="right">693</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/007revad"><img src="https://avatars.githubusercontent.com/u/39733752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/007revad"><b>Dave Russell</b></a><br><sub>&#64;007revad · 1,275 followers</sub></td>
+<td><a href="https://github.com/007revad"><img src="https://avatars.githubusercontent.com/u/39733752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/007revad"><b>Dave Russell</b></a><br><sub>&#64;007revad · 1,276 followers</sub></td>
 <td align="right"><b>3,871</b></td>
 <td align="right">3,702</td>
 <td align="right">89</td>
@@ -1707,7 +1707,7 @@
 | 847 | [Kane Rogers-Wong](https://github.com/kanerogers) <sub>&#64;kanerogers</sub> | **123** | 90 | 28 | 0 | 1 |
 | 848 | [Mark Hansen](https://github.com/mhansen) <sub>&#64;mhansen</sub> | **120** | 46 | 41 | 0 | 24 |
 | 849 | [Alex Jurkiewicz](https://github.com/alexjurkiewicz) <sub>&#64;alexjurkiewicz</sub> | **120** | 31 | 49 | 4 | 18 |
-| 850 | [Mark](https://github.com/mvandermeulen) <sub>&#64;mvandermeulen</sub> | **120** | 21 | 6 | 0 | 1 |
+| 850 | [Mark](https://github.com/mvandermeulen) <sub>&#64;mvandermeulen</sub> | **120** | 20 | 7 | 0 | 1 |
 | 851 | [Gareth](https://github.com/gyaresu) <sub>&#64;gyaresu</sub> | **119** | 118 | 1 | 0 | 0 |
 | 852 | [Chris Mountford](https://github.com/christo) <sub>&#64;christo</sub> | **119** | 109 | 9 | 0 | 0 |
 | 853 | [Zoe Meers](https://github.com/zmeers) <sub>&#64;zmeers</sub> | **119** | 97 | 18 | 0 | 2 |
@@ -1872,7 +1872,7 @@
 | 🥈 | [Kim Morrison](https://github.com/kim-em) <sub>&#64;kim-em</sub> | **9,800** | #1 |
 | 🥉 | [Luke Parker](https://github.com/Hona) <sub>&#64;Hona</sub> | **9,732** | #9 |
 | 4 | [John Ky](https://github.com/newhoggy) <sub>&#64;newhoggy</sub> | **7,575** | #2 |
-| 5 | [Arran Ubels](https://github.com/arran4) <sub>&#64;arran4</sub> | **6,424** | #5 |
+| 5 | [Arran Ubels](https://github.com/arran4) <sub>&#64;arran4</sub> | **6,424** | #6 |
 | 6 | [Tom Plant](https://github.com/pl4nty) <sub>&#64;pl4nty</sub> | **6,023** | #18 |
 | 7 | [Marco de Jongh](https://github.com/marcodejongh) <sub>&#64;marcodejongh</sub> | **5,729** | #11 |
 | 8 | [Harlan Wilton](https://github.com/harlan-zw) <sub>&#64;harlan-zw</sub> | **5,605** | #13 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Kim Morrison](https://github.com/kim-em) <sub>&#64;kim-em</sub> | **2,808** | #1 |
-| 🥈 | [Arran Ubels](https://github.com/arran4) <sub>&#64;arran4</sub> | **2,719** | #5 |
+| 🥈 | [Arran Ubels](https://github.com/arran4) <sub>&#64;arran4</sub> | **2,719** | #6 |
 | 🥉 | [Rod Vagg](https://github.com/rvagg) <sub>&#64;rvagg</sub> | **2,399** | #76 |
 | 4 | [Aaron Powell](https://github.com/aaronpowell) <sub>&#64;aaronpowell</sub> | **1,715** | #83 |
 | 5 | [Hamish Willee](https://github.com/hamishwillee) <sub>&#64;hamishwillee</sub> | **1,439** | #115 |
@@ -1908,12 +1908,12 @@
 | 🥈 | [John Ky](https://github.com/newhoggy) <sub>&#64;newhoggy</sub> | **6,713** | #2 |
 | 🥉 | [Justin Middler](https://github.com/jusso-dev) <sub>&#64;jusso-dev</sub> | **3,383** | #19 |
 | 4 | [Marco de Jongh](https://github.com/marcodejongh) <sub>&#64;marcodejongh</sub> | **2,053** | #11 |
-| 5 | [Arran Ubels](https://github.com/arran4) <sub>&#64;arran4</sub> | **2,029** | #5 |
+| 5 | [Arran Ubels](https://github.com/arran4) <sub>&#64;arran4</sub> | **2,029** | #6 |
 | 6 | [Michael Still](https://github.com/mikalstill) <sub>&#64;mikalstill</sub> | **1,734** | #8 |
 | 7 | [Nik Cubrilovic](https://github.com/nc9) <sub>&#64;nc9</sub> | **1,552** | #36 |
 | 8 | [Jason Finch](https://github.com/jafin) <sub>&#64;jafin</sub> | **1,469** | #40 |
-| 9 | [Dean Lofts](https://github.com/loftwah) <sub>&#64;loftwah</sub> | **1,223** | #39 |
-| 10 | [Lucas Cullen](https://github.com/bitcoinbrisbane) <sub>&#64;bitcoinbrisbane</sub> | **1,171** | #124 |
+| 9 | [Tim &#39;mithro&#39; Ansell](https://github.com/mithro) <sub>&#64;mithro</sub> | **1,299** | #5 |
+| 10 | [Dean Lofts](https://github.com/loftwah) <sub>&#64;loftwah</sub> | **1,223** | #39 |
 
 </details>
 

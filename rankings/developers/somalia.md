@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Sharmasheeno"><img src="https://avatars.githubusercontent.com/u/135059937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharmasheeno"><b>Sharmake Hassan</b></a><br><sub>&#64;Sharmasheeno</sub></td>
-<td align="right"><b>543</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">76</td>
 <td><sub>Somalia-Mogadishu</sub></td>
 </tr>
@@ -1514,11 +1514,11 @@
 | 856 | [Mukhtar Ibrahim](https://github.com/shiin450) <sub>&#64;shiin450</sub> | **1** | 11 | <sub>Mogadishu, Somalia</sub> |
 | 857 | [Shuceeyb](https://github.com/shuceeyb) <sub>&#64;shuceeyb</sub> | **1** | 11 | <sub>Somalia</sub> |
 | 858 | [Zakarie Hassan](https://github.com/Zakarie-Hassan21) <sub>&#64;Zakarie-Hassan21</sub> | **1** | 11 | <sub>Somalia</sub> |
-| 859 | [Abdifatah Mohamed Hussein](https://github.com/Cfaatih) <sub>&#64;Cfaatih</sub> | **1** | 10 | <sub>Mogadishu</sub> |
-| 860 | [Khalid Shire](https://github.com/khalid-shire) <sub>&#64;khalid-shire</sub> | **1** | 10 | <sub>Bosaso Somalia</sub> |
-| 861 | [Mohamud Omar](https://github.com/Mohamud480) <sub>&#64;Mohamud480</sub> | **1** | 10 | <sub>Somalia</sub> |
-| 862 | [Kaltuum](https://github.com/337700) <sub>&#64;337700</sub> | **1** | 9 | <sub>somalia</sub> |
-| 863 | [Abdulkadir Mohamud](https://github.com/Awmcybersec) <sub>&#64;Awmcybersec</sub> | **1** | 9 | <sub>somalia</sub> |
+| 859 | [Abdulkadir Mohamud](https://github.com/Awmcybersec) <sub>&#64;Awmcybersec</sub> | **1** | 10 | <sub>somalia</sub> |
+| 860 | [Abdifatah Mohamed Hussein](https://github.com/Cfaatih) <sub>&#64;Cfaatih</sub> | **1** | 10 | <sub>Mogadishu</sub> |
+| 861 | [Khalid Shire](https://github.com/khalid-shire) <sub>&#64;khalid-shire</sub> | **1** | 10 | <sub>Bosaso Somalia</sub> |
+| 862 | [Mohamud Omar](https://github.com/Mohamud480) <sub>&#64;Mohamud480</sub> | **1** | 10 | <sub>Somalia</sub> |
+| 863 | [Kaltuum](https://github.com/337700) <sub>&#64;337700</sub> | **1** | 9 | <sub>somalia</sub> |
 | 864 | [engr rashka](https://github.com/engrashka88-source) <sub>&#64;engrashka88-source</sub> | **1** | 9 | <sub>MOGADISHU</sub> |
 | 865 | [Eng-duurgal](https://github.com/Abdifatah-Adam) <sub>&#64;Abdifatah-Adam</sub> | **1** | 8 | <sub>Somalia Mogadishu</sub> |
 | 866 | [Abdalla Omar Hassan](https://github.com/Abdullahihaaji) <sub>&#64;Abdullahihaaji</sub> | **1** | 8 | <sub>Mogadisho-Somalia</sub> |

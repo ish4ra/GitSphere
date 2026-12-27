@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/kitze"><img src="https://avatars.githubusercontent.com/u/1160594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitze"><b>kitze 🚀</b></a><br><sub>&#64;kitze · 3,461 followers</sub></td>
+<td><a href="https://github.com/kitze"><img src="https://avatars.githubusercontent.com/u/1160594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitze"><b>kitze 🚀</b></a><br><sub>&#64;kitze · 3,462 followers</sub></td>
 <td align="right"><b>2,595</b></td>
 <td align="right">2,510</td>
 <td align="right">61</td>
@@ -1196,12 +1196,12 @@
 | 352 | [Artur Wegrzyn](https://github.com/wegar-2) <sub>&#64;wegar-2</sub> | **693** | 655 | 7 | 0 | 6 |
 | 353 | [Adam](https://github.com/aerosol) <sub>&#64;aerosol</sub> | **692** | 338 | 177 | 174 | 2 |
 | 354 | [Eryk Napierała](https://github.com/erykpiast) <sub>&#64;erykpiast</sub> | **684** | 543 | 115 | 0 | 18 |
-| 355 | [Piotr](https://github.com/pplonski) <sub>&#64;pplonski</sub> | **681** | 570 | 0 | 5 | 95 |
-| 356 | [Damian Kita](https://github.com/kitadamian) <sub>&#64;kitadamian</sub> | **679** | 578 | 0 | 0 | 0 |
-| 357 | [AdrianEddy](https://github.com/AdrianEddy) <sub>&#64;AdrianEddy</sub> | **674** | 531 | 97 | 2 | 5 |
-| 358 | [Karol Wrótniak](https://github.com/koral--) <sub>&#64;koral--</sub> | **674** | 80 | 327 | 264 | 1 |
-| 359 | [Piotr Gaczkowski](https://github.com/DoomHammer) <sub>&#64;DoomHammer</sub> | **672** | 598 | 40 | 3 | 21 |
-| 360 | [Adrian Romanski](https://github.com/AdrianRomanski) <sub>&#64;AdrianRomanski</sub> | **671** | 418 | 139 | 5 | 92 |
+| 355 | [Damian Kita](https://github.com/kitadamian) <sub>&#64;kitadamian</sub> | **679** | 578 | 0 | 0 | 0 |
+| 356 | [AdrianEddy](https://github.com/AdrianEddy) <sub>&#64;AdrianEddy</sub> | **674** | 531 | 97 | 2 | 5 |
+| 357 | [Karol Wrótniak](https://github.com/koral--) <sub>&#64;koral--</sub> | **674** | 80 | 327 | 264 | 1 |
+| 358 | [Piotr Gaczkowski](https://github.com/DoomHammer) <sub>&#64;DoomHammer</sub> | **672** | 598 | 40 | 3 | 21 |
+| 359 | [Adrian Romanski](https://github.com/AdrianRomanski) <sub>&#64;AdrianRomanski</sub> | **671** | 418 | 139 | 5 | 92 |
+| 360 | [Piotr](https://github.com/pplonski) <sub>&#64;pplonski</sub> | **670** | 558 | 2 | 5 | 93 |
 | 361 | [Bartłomiej Wójtowicz](https://github.com/qbart) <sub>&#64;qbart</sub> | **654** | 623 | 3 | 7 | 3 |
 | 362 | [Radomiej](https://github.com/Radomiej) <sub>&#64;Radomiej</sub> | **654** | 588 | 44 | 3 | 0 |
 | 363 | [Marcin Bielak](https://github.com/bieli) <sub>&#64;bieli</sub> | **651** | 601 | 22 | 1 | 6 |
@@ -1857,7 +1857,7 @@
 | 997 | [Bogumił Kamiński](https://github.com/bkamins) <sub>&#64;bkamins</sub> | **43** | 12 | 5 | 25 | 0 |
 | 998 | [Paweł Kapała](https://github.com/bylek) <sub>&#64;bylek</sub> | **42** | 39 | 0 | 1 | 0 |
 | 999 | [Andrzej Raczkowski](https://github.com/araczkowski) <sub>&#64;araczkowski</sub> | **41** | 36 | 0 | 0 | 0 |
-| 1000 | [Adam Stankiewicz](https://github.com/sheerun) <sub>&#64;sheerun</sub> | **41** | 35 | 3 | 0 | 0 |
+| 1000 | [Kasper Mikiewicz](https://github.com/Idered) <sub>&#64;Idered</sub> | **41** | 32 | 0 | 0 | 1 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,353 of 2,492 discovered developers (1,139 awaiting measurement).
+- **Measured:** 1,353 of 2,500 discovered developers (1,147 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

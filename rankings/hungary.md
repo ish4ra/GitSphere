@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
+<td align="right"><b>734</b></td>
+<td align="right">42</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/SwCrypt"><b>soyersoyer/SwCrypt</b></a><br><sub>RSA public/private key generation, RSA, AES encryption/decryption, RSA sign/verify in Swift with CommonCrypto in iOS an…</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">119</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">40</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
-<td align="right"><b>705</b></td>
-<td align="right">29</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><img src="https://github.com/RobertoBenjami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertoBenjami/stm32_graphics_display_drivers"><b>RobertoBenjami/stm32&#95;graphics&#95;display&#95;drivers</b></a><br><sub>STM32 LCD drivers (currently: spi(dma), gpio, fsmc(dma), st7735, st7783, ili9325, ili9328, ili9341, ili9486, ili9488, h…</sub></td>
 <td align="right"><b>704</b></td>
 <td align="right">123</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
+<td align="right"><b>704</b></td>
+<td align="right">28</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -737,7 +737,7 @@
 | Go | 11 | █████▏ | 27k | #2 <a href="https://github.com/asciimoo/wuzz">asciimoo/wuzz</a> |
 | No language detected | 7 | ███▎ | 13k | #7 <a href="https://github.com/relatedcode/Messenger">relatedcode/Messenger</a> |
 | Python | 7 | ███▎ | 12k | #9 <a href="https://github.com/arpanghosh8453/garmin-grafana">arpanghosh8453/garmin-grafana</a> |
-| C | 7 | ███▎ | 7.5k | #19 <a href="https://github.com/syslog-ng/syslog-ng">syslog-ng/syslog-ng</a> |
+| C | 7 | ███▎ | 7.6k | #19 <a href="https://github.com/syslog-ng/syslog-ng">syslog-ng/syslog-ng</a> |
 | Java | 6 | ██▉ | 7.0k | #18 <a href="https://github.com/team-supercharge/ShimmerLayout">team-supercharge/ShimmerLayout</a> |
 | C++ | 6 | ██▉ | 6.2k | #22 <a href="https://github.com/mmatyas/pegasus-frontend">mmatyas/pegasus-frontend</a> |
 | Swift | 5 | ██▍ | 17k | #4 <a href="https://github.com/milanvarady/Applite">milanvarady/Applite</a> |

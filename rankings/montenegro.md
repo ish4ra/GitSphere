@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/qf-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qf-studio/pilot"><b>qf-studio/pilot</b></a><br><sub>AI that ships your tickets.</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">63</td>
 <td>Go</td>
 </tr>
@@ -178,30 +178,30 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/M1ck0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1ck0/halcyon"><b>M1ck0/halcyon</b></a><br><sub>Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/GoranBrkuljan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoranBrkuljan/charybdis"><b>GoranBrkuljan/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/aparshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aparshin/leaflet-boundary-canvas"><b>aparshin/leaflet-boundary-canvas</b></a><br><sub>Leaflet plugin to draw raster layers with arbitrary boundary</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">39</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/melishev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melishev/strapi-plugin-react-editorjs"><b>melishev/strapi-plugin-react-editorjs</b></a> <sub>archived</sub><br><sub>📝 Plugin for Strapi Headless CMS, hiding the standard WYSIWYG editor on Editor.js</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">84</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/M1ck0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1ck0/halcyon"><b>M1ck0/halcyon</b></a><br><sub>Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Shell | 3 | █▏ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
 | PHP | 3 | █▏ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▏ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
-| Rust | 3 | █▏ | 280 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| Rust | 3 | █▏ | 280 | #24 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
 | C# | 3 | █▏ | 236 | #36 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | Kotlin | 2 | ▊ | 269 | #22 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
 | Haskell | 2 | ▊ | 86 | #84 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |

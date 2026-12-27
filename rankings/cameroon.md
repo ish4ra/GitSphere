@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/icons-animated"><b>ln-dev7/icons-animated</b></a><br><sub>Meticulously crafted animated icons - based on lucide-animated.com</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/Formation-Devops"><b>donaldte/Formation-Devops</b></a><br><sub>Formation DevOps DevOps avec Linux, Shell, Git/GitHub, AWS et CI/CD, Jenkins, Terraform, K8s, Ansible, ArgoCD, Projet,…</sub></td>
 <td align="right"><b>166</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>

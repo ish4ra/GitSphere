@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 307</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 89</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 88</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Abstract-Foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abstract-Foundation/examples"><b>Abstract-Foundation/examples</b></a><br><sub>Cloneable starter templates &amp; example repos to help kickstart your next project on Abstract.</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td>TypeScript</td>
 </tr>
 <tr>

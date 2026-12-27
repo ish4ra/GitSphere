@@ -1126,21 +1126,21 @@
 | 282 | [Foruno&#95;dev&#95;IA](https://github.com/FortunodevIA) <sub>&#64;FortunodevIA</sub> | **87** | 78 | 1 | 0 | 0 |
 | 283 | [marc-henzo](https://github.com/Aboussou-emmanuel) <sub>&#64;Aboussou-emmanuel</sub> | **87** | 62 | 0 | 0 | 0 |
 | 284 | [SANGARE Mahamadou](https://github.com/Sangare-Mahamadou) <sub>&#64;Sangare-Mahamadou</sub> | **86** | 79 | 1 | 0 | 0 |
-| 285 | [TOURE SOULEYMANE](https://github.com/toure5013) <sub>&#64;toure5013</sub> | **86** | 65 | 0 | 0 | 0 |
-| 286 | [Coulibaly Yadjiman](https://github.com/7yadjiman7) <sub>&#64;7yadjiman7</sub> | **85** | 80 | 0 | 0 | 0 |
-| 287 | [Dountchè Issa Koné](https://github.com/Dountche) <sub>&#64;Dountche</sub> | **85** | 79 | 2 | 0 | 0 |
-| 288 | [Roch](https://github.com/RochArmel) <sub>&#64;RochArmel</sub> | **85** | 49 | 13 | 15 | 0 |
-| 289 | [Gauti-tag](https://github.com/gauti-tag) <sub>&#64;gauti-tag</sub> | **84** | 76 | 0 | 0 | 0 |
-| 290 | [Esperance yannick Kouakou](https://github.com/Kouakouy) <sub>&#64;Kouakouy</sub> | **84** | 54 | 23 | 0 | 0 |
-| 291 | [VORTEX04](https://github.com/LOCOEUR) <sub>&#64;LOCOEUR</sub> | **81** | 77 | 0 | 0 | 0 |
-| 292 | [Aïcha Déborah GBANE](https://github.com/deborah-gbane) <sub>&#64;deborah-gbane</sub> | **81** | 71 | 0 | 0 | 0 |
-| 293 | [Bakayoko Mohamed](https://github.com/mowamed) <sub>&#64;mowamed</sub> | **81** | 60 | 9 | 0 | 0 |
-| 294 | [BigZ2000](https://github.com/BigZ2000) <sub>&#64;BigZ2000</sub> | **81** | 39 | 39 | 0 | 0 |
-| 295 | [Maxime](https://github.com/Conanyobi) <sub>&#64;Conanyobi</sub> | **80** | 78 | 0 | 0 | 0 |
-| 296 | [Jean lahoban](https://github.com/jeaneudes-lang) <sub>&#64;jeaneudes-lang</sub> | **80** | 63 | 14 | 0 | 0 |
-| 297 | [Koua Wilfried elvire](https://github.com/WillElvire) <sub>&#64;WillElvire</sub> | **80** | 52 | 0 | 0 | 0 |
-| 298 | [Samuel-Romaric](https://github.com/Samuel-Romaric) <sub>&#64;Samuel-Romaric</sub> | **79** | 76 | 0 | 0 | 0 |
-| 299 | [Manfaily Roland Yao](https://github.com/07Manfaily) <sub>&#64;07Manfaily</sub> | **79** | 73 | 0 | 0 | 0 |
+| 285 | [Manfaily Roland Yao](https://github.com/07Manfaily) <sub>&#64;07Manfaily</sub> | **86** | 77 | 0 | 0 | 0 |
+| 286 | [TOURE SOULEYMANE](https://github.com/toure5013) <sub>&#64;toure5013</sub> | **86** | 65 | 0 | 0 | 0 |
+| 287 | [Coulibaly Yadjiman](https://github.com/7yadjiman7) <sub>&#64;7yadjiman7</sub> | **85** | 80 | 0 | 0 | 0 |
+| 288 | [Dountchè Issa Koné](https://github.com/Dountche) <sub>&#64;Dountche</sub> | **85** | 79 | 2 | 0 | 0 |
+| 289 | [Roch](https://github.com/RochArmel) <sub>&#64;RochArmel</sub> | **85** | 49 | 13 | 15 | 0 |
+| 290 | [Gauti-tag](https://github.com/gauti-tag) <sub>&#64;gauti-tag</sub> | **84** | 76 | 0 | 0 | 0 |
+| 291 | [Esperance yannick Kouakou](https://github.com/Kouakouy) <sub>&#64;Kouakouy</sub> | **84** | 54 | 23 | 0 | 0 |
+| 292 | [VORTEX04](https://github.com/LOCOEUR) <sub>&#64;LOCOEUR</sub> | **81** | 77 | 0 | 0 | 0 |
+| 293 | [Aïcha Déborah GBANE](https://github.com/deborah-gbane) <sub>&#64;deborah-gbane</sub> | **81** | 71 | 0 | 0 | 0 |
+| 294 | [Bakayoko Mohamed](https://github.com/mowamed) <sub>&#64;mowamed</sub> | **81** | 60 | 9 | 0 | 0 |
+| 295 | [BigZ2000](https://github.com/BigZ2000) <sub>&#64;BigZ2000</sub> | **81** | 39 | 39 | 0 | 0 |
+| 296 | [Maxime](https://github.com/Conanyobi) <sub>&#64;Conanyobi</sub> | **80** | 78 | 0 | 0 | 0 |
+| 297 | [Jean lahoban](https://github.com/jeaneudes-lang) <sub>&#64;jeaneudes-lang</sub> | **80** | 63 | 14 | 0 | 0 |
+| 298 | [Koua Wilfried elvire](https://github.com/WillElvire) <sub>&#64;WillElvire</sub> | **80** | 52 | 0 | 0 | 0 |
+| 299 | [Samuel-Romaric](https://github.com/Samuel-Romaric) <sub>&#64;Samuel-Romaric</sub> | **79** | 76 | 0 | 0 | 0 |
 | 300 | [Zoumandrey Ange Désiré Boua](https://github.com/angedesire-boua) <sub>&#64;angedesire-boua</sub> | **78** | 69 | 0 | 0 | 0 |
 | 301 | [AGBA ODESSI RAOUL](https://github.com/CYBERAGBA) <sub>&#64;CYBERAGBA</sub> | **77** | 73 | 0 | 0 | 0 |
 | 302 | [Siaka Siahoue](https://github.com/siaka-s) <sub>&#64;siaka-s</sub> | **77** | 72 | 1 | 0 | 0 |
@@ -1892,7 +1892,7 @@
 | 4 | [Aboubakar Sidik Faha](https://github.com/sidikfaha) <sub>&#64;sidikfaha</sub> | **29** | #69 |
 | 5 | [Abou Koné](https://github.com/devakone) <sub>&#64;devakone</sub> | **25** | #53 |
 | 6 | [Jean Luc Houedanou](https://github.com/jhouedanou) <sub>&#64;jhouedanou</sub> | **21** | #2 |
-| 7 | [Roch](https://github.com/RochArmel) <sub>&#64;RochArmel</sub> | **15** | #288 |
+| 7 | [Roch](https://github.com/RochArmel) <sub>&#64;RochArmel</sub> | **15** | #289 |
 | 8 | [Abdoul Aziz](https://github.com/Tz-dev0) <sub>&#64;Tz-dev0</sub> | **13** | #141 |
 | 9 | [Guei tredy yannick morel](https://github.com/morelyannick) <sub>&#64;morelyannick</sub> | **13** | #180 |
 | 10 | [Michael Oguidan](https://github.com/Oguidan) <sub>&#64;Oguidan</sub> | **6** | #83 |

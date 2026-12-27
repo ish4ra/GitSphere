@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>707</b></td>
 <td align="right">116</td>
 <td>—</td>
 </tr>
@@ -451,16 +451,16 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">41</td>
+<td><img src="https://github.com/Younes-Charfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younes-Charfaoui/Daily-Coding-Problem"><b>Younes-Charfaoui/Daily-Coding-Problem</b></a><br><sub>Series of the problem 💯 and solution ✅ asked by Daily Coding problem👨🎓 website.</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/Younes-Charfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younes-Charfaoui/Daily-Coding-Problem"><b>Younes-Charfaoui/Daily-Coding-Problem</b></a><br><sub>Series of the problem 💯 and solution ✅ asked by Daily Coding problem👨🎓 website.</sub></td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">56</td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>

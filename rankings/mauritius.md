@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Cybersecurity-Roadmap"><b>thatstraw/Cybersecurity-Roadmap</b></a></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">66</td>
 <td>—</td>
 </tr>

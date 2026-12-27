@@ -377,21 +377,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis · 532 followers</sub></td>
+<td align="right"><b>1,268</b></td>
+<td align="right">1,225</td>
+<td align="right">28</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/sergeym"><img src="https://avatars.githubusercontent.com/u/445293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergeym"><b>sergeym</b></a><br><sub>&#64;sergeym · 8 followers</sub></td>
 <td align="right"><b>1,257</b></td>
 <td align="right">808</td>
 <td align="right">319</td>
 <td align="right">2</td>
 <td align="right">114</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis · 532 followers</sub></td>
-<td align="right"><b>1,238</b></td>
-<td align="right">1,195</td>
-<td align="right">27</td>
-<td align="right">3</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -764,15 +764,6 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er · 501 followers</sub></td>
-<td align="right"><b>638</b></td>
-<td align="right">507</td>
-<td align="right">97</td>
-<td align="right">15</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/roberts-pumpurs"><img src="https://avatars.githubusercontent.com/u/33699735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberts-pumpurs"><b>Roberts Pumpurs</b></a><br><sub>&#64;roberts-pumpurs · 43 followers</sub></td>
 <td align="right"><b>637</b></td>
 <td align="right">480</td>
@@ -781,7 +772,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/andrewmy"><img src="https://avatars.githubusercontent.com/u/715595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewmy"><b>Andrew</b></a><br><sub>&#64;andrewmy · 48 followers</sub></td>
 <td align="right"><b>633</b></td>
 <td align="right">609</td>
@@ -790,12 +781,21 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/vitalymusic"><img src="https://avatars.githubusercontent.com/u/23178635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitalymusic"><b>Vitālijs Korabeļņikovs</b></a><br><sub>&#64;vitalymusic · 27 followers</sub></td>
 <td align="right"><b>632</b></td>
 <td align="right">597</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/wonderwhy-er"><img src="https://avatars.githubusercontent.com/u/1150639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonderwhy-er"><b>Eduard Ruzga</b></a><br><sub>&#64;wonderwhy-er · 501 followers</sub></td>
+<td align="right"><b>627</b></td>
+<td align="right">499</td>
+<td align="right">93</td>
+<td align="right">15</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,191 discovered developers (891 awaiting measurement).
+- **Measured:** 1,300 of 2,260 discovered developers (960 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 43 of 136 in round 1.

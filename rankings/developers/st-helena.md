@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../st-helena.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 37</sub> | <a href="../contributors/st-helena.md">🔥<br><sub>Contributors</sub><br><sub>🟢 13</sub></a> |
+| <a href="../st-helena.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 38</sub> | <a href="../contributors/st-helena.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SH.json">JSON</a>
 
 </div>
 
@@ -213,69 +213,76 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Napolean-2608"><img src="https://avatars.githubusercontent.com/u/367503002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Napolean-2608"><b>Napoleon Bonaparte</b></a><br><sub>&#64;Napolean-2608</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td><sub>Longwood, Saint Helena</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/NapoleonOfTheNow"><img src="https://avatars.githubusercontent.com/u/95049089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NapoleonOfTheNow"><b>NapoleonOfTheNow</b></a><br><sub>&#64;NapoleonOfTheNow</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St. Helena</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Nycollas-777"><img src="https://avatars.githubusercontent.com/u/103585587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nycollas-777"><b>Vulgo cachorrão</b></a><br><sub>&#64;Nycollas-777</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Santa Helena</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/ToastPiggy"><img src="https://avatars.githubusercontent.com/u/86086468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToastPiggy"><b>ToastPiggy</b></a><br><sub>&#64;ToastPiggy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Tristan Da Cunha</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Wallace1964"><img src="https://avatars.githubusercontent.com/u/337140996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wallace1964"><b>Pousada do Bote</b></a><br><sub>&#64;Wallace1964</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sana, Sítio Santa Helena, Rio de Janeiro</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/altermann1"><img src="https://avatars.githubusercontent.com/u/109507541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altermann1"><b>Niyaz</b></a><br><sub>&#64;altermann1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Helena</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/densefoliage"><img src="https://avatars.githubusercontent.com/u/27927861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densefoliage"><b>densefoliage</b></a><br><sub>&#64;densefoliage</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Edinburgh of the Seven Seas</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Esukamou"><img src="https://avatars.githubusercontent.com/u/167861882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Esukamou"><b>Euskamou</b></a><br><sub>&#64;Esukamou</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Helena</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/nandiiinhooo1"><img src="https://avatars.githubusercontent.com/u/245282131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nandiiinhooo1"><b>Henrique Cunha</b></a><br><sub>&#64;nandiiinhooo1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>www.google.com/maps/place/Santa+Helena,+Contage…</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/sloptrack"><img src="https://avatars.githubusercontent.com/u/244866513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sloptrack"><b>sloptrack</b></a><br><sub>&#64;sloptrack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Tristan da Cunha</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Syldarine"><img src="https://avatars.githubusercontent.com/u/49360772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syldarine"><b>Syl</b></a><br><sub>&#64;Syldarine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -294,7 +301,7 @@
 | Tristan da Cunha | 6 | ████████ | #3 <a href="https://github.com/bitomaxsp">&#64;bitomaxsp</a> |
 | Sint-Helena (SH) | 5 | ██████▋ | #15 <a href="https://github.com/Deeannpva7">&#64;Deeannpva7</a> |
 | Santa Helena | 4 | █████▍ | #4 <a href="https://github.com/HeyNicollasHey">&#64;HeyNicollasHey</a> |
-| Saint Helena | 3 | ████ | #32 <a href="https://github.com/altermann1">&#64;altermann1</a> |
+| Saint Helena | 3 | ████ | #33 <a href="https://github.com/altermann1">&#64;altermann1</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -305,7 +312,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 37 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 38 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

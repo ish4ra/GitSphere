@@ -375,8 +375,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBotV2"><b>GataNina-Li/GataBotV2</b></a><br><sub>¡Hola! 😸 este es el repositorio ✅ Oficial de Gata Dios, aquí se hace actualizaciones ⚡️ sobre GataBot ❤️</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">657</td>
+<td align="right"><b>174</b></td>
+<td align="right">655</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/ioke"><b>olabini/ioke</b></a><br><sub>ioke is a new language for the JVM, based on Io and other languages.</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">22</td>
 <td>Java</td>
 </tr>
@@ -741,7 +741,7 @@
 | No language detected | 7 | ████▎ | 1.1k | #34 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
 | C | 6 | ███▊ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
 | Dart | 4 | ██▌ | 3.9k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
-| Java | 4 | ██▌ | 781 | #32 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
+| Java | 4 | ██▌ | 780 | #32 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
 | Go | 3 | █▉ | 730 | #29 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
 | C# | 2 | █▎ | 2.3k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
 | Elixir | 2 | █▎ | 556 | #25 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |

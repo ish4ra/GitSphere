@@ -939,8 +939,8 @@
 | 103 | [jEnbuska](https://github.com/jEnbuska) <sub>&#64;jEnbuska</sub> | **1,767** | 975 | 326 | 40 | 422 |
 | 104 | [Osvaldo A Martin](https://github.com/aloctavodia) <sub>&#64;aloctavodia</sub> | **1,739** | 887 | 393 | 379 | 74 |
 | 105 | [Ruoyu Sun](https://github.com/insraq) <sub>&#64;insraq</sub> | **1,734** | 1,721 | 10 | 0 | 2 |
-| 106 | [Aarni Koskela](https://github.com/akx) <sub>&#64;akx</sub> | **1,703** | 885 | 483 | 236 | 29 |
-| 107 | [Akira Taguchi](https://github.com/zululima) <sub>&#64;zululima</sub> | **1,688** | 1,564 | 31 | 11 | 25 |
+| 106 | [Akira Taguchi](https://github.com/zululima) <sub>&#64;zululima</sub> | **1,688** | 1,564 | 31 | 11 | 25 |
+| 107 | [Aarni Koskela](https://github.com/akx) <sub>&#64;akx</sub> | **1,685** | 875 | 469 | 244 | 28 |
 | 108 | [Eero af Heurlin](https://github.com/rambo) <sub>&#64;rambo</sub> | **1,674** | 1,356 | 225 | 56 | 34 |
 | 109 | [Martti Malmi](https://github.com/mmalmi) <sub>&#64;mmalmi</sub> | **1,666** | 1,406 | 163 | 34 | 3 |
 | 110 | [Matti Luukkainen](https://github.com/mluukkai) <sub>&#64;mluukkai</sub> | **1,665** | 1,325 | 23 | 165 | 145 |
@@ -1112,17 +1112,17 @@
 | 268 | [&#95;hoskope](https://github.com/hoskonen) <sub>&#64;hoskonen</sub> | **620** | 497 | 0 | 0 | 50 |
 | 269 | [Chi Nguyen](https://github.com/cnyegun) <sub>&#64;cnyegun</sub> | **619** | 573 | 3 | 0 | 1 |
 | 270 | [Henri Sivonen](https://github.com/hsivonen) <sub>&#64;hsivonen</sub> | **602** | 442 | 45 | 63 | 44 |
-| 271 | [Oleg Grenrus](https://github.com/phadej) <sub>&#64;phadej</sub> | **599** | 347 | 167 | 21 | 59 |
-| 272 | [Tuomo](https://github.com/tuokri) <sub>&#64;tuokri</sub> | **597** | 398 | 2 | 190 | 1 |
-| 273 | [Jouni K. Seppänen](https://github.com/jkseppan) <sub>&#64;jkseppan</sub> | **595** | 533 | 41 | 1 | 9 |
-| 274 | [Pedro J. Aphalo](https://github.com/aphalo) <sub>&#64;aphalo</sub> | **593** | 525 | 1 | 0 | 62 |
-| 275 | [Robert Silén](https://github.com/robertsilen) <sub>&#64;robertsilen</sub> | **593** | 450 | 70 | 6 | 4 |
-| 276 | [Janne Snabb](https://github.com/snabb) <sub>&#64;snabb</sub> | **589** | 494 | 53 | 0 | 13 |
-| 277 | [Python1320](https://github.com/Python1320) <sub>&#64;Python1320</sub> | **587** | 553 | 11 | 0 | 14 |
-| 278 | [Joonas Kykkänen](https://github.com/jonaskay) <sub>&#64;jonaskay</sub> | **586** | 455 | 57 | 19 | 46 |
-| 279 | [Simon Jagoe](https://github.com/sjagoe) <sub>&#64;sjagoe</sub> | **583** | 498 | 74 | 2 | 1 |
-| 280 | [Ville Penttinen](https://github.com/vipentti) <sub>&#64;vipentti</sub> | **582** | 337 | 226 | 1 | 7 |
-| 281 | [Rodion Efremov](https://github.com/coderodde) <sub>&#64;coderodde</sub> | **581** | 547 | 0 | 0 | 0 |
+| 271 | [Tuomo](https://github.com/tuokri) <sub>&#64;tuokri</sub> | **597** | 398 | 2 | 190 | 1 |
+| 272 | [Jouni K. Seppänen](https://github.com/jkseppan) <sub>&#64;jkseppan</sub> | **595** | 533 | 41 | 1 | 9 |
+| 273 | [Pedro J. Aphalo](https://github.com/aphalo) <sub>&#64;aphalo</sub> | **593** | 525 | 1 | 0 | 62 |
+| 274 | [Robert Silén](https://github.com/robertsilen) <sub>&#64;robertsilen</sub> | **593** | 450 | 70 | 6 | 4 |
+| 275 | [Janne Snabb](https://github.com/snabb) <sub>&#64;snabb</sub> | **589** | 494 | 53 | 0 | 13 |
+| 276 | [Python1320](https://github.com/Python1320) <sub>&#64;Python1320</sub> | **587** | 553 | 11 | 0 | 14 |
+| 277 | [Joonas Kykkänen](https://github.com/jonaskay) <sub>&#64;jonaskay</sub> | **586** | 455 | 57 | 19 | 46 |
+| 278 | [Simon Jagoe](https://github.com/sjagoe) <sub>&#64;sjagoe</sub> | **583** | 498 | 74 | 2 | 1 |
+| 279 | [Ville Penttinen](https://github.com/vipentti) <sub>&#64;vipentti</sub> | **582** | 337 | 226 | 1 | 7 |
+| 280 | [Rodion Efremov](https://github.com/coderodde) <sub>&#64;coderodde</sub> | **581** | 547 | 0 | 0 | 0 |
+| 281 | [Oleg Grenrus](https://github.com/phadej) <sub>&#64;phadej</sub> | **579** | 333 | 161 | 21 | 59 |
 | 282 | [Allar](https://github.com/Wassaaa) <sub>&#64;Wassaaa</sub> | **578** | 575 | 0 | 0 | 0 |
 | 283 | [Jorge Esteban Quilcate Otoya](https://github.com/jeqo) <sub>&#64;jeqo</sub> | **578** | 203 | 242 | 133 | 0 |
 | 284 | [Antti Haavikko](https://github.com/anttihaavikko) <sub>&#64;anttihaavikko</sub> | **577** | 572 | 0 | 0 | 0 |
@@ -1408,14 +1408,14 @@
 | 556 | [Galganzuul](https://github.com/ganzuul) <sub>&#64;ganzuul</sub> | **202** | 124 | 21 | 0 | 17 |
 | 557 | [Timo Ruohomaki](https://github.com/timoruohomaki) <sub>&#64;timoruohomaki</sub> | **200** | 154 | 34 | 0 | 0 |
 | 558 | [Juhana Kuparinen](https://github.com/funnicus) <sub>&#64;funnicus</sub> | **199** | 149 | 17 | 1 | 27 |
-| 559 | [Tea Kauppinen](https://github.com/eimink) <sub>&#64;eimink</sub> | **197** | 183 | 5 | 0 | 0 |
-| 560 | [Antti Ajanki](https://github.com/aajanki) <sub>&#64;aajanki</sub> | **196** | 193 | 0 | 3 | 0 |
-| 561 | [Esa Varemo](https://github.com/varesa) <sub>&#64;varesa</sub> | **195** | 173 | 6 | 1 | 2 |
-| 562 | [Jaakko Luttinen](https://github.com/jluttine) <sub>&#64;jluttine</sub> | **194** | 179 | 0 | 0 | 10 |
-| 563 | [Per Jansson](https://github.com/perjansson) <sub>&#64;perjansson</sub> | **193** | 189 | 1 | 0 | 0 |
-| 564 | [Andrei Kabylin](https://github.com/sysint64) <sub>&#64;sysint64</sub> | **192** | 182 | 2 | 0 | 2 |
-| 565 | [Jesse Kaukonen](https://github.com/SirDifferential) <sub>&#64;SirDifferential</sub> | **192** | 180 | 5 | 0 | 0 |
-| 566 | [André Staltz](https://github.com/staltz) <sub>&#64;staltz</sub> | **192** | 137 | 46 | 2 | 0 |
+| 559 | [André Staltz](https://github.com/staltz) <sub>&#64;staltz</sub> | **199** | 143 | 46 | 2 | 0 |
+| 560 | [Tea Kauppinen](https://github.com/eimink) <sub>&#64;eimink</sub> | **197** | 183 | 5 | 0 | 0 |
+| 561 | [Antti Ajanki](https://github.com/aajanki) <sub>&#64;aajanki</sub> | **196** | 193 | 0 | 3 | 0 |
+| 562 | [Esa Varemo](https://github.com/varesa) <sub>&#64;varesa</sub> | **195** | 173 | 6 | 1 | 2 |
+| 563 | [Jaakko Luttinen](https://github.com/jluttine) <sub>&#64;jluttine</sub> | **194** | 179 | 0 | 0 | 10 |
+| 564 | [Per Jansson](https://github.com/perjansson) <sub>&#64;perjansson</sub> | **193** | 189 | 1 | 0 | 0 |
+| 565 | [Andrei Kabylin](https://github.com/sysint64) <sub>&#64;sysint64</sub> | **192** | 182 | 2 | 0 | 2 |
+| 566 | [Jesse Kaukonen](https://github.com/SirDifferential) <sub>&#64;SirDifferential</sub> | **192** | 180 | 5 | 0 | 0 |
 | 567 | [Jukka Svahn](https://github.com/gocom) <sub>&#64;gocom</sub> | **190** | 184 | 2 | 2 | 0 |
 | 568 | [Dániel Szabó](https://github.com/szabodanika) <sub>&#64;szabodanika</sub> | **189** | 166 | 14 | 2 | 0 |
 | 569 | [Rydmike](https://github.com/rydmike) <sub>&#64;rydmike</sub> | **188** | 170 | 5 | 0 | 5 |

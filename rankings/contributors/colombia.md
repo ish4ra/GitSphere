@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/goanpeca"><img src="https://avatars.githubusercontent.com/u/3627835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goanpeca"><b>Gonzalo Peña-Castellanos</b></a><br><sub>&#64;goanpeca · 532 followers</sub></td>
-<td align="right"><b>5,351</b></td>
-<td align="right">2,493</td>
-<td align="right">1,538</td>
+<td align="right"><b>5,318</b></td>
+<td align="right">2,478</td>
+<td align="right">1,520</td>
 <td align="right">113</td>
 <td align="right">1,105</td>
 </tr>
@@ -1094,11 +1094,11 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 251 | [Carlos Romero](https://github.com/cromero82) <sub>&#64;cromero82</sub> | **402** | 377 | 11 | 0 | 0 |
 | 252 | [Jesus Estrada](https://github.com/jestrade) <sub>&#64;jestrade</sub> | **399** | 376 | 5 | 0 | 0 |
-| 253 | [Juan Felipe Castillo Gomez](https://github.com/JuanFCast) <sub>&#64;JuanFCast</sub> | **396** | 371 | 19 | 0 | 1 |
-| 254 | [Augusto Salazar SIlva](https://github.com/augustosalazar) <sub>&#64;augustosalazar</sub> | **394** | 347 | 31 | 0 | 0 |
-| 255 | [Javier Cómbita Téllez](https://github.com/jcomte23) <sub>&#64;jcomte23</sub> | **393** | 373 | 5 | 0 | 0 |
-| 256 | [Carlos Andres Bolaños R.A.](https://github.com/cabol) <sub>&#64;cabol</sub> | **393** | 326 | 32 | 7 | 26 |
-| 257 | [Jaime Forero-Romero](https://github.com/forero) <sub>&#64;forero</sub> | **392** | 357 | 7 | 0 | 8 |
+| 253 | [Jaime Forero-Romero](https://github.com/forero) <sub>&#64;forero</sub> | **399** | 364 | 7 | 0 | 8 |
+| 254 | [Juan Felipe Castillo Gomez](https://github.com/JuanFCast) <sub>&#64;JuanFCast</sub> | **396** | 371 | 19 | 0 | 1 |
+| 255 | [Augusto Salazar SIlva](https://github.com/augustosalazar) <sub>&#64;augustosalazar</sub> | **394** | 347 | 31 | 0 | 0 |
+| 256 | [Javier Cómbita Téllez](https://github.com/jcomte23) <sub>&#64;jcomte23</sub> | **393** | 373 | 5 | 0 | 0 |
+| 257 | [Carlos Andres Bolaños R.A.](https://github.com/cabol) <sub>&#64;cabol</sub> | **393** | 326 | 32 | 7 | 26 |
 | 258 | [Dylan Alexander](https://github.com/dylan-vpa) <sub>&#64;dylan-vpa</sub> | **391** | 375 | 0 | 0 | 13 |
 | 259 | [Alejandro Ríos Muñoz](https://github.com/alejoriosm04) <sub>&#64;alejoriosm04</sub> | **390** | 246 | 61 | 16 | 45 |
 | 260 | [drakkomaximo](https://github.com/drakkomaximo) <sub>&#64;drakkomaximo</sub> | **389** | 321 | 59 | 0 | 0 |
@@ -1871,7 +1871,7 @@
 | 🥇 | [Johnny IV Young Ospino](https://github.com/johnny4young) <sub>&#64;johnny4young</sub> | **3,235** | #2 |
 | 🥈 | [Carlos D. Escobar-Valbuena](https://github.com/broomva) <sub>&#64;broomva</sub> | **2,241** | #8 |
 | 🥉 | [Daniel](https://github.com/daniel-lxs) <sub>&#64;daniel-lxs</sub> | **1,682** | #9 |
-| 4 | [Gonzalo Peña-Castellanos](https://github.com/goanpeca) <sub>&#64;goanpeca</sub> | **1,538** | #10 |
+| 4 | [Gonzalo Peña-Castellanos](https://github.com/goanpeca) <sub>&#64;goanpeca</sub> | **1,520** | #10 |
 | 5 | [Sergio Florez](https://github.com/xergioalex) <sub>&#64;xergioalex</sub> | **1,352** | #3 |
 | 6 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **1,133** | #17 |
 | 7 | [Jose Acuña](https://github.com/SantanderAcuna) <sub>&#64;SantanderAcuna</sub> | **953** | #29 |

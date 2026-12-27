@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/camilamacedo86"><img src="https://avatars.githubusercontent.com/u/7708031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camilamacedo86"><b>Camila Macedo</b></a><br><sub>&#64;camilamacedo86 · 446 followers</sub></td>
-<td align="right"><b>2,746</b></td>
-<td align="right">1,304</td>
-<td align="right">388</td>
-<td align="right">792</td>
-<td align="right">248</td>
+<td align="right"><b>2,782</b></td>
+<td align="right">1,316</td>
+<td align="right">402</td>
+<td align="right">804</td>
+<td align="right">247</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1701,7 +1701,7 @@
 | 7 | [Michael Gauci](https://github.com/mikegauci) <sub>&#64;mikegauci</sub> | **542** | #20 |
 | 8 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **448** | #4 |
 | 9 | [Sergei Romanchuk](https://github.com/GefMar) <sub>&#64;GefMar</sub> | **432** | #26 |
-| 10 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **388** | #12 |
+| 10 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **402** | #12 |
 
 </details>
 
@@ -1710,7 +1710,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **792** | #12 |
+| 🥇 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **804** | #12 |
 | 🥈 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **427** | #5 |
 | 🥉 | [ntautorithy](https://github.com/XairRrR) <sub>&#64;XairRrR</sub> | **288** | #61 |
 | 4 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **250** | #9 |
@@ -1731,7 +1731,7 @@
 | 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **438** | #2 |
 | 🥈 | [Dennes Torres](https://github.com/DennesTorres) <sub>&#64;DennesTorres</sub> | **389** | #44 |
 | 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **329** | #7 |
-| 4 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **248** | #12 |
+| 4 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **247** | #12 |
 | 5 | [Laniakea Kamasylvia](https://github.com/kamasylvia) <sub>&#64;kamasylvia</sub> | **241** | #10 |
 | 6 | [Oguzhan](https://github.com/0zzyM) <sub>&#64;0zzyM</sub> | **209** | #37 |
 | 7 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **191** | #5 |

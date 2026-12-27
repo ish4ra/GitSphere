@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
 
 </div>
 
@@ -87,8 +87,8 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/rhoopr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhoopr/kei"><b>rhoopr/kei</b></a><br><sub>Fast, parallel backups for cloud-hosted photos and videos - one-time exports, local mirrors, and unattended Docker runs.</sub></td>
-<td align="right"><b>167</b></td>
+<td><img src="https://github.com/rhoopr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhoopr/kei"><b>rhoopr/kei</b></a><br><sub>Back up your iCloud Photos library to your own disk. Saves originals, edits, RAW and Live Photos as ordinary files, and…</sub></td>
+<td align="right"><b>168</b></td>
 <td align="right">19</td>
 <td>Rust</td>
 </tr>
@@ -740,7 +740,7 @@
 | No language detected | 8 | ████▎ | 141 | #19 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
 | Kotlin | 5 | ██▋ | 189 | #20 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
 | HTML | 3 | █▋ | 231 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
-| Rust | 3 | █▋ | 202 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
+| Rust | 3 | █▋ | 203 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
 | Go | 3 | █▋ | 104 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
 | C# | 3 | █▋ | 17 | #83 <a href="https://github.com/BitForgeCraftedCode/ImagePerfect">BitForgeCraftedCode/ImagePerfect</a> |
 | CSS | 2 | █▏ | 22 | #41 <a href="https://github.com/brianokeefe/sheet">brianokeefe/sheet</a> |

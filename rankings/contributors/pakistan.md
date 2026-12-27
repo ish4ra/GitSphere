@@ -476,21 +476,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/mubaidr"><img src="https://avatars.githubusercontent.com/u/2222702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubaidr"><b>Muhammad Ubaid Raza</b></a><br><sub>&#64;mubaidr · 489 followers</sub></td>
+<td align="right"><b>1,613</b></td>
+<td align="right">1,496</td>
+<td align="right">53</td>
+<td align="right">0</td>
+<td align="right">51</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Alimadcorp"><img src="https://avatars.githubusercontent.com/u/119115454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alimadcorp"><b>Alimadcorp</b></a><br><sub>&#64;Alimadcorp · 86 followers</sub></td>
 <td align="right"><b>1,598</b></td>
 <td align="right">1,529</td>
 <td align="right">11</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/mubaidr"><img src="https://avatars.githubusercontent.com/u/2222702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubaidr"><b>Muhammad Ubaid Raza</b></a><br><sub>&#64;mubaidr · 489 followers</sub></td>
-<td align="right"><b>1,591</b></td>
-<td align="right">1,476</td>
-<td align="right">51</td>
-<td align="right">0</td>
-<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/codewithdark-git"><img src="https://avatars.githubusercontent.com/u/144595403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithdark-git"><b>Dark Coder</b></a><br><sub>&#64;codewithdark-git · 215 followers</sub></td>
+<td><a href="https://github.com/codewithdark-git"><img src="https://avatars.githubusercontent.com/u/144595403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithdark-git"><b>Dark Coder</b></a><br><sub>&#64;codewithdark-git · 216 followers</sub></td>
 <td align="right"><b>1,118</b></td>
 <td align="right">1,035</td>
 <td align="right">28</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,492 discovered developers (1,147 awaiting measurement).
+- **Measured:** 1,345 of 2,498 discovered developers (1,153 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

@@ -1484,8 +1484,8 @@
 | 632 | [Rana Faraj](https://github.com/ranafaraj) <sub>&#64;ranafaraj</sub> | **1** | 0 | 0 | 0 | 0 |
 | 633 | [Reem Elfalah](https://github.com/Reem-Elfalah) <sub>&#64;Reem-Elfalah</sub> | **1** | 0 | 0 | 0 | 1 |
 | 634 | [Ibrahim H. Sluma](https://github.com/MrLibya) <sub>&#64;MrLibya</sub> | **1** | 0 | 0 | 0 | 1 |
-| 635 | [sufyan belhaj](https://github.com/sufyanbel) <sub>&#64;sufyanbel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 636 | [Saif-Alislam Dekna](https://github.com/sdekna) <sub>&#64;sdekna</sub> | **1** | 0 | 0 | 0 | 1 |
+| 635 | [Saif-Alislam Dekna](https://github.com/sdekna) <sub>&#64;sdekna</sub> | **1** | 0 | 0 | 0 | 1 |
+| 636 | [sufyan belhaj](https://github.com/sufyanbel) <sub>&#64;sufyanbel</sub> | **1** | 0 | 0 | 0 | 0 |
 | 637 | [Mohamed Edrah](https://github.com/MSE99) <sub>&#64;MSE99</sub> | **1** | 0 | 0 | 0 | 1 |
 | 638 | [Abobker Elaghel](https://github.com/AbobkerElaghel) <sub>&#64;AbobkerElaghel</sub> | **1** | 0 | 0 | 0 | 1 |
 | 639 | [Badr Elsheshtawy](https://github.com/Elsheshtawwy) <sub>&#64;Elsheshtawwy</sub> | **1** | 0 | 0 | 0 | 0 |

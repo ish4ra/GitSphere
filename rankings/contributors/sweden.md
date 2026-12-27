@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/devlead"><img src="https://avatars.githubusercontent.com/u/1647294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlead"><b>Mattias Karlsson</b></a><br><sub>&#64;devlead · 205 followers</sub></td>
+<td><a href="https://github.com/devlead"><img src="https://avatars.githubusercontent.com/u/1647294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlead"><b>Mattias Karlsson</b></a><br><sub>&#64;devlead · 206 followers</sub></td>
 <td align="right"><b>10,367</b></td>
 <td align="right">6,152</td>
 <td align="right">3,769</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/joakimeriksson"><img src="https://avatars.githubusercontent.com/u/599447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakimeriksson"><b>Joakim Eriksson</b></a><br><sub>&#64;joakimeriksson · 209 followers</sub></td>
+<td><a href="https://github.com/joakimeriksson"><img src="https://avatars.githubusercontent.com/u/599447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joakimeriksson"><b>Joakim Eriksson</b></a><br><sub>&#64;joakimeriksson · 210 followers</sub></td>
 <td align="right"><b>6,246</b></td>
 <td align="right">5,174</td>
 <td align="right">902</td>
@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/richelbilderbeek"><img src="https://avatars.githubusercontent.com/u/2098230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richelbilderbeek"><b>Richèl Bilderbeek</b></a><br><sub>&#64;richelbilderbeek · 416 followers</sub></td>
+<td align="right"><b>5,994</b></td>
+<td align="right">5,437</td>
+<td align="right">209</td>
+<td align="right">20</td>
+<td align="right">273</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/erland"><img src="https://avatars.githubusercontent.com/u/1097841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erland"><b>Erland Lindmark</b></a><br><sub>&#64;erland · 7 followers</sub></td>
 <td align="right"><b>5,951</b></td>
 <td align="right">3,897</td>
@@ -313,7 +322,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/viktor-ferenczi"><img src="https://avatars.githubusercontent.com/u/1848514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktor-ferenczi"><b>Viktor Ferenczi</b></a><br><sub>&#64;viktor-ferenczi · 49 followers</sub></td>
 <td align="right"><b>5,918</b></td>
 <td align="right">3,182</td>
@@ -322,7 +331,7 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/SCKelemen"><img src="https://avatars.githubusercontent.com/u/4325375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCKelemen"><b>Samuel Kelemen</b></a><br><sub>&#64;SCKelemen · 115 followers</sub></td>
 <td align="right"><b>5,909</b></td>
 <td align="right">4,365</td>
@@ -331,7 +340,7 @@
 <td align="right">28</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/PEZ"><img src="https://avatars.githubusercontent.com/u/30010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PEZ"><b>Peter Strömberg</b></a><br><sub>&#64;PEZ · 455 followers</sub></td>
 <td align="right"><b>5,887</b></td>
 <td align="right">5,672</td>
@@ -340,22 +349,13 @@
 <td align="right">90</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/sQVe"><img src="https://avatars.githubusercontent.com/u/2284724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sQVe"><b>Oskar Grunning</b></a><br><sub>&#64;sQVe · 45 followers</sub></td>
 <td align="right"><b>5,788</b></td>
 <td align="right">3,537</td>
 <td align="right">2,163</td>
 <td align="right">6</td>
 <td align="right">47</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/richelbilderbeek"><img src="https://avatars.githubusercontent.com/u/2098230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richelbilderbeek"><b>Richèl Bilderbeek</b></a><br><sub>&#64;richelbilderbeek · 416 followers</sub></td>
-<td align="right"><b>5,728</b></td>
-<td align="right">5,446</td>
-<td align="right">72</td>
-<td align="right">19</td>
-<td align="right">140</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/PierreGode"><img src="https://avatars.githubusercontent.com/u/8579922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreGode"><b>PierreGode</b></a><br><sub>&#64;PierreGode · 221 followers</sub></td>
+<td><a href="https://github.com/PierreGode"><img src="https://avatars.githubusercontent.com/u/8579922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreGode"><b>PierreGode</b></a><br><sub>&#64;PierreGode · 222 followers</sub></td>
 <td align="right"><b>4,591</b></td>
 <td align="right">3,558</td>
 <td align="right">992</td>
@@ -985,9 +985,9 @@
 | 149 | [Daniel Malmgren de Oliveira](https://github.com/therealdanmalmx) <sub>&#64;therealdanmalmx</sub> | **1,939** | 1,777 | 65 | 7 | 69 |
 | 150 | [Klas Segeljakt](https://github.com/segeljakt) <sub>&#64;segeljakt</sub> | **1,932** | 1,907 | 16 | 0 | 1 |
 | 151 | [Ismail Pelaseyed](https://github.com/homanp) <sub>&#64;homanp</sub> | **1,922** | 1,129 | 594 | 12 | 151 |
-| 152 | [Johan Walles](https://github.com/walles) <sub>&#64;walles</sub> | **1,908** | 1,813 | 64 | 6 | 16 |
-| 153 | [Kristoffer Andersson](https://github.com/kod-kristoff) <sub>&#64;kod-kristoff</sub> | **1,892** | 1,673 | 103 | 2 | 57 |
-| 154 | [Olle Jonsson](https://github.com/olleolleolle) <sub>&#64;olleolleolle</sub> | **1,885** | 1,261 | 226 | 356 | 24 |
+| 152 | [Olle Jonsson](https://github.com/olleolleolle) <sub>&#64;olleolleolle</sub> | **1,912** | 1,272 | 227 | 372 | 24 |
+| 153 | [Johan Walles](https://github.com/walles) <sub>&#64;walles</sub> | **1,908** | 1,813 | 64 | 6 | 16 |
+| 154 | [Kristoffer Andersson](https://github.com/kod-kristoff) <sub>&#64;kod-kristoff</sub> | **1,892** | 1,673 | 103 | 2 | 57 |
 | 155 | [Sebastian Danielsson](https://github.com/sebdanielsson) <sub>&#64;sebdanielsson</sub> | **1,882** | 1,113 | 574 | 24 | 98 |
 | 156 | [Aman Sharma](https://github.com/algomaster99) <sub>&#64;algomaster99</sub> | **1,874** | 1,055 | 467 | 162 | 133 |
 | 157 | [Karl Eklund](https://github.com/kek) <sub>&#64;kek</sub> | **1,865** | 1,482 | 238 | 3 | 98 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,333 of 2,495 discovered developers (1,162 awaiting measurement).
+- **Measured:** 1,333 of 2,500 discovered developers (1,167 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

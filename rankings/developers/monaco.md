@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>382</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;987 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>382</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;987 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -774,7 +774,7 @@
 | 140 | [BlizzyC ( Alias Rico )](https://github.com/RicoAlv) <sub>&#64;RicoAlv</sub> | **1** | 0 | <sub>Monaco</sub> |
 | 141 | [Vik](https://github.com/Vik-tec) <sub>&#64;Vik-tec</sub> | **1** | 0 | <sub>Monaco</sub> |
 | 142 | [Daniel](https://github.com/dssp100) <sub>&#64;dssp100</sub> | **0** | 81 | <sub>World Wide, most common places…</sub> |
-| 143 | [Coffee](https://github.com/SashaTrincher) <sub>&#64;SashaTrincher</sub> | **0** | 73 | <sub>Monaco, Monte Carlo</sub> |
+| 143 | [Coffee](https://github.com/SashaTrincher) <sub>&#64;SashaTrincher</sub> | **0** | 74 | <sub>Monaco, Monte Carlo</sub> |
 | 144 | [???](https://github.com/mk-btc0) <sub>&#64;mk-btc0</sub> | **0** | 31 | <sub>Monaco</sub> |
 | 145 | [mishaqwerly](https://github.com/mishaqwerly) <sub>&#64;mishaqwerly</sub> | **0** | 28 | <sub>Monaco</sub> |
 | 146 | [Viacheslav Bondar](https://github.com/SAVKALEGA) <sub>&#64;SAVKALEGA</sub> | **0** | 17 | <sub>Monaco</sub> |

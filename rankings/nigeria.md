@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/davidakpele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidakpele/wifi-densepose"><b>davidakpele/wifi-densepose</b></a><br><sub>Production-ready implementation of InvisPose - a revolutionary WiFi-based dense human pose estimation system that enabl…</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>749</b></td>
 <td align="right">218</td>
 <td>Python</td>
 </tr>

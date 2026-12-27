@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/main"><b>ublue-os/main</b></a><br><sub>OCI base images of Fedora with batteries included</sub></td>
 <td align="right"><b>710</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td>Just</td>
 </tr>
 <tr>
@@ -480,15 +480,15 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/enriquephl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enriquephl/QuantumultX_config"><b>enriquephl/QuantumultX&#95;config</b></a><br><sub>Personal use. Just serve my purpose.</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">9</td>
+<td align="right"><b>169</b></td>
+<td align="right">10</td>
 <td>Vim Snippet</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">29</td>
+<td align="right"><b>168</b></td>
+<td align="right">30</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">16</td>
 <td>Rust</td>
 </tr>
@@ -751,7 +751,7 @@
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 322 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
-| Vim Snippet | 1 | ▋ | 168 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
+| Vim Snippet | 1 | ▋ | 169 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
 | CSS | 1 | ▋ | 127 | #86 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
 | Swift | 1 | ▋ | 121 | #90 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |
 

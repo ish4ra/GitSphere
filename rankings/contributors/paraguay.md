@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard · 188 followers</sub></td>
+<td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard · 189 followers</sub></td>
 <td align="right"><b>2,772</b></td>
 <td align="right">2,558</td>
 <td align="right">142</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesiscodex"><b>Julio Daniel Reyes</b></a><br><sub>&#64;nemesiscodex · 208 followers</sub></td>
+<td><a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesiscodex"><b>Julio Daniel Reyes</b></a><br><sub>&#64;nemesiscodex · 209 followers</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">372</td>
 <td align="right">15</td>
@@ -935,10 +935,10 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Juan Manuel Velázquez](https://github.com/juanmadev5) <sub>&#64;juanmadev5</sub> | **326** | 276 | 40 | 0 | 0 |
-| 102 | [Oscar Rojas](https://github.com/lexzer42) <sub>&#64;lexzer42</sub> | **318** | 314 | 0 | 0 | 0 |
-| 103 | [Cristhian Acosta](https://github.com/acristhian1411) <sub>&#64;acristhian1411</sub> | **307** | 302 | 0 | 0 | 0 |
-| 104 | [Nicolas Fleitas](https://github.com/NicolasFleitas) <sub>&#64;NicolasFleitas</sub> | **307** | 256 | 27 | 0 | 6 |
-| 105 | [Adán Alvarez](https://github.com/geroxima) <sub>&#64;geroxima</sub> | **305** | 287 | 5 | 3 | 1 |
+| 102 | [Cristhian Acosta](https://github.com/acristhian1411) <sub>&#64;acristhian1411</sub> | **307** | 302 | 0 | 0 | 0 |
+| 103 | [Nicolas Fleitas](https://github.com/NicolasFleitas) <sub>&#64;NicolasFleitas</sub> | **307** | 256 | 27 | 0 | 6 |
+| 104 | [Adán Alvarez](https://github.com/geroxima) <sub>&#64;geroxima</sub> | **305** | 287 | 5 | 3 | 1 |
+| 105 | [Oscar Rojas](https://github.com/lexzer42) <sub>&#64;lexzer42</sub> | **304** | 300 | 0 | 0 | 0 |
 | 106 | [Diego Olmedo Martin Giménez](https://github.com/Olmedo1996) <sub>&#64;Olmedo1996</sub> | **303** | 200 | 88 | 0 | 3 |
 | 107 | [Enzo Erico Fuster](https://github.com/enzoericof) <sub>&#64;enzoericof</sub> | **302** | 287 | 8 | 0 | 0 |
 | 108 | [Javier Villalba](https://github.com/256javy) <sub>&#64;256javy</sub> | **302** | 266 | 25 | 0 | 2 |

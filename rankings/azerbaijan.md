@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Devlaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlaner/devlane"><b>Devlaner/devlane</b></a><br><sub>Open-source Jira, Linear, Monday, ClickUp and Plane alternative. Devlane is a modern project management platform to man…</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">69</td>
 <td>TypeScript</td>
 </tr>

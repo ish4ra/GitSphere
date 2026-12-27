@@ -233,9 +233,9 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Sharmasheeno"><img src="https://avatars.githubusercontent.com/u/135059937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharmasheeno"><b>Sharmake Hassan</b></a><br><sub>&#64;Sharmasheeno · 543 followers</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">486</td>
+<td><a href="https://github.com/Sharmasheeno"><img src="https://avatars.githubusercontent.com/u/135059937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sharmasheeno"><b>Sharmake Hassan</b></a><br><sub>&#64;Sharmasheeno · 545 followers</sub></td>
+<td align="right"><b>530</b></td>
+<td align="right">507</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>

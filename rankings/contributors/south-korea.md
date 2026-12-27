@@ -342,10 +342,10 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/utilForever"><img src="https://avatars.githubusercontent.com/u/5622661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utilForever"><b>Chris Ohk</b></a><br><sub>&#64;utilForever · 4,164 followers</sub></td>
-<td align="right"><b>7,988</b></td>
-<td align="right">5,755</td>
-<td align="right">787</td>
-<td align="right">464</td>
+<td align="right"><b>8,046</b></td>
+<td align="right">5,787</td>
+<td align="right">790</td>
+<td align="right">487</td>
 <td align="right">951</td>
 </tr>
 <tr>
@@ -1204,12 +1204,12 @@
 | 360 | [thestack&#95;ai](https://github.com/TheStack-ai) <sub>&#64;TheStack-ai</sub> | **611** | 440 | 32 | 3 | 45 |
 | 361 | [Myunghwan Hong](https://github.com/mightyoctopus) <sub>&#64;mightyoctopus</sub> | **607** | 598 | 0 | 0 | 0 |
 | 362 | [Bora Lee](https://github.com/Violet-Bora-Lee) <sub>&#64;Violet-Bora-Lee</sub> | **606** | 552 | 13 | 5 | 7 |
-| 363 | [Jakhon Yokubov (John)](https://github.com/Jakh0n) <sub>&#64;Jakh0n</sub> | **606** | 521 | 55 | 0 | 0 |
-| 364 | [Garam Lee](https://github.com/KnightChaser) <sub>&#64;KnightChaser</sub> | **604** | 589 | 0 | 0 | 0 |
-| 365 | [seok](https://github.com/Alfex4936) <sub>&#64;Alfex4936</sub> | **602** | 595 | 1 | 0 | 1 |
-| 366 | [lukewire](https://github.com/lukewire129) <sub>&#64;lukewire129</sub> | **602** | 550 | 18 | 0 | 19 |
-| 367 | [Chanho Lee](https://github.com/teddygood) <sub>&#64;teddygood</sub> | **602** | 490 | 60 | 4 | 5 |
-| 368 | [Hoyoung Jung](https://github.com/honux77) <sub>&#64;honux77</sub> | **601** | 525 | 11 | 3 | 0 |
+| 363 | [Hoyoung Jung](https://github.com/honux77) <sub>&#64;honux77</sub> | **606** | 528 | 11 | 3 | 0 |
+| 364 | [Jakhon Yokubov (John)](https://github.com/Jakh0n) <sub>&#64;Jakh0n</sub> | **606** | 521 | 55 | 0 | 0 |
+| 365 | [Garam Lee](https://github.com/KnightChaser) <sub>&#64;KnightChaser</sub> | **604** | 589 | 0 | 0 | 0 |
+| 366 | [seok](https://github.com/Alfex4936) <sub>&#64;Alfex4936</sub> | **602** | 595 | 1 | 0 | 1 |
+| 367 | [lukewire](https://github.com/lukewire129) <sub>&#64;lukewire129</sub> | **602** | 550 | 18 | 0 | 19 |
+| 368 | [Chanho Lee](https://github.com/teddygood) <sub>&#64;teddygood</sub> | **602** | 490 | 60 | 4 | 5 |
 | 369 | [Joocheol](https://github.com/Joocheol) <sub>&#64;Joocheol</sub> | **600** | 470 | 93 | 1 | 5 |
 | 370 | [JooHyoung Cha](https://github.com/Piorosen) <sub>&#64;Piorosen</sub> | **595** | 579 | 1 | 0 | 0 |
 | 371 | [icepeng](https://github.com/icepeng) <sub>&#64;icepeng</sub> | **595** | 386 | 141 | 1 | 65 |

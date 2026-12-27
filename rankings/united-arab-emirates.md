@@ -579,14 +579,14 @@
 <td align="right">80</td>
 <td><img src="https://github.com/alexal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexal1/Insomniac"><b>alexal1/Insomniac</b></a> <sub>archived</sub><br><sub>Instagram bot for automated Instagram interaction using Android device via ADB</sub></td>
 <td align="right"><b>816</b></td>
-<td align="right">169</td>
+<td align="right">168</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/tiiuae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiiuae/Falcon-Perception"><b>tiiuae/Falcon-Perception</b></a><br><sub>Inference repo for Falcon-Perception and Falcon-OCR model, early-fusion, natively multimodal, dense Autoregressive Tran…</sub></td>
-<td align="right"><b>816</b></td>
-<td align="right">81</td>
+<td align="right"><b>815</b></td>
+<td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/mathusiast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathusiast/jquery.hotkeys"><b>mathusiast/jquery.hotkeys</b></a><br><sub>jquery.hotkeys plugin lets you easily add and remove handlers for keyboard events anywhere in your code supporting almo…</sub></td>
-<td align="right"><b>784</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">623</td>
 <td>JavaScript</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
-<td align="right"><b>759</b></td>
+<td align="right"><b>762</b></td>
 <td align="right">275</td>
 <td>Python</td>
 </tr>

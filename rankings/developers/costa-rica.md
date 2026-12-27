@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,672</b></td>
+<td align="right"><b>15,671</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -817,7 +817,7 @@
 | 183 | [ravazquez](https://github.com/ravazquez) <sub>&#64;ravazquez</sub> | **30** | 15 | <sub>Costa Rica</sub> |
 | 184 | [Eduardo Oviedo-Blanco](https://github.com/eduardo-xyz) <sub>&#64;eduardo-xyz</sub> | **29** | 166 | <sub>Costa Rica</sub> |
 | 185 | [Casey R](https://github.com/caser) <sub>&#64;caser</sub> | **29** | 45 | <sub>Costa Rica</sub> |
-| 186 | [Marcelo Retana](https://github.com/m-ret) <sub>&#64;m-ret</sub> | **29** | 37 | <sub>Costa Rica</sub> |
+| 186 | [Marcelo Retana](https://github.com/m-ret) <sub>&#64;m-ret</sub> | **29** | 36 | <sub>Costa Rica</sub> |
 | 187 | [Abdel](https://github.com/abdelav) <sub>&#64;abdelav</sub> | **29** | 30 | <sub>Costa Rica</sub> |
 | 188 | [Daniel Saavedra](https://github.com/mantrax314) <sub>&#64;mantrax314</sub> | **29** | 30 | <sub>Costa Rica</sub> |
 | 189 | [Emi GM](https://github.com/aka-emi) <sub>&#64;aka-emi</sub> | **29** | 9 | <sub>Costa Rica</sub> |
@@ -1534,7 +1534,7 @@
 | 876 | [Carlos &lt;/&gt;](https://github.com/CarlosRW) <sub>&#64;CarlosRW</sub> | **8** | 40 | <sub>Costa Rica</sub> |
 | 877 | [Luis Arias](https://github.com/ariassd) <sub>&#64;ariassd</sub> | **8** | 39 | <sub>Heredia, Costa Rica</sub> |
 | 878 | [CloudNone](https://github.com/David-young99) <sub>&#64;David-young99</sub> | **8** | 39 | <sub>Costa Rica</sub> |
-| 879 | [Rafael Soley](https://github.com/byrafael) <sub>&#64;byrafael</sub> | **8** | 37 | <sub>Costa Rica</sub> |
+| 879 | [Rafael Soley](https://github.com/byrafael) <sub>&#64;byrafael</sub> | **8** | 38 | <sub>Costa Rica</sub> |
 | 880 | [Antonio](https://github.com/tzamora) <sub>&#64;tzamora</sub> | **8** | 37 | <sub>Costa Rica</sub> |
 | 881 | [Victor Da Luz](https://github.com/vdaluz) <sub>&#64;vdaluz</sub> | **8** | 36 | <sub>San Jose, Costa Rica</sub> |
 | 882 | [José Morales](https://github.com/Josfemova) <sub>&#64;Josfemova</sub> | **8** | 35 | <sub>Costa Rica</sub> |

@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Edson-Mambo"><img src="https://avatars.githubusercontent.com/u/137262257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edson-Mambo"><b>Edson Mambo</b></a><br><sub>&#64;Edson-Mambo · 6 followers</sub></td>
+<td><a href="https://github.com/Edson-Mambo"><img src="https://avatars.githubusercontent.com/u/137262257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edson-Mambo"><b>Edson Mambo</b></a><br><sub>&#64;Edson-Mambo · 5 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">416</td>
 <td align="right">3</td>
@@ -1171,14 +1171,14 @@
 | 327 | [Lieven Mondlane](https://github.com/RR-LN) <sub>&#64;RR-LN</sub> | **43** | 40 | 0 | 0 | 0 |
 | 328 | [Edmilson de Azevedo Cassecasse](https://github.com/eacassecasse) <sub>&#64;eacassecasse</sub> | **43** | 31 | 4 | 1 | 0 |
 | 329 | [Delson Quive](https://github.com/dequive) <sub>&#64;dequive</sub> | **43** | 1 | 25 | 0 | 15 |
-| 330 | [Azam Usman](https://github.com/AlguemDaRua) <sub>&#64;AlguemDaRua</sub> | **42** | 36 | 3 | 0 | 0 |
-| 331 | [Milton Cumba](https://github.com/miltondevwebmz) <sub>&#64;miltondevwebmz</sub> | **42** | 35 | 0 | 0 | 0 |
-| 332 | [Aurelio Jovo Jr](https://github.com/aureliojovojr) <sub>&#64;aureliojovojr</sub> | **41** | 35 | 0 | 0 | 0 |
-| 333 | [Tafari Vilanculos](https://github.com/TafariVilanculos1) <sub>&#64;TafariVilanculos1</sub> | **41** | 33 | 0 | 0 | 0 |
-| 334 | [Izequiel Macuacua](https://github.com/softruque) <sub>&#64;softruque</sub> | **41** | 32 | 0 | 0 | 0 |
-| 335 | [Crêncio Mateus Sitoe](https://github.com/sitcren) <sub>&#64;sitcren</sub> | **41** | 28 | 0 | 0 | 0 |
-| 336 | [Edmilson Filimone](https://github.com/Edmilson-Filimone) <sub>&#64;Edmilson-Filimone</sub> | **40** | 37 | 0 | 0 | 0 |
-| 337 | [Jone](https://github.com/JoneBulande) <sub>&#64;JoneBulande</sub> | **40** | 36 | 0 | 0 | 0 |
+| 330 | [Jone](https://github.com/JoneBulande) <sub>&#64;JoneBulande</sub> | **42** | 38 | 0 | 0 | 0 |
+| 331 | [Azam Usman](https://github.com/AlguemDaRua) <sub>&#64;AlguemDaRua</sub> | **42** | 36 | 3 | 0 | 0 |
+| 332 | [Milton Cumba](https://github.com/miltondevwebmz) <sub>&#64;miltondevwebmz</sub> | **42** | 35 | 0 | 0 | 0 |
+| 333 | [Aurelio Jovo Jr](https://github.com/aureliojovojr) <sub>&#64;aureliojovojr</sub> | **41** | 35 | 0 | 0 | 0 |
+| 334 | [Tafari Vilanculos](https://github.com/TafariVilanculos1) <sub>&#64;TafariVilanculos1</sub> | **41** | 33 | 0 | 0 | 0 |
+| 335 | [Izequiel Macuacua](https://github.com/softruque) <sub>&#64;softruque</sub> | **41** | 32 | 0 | 0 | 0 |
+| 336 | [Crêncio Mateus Sitoe](https://github.com/sitcren) <sub>&#64;sitcren</sub> | **41** | 28 | 0 | 0 | 0 |
+| 337 | [Edmilson Filimone](https://github.com/Edmilson-Filimone) <sub>&#64;Edmilson-Filimone</sub> | **40** | 37 | 0 | 0 | 0 |
 | 338 | [Fe7t0n](https://github.com/feltonfernandez1-ux) <sub>&#64;feltonfernandez1-ux</sub> | **40** | 36 | 0 | 0 | 0 |
 | 339 | [Ngale Junior](https://github.com/Quirson) <sub>&#64;Quirson</sub> | **40** | 35 | 0 | 0 | 1 |
 | 340 | [Niuro Orlando Gabriel Langa](https://github.com/Blaze380) <sub>&#64;Blaze380</sub> | **40** | 33 | 0 | 0 | 2 |

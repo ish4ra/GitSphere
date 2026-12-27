@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/GaboInsane6489"><img src="https://avatars.githubusercontent.com/u/218426526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaboInsane6489"><b>Gabriel González</b></a><br><sub>&#64;GaboInsane6489</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">31</td>
 <td><sub>Venezuela, Distrito Capital</sub></td>
 </tr>
@@ -877,11 +877,11 @@
 | 243 | [Jorge Huerta](https://github.com/Kboxhubia) <sub>&#64;Kboxhubia</sub> | **34** | 4 | <sub>Venezuela</sub> |
 | 244 | [Eduardo Brown](https://github.com/ebrwn) <sub>&#64;ebrwn</sub> | **34** | 1 | <sub>Venezuela</sub> |
 | 245 | [Efrén Fuentes](https://github.com/efrenfuentes) <sub>&#64;efrenfuentes</sub> | **33** | 109 | <sub>Venezuela</sub> |
-| 246 | [David Delgado](https://github.com/davidadc) <sub>&#64;davidadc</sub> | **33** | 31 | <sub>Táchira, Venezuela.</sub> |
-| 247 | [Arturo Yepez](https://github.com/arturyepez10) <sub>&#64;arturyepez10</sub> | **33** | 25 | <sub>Caracas, Venezuela</sub> |
-| 248 | [Jesús R. González L.](https://github.com/gonzalezlrjesus) <sub>&#64;gonzalezlrjesus</sub> | **33** | 24 | <sub>Puerto La Cruz, Venezuela</sub> |
-| 249 | [Sandra Vera](https://github.com/swsandra) <sub>&#64;swsandra</sub> | **33** | 14 | <sub>Caracas, Venezuela</sub> |
-| 250 | [Africano](https://github.com/JAfricanoT) <sub>&#64;JAfricanoT</sub> | **33** | 10 | <sub>Venezuela</sub> |
+| 246 | [Jean Rondón](https://github.com/jeandv) <sub>&#64;jeandv</sub> | **33** | 55 | <sub>Venezuela</sub> |
+| 247 | [David Delgado](https://github.com/davidadc) <sub>&#64;davidadc</sub> | **33** | 31 | <sub>Táchira, Venezuela.</sub> |
+| 248 | [Arturo Yepez](https://github.com/arturyepez10) <sub>&#64;arturyepez10</sub> | **33** | 25 | <sub>Caracas, Venezuela</sub> |
+| 249 | [Jesús R. González L.](https://github.com/gonzalezlrjesus) <sub>&#64;gonzalezlrjesus</sub> | **33** | 24 | <sub>Puerto La Cruz, Venezuela</sub> |
+| 250 | [Sandra Vera](https://github.com/swsandra) <sub>&#64;swsandra</sub> | **33** | 14 | <sub>Caracas, Venezuela</sub> |
 
 </details>
 
@@ -890,10 +890,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Moises Reyes](https://github.com/MeeLight) <sub>&#64;MeeLight</sub> | **33** | 6 | <sub>Venezuela, Barquisimeto</sub> |
-| 252 | [Miguel Hernandez](https://github.com/hackhit) <sub>&#64;hackhit</sub> | **32** | 189 | <sub>Venezuela</sub> |
-| 253 | [Francisco Marcano](https://github.com/fjmn2001) <sub>&#64;fjmn2001</sub> | **32** | 58 | <sub>Venezuela</sub> |
-| 254 | [Jean Rondón](https://github.com/jeandv) <sub>&#64;jeandv</sub> | **32** | 55 | <sub>Venezuela</sub> |
+| 251 | [Africano](https://github.com/JAfricanoT) <sub>&#64;JAfricanoT</sub> | **33** | 10 | <sub>Venezuela</sub> |
+| 252 | [Moises Reyes](https://github.com/MeeLight) <sub>&#64;MeeLight</sub> | **33** | 6 | <sub>Venezuela, Barquisimeto</sub> |
+| 253 | [Miguel Hernandez](https://github.com/hackhit) <sub>&#64;hackhit</sub> | **32** | 189 | <sub>Venezuela</sub> |
+| 254 | [Francisco Marcano](https://github.com/fjmn2001) <sub>&#64;fjmn2001</sub> | **32** | 58 | <sub>Venezuela</sub> |
 | 255 | [Eleazar Meza](https://github.com/zarmeza) <sub>&#64;zarmeza</sub> | **32** | 53 | <sub>Mérida, Venezuela.</sub> |
 | 256 | [Jesús Jiménez](https://github.com/JesusJimenezG) <sub>&#64;JesusJimenezG</sub> | **32** | 46 | <sub>Venezuela.</sub> |
 | 257 | [Miguel Angel](https://github.com/ntrrg) <sub>&#64;ntrrg</sub> | **32** | 46 | <sub>Mérida, Venezuela</sub> |
@@ -1490,101 +1490,101 @@
 | 832 | [Jesús Mantilla](https://github.com/jssmntll) <sub>&#64;jssmntll</sub> | **13** | 11 | <sub>San Cristobal, Venezuela</sub> |
 | 833 | [Olwer Altuve](https://github.com/olweraltuve) <sub>&#64;olweraltuve</sub> | **13** | 11 | <sub>Venezuela</sub> |
 | 834 | [Rahisbel Herrera](https://github.com/Rahisbel) <sub>&#64;Rahisbel</sub> | **13** | 11 | <sub>San Cristobal, Venezuela</sub> |
-| 835 | [Brian Caldera](https://github.com/briancaldera) <sub>&#64;briancaldera</sub> | **13** | 9 | <sub>Anzoátegui, Venezuela</sub> |
-| 836 | [José Guerrero](https://github.com/devguerrero) <sub>&#64;devguerrero</sub> | **13** | 9 | <sub>Barquisimeto, Venezuela</sub> |
-| 837 | [Gustavo Morillo](https://github.com/gmorillom) <sub>&#64;gmorillom</sub> | **13** | 9 | <sub>Venezuela</sub> |
-| 838 | [Franklin Rodriguez](https://github.com/jefillysh) <sub>&#64;jefillysh</sub> | **13** | 9 | <sub>Venezuela</sub> |
-| 839 | [Josseth Rodriguez](https://github.com/jossethrodrguez) <sub>&#64;jossethrodrguez</sub> | **13** | 9 | <sub>Venezuela</sub> |
-| 840 | [Alexander Olivares](https://github.com/olivaresa) <sub>&#64;olivaresa</sub> | **13** | 9 | <sub>Mérida/Venezuela</sub> |
-| 841 | [Wilfredo González Carvajal](https://github.com/ch00d4) <sub>&#64;ch00d4</sub> | **13** | 8 | <sub>Venezuela</sub> |
-| 842 | [Gustavo Blanco](https://github.com/Cue2g) <sub>&#64;Cue2g</sub> | **13** | 8 | <sub>Venezuela</sub> |
-| 843 | [Eduardo Miquilena](https://github.com/edmiquilena) <sub>&#64;edmiquilena</sub> | **13** | 8 | <sub>Venezuela</sub> |
-| 844 | [Jose Herradez](https://github.com/JoseHerradez) <sub>&#64;JoseHerradez</sub> | **13** | 8 | <sub>Caracas, Venezuela</sub> |
-| 845 | [Marcelo León](https://github.com/marcebollin) <sub>&#64;marcebollin</sub> | **13** | 8 | <sub>Venezuela</sub> |
-| 846 | [Julio E. Salas F.](https://github.com/Oosz5Urae) <sub>&#64;Oosz5Urae</sub> | **13** | 8 | <sub>Venezuela</sub> |
-| 847 | [CEIC USB](https://github.com/usbceic) <sub>&#64;usbceic</sub> | **13** | 8 | <sub>Sartenejas, Venezuela</sub> |
-| 848 | [Miguel Ángel Figueredo R](https://github.com/MiguelFR1208) <sub>&#64;MiguelFR1208</sub> | **13** | 6 | <sub>Táchira - Venezuela</sub> |
-| 849 | [David Hernández](https://github.com/DavernDev) <sub>&#64;DavernDev</sub> | **13** | 5 | <sub>San Cristóbal, Táchira, Venezue…</sub> |
-| 850 | [Stickman and Friends 2006](https://github.com/BramdonAlejandro) <sub>&#64;BramdonAlejandro</sub> | **13** | 3 | <sub>Venezuela</sub> |
-| 851 | [Daniela Brito](https://github.com/daniibriito) <sub>&#64;daniibriito</sub> | **13** | 2 | <sub>Lara, Venezuela</sub> |
-| 852 | [Miguel Padrino](https://github.com/mikehathsin) <sub>&#64;mikehathsin</sub> | **13** | 2 | <sub>Venezuela</sub> |
-| 853 | [Thanshuny&#95;Wolf](https://github.com/ThanshunyWolf) <sub>&#64;ThanshunyWolf</sub> | **13** | 1 | <sub>Venezuela</sub> |
-| 854 | [Ezequiel Gómez](https://github.com/Aizzeq) <sub>&#64;Aizzeq</sub> | **13** | 0 | <sub>Venezuela</sub> |
-| 855 | [Kelly Salazar](https://github.com/kellycreativo) <sub>&#64;kellycreativo</sub> | **12** | 171 | <sub>Venezuela (Remote).</sub> |
-| 856 | [Octavio Martinez](https://github.com/zenx5) <sub>&#64;zenx5</sub> | **12** | 161 | <sub>Venezuela - Puerto Ordaz</sub> |
-| 857 | [Raul Espina](https://github.com/raoole20) <sub>&#64;raoole20</sub> | **12** | 112 | <sub>Venezuela Zulia</sub> |
-| 858 | [Diego Granados](https://github.com/diegog-ux10) <sub>&#64;diegog-ux10</sub> | **12** | 107 | <sub>Venezuela</sub> |
-| 859 | [Anderson Romero](https://github.com/andersonar12) <sub>&#64;andersonar12</sub> | **12** | 104 | <sub>Venezuela</sub> |
-| 860 | [Jean Master Magic](https://github.com/JeanMaster) <sub>&#64;JeanMaster</sub> | **12** | 69 | <sub>Venezuela</sub> |
-| 861 | [Mariangel Yajure](https://github.com/myajure26) <sub>&#64;myajure26</sub> | **12** | 69 | <sub>Venezuela</sub> |
-| 862 | [Victor Suárez](https://github.com/victorsuarezis) <sub>&#64;victorsuarezis</sub> | **12** | 69 | <sub>Venezuela</sub> |
-| 863 | [Marwil Campos](https://github.com/marwilc) <sub>&#64;marwilc</sub> | **12** | 65 | <sub>Venezuela</sub> |
-| 864 | [Cesar Jr Rodriguez](https://github.com/cesarodriguez4) <sub>&#64;cesarodriguez4</sub> | **12** | 61 | <sub>Venezuela</sub> |
-| 865 | [Yimmy Eman](https://github.com/thelminson) <sub>&#64;thelminson</sub> | **12** | 59 | <sub>Venezuela</sub> |
-| 866 | [Dionicio Vargas](https://github.com/theblaze98) <sub>&#64;theblaze98</sub> | **12** | 52 | <sub>Venezuela</sub> |
-| 867 | [José Mogollón](https://github.com/jm-mogo) <sub>&#64;jm-mogo</sub> | **12** | 50 | <sub>Venezuela</sub> |
-| 868 | [magnolia](https://github.com/magnoliaeb) <sub>&#64;magnoliaeb</sub> | **12** | 48 | <sub>Caracas, Venezuela</sub> |
-| 869 | [Bryansss1](https://github.com/Bryansss1) <sub>&#64;Bryansss1</sub> | **12** | 45 | <sub>Venezuela</sub> |
-| 870 | [Luis López Ampiez](https://github.com/llampiez) <sub>&#64;llampiez</sub> | **12** | 44 | <sub>Venezuela</sub> |
-| 871 | [Alfredo Mujica](https://github.com/alfredjmgdev) <sub>&#64;alfredjmgdev</sub> | **12** | 38 | <sub>Venezuela</sub> |
-| 872 | [Gilberto Wu](https://github.com/ChiniwirisWu) <sub>&#64;ChiniwirisWu</sub> | **12** | 37 | <sub>Venezuela</sub> |
-| 873 | [dyphen12](https://github.com/dyphen12) <sub>&#64;dyphen12</sub> | **12** | 36 | <sub>Venezuela</sub> |
-| 874 | [Darwin Lozada](https://github.com/DarwinLozada) <sub>&#64;DarwinLozada</sub> | **12** | 35 | <sub>Caracas, Venezuela</sub> |
-| 875 | [Natascha](https://github.com/Naty-S) <sub>&#64;Naty-S</sub> | **12** | 34 | <sub>Venezuela</sub> |
-| 876 | [Marcial Trujillo](https://github.com/MarcialT) <sub>&#64;MarcialT</sub> | **12** | 33 | <sub>Venezuela</sub> |
-| 877 | [Gustavo Sánchez Hurtado](https://github.com/multiopti) <sub>&#64;multiopti</sub> | **12** | 31 | <sub>Venezuela</sub> |
-| 878 | [Engel Pinto Ruiz](https://github.com/engeldevelopment) <sub>&#64;engeldevelopment</sub> | **12** | 29 | <sub>Caracas - Venezuela</sub> |
-| 879 | [Santiago Perrotta](https://github.com/Sperrotta10) <sub>&#64;Sperrotta10</sub> | **12** | 29 | <sub>Venezuela</sub> |
-| 880 | [Danni](https://github.com/DanniRodrJ) <sub>&#64;DanniRodrJ</sub> | **12** | 28 | <sub>Venezuela</sub> |
-| 881 | [José A. Maita](https://github.com/joseamaita) <sub>&#64;joseamaita</sub> | **12** | 28 | <sub>Puerto Ordaz, Venezuela</sub> |
-| 882 | [Alejandro Rosas](https://github.com/AlejandroJRosas) <sub>&#64;AlejandroJRosas</sub> | **12** | 27 | <sub>Venezuela</sub> |
-| 883 | [Carlos Herrera](https://github.com/careduh97) <sub>&#64;careduh97</sub> | **12** | 27 | <sub>Venezuela</sub> |
-| 884 | [Santiago Figueroa](https://github.com/santiagofv36) <sub>&#64;santiagofv36</sub> | **12** | 27 | <sub>Caracas, Venezuela</sub> |
-| 885 | [Angel Gustavo Contreras Lopez](https://github.com/Xray-OS) <sub>&#64;Xray-OS</sub> | **12** | 27 | <sub>Venezuela</sub> |
-| 886 | [Johameli Muñoz](https://github.com/johameli) <sub>&#64;johameli</sub> | **12** | 26 | <sub>Caracas, Venezuela</sub> |
-| 887 | [Arquimedes](https://github.com/arqui78) <sub>&#64;arqui78</sub> | **12** | 25 | <sub>Venezuela</sub> |
-| 888 | [Andres Gutierrez](https://github.com/ElSirGuti) <sub>&#64;ElSirGuti</sub> | **12** | 25 | <sub>Valencia, Venezuela</sub> |
-| 889 | [Jonathan Castro](https://github.com/joncastdev) <sub>&#64;joncastdev</sub> | **12** | 25 | <sub>Caracas / Venezuela</sub> |
-| 890 | [José Heredia](https://github.com/jochdev) <sub>&#64;jochdev</sub> | **12** | 24 | <sub>Venezuela</sub> |
-| 891 | [Isaac Saado](https://github.com/wolfis21) <sub>&#64;wolfis21</sub> | **12** | 24 | <sub>Venezuela</sub> |
-| 892 | [Carlos Gonzalez](https://github.com/gonzahce) <sub>&#64;gonzahce</sub> | **12** | 22 | <sub>Venezuela</sub> |
-| 893 | [Juan E. Chirinos](https://github.com/juaneliezer13) <sub>&#64;juaneliezer13</sub> | **12** | 22 | <sub>Venezuela , Barquisimeto - VE</sub> |
-| 894 | [Ángel Afonso](https://github.com/angel-afonso) <sub>&#64;angel-afonso</sub> | **12** | 21 | <sub>Venezuela</sub> |
-| 895 | [Cristian Leonardo Guevara Castro](https://github.com/CrisLGC) <sub>&#64;CrisLGC</sub> | **12** | 21 | <sub>Venezuela</sub> |
-| 896 | [Encel Sanchez](https://github.com/encels) <sub>&#64;encels</sub> | **12** | 21 | <sub>Tinaco, Venezuela</sub> |
-| 897 | [Jesus Bejarano](https://github.com/jbeja) <sub>&#64;jbeja</sub> | **12** | 21 | <sub>Venezuela</sub> |
-| 898 | [Abisaac Carmona](https://github.com/Abisaac1809) <sub>&#64;Abisaac1809</sub> | **12** | 20 | <sub>San Diego - Carabobo - Venezuela</sub> |
-| 899 | [Freddy Alejandro Fernández Tovar](https://github.com/freddybit) <sub>&#64;freddybit</sub> | **12** | 20 | <sub>Caracas/Venezuela</sub> |
-| 900 | [Alvaro](https://github.com/libertus21) <sub>&#64;libertus21</sub> | **12** | 20 | <sub>Venezuela</sub> |
-| 901 | [María Zambrano](https://github.com/vgzc) <sub>&#64;vgzc</sub> | **12** | 20 | <sub>Venezuela.</sub> |
-| 902 | [Andres](https://github.com/AndresZbz) <sub>&#64;AndresZbz</sub> | **12** | 19 | <sub>Venezuela</sub> |
-| 903 | [Darkie](https://github.com/DarkChimu) <sub>&#64;DarkChimu</sub> | **12** | 19 | <sub>Venezuela</sub> |
-| 904 | [David Chacón](https://github.com/DavidL28D) <sub>&#64;DavidL28D</sub> | **12** | 19 | <sub>San Cristóbal, Táchira, Venezue…</sub> |
-| 905 | [Eros Flugel](https://github.com/ErosFlugel) <sub>&#64;ErosFlugel</sub> | **12** | 19 | <sub>Caracas, Venezuela</sub> |
-| 906 | [Alvaro Aguinagalde](https://github.com/alvaroagu) <sub>&#64;alvaroagu</sub> | **12** | 18 | <sub>Puerto Ordaz, Venezuela</sub> |
-| 907 | [Diego Salazar](https://github.com/DiegoSalazar27) <sub>&#64;DiegoSalazar27</sub> | **12** | 18 | <sub>Venezuela, Estado Táchira</sub> |
-| 908 | [Gabriela Patiño](https://github.com/Gabyp05) <sub>&#64;Gabyp05</sub> | **12** | 18 | <sub>Caracas, Venezuela</sub> |
-| 909 | [Joan Cermeño](https://github.com/JoanCermeno) <sub>&#64;JoanCermeno</sub> | **12** | 18 | <sub>Portuguesa, Venezuela</sub> |
-| 910 | [Angel Mavare](https://github.com/angelmavare) <sub>&#64;angelmavare</sub> | **12** | 17 | <sub>Venezuela</sub> |
-| 911 | [Luis Lujano](https://github.com/Lujano) <sub>&#64;Lujano</sub> | **12** | 17 | <sub>Venezuela</sub> |
-| 912 | [César Rosario](https://github.com/cccsar) <sub>&#64;cccsar</sub> | **12** | 16 | <sub>Caracas, Venezuela</sub> |
-| 913 | [César Rojas](https://github.com/cexareds) <sub>&#64;cexareds</sub> | **12** | 16 | <sub>Venezuela</sub> |
-| 914 | [Jiuly Alexandra Rojas](https://github.com/jiuly256) <sub>&#64;jiuly256</sub> | **12** | 16 | <sub>Caracas Venezuela</sub> |
-| 915 | [Jovana Davalillo](https://github.com/jovanad29) <sub>&#64;jovanad29</sub> | **12** | 16 | <sub>Venezuela</sub> |
-| 916 | [Federico Teixeira Garrido](https://github.com/fedeteixeira) <sub>&#64;fedeteixeira</sub> | **12** | 15 | <sub>Venezuela</sub> |
-| 917 | [Nerio Navea](https://github.com/nerionavea) <sub>&#64;nerionavea</sub> | **12** | 15 | <sub>Maracaibo - Venezuela</sub> |
-| 918 | [itsmiguelrojas](https://github.com/itsmiguelrojas) <sub>&#64;itsmiguelrojas</sub> | **12** | 14 | <sub>Venezuela</sub> |
-| 919 | [Omar](https://github.com/omarperezr) <sub>&#64;omarperezr</sub> | **12** | 14 | <sub>Venezuela</sub> |
-| 920 | [Sean Gonzalez Abreu](https://github.com/SeanGonzalezAbreu) <sub>&#64;SeanGonzalezAbreu</sub> | **12** | 14 | <sub>Maracaibo,Venezuela.</sub> |
-| 921 | [Sergio Bruni](https://github.com/sergebruni) <sub>&#64;sergebruni</sub> | **12** | 13 | <sub>Venezuela</sub> |
-| 922 | [Jose Martinez](https://github.com/xRayderx) <sub>&#64;xRayderx</sub> | **12** | 13 | <sub>Venezuela</sub> |
-| 923 | [Ali-z](https://github.com/alivierz) <sub>&#64;alivierz</sub> | **12** | 12 | <sub>Venezuela, Edo miranda</sub> |
-| 924 | [Ezequiel Vasquez](https://github.com/Ezikiel103) <sub>&#64;Ezikiel103</sub> | **12** | 12 | <sub>Venezuela</sub> |
-| 925 | [Blas Oronoz](https://github.com/macizomedia) <sub>&#64;macizomedia</sub> | **12** | 12 | <sub>Ciudad Guayana, Venezuela</sub> |
-| 926 | [Shireen Pierre](https://github.com/SPierre93) <sub>&#64;SPierre93</sub> | **12** | 12 | <sub>Port-of-Spain, Trinidad, W.I.</sub> |
-| 927 | [Gilberto Marcano](https://github.com/gilbertomarcano) <sub>&#64;gilbertomarcano</sub> | **12** | 11 | <sub>Venezuela</sub> |
-| 928 | [Lartrax](https://github.com/Old-Lx) <sub>&#64;Old-Lx</sub> | **12** | 11 | <sub>Venezuela</sub> |
-| 929 | [Antony](https://github.com/uamo11) <sub>&#64;uamo11</sub> | **12** | 11 | <sub>Venezuela</sub> |
+| 835 | [Antony](https://github.com/uamo11) <sub>&#64;uamo11</sub> | **13** | 11 | <sub>Venezuela</sub> |
+| 836 | [Brian Caldera](https://github.com/briancaldera) <sub>&#64;briancaldera</sub> | **13** | 9 | <sub>Anzoátegui, Venezuela</sub> |
+| 837 | [José Guerrero](https://github.com/devguerrero) <sub>&#64;devguerrero</sub> | **13** | 9 | <sub>Barquisimeto, Venezuela</sub> |
+| 838 | [Gustavo Morillo](https://github.com/gmorillom) <sub>&#64;gmorillom</sub> | **13** | 9 | <sub>Venezuela</sub> |
+| 839 | [Franklin Rodriguez](https://github.com/jefillysh) <sub>&#64;jefillysh</sub> | **13** | 9 | <sub>Venezuela</sub> |
+| 840 | [Josseth Rodriguez](https://github.com/jossethrodrguez) <sub>&#64;jossethrodrguez</sub> | **13** | 9 | <sub>Venezuela</sub> |
+| 841 | [Alexander Olivares](https://github.com/olivaresa) <sub>&#64;olivaresa</sub> | **13** | 9 | <sub>Mérida/Venezuela</sub> |
+| 842 | [Wilfredo González Carvajal](https://github.com/ch00d4) <sub>&#64;ch00d4</sub> | **13** | 8 | <sub>Venezuela</sub> |
+| 843 | [Gustavo Blanco](https://github.com/Cue2g) <sub>&#64;Cue2g</sub> | **13** | 8 | <sub>Venezuela</sub> |
+| 844 | [Eduardo Miquilena](https://github.com/edmiquilena) <sub>&#64;edmiquilena</sub> | **13** | 8 | <sub>Venezuela</sub> |
+| 845 | [Jose Herradez](https://github.com/JoseHerradez) <sub>&#64;JoseHerradez</sub> | **13** | 8 | <sub>Caracas, Venezuela</sub> |
+| 846 | [Marcelo León](https://github.com/marcebollin) <sub>&#64;marcebollin</sub> | **13** | 8 | <sub>Venezuela</sub> |
+| 847 | [Julio E. Salas F.](https://github.com/Oosz5Urae) <sub>&#64;Oosz5Urae</sub> | **13** | 8 | <sub>Venezuela</sub> |
+| 848 | [CEIC USB](https://github.com/usbceic) <sub>&#64;usbceic</sub> | **13** | 8 | <sub>Sartenejas, Venezuela</sub> |
+| 849 | [Miguel Ángel Figueredo R](https://github.com/MiguelFR1208) <sub>&#64;MiguelFR1208</sub> | **13** | 6 | <sub>Táchira - Venezuela</sub> |
+| 850 | [David Hernández](https://github.com/DavernDev) <sub>&#64;DavernDev</sub> | **13** | 5 | <sub>San Cristóbal, Táchira, Venezue…</sub> |
+| 851 | [Stickman and Friends 2006](https://github.com/BramdonAlejandro) <sub>&#64;BramdonAlejandro</sub> | **13** | 3 | <sub>Venezuela</sub> |
+| 852 | [Daniela Brito](https://github.com/daniibriito) <sub>&#64;daniibriito</sub> | **13** | 2 | <sub>Lara, Venezuela</sub> |
+| 853 | [Miguel Padrino](https://github.com/mikehathsin) <sub>&#64;mikehathsin</sub> | **13** | 2 | <sub>Venezuela</sub> |
+| 854 | [Thanshuny&#95;Wolf](https://github.com/ThanshunyWolf) <sub>&#64;ThanshunyWolf</sub> | **13** | 1 | <sub>Venezuela</sub> |
+| 855 | [Ezequiel Gómez](https://github.com/Aizzeq) <sub>&#64;Aizzeq</sub> | **13** | 0 | <sub>Venezuela</sub> |
+| 856 | [Kelly Salazar](https://github.com/kellycreativo) <sub>&#64;kellycreativo</sub> | **12** | 171 | <sub>Venezuela (Remote).</sub> |
+| 857 | [Octavio Martinez](https://github.com/zenx5) <sub>&#64;zenx5</sub> | **12** | 161 | <sub>Venezuela - Puerto Ordaz</sub> |
+| 858 | [Raul Espina](https://github.com/raoole20) <sub>&#64;raoole20</sub> | **12** | 112 | <sub>Venezuela Zulia</sub> |
+| 859 | [Diego Granados](https://github.com/diegog-ux10) <sub>&#64;diegog-ux10</sub> | **12** | 107 | <sub>Venezuela</sub> |
+| 860 | [Anderson Romero](https://github.com/andersonar12) <sub>&#64;andersonar12</sub> | **12** | 104 | <sub>Venezuela</sub> |
+| 861 | [Jean Master Magic](https://github.com/JeanMaster) <sub>&#64;JeanMaster</sub> | **12** | 69 | <sub>Venezuela</sub> |
+| 862 | [Mariangel Yajure](https://github.com/myajure26) <sub>&#64;myajure26</sub> | **12** | 69 | <sub>Venezuela</sub> |
+| 863 | [Victor Suárez](https://github.com/victorsuarezis) <sub>&#64;victorsuarezis</sub> | **12** | 69 | <sub>Venezuela</sub> |
+| 864 | [Marwil Campos](https://github.com/marwilc) <sub>&#64;marwilc</sub> | **12** | 65 | <sub>Venezuela</sub> |
+| 865 | [Cesar Jr Rodriguez](https://github.com/cesarodriguez4) <sub>&#64;cesarodriguez4</sub> | **12** | 61 | <sub>Venezuela</sub> |
+| 866 | [Yimmy Eman](https://github.com/thelminson) <sub>&#64;thelminson</sub> | **12** | 59 | <sub>Venezuela</sub> |
+| 867 | [Dionicio Vargas](https://github.com/theblaze98) <sub>&#64;theblaze98</sub> | **12** | 52 | <sub>Venezuela</sub> |
+| 868 | [José Mogollón](https://github.com/jm-mogo) <sub>&#64;jm-mogo</sub> | **12** | 50 | <sub>Venezuela</sub> |
+| 869 | [magnolia](https://github.com/magnoliaeb) <sub>&#64;magnoliaeb</sub> | **12** | 48 | <sub>Caracas, Venezuela</sub> |
+| 870 | [Bryansss1](https://github.com/Bryansss1) <sub>&#64;Bryansss1</sub> | **12** | 45 | <sub>Venezuela</sub> |
+| 871 | [Luis López Ampiez](https://github.com/llampiez) <sub>&#64;llampiez</sub> | **12** | 44 | <sub>Venezuela</sub> |
+| 872 | [Alfredo Mujica](https://github.com/alfredjmgdev) <sub>&#64;alfredjmgdev</sub> | **12** | 38 | <sub>Venezuela</sub> |
+| 873 | [Gilberto Wu](https://github.com/ChiniwirisWu) <sub>&#64;ChiniwirisWu</sub> | **12** | 37 | <sub>Venezuela</sub> |
+| 874 | [dyphen12](https://github.com/dyphen12) <sub>&#64;dyphen12</sub> | **12** | 36 | <sub>Venezuela</sub> |
+| 875 | [Darwin Lozada](https://github.com/DarwinLozada) <sub>&#64;DarwinLozada</sub> | **12** | 35 | <sub>Caracas, Venezuela</sub> |
+| 876 | [Natascha](https://github.com/Naty-S) <sub>&#64;Naty-S</sub> | **12** | 34 | <sub>Venezuela</sub> |
+| 877 | [Marcial Trujillo](https://github.com/MarcialT) <sub>&#64;MarcialT</sub> | **12** | 33 | <sub>Venezuela</sub> |
+| 878 | [Gustavo Sánchez Hurtado](https://github.com/multiopti) <sub>&#64;multiopti</sub> | **12** | 31 | <sub>Venezuela</sub> |
+| 879 | [Engel Pinto Ruiz](https://github.com/engeldevelopment) <sub>&#64;engeldevelopment</sub> | **12** | 29 | <sub>Caracas - Venezuela</sub> |
+| 880 | [Santiago Perrotta](https://github.com/Sperrotta10) <sub>&#64;Sperrotta10</sub> | **12** | 29 | <sub>Venezuela</sub> |
+| 881 | [Danni](https://github.com/DanniRodrJ) <sub>&#64;DanniRodrJ</sub> | **12** | 28 | <sub>Venezuela</sub> |
+| 882 | [José A. Maita](https://github.com/joseamaita) <sub>&#64;joseamaita</sub> | **12** | 28 | <sub>Puerto Ordaz, Venezuela</sub> |
+| 883 | [Alejandro Rosas](https://github.com/AlejandroJRosas) <sub>&#64;AlejandroJRosas</sub> | **12** | 27 | <sub>Venezuela</sub> |
+| 884 | [Carlos Herrera](https://github.com/careduh97) <sub>&#64;careduh97</sub> | **12** | 27 | <sub>Venezuela</sub> |
+| 885 | [Santiago Figueroa](https://github.com/santiagofv36) <sub>&#64;santiagofv36</sub> | **12** | 27 | <sub>Caracas, Venezuela</sub> |
+| 886 | [Angel Gustavo Contreras Lopez](https://github.com/Xray-OS) <sub>&#64;Xray-OS</sub> | **12** | 27 | <sub>Venezuela</sub> |
+| 887 | [Johameli Muñoz](https://github.com/johameli) <sub>&#64;johameli</sub> | **12** | 26 | <sub>Caracas, Venezuela</sub> |
+| 888 | [Arquimedes](https://github.com/arqui78) <sub>&#64;arqui78</sub> | **12** | 25 | <sub>Venezuela</sub> |
+| 889 | [Andres Gutierrez](https://github.com/ElSirGuti) <sub>&#64;ElSirGuti</sub> | **12** | 25 | <sub>Valencia, Venezuela</sub> |
+| 890 | [Jonathan Castro](https://github.com/joncastdev) <sub>&#64;joncastdev</sub> | **12** | 25 | <sub>Caracas / Venezuela</sub> |
+| 891 | [José Heredia](https://github.com/jochdev) <sub>&#64;jochdev</sub> | **12** | 24 | <sub>Venezuela</sub> |
+| 892 | [Isaac Saado](https://github.com/wolfis21) <sub>&#64;wolfis21</sub> | **12** | 24 | <sub>Venezuela</sub> |
+| 893 | [Carlos Gonzalez](https://github.com/gonzahce) <sub>&#64;gonzahce</sub> | **12** | 22 | <sub>Venezuela</sub> |
+| 894 | [Juan E. Chirinos](https://github.com/juaneliezer13) <sub>&#64;juaneliezer13</sub> | **12** | 22 | <sub>Venezuela , Barquisimeto - VE</sub> |
+| 895 | [Ángel Afonso](https://github.com/angel-afonso) <sub>&#64;angel-afonso</sub> | **12** | 21 | <sub>Venezuela</sub> |
+| 896 | [Cristian Leonardo Guevara Castro](https://github.com/CrisLGC) <sub>&#64;CrisLGC</sub> | **12** | 21 | <sub>Venezuela</sub> |
+| 897 | [Encel Sanchez](https://github.com/encels) <sub>&#64;encels</sub> | **12** | 21 | <sub>Tinaco, Venezuela</sub> |
+| 898 | [Jesus Bejarano](https://github.com/jbeja) <sub>&#64;jbeja</sub> | **12** | 21 | <sub>Venezuela</sub> |
+| 899 | [Abisaac Carmona](https://github.com/Abisaac1809) <sub>&#64;Abisaac1809</sub> | **12** | 20 | <sub>San Diego - Carabobo - Venezuela</sub> |
+| 900 | [Freddy Alejandro Fernández Tovar](https://github.com/freddybit) <sub>&#64;freddybit</sub> | **12** | 20 | <sub>Caracas/Venezuela</sub> |
+| 901 | [Alvaro](https://github.com/libertus21) <sub>&#64;libertus21</sub> | **12** | 20 | <sub>Venezuela</sub> |
+| 902 | [María Zambrano](https://github.com/vgzc) <sub>&#64;vgzc</sub> | **12** | 20 | <sub>Venezuela.</sub> |
+| 903 | [Andres](https://github.com/AndresZbz) <sub>&#64;AndresZbz</sub> | **12** | 19 | <sub>Venezuela</sub> |
+| 904 | [Darkie](https://github.com/DarkChimu) <sub>&#64;DarkChimu</sub> | **12** | 19 | <sub>Venezuela</sub> |
+| 905 | [David Chacón](https://github.com/DavidL28D) <sub>&#64;DavidL28D</sub> | **12** | 19 | <sub>San Cristóbal, Táchira, Venezue…</sub> |
+| 906 | [Eros Flugel](https://github.com/ErosFlugel) <sub>&#64;ErosFlugel</sub> | **12** | 19 | <sub>Caracas, Venezuela</sub> |
+| 907 | [Alvaro Aguinagalde](https://github.com/alvaroagu) <sub>&#64;alvaroagu</sub> | **12** | 18 | <sub>Puerto Ordaz, Venezuela</sub> |
+| 908 | [Diego Salazar](https://github.com/DiegoSalazar27) <sub>&#64;DiegoSalazar27</sub> | **12** | 18 | <sub>Venezuela, Estado Táchira</sub> |
+| 909 | [Gabriela Patiño](https://github.com/Gabyp05) <sub>&#64;Gabyp05</sub> | **12** | 18 | <sub>Caracas, Venezuela</sub> |
+| 910 | [Joan Cermeño](https://github.com/JoanCermeno) <sub>&#64;JoanCermeno</sub> | **12** | 18 | <sub>Portuguesa, Venezuela</sub> |
+| 911 | [Angel Mavare](https://github.com/angelmavare) <sub>&#64;angelmavare</sub> | **12** | 17 | <sub>Venezuela</sub> |
+| 912 | [Luis Lujano](https://github.com/Lujano) <sub>&#64;Lujano</sub> | **12** | 17 | <sub>Venezuela</sub> |
+| 913 | [César Rosario](https://github.com/cccsar) <sub>&#64;cccsar</sub> | **12** | 16 | <sub>Caracas, Venezuela</sub> |
+| 914 | [César Rojas](https://github.com/cexareds) <sub>&#64;cexareds</sub> | **12** | 16 | <sub>Venezuela</sub> |
+| 915 | [Jiuly Alexandra Rojas](https://github.com/jiuly256) <sub>&#64;jiuly256</sub> | **12** | 16 | <sub>Caracas Venezuela</sub> |
+| 916 | [Jovana Davalillo](https://github.com/jovanad29) <sub>&#64;jovanad29</sub> | **12** | 16 | <sub>Venezuela</sub> |
+| 917 | [Federico Teixeira Garrido](https://github.com/fedeteixeira) <sub>&#64;fedeteixeira</sub> | **12** | 15 | <sub>Venezuela</sub> |
+| 918 | [Nerio Navea](https://github.com/nerionavea) <sub>&#64;nerionavea</sub> | **12** | 15 | <sub>Maracaibo - Venezuela</sub> |
+| 919 | [itsmiguelrojas](https://github.com/itsmiguelrojas) <sub>&#64;itsmiguelrojas</sub> | **12** | 14 | <sub>Venezuela</sub> |
+| 920 | [Omar](https://github.com/omarperezr) <sub>&#64;omarperezr</sub> | **12** | 14 | <sub>Venezuela</sub> |
+| 921 | [Sean Gonzalez Abreu](https://github.com/SeanGonzalezAbreu) <sub>&#64;SeanGonzalezAbreu</sub> | **12** | 14 | <sub>Maracaibo,Venezuela.</sub> |
+| 922 | [Sergio Bruni](https://github.com/sergebruni) <sub>&#64;sergebruni</sub> | **12** | 13 | <sub>Venezuela</sub> |
+| 923 | [Jose Martinez](https://github.com/xRayderx) <sub>&#64;xRayderx</sub> | **12** | 13 | <sub>Venezuela</sub> |
+| 924 | [Ali-z](https://github.com/alivierz) <sub>&#64;alivierz</sub> | **12** | 12 | <sub>Venezuela, Edo miranda</sub> |
+| 925 | [Ezequiel Vasquez](https://github.com/Ezikiel103) <sub>&#64;Ezikiel103</sub> | **12** | 12 | <sub>Venezuela</sub> |
+| 926 | [Blas Oronoz](https://github.com/macizomedia) <sub>&#64;macizomedia</sub> | **12** | 12 | <sub>Ciudad Guayana, Venezuela</sub> |
+| 927 | [Shireen Pierre](https://github.com/SPierre93) <sub>&#64;SPierre93</sub> | **12** | 12 | <sub>Port-of-Spain, Trinidad, W.I.</sub> |
+| 928 | [Gilberto Marcano](https://github.com/gilbertomarcano) <sub>&#64;gilbertomarcano</sub> | **12** | 11 | <sub>Venezuela</sub> |
+| 929 | [Lartrax](https://github.com/Old-Lx) <sub>&#64;Old-Lx</sub> | **12** | 11 | <sub>Venezuela</sub> |
 | 930 | [Jean Odriozola](https://github.com/erjeank25) <sub>&#64;erjeank25</sub> | **12** | 10 | <sub>Venezuela</sub> |
 | 931 | [Cristian Baczek](https://github.com/Kobalt09) <sub>&#64;Kobalt09</sub> | **12** | 10 | <sub>Venezuela, Estado Bolivar, Ciud…</sub> |
 | 932 | [Joel Gómez](https://github.com/joelgomezb) <sub>&#64;joelgomezb</sub> | **12** | 8 | <sub>Caracas , Venezuela</sub> |

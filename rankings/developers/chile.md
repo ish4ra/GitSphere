@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/EstebanFuentealba"><img src="https://avatars.githubusercontent.com/u/442927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstebanFuentealba"><b>Esteban Fuentealba</b></a><br><sub>&#64;EstebanFuentealba</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">208</td>
 <td><sub>Talcahuano, Chile</sub></td>
 </tr>
@@ -528,23 +528,23 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/darkxex"><img src="https://avatars.githubusercontent.com/u/17991404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkxex"><b>AngelXex</b></a><br><sub>&#64;darkxex</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">161</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/vinavfx"><img src="https://avatars.githubusercontent.com/u/40272695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinavfx"><b>Francisco Contreras</b></a><br><sub>&#64;vinavfx</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">15</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/jlobos"><img src="https://avatars.githubusercontent.com/u/11975868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlobos"><b>Lobito</b></a><br><sub>&#64;jlobos</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">46</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/darkxex"><img src="https://avatars.githubusercontent.com/u/17991404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkxex"><b>AngelXex</b></a><br><sub>&#64;darkxex</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">161</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -813,10 +813,10 @@
 | 179 | [Niba](https://github.com/niba291) <sub>&#64;niba291</sub> | **101** | 22 | <sub>Chile</sub> |
 | 180 | [Yerko Ortiz](https://github.com/yerkortiz) <sub>&#64;yerkortiz</sub> | **101** | 10 | <sub>Chile</sub> |
 | 181 | [Erasmo Hernández](https://github.com/erasmoh) <sub>&#64;erasmoh</sub> | **100** | 72 | <sub>Chile</sub> |
-| 182 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **100** | 29 | <sub>Santiago, Chile</sub> |
-| 183 | [Matias Trujillo](https://github.com/UpperCod) <sub>&#64;UpperCod</sub> | **99** | 169 | <sub>chile</sub> |
-| 184 | [Fernando](https://github.com/fernandosmither) <sub>&#64;fernandosmither</sub> | **99** | 53 | <sub>Santiago, Chile</sub> |
-| 185 | [Carlos](https://github.com/CxrlosKenobi) <sub>&#64;CxrlosKenobi</sub> | **99** | 30 | <sub>Chile</sub> |
+| 182 | [Carlos](https://github.com/CxrlosKenobi) <sub>&#64;CxrlosKenobi</sub> | **100** | 30 | <sub>Chile</sub> |
+| 183 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **100** | 29 | <sub>Santiago, Chile</sub> |
+| 184 | [Matias Trujillo](https://github.com/UpperCod) <sub>&#64;UpperCod</sub> | **99** | 169 | <sub>chile</sub> |
+| 185 | [Fernando](https://github.com/fernandosmither) <sub>&#64;fernandosmither</sub> | **99** | 53 | <sub>Santiago, Chile</sub> |
 | 186 | [Jairinho](https://github.com/tangzero) <sub>&#64;tangzero</sub> | **99** | 18 | <sub>Viña del Mar, Chile</sub> |
 | 187 | [Ismael Gómez Schmidt](https://github.com/Bustami) <sub>&#64;Bustami</sub> | **98** | 56 | <sub>Chile</sub> |
 | 188 | [JC Olivares](https://github.com/juancri) <sub>&#64;juancri</sub> | **98** | 55 | <sub>Santiago, Chile</sub> |

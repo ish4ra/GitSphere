@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/gemini-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gemini-testing/looks-same"><b>gemini-testing/looks-same</b></a><br><sub>Node.js library for comparing images</sub></td>
 <td align="right"><b>826</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/oxyde"><b>mr-fatalyst/oxyde</b></a><br><sub>Oxyde ORM is a type-safe, Pydantic-centric asynchronous ORM with a high-performance Rust core designed for clarity, spe…</sub></td>
-<td align="right"><b>786</b></td>
+<td align="right"><b>787</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">109</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/svlada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svlada/springboot-security-jwt"><b>svlada/springboot-security-jwt</b></a><br><sub>Token-based authentication using Spring Boot and JWT.</sub></td>
 <td align="right"><b>739</b></td>
 <td align="right">357</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>739</b></td>
-<td align="right">109</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">62</td>

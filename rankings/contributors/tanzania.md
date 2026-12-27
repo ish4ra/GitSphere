@@ -1047,9 +1047,9 @@
 | 211 | [Emmanuel Charles](https://github.com/Vanadizy) <sub>&#64;Vanadizy</sub> | **253** | 242 | 0 | 0 | 0 |
 | 212 | [ATHUMANI](https://github.com/athumani1245) <sub>&#64;athumani1245</sub> | **253** | 180 | 70 | 0 | 0 |
 | 213 | [Okello Gerald](https://github.com/okellogerald) <sub>&#64;okellogerald</sub> | **250** | 245 | 0 | 0 | 0 |
-| 214 | [TarXemo](https://github.com/tarxemo) <sub>&#64;tarxemo</sub> | **249** | 230 | 2 | 0 | 0 |
-| 215 | [Beatrice Mkumbo](https://github.com/mkumbobeaty) <sub>&#64;mkumbobeaty</sub> | **249** | 103 | 69 | 72 | 0 |
-| 216 | [Joshua Marandi](https://github.com/joshuaMarandi) <sub>&#64;joshuaMarandi</sub> | **248** | 240 | 0 | 0 | 0 |
+| 214 | [Beatrice Mkumbo](https://github.com/mkumbobeaty) <sub>&#64;mkumbobeaty</sub> | **249** | 103 | 69 | 72 | 0 |
+| 215 | [Joshua Marandi](https://github.com/joshuaMarandi) <sub>&#64;joshuaMarandi</sub> | **248** | 240 | 0 | 0 | 0 |
+| 216 | [TarXemo](https://github.com/tarxemo) <sub>&#64;tarxemo</sub> | **248** | 229 | 2 | 0 | 0 |
 | 217 | [Msambili Ndaga](https://github.com/msabenda) <sub>&#64;msabenda</sub> | **246** | 206 | 19 | 0 | 1 |
 | 218 | [Renfrid Ngolongolo](https://github.com/renfrid) <sub>&#64;renfrid</sub> | **244** | 231 | 12 | 0 | 0 |
 | 219 | [BENETH EMMANUEL](https://github.com/BENETHNGOSWE) <sub>&#64;BENETHNGOSWE</sub> | **243** | 223 | 3 | 0 | 0 |
@@ -1890,7 +1890,7 @@
 | 🥈 | [Bethuel Mmbaga](https://github.com/bcmmbaga) <sub>&#64;bcmmbaga</sub> | **166** | #135 |
 | 🥉 | [elius mgani](https://github.com/av-dev2) <sub>&#64;av-dev2</sub> | **87** | #8 |
 | 4 | [Ilakoze Jumanne](https://github.com/cozej4) <sub>&#64;cozej4</sub> | **72** | #21 |
-| 5 | [Beatrice Mkumbo](https://github.com/mkumbobeaty) <sub>&#64;mkumbobeaty</sub> | **72** | #215 |
+| 5 | [Beatrice Mkumbo](https://github.com/mkumbobeaty) <sub>&#64;mkumbobeaty</sub> | **72** | #214 |
 | 6 | [andylamax](https://github.com/andylamax) <sub>&#64;andylamax</sub> | **68** | #62 |
 | 7 | [Ayubu Kayange](https://github.com/Kayange123) <sub>&#64;Kayange123</sub> | **58** | #75 |
 | 8 | [RONALD HENRY CHAULA](https://github.com/ronaldchaula) <sub>&#64;ronaldchaula</sub> | **44** | #107 |

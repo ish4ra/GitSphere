@@ -647,21 +647,21 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/WyriHaximus"><img src="https://avatars.githubusercontent.com/u/147145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WyriHaximus"><b>Cees-Jan Kiewiet</b></a><br><sub>&#64;WyriHaximus · 658 followers</sub></td>
+<td align="right"><b>4,766</b></td>
+<td align="right">3,764</td>
+<td align="right">712</td>
+<td align="right">275</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/bout3fiddy"><img src="https://avatars.githubusercontent.com/u/11488427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bout3fiddy"><b>fiddyresearch</b></a><br><sub>&#64;bout3fiddy · 218 followers</sub></td>
 <td align="right"><b>4,710</b></td>
 <td align="right">4,417</td>
 <td align="right">261</td>
 <td align="right">2</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/WyriHaximus"><img src="https://avatars.githubusercontent.com/u/147145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WyriHaximus"><b>Cees-Jan Kiewiet</b></a><br><sub>&#64;WyriHaximus · 658 followers</sub></td>
-<td align="right"><b>4,709</b></td>
-<td align="right">3,725</td>
-<td align="right">684</td>
-<td align="right">285</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1023,8 +1023,8 @@
 | 187 | [Witek ten Hove](https://github.com/witusj) <sub>&#64;witusj</sub> | **1,902** | 1,687 | 66 | 0 | 147 |
 | 188 | [Mher Kazandjian](https://github.com/mherkazandjian) <sub>&#64;mherkazandjian</sub> | **1,895** | 1,456 | 253 | 24 | 152 |
 | 189 | [Timo Glastra](https://github.com/TimoGlastra) <sub>&#64;TimoGlastra</sub> | **1,883** | 557 | 438 | 767 | 109 |
-| 190 | [Arnout Engelen](https://github.com/raboof) <sub>&#64;raboof</sub> | **1,867** | 579 | 329 | 747 | 164 |
-| 191 | [Michiel Westerbeek](https://github.com/happylinks) <sub>&#64;happylinks</sub> | **1,855** | 1,664 | 165 | 6 | 11 |
+| 190 | [Michiel Westerbeek](https://github.com/happylinks) <sub>&#64;happylinks</sub> | **1,855** | 1,664 | 165 | 6 | 11 |
+| 191 | [Arnout Engelen](https://github.com/raboof) <sub>&#64;raboof</sub> | **1,852** | 574 | 326 | 736 | 166 |
 | 192 | [Roman Pronskiy](https://github.com/pronskiy) <sub>&#64;pronskiy</sub> | **1,849** | 1,651 | 109 | 38 | 25 |
 | 193 | [Nicolò Ribaudo](https://github.com/nicolo-ribaudo) <sub>&#64;nicolo-ribaudo</sub> | **1,849** | 537 | 354 | 821 | 108 |
 | 194 | [Rico Hermans](https://github.com/rix0rrr) <sub>&#64;rix0rrr</sub> | **1,844** | 687 | 443 | 645 | 60 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,340 of 2,493 discovered developers (1,153 awaiting measurement).
+- **Measured:** 1,340 of 2,500 discovered developers (1,160 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

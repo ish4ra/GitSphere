@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">110</td>
+<td align="right"><b>202</b></td>
+<td align="right">111</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/abs-223"><img src="https://avatars.githubusercontent.com/u/177324232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abs-223"><b>Amadou Batié Sidibé</b></a><br><sub>&#64;abs-223</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
@@ -869,8 +869,8 @@
 | 235 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **1** | 21 | <sub>Mali</sub> |
 | 236 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |
 | 237 | [Malet Sidibe](https://github.com/sidibemallet8-sudo) <sub>&#64;sidibemallet8-sudo</sub> | **1** | 19 | <sub>MALI</sub> |
-| 238 | [Maimouna T. Coulibaly](https://github.com/mymunah-07lmtc) <sub>&#64;mymunah-07lmtc</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
-| 239 | [Noumouténè Traoré](https://github.com/Noum684) <sub>&#64;Noum684</sub> | **1** | 17 | <sub>Mali</sub> |
+| 238 | [Noumouténè Traoré](https://github.com/Noum684) <sub>&#64;Noum684</sub> | **1** | 18 | <sub>Mali</sub> |
+| 239 | [Maimouna T. Coulibaly](https://github.com/mymunah-07lmtc) <sub>&#64;mymunah-07lmtc</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
 | 240 | [Fatou Touré](https://github.com/phatwo) <sub>&#64;phatwo</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
 | 241 | [Mr Robot](https://github.com/camara-eng) <sub>&#64;camara-eng</sub> | **1** | 14 | <sub>MALI</sub> |
 | 242 | [Logic-pro](https://github.com/Logic-pro263) <sub>&#64;Logic-pro263</sub> | **1** | 13 | <sub>Bamako</sub> |

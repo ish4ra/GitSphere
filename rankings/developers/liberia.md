@@ -734,8 +734,8 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Isaac Doe](https://github.com/DoeIsaac) <sub>&#64;DoeIsaac</sub> | **2** | 19 | <sub>Monrovia, Liberia</sub> |
 | 102 | [Tokpah V. Sanjue](https://github.com/tokpahsanjue) <sub>&#64;tokpahsanjue</sub> | **2** | 19 | <sub>17th Street, Sinkor, Monrovia,…</sub> |
-| 103 | [Morris B. Kamara](https://github.com/Morrisicode) <sub>&#64;Morrisicode</sub> | **2** | 14 | <sub>Montserrado County, Republic of…</sub> |
-| 104 | [Archie Quewon](https://github.com/que-won) <sub>&#64;que-won</sub> | **2** | 13 | <sub>Liberia</sub> |
+| 103 | [Morris B. Kamara](https://github.com/Morrisicode) <sub>&#64;Morrisicode</sub> | **2** | 15 | <sub>Montserrado County, Republic of…</sub> |
+| 104 | [Archie Quewon](https://github.com/que-won) <sub>&#64;que-won</sub> | **2** | 14 | <sub>Liberia</sub> |
 | 105 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **2** | 11 | <sub>Liberia</sub> |
 | 106 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | 10 | <sub>Liberia</sub> |
 | 107 | [MorrisNexGenAI](https://github.com/MorrisNexGenAI) <sub>&#64;MorrisNexGenAI</sub> | **2** | 10 | <sub>Africa(Liberia)</sub> |

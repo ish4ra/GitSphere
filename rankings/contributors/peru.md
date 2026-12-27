@@ -602,19 +602,19 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/joedayz"><img src="https://avatars.githubusercontent.com/u/1118135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joedayz"><b>José Díaz</b></a><br><sub>&#64;joedayz · 620 followers</sub></td>
-<td align="right"><b>1,156</b></td>
-<td align="right">1,086</td>
-<td align="right">26</td>
+<td><a href="https://github.com/LTasaycoQ"><img src="https://avatars.githubusercontent.com/u/183169172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LTasaycoQ"><b>Luis Tasayco</b></a><br><sub>&#64;LTasaycoQ · 4 followers</sub></td>
+<td align="right"><b>1,144</b></td>
+<td align="right">1,116</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/LTasaycoQ"><img src="https://avatars.githubusercontent.com/u/183169172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LTasaycoQ"><b>Luis Tasayco</b></a><br><sub>&#64;LTasaycoQ · 4 followers</sub></td>
-<td align="right"><b>1,144</b></td>
-<td align="right">1,116</td>
-<td align="right">0</td>
+<td><a href="https://github.com/joedayz"><img src="https://avatars.githubusercontent.com/u/1118135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joedayz"><b>José Díaz</b></a><br><sub>&#64;joedayz · 620 followers</sub></td>
+<td align="right"><b>1,133</b></td>
+<td align="right">1,066</td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -944,12 +944,12 @@
 | 108 | [Andree Valle Campos](https://github.com/avallecam) <sub>&#64;avallecam</sub> | **741** | 513 | 98 | 27 | 85 |
 | 109 | [Diego Di Natale](https://github.com/dinatalediego) <sub>&#64;dinatalediego</sub> | **733** | 570 | 83 | 0 | 29 |
 | 110 | [Luis Fernando Ch R](https://github.com/Luis3Fernando) <sub>&#64;Luis3Fernando</sub> | **732** | 689 | 28 | 0 | 0 |
-| 111 | [Oromion](https://github.com/carlosal1015) <sub>&#64;carlosal1015</sub> | **725** | 680 | 7 | 4 | 18 |
-| 112 | [Jose A. Quispe](https://github.com/pollitoconpapass) <sub>&#64;pollitoconpapass</sub> | **721** | 484 | 223 | 0 | 0 |
-| 113 | [Brian Rodriguez](https://github.com/brodriro) <sub>&#64;brodriro</sub> | **717** | 620 | 82 | 3 | 0 |
-| 114 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **716** | 331 | 222 | 8 | 148 |
-| 115 | [Efrain Vitorino Marin](https://github.com/lovito99) <sub>&#64;lovito99</sub> | **713** | 598 | 80 | 1 | 0 |
-| 116 | [Eduardo](https://github.com/Anexsoft) <sub>&#64;Anexsoft</sub> | **710** | 707 | 1 | 0 | 0 |
+| 111 | [Jose A. Quispe](https://github.com/pollitoconpapass) <sub>&#64;pollitoconpapass</sub> | **721** | 484 | 223 | 0 | 0 |
+| 112 | [Brian Rodriguez](https://github.com/brodriro) <sub>&#64;brodriro</sub> | **717** | 620 | 82 | 3 | 0 |
+| 113 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **716** | 331 | 222 | 8 | 148 |
+| 114 | [Efrain Vitorino Marin](https://github.com/lovito99) <sub>&#64;lovito99</sub> | **713** | 598 | 80 | 1 | 0 |
+| 115 | [Eduardo](https://github.com/Anexsoft) <sub>&#64;Anexsoft</sub> | **710** | 707 | 1 | 0 | 0 |
+| 116 | [Oromion](https://github.com/carlosal1015) <sub>&#64;carlosal1015</sub> | **708** | 663 | 7 | 4 | 18 |
 | 117 | [charles paul requena palomino](https://github.com/chafarleston) <sub>&#64;chafarleston</sub> | **695** | 685 | 0 | 0 | 0 |
 | 118 | [Gh0st1608](https://github.com/gh0st1608) <sub>&#64;gh0st1608</sub> | **685** | 518 | 150 | 1 | 0 |
 | 119 | [Ariel Omar Carrión Alcocer](https://github.com/aomineDev) <sub>&#64;aomineDev</sub> | **677** | 411 | 102 | 62 | 99 |
@@ -1913,7 +1913,7 @@
 | 7 | [Shiara Arauzo](https://github.com/shiarauzo) <sub>&#64;shiarauzo</sub> | **281** | #19 |
 | 8 | [Marcelo Vizcarra](https://github.com/mavix21) <sub>&#64;mavix21</sub> | **207** | #36 |
 | 9 | [Yade Bravo](https://github.com/YadeWira) <sub>&#64;YadeWira</sub> | **163** | #15 |
-| 10 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **148** | #114 |
+| 10 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **148** | #113 |
 
 </details>
 

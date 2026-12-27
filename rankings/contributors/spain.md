@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Microck"><img src="https://avatars.githubusercontent.com/u/45483921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Microck"><b>Microck</b></a><br><sub>&#64;Microck · 152 followers</sub></td>
+<td><a href="https://github.com/Microck"><img src="https://avatars.githubusercontent.com/u/45483921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Microck"><b>Microck</b></a><br><sub>&#64;Microck · 160 followers</sub></td>
 <td align="right"><b>15,719</b></td>
 <td align="right">11,664</td>
 <td align="right">2,506</td>
@@ -206,6 +206,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kikobeats"><b>Jose Francisco &#39;Kiko&#39; Verdú Gambín</b></a><br><sub>&#64;Kikobeats · 1,749 followers</sub></td>
+<td align="right"><b>9,809</b></td>
+<td align="right">7,001</td>
+<td align="right">2,552</td>
+<td align="right">48</td>
+<td align="right">189</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/danipen"><img src="https://avatars.githubusercontent.com/u/501613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danipen"><b>Daniel Peñalba</b></a><br><sub>&#64;danipen · 39 followers</sub></td>
 <td align="right"><b>9,755</b></td>
 <td align="right">9,251</td>
@@ -214,7 +223,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/guplem"><img src="https://avatars.githubusercontent.com/u/11029629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guplem"><b>Guillem Poy</b></a><br><sub>&#64;guplem · 26 followers</sub></td>
 <td align="right"><b>9,363</b></td>
 <td align="right">5,723</td>
@@ -223,7 +232,7 @@
 <td align="right">1,334</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/theypsilon"><img src="https://avatars.githubusercontent.com/u/852246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theypsilon"><b>José Manuel Barroso Galindo</b></a><br><sub>&#64;theypsilon · 189 followers</sub></td>
 <td align="right"><b>9,178</b></td>
 <td align="right">9,121</td>
@@ -232,7 +241,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/1995parham"><img src="https://avatars.githubusercontent.com/u/8181240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1995parham"><b>Parham Alvani</b></a><br><sub>&#64;1995parham · 2,078 followers</sub></td>
 <td align="right"><b>9,116</b></td>
 <td align="right">8,671</td>
@@ -241,7 +250,7 @@
 <td align="right">55</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/manuparra"><img src="https://avatars.githubusercontent.com/u/7033451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuparra"><b>Manuel Parra-Royón</b></a><br><sub>&#64;manuparra · 126 followers</sub></td>
 <td align="right"><b>8,973</b></td>
 <td align="right">8,953</td>
@@ -250,22 +259,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfarcic"><b>Viktor Farcic</b></a><br><sub>&#64;vfarcic · 3,314 followers</sub></td>
-<td align="right"><b>8,616</b></td>
-<td align="right">5,626</td>
-<td align="right">1,539</td>
-<td align="right">187</td>
-<td align="right">1,230</td>
-</tr>
-<tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kikobeats"><b>Jose Francisco &#39;Kiko&#39; Verdú Gambín</b></a><br><sub>&#64;Kikobeats · 1,749 followers</sub></td>
-<td align="right"><b>8,605</b></td>
-<td align="right">6,367</td>
-<td align="right">2,104</td>
-<td align="right">33</td>
-<td align="right">82</td>
+<td><a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfarcic"><b>Viktor Farcic</b></a><br><sub>&#64;vfarcic · 3,314 followers</sub></td>
+<td align="right"><b>8,734</b></td>
+<td align="right">5,562</td>
+<td align="right">1,619</td>
+<td align="right">198</td>
+<td align="right">1,320</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Bulletdev"><img src="https://avatars.githubusercontent.com/u/109600318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bulletdev"><b>Michael D.</b></a><br><sub>&#64;Bulletdev · 207 followers</sub></td>
+<td><a href="https://github.com/Bulletdev"><img src="https://avatars.githubusercontent.com/u/109600318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bulletdev"><b>Michael D.</b></a><br><sub>&#64;Bulletdev · 208 followers</sub></td>
 <td align="right"><b>3,038</b></td>
 <td align="right">2,532</td>
 <td align="right">184</td>
@@ -1877,7 +1877,7 @@
 | 7 | [Juan Emmanuel Johnson](https://github.com/jejjohnson) <sub>&#64;jejjohnson</sub> | **3,853** | #13 |
 | 8 | [Rubentxu](https://github.com/Rubentxu) <sub>&#64;Rubentxu</sub> | **3,345** | #7 |
 | 9 | [Quino Terrasa](https://github.com/espetro) <sub>&#64;espetro</sub> | **2,945** | #12 |
-| 10 | [Microck](https://github.com/Microck) <sub>&#64;Microck</sub> | **2,506** | #11 |
+| 10 | [Jose Francisco &#39;Kiko&#39; Verdú Gambín](https://github.com/Kikobeats) <sub>&#64;Kikobeats</sub> | **2,552** | #21 |
 
 </details>
 
@@ -1913,7 +1913,7 @@
 | 7 | [Microck](https://github.com/Microck) <sub>&#64;Microck</sub> | **1,461** | #11 |
 | 8 | [Sergio Valverde](https://github.com/svg153) <sub>&#64;svg153</sub> | **1,445** | #51 |
 | 9 | [CPerezz](https://github.com/CPerezz) <sub>&#64;CPerezz</sub> | **1,385** | #72 |
-| 10 | [Guillem Poy](https://github.com/guplem) <sub>&#64;guplem</sub> | **1,334** | #22 |
+| 10 | [Guillem Poy](https://github.com/guplem) <sub>&#64;guplem</sub> | **1,334** | #23 |
 
 </details>
 

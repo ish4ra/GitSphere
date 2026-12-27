@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/django-bona-blog"><b>Williano/django-bona-blog</b></a><br><sub>A Django blog app with features of a standard blogging platform.</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">54</td>
 <td>JavaScript</td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/locationpicker"><b>blackmann/locationpicker</b></a><br><sub>Location picker for Flutter.</sub></td>
 <td align="right"><b>171</b></td>
-<td align="right">172</td>
+<td align="right">171</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/fortharris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fortharris/Pcode"><b>fortharris/Pcode</b></a><br><sub>Python 3 IDE</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>

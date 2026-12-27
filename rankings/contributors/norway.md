@@ -836,21 +836,21 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bep"><b>Bjørn Erik Pedersen</b></a><br><sub>&#64;bep · 2,538 followers</sub></td>
+<td align="right"><b>2,926</b></td>
+<td align="right">2,029</td>
+<td align="right">657</td>
+<td align="right">43</td>
+<td align="right">168</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/master3395"><img src="https://avatars.githubusercontent.com/u/4199669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/master3395"><b>Master3395</b></a><br><sub>&#64;master3395 · 21 followers</sub></td>
 <td align="right"><b>2,919</b></td>
 <td align="right">1,984</td>
 <td align="right">894</td>
 <td align="right">3</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bep"><b>Bjørn Erik Pedersen</b></a><br><sub>&#64;bep · 2,537 followers</sub></td>
-<td align="right"><b>2,911</b></td>
-<td align="right">2,020</td>
-<td align="right">645</td>
-<td align="right">44</td>
-<td align="right">173</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,489 discovered developers (1,144 awaiting measurement).
+- **Measured:** 1,345 of 2,496 discovered developers (1,151 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 167 in round 1.

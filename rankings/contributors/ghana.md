@@ -1064,7 +1064,7 @@
 | 228 | [Samuel Agbenyo](https://github.com/Sonnysam) <sub>&#64;Sonnysam</sub> | **355** | 295 | 42 | 16 | 1 |
 | 229 | [Ernest Essien](https://github.com/Grandkojo) <sub>&#64;Grandkojo</sub> | **352** | 283 | 49 | 0 | 0 |
 | 230 | [Jojo Duke](https://github.com/JojoDuke) <sub>&#64;JojoDuke</sub> | **351** | 334 | 5 | 0 | 0 |
-| 231 | [Bright Etornam Sunu](https://github.com/iamEtornam) <sub>&#64;iamEtornam</sub> | **350** | 270 | 47 | 0 | 4 |
+| 231 | [Bright Etornam Sunu](https://github.com/iamEtornam) <sub>&#64;iamEtornam</sub> | **348** | 266 | 48 | 0 | 4 |
 | 232 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **347** | 279 | 43 | 1 | 1 |
 | 233 | [whoiscantell](https://github.com/abdulmajeedsualihu) <sub>&#64;abdulmajeedsualihu</sub> | **344** | 321 | 0 | 0 | 0 |
 | 234 | [Maxwell Adomako](https://github.com/MaxiFine) <sub>&#64;MaxiFine</sub> | **341** | 303 | 35 | 0 | 0 |

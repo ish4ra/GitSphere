@@ -557,6 +557,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover · 429 followers</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">598</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/zubinqayam"><img src="https://avatars.githubusercontent.com/u/221898115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubinqayam"><b>Zubin Qayam</b></a><br><sub>&#64;zubinqayam · 11 followers</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">415</td>
@@ -565,7 +574,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/montherwaili"><img src="https://avatars.githubusercontent.com/u/296135454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/montherwaili"><b>Almonther Alwaili</b></a><br><sub>&#64;montherwaili · 2 followers</sub></td>
 <td align="right"><b>601</b></td>
 <td align="right">588</td>
@@ -574,22 +583,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Talal-88"><img src="https://avatars.githubusercontent.com/u/210650633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Talal-88"><b>Talal Al-Bulushi</b></a><br><sub>&#64;Talal-88 · 6 followers</sub></td>
 <td align="right"><b>601</b></td>
 <td align="right">434</td>
 <td align="right">63</td>
 <td align="right">0</td>
 <td align="right">88</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover · 430 followers</sub></td>
-<td align="right"><b>595</b></td>
-<td align="right">581</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -638,15 +638,6 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 133 followers</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">360</td>
-<td align="right">90</td>
-<td align="right">14</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/ikhlas29"><img src="https://avatars.githubusercontent.com/u/147918096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikhlas29"><b>Ikhlas Al Khusaibi</b></a><br><sub>&#64;ikhlas29 · 0 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">138</td>
@@ -655,7 +646,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/X0D4N"><img src="https://avatars.githubusercontent.com/u/118291130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/X0D4N"><b>Fahad Abdulla</b></a><br><sub>&#64;X0D4N · 5 followers</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">450</td>
@@ -664,7 +655,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/rajiv-rathod"><img src="https://avatars.githubusercontent.com/u/110773575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajiv-rathod"><b>Rajiv Rathod</b></a><br><sub>&#64;rajiv-rathod · 15 followers</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">455</td>
@@ -673,13 +664,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Mohammed98112"><img src="https://avatars.githubusercontent.com/u/277403591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed98112"><b>Mohammed AL-Hasani</b></a><br><sub>&#64;Mohammed98112 · 3 followers</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">397</td>
 <td align="right">57</td>
 <td align="right">13</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 133 followers</sub></td>
+<td align="right"><b>481</b></td>
+<td align="right">328</td>
+<td align="right">83</td>
+<td align="right">14</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1771,7 +1771,7 @@
 | 🥇 | [Ishaq AL balushi GTR](https://github.com/EngIshaqalbalushi) <sub>&#64;EngIshaqalbalushi</sub> | **554** | #53 |
 | 🥈 | [HaithamAlbusaidi](https://github.com/Haitham-Albusaidi) <sub>&#64;Haitham-Albusaidi</sub> | **361** | #29 |
 | 🥉 | [Kumail ALAjmi](https://github.com/kumail-alajmi88) <sub>&#64;kumail-alajmi88</sub> | **357** | #74 |
-| 4 | [Ikhlas Al Khusaibi](https://github.com/ikhlas29) <sub>&#64;ikhlas29</sub> | **355** | #70 |
+| 4 | [Ikhlas Al Khusaibi](https://github.com/ikhlas29) <sub>&#64;ikhlas29</sub> | **355** | #69 |
 | 5 | [Shihab](https://github.com/shihabal3amri) <sub>&#64;shihabal3amri</sub> | **239** | #14 |
 | 6 | [Mariya Nabhan](https://github.com/Mariya-2001) <sub>&#64;Mariya-2001</sub> | **195** | #86 |
 | 7 | [Al-Jolanda Al-Handhali](https://github.com/AljolandaAlhandhali) <sub>&#64;AljolandaAlhandhali</sub> | **150** | #42 |
@@ -1794,7 +1794,7 @@
 | 6 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **271** | #44 |
 | 7 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **228** | #66 |
 | 8 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **221** | #22 |
-| 9 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **88** | #62 |
+| 9 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **88** | #63 |
 | 10 | [Fatemeh Arabi](https://github.com/FatemehArabi860303) <sub>&#64;FatemehArabi860303</sub> | **84** | #159 |
 
 </details>

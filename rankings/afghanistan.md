@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-rejects"><b>AntiCope/meteor-rejects</b></a><br><sub>An addon to Meteor Client with features that won&#39;t be added to Meteor. Because they were either rejected or are ports f…</sub></td>
 <td align="right"><b>700</b></td>
-<td align="right">229</td>
+<td align="right">230</td>
 <td>Java</td>
 </tr>
 <tr>

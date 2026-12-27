@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/Bright-Phiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bright-Phiri/JavaFX-Library-Management-Information-System"><b>Bright-Phiri/JavaFX-Library-Management-Information-System</b></a><br><sub>A computerized system for Libraries to manage books, manage students, calculate fines, produce reports and manage daily…</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>

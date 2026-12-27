@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/AsyncTCP"><b>me-no-dev/AsyncTCP</b></a> <sub>archived</sub><br><sub>Async TCP Library for ESP32</sub></td>
-<td align="right"><b>798</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">491</td>
 <td>C++</td>
 </tr>
@@ -662,23 +662,23 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/irusanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irusanov/ZenTimings"><b>irusanov/ZenTimings</b></a></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>761</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
+<td align="right"><b>751</b></td>
+<td align="right">61</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/skaslev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skaslev/gl3w"><b>skaslev/gl3w</b></a><br><sub>Simple OpenGL core profile loading</sub></td>
 <td align="right"><b>750</b></td>
 <td align="right">163</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">61</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/vydimitrov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydimitrov/react-countdown-circle-timer"><b>vydimitrov/react-countdown-circle-timer</b></a><br><sub>Lightweight React/React Native countdown timer component with color and progress animation based on SVG</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>717</b></td>
 <td align="right">87</td>
 <td>TypeScript</td>
 </tr>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/abdonkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdonkov/DSA"><b>abdonkov/DSA</b></a><br><sub>Data structures and algorithms in C#</sub></td>
 <td align="right"><b>710</b></td>
-<td align="right">118</td>
+<td align="right">117</td>
 <td>C#</td>
 </tr>
 <tr>

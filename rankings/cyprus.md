@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/ContentBlocker"><b>AdguardTeam/ContentBlocker</b></a><br><sub>Content blocking extension for Samsung Internet and Yandex Browser</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">160</td>
 <td>Java</td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/blitzarx1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blitzarx1/egui_graphs"><b>blitzarx1/egui&#95;graphs</b></a><br><sub>Interactive graph visualization widget for rust powered by egui and petgraph</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>723</b></td>
 <td align="right">76</td>
 <td>Rust</td>
 </tr>

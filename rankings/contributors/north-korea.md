@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/lijiaxing1997"><img src="https://avatars.githubusercontent.com/u/34918652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lijiaxing1997"><b>lijiaxing1997</b></a><br><sub>&#64;lijiaxing1997 · 218 followers</sub></td>
+<td><a href="https://github.com/lijiaxing1997"><img src="https://avatars.githubusercontent.com/u/34918652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lijiaxing1997"><b>lijiaxing1997</b></a><br><sub>&#64;lijiaxing1997 · 219 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">25</td>
 <td align="right">0</td>

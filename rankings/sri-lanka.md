@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/gamonoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gamonoid/icehrm"><b>gamonoid/icehrm</b></a><br><sub>Manage your employees easily with a robust and efficient Human Resource Management System</sub></td>
 <td align="right"><b>744</b></td>
-<td align="right">431</td>
+<td align="right">432</td>
 <td>JavaScript</td>
 </tr>
 <tr>

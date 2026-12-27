@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/SKB-TECH"><img src="https://avatars.githubusercontent.com/u/107865172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKB-TECH"><b>SKB-TECH</b></a><br><sub>&#64;SKB-TECH</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">92</td>
 <td><sub>DR CONGO</sub></td>
 </tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/josamuna"><img src="https://avatars.githubusercontent.com/u/15903230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josamuna"><b>Josue Isamuna Nkembo</b></a><br><sub>&#64;josamuna</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Democratic Republic of the Congo</sub></td>
 </tr>
 <tr>
@@ -833,7 +833,7 @@
 | 199 | [Christian Mwamba](https://github.com/natdiv9) <sub>&#64;natdiv9</sub> | **15** | 47 | <sub>Lubumbashi</sub> |
 | 200 | [Peter Ndengo](https://github.com/Frdrcpeter007) <sub>&#64;Frdrcpeter007</sub> | **15** | 40 | <sub>Kinshasa</sub> |
 | 201 | [Jonathan Monkila](https://github.com/JoeM1990) <sub>&#64;JoeM1990</sub> | **15** | 36 | <sub>kinshasa,RDC</sub> |
-| 202 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **15** | 34 | <sub>DRC 🇨🇩</sub> |
+| 202 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **15** | 35 | <sub>DRC 🇨🇩</sub> |
 | 203 | [Sombre Mael](https://github.com/Sombre-mael) <sub>&#64;Sombre-mael</sub> | **15** | 20 | <sub>Lubumbashi, RDC</sub> |
 | 204 | [Rebecca Tshikadile](https://github.com/beckyo6) <sub>&#64;beckyo6</sub> | **15** | 10 | <sub>DRC</sub> |
 | 205 | [Bienv VASIMA](https://github.com/bienv-007) <sub>&#64;bienv-007</sub> | **15** | 8 | <sub>Butembo, DRC</sub> |

@@ -1217,11 +1217,11 @@
 | 567 | [Abdiel Pinzón Carrera](https://github.com/AbdielP) <sub>&#64;AbdielP</sub> | **2** | 17 | <sub>Panama</sub> |
 | 568 | [Gabriel Alejandro Jaimes](https://github.com/jaimesbgab) <sub>&#64;jaimesbgab</sub> | **2** | 17 | <sub>Panama, Panama City</sub> |
 | 569 | [Jaison Palacio](https://github.com/jaisonabdiel25) <sub>&#64;jaisonabdiel25</sub> | **2** | 17 | <sub>Panama</sub> |
-| 570 | [dsMiguel](https://github.com/MxguelS) <sub>&#64;MxguelS</sub> | **2** | 17 | <sub>Panama</sub> |
-| 571 | [Carlos Delgado](https://github.com/cdelgadobusot) <sub>&#64;cdelgadobusot</sub> | **2** | 16 | <sub>Panama</sub> |
-| 572 | [Giovanny Jované](https://github.com/Gi0Gio) <sub>&#64;Gi0Gio</sub> | **2** | 16 | <sub>Panama</sub> |
-| 573 | [Abelardo Carcamo](https://github.com/AbelardoCarcamo) <sub>&#64;AbelardoCarcamo</sub> | **2** | 15 | <sub>Panama city, Panama.</sub> |
-| 574 | [Edgar Rosario](https://github.com/berserk50) <sub>&#64;berserk50</sub> | **2** | 15 | <sub>Panama</sub> |
+| 570 | [Giovanny Jované](https://github.com/Gi0Gio) <sub>&#64;Gi0Gio</sub> | **2** | 16 | <sub>Panama</sub> |
+| 571 | [dsMiguel](https://github.com/MxguelS) <sub>&#64;MxguelS</sub> | **2** | 16 | <sub>Panama</sub> |
+| 572 | [Abelardo Carcamo](https://github.com/AbelardoCarcamo) <sub>&#64;AbelardoCarcamo</sub> | **2** | 15 | <sub>Panama city, Panama.</sub> |
+| 573 | [Edgar Rosario](https://github.com/berserk50) <sub>&#64;berserk50</sub> | **2** | 15 | <sub>Panama</sub> |
+| 574 | [Carlos Delgado](https://github.com/cdelgadobusot) <sub>&#64;cdelgadobusot</sub> | **2** | 15 | <sub>Panama</sub> |
 | 575 | [Cristhian A Luna](https://github.com/devCluna) <sub>&#64;devCluna</sub> | **2** | 15 | <sub>Panama</sub> |
 | 576 | [Javier David Santos Sanchez](https://github.com/javiersantossanchez) <sub>&#64;javiersantossanchez</sub> | **2** | 15 | <sub>Panama</sub> |
 | 577 | [LaurySofy](https://github.com/LaurySofy09) <sub>&#64;LaurySofy09</sub> | **2** | 15 | <sub>Guararé, Los Santos, Panamá</sub> |

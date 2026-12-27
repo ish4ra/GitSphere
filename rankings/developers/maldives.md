@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CustomIcon"><img src="https://avatars.githubusercontent.com/u/43902347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CustomIcon"><b>ポキ</b></a><br><sub>&#64;CustomIcon</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">127</td>
 <td><sub>Male, Maldives</sub></td>
 </tr>
@@ -947,7 +947,7 @@
 | 305 | [Zaheen](https://github.com/zaheen) <sub>&#64;zaheen</sub> | **2** | 0 | <sub>Maldives</sub> |
 | 306 | [Ahmed Sharyph](https://github.com/AhmedSharyph) <sub>&#64;AhmedSharyph</sub> | **1** | 75 | <sub>Funadhoo, Shaviyani Atoll, Mald…</sub> |
 | 307 | [Mohamed Riuman](https://github.com/riuman21) <sub>&#64;riuman21</sub> | **1** | 20 | <sub>Maldives</sub> |
-| 308 | [Adam Dawood](https://github.com/BlazeMV) <sub>&#64;BlazeMV</sub> | **1** | 18 | <sub>Malé, Maldives</sub> |
+| 308 | [Adam Dawood](https://github.com/BlazeMV) <sub>&#64;BlazeMV</sub> | **1** | 19 | <sub>Malé, Maldives</sub> |
 | 309 | [Mohamed Wishan](https://github.com/wuksoy) <sub>&#64;wuksoy</sub> | **1** | 14 | <sub>Maldives</sub> |
 | 310 | [Ashaal Atheef](https://github.com/ashaalatheef021) <sub>&#64;ashaalatheef021</sub> | **1** | 13 | <sub>Maldives</sub> |
 | 311 | [abunawwaar](https://github.com/abunawwaar) <sub>&#64;abunawwaar</sub> | **1** | 12 | <sub>Maldives</sub> |

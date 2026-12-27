@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar · 566 followers</sub></td>
+<td align="right"><b>1,862</b></td>
+<td align="right">1,850</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/archy-rock3t-cloud"><img src="https://avatars.githubusercontent.com/u/6429715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/archy-rock3t-cloud"><b>Archy</b></a><br><sub>&#64;archy-rock3t-cloud · 15 followers</sub></td>
 <td align="right"><b>1,826</b></td>
 <td align="right">1,542</td>
 <td align="right">242</td>
 <td align="right">24</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar · 566 followers</sub></td>
-<td align="right"><b>1,781</b></td>
-<td align="right">1,770</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,102 discovered developers (802 awaiting measurement).
+- **Measured:** 1,300 of 2,197 discovered developers (897 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 20 of 150 in round 1.

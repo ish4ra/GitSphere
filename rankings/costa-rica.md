@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/clean-course"><b>Klerith/clean-course</b></a><br><sub>Repositorio del proyecto de Clean &amp; SOLID - Curso</sub></td>
 <td align="right"><b>173</b></td>
-<td align="right">920</td>
+<td align="right">919</td>
 <td>HTML</td>
 </tr>
 <tr>

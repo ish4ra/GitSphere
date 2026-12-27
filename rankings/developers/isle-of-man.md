@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>364</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>364</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
 
 </div>
 
@@ -786,7 +786,7 @@
 | 152 | [Nikola Georgiev](https://github.com/nikolacapitalx) <sub>&#64;nikolacapitalx</sub> | **1** | 0 | <sub>Isle of Man</sub> |
 | 153 | [Samuel Yap](https://github.com/samuelnubSNHS) <sub>&#64;samuelnubSNHS</sub> | **1** | 0 | <sub>Douglas, Isle of Man</sub> |
 | 154 | [Xuefei](https://github.com/xuefei123) <sub>&#64;xuefei123</sub> | **1** | 0 | <sub>Isle of Man</sub> |
-| 155 | [Gellings](https://github.com/Johno78) <sub>&#64;Johno78</sub> | **0** | 26 | <sub>Isle of Man</sub> |
+| 155 | [Gellings](https://github.com/Johno78) <sub>&#64;Johno78</sub> | **0** | 29 | <sub>Isle of Man</sub> |
 | 156 | [Katie Louise Snape](https://github.com/KSnape34) <sub>&#64;KSnape34</sub> | **0** | 26 | <sub>Isle of Man</sub> |
 | 157 | [Josh](https://github.com/jcomish) <sub>&#64;jcomish</sub> | **0** | 21 | <sub>Isle of Man</sub> |
 | 158 | [Rogelio M. Serrano Jr.](https://github.com/r0j3r) <sub>&#64;r0j3r</sub> | **0** | 20 | <sub>Isle of Man</sub> |

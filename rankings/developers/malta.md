@@ -964,7 +964,7 @@
 | 322 | [Aldric Gaudinot](https://github.com/aldric) <sub>&#64;aldric</sub> | **9** | 52 | <sub>Malta</sub> |
 | 323 | [Alejandro Cazorla](https://github.com/alecos008) <sub>&#64;alecos008</sub> | **9** | 47 | <sub>St. Paul&#39;s Bay, Malta</sub> |
 | 324 | [spark8899](https://github.com/spark8899) <sub>&#64;spark8899</sub> | **9** | 40 | <sub>Republic of Malta</sub> |
-| 325 | [David Stellini](https://github.com/davidstellini) <sub>&#64;davidstellini</sub> | **9** | 35 | <sub>Malta</sub> |
+| 325 | [David Stellini](https://github.com/davidstellini) <sub>&#64;davidstellini</sub> | **9** | 36 | <sub>Malta</sub> |
 | 326 | [Ahmet Bolat](https://github.com/bolatahmett) <sub>&#64;bolatahmett</sub> | **9** | 29 | <sub>Malta</sub> |
 | 327 | [Victor Hahn](https://github.com/victorhahncastell) <sub>&#64;victorhahncastell</sub> | **9** | 27 | <sub>Mellieħa, Malta</sub> |
 | 328 | [Daniel Micallef](https://github.com/danielMicallef) <sub>&#64;danielMicallef</sub> | **9** | 26 | <sub>Malta</sub> |

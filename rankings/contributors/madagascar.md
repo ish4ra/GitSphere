@@ -116,10 +116,10 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev · 627 followers</sub></td>
-<td align="right"><b>3,322</b></td>
-<td align="right">3,019</td>
-<td align="right">242</td>
+<td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev · 629 followers</sub></td>
+<td align="right"><b>3,289</b></td>
+<td align="right">2,990</td>
+<td align="right">239</td>
 <td align="right">8</td>
 <td align="right">0</td>
 </tr>
@@ -377,9 +377,9 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa · 407 followers</sub></td>
-<td align="right"><b>1,111</b></td>
-<td align="right">1,071</td>
+<td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa · 406 followers</sub></td>
+<td align="right"><b>1,082</b></td>
+<td align="right">1,041</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhosTHaise"><b>Fitiavana Sambatra</b></a><br><sub>&#64;GhosTHaise · 210 followers</sub></td>
+<td><a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhosTHaise"><b>Fitiavana Sambatra</b></a><br><sub>&#64;GhosTHaise · 209 followers</sub></td>
 <td align="right"><b>588</b></td>
 <td align="right">430</td>
 <td align="right">133</td>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,366 of 2,021 discovered developers (655 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 91 of 174 in round 1.
+- **Location discovery:** term 94 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

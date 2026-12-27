@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/senadalmeidapro"><img src="https://avatars.githubusercontent.com/u/187281509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senadalmeidapro"><b>Sèna Gédéon D&#39;ALMEIDA</b></a><br><sub>&#64;senadalmeidapro · 2 followers</sub></td>
+<td><a href="https://github.com/senadalmeidapro"><img src="https://avatars.githubusercontent.com/u/187281509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senadalmeidapro"><b>Sèna Gédéon D&#39;ALMEIDA</b></a><br><sub>&#64;senadalmeidapro · 1 followers</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">444</td>
 <td align="right">21</td>

@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7 · 1,274 followers</sub></td>
+<td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7 · 1,275 followers</sub></td>
 <td align="right"><b>2,269</b></td>
 <td align="right">2,216</td>
 <td align="right">20</td>
@@ -782,15 +782,6 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice · 356 followers</sub></td>
-<td align="right"><b>738</b></td>
-<td align="right">708</td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/alfredmouelle"><img src="https://avatars.githubusercontent.com/u/97057046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfredmouelle"><b>Alfred MOUELLE</b></a><br><sub>&#64;alfredmouelle · 8 followers</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">505</td>
@@ -799,7 +790,7 @@
 <td align="right">95</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Warano02"><img src="https://avatars.githubusercontent.com/u/160194667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Warano02"><b>Warano02</b></a><br><sub>&#64;Warano02 · 16 followers</sub></td>
 <td align="right"><b>730</b></td>
 <td align="right">663</td>
@@ -808,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/JeffreyYAJ"><img src="https://avatars.githubusercontent.com/u/149614683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffreyYAJ"><b>Jeffrey YAJ</b></a><br><sub>&#64;JeffreyYAJ · 12 followers</sub></td>
 <td align="right"><b>728</b></td>
 <td align="right">630</td>
@@ -817,7 +808,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/SKJUV"><img src="https://avatars.githubusercontent.com/u/130513705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SKJUV"><b>JUVENAL SINENG KENGNI</b></a><br><sub>&#64;SKJUV · 17 followers</sub></td>
 <td align="right"><b>724</b></td>
 <td align="right">645</td>
@@ -826,7 +817,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/arispacco"><img src="https://avatars.githubusercontent.com/u/207110828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arispacco"><b>EMCTHEU ARISTIDE BIENVENU</b></a><br><sub>&#64;arispacco · 13 followers</sub></td>
 <td align="right"><b>715</b></td>
 <td align="right">599</td>
@@ -835,7 +826,7 @@
 <td align="right">28</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Devmodjo"><img src="https://avatars.githubusercontent.com/u/162895477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Devmodjo"><b>Modjo Victor</b></a><br><sub>&#64;Devmodjo · 8 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">447</td>
@@ -844,7 +835,7 @@
 <td align="right">187</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Nteinpraises"><img src="https://avatars.githubusercontent.com/u/119115838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nteinpraises"><b>Ntein Praises</b></a><br><sub>&#64;Nteinpraises · 9 followers</sub></td>
 <td align="right"><b>695</b></td>
 <td align="right">581</td>
@@ -853,13 +844,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Edwinfom00"><img src="https://avatars.githubusercontent.com/u/138500509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwinfom00"><b>Edwin Fom</b></a><br><sub>&#64;Edwinfom00 · 5 followers</sub></td>
 <td align="right"><b>693</b></td>
 <td align="right">616</td>
 <td align="right">50</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice · 356 followers</sub></td>
+<td align="right"><b>685</b></td>
+<td align="right">660</td>
+<td align="right">2</td>
+<td align="right">1</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1910,7 +1910,7 @@
 | 4 | [Steve](https://github.com/steve-237) <sub>&#64;steve-237</sub> | **209** | #54 |
 | 5 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **205** | #5 |
 | 6 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **201** | #35 |
-| 7 | [Modjo Victor](https://github.com/Devmodjo) <sub>&#64;Devmodjo</sub> | **187** | #91 |
+| 7 | [Modjo Victor](https://github.com/Devmodjo) <sub>&#64;Devmodjo</sub> | **187** | #90 |
 | 8 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **182** | #33 |
 | 9 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **180** | #61 |
 | 10 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **167** | #22 |

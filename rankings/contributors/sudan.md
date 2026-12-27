@@ -946,9 +946,9 @@
 | 110 | [Musab Mohamed](https://github.com/Musab333) <sub>&#64;Musab333</sub> | **84** | 73 | 0 | 0 | 0 |
 | 111 | [Harith Siddiq](https://github.com/harithsiddiq) <sub>&#64;harithsiddiq</sub> | **84** | 61 | 9 | 0 | 0 |
 | 112 | [Tarig Yaegab](https://github.com/TarigYaegab) <sub>&#64;TarigYaegab</sub> | **83** | 73 | 3 | 0 | 1 |
-| 113 | [osman&#95;alsmanie](https://github.com/osmankiv) <sub>&#64;osmankiv</sub> | **81** | 75 | 1 | 0 | 1 |
-| 114 | [TajAlasfiyaa Ishag](https://github.com/TajAlasfiyaa) <sub>&#64;TajAlasfiyaa</sub> | **81** | 72 | 0 | 0 | 0 |
-| 115 | [💫 soro , eve .](https://github.com/sealsoro) <sub>&#64;sealsoro</sub> | **81** | 71 | 0 | 0 | 4 |
+| 113 | [💫 soro , eve .](https://github.com/sealsoro) <sub>&#64;sealsoro</sub> | **83** | 72 | 0 | 0 | 4 |
+| 114 | [osman&#95;alsmanie](https://github.com/osmankiv) <sub>&#64;osmankiv</sub> | **81** | 75 | 1 | 0 | 1 |
+| 115 | [TajAlasfiyaa Ishag](https://github.com/TajAlasfiyaa) <sub>&#64;TajAlasfiyaa</sub> | **81** | 72 | 0 | 0 | 0 |
 | 116 | [Mohamed Musa](https://github.com/cezaryt5) <sub>&#64;cezaryt5</sub> | **81** | 64 | 1 | 0 | 8 |
 | 117 | [NJOOD BASHEER](https://github.com/nujoudbiotech) <sub>&#64;nujoudbiotech</sub> | **80** | 73 | 0 | 0 | 0 |
 | 118 | [Abdalla Ayman](https://github.com/abdalla-ayman) <sub>&#64;abdalla-ayman</sub> | **79** | 75 | 0 | 0 | 0 |

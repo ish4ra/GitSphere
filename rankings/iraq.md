@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/YouDash"><b>sa4hnd/YouDash</b></a><br><sub>YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard.…</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>725</b></td>
 <td align="right">79</td>
 <td>Objective-C</td>
 </tr>
@@ -542,122 +542,122 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/AliHaider704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHaider704/wgplus"><b>AliHaider704/wgplus</b></a><br><sub>WireGuard &amp; AmneziaWG 1.5 tunnel for Telegram only on Windows (Zero Admin, Portable, no Wintun/Tailscale conflict) and…</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/pageton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageton/tui-design-skill"><b>pageton/tui-design-skill</b></a><br><sub>Production-grade AI skill for designing and building polished terminal UIs — Bubble Tea, Textual, Ratatui, and Ink. Wor…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/hussainhumam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussainhumam/CurvioEQ"><b>hussainhumam/CurvioEQ</b></a><br><sub>Per-app equalizer for Windows (Qt/C++, WASAPI loopback)</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/tatsumoto-ren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io"><b>tatsumoto-ren/tatsumoto-ren.github.io</b></a><br><sub>The best website in the world to learn Japanese.</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">16</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/engsafaaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engsafaaj/Arshf"><b>engsafaaj/Arshf</b></a><br><sub>المشروع الرسمي لدورة الارشفة الالكترونية</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Lu3ky13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lu3ky13/Authorization-Nuclei-Templates"><b>Lu3ky13/Authorization-Nuclei-Templates</b></a><br><sub>Authorization-Nuclei-Templates</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/tahakadhim00-afk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tahakadhim00-afk/OB2"><b>tahakadhim00-afk/OB2</b></a><br><sub>A fast download manager for Windows. Splits files into multiple connections for speed, pauses and resumes anytime, orga…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/Dart-language-projects"><b>muhammedessa/Dart-language-projects</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">45</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/omer73364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer73364/lazy-load-list"><b>omer73364/lazy-load-list</b></a><br><sub>Lazy Load List is a lightweight web package that loads items in lazy way..</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/omer73364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer73364/uTube"><b>omer73364/uTube</b></a><br><sub>Download videos, playlists and audios from YouTube, Instagram, Facebook and X (Twitter)</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/coupon-uikit"><b>devmuaz/coupon-uikit</b></a><br><sub>A simple package that provides you with some widgets and cutom clippers which implements the shape of a coupon card.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/DevAloshe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS"><b>DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">29</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/devsadeq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsadeq/JobsFlutterApp"><b>devsadeq/JobsFlutterApp</b></a><br><sub>Flutter Jobs Finder is a Flutter App to find jobs in your area.</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/MA24th.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MA24th/WiFiHunter"><b>MA24th/WiFiHunter</b></a><br><sub>The WiFi Penetration Toolkit</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/UE-Dumper"><b>McDaived/UE-Dumper</b></a><br><sub>A Windows tool that extracts Unreal Engine game data from a running process and generates a full C++ SDK — class hierar…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/my-prayers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/my-prayers/muslim-data-ios"><b>my-prayers/muslim-data-ios</b></a><br><sub>Best Muslim library that provides: Prayer Times, Offline Geocoder, Names of Allah, and Azkars</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">13</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ahsifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahsifer/goxdp"><b>ahsifer/goxdp</b></a><br><sub>GoXDP is a simple and powerful XDP filter with CLI client and Restful API</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">4</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/AliHaider704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHaider704/wgplus"><b>AliHaider704/wgplus</b></a><br><sub>WireGuard &amp; AmneziaWG 1.5 tunnel for Telegram only on Windows (Zero Admin, Portable, no Wintun/Tailscale conflict) and…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -742,18 +742,18 @@
 | PHP | 5 | ██ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | ██ | 452 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | ██ | 372 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
-| Java | 4 | █▋ | 252 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
+| Java | 4 | █▋ | 259 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▎ | 300 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Svelte | 2 | ▊ | 111 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
-| HTML | 2 | ▊ | 79 | #77 <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io">tatsumoto-ren/tatsumoto-ren.github.io</a> |
+| HTML | 2 | ▊ | 79 | #78 <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io">tatsumoto-ren/tatsumoto-ren.github.io</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
-| Objective-C | 1 | ▍ | 723 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
+| Objective-C | 1 | ▍ | 725 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
 | Hack | 1 | ▍ | 48 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
-| Go | 1 | ▍ | 36 | #90 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
+| Go | 1 | ▍ | 36 | #91 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
 
 </details>
 

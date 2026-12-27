@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/dolphfi"><img src="https://avatars.githubusercontent.com/u/101019163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolphfi"><b>Fidele Delon Phayendy Rodolph</b></a><br><sub>&#64;dolphfi</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">16</td>
+<td><sub>Cap-Haïtien, Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/djefferson-saintilus"><img src="https://avatars.githubusercontent.com/u/35054290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djefferson-saintilus"><b>Djefferson Saintilus</b></a><br><sub>&#64;djefferson-saintilus</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">33</td>
 <td><sub>haiti</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/dolphfi"><img src="https://avatars.githubusercontent.com/u/101019163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dolphfi"><b>Fidele Delon Phayendy Rodolph</b></a><br><sub>&#64;dolphfi</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">16</td>
-<td><sub>Cap-Haïtien, Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1450,7 +1450,7 @@
 | Port au Prince | 16 | █▎ | #78 <a href="https://github.com/kervensorima">&#64;kervensorima</a> |
 | Delmas | 8 | ▋ | #33 <a href="https://github.com/eddo4life">&#64;eddo4life</a> |
 | Cap-Haitien | 7 | ▌ | #212 <a href="https://github.com/Oursoil">&#64;Oursoil</a> |
-| Cap-Haïtien | 6 | ▌ | #36 <a href="https://github.com/dolphfi">&#64;dolphfi</a> |
+| Cap-Haïtien | 6 | ▌ | #35 <a href="https://github.com/dolphfi">&#64;dolphfi</a> |
 | petion-ville | 6 | ▌ | #79 <a href="https://github.com/valfranceau">&#64;valfranceau</a> |
 | Les Cayes | 5 | ▍ | #11 <a href="https://github.com/odilson-dev">&#64;odilson-dev</a> |
 | Port-au-Prince Haiti | 5 | ▍ | #161 <a href="https://github.com/ddarbouze">&#64;ddarbouze</a> |

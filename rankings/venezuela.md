@@ -241,38 +241,38 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">20</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/Gabominated.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabominated/PCSX2"><b>Gabominated/PCSX2</b></a><br><sub>Compilation of 50/60 FPS, widescreen and improvement patches for PCSX2, PS5SX2 and ARMSX2 emulator</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/jeandv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeandv/jeanrondon.dev"><b>jeandv/jeanrondon.dev</b></a><br><sub>Antiguo portfolio + Blog &#124; Next.js, TypeScript, Tailwind and Sanity CMS</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/ingeniasoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ingeniasoftware/luthier-ci"><b>ingeniasoftware/luthier-ci</b></a><br><sub>Improved routing, middleware support, authentication tools and more for CodeIgniter 3 framework</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">36</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/DIEGO-OFC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DIEGO-OFC/ShadowBot-MD"><b>DIEGO-OFC/ShadowBot-MD</b></a><br><sub>&#91;👋🏻&#93; 𝙱𝙸𝙴𝙽𝚅𝙴𝙽𝙸𝙳𝙾 𝙰𝙻 𝚁𝙴𝙿𝙾𝚂𝙸𝚃𝙾𝚁𝙸𝙾 𝙾𝙵𝙸𝙲𝙸𝙰𝙻 𝙳𝙴 Shadow-Bot-MD, 𝙰𝙿𝙾𝚈𝙰𝙼𝙴.𝙳𝙴𝙹𝙰𝙽𝙳�…</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">196</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">17</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -744,7 +744,7 @@
 | Java | 5 | ██▉ | 479 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #13 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
-| Kotlin | 2 | █▏ | 804 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 828 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 319 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |

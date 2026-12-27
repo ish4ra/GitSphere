@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samsonasik"><b>Abdul Malik Ikhsan</b></a><br><sub>&#64;samsonasik · 756 followers</sub></td>
+<td align="right"><b>7,436</b></td>
+<td align="right">5,033</td>
+<td align="right">1,908</td>
+<td align="right">345</td>
+<td align="right">55</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/riipandi"><img src="https://avatars.githubusercontent.com/u/921834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riipandi"><b>Aris Ripandi</b></a><br><sub>&#64;riipandi · 181 followers</sub></td>
 <td align="right"><b>7,234</b></td>
 <td align="right">6,796</td>
 <td align="right">372</td>
 <td align="right">3</td>
 <td align="right">24</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/samsonasik"><img src="https://avatars.githubusercontent.com/u/459648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samsonasik"><b>Abdul Malik Ikhsan</b></a><br><sub>&#64;samsonasik · 756 followers</sub></td>
-<td align="right"><b>7,065</b></td>
-<td align="right">4,761</td>
-<td align="right">1,821</td>
-<td align="right">333</td>
-<td align="right">54</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirkun"><b>Muhammad Zakir Ramadhan</b></a><br><sub>&#64;zakirkun · 1,207 followers</sub></td>
-<td align="right"><b>5,346</b></td>
-<td align="right">5,241</td>
-<td align="right">42</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/elianiva"><img src="https://avatars.githubusercontent.com/u/51877647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elianiva"><b>Dicha Zelianivan Arkana</b></a><br><sub>&#64;elianiva · 871 followers</sub></td>
 <td align="right"><b>5,346</b></td>
 <td align="right">4,757</td>
 <td align="right">264</td>
 <td align="right">86</td>
 <td align="right">204</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirkun"><b>Muhammad Zakir Ramadhan</b></a><br><sub>&#64;zakirkun · 1,207 followers</sub></td>
+<td align="right"><b>5,161</b></td>
+<td align="right">5,053</td>
+<td align="right">42</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/alsyundawy"><img src="https://avatars.githubusercontent.com/u/6451849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsyundawy"><b>༺ Initial H ༻</b></a><br><sub>&#64;alsyundawy · 685 followers</sub></td>
-<td align="right"><b>4,735</b></td>
-<td align="right">4,532</td>
-<td align="right">46</td>
-<td align="right">14</td>
-<td align="right">57</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/yogasw"><img src="https://avatars.githubusercontent.com/u/1139881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yogasw"><b>Yoga Setiawan</b></a><br><sub>&#64;yogasw · 68 followers</sub></td>
 <td align="right"><b>4,721</b></td>
 <td align="right">3,031</td>
 <td align="right">1,646</td>
 <td align="right">33</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/alsyundawy"><img src="https://avatars.githubusercontent.com/u/6451849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsyundawy"><b>༺ Initial H ༻</b></a><br><sub>&#64;alsyundawy · 685 followers</sub></td>
+<td align="right"><b>4,667</b></td>
+<td align="right">4,470</td>
+<td align="right">45</td>
+<td align="right">14</td>
+<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1872,8 +1872,8 @@
 | 🥈 | [Gembit Soultan Shirazi](https://github.com/gsoultan) <sub>&#64;gsoultan</sub> | **2,601** | #7 |
 | 🥉 | [Dery Ferdika](https://github.com/DeryFerd) <sub>&#64;DeryFerd</sub> | **2,576** | #6 |
 | 4 | [Alfi Maulana](https://github.com/threeal) <sub>&#64;threeal</sub> | **2,425** | #10 |
-| 5 | [Abdul Malik Ikhsan](https://github.com/samsonasik) <sub>&#64;samsonasik</sub> | **1,821** | #14 |
-| 6 | [Yoga Setiawan](https://github.com/yogasw) <sub>&#64;yogasw</sub> | **1,646** | #29 |
+| 5 | [Abdul Malik Ikhsan](https://github.com/samsonasik) <sub>&#64;samsonasik</sub> | **1,908** | #13 |
+| 6 | [Yoga Setiawan](https://github.com/yogasw) <sub>&#64;yogasw</sub> | **1,646** | #28 |
 | 7 | [Muhammad Sobri Maulana](https://github.com/sobri3195) <sub>&#64;sobri3195</sub> | **1,561** | #16 |
 | 8 | [Go Frendi Gunawan](https://github.com/goFrendiAsgard) <sub>&#64;goFrendiAsgard</sub> | **1,229** | #17 |
 | 9 | [Ilham Ramadhan](https://github.com/ilramdhan) <sub>&#64;ilramdhan</sub> | **1,158** | #23 |
@@ -1890,7 +1890,7 @@
 | 🥈 | [dw1](https://github.com/dwisiswant0) <sub>&#64;dwisiswant0</sub> | **819** | #33 |
 | 🥉 | [Yahya Fakhroji](https://github.com/yahyafakhroji) <sub>&#64;yahyafakhroji</sub> | **710** | #39 |
 | 4 | [Ridlo Abelian](https://github.com/ridloabelian) <sub>&#64;ridloabelian</sub> | **562** | #98 |
-| 5 | [Abdul Malik Ikhsan](https://github.com/samsonasik) <sub>&#64;samsonasik</sub> | **333** | #14 |
+| 5 | [Abdul Malik Ikhsan](https://github.com/samsonasik) <sub>&#64;samsonasik</sub> | **345** | #13 |
 | 6 | [Meysam](https://github.com/meysam81) <sub>&#64;meysam81</sub> | **276** | #112 |
 | 7 | [Bervianto Leo Pratama](https://github.com/berviantoleo) <sub>&#64;berviantoleo</sub> | **244** | #168 |
 | 8 | [Reinaldy Rafli](https://github.com/aldy505) <sub>&#64;aldy505</sub> | **228** | #246 |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jr20xx"><img src="https://avatars.githubusercontent.com/u/72922477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jr20xx"><b>José Ricardo</b></a><br><sub>&#64;jr20xx</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">20</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/kurokykun"><img src="https://avatars.githubusercontent.com/u/54726872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurokykun"><b>Miguel Angel Nápoles Molina</b></a><br><sub>&#64;kurokykun</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">14</td>
 <td><sub>Habana,Cuba</sub></td>
 </tr>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/mariolfh"><img src="https://avatars.githubusercontent.com/u/64396959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariolfh"><b>Mario Fernández</b></a><br><sub>&#64;mariolfh</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">9</td>
+<td><sub>Artemisa, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/DevWolf31"><img src="https://avatars.githubusercontent.com/u/88561321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevWolf31"><b>DEV WOLF</b></a><br><sub>&#64;DevWolf31</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">5</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/pavelmc"><img src="https://avatars.githubusercontent.com/u/11968391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavelmc"><b>Pavel Milanes</b></a><br><sub>&#64;pavelmc</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">16</td>
 <td><sub>Camaguey, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/mariolfh"><img src="https://avatars.githubusercontent.com/u/64396959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariolfh"><b>Mario Fernández</b></a><br><sub>&#64;mariolfh</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">9</td>
-<td><sub>Artemisa, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

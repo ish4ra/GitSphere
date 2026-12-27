@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ha3MrX"><img src="https://avatars.githubusercontent.com/u/33704360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ha3MrX"><b>Ha3MrX</b></a><br><sub>&#64;Ha3MrX</sub></td>
-<td align="right"><b>2,093</b></td>
+<td align="right"><b>2,095</b></td>
 <td align="right">14</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ShahramShakiba"><img src="https://avatars.githubusercontent.com/u/110089830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShahramShakiba"><b>Shahram Shakiba</b></a><br><sub>&#64;ShahramShakiba</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">51</td>
 <td><sub>Erbil, Erbil Governorate, Iraq</sub></td>
 </tr>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/aahmedahmed"><img src="https://avatars.githubusercontent.com/u/59537867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aahmedahmed"><b>Ari Ahmed Ibrahim</b></a><br><sub>&#64;aahmedahmed</sub></td>
 <td align="right"><b>98</b></td>
-<td align="right">521</td>
+<td align="right">547</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>

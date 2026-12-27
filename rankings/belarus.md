@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>751</b></td>
-<td align="right">70</td>
+<td align="right"><b>752</b></td>
+<td align="right">71</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/oleg-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleg-py/better-monadic-for"><b>oleg-py/better-monadic-for</b></a><br><sub>Desugaring scala &#96;for&#96; without implicit &#96;withFilter&#96;s</sub></td>
-<td align="right"><b>710</b></td>
+<td align="right"><b>711</b></td>
 <td align="right">30</td>
 <td>Scala</td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/YauhenKavalchuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YauhenKavalchuk/design-patterns"><b>YauhenKavalchuk/design-patterns</b></a><br><sub>Код учебного курса “JavaScript Паттерны” на YouTube-канале webDev (https://tinyurl.com/m2yabk7z)</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">81</td>
 <td>JavaScript</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">16</td>
 <td>ASL</td>
 </tr>
@@ -746,7 +746,7 @@
 | Rust | 3 | ██ | 3.0k | #7 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
 | Java | 3 | ██ | 1.0k | #32 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
 | HTML | 3 | ██ | 598 | #52 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
-| Scala | 2 | █▍ | 878 | #24 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
+| Scala | 2 | █▍ | 879 | #24 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
 | 1C Enterprise | 1 | ▋ | 705 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
 | Vim Script | 1 | ▋ | 352 | #44 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
@@ -760,7 +760,7 @@
 | Lua | 1 | ▋ | 191 | #78 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 182 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #81 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
-| ASL | 1 | ▋ | 165 | #91 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
+| ASL | 1 | ▋ | 166 | #91 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
 | Elixir | 1 | ▋ | 156 | #99 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 
 </details>

@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/NicosNicolaou16"><img src="https://avatars.githubusercontent.com/u/59845938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicosNicolaou16"><b>Nicos Nicolaou</b></a><br><sub>&#64;NicosNicolaou16</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">55</td>
 <td><sub>Nicosia, Cyprus</sub></td>
 </tr>
@@ -774,12 +774,12 @@
 | 140 | [alepop](https://github.com/alepop) <sub>&#64;alepop</sub> | **62** | 61 | <sub>Cyprus</sub> |
 | 141 | [Ivan Agarkov](https://github.com/annmuor) <sub>&#64;annmuor</sub> | **62** | 44 | <sub>Nicosia, Cyprus</sub> |
 | 142 | [Timur Nurlygayanov](https://github.com/TimurNurlygayanov) <sub>&#64;TimurNurlygayanov</sub> | **61** | 77 | <sub>Cyprus</sub> |
-| 143 | [Stavros Nicolaou](https://github.com/stavros82) <sub>&#64;stavros82</sub> | **61** | 27 | <sub>Cyprus</sub> |
-| 144 | [Görkem Alyağut](https://github.com/gorkemalyagut) <sub>&#64;gorkemalyagut</sub> | **60** | 71 | <sub>Cyprus</sub> |
-| 145 | [Pavel Tupitsyn](https://github.com/ptupitsyn) <sub>&#64;ptupitsyn</sub> | **60** | 58 | <sub>Cyprus</sub> |
-| 146 | [Devrim Seral](https://github.com/dseral) <sub>&#64;dseral</sub> | **60** | 5 | <sub>Cyprus</sub> |
-| 147 | [zouglas](https://github.com/zouglasteo) <sub>&#64;zouglasteo</sub> | **59** | 12 | <sub>cyprus</sub> |
-| 148 | [Andrei Zavgorodnii](https://github.com/zavgorodnii) <sub>&#64;zavgorodnii</sub> | **58** | 29 | <sub>Cyprus</sub> |
+| 143 | [Görkem Alyağut](https://github.com/gorkemalyagut) <sub>&#64;gorkemalyagut</sub> | **60** | 71 | <sub>Cyprus</sub> |
+| 144 | [Pavel Tupitsyn](https://github.com/ptupitsyn) <sub>&#64;ptupitsyn</sub> | **60** | 58 | <sub>Cyprus</sub> |
+| 145 | [Devrim Seral](https://github.com/dseral) <sub>&#64;dseral</sub> | **60** | 5 | <sub>Cyprus</sub> |
+| 146 | [zouglas](https://github.com/zouglasteo) <sub>&#64;zouglasteo</sub> | **59** | 12 | <sub>cyprus</sub> |
+| 147 | [Andrei Zavgorodnii](https://github.com/zavgorodnii) <sub>&#64;zavgorodnii</sub> | **58** | 29 | <sub>Cyprus</sub> |
+| 148 | [Stavros Nicolaou](https://github.com/stavros82) <sub>&#64;stavros82</sub> | **58** | 27 | <sub>Cyprus</sub> |
 | 149 | [Jesse Clark](https://github.com/jessgusclark) <sub>&#64;jessgusclark</sub> | **57** | 84 | <sub>Nicosia, Cyprus</sub> |
 | 150 | [Leonid Mamchenkov](https://github.com/mamchenkov) <sub>&#64;mamchenkov</sub> | **57** | 43 | <sub>Limassol, Cyprus</sub> |
 | 151 | [Martin Schrodt](https://github.com/spheenik) <sub>&#64;spheenik</sub> | **57** | 35 | <sub>Κύπρος</sub> |

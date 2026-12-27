@@ -648,30 +648,30 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/santimattius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santimattius/structured-coroutines"><b>santimattius/structured-coroutines</b></a><br><sub>The definitive toolkit for enforcing safety, predictability, and efficiency in Kotlin Coroutines.</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/oj_serializers"><b>ElMassimo/oj&#95;serializers</b></a><br><sub>⚡️ Faster JSON serialization for Ruby on Rails. Easily migrate away from Active Model Serializers.</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">9</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/creyesp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creyesp/Awesome-recsys"><b>creyesp/Awesome-recsys</b></a><br><sub>Curated list of recommnedation system topics</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">17</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -742,7 +742,7 @@
 | Swift | 3 | █▎ | 2.8k | #6 <a href="https://github.com/itaybre/CameraController">itaybre/CameraController</a> |
 | No language detected | 3 | █▎ | 1.3k | #19 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
 | HTML | 3 | █▎ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
-| Kotlin | 3 | █▎ | 563 | #65 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
+| Kotlin | 3 | █▎ | 564 | #65 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Jupyter Notebook | 2 | ▊ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
 | C++ | 2 | ▊ | 860 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
 | Clojure | 2 | ▊ | 365 | #81 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |

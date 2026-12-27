@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,427 followers</sub></td>
+<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,430 followers</sub></td>
 <td align="right"><b>38,587</b></td>
 <td align="right">35,415</td>
 <td align="right">2,699</td>
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/loonghao"><img src="https://avatars.githubusercontent.com/u/13111745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loonghao"><b>Hal</b></a><br><sub>&#64;loonghao · 386 followers</sub></td>
+<td><a href="https://github.com/loonghao"><img src="https://avatars.githubusercontent.com/u/13111745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loonghao"><b>Hal</b></a><br><sub>&#64;loonghao · 387 followers</sub></td>
 <td align="right"><b>35,265</b></td>
 <td align="right">24,038</td>
 <td align="right">9,523</td>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/majiayu000"><img src="https://avatars.githubusercontent.com/u/19658300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majiayu000"><b>lif</b></a><br><sub>&#64;majiayu000 · 566 followers</sub></td>
+<td><a href="https://github.com/majiayu000"><img src="https://avatars.githubusercontent.com/u/19658300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majiayu000"><b>lif</b></a><br><sub>&#64;majiayu000 · 567 followers</sub></td>
 <td align="right"><b>33,641</b></td>
 <td align="right">20,874</td>
 <td align="right">8,007</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal · 20,870 followers</sub></td>
+<td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal · 20,871 followers</sub></td>
 <td align="right"><b>12,965</b></td>
 <td align="right">12,011</td>
 <td align="right">521</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,245 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,247 followers</sub></td>
 <td align="right"><b>9,336</b></td>
 <td align="right">7,130</td>
 <td align="right">1,655</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madeye"><b>Max Lv</b></a><br><sub>&#64;madeye · 5,242 followers</sub></td>
+<td><a href="https://github.com/madeye"><img src="https://avatars.githubusercontent.com/u/627917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madeye"><b>Max Lv</b></a><br><sub>&#64;madeye · 5,243 followers</sub></td>
 <td align="right"><b>5,341</b></td>
 <td align="right">3,355</td>
 <td align="right">1,695</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorrycc"><b>chencheng (云谦)</b></a><br><sub>&#64;sorrycc · 14,934 followers</sub></td>
+<td><a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorrycc"><b>chencheng (云谦)</b></a><br><sub>&#64;sorrycc · 14,935 followers</sub></td>
 <td align="right"><b>3,961</b></td>
 <td align="right">2,986</td>
 <td align="right">433</td>
@@ -764,7 +764,16 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Justineo"><img src="https://avatars.githubusercontent.com/u/1726061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Justineo"><b>GU Yiling</b></a><br><sub>&#64;Justineo · 3,529 followers</sub></td>
+<td><a href="https://github.com/DavidAlphaFox"><img src="https://avatars.githubusercontent.com/u/1024948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAlphaFox"><b>David.Gao</b></a><br><sub>&#64;DavidAlphaFox · 429 followers</sub></td>
+<td align="right"><b>3,851</b></td>
+<td align="right">3,749</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/Justineo"><img src="https://avatars.githubusercontent.com/u/1726061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Justineo"><b>GU Yiling</b></a><br><sub>&#64;Justineo · 3,530 followers</sub></td>
 <td align="right"><b>3,834</b></td>
 <td align="right">3,620</td>
 <td align="right">131</td>
@@ -772,22 +781,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/zensh"><img src="https://avatars.githubusercontent.com/u/863754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zensh"><b>xZensh</b></a><br><sub>&#64;zensh · 1,170 followers</sub></td>
 <td align="right"><b>3,807</b></td>
 <td align="right">3,782</td>
 <td align="right">18</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/DavidAlphaFox"><img src="https://avatars.githubusercontent.com/u/1024948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAlphaFox"><b>David.Gao</b></a><br><sub>&#64;DavidAlphaFox · 429 followers</sub></td>
-<td align="right"><b>3,779</b></td>
-<td align="right">3,677</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -984,12 +984,12 @@
 | 148 | [游~游~游](https://github.com/yifengyou) <sub>&#64;yifengyou</sub> | **2,038** | 1,962 | 0 | 1 | 1 |
 | 149 | [Han Gao](https://github.com/RevySR) <sub>&#64;RevySR</sub> | **2,028** | 1,806 | 66 | 122 | 10 |
 | 150 | [Matthew Lee](https://github.com/mthli) <sub>&#64;mthli</sub> | **2,013** | 1,995 | 0 | 0 | 0 |
-| 151 | [hustcc](https://github.com/hustcc) <sub>&#64;hustcc</sub> | **1,980** | 716 | 307 | 763 | 179 |
-| 152 | [Fallen&#95;Breath](https://github.com/Fallen-Breath) <sub>&#64;Fallen-Breath</sub> | **1,979** | 1,952 | 1 | 10 | 7 |
-| 153 | [陈浩南](https://github.com/CHN-beta) <sub>&#64;CHN-beta</sub> | **1,960** | 1,918 | 9 | 4 | 3 |
-| 154 | [Morlay](https://github.com/morlay) <sub>&#64;morlay</sub> | **1,953** | 1,911 | 4 | 0 | 24 |
-| 155 | [btea](https://github.com/btea) <sub>&#64;btea</sub> | **1,949** | 682 | 671 | 542 | 28 |
-| 156 | [weimingtom](https://github.com/weimingtom) <sub>&#64;weimingtom</sub> | **1,920** | 1,819 | 0 | 0 | 0 |
+| 151 | [weimingtom](https://github.com/weimingtom) <sub>&#64;weimingtom</sub> | **1,989** | 1,888 | 0 | 0 | 0 |
+| 152 | [hustcc](https://github.com/hustcc) <sub>&#64;hustcc</sub> | **1,980** | 716 | 307 | 763 | 179 |
+| 153 | [Fallen&#95;Breath](https://github.com/Fallen-Breath) <sub>&#64;Fallen-Breath</sub> | **1,979** | 1,952 | 1 | 10 | 7 |
+| 154 | [陈浩南](https://github.com/CHN-beta) <sub>&#64;CHN-beta</sub> | **1,960** | 1,918 | 9 | 4 | 3 |
+| 155 | [Morlay](https://github.com/morlay) <sub>&#64;morlay</sub> | **1,953** | 1,911 | 4 | 0 | 24 |
+| 156 | [btea](https://github.com/btea) <sub>&#64;btea</sub> | **1,949** | 682 | 671 | 542 | 28 |
 | 157 | [hardfist](https://github.com/hardfist) <sub>&#64;hardfist</sub> | **1,906** | 619 | 651 | 422 | 136 |
 | 158 | [Pana](https://github.com/Pana) <sub>&#64;Pana</sub> | **1,902** | 1,304 | 441 | 130 | 15 |
 | 159 | [Jinzhe Zeng](https://github.com/njzjz) <sub>&#64;njzjz</sub> | **1,897** | 389 | 253 | 757 | 474 |

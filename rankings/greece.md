@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/GeopJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeopJr/Tuba"><b>GeopJr/Tuba</b></a><br><sub>Browse the Fediverse</sub></td>
 <td align="right"><b>767</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>Vala</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">105</td>
 <td>—</td>
 </tr>

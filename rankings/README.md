@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,245** repositories ranked
+**250** countries and territories · **24,246** repositories ranked
 
 <sub>🟢 140 published · 🟡 109 provisional · 🟠 1 stale</sub>
 
@@ -55,7 +55,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 2 | 🇳🇬 [Nigeria](./nigeria.md) | 🟢 100 | 137k | <sub>abiosoft/colima · ★ 32k</sub> |
 | 3 | 🇿🇦 [South Africa](./south-africa.md) | 🟢 100 | 125k | <sub>cobusgreyling/loop-engineering · ★ 12k</sub> |
 | 4 | 🇲🇦 [Morocco](./morocco.md) | 🟢 100 | 119k | <sub>NawfalMotii79/PLFM&#95;RADAR · ★ 28k</sub> |
-| 5 | 🇰🇪 [Kenya](./kenya.md) | 🟢 100 | 73k | <sub>maxwellito/vivus · ★ 16k</sub> |
+| 5 | 🇰🇪 [Kenya](./kenya.md) | 🟢 100 | 74k | <sub>maxwellito/vivus · ★ 16k</sub> |
 | 6 | 🇩🇿 [Algeria](./algeria.md) | 🟢 100 | 54k | <sub>Manisso/fsociety · ★ 13k</sub> |
 | 7 | 🇹🇳 [Tunisia](./tunisia.md) | 🟢 100 | 53k | <sub>rayenghanmi/RyTuneX · ★ 5.7k</sub> |
 | 8 | 🇹🇿 [Tanzania](./tanzania.md) | 🟡 100 | 24k | <sub>NASA-AMMOS/3DTilesRendererJS · ★ 2.6k</sub> |
@@ -104,7 +104,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 278 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
 | 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 100 | 157 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
 | 53 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 100 | 150 | <sub>tecmie/rettiwt · ★ 71</sub> |
-| 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 132 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
+| 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 136 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
 | 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 66 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
 | 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 42 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
@@ -198,7 +198,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
 | 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 252k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 228k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
-| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 220k | <sub>Niko1221/Strata · ★ 70k</sub> |
+| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 221k | <sub>Niko1221/Strata · ★ 70k</sub> |
 | 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 216k | <sub>the-shop/mitnc · ★ 25k</sub> |
 | 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 185k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
@@ -224,7 +224,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 47 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 100 | 2.8k | <sub>mayabot/mynlp · ★ 683</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟡 100 | 2.4k | <sub>flowkeeper-org/fk-desktop · ★ 277</sub> |
 | 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.7k | <sub>PrinsFrank/standards · ★ 488</sub> |
-| 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.0k | <sub>Llandy3d/pytheus · ★ 96</sub> |
+| 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.1k | <sub>Llandy3d/pytheus · ★ 96</sub> |
 | 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 1.0k | <sub>kruseio/hygg · ★ 365</sub> |
 | 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 443 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 117</sub> |
 
@@ -327,7 +327,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 22 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 66 | 33 | <sub>rohwid/auto-nvidia-cuda-driver · ★ 6</sub> |
 | 23 | 🇰🇮 [Kiribati](./kiribati.md) | 🟢 100 | 31 | <sub>PAJO-egg/Line22&#95;gamejam-team-01 · ★ 4</sub> |
 | 24 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟢 100 | 27 | <sub>raipay/chronik · ★ 5</sub> |
-| 25 | 🇳🇷 [Nauru](./nauru.md) | 🟢 73 | 22 | <sub>Melonbwead/lucky-zsh-theme · ★ 11</sub> |
+| 25 | 🇳🇷 [Nauru](./nauru.md) | 🟢 74 | 22 | <sub>Melonbwead/lucky-zsh-theme · ★ 11</sub> |
 | 26 | 🇳🇺 [Niue](./niue.md) | 🟢 40 | 12 | <sub>ggai3/contrib-pool-3-346 · ★ 5</sub> |
 | 27 | 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟢 21 | 11 | <sub>FoxerMoxer/Helltaker-PSP · ★ 6</sub> |
 | 28 | 🇼🇫 [Wallis &amp; Futuna](./wallis-futuna.md) | 🟢 20 | 2 | <sub>marcas1/cbw-tools · ★ 1</sub> |

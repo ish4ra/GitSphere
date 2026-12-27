@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
 <td align="right"><b>826</b></td>
-<td align="right">192</td>
+<td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>

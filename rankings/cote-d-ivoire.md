@@ -248,14 +248,14 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/eaedk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eaedk/testing-zindi-package"><b>eaedk/testing-zindi-package</b></a></td>
-<td align="right"><b>16</b></td>
+<td><img src="https://github.com/Thecoolsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thecoolsim/French-Scrabble-ODS8"><b>Thecoolsim/French-Scrabble-ODS8</b></a><br><sub>List of all 411430 words released by ODS8. Officiel du scrabble 2021.</sub></td>
+<td align="right"><b>17</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/Thecoolsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thecoolsim/French-Scrabble-ODS8"><b>Thecoolsim/French-Scrabble-ODS8</b></a><br><sub>List of all 411430 words released by ODS8. Officiel du scrabble 2021.</sub></td>
+<td><img src="https://github.com/eaedk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eaedk/testing-zindi-package"><b>eaedk/testing-zindi-package</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">5</td>
 <td>—</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 13 | ████████ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
 | TypeScript | 13 | ████████ | 232 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| No language detected | 9 | █████▌ | 681 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| No language detected | 9 | █████▌ | 682 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | JavaScript | 7 | ████▎ | 478 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |

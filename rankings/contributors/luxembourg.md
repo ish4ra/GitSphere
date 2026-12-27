@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>27 Dec 2025</b> to <b>27 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-rodrigues"><b>Bruno Rodrigues</b></a><br><sub>&#64;b-rodrigues · 470 followers</sub></td>
-<td align="right"><b>7,212</b></td>
-<td align="right">6,543</td>
-<td align="right">567</td>
-<td align="right">23</td>
-<td align="right">40</td>
+<td align="right"><b>7,646</b></td>
+<td align="right">6,968</td>
+<td align="right">575</td>
+<td align="right">22</td>
+<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/viceda-s"><img src="https://avatars.githubusercontent.com/u/210414542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viceda-s"><b>Vicente Coelho</b></a><br><sub>&#64;viceda-s · 19 followers</sub></td>
+<td><a href="https://github.com/viceda-s"><img src="https://avatars.githubusercontent.com/u/210414542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viceda-s"><b>Vicente Coelho</b></a><br><sub>&#64;viceda-s · 18 followers</sub></td>
 <td align="right"><b>852</b></td>
 <td align="right">606</td>
 <td align="right">54</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/SignedAdam"><img src="https://avatars.githubusercontent.com/u/6258311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SignedAdam"><b>adam</b></a><br><sub>&#64;SignedAdam · 18 followers</sub></td>
+<td><a href="https://github.com/SignedAdam"><img src="https://avatars.githubusercontent.com/u/6258311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SignedAdam"><b>adam</b></a><br><sub>&#64;SignedAdam · 17 followers</sub></td>
 <td align="right"><b>679</b></td>
 <td align="right">646</td>
 <td align="right">15</td>
@@ -1040,9 +1040,9 @@
 | 204 | [Yves Thommes](https://github.com/wickeddoc) <sub>&#64;wickeddoc</sub> | **217** | 208 | 0 | 0 | 1 |
 | 205 | [Anastasiia Aghfir](https://github.com/AnastasiiaAghfir) <sub>&#64;AnastasiiaAghfir</sub> | **216** | 173 | 14 | 0 | 0 |
 | 206 | [Simone Boglio](https://github.com/bogliosimone) <sub>&#64;bogliosimone</sub> | **214** | 9 | 203 | 0 | 0 |
-| 207 | [Jorge Charry](https://github.com/jacharrym) <sub>&#64;jacharrym</sub> | **210** | 198 | 6 | 2 | 4 |
-| 208 | [Gabriel Alonso](https://github.com/ogabrielalonso) <sub>&#64;ogabrielalonso</sub> | **210** | 198 | 4 | 0 | 0 |
-| 209 | [Alexa Kiss](https://github.com/kissalexandra) <sub>&#64;kissalexandra</sub> | **208** | 204 | 3 | 0 | 0 |
+| 207 | [Alexa Kiss](https://github.com/kissalexandra) <sub>&#64;kissalexandra</sub> | **210** | 204 | 4 | 0 | 0 |
+| 208 | [Jorge Charry](https://github.com/jacharrym) <sub>&#64;jacharrym</sub> | **210** | 198 | 6 | 2 | 4 |
+| 209 | [Gabriel Alonso](https://github.com/ogabrielalonso) <sub>&#64;ogabrielalonso</sub> | **210** | 198 | 4 | 0 | 0 |
 | 210 | [Afshin Khadangi](https://github.com/akhadangi) <sub>&#64;akhadangi</sub> | **208** | 197 | 2 | 0 | 1 |
 | 211 | [David Pereira](https://github.com/Davidpereira2803) <sub>&#64;Davidpereira2803</sub> | **205** | 175 | 26 | 0 | 1 |
 | 212 | [Dimitris Mallis](https://github.com/dimitrismallis) <sub>&#64;dimitrismallis</sub> | **204** | 193 | 9 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,323 of 1,708 discovered developers (385 awaiting measurement).
+- **Measured:** 1,323 of 1,709 discovered developers (386 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 96 of 144 in round 1.
+- **Location discovery:** term 99 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

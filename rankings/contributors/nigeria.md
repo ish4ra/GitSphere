@@ -566,6 +566,15 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/bahdcoder"><img src="https://avatars.githubusercontent.com/u/19477966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahdcoder"><b>Frantz Kati</b></a><br><sub>&#64;bahdcoder · 868 followers</sub></td>
+<td align="right"><b>2,658</b></td>
+<td align="right">2,254</td>
+<td align="right">296</td>
+<td align="right">3</td>
+<td align="right">103</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/Sendi0011"><img src="https://avatars.githubusercontent.com/u/175633768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sendi0011"><b>Sendi John</b></a><br><sub>&#64;Sendi0011 · 14 followers</sub></td>
 <td align="right"><b>2,641</b></td>
 <td align="right">2,087</td>
@@ -574,22 +583,13 @@
 <td align="right">85</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/feyishola"><img src="https://avatars.githubusercontent.com/u/113108283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feyishola"><b>Feyishola Ologunebi</b></a><br><sub>&#64;feyishola · 27 followers</sub></td>
 <td align="right"><b>2,641</b></td>
 <td align="right">872</td>
 <td align="right">246</td>
 <td align="right">472</td>
 <td align="right">956</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/bahdcoder"><img src="https://avatars.githubusercontent.com/u/19477966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahdcoder"><b>Frantz Kati</b></a><br><sub>&#64;bahdcoder · 867 followers</sub></td>
-<td align="right"><b>2,595</b></td>
-<td align="right">2,233</td>
-<td align="right">254</td>
-<td align="right">3</td>
-<td align="right">103</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -937,7 +937,7 @@
 | 101 | [Long John The Wicked Programmer(LJTWP)](https://github.com/abdegenius) <sub>&#64;abdegenius</sub> | **1,547** | 1,017 | 325 | 40 | 95 |
 | 102 | [Olugbemi Tolulope](https://github.com/coderhema) <sub>&#64;coderhema</sub> | **1,526** | 1,357 | 104 | 16 | 1 |
 | 103 | [Stephen Mayowa Ojunde](https://github.com/stephenmayowa112) <sub>&#64;stephenmayowa112</sub> | **1,476** | 1,438 | 0 | 0 | 0 |
-| 104 | [Lanre Adelowo](https://github.com/adelowo) <sub>&#64;adelowo</sub> | **1,437** | 451 | 413 | 558 | 1 |
+| 104 | [Lanre Adelowo](https://github.com/adelowo) <sub>&#64;adelowo</sub> | **1,471** | 459 | 421 | 571 | 1 |
 | 105 | [ADENIYI OLANREWAJU MARK](https://github.com/engrmarkk) <sub>&#64;engrmarkk</sub> | **1,434** | 1,424 | 0 | 0 | 0 |
 | 106 | [Uchechukwu Anachuna](https://github.com/henzyd) <sub>&#64;henzyd</sub> | **1,432** | 1,179 | 227 | 12 | 0 |
 | 107 | [Emma](https://github.com/emmaGH1) <sub>&#64;emmaGH1</sub> | **1,428** | 1,350 | 12 | 3 | 11 |
@@ -1887,9 +1887,9 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **3,868** | #1 |
-| 🥈 | [Lanre Adelowo](https://github.com/adelowo) <sub>&#64;adelowo</sub> | **558** | #104 |
+| 🥈 | [Lanre Adelowo](https://github.com/adelowo) <sub>&#64;adelowo</sub> | **571** | #104 |
 | 🥉 | [Benard Simon](https://github.com/BigBen-7) <sub>&#64;BigBen-7</sub> | **552** | #7 |
-| 4 | [Feyishola Ologunebi](https://github.com/feyishola) <sub>&#64;feyishola</sub> | **472** | #62 |
+| 4 | [Feyishola Ologunebi](https://github.com/feyishola) <sub>&#64;feyishola</sub> | **472** | #63 |
 | 5 | [portable](https://github.com/portableDD) <sub>&#64;portableDD</sub> | **385** | #14 |
 | 6 | [Geoffrey Israel](https://github.com/geoffrey1330) <sub>&#64;geoffrey1330</sub> | **376** | #150 |
 | 7 | [Xaxxoo](https://github.com/Xaxxoo) <sub>&#64;Xaxxoo</sub> | **338** | #13 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,340 of 2,492 discovered developers (1,152 awaiting measurement).
+- **Measured:** 1,340 of 2,500 discovered developers (1,160 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

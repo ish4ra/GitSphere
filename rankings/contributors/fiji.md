@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/chen941503216"><img src="https://avatars.githubusercontent.com/u/43461243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chen941503216"><b>XiangYuChen</b></a><br><sub>&#64;chen941503216 · 0 followers</sub></td>
+<td><a href="https://github.com/chen941503216"><img src="https://avatars.githubusercontent.com/u/43461243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chen941503216"><b>XiangYuChen</b></a><br><sub>&#64;chen941503216 · 1 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">83</td>
 <td align="right">27</td>

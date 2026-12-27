@@ -189,9 +189,9 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/omar-dulaimi"><img src="https://avatars.githubusercontent.com/u/11743389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omar-dulaimi"><b>Omar Dulaimi</b></a><br><sub>&#64;omar-dulaimi · 194 followers</sub></td>
-<td align="right"><b>1,871</b></td>
-<td align="right">1,624</td>
-<td align="right">225</td>
+<td align="right"><b>1,873</b></td>
+<td align="right">1,625</td>
+<td align="right">226</td>
 <td align="right">1</td>
 <td align="right">3</td>
 </tr>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl · 218 followers</sub></td>
+<td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl · 222 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">665</td>
 <td align="right">21</td>
@@ -629,15 +629,6 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/nancyalaswad90"><img src="https://avatars.githubusercontent.com/u/36210723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nancyalaswad90"><b>Ms. Nancy Al Aswad</b></a><br><sub>&#64;nancyalaswad90 · 328 followers</sub></td>
-<td align="right"><b>512</b></td>
-<td align="right">502</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/althunibat"><img src="https://avatars.githubusercontent.com/u/6204739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/althunibat"><b>Hamza Althunibat</b></a><br><sub>&#64;althunibat · 14 followers</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">173</td>
@@ -646,7 +637,7 @@
 <td align="right">180</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Ammaro173"><img src="https://avatars.githubusercontent.com/u/96839551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ammaro173"><b>Ammar Abul-Feilat</b></a><br><sub>&#64;Ammaro173 · 34 followers</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">502</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/khaledAlzeer"><img src="https://avatars.githubusercontent.com/u/174632543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledAlzeer"><b>Khaled Alzeer</b></a><br><sub>&#64;khaledAlzeer · 106 followers</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">424</td>
@@ -664,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/danialouty"><img src="https://avatars.githubusercontent.com/u/66621908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danialouty"><b>Dania Daaseen</b></a><br><sub>&#64;danialouty · 5 followers</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">428</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/RaneemAlhorany"><img src="https://avatars.githubusercontent.com/u/114341515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaneemAlhorany"><b>Dracula Alhorany</b></a><br><sub>&#64;RaneemAlhorany · 16 followers</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">454</td>
@@ -682,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/ShahdNazzal"><img src="https://avatars.githubusercontent.com/u/230263590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShahdNazzal"><b>Shahd Nazzal</b></a><br><sub>&#64;ShahdNazzal · 11 followers</sub></td>
 <td align="right"><b>473</b></td>
 <td align="right">452</td>
@@ -691,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Eng-Ahmad-Almohammad"><img src="https://avatars.githubusercontent.com/u/70091044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Ahmad-Almohammad"><b>ahmad</b></a><br><sub>&#64;Eng-Ahmad-Almohammad · 61 followers</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">457</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ZaidQtaish"><img src="https://avatars.githubusercontent.com/u/59788372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaidQtaish"><b>Zaid Qtaish</b></a><br><sub>&#64;ZaidQtaish · 4 followers</sub></td>
 <td align="right"><b>463</b></td>
 <td align="right">442</td>
@@ -709,11 +700,20 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/mja2001"><img src="https://avatars.githubusercontent.com/u/138596492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mja2001"><b>AYM MJ</b></a><br><sub>&#64;mja2001 · 7 followers</sub></td>
 <td align="right"><b>461</b></td>
 <td align="right">406</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/nancyalaswad90"><img src="https://avatars.githubusercontent.com/u/36210723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nancyalaswad90"><b>Ms. Nancy Al Aswad</b></a><br><sub>&#64;nancyalaswad90 · 329 followers</sub></td>
+<td align="right"><b>460</b></td>
+<td align="right">450</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1752,7 +1752,7 @@
 | 🥇 | [Rajab Natshah](https://github.com/Natshah) <sub>&#64;Natshah</sub> | **4,145** | #2 |
 | 🥈 | [Zaid Ajo](https://github.com/zaidejjo) <sub>&#64;zaidejjo</sub> | **244** | #10 |
 | 🥉 | [Mohammad Abu Mattar](https://github.com/MKAbuMattar) <sub>&#64;MKAbuMattar</sub> | **237** | #3 |
-| 4 | [Hamza Althunibat](https://github.com/althunibat) <sub>&#64;althunibat</sub> | **180** | #69 |
+| 4 | [Hamza Althunibat](https://github.com/althunibat) <sub>&#64;althunibat</sub> | **180** | #68 |
 | 5 | [Basem Nassar](https://github.com/basemnassar11) <sub>&#64;basemnassar11</sub> | **179** | #148 |
 | 6 | [VoidReg](https://github.com/VoidReg) <sub>&#64;VoidReg</sub> | **99** | #21 |
 | 7 | [Ali Mohammad](https://github.com/LinuxDevil) <sub>&#64;LinuxDevil</sub> | **93** | #13 |

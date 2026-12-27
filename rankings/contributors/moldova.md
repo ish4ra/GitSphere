@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow · 521 followers</sub></td>
+<td align="right"><b>1,704</b></td>
+<td align="right">1,572</td>
+<td align="right">56</td>
+<td align="right">24</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Prince-of-Nothing"><img src="https://avatars.githubusercontent.com/u/182361265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prince-of-Nothing"><b>Pleșu Dinu</b></a><br><sub>&#64;Prince-of-Nothing · 4 followers</sub></td>
 <td align="right"><b>1,686</b></td>
 <td align="right">902</td>
 <td align="right">397</td>
 <td align="right">0</td>
 <td align="right">366</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow · 521 followers</sub></td>
-<td align="right"><b>1,641</b></td>
-<td align="right">1,507</td>
-<td align="right">61</td>
-<td align="right">26</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1869,7 +1869,7 @@
 | 4 | [Eugene](https://github.com/amberpixels) <sub>&#64;amberpixels</sub> | **525** | #1 |
 | 5 | [Alexandru Savinov](https://github.com/alexandru-savinov) <sub>&#64;alexandru-savinov</sub> | **385** | #18 |
 | 6 | [Victor Maleca](https://github.com/powersemmi) <sub>&#64;powersemmi</sub> | **372** | #10 |
-| 7 | [Pleșu Dinu](https://github.com/Prince-of-Nothing) <sub>&#64;Prince-of-Nothing</sub> | **366** | #29 |
+| 7 | [Pleșu Dinu](https://github.com/Prince-of-Nothing) <sub>&#64;Prince-of-Nothing</sub> | **366** | #30 |
 | 8 | [Alexandr Varenic](https://github.com/ychetka) <sub>&#64;ychetka</sub> | **319** | #35 |
 | 9 | [Maxim](https://github.com/MaxNoragami) <sub>&#64;MaxNoragami</sub> | **308** | #53 |
 | 10 | [Alexandru Sclearuc](https://github.com/asclearuc) <sub>&#64;asclearuc</sub> | **297** | #37 |
@@ -1883,7 +1883,7 @@
 - **Measured:** 1,300 of 1,758 discovered developers (458 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 105 of 126 in round 2.
+- **Location discovery:** term 108 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

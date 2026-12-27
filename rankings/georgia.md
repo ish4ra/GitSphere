@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
 <td align="right"><b>743</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td>C#</td>
 </tr>
 <tr>

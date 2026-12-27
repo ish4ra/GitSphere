@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,092 followers</sub></td>
-<td align="right"><b>7,749</b></td>
-<td align="right">7,238</td>
-<td align="right">391</td>
-<td align="right">95</td>
-<td align="right">0</td>
+<td align="right"><b>7,896</b></td>
+<td align="right">7,369</td>
+<td align="right">403</td>
+<td align="right">92</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhimrazy"><b>Bhimraj Yadav</b></a><br><sub>&#64;bhimrazy · 191 followers</sub></td>
+<td><a href="https://github.com/bhimrazy"><img src="https://avatars.githubusercontent.com/u/46085301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bhimrazy"><b>Bhimraj Yadav</b></a><br><sub>&#64;bhimrazy · 193 followers</sub></td>
 <td align="right"><b>2,392</b></td>
 <td align="right">1,158</td>
 <td align="right">863</td>
@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/sudipnext"><img src="https://avatars.githubusercontent.com/u/84361080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudipnext"><b>Sudip Parajuli</b></a><br><sub>&#64;sudipnext · 92 followers</sub></td>
+<td><a href="https://github.com/sudipnext"><img src="https://avatars.githubusercontent.com/u/84361080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudipnext"><b>Sudip Parajuli</b></a><br><sub>&#64;sudipnext · 94 followers</sub></td>
 <td align="right"><b>1,528</b></td>
 <td align="right">1,166</td>
 <td align="right">333</td>
@@ -983,10 +983,10 @@
 | 147 | [Sanskriti Acharya](https://github.com/SanskritiAcharya) <sub>&#64;SanskritiAcharya</sub> | **588** | 400 | 91 | 67 | 0 |
 | 148 | [Prayash Mishra](https://github.com/mishraprayash) <sub>&#64;mishraprayash</sub> | **584** | 450 | 120 | 0 | 0 |
 | 149 | [Anish Bista](https://github.com/anishbista60) <sub>&#64;anishbista60</sub> | **576** | 238 | 129 | 114 | 59 |
-| 150 | [Sailesh Dahal](https://github.com/saileshbro) <sub>&#64;saileshbro</sub> | **567** | 247 | 68 | 0 | 220 |
-| 151 | [Sunil Ghimire](https://github.com/ghimiresunil) <sub>&#64;ghimiresunil</sub> | **566** | 553 | 3 | 9 | 0 |
-| 152 | [Shrijal Acharya](https://github.com/shricodev) <sub>&#64;shricodev</sub> | **564** | 541 | 0 | 0 | 3 |
-| 153 | [Sargam](https://github.com/devsargam) <sub>&#64;devsargam</sub> | **564** | 524 | 18 | 2 | 0 |
+| 150 | [Sargam](https://github.com/devsargam) <sub>&#64;devsargam</sub> | **569** | 529 | 18 | 2 | 0 |
+| 151 | [Sailesh Dahal](https://github.com/saileshbro) <sub>&#64;saileshbro</sub> | **567** | 247 | 68 | 0 | 220 |
+| 152 | [Sunil Ghimire](https://github.com/ghimiresunil) <sub>&#64;ghimiresunil</sub> | **566** | 553 | 3 | 9 | 0 |
+| 153 | [Shrijal Acharya](https://github.com/shricodev) <sub>&#64;shricodev</sub> | **564** | 541 | 0 | 0 | 3 |
 | 154 | [Ranjan](https://github.com/ranjansinghds) <sub>&#64;ranjansinghds</sub> | **563** | 476 | 2 | 0 | 1 |
 | 155 | [Samrat Ghimire](https://github.com/SamratGhimire01) <sub>&#64;SamratGhimire01</sub> | **561** | 515 | 15 | 0 | 0 |
 | 156 | [Sandeep Shrestha](https://github.com/Sonseldeep) <sub>&#64;Sonseldeep</sub> | **561** | 355 | 122 | 66 | 0 |
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ajam](https://github.com/Azathothas) <sub>&#64;Azathothas</sub> | **1,546** | #1 |
 | 🥈 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **356** | #12 |
-| 🥉 | [Sailesh Dahal](https://github.com/saileshbro) <sub>&#64;saileshbro</sub> | **220** | #150 |
+| 🥉 | [Sailesh Dahal](https://github.com/saileshbro) <sub>&#64;saileshbro</sub> | **220** | #151 |
 | 4 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **218** | #256 |
 | 5 | [Lusan Sapkota](https://github.com/Lusan-sapkota) <sub>&#64;Lusan-sapkota</sub> | **208** | #42 |
 | 6 | [Safal Piya](https://github.com/mrsafalpiya) <sub>&#64;mrsafalpiya</sub> | **200** | #41 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,363 of 2,417 discovered developers (1,054 awaiting measurement).
+- **Measured:** 1,363 of 2,435 discovered developers (1,072 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

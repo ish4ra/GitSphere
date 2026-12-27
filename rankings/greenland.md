@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
-<td align="right"><b>794</b></td>
-<td align="right">102</td>
+<td align="right"><b>793</b></td>
+<td align="right">104</td>
 <td>C</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Rust | 5 | █▉ | 36 | #31 <a href="https://github.com/aantoooon/BinanceConnector">aantoooon/BinanceConnector</a> |
 | TeX | 3 | █▏ | 132 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
 | No language detected | 3 | █▏ | 22 | #21 <a href="https://github.com/Naxela/Armory_Digest">Naxela/Armory&#95;Digest</a> |
-| C | 2 | ▊ | 817 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
+| C | 2 | ▊ | 816 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
 | HTML | 2 | ▊ | 11 | #43 <a href="https://github.com/pragmaticpapers/pragmaticpapers.github.io">pragmaticpapers/pragmaticpapers.github.…</a> |
 | C++ | 2 | ▊ | 7 | #61 <a href="https://github.com/WingWR/A-ZeldaGame-Based-On-Awaken">WingWR/A-ZeldaGame-Based-On-Awaken</a> |
 | Shell | 2 | ▊ | 7 | #60 <a href="https://github.com/Oqaasileriffik/lt-course">Oqaasileriffik/lt-course</a> |

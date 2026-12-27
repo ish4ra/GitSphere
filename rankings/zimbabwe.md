@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/Ju99ernaut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ju99ernaut/grapesjs-tailwind"><b>Ju99ernaut/grapesjs-tailwind</b></a><br><sub>Tailwind integration for grapesjs</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td>TypeScript</td>
 </tr>
 <tr>

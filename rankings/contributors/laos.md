@@ -1071,9 +1071,9 @@
 | 235 | [Aphisit Rasphong](https://github.com/Aekzy) <sub>&#64;Aekzy</sub> | **1** | 1 | 0 | 0 | 0 |
 | 236 | [Phumvilay383828](https://github.com/Phumvilay383828) <sub>&#64;Phumvilay383828</sub> | **1** | 1 | 0 | 0 | 0 |
 | 237 | [Sengxay Xayachack](https://github.com/frankxayachack) <sub>&#64;frankxayachack</sub> | **1** | 0 | 0 | 0 | 0 |
-| 238 | [Kritsana](https://github.com/lexsmoke) <sub>&#64;lexsmoke</sub> | **1** | 0 | 0 | 0 | 0 |
-| 239 | [Dorn Chanthasone](https://github.com/Dorntk4) <sub>&#64;Dorntk4</sub> | **1** | 0 | 0 | 0 | 0 |
-| 240 | [Lemthong](https://github.com/lemthong) <sub>&#64;lemthong</sub> | **1** | 0 | 0 | 0 | 0 |
+| 238 | [Dorn Chanthasone](https://github.com/Dorntk4) <sub>&#64;Dorntk4</sub> | **1** | 0 | 0 | 0 | 0 |
+| 239 | [Lemthong](https://github.com/lemthong) <sub>&#64;lemthong</sub> | **1** | 0 | 0 | 0 | 0 |
+| 240 | [Kritsana](https://github.com/lexsmoke) <sub>&#64;lexsmoke</sub> | **1** | 0 | 0 | 0 | 0 |
 | 241 | [ASIP KKT](https://github.com/SipVoidmnt) <sub>&#64;SipVoidmnt</sub> | **1** | 0 | 0 | 0 | 0 |
 | 242 | [Yu Moua](https://github.com/ucoder80) <sub>&#64;ucoder80</sub> | **1** | 0 | 0 | 0 | 0 |
 | 243 | [MrVR](https://github.com/vr-techcsl) <sub>&#64;vr-techcsl</sub> | **1** | 0 | 0 | 1 | 0 |

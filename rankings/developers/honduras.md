@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/salvatoretrimarchi"><img src="https://avatars.githubusercontent.com/u/7822884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salvatoretrimarchi"><b>Salvatore Josue Trimarchi Pinto</b></a><br><sub>&#64;salvatoretrimarchi</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">235</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -220,24 +220,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">158</td>
-<td><sub>Comayagua, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/nelbren"><img src="https://avatars.githubusercontent.com/u/17136255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelbren"><b>nelbren</b></a><br><sub>&#64;nelbren</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">40</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/LF-Flores"><img src="https://avatars.githubusercontent.com/u/66002381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LF-Flores"><b>Luis Felipe Flores Machado</b></a><br><sub>&#64;LF-Flores</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">21</td>
 <td><sub>Tegucigalpa, Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">158</td>
+<td><sub>Comayagua, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1lander"><b>ethdax</b></a><br><sub>&#64;f1lander</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
@@ -1669,7 +1669,7 @@
 | Tegucigalpa | 198 | ████████ | #8 <a href="https://github.com/DavidBrionesFF">&#64;DavidBrionesFF</a> |
 | San Pedro Sula | 120 | ████▉ | #5 <a href="https://github.com/Turupawn">&#64;Turupawn</a> |
 | Siguatepeque | 12 | ▌ | #112 <a href="https://github.com/IngCaf">&#64;IngCaf</a> |
-| Comayagua | 11 | ▌ | #29 <a href="https://github.com/ajomuch92">&#64;ajomuch92</a> |
+| Comayagua | 11 | ▌ | #31 <a href="https://github.com/ajomuch92">&#64;ajomuch92</a> |
 | Tegucigalpa Honduras | 7 | ▎ | #6 <a href="https://github.com/obetancourthunicah">&#64;obetancourthunicah</a> |
 | La Ceiba | 7 | ▎ | #163 <a href="https://github.com/amoradel">&#64;amoradel</a> |
 | SPS | 6 | ▎ | #32 <a href="https://github.com/coco-napky">&#64;coco-napky</a> |

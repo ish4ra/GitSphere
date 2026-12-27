@@ -1191,13 +1191,13 @@
 | 347 | [Aung Phyo Thant](https://github.com/AungPhyoThant224) <sub>&#64;AungPhyoThant224</sub> | **85** | 80 | 0 | 0 | 0 |
 | 348 | [Dipa](https://github.com/0xL30N3) <sub>&#64;0xL30N3</sub> | **84** | 79 | 0 | 2 | 0 |
 | 349 | [Aung Htet](https://github.com/aunghtet-developer) <sub>&#64;aunghtet-developer</sub> | **83** | 72 | 0 | 0 | 0 |
-| 350 | [Khun Htetz Naing](https://github.com/KhunHtetzNaing) <sub>&#64;KhunHtetzNaing</sub> | **82** | 76 | 1 | 0 | 1 |
-| 351 | [ADan](https://github.com/Aungwaiyanchit) <sub>&#64;Aungwaiyanchit</sub> | **82** | 75 | 2 | 0 | 0 |
-| 352 | [Thant Ko Zaw](https://github.com/thantko20) <sub>&#64;thantko20</sub> | **82** | 74 | 3 | 0 | 0 |
-| 353 | [May Thu Khin](https://github.com/Mtkhin) <sub>&#64;Mtkhin</sub> | **82** | 74 | 1 | 0 | 0 |
-| 354 | [Si Thu Aung](https://github.com/sithuaung) <sub>&#64;sithuaung</sub> | **82** | 73 | 1 | 0 | 0 |
-| 355 | [Htoo Myat Kyaw](https://github.com/htoo-myat-kyaw-976) <sub>&#64;htoo-myat-kyaw-976</sub> | **82** | 68 | 0 | 0 | 0 |
-| 356 | [Wai Phyo Oo(BlackJack)](https://github.com/waiphyoeoo) <sub>&#64;waiphyoeoo</sub> | **82** | 66 | 2 | 0 | 3 |
+| 350 | [ADan](https://github.com/Aungwaiyanchit) <sub>&#64;Aungwaiyanchit</sub> | **82** | 75 | 2 | 0 | 0 |
+| 351 | [Thant Ko Zaw](https://github.com/thantko20) <sub>&#64;thantko20</sub> | **82** | 74 | 3 | 0 | 0 |
+| 352 | [May Thu Khin](https://github.com/Mtkhin) <sub>&#64;Mtkhin</sub> | **82** | 74 | 1 | 0 | 0 |
+| 353 | [Si Thu Aung](https://github.com/sithuaung) <sub>&#64;sithuaung</sub> | **82** | 73 | 1 | 0 | 0 |
+| 354 | [Htoo Myat Kyaw](https://github.com/htoo-myat-kyaw-976) <sub>&#64;htoo-myat-kyaw-976</sub> | **82** | 68 | 0 | 0 | 0 |
+| 355 | [Wai Phyo Oo(BlackJack)](https://github.com/waiphyoeoo) <sub>&#64;waiphyoeoo</sub> | **82** | 66 | 2 | 0 | 3 |
+| 356 | [Khun Htetz Naing](https://github.com/KhunHtetzNaing) <sub>&#64;KhunHtetzNaing</sub> | **81** | 75 | 1 | 0 | 1 |
 | 357 | [Myo Thu Ko](https://github.com/myothuko98) <sub>&#64;myothuko98</sub> | **81** | 60 | 5 | 0 | 0 |
 | 358 | [Zin Min Htet](https://github.com/Zakerxa) <sub>&#64;Zakerxa</sub> | **80** | 77 | 0 | 0 | 0 |
 | 359 | [Thit Lwin](https://github.com/thitlwincoder) <sub>&#64;thitlwincoder</sub> | **79** | 70 | 2 | 0 | 1 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,367 discovered developers (1,067 awaiting measurement).
+- **Measured:** 1,300 of 2,373 discovered developers (1,073 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 37 of 161 in round 1.
+- **Location discovery:** term 40 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

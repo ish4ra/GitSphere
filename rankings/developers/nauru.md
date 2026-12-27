@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 73</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 74</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 16</sub> | <a href="../contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;133 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;133 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NR.json">JSON</a>
 
 </div>
 
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/ktpnn"><img src="https://avatars.githubusercontent.com/u/102201020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktpnn"><b>sax</b></a><br><sub>&#64;ktpnn</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td><sub>Yaren district, Nauru</sub></td>
 </tr>
 <tr>
@@ -87,41 +87,48 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/I3lackExo"><img src="https://avatars.githubusercontent.com/u/93016443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/I3lackExo"><b>I3lackExo.</b></a><br><sub>&#64;I3lackExo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Ewa, Nauru</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/rabbitwolfder"><img src="https://avatars.githubusercontent.com/u/181531055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabbitwolfder"><b>rabbitwolfder</b></a><br><sub>&#64;rabbitwolfder</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Nauru (NR)</sub></td>
 </tr>
 <tr>
+<td align="right">11</td>
+<td><a href="https://github.com/goosenote"><img src="https://avatars.githubusercontent.com/u/195941643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goosenote"><b>peristeronic</b></a><br><sub>&#64;goosenote</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>nauru</sub></td>
+</tr>
+<tr>
 <td align="right">12</td>
+<td><a href="https://github.com/I3lackExo"><img src="https://avatars.githubusercontent.com/u/93016443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/I3lackExo"><b>I3lackExo.</b></a><br><sub>&#64;I3lackExo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Ewa, Nauru</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/leoricmybronotte"><img src="https://avatars.githubusercontent.com/u/64851459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoricmybronotte"><b>leoricmybronotte</b></a><br><sub>&#64;leoricmybronotte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Uaboe,Nauru</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/miguelotaola"><img src="https://avatars.githubusercontent.com/u/262419262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelotaola"><b>Miguel</b></a><br><sub>&#64;miguelotaola</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Nauru</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Phillh56"><img src="https://avatars.githubusercontent.com/u/83483677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phillh56"><b>Phill Hardstaff</b></a><br><sub>&#64;Phillh56</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Yaren, Nauru</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Rocky121068"><img src="https://avatars.githubusercontent.com/u/66389200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocky121068"><b>Rocky1968</b></a><br><sub>&#64;Rocky121068</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -149,7 +156,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 15 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 16 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

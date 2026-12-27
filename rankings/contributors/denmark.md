@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/lassejlv"><img src="https://avatars.githubusercontent.com/u/77295879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lassejlv"><b>Lasse</b></a><br><sub>&#64;lassejlv · 223 followers</sub></td>
+<td><a href="https://github.com/lassejlv"><img src="https://avatars.githubusercontent.com/u/77295879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lassejlv"><b>Lasse</b></a><br><sub>&#64;lassejlv · 224 followers</sub></td>
 <td align="right"><b>3,987</b></td>
 <td align="right">3,254</td>
 <td align="right">589</td>
@@ -503,15 +503,6 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/MarkEdmondson1234"><img src="https://avatars.githubusercontent.com/u/3155884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkEdmondson1234"><b>Mark Edmondson</b></a><br><sub>&#64;MarkEdmondson1234 · 927 followers</sub></td>
-<td align="right"><b>3,833</b></td>
-<td align="right">3,732</td>
-<td align="right">63</td>
-<td align="right">3</td>
-<td align="right">33</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikker"><b>Mikkel Malmberg</b></a><br><sub>&#64;mikker · 977 followers</sub></td>
 <td align="right"><b>3,824</b></td>
 <td align="right">3,681</td>
@@ -520,7 +511,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/MichaelTroelsen"><img src="https://avatars.githubusercontent.com/u/5148064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelTroelsen"><b>Michael Troelsen</b></a><br><sub>&#64;MichaelTroelsen · 1 followers</sub></td>
 <td align="right"><b>3,749</b></td>
 <td align="right">3,451</td>
@@ -529,7 +520,7 @@
 <td align="right">53</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/ahmadnazir"><img src="https://avatars.githubusercontent.com/u/527355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadnazir"><b>Ahmad Nazir Raja</b></a><br><sub>&#64;ahmadnazir · 35 followers</sub></td>
 <td align="right"><b>3,738</b></td>
 <td align="right">3,042</td>
@@ -538,22 +529,31 @@
 <td align="right">4</td>
 </tr>
 <tr>
+<td align="right">57</td>
+<td><a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxandersen"><b>Max Rydahl Andersen</b></a><br><sub>&#64;maxandersen · 430 followers</sub></td>
+<td align="right"><b>3,571</b></td>
+<td align="right">2,394</td>
+<td align="right">430</td>
+<td align="right">400</td>
+<td align="right">266</td>
+</tr>
+<tr>
 <td align="right">58</td>
+<td><a href="https://github.com/MarkEdmondson1234"><img src="https://avatars.githubusercontent.com/u/3155884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkEdmondson1234"><b>Mark Edmondson</b></a><br><sub>&#64;MarkEdmondson1234 · 927 followers</sub></td>
+<td align="right"><b>3,550</b></td>
+<td align="right">3,473</td>
+<td align="right">54</td>
+<td align="right">3</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/philipposk"><img src="https://avatars.githubusercontent.com/u/95683359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipposk"><b>FILIPPOS DIMITRIOS KTISTAKIS</b></a><br><sub>&#64;philipposk · 13 followers</sub></td>
 <td align="right"><b>3,505</b></td>
 <td align="right">3,073</td>
 <td align="right">380</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/maxandersen"><img src="https://avatars.githubusercontent.com/u/54129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxandersen"><b>Max Rydahl Andersen</b></a><br><sub>&#64;maxandersen · 430 followers</sub></td>
-<td align="right"><b>3,489</b></td>
-<td align="right">2,310</td>
-<td align="right">441</td>
-<td align="right">382</td>
-<td align="right">271</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/henrikbrixandersen"><img src="https://avatars.githubusercontent.com/u/1076226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrikbrixandersen"><b>Henrik Brix Andersen</b></a><br><sub>&#64;henrikbrixandersen · 201 followers</sub></td>
+<td><a href="https://github.com/henrikbrixandersen"><img src="https://avatars.githubusercontent.com/u/1076226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henrikbrixandersen"><b>Henrik Brix Andersen</b></a><br><sub>&#64;henrikbrixandersen · 202 followers</sub></td>
 <td align="right"><b>2,325</b></td>
 <td align="right">443</td>
 <td align="right">240</td>

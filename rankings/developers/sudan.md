@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sealsoro"><img src="https://avatars.githubusercontent.com/u/190374577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sealsoro"><b>💫 soro , eve .</b></a><br><sub>&#64;sealsoro</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">9</td>
+<td align="right"><b>441</b></td>
+<td align="right">10</td>
 <td><sub>DW, FSKN, MCYT, or with oomfs °0°</sub></td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/inkyinkington"><img src="https://avatars.githubusercontent.com/u/192470903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inkyinkington"><b>Inky / character in cosplay on pt</b></a><br><sub>&#64;inkyinkington</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">1</td>
 <td><sub>dw / rblx area by bakery / whereva myy friens a…</sub></td>
 </tr>
