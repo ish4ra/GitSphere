@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/HappyCerberus"><img src="https://avatars.githubusercontent.com/u/545596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HappyCerberus"><b>RNDr. Simon Toth</b></a><br><sub>&#64;HappyCerberus</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">79</td>
 <td><sub>Brno, Czech Republic</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/TomasHubelbauer"><img src="https://avatars.githubusercontent.com/u/6831144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasHubelbauer"><b>Tomáš Hübelbauer</b></a><br><sub>&#64;TomasHubelbauer</sub></td>
-<td align="right"><b>358</b></td>
-<td align="right">501</td>
-<td><sub>Prague, Czech Republic</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/xotahal"><img src="https://avatars.githubusercontent.com/u/3531955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xotahal"><b>Jiří Otáhal</b></a><br><sub>&#64;xotahal</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">40</td>
 <td><sub>Brno, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/TomasHubelbauer"><img src="https://avatars.githubusercontent.com/u/6831144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasHubelbauer"><b>Tomáš Hübelbauer</b></a><br><sub>&#64;TomasHubelbauer</sub></td>
+<td align="right"><b>357</b></td>
+<td align="right">501</td>
+<td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/igorkulman"><img src="https://avatars.githubusercontent.com/u/4746070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorkulman"><b>Igor Kulman</b></a><br><sub>&#64;igorkulman</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">31</td>
+<td><sub>Prague, Czech Republic</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/hroncok"><img src="https://avatars.githubusercontent.com/u/2401856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hroncok"><b>Miro Hrončok</b></a><br><sub>&#64;hroncok</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">715</td>
 <td><sub>Bratkovice u Velvar, Czechia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/igorkulman"><img src="https://avatars.githubusercontent.com/u/4746070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorkulman"><b>Igor Kulman</b></a><br><sub>&#64;igorkulman</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">31</td>
-<td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/dvorka"><img src="https://avatars.githubusercontent.com/u/2090143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvorka"><b>Martin Dvorak</b></a><br><sub>&#64;dvorka</sub></td>
 <td align="right"><b>320</b></td>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -1512,7 +1512,7 @@
 | 854 | [Katerina Fajmanova](https://github.com/moudrkat) <sub>&#64;moudrkat</sub> | **45** | 0 | <sub>Prague</sub> |
 | 855 | [Petr Široký](https://github.com/psiroky) <sub>&#64;psiroky</sub> | **44** | 133 | <sub>Brno, Czech Republic</sub> |
 | 856 | [Ludek Stehlik](https://github.com/lstehlik2809) <sub>&#64;lstehlik2809</sub> | **44** | 109 | <sub>Prague, Czechia</sub> |
-| 857 | [Maya Costantini](https://github.com/mayaCostantini) <sub>&#64;mayaCostantini</sub> | **44** | 107 | <sub>Prague, Czech Republic</sub> |
+| 857 | [Maya Costantini](https://github.com/mayaCostantini) <sub>&#64;mayaCostantini</sub> | **44** | 108 | <sub>Prague, Czech Republic</sub> |
 | 858 | [Pavel S](https://github.com/pilotak) <sub>&#64;pilotak</sub> | **44** | 81 | <sub>Czech Republic</sub> |
 | 859 | [fgetcat](https://github.com/fgetcat) <sub>&#64;fgetcat</sub> | **44** | 74 | <sub>Czech Republic</sub> |
 | 860 | [Martin Modrák](https://github.com/martinmodrak) <sub>&#64;martinmodrak</sub> | **44** | 73 | <sub>Prague, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/c4arl0s"><img src="https://avatars.githubusercontent.com/u/24994818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4arl0s"><b>Santiago</b></a><br><sub>&#64;c4arl0s</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">228</td>
 <td><sub>México City</sub></td>
 </tr>
@@ -1079,9 +1079,9 @@
 | 437 | [Juan Glez](https://github.com/SirJohn72-script) <sub>&#64;SirJohn72-script</sub> | **101** | 36 | <sub>CDMX</sub> |
 | 438 | [Jesús Castro](https://github.com/jcstr) <sub>&#64;jcstr</sub> | **101** | 24 | <sub>Jalisco, México</sub> |
 | 439 | [Benjamin Oliva Vazquez](https://github.com/benjov) <sub>&#64;benjov</sub> | **100** | 91 | <sub>México City</sub> |
-| 440 | [Jasiel Guillén](https://github.com/Darkensses) <sub>&#64;Darkensses</sub> | **100** | 51 | <sub>Torreón, COAH, MX</sub> |
-| 441 | [Guillermo Campos Salas](https://github.com/Meitos24) <sub>&#64;Meitos24</sub> | **100** | 9 | <sub>Puebla, Mexico</sub> |
-| 442 | [jpe230](https://github.com/Jpe230) <sub>&#64;Jpe230</sub> | **99** | 89 | <sub>Mexico</sub> |
+| 440 | [Guillermo Campos Salas](https://github.com/Meitos24) <sub>&#64;Meitos24</sub> | **100** | 9 | <sub>Puebla, Mexico</sub> |
+| 441 | [jpe230](https://github.com/Jpe230) <sub>&#64;Jpe230</sub> | **99** | 89 | <sub>Mexico</sub> |
+| 442 | [Jasiel Guillén](https://github.com/Darkensses) <sub>&#64;Darkensses</sub> | **99** | 51 | <sub>Torreón, COAH, MX</sub> |
 | 443 | [Pablo Tiscornia](https://github.com/pablotis) <sub>&#64;pablotis</sub> | **99** | 37 | <sub>Ciudad de México, México</sub> |
 | 444 | [Iram Martinez Lamas](https://github.com/IramML) <sub>&#64;IramML</sub> | **99** | 27 | <sub>Coahuila, México</sub> |
 | 445 | [Vitaly Litvak](https://github.com/vitalidze) <sub>&#64;vitalidze</sub> | **99** | 24 | <sub>Mexico, Playa del Carmen</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

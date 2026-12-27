@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/DMills27"><img src="https://avatars.githubusercontent.com/u/5251658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMills27"><b>Dominic Mills</b></a><br><sub>&#64;DMills27</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">37</td>
-<td><sub>Kingston, Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/frazras"><img src="https://avatars.githubusercontent.com/u/177070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frazras"><b>Rohan Smith</b></a><br><sub>&#64;frazras</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">40</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/jondoescoding"><img src="https://avatars.githubusercontent.com/u/53925371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondoescoding"><b>Jonathan White</b></a><br><sub>&#64;jondoescoding</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
 <td><sub>Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/DMills27"><img src="https://avatars.githubusercontent.com/u/5251658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMills27"><b>Dominic Mills</b></a><br><sub>&#64;DMills27</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">37</td>
+<td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

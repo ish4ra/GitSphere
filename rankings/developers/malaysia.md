@@ -846,7 +846,7 @@
 | 212 | [Gan Jun Kai](https://github.com/jk-gan) <sub>&#64;jk-gan</sub> | **93** | 116 | <sub>Malaysia</sub> |
 | 213 | [Oyster Lee](https://github.com/OysterD3) <sub>&#64;OysterD3</sub> | **93** | 60 | <sub>Melaka, Malaysia</sub> |
 | 214 | [Amirul Asyraf](https://github.com/asyraffff) <sub>&#64;asyraffff</sub> | **93** | 54 | <sub>Malaysia</sub> |
-| 215 | [shadany7824](https://github.com/shadany7824) <sub>&#64;shadany7824</sub> | **93** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 215 | [shadany7824](https://github.com/shadany7824) <sub>&#64;shadany7824</sub> | **93** | 36 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 216 | [Chee-Yang, Chau](https://github.com/ccy) <sub>&#64;ccy</sub> | **92** | 36 | <sub>Malaysia</sub> |
 | 217 | [Teo Bee Guan](https://github.com/teobeeguan) <sub>&#64;teobeeguan</sub> | **92** | 21 | <sub>Selangor, Malaysia</sub> |
 | 218 | [Kevin H.A Tan](https://github.com/kevintanhongann) <sub>&#64;kevintanhongann</sub> | **92** | 0 | <sub>Petaling Jaya</sub> |
@@ -998,15 +998,15 @@
 | 356 | [hsnmkls](https://github.com/hazelnutcloud) <sub>&#64;hazelnutcloud</sub> | **58** | 131 | <sub>Malaysia</sub> |
 | 357 | [Chua Chee Seng](https://github.com/cheeseng) <sub>&#64;cheeseng</sub> | **58** | 107 | <sub>Malaysia</sub> |
 | 358 | [kailoon](https://github.com/kailoon) <sub>&#64;kailoon</sub> | **58** | 55 | <sub>Malaysia</sub> |
-| 359 | [Hassanin Ahmed](https://github.com/sas1ni69) <sub>&#64;sas1ni69</sub> | **58** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 360 | [TensorFlow &amp; Deep Learning Malaysia](https://github.com/tensorflowmy) <sub>&#64;tensorflowmy</sub> | **58** | 15 | <sub>Malaysia</sub> |
-| 361 | [Tee Jian Wei](https://github.com/Jian0518) <sub>&#64;Jian0518</sub> | **58** | 10 | <sub>Malaysia</sub> |
-| 362 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 285 | <sub>Selangor, Malaysia</sub> |
-| 363 | [Joel](https://github.com/joevo2) <sub>&#64;joevo2</sub> | **57** | 86 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 364 | [Sam Suresh](https://github.com/sam-suresh) <sub>&#64;sam-suresh</sub> | **57** | 63 | <sub>Malaysia</sub> |
-| 365 | [Alie Pratama](https://github.com/aliepratama) <sub>&#64;aliepratama</sub> | **57** | 54 | <sub>Penang, Malaysia</sub> |
-| 366 | [Raunak Kathuria](https://github.com/raunakkathuria) <sub>&#64;raunakkathuria</sub> | **57** | 54 | <sub>Cyberjaya, Malaysia</sub> |
-| 367 | [Opportunity network](https://github.com/kennylflim) <sub>&#64;kennylflim</sub> | **57** | 37 | <sub>Malaysia</sub> |
+| 359 | [TensorFlow &amp; Deep Learning Malaysia](https://github.com/tensorflowmy) <sub>&#64;tensorflowmy</sub> | **58** | 15 | <sub>Malaysia</sub> |
+| 360 | [Tee Jian Wei](https://github.com/Jian0518) <sub>&#64;Jian0518</sub> | **58** | 10 | <sub>Malaysia</sub> |
+| 361 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 285 | <sub>Selangor, Malaysia</sub> |
+| 362 | [Joel](https://github.com/joevo2) <sub>&#64;joevo2</sub> | **57** | 86 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 363 | [Sam Suresh](https://github.com/sam-suresh) <sub>&#64;sam-suresh</sub> | **57** | 63 | <sub>Malaysia</sub> |
+| 364 | [Alie Pratama](https://github.com/aliepratama) <sub>&#64;aliepratama</sub> | **57** | 54 | <sub>Penang, Malaysia</sub> |
+| 365 | [Raunak Kathuria](https://github.com/raunakkathuria) <sub>&#64;raunakkathuria</sub> | **57** | 54 | <sub>Cyberjaya, Malaysia</sub> |
+| 366 | [Opportunity network](https://github.com/kennylflim) <sub>&#64;kennylflim</sub> | **57** | 37 | <sub>Malaysia</sub> |
+| 367 | [Hassanin Ahmed](https://github.com/sas1ni69) <sub>&#64;sas1ni69</sub> | **57** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 368 | [Baraa Hazzaa](https://github.com/BaraaHazzaa) <sub>&#64;BaraaHazzaa</sub> | **57** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 369 | [Sharin Hazlin Huspi](https://github.com/sharinh) <sub>&#64;sharinh</sub> | **57** | 7 | <sub>Johor Malaysia</sub> |
 | 370 | [Zubir Jamal](https://github.com/zubir2k) <sub>&#64;zubir2k</sub> | **56** | 64 | <sub>Kajang, Malaysia</sub> |
@@ -1232,7 +1232,7 @@
 | 582 | [Javed Multani](https://github.com/javedmultani16) <sub>&#64;javedmultani16</sub> | **37** | 77 | <sub>Cyberjaya, Malaysia</sub> |
 | 583 | [Ang Jianming (Jim)](https://github.com/AngJianming) <sub>&#64;AngJianming</sub> | **37** | 72 | <sub>Jalan Teknologi 5, Taman Teknol…</sub> |
 | 584 | [JuPeng](https://github.com/ngjupeng) <sub>&#64;ngjupeng</sub> | **37** | 66 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 585 | [Elyas Asmad](https://github.com/ElyasAsmad) <sub>&#64;ElyasAsmad</sub> | **37** | 63 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 585 | [Elyas Asmad](https://github.com/ElyasAsmad) <sub>&#64;ElyasAsmad</sub> | **37** | 64 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 586 | [Azzuwan Aziz](https://github.com/azzuwan) <sub>&#64;azzuwan</sub> | **37** | 58 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 587 | [Marc Owen Rentap](https://github.com/marcorentap) <sub>&#64;marcorentap</sub> | **37** | 57 | <sub>Malaysia</sub> |
 | 588 | [Aric12](https://github.com/AricChong12) <sub>&#64;AricChong12</sub> | **37** | 52 | <sub>Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,341 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,356 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

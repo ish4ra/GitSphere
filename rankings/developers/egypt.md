@@ -739,9 +739,9 @@
 | 105 | [Abdullah Ghanem](https://github.com/AbdullahGhanem) <sub>&#64;AbdullahGhanem</sub> | **364** | 81 | <sub>Cairo, Egypt</sub> |
 | 106 | [Wedad ElKammash](https://github.com/wedadosama) <sub>&#64;wedadosama</sub> | **363** | 44 | <sub>Egypt</sub> |
 | 107 | [Abdallah Ahmed](https://github.com/xUser5000) <sub>&#64;xUser5000</sub> | **363** | 44 | <sub>Egypt</sub> |
-| 108 | [Mohamed Nagy](https://github.com/Ged0oo) <sub>&#64;Ged0oo</sub> | **359** | 124 | <sub>Alexandria, Egypt</sub> |
-| 109 | [Abdulrhman mohamed salama](https://github.com/abdulrhmansalama) <sub>&#64;abdulrhmansalama</sub> | **353** | 26 | <sub>egypt</sub> |
-| 110 | [Omar Mekkawy](https://github.com/omarKmekkawy) <sub>&#64;omarKmekkawy</sub> | **351** | 124 | <sub>Egypt</sub> |
+| 108 | [Mohamed Nagy](https://github.com/Ged0oo) <sub>&#64;Ged0oo</sub> | **359** | 130 | <sub>Alexandria, Egypt</sub> |
+| 109 | [Abdulrhman mohamed salama](https://github.com/abdulrhmansalama) <sub>&#64;abdulrhmansalama</sub> | **352** | 26 | <sub>egypt</sub> |
+| 110 | [Omar Mekkawy](https://github.com/omarKmekkawy) <sub>&#64;omarKmekkawy</sub> | **351** | 126 | <sub>Egypt</sub> |
 | 111 | [أحمد الطبراني](https://github.com/AhmedElTabarani) <sub>&#64;AhmedElTabarani</sub> | **349** | 14 | <sub>Al Arish, North Sinai, Egypt</sub> |
 | 112 | [Ahmed Saber](https://github.com/ahmed0saber) <sub>&#64;ahmed0saber</sub> | **348** | 312 | <sub>Egypt</sub> |
 | 113 | [Mohamed Khalifa](https://github.com/Khalifa5000) <sub>&#64;Khalifa5000</sub> | **347** | 80 | <sub>Cairo, Egypt</sub> |
@@ -749,14 +749,14 @@
 | 115 | [Mohamed ShamsEldeen](https://github.com/30omda) <sub>&#64;30omda</sub> | **343** | 39 | <sub>Egypt</sub> |
 | 116 | [Sama Ahmed](https://github.com/samaahmed1) <sub>&#64;samaahmed1</sub> | **342** | 46 | <sub>Egypt</sub> |
 | 117 | [Megz](https://github.com/OmarElmelegy) <sub>&#64;OmarElmelegy</sub> | **339** | 36 | <sub>Egypt</sub> |
-| 118 | [Karim Mohammed Aboelazm](https://github.com/karim-aboelazm) <sub>&#64;karim-aboelazm</sub> | **334** | 215 | <sub>Maadi</sub> |
-| 119 | [Abdelazeem Kuratem](https://github.com/Abdelazeem777) <sub>&#64;Abdelazeem777</sub> | **328** | 58 | <sub>Egypt</sub> |
+| 118 | [Karim Mohammed Aboelazm](https://github.com/karim-aboelazm) <sub>&#64;karim-aboelazm</sub> | **335** | 215 | <sub>Maadi</sub> |
+| 119 | [Abdelazeem Kuratem](https://github.com/Abdelazeem777) <sub>&#64;Abdelazeem777</sub> | **329** | 58 | <sub>Egypt</sub> |
 | 120 | [Mostafa Wael](https://github.com/Mostafa-wael) <sub>&#64;Mostafa-wael</sub> | **324** | 124 | <sub>Egypt</sub> |
 | 121 | [Mohab Mohie](https://github.com/MohabMohie) <sub>&#64;MohabMohie</sub> | **322** | 56 | <sub>Giza, Egypt</sub> |
 | 122 | [Ahmed Abdelbaset](https://github.com/AhmedBaset) <sub>&#64;AhmedBaset</sub> | **318** | 88 | <sub>Egypt</sub> |
-| 123 | [Ahmed Kamel](https://github.com/Kamona-WD) <sub>&#64;Kamona-WD</sub> | **317** | 42 | <sub>Egypt</sub> |
-| 124 | [Shehab Tarek](https://github.com/back1ply) <sub>&#64;back1ply</sub> | **316** | 77 | <sub>Egypt</sub> |
-| 125 | [VA](https://github.com/deveni0) <sub>&#64;deveni0</sub> | **316** | 10 | <sub>Egypt, Cairo</sub> |
+| 123 | [VA](https://github.com/deveni0) <sub>&#64;deveni0</sub> | **318** | 10 | <sub>Egypt, Cairo</sub> |
+| 124 | [Shehab Tarek](https://github.com/back1ply) <sub>&#64;back1ply</sub> | **317** | 77 | <sub>Egypt</sub> |
+| 125 | [Ahmed Kamel](https://github.com/Kamona-WD) <sub>&#64;Kamona-WD</sub> | **317** | 42 | <sub>Egypt</sub> |
 | 126 | [Sara El-Metwally](https://github.com/SaraEl-Metwally) <sub>&#64;SaraEl-Metwally</sub> | **314** | 27 | <sub>Egypt</sub> |
 | 127 | [Monzer Omer](https://github.com/monzeromer-lab) <sub>&#64;monzeromer-lab</sub> | **313** | 67 | <sub>Egypt</sub> |
 | 128 | [Mohammed Hammad](https://github.com/hammad36) <sub>&#64;hammad36</sub> | **310** | 9 | <sub>Cairo , Egypt</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

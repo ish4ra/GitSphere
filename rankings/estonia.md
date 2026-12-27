@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
 <td align="right"><b>1,501</b></td>
-<td align="right">204</td>
+<td align="right">206</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,417</b></td>
+<td align="right"><b>1,419</b></td>
 <td align="right">115</td>
 <td>Rust</td>
 </tr>

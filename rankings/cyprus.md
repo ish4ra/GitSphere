@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/GreenmaskIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreenmaskIO/greenmask"><b>GreenmaskIO/greenmask</b></a><br><sub>Database anonymization and test data management</sub></td>
 <td align="right"><b>1,831</b></td>
-<td align="right">93</td>
+<td align="right">92</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardExtra"><b>AdguardTeam/AdGuardExtra</b></a><br><sub>AdGuard Extra is designed to solve complicated cases when regular ad blocking rules aren&#39;t enough.</sub></td>
-<td align="right"><b>1,439</b></td>
+<td align="right"><b>1,441</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>

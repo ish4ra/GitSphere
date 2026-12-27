@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/react-pro-sidebar"><b>azouaoui-med/react-pro-sidebar</b></a><br><sub>React Pro Sidebar provides a set of components for creating high level and customizable side navigation</sub></td>
 <td align="right"><b>1,790</b></td>
-<td align="right">397</td>
+<td align="right">396</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/Python-Scripts"><b>bing0o/Python-Scripts</b></a><br><sub>Collection of Python Scripts</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/bilalbentoumi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bilalbentoumi/win11-vue"><b>bilalbentoumi/win11-vue</b></a><br><sub>Windows 11 Simulator built with Vue.js, discord: dsc.gg/win11-vue</sub></td>
 <td align="right"><b>188</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>Vue</td>
 </tr>
 <tr>

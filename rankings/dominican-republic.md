@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/juliourena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliourena/plaintext"><b>juliourena/plaintext</b></a></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">39</td>
 <td>PowerShell</td>
 </tr>
@@ -745,7 +745,7 @@
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
 | Dart | 2 | ▌ | 187 | #40 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
 | HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
-| PowerShell | 1 | ▎ | 184 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
+| PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
 | Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
 | Batchfile | 1 | ▎ | 149 | #33 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
 | Dockerfile | 1 | ▎ | 110 | #48 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |

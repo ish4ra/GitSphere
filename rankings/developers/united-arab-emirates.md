@@ -571,13 +571,13 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/moelhaj"><img src="https://avatars.githubusercontent.com/u/22400576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moelhaj"><b>Mohamed Elhaj</b></a><br><sub>&#64;moelhaj</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">31</td>
 <td><sub>Dubai</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/tanishq-ctrl"><img src="https://avatars.githubusercontent.com/u/69796497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanishq-ctrl"><b>CodeWithTanishq</b></a><br><sub>&#64;tanishq-ctrl</sub></td>
+<td><a href="https://github.com/tanishq-ctrl"><img src="https://avatars.githubusercontent.com/u/69796497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanishq-ctrl"><b>Tanishq Prabhu</b></a><br><sub>&#64;tanishq-ctrl</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">26</td>
 <td><sub>Dubai</sub></td>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/burhanuday"><img src="https://avatars.githubusercontent.com/u/25934701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burhanuday"><b>Burhanuddin Udaipurwala</b></a><br><sub>&#64;burhanuday</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">105</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/Muhammad-Naveed704"><img src="https://avatars.githubusercontent.com/u/107260698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Naveed704"><b>Muhammad Naveed</b></a><br><sub>&#64;Muhammad-Naveed704</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">65</td>
 <td><sub>UAE</sub></td>
 </tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><a href="https://github.com/ayush221b"><img src="https://avatars.githubusercontent.com/u/23174203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayush221b"><b>Ayush Shekhar</b></a><br><sub>&#64;ayush221b</sub></td>
 <td align="right"><b>323</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/emmanuel-martin"><img src="https://avatars.githubusercontent.com/u/28932225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuel-martin"><b>Emmanuel Martin</b></a><br><sub>&#64;emmanuel-martin</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">7</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
 </tr>
@@ -776,8 +776,8 @@
 | 142 | [Rich Sonic](https://github.com/RICHSONIC) <sub>&#64;RICHSONIC</sub> | **224** | 15 | <sub>Dubai,AE</sub> |
 | 143 | [Kim Mintae](https://github.com/ibare) <sub>&#64;ibare</sub> | **223** | 153 | <sub>Dubai, UAE</sub> |
 | 144 | [Lin Kayser](https://github.com/LinKayser) <sub>&#64;LinKayser</sub> | **223** | 3 | <sub>Dubai, UAE</sub> |
-| 145 | [Ar3love](https://github.com/arelove) <sub>&#64;arelove</sub> | **221** | 19 | <sub>dubai</sub> |
-| 146 | [Sajjad hassanzadeh (Sage)](https://github.com/Hassanzadeh-sd) <sub>&#64;Hassanzadeh-sd</sub> | **220** | 39 | <sub>Dubai</sub> |
+| 145 | [Sajjad hassanzadeh (Sage)](https://github.com/Hassanzadeh-sd) <sub>&#64;Hassanzadeh-sd</sub> | **220** | 39 | <sub>Dubai</sub> |
+| 146 | [Ar3love](https://github.com/arelove) <sub>&#64;arelove</sub> | **220** | 19 | <sub>dubai</sub> |
 | 147 | [Kumail Hunaid](https://github.com/kumailht) <sub>&#64;kumailht</sub> | **216** | 10 | <sub>Dubai, UAE</sub> |
 | 148 | [Ahmed Mohamed](https://github.com/devypt) <sub>&#64;devypt</sub> | **215** | 132 | <sub>Dubai</sub> |
 | 149 | [Ilya Lavrenov](https://github.com/ilya-lavrenov) <sub>&#64;ilya-lavrenov</sub> | **215** | 53 | <sub>Dubai, UAE</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,974 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 1,965 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

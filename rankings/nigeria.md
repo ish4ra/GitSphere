@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,614</b></td>
+<td align="right"><b>1,616</b></td>
 <td align="right">290</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/avnac"><b>xt42io/avnac</b></a><br><sub>Free browser-based design software.</sub></td>
-<td align="right"><b>1,607</b></td>
+<td align="right"><b>1,609</b></td>
 <td align="right">198</td>
 <td>TypeScript</td>
 </tr>
@@ -696,7 +696,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/GoodyOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoodyOG/Iceraven-OLED"><b>GoodyOG/Iceraven-OLED</b></a><br><sub>CI script that builds patched apks of Iceraven browser to have OLED dark mode support.</sub></td>
+<td><img src="https://github.com/GoodyOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoodyOG/Iceraven-OLED"><b>GoodyOG/Iceraven-OLED</b></a><br><sub>True-black OLED patched APKs of the IceRaven browser, built and signed in CI via GitHub Actions</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">15</td>
 <td>Shell</td>

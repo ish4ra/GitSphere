@@ -775,15 +775,15 @@
 | 141 | [LYLE CHADYA](https://github.com/lyle-bongani) <sub>&#64;lyle-bongani</sub> | **27** | 60 | <sub>bulawayo Zimbabwe</sub> |
 | 142 | [White Wolf](https://github.com/Leeroy-Preston-Williams) <sub>&#64;Leeroy-Preston-Williams</sub> | **27** | 33 | <sub>Bulawayo Zimbabwe</sub> |
 | 143 | [Isheanesu Gwangwanyu](https://github.com/ishe19) <sub>&#64;ishe19</sub> | **27** | 27 | <sub>Harare, Zimbabwe</sub> |
-| 144 | [FattiesPatties](https://github.com/fatima2003) <sub>&#64;fatima2003</sub> | **27** | 21 | <sub>Zimbabwe</sub> |
-| 145 | [Charmaine Kay](https://github.com/ceekaymats) <sub>&#64;ceekaymats</sub> | **27** | 14 | <sub>Harare Zimbabwe</sub> |
-| 146 | [Tafadzwa Kahwai](https://github.com/tafadzwaonline) <sub>&#64;tafadzwaonline</sub> | **27** | 9 | <sub>Zimbabwe</sub> |
-| 147 | [Sean Riley Hawkins](https://github.com/rileyhawk1417) <sub>&#64;rileyhawk1417</sub> | **26** | 97 | <sub>Victoria Falls, Zimbabwe</sub> |
-| 148 | [Mqondisi](https://github.com/mqoey) <sub>&#64;mqoey</sub> | **26** | 73 | <sub>Harare, Zimbabwe</sub> |
-| 149 | [Trust Musikiri](https://github.com/trustwebmaster) <sub>&#64;trustwebmaster</sub> | **26** | 68 | <sub>Harare, Zimbabwe</sub> |
-| 150 | [Rufaro Madamombe](https://github.com/Rayhatron) <sub>&#64;Rayhatron</sub> | **26** | 36 | <sub>Zimbabwe</sub> |
-| 151 | [Patrick Zvenyika](https://github.com/patrick-zvenyka) <sub>&#64;patrick-zvenyka</sub> | **26** | 31 | <sub>Morgenster. Masvingo, Zimbabwe</sub> |
-| 152 | [Takudzwa Ronald Chingono](https://github.com/Tkzee293) <sub>&#64;Tkzee293</sub> | **26** | 23 | <sub>Harare, Zimbabwe</sub> |
+| 144 | [Charmaine Kay](https://github.com/ceekaymats) <sub>&#64;ceekaymats</sub> | **27** | 14 | <sub>Harare Zimbabwe</sub> |
+| 145 | [Tafadzwa Kahwai](https://github.com/tafadzwaonline) <sub>&#64;tafadzwaonline</sub> | **27** | 9 | <sub>Zimbabwe</sub> |
+| 146 | [Sean Riley Hawkins](https://github.com/rileyhawk1417) <sub>&#64;rileyhawk1417</sub> | **26** | 97 | <sub>Victoria Falls, Zimbabwe</sub> |
+| 147 | [Mqondisi](https://github.com/mqoey) <sub>&#64;mqoey</sub> | **26** | 73 | <sub>Harare, Zimbabwe</sub> |
+| 148 | [Trust Musikiri](https://github.com/trustwebmaster) <sub>&#64;trustwebmaster</sub> | **26** | 68 | <sub>Harare, Zimbabwe</sub> |
+| 149 | [Rufaro Madamombe](https://github.com/Rayhatron) <sub>&#64;Rayhatron</sub> | **26** | 36 | <sub>Zimbabwe</sub> |
+| 150 | [Patrick Zvenyika](https://github.com/patrick-zvenyka) <sub>&#64;patrick-zvenyka</sub> | **26** | 31 | <sub>Morgenster. Masvingo, Zimbabwe</sub> |
+| 151 | [Takudzwa Ronald Chingono](https://github.com/Tkzee293) <sub>&#64;Tkzee293</sub> | **26** | 23 | <sub>Harare, Zimbabwe</sub> |
+| 152 | [FattiesPatties](https://github.com/fatima2003) <sub>&#64;fatima2003</sub> | **26** | 21 | <sub>Zimbabwe</sub> |
 | 153 | [Osi](https://github.com/OsirumijiIhude) <sub>&#64;OsirumijiIhude</sub> | **26** | 4 | <sub>Zimbabwe</sub> |
 | 154 | [Faraimunashe](https://github.com/Faraimunashe) <sub>&#64;Faraimunashe</sub> | **25** | 113 | <sub>Zimbabwe</sub> |
 | 155 | [Thandolwethu Mpofu](https://github.com/elandamor) <sub>&#64;elandamor</sub> | **25** | 48 | <sub>Bulawayo, Zimbabwe</sub> |
@@ -1674,7 +1674,7 @@
 | Masvingo | 8 | ▏ | #77 <a href="https://github.com/tate2301">&#64;tate2301</a> |
 | Gweru | 8 | ▏ | #289 <a href="https://github.com/mashcom">&#64;mashcom</a> |
 | Midlands | 7 | ▏ | #251 <a href="https://github.com/thompson-mcdonald">&#64;thompson-mcdonald</a> |
-| Victoria Falls | 6 | ▏ | #147 <a href="https://github.com/rileyhawk1417">&#64;rileyhawk1417</a> |
+| Victoria Falls | 6 | ▏ | #146 <a href="https://github.com/rileyhawk1417">&#64;rileyhawk1417</a> |
 | Zimbabwe Harare | 4 | ▏ | #33 <a href="https://github.com/123nicky">&#64;123nicky</a> |
 | Kwekwe | 4 | ▏ | #588 <a href="https://github.com/Takudzwa00kyle">&#64;Takudzwa00kyle</a> |
 | Chinhoyi | 3 | ▏ | #76 <a href="https://github.com/PraiseTechzw">&#64;PraiseTechzw</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,164 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,155 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 59 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

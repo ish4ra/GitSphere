@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,650</b></td>
+<td align="right"><b>1,651</b></td>
 <td align="right">497</td>
 <td>Python</td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Handlebars templates for the JVM</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">408</td>
+<td align="right">410</td>
 <td>Java</td>
 </tr>
 <tr>

@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/mit-cml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-cml/appinventor-sources"><b>mit-cml/appinventor-sources</b></a><br><sub>MIT App Inventor Public Open Source</sub></td>
 <td align="right"><b>1,770</b></td>
-<td align="right">2,385</td>
+<td align="right">2,384</td>
 <td>Java</td>
 </tr>
 <tr>

@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/uxfront-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uxfront-com/inkline"><b>uxfront-com/inkline</b></a><br><sub>Inkline is the intuitive UI Components library that gives you a developer-friendly foundation for building high-quality…</sub></td>
 <td align="right"><b>1,469</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>TypeScript</td>
 </tr>
 <tr>

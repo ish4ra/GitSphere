@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/yarsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarsa/nepal-compliance"><b>yarsa/nepal-compliance</b></a><br><sub>Open source ERP for Nepal with HR, Payroll &amp; Accounting compliance, based on ERPNext by Frappe Technologies.</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td>Python</td>
 </tr>
 <tr>

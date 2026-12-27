@@ -690,21 +690,21 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/n0a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n0a/telegram-get-remote-ip"><b>n0a/telegram-get-remote-ip</b></a><br><sub>Get IP address on other side audio call in Telegram.</sub></td>
-<td align="right"><b>1,850</b></td>
+<td align="right"><b>1,849</b></td>
 <td align="right">221</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
-<td align="right"><b>1,848</b></td>
+<td align="right"><b>1,849</b></td>
 <td align="right">26</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
-<td align="right"><b>1,845</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">589</td>
 <td>Python</td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/shuchkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shuchkin/simplexlsx"><b>shuchkin/simplexlsx</b></a><br><sub>Parse and retrieve data from Excel XLSx files</sub></td>
 <td align="right"><b>1,831</b></td>
-<td align="right">479</td>
+<td align="right">480</td>
 <td>PHP</td>
 </tr>
 <tr>

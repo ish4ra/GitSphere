@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/not-lain"><img src="https://avatars.githubusercontent.com/u/70411813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/not-lain"><b>Not Lain</b></a><br><sub>&#64;not-lain</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">128</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Younes-ch"><img src="https://avatars.githubusercontent.com/u/56512077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younes-ch"><b>Younes Chouikh</b></a><br><sub>&#64;Younes-ch</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">32</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/mosh-agent"><img src="https://avatars.githubusercontent.com/u/309249434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosh-agent"><b>mosh</b></a><br><sub>&#64;mosh-agent</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">0</td>
 <td><sub>tunisia</sub></td>
 </tr>
@@ -1429,8 +1429,8 @@
 | 771 | [Oussama Gammoudi](https://github.com/oussama) <sub>&#64;oussama</sub> | **19** | 70 | <sub>Tunisia</sub> |
 | 772 | [Marwen Labidi](https://github.com/MarwenLabidi) <sub>&#64;MarwenLabidi</sub> | **19** | 60 | <sub>Tunis, Tunisia</sub> |
 | 773 | [Mohamed Habib Allah Bibani](https://github.com/GitHackerz) <sub>&#64;GitHackerz</sub> | **19** | 54 | <sub>Tunis, Tunisia</sub> |
-| 774 | [Khairi Abidi](https://github.com/abidikhairi) <sub>&#64;abidikhairi</sub> | **19** | 50 | <sub>Jendouba, Tunisia</sub> |
-| 775 | [Aymen haddaji](https://github.com/Aymen-haddaji-hub) <sub>&#64;Aymen-haddaji-hub</sub> | **19** | 50 | <sub>Tunisia</sub> |
+| 774 | [Aymen haddaji](https://github.com/Aymen-haddaji-hub) <sub>&#64;Aymen-haddaji-hub</sub> | **19** | 50 | <sub>Tunisia</sub> |
+| 775 | [Khairi Abidi](https://github.com/abidikhairi) <sub>&#64;abidikhairi</sub> | **19** | 49 | <sub>Jendouba, Tunisia</sub> |
 | 776 | [Med Rami Zairi](https://github.com/ramizairi) <sub>&#64;ramizairi</sub> | **19** | 42 | <sub>Sousse, Tunisia</sub> |
 | 777 | [AmmarMedAyoub](https://github.com/medayoubammar) <sub>&#64;medayoubammar</sub> | **19** | 41 | <sub>Tunisia</sub> |
 | 778 | [Med Khalil Benkhelil](https://github.com/medkhalilbk) <sub>&#64;medkhalilbk</sub> | **19** | 40 | <sub>Tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,284 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,275 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

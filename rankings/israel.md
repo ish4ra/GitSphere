@@ -634,14 +634,14 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,676</b></td>
-<td align="right">273</td>
+<td align="right"><b>1,687</b></td>
+<td align="right">275</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/cyberark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberark/FuzzyAI"><b>cyberark/FuzzyAI</b></a><br><sub>A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and miti…</sub></td>
-<td align="right"><b>1,654</b></td>
+<td align="right"><b>1,655</b></td>
 <td align="right">229</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/emoji-picker-react"><b>ealush/emoji-picker-react</b></a><br><sub>The most popular emoji picker for React — plug and play out of the box, or bring your own style system (Tailwind, shadc…</sub></td>
 <td align="right"><b>1,482</b></td>
-<td align="right">213</td>
+<td align="right">214</td>
 <td>TypeScript</td>
 </tr>
 <tr>

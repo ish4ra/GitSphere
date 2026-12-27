@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">68</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -1181,18 +1181,18 @@
 | 531 | [Ivo Petkov](https://github.com/ivopetkov) <sub>&#64;ivopetkov</sub> | **43** | 52 | <sub>Bulgaria</sub> |
 | 532 | [Emilian Stoyanov](https://github.com/emilianstoyanov) <sub>&#64;emilianstoyanov</sub> | **43** | 42 | <sub>Sofia, Bulgaria</sub> |
 | 533 | [Pavel Petrov](https://github.com/ender1324) <sub>&#64;ender1324</sub> | **43** | 28 | <sub>Bulgaria</sub> |
-| 534 | [William A](https://github.com/william-abboud) <sub>&#64;william-abboud</sub> | **43** | 26 | <sub>Sofia, Bulgaria</sub> |
-| 535 | [Georgi Gaydov](https://github.com/gaydov) <sub>&#64;gaydov</sub> | **43** | 20 | <sub>Sofia, Bulgaria</sub> |
-| 536 | [Miroslav Nedelchev](https://github.com/mnedelchev-vn) <sub>&#64;mnedelchev-vn</sub> | **43** | 19 | <sub>Varna, Bulgaria</sub> |
-| 537 | [Veselina Serafimova](https://github.com/vessln) <sub>&#64;vessln</sub> | **43** | 19 | <sub>Bulgaria</sub> |
-| 538 | [Dimitar Marinov](https://github.com/dvmarinoff) <sub>&#64;dvmarinoff</sub> | **43** | 17 | <sub>Sofia, Bulgaria</sub> |
-| 539 | [Alex Boyanov](https://github.com/DaHuska) <sub>&#64;DaHuska</sub> | **43** | 14 | <sub>Sofia, Bulgaria</sub> |
-| 540 | [Nikolay Krastev](https://github.com/nkrastev) <sub>&#64;nkrastev</sub> | **43** | 13 | <sub>Sofia, Bulgaria</sub> |
-| 541 | [Yordan Valkov](https://github.com/jvalkovv) <sub>&#64;jvalkovv</sub> | **43** | 9 | <sub>Varna, Bulgaria</sub> |
-| 542 | [gyorgy](https://github.com/gd-arnold) <sub>&#64;gd-arnold</sub> | **43** | 7 | <sub>Bulgaria</sub> |
-| 543 | [Jeko777](https://github.com/JekoGyulev) <sub>&#64;JekoGyulev</sub> | **42** | 43 | <sub>Sofia , Bulgaria 🇧🇬</sub> |
-| 544 | [Vladimir Stoilov](https://github.com/vlabo) <sub>&#64;vlabo</sub> | **42** | 40 | <sub>Bulgaria</sub> |
-| 545 | [Ivan Lambrev](https://github.com/ilambrev) <sub>&#64;ilambrev</sub> | **42** | 28 | <sub>Sofia, Bulgaria</sub> |
+| 534 | [Ivan Lambrev](https://github.com/ilambrev) <sub>&#64;ilambrev</sub> | **43** | 28 | <sub>Sofia, Bulgaria</sub> |
+| 535 | [William A](https://github.com/william-abboud) <sub>&#64;william-abboud</sub> | **43** | 26 | <sub>Sofia, Bulgaria</sub> |
+| 536 | [Georgi Gaydov](https://github.com/gaydov) <sub>&#64;gaydov</sub> | **43** | 20 | <sub>Sofia, Bulgaria</sub> |
+| 537 | [Miroslav Nedelchev](https://github.com/mnedelchev-vn) <sub>&#64;mnedelchev-vn</sub> | **43** | 19 | <sub>Varna, Bulgaria</sub> |
+| 538 | [Veselina Serafimova](https://github.com/vessln) <sub>&#64;vessln</sub> | **43** | 19 | <sub>Bulgaria</sub> |
+| 539 | [Dimitar Marinov](https://github.com/dvmarinoff) <sub>&#64;dvmarinoff</sub> | **43** | 17 | <sub>Sofia, Bulgaria</sub> |
+| 540 | [Alex Boyanov](https://github.com/DaHuska) <sub>&#64;DaHuska</sub> | **43** | 14 | <sub>Sofia, Bulgaria</sub> |
+| 541 | [Nikolay Krastev](https://github.com/nkrastev) <sub>&#64;nkrastev</sub> | **43** | 13 | <sub>Sofia, Bulgaria</sub> |
+| 542 | [Yordan Valkov](https://github.com/jvalkovv) <sub>&#64;jvalkovv</sub> | **43** | 9 | <sub>Varna, Bulgaria</sub> |
+| 543 | [gyorgy](https://github.com/gd-arnold) <sub>&#64;gd-arnold</sub> | **43** | 7 | <sub>Bulgaria</sub> |
+| 544 | [Jeko777](https://github.com/JekoGyulev) <sub>&#64;JekoGyulev</sub> | **42** | 43 | <sub>Sofia , Bulgaria 🇧🇬</sub> |
+| 545 | [Vladimir Stoilov](https://github.com/vlabo) <sub>&#64;vlabo</sub> | **42** | 40 | <sub>Bulgaria</sub> |
 | 546 | [kkossev](https://github.com/kkossev) <sub>&#64;kkossev</sub> | **42** | 28 | <sub>Bulgaria</sub> |
 | 547 | [Angel Pashov](https://github.com/PashataDLG) <sub>&#64;PashataDLG</sub> | **42** | 28 | <sub>Asenovgrad, Plovdiv, Bulgaria</sub> |
 | 548 | [George Stoyanov](https://github.com/randomrandom) <sub>&#64;randomrandom</sub> | **42** | 14 | <sub>Sofia, Bulgaria</sub> |

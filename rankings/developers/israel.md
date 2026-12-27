@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/thedrow"><img src="https://avatars.githubusercontent.com/u/48936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedrow"><b>Omer Katz</b></a><br><sub>&#64;thedrow</sub></td>
 <td align="right"><b>366</b></td>
-<td align="right">509</td>
+<td align="right">510</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -437,16 +437,16 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton</sub></td>
-<td align="right"><b>332</b></td>
-<td align="right">80</td>
+<td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">49</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
-<td align="right"><b>331</b></td>
-<td align="right">49</td>
+<td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton</sub></td>
+<td align="right"><b>332</b></td>
+<td align="right">80</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,441 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

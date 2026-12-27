@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/gustarting"><img src="https://avatars.githubusercontent.com/u/89204234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustarting"><b>Gustavo Mamani</b></a><br><sub>&#64;gustarting</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">33</td>
 <td><sub>Arequipa, Peru</sub></td>
 </tr>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/programacionparaaprender"><img src="https://avatars.githubusercontent.com/u/8290696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programacionparaaprender"><b>Programación para aprender</b></a><br><sub>&#64;programacionparaaprender</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">292</td>
-<td><sub>Cercado Lima - Lima - Perú</sub></td>
+<td><a href="https://github.com/LuisMaldonado-py"><img src="https://avatars.githubusercontent.com/u/85284891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisMaldonado-py"><b>Luis Maldonado de la Torre</b></a><br><sub>&#64;LuisMaldonado-py</sub></td>
+<td align="right"><b>314</b></td>
+<td align="right">12</td>
+<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/LuisMaldonado-py"><img src="https://avatars.githubusercontent.com/u/85284891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisMaldonado-py"><b>Luis Maldonado de la Torre</b></a><br><sub>&#64;LuisMaldonado-py</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">12</td>
-<td><sub>Perú</sub></td>
+<td><a href="https://github.com/programacionparaaprender"><img src="https://avatars.githubusercontent.com/u/8290696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programacionparaaprender"><b>Programación para aprender</b></a><br><sub>&#64;programacionparaaprender</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">292</td>
+<td><sub>Cercado Lima - Lima - Perú</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamk-S"><b>Melvin López</b></a><br><sub>&#64;Lamk-S</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">18</td>
+<td><sub>Trujillo/La Libertad</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/Anders87x"><img src="https://avatars.githubusercontent.com/u/20407819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anders87x"><b>AnderCode</b></a><br><sub>&#64;Anders87x</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">117</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/elliotgaramendi"><img src="https://avatars.githubusercontent.com/u/62267772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elliotgaramendi"><b>Elliot Leo Garamendi Sarmiento</b></a><br><sub>&#64;elliotgaramendi</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">26</td>
 <td><sub>Perú, Lima</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamk-S"><b>Melvin López</b></a><br><sub>&#64;Lamk-S</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">18</td>
-<td><sub>Trujillo/La Libertad</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1673,7 +1673,7 @@
 | Lima-Peru | 16 | ▍ | #166 <a href="https://github.com/JosephLlacchua">&#64;JosephLlacchua</a> |
 | Lima - Perú | 14 | ▎ | #19 <a href="https://github.com/joedayz">&#64;joedayz</a> |
 | Lima Peru | 13 | ▎ | #78 <a href="https://github.com/WelsTheory">&#64;WelsTheory</a> |
-| Trujillo | 9 | ▎ | #46 <a href="https://github.com/Lamk-S">&#64;Lamk-S</a> |
+| Trujillo | 9 | ▎ | #44 <a href="https://github.com/Lamk-S">&#64;Lamk-S</a> |
 | Arequipa - Peru | 6 | ▏ | #235 <a href="https://github.com/DanielEdu">&#64;DanielEdu</a> |
 | Ica | 5 | ▏ | #137 <a href="https://github.com/cerberodev">&#64;cerberodev</a> |
 | Tacna | 5 | ▏ | #174 <a href="https://github.com/sheylaPozo">&#64;sheylaPozo</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,286 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,277 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

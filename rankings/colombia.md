@@ -68,21 +68,21 @@
 <td align="right">7</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-unity"><b>proyecto26/awesome-unity</b></a><br><sub>A curated list of awesome Unity games! 🎮</sub></td>
 <td align="right"><b>1,465</b></td>
-<td align="right">129</td>
+<td align="right">128</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/react-native-inappbrowser"><b>proyecto26/react-native-inappbrowser</b></a><br><sub>📱InAppBrowser for React Native (Android &amp; iOS) 🤘</sub></td>
-<td align="right"><b>1,414</b></td>
-<td align="right">232</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>1,429</b></td>
+<td align="right">173</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>1,391</b></td>
-<td align="right">171</td>
+<td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/react-native-inappbrowser"><b>proyecto26/react-native-inappbrowser</b></a><br><sub>📱InAppBrowser for React Native (Android &amp; iOS) 🤘</sub></td>
+<td align="right"><b>1,414</b></td>
+<td align="right">232</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Rust | 12 | ███████▍ | 5.3k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | JavaScript | 10 | ██████▏ | 6.6k | #11 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | TypeScript | 9 | █████▌ | 4.7k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
-| Java | 8 | ████▉ | 5.5k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
+| Java | 8 | ████▉ | 5.5k | #8 <a href="https://github.com/lordnordic-debug/StradaOS">lordnordic-debug/StradaOS</a> |
 | Shell | 6 | ███▊ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
 | C# | 5 | ███▏ | 3.1k | #10 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |
 | Kotlin | 5 | ███▏ | 2.9k | #16 <a href="https://github.com/jahirfiquitiva/Blueprint">jahirfiquitiva/Blueprint</a> |

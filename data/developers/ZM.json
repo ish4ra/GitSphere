@@ -5,11 +5,11 @@
 "country": {"code":"ZM","name":"Zambia","slug":"zambia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1867,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":82,"terms":83,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1858,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":82,"terms":83,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI1NjQxOTM2","login":"malgamves","name":"Daniel Madalitso Phiri","url":"https://github.com/malgamves","avatarUrl":"https://avatars.githubusercontent.com/u/25641936?s=80&v=4","followers":437,"publicRepos":92,"location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"MDQ6VXNlcjQzNTIyODE0","login":"Billypeterlennards","name":"Billy Peter Munyenyembe","url":"https://github.com/Billypeterlennards","avatarUrl":"https://avatars.githubusercontent.com/u/43522814?s=80&v=4","followers":394,"publicRepos":75,"location":"Lusaka,Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
-  {"rank":3,"id":"MDQ6VXNlcjc0MDAxMzk3","login":"ritchiemwewa","name":"Ritchie Mwewa","url":"https://github.com/ritchiemwewa","avatarUrl":"https://avatars.githubusercontent.com/u/74001397?s=80&v=4","followers":311,"publicRepos":60,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
+  {"rank":3,"id":"MDQ6VXNlcjc0MDAxMzk3","login":"ritchiemwewa","name":"Ritchie Mwewa","url":"https://github.com/ritchiemwewa","avatarUrl":"https://avatars.githubusercontent.com/u/74001397?s=80&v=4","followers":311,"publicRepos":60,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":4,"id":"MDQ6VXNlcjY2MDIxNDQy","login":"KMKCODER","name":"Kapembwa Kangali","url":"https://github.com/KMKCODER","avatarUrl":"https://avatars.githubusercontent.com/u/66021442?s=80&v=4","followers":255,"publicRepos":36,"location":"Ndola, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":5,"id":"U_kgDOCMZSPQ","login":"Joshk21758","name":"Mwansa kunda","url":"https://github.com/Joshk21758","avatarUrl":"https://avatars.githubusercontent.com/u/147214909?s=80&v=4","followers":236,"publicRepos":11,"location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":6,"id":"MDQ6VXNlcjU4NTMxMzc0","login":"marksikaundi","name":"Mark Sikaundi","url":"https://github.com/marksikaundi","avatarUrl":"https://avatars.githubusercontent.com/u/58531374?s=80&v=4","followers":219,"publicRepos":295,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjgwMTYxNzU=","login":"CrazyRazy","name":"Twabe Mwambazi","url":"https://github.com/CrazyRazy","avatarUrl":"https://avatars.githubusercontent.com/u/8016175?s=80&v=4","followers":2,"publicRepos":5,"location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":1000,"id":"MDQ6VXNlcjgyNDk3Nzcw","login":"DavidMwewa96","name":"David Mwewa","url":"https://github.com/DavidMwewa96","avatarUrl":"https://avatars.githubusercontent.com/u/82497770?s=80&v=4","followers":2,"publicRepos":5,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "09dcd27a209c4708",
-"updatedAt": "2026-12-27T01:18:38.677Z",
+"contentHash": "9d80ada33ba56582",
+"updatedAt": "2026-12-27T01:58:49.144Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-27T01:18:38.677Z"
+"generatedAt": "2026-12-27T01:58:49.144Z"
 }

@@ -669,29 +669,29 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
-<td align="right"><b>1,875</b></td>
+<td align="right"><b>1,876</b></td>
 <td align="right">104</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/emweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emweb/wt"><b>emweb/wt</b></a><br><sub>Wt, C++ Web Toolkit</sub></td>
-<td align="right"><b>1,858</b></td>
-<td align="right">393</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><img src="https://github.com/thygate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thygate/stable-diffusion-webui-depthmap-script"><b>thygate/stable-diffusion-webui-depthmap-script</b></a><br><sub>High Resolution Depth Maps for Stable Diffusion WebUI</sub></td>
 <td align="right"><b>1,858</b></td>
 <td align="right">160</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">95</td>
+<td><img src="https://github.com/emweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emweb/wt"><b>emweb/wt</b></a><br><sub>Wt, C++ Web Toolkit</sub></td>
+<td align="right"><b>1,857</b></td>
+<td align="right">393</td>
+<td>C</td>
+</tr>
+<tr>
 <td align="right">96</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-data"><b>spatie/laravel-data</b></a><br><sub>Powerful data objects for Laravel</sub></td>
 <td align="right"><b>1,804</b></td>
-<td align="right">307</td>
+<td align="right">308</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -703,8 +703,8 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/open-kitty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-kitty/spec-kitty"><b>open-kitty/spec-kitty</b></a><br><sub>Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge…</sub></td>
-<td align="right"><b>1,797</b></td>
+<td><img src="https://github.com/open-kitty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-kitty/spec-kitty"><b>open-kitty/spec-kitty</b></a><br><sub>Open-source CLI for spec-driven development, human-led AI collaboration and parallel agent workflows. Repository-native…</sub></td>
+<td align="right"><b>1,798</b></td>
 <td align="right">214</td>
 <td>Python</td>
 </tr>

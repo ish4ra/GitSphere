@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
-<td align="right"><b>1,719</b></td>
+<td align="right"><b>1,720</b></td>
 <td align="right">346</td>
 <td>Shell</td>
 </tr>

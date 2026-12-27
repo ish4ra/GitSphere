@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/alexmojaki"><img src="https://avatars.githubusercontent.com/u/3627481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmojaki"><b>Alex Hall</b></a><br><sub>&#64;alexmojaki</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">131</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/leonard1thecoder"><img src="https://avatars.githubusercontent.com/u/220202642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonard1thecoder"><b>Sizolwakhe Leonard Mthimunye</b></a><br><sub>&#64;leonard1thecoder</sub></td>
-<td align="right"><b>352</b></td>
-<td align="right">3</td>
-<td><sub>South Africa</sub></td>
+<td><a href="https://github.com/geofmureithi"><img src="https://avatars.githubusercontent.com/u/95377562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geofmureithi"><b>Njuguna Mureithi</b></a><br><sub>&#64;geofmureithi</sub></td>
+<td align="right"><b>350</b></td>
+<td align="right">127</td>
+<td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/geofmureithi"><img src="https://avatars.githubusercontent.com/u/95377562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geofmureithi"><b>Njuguna Mureithi</b></a><br><sub>&#64;geofmureithi</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">127</td>
-<td><sub>Johannesburg, South Africa</sub></td>
+<td><a href="https://github.com/leonard1thecoder"><img src="https://avatars.githubusercontent.com/u/220202642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonard1thecoder"><b>Sizolwakhe Leonard Mthimunye</b></a><br><sub>&#64;leonard1thecoder</sub></td>
+<td align="right"><b>350</b></td>
+<td align="right">3</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/singe"><img src="https://avatars.githubusercontent.com/u/1150684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singe"><b>Dominic White</b></a><br><sub>&#64;singe</sub></td>
 <td align="right"><b>346</b></td>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkosinathi-dev1"><b>Nkosinathi Ngele</b></a><br><sub>&#64;Nkosinathi-dev1</sub></td>
+<td align="right"><b>329</b></td>
+<td align="right">52</td>
+<td><sub>South Africa, Gauteng, Johannesburg, Midrand</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/TCNOco"><img src="https://avatars.githubusercontent.com/u/10319195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TCNOco"><b>Wesley Pyburn</b></a><br><sub>&#64;TCNOco</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">57</td>
 <td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkosinathi-dev1"><b>Nkosinathi Ngele</b></a><br><sub>&#64;Nkosinathi-dev1</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">52</td>
-<td><sub>South Africa, Gauteng, Johannesburg, Midrand</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

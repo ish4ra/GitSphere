@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
-<td align="right"><b>1,846</b></td>
+<td align="right"><b>1,848</b></td>
 <td align="right">69</td>
 <td>C++</td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/typeguard"><b>agronholm/typeguard</b></a><br><sub>Run-time type checker for Python</sub></td>
 <td align="right"><b>1,800</b></td>
-<td align="right">169</td>
+<td align="right">170</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/metosin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metosin/malli"><b>metosin/malli</b></a><br><sub>High-performance data-driven data specification library for Clojure/Script.</sub></td>
-<td align="right"><b>1,783</b></td>
+<td align="right"><b>1,784</b></td>
 <td align="right">252</td>
 <td>Clojure</td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-Florence2"><b>kijai/ComfyUI-Florence2</b></a><br><sub>Inference Microsoft Florence2 VLM</sub></td>
 <td align="right"><b>1,772</b></td>
-<td align="right">139</td>
+<td align="right">138</td>
 <td>Python</td>
 </tr>
 <tr>

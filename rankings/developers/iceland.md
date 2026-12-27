@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 967</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/jarmitage"><img src="https://avatars.githubusercontent.com/u/2885827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarmitage"><b>Jack Armitage</b></a><br><sub>&#64;jarmitage</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">101</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/versatilefloof"><img src="https://avatars.githubusercontent.com/u/176768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versatilefloof"><b>Holly /versatilefloof</b></a><br><sub>&#64;versatilefloof</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">3</td>
 <td><sub>Thunderclan camp / Wublin Island (SOMEWHERE nea…</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Zai Santillan](https://github.com/plskz) <sub>&#64;plskz</sub> | **93** | 34 | <sub>Raccoon Island</sub> |
 | 107 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **92** | 73 | <sub>Maryland or Long Island</sub> |
 | 108 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **91** | 70 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
-| 109 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **90** | 157 | <sub>On the byte-sized island</sub> |
+| 109 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **89** | 157 | <sub>On the byte-sized island</sub> |
 | 110 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **89** | 76 | <sub>Iceland</sub> |
 | 111 | [Nukeeater6968](https://github.com/Nukeeater6968) <sub>&#64;Nukeeater6968</sub> | **88** | 2 | <sub>Most mainly, 1st and 2nd forsak…</sub> |
 | 112 | [໒ : SAM / SCOUT](https://github.com/c00lkiddr) <sub>&#64;c00lkiddr</sub> | **88** | 1 | <sub>︔・ ︵ roblox / forsaken / old p!…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,152 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,143 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 34 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KE.json">JSON</a>
 
 </div>
 
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/franceking1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franceking1/Flash-Md-V3"><b>franceking1/Flash-Md-V3</b></a><br><sub>Feel Free To Use FLASH-MD, Remember To STAR🌟 The Repo before Forking</sub></td>
 <td align="right"><b>1,787</b></td>
-<td align="right">6,407</td>
+<td align="right">6,408</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ranjian0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjian0/building_tools"><b>ranjian0/building&#95;tools</b></a><br><sub>Building generation addon for blender</sub></td>
-<td align="right"><b>1,568</b></td>
+<td align="right"><b>1,570</b></td>
 <td align="right">158</td>
 <td>Python</td>
 </tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/react-movies-app"><b>JohnMwendwa/react-movies-app</b></a><br><sub>download HD movies for free without ads</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">35</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/awesome-django-performance"><b>st3v3nmw/awesome-django-performance</b></a> <sub>archived</sub><br><sub>A curated list of libraries, tools, blog articles, and books to help profile and optimize your Django project</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Beltahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beltahmd/beltah-md"><b>Beltahmd/beltah-md</b></a><br><sub>𝗕𝗘𝗟𝗧𝗔𝗛 𝗠𝗗 is a multi device WhatsApp bot created by the Beltah Tech Team to bring a joyful moment on your Whats…</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">390</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 14 | ████████ | 22k | #1 <a href="https://github.com/maxwellito/vivus">maxwellito/vivus</a> |
 | Rust | 13 | ███████▍ | 5.0k | #26 <a href="https://github.com/etemesi254/zune-image">etemesi254/zune-image</a> |
-| No language detected | 11 | ██████▎ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
-| TypeScript | 11 | ██████▎ | 6.5k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
+| TypeScript | 12 | ██████▉ | 6.7k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
 | Python | 11 | ██████▎ | 6.1k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
+| No language detected | 10 | █████▊ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
 | Kotlin | 9 | █████▏ | 3.1k | #18 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
 | PHP | 5 | ██▉ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
 | C# | 4 | ██▎ | 928 | #71 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 194 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 195 stars; 150 attributed candidates are tracked.
 - 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

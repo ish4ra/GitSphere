@@ -565,20 +565,20 @@
 <td align="right">78</td>
 <td><img src="https://github.com/swift502.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swift502/Sketchbook"><b>swift502/Sketchbook</b></a> <sub>archived</sub><br><sub>3D playground built on three.js and cannon.js.</sub></td>
 <td align="right"><b>1,759</b></td>
-<td align="right">530</td>
+<td align="right">531</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/urbandroid-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbandroid-team/dont-kill-my-app"><b>urbandroid-team/dont-kill-my-app</b></a><br><sub>Android vendors, don&#39;t kill my app!</sub></td>
 <td align="right"><b>1,758</b></td>
-<td align="right">13,403</td>
+<td align="right">13,424</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/dqbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dqbd/tiktokenizer"><b>dqbd/tiktokenizer</b></a><br><sub>Online playground for OpenAPI tokenizers</sub></td>
-<td align="right"><b>1,745</b></td>
+<td align="right"><b>1,746</b></td>
 <td align="right">189</td>
 <td>TypeScript</td>
 </tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/Brightify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brightify/Cuckoo"><b>Brightify/Cuckoo</b></a><br><sub>Boilerplate-free mocking framework for Swift!</sub></td>
 <td align="right"><b>1,743</b></td>
-<td align="right">203</td>
+<td align="right">202</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/satoshilabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satoshilabs/slips"><b>satoshilabs/slips</b></a><br><sub>SatoshiLabs Improvement Proposals</sub></td>
-<td align="right"><b>1,700</b></td>
-<td align="right">1,950</td>
+<td align="right"><b>1,701</b></td>
+<td align="right">1,951</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/Prusa-Firmware-Buddy"><b>prusa3d/Prusa-Firmware-Buddy</b></a><br><sub>Firmware for the Original Prusa MINI, Original Prusa MK4, Original Prusa XL and Prusa CORE One 3D printers by Prusa Res…</sub></td>
-<td align="right"><b>1,661</b></td>
+<td align="right"><b>1,664</b></td>
 <td align="right">441</td>
 <td>C</td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/JakubMelka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubMelka/PDF4QT"><b>JakubMelka/PDF4QT</b></a><br><sub>PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools…</sub></td>
-<td align="right"><b>1,568</b></td>
+<td align="right"><b>1,570</b></td>
 <td align="right">175</td>
 <td>C++</td>
 </tr>
@@ -669,22 +669,22 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/mity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mity/md4c"><b>mity/md4c</b></a><br><sub>Fast, compact, dependency-free Markdown parser for C.</sub></td>
-<td align="right"><b>1,546</b></td>
+<td align="right"><b>1,547</b></td>
 <td align="right">240</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/coofcookie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coofcookie/Windows11Upgrade"><b>coofcookie/Windows11Upgrade</b></a><br><sub>Windows 11 Upgrade tool that bypasses Microsoft´s requirements</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,535</b></td>
 <td align="right">130</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-vulnerable-apps"><b>vavkamil/awesome-vulnerable-apps</b></a><br><sub>Awesome Vulnerable Applications</sub></td>
-<td align="right"><b>1,528</b></td>
-<td align="right">239</td>
+<td align="right"><b>1,533</b></td>
+<td align="right">240</td>
 <td>—</td>
 </tr>
 <tr>

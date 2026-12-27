@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/eddieoz"><img src="https://avatars.githubusercontent.com/u/3277320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddieoz"><b>Edilson Osorio Jr</b></a><br><sub>&#64;eddieoz</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">110</td>
+<td align="right"><b>310</b></td>
+<td align="right">111</td>
 <td><sub>Tallinn - Estonia</sub></td>
 </tr>
 <tr>
@@ -381,16 +381,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/ly0va"><img src="https://avatars.githubusercontent.com/u/44246068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ly0va"><b>Lyova Potyomkin</b></a><br><sub>&#64;ly0va</sub></td>
+<td><a href="https://github.com/tomialagbe"><img src="https://avatars.githubusercontent.com/u/5705923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomialagbe"><b>Tomi Alagbe</b></a><br><sub>&#64;tomialagbe</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">28</td>
+<td align="right">135</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/tomialagbe"><img src="https://avatars.githubusercontent.com/u/5705923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomialagbe"><b>Tomi Alagbe</b></a><br><sub>&#64;tomialagbe</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">135</td>
+<td><a href="https://github.com/ly0va"><img src="https://avatars.githubusercontent.com/u/44246068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ly0va"><b>Lyova Potyomkin</b></a><br><sub>&#64;ly0va</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">28</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>

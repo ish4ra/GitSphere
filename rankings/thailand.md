@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unreal"><b>insthync/awesome-unreal</b></a><br><sub>A categorized collection of awesome opensource Unreal Engine 4 and 5 repos</sub></td>
-<td align="right"><b>1,644</b></td>
+<td align="right"><b>1,645</b></td>
 <td align="right">152</td>
 <td>—</td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Deobfuscator"><b>NotPrab/.NET-Deobfuscator</b></a><br><sub>Lists of .NET Deobfuscator and Unpacker (Open Source)</sub></td>
 <td align="right"><b>1,532</b></td>
-<td align="right">297</td>
+<td align="right">296</td>
 <td>—</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Ttanasart-pt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ttanasart-pt/Pixel-Composer"><b>Ttanasart-pt/Pixel-Composer</b></a><br><sub>Node base VFX editor for pixel art.</sub></td>
-<td align="right"><b>1,482</b></td>
+<td align="right"><b>1,483</b></td>
 <td align="right">98</td>
 <td>Game Maker Language</td>
 </tr>
@@ -307,7 +307,7 @@
 <td><img src="https://github.com/gohugo-ananke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gohugo-ananke/ananke"><b>gohugo-ananke/ananke</b></a><br><sub>Ananke: A theme for Hugo Sites</sub></td>
 <td align="right"><b>1,399</b></td>
 <td align="right">1,223</td>
-<td>CSS</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 26k | #4 <a href="https://github.com/danyuchn/asd-ste100-skill">danyuchn/asd-ste100-skill</a> |
 | No language detected | 13 | ██████▌ | 16k | #15 <a href="https://github.com/insthync/awesome-unity3d">insthync/awesome-unity3d</a> |
-| TypeScript | 10 | █████ | 49k | #1 <a href="https://github.com/elysiajs/elysia">elysiajs/elysia</a> |
+| TypeScript | 11 | █████▌ | 50k | #1 <a href="https://github.com/elysiajs/elysia">elysiajs/elysia</a> |
 | JavaScript | 10 | █████ | 16k | #11 <a href="https://github.com/plugin87/ux-ui-agent-skills">plugin87/ux-ui-agent-skills</a> |
 | C# | 6 | ███ | 17k | #3 <a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> |
 | Go | 6 | ███ | 12k | #9 <a href="https://github.com/parnurzeal/gorequest">parnurzeal/gorequest</a> |
@@ -747,7 +747,7 @@
 | Objective-C | 3 | █▌ | 3.9k | #20 <a href="https://github.com/zoonooz/ZFDragableModalTransition">zoonooz/ZFDragableModalTransition</a> |
 | Java | 3 | █▌ | 3.5k | #32 <a href="https://github.com/akexorcist/BluetoothSPPLibrary">akexorcist/BluetoothSPPLibrary</a> |
 | Rust | 3 | █▌ | 2.7k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
-| CSS | 2 | █ | 7.6k | #6 <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos">Aikoyori/ProgrammingVTuberLogos</a> |
+| CSS | 1 | ▌ | 6.2k | #6 <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos">Aikoyori/ProgrammingVTuberLogos</a> |
 | Astro | 1 | ▌ | 5.3k | #7 <a href="https://github.com/satnaing/astro-paper">satnaing/astro-paper</a> |
 | Dockerfile | 1 | ▌ | 2.0k | #26 <a href="https://github.com/lukechilds/dockerpi">lukechilds/dockerpi</a> |
 | Game Maker Language | 1 | ▌ | 1.5k | #38 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |

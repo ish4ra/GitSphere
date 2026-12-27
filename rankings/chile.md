@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/tomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomas/needle"><b>tomas/needle</b></a><br><sub>Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate &amp; multipart support.</sub></td>
 <td align="right"><b>1,636</b></td>
-<td align="right">245</td>
+<td align="right">247</td>
 <td>JavaScript</td>
 </tr>
 <tr>

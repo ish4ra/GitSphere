@@ -1372,13 +1372,13 @@
 | 722 | [Héritier YALUNGU Lobanga](https://github.com/myloheritier) <sub>&#64;myloheritier</sub> | **2** | 15 | <sub>Kinshasa</sub> |
 | 723 | [Kiala Ntona](https://github.com/nekiala) <sub>&#64;nekiala</sub> | **2** | 15 | <sub>Kinshasa</sub> |
 | 724 | [Souvenance](https://github.com/skavunga) <sub>&#64;skavunga</sub> | **2** | 15 | <sub>Kinshasa, RDC</sub> |
-| 725 | [Adriel MULONGOY](https://github.com/Adrien219) <sub>&#64;Adrien219</sub> | **2** | 13 | <sub>Lubumbashi</sub> |
-| 726 | [Benoit BEYA](https://github.com/BMalumbi) <sub>&#64;BMalumbi</sub> | **2** | 13 | <sub>RD CONGO</sub> |
-| 727 | [Développeur](https://github.com/JeffrenMokamo) <sub>&#64;JeffrenMokamo</sub> | **2** | 13 | <sub>Kinshasa</sub> |
-| 728 | [Josué Mudjere](https://github.com/josuemudjere) <sub>&#64;josuemudjere</sub> | **2** | 13 | <sub>Congo-Kinshasa</sub> |
-| 729 | [AnaniasKasanda](https://github.com/MASTOR1422) <sub>&#64;MASTOR1422</sub> | **2** | 13 | <sub>kinshasa</sub> |
-| 730 | [jp1405](https://github.com/qi1405) <sub>&#64;qi1405</sub> | **2** | 13 | <sub>Gostivar, North Macedonia &amp; Gom…</sub> |
-| 731 | [Enzo Dev](https://github.com/wave3k) <sub>&#64;wave3k</sub> | **2** | 13 | <sub>Congo Kinshasa</sub> |
+| 725 | [Enzo Dev](https://github.com/wave3k) <sub>&#64;wave3k</sub> | **2** | 14 | <sub>Congo Kinshasa</sub> |
+| 726 | [Adriel MULONGOY](https://github.com/Adrien219) <sub>&#64;Adrien219</sub> | **2** | 13 | <sub>Lubumbashi</sub> |
+| 727 | [Benoit BEYA](https://github.com/BMalumbi) <sub>&#64;BMalumbi</sub> | **2** | 13 | <sub>RD CONGO</sub> |
+| 728 | [Développeur](https://github.com/JeffrenMokamo) <sub>&#64;JeffrenMokamo</sub> | **2** | 13 | <sub>Kinshasa</sub> |
+| 729 | [Josué Mudjere](https://github.com/josuemudjere) <sub>&#64;josuemudjere</sub> | **2** | 13 | <sub>Congo-Kinshasa</sub> |
+| 730 | [AnaniasKasanda](https://github.com/MASTOR1422) <sub>&#64;MASTOR1422</sub> | **2** | 13 | <sub>kinshasa</sub> |
+| 731 | [jp1405](https://github.com/qi1405) <sub>&#64;qi1405</sub> | **2** | 13 | <sub>Gostivar, North Macedonia &amp; Gom…</sub> |
 | 732 | [Jean-Luc Noah](https://github.com/JeanLuc-Noah) <sub>&#64;JeanLuc-Noah</sub> | **2** | 12 | <sub>RD congo</sub> |
 | 733 | [Tonny NSENGA](https://github.com/talents2kin) <sub>&#64;talents2kin</sub> | **2** | 12 | <sub>Kinshasa</sub> |
 | 734 | [Gabriel Lubanzadio](https://github.com/2vil) <sub>&#64;2vil</sub> | **2** | 11 | <sub>Kinshasa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,797 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,792 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

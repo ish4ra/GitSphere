@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raine"><b>Raine Virta</b></a><br><sub>&#64;raine</sub></td>
 <td align="right"><b>365</b></td>
-<td align="right">283</td>
+<td align="right">282</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/Ivoryandemerald"><img src="https://avatars.githubusercontent.com/u/1702484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ivoryandemerald"><b>Ivoryandemerald</b></a><br><sub>&#64;Ivoryandemerald</sub></td>
-<td align="right"><b>357</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">5</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode</sub></td>
 <td align="right"><b>346</b></td>
-<td align="right">355</td>
+<td align="right">356</td>
 <td><sub>Jyväskylä, Finland</sub></td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/farskid"><img src="https://avatars.githubusercontent.com/u/8332043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farskid"><b>Farzad Yousefzadeh</b></a><br><sub>&#64;farskid</sub></td>
-<td align="right"><b>321</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">184</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -748,8 +748,8 @@
 | 114 | [Jordane Angelo Gengo](https://github.com/jgengo) <sub>&#64;jgengo</sub> | **274** | 50 | <sub>Finland</sub> |
 | 115 | [Lars Eggert](https://github.com/larseggert) <sub>&#64;larseggert</sub> | **273** | 123 | <sub>Finland</sub> |
 | 116 | [Python1320](https://github.com/Python1320) <sub>&#64;Python1320</sub> | **273** | 85 | <sub>Finland</sub> |
-| 117 | [Dolores Portalatin](https://github.com/meskarune) <sub>&#64;meskarune</sub> | **273** | 49 | <sub>Helsinki, Finland</sub> |
-| 118 | [Juha Paananen](https://github.com/raimohanska) <sub>&#64;raimohanska</sub> | **272** | 193 | <sub>Helsinki, Finland</sub> |
+| 117 | [Juha Paananen](https://github.com/raimohanska) <sub>&#64;raimohanska</sub> | **272** | 193 | <sub>Helsinki, Finland</sub> |
+| 118 | [Dolores Portalatin](https://github.com/meskarune) <sub>&#64;meskarune</sub> | **272** | 49 | <sub>Helsinki, Finland</sub> |
 | 119 | [Risto the Chef](https://github.com/Rochet2) <sub>&#64;Rochet2</sub> | **271** | 114 | <sub>Finland</sub> |
 | 120 | [Dmitry Sergeyev](https://github.com/DmitrySerg) <sub>&#64;DmitrySerg</sub> | **271** | 48 | <sub>Helsinki</sub> |
 | 121 | [Aapo Kyrola](https://github.com/akyrola) <sub>&#64;akyrola</sub> | **271** | 8 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

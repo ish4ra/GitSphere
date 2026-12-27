@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/RIS-Codes-Collection"><b>ken0225/RIS-Codes-Collection</b></a><br><sub>RIS-Codes-Collection: A Complete Collection contains the Codes for RIS(IRS) Researches.</sub></td>
-<td align="right"><b>1,528</b></td>
+<td align="right"><b>1,527</b></td>
 <td align="right">266</td>
 <td>—</td>
 </tr>

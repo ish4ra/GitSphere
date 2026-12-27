@@ -130,23 +130,23 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,623</b></td>
+<td align="right"><b>1,624</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
-<td align="right"><b>1,573</b></td>
-<td align="right">194</td>
-<td>Python</td>
+<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
+<td align="right"><b>1,582</b></td>
+<td align="right">91</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>1,530</b></td>
-<td align="right">83</td>
-<td>C</td>
+<td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
+<td align="right"><b>1,574</b></td>
+<td align="right">194</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -745,7 +745,7 @@
 | PHP | 3 | █ | 1.5k | #50 <a href="https://github.com/darrenjacoby/intervention">darrenjacoby/intervention</a> |
 | C# | 3 | █ | 1.4k | #52 <a href="https://github.com/FortuneN/FineCodeCoverage">FortuneN/FineCodeCoverage</a> |
 | C++ | 2 | ▊ | 7.2k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
-| C | 2 | ▊ | 2.5k | #18 <a href="https://github.com/rizonesoft/impossible-os">rizonesoft/impossible-os</a> |
+| C | 2 | ▊ | 2.6k | #17 <a href="https://github.com/rizonesoft/impossible-os">rizonesoft/impossible-os</a> |
 | CSS | 2 | ▊ | 1.6k | #33 <a href="https://github.com/micah5/PSone.css">micah5/PSone.css</a> |
 | Elixir | 2 | ▊ | 1.0k | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
 | Objective-C | 1 | ▍ | 2.5k | #11 <a href="https://github.com/mrackwitz/MRProgress">mrackwitz/MRProgress</a> |

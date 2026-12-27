@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/undertheseanlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/undertheseanlp/underthesea"><b>undertheseanlp/underthesea</b></a><br><sub>Underthesea - AI Assistant</sub></td>
 <td align="right"><b>1,833</b></td>
-<td align="right">313</td>
+<td align="right">314</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -417,15 +417,15 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
-<td align="right"><b>1,736</b></td>
+<td align="right"><b>1,735</b></td>
 <td align="right">237</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
-<td align="right"><b>1,671</b></td>
-<td align="right">266</td>
+<td align="right"><b>1,670</b></td>
+<td align="right">267</td>
 <td>—</td>
 </tr>
 <tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/lelinhtinh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lelinhtinh/de4js"><b>lelinhtinh/de4js</b></a> <sub>archived</sub><br><sub>JavaScript Deobfuscator and Unpacker</sub></td>
-<td align="right"><b>1,577</b></td>
-<td align="right">363</td>
+<td align="right"><b>1,578</b></td>
+<td align="right">362</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
 <td align="right"><b>1,519</b></td>
-<td align="right">118</td>
+<td align="right">117</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
-<td align="right"><b>1,455</b></td>
+<td align="right"><b>1,459</b></td>
 <td align="right">464</td>
 <td>TypeScript</td>
 </tr>

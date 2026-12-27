@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/jenslys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenslys/opencode-gemini-auth"><b>jenslys/opencode-gemini-auth</b></a><br><sub>Gemini auth plugin for opencode</sub></td>
-<td align="right"><b>1,781</b></td>
+<td align="right"><b>1,782</b></td>
 <td align="right">116</td>
 <td>TypeScript</td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/rtl8812au"><b>gnab/rtl8812au</b></a><br><sub>Realtek 802.11n WLAN Adapter Linux driver</sub></td>
 <td align="right"><b>1,747</b></td>
-<td align="right">549</td>
+<td align="right">548</td>
 <td>C</td>
 </tr>
 <tr>

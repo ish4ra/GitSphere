@@ -846,7 +846,7 @@
 | 212 | [Sasan Jafarnejad](https://github.com/sasan-j) <sub>&#64;sasan-j</sub> | **29** | 89 | <sub>Luxembourg</sub> |
 | 213 | [Gabriel Felipe Soares](https://github.com/gabrielfs7) <sub>&#64;gabrielfs7</sub> | **29** | 69 | <sub>Luxembourg</sub> |
 | 214 | [Md Arman Hossen](https://github.com/armanruet) <sub>&#64;armanruet</sub> | **29** | 59 | <sub>Luxembourg</sub> |
-| 215 | [Michal Habera](https://github.com/michalhabera) <sub>&#64;michalhabera</sub> | **29** | 22 | <sub>Luxembourg</sub> |
+| 215 | [Michal Habera](https://github.com/michalhabera) <sub>&#64;michalhabera</sub> | **29** | 23 | <sub>Luxembourg</sub> |
 | 216 | [Oswaldo Gressani](https://github.com/oswaldogressani) <sub>&#64;oswaldogressani</sub> | **29** | 16 | <sub>Luxembourg</sub> |
 | 217 | [defane](https://github.com/defane) <sub>&#64;defane</sub> | **29** | 12 | <sub>Luxembourg</sub> |
 | 218 | [Arthur Gribet](https://github.com/artgris) <sub>&#64;artgris</sub> | **29** | 8 | <sub>Luxembourg</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,711 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 93 of 144 in round 1.
+- Organizations are excluded. 1,708 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 96 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

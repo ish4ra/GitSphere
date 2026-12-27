@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
 <td align="right"><b>1,781</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,762</b></td>
-<td align="right">146</td>
+<td align="right"><b>1,765</b></td>
+<td align="right">147</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/chibisov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chibisov/drf-extensions"><b>chibisov/drf-extensions</b></a><br><sub>DRF-extensions is a collection of custom extensions for Django REST Framework</sub></td>
 <td align="right"><b>1,548</b></td>
-<td align="right">210</td>
+<td align="right">211</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,353</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,357</b></td>
+<td align="right">207</td>
 <td>Python</td>
 </tr>
 <tr>

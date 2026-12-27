@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 952</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">439</td>
 <td><sub>Moldova, Eastern Europe</sub></td>
 </tr>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickmessing"><b>Nick Messing</b></a><br><sub>&#64;nickmessing</sub></td>
 <td align="right"><b>346</b></td>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
@@ -1269,8 +1269,8 @@
 | 619 | [Chiril Dones](https://github.com/doneskkk) <sub>&#64;doneskkk</sub> | **5** | 24 | <sub>Moldova,Chisinau</sub> |
 | 620 | [Evgheni Turcan](https://github.com/NEALON) <sub>&#64;NEALON</sub> | **5** | 23 | <sub>Chisinau, Moldova</sub> |
 | 621 | [Ion Obreja](https://github.com/joSecret) <sub>&#64;joSecret</sub> | **5** | 22 | <sub>Moldova, Chisinau</sub> |
-| 622 | [Dan Hariton](https://github.com/haritondan) <sub>&#64;haritondan</sub> | **5** | 21 | <sub>Chisinau, Moldova</sub> |
-| 623 | [Stanislav Polesciuc](https://github.com/spolesciuc) <sub>&#64;spolesciuc</sub> | **5** | 21 | <sub>Republic of Moldova</sub> |
+| 622 | [Stanislav Polesciuc](https://github.com/spolesciuc) <sub>&#64;spolesciuc</sub> | **5** | 22 | <sub>Republic of Moldova</sub> |
+| 623 | [Dan Hariton](https://github.com/haritondan) <sub>&#64;haritondan</sub> | **5** | 21 | <sub>Chisinau, Moldova</sub> |
 | 624 | [Daniel Frunză](https://github.com/danu9622) <sub>&#64;danu9622</sub> | **5** | 20 | <sub>Moldova</sub> |
 | 625 | [Igor](https://github.com/igor-danilov1994) <sub>&#64;igor-danilov1994</sub> | **5** | 20 | <sub>Moldova</sub> |
 | 626 | [Evgheni Gorobet](https://github.com/mrDeadLinez) <sub>&#64;mrDeadLinez</sub> | **5** | 20 | <sub>Moldova, Chisinau</sub> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,767 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 102 of 126 in round 2.
+- Organizations are excluded. 1,758 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 105 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

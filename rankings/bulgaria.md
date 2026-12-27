@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/selfrefactor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selfrefactor/rambda"><b>selfrefactor/rambda</b></a><br><sub>Typescript focused FP library similar to Remeda and Ramda</sub></td>
-<td align="right"><b>1,759</b></td>
+<td align="right"><b>1,758</b></td>
 <td align="right">89</td>
 <td>TypeScript</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
 <td align="right"><b>1,638</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td>TypeScript</td>
 </tr>
 <tr>

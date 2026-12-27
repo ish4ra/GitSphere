@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CS2487"><img src="https://avatars.githubusercontent.com/u/127134204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CS2487"><b>Farea AL-Dhela&#39;a</b></a><br><sub>&#64;CS2487</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">48</td>
 <td><sub>Yemen, Sana’a,a</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,736 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,733 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 121 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

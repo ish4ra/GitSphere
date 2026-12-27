@@ -1471,7 +1471,7 @@
 | 813 | [Bryan Choque Canaza](https://github.com/darkgod1802) <sub>&#64;darkgod1802</sub> | **5** | 20 | <sub>La Paz. Bolivia</sub> |
 | 814 | [Alvin Jamil Poma Tarqui](https://github.com/pomaalvin) <sub>&#64;pomaalvin</sub> | **5** | 20 | <sub>Bolivia</sub> |
 | 815 | [Amir Velasquez](https://github.com/AmirJV1) <sub>&#64;AmirJV1</sub> | **5** | 18 | <sub>Santa Cruz, Bolivia</sub> |
-| 816 | [Jonathan Forco](https://github.com/jforco) <sub>&#64;jforco</sub> | **5** | 18 | <sub>Santa Cruz, Bolivia</sub> |
+| 816 | [Jonathan Forco](https://github.com/jforco) <sub>&#64;jforco</sub> | **5** | 17 | <sub>Santa Cruz, Bolivia</sub> |
 | 817 | [Melany Kaune](https://github.com/melany-182) <sub>&#64;melany-182</sub> | **5** | 17 | <sub>La Paz, Bolivia</sub> |
 | 818 | [Jose&#95;ALejandro&#95;Calzadilla&#95;Nogales](https://github.com/AlejandroCalzadilla) <sub>&#64;AlejandroCalzadilla</sub> | **5** | 16 | <sub>Santa Cruz Bolivia</sub> |
 | 819 | [Joel S.](https://github.com/joelspa) <sub>&#64;joelspa</sub> | **5** | 16 | <sub>Bolivia</sub> |

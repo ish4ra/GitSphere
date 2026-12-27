@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/MadeBaruna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadeBaruna/paimon-moe"><b>MadeBaruna/paimon-moe</b></a><br><sub>Your best Genshin Impact companion! Help you plan what to farm with ascension calculator and database. Also track your…</sub></td>
 <td align="right"><b>1,546</b></td>
-<td align="right">281</td>
+<td align="right">282</td>
 <td>JavaScript</td>
 </tr>
 <tr>

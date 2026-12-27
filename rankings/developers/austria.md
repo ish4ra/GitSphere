@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;237k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AT.json">JSON</a>
 
 </div>
 
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">20</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/c-ehrlich"><img src="https://avatars.githubusercontent.com/u/8353666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-ehrlich"><b>Christopher Ehrlich</b></a><br><sub>&#64;c-ehrlich</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>365</b></td>
 <td align="right">228</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -734,9 +734,9 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Christoph Reiter](https://github.com/lazka) <sub>&#64;lazka</sub> | **363** | 212 | <sub>Graz</sub> |
 | 102 | [David Herberth](https://github.com/Dav1dde) <sub>&#64;Dav1dde</sub> | **363** | 99 | <sub>Vienna / ArchLinux / K8S</sub> |
-| 103 | [Roman Khavronenko](https://github.com/hagen1778) <sub>&#64;hagen1778</sub> | **363** | 41 | <sub>Vienna</sub> |
-| 104 | [Stefan Natter](https://github.com/natterstefan) <sub>&#64;natterstefan</sub> | **362** | 184 | <sub>Austria</sub> |
-| 105 | [Patrick Favre](https://github.com/patrickfav) <sub>&#64;patrickfav</sub> | **361** | 50 | <sub>Vienna</sub> |
+| 103 | [Roman Khavronenko](https://github.com/hagen1778) <sub>&#64;hagen1778</sub> | **362** | 41 | <sub>Vienna</sub> |
+| 104 | [Patrick Favre](https://github.com/patrickfav) <sub>&#64;patrickfav</sub> | **361** | 50 | <sub>Vienna</sub> |
+| 105 | [Stefan Natter](https://github.com/natterstefan) <sub>&#64;natterstefan</sub> | **360** | 184 | <sub>Austria</sub> |
 | 106 | [Tobias Nießen](https://github.com/tniessen) <sub>&#64;tniessen</sub> | **356** | 155 | <sub>Vienna, Austria</sub> |
 | 107 | [Classic298](https://github.com/Classic298) <sub>&#64;Classic298</sub> | **355** | 17 | <sub>Austria</sub> |
 | 108 | [Patrizio Bekerle](https://github.com/pbek) <sub>&#64;pbek</sub> | **354** | 175 | <sub>Graz, Austria</sub> |
@@ -746,7 +746,7 @@
 | 112 | [Peter Prettenhofer](https://github.com/pprett) <sub>&#64;pprett</sub> | **345** | 47 | <sub>Vienna, Austria</sub> |
 | 113 | [Markus Hintersteiner](https://github.com/markushi) <sub>&#64;markushi</sub> | **344** | 30 | <sub>Austria</sub> |
 | 114 | [Aram Hăvărneanu](https://github.com/4ad) <sub>&#64;4ad</sub> | **343** | 20 | <sub>Vienna, Austria</sub> |
-| 115 | [Werner Robitza](https://github.com/slhck) <sub>&#64;slhck</sub> | **342** | 190 | <sub>Vienna, Austria</sub> |
+| 115 | [Werner Robitza](https://github.com/slhck) <sub>&#64;slhck</sub> | **342** | 191 | <sub>Vienna, Austria</sub> |
 | 116 | [Thomas Wiesner](https://github.com/tomw1808) <sub>&#64;tomw1808</sub> | **338** | 76 | <sub>Vienna</sub> |
 | 117 | [ori](https://github.com/r4zzled) <sub>&#64;r4zzled</sub> | **338** | 1 | <sub>gaming</sub> |
 | 118 | [David Rutten](https://github.com/DavidRutten) <sub>&#64;DavidRutten</sub> | **332** | 7 | <sub>Tyrol, Austria</sub> |
@@ -763,11 +763,11 @@
 | 129 | [Krypton](https://github.com/kkrypt0nn) <sub>&#64;kkrypt0nn</sub> | **317** | 35 | <sub>$rax</sub> |
 | 130 | [Heinrich Fenkart](https://github.com/hnrch02) <sub>&#64;hnrch02</sub> | **317** | 23 | <sub>Vienna, Austria</sub> |
 | 131 | [Mario Zupan](https://github.com/zupzup) <sub>&#64;zupzup</sub> | **316** | 157 | <sub>Vienna, Austria</sub> |
-| 132 | [Laurenz Stampfl](https://github.com/LaurenzV) <sub>&#64;LaurenzV</sub> | **315** | 27 | <sub>Vienna, Austria</sub> |
-| 133 | [Stefan Stokic](https://github.com/sstokic-tgm) <sub>&#64;sstokic-tgm</sub> | **314** | 32 | <sub>Vienna</sub> |
+| 132 | [Stefan Stokic](https://github.com/sstokic-tgm) <sub>&#64;sstokic-tgm</sub> | **314** | 32 | <sub>Vienna</sub> |
+| 133 | [Laurenz Stampfl](https://github.com/LaurenzV) <sub>&#64;LaurenzV</sub> | **314** | 27 | <sub>Vienna, Austria</sub> |
 | 134 | [Rene Schallner](https://github.com/renerocksai) <sub>&#64;renerocksai</sub> | **309** | 87 | <sub>Vienna</sub> |
 | 135 | [Tino Hager](https://github.com/tinohager) <sub>&#64;tinohager</sub> | **309** | 48 | <sub>Austria</sub> |
-| 136 | [Ahmed](https://github.com/ahyield) <sub>&#64;ahyield</sub> | **308** | 122 | <sub>Vienna, Austria</sub> |
+| 136 | [Ahmed](https://github.com/ahyield) <sub>&#64;ahyield</sub> | **307** | 122 | <sub>Vienna, Austria</sub> |
 | 137 | [Lukas Pistrol](https://github.com/lukepistrol) <sub>&#64;lukepistrol</sub> | **306** | 77 | <sub>Vienna - Austria</sub> |
 | 138 | [Glenn Reyes](https://github.com/glennreyes) <sub>&#64;glennreyes</sub> | **292** | 125 | <sub>Vienna, Austria</sub> |
 | 139 | [Gerwin Sturm](https://github.com/Scarygami) <sub>&#64;Scarygami</sub> | **292** | 65 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

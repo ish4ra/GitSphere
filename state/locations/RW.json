@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:09:08.263Z",
 "terms": {"count":36,"fingerprint":"36:10b669c6"},
-"termIndex": 11,
+"termIndex": 14,
 "specIndex": 0,
-"active": {"term":"Musanze","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T22:34:09.899Z","stats":{"pages":2}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":395,"pages":333,"accounts":13292},
-"updatedAt": "2026-12-26T22:34:09.899Z"
+"stats": {"requests":401,"pages":339,"accounts":13363},
+"updatedAt": "2026-12-27T01:38:59.113Z"
 }

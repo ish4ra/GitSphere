@@ -437,10 +437,10 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
+<td><a href="https://github.com/Trinityyi"><img src="https://avatars.githubusercontent.com/u/13429517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trinityyi"><b>Isabelle Viktoria Maciohsek</b></a><br><sub>&#64;Trinityyi</sub></td>
 <td align="right"><b>336</b></td>
-<td align="right">12</td>
-<td><sub>Athens, Greece</sub></td>
+<td align="right">14</td>
+<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -451,10 +451,10 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Trinityyi"><img src="https://avatars.githubusercontent.com/u/13429517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trinityyi"><b>Isabelle Viktoria Maciohsek</b></a><br><sub>&#64;Trinityyi</sub></td>
+<td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
 <td align="right"><b>335</b></td>
-<td align="right">14</td>
-<td><sub>Greece</sub></td>
+<td align="right">12</td>
+<td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -465,22 +465,22 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">28,950</td>
+<td><sub>Greece</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/3ct0s"><img src="https://avatars.githubusercontent.com/u/74763463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3ct0s"><b>Dimitris Kalopisis</b></a><br><sub>&#64;3ct0s</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">30</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
-<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">28,948</td>
-<td><sub>Greece</sub></td>
-</tr>
-<tr>
 <td align="right">66</td>
 <td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">78</td>
 <td><sub>Greece Ελλαδα</sub></td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/acidvegas"><img src="https://avatars.githubusercontent.com/u/14335118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acidvegas"><b>Dionysus</b></a><br><sub>&#64;acidvegas</sub></td>
 <td align="right"><b>309</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><sub>Olympia, Greece</sub></td>
 </tr>
 <tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,426 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

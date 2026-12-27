@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111</sub></td>
-<td align="right"><b>369</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">49</td>
 <td><sub>Yerevan/Armenia</sub></td>
 </tr>
@@ -1413,9 +1413,9 @@
 | 755 | [Artem Abramov](https://github.com/artabramov) <sub>&#64;artabramov</sub> | **12** | 19 | <sub>Armenia</sub> |
 | 756 | [HiveBeats](https://github.com/HiveBeats) <sub>&#64;HiveBeats</sub> | **12** | 19 | <sub>Armenia</sub> |
 | 757 | [Inga (Solanj) Tonoyan](https://github.com/intonoya) <sub>&#64;intonoya</sub> | **12** | 19 | <sub>Yerevan, Armenia</sub> |
-| 758 | [rsxrwscjpzdzwpxaujrr](https://github.com/rsxrwscjpzdzwpxaujrr) <sub>&#64;rsxrwscjpzdzwpxaujrr</sub> | **12** | 19 | <sub>Yerevan</sub> |
-| 759 | [Yervand](https://github.com/YervandAleksanyan) <sub>&#64;YervandAleksanyan</sub> | **12** | 19 | <sub>Armenia,Erevan</sub> |
-| 760 | [Martin](https://github.com/Ishkhanants) <sub>&#64;Ishkhanants</sub> | **12** | 18 | <sub>Armenia, Earth, Solar System</sub> |
+| 758 | [Martin](https://github.com/Ishkhanants) <sub>&#64;Ishkhanants</sub> | **12** | 19 | <sub>Armenia, Earth, Solar System</sub> |
+| 759 | [rsxrwscjpzdzwpxaujrr](https://github.com/rsxrwscjpzdzwpxaujrr) <sub>&#64;rsxrwscjpzdzwpxaujrr</sub> | **12** | 19 | <sub>Yerevan</sub> |
+| 760 | [Yervand](https://github.com/YervandAleksanyan) <sub>&#64;YervandAleksanyan</sub> | **12** | 19 | <sub>Armenia,Erevan</sub> |
 | 761 | [Sargis](https://github.com/hman278) <sub>&#64;hman278</sub> | **12** | 17 | <sub>Yerevan</sub> |
 | 762 | [Lilit](https://github.com/LilitKhalatyan) <sub>&#64;LilitKhalatyan</sub> | **12** | 17 | <sub>Armenia</sub> |
 | 763 | [Mohsen Zare](https://github.com/MohsenZ72) <sub>&#64;MohsenZ72</sub> | **12** | 17 | <sub>Yerevan, Armenia</sub> |

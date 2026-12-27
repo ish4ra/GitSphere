@@ -395,23 +395,23 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/suphon-t"><img src="https://avatars.githubusercontent.com/u/8080853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suphon-t"><b>Suphon T.</b></a><br><sub>&#64;suphon-t</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">68</td>
+<td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/NRTnarathip"><img src="https://avatars.githubusercontent.com/u/61742272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NRTnarathip"><b>NRTnarathip</b></a><br><sub>&#64;NRTnarathip</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">51</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">21</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
 <td align="right">56</td>
-<td><a href="https://github.com/suphon-t"><img src="https://avatars.githubusercontent.com/u/8080853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suphon-t"><b>Suphon T.</b></a><br><sub>&#64;suphon-t</sub></td>
+<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
 <td align="right"><b>344</b></td>
-<td align="right">68</td>
+<td align="right">21</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,403 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

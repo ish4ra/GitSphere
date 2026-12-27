@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
-<td align="right"><b>1,175</b></td>
+<td align="right"><b>1,176</b></td>
 <td align="right">136</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -402,30 +402,30 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/udarasan"><img src="https://avatars.githubusercontent.com/u/73924968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udarasan"><b>Udara San</b></a><br><sub>&#64;udarasan</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">112</td>
-<td><sub>Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/danujav"><img src="https://avatars.githubusercontent.com/u/71526158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danujav"><b>Danuja Greru</b></a><br><sub>&#64;danujav</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">82</td>
-<td><sub>Srilanka</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/dmrsuranga"><img src="https://avatars.githubusercontent.com/u/19379846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmrsuranga"><b>Ranjith Suranga</b></a><br><sub>&#64;dmrsuranga</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">6</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
+<td align="right">56</td>
+<td><a href="https://github.com/udarasan"><img src="https://avatars.githubusercontent.com/u/73924968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udarasan"><b>Udara San</b></a><br><sub>&#64;udarasan</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">112</td>
+<td><sub>Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/danujav"><img src="https://avatars.githubusercontent.com/u/71526158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danujav"><b>Danuja Greru</b></a><br><sub>&#64;danujav</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">82</td>
+<td><sub>Srilanka</sub></td>
+</tr>
+<tr>
 <td align="right">58</td>
 <td><a href="https://github.com/prabathLK"><img src="https://avatars.githubusercontent.com/u/106251140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabathLK"><b>PRABATH KUMARA</b></a><br><sub>&#64;prabathLK</sub></td>
 <td align="right"><b>315</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Srilanka</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/pdfparser"><b>PrinsFrank/pdfparser</b></a><br><sub>PHP library to read and extract text, markdown, metadata &amp; images from PDFs - Fast &amp; Low memory - Built from scratch</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 21 | ████████ | 153 | #7 <a href="https://github.com/loathers/garbage-collector">loathers/garbage-collector</a> |
-| PHP | 14 | █████▍ | 910 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
+| PHP | 14 | █████▍ | 911 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
 | Python | 9 | ███▍ | 76 | #9 <a href="https://github.com/sunnyerteit/crackDesignStudy">sunnyerteit/crackDesignStudy</a> |
 | No language detected | 8 | ███ | 49 | #14 <a href="https://github.com/adventure-js/about">adventure-js/about</a> |
 | JavaScript | 8 | ███ | 28 | #49 <a href="https://github.com/loathers/locket-ui">loathers/locket-ui</a> |

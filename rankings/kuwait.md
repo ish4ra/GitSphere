@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">13</td>
 <td>Swift</td>
 </tr>
@@ -735,7 +735,7 @@
 | C# | 26 | ████████ | 5.9k | #3 <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp">NYAN-x-CAT/AsyncRAT-C-Sharp</a> |
 | Python | 11 | ███▍ | 2.5k | #7 <a href="https://github.com/arabcoders/ytptube">arabcoders/ytptube</a> |
 | Java | 7 | ██▏ | 1.3k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
-| Swift | 7 | ██▏ | 443 | #26 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
+| Swift | 7 | ██▏ | 447 | #26 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | JavaScript | 6 | █▉ | 680 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
 | No language detected | 4 | █▎ | 307 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |

@@ -934,31 +934,31 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Sanavesa](https://github.com/Sanavesa) <sub>&#64;Sanavesa</sub> | **124** | 115 | 2 | 0 | 0 |
-| 102 | [Samy A. Abdellatif](https://github.com/samyabdellatif) <sub>&#64;samyabdellatif</sub> | **124** | 112 | 6 | 0 | 0 |
-| 103 | [Moslem Jawich](https://github.com/Moslemjaw) <sub>&#64;Moslemjaw</sub> | **124** | 107 | 0 | 0 | 0 |
-| 104 | [Naeemul Islam](https://github.com/naeemul-online) <sub>&#64;naeemul-online</sub> | **123** | 89 | 21 | 0 | 0 |
-| 105 | [Ahmed Zia](https://github.com/AhmedZia965) <sub>&#64;AhmedZia965</sub> | **122** | 116 | 0 | 0 | 0 |
-| 106 | [Anas Najaa](https://github.com/anasnajaa) <sub>&#64;anasnajaa</sub> | **122** | 115 | 1 | 0 | 0 |
-| 107 | [Ahmed El-ashry](https://github.com/AAshry10) <sub>&#64;AAshry10</sub> | **120** | 114 | 0 | 0 | 0 |
-| 108 | [Mohamed Megahed](https://github.com/Mohamed0400) <sub>&#64;Mohamed0400</sub> | **118** | 110 | 1 | 0 | 0 |
-| 109 | [Meshal Al-Sultan](https://github.com/meshalalsultan) <sub>&#64;meshalalsultan</sub> | **118** | 109 | 1 | 0 | 1 |
-| 110 | [Abdullah Al-Munaikh](https://github.com/Munaikh) <sub>&#64;Munaikh</sub> | **116** | 81 | 15 | 0 | 15 |
-| 111 | [Sharjeel Sohail](https://github.com/shijisohail) <sub>&#64;shijisohail</sub> | **114** | 110 | 1 | 0 | 0 |
-| 112 | [Mohammad AL-Enezi](https://github.com/Enezy1) <sub>&#64;Enezy1</sub> | **113** | 109 | 0 | 0 | 0 |
-| 113 | [alansari.teach](https://github.com/alansariteach) <sub>&#64;alansariteach</sub> | **112** | 100 | 4 | 0 | 0 |
-| 114 | [Eng-AbdulrahmanAhmed](https://github.com/Eng-AbdulrahmanAhmed) <sub>&#64;Eng-AbdulrahmanAhmed</sub> | **112** | 96 | 0 | 0 | 0 |
-| 115 | [Amir Majdi Alomari](https://github.com/amiralomarii) <sub>&#64;amiralomarii</sub> | **111** | 111 | 0 | 0 | 0 |
-| 116 | [Jeem Plugins](https://github.com/jeemplugins) <sub>&#64;jeemplugins</sub> | **111** | 75 | 26 | 1 | 0 |
-| 117 | [Naser Salamat](https://github.com/1NaserQ8) <sub>&#64;1NaserQ8</sub> | **110** | 102 | 0 | 0 | 0 |
-| 118 | [Dr. Ali Almandeel](https://github.com/elmandeel) <sub>&#64;elmandeel</sub> | **109** | 106 | 1 | 0 | 0 |
-| 119 | [Abdul Basith](https://github.com/basithcreation) <sub>&#64;basithcreation</sub> | **108** | 106 | 0 | 0 | 0 |
-| 120 | [Sonam arya](https://github.com/Sonamgitdata) <sub>&#64;Sonamgitdata</sub> | **107** | 90 | 0 | 0 | 1 |
-| 121 | [Abdullah Alshmmeri](https://github.com/AbadeQ8) <sub>&#64;AbadeQ8</sub> | **106** | 102 | 0 | 0 | 0 |
-| 122 | [Glenn Liza Varghese](https://github.com/lizavarghese96) <sub>&#64;lizavarghese96</sub> | **106** | 99 | 0 | 0 | 0 |
-| 123 | [Sijo Mathew Thazhammadam](https://github.com/AppuzMathew9) <sub>&#64;AppuzMathew9</sub> | **106** | 89 | 1 | 0 | 0 |
-| 124 | [Chris Vaz](https://github.com/chris-vaz) <sub>&#64;chris-vaz</sub> | **104** | 100 | 1 | 0 | 0 |
-| 125 | [Sajid Sarwar](https://github.com/sajj4u) <sub>&#64;sajj4u</sub> | **104** | 98 | 0 | 0 | 0 |
+| 101 | [Anas Najaa](https://github.com/anasnajaa) <sub>&#64;anasnajaa</sub> | **124** | 117 | 1 | 0 | 0 |
+| 102 | [Moslem Jawich](https://github.com/Moslemjaw) <sub>&#64;Moslemjaw</sub> | **124** | 107 | 0 | 0 | 0 |
+| 103 | [Ahmed Zia](https://github.com/AhmedZia965) <sub>&#64;AhmedZia965</sub> | **122** | 116 | 0 | 0 | 0 |
+| 104 | [Ahmed El-ashry](https://github.com/AAshry10) <sub>&#64;AAshry10</sub> | **120** | 114 | 0 | 0 | 0 |
+| 105 | [Naeemul Islam](https://github.com/naeemul-online) <sub>&#64;naeemul-online</sub> | **119** | 86 | 21 | 0 | 0 |
+| 106 | [Abdullah Al-Munaikh](https://github.com/Munaikh) <sub>&#64;Munaikh</sub> | **119** | 83 | 15 | 0 | 15 |
+| 107 | [Mohamed Megahed](https://github.com/Mohamed0400) <sub>&#64;Mohamed0400</sub> | **118** | 110 | 1 | 0 | 0 |
+| 108 | [Meshal Al-Sultan](https://github.com/meshalalsultan) <sub>&#64;meshalalsultan</sub> | **115** | 107 | 1 | 0 | 1 |
+| 109 | [Sharjeel Sohail](https://github.com/shijisohail) <sub>&#64;shijisohail</sub> | **114** | 110 | 1 | 0 | 0 |
+| 110 | [Mohammad AL-Enezi](https://github.com/Enezy1) <sub>&#64;Enezy1</sub> | **113** | 109 | 0 | 0 | 0 |
+| 111 | [Samy A. Abdellatif](https://github.com/samyabdellatif) <sub>&#64;samyabdellatif</sub> | **113** | 101 | 6 | 0 | 0 |
+| 112 | [alansari.teach](https://github.com/alansariteach) <sub>&#64;alansariteach</sub> | **112** | 100 | 4 | 0 | 0 |
+| 113 | [Eng-AbdulrahmanAhmed](https://github.com/Eng-AbdulrahmanAhmed) <sub>&#64;Eng-AbdulrahmanAhmed</sub> | **112** | 96 | 0 | 0 | 0 |
+| 114 | [Amir Majdi Alomari](https://github.com/amiralomarii) <sub>&#64;amiralomarii</sub> | **111** | 111 | 0 | 0 | 0 |
+| 115 | [Jeem Plugins](https://github.com/jeemplugins) <sub>&#64;jeemplugins</sub> | **111** | 75 | 26 | 1 | 0 |
+| 116 | [Naser Salamat](https://github.com/1NaserQ8) <sub>&#64;1NaserQ8</sub> | **110** | 102 | 0 | 0 | 0 |
+| 117 | [Dr. Ali Almandeel](https://github.com/elmandeel) <sub>&#64;elmandeel</sub> | **109** | 106 | 1 | 0 | 0 |
+| 118 | [Abdul Basith](https://github.com/basithcreation) <sub>&#64;basithcreation</sub> | **108** | 106 | 0 | 0 | 0 |
+| 119 | [Sonam arya](https://github.com/Sonamgitdata) <sub>&#64;Sonamgitdata</sub> | **107** | 90 | 0 | 0 | 1 |
+| 120 | [Abdullah Alshmmeri](https://github.com/AbadeQ8) <sub>&#64;AbadeQ8</sub> | **106** | 102 | 0 | 0 | 0 |
+| 121 | [Glenn Liza Varghese](https://github.com/lizavarghese96) <sub>&#64;lizavarghese96</sub> | **106** | 99 | 0 | 0 | 0 |
+| 122 | [Sijo Mathew Thazhammadam](https://github.com/AppuzMathew9) <sub>&#64;AppuzMathew9</sub> | **106** | 89 | 1 | 0 | 0 |
+| 123 | [Chris Vaz](https://github.com/chris-vaz) <sub>&#64;chris-vaz</sub> | **104** | 100 | 1 | 0 | 0 |
+| 124 | [Sajid Sarwar](https://github.com/sajj4u) <sub>&#64;sajj4u</sub> | **104** | 98 | 0 | 0 | 0 |
+| 125 | [Sanavesa](https://github.com/Sanavesa) <sub>&#64;Sanavesa</sub> | **104** | 95 | 2 | 0 | 0 |
 | 126 | [Mohamed Mahmoud](https://github.com/MhmedMii) <sub>&#64;MhmedMii</sub> | **102** | 93 | 0 | 0 | 0 |
 | 127 | [Adelead](https://github.com/Adeleid) <sub>&#64;Adeleid</sub> | **102** | 72 | 10 | 0 | 1 |
 | 128 | [BlackTigerQ8](https://github.com/BlackTigerQ8) <sub>&#64;BlackTigerQ8</sub> | **101** | 87 | 1 | 0 | 0 |
@@ -1588,7 +1588,7 @@
 | 7 | [Yahya Saqban](https://github.com/yahyasaqban-lab) <sub>&#64;yahyasaqban-lab</sub> | **20** | #25 |
 | 8 | [Mohammad Asad Alahmadi](https://github.com/AlahmadiQ8) <sub>&#64;AlahmadiQ8</sub> | **18** | #44 |
 | 9 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **16** | #9 |
-| 10 | [Abdullah Al-Munaikh](https://github.com/Munaikh) <sub>&#64;Munaikh</sub> | **15** | #110 |
+| 10 | [Abdullah Al-Munaikh](https://github.com/Munaikh) <sub>&#64;Munaikh</sub> | **15** | #106 |
 
 </details>
 

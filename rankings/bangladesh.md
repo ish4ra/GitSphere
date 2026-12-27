@@ -215,13 +215,13 @@
 <td align="right">28</td>
 <td><img src="https://github.com/nahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nahid/talk"><b>nahid/talk</b></a><br><sub>Talk is a real-time users messaging and chatting system for Laravel.</sub></td>
 <td align="right"><b>1,617</b></td>
-<td align="right">312</td>
+<td align="right">311</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
-<td align="right"><b>1,569</b></td>
+<td align="right"><b>1,568</b></td>
 <td align="right">2,426</td>
 <td>JavaScript</td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/TryHackMe-Roadmap"><b>rng70/TryHackMe-Roadmap</b></a><br><sub>a list of 350+ Free TryHackMe rooms to start learning cybersecurity with THM</sub></td>
-<td align="right"><b>1,461</b></td>
-<td align="right">553</td>
+<td align="right"><b>1,462</b></td>
+<td align="right">554</td>
 <td>—</td>
 </tr>
 <tr>
@@ -263,22 +263,22 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/fhsinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fhsinchy/docker-handbook-projects"><b>fhsinchy/docker-handbook-projects</b></a><br><sub>Project codes used in &quot;The Docker Handbook&quot;</sub></td>
-<td align="right"><b>1,400</b></td>
+<td align="right"><b>1,399</b></td>
 <td align="right">329</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,390</b></td>
-<td align="right">108</td>
+<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
+<td align="right"><b>1,395</b></td>
+<td align="right">156</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
-<td align="right"><b>1,383</b></td>
-<td align="right">155</td>
+<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
+<td align="right"><b>1,394</b></td>
+<td align="right">109</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | Python | 12 | ████▊ | 18k | #7 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
 | TypeScript | 10 | ████ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
 | PHP | 9 | ███▋ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
-| JavaScript | 9 | ███▋ | 9.0k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
+| JavaScript | 9 | ███▋ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 8 | ███▎ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
 | Kotlin | 7 | ██▊ | 15k | #5 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Shell | 4 | █▋ | 6.8k | #9 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |

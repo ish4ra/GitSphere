@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/yackermann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yackermann/awesome-webauthn"><b>yackermann/awesome-webauthn</b></a><br><sub>🔐 A curated list of awesome WebAuthn and Passkey resources</sub></td>
 <td align="right"><b>1,868</b></td>
-<td align="right">161</td>
+<td align="right">162</td>
 <td>—</td>
 </tr>
 <tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/Zaneham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaneham/Booth"><b>Zaneham/Booth</b></a><br><sub>Open-source CUDA, Triton and HIP compiler targeting multiple GPU and CPU architectures.</sub></td>
 <td align="right"><b>1,762</b></td>
-<td align="right">117</td>
+<td align="right">120</td>
 <td>C</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,650</b></td>
+<td align="right"><b>1,653</b></td>
 <td align="right">165</td>
 <td>—</td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
 <td align="right"><b>1,642</b></td>
-<td align="right">748</td>
+<td align="right">750</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/mwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwh/dragon"><b>mwh/dragon</b></a><br><sub>Drag and drop source/target for X</sub></td>
-<td align="right"><b>1,576</b></td>
+<td align="right"><b>1,577</b></td>
 <td align="right">51</td>
 <td>C</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/avored.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avored/laravel-ecommerce"><b>avored/laravel-ecommerce</b></a><br><sub>AvoRed an Open Source Laravel Shopping Cart</sub></td>
-<td align="right"><b>1,537</b></td>
+<td align="right"><b>1,538</b></td>
 <td align="right">540</td>
 <td>TypeScript</td>
 </tr>
@@ -557,8 +557,8 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/username-anarchy"><b>urbanadventurer/username-anarchy</b></a><br><sub>Username tools for penetration testing</sub></td>
-<td align="right"><b>1,526</b></td>
-<td align="right">163</td>
+<td align="right"><b>1,527</b></td>
+<td align="right">164</td>
 <td>Ruby</td>
 </tr>
 <tr>

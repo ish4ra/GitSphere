@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/rampatra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rampatra/wedding-website"><b>rampatra/wedding-website</b></a><br><sub>Our Wedding Website 👫</sub></td>
-<td align="right"><b>1,857</b></td>
-<td align="right">1,091</td>
-<td>HTML</td>
+<td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
+<td align="right"><b>1,859</b></td>
+<td align="right">82</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
+<td><img src="https://github.com/rampatra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rampatra/wedding-website"><b>rampatra/wedding-website</b></a><br><sub>Our Wedding Website 👫</sub></td>
 <td align="right"><b>1,857</b></td>
-<td align="right">82</td>
-<td>Shell</td>
+<td align="right">1,090</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/jaksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaksi/sshesame"><b>jaksi/sshesame</b></a><br><sub>An easy to set up and use SSH honeypot, a fake SSH server that lets anyone in and logs their activity</sub></td>
-<td align="right"><b>1,784</b></td>
+<td align="right"><b>1,785</b></td>
 <td align="right">112</td>
 <td>Go</td>
 </tr>
@@ -648,8 +648,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/redacted.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redacted/XKCD-password-generator"><b>redacted/XKCD-password-generator</b></a><br><sub>Generate secure multiword passwords/passphrases, inspired by XKCD</sub></td>
-<td align="right"><b>1,439</b></td>
-<td align="right">191</td>
+<td align="right"><b>1,440</b></td>
+<td align="right">190</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -683,8 +683,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
-<td align="right"><b>1,377</b></td>
-<td align="right">109</td>
+<td align="right"><b>1,379</b></td>
+<td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Shell | 2 | ▊ | 4.0k | #56 <a href="https://github.com/greymd/tmux-xpanes">greymd/tmux-xpanes</a> |
 | Jupyter Notebook | 2 | ▊ | 3.9k | #42 <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python">markdregan/Bayesian-Modelling-in-Python</a> |
 | Objective-C | 2 | ▊ | 3.9k | #55 <a href="https://github.com/nsomar/OAStackView">nsomar/OAStackView</a> |
-| HTML | 2 | ▊ | 3.7k | #65 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
+| HTML | 2 | ▊ | 3.7k | #66 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
 | CMake | 1 | ▍ | 13k | #6 <a href="https://github.com/ttroy50/cmake-examples">ttroy50/cmake-examples</a> |
 | PHP | 1 | ▍ | 4.2k | #23 <a href="https://github.com/HiEventsDev/Hi.Events">HiEventsDev/Hi.Events</a> |
 | Ruby | 1 | ▍ | 2.2k | #52 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |

@@ -704,14 +704,14 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/playdeadgames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/playdeadgames/temporal"><b>playdeadgames/temporal</b></a><br><sub>Temporal Reprojection Anti-Aliasing for Unity 5.0+</sub></td>
-<td align="right"><b>1,877</b></td>
+<td align="right"><b>1,878</b></td>
 <td align="right">190</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/pixop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixop/video-compare"><b>pixop/video-compare</b></a><br><sub>Split-screen video comparison tool using FFmpeg and SDL2</sub></td>
-<td align="right"><b>1,861</b></td>
+<td align="right"><b>1,864</b></td>
 <td align="right">82</td>
 <td>C++</td>
 </tr>

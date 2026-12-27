@@ -5,7 +5,7 @@
 "country": {"code":"SI","name":"Slovenia","slug":"slovenia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":233,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":83,"terms":220,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":233,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":86,"terms":220,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpvcvQ","name":"Strata","nameWithOwner":"Niko1221/Strata","url":"https://github.com/Niko1221/Strata","description":"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.","stars":69712,"forks":7846,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2026-09-24T16:40:20Z","pushedAt":"2026-12-25T19:01:56Z","archived":false,"owner":{"login":"Niko1221","name":"Niko Veit","type":"User","url":"https://github.com/Niko1221","location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTg4NjEyNzY=","name":"python-cheatsheet","nameWithOwner":"gto76/python-cheatsheet","url":"https://github.com/gto76/python-cheatsheet","description":"Comprehensive Python Cheatsheet","stars":39139,"forks":6687,"primaryLanguage":"Python","license":null,"createdAt":"2018-01-25T04:16:53Z","pushedAt":"2026-07-29T14:56:37Z","archived":false,"owner":{"login":"gto76","name":"Jure Šorn","type":"User","url":"https://github.com/gto76","location":"Ljubljana","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNjQyMjI1ODE=","name":"aitlas","nameWithOwner":"biasvariancelabs/aitlas","url":"https://github.com/biasvariancelabs/aitlas","description":"AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.","stars":234,"forks":47,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-05-15T14:59:51Z","pushedAt":"2026-12-11T15:10:52Z","archived":false,"owner":{"login":"biasvariancelabs","name":"Bias Variance Labs","type":"Organization","url":"https://github.com/biasvariancelabs","location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOL6TUuA","name":"RTEdbg","nameWithOwner":"RTEdbg/RTEdbg","url":"https://github.com/RTEdbg/RTEdbg","description":"A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally intrusive C/C++ code instrumentation, a…","stars":233,"forks":23,"primaryLanguage":"C","license":{"spdxId":"MIT"},"createdAt":"2024-05-11T20:11:03Z","pushedAt":"2026-11-05T11:29:25Z","archived":false,"owner":{"login":"RTEdbg","name":"Branko Premzel","type":"User","url":"https://github.com/RTEdbg","location":"Maribor, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "7c6709435bd8327d",
-"updatedAt": "2026-12-27T01:18:38.677Z",
+"contentHash": "d7a7c4f3f5b54ee6",
+"updatedAt": "2026-12-27T01:58:49.144Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-27T01:18:38.677Z"
+"generatedAt": "2026-12-27T01:58:49.144Z"
 }

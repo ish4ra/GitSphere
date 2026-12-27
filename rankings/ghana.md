@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/Mupati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mupati/laravel-video-chat"><b>Mupati/laravel-video-chat</b></a><br><sub>A Collection of Demo Applications with Laravel + WebRTC - &lt;&lt;Just for Learning and Experimentation&gt;&gt;&gt;</sub></td>
 <td align="right"><b>186</b></td>
-<td align="right">90</td>
+<td align="right">89</td>
 <td>PHP</td>
 </tr>
 <tr>

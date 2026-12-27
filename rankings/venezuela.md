@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/gforcada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gforcada/flake8-isort"><b>gforcada/flake8-isort</b></a><br><sub>flake8 plugin that integrates isort</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">213</td>
 <td>Python</td>
 </tr>

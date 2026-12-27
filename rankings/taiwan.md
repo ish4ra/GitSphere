@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/maple3142.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maple3142/GDIndex"><b>maple3142/GDIndex</b></a><br><sub>A Google Drive Index built with Vue Running on CloudFlare Workers</sub></td>
-<td align="right"><b>1,867</b></td>
+<td align="right"><b>1,866</b></td>
 <td align="right">1,070</td>
 <td>HTML</td>
 </tr>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/realdennis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realdennis/md2pdf"><b>realdennis/md2pdf</b></a><br><sub>Privacy-first, offline Markdown to PDF converter running entirely in the browser.</sub></td>
 <td align="right"><b>1,855</b></td>
-<td align="right">196</td>
+<td align="right">197</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/CatxFish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CatxFish/obs-virtual-cam"><b>CatxFish/obs-virtual-cam</b></a> <sub>archived</sub><br><sub>obs-studio plugin to simulate a directshow webcam</sub></td>
-<td align="right"><b>1,826</b></td>
-<td align="right">349</td>
-<td>C++</td>
+<td><img src="https://github.com/awdr74100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awdr74100/figwright"><b>awdr74100/figwright</b></a><br><sub>Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Cl…</sub></td>
+<td align="right"><b>1,831</b></td>
+<td align="right">114</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -735,14 +735,14 @@
 | Python | 16 | ████████ | 415k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
 | JavaScript | 15 | ███████▌ | 64k | #11 <a href="https://github.com/jhen0409/react-native-debugger">jhen0409/react-native-debugger</a> |
 | No language detected | 13 | ██████▌ | 70k | #5 <a href="https://github.com/chentsulin/awesome-graphql">chentsulin/awesome-graphql</a> |
-| TypeScript | 10 | █████ | 43k | #7 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |
+| TypeScript | 11 | █████▌ | 45k | #7 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |
 | Go | 9 | ████▌ | 74k | #4 <a href="https://github.com/yorukot/superfile">yorukot/superfile</a> |
 | Kotlin | 6 | ███ | 82k | #2 <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
 | Rust | 4 | ██ | 37k | #3 <a href="https://github.com/Koimsurai/Arke">Koimsurai/Arke</a> |
-| C++ | 4 | ██ | 11k | #52 <a href="https://github.com/guillaumechereau/goxel">guillaumechereau/goxel</a> |
 | Java | 3 | █▌ | 21k | #9 <a href="https://github.com/FongMi/TV">FongMi/TV</a> |
 | Shell | 3 | █▌ | 19k | #14 <a href="https://github.com/hoochanlon/fq-book">hoochanlon/fq-book</a> |
 | Jupyter Notebook | 3 | █▌ | 15k | #12 <a href="https://github.com/hoochanlon/hamuleite">hoochanlon/hamuleite</a> |
+| C++ | 3 | █▌ | 8.7k | #52 <a href="https://github.com/guillaumechereau/goxel">guillaumechereau/goxel</a> |
 | Ruby | 3 | █▌ | 8.2k | #57 <a href="https://github.com/w181496/Web-CTF-Cheatsheet">w181496/Web-CTF-Cheatsheet</a> |
 | PHP | 2 | █ | 6.9k | #41 <a href="https://github.com/swooletw/laravel-swoole">swooletw/laravel-swoole</a> |
 | HTML | 2 | █ | 6.4k | #33 <a href="https://github.com/doggy8088/Learn-Git-in-30-days">doggy8088/Learn-Git-in-30-days</a> |
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,826 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,831 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

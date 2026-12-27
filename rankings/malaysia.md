@@ -109,30 +109,30 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,865</b></td>
+<td align="right"><b>1,867</b></td>
 <td align="right">867</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><sub>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…</sub></td>
+<td align="right"><b>1,862</b></td>
+<td align="right">218</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/efemkay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efemkay/obsidian-modular-css-layout"><b>efemkay/obsidian-modular-css-layout</b></a><br><sub>CSS Layout hack for Obsidian.md</sub></td>
-<td align="right"><b>1,840</b></td>
+<td align="right"><b>1,841</b></td>
 <td align="right">100</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/salimi-my.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimi-my/shadcn-ui-sidebar"><b>salimi-my/shadcn-ui-sidebar</b></a><br><sub>A stunning, functional and responsive retractable sidebar for Next.js built on top of shadcn/ui.</sub></td>
 <td align="right"><b>1,794</b></td>
 <td align="right">208</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><sub>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">209</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -744,7 +744,7 @@
 | HTML | 4 | ███▎ | 2.1k | #40 <a href="https://github.com/yccheok/jstock">yccheok/jstock</a> |
 | Swift | 4 | ███▎ | 1.8k | #32 <a href="https://github.com/fahidattique55/FAPanels">fahidattique55/FAPanels</a> |
 | C++ | 3 | ██▍ | 3.3k | #18 <a href="https://github.com/rocketscream/Low-Power">rocketscream/Low-Power</a> |
-| CSS | 3 | ██▍ | 2.7k | #14 <a href="https://github.com/efemkay/obsidian-modular-css-layout">efemkay/obsidian-modular-css-layout</a> |
+| CSS | 3 | ██▍ | 2.7k | #15 <a href="https://github.com/efemkay/obsidian-modular-css-layout">efemkay/obsidian-modular-css-layout</a> |
 | Dart | 3 | ██▍ | 2.0k | #20 <a href="https://github.com/lamarios/clipious">lamarios/clipious</a> |
 | Vue | 3 | ██▍ | 2.0k | #31 <a href="https://github.com/zernonia/supabase-schema">zernonia/supabase-schema</a> |
 | C# | 3 | ██▍ | 1.6k | #33 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |

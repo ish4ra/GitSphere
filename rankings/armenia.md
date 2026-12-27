@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Vagr9K.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vagr9K/gatsby-advanced-starter"><b>Vagr9K/gatsby-advanced-starter</b></a><br><sub>A high performance skeleton starter for GatsbyJS with an advanced feature set.</sub></td>
 <td align="right"><b>1,554</b></td>
-<td align="right">387</td>
+<td align="right">384</td>
 <td>TypeScript</td>
 </tr>
 <tr>

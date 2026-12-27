@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/justinfx"><img src="https://avatars.githubusercontent.com/u/282566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinfx"><b>Justin Israel</b></a><br><sub>&#64;justinfx</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">53</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/passcod"><img src="https://avatars.githubusercontent.com/u/155787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/passcod"><b>Félix Saparelli</b></a><br><sub>&#64;passcod</sub></td>
 <td align="right"><b>318</b></td>
-<td align="right">298</td>
+<td align="right">299</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,326 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,347 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
