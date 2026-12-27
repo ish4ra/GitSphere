@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/trinity"><b>carbonengine/trinity</b></a><br><sub>Rendering engine for the Carbon Game Engine</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">91</td>
+<td align="right"><b>489</b></td>
+<td align="right">92</td>
 <td>C++</td>
 </tr>
 <tr>

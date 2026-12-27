@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah · 271 followers</sub></td>
+<td align="right"><b>1,695</b></td>
+<td align="right">1,252</td>
+<td align="right">201</td>
+<td align="right">85</td>
+<td align="right">124</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 537 followers</sub></td>
 <td align="right"><b>1,662</b></td>
 <td align="right">1,169</td>
@@ -223,7 +232,7 @@
 <td align="right">167</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100 · 283 followers</sub></td>
 <td align="right"><b>1,642</b></td>
 <td align="right">1,480</td>
@@ -232,22 +241,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/boris913"><img src="https://avatars.githubusercontent.com/u/120689453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boris913"><b>Baudouin Dev</b></a><br><sub>&#64;boris913 · 1 followers</sub></td>
 <td align="right"><b>1,617</b></td>
 <td align="right">1,302</td>
 <td align="right">229</td>
 <td align="right">1</td>
 <td align="right">67</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah · 271 followers</sub></td>
-<td align="right"><b>1,612</b></td>
-<td align="right">1,216</td>
-<td align="right">178</td>
-<td align="right">72</td>
-<td align="right">114</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -423,8 +423,8 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Level237"><b>Balep Martin</b></a><br><sub>&#64;Level237 · 252 followers</sub></td>
-<td align="right"><b>1,148</b></td>
-<td align="right">1,033</td>
+<td align="right"><b>1,163</b></td>
+<td align="right">1,050</td>
 <td align="right">56</td>
 <td align="right">1</td>
 <td align="right">29</td>
@@ -1913,7 +1913,7 @@
 | 7 | [Modjo Victor](https://github.com/Devmodjo) <sub>&#64;Devmodjo</sub> | **187** | #91 |
 | 8 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **182** | #34 |
 | 9 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **180** | #62 |
-| 10 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **167** | #22 |
+| 10 | [arielpetit](https://github.com/Arielpetit) <sub>&#64;Arielpetit</sub> | **167** | #23 |
 
 </details>
 

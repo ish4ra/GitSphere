@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;717k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;718k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NZ.json">JSON</a>
 
 </div>
 
@@ -53,6 +53,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/ndbroadbent"><img src="https://avatars.githubusercontent.com/u/139536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndbroadbent"><b>Nathan Broadbent</b></a><br><sub>&#64;ndbroadbent · 359 followers</sub></td>
+<td align="right"><b>14,577</b></td>
+<td align="right">10,920</td>
+<td align="right">3,041</td>
+<td align="right">6</td>
+<td align="right">507</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/abnegate"><img src="https://avatars.githubusercontent.com/u/5857008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abnegate"><b>Jake Barnby</b></a><br><sub>&#64;abnegate · 135 followers</sub></td>
 <td align="right"><b>13,081</b></td>
 <td align="right">11,005</td>
@@ -61,17 +70,8 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">5</td>
-<td><a href="https://github.com/ndbroadbent"><img src="https://avatars.githubusercontent.com/u/139536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndbroadbent"><b>Nathan Broadbent</b></a><br><sub>&#64;ndbroadbent · 359 followers</sub></td>
-<td align="right"><b>12,939</b></td>
-<td align="right">9,874</td>
-<td align="right">2,575</td>
-<td align="right">5</td>
-<td align="right">380</td>
-</tr>
-<tr>
 <td align="right">6</td>
-<td><a href="https://github.com/ChanMeng666"><img src="https://avatars.githubusercontent.com/u/150320866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChanMeng666"><b>Chan Meng</b></a><br><sub>&#64;ChanMeng666 · 271 followers</sub></td>
+<td><a href="https://github.com/ChanMeng666"><img src="https://avatars.githubusercontent.com/u/150320866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChanMeng666"><b>Chan Meng</b></a><br><sub>&#64;ChanMeng666 · 272 followers</sub></td>
 <td align="right"><b>12,041</b></td>
 <td align="right">10,083</td>
 <td align="right">1,862</td>
@@ -1873,7 +1873,7 @@
 | 🥉 | [Richard Fontein](https://github.com/rifont) <sub>&#64;rifont</sub> | **3,716** | #7 |
 | 4 | [Erwan JOLY](https://github.com/erwan-joly) <sub>&#64;erwan-joly</sub> | **3,293** | #13 |
 | 5 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **3,128** | #10 |
-| 6 | [Nathan Broadbent](https://github.com/ndbroadbent) <sub>&#64;ndbroadbent</sub> | **2,575** | #5 |
+| 6 | [Nathan Broadbent](https://github.com/ndbroadbent) <sub>&#64;ndbroadbent</sub> | **3,041** | #4 |
 | 7 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **2,524** | #12 |
 | 8 | [Fanboynz](https://github.com/ryanbr) <sub>&#64;ryanbr</sub> | **1,961** | #1 |
 | 9 | [Jet Pang](https://github.com/jet-pang) <sub>&#64;jet-pang</sub> | **1,940** | #19 |
@@ -1893,7 +1893,7 @@
 | 5 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **1,059** | #51 |
 | 6 | [Tony Meyer](https://github.com/tonyandrewmeyer) <sub>&#64;tonyandrewmeyer</sub> | **1,020** | #17 |
 | 7 | [Bevan Arps](https://github.com/theunrepentantgeek) <sub>&#64;theunrepentantgeek</sub> | **869** | #35 |
-| 8 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **762** | #4 |
+| 8 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **762** | #5 |
 | 9 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **752** | #12 |
 | 10 | [Peter Sellars](https://github.com/petersellars) <sub>&#64;petersellars</sub> | **707** | #189 |
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,322 of 2,360 discovered developers (1,038 awaiting measurement).
+- **Measured:** 1,322 of 2,368 discovered developers (1,046 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

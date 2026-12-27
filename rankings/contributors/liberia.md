@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 157 followers</sub></td>
+<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 156 followers</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">233</td>
 <td align="right">30</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716 · 155 followers</sub></td>
+<td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716 · 154 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">34</td>
 <td align="right">1</td>

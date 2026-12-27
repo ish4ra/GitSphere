@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/estevaosimao"><img src="https://avatars.githubusercontent.com/u/196484571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/estevaosimao"><b>Estevão Simão</b></a><br><sub>&#64;estevaosimao</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">18</td>
 <td><sub>Mozambique</sub></td>
 </tr>
@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edsonjorgef1"><b>Edson Jorge Francisco</b></a><br><sub>&#64;Edsonjorgef1</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">201</td>
+<td><sub>Mozambique, Sofala, Beira</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/AlgyJr"><img src="https://avatars.githubusercontent.com/u/52712652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlgyJr"><b>Algy Ali Jr.</b></a><br><sub>&#64;AlgyJr</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">58</td>
 <td><sub>Maputo, MZ</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/EltonBata"><img src="https://avatars.githubusercontent.com/u/89780712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EltonBata"><b>Elton Bata</b></a><br><sub>&#64;EltonBata</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">24</td>
 <td><sub>Maputo/Matola</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/ToniMaunde"><img src="https://avatars.githubusercontent.com/u/31246918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToniMaunde"><b>Milton David</b></a><br><sub>&#64;ToniMaunde</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">13</td>
 <td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/Edsonjorgef1"><img src="https://avatars.githubusercontent.com/u/22245869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edsonjorgef1"><b>Edson Jorge Francisco</b></a><br><sub>&#64;Edsonjorgef1</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">201</td>
-<td><sub>Mozambique, Sofala, Beira</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1204,9 +1204,9 @@
 | 554 | [Loocer](https://github.com/Looceri) <sub>&#64;Looceri</sub> | **5** | 18 | <sub>Mozambique</sub> |
 | 555 | [Cláudio Roseta](https://github.com/cjroseta) <sub>&#64;cjroseta</sub> | **5** | 17 | <sub>Maputo, Moçambique</sub> |
 | 556 | [Pedro Macamero](https://github.com/PedroMacar) <sub>&#64;PedroMacar</sub> | **5** | 17 | <sub>Mozambique</sub> |
-| 557 | [Alexandre Muchanga](https://github.com/xandermuchanga) <sub>&#64;xandermuchanga</sub> | **5** | 17 | <sub>Mozambique</sub> |
-| 558 | [Aristides Guilherme](https://github.com/arybabe22k) <sub>&#64;arybabe22k</sub> | **5** | 16 | <sub>Maputo</sub> |
-| 559 | [Sabo Alberto](https://github.com/SaboCarlos) <sub>&#64;SaboCarlos</sub> | **5** | 16 | <sub>Maputo, Mozambique</sub> |
+| 557 | [Sabo Alberto](https://github.com/SaboCarlos) <sub>&#64;SaboCarlos</sub> | **5** | 17 | <sub>Maputo, Mozambique</sub> |
+| 558 | [Alexandre Muchanga](https://github.com/xandermuchanga) <sub>&#64;xandermuchanga</sub> | **5** | 17 | <sub>Mozambique</sub> |
+| 559 | [Aristides Guilherme](https://github.com/arybabe22k) <sub>&#64;arybabe22k</sub> | **5** | 16 | <sub>Maputo</sub> |
 | 560 | [Dercio Justino Nhanombe](https://github.com/nhanombedercio) <sub>&#64;nhanombedercio</sub> | **5** | 15 | <sub>Maputo, Moçambique</sub> |
 | 561 | [Orlindo Saraiva](https://github.com/osaraiva) <sub>&#64;osaraiva</sub> | **5** | 15 | <sub>Mozambique</sub> |
 | 562 | [Hérico Mateus Gimo](https://github.com/hericogimo) <sub>&#64;hericogimo</sub> | **5** | 14 | <sub>Moçambique</sub> |
@@ -1373,9 +1373,9 @@
 | 723 | [Martinho Macovere Domingos](https://github.com/34sea) <sub>&#64;34sea</sub> | **3** | 53 | <sub>Mozambique</sub> |
 | 724 | [Sidónio Goenha](https://github.com/scnguenha) <sub>&#64;scnguenha</sub> | **3** | 41 | <sub>Maputo, Mozambique</sub> |
 | 725 | [Clerio Alfredo Faife](https://github.com/cfaife) <sub>&#64;cfaife</sub> | **3** | 35 | <sub>Maputo Mozambique</sub> |
-| 726 | [Helton Jose Come](https://github.com/HulitosCode) <sub>&#64;HulitosCode</sub> | **3** | 34 | <sub>Maputo</sub> |
-| 727 | [Abiner Maleiane Jr](https://github.com/abinermaleianejr) <sub>&#64;abinermaleianejr</sub> | **3** | 33 | <sub>Maputo</sub> |
-| 728 | [Felton da Silva](https://github.com/Felton7JE) <sub>&#64;Felton7JE</sub> | **3** | 33 | <sub>Mozambique</sub> |
+| 726 | [Felton da Silva](https://github.com/Felton7JE) <sub>&#64;Felton7JE</sub> | **3** | 34 | <sub>Mozambique</sub> |
+| 727 | [Helton Jose Come](https://github.com/HulitosCode) <sub>&#64;HulitosCode</sub> | **3** | 34 | <sub>Maputo</sub> |
+| 728 | [Abiner Maleiane Jr](https://github.com/abinermaleianejr) <sub>&#64;abinermaleianejr</sub> | **3** | 33 | <sub>Maputo</sub> |
 | 729 | [Armando Monjane](https://github.com/armando-monjane) <sub>&#64;armando-monjane</sub> | **3** | 27 | <sub>Maputo, Mozambique</sub> |
 | 730 | [Yuvi Matique](https://github.com/YMatique) <sub>&#64;YMatique</sub> | **3** | 27 | <sub>Beira, Moçambique</sub> |
 | 731 | [Cairo sergio](https://github.com/CairoSergio) <sub>&#64;CairoSergio</sub> | **3** | 25 | <sub>Moçambique</sub> |

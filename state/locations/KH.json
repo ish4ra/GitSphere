@@ -6,9 +6,9 @@
 "terms": {"count":174,"fingerprint":"174:3acc9df8"},
 "termIndex": 32,
 "specIndex": 0,
-"active": {"term":"Phnom Penh","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-12T15:45:11Z","2022-03-03T11:37:45Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T15:45:10Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T07:30:20.297Z","stats":{"splits":30,"leaves":29,"pages":101}},
+"active": {"term":"Phnom Penh","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T15:45:10Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T07:30:20.297Z","stats":{"splits":30,"leaves":30,"pages":107}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":366,"pages":306,"accounts":9828},
+"stats": {"requests":372,"pages":312,"accounts":10110},
 "updatedAt": "2026-12-23T07:30:20.297Z"
 }

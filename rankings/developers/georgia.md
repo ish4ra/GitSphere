@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Giorgi"><img src="https://avatars.githubusercontent.com/u/580749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giorgi"><b>Giorgi Dalakishvili</b></a><br><sub>&#64;Giorgi</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">74</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -339,22 +339,22 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/kulakowka"><img src="https://avatars.githubusercontent.com/u/557190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulakowka"><b>Anton Kulakov</b></a><br><sub>&#64;kulakowka</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">118</td>
+<td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/kalashnikovisme"><img src="https://avatars.githubusercontent.com/u/2001025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalashnikovisme"><b>Pavel Kalashnikov</b></a><br><sub>&#64;kalashnikovisme</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">157</td>
 <td><sub>Batumi</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><a href="https://github.com/kulakowka"><img src="https://avatars.githubusercontent.com/u/557190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulakowka"><b>Anton Kulakov</b></a><br><sub>&#64;kulakowka</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">117</td>
-<td><sub>Tbilisi, Georgia</sub></td>
-</tr>
-<tr>
 <td align="right">48</td>
 <td><a href="https://github.com/IrakliJani"><img src="https://avatars.githubusercontent.com/u/962095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrakliJani"><b>Irakli Janiashvili</b></a><br><sub>&#64;IrakliJani</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">32</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>

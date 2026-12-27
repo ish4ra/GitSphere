@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
+<td align="right"><b>488</b></td>
+<td align="right">26</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/deivuh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deivuh/DODropletManager-OSX"><b>deivuh/DODropletManager-OSX</b></a><br><sub>A Digital Ocean droplet manager for OSX</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">37</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>485</b></td>
-<td align="right">26</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -743,11 +743,11 @@
 | C++ | 4 | ██ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
 | Shell | 4 | ██ | 134 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Dart | 3 | █▌ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
-| Objective-C | 3 | █▌ | 567 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
+| Objective-C | 3 | █▌ | 567 | #10 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
 | Astro | 3 | █▌ | 330 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▌ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
-| Rust | 2 | █ | 521 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
+| Rust | 2 | █ | 524 | #9 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
 | CSS | 2 | █ | 482 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
 | Jupyter Notebook | 2 | █ | 140 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
 | Pascal | 2 | █ | 87 | #41 <a href="https://github.com/jachguate/jachLogMgr">jachguate/jachLogMgr</a> |

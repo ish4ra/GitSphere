@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/M1Lr05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1Lr05/IsTheApp"><b>M1Lr05/IsTheApp</b></a> <sub>archived</sub><br><sub>Open-source android spyware</sub></td>
 <td align="right"><b>482</b></td>
-<td align="right">234</td>
+<td align="right">233</td>
 <td>Kotlin</td>
 </tr>
 <tr>

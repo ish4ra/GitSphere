@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri</sub></td>
-<td align="right"><b>2,293</b></td>
+<td align="right"><b>2,292</b></td>
 <td align="right">97</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -612,23 +612,23 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/Nessrine88"><img src="https://avatars.githubusercontent.com/u/127935111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nessrine88"><b>Nessrine Macherki</b></a><br><sub>&#64;Nessrine88</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">97</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/malekkadri"><img src="https://avatars.githubusercontent.com/u/93520204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malekkadri"><b>Malek Kadri</b></a><br><sub>&#64;malekkadri</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">66</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/medaminefh"><img src="https://avatars.githubusercontent.com/u/37845480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medaminefh"><b>Mohamed Amine Fh</b></a><br><sub>&#64;medaminefh</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">122</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/Nessrine88"><img src="https://avatars.githubusercontent.com/u/127935111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nessrine88"><b>Nessrine Macherki</b></a><br><sub>&#64;Nessrine88</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">97</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/YassineManai"><img src="https://avatars.githubusercontent.com/u/98694575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassineManai"><b>Manai Yassine</b></a><br><sub>&#64;YassineManai</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">42</td>
-<td><sub>Tunis</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/TalelMejri"><img src="https://avatars.githubusercontent.com/u/96019025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TalelMejri"><b>Talel Mejri</b></a><br><sub>&#64;TalelMejri</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">140</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/doctorcode9"><img src="https://avatars.githubusercontent.com/u/56220506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doctorcode9"><b>Mouheb Boucherb</b></a><br><sub>&#64;doctorcode9</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">44</td>
 <td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/YassineManai"><img src="https://avatars.githubusercontent.com/u/98694575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassineManai"><b>Manai Yassine</b></a><br><sub>&#64;YassineManai</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">42</td>
+<td><sub>Tunis</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>

@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ArnasDon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArnasDon/wacrm"><b>ArnasDon/wacrm</b></a><br><sub>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.…</sub></td>
-<td align="right"><b>5,228</b></td>
-<td align="right">8,339</td>
+<td align="right"><b>5,243</b></td>
+<td align="right">8,364</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/TitasGailius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TitasGailius/terminal"><b>TitasGailius/terminal</b></a><br><sub>An Elegent wrapper around Symfony&#39;s Process component.</sub></td>
-<td align="right"><b>511</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">37</td>
 <td>PHP</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 301 stars; 150 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

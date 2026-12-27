@@ -654,37 +654,37 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/abdelillahbel"><img src="https://avatars.githubusercontent.com/u/73066920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelillahbel"><b>Abdel Illah</b></a><br><sub>&#64;abdelillahbel</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">56</td>
-<td><sub>Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/CaddyDz"><img src="https://avatars.githubusercontent.com/u/13698160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaddyDz"><b>Salim Djerbouh</b></a><br><sub>&#64;CaddyDz</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">13</td>
 <td><sub>Oran Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><a href="https://github.com/MrTaherAmine"><img src="https://avatars.githubusercontent.com/u/35707349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrTaherAmine"><b>Taher Amine ELHOUARI</b></a><br><sub>&#64;MrTaherAmine</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">417</td>
+<td align="right">92</td>
+<td><a href="https://github.com/abdelillahbel"><img src="https://avatars.githubusercontent.com/u/73066920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelillahbel"><b>Abdel Illah</b></a><br><sub>&#64;abdelillahbel</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">56</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/adelpro"><img src="https://avatars.githubusercontent.com/u/47066151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adelpro"><b>adelpro</b></a><br><sub>&#64;adelpro</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">90</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Ayyoub-Kasmi"><img src="https://avatars.githubusercontent.com/u/54249023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayyoub-Kasmi"><b>Ayyoub Kasmi</b></a><br><sub>&#64;Ayyoub-Kasmi</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">35</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/MrTaherAmine"><img src="https://avatars.githubusercontent.com/u/35707349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrTaherAmine"><b>Taher Amine ELHOUARI</b></a><br><sub>&#64;MrTaherAmine</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">417</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>

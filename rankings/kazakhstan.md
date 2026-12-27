@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/cyrealtype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrealtype/Lora-Cyrillic"><b>cyrealtype/Lora-Cyrillic</b></a><br><sub>Lora – opensource Variable text typeface</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>

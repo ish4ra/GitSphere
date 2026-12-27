@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/Paxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paxa/fast_excel"><b>Paxa/fast&#95;excel</b></a><br><sub>Ultra Fast Excel Writer for Ruby</sub></td>
 <td align="right"><b>364</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>C</td>
 </tr>
 <tr>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/fest"><b>DimiMikadze/fest</b></a><br><sub>SaaS boilerplate built with Node.js &amp; React.</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">17</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>

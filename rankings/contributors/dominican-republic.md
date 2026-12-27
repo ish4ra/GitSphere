@@ -306,8 +306,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/KevRojo"><img src="https://avatars.githubusercontent.com/u/9065636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevRojo"><b>Kevin Rojo</b></a><br><sub>&#64;KevRojo · 226 followers</sub></td>
-<td align="right"><b>1,352</b></td>
-<td align="right">1,251</td>
+<td align="right"><b>1,359</b></td>
+<td align="right">1,258</td>
 <td align="right">77</td>
 <td align="right">0</td>
 <td align="right">6</td>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/cristiandlahoz"><img src="https://avatars.githubusercontent.com/u/182702325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiandlahoz"><b>Cristian de la Hoz</b></a><br><sub>&#64;cristiandlahoz · 29 followers</sub></td>
+<td><a href="https://github.com/cristiandlahoz"><img src="https://avatars.githubusercontent.com/u/182702325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiandlahoz"><b>Cristian de la Hoz</b></a><br><sub>&#64;cristiandlahoz · 30 followers</sub></td>
 <td align="right"><b>774</b></td>
 <td align="right">717</td>
 <td align="right">29</td>
@@ -1209,12 +1209,12 @@
 | 365 | [César Daniel Muñoz](https://github.com/cmunozdev) <sub>&#64;cmunozdev</sub> | **94** | 74 | 4 | 0 | 0 |
 | 366 | [Leonardo](https://github.com/xpostudio4) <sub>&#64;xpostudio4</sub> | **93** | 92 | 0 | 0 | 0 |
 | 367 | [luisferllub230](https://github.com/luisferllub230) <sub>&#64;luisferllub230</sub> | **93** | 70 | 13 | 0 | 0 |
-| 368 | [Ariel Antigua](https://github.com/aredan) <sub>&#64;aredan</sub> | **92** | 85 | 0 | 0 | 2 |
-| 369 | [Dario Rodriguez](https://github.com/darc1008) <sub>&#64;darc1008</sub> | **92** | 84 | 1 | 0 | 0 |
-| 370 | [Cristopher Zaiz](https://github.com/zaizo01) <sub>&#64;zaizo01</sub> | **92** | 83 | 4 | 0 | 0 |
-| 371 | [Hector Castillo](https://github.com/Hector122) <sub>&#64;Hector122</sub> | **91** | 80 | 7 | 0 | 0 |
-| 372 | [Leonardo José Marte Adames](https://github.com/leonardo-adames) <sub>&#64;leonardo-adames</sub> | **91** | 65 | 0 | 0 | 7 |
-| 373 | [Danny Feliz](https://github.com/DannyFeliz) <sub>&#64;DannyFeliz</sub> | **91** | 41 | 27 | 3 | 16 |
+| 368 | [Danny Feliz](https://github.com/DannyFeliz) <sub>&#64;DannyFeliz</sub> | **93** | 41 | 28 | 3 | 16 |
+| 369 | [Ariel Antigua](https://github.com/aredan) <sub>&#64;aredan</sub> | **92** | 85 | 0 | 0 | 2 |
+| 370 | [Dario Rodriguez](https://github.com/darc1008) <sub>&#64;darc1008</sub> | **92** | 84 | 1 | 0 | 0 |
+| 371 | [Cristopher Zaiz](https://github.com/zaizo01) <sub>&#64;zaizo01</sub> | **92** | 83 | 4 | 0 | 0 |
+| 372 | [Hector Castillo](https://github.com/Hector122) <sub>&#64;Hector122</sub> | **91** | 80 | 7 | 0 | 0 |
+| 373 | [Leonardo José Marte Adames](https://github.com/leonardo-adames) <sub>&#64;leonardo-adames</sub> | **91** | 65 | 0 | 0 | 7 |
 | 374 | [John Berroa](https://github.com/johnb03) <sub>&#64;johnb03</sub> | **90** | 84 | 0 | 0 | 0 |
 | 375 | [Sebastian Alvarez](https://github.com/sebas-gith) <sub>&#64;sebas-gith</sub> | **90** | 81 | 2 | 0 | 0 |
 | 376 | [Manuel De Jesus](https://github.com/ernest03011) <sub>&#64;ernest03011</sub> | **90** | 62 | 11 | 0 | 15 |

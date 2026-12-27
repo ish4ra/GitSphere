@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;235k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;236k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves · 260 followers</sub></td>
+<td align="right"><b>4,656</b></td>
+<td align="right">2,895</td>
+<td align="right">1,712</td>
+<td align="right">3</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama · 87 followers</sub></td>
 <td align="right"><b>4,588</b></td>
 <td align="right">3,420</td>
@@ -52,7 +61,7 @@
 <td align="right">133</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/ecrespo"><img src="https://avatars.githubusercontent.com/u/236349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecrespo"><b>Ernesto Crespo</b></a><br><sub>&#64;ecrespo · 50 followers</sub></td>
 <td align="right"><b>4,323</b></td>
 <td align="right">3,476</td>
@@ -61,7 +70,7 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusgraterol"><b>Jesus Graterol</b></a><br><sub>&#64;jesusgraterol · 107 followers</sub></td>
 <td align="right"><b>4,124</b></td>
 <td align="right">3,061</td>
@@ -70,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisAlejandro"><b>Luis Alejandro Martínez</b></a><br><sub>&#64;LuisAlejandro · 138 followers</sub></td>
 <td align="right"><b>4,100</b></td>
 <td align="right">3,341</td>
@@ -79,22 +88,13 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DtxdF"><b>DtxdF</b></a><br><sub>&#64;DtxdF · 97 followers</sub></td>
 <td align="right"><b>4,072</b></td>
 <td align="right">4,010</td>
 <td align="right">29</td>
 <td align="right">3</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves · 260 followers</sub></td>
-<td align="right"><b>3,911</b></td>
-<td align="right">2,551</td>
-<td align="right">1,323</td>
-<td align="right">3</td>
-<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1868,14 +1868,14 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Edwin Betancourt](https://github.com/EdwinBetanc0urt) <sub>&#64;EdwinBetanc0urt</sub> | **1,413** | #12 |
-| 🥈 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **1,323** | #8 |
-| 🥉 | [Jesus Graterol](https://github.com/jesusgraterol) <sub>&#64;jesusgraterol</sub> | **1,050** | #5 |
+| 🥇 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **1,712** | #3 |
+| 🥈 | [Edwin Betancourt](https://github.com/EdwinBetanc0urt) <sub>&#64;EdwinBetanc0urt</sub> | **1,413** | #12 |
+| 🥉 | [Jesus Graterol](https://github.com/jesusgraterol) <sub>&#64;jesusgraterol</sub> | **1,050** | #6 |
 | 4 | [Carlos Bolívar](https://github.com/kbtale) <sub>&#64;kbtale</sub> | **906** | #1 |
-| 5 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **865** | #3 |
+| 5 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **865** | #4 |
 | 6 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **828** | #2 |
 | 7 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **772** | #15 |
-| 8 | [Ernesto Crespo](https://github.com/ecrespo) <sub>&#64;ecrespo</sub> | **743** | #4 |
+| 8 | [Ernesto Crespo](https://github.com/ecrespo) <sub>&#64;ecrespo</sub> | **743** | #5 |
 | 9 | [Jeremi J. Alcalá M.](https://github.com/jeremialcala) <sub>&#64;jeremialcala</sub> | **642** | #14 |
 | 10 | [Luis Miguel Del Valle](https://github.com/lumi-tip) <sub>&#64;lumi-tip</sub> | **441** | #18 |
 
@@ -1886,12 +1886,12 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **470** | #6 |
+| 🥇 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **470** | #7 |
 | 🥈 | [Edwin Betancourt](https://github.com/EdwinBetanc0urt) <sub>&#64;EdwinBetanc0urt</sub> | **187** | #12 |
 | 🥉 | [Carlos Bolívar](https://github.com/kbtale) <sub>&#64;kbtale</sub> | **144** | #1 |
 | 4 | [Rafael Velazco](https://github.com/rjvelazco) <sub>&#64;rjvelazco</sub> | **117** | #49 |
 | 5 | [Jhonathan Abreu](https://github.com/jhonabreul) <sub>&#64;jhonabreul</sub> | **72** | #129 |
-| 6 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **66** | #3 |
+| 6 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **66** | #4 |
 | 7 | [Gerardo Cordero](https://github.com/corderogerardo) <sub>&#64;corderogerardo</sub> | **52** | #126 |
 | 8 | [Gerardo Alí Ferraro Schelijasch](https://github.com/stferraro) <sub>&#64;stferraro</sub> | **46** | #173 |
 | 9 | [Marcos Mora](https://github.com/sjhallo07) <sub>&#64;sjhallo07</sub> | **45** | #121 |
@@ -1911,7 +1911,7 @@
 | 5 | [Randy Gil](https://github.com/randygil) <sub>&#64;randygil</sub> | **209** | #61 |
 | 6 | [Raul Espina](https://github.com/raoole20) <sub>&#64;raoole20</sub> | **190** | #218 |
 | 7 | [Freddy Taborda](https://github.com/terracenter) <sub>&#64;terracenter</sub> | **153** | #39 |
-| 8 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **133** | #3 |
+| 8 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **133** | #4 |
 | 9 | [Rafael Velazco](https://github.com/rjvelazco) <sub>&#64;rjvelazco</sub> | **128** | #49 |
 | 10 | [Gabriel Baute](https://github.com/gabrielbaute) <sub>&#64;gabrielbaute</sub> | **123** | #17 |
 

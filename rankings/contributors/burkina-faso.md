@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak · 42 followers</sub></td>
+<td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak · 40 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">99</td>
 <td align="right">9</td>

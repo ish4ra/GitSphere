@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">115</td>
 <td>Python</td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
 <td align="right"><b>498</b></td>
-<td align="right">47</td>
+<td align="right">49</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/sneakyevil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sneakyevil/IL2CPP_Resolver"><b>sneakyevil/IL2CPP&#95;Resolver</b></a><br><sub>A run-time API resolver for IL2CPP Unity.</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">89</td>
 <td>C++</td>
 </tr>

@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Bamieh"><img src="https://avatars.githubusercontent.com/u/6191849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bamieh"><b>Ahmad Bamieh</b></a><br><sub>&#64;Bamieh</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">120</td>
 <td><sub>Palestine</sub></td>
 </tr>
@@ -1168,9 +1168,9 @@
 | 518 | [Alaa Al-Faqawi](https://github.com/alaawael20) <sub>&#64;alaawael20</sub> | **16** | 18 | <sub>Palestine-Gaza</sub> |
 | 519 | [Amr AbuHashish](https://github.com/abuhashish) <sub>&#64;abuhashish</sub> | **16** | 17 | <sub>palestine</sub> |
 | 520 | [Mahmoud J Hassouna](https://github.com/mahmoodhassouna) <sub>&#64;mahmoodhassouna</sub> | **16** | 17 | <sub>palestine - gaza city</sub> |
-| 521 | [Jo Aqra](https://github.com/yousefalaqra) <sub>&#64;yousefalaqra</sub> | **16** | 14 | <sub>Palestine, Westbank, Beddia cit…</sub> |
-| 522 | [Masa Itmaiza](https://github.com/Masa-Itmazi) <sub>&#64;Masa-Itmazi</sub> | **16** | 13 | <sub>Ramallah</sub> |
-| 523 | [Oday Alqarra](https://github.com/Oday9) <sub>&#64;Oday9</sub> | **16** | 13 | <sub>Gaza strip, Palestine</sub> |
+| 521 | [Oday Alqarra](https://github.com/Oday9) <sub>&#64;Oday9</sub> | **16** | 14 | <sub>Gaza strip, Palestine</sub> |
+| 522 | [Jo Aqra](https://github.com/yousefalaqra) <sub>&#64;yousefalaqra</sub> | **16** | 14 | <sub>Palestine, Westbank, Beddia cit…</sub> |
+| 523 | [Masa Itmaiza](https://github.com/Masa-Itmazi) <sub>&#64;Masa-Itmazi</sub> | **16** | 13 | <sub>Ramallah</sub> |
 | 524 | [Arwa Hajahjah](https://github.com/arwahajahjah) <sub>&#64;arwahajahjah</sub> | **16** | 12 | <sub>Palestine</sub> |
 | 525 | [aseeldeek](https://github.com/aseeldeek) <sub>&#64;aseeldeek</sub> | **16** | 12 | <sub>Palestine, Ramallah</sub> |
 | 526 | [Bahaa Al-khateeb](https://github.com/Al-khateebBahaa) <sub>&#64;Al-khateebBahaa</sub> | **16** | 6 | <sub>Palestine</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,867 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 110 of 141 in round 1.
+- **Location discovery:** term 113 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

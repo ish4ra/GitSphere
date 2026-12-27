@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/gkorland"><img src="https://avatars.githubusercontent.com/u/753206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkorland"><b>Guy Korland</b></a><br><sub>&#64;gkorland · 287 followers</sub></td>
+<td align="right"><b>5,839</b></td>
+<td align="right">2,900</td>
+<td align="right">940</td>
+<td align="right">1,252</td>
+<td align="right">722</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/roileaf"><img src="https://avatars.githubusercontent.com/u/17231451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roileaf"><b>Roi Horowitz</b></a><br><sub>&#64;roileaf · 11 followers</sub></td>
 <td align="right"><b>5,780</b></td>
 <td align="right">5,663</td>
@@ -277,7 +286,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/kerbelp"><img src="https://avatars.githubusercontent.com/u/3934990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerbelp"><b>Pavel Kerbel</b></a><br><sub>&#64;kerbelp · 57 followers</sub></td>
 <td align="right"><b>5,555</b></td>
 <td align="right">3,698</td>
@@ -286,7 +295,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/t0mer"><img src="https://avatars.githubusercontent.com/u/4478920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t0mer"><b>Tomer Klein</b></a><br><sub>&#64;t0mer · 213 followers</sub></td>
 <td align="right"><b>5,391</b></td>
 <td align="right">4,690</td>
@@ -295,7 +304,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabgab"><b>Gábor Szabó</b></a><br><sub>&#64;szabgab · 741 followers</sub></td>
 <td align="right"><b>5,256</b></td>
 <td align="right">4,744</td>
@@ -304,22 +313,13 @@
 <td align="right">192</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/netoneko"><img src="https://avatars.githubusercontent.com/u/614125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netoneko"><b>Kirill Maksimov</b></a><br><sub>&#64;netoneko · 36 followers</sub></td>
 <td align="right"><b>5,232</b></td>
 <td align="right">5,194</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/gkorland"><img src="https://avatars.githubusercontent.com/u/753206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkorland"><b>Guy Korland</b></a><br><sub>&#64;gkorland · 287 followers</sub></td>
-<td align="right"><b>5,188</b></td>
-<td align="right">2,557</td>
-<td align="right">833</td>
-<td align="right">1,106</td>
-<td align="right">666</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -1306,13 +1306,13 @@
 | 462 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **229** | 128 | 97 | 2 | 0 |
 | 463 | [Stanislav Kutnyk](https://github.com/staskut) <sub>&#64;staskut</sub> | **228** | 132 | 13 | 0 | 75 |
 | 464 | [Lidor Maliach](https://github.com/lidormalich) <sub>&#64;lidormalich</sub> | **225** | 201 | 19 | 0 | 0 |
-| 465 | [Ram Rachum](https://github.com/cool-RR) <sub>&#64;cool-RR</sub> | **224** | 191 | 10 | 2 | 12 |
-| 466 | [Dmitry Dodzin](https://github.com/DmitryDodzin) <sub>&#64;DmitryDodzin</sub> | **224** | 76 | 51 | 95 | 0 |
-| 467 | [Shimon Moyal](https://github.com/MaceTenth) <sub>&#64;MaceTenth</sub> | **223** | 197 | 5 | 0 | 3 |
-| 468 | [Michael Snoyman](https://github.com/snoyberg) <sub>&#64;snoyberg</sub> | **223** | 151 | 36 | 32 | 1 |
-| 469 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **223** | 128 | 50 | 13 | 19 |
-| 470 | [Maya Shavin](https://github.com/mayashavin) <sub>&#64;mayashavin</sub> | **221** | 57 | 19 | 26 | 117 |
-| 471 | [Arbel Arad](https://github.com/Arbel-arad) <sub>&#64;Arbel-arad</sub> | **218** | 206 | 4 | 0 | 2 |
+| 465 | [Dmitry Dodzin](https://github.com/DmitryDodzin) <sub>&#64;DmitryDodzin</sub> | **224** | 76 | 51 | 95 | 0 |
+| 466 | [Shimon Moyal](https://github.com/MaceTenth) <sub>&#64;MaceTenth</sub> | **223** | 197 | 5 | 0 | 3 |
+| 467 | [Michael Snoyman](https://github.com/snoyberg) <sub>&#64;snoyberg</sub> | **223** | 151 | 36 | 32 | 1 |
+| 468 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **223** | 128 | 50 | 13 | 19 |
+| 469 | [Maya Shavin](https://github.com/mayashavin) <sub>&#64;mayashavin</sub> | **221** | 57 | 19 | 26 | 117 |
+| 470 | [Arbel Arad](https://github.com/Arbel-arad) <sub>&#64;Arbel-arad</sub> | **218** | 206 | 4 | 0 | 2 |
+| 471 | [Ram Rachum](https://github.com/cool-RR) <sub>&#64;cool-RR</sub> | **218** | 191 | 10 | 2 | 8 |
 | 472 | [Semion](https://github.com/SemionRutshtein) <sub>&#64;SemionRutshtein</sub> | **218** | 154 | 52 | 0 | 4 |
 | 473 | [Glip](https://github.com/glip80) <sub>&#64;glip80</sub> | **215** | 144 | 56 | 0 | 1 |
 | 474 | [Alexey kagansky](https://github.com/ale4ko69) <sub>&#64;ale4ko69</sub> | **215** | 103 | 55 | 0 | 49 |
@@ -1889,8 +1889,8 @@
 | 🥇 | [Israel Fruchter](https://github.com/fruch) <sub>&#64;fruch</sub> | **1,789** | #36 |
 | 🥈 | [Shay Levy](https://github.com/thecode) <sub>&#64;thecode</sub> | **1,411** | #83 |
 | 🥉 | [Alexander Akait](https://github.com/alexander-akait) <sub>&#64;alexander-akait</sub> | **1,304** | #25 |
-| 4 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **1,153** | #19 |
-| 5 | [Guy Korland](https://github.com/gkorland) <sub>&#64;gkorland</sub> | **1,106** | #33 |
+| 4 | [Guy Korland](https://github.com/gkorland) <sub>&#64;gkorland</sub> | **1,252** | #28 |
+| 5 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **1,153** | #19 |
 | 6 | [Barak Bar Orion](https://github.com/barakb) <sub>&#64;barakb</sub> | **987** | #50 |
 | 7 | [Roman Gershman](https://github.com/romange) <sub>&#64;romange</sub> | **742** | #98 |
 | 8 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **735** | #8 |

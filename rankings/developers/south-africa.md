@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/qawemlilo"><img src="https://avatars.githubusercontent.com/u/363359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qawemlilo"><b>Qawelesizwe Mlilo</b></a><br><sub>&#64;qawemlilo</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>456</b></td>
 <td align="right">290</td>
 <td><sub>Cape Town, Durban, Interwebs</sub></td>
 </tr>
@@ -753,17 +753,17 @@
 | 119 | [Jessel Sookha](https://github.com/jesselsookha) <sub>&#64;jesselsookha</sub> | **162** | 92 | <sub>Johannesburg</sub> |
 | 120 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **160** | 84 | <sub>Pretoria</sub> |
 | 121 | [Taliesin Beynon](https://github.com/taliesinb) <sub>&#64;taliesinb</sub> | **158** | 61 | <sub>Cape Town</sub> |
-| 122 | [Weo Sikho Fuzile](https://github.com/red-outrunner) <sub>&#64;red-outrunner</sub> | **157** | 16 | <sub>East London, South Africa</sub> |
+| 122 | [Weo Sikho Fuzile](https://github.com/red-outrunner) <sub>&#64;red-outrunner</sub> | **158** | 16 | <sub>East London, South Africa</sub> |
 | 123 | [Jacques Marneweck](https://github.com/jacques) <sub>&#64;jacques</sub> | **155** | 424 | <sub>Cape Town, South Africa</sub> |
 | 124 | [Greg Zaal](https://github.com/gregzaal) <sub>&#64;gregzaal</sub> | **155** | 22 | <sub>South Africa</sub> |
 | 125 | [Richard Larkin](https://github.com/Zen-CODE) <sub>&#64;Zen-CODE</sub> | **155** | 11 | <sub>South Africa</sub> |
-| 126 | [Thembile M.](https://github.com/muhammadalkhaya) <sub>&#64;muhammadalkhaya</sub> | **155** | 1 | <sub>Polokwane, South Africa</sub> |
-| 127 | [Lehlohonolo Radebe D](https://github.com/VaporFoxLash) <sub>&#64;VaporFoxLash</sub> | **154** | 88 | <sub>South Africa.</sub> |
-| 128 | [Khulyso John](https://github.com/KhulisoJohn) <sub>&#64;KhulisoJohn</sub> | **154** | 9 | <sub>Fripp, Limpopo</sub> |
-| 129 | [Thabo](https://github.com/thabo11-hub) <sub>&#64;thabo11-hub</sub> | **153** | 44 | <sub>South Africa</sub> |
+| 126 | [Lehlohonolo Radebe D](https://github.com/VaporFoxLash) <sub>&#64;VaporFoxLash</sub> | **154** | 88 | <sub>South Africa.</sub> |
+| 127 | [Khulyso John](https://github.com/KhulisoJohn) <sub>&#64;KhulisoJohn</sub> | **154** | 9 | <sub>Fripp, Limpopo</sub> |
+| 128 | [Thembile M.](https://github.com/muhammadalkhaya) <sub>&#64;muhammadalkhaya</sub> | **154** | 1 | <sub>Polokwane, South Africa</sub> |
+| 129 | [Koveshan Munsami](https://github.com/kovymun) <sub>&#64;kovymun</sub> | **153** | 16 | <sub>Durban, South Africa</sub> |
 | 130 | [Waqas Karim CCIE](https://github.com/waqaskarimccie) <sub>&#64;waqaskarimccie</sub> | **153** | 10 | <sub>Johannesburg, South Africa</sub> |
-| 131 | [Matt Cohen](https://github.com/mattyza) <sub>&#64;mattyza</sub> | **150** | 44 | <sub>Cape Town, South Africa</sub> |
-| 132 | [Koveshan Munsami](https://github.com/kovymun) <sub>&#64;kovymun</sub> | **150** | 16 | <sub>Durban, South Africa</sub> |
+| 131 | [Thabo](https://github.com/thabo11-hub) <sub>&#64;thabo11-hub</sub> | **152** | 44 | <sub>South Africa</sub> |
+| 132 | [Matt Cohen](https://github.com/mattyza) <sub>&#64;mattyza</sub> | **150** | 44 | <sub>Cape Town, South Africa</sub> |
 | 133 | [Djalil Ayed](https://github.com/djalilayed) <sub>&#64;djalilayed</sub> | **150** | 9 | <sub>South Africa</sub> |
 | 134 | [Anton Vinogradov](https://github.com/awinogradov) <sub>&#64;awinogradov</sub> | **149** | 64 | <sub>Cape Town</sub> |
 | 135 | [Dawie van Lill](https://github.com/DawievLill) <sub>&#64;DawievLill</sub> | **148** | 114 | <sub>Stellenbosch, South Africa</sub> |
@@ -1680,7 +1680,7 @@
 | Port Elizabeth | 3 | ▏ | #54 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
 | George | 3 | ▏ | #109 <a href="https://github.com/Louisvdw">&#64;Louisvdw</a> |
 | East London | 3 | ▏ | #122 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
-| Polokwane | 3 | ▏ | #126 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
+| Polokwane | 3 | ▏ | #128 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ThisIsDara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThisIsDara/mhr-cfw-go"><b>ThisIsDara/mhr-cfw-go</b></a><br><sub>A local proxy that runs on your machine and forwards traffic through Google.</sub></td>
-<td align="right"><b>509</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols and External Nodes</sub></td>
 <td align="right"><b>505</b></td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/icubaby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icubaby/SideRail"><b>icubaby/SideRail</b></a><br><sub>Bold control panel for your server, one-click deploy on Railway</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">1,306</td>
+<td align="right"><b>476</b></td>
+<td align="right">1,307</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -465,24 +465,24 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
+<td align="right"><b>468</b></td>
+<td align="right">25</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
 <td align="right"><b>467</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/AzadNetCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzadNetCH/Clash"><b>AzadNetCH/Clash</b></a><br><sub>Free ShadowSocks &amp; V2ray Config</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">56</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">25</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">67</td>

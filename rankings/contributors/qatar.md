@@ -1332,16 +1332,16 @@
 | 488 | [Rofhiwa Nekhudzhiga](https://github.com/RofhiwaKN) <sub>&#64;RofhiwaKN</sub> | **23** | 12 | 0 | 0 | 0 |
 | 489 | [Mahalli Labs](https://github.com/hamdatn) <sub>&#64;hamdatn</sub> | **22** | 21 | 0 | 0 | 0 |
 | 490 | [Muhammad Ahmed](https://github.com/macyy17) <sub>&#64;macyy17</sub> | **22** | 20 | 0 | 0 | 0 |
-| 491 | [Muhammed Rashid Kp](https://github.com/025rashiditedpl) <sub>&#64;025rashiditedpl</sub> | **22** | 20 | 0 | 0 | 0 |
-| 492 | [DAVID OLUWASEGUN OGUNSANWO](https://github.com/DAVID-OLU) <sub>&#64;DAVID-OLU</sub> | **22** | 19 | 0 | 0 | 0 |
-| 493 | [Shishira Sathish](https://github.com/shishirasathish98-dotcom) <sub>&#64;shishirasathish98-dotcom</sub> | **22** | 18 | 0 | 0 | 0 |
-| 494 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **22** | 17 | 0 | 0 | 0 |
-| 495 | [Suzain75](https://github.com/Suzain75) <sub>&#64;Suzain75</sub> | **22** | 17 | 0 | 0 | 0 |
-| 496 | [Manzoor Rumi](https://github.com/ManzoorRumi) <sub>&#64;ManzoorRumi</sub> | **22** | 12 | 2 | 0 | 0 |
-| 497 | [Aa&#95;dhil](https://github.com/Aadhil728) <sub>&#64;Aadhil728</sub> | **22** | 8 | 4 | 0 | 0 |
-| 498 | [Rajkumar Ramasamy](https://github.com/rajkumarr1977) <sub>&#64;rajkumarr1977</sub> | **22** | 7 | 0 | 0 | 0 |
-| 499 | [Karyl Anne Melendres](https://github.com/krlanmlnrs) <sub>&#64;krlanmlnrs</sub> | **21** | 20 | 0 | 0 | 0 |
-| 500 | [Ebenezer Binfor](https://github.com/Binforeben) <sub>&#64;Binforeben</sub> | **21** | 19 | 0 | 0 | 0 |
+| 491 | [DAVID OLUWASEGUN OGUNSANWO](https://github.com/DAVID-OLU) <sub>&#64;DAVID-OLU</sub> | **22** | 19 | 0 | 0 | 0 |
+| 492 | [Shishira Sathish](https://github.com/shishirasathish98-dotcom) <sub>&#64;shishirasathish98-dotcom</sub> | **22** | 18 | 0 | 0 | 0 |
+| 493 | [Amir Nasr](https://github.com/VoidZero69) <sub>&#64;VoidZero69</sub> | **22** | 17 | 0 | 0 | 0 |
+| 494 | [Suzain75](https://github.com/Suzain75) <sub>&#64;Suzain75</sub> | **22** | 17 | 0 | 0 | 0 |
+| 495 | [Manzoor Rumi](https://github.com/ManzoorRumi) <sub>&#64;ManzoorRumi</sub> | **22** | 12 | 2 | 0 | 0 |
+| 496 | [Aa&#95;dhil](https://github.com/Aadhil728) <sub>&#64;Aadhil728</sub> | **22** | 8 | 4 | 0 | 0 |
+| 497 | [Rajkumar Ramasamy](https://github.com/rajkumarr1977) <sub>&#64;rajkumarr1977</sub> | **22** | 7 | 0 | 0 | 0 |
+| 498 | [Karyl Anne Melendres](https://github.com/krlanmlnrs) <sub>&#64;krlanmlnrs</sub> | **21** | 20 | 0 | 0 | 0 |
+| 499 | [Ebenezer Binfor](https://github.com/Binforeben) <sub>&#64;Binforeben</sub> | **21** | 19 | 0 | 0 | 0 |
+| 500 | [Muhammed Rashid Kp](https://github.com/025rashiditedpl) <sub>&#64;025rashiditedpl</sub> | **21** | 19 | 0 | 0 | 0 |
 
 </details>
 

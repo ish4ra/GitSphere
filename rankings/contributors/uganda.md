@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/has2k1"><b>Hassan Kibirige</b></a><br><sub>&#64;has2k1 · 305 followers</sub></td>
+<td align="right"><b>2,844</b></td>
+<td align="right">2,251</td>
+<td align="right">537</td>
+<td align="right">11</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/jabahum"><img src="https://avatars.githubusercontent.com/u/24471994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabahum"><b>Jabar Jeremy</b></a><br><sub>&#64;jabahum · 84 followers</sub></td>
 <td align="right"><b>2,823</b></td>
 <td align="right">1,812</td>
 <td align="right">886</td>
 <td align="right">98</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/has2k1"><b>Hassan Kibirige</b></a><br><sub>&#64;has2k1 · 305 followers</sub></td>
-<td align="right"><b>2,810</b></td>
-<td align="right">2,233</td>
-<td align="right">526</td>
-<td align="right">9</td>
-<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -701,15 +701,6 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanjaElijahEldred"><b>KUBANJA ELIJAH ELDRED</b></a><br><sub>&#64;KubanjaElijahEldred · 322 followers</sub></td>
-<td align="right"><b>787</b></td>
-<td align="right">542</td>
-<td align="right">186</td>
-<td align="right">1</td>
-<td align="right">12</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/EngFred"><img src="https://avatars.githubusercontent.com/u/136785545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngFred"><b>Fred Omongole</b></a><br><sub>&#64;EngFred · 12 followers</sub></td>
 <td align="right"><b>776</b></td>
 <td align="right">761</td>
@@ -718,13 +709,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/shawal-mbalire"><img src="https://avatars.githubusercontent.com/u/99623436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawal-mbalire"><b>Shawal Mbalire</b></a><br><sub>&#64;shawal-mbalire · 109 followers</sub></td>
 <td align="right"><b>775</b></td>
 <td align="right">613</td>
 <td align="right">77</td>
 <td align="right">1</td>
 <td align="right">60</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanjaElijahEldred"><b>KUBANJA ELIJAH ELDRED</b></a><br><sub>&#64;KubanjaElijahEldred · 320 followers</sub></td>
+<td align="right"><b>763</b></td>
+<td align="right">533</td>
+<td align="right">181</td>
+<td align="right">1</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -1869,10 +1869,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Calvin Magezi](https://github.com/CalvinMagezi) <sub>&#64;CalvinMagezi</sub> | **1,546** | #6 |
-| 🥈 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **886** | #10 |
+| 🥈 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **886** | #11 |
 | 🥉 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **823** | #16 |
 | 4 | [G-kirira](https://github.com/GaspardKirira) <sub>&#64;GaspardKirira</sub> | **767** | #2 |
-| 5 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **526** | #11 |
+| 5 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **537** | #10 |
 | 6 | [jnsereko](https://github.com/jnsereko) <sub>&#64;jnsereko</sub> | **499** | #25 |
 | 7 | [Tibesigwa Dankan](https://github.com/Tibz-Dankan) <sub>&#64;Tibz-Dankan</sub> | **403** | #36 |
 | 8 | [Charles Olupot](https://github.com/carapai) <sub>&#64;carapai</sub> | **401** | #19 |
@@ -1892,7 +1892,7 @@
 | 4 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **190** | #16 |
 | 5 | [Edwin P. Magezi](https://github.com/edwinmp) <sub>&#64;edwinmp</sub> | **160** | #312 |
 | 6 | [APIPAWE KATOTO](https://github.com/Katotodan) <sub>&#64;Katotodan</sub> | **110** | #55 |
-| 7 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **98** | #10 |
+| 7 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **98** | #11 |
 | 8 | [BAGOMBEKA JOB](https://github.com/BAGOMBEKA-JOB-DEV) <sub>&#64;BAGOMBEKA-JOB-DEV</sub> | **90** | #3 |
 | 9 | [Pius Rubangakene](https://github.com/pirupius) <sub>&#64;pirupius</sub> | **84** | #98 |
 | 10 | [MAKOBA REAGAN PATRICK](https://github.com/reagan-meant) <sub>&#64;reagan-meant</sub> | **79** | #158 |

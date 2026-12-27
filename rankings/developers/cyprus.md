@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/unsaldemircioglu"><img src="https://avatars.githubusercontent.com/u/142059934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unsaldemircioglu"><b>Ünsal Demircioğlu</b></a><br><sub>&#64;unsaldemircioglu</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">126</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/BhashkarFulara369"><img src="https://avatars.githubusercontent.com/u/89032019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BhashkarFulara369"><b>Bhashkar Fulara</b></a><br><sub>&#64;BhashkarFulara369</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">31</td>
 <td><sub>Terra</sub></td>
 </tr>
@@ -710,16 +710,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/MakisChristou"><img src="https://avatars.githubusercontent.com/u/39631552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MakisChristou"><b>Makis Christou</b></a><br><sub>&#64;MakisChristou</sub></td>
+<td><a href="https://github.com/vladimir-kotikov"><img src="https://avatars.githubusercontent.com/u/3857604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimir-kotikov"><b>Vladimir Kotikov</b></a><br><sub>&#64;vladimir-kotikov</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">38</td>
-<td><sub>Cyprus</sub></td>
+<td align="right">143</td>
+<td><sub>Limassol, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/morozovsk"><img src="https://avatars.githubusercontent.com/u/1822063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morozovsk"><b>Vladimir Goncharov</b></a><br><sub>&#64;morozovsk</sub></td>
+<td><a href="https://github.com/MakisChristou"><img src="https://avatars.githubusercontent.com/u/39631552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MakisChristou"><b>Makis Christou</b></a><br><sub>&#64;MakisChristou</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">27</td>
+<td align="right">38</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 </tbody>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Vladimir Kotikov](https://github.com/vladimir-kotikov) <sub>&#64;vladimir-kotikov</sub> | **82** | 143 | <sub>Limassol, Cyprus</sub> |
+| 101 | [Vladimir Goncharov](https://github.com/morozovsk) <sub>&#64;morozovsk</sub> | **83** | 27 | <sub>Cyprus</sub> |
 | 102 | [Aleksey Komissarov](https://github.com/ad3002) <sub>&#64;ad3002</sub> | **82** | 95 | <sub>Berlin · Pafos, Cyprus</sub> |
 | 103 | [Kirill Zaitsev](https://github.com/kzaitsev) <sub>&#64;kzaitsev</sub> | **82** | 90 | <sub>Limassol, Cyprus</sub> |
 | 104 | [Timofey Bryksin](https://github.com/jzuken) <sub>&#64;jzuken</sub> | **80** | 10 | <sub>Limassol, Cyprus</sub> |

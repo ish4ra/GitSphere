@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/lohnxongmixay"><img src="https://avatars.githubusercontent.com/u/92194487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohnxongmixay"><b>Lohn Xongmixay</b></a><br><sub>&#64;lohnxongmixay · 3 followers</sub></td>
+<td><a href="https://github.com/lohnxongmixay"><img src="https://avatars.githubusercontent.com/u/92194487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohnxongmixay"><b>Lohn Xongmixay</b></a><br><sub>&#64;lohnxongmixay · 1 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">60</td>
 <td align="right">24</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Visaithat"><img src="https://avatars.githubusercontent.com/u/172504923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Visaithat"><b>Timmy</b></a><br><sub>&#64;Visaithat · 2 followers</sub></td>
+<td><a href="https://github.com/Visaithat"><img src="https://avatars.githubusercontent.com/u/172504923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Visaithat"><b>Timmy</b></a><br><sub>&#64;Visaithat · 1 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">65</td>
 <td align="right">0</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Changyang1997"><img src="https://avatars.githubusercontent.com/u/62634112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Changyang1997"><b>ChangyangDSV</b></a><br><sub>&#64;Changyang1997 · 2 followers</sub></td>
+<td><a href="https://github.com/Changyang1997"><img src="https://avatars.githubusercontent.com/u/62634112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Changyang1997"><b>ChangyangDSV</b></a><br><sub>&#64;Changyang1997 · 1 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">50</td>
 <td align="right">0</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/laodc"><img src="https://avatars.githubusercontent.com/u/16093837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laodc"><b>LaoDC</b></a><br><sub>&#64;laodc · 5 followers</sub></td>
+<td><a href="https://github.com/laodc"><img src="https://avatars.githubusercontent.com/u/16093837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laodc"><b>LaoDC</b></a><br><sub>&#64;laodc · 4 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">10</td>
 <td align="right">5</td>

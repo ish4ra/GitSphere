@@ -304,16 +304,16 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/markub3327"><img src="https://avatars.githubusercontent.com/u/74611856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markub3327"><b>Martin Kubovčík</b></a><br><sub>&#64;markub3327</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">47</td>
+<td><a href="https://github.com/gamelaster"><img src="https://avatars.githubusercontent.com/u/1665373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gamelaster"><b>Marek Kraus</b></a><br><sub>&#64;gamelaster</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">123</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/gamelaster"><img src="https://avatars.githubusercontent.com/u/1665373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gamelaster"><b>Marek Kraus</b></a><br><sub>&#64;gamelaster</sub></td>
+<td><a href="https://github.com/markub3327"><img src="https://avatars.githubusercontent.com/u/74611856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markub3327"><b>Martin Kubovčík</b></a><br><sub>&#64;markub3327</sub></td>
 <td align="right"><b>163</b></td>
-<td align="right">123</td>
+<td align="right">47</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">129</td>
+<td><sub>Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/Electry"><img src="https://avatars.githubusercontent.com/u/12598379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Electry"><b>Michal Chvila</b></a><br><sub>&#64;Electry</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">50</td>
 <td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">128</td>
-<td><sub>Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deathbeam"><b>Tomas Slusny</b></a><br><sub>&#64;deathbeam</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,197 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,255 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

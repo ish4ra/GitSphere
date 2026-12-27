@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,589</b></td>
+<td align="right"><b>37,590</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/diomed"><img src="https://avatars.githubusercontent.com/u/72777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diomed"><b>May Kittens Devour Your Soul</b></a><br><sub>&#64;diomed</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">117</td>
+<td align="right">115</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
@@ -395,30 +395,30 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/dingo-d"><img src="https://avatars.githubusercontent.com/u/8638515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dingo-d"><b>Denis Žoljom</b></a><br><sub>&#64;dingo-d</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">58</td>
+<td><sub>Zagreb, Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/matijaSos"><img src="https://avatars.githubusercontent.com/u/1536649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matijaSos"><b>Matija Sosic</b></a><br><sub>&#64;matijaSos</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">29</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/dmilicic"><img src="https://avatars.githubusercontent.com/u/3181172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmilicic"><b>Dario Miličić</b></a><br><sub>&#64;dmilicic</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">16</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/moljac"><img src="https://avatars.githubusercontent.com/u/1768576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moljac"><b>moljac</b></a><br><sub>&#64;moljac</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">289</td>
-<td><sub>Zagreb, Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/dingo-d"><img src="https://avatars.githubusercontent.com/u/8638515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dingo-d"><b>Denis Žoljom</b></a><br><sub>&#64;dingo-d</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">58</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
@@ -761,9 +761,9 @@
 | 127 | [Marin Peko](https://github.com/m-peko) <sub>&#64;m-peko</sub> | **74** | 17 | <sub>Croatia</sub> |
 | 128 | [Filip Krajcar](https://github.com/fkrajcar) <sub>&#64;fkrajcar</sub> | **74** | 9 | <sub>Croatia</sub> |
 | 129 | [Ivan Voras](https://github.com/ivoras) <sub>&#64;ivoras</sub> | **73** | 116 | <sub>Croatia</sub> |
-| 130 | [Kosta Korenkov](https://github.com/troggy) <sub>&#64;troggy</sub> | **73** | 105 | <sub>Croatia</sub> |
-| 131 | [Sven Skender](https://github.com/sskender) <sub>&#64;sskender</sub> | **73** | 87 | <sub>Croatia</sub> |
-| 132 | [Tomislav Grospić](https://github.com/tgrospic) <sub>&#64;tgrospic</sub> | **72** | 127 | <sub>Zagreb, Croatia</sub> |
+| 130 | [Sven Skender](https://github.com/sskender) <sub>&#64;sskender</sub> | **73** | 87 | <sub>Croatia</sub> |
+| 131 | [Tomislav Grospić](https://github.com/tgrospic) <sub>&#64;tgrospic</sub> | **72** | 127 | <sub>Zagreb, Croatia</sub> |
+| 132 | [Kosta Korenkov](https://github.com/troggy) <sub>&#64;troggy</sub> | **72** | 105 | <sub>Croatia</sub> |
 | 133 | [Željko Prša](https://github.com/zeljkoprsa) <sub>&#64;zeljkoprsa</sub> | **72** | 77 | <sub>Osijek, Croatia</sub> |
 | 134 | [Dorian Urem](https://github.com/dodoburner) <sub>&#64;dodoburner</sub> | **71** | 65 | <sub>Croatia</sub> |
 | 135 | [Bartol Deak](https://github.com/bdeak4) <sub>&#64;bdeak4</sub> | **71** | 60 | <sub>Split, Croatia</sub> |

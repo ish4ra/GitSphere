@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/xautiik"><img src="https://avatars.githubusercontent.com/u/185494575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xautiik"><b>Olyad T.</b></a><br><sub>&#64;xautiik</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">77</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -543,42 +543,42 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/MohammedIbrahim8887"><img src="https://avatars.githubusercontent.com/u/95257247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedIbrahim8887"><b>Mohammed Ibrahim</b></a><br><sub>&#64;MohammedIbrahim8887</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">82</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/amranraja"><img src="https://avatars.githubusercontent.com/u/301527169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amranraja"><b>Zekaria M.</b></a><br><sub>&#64;amranraja</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">1</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/sitiabdulaziz11"><img src="https://avatars.githubusercontent.com/u/113891119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitiabdulaziz11"><b>siti abdulaziz</b></a><br><sub>&#64;sitiabdulaziz11</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">44</td>
 <td><sub>Ethiopia, Addis Ababa</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/lleull"><img src="https://avatars.githubusercontent.com/u/138756889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lleull"><b>Leul Mekonnen</b></a><br><sub>&#64;lleull</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">40</td>
 <td><sub>Addis Abeba, ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/vernu"><img src="https://avatars.githubusercontent.com/u/7479824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vernu"><b>vernu</b></a><br><sub>&#64;vernu</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">25</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><a href="https://github.com/amranraja"><img src="https://avatars.githubusercontent.com/u/301527169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amranraja"><b>Zekaria M.</b></a><br><sub>&#64;amranraja</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">1</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
-</tr>
-<tr>
 <td align="right">80</td>
 <td><a href="https://github.com/petrostsibika-sudo"><img src="https://avatars.githubusercontent.com/u/343470187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostsibika-sudo"><b>Petros Tsibika</b></a><br><sub>&#64;petrostsibika-sudo</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">18</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -1447,7 +1447,7 @@
 | 789 | [Aster Alemu](https://github.com/aster-alemu) <sub>&#64;aster-alemu</sub> | **22** | 68 | <sub>Addis Ababa Ethiopia</sub> |
 | 790 | [Samuel Tolossa](https://github.com/tolossamuel) <sub>&#64;tolossamuel</sub> | **22** | 63 | <sub>Ethiopia</sub> |
 | 791 | [Hana Mesfin](https://github.com/annah11) <sub>&#64;annah11</sub> | **22** | 60 | <sub>Ethiopia</sub> |
-| 792 | [Dawit Lulie](https://github.com/DawitLulie) <sub>&#64;DawitLulie</sub> | **22** | 55 | <sub>Addis Ababa, Ethiopia</sub> |
+| 792 | [Dawit Lulie](https://github.com/DawitLulie) <sub>&#64;DawitLulie</sub> | **22** | 57 | <sub>Addis Ababa, Ethiopia</sub> |
 | 793 | [Dagmawi Letarik](https://github.com/dagmawi77) <sub>&#64;dagmawi77</sub> | **22** | 54 | <sub>Ethiopia,Addis Ababa</sub> |
 | 794 | [Milkias Yeheyis](https://github.com/milkias17) <sub>&#64;milkias17</sub> | **22** | 51 | <sub>Addis Ababa, Ethiopia</sub> |
 | 795 | [Cherenet Degefe](https://github.com/cherab19) <sub>&#64;cherab19</sub> | **22** | 44 | <sub>DIRE DAWA,ETHIOPIA</sub> |

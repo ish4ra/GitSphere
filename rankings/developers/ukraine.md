@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourner"><b>Volodymyr Agafonkin</b></a><br><sub>&#64;mourner</sub></td>
-<td align="right"><b>6,320</b></td>
+<td align="right"><b>6,321</b></td>
 <td align="right">86</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/tshemsedinov"><img src="https://avatars.githubusercontent.com/u/4405297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshemsedinov"><b>Timur Shemsedinov</b></a><br><sub>&#64;tshemsedinov</sub></td>
-<td align="right"><b>5,397</b></td>
+<td align="right"><b>5,399</b></td>
 <td align="right">65</td>
 <td><sub>Earth, Europe, Ukraine, Kiev, Kyiv, USA, Spain,…</sub></td>
 </tr>

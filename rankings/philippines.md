@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>524</b></td>
-<td align="right">101</td>
+<td align="right"><b>527</b></td>
+<td align="right">103</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>

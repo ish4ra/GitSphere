@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/1t1sCooL"><img src="https://avatars.githubusercontent.com/u/137305666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1t1sCooL"><b>Mikhail Alabugin</b></a><br><sub>&#64;1t1sCooL</sub></td>
 <td align="right"><b>891</b></td>
-<td align="right">179</td>
+<td align="right">180</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/lorien"><img src="https://avatars.githubusercontent.com/u/35171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorien"><b>lorien</b></a><br><sub>&#64;lorien</sub></td>
-<td align="right"><b>664</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">40</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -1024,19 +1024,19 @@
 | 382 | [ForgetMe](https://github.com/ForgetMeAI) <sub>&#64;ForgetMeAI</sub> | **159** | 9 | <sub>Russia</sub> |
 | 383 | [Night Train Code](https://github.com/MeeXaSiK) <sub>&#64;MeeXaSiK</sub> | **159** | 9 | <sub>Russia, Krasnoyarsk</sub> |
 | 384 | [AppAny](https://github.com/appany-it) <sub>&#64;appany-it</sub> | **158** | 2 | <sub>Moscow</sub> |
-| 385 | [Vasily Evseenko](https://github.com/svpcom) <sub>&#64;svpcom</sub> | **157** | 58 | <sub>Moscow, Russia</sub> |
-| 386 | [Oleg Tymko](https://github.com/otymko) <sub>&#64;otymko</sub> | **156** | 137 | <sub>Красноярск</sub> |
-| 387 | [Alexey Varfolomeev](https://github.com/varlesh) <sub>&#64;varlesh</sub> | **156** | 61 | <sub>Russia</sub> |
-| 388 | [Fedor Lizunkov](https://github.com/slacky1965) <sub>&#64;slacky1965</sub> | **156** | 59 | <sub>Moscow</sub> |
+| 385 | [Fedor Lizunkov](https://github.com/slacky1965) <sub>&#64;slacky1965</sub> | **157** | 60 | <sub>Moscow</sub> |
+| 386 | [Vasily Evseenko](https://github.com/svpcom) <sub>&#64;svpcom</sub> | **157** | 58 | <sub>Moscow, Russia</sub> |
+| 387 | [Oleg Tymko](https://github.com/otymko) <sub>&#64;otymko</sub> | **156** | 137 | <sub>Красноярск</sub> |
+| 388 | [Alexey Varfolomeev](https://github.com/varlesh) <sub>&#64;varlesh</sub> | **156** | 61 | <sub>Russia</sub> |
 | 389 | [Uliana](https://github.com/Melkijprogrammist) <sub>&#64;Melkijprogrammist</sub> | **156** | 32 | <sub>Moscow</sub> |
 | 390 | [Mikhail Rachinskiy](https://github.com/mrachinskiy) <sub>&#64;mrachinskiy</sub> | **156** | 7 | <sub>Tolyatti</sub> |
 | 391 | [SMS MAN](https://github.com/smsmancom) <sub>&#64;smsmancom</sub> | **156** | 4 | <sub>Moscow</sub> |
 | 392 | [Vladimir Dronnikov](https://github.com/dvv) <sub>&#64;dvv</sub> | **155** | 141 | <sub>Russia, Tver</sub> |
-| 393 | [Alexander Kalnoy](https://github.com/lazychaser) <sub>&#64;lazychaser</sub> | **155** | 24 | <sub>Russia</sub> |
-| 394 | [Eiden-one](https://github.com/Eiden-one) <sub>&#64;Eiden-one</sub> | **155** | 6 | <sub>russia</sub> |
-| 395 | [Sergei Predvoditelev](https://github.com/vjik) <sub>&#64;vjik</sub> | **154** | 70 | <sub>Russia, Voronezh</sub> |
-| 396 | [Arby Sayid-Ibrakhimi](https://github.com/ingarbi) <sub>&#64;ingarbi</sub> | **154** | 69 | <sub>Russia, Sunzha</sub> |
-| 397 | [Oleg](https://github.com/nifontovoleg) <sub>&#64;nifontovoleg</sub> | **154** | 44 | <sub>Russian Federation, Perm</sub> |
+| 393 | [Oleg](https://github.com/nifontovoleg) <sub>&#64;nifontovoleg</sub> | **155** | 44 | <sub>Russian Federation, Perm</sub> |
+| 394 | [Alexander Kalnoy](https://github.com/lazychaser) <sub>&#64;lazychaser</sub> | **155** | 24 | <sub>Russia</sub> |
+| 395 | [Eiden-one](https://github.com/Eiden-one) <sub>&#64;Eiden-one</sub> | **155** | 6 | <sub>russia</sub> |
+| 396 | [Sergei Predvoditelev](https://github.com/vjik) <sub>&#64;vjik</sub> | **154** | 70 | <sub>Russia, Voronezh</sub> |
+| 397 | [Arby Sayid-Ibrakhimi](https://github.com/ingarbi) <sub>&#64;ingarbi</sub> | **154** | 69 | <sub>Russia, Sunzha</sub> |
 | 398 | [Anton Babichev](https://github.com/Airkek) <sub>&#64;Airkek</sub> | **154** | 33 | <sub>Russia</sub> |
 | 399 | [Peshkov Matvey](https://github.com/Peshkov-Matvei) <sub>&#64;Peshkov-Matvei</sub> | **153** | 19 | <sub>Moscow</sub> |
 | 400 | [Felix](https://github.com/HackerDev-Felix) <sub>&#64;HackerDev-Felix</sub> | **153** | 10 | <sub>Russia</sub> |

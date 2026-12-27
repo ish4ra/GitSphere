@@ -860,16 +860,16 @@
 | 226 | [Hector Cuesta-Arvizu](https://github.com/hmcuesta) <sub>&#64;hmcuesta</sub> | **163** | 64 | <sub>Mexico City</sub> |
 | 227 | [Isaac Ojeda](https://github.com/isaacOjeda) <sub>&#64;isaacOjeda</sub> | **163** | 52 | <sub>México</sub> |
 | 228 | [David Moreno](https://github.com/damog) <sub>&#64;damog</sub> | **163** | 40 | <sub>Mérida, Yuc</sub> |
-| 229 | [Rich](https://github.com/richglez) <sub>&#64;richglez</sub> | **163** | 23 | <sub>Mexico</sub> |
+| 229 | [paul valladares](https://github.com/dreyfus92) <sub>&#64;dreyfus92</sub> | **162** | 111 | <sub>Mexico</sub> |
 | 230 | [Isaac Carrada](https://github.com/elbuenizzy) <sub>&#64;elbuenizzy</sub> | **162** | 39 | <sub>Mexico</sub> |
-| 231 | [Evean Al Gaib](https://github.com/0zymandia5) <sub>&#64;0zymandia5</sub> | **162** | 14 | <sub>México</sub> |
-| 232 | [Anvi Alex](https://github.com/Anvi98) <sub>&#64;Anvi98</sub> | **161** | 93 | <sub>Mexico</sub> |
-| 233 | [paul valladares](https://github.com/dreyfus92) <sub>&#64;dreyfus92</sub> | **160** | 111 | <sub>Mexico</sub> |
+| 231 | [Rich](https://github.com/richglez) <sub>&#64;richglez</sub> | **162** | 23 | <sub>Mexico</sub> |
+| 232 | [Evean Al Gaib](https://github.com/0zymandia5) <sub>&#64;0zymandia5</sub> | **162** | 14 | <sub>México</sub> |
+| 233 | [Anvi Alex](https://github.com/Anvi98) <sub>&#64;Anvi98</sub> | **161** | 93 | <sub>Mexico</sub> |
 | 234 | [Fernando Perales](https://github.com/FerPerales) <sub>&#64;FerPerales</sub> | **160** | 91 | <sub>Guadalajara, Mexico</sub> |
 | 235 | [Ƶ̗̥̎ POP2kr](https://github.com/Ismael-VC) <sub>&#64;Ismael-VC</sub> | **159** | 464 | <sub>Mexico</sub> |
 | 236 | [Salvador Martínez](https://github.com/SALVADORPOETA) <sub>&#64;SALVADORPOETA</sub> | **158** | 85 | <sub>Veracruz, Mexico</sub> |
-| 237 | [Juan Carlos Garcia Esquivel](https://github.com/jcmexdev) <sub>&#64;jcmexdev</sub> | **157** | 83 | <sub>Toluca, México</sub> |
-| 238 | [Absa Garcia](https://github.com/absagarcia) <sub>&#64;absagarcia</sub> | **157** | 19 | <sub>guadalajara, Jalisco, Mexico</sub> |
+| 237 | [Absa Garcia](https://github.com/absagarcia) <sub>&#64;absagarcia</sub> | **158** | 19 | <sub>guadalajara, Jalisco, Mexico</sub> |
+| 238 | [Juan Carlos Garcia Esquivel](https://github.com/jcmexdev) <sub>&#64;jcmexdev</sub> | **157** | 83 | <sub>Toluca, México</sub> |
 | 239 | [Daniel Armas Ramírez](https://github.com/daniel692a) <sub>&#64;daniel692a</sub> | **156** | 166 | <sub>CDMX</sub> |
 | 240 | [Oswaldo M. Anaya](https://github.com/Oswaldinho24k) <sub>&#64;Oswaldinho24k</sub> | **156** | 166 | <sub>Pachuca, Hidalgo, México</sub> |
 | 241 | [Miguel Lopez-Montiel](https://github.com/mmontielpz) <sub>&#64;mmontielpz</sub> | **156** | 14 | <sub>Tijuana, Baja California</sub> |
@@ -967,9 +967,9 @@
 | 325 | [Marco Robles](https://github.com/mroblesdev) <sub>&#64;mroblesdev</sub> | **126** | 47 | <sub>México</sub> |
 | 326 | [Fabián Heredia Montiel](https://github.com/fabianhjr) <sub>&#64;fabianhjr</sub> | **126** | 31 | <sub>Mexico City, Mexico</sub> |
 | 327 | [Daniel Crespo](https://github.com/danCrespo) <sub>&#64;danCrespo</sub> | **126** | 4 | <sub>Mexico</sub> |
-| 328 | [César Salazar](https://github.com/cesarsalazar) <sub>&#64;cesarsalazar</sub> | **125** | 39 | <sub>Mexico City</sub> |
-| 329 | [Carlos Ordonez](https://github.com/softwarechido) <sub>&#64;softwarechido</sub> | **125** | 24 | <sub>Mexico</sub> |
-| 330 | [Brandon G. Neri](https://github.com/arcanite24) <sub>&#64;arcanite24</sub> | **124** | 85 | <sub>CDMX</sub> |
+| 328 | [Brandon G. Neri](https://github.com/arcanite24) <sub>&#64;arcanite24</sub> | **125** | 85 | <sub>CDMX</sub> |
+| 329 | [César Salazar](https://github.com/cesarsalazar) <sub>&#64;cesarsalazar</sub> | **125** | 39 | <sub>Mexico City</sub> |
+| 330 | [Carlos Ordonez](https://github.com/softwarechido) <sub>&#64;softwarechido</sub> | **125** | 24 | <sub>Mexico</sub> |
 | 331 | [Jorge Chávez](https://github.com/kubos777) <sub>&#64;kubos777</sub> | **124** | 58 | <sub>MÉXICO, CDMX</sub> |
 | 332 | [rakion99](https://github.com/rakion99) <sub>&#64;rakion99</sub> | **124** | 16 | <sub>Mexico</sub> |
 | 333 | [Gibran Fuentes-Pineda](https://github.com/gibranfp) <sub>&#64;gibranfp</sub> | **123** | 16 | <sub>Mexico City, Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

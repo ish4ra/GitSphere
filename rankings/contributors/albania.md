@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see · 156 followers</sub></td>
+<td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see · 154 followers</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">260</td>
 <td align="right">71</td>
@@ -1080,10 +1080,10 @@
 | 244 | [Ardit Raseni](https://github.com/ardit2701) <sub>&#64;ardit2701</sub> | **72** | 71 | 0 | 0 | 0 |
 | 245 | [undefined](https://github.com/nikolliervin) <sub>&#64;nikolliervin</sub> | **72** | 68 | 3 | 0 | 0 |
 | 246 | [Erald Haklaj](https://github.com/eraldhaklaj) <sub>&#64;eraldhaklaj</sub> | **72** | 62 | 1 | 0 | 0 |
-| 247 | [ʚɞ . skittles / miso / tears 🐇](https://github.com/Sk1ttlezWasH3re) <sub>&#64;Sk1ttlezWasH3re</sub> | **71** | 71 | 0 | 0 | 0 |
-| 248 | [Lorenc Çala](https://github.com/lorenccala) <sub>&#64;lorenccala</sub> | **71** | 70 | 0 | 0 | 0 |
-| 249 | [Fabjan Troka](https://github.com/ftroka) <sub>&#64;ftroka</sub> | **71** | 67 | 0 | 0 | 0 |
-| 250 | [Erjola Latifllari](https://github.com/erjolalatifllari) <sub>&#64;erjolalatifllari</sub> | **71** | 54 | 8 | 0 | 0 |
+| 247 | [Lorenc Çala](https://github.com/lorenccala) <sub>&#64;lorenccala</sub> | **71** | 70 | 0 | 0 | 0 |
+| 248 | [Fabjan Troka](https://github.com/ftroka) <sub>&#64;ftroka</sub> | **71** | 67 | 0 | 0 | 0 |
+| 249 | [Erjola Latifllari](https://github.com/erjolalatifllari) <sub>&#64;erjolalatifllari</sub> | **71** | 54 | 8 | 0 | 0 |
+| 250 | [Bledar](https://github.com/bl3d1D) <sub>&#64;bl3d1D</sub> | **70** | 68 | 1 | 0 | 0 |
 
 </details>
 
@@ -1092,10 +1092,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Bledar](https://github.com/bl3d1D) <sub>&#64;bl3d1D</sub> | **70** | 68 | 1 | 0 | 0 |
-| 252 | [Ergi Aliko](https://github.com/ErgiIT) <sub>&#64;ErgiIT</sub> | **70** | 65 | 0 | 0 | 0 |
-| 253 | [A.M](https://github.com/goldteaa) <sub>&#64;goldteaa</sub> | **70** | 61 | 0 | 0 | 0 |
-| 254 | [Renalda Zhuka](https://github.com/rzhuka) <sub>&#64;rzhuka</sub> | **70** | 57 | 11 | 0 | 0 |
+| 251 | [Ergi Aliko](https://github.com/ErgiIT) <sub>&#64;ErgiIT</sub> | **70** | 65 | 0 | 0 | 0 |
+| 252 | [A.M](https://github.com/goldteaa) <sub>&#64;goldteaa</sub> | **70** | 61 | 0 | 0 | 0 |
+| 253 | [Renalda Zhuka](https://github.com/rzhuka) <sub>&#64;rzhuka</sub> | **70** | 57 | 11 | 0 | 0 |
+| 254 | [ʚɞ . skittles / miso / tears 🐇](https://github.com/Sk1ttlezWasH3re) <sub>&#64;Sk1ttlezWasH3re</sub> | **69** | 69 | 0 | 0 | 0 |
 | 255 | [Kledi Ikonomi](https://github.com/Kledi112) <sub>&#64;Kledi112</sub> | **69** | 64 | 0 | 0 | 0 |
 | 256 | [whitespace](https://github.com/whitespace110) <sub>&#64;whitespace110</sub> | **69** | 63 | 0 | 0 | 0 |
 | 257 | [Misen Kashari](https://github.com/kashari) <sub>&#64;kashari</sub> | **69** | 54 | 7 | 0 | 0 |

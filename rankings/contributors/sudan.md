@@ -170,15 +170,6 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 37 followers</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">412</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem · 7 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">364</td>
@@ -187,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/breezyx28"><img src="https://avatars.githubusercontent.com/u/39964741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/breezyx28"><b>Mohamed Ahmed (Kat)</b></a><br><sub>&#64;breezyx28 · 7 followers</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">385</td>
@@ -196,13 +187,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/aaami1ster"><img src="https://avatars.githubusercontent.com/u/10279171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaami1ster"><b>Abdalla Elsayed</b></a><br><sub>&#64;aaami1ster · 5 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">316</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">45</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 37 followers</sub></td>
+<td align="right"><b>364</b></td>
+<td align="right">342</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1513,7 +1513,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **56** | #16 |
 | 🥈 | [Ibrahim Hanafi Mohamed Hanafi](https://github.com/hima890) <sub>&#64;hima890</sub> | **52** | #26 |
-| 🥉 | [Abdalla Elsayed](https://github.com/aaami1ster) <sub>&#64;aaami1ster</sub> | **45** | #20 |
+| 🥉 | [Abdalla Elsayed](https://github.com/aaami1ster) <sub>&#64;aaami1ster</sub> | **45** | #19 |
 | 4 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **38** | #2 |
 | 5 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **34** | #4 |
 | 6 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **21** | #12 |

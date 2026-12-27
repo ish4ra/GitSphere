@@ -746,7 +746,7 @@
 | 112 | [Rootchy](https://github.com/MadeusRootchy) <sub>&#64;MadeusRootchy</sub> | **6** | 28 | <sub>Haiti</sub> |
 | 113 | [Vladimir Beine](https://github.com/vladimirbeine) <sub>&#64;vladimirbeine</sub> | **6** | 27 | <sub>Ave Christophe, Port-au-Prince…</sub> |
 | 114 | [alcindor losthelven](https://github.com/alcindorlosthelven) <sub>&#64;alcindorlosthelven</sub> | **6** | 20 | <sub>Haiti</sub> |
-| 115 | [Mars Doulens](https://github.com/itzmars) <sub>&#64;itzmars</sub> | **6** | 17 | <sub>Port-au-Prince, Haiti</sub> |
+| 115 | [Mars Doulens](https://github.com/itzmars) <sub>&#64;itzmars</sub> | **6** | 15 | <sub>Port-au-Prince, Haiti</sub> |
 | 116 | [Jameson Francisque](https://github.com/jamypurfic) <sub>&#64;jamypurfic</sub> | **6** | 15 | <sub>Haiti</sub> |
 | 117 | [James De Koven Pierre](https://github.com/Dekoven97) <sub>&#64;Dekoven97</sub> | **6** | 8 | <sub>Haiti</sub> |
 | 118 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **6** | 7 | <sub>Port-au-Prince</sub> |

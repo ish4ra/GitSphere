@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;189k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;190k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
 
 </div>
 
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/KhaledSaeed18"><img src="https://avatars.githubusercontent.com/u/147975926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhaledSaeed18"><b>Khaled Saeed</b></a><br><sub>&#64;KhaledSaeed18 · 420 followers</sub></td>
-<td align="right"><b>6,427</b></td>
-<td align="right">5,864</td>
-<td align="right">457</td>
-<td align="right">1</td>
-<td align="right">56</td>
+<td align="right"><b>7,330</b></td>
+<td align="right">6,727</td>
+<td align="right">480</td>
+<td align="right">3</td>
+<td align="right">65</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1428,7 +1428,7 @@
 | 576 | [Ramy Rouhana](https://github.com/rami3rouhana) <sub>&#64;rami3rouhana</sub> | **31** | 28 | 0 | 0 | 0 |
 | 577 | [Mohammad Houry](https://github.com/Mohammad-Houry1) <sub>&#64;Mohammad-Houry1</sub> | **31** | 27 | 0 | 0 | 0 |
 | 578 | [Youssof Bakkar](https://github.com/MrBraiiv) <sub>&#64;MrBraiiv</sub> | **31** | 27 | 0 | 0 | 0 |
-| 579 | [Georgio Ghnatios](https://github.com/Ghantoos7) <sub>&#64;Ghantoos7</sub> | **30** | 28 | 0 | 0 | 0 |
+| 579 | [Georgio Ghnatos](https://github.com/Ghantoos7) <sub>&#64;Ghantoos7</sub> | **30** | 28 | 0 | 0 | 0 |
 | 580 | [Ali](https://github.com/AliAwwaddd) <sub>&#64;AliAwwaddd</sub> | **30** | 27 | 0 | 0 | 0 |
 | 581 | [waseem&#95;asmaeel](https://github.com/waseemasmaeel) <sub>&#64;waseemasmaeel</sub> | **30** | 26 | 0 | 0 | 0 |
 | 582 | [Abbass Jaber](https://github.com/AbbassJaber) <sub>&#64;AbbassJaber</sub> | **30** | 25 | 1 | 0 | 0 |
@@ -1875,7 +1875,7 @@
 | 5 | [Abed El-Fattah Amouneh](https://github.com/AbedAmouneh) <sub>&#64;AbedAmouneh</sub> | **945** | #2 |
 | 6 | [Mohammad Rostom](https://github.com/MohammadRstm) <sub>&#64;MohammadRstm</sub> | **854** | #3 |
 | 7 | [Mohammad Farhat](https://github.com/mcfarhat) <sub>&#64;mcfarhat</sub> | **678** | #10 |
-| 8 | [Khaled Saeed](https://github.com/KhaledSaeed18) <sub>&#64;KhaledSaeed18</sub> | **457** | #4 |
+| 8 | [Khaled Saeed](https://github.com/KhaledSaeed18) <sub>&#64;KhaledSaeed18</sub> | **480** | #4 |
 | 9 | [Rami Kronbi](https://github.com/Kronbii) <sub>&#64;Kronbii</sub> | **351** | #12 |
 | 10 | [Tatiana Nohra](https://github.com/Nohra2005) <sub>&#64;Nohra2005</sub> | **283** | #35 |
 

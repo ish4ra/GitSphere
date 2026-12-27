@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
 
 </div>
 
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/almadhoob"><img src="https://avatars.githubusercontent.com/u/5044069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almadhoob"><b>Ahmed Almadhoob</b></a><br><sub>&#64;almadhoob</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">21</td>
 <td><sub>Manama, Bahrain</sub></td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/masterde"><img src="https://avatars.githubusercontent.com/u/96039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masterde"><b>Baker</b></a><br><sub>&#64;masterde</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Bahrain, Muharraq</sub></td>
 </tr>
 <tr>

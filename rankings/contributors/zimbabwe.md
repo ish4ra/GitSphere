@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg · 281 followers</sub></td>
+<td align="right"><b>3,022</b></td>
+<td align="right">2,929</td>
+<td align="right">46</td>
+<td align="right">1</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/robiebnd"><img src="https://avatars.githubusercontent.com/u/138120031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robiebnd"><b>Robson Banda</b></a><br><sub>&#64;robiebnd · 0 followers</sub></td>
 <td align="right"><b>2,873</b></td>
 <td align="right">2,853</td>
@@ -106,22 +115,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tate2301"><b>Atipamara</b></a><br><sub>&#64;tate2301 · 45 followers</sub></td>
 <td align="right"><b>2,827</b></td>
 <td align="right">2,408</td>
 <td align="right">390</td>
 <td align="right">1</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg · 280 followers</sub></td>
-<td align="right"><b>2,457</b></td>
-<td align="right">2,364</td>
-<td align="right">47</td>
-<td align="right">1</td>
-<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1098,14 +1098,14 @@
 | 254 | [Theeangelgabriel&#95;](https://github.com/GabrielJuniorNdlovu) <sub>&#64;GabrielJuniorNdlovu</sub> | **138** | 108 | 21 | 0 | 0 |
 | 255 | [Fredrick Manyinyire](https://github.com/manyinyire) <sub>&#64;manyinyire</sub> | **137** | 122 | 0 | 0 | 0 |
 | 256 | [Stephen](https://github.com/itsstephenm) <sub>&#64;itsstephenm</sub> | **135** | 129 | 0 | 0 | 0 |
-| 257 | [Malvin King](https://github.com/mrxdking) <sub>&#64;mrxdking</sub> | **135** | 128 | 0 | 0 | 0 |
-| 258 | [Robby&#95;Malunga&#95;Jr](https://github.com/iamrobbiejr) <sub>&#64;iamrobbiejr</sub> | **135** | 117 | 2 | 1 | 0 |
-| 259 | [Trymore Mhlanga](https://github.com/trymoremhlanga2000-jpg) <sub>&#64;trymoremhlanga2000-jpg</sub> | **134** | 124 | 0 | 0 | 0 |
-| 260 | [Edwell Chinyepera](https://github.com/echinyepera) <sub>&#64;echinyepera</sub> | **134** | 122 | 0 | 0 | 0 |
-| 261 | [Tarzan Keith Nyathi](https://github.com/keithnyathi) <sub>&#64;keithnyathi</sub> | **134** | 120 | 0 | 0 | 0 |
-| 262 | [Keith A Gangarahwe](https://github.com/KeithAGang) <sub>&#64;KeithAGang</sub> | **133** | 106 | 1 | 0 | 0 |
-| 263 | [Clifford Gama](https://github.com/cliffordgama) <sub>&#64;cliffordgama</sub> | **133** | 25 | 25 | 70 | 5 |
-| 264 | [Tawona Rwatida](https://github.com/tawona-swe) <sub>&#64;tawona-swe</sub> | **132** | 126 | 1 | 0 | 0 |
+| 257 | [Robby&#95;Malunga&#95;Jr](https://github.com/iamrobbiejr) <sub>&#64;iamrobbiejr</sub> | **135** | 117 | 2 | 1 | 0 |
+| 258 | [Trymore Mhlanga](https://github.com/trymoremhlanga2000-jpg) <sub>&#64;trymoremhlanga2000-jpg</sub> | **134** | 124 | 0 | 0 | 0 |
+| 259 | [Edwell Chinyepera](https://github.com/echinyepera) <sub>&#64;echinyepera</sub> | **134** | 122 | 0 | 0 | 0 |
+| 260 | [Tarzan Keith Nyathi](https://github.com/keithnyathi) <sub>&#64;keithnyathi</sub> | **134** | 120 | 0 | 0 | 0 |
+| 261 | [Keith A Gangarahwe](https://github.com/KeithAGang) <sub>&#64;KeithAGang</sub> | **133** | 106 | 1 | 0 | 0 |
+| 262 | [Clifford Gama](https://github.com/cliffordgama) <sub>&#64;cliffordgama</sub> | **133** | 25 | 25 | 70 | 5 |
+| 263 | [Tawona Rwatida](https://github.com/tawona-swe) <sub>&#64;tawona-swe</sub> | **132** | 126 | 1 | 0 | 0 |
+| 264 | [Malvin King](https://github.com/mrxdking) <sub>&#64;mrxdking</sub> | **132** | 124 | 0 | 0 | 0 |
 | 265 | [Ronald Matimba](https://github.com/glitchbytez) <sub>&#64;glitchbytez</sub> | **132** | 97 | 27 | 0 | 0 |
 | 266 | [Karl Al](https://github.com/0786559552karl) <sub>&#64;0786559552karl</sub> | **132** | 57 | 3 | 0 | 36 |
 | 267 | [Sentinel X Investments](https://github.com/SentinelXZimbabwe) <sub>&#64;SentinelXZimbabwe</sub> | **131** | 109 | 0 | 0 | 0 |
@@ -1872,7 +1872,7 @@
 | 🥈 | [Tapiwa Makandigona](https://github.com/tapiwamakandigona) <sub>&#64;tapiwamakandigona</sub> | **563** | #5 |
 | 🥉 | [Michael Ngonidzashe](https://github.com/Mikelesnr) <sub>&#64;Mikelesnr</sub> | **397** | #24 |
 | 4 | [visual-zimbabwe](https://github.com/visual-zimbabwe) <sub>&#64;visual-zimbabwe</sub> | **392** | #41 |
-| 5 | [Atipamara](https://github.com/tate2301) <sub>&#64;tate2301</sub> | **390** | #10 |
+| 5 | [Atipamara](https://github.com/tate2301) <sub>&#64;tate2301</sub> | **390** | #11 |
 | 6 | [Anesu Prince Ndava](https://github.com/senior-netizen) <sub>&#64;senior-netizen</sub> | **331** | #33 |
 | 7 | [Lennex Zinyando](https://github.com/zinyando) <sub>&#64;zinyando</sub> | **261** | #14 |
 | 8 | [Moreblessing Nyemba](https://github.com/morebnyemba) <sub>&#64;morebnyemba</sub> | **237** | #6 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [George Guvamatanga (Munyoro)](https://github.com/georgemunyoro) <sub>&#64;georgemunyoro</sub> | **578** | #25 |
 | 🥈 | [Wilson Kumalo](https://github.com/KumaloWilson) <sub>&#64;KumaloWilson</sub> | **243** | #19 |
 | 🥉 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **189** | #37 |
-| 4 | [Clifford Gama](https://github.com/cliffordgama) <sub>&#64;cliffordgama</sub> | **70** | #263 |
+| 4 | [Clifford Gama](https://github.com/cliffordgama) <sub>&#64;cliffordgama</sub> | **70** | #262 |
 | 5 | [Kennedy](https://github.com/KevyKenny) <sub>&#64;KevyKenny</sub> | **65** | #79 |
 | 6 | [Macdonald Stanley Kawara](https://github.com/mackawara) <sub>&#64;mackawara</sub> | **42** | #94 |
 | 7 | [Rufaro Madamombe](https://github.com/Rayhatron) <sub>&#64;Rayhatron</sub> | **34** | #544 |

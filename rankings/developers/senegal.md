@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/ridwanediallo"><img src="https://avatars.githubusercontent.com/u/89228743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanediallo"><b>Ridwan Diallo</b></a><br><sub>&#64;ridwanediallo</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">123</td>
 <td><sub>Dakar - Senegal</sub></td>
 </tr>
@@ -784,7 +784,7 @@
 | 150 | [Bonevy Beby](https://github.com/zoulou421) <sub>&#64;zoulou421</sub> | **30** | 212 | <sub>Dakar</sub> |
 | 151 | [Souleymane DIALLO](https://github.com/sdley) <sub>&#64;sdley</sub> | **30** | 91 | <sub>Dakar, Senegal</sub> |
 | 152 | [Moussa Ndour DSI at INTech Group](https://github.com/touskar) <sub>&#64;touskar</sub> | **30** | 72 | <sub>Dakar</sub> |
-| 153 | [Samba Diop](https://github.com/99mass) <sub>&#64;99mass</sub> | **30** | 70 | <sub>Dakar,Senegal</sub> |
+| 153 | [Samba Diop](https://github.com/99mass) <sub>&#64;99mass</sub> | **30** | 71 | <sub>Dakar,Senegal</sub> |
 | 154 | [El Hadji Seybatou Mbengue](https://github.com/dev0ps221) <sub>&#64;dev0ps221</sub> | **30** | 68 | <sub>Pikine, Dakar, Senegal</sub> |
 | 155 | [ibrahima](https://github.com/elhadjiibrahima) <sub>&#64;elhadjiibrahima</sub> | **30** | 44 | <sub>Senegal, Dakar</sub> |
 | 156 | [MamDrame](https://github.com/MamDrame) <sub>&#64;MamDrame</sub> | **30** | 11 | <sub>Dakar, Sénégal</sub> |

@@ -956,38 +956,38 @@
 | 120 | [Hexarion](https://github.com/Hexarion0) <sub>&#64;Hexarion0</sub> | **207** | 199 | 2 | 0 | 0 |
 | 121 | [Kholboo](https://github.com/Kholboo) <sub>&#64;Kholboo</sub> | **205** | 199 | 0 | 0 | 0 |
 | 122 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **205** | 55 | 45 | 49 | 35 |
-| 123 | [sharavsambuu](https://github.com/sharavsambuu) <sub>&#64;sharavsambuu</sub> | **204** | 194 | 0 | 0 | 0 |
-| 124 | [HakuRan](https://github.com/WBhlietue) <sub>&#64;WBhlietue</sub> | **204** | 163 | 16 | 2 | 5 |
-| 125 | [togtokhabayar batsvkh](https://github.com/togtokh247) <sub>&#64;togtokh247</sub> | **204** | 116 | 26 | 20 | 28 |
-| 126 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **202** | 188 | 0 | 0 | 0 |
-| 127 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **200** | 178 | 7 | 1 | 0 |
-| 128 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **198** | 191 | 0 | 0 | 0 |
-| 129 | [zetsu](https://github.com/zetsu19) <sub>&#64;zetsu19</sub> | **198** | 144 | 36 | 0 | 4 |
-| 130 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **197** | 119 | 23 | 7 | 28 |
-| 131 | [Anudari](https://github.com/Anu0201) <sub>&#64;Anu0201</sub> | **194** | 180 | 2 | 0 | 0 |
-| 132 | [theod](https://github.com/theod0154) <sub>&#64;theod0154</sub> | **177** | 150 | 0 | 0 | 0 |
-| 133 | [Ariunbold Bold](https://github.com/ariunbold-bo) <sub>&#64;ariunbold-bo</sub> | **176** | 158 | 4 | 2 | 3 |
-| 134 | [Munkhsaikhan](https://github.com/Little01Giant) <sub>&#64;Little01Giant</sub> | **176** | 130 | 41 | 0 | 0 |
-| 135 | [Khurelkhuyag](https://github.com/hurelhuyag) <sub>&#64;hurelhuyag</sub> | **175** | 128 | 15 | 0 | 8 |
-| 136 | [Nora Munkhsukh](https://github.com/Norovbanzad) <sub>&#64;Norovbanzad</sub> | **174** | 107 | 31 | 14 | 14 |
-| 137 | [Angry Angry](https://github.com/otgoonymka89-design) <sub>&#64;otgoonymka89-design</sub> | **172** | 153 | 0 | 0 | 0 |
-| 138 | [Nyamdorj](https://github.com/Nyamkaann) <sub>&#64;Nyamkaann</sub> | **171** | 163 | 5 | 0 | 0 |
-| 139 | [Munkh-orgil](https://github.com/Munkhorgilb) <sub>&#64;Munkhorgilb</sub> | **165** | 145 | 17 | 0 | 0 |
-| 140 | [MJ](https://github.com/nyamkamunhjin) <sub>&#64;nyamkamunhjin</sub> | **161** | 152 | 6 | 0 | 0 |
-| 141 | [Sugar Temuulen](https://github.com/Apoca72) <sub>&#64;Apoca72</sub> | **161** | 151 | 8 | 0 | 0 |
-| 142 | [Anar Tuvshinbayar](https://github.com/anartuvshinbayar) <sub>&#64;anartuvshinbayar</sub> | **156** | 150 | 0 | 0 | 0 |
-| 143 | [Temuujin](https://github.com/temuujin98) <sub>&#64;temuujin98</sub> | **154** | 151 | 2 | 0 | 0 |
-| 144 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **145** | 141 | 3 | 0 | 0 |
-| 145 | [Javkhlan](https://github.com/javkhlan33) <sub>&#64;javkhlan33</sub> | **145** | 94 | 21 | 8 | 1 |
-| 146 | [Khosbayar Bayanmunkh](https://github.com/Khosbayar707) <sub>&#64;Khosbayar707</sub> | **143** | 120 | 15 | 0 | 0 |
-| 147 | [Bilguun Nyamlhagva](https://github.com/bilguunint) <sub>&#64;bilguunint</sub> | **141** | 137 | 0 | 0 | 0 |
-| 148 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
-| 149 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
-| 150 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
-| 151 | [IhzayaB](https://github.com/IhzayaB) <sub>&#64;IhzayaB</sub> | **138** | 137 | 0 | 0 | 0 |
-| 152 | [arden3](https://github.com/arden3) <sub>&#64;arden3</sub> | **138** | 136 | 0 | 0 | 0 |
-| 153 | [Malina](https://github.com/Tuya-369) <sub>&#64;Tuya-369</sub> | **138** | 134 | 0 | 0 | 0 |
-| 154 | [Munh So](https://github.com/munhso-sys) <sub>&#64;munhso-sys</sub> | **138** | 125 | 2 | 0 | 0 |
+| 123 | [HakuRan](https://github.com/WBhlietue) <sub>&#64;WBhlietue</sub> | **204** | 163 | 16 | 2 | 5 |
+| 124 | [togtokhabayar batsvkh](https://github.com/togtokh247) <sub>&#64;togtokh247</sub> | **204** | 116 | 26 | 20 | 28 |
+| 125 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **202** | 188 | 0 | 0 | 0 |
+| 126 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **200** | 178 | 7 | 1 | 0 |
+| 127 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **198** | 191 | 0 | 0 | 0 |
+| 128 | [zetsu](https://github.com/zetsu19) <sub>&#64;zetsu19</sub> | **198** | 144 | 36 | 0 | 4 |
+| 129 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **197** | 119 | 23 | 7 | 28 |
+| 130 | [Anudari](https://github.com/Anu0201) <sub>&#64;Anu0201</sub> | **194** | 180 | 2 | 0 | 0 |
+| 131 | [theod](https://github.com/theod0154) <sub>&#64;theod0154</sub> | **177** | 150 | 0 | 0 | 0 |
+| 132 | [Ariunbold Bold](https://github.com/ariunbold-bo) <sub>&#64;ariunbold-bo</sub> | **176** | 158 | 4 | 2 | 3 |
+| 133 | [Munkhsaikhan](https://github.com/Little01Giant) <sub>&#64;Little01Giant</sub> | **176** | 130 | 41 | 0 | 0 |
+| 134 | [Khurelkhuyag](https://github.com/hurelhuyag) <sub>&#64;hurelhuyag</sub> | **175** | 128 | 15 | 0 | 8 |
+| 135 | [Nora Munkhsukh](https://github.com/Norovbanzad) <sub>&#64;Norovbanzad</sub> | **174** | 107 | 31 | 14 | 14 |
+| 136 | [Angry Angry](https://github.com/otgoonymka89-design) <sub>&#64;otgoonymka89-design</sub> | **172** | 153 | 0 | 0 | 0 |
+| 137 | [Nyamdorj](https://github.com/Nyamkaann) <sub>&#64;Nyamkaann</sub> | **171** | 163 | 5 | 0 | 0 |
+| 138 | [Munkh-orgil](https://github.com/Munkhorgilb) <sub>&#64;Munkhorgilb</sub> | **165** | 145 | 17 | 0 | 0 |
+| 139 | [MJ](https://github.com/nyamkamunhjin) <sub>&#64;nyamkamunhjin</sub> | **161** | 152 | 6 | 0 | 0 |
+| 140 | [Sugar Temuulen](https://github.com/Apoca72) <sub>&#64;Apoca72</sub> | **161** | 151 | 8 | 0 | 0 |
+| 141 | [Anar Tuvshinbayar](https://github.com/anartuvshinbayar) <sub>&#64;anartuvshinbayar</sub> | **156** | 150 | 0 | 0 | 0 |
+| 142 | [Temuujin](https://github.com/temuujin98) <sub>&#64;temuujin98</sub> | **154** | 151 | 2 | 0 | 0 |
+| 143 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **145** | 141 | 3 | 0 | 0 |
+| 144 | [Javkhlan](https://github.com/javkhlan33) <sub>&#64;javkhlan33</sub> | **145** | 94 | 21 | 8 | 1 |
+| 145 | [Khosbayar Bayanmunkh](https://github.com/Khosbayar707) <sub>&#64;Khosbayar707</sub> | **143** | 120 | 15 | 0 | 0 |
+| 146 | [Bilguun Nyamlhagva](https://github.com/bilguunint) <sub>&#64;bilguunint</sub> | **141** | 137 | 0 | 0 | 0 |
+| 147 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
+| 148 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
+| 149 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
+| 150 | [IhzayaB](https://github.com/IhzayaB) <sub>&#64;IhzayaB</sub> | **138** | 137 | 0 | 0 | 0 |
+| 151 | [arden3](https://github.com/arden3) <sub>&#64;arden3</sub> | **138** | 136 | 0 | 0 | 0 |
+| 152 | [Malina](https://github.com/Tuya-369) <sub>&#64;Tuya-369</sub> | **138** | 134 | 0 | 0 | 0 |
+| 153 | [Munh So](https://github.com/munhso-sys) <sub>&#64;munhso-sys</sub> | **138** | 125 | 2 | 0 | 0 |
+| 154 | [sharavsambuu](https://github.com/sharavsambuu) <sub>&#64;sharavsambuu</sub> | **137** | 125 | 0 | 0 | 0 |
 | 155 | [Jerry !](https://github.com/Jerry0129u) <sub>&#64;Jerry0129u</sub> | **134** | 114 | 15 | 0 | 0 |
 | 156 | [uadiya1012-cyber](https://github.com/uadiya1012-cyber) <sub>&#64;uadiya1012-cyber</sub> | **133** | 129 | 0 | 0 | 0 |
 | 157 | [otgono](https://github.com/otgono) <sub>&#64;otgono</sub> | **128** | 124 | 1 | 0 | 0 |
@@ -1293,24 +1293,24 @@
 | 449 | [Ganzorig](https://github.com/Ganzorig2022) <sub>&#64;Ganzorig2022</sub> | **18** | 11 | 2 | 0 | 3 |
 | 450 | [Tuguldur Govikhuu](https://github.com/Tugu-san) <sub>&#64;Tugu-san</sub> | **18** | 11 | 0 | 0 | 0 |
 | 451 | [narantsatsralt-bumnasan](https://github.com/Narantsatsralt05) <sub>&#64;Narantsatsralt05</sub> | **18** | 10 | 3 | 1 | 1 |
-| 452 | [KInGATiLLa](https://github.com/KInGATiLLa) <sub>&#64;KInGATiLLa</sub> | **18** | 0 | 0 | 0 | 0 |
-| 453 | [cchilugen](https://github.com/chilugen) <sub>&#64;chilugen</sub> | **17** | 17 | 0 | 0 | 0 |
-| 454 | [Bilguun](https://github.com/Bilguun-0322) <sub>&#64;Bilguun-0322</sub> | **17** | 16 | 0 | 0 | 0 |
-| 455 | [Batbilegt](https://github.com/batbilegt1) <sub>&#64;batbilegt1</sub> | **17** | 15 | 0 | 0 | 0 |
-| 456 | [star0x7f](https://github.com/Davaadalai7) <sub>&#64;Davaadalai7</sub> | **17** | 15 | 1 | 0 | 0 |
-| 457 | [Arvai Naranbaatar](https://github.com/arvainaranbaatar5-art) <sub>&#64;arvainaranbaatar5-art</sub> | **17** | 14 | 0 | 0 | 0 |
-| 458 | [Ariunerdene](https://github.com/iralol) <sub>&#64;iralol</sub> | **17** | 14 | 0 | 0 | 0 |
-| 459 | [GanaaMongol](https://github.com/GanaaMongol) <sub>&#64;GanaaMongol</sub> | **17** | 13 | 0 | 0 | 0 |
-| 460 | [Chinzorigt Ganbat](https://github.com/dschinzo) <sub>&#64;dschinzo</sub> | **16** | 15 | 0 | 0 | 0 |
-| 461 | [Altanbagana](https://github.com/altanbaganaq) <sub>&#64;altanbaganaq</sub> | **16** | 15 | 0 | 0 | 0 |
-| 462 | [Samand](https://github.com/samandenkhtur-cloud) <sub>&#64;samandenkhtur-cloud</sub> | **16** | 14 | 0 | 0 | 0 |
-| 463 | [Zorigdavaa](https://github.com/zorigdavaa) <sub>&#64;zorigdavaa</sub> | **16** | 14 | 0 | 0 | 0 |
-| 464 | [Oju](https://github.com/gereltod) <sub>&#64;gereltod</sub> | **16** | 13 | 0 | 0 | 0 |
-| 465 | [Arki mora](https://github.com/arkimora) <sub>&#64;arkimora</sub> | **16** | 12 | 0 | 0 | 0 |
-| 466 | [Luvsan Khaliun](https://github.com/LuvsanKhaliun) <sub>&#64;LuvsanKhaliun</sub> | **16** | 12 | 0 | 0 | 0 |
-| 467 | [Khatanbold Munkhtur](https://github.com/KrowKuro) <sub>&#64;KrowKuro</sub> | **16** | 9 | 0 | 0 | 0 |
-| 468 | [Ankhbileg Tsogtbayar](https://github.com/ankhbileg01) <sub>&#64;ankhbileg01</sub> | **16** | 6 | 0 | 0 | 0 |
-| 469 | [lucy](https://github.com/youheromongolia-spec) <sub>&#64;youheromongolia-spec</sub> | **16** | 5 | 0 | 0 | 0 |
+| 452 | [cchilugen](https://github.com/chilugen) <sub>&#64;chilugen</sub> | **17** | 17 | 0 | 0 | 0 |
+| 453 | [Bilguun](https://github.com/Bilguun-0322) <sub>&#64;Bilguun-0322</sub> | **17** | 16 | 0 | 0 | 0 |
+| 454 | [Batbilegt](https://github.com/batbilegt1) <sub>&#64;batbilegt1</sub> | **17** | 15 | 0 | 0 | 0 |
+| 455 | [star0x7f](https://github.com/Davaadalai7) <sub>&#64;Davaadalai7</sub> | **17** | 15 | 1 | 0 | 0 |
+| 456 | [Arvai Naranbaatar](https://github.com/arvainaranbaatar5-art) <sub>&#64;arvainaranbaatar5-art</sub> | **17** | 14 | 0 | 0 | 0 |
+| 457 | [Ariunerdene](https://github.com/iralol) <sub>&#64;iralol</sub> | **17** | 14 | 0 | 0 | 0 |
+| 458 | [GanaaMongol](https://github.com/GanaaMongol) <sub>&#64;GanaaMongol</sub> | **17** | 13 | 0 | 0 | 0 |
+| 459 | [Chinzorigt Ganbat](https://github.com/dschinzo) <sub>&#64;dschinzo</sub> | **16** | 15 | 0 | 0 | 0 |
+| 460 | [Altanbagana](https://github.com/altanbaganaq) <sub>&#64;altanbaganaq</sub> | **16** | 15 | 0 | 0 | 0 |
+| 461 | [Samand](https://github.com/samandenkhtur-cloud) <sub>&#64;samandenkhtur-cloud</sub> | **16** | 14 | 0 | 0 | 0 |
+| 462 | [Zorigdavaa](https://github.com/zorigdavaa) <sub>&#64;zorigdavaa</sub> | **16** | 14 | 0 | 0 | 0 |
+| 463 | [Oju](https://github.com/gereltod) <sub>&#64;gereltod</sub> | **16** | 13 | 0 | 0 | 0 |
+| 464 | [Arki mora](https://github.com/arkimora) <sub>&#64;arkimora</sub> | **16** | 12 | 0 | 0 | 0 |
+| 465 | [Luvsan Khaliun](https://github.com/LuvsanKhaliun) <sub>&#64;LuvsanKhaliun</sub> | **16** | 12 | 0 | 0 | 0 |
+| 466 | [Khatanbold Munkhtur](https://github.com/KrowKuro) <sub>&#64;KrowKuro</sub> | **16** | 9 | 0 | 0 | 0 |
+| 467 | [Ankhbileg Tsogtbayar](https://github.com/ankhbileg01) <sub>&#64;ankhbileg01</sub> | **16** | 6 | 0 | 0 | 0 |
+| 468 | [lucy](https://github.com/youheromongolia-spec) <sub>&#64;youheromongolia-spec</sub> | **16** | 5 | 0 | 0 | 0 |
+| 469 | [KInGATiLLa](https://github.com/KInGATiLLa) <sub>&#64;KInGATiLLa</sub> | **16** | 0 | 0 | 0 | 0 |
 | 470 | [Nasantogtokh Amarsaikhan](https://github.com/nasaa0528) <sub>&#64;nasaa0528</sub> | **16** | 0 | 14 | 1 | 0 |
 | 471 | [Batdemberel](https://github.com/dembee111) <sub>&#64;dembee111</sub> | **15** | 14 | 0 | 0 | 0 |
 | 472 | [Uugan](https://github.com/uugan) <sub>&#64;uugan</sub> | **15** | 13 | 0 | 0 | 0 |
@@ -1727,7 +1727,7 @@
 - **Measured:** 1,359 of 1,798 discovered developers (439 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 111 of 152 in round 1.
+- **Location discovery:** term 114 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

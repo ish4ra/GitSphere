@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">14</td>
+<td align="right"><b>159</b></td>
+<td align="right">15</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
@@ -827,15 +827,15 @@
 | 193 | [Binur Konarbai](https://github.com/binchik) <sub>&#64;binchik</sub> | **42** | 36 | <sub>Kazakhstan, Almaty</sub> |
 | 194 | [Mikhail Saidov](https://github.com/mikhailsdv) <sub>&#64;mikhailsdv</sub> | **42** | 23 | <sub>Almaty, Kazakhstan</sub> |
 | 195 | [Alexandr](https://github.com/blacknode305) <sub>&#64;blacknode305</sub> | **42** | 12 | <sub>Karaganda, Kazakhstan</sub> |
-| 196 | [Temirlan Shagyrov](https://github.com/Temirtator) <sub>&#64;Temirtator</sub> | **42** | 7 | <sub>Almaty, Kazakhstan</sub> |
-| 197 | [Yerassyl](https://github.com/yeunikey) <sub>&#64;yeunikey</sub> | **41** | 74 | <sub>Kazakhstan, Astana</sub> |
-| 198 | [Yerassyl Saiman](https://github.com/yerass11) <sub>&#64;yerass11</sub> | **41** | 58 | <sub>Almaty, Kazakhstan</sub> |
-| 199 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **41** | 49 | <sub>Almaty, Kazakhstan</sub> |
-| 200 | [Mikhail Gorokhoov](https://github.com/magorokhoov) <sub>&#64;magorokhoov</sub> | **41** | 37 | <sub>Kazakhstan</sub> |
-| 201 | [askhat](https://github.com/askhat) <sub>&#64;askhat</sub> | **41** | 35 | <sub>Kazakhstan</sub> |
-| 202 | [Bizhan Ashykhatov](https://github.com/bizhanchik) <sub>&#64;bizhanchik</sub> | **41** | 35 | <sub>Astana, Kazakhstan</sub> |
-| 203 | [Aikyn Ibrayev](https://github.com/aiqyyn1) <sub>&#64;aiqyyn1</sub> | **41** | 24 | <sub>Almaty, Kazakhstan</sub> |
-| 204 | [TensorForger](https://github.com/tensorforger) <sub>&#64;tensorforger</sub> | **41** | 11 | <sub>Astana, Kazakhstan</sub> |
+| 196 | [TensorForger](https://github.com/tensorforger) <sub>&#64;tensorforger</sub> | **42** | 11 | <sub>Astana, Kazakhstan</sub> |
+| 197 | [Temirlan Shagyrov](https://github.com/Temirtator) <sub>&#64;Temirtator</sub> | **42** | 7 | <sub>Almaty, Kazakhstan</sub> |
+| 198 | [Yerassyl](https://github.com/yeunikey) <sub>&#64;yeunikey</sub> | **41** | 74 | <sub>Kazakhstan, Astana</sub> |
+| 199 | [Yerassyl Saiman](https://github.com/yerass11) <sub>&#64;yerass11</sub> | **41** | 58 | <sub>Almaty, Kazakhstan</sub> |
+| 200 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **41** | 49 | <sub>Almaty, Kazakhstan</sub> |
+| 201 | [Mikhail Gorokhoov](https://github.com/magorokhoov) <sub>&#64;magorokhoov</sub> | **41** | 37 | <sub>Kazakhstan</sub> |
+| 202 | [askhat](https://github.com/askhat) <sub>&#64;askhat</sub> | **41** | 35 | <sub>Kazakhstan</sub> |
+| 203 | [Bizhan Ashykhatov](https://github.com/bizhanchik) <sub>&#64;bizhanchik</sub> | **41** | 35 | <sub>Astana, Kazakhstan</sub> |
+| 204 | [Aikyn Ibrayev](https://github.com/aiqyyn1) <sub>&#64;aiqyyn1</sub> | **41** | 24 | <sub>Almaty, Kazakhstan</sub> |
 | 205 | [Stanislav Gumeniuk](https://github.com/gumeniukcom) <sub>&#64;gumeniukcom</sub> | **40** | 80 | <sub>Astana, Kazakhstan</sub> |
 | 206 | [Alexander Nefedov](https://github.com/montreal91) <sub>&#64;montreal91</sub> | **40** | 53 | <sub>Astana, Kazakhstan</sub> |
 | 207 | [Viktor Suprun](https://github.com/POPSuL) <sub>&#64;POPSuL</sub> | **40** | 52 | <sub>Aktau, Kazakhstan</sub> |

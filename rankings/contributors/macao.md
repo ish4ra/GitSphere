@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/7788ken"><img src="https://avatars.githubusercontent.com/u/161792663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7788ken"><b>Mark.pan</b></a><br><sub>&#64;7788ken · 3 followers</sub></td>
+<td><a href="https://github.com/7788ken"><img src="https://avatars.githubusercontent.com/u/161792663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7788ken"><b>Mark.pan</b></a><br><sub>&#64;7788ken · 2 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">205</td>
 <td align="right">4</td>

@@ -834,12 +834,12 @@
 | 200 | [David Garcia (Deivy)](https://github.com/DeivyCode) <sub>&#64;DeivyCode</sub> | **30** | 39 | <sub>Dominican Republic</sub> |
 | 201 | [fdlamotte](https://github.com/fdlamotte) <sub>&#64;fdlamotte</sub> | **30** | 37 | <sub>Dominican Republic</sub> |
 | 202 | [1antares1](https://github.com/1antares1) <sub>&#64;1antares1</sub> | **30** | 29 | <sub>Dominican Republic</sub> |
-| 203 | [Joan Peralta](https://github.com/jgdev) <sub>&#64;jgdev</sub> | **30** | 8 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 204 | [Cristian Rodríguez](https://github.com/christianrd) <sub>&#64;christianrd</sub> | **29** | 91 | <sub>Dominican Republic</sub> |
-| 205 | [Jese Rodriguez](https://github.com/jeserodz) <sub>&#64;jeserodz</sub> | **29** | 67 | <sub>Santiago, Dominican Republic</sub> |
-| 206 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **29** | 52 | <sub>Dominican Republic</sub> |
-| 207 | [Emilio Ferreyra](https://github.com/emilioferreyra) <sub>&#64;emilioferreyra</sub> | **29** | 41 | <sub>Dominican Republic</sub> |
-| 208 | [Cristian de la Hoz](https://github.com/cristiandlahoz) <sub>&#64;cristiandlahoz</sub> | **29** | 28 | <sub>Dominican Republic</sub> |
+| 203 | [Cristian de la Hoz](https://github.com/cristiandlahoz) <sub>&#64;cristiandlahoz</sub> | **30** | 28 | <sub>Dominican Republic</sub> |
+| 204 | [Joan Peralta](https://github.com/jgdev) <sub>&#64;jgdev</sub> | **30** | 8 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 205 | [Cristian Rodríguez](https://github.com/christianrd) <sub>&#64;christianrd</sub> | **29** | 91 | <sub>Dominican Republic</sub> |
+| 206 | [Jese Rodriguez](https://github.com/jeserodz) <sub>&#64;jeserodz</sub> | **29** | 67 | <sub>Santiago, Dominican Republic</sub> |
+| 207 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **29** | 52 | <sub>Dominican Republic</sub> |
+| 208 | [Emilio Ferreyra](https://github.com/emilioferreyra) <sub>&#64;emilioferreyra</sub> | **29** | 41 | <sub>Dominican Republic</sub> |
 | 209 | [Katia Nathaly Pujols Almanzar](https://github.com/katia-tsx) <sub>&#64;katia-tsx</sub> | **29** | 24 | <sub>República Dominicana, Santo Dom…</sub> |
 | 210 | [Anthony Medrano](https://github.com/rozon) <sub>&#64;rozon</sub> | **29** | 20 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 211 | [Dewin J. Martinez](https://github.com/dewinjm) <sub>&#64;dewinjm</sub> | **29** | 17 | <sub>Santiago, Dominican Republic</sub> |

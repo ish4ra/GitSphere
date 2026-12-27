@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/KubanjaElijahEldred"><img src="https://avatars.githubusercontent.com/u/185238919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KubanjaElijahEldred"><b>KUBANJA ELIJAH ELDRED</b></a><br><sub>&#64;KubanjaElijahEldred</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">126</td>
 <td><sub>UGANDA</sub></td>
 </tr>
@@ -234,22 +234,22 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">7</td>
+<td><sub>Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/HassanBahati"><img src="https://avatars.githubusercontent.com/u/65954740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HassanBahati"><b>Hassan Bahati</b></a><br><sub>&#64;HassanBahati</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">261</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">7</td>
-<td><sub>Uganda</sub></td>
-</tr>
-<tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Bkroland19"><img src="https://avatars.githubusercontent.com/u/65455750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bkroland19"><b>Bukenya Kizza Roland</b></a><br><sub>&#64;Bkroland19</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">175</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/microsoftjulius"><img src="https://avatars.githubusercontent.com/u/32195353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/microsoftjulius"><b>microsoft julius</b></a><br><sub>&#64;microsoftjulius</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">74</td>
 <td><sub>Kawempe kampala</sub></td>
 </tr>

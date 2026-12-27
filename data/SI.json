@@ -5,7 +5,7 @@
 "country": {"code":"SI","name":"Slovenia","slug":"slovenia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":237,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":89,"terms":220,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":237,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":92,"terms":220,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpvcvQ","name":"Strata","nameWithOwner":"Niko1221/Strata","url":"https://github.com/Niko1221/Strata","description":"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.","stars":69712,"forks":7846,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2026-09-24T16:40:20Z","pushedAt":"2026-12-25T19:01:56Z","archived":false,"owner":{"login":"Niko1221","name":"Niko Veit","type":"User","url":"https://github.com/Niko1221","location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTg4NjEyNzY=","name":"python-cheatsheet","nameWithOwner":"gto76/python-cheatsheet","url":"https://github.com/gto76/python-cheatsheet","description":"Comprehensive Python Cheatsheet","stars":39139,"forks":6687,"primaryLanguage":"Python","license":null,"createdAt":"2018-01-25T04:16:53Z","pushedAt":"2026-07-29T14:56:37Z","archived":false,"owner":{"login":"gto76","name":"Jure Šorn","type":"User","url":"https://github.com/gto76","location":"Ljubljana","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0OTM4OTU1OQ==","name":"netdata","nameWithOwner":"titpetric/netdata","url":"https://github.com/titpetric/netdata","description":"Dockerfile for building netdata","stars":237,"forks":76,"primaryLanguage":"Shell","license":{"spdxId":"CC0-1.0"},"createdAt":"2016-01-10T22:59:26Z","pushedAt":"2019-12-12T12:54:17Z","archived":true,"owner":{"login":"titpetric","name":"Tit Petric","type":"User","url":"https://github.com/titpetric","location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTIxMTkxMTk=","name":"HereIsWally","nameWithOwner":"tadejmagajna/HereIsWally","url":"https://github.com/tadejmagajna/HereIsWally","description":"Deep learning project that solves Where's Wally puzzles by finding Wally in an image","stars":237,"forks":49,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-11-26T21:45:01Z","pushedAt":"2022-11-21T22:01:22Z","archived":false,"owner":{"login":"tadejmagajna","name":"Tadej Magajna","type":"User","url":"https://github.com/tadejmagajna","location":"Ljubljana, Slovenija","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "1a1e21527606de65",
-"updatedAt": "2026-12-27T15:54:34.964Z",
+"contentHash": "1e317cd6b2d29103",
+"updatedAt": "2026-12-27T21:08:42.272Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-27T15:54:34.964Z"
+"generatedAt": "2026-12-27T21:08:42.272Z"
 }

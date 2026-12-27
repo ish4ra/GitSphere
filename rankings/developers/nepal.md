@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/sujansubedi89"><img src="https://avatars.githubusercontent.com/u/153894689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujansubedi89"><b>Sujan Subedi</b></a><br><sub>&#64;sujansubedi89</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">26</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/V35HR4J"><img src="https://avatars.githubusercontent.com/u/54109630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/V35HR4J"><b>Veshraj Ghimire</b></a><br><sub>&#64;V35HR4J</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">52</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/suman-goit"><img src="https://avatars.githubusercontent.com/u/279366581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suman-goit"><b>suman-kumar-goit</b></a><br><sub>&#64;suman-goit</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">15</td>
 <td><sub>nepal</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/dealbisac"><img src="https://avatars.githubusercontent.com/u/16040759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dealbisac"><b>Dipendra Bahadur Chand</b></a><br><sub>&#64;dealbisac</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">107</td>
 <td><sub>Kathmandu, Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/sujansubedi89"><img src="https://avatars.githubusercontent.com/u/153894689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujansubedi89"><b>Sujan Subedi</b></a><br><sub>&#64;sujansubedi89</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">26</td>
+<td><sub>Nepal</sub></td>
 </tr>
 </tbody>
 </table>
@@ -1041,7 +1041,7 @@
 | 399 | [Bishesh](https://github.com/bishesh) <sub>&#64;bishesh</sub> | **60** | 3 | <sub>Kathmandu, Nepal</sub> |
 | 400 | [Aastha paudel](https://github.com/Aasthapaudel) <sub>&#64;Aasthapaudel</sub> | **59** | 122 | <sub>Pokhara,Nepal</sub> |
 | 401 | [bibashmanjusubedi](https://github.com/bibashmanjusubedi) <sub>&#64;bibashmanjusubedi</sub> | **59** | 107 | <sub>Itahari, Nepal</sub> |
-| 402 | [Niraj Kafle](https://github.com/kafle1) <sub>&#64;kafle1</sub> | **59** | 66 | <sub>Kathmandu, Nepal</sub> |
+| 402 | [Niraj Kafle](https://github.com/kafle1) <sub>&#64;kafle1</sub> | **59** | 68 | <sub>Kathmandu, Nepal</sub> |
 | 403 | [amulya Acharya](https://github.com/awemulya) <sub>&#64;awemulya</sub> | **59** | 63 | <sub>Nepal</sub> |
 | 404 | [Anurag Regmi](https://github.com/anuragregmi) <sub>&#64;anuragregmi</sub> | **59** | 51 | <sub>Nepal</sub> |
 | 405 | [Yurisha Bajracharya](https://github.com/yurisha-bajracharya) <sub>&#64;yurisha-bajracharya</sub> | **59** | 49 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,435 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

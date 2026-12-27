@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/zeynallow"><img src="https://avatars.githubusercontent.com/u/7191627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeynallow"><b>Zeynal</b></a><br><sub>&#64;zeynallow</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">24</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/thefidanabdulla"><img src="https://avatars.githubusercontent.com/u/95448022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thefidanabdulla"><b>Abdulla D. Fidan</b></a><br><sub>&#64;thefidanabdulla</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">56</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Parvin-Gasimli"><img src="https://avatars.githubusercontent.com/u/84388565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parvin-Gasimli"><b>Parvin-Gasimli</b></a><br><sub>&#64;Parvin-Gasimli</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">61</td>
 <td><sub>Baku</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/nihaddev"><img src="https://avatars.githubusercontent.com/u/61694826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihaddev"><b>Nihad</b></a><br><sub>&#64;nihaddev</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">119</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>

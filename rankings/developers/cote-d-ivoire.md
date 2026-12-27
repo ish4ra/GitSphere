@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">68</td>
 <td><sub>Côte d&#39;ivoire, Abidjan</sub></td>
 </tr>
@@ -1270,8 +1270,8 @@
 | 620 | [Ed](https://github.com/kristroger) <sub>&#64;kristroger</sub> | **2** | 42 | <sub>Abidjan</sub> |
 | 621 | [Mohamed Doumbia](https://github.com/momostifler96) <sub>&#64;momostifler96</sub> | **2** | 40 | <sub>Côte d&#39;ivoire, abidjan</sub> |
 | 622 | [Emmanuel ASSOHOUN](https://github.com/emmanuelAsn24) <sub>&#64;emmanuelAsn24</sub> | **2** | 38 | <sub>abidjan,Cote d&#39;Ivoire</sub> |
-| 623 | [Blessed](https://github.com/lilasgs) <sub>&#64;lilasgs</sub> | **2** | 37 | <sub>Abidjan, Ivory Coast</sub> |
-| 624 | [Moussa SACKO](https://github.com/freezer2019) <sub>&#64;freezer2019</sub> | **2** | 36 | <sub>Abidjan</sub> |
+| 623 | [Moussa SACKO](https://github.com/freezer2019) <sub>&#64;freezer2019</sub> | **2** | 37 | <sub>Abidjan</sub> |
+| 624 | [Blessed](https://github.com/lilasgs) <sub>&#64;lilasgs</sub> | **2** | 37 | <sub>Abidjan, Ivory Coast</sub> |
 | 625 | [&lt;JeanAkpoué/&gt;](https://github.com/Jean-Romaric) <sub>&#64;Jean-Romaric</sub> | **2** | 36 | <sub>Abidjan/Côte d&#39;Ivoire</sub> |
 | 626 | [Franck CONDE](https://github.com/condefranck) <sub>&#64;condefranck</sub> | **2** | 35 | <sub>Abidjan</sub> |
 | 627 | [Patrick Aime](https://github.com/pat56-hp) <sub>&#64;pat56-hp</sub> | **2** | 35 | <sub>Abidjan</sub> |

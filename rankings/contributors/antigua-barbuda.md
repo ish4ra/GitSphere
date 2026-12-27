@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../antigua-barbuda.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antigua-barbuda.md">👥<br><sub>Developers</sub><br><sub>🟢 61</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 23</sub> |
+| <a href="../antigua-barbuda.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antigua-barbuda.md">👥<br><sub>Developers</sub><br><sub>🟢 60</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 23</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -272,7 +272,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 61 of 61 discovered developers (0 awaiting measurement).
+- **Measured:** 60 of 60 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

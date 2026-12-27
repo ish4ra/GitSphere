@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/namishh"><img src="https://avatars.githubusercontent.com/u/68964499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/namishh"><b>nam</b></a><br><sub>&#64;namishh</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">92</td>
+<td align="right"><b>387</b></td>
+<td align="right">93</td>
 <td><sub>Nix</sub></td>
 </tr>
 <tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s3rius"><b>Pavel Kirilin</b></a><br><sub>&#64;s3rius</sub></td>
 <td align="right"><b>310</b></td>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/Paget96"><img src="https://avatars.githubusercontent.com/u/10515077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paget96"><b>Danijel Markov</b></a><br><sub>&#64;Paget96</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/xenohunter"><img src="https://avatars.githubusercontent.com/u/2473378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenohunter"><b>Phil Filippak</b></a><br><sub>&#64;xenohunter</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
@@ -966,10 +966,10 @@
 | 324 | [Aleksandr Kiselev](https://github.com/chandr-andr) <sub>&#64;chandr-andr</sub> | **55** | 23 | <sub>Belgrade, Serbia</sub> |
 | 325 | [Марко Кажић](https://github.com/marxo) <sub>&#64;marxo</sub> | **55** | 21 | <sub>Kikinda, Serbia</sub> |
 | 326 | [Zlatan Stajić](https://github.com/zlatanstajic) <sub>&#64;zlatanstajic</sub> | **55** | 16 | <sub>Belgrade, Serbia</sub> |
-| 327 | [Nikita Iudenkov](https://github.com/nyudenkov) <sub>&#64;nyudenkov</sub> | **54** | 70 | <sub>Novi Sad, Serbia</sub> |
-| 328 | [Andrey Sorokin](https://github.com/andgineer) <sub>&#64;andgineer</sub> | **54** | 58 | <sub>Novi Sad</sub> |
-| 329 | [David Čampar - Software Engineer](https://github.com/campar) <sub>&#64;campar</sub> | **54** | 20 | <sub>Novi Sad, Serbia</sub> |
-| 330 | [whaley](https://github.com/whaleyxbt) <sub>&#64;whaleyxbt</sub> | **54** | 14 | <sub>serbia</sub> |
+| 327 | [whaley](https://github.com/whaleyxbt) <sub>&#64;whaleyxbt</sub> | **55** | 14 | <sub>serbia</sub> |
+| 328 | [Nikita Iudenkov](https://github.com/nyudenkov) <sub>&#64;nyudenkov</sub> | **54** | 70 | <sub>Novi Sad, Serbia</sub> |
+| 329 | [Andrey Sorokin](https://github.com/andgineer) <sub>&#64;andgineer</sub> | **54** | 58 | <sub>Novi Sad</sub> |
+| 330 | [David Čampar - Software Engineer](https://github.com/campar) <sub>&#64;campar</sub> | **54** | 20 | <sub>Novi Sad, Serbia</sub> |
 | 331 | [Nikola Tasić](https://github.com/7aske) <sub>&#64;7aske</sub> | **53** | 136 | <sub>Niš, Serbia</sub> |
 | 332 | [Bogdan Bebić](https://github.com/bogdanbebic) <sub>&#64;bogdanbebic</sub> | **53** | 38 | <sub>Belgrade, Serbia</sub> |
 | 333 | [Balša Bulatović](https://github.com/BulatovicBalsa) <sub>&#64;BulatovicBalsa</sub> | **53** | 36 | <sub>Novi Sad, Serbia</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/laimonas2g"><img src="https://avatars.githubusercontent.com/u/210674735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laimonas2g"><b>Laimonas</b></a><br><sub>&#64;laimonas2g</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">8</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/ArnCarveris"><img src="https://avatars.githubusercontent.com/u/783361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnCarveris"><b>Arn</b></a><br><sub>&#64;ArnCarveris</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">411</td>
-<td><sub>Vilnius</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/sergeykhbr"><img src="https://avatars.githubusercontent.com/u/14061675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergeykhbr"><b>Sergey</b></a><br><sub>&#64;sergeykhbr</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">10</td>
 <td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/ArnCarveris"><img src="https://avatars.githubusercontent.com/u/783361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnCarveris"><b>Arn</b></a><br><sub>&#64;ArnCarveris</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">411</td>
+<td><sub>Vilnius</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

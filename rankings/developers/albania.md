@@ -136,24 +136,24 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">197</td>
-<td><sub>Planet</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/jonatoni"><img src="https://avatars.githubusercontent.com/u/8283009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonatoni"><b>Jona Azizaj</b></a><br><sub>&#64;jonatoni</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">26</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/banago"><img src="https://avatars.githubusercontent.com/u/339914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banago"><b>Baki Goxhaj</b></a><br><sub>&#64;banago</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">28</td>
 <td><sub>Vlorë, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">197</td>
+<td><sub>Planet</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1676,7 +1676,7 @@
 | Shkoder | 7 | ▏ | #224 <a href="https://github.com/eriuni">&#64;eriuni</a> |
 | CET | 6 | ▏ | #3 <a href="https://github.com/gutogalego">&#64;gutogalego</a> |
 | Planet | 6 | ▏ | #11 <a href="https://github.com/NiazMorshed2007">&#64;NiazMorshed2007</a> |
-| Vlorë | 6 | ▏ | #19 <a href="https://github.com/banago">&#64;banago</a> |
+| Vlorë | 6 | ▏ | #18 <a href="https://github.com/banago">&#64;banago</a> |
 | Vlore | 4 | ▏ | #566 <a href="https://github.com/OlegDrobina">&#64;OlegDrobina</a> |
 | Albania tirane | 3 | ▏ | #64 <a href="https://github.com/AleksanderKoko">&#64;AleksanderKoko</a> |
 | Shkoder Albania | 3 | ▏ | #427 <a href="https://github.com/armandoxmarku">&#64;armandoxmarku</a> |

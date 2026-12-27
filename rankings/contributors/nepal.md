@@ -1236,9 +1236,9 @@
 | 392 | [Pratik Lamichhane](https://github.com/pratiklamichhane) <sub>&#64;pratiklamichhane</sub> | **191** | 5 | 175 | 0 | 0 |
 | 393 | [Laxman Poudel](https://github.com/iamlaxman) <sub>&#64;iamlaxman</sub> | **190** | 156 | 0 | 0 | 0 |
 | 394 | [Ashwin Khatiwada](https://github.com/ashwin1321) <sub>&#64;ashwin1321</sub> | **188** | 132 | 23 | 0 | 23 |
-| 395 | [Abishek chaulagain](https://github.com/abishek5225) <sub>&#64;abishek5225</sub> | **185** | 181 | 0 | 0 | 0 |
-| 396 | [Swornim](https://github.com/SwornimSanjel) <sub>&#64;SwornimSanjel</sub> | **185** | 160 | 0 | 0 | 0 |
-| 397 | [kzwkt](https://github.com/kzwkt) <sub>&#64;kzwkt</sub> | **185** | 151 | 2 | 0 | 0 |
+| 395 | [kzwkt](https://github.com/kzwkt) <sub>&#64;kzwkt</sub> | **186** | 152 | 2 | 0 | 0 |
+| 396 | [Abishek chaulagain](https://github.com/abishek5225) <sub>&#64;abishek5225</sub> | **185** | 181 | 0 | 0 | 0 |
+| 397 | [Swornim](https://github.com/SwornimSanjel) <sub>&#64;SwornimSanjel</sub> | **185** | 160 | 0 | 0 | 0 |
 | 398 | [Rashikraj Shrestha](https://github.com/Rashik-raj) <sub>&#64;Rashik-raj</sub> | **184** | 179 | 4 | 0 | 0 |
 | 399 | [Jeevan Koiri](https://github.com/jeevankoiri10) <sub>&#64;jeevankoiri10</sub> | **182** | 112 | 30 | 0 | 0 |
 | 400 | [Roshan Pokharel](https://github.com/Roshan-Pokharel) <sub>&#64;Roshan-Pokharel</sub> | **181** | 163 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,363 of 2,435 discovered developers (1,072 awaiting measurement).
+- **Measured:** 1,363 of 2,443 discovered developers (1,080 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

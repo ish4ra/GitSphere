@@ -978,8 +978,8 @@
 | 142 | [Davis](https://github.com/Davis-3450) <sub>&#64;Davis-3450</sub> | **734** | 689 | 14 | 0 | 2 |
 | 143 | [Jerson Tapias](https://github.com/programadorisgod) <sub>&#64;programadorisgod</sub> | **734** | 608 | 100 | 0 | 1 |
 | 144 | [Diego Cortés](https://github.com/Diegocortes15) <sub>&#64;Diegocortes15</sub> | **733** | 570 | 153 | 0 | 4 |
-| 145 | [Johan Villamil](https://github.com/johinsDev) <sub>&#64;johinsDev</sub> | **730** | 456 | 268 | 1 | 0 |
-| 146 | [Juan José Gallego Mesa](https://github.com/profejuanjosegallego) <sub>&#64;profejuanjosegallego</sub> | **729** | 612 | 33 | 0 | 0 |
+| 145 | [Juan José Gallego Mesa](https://github.com/profejuanjosegallego) <sub>&#64;profejuanjosegallego</sub> | **731** | 614 | 33 | 0 | 0 |
+| 146 | [Johan Villamil](https://github.com/johinsDev) <sub>&#64;johinsDev</sub> | **730** | 456 | 268 | 1 | 0 |
 | 147 | [Jorge Morales](https://github.com/luiferDev) <sub>&#64;luiferDev</sub> | **727** | 677 | 24 | 0 | 17 |
 | 148 | [ellis velandia caicedo](https://github.com/Ellisvelandia) <sub>&#64;Ellisvelandia</sub> | **720** | 709 | 2 | 0 | 0 |
 | 149 | [César Daniel Meneses Guevara](https://github.com/cedaniel200) <sub>&#64;cedaniel200</sub> | **705** | 455 | 211 | 0 | 28 |
@@ -1140,8 +1140,8 @@
 | 296 | [Ivan Camilo Rincon](https://github.com/Rincon10) <sub>&#64;Rincon10</sub> | **327** | 306 | 20 | 0 | 0 |
 | 297 | [Jean Pierre Ortiz Murcia](https://github.com/CoffeJeanCode) <sub>&#64;CoffeJeanCode</sub> | **327** | 294 | 23 | 0 | 0 |
 | 298 | [Jesús Martínez](https://github.com/lastHunter956) <sub>&#64;lastHunter956</sub> | **322** | 300 | 11 | 0 | 1 |
-| 299 | [URIAN VIERA](https://github.com/urian121) <sub>&#64;urian121</sub> | **321** | 292 | 2 | 0 | 0 |
-| 300 | [Andres Giraldo Arenas](https://github.com/andresganc) <sub>&#64;andresganc</sub> | **318** | 318 | 0 | 0 | 0 |
+| 299 | [Andres Giraldo Arenas](https://github.com/andresganc) <sub>&#64;andresganc</sub> | **318** | 318 | 0 | 0 | 0 |
+| 300 | [URIAN VIERA](https://github.com/urian121) <sub>&#64;urian121</sub> | **318** | 289 | 2 | 0 | 0 |
 | 301 | [Andres Montalvo](https://github.com/TakizawaXD) <sub>&#64;TakizawaXD</sub> | **318** | 282 | 1 | 0 | 0 |
 | 302 | [Sergio Andres Usma](https://github.com/sergio-usma) <sub>&#64;sergio-usma</sub> | **317** | 269 | 1 | 0 | 1 |
 | 303 | [Hernando Abella](https://github.com/hernandoabella) <sub>&#64;hernandoabella</sub> | **316** | 298 | 0 | 0 | 0 |

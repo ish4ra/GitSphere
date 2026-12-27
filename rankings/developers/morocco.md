@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/AyoubM490"><img src="https://avatars.githubusercontent.com/u/95053734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AyoubM490"><b>Ayoub Chahir</b></a><br><sub>&#64;AyoubM490</sub></td>
-<td align="right"><b>594</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">247</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/devops2626"><img src="https://avatars.githubusercontent.com/u/286506320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devops2626"><b>Barki Mustapha</b></a><br><sub>&#64;devops2626</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">261</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -835,14 +835,14 @@
 | 201 | [Mohamed Benhida](https://github.com/simoebenhida) <sub>&#64;simoebenhida</sub> | **155** | 109 | <sub>Marrakesh</sub> |
 | 202 | [Haytam Zanid](https://github.com/zHaytam) <sub>&#64;zHaytam</sub> | **155** | 66 | <sub>Morocco</sub> |
 | 203 | [vmod](https://github.com/msidqi) <sub>&#64;msidqi</sub> | **154** | 47 | <sub>Morocco</sub> |
-| 204 | [Abdelhadi HADDADI](https://github.com/a8delhadi) <sub>&#64;a8delhadi</sub> | **153** | 135 | <sub>Morocco</sub> |
-| 205 | [Estarossa](https://github.com/estarossa0) <sub>&#64;estarossa0</sub> | **153** | 37 | <sub>Morocco</sub> |
-| 206 | [Kaouthar EL BAKOURI](https://github.com/kaoutharElbakouri) <sub>&#64;kaoutharElbakouri</sub> | **153** | 12 | <sub>Morocco</sub> |
-| 207 | [Oumar M.](https://github.com/omimouni) <sub>&#64;omimouni</sub> | **153** | 8 | <sub>Morocco</sub> |
-| 208 | [ABDELHAKIM KHAOUITI](https://github.com/khaouitiabdelhakim) <sub>&#64;khaouitiabdelhakim</sub> | **152** | 103 | <sub>Casablanca - Morocco</sub> |
-| 209 | [Lahlou ibrahim](https://github.com/IbLahlou) <sub>&#64;IbLahlou</sub> | **152** | 63 | <sub>Casablanca</sub> |
-| 210 | [kaoutar Ouargani](https://github.com/kawakibb) <sub>&#64;kawakibb</sub> | **151** | 19 | <sub>Morocco, North Africa</sub> |
-| 211 | [ACTIVELY UPDATING LINKS UGHH &#124;&#124; Yarntie](https://github.com/Yarnt) <sub>&#64;Yarnt</sub> | **151** | 0 | <sub>JJBA/Bandom/DB areas on safe se…</sub> |
+| 204 | [Abdelhadi HADDADI](https://github.com/a8delhadi) <sub>&#64;a8delhadi</sub> | **153** | 135 | <sub>Tangier, Morocco</sub> |
+| 205 | [Lahlou ibrahim](https://github.com/IbLahlou) <sub>&#64;IbLahlou</sub> | **153** | 63 | <sub>Casablanca</sub> |
+| 206 | [Estarossa](https://github.com/estarossa0) <sub>&#64;estarossa0</sub> | **153** | 38 | <sub>Morocco</sub> |
+| 207 | [Kaouthar EL BAKOURI](https://github.com/kaoutharElbakouri) <sub>&#64;kaoutharElbakouri</sub> | **153** | 12 | <sub>Morocco</sub> |
+| 208 | [Oumar M.](https://github.com/omimouni) <sub>&#64;omimouni</sub> | **153** | 8 | <sub>Morocco</sub> |
+| 209 | [ABDELHAKIM KHAOUITI](https://github.com/khaouitiabdelhakim) <sub>&#64;khaouitiabdelhakim</sub> | **152** | 103 | <sub>Casablanca - Morocco</sub> |
+| 210 | [ACTIVELY UPDATING LINKS UGHH &#124;&#124; Yarntie](https://github.com/Yarnt) <sub>&#64;Yarnt</sub> | **152** | 0 | <sub>JJBA/Bandom/DB areas on safe se…</sub> |
+| 211 | [kaoutar Ouargani](https://github.com/kawakibb) <sub>&#64;kawakibb</sub> | **151** | 19 | <sub>Morocco, North Africa</sub> |
 | 212 | [Anas AIT BAHA](https://github.com/ans1genie) <sub>&#64;ans1genie</sub> | **150** | 154 | <sub>Morocco</sub> |
 | 213 | [ilyas zagaouch](https://github.com/zagaouch) <sub>&#64;zagaouch</sub> | **149** | 38 | <sub>morocco , fes</sub> |
 | 214 | [Yahya Ez-zainabi](https://github.com/yahyasemih) <sub>&#64;yahyasemih</sub> | **149** | 25 | <sub>Morocco</sub> |
@@ -1672,7 +1672,7 @@
 | Marrakech | 17 | █▏ | #19 <a href="https://github.com/benweet">&#64;benweet</a> |
 | Khouribga | 17 | █▏ | #48 <a href="https://github.com/aminelebrini">&#64;aminelebrini</a> |
 | Oujda | 12 | ▊ | #40 <a href="https://github.com/pborreli">&#64;pborreli</a> |
-| Tangier | 10 | ▋ | #7 <a href="https://github.com/ILyasZobair">&#64;ILyasZobair</a> |
+| Tangier | 11 | ▊ | #7 <a href="https://github.com/ILyasZobair">&#64;ILyasZobair</a> |
 | Marrakesh | 8 | ▌ | #60 <a href="https://github.com/aitmouddarkhaoula">&#64;aitmouddarkhaoula</a> |
 | fes | 8 | ▌ | #83 <a href="https://github.com/khalidrika">&#64;khalidrika</a> |
 | Kenitra | 7 | ▌ | #160 <a href="https://github.com/amilemia">&#64;amilemia</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

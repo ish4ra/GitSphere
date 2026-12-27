@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/kh4sh3i"><img src="https://avatars.githubusercontent.com/u/64693844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kh4sh3i"><b>mohsen khashei</b></a><br><sub>&#64;kh4sh3i</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">95</td>
 <td><sub>United Arab Emirates</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/yaroslav"><img src="https://avatars.githubusercontent.com/u/4277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaroslav"><b>Yaroslav Markin</b></a><br><sub>&#64;yaroslav</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>361</b></td>
 <td align="right">28</td>
 <td><sub>DXB</sub></td>
 </tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdekoCode"><b>Arick B</b></a><br><sub>&#64;NdekoCode</sub></td>
 <td align="right"><b>294</b></td>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><sub>Kigali, Kinshasa, Dubai, United Arab Emirates</sub></td>
 </tr>
 <tr>
@@ -852,21 +852,21 @@
 | 218 | [Jamal Salem](https://github.com/jamal-salem) <sub>&#64;jamal-salem</sub> | **160** | 18 | <sub>UAE - AL ain - Abu Dhabi</sub> |
 | 219 | [Mohamed Ashraf](https://github.com/MohmmedAshraf) <sub>&#64;MohmmedAshraf</sub> | **159** | 37 | <sub>UAE, Dubai</sub> |
 | 220 | [Khang Nhat Hoang Vo](https://github.com/nhatkhangcs) <sub>&#64;nhatkhangcs</sub> | **159** | 24 | <sub>Masdar City, Abu Dhabi, United…</sub> |
-| 221 | [Huzaifa Ahmed](https://github.com/Huzaifaahmed20) <sub>&#64;Huzaifaahmed20</sub> | **158** | 162 | <sub>Dubai, United Arab Emirates</sub> |
-| 222 | [MohammadReza Tayyebi](https://github.com/tayyebi) <sub>&#64;tayyebi</sub> | **158** | 114 | <sub>Abu-Dhabi, UAE</sub> |
-| 223 | [Sri Harsha](https://github.com/hardlyhuman) <sub>&#64;hardlyhuman</sub> | **157** | 200 | <sub>Abudhabi</sub> |
+| 221 | [Roan](https://github.com/roan-maverick) <sub>&#64;roan-maverick</sub> | **159** | 10 | <sub>Dubai</sub> |
+| 222 | [Huzaifa Ahmed](https://github.com/Huzaifaahmed20) <sub>&#64;Huzaifaahmed20</sub> | **158** | 162 | <sub>Dubai, United Arab Emirates</sub> |
+| 223 | [MohammadReza Tayyebi](https://github.com/tayyebi) <sub>&#64;tayyebi</sub> | **158** | 114 | <sub>Abu-Dhabi, UAE</sub> |
 | 224 | [Prashanth Sams](https://github.com/prashanth-sams) <sub>&#64;prashanth-sams</sub> | **157** | 129 | <sub>United Arab Emirates</sub> |
-| 225 | [Samuel Cardillo](https://github.com/samuelcardillo) <sub>&#64;samuelcardillo</sub> | **157** | 36 | <sub>Dubai, UAE</sub> |
-| 226 | [Haseeb Heaven](https://github.com/haseeb-heaven) <sub>&#64;haseeb-heaven</sub> | **157** | 25 | <sub>Dubai,United Arab Emirates</sub> |
-| 227 | [Ramoun](https://github.com/OmarRamoun) <sub>&#64;OmarRamoun</sub> | **157** | 24 | <sub>U.A.E</sub> |
-| 228 | [Manav Arya Singh](https://github.com/Manavarya09) <sub>&#64;Manavarya09</sub> | **156** | 229 | <sub>Dubai</sub> |
-| 229 | [Boris Povod](https://github.com/borispovod) <sub>&#64;borispovod</sub> | **156** | 87 | <sub>UAE, Dubai</sub> |
-| 230 | [Lasttrader](https://github.com/Lasttrader) <sub>&#64;Lasttrader</sub> | **156** | 39 | <sub>Dubai</sub> |
-| 231 | [Recep](https://github.com/rcpzen) <sub>&#64;rcpzen</sub> | **156** | 20 | <sub>Dubai</sub> |
+| 225 | [Samuel Cardillo](https://github.com/samuelcardillo) <sub>&#64;samuelcardillo</sub> | **157** | 37 | <sub>Dubai, UAE</sub> |
+| 226 | [Ramoun](https://github.com/OmarRamoun) <sub>&#64;OmarRamoun</sub> | **157** | 24 | <sub>U.A.E</sub> |
+| 227 | [Manav Arya Singh](https://github.com/Manavarya09) <sub>&#64;Manavarya09</sub> | **156** | 229 | <sub>Dubai</sub> |
+| 228 | [Boris Povod](https://github.com/borispovod) <sub>&#64;borispovod</sub> | **156** | 87 | <sub>UAE, Dubai</sub> |
+| 229 | [Lasttrader](https://github.com/Lasttrader) <sub>&#64;Lasttrader</sub> | **156** | 39 | <sub>Dubai</sub> |
+| 230 | [Recep](https://github.com/rcpzen) <sub>&#64;rcpzen</sub> | **156** | 20 | <sub>Dubai</sub> |
+| 231 | [Haseeb Heaven](https://github.com/haseeb-heaven) <sub>&#64;haseeb-heaven</sub> | **156** | 16 | <sub>Dubai,United Arab Emirates</sub> |
 | 232 | [Mohamed Tarek](https://github.com/mohdibntarek) <sub>&#64;mohdibntarek</sub> | **155** | 165 | <sub>Sharjah, UAE</sub> |
-| 233 | [dev-aly3n](https://github.com/dev-aly3n) <sub>&#64;dev-aly3n</sub> | **155** | 49 | <sub>Dubai</sub> |
+| 233 | [Sri Harsha](https://github.com/hardlyhuman) <sub>&#64;hardlyhuman</sub> | **154** | 200 | <sub>Abudhabi</sub> |
 | 234 | [Sangam Singh](https://github.com/codersangam) <sub>&#64;codersangam</sub> | **154** | 67 | <sub>Dubai, UAE</sub> |
-| 235 | [Roan](https://github.com/roan-maverick) <sub>&#64;roan-maverick</sub> | **154** | 10 | <sub>Dubai</sub> |
+| 235 | [dev-aly3n](https://github.com/dev-aly3n) <sub>&#64;dev-aly3n</sub> | **154** | 49 | <sub>Dubai</sub> |
 | 236 | [Ali Hosam](https://github.com/AliHosaam) <sub>&#64;AliHosaam</sub> | **153** | 26 | <sub>United Arab Emirates Dubai</sub> |
 | 237 | [AMEER KOTTA](https://github.com/AMEERKOTTA) <sub>&#64;AMEERKOTTA</sub> | **152** | 51 | <sub>Dubai</sub> |
 | 238 | [JoeVenner](https://github.com/joeVenner) <sub>&#64;joeVenner</sub> | **151** | 60 | <sub>UAE</sub> |
@@ -1670,7 +1670,7 @@
 | Abu Dhabi | 138 | ██ | #5 <a href="https://github.com/batermj">&#64;batermj</a> |
 | Sharjah | 10 | ▏ | #167 <a href="https://github.com/prof-oguzergin">&#64;prof-oguzergin</a> |
 | Dubai - United Arab Emirates | 5 | ▏ | #133 <a href="https://github.com/AlanBinu007">&#64;AlanBinu007</a> |
-| AbuDhabi | 4 | ▏ | #223 <a href="https://github.com/hardlyhuman">&#64;hardlyhuman</a> |
+| AbuDhabi | 4 | ▏ | #233 <a href="https://github.com/hardlyhuman">&#64;hardlyhuman</a> |
 | Masdar City | 3 | ▏ | #220 <a href="https://github.com/nhatkhangcs">&#64;nhatkhangcs</a> |
 | Ajman | 3 | ▏ | #425 <a href="https://github.com/nisarnis-prog">&#64;nisarnis-prog</a> |
 

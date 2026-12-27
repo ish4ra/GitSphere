@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rabestro"><img src="https://avatars.githubusercontent.com/u/52966251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rabestro"><b>Jegors Čemisovs</b></a><br><sub>&#64;rabestro · 115 followers</sub></td>
-<td align="right"><b>5,680</b></td>
-<td align="right">3,488</td>
-<td align="right">1,401</td>
-<td align="right">38</td>
-<td align="right">744</td>
+<td align="right"><b>6,078</b></td>
+<td align="right">3,757</td>
+<td align="right">1,508</td>
+<td align="right">40</td>
+<td align="right">764</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jegors Čemisovs](https://github.com/rabestro) <sub>&#64;rabestro</sub> | **1,401** | #2 |
+| 🥇 | [Jegors Čemisovs](https://github.com/rabestro) <sub>&#64;rabestro</sub> | **1,508** | #2 |
 | 🥈 | [Kristaps Karlsons](https://github.com/skakri) <sub>&#64;skakri</sub> | **932** | #5 |
 | 🥉 | [Tedis Rozenfelds](https://github.com/Ted-Rose) <sub>&#64;Ted-Rose</sub> | **925** | #11 |
 | 4 | [Ervins Strauhmanis](https://github.com/resoltico) <sub>&#64;resoltico</sub> | **659** | #3 |
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Kristaps Karlsons](https://github.com/skakri) <sub>&#64;skakri</sub> | **902** | #5 |
-| 🥈 | [Jegors Čemisovs](https://github.com/rabestro) <sub>&#64;rabestro</sub> | **744** | #2 |
+| 🥈 | [Jegors Čemisovs](https://github.com/rabestro) <sub>&#64;rabestro</sub> | **764** | #2 |
 | 🥉 | [Vladimir Sorokin](https://github.com/sorokin-vladimir) <sub>&#64;sorokin-vladimir</sub> | **378** | #15 |
 | 4 | [Alberts Liepiņš](https://github.com/borderss) <sub>&#64;borderss</sub> | **337** | #65 |
 | 5 | [Dmitry Vrublevsky](https://github.com/FylmTM) <sub>&#64;FylmTM</sub> | **329** | #42 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,260 discovered developers (960 awaiting measurement).
+- **Measured:** 1,300 of 2,319 discovered developers (1,019 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 43 of 136 in round 1.

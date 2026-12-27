@@ -558,11 +558,11 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/michielbdejong"><img src="https://avatars.githubusercontent.com/u/408412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michielbdejong"><b>Michiel de Jong</b></a><br><sub>&#64;michielbdejong · 358 followers</sub></td>
-<td align="right"><b>5,415</b></td>
-<td align="right">2,705</td>
-<td align="right">2,075</td>
+<td align="right"><b>5,471</b></td>
+<td align="right">2,710</td>
+<td align="right">2,115</td>
 <td align="right">9</td>
-<td align="right">612</td>
+<td align="right">622</td>
 </tr>
 <tr>
 <td align="right">61</td>

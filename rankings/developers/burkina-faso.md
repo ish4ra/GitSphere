@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">17</td>
-<td><sub>Ouagadougou,BURKINA FASO</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/sokevinjonas"><img src="https://avatars.githubusercontent.com/u/142751744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokevinjonas"><b>SO Kevin Jonas Gningnabe</b></a><br><sub>&#64;sokevinjonas</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">97</td>
 <td><sub>BURKINA FASO</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">19</td>
+<td><sub>Ouagadougou,BURKINA FASO</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>

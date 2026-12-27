@@ -881,7 +881,7 @@
 | 247 | [Peder Bergebakken Sundt](https://github.com/pbsds) <sub>&#64;pbsds</sub> | **163** | 116 | <sub>Norway, Trondheim</sub> |
 | 248 | [Atle Mo](https://github.com/atlemo) <sub>&#64;atlemo</sub> | **163** | 13 | <sub>Nesodden, Norway</sub> |
 | 249 | [Exordium](https://github.com/ExordiumX) <sub>&#64;ExordiumX</sub> | **163** | 10 | <sub>Norway</sub> |
-| 250 | [Adrian](https://github.com/hypervisor) <sub>&#64;hypervisor</sub> | **162** | 32 | <sub>Bergen, Norway</sub> |
+| 250 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **162** | 163 | <sub>Bergen, Norway</sub> |
 
 </details>
 
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **161** | 163 | <sub>Bergen, Norway</sub> |
-| 252 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 155 | <sub>Norway</sub> |
+| 251 | [Adrian](https://github.com/hypervisor) <sub>&#64;hypervisor</sub> | **162** | 32 | <sub>Bergen, Norway</sub> |
+| 252 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 157 | <sub>Norway</sub> |
 | 253 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **161** | 64 | <sub>Oslo</sub> |
 | 254 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **161** | 62 | <sub>Oslo</sub> |
 | 255 | [Ronny Bergmann](https://github.com/kellertuer) <sub>&#64;kellertuer</sub> | **160** | 32 | <sub>Trondheim</sub> |

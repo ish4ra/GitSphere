@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Mubder"><img src="https://avatars.githubusercontent.com/u/46130504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubder"><b>Mubder Alfaris</b></a><br><sub>&#64;Mubder</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -1566,7 +1566,7 @@
 | 908 | [Zak Ali](https://github.com/zak965) <sub>&#64;zak965</sub> | **1** | 0 | <sub>Kuwait</sub> |
 | 909 | [Karthik Ramadoss](https://github.com/karthik-ramadoss) <sub>&#64;karthik-ramadoss</sub> | **0** | 535 | <sub>Kuwait</sub> |
 | 910 | [Mohamed Maghrabi](https://github.com/MohamedMaghrby) <sub>&#64;MohamedMaghrby</sub> | **0** | 475 | <sub>Kuwait</sub> |
-| 911 | [tareq](https://github.com/tareqsultan) <sub>&#64;tareqsultan</sub> | **0** | 137 | <sub>kuwait</sub> |
+| 911 | [tareq](https://github.com/tareqsultan) <sub>&#64;tareqsultan</sub> | **0** | 139 | <sub>kuwait</sub> |
 | 912 | [Yousuf](https://github.com/yousuf1sg) <sub>&#64;yousuf1sg</sub> | **0** | 97 | <sub>Kuwait</sub> |
 | 913 | [Abdulrahman Alfahad](https://github.com/Abdulrahman-G-Alfahad) <sub>&#64;Abdulrahman-G-Alfahad</sub> | **0** | 81 | <sub>Kuwait</sub> |
 | 914 | [Razan AlShatti](https://github.com/Razanalshatti) <sub>&#64;Razanalshatti</sub> | **0** | 59 | <sub>kuwait</sub> |

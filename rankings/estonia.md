@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/LumexUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumexUI/lumexui"><b>LumexUI/lumexui</b></a> <sub>archived</sub><br><sub>🚀 A versatile Blazor UI library built using Tailwind CSS.</sub></td>
-<td align="right"><b>523</b></td>
-<td align="right">33</td>
-<td>C#</td>
+<td><img src="https://github.com/Perdolique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Perdolique/PETOOH"><b>Perdolique/PETOOH</b></a><br><sub>( a fundamentally new programming language )&gt;🐓</sub></td>
+<td align="right"><b>522</b></td>
+<td align="right">41</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -735,12 +735,12 @@
 | TypeScript | 20 | ████████ | 54k | #3 <a href="https://github.com/nodemailer/nodemailer">nodemailer/nodemailer</a> |
 | JavaScript | 15 | ██████ | 37k | #2 <a href="https://github.com/ersinkoc/phonebox">ersinkoc/phonebox</a> |
 | Java | 8 | ███▎ | 11k | #10 <a href="https://github.com/s4kibs4mi/java-developer-roadmap">s4kibs4mi/java-developer-roadmap</a> |
-| C# | 7 | ██▊ | 37k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |
 | Go | 7 | ██▊ | 22k | #5 <a href="https://github.com/bxcodec/go-clean-arch">bxcodec/go-clean-arch</a> |
 | Rust | 7 | ██▊ | 5.3k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
+| C# | 6 | ██▍ | 36k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |
 | No language detected | 6 | ██▍ | 11k | #8 <a href="https://github.com/Wolg/awesome-swift">Wolg/awesome-swift</a> |
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
-| C++ | 4 | █▋ | 22k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
+| C++ | 5 | ██ | 23k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 523 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 522 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 38 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

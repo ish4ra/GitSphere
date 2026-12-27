@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/Neurotech-HQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Neurotech-HQ/heyoo"><b>Neurotech-HQ/heyoo</b></a><br><sub>Opensource python wrapper to WhatsApp Cloud API</sub></td>
 <td align="right"><b>513</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td>Python</td>
 </tr>
 <tr>

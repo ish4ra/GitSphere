@@ -710,9 +710,9 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Ghantoos7"><img src="https://avatars.githubusercontent.com/u/94653514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghantoos7"><b>Georgio Ghnatios</b></a><br><sub>&#64;Ghantoos7</sub></td>
+<td><a href="https://github.com/Ghantoos7"><img src="https://avatars.githubusercontent.com/u/94653514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghantoos7"><b>Georgio Ghnatos</b></a><br><sub>&#64;Ghantoos7</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>

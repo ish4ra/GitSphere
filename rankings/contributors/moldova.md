@@ -647,6 +647,15 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/strdr4605"><img src="https://avatars.githubusercontent.com/u/16056918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strdr4605"><b>Dragoș Străinu</b></a><br><sub>&#64;strdr4605 · 103 followers</sub></td>
+<td align="right"><b>707</b></td>
+<td align="right">581</td>
+<td align="right">79</td>
+<td align="right">7</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/gurdiga"><img src="https://avatars.githubusercontent.com/u/53922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gurdiga"><b>Vlad GURDIGA</b></a><br><sub>&#64;gurdiga · 53 followers</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">669</td>
@@ -655,22 +664,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/av3r6un"><img src="https://avatars.githubusercontent.com/u/115494073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/av3r6un"><b>Alex</b></a><br><sub>&#64;av3r6un · 0 followers</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">493</td>
 <td align="right">187</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/strdr4605"><img src="https://avatars.githubusercontent.com/u/16056918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strdr4605"><b>Dragoș Străinu</b></a><br><sub>&#64;strdr4605 · 103 followers</sub></td>
-<td align="right"><b>670</b></td>
-<td align="right">550</td>
-<td align="right">75</td>
-<td align="right">6</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -818,21 +818,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/evisoft"><img src="https://avatars.githubusercontent.com/u/664064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evisoft"><b>Vitalie Esanu</b></a><br><sub>&#64;evisoft · 61 followers</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">453</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/Object905"><img src="https://avatars.githubusercontent.com/u/6928530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Object905"><b>Zverev Konstantin</b></a><br><sub>&#64;Object905 · 16 followers</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">310</td>
 <td align="right">123</td>
 <td align="right">3</td>
 <td align="right">48</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/evisoft"><img src="https://avatars.githubusercontent.com/u/664064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evisoft"><b>Vitalie Esanu</b></a><br><sub>&#64;evisoft · 61 followers</sub></td>
+<td align="right"><b>492</b></td>
+<td align="right">452</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1883,7 +1883,7 @@
 - **Measured:** 1,300 of 1,758 discovered developers (458 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 108 of 126 in round 2.
+- **Location discovery:** term 111 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

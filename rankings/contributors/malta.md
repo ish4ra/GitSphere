@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terranc"><b>Terran</b></a><br><sub>&#64;terranc · 59 followers</sub></td>
-<td align="right"><b>2,835</b></td>
-<td align="right">2,740</td>
-<td align="right">3</td>
+<td align="right"><b>2,841</b></td>
+<td align="right">2,748</td>
+<td align="right">4</td>
 <td align="right">0</td>
-<td align="right">57</td>
+<td align="right">55</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -297,10 +297,10 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbj"><b>Markus Schirp</b></a><br><sub>&#64;mbj · 295 followers</sub></td>
-<td align="right"><b>1,267</b></td>
-<td align="right">910</td>
-<td align="right">271</td>
-<td align="right">81</td>
+<td align="right"><b>1,262</b></td>
+<td align="right">902</td>
+<td align="right">270</td>
+<td align="right">85</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1719,7 +1719,7 @@
 | 7 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **140** | #29 |
 | 8 | [Olli Janatuinen](https://github.com/olljanat) <sub>&#64;olljanat</sub> | **135** | #43 |
 | 9 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **90** | #7 |
-| 10 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **81** | #31 |
+| 10 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **85** | #31 |
 
 </details>
 

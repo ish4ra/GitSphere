@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/atimofeev"><img src="https://avatars.githubusercontent.com/u/39891735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atimofeev"><b>Artem Timofeev</b></a><br><sub>&#64;atimofeev</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">25</td>
-<td><sub>Budva, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/DeVuDeveloper"><img src="https://avatars.githubusercontent.com/u/93735137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeVuDeveloper"><b>DeVuDeveloper</b></a><br><sub>&#64;DeVuDeveloper</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">89</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/miraries"><img src="https://avatars.githubusercontent.com/u/4648498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miraries"><b>Ivan K</b></a><br><sub>&#64;miraries</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">56</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/borko-rajkovic"><img src="https://avatars.githubusercontent.com/u/12832253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borko-rajkovic"><b>Borko</b></a><br><sub>&#64;borko-rajkovic</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">42</td>
 <td><sub>Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/atimofeev"><img src="https://avatars.githubusercontent.com/u/39891735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atimofeev"><b>Artem Timofeev</b></a><br><sub>&#64;atimofeev</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">26</td>
+<td><sub>Budva, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

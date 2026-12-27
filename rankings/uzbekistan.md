@@ -130,15 +130,15 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Karimov-Akbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karimov-Akbar/sa-coop"><b>Karimov-Akbar/sa-coop</b></a><br><sub>Cooperative mod for GTA: San Andreas</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">56</td>
+<td align="right"><b>502</b></td>
+<td align="right">58</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
-<td align="right"><b>493</b></td>
-<td align="right">87</td>
+<td align="right"><b>494</b></td>
+<td align="right">88</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | PHP | 3 | ▉ | 402 | #41 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 1.0k | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
-| Go | 2 | ▋ | 582 | #17 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| Go | 2 | ▋ | 583 | #17 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 318 | #40 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Dart | 2 | ▋ | 216 | #66 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | Vue | 1 | ▎ | 457 | #18 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |

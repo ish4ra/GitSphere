@@ -305,14 +305,14 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rockz5555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rockz5555/NFG-Multi-Crack"><b>rockz5555/NFG-Multi-Crack</b></a><br><sub>Ultimate Android Toolkit</sub></td>
-<td align="right"><b>504</b></td>
+<td align="right"><b>503</b></td>
 <td align="right">32</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/my-internet"><b>sameerasw/my-internet</b></a><br><sub>Custom CSS to make the web transparent, beautiful and zen. Main style repo for the Zen Internet add-on</sub></td>
-<td align="right"><b>497</b></td>
+<td align="right"><b>498</b></td>
 <td align="right">144</td>
 <td>CSS</td>
 </tr>

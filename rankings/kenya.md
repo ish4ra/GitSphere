@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/etemesi254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etemesi254/zune-image"><b>etemesi254/zune-image</b></a><br><sub>A fast and memory efficient image library in Rust</sub></td>
 <td align="right"><b>521</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>Rust</td>
 </tr>
 <tr>

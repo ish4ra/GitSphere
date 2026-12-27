@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixin27"><b>Kyaw Zayar Tun</b></a><br><sub>&#64;mixin27 · 153 followers</sub></td>
+<td><a href="https://github.com/mixin27"><img src="https://avatars.githubusercontent.com/u/12999232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixin27"><b>Kyaw Zayar Tun</b></a><br><sub>&#64;mixin27 · 154 followers</sub></td>
 <td align="right"><b>2,229</b></td>
 <td align="right">1,778</td>
 <td align="right">361</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/nainghtetlinn"><img src="https://avatars.githubusercontent.com/u/94533903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nainghtetlinn"><b>Naing Htet Linn</b></a><br><sub>&#64;nainghtetlinn · 30 followers</sub></td>
+<td><a href="https://github.com/nainghtetlinn"><img src="https://avatars.githubusercontent.com/u/94533903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nainghtetlinn"><b>Naing Htet Linn</b></a><br><sub>&#64;nainghtetlinn · 31 followers</sub></td>
 <td align="right"><b>857</b></td>
 <td align="right">827</td>
 <td align="right">11</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/KhitMinnyo"><img src="https://avatars.githubusercontent.com/u/31130776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhitMinnyo"><b>KhitMinnyo</b></a><br><sub>&#64;KhitMinnyo · 159 followers</sub></td>
+<td><a href="https://github.com/KhitMinnyo"><img src="https://avatars.githubusercontent.com/u/31130776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhitMinnyo"><b>KhitMinnyo</b></a><br><sub>&#64;KhitMinnyo · 160 followers</sub></td>
 <td align="right"><b>561</b></td>
 <td align="right">545</td>
 <td align="right">0</td>
@@ -1597,9 +1597,9 @@
 | 745 | [BhoneMyat](https://github.com/bhone121212) <sub>&#64;bhone121212</sub> | **12** | 7 | 1 | 0 | 0 |
 | 746 | [Zaw Min Tun](https://github.com/zawmorntwan) <sub>&#64;zawmorntwan</sub> | **12** | 7 | 0 | 0 | 0 |
 | 747 | [Kyaw Myo Thant](https://github.com/kaungthant-w) <sub>&#64;kaungthant-w</sub> | **12** | 7 | 0 | 0 | 0 |
-| 748 | [Wai Minn Aung](https://github.com/waiminn) <sub>&#64;waiminn</sub> | **12** | 1 | 1 | 0 | 0 |
-| 749 | [Kyaw Myo Hlaing](https://github.com/kyawmyohlaing) <sub>&#64;kyawmyohlaing</sub> | **12** | 1 | 0 | 0 | 0 |
-| 750 | [ztp.mdy](https://github.com/Z-mdy) <sub>&#64;Z-mdy</sub> | **12** | 1 | 0 | 0 | 0 |
+| 748 | [Win Than Htike](https://github.com/win-than-htike) <sub>&#64;win-than-htike</sub> | **12** | 4 | 0 | 2 | 0 |
+| 749 | [Wai Minn Aung](https://github.com/waiminn) <sub>&#64;waiminn</sub> | **12** | 1 | 1 | 0 | 0 |
+| 750 | [Kyaw Myo Hlaing](https://github.com/kyawmyohlaing) <sub>&#64;kyawmyohlaing</sub> | **12** | 1 | 0 | 0 | 0 |
 
 </details>
 
@@ -1608,15 +1608,15 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Aung Ko Ko](https://github.com/aungkoko-coding) <sub>&#64;aungkoko-coding</sub> | **11** | 9 | 0 | 0 | 0 |
-| 752 | [Mya Than Htet](https://github.com/MyaThanHtet) <sub>&#64;MyaThanHtet</sub> | **11** | 9 | 0 | 0 | 0 |
-| 753 | [Khun Zin Shine](https://github.com/khunzinshine) <sub>&#64;khunzinshine</sub> | **11** | 9 | 0 | 0 | 0 |
-| 754 | [Ma Su Mon Hlaing](https://github.com/SuMonHlaing) <sub>&#64;SuMonHlaing</sub> | **11** | 9 | 0 | 0 | 0 |
-| 755 | [Thar Htet](https://github.com/kotharthar) <sub>&#64;kotharthar</sub> | **11** | 8 | 0 | 0 | 0 |
-| 756 | [Wai Hlan Kaung](https://github.com/Waihlan103) <sub>&#64;Waihlan103</sub> | **11** | 8 | 0 | 0 | 0 |
-| 757 | [NCK](https://github.com/Trion) <sub>&#64;Trion</sub> | **11** | 5 | 0 | 0 | 0 |
-| 758 | [SoeHtetAung](https://github.com/SHA85) <sub>&#64;SHA85</sub> | **11** | 5 | 2 | 0 | 1 |
-| 759 | [Win Than Htike](https://github.com/win-than-htike) <sub>&#64;win-than-htike</sub> | **11** | 4 | 0 | 2 | 0 |
+| 751 | [ztp.mdy](https://github.com/Z-mdy) <sub>&#64;Z-mdy</sub> | **12** | 1 | 0 | 0 | 0 |
+| 752 | [Aung Ko Ko](https://github.com/aungkoko-coding) <sub>&#64;aungkoko-coding</sub> | **11** | 9 | 0 | 0 | 0 |
+| 753 | [Mya Than Htet](https://github.com/MyaThanHtet) <sub>&#64;MyaThanHtet</sub> | **11** | 9 | 0 | 0 | 0 |
+| 754 | [Khun Zin Shine](https://github.com/khunzinshine) <sub>&#64;khunzinshine</sub> | **11** | 9 | 0 | 0 | 0 |
+| 755 | [Ma Su Mon Hlaing](https://github.com/SuMonHlaing) <sub>&#64;SuMonHlaing</sub> | **11** | 9 | 0 | 0 | 0 |
+| 756 | [Thar Htet](https://github.com/kotharthar) <sub>&#64;kotharthar</sub> | **11** | 8 | 0 | 0 | 0 |
+| 757 | [Wai Hlan Kaung](https://github.com/Waihlan103) <sub>&#64;Waihlan103</sub> | **11** | 8 | 0 | 0 | 0 |
+| 758 | [NCK](https://github.com/Trion) <sub>&#64;Trion</sub> | **11** | 5 | 0 | 0 | 0 |
+| 759 | [SoeHtetAung](https://github.com/SHA85) <sub>&#64;SHA85</sub> | **11** | 5 | 2 | 0 | 1 |
 | 760 | [Han](https://github.com/zhan14676-art) <sub>&#64;zhan14676-art</sub> | **11** | 4 | 0 | 0 | 0 |
 | 761 | [Sai Yan Naing ( Leon )](https://github.com/SaiYanNaing23) <sub>&#64;SaiYanNaing23</sub> | **11** | 3 | 0 | 0 | 0 |
 | 762 | [Myo Ko](https://github.com/MyoMinKo1011) <sub>&#64;MyoMinKo1011</sub> | **11** | 1 | 1 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,373 discovered developers (1,073 awaiting measurement).
+- **Measured:** 1,300 of 2,382 discovered developers (1,082 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 40 of 161 in round 1.
+- **Location discovery:** term 43 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

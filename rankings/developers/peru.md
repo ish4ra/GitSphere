@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UltiRequiem"><b>Eliaz Bobadilla</b></a><br><sub>&#64;UltiRequiem</sub></td>
 <td align="right"><b>263</b></td>
-<td align="right">329</td>
+<td align="right">328</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">32</td>
+<td><sub>Perú</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/jesus-canales"><img src="https://avatars.githubusercontent.com/u/177686251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesus-canales"><b>Jesús Canales</b></a><br><sub>&#64;jesus-canales</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">9</td>
 <td><sub>Lima, Perú</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">32</td>
-<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -952,45 +952,45 @@
 | 310 | [Kevin Quispe Aquise](https://github.com/Kevincarlosqa) <sub>&#64;Kevincarlosqa</sub> | **38** | 62 | <sub>Arequipa - Peru</sub> |
 | 311 | [hebert villafuerte](https://github.com/hebertdev) <sub>&#64;hebertdev</sub> | **38** | 57 | <sub>Arequipa - Peru</sub> |
 | 312 | [Dennis](https://github.com/dairdev) <sub>&#64;dairdev</sub> | **38** | 54 | <sub>Peru</sub> |
-| 313 | [Jhonatan Macazana](https://github.com/jhonatanmacazana) <sub>&#64;jhonatanmacazana</sub> | **38** | 47 | <sub>Lima, Peru</sub> |
-| 314 | [Joao Huamán](https://github.com/joaohenry23) <sub>&#64;joaohenry23</sub> | **38** | 6 | <sub>Lima, Peru</sub> |
-| 315 | [DeepSecurity](https://github.com/DeepSecurity-Pe) <sub>&#64;DeepSecurity-Pe</sub> | **38** | 0 | <sub>Perú</sub> |
-| 316 | [rcrd](https://github.com/rqbazan) <sub>&#64;rqbazan</sub> | **37** | 78 | <sub>Peru</sub> |
-| 317 | [Joel Ventura](https://github.com/Kelvin-Joel) <sub>&#64;Kelvin-Joel</sub> | **37** | 51 | <sub>Chiclayo Peru</sub> |
-| 318 | [Sergio Zambrano](https://github.com/sergiomauz) <sub>&#64;sergiomauz</sub> | **37** | 19 | <sub>Tacna, Peru</sub> |
-| 319 | [José Luis Corcuera Bárcena](https://github.com/jlcorcuera) <sub>&#64;jlcorcuera</sub> | **37** | 16 | <sub>Lima, Peru</sub> |
-| 320 | [Mariana Linares Olivera](https://github.com/sochologa) <sub>&#64;sochologa</sub> | **37** | 12 | <sub>Lima, Peru</sub> |
-| 321 | [André Távara](https://github.com/And0re) <sub>&#64;And0re</sub> | **37** | 11 | <sub>Lima, Peru</sub> |
-| 322 | [Victor Maye](https://github.com/valec3) <sub>&#64;valec3</sub> | **36** | 179 | <sub>Peru</sub> |
-| 323 | [Octavio Lafourcade](https://github.com/tavolafourcade) <sub>&#64;tavolafourcade</sub> | **36** | 153 | <sub>Peru</sub> |
-| 324 | [Kenny](https://github.com/mokuzaru) <sub>&#64;mokuzaru</sub> | **36** | 133 | <sub>Lima, Peru</sub> |
-| 325 | [3RN35T0#93](https://github.com/AlonsoErnesto) <sub>&#64;AlonsoErnesto</sub> | **36** | 118 | <sub>Peru</sub> |
-| 326 | [Samuel Ospina](https://github.com/android-sos) <sub>&#64;android-sos</sub> | **36** | 81 | <sub>Peru, Lima.</sub> |
-| 327 | [Patrick Zurita](https://github.com/PatrickZurita) <sub>&#64;PatrickZurita</sub> | **36** | 25 | <sub>Lima, Peru</sub> |
-| 328 | [Alonso Falconi](https://github.com/alonsofalconi) <sub>&#64;alonsofalconi</sub> | **36** | 0 | <sub>Lima, Peru</sub> |
-| 329 | [Kerry](https://github.com/kerpie) <sub>&#64;kerpie</sub> | **35** | 44 | <sub>Tacna, Peru</sub> |
-| 330 | [Fátima Gallardo](https://github.com/FatimaGR) <sub>&#64;FatimaGR</sub> | **35** | 33 | <sub>Lima, Peru</sub> |
-| 331 | [Leonardo Alegría](https://github.com/leonardo-alegria) <sub>&#64;leonardo-alegria</sub> | **35** | 1 | <sub>Peru</sub> |
-| 332 | [miglio esaud](https://github.com/mig1098) <sub>&#64;mig1098</sub> | **34** | 216 | <sub>Peru, Lima</sub> |
-| 333 | [Alexander Príncipe Tolentino](https://github.com/AlexanderPrincipe) <sub>&#64;AlexanderPrincipe</sub> | **34** | 100 | <sub>Peru, Lima</sub> |
-| 334 | [Daniela Gonzales](https://github.com/Danielalab) <sub>&#64;Danielalab</sub> | **34** | 99 | <sub>Peru</sub> |
-| 335 | [Paúl Díaz Navarrete](https://github.com/paulrrdiaz) <sub>&#64;paulrrdiaz</sub> | **34** | 63 | <sub>Lima, Peru</sub> |
-| 336 | [Vilma Romero](https://github.com/VilmaRomero) <sub>&#64;VilmaRomero</sub> | **34** | 53 | <sub>Lima, Peru</sub> |
-| 337 | [d4n](https://github.com/d4n3436) <sub>&#64;d4n3436</sub> | **34** | 21 | <sub>Peru</sub> |
-| 338 | [Jorge Chamorro](https://github.com/darkJCdark) <sub>&#64;darkJCdark</sub> | **34** | 17 | <sub>San Miguel, Lima, Peru</sub> |
-| 339 | [Jorge Morales](https://github.com/jmoralesv) <sub>&#64;jmoralesv</sub> | **34** | 17 | <sub>Lima, Peru</sub> |
-| 340 | [Harold Eustaquio](https://github.com/haroldeustaquio) <sub>&#64;haroldeustaquio</sub> | **34** | 15 | <sub>Peru</sub> |
-| 341 | [Catherine Rivas](https://github.com/CatRivas) <sub>&#64;CatRivas</sub> | **34** | 14 | <sub>Lima, Peru</sub> |
-| 342 | [NextKool](https://github.com/NextKool) <sub>&#64;NextKool</sub> | **34** | 13 | <sub>Peru</sub> |
-| 343 | [Joel Barrantes Palacios](https://github.com/joelbarranteswins) <sub>&#64;joelbarranteswins</sub> | **34** | 12 | <sub>Perú</sub> |
-| 344 | [Jaime Olivares](https://github.com/jaime-olivares) <sub>&#64;jaime-olivares</sub> | **34** | 11 | <sub>Lima, Peru</sub> |
-| 345 | [Fernando Briones](https://github.com/fernando-briones) <sub>&#64;fernando-briones</sub> | **34** | 1 | <sub>Lima, Peru</sub> |
-| 346 | [Paul E.Santoa](https://github.com/PaulESantos) <sub>&#64;PaulESantos</sub> | **33** | 134 | <sub>Cusco - Peru</sub> |
-| 347 | [Aldair QR](https://github.com/LuisDev2001) <sub>&#64;LuisDev2001</sub> | **33** | 60 | <sub>Lima, Peru</sub> |
-| 348 | [Pedro Palacios Avila](https://github.com/Wesitos) <sub>&#64;Wesitos</sub> | **33** | 60 | <sub>Lima, Peru</sub> |
-| 349 | [Juan Diego Guerra](https://github.com/JuanDiegoGuerra) <sub>&#64;JuanDiegoGuerra</sub> | **33** | 59 | <sub>Peru</sub> |
-| 350 | [Jhony Rivero](https://github.com/jriverox) <sub>&#64;jriverox</sub> | **33** | 51 | <sub>Lima, Peru</sub> |
-| 351 | [Victor Galvez](https://github.com/victorgalvez56) <sub>&#64;victorgalvez56</sub> | **33** | 51 | <sub>Peru</sub> |
+| 313 | [Jhony Rivero](https://github.com/jriverox) <sub>&#64;jriverox</sub> | **38** | 51 | <sub>Lima, Peru</sub> |
+| 314 | [Jhonatan Macazana](https://github.com/jhonatanmacazana) <sub>&#64;jhonatanmacazana</sub> | **38** | 47 | <sub>Lima, Peru</sub> |
+| 315 | [Joao Huamán](https://github.com/joaohenry23) <sub>&#64;joaohenry23</sub> | **38** | 6 | <sub>Lima, Peru</sub> |
+| 316 | [DeepSecurity](https://github.com/DeepSecurity-Pe) <sub>&#64;DeepSecurity-Pe</sub> | **38** | 0 | <sub>Perú</sub> |
+| 317 | [rcrd](https://github.com/rqbazan) <sub>&#64;rqbazan</sub> | **37** | 78 | <sub>Peru</sub> |
+| 318 | [Joel Ventura](https://github.com/Kelvin-Joel) <sub>&#64;Kelvin-Joel</sub> | **37** | 51 | <sub>Chiclayo Peru</sub> |
+| 319 | [Sergio Zambrano](https://github.com/sergiomauz) <sub>&#64;sergiomauz</sub> | **37** | 19 | <sub>Tacna, Peru</sub> |
+| 320 | [José Luis Corcuera Bárcena](https://github.com/jlcorcuera) <sub>&#64;jlcorcuera</sub> | **37** | 16 | <sub>Lima, Peru</sub> |
+| 321 | [Mariana Linares Olivera](https://github.com/sochologa) <sub>&#64;sochologa</sub> | **37** | 12 | <sub>Lima, Peru</sub> |
+| 322 | [André Távara](https://github.com/And0re) <sub>&#64;And0re</sub> | **37** | 11 | <sub>Lima, Peru</sub> |
+| 323 | [Victor Maye](https://github.com/valec3) <sub>&#64;valec3</sub> | **36** | 179 | <sub>Peru</sub> |
+| 324 | [Octavio Lafourcade](https://github.com/tavolafourcade) <sub>&#64;tavolafourcade</sub> | **36** | 153 | <sub>Peru</sub> |
+| 325 | [Kenny](https://github.com/mokuzaru) <sub>&#64;mokuzaru</sub> | **36** | 133 | <sub>Lima, Peru</sub> |
+| 326 | [3RN35T0#93](https://github.com/AlonsoErnesto) <sub>&#64;AlonsoErnesto</sub> | **36** | 118 | <sub>Peru</sub> |
+| 327 | [Samuel Ospina](https://github.com/android-sos) <sub>&#64;android-sos</sub> | **36** | 81 | <sub>Peru, Lima.</sub> |
+| 328 | [Patrick Zurita](https://github.com/PatrickZurita) <sub>&#64;PatrickZurita</sub> | **36** | 25 | <sub>Lima, Peru</sub> |
+| 329 | [Alonso Falconi](https://github.com/alonsofalconi) <sub>&#64;alonsofalconi</sub> | **36** | 0 | <sub>Lima, Peru</sub> |
+| 330 | [Kerry](https://github.com/kerpie) <sub>&#64;kerpie</sub> | **35** | 44 | <sub>Tacna, Peru</sub> |
+| 331 | [Fátima Gallardo](https://github.com/FatimaGR) <sub>&#64;FatimaGR</sub> | **35** | 33 | <sub>Lima, Peru</sub> |
+| 332 | [Leonardo Alegría](https://github.com/leonardo-alegria) <sub>&#64;leonardo-alegria</sub> | **35** | 1 | <sub>Peru</sub> |
+| 333 | [miglio esaud](https://github.com/mig1098) <sub>&#64;mig1098</sub> | **34** | 216 | <sub>Peru, Lima</sub> |
+| 334 | [Alexander Príncipe Tolentino](https://github.com/AlexanderPrincipe) <sub>&#64;AlexanderPrincipe</sub> | **34** | 100 | <sub>Peru, Lima</sub> |
+| 335 | [Daniela Gonzales](https://github.com/Danielalab) <sub>&#64;Danielalab</sub> | **34** | 99 | <sub>Peru</sub> |
+| 336 | [Paúl Díaz Navarrete](https://github.com/paulrrdiaz) <sub>&#64;paulrrdiaz</sub> | **34** | 63 | <sub>Lima, Peru</sub> |
+| 337 | [Vilma Romero](https://github.com/VilmaRomero) <sub>&#64;VilmaRomero</sub> | **34** | 53 | <sub>Lima, Peru</sub> |
+| 338 | [Victor Galvez](https://github.com/victorgalvez56) <sub>&#64;victorgalvez56</sub> | **34** | 51 | <sub>Peru</sub> |
+| 339 | [d4n](https://github.com/d4n3436) <sub>&#64;d4n3436</sub> | **34** | 21 | <sub>Peru</sub> |
+| 340 | [Jorge Chamorro](https://github.com/darkJCdark) <sub>&#64;darkJCdark</sub> | **34** | 17 | <sub>San Miguel, Lima, Peru</sub> |
+| 341 | [Jorge Morales](https://github.com/jmoralesv) <sub>&#64;jmoralesv</sub> | **34** | 17 | <sub>Lima, Peru</sub> |
+| 342 | [Harold Eustaquio](https://github.com/haroldeustaquio) <sub>&#64;haroldeustaquio</sub> | **34** | 15 | <sub>Peru</sub> |
+| 343 | [Catherine Rivas](https://github.com/CatRivas) <sub>&#64;CatRivas</sub> | **34** | 14 | <sub>Lima, Peru</sub> |
+| 344 | [NextKool](https://github.com/NextKool) <sub>&#64;NextKool</sub> | **34** | 13 | <sub>Peru</sub> |
+| 345 | [Joel Barrantes Palacios](https://github.com/joelbarranteswins) <sub>&#64;joelbarranteswins</sub> | **34** | 12 | <sub>Perú</sub> |
+| 346 | [Jaime Olivares](https://github.com/jaime-olivares) <sub>&#64;jaime-olivares</sub> | **34** | 11 | <sub>Lima, Peru</sub> |
+| 347 | [Fernando Briones](https://github.com/fernando-briones) <sub>&#64;fernando-briones</sub> | **34** | 1 | <sub>Lima, Peru</sub> |
+| 348 | [Paul E.Santoa](https://github.com/PaulESantos) <sub>&#64;PaulESantos</sub> | **33** | 134 | <sub>Cusco - Peru</sub> |
+| 349 | [Aldair QR](https://github.com/LuisDev2001) <sub>&#64;LuisDev2001</sub> | **33** | 60 | <sub>Lima, Peru</sub> |
+| 350 | [Pedro Palacios Avila](https://github.com/Wesitos) <sub>&#64;Wesitos</sub> | **33** | 60 | <sub>Lima, Peru</sub> |
+| 351 | [Juan Diego Guerra](https://github.com/JuanDiegoGuerra) <sub>&#64;JuanDiegoGuerra</sub> | **33** | 59 | <sub>Peru</sub> |
 | 352 | [me](https://github.com/ex) <sub>&#64;ex</sub> | **33** | 36 | <sub>Lima - Peru</sub> |
 | 353 | [Danna Vila](https://github.com/dannxvc) <sub>&#64;dannxvc</sub> | **33** | 18 | <sub>Lima, Peru</sub> |
 | 354 | [Mateo Medina](https://github.com/Mateo-tem) <sub>&#64;Mateo-tem</sub> | **33** | 11 | <sub>Lima, Peru</sub> |

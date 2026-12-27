@@ -206,10 +206,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Pythondeveloper6"><img src="https://avatars.githubusercontent.com/u/13594839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pythondeveloper6"><b>Mahmoud Ahmed</b></a><br><sub>&#64;Pythondeveloper6 · 3,771 followers</sub></td>
-<td align="right"><b>2,381</b></td>
-<td align="right">2,301</td>
-<td align="right">66</td>
+<td><a href="https://github.com/Pythondeveloper6"><img src="https://avatars.githubusercontent.com/u/13594839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pythondeveloper6"><b>Mahmoud Ahmed</b></a><br><sub>&#64;Pythondeveloper6 · 3,770 followers</sub></td>
+<td align="right"><b>2,469</b></td>
+<td align="right">2,380</td>
+<td align="right">74</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

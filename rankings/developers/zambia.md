@@ -199,29 +199,29 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Doreen2002"><img src="https://avatars.githubusercontent.com/u/50717922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doreen2002"><b>MwapeDoreen</b></a><br><sub>&#64;Doreen2002</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">57</td>
+<td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/harrybanda"><img src="https://avatars.githubusercontent.com/u/25469312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harrybanda"><b>Harry Banda</b></a><br><sub>&#64;harrybanda</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">46</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/DiranDesai"><img src="https://avatars.githubusercontent.com/u/65699558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiranDesai"><b>Diran sai</b></a><br><sub>&#64;DiranDesai</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">27</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><a href="https://github.com/Doreen2002"><img src="https://avatars.githubusercontent.com/u/50717922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doreen2002"><b>MwapeDoreen</b></a><br><sub>&#64;Doreen2002</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">57</td>
-<td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
 <td align="right">29</td>
 <td><a href="https://github.com/phemia-builds"><img src="https://avatars.githubusercontent.com/u/103880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phemia-builds"><b>Euphemia Chikungulu</b></a><br><sub>&#64;phemia-builds</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">77</td>
 <td><sub>Lusaka,Zambia.</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Lembani"><img src="https://avatars.githubusercontent.com/u/30483991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lembani"><b>Lembani Sakala</b></a><br><sub>&#64;Lembani</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">115</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/ceethedev"><img src="https://avatars.githubusercontent.com/u/112832809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceethedev"><b>Cheelo</b></a><br><sub>&#64;ceethedev</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">35</td>
+<td><sub>Lusaka, Zambia.</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/Kondwanihm"><img src="https://avatars.githubusercontent.com/u/49532882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kondwanihm"><b>Kondwani</b></a><br><sub>&#64;Kondwanihm</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">26</td>
 <td><sub>Lusaka,Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/ceethedev"><img src="https://avatars.githubusercontent.com/u/112832809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceethedev"><b>Cheelo</b></a><br><sub>&#64;ceethedev</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">35</td>
-<td><sub>Lusaka, Zambia.</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

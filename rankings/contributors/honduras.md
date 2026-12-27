@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/hnkatze"><img src="https://avatars.githubusercontent.com/u/130488549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hnkatze"><b>Camilo Henriquez</b></a><br><sub>&#64;hnkatze · 2 followers</sub></td>
-<td align="right"><b>1,567</b></td>
-<td align="right">1,439</td>
-<td align="right">30</td>
+<td align="right"><b>1,556</b></td>
+<td align="right">1,432</td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">56</td>
 </tr>
@@ -746,15 +746,6 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1lander"><b>ethdax</b></a><br><sub>&#64;f1lander · 39 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">142</td>
-<td align="right">128</td>
-<td align="right">76</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/bryaneduarr"><img src="https://avatars.githubusercontent.com/u/117232310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryaneduarr"><b>Bryan Eduardo</b></a><br><sub>&#64;bryaneduarr · 4 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">332</td>
@@ -763,12 +754,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/sinoe9891"><img src="https://avatars.githubusercontent.com/u/21224362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinoe9891"><b>{ Sinoé Code }</b></a><br><sub>&#64;sinoe9891 · 12 followers</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">333</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1lander"><b>ethdax</b></a><br><sub>&#64;f1lander · 39 followers</sub></td>
+<td align="right"><b>332</b></td>
+<td align="right">138</td>
+<td align="right">122</td>
+<td align="right">69</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1791,7 +1791,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **351** | #3 |
 | 🥈 | [Azalia Flores](https://github.com/AzaliaFlores19) <sub>&#64;AzaliaFlores19</sub> | **89** | #84 |
-| 🥉 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **76** | #81 |
+| 🥉 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **69** | #83 |
 | 4 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **47** | #130 |
 | 5 | [Narjell Ebanks](https://github.com/INDIGOAZUL) <sub>&#64;INDIGOAZUL</sub> | **46** | #66 |
 | 6 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **45** | #124 |

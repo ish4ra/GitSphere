@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">114</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
@@ -458,38 +458,38 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/thomaswellenfeld"><img src="https://avatars.githubusercontent.com/u/272462839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaswellenfeld"><b>Thomas Wellenfeld</b></a><br><sub>&#64;thomaswellenfeld</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">15</td>
-<td><sub>Próspera, Roatán, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/ns819114"><img src="https://avatars.githubusercontent.com/u/271377536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ns819114"><b>Natoshi Sakamoto</b></a><br><sub>&#64;ns819114</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">12</td>
 <td><sub>Roatán, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/lesterpaz99"><img src="https://avatars.githubusercontent.com/u/62860279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesterpaz99"><b>Obed Paz</b></a><br><sub>&#64;lesterpaz99</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">75</td>
 <td><sub>SPS, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/fabricioism"><img src="https://avatars.githubusercontent.com/u/19640183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabricioism"><b>Fabricio Ismael Murillo Urbina</b></a><br><sub>&#64;fabricioism</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">52</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/AEMatamoros"><img src="https://avatars.githubusercontent.com/u/49670332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AEMatamoros"><b>Alexis Matamoros</b></a><br><sub>&#64;AEMatamoros</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">35</td>
 <td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/thomaswellenfeld"><img src="https://avatars.githubusercontent.com/u/272462839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomaswellenfeld"><b>Thomas Wellenfeld</b></a><br><sub>&#64;thomaswellenfeld</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">15</td>
+<td><sub>Próspera, Roatán, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>

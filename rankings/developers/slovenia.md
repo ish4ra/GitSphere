@@ -983,7 +983,7 @@
 | 341 | [Tim Rekelj](https://github.com/timrekelj) <sub>&#64;timrekelj</sub> | **23** | 35 | <sub>Slovenia</sub> |
 | 342 | [Luka Penger](https://github.com/luka1995) <sub>&#64;luka1995</sub> | **23** | 33 | <sub>Slovenia</sub> |
 | 343 | [Marko Samastur](https://github.com/samastur) <sub>&#64;samastur</sub> | **23** | 30 | <sub>Slovenia</sub> |
-| 344 | [Matej Pevec](https://github.com/MysteriousWolf) <sub>&#64;MysteriousWolf</sub> | **23** | 27 | <sub>Slovenia</sub> |
+| 344 | [Matej Pevec](https://github.com/MysteriousWolf) <sub>&#64;MysteriousWolf</sub> | **23** | 29 | <sub>Slovenia</sub> |
 | 345 | [Žiga Kralj](https://github.com/gigibu5) <sub>&#64;gigibu5</sub> | **23** | 21 | <sub>Slovenia</sub> |
 | 346 | [Gregor Kovač](https://github.com/gregorkovac) <sub>&#64;gregorkovac</sub> | **23** | 21 | <sub>Slovenia</sub> |
 | 347 | [Jaka Krajnc](https://github.com/jaka-k) <sub>&#64;jaka-k</sub> | **23** | 21 | <sub>Maribor, Slovenia</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,944 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 89 of 220 in round 1.
+- **Location discovery:** term 92 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

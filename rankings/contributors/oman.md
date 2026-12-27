@@ -13,25 +13,25 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>881</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;428k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>881</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;460k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/OM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>27 Dec 2025</b> to <b>27 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Dippp10-ally"><img src="https://avatars.githubusercontent.com/u/276020288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a><br><sub>&#64;Dippp10-ally · 8 followers</sub></td>
-<td align="right"><b>228,742</b></td>
-<td align="right">227,785</td>
-<td align="right">430</td>
+<td><a href="https://github.com/Dippp10-ally"><img src="https://avatars.githubusercontent.com/u/276020288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a><br><sub>&#64;Dippp10-ally · 12 followers</sub></td>
+<td align="right"><b>259,621</b></td>
+<td align="right">258,660</td>
+<td align="right">432</td>
 <td align="right">1</td>
-<td align="right">423</td>
+<td align="right">425</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -53,21 +53,21 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/dhyabi2"><img src="https://avatars.githubusercontent.com/u/32069256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhyabi2"><b>dhyabi2</b></a><br><sub>&#64;dhyabi2 · 9 followers</sub></td>
+<td align="right"><b>6,840</b></td>
+<td align="right">3,227</td>
+<td align="right">2,083</td>
+<td align="right">4</td>
+<td align="right">1,421</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/NasserAlbusaidi"><img src="https://avatars.githubusercontent.com/u/74050604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NasserAlbusaidi"><b>Nasser Albusaidi</b></a><br><sub>&#64;NasserAlbusaidi · 15 followers</sub></td>
 <td align="right"><b>5,537</b></td>
 <td align="right">3,875</td>
 <td align="right">1,015</td>
 <td align="right">2</td>
 <td align="right">624</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/dhyabi2"><img src="https://avatars.githubusercontent.com/u/32069256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhyabi2"><b>dhyabi2</b></a><br><sub>&#64;dhyabi2 · 7 followers</sub></td>
-<td align="right"><b>5,506</b></td>
-<td align="right">2,831</td>
-<td align="right">1,273</td>
-<td align="right">4</td>
-<td align="right">1,300</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/shayanfh"><img src="https://avatars.githubusercontent.com/u/62699833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shayanfh"><b>Shayan</b></a><br><sub>&#64;shayanfh · 2 followers</sub></td>
+<td><a href="https://github.com/shayanfh"><img src="https://avatars.githubusercontent.com/u/62699833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shayanfh"><b>Shayan</b></a><br><sub>&#64;shayanfh · 3 followers</sub></td>
 <td align="right"><b>344</b></td>
 <td align="right">332</td>
 <td align="right">0</td>
@@ -1750,9 +1750,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mojtaba Arvin](https://github.com/mojtaba-arvin) <sub>&#64;mojtaba-arvin</sub> | **7,397** | #2 |
-| 🥈 | [dhyabi2](https://github.com/dhyabi2) <sub>&#64;dhyabi2</sub> | **1,273** | #5 |
-| 🥉 | [Nasser Albusaidi](https://github.com/NasserAlbusaidi) <sub>&#64;NasserAlbusaidi</sub> | **1,015** | #4 |
-| 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **430** | #1 |
+| 🥈 | [dhyabi2](https://github.com/dhyabi2) <sub>&#64;dhyabi2</sub> | **2,083** | #4 |
+| 🥉 | [Nasser Albusaidi](https://github.com/NasserAlbusaidi) <sub>&#64;NasserAlbusaidi</sub> | **1,015** | #5 |
+| 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **432** | #1 |
 | 5 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **359** | #16 |
 | 6 | [Arnaud](https://github.com/2-towns) <sub>&#64;2-towns</sub> | **353** | #11 |
 | 7 | [Abdulrahman](https://github.com/abdo92370707) <sub>&#64;abdo92370707</sub> | **288** | #34 |
@@ -1786,9 +1786,9 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mojtaba Arvin](https://github.com/mojtaba-arvin) <sub>&#64;mojtaba-arvin</sub> | **9,185** | #2 |
-| 🥈 | [dhyabi2](https://github.com/dhyabi2) <sub>&#64;dhyabi2</sub> | **1,300** | #5 |
-| 🥉 | [Nasser Albusaidi](https://github.com/NasserAlbusaidi) <sub>&#64;NasserAlbusaidi</sub> | **624** | #4 |
-| 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **423** | #1 |
+| 🥈 | [dhyabi2](https://github.com/dhyabi2) <sub>&#64;dhyabi2</sub> | **1,421** | #4 |
+| 🥉 | [Nasser Albusaidi](https://github.com/NasserAlbusaidi) <sub>&#64;NasserAlbusaidi</sub> | **624** | #5 |
+| 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **425** | #1 |
 | 5 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **378** | #16 |
 | 6 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **271** | #44 |
 | 7 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **228** | #66 |

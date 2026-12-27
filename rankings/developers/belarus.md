@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/k1ngmang"><img src="https://avatars.githubusercontent.com/u/126554294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1ngmang"><b>Artyom Lipatov</b></a><br><sub>&#64;k1ngmang</sub></td>
 <td align="right"><b>226</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/Oleg-Kolosov"><img src="https://avatars.githubusercontent.com/u/57184301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oleg-Kolosov"><b>Oleg-Kolosov</b></a><br><sub>&#64;Oleg-Kolosov</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>

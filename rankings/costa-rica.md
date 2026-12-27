@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>497</b></td>
+<td align="right"><b>498</b></td>
 <td align="right">49</td>
 <td>—</td>
 </tr>
@@ -80,23 +80,23 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
+<td align="right"><b>473</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/tito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tito/2048"><b>tito/2048</b></a> <sub>archived</sub><br><sub>2048 Game with Kivy</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">198</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
-<td align="right"><b>471</b></td>
-<td align="right">40</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
 <td align="right"><b>466</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td>Shell</td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"NP","name":"Nepal","slug":"nepal"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":167,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":167,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjIwMDU1OTI=","name":"flutter_ui_challenges","nameWithOwner":"lohanidamodar/flutter_ui_challenges","url":"https://github.com/lohanidamodar/flutter_ui_challenges","description":"Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux and Web","stars":4733,"forks":1373,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2018-12-16T13:48:38Z","pushedAt":"2024-08-18T09:41:16Z","archived":true,"owner":{"login":"lohanidamodar","name":"Damodar Lohani","type":"User","url":"https://github.com/lohanidamodar","location":"Kathmandu, Nepal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOGJxjCg","name":"waydroid_script","nameWithOwner":"casualsnek/waydroid_script","url":"https://github.com/casualsnek/waydroid_script","description":"Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !","stars":3962,"forks":295,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-02T20:13:49Z","pushedAt":"2026-11-14T12:09:32Z","archived":false,"owner":{"login":"casualsnek","name":"Casu Al Snek","type":"User","url":"https://github.com/casualsnek","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQSMQdg","name":"Watchly","nameWithOwner":"TimilsinaBimal/Watchly","url":"https://github.com/TimilsinaBimal/Watchly","description":"Stremio and Nuvio addon for movie and series recommendation","stars":169,"forks":37,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-11-09T11:26:01Z","pushedAt":"2026-12-25T11:25:31Z","archived":false,"owner":{"login":"TimilsinaBimal","name":"Bimal Timilsina","type":"User","url":"https://github.com/TimilsinaBimal","location":"Kathmandu","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOHWBuvA","name":"Education-Website-Using-ReactJS","nameWithOwner":"sunil9813/Education-Website-Using-ReactJS","url":"https://github.com/sunil9813/Education-Website-Using-ReactJS","description":null,"stars":167,"forks":136,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-05-16T13:58:16Z","pushedAt":"2024-06-05T11:41:00Z","archived":false,"owner":{"login":"sunil9813","name":"Sunil BK","type":"User","url":"https://github.com/sunil9813","location":"Nepal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "44d24d5c01060c4e",
-"updatedAt": "2026-12-27T20:24:43.645Z",
+"contentHash": "94c26bf16c9d0528",
+"updatedAt": "2026-12-27T21:08:42.272Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-27T20:24:43.645Z"
+"generatedAt": "2026-12-27T21:08:42.272Z"
 }

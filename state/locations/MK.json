@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T12:48:18.732Z",
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
 "termIndex": 79,
-"specIndex": 0,
-"active": {"term":"Skopje","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T21:40:26Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:20:53.980Z","stats":{"splits":29,"leaves":29,"pages":74}},
+"specIndex": 1,
+"active": {"term":"Skopje","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-27T20:41:10.754Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":404,"pages":346,"accounts":7084},
-"updatedAt": "2026-12-23T19:20:53.980Z"
+"stats": {"requests":410,"pages":352,"accounts":7364},
+"updatedAt": "2026-12-27T20:41:10.754Z"
 }

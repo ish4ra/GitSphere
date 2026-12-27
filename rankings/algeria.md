@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/pyarabic"><b>linuxscout/pyarabic</b></a><br><sub>pyarabic</sub></td>
 <td align="right"><b>506</b></td>
-<td align="right">105</td>
+<td align="right">108</td>
 <td>Python</td>
 </tr>
 <tr>

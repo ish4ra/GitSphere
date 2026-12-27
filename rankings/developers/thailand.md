@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukechilds"><b>Luke Childs</b></a><br><sub>&#64;lukechilds</sub></td>
-<td align="right"><b>1,824</b></td>
+<td align="right"><b>1,823</b></td>
 <td align="right">226</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -787,18 +787,18 @@
 | 153 | [Suthep Chanchuphol](https://github.com/rootEnginear) <sub>&#64;rootEnginear</sub> | **164** | 60 | <sub>Thailand</sub> |
 | 154 | [David Whitlock](https://github.com/riverrun) <sub>&#64;riverrun</sub> | **163** | 32 | <sub>Chiang Mai, Thailand</sub> |
 | 155 | [TatyanaSD](https://github.com/AlpacaLayer2) <sub>&#64;AlpacaLayer2</sub> | **162** | 44 | <sub>Bangkok</sub> |
-| 156 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **160** | 68 | <sub>เชียงใหม่</sub> |
-| 157 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **159** | 245 | <sub>thailand</sub> |
+| 156 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **159** | 245 | <sub>thailand</sub> |
+| 157 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **159** | 68 | <sub>เชียงใหม่</sub> |
 | 158 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **158** | 101 | <sub>Bangkok, Thailand</sub> |
 | 159 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **157** | 68 | <sub>Thailand</sub> |
-| 160 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **156** | 9 | <sub>Bangkok, Thailand</sub> |
-| 161 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **155** | 361 | <sub>Bangkok, Thailand</sub> |
-| 162 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **155** | 245 | <sub>Bangkok, Thailand</sub> |
-| 163 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **154** | 318 | <sub>Thailand</sub> |
-| 164 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **153** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
-| 165 | [Nathachai Thongniran](https://github.com/jojoee) <sub>&#64;jojoee</sub> | **153** | 98 | <sub>Bangkok Thailand</sub> |
-| 166 | [Markus Moenig](https://github.com/markusmoenig) <sub>&#64;markusmoenig</sub> | **153** | 62 | <sub>Phrae, Thailand</sub> |
-| 167 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **153** | 15 | <sub>Bangkok</sub> |
+| 160 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **156** | 245 | <sub>Bangkok, Thailand</sub> |
+| 161 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **156** | 9 | <sub>Bangkok, Thailand</sub> |
+| 162 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **155** | 361 | <sub>Bangkok, Thailand</sub> |
+| 163 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **155** | 16 | <sub>Bangkok</sub> |
+| 164 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **154** | 318 | <sub>Thailand</sub> |
+| 165 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **153** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
+| 166 | [Nathachai Thongniran](https://github.com/jojoee) <sub>&#64;jojoee</sub> | **153** | 98 | <sub>Bangkok Thailand</sub> |
+| 167 | [Markus Moenig](https://github.com/markusmoenig) <sub>&#64;markusmoenig</sub> | **153** | 63 | <sub>Phrae, Thailand</sub> |
 | 168 | [Di Warachet S.](https://github.com/zdk) <sub>&#64;zdk</sub> | **151** | 88 | <sub>Thailand</sub> |
 | 169 | [Monody Le](https://github.com/monodyle) <sub>&#64;monodyle</sub> | **150** | 64 | <sub>NOT from Krungthepmahanakhonamo…</sub> |
 | 170 | [Martin Rue](https://github.com/martinrue) <sub>&#64;martinrue</sub> | **150** | 47 | <sub>Bangkok</sub> |

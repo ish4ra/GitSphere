@@ -939,7 +939,7 @@
 | 297 | [Sandor](https://github.com/AlexAegis) <sub>&#64;AlexAegis</sub> | **53** | 0 | <sub>Budapest</sub> |
 | 298 | [Márton Boros](https://github.com/brainrake) <sub>&#64;brainrake</sub> | **52** | 168 | <sub>Budapest, Hungary</sub> |
 | 299 | [Demirhan Mehmet Atabey](https://github.com/grandsir) <sub>&#64;grandsir</sub> | **52** | 68 | <sub>Budapest, Hungary</sub> |
-| 300 | [Vikki](https://github.com/Virkkunen) <sub>&#64;Virkkunen</sub> | **52** | 44 | <sub>Hungary</sub> |
+| 300 | [Vikki](https://github.com/Virkkunen) <sub>&#64;Virkkunen</sub> | **52** | 45 | <sub>Hungary</sub> |
 | 301 | [Ervin Hegedus](https://github.com/airween) <sub>&#64;airween</sub> | **52** | 38 | <sub>Hungary</sub> |
 | 302 | [Qaisar Khan](https://github.com/Qaisar-baloch) <sub>&#64;Qaisar-baloch</sub> | **52** | 20 | <sub>Dunaújváros, Hungary</sub> |
 | 303 | [Gábor Berkesi](https://github.com/softwaretailoring) <sub>&#64;softwaretailoring</sub> | **52** | 16 | <sub>Hungary</sub> |
@@ -986,7 +986,7 @@
 | 344 | [Benjamin Forrás](https://github.com/benjaminforras) <sub>&#64;benjaminforras</sub> | **46** | 54 | <sub>Hungary</sub> |
 | 345 | [Ayoub Oudmane](https://github.com/oudmane) <sub>&#64;oudmane</sub> | **46** | 52 | <sub>Budapest, Hungary</sub> |
 | 346 | [Szél Péter](https://github.com/szelpe) <sub>&#64;szelpe</sub> | **46** | 49 | <sub>Hungary</sub> |
-| 347 | [Antal Szava](https://github.com/antalszava) <sub>&#64;antalszava</sub> | **46** | 44 | <sub>Budapest, Hungary</sub> |
+| 347 | [Antal Szava](https://github.com/antalszava) <sub>&#64;antalszava</sub> | **46** | 45 | <sub>Budapest, Hungary</sub> |
 | 348 | [EnginEar](https://github.com/EnginEar-Proto) <sub>&#64;EnginEar-Proto</sub> | **46** | 40 | <sub>Hungary</sub> |
 | 349 | [Alexander Nagy](https://github.com/enesbcs) <sub>&#64;enesbcs</sub> | **46** | 39 | <sub>Hungary, Békéscsaba</sub> |
 | 350 | [Botond Balázs](https://github.com/balazsbotond) <sub>&#64;balazsbotond</sub> | **46** | 36 | <sub>Budapest, Hungary</sub> |

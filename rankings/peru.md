@@ -234,16 +234,16 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/Lightning.NET"><b>CoreyKaylor/Lightning.NET</b></a><br><sub>.NET library for LMDB key-value store</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">93</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
+<td align="right"><b>466</b></td>
+<td align="right">64</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>460</b></td>
-<td align="right">64</td>
+<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/Lightning.NET"><b>CoreyKaylor/Lightning.NET</b></a><br><sub>.NET library for LMDB key-value store</sub></td>
+<td align="right"><b>462</b></td>
+<td align="right">93</td>
 <td>C</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Python | 11 | █████▉ | 9.0k | #9 <a href="https://github.com/rafaelmardojai/blanket">rafaelmardojai/blanket</a> |
 | CSS | 6 | ███▎ | 5.1k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
 | Java | 6 | ███▎ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
-| C | 4 | ██▏ | 1.5k | #31 <a href="https://github.com/CoreyKaylor/Lightning.NET">CoreyKaylor/Lightning.NET</a> |
+| C | 4 | ██▏ | 1.5k | #31 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
 | Swift | 4 | ██▏ | 1.3k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
 | No language detected | 4 | ██▏ | 1.2k | #35 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
 | PHP | 4 | ██▏ | 976 | #33 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 147 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 147 stars; 150 attributed candidates are tracked.
 - 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

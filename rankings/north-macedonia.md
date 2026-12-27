@@ -514,213 +514,213 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/dark-1-games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dark-1-games/GKNativeExtensions"><b>dark-1-games/GKNativeExtensions</b></a><br><sub>Provides GameKit bindings for Mono interoperability. Works on Unity (tested with 2018.3).</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">5</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Timovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timovski/Co-opMinesweeper"><b>Timovski/Co-opMinesweeper</b></a><br><sub>A co-op Minesweeper variant available at: https://coopminesweeper.com/</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/gdamjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdamjan/sway-setup"><b>gdamjan/sway-setup</b></a><br><sub>sway experimental configuration (it&#39;s an experiment since it&#39;s not a daily driver - many things just suck)</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/DBozhinovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DBozhinovski/astro-theme-ltree"><b>DBozhinovski/astro-theme-ltree</b></a><br><sub>An Astro theme that replicates Linktree &#95;and&#95; Linkinbio rolled in one. Optional TinaCMS on top.</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">10</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/hf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hf/nsm"><b>hf/nsm</b></a><br><sub>Nitro Security Module for Go</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><img src="https://github.com/skopjehacklab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skopjehacklab/kalkulator.ot.mk"><b>skopjehacklab/kalkulator.ot.mk</b></a><br><sub>Калкулатор за пресметка на придонеси и нето &lt;-&gt; бруто плата</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">18</td>
+<td>Elm</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/ZoranSpirkovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranSpirkovski/creating-agent-teams"><b>ZoranSpirkovski/creating-agent-teams</b></a><br><sub>Claude Code skill for creating and coordinating agent teams - decide when to use single agents vs parallel subagents vs…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/bs-effects"><b>Risto-Stevcev/bs-effects</b></a> <sub>archived</sub><br><sub>Bucklescript data structures for effectful sync and async programming</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/novasy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novasy/url-spammer"><b>novasy/url-spammer</b></a><br><sub>Güncellemelerle birlikte çalışmayı durdurdu.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/darko55s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darko55s/DSSwipableFilterView"><b>darko55s/DSSwipableFilterView</b></a><br><sub>Snapchat like swipeable filter view in pure swift</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">3</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/kalevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalevski/rivalis"><b>kalevski/rivalis</b></a><br><sub>🔗 NodeJS library for building real-time applications</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/callbag-html"><b>Risto-Stevcev/callbag-html</b></a><br><sub>An html markup library for callbag</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/zosko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zosko/simple_rfid"><b>zosko/simple&#95;rfid</b></a><br><sub>Simple RFID Emulator / Cloner</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/codeverbojan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeverbojan/remotion-cinematic"><b>codeverbojan/remotion-cinematic</b></a><br><sub>Create product demo videos from screenshots, recordings or app data. Editable Remotion presets for landscape, portrait…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/hf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hf/toi"><b>hf/toi</b></a><br><sub>A TypeScript validation library capable of inferring types</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/glisha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glisha/ansible-adauth"><b>glisha/ansible-adauth</b></a><br><sub>Ansible role to configure RHEL and derivates to use Active Directory for authentication</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/0x96f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x96f/justty"><b>0x96f/justty</b></a><br><sub>A simple native macOS terminal built with Swift and libghostty</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/saskodh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saskodh/framework"><b>saskodh/framework</b></a><br><sub>Lightweight web framework for NodeJS inspired by Spring framework</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/gocemitevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gocemitevski/bushava-azbuka"><b>gocemitevski/bushava-azbuka</b></a><br><sub>Дигитализирана верзија на книгата „Бушава азбука“ на Горан Стефановски и Душан Петричиќ</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">3</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/pure-random"><b>Risto-Stevcev/pure-random</b></a><br><sub>:sparkles: A purely functional random number generator</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/MatejMecka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatejMecka/AssistantSlack"><b>MatejMecka/AssistantSlack</b></a><br><sub>a Assistant that should help you on Slack</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Timovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timovski/CSVPaste"><b>Timovski/CSVPaste</b></a><br><sub>SQL Server Management Studio (SSMS) extension for pasting the contents of the clipboard as formatted comma-separated va…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/dtrifuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtrifuno/quickphf"><b>dtrifuno/quickphf</b></a><br><sub>Rust implementation of the PTHash perfect hash function for static compile-time generated hash tables</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/gerazov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerazov/prosodeep"><b>gerazov/prosodeep</b></a><br><sub>Deep understanding and modelling of the hierarchical structure of prosody</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/haskell-church-encodings"><b>Risto-Stevcev/haskell-church-encodings</b></a><br><sub>:cyclone: Church encodings written in Haskell</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jaggedsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaggedsoft/chartaholic"><b>jaggedsoft/chartaholic</b></a><br><sub>Lightning fast ⚡ Responsive SVG candlestick chart generation in Javascript</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Normalised.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Normalised/Prok-Drums-Hardware"><b>Normalised/Prok-Drums-Hardware</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/srdzank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srdzank/WinSQLite-Editor"><b>srdzank/WinSQLite-Editor</b></a><br><sub>SQLite-Editor - sqlite&#95;vec supported 3D View</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/FREEZX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FREEZX/nuke.js"><b>FREEZX/nuke.js</b></a><br><sub>Nuke.js is a full-stack web framework, optimized for high speed transfer with less overhead.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/bs-free"><b>Risto-Stevcev/bs-free</b></a> <sub>archived</sub><br><sub>Free monads for bucklescript</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td>OCaml</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/talevskiigor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talevskiigor/laravel-recaptcha"><b>talevskiigor/laravel-recaptcha</b></a></td>
-<td align="right"><b>23</b></td>
-<td align="right">17</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ViksaaSkool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViksaaSkool/RecycleViewTest"><b>ViksaaSkool/RecycleViewTest</b></a></td>
-<td align="right"><b>23</b></td>
-<td align="right">13</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by JavaScript (15 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 15 | ████████ | 1.9k | #9 <a href="https://github.com/doxout/recluster">doxout/recluster</a> |
-| Java | 12 | ██████▍ | 2.7k | #6 <a href="https://github.com/sAleksovski/react-native-android-widget">sAleksovski/react-native-android-widget</a> |
 | TypeScript | 11 | █████▉ | 13k | #1 <a href="https://github.com/usekaneo/kaneo">usekaneo/kaneo</a> |
 | Python | 11 | █████▉ | 4.6k | #2 <a href="https://github.com/MTrajK/coding-problems">MTrajK/coding-problems</a> |
+| Java | 11 | █████▉ | 2.7k | #6 <a href="https://github.com/sAleksovski/react-native-android-widget">sAleksovski/react-native-android-widget</a> |
 | C++ | 7 | ███▊ | 489 | #24 <a href="https://github.com/bor0/evm-esp32">bor0/evm-esp32</a> |
 | Swift | 6 | ███▎ | 1.3k | #5 <a href="https://github.com/sasojadrovski/SJFluidSegmentedControl">sasojadrovski/SJFluidSegmentedControl</a> |
 | No language detected | 6 | ███▎ | 259 | #39 <a href="https://github.com/bor0/gidti">bor0/gidti</a> |
-| PHP | 5 | ██▋ | 482 | #22 <a href="https://github.com/gdarko/laravel-vue-starter">gdarko/laravel-vue-starter</a> |
+| PHP | 4 | ██▏ | 459 | #22 <a href="https://github.com/gdarko/laravel-vue-starter">gdarko/laravel-vue-starter</a> |
 | OCaml | 4 | ██▏ | 337 | #17 <a href="https://github.com/Risto-Stevcev/bastet">Risto-Stevcev/bastet</a> |
+| C# | 4 | ██▏ | 173 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
 | Go | 3 | █▋ | 312 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
-| C# | 3 | █▋ | 135 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
 | Jupyter Notebook | 2 | █▏ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
 | HTML | 2 | █▏ | 858 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
 | CSS | 2 | █▏ | 429 | #12 <a href="https://github.com/ZoranPandovski/awesome-testing-tools">ZoranPandovski/awesome-testing-tools</a> |
@@ -753,9 +753,10 @@
 | Makefile | 1 | ▌ | 60 | #47 <a href="https://github.com/gdamjan/secure-boot">gdamjan/secure-boot</a> |
 | Lua | 1 | ▌ | 43 | #61 <a href="https://github.com/gerazov/ollama-chat.nvim">gerazov/ollama-chat.nvim</a> |
 | C | 1 | ▌ | 40 | #64 <a href="https://github.com/dragansah/tpch-dbgen">dragansah/tpch-dbgen</a> |
-| Astro | 1 | ▌ | 36 | #73 <a href="https://github.com/DBozhinovski/astro-theme-ltree">DBozhinovski/astro-theme-ltree</a> |
-| SCSS | 1 | ▌ | 26 | #87 <a href="https://github.com/gocemitevski/bushava-azbuka">gocemitevski/bushava-azbuka</a> |
-| Haskell | 1 | ▌ | 25 | #93 <a href="https://github.com/Risto-Stevcev/haskell-church-encodings">Risto-Stevcev/haskell-church-encodings</a> |
+| Astro | 1 | ▌ | 36 | #74 <a href="https://github.com/DBozhinovski/astro-theme-ltree">DBozhinovski/astro-theme-ltree</a> |
+| Elm | 1 | ▌ | 35 | #76 <a href="https://github.com/skopjehacklab/kalkulator.ot.mk">skopjehacklab/kalkulator.ot.mk</a> |
+| SCSS | 1 | ▌ | 26 | #89 <a href="https://github.com/gocemitevski/bushava-azbuka">gocemitevski/bushava-azbuka</a> |
+| Haskell | 1 | ▌ | 25 | #95 <a href="https://github.com/Risto-Stevcev/haskell-church-encodings">Risto-Stevcev/haskell-church-encodings</a> |
 
 </details>
 
@@ -764,8 +765,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 23 stars; 150 attributed candidates are tracked.
-- 61 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** term 79 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

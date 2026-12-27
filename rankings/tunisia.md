@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Ksoup"><b>MohamedRejeb/Ksoup</b></a><br><sub>Fast, streaming HTML and XML parser for Kotlin Multiplatform, with HTML entity encoding and decoding.</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">13</td>
 <td>Kotlin</td>
 </tr>

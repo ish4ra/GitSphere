@@ -729,8 +729,8 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/NathanSweet"><img src="https://avatars.githubusercontent.com/u/434010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanSweet"><b>Nathan Sweet</b></a><br><sub>&#64;NathanSweet · 594 followers</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">296</td>
+<td align="right"><b>338</b></td>
+<td align="right">298</td>
 <td align="right">21</td>
 <td align="right">2</td>
 <td align="right">15</td>
