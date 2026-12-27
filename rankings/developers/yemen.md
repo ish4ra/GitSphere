@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mrpythonfpi"><img src="https://avatars.githubusercontent.com/u/155364237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpythonfpi"><b>𝐌r𝐏𝐘𝐓𝐇𝐎𝐍🎩༒</b></a><br><sub>&#64;mrpythonfpi</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">9</td>
 <td><sub>YEMEN</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MohammedAwadah"><img src="https://avatars.githubusercontent.com/u/291549371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAwadah"><b>MohammedAwadah</b></a><br><sub>&#64;MohammedAwadah</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">1</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,733 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 124 of 131 in round 1.
+- **Location discovery:** term 127 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

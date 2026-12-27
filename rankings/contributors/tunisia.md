@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali · 201 followers</sub></td>
+<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali · 199 followers</sub></td>
 <td align="right"><b>686</b></td>
 <td align="right">656</td>
 <td align="right">8</td>
@@ -1068,11 +1068,11 @@
 | 232 | [Khaled Ben Yahya](https://github.com/kingmathers92) <sub>&#64;kingmathers92</sub> | **225** | 216 | 1 | 0 | 0 |
 | 233 | [Hamza Gbada](https://github.com/HamzaGbada) <sub>&#64;HamzaGbada</sub> | **221** | 203 | 3 | 0 | 4 |
 | 234 | [Manita](https://github.com/jassem-manita) <sub>&#64;jassem-manita</sub> | **221** | 106 | 45 | 3 | 26 |
-| 235 | [Ahmed Allani](https://github.com/allania7med11) <sub>&#64;allania7med11</sub> | **220** | 177 | 25 | 0 | 13 |
-| 236 | [Mohamed Amine Ben Afia](https://github.com/MedAmine-SUDO) <sub>&#64;MedAmine-SUDO</sub> | **219** | 192 | 3 | 0 | 5 |
-| 237 | [Med](https://github.com/Mohammedjebali) <sub>&#64;Mohammedjebali</sub> | **218** | 209 | 0 | 0 | 0 |
-| 238 | [Mohamed&#95;Amine&#95;Mghirbi](https://github.com/medaminemghirbi) <sub>&#64;medaminemghirbi</sub> | **217** | 183 | 25 | 0 | 0 |
-| 239 | [Adem Kouki](https://github.com/Ademking) <sub>&#64;Ademking</sub> | **214** | 182 | 11 | 0 | 3 |
+| 235 | [Adem Kouki](https://github.com/Ademking) <sub>&#64;Ademking</sub> | **220** | 188 | 11 | 0 | 3 |
+| 236 | [Ahmed Allani](https://github.com/allania7med11) <sub>&#64;allania7med11</sub> | **220** | 177 | 25 | 0 | 13 |
+| 237 | [Mohamed Amine Ben Afia](https://github.com/MedAmine-SUDO) <sub>&#64;MedAmine-SUDO</sub> | **219** | 192 | 3 | 0 | 5 |
+| 238 | [Med](https://github.com/Mohammedjebali) <sub>&#64;Mohammedjebali</sub> | **218** | 209 | 0 | 0 | 0 |
+| 239 | [Mohamed&#95;Amine&#95;Mghirbi](https://github.com/medaminemghirbi) <sub>&#64;medaminemghirbi</sub> | **217** | 183 | 25 | 0 | 0 |
 | 240 | [Elaa Brahmi](https://github.com/elaa-brahmi) <sub>&#64;elaa-brahmi</sub> | **213** | 199 | 2 | 0 | 0 |
 | 241 | [Ahmed Nouira](https://github.com/ahmnouira) <sub>&#64;ahmnouira</sub> | **213** | 192 | 8 | 0 | 2 |
 | 242 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **213** | 158 | 49 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,300 of 2,275 discovered developers (975 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 0 of 154 in round 1.
+- **Location discovery:** term 3 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

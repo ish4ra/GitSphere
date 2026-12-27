@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 183 followers</sub></td>
+<td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 184 followers</sub></td>
 <td align="right"><b>14,570</b></td>
 <td align="right">12,622</td>
 <td align="right">1,799</td>

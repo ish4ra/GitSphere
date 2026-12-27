@@ -422,21 +422,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/hatamiarash7"><img src="https://avatars.githubusercontent.com/u/16325641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatamiarash7"><b>Arash Hatami</b></a><br><sub>&#64;hatamiarash7 · 393 followers</sub></td>
+<td align="right"><b>1,647</b></td>
+<td align="right">887</td>
+<td align="right">55</td>
+<td align="right">7</td>
+<td align="right">677</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/RMNO21"><img src="https://avatars.githubusercontent.com/u/158779818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMNO21"><b>Raman Tondro</b></a><br><sub>&#64;RMNO21 · 223 followers</sub></td>
 <td align="right"><b>1,646</b></td>
 <td align="right">1,371</td>
 <td align="right">154</td>
 <td align="right">1</td>
 <td align="right">64</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/hatamiarash7"><img src="https://avatars.githubusercontent.com/u/16325641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatamiarash7"><b>Arash Hatami</b></a><br><sub>&#64;hatamiarash7 · 393 followers</sub></td>
-<td align="right"><b>1,643</b></td>
-<td align="right">879</td>
-<td align="right">57</td>
-<td align="right">8</td>
-<td align="right">677</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1358,9 +1358,9 @@
 | 506 | [Mohammad Mohammadi](https://github.com/mmohammadi9812) <sub>&#64;mmohammadi9812</sub> | **98** | 95 | 0 | 0 | 0 |
 | 507 | [mehrshad](https://github.com/khakifirooz) <sub>&#64;khakifirooz</sub> | **98** | 94 | 0 | 0 | 0 |
 | 508 | [Hosein](https://github.com/H-ala) <sub>&#64;H-ala</sub> | **98** | 88 | 1 | 0 | 0 |
-| 509 | [pejman hkh](https://github.com/pejman-hkh) <sub>&#64;pejman-hkh</sub> | **97** | 92 | 0 | 0 | 3 |
-| 510 | [Ehsan Heydari](https://github.com/uncogeek) <sub>&#64;uncogeek</sub> | **97** | 89 | 0 | 0 | 0 |
-| 511 | [Hossein](https://github.com/ahmadpanah) <sub>&#64;ahmadpanah</sub> | **97** | 68 | 1 | 0 | 0 |
+| 509 | [Hossein](https://github.com/ahmadpanah) <sub>&#64;ahmadpanah</sub> | **98** | 68 | 1 | 0 | 0 |
+| 510 | [pejman hkh](https://github.com/pejman-hkh) <sub>&#64;pejman-hkh</sub> | **97** | 92 | 0 | 0 | 3 |
+| 511 | [Ehsan Heydari](https://github.com/uncogeek) <sub>&#64;uncogeek</sub> | **97** | 89 | 0 | 0 | 0 |
 | 512 | [Seyed Saeed Mohammadi](https://github.com/saeed090) <sub>&#64;saeed090</sub> | **97** | 68 | 0 | 0 | 2 |
 | 513 | [Nabi KaramAliZadeh](https://github.com/NabiKAZ) <sub>&#64;NabiKAZ</sub> | **95** | 53 | 5 | 1 | 15 |
 | 514 | [Erfan Safari](https://github.com/erfanium) <sub>&#64;erfanium</sub> | **95** | 41 | 9 | 1 | 26 |
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Armin Azimi](https://github.com/arminazimi) <sub>&#64;arminazimi</sub> | **9,779** | #3 |
-| 🥈 | [Arash Hatami](https://github.com/hatamiarash7) <sub>&#64;hatamiarash7</sub> | **677** | #46 |
+| 🥈 | [Arash Hatami](https://github.com/hatamiarash7) <sub>&#64;hatamiarash7</sub> | **677** | #45 |
 | 🥉 | [Amir Motefaker](https://github.com/AmirMotefaker) <sub>&#64;AmirMotefaker</sub> | **643** | #16 |
 | 4 | [Misaf](https://github.com/misaf) <sub>&#64;misaf</sub> | **503** | #5 |
 | 5 | [Mahyar](https://github.com/mhyrzt) <sub>&#64;mhyrzt</sub> | **476** | #36 |

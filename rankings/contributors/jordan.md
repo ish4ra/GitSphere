@@ -270,10 +270,10 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/tatwan"><img src="https://avatars.githubusercontent.com/u/4407286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatwan"><b>Tarek Atwan</b></a><br><sub>&#64;tatwan · 177 followers</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">1,211</td>
+<td align="right"><b>1,226</b></td>
+<td align="right">1,188</td>
 <td align="right">1</td>
-<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -1043,7 +1043,7 @@
 | 207 | [Khaled Al-Ansari](https://github.com/KhaledElAnsari) <sub>&#64;KhaledElAnsari</sub> | **154** | 108 | 8 | 0 | 35 |
 | 208 | [Raneem Sa&#39;deh](https://github.com/RaneemSadeh) <sub>&#64;RaneemSadeh</sub> | **153** | 130 | 13 | 0 | 0 |
 | 209 | [Ibrahim-AbuKobe](https://github.com/ibrahimkobe) <sub>&#64;ibrahimkobe</sub> | **153** | 124 | 0 | 0 | 0 |
-| 210 | [Razan Al-Quran](https://github.com/RazanAl-Quran) <sub>&#64;RazanAl-Quran</sub> | **151** | 119 | 7 | 0 | 0 |
+| 210 | [Razan Al-Quran](https://github.com/RazanAl-Quran) <sub>&#64;RazanAl-Quran</sub> | **152** | 121 | 7 | 0 | 0 |
 | 211 | [Adnan A](https://github.com/Dabuynyx) <sub>&#64;Dabuynyx</sub> | **150** | 135 | 0 | 0 | 0 |
 | 212 | [arar suliman al tawil](https://github.com/arartawil) <sub>&#64;arartawil</sub> | **145** | 118 | 0 | 0 | 0 |
 | 213 | [Mohammad Almashahreh](https://github.com/Mosec2525) <sub>&#64;Mosec2525</sub> | **145** | 106 | 6 | 0 | 0 |

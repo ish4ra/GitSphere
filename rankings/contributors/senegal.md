@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/patheGobel"><img src="https://avatars.githubusercontent.com/u/81058174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patheGobel"><b>Pathé BA</b></a><br><sub>&#64;patheGobel · 177 followers</sub></td>
+<td><a href="https://github.com/patheGobel"><img src="https://avatars.githubusercontent.com/u/81058174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patheGobel"><b>Pathé BA</b></a><br><sub>&#64;patheGobel · 179 followers</sub></td>
 <td align="right"><b>1,599</b></td>
 <td align="right">1,598</td>
 <td align="right">0</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/MedouneSGB"><img src="https://avatars.githubusercontent.com/u/40875400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedouneSGB"><b>Médoune Siby Georges Baldé</b></a><br><sub>&#64;MedouneSGB · 198 followers</sub></td>
+<td><a href="https://github.com/MedouneSGB"><img src="https://avatars.githubusercontent.com/u/40875400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedouneSGB"><b>Médoune Siby Georges Baldé</b></a><br><sub>&#64;MedouneSGB · 197 followers</sub></td>
 <td align="right"><b>422</b></td>
 <td align="right">352</td>
 <td align="right">46</td>
@@ -1023,10 +1023,10 @@
 | 187 | [Maïmouna DIALLO](https://github.com/maimounadiallo4) <sub>&#64;maimounadiallo4</sub> | **213** | 167 | 30 | 1 | 0 |
 | 188 | [amady bar](https://github.com/misterbb38) <sub>&#64;misterbb38</sub> | **211** | 203 | 7 | 0 | 0 |
 | 189 | [MG4Tech](https://github.com/Metata08) <sub>&#64;Metata08</sub> | **211** | 102 | 103 | 0 | 0 |
-| 190 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **210** | 171 | 22 | 15 | 0 |
-| 191 | [Arthur Kombilat Fred](https://github.com/ArthurThaCode) <sub>&#64;ArthurThaCode</sub> | **207** | 170 | 6 | 0 | 0 |
-| 192 | [Alpha Amadou Diallo](https://github.com/alphakahere) <sub>&#64;alphakahere</sub> | **206** | 203 | 1 | 0 | 0 |
-| 193 | [xBirahim](https://github.com/xBirahim) <sub>&#64;xBirahim</sub> | **204** | 187 | 10 | 1 | 1 |
+| 190 | [Arthur Kombilat Fred](https://github.com/ArthurThaCode) <sub>&#64;ArthurThaCode</sub> | **207** | 170 | 6 | 0 | 0 |
+| 191 | [Alpha Amadou Diallo](https://github.com/alphakahere) <sub>&#64;alphakahere</sub> | **206** | 203 | 1 | 0 | 0 |
+| 192 | [xBirahim](https://github.com/xBirahim) <sub>&#64;xBirahim</sub> | **204** | 187 | 10 | 1 | 1 |
+| 193 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **203** | 164 | 22 | 15 | 0 |
 | 194 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **203** | 81 | 56 | 62 | 4 |
 | 195 | [MBACKE](https://github.com/khadim210) <sub>&#64;khadim210</sub> | **201** | 194 | 3 | 0 | 0 |
 | 196 | [Mamadou Thiandoum](https://github.com/Esprit-Noir) <sub>&#64;Esprit-Noir</sub> | **199** | 198 | 0 | 0 | 0 |
@@ -1893,7 +1893,7 @@
 | 5 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **36** | #9 |
 | 6 | [MDDSALL](https://github.com/mmesall) <sub>&#64;mmesall</sub> | **20** | #55 |
 | 7 | [Gana FAYE](https://github.com/ganafaye) <sub>&#64;ganafaye</sub> | **20** | #67 |
-| 8 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **15** | #190 |
+| 8 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **15** | #193 |
 | 9 | [Papa Diop](https://github.com/LordThiouk) <sub>&#64;LordThiouk</sub> | **12** | #50 |
 | 10 | [Seydina](https://github.com/crybaby050) <sub>&#64;crybaby050</sub> | **10** | #15 |
 

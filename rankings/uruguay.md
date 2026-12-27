@@ -173,43 +173,43 @@
 <td align="right">22</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-tempest"><b>git-artes/gr-tempest</b></a><br><sub>An implementation of TEMPEST en GNU Radio</sub></td>
 <td align="right"><b>663</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
+<td align="right"><b>606</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/gusgard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gusgard/react-native-swiper-flatlist"><b>gusgard/react-native-swiper-flatlist</b></a><br><sub>👆 Swiper component implemented with FlatList using Hooks &amp; Typescript + automation tests with Detox</sub></td>
 <td align="right"><b>602</b></td>
 <td align="right">107</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/diegomura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegomura/react-log"><b>diegomura/react-log</b></a><br><sub>React for the Console</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/pythonlover02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonlover02/volt-gui"><b>pythonlover02/volt-gui</b></a><br><sub>My AMD Adrenaline / NVIDIA Settings Linux Alternative</sub></td>
 <td align="right"><b>545</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/filipealva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipealva/PickerView"><b>filipealva/PickerView</b></a><br><sub>🔸 A customizable alternative to UIPickerView in Swift.</sub></td>
 <td align="right"><b>524</b></td>
 <td align="right">87</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
-<td align="right"><b>522</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -735,7 +735,7 @@
 | TypeScript | 20 | ████████ | 29k | #1 <a href="https://github.com/diegomura/react-pdf">diegomura/react-pdf</a> |
 | Python | 17 | ██████▊ | 13k | #3 <a href="https://github.com/omab/python-social-auth">omab/python-social-auth</a> |
 | JavaScript | 15 | ██████ | 5.7k | #14 <a href="https://github.com/hernansartorio/react-nice-dates">hernansartorio/react-nice-dates</a> |
-| Rust | 7 | ██▊ | 2.8k | #25 <a href="https://github.com/pythonlover02/volt-gui">pythonlover02/volt-gui</a> |
+| Rust | 7 | ██▊ | 2.9k | #23 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
 | Ruby | 4 | █▋ | 2.3k | #9 <a href="https://github.com/ElMassimo/vite_ruby">ElMassimo/vite&#95;ruby</a> |
 | Shell | 4 | █▋ | 2.0k | #11 <a href="https://github.com/pote/gpm">pote/gpm</a> |
 | C# | 4 | █▋ | 1.3k | #30 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |

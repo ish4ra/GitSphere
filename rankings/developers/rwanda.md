@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/descholar-ceo"><img src="https://avatars.githubusercontent.com/u/56886064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/descholar-ceo"><b>Mugirase Emmanuel</b></a><br><sub>&#64;descholar-ceo</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">167</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Elie1Z"><img src="https://avatars.githubusercontent.com/u/103949227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elie1Z"><b>Elie Mugisha</b></a><br><sub>&#64;Elie1Z</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">37</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>

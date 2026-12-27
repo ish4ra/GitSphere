@@ -1021,20 +1021,20 @@
 | 379 | [Martin Jakubík](https://github.com/martindzejky) <sub>&#64;martindzejky</sub> | **25** | 76 | <sub>Slovakia</sub> |
 | 380 | [Marek Belisko](https://github.com/nandra) <sub>&#64;nandra</sub> | **25** | 57 | <sub>Slovakia</sub> |
 | 381 | [Martin Ambrus](https://github.com/martinambrus) <sub>&#64;martinambrus</sub> | **25** | 54 | <sub>Slovakia</sub> |
-| 382 | [Peter Achberger](https://github.com/Antriel) <sub>&#64;Antriel</sub> | **25** | 47 | <sub>Slovakia</sub> |
-| 383 | [Lukas Sekerak](https://github.com/sekys) <sub>&#64;sekys</sub> | **25** | 29 | <sub>Bratislava</sub> |
-| 384 | [Jozef Gajdoš](https://github.com/harrison314) <sub>&#64;harrison314</sub> | **25** | 27 | <sub>Bratislava, Slovak republik</sub> |
-| 385 | [Vladimír Kubala](https://github.com/kubalav) <sub>&#64;kubalav</sub> | **25** | 24 | <sub>Slovakia</sub> |
-| 386 | [Martin Maruskin](https://github.com/softy12) <sub>&#64;softy12</sub> | **25** | 19 | <sub>Bratislava, Slovakia</sub> |
-| 387 | [Attila Kiss](https://github.com/kurta999) <sub>&#64;kurta999</sub> | **25** | 17 | <sub>Bratislava, Slovakia</sub> |
-| 388 | [Mario Lacko](https://github.com/mariolacko) <sub>&#64;mariolacko</sub> | **25** | 14 | <sub>Slovakia</sub> |
-| 389 | [fluffysnaff](https://github.com/fluffysnaff) <sub>&#64;fluffysnaff</sub> | **25** | 13 | <sub>Slovakia</sub> |
-| 390 | [Marek Smetanka](https://github.com/Smeetty) <sub>&#64;Smeetty</sub> | **25** | 10 | <sub>Bratislava / Eastern Slovakia</sub> |
-| 391 | [Juraj Ďurech](https://github.com/hvge) <sub>&#64;hvge</sub> | **25** | 9 | <sub>Slovakia</sub> |
-| 392 | [Mário Uhrík](https://github.com/MarioUhrik) <sub>&#64;MarioUhrik</sub> | **25** | 9 | <sub>Slovakia</sub> |
-| 393 | [Michal Bubnár](https://github.com/michalbb1) <sub>&#64;michalbb1</sub> | **25** | 2 | <sub>Bratislava</sub> |
-| 394 | [Jozef Sevcik](https://github.com/jsk) <sub>&#64;jsk</sub> | **25** | 0 | <sub>Slovakia</sub> |
-| 395 | [NightMean](https://github.com/NightMean) <sub>&#64;NightMean</sub> | **24** | 51 | <sub>Slovakia</sub> |
+| 382 | [NightMean](https://github.com/NightMean) <sub>&#64;NightMean</sub> | **25** | 51 | <sub>Slovakia</sub> |
+| 383 | [Peter Achberger](https://github.com/Antriel) <sub>&#64;Antriel</sub> | **25** | 47 | <sub>Slovakia</sub> |
+| 384 | [Lukas Sekerak](https://github.com/sekys) <sub>&#64;sekys</sub> | **25** | 29 | <sub>Bratislava</sub> |
+| 385 | [Jozef Gajdoš](https://github.com/harrison314) <sub>&#64;harrison314</sub> | **25** | 27 | <sub>Bratislava, Slovak republik</sub> |
+| 386 | [Vladimír Kubala](https://github.com/kubalav) <sub>&#64;kubalav</sub> | **25** | 24 | <sub>Slovakia</sub> |
+| 387 | [Martin Maruskin](https://github.com/softy12) <sub>&#64;softy12</sub> | **25** | 19 | <sub>Bratislava, Slovakia</sub> |
+| 388 | [Attila Kiss](https://github.com/kurta999) <sub>&#64;kurta999</sub> | **25** | 17 | <sub>Bratislava, Slovakia</sub> |
+| 389 | [Mario Lacko](https://github.com/mariolacko) <sub>&#64;mariolacko</sub> | **25** | 14 | <sub>Slovakia</sub> |
+| 390 | [fluffysnaff](https://github.com/fluffysnaff) <sub>&#64;fluffysnaff</sub> | **25** | 13 | <sub>Slovakia</sub> |
+| 391 | [Marek Smetanka](https://github.com/Smeetty) <sub>&#64;Smeetty</sub> | **25** | 10 | <sub>Bratislava / Eastern Slovakia</sub> |
+| 392 | [Juraj Ďurech](https://github.com/hvge) <sub>&#64;hvge</sub> | **25** | 9 | <sub>Slovakia</sub> |
+| 393 | [Mário Uhrík](https://github.com/MarioUhrik) <sub>&#64;MarioUhrik</sub> | **25** | 9 | <sub>Slovakia</sub> |
+| 394 | [Michal Bubnár](https://github.com/michalbb1) <sub>&#64;michalbb1</sub> | **25** | 2 | <sub>Bratislava</sub> |
+| 395 | [Jozef Sevcik](https://github.com/jsk) <sub>&#64;jsk</sub> | **25** | 0 | <sub>Slovakia</sub> |
 | 396 | [Marek Pizner](https://github.com/marekpizner) <sub>&#64;marekpizner</sub> | **24** | 42 | <sub>Bratislava</sub> |
 | 397 | [Stanislav Valasek](https://github.com/valasek) <sub>&#64;valasek</sub> | **24** | 21 | <sub>Bratislava, Slovakia</sub> |
 | 398 | [Martin Krcho](https://github.com/martinkrcho) <sub>&#64;martinkrcho</sub> | **24** | 16 | <sub>Martin, Slovakia</sub> |

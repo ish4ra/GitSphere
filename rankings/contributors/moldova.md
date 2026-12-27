@@ -1093,12 +1093,12 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 251 | [Alexandr Suhih](https://github.com/SuhihAlex) <sub>&#64;SuhihAlex</sub> | **136** | 127 | 0 | 0 | 0 |
-| 252 | [Dmitriy](https://github.com/mirrerror) <sub>&#64;mirrerror</sub> | **135** | 134 | 0 | 0 | 0 |
-| 253 | [Ernest](https://github.com/Ernest96) <sub>&#64;Ernest96</sub> | **134** | 128 | 1 | 0 | 0 |
-| 254 | [Aurel Statnik](https://github.com/statnyk) <sub>&#64;statnyk</sub> | **133** | 104 | 23 | 0 | 0 |
-| 255 | [Liviu Chirtoaca](https://github.com/D3adeYe69) <sub>&#64;D3adeYe69</sub> | **133** | 67 | 55 | 7 | 0 |
-| 256 | [Muntean Sergiu](https://github.com/munteanooo) <sub>&#64;munteanooo</sub> | **132** | 115 | 8 | 0 | 0 |
-| 257 | [Nick Messing](https://github.com/nickmessing) <sub>&#64;nickmessing</sub> | **132** | 95 | 17 | 5 | 6 |
+| 252 | [Nick Messing](https://github.com/nickmessing) <sub>&#64;nickmessing</sub> | **136** | 96 | 22 | 5 | 4 |
+| 253 | [Dmitriy](https://github.com/mirrerror) <sub>&#64;mirrerror</sub> | **135** | 134 | 0 | 0 | 0 |
+| 254 | [Ernest](https://github.com/Ernest96) <sub>&#64;Ernest96</sub> | **134** | 128 | 1 | 0 | 0 |
+| 255 | [Aurel Statnik](https://github.com/statnyk) <sub>&#64;statnyk</sub> | **133** | 104 | 23 | 0 | 0 |
+| 256 | [Liviu Chirtoaca](https://github.com/D3adeYe69) <sub>&#64;D3adeYe69</sub> | **133** | 67 | 55 | 7 | 0 |
+| 257 | [Muntean Sergiu](https://github.com/munteanooo) <sub>&#64;munteanooo</sub> | **132** | 115 | 8 | 0 | 0 |
 | 258 | [Artiom Cozlovici](https://github.com/Art1xFX) <sub>&#64;Art1xFX</sub> | **127** | 120 | 4 | 0 | 0 |
 | 259 | [Ion Morosan](https://github.com/BearWithIvan) <sub>&#64;BearWithIvan</sub> | **127** | 116 | 11 | 0 | 0 |
 | 260 | [OzzyOsbourne](https://github.com/andreeamnl) <sub>&#64;andreeamnl</sub> | **125** | 114 | 0 | 0 | 0 |

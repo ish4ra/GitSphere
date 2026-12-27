@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot · 194 followers</sub></td>
+<td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot · 191 followers</sub></td>
 <td align="right"><b>2,797</b></td>
 <td align="right">1,978</td>
 <td align="right">553</td>
@@ -188,10 +188,10 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GasyCoder"><b>BEZARA Florent</b></a><br><sub>&#64;GasyCoder · 66 followers</sub></td>
-<td align="right"><b>1,935</b></td>
-<td align="right">1,815</td>
-<td align="right">62</td>
+<td><a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GasyCoder"><b>BEZARA Florent</b></a><br><sub>&#64;GasyCoder · 67 followers</sub></td>
+<td align="right"><b>1,841</b></td>
+<td align="right">1,744</td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

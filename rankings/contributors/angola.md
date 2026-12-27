@@ -935,15 +935,15 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Rigoberto Caionda](https://github.com/RigobertoCaionda) <sub>&#64;RigobertoCaionda</sub> | **304** | 240 | 53 | 0 | 0 |
-| 102 | [West João](https://github.com/westjoao12) <sub>&#64;westjoao12</sub> | **302** | 286 | 5 | 0 | 0 |
-| 103 | [Clemilson de Azevedo](https://github.com/ClemilsonAzevedo) <sub>&#64;ClemilsonAzevedo</sub> | **302** | 271 | 16 | 2 | 0 |
-| 104 | [Eliseu Gaspar Gonçalves](https://github.com/EliseuGaspar) <sub>&#64;EliseuGaspar</sub> | **300** | 258 | 37 | 0 | 0 |
-| 105 | [adilsonfuta](https://github.com/adilsonfuta) <sub>&#64;adilsonfuta</sub> | **300** | 197 | 68 | 0 | 1 |
-| 106 | [Aguinaldo Arnaldo](https://github.com/aguinaldoarnaldo) <sub>&#64;aguinaldoarnaldo</sub> | **298** | 258 | 30 | 0 | 0 |
-| 107 | [Yaba Ernesto](https://github.com/yabaernesto) <sub>&#64;yabaernesto</sub> | **297** | 278 | 5 | 0 | 1 |
-| 108 | [Carmo Da Gama](https://github.com/CarmoDaGama) <sub>&#64;CarmoDaGama</sub> | **296** | 285 | 0 | 1 | 0 |
-| 109 | [Jeth Weber](https://github.com/JethWeber) <sub>&#64;JethWeber</sub> | **295** | 278 | 0 | 0 | 0 |
-| 110 | [Ngonbo Júlio Miguel Manuel](https://github.com/devngonbomanuel) <sub>&#64;devngonbomanuel</sub> | **294** | 263 | 13 | 0 | 2 |
+| 102 | [Clemilson de Azevedo](https://github.com/ClemilsonAzevedo) <sub>&#64;ClemilsonAzevedo</sub> | **302** | 271 | 16 | 2 | 0 |
+| 103 | [Eliseu Gaspar Gonçalves](https://github.com/EliseuGaspar) <sub>&#64;EliseuGaspar</sub> | **300** | 258 | 37 | 0 | 0 |
+| 104 | [adilsonfuta](https://github.com/adilsonfuta) <sub>&#64;adilsonfuta</sub> | **300** | 197 | 68 | 0 | 1 |
+| 105 | [Aguinaldo Arnaldo](https://github.com/aguinaldoarnaldo) <sub>&#64;aguinaldoarnaldo</sub> | **298** | 258 | 30 | 0 | 0 |
+| 106 | [Yaba Ernesto](https://github.com/yabaernesto) <sub>&#64;yabaernesto</sub> | **297** | 278 | 5 | 0 | 1 |
+| 107 | [Carmo Da Gama](https://github.com/CarmoDaGama) <sub>&#64;CarmoDaGama</sub> | **296** | 285 | 0 | 1 | 0 |
+| 108 | [Jeth Weber](https://github.com/JethWeber) <sub>&#64;JethWeber</sub> | **295** | 278 | 0 | 0 | 0 |
+| 109 | [Ngonbo Júlio Miguel Manuel](https://github.com/devngonbomanuel) <sub>&#64;devngonbomanuel</sub> | **294** | 263 | 13 | 0 | 2 |
+| 110 | [West João](https://github.com/westjoao12) <sub>&#64;westjoao12</sub> | **293** | 279 | 5 | 0 | 0 |
 | 111 | [Luciano Alfredo](https://github.com/lucianalfred) <sub>&#64;lucianalfred</sub> | **293** | 264 | 0 | 0 | 0 |
 | 112 | [Leandro Ventura](https://github.com/leandroleonard) <sub>&#64;leandroleonard</sub> | **291** | 276 | 5 | 0 | 0 |
 | 113 | [Francisco Lombo Diakomas](https://github.com/camppus) <sub>&#64;camppus</sub> | **290** | 277 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,411 of 2,332 discovered developers (921 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 45 of 134 in round 1.
+- **Location discovery:** term 48 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

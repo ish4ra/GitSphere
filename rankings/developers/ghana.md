@@ -325,16 +325,16 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
+<td><a href="https://github.com/Morkporkpor"><img src="https://avatars.githubusercontent.com/u/110994343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morkporkpor"><b>Divine</b></a><br><sub>&#64;Morkporkpor</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">26</td>
+<td align="right">6</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Morkporkpor"><img src="https://avatars.githubusercontent.com/u/110994343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morkporkpor"><b>Divine</b></a><br><sub>&#64;Morkporkpor</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">6</td>
+<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">26</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/maxwellkwarteng7"><img src="https://avatars.githubusercontent.com/u/84866440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellkwarteng7"><b>Maxwell Nsiah Kwarteng</b></a><br><sub>&#64;maxwellkwarteng7</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">15</td>
 <td><sub>Ghana</sub></td>
 </tr>

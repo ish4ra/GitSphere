@@ -1396,10 +1396,10 @@
 | 544 | [Giovanni Sakti](https://github.com/giosakti) <sub>&#64;giosakti</sub> | **256** | 220 | 31 | 0 | 0 |
 | 545 | [Sarbeh](https://github.com/herbras) <sub>&#64;herbras</sub> | **256** | 219 | 9 | 0 | 2 |
 | 546 | [Azis Maulana Suhada](https://github.com/RAYDENFLY) <sub>&#64;RAYDENFLY</sub> | **255** | 230 | 6 | 0 | 0 |
-| 547 | [Mahdy Mubasyir](https://github.com/mubasyir19) <sub>&#64;mubasyir19</sub> | **254** | 220 | 16 | 0 | 0 |
-| 548 | [Lieba Natur Brilian](https://github.com/naturbrilian) <sub>&#64;naturbrilian</sub> | **253** | 221 | 7 | 0 | 0 |
-| 549 | [Darmawan Zulkifli](https://github.com/darmawan01) <sub>&#64;darmawan01</sub> | **253** | 151 | 12 | 1 | 15 |
-| 550 | [Ammar Faizi](https://github.com/ammarfaizi2) <sub>&#64;ammarfaizi2</sub> | **251** | 235 | 1 | 3 | 1 |
+| 547 | [Ammar Faizi](https://github.com/ammarfaizi2) <sub>&#64;ammarfaizi2</sub> | **254** | 239 | 1 | 3 | 1 |
+| 548 | [Mahdy Mubasyir](https://github.com/mubasyir19) <sub>&#64;mubasyir19</sub> | **254** | 220 | 16 | 0 | 0 |
+| 549 | [Lieba Natur Brilian](https://github.com/naturbrilian) <sub>&#64;naturbrilian</sub> | **253** | 221 | 7 | 0 | 0 |
+| 550 | [Darmawan Zulkifli](https://github.com/darmawan01) <sub>&#64;darmawan01</sub> | **253** | 151 | 12 | 1 | 15 |
 | 551 | [Ezra Khairan Permana](https://github.com/reacto11mecha) <sub>&#64;reacto11mecha</sub> | **251** | 216 | 10 | 2 | 9 |
 | 552 | [fahmi](https://github.com/ahmadpahmiii) <sub>&#64;ahmadpahmiii</sub> | **250** | 212 | 28 | 0 | 0 |
 | 553 | [Muhammad Rizki](https://github.com/MRizki28) <sub>&#64;MRizki28</sub> | **249** | 229 | 6 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,355 of 2,500 discovered developers (1,145 awaiting measurement).
+- **Measured:** 1,355 of 2,499 discovered developers (1,144 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 183 in round 1.

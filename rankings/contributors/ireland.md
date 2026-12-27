@@ -1479,11 +1479,11 @@
 | 627 | [Bhaskar Dhariyal](https://github.com/haskarb) <sub>&#64;haskarb</sub> | **86** | 75 | 0 | 0 | 0 |
 | 628 | [James](https://github.com/JamesDaniel) <sub>&#64;JamesDaniel</sub> | **86** | 68 | 7 | 0 | 0 |
 | 629 | [Owen Shepherd](https://github.com/414owen) <sub>&#64;414owen</sub> | **86** | 55 | 13 | 2 | 6 |
-| 630 | [Danny Flynn](https://github.com/danfly1989) <sub>&#64;danfly1989</sub> | **85** | 50 | 19 | 0 | 0 |
-| 631 | [David Gilkeson](https://github.com/DavidGilkeson) <sub>&#64;DavidGilkeson</sub> | **84** | 82 | 0 | 0 | 0 |
-| 632 | [Martin Vician](https://github.com/vician) <sub>&#64;vician</sub> | **84** | 81 | 0 | 0 | 0 |
-| 633 | [Kason Chan](https://github.com/kasonchan) <sub>&#64;kasonchan</sub> | **84** | 75 | 8 | 0 | 0 |
-| 634 | [Michael Hausenblas](https://github.com/mhausenblas) <sub>&#64;mhausenblas</sub> | **84** | 69 | 9 | 0 | 1 |
+| 630 | [Michael Hausenblas](https://github.com/mhausenblas) <sub>&#64;mhausenblas</sub> | **85** | 70 | 9 | 0 | 1 |
+| 631 | [Danny Flynn](https://github.com/danfly1989) <sub>&#64;danfly1989</sub> | **85** | 50 | 19 | 0 | 0 |
+| 632 | [David Gilkeson](https://github.com/DavidGilkeson) <sub>&#64;DavidGilkeson</sub> | **84** | 82 | 0 | 0 | 0 |
+| 633 | [Martin Vician](https://github.com/vician) <sub>&#64;vician</sub> | **84** | 81 | 0 | 0 | 0 |
+| 634 | [Kason Chan](https://github.com/kasonchan) <sub>&#64;kasonchan</sub> | **84** | 75 | 8 | 0 | 0 |
 | 635 | [Henna Singh](https://github.com/hennasingh) <sub>&#64;hennasingh</sub> | **82** | 69 | 0 | 0 | 0 |
 | 636 | [Shmavon Gazanchyan](https://github.com/MunGell) <sub>&#64;MunGell</sub> | **82** | 68 | 7 | 0 | 1 |
 | 637 | [James](https://github.com/jamesmagoo) <sub>&#64;jamesmagoo</sub> | **82** | 66 | 7 | 1 | 5 |

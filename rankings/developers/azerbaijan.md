@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/nurullaibadov"><img src="https://avatars.githubusercontent.com/u/151769024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurullaibadov"><b>Nurulla Ibadov</b></a><br><sub>&#64;nurullaibadov</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">164</td>
 <td><sub>Azerbaijan,Baku</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/quantferox"><img src="https://avatars.githubusercontent.com/u/280979109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantferox"><b>Murad Gazymagomedov</b></a><br><sub>&#64;quantferox</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">29</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>

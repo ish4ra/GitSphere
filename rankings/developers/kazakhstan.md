@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,603</b></td>
+<td align="right"><b>8,608</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">462</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -297,31 +297,31 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">173</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/rodion-m"><img src="https://avatars.githubusercontent.com/u/36400912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodion-m"><b>Rodion Mostovoi</b></a><br><sub>&#64;rodion-m</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">143</td>
 <td><sub>Almaty</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">14</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/godz1llla"><img src="https://avatars.githubusercontent.com/u/150043338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godz1llla"><b>Gubaidulla Orynbekov</b></a><br><sub>&#64;godz1llla</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">3</td>
 <td><sub>Kazakhstan, Kyzylorda</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">173</td>
-<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

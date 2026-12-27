@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/gounthar"><img src="https://avatars.githubusercontent.com/u/116569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gounthar"><b>Bruno Verachten</b></a><br><sub>&#64;gounthar · 179 followers</sub></td>
+<td><a href="https://github.com/gounthar"><img src="https://avatars.githubusercontent.com/u/116569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gounthar"><b>Bruno Verachten</b></a><br><sub>&#64;gounthar · 178 followers</sub></td>
 <td align="right"><b>6,822</b></td>
 <td align="right">3,676</td>
 <td align="right">2,229</td>
@@ -1008,12 +1008,12 @@
 | 172 | [Hamza Hamidi](https://github.com/hamzahamidi) <sub>&#64;hamzahamidi</sub> | **2,635** | 1,533 | 879 | 56 | 97 |
 | 173 | [Sébastien Lorber](https://github.com/slorber) <sub>&#64;slorber</sub> | **2,617** | 1,730 | 647 | 119 | 35 |
 | 174 | [Gwenneg Lepage](https://github.com/gwenneg) <sub>&#64;gwenneg</sub> | **2,617** | 955 | 918 | 687 | 31 |
-| 175 | [Hugo Locurcio](https://github.com/Calinou) <sub>&#64;Calinou</sub> | **2,603** | 897 | 413 | 1,169 | 117 |
-| 176 | [Julien MUETTON](https://github.com/themouette) <sub>&#64;themouette</sub> | **2,591** | 2,350 | 225 | 10 | 1 |
-| 177 | [David BELEY](https://github.com/dbeley) <sub>&#64;dbeley</sub> | **2,586** | 2,344 | 196 | 12 | 0 |
-| 178 | [foXaCe](https://github.com/foXaCe) <sub>&#64;foXaCe</sub> | **2,586** | 1,712 | 751 | 17 | 26 |
-| 179 | [Geovane Fedrecheski](https://github.com/geonnave) <sub>&#64;geonnave</sub> | **2,584** | 2,260 | 290 | 10 | 15 |
-| 180 | [Andrew Valleteau](https://github.com/avallete) <sub>&#64;avallete</sub> | **2,571** | 784 | 736 | 903 | 122 |
+| 175 | [Julien MUETTON](https://github.com/themouette) <sub>&#64;themouette</sub> | **2,591** | 2,350 | 225 | 10 | 1 |
+| 176 | [David BELEY](https://github.com/dbeley) <sub>&#64;dbeley</sub> | **2,586** | 2,344 | 196 | 12 | 0 |
+| 177 | [foXaCe](https://github.com/foXaCe) <sub>&#64;foXaCe</sub> | **2,586** | 1,712 | 751 | 17 | 26 |
+| 178 | [Geovane Fedrecheski](https://github.com/geonnave) <sub>&#64;geonnave</sub> | **2,584** | 2,260 | 290 | 10 | 15 |
+| 179 | [Andrew Valleteau](https://github.com/avallete) <sub>&#64;avallete</sub> | **2,571** | 784 | 736 | 903 | 122 |
+| 180 | [Hugo Locurcio](https://github.com/Calinou) <sub>&#64;Calinou</sub> | **2,569** | 870 | 410 | 1,167 | 116 |
 | 181 | [Tycho Tatitscheff](https://github.com/tychota) <sub>&#64;tychota</sub> | **2,564** | 2,123 | 423 | 2 | 1 |
 | 182 | [Matthieu Napoli](https://github.com/mnapoli) <sub>&#64;mnapoli</sub> | **2,558** | 1,834 | 627 | 56 | 11 |
 | 183 | [TANGUY Arnaud](https://github.com/arntanguy) <sub>&#64;arntanguy</sub> | **2,557** | 2,064 | 359 | 50 | 29 |
@@ -1218,19 +1218,19 @@
 | 374 | [Jeff Mesnil](https://github.com/jmesnil) <sub>&#64;jmesnil</sub> | **1,132** | 629 | 218 | 184 | 92 |
 | 375 | [Barais](https://github.com/barais) <sub>&#64;barais</sub> | **1,130** | 882 | 202 | 0 | 9 |
 | 376 | [Vincent B.](https://github.com/evilz) <sub>&#64;evilz</sub> | **1,124** | 812 | 145 | 37 | 101 |
-| 377 | [François Mockers](https://github.com/mockersf) <sub>&#64;mockersf</sub> | **1,112** | 391 | 209 | 454 | 56 |
-| 378 | [Lino Galiana](https://github.com/linogaliana) <sub>&#64;linogaliana</sub> | **1,111** | 999 | 62 | 2 | 26 |
-| 379 | [Thomas Boileau (toham)](https://github.com/TBoileau) <sub>&#64;TBoileau</sub> | **1,106** | 1,005 | 85 | 0 | 5 |
-| 380 | [Guillaume Laforge](https://github.com/glaforge) <sub>&#64;glaforge</sub> | **1,105** | 940 | 71 | 39 | 11 |
-| 381 | [Stéphane Le Dorze](https://github.com/sledorze) <sub>&#64;sledorze</sub> | **1,105** | 713 | 302 | 0 | 83 |
-| 382 | [Florent](https://github.com/fflorent) <sub>&#64;fflorent</sub> | **1,096** | 575 | 295 | 167 | 54 |
-| 383 | [Philippe Charrière](https://github.com/k33g) <sub>&#64;k33g</sub> | **1,094** | 553 | 180 | 1 | 354 |
-| 384 | [Sébastien Demanou](https://github.com/demsking) <sub>&#64;demsking</sub> | **1,093** | 1,039 | 2 | 0 | 0 |
-| 385 | [Olivier Halligon](https://github.com/AliSoftware) <sub>&#64;AliSoftware</sub> | **1,092** | 504 | 111 | 474 | 1 |
-| 386 | [Fred Bricon](https://github.com/fbricon) <sub>&#64;fbricon</sub> | **1,092** | 370 | 259 | 293 | 150 |
-| 387 | [Sylvain Lesage](https://github.com/severo) <sub>&#64;severo</sub> | **1,086** | 481 | 297 | 80 | 217 |
-| 388 | [Thomas Segismont](https://github.com/tsegismont) <sub>&#64;tsegismont</sub> | **1,086** | 406 | 451 | 161 | 62 |
-| 389 | [Andrii Kurdiumov](https://github.com/kant2002) <sub>&#64;kant2002</sub> | **1,084** | 656 | 237 | 23 | 96 |
+| 377 | [Andrii Kurdiumov](https://github.com/kant2002) <sub>&#64;kant2002</sub> | **1,113** | 690 | 236 | 23 | 93 |
+| 378 | [François Mockers](https://github.com/mockersf) <sub>&#64;mockersf</sub> | **1,112** | 391 | 209 | 454 | 56 |
+| 379 | [Lino Galiana](https://github.com/linogaliana) <sub>&#64;linogaliana</sub> | **1,111** | 999 | 62 | 2 | 26 |
+| 380 | [Thomas Boileau (toham)](https://github.com/TBoileau) <sub>&#64;TBoileau</sub> | **1,106** | 1,005 | 85 | 0 | 5 |
+| 381 | [Guillaume Laforge](https://github.com/glaforge) <sub>&#64;glaforge</sub> | **1,105** | 940 | 71 | 39 | 11 |
+| 382 | [Stéphane Le Dorze](https://github.com/sledorze) <sub>&#64;sledorze</sub> | **1,105** | 713 | 302 | 0 | 83 |
+| 383 | [Florent](https://github.com/fflorent) <sub>&#64;fflorent</sub> | **1,096** | 575 | 295 | 167 | 54 |
+| 384 | [Philippe Charrière](https://github.com/k33g) <sub>&#64;k33g</sub> | **1,094** | 553 | 180 | 1 | 354 |
+| 385 | [Sébastien Demanou](https://github.com/demsking) <sub>&#64;demsking</sub> | **1,093** | 1,039 | 2 | 0 | 0 |
+| 386 | [Olivier Halligon](https://github.com/AliSoftware) <sub>&#64;AliSoftware</sub> | **1,092** | 504 | 111 | 474 | 1 |
+| 387 | [Fred Bricon](https://github.com/fbricon) <sub>&#64;fbricon</sub> | **1,092** | 370 | 259 | 293 | 150 |
+| 388 | [Sylvain Lesage](https://github.com/severo) <sub>&#64;severo</sub> | **1,086** | 481 | 297 | 80 | 217 |
+| 389 | [Thomas Segismont](https://github.com/tsegismont) <sub>&#64;tsegismont</sub> | **1,086** | 406 | 451 | 161 | 62 |
 | 390 | [Ludovic Rousseau](https://github.com/LudovicRousseau) <sub>&#64;LudovicRousseau</sub> | **1,080** | 1,021 | 11 | 5 | 29 |
 | 391 | [Sébastien Rombauts](https://github.com/SRombauts) <sub>&#64;SRombauts</sub> | **1,076** | 940 | 107 | 2 | 20 |
 | 392 | [Max Rozen](https://github.com/rozenmd) <sub>&#64;rozenmd</sub> | **1,075** | 748 | 182 | 108 | 13 |

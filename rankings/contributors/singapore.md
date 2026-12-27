@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlseguin"><b>Karl Seguin</b></a><br><sub>&#64;karlseguin · 2,616 followers</sub></td>
+<td><a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlseguin"><b>Karl Seguin</b></a><br><sub>&#64;karlseguin · 2,617 followers</sub></td>
 <td align="right"><b>7,571</b></td>
 <td align="right">5,443</td>
 <td align="right">1,703</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/pufanyi"><img src="https://avatars.githubusercontent.com/u/44887683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pufanyi"><b>Fanyi Pu</b></a><br><sub>&#64;pufanyi · 180 followers</sub></td>
+<td><a href="https://github.com/pufanyi"><img src="https://avatars.githubusercontent.com/u/44887683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pufanyi"><b>Fanyi Pu</b></a><br><sub>&#64;pufanyi · 181 followers</sub></td>
 <td align="right"><b>2,776</b></td>
 <td align="right">2,395</td>
 <td align="right">225</td>
@@ -800,21 +800,21 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/kenken64"><img src="https://avatars.githubusercontent.com/u/631205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenken64"><b>Kenken64 (Kenneth)</b></a><br><sub>&#64;kenken64 · 348 followers</sub></td>
-<td align="right"><b>2,618</b></td>
-<td align="right">2,449</td>
-<td align="right">79</td>
-<td align="right">0</td>
-<td align="right">23</td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/houfu"><img src="https://avatars.githubusercontent.com/u/19525701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houfu"><b>Houfu Ang</b></a><br><sub>&#64;houfu · 54 followers</sub></td>
 <td align="right"><b>2,615</b></td>
 <td align="right">1,829</td>
 <td align="right">465</td>
 <td align="right">97</td>
 <td align="right">201</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/kenken64"><img src="https://avatars.githubusercontent.com/u/631205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenken64"><b>Kenken64 (Kenneth)</b></a><br><sub>&#64;kenken64 · 348 followers</sub></td>
+<td align="right"><b>2,509</b></td>
+<td align="right">2,367</td>
+<td align="right">54</td>
+<td align="right">0</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">89</td>

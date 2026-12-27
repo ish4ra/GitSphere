@@ -712,15 +712,15 @@
 <td align="right">99</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/anmol098"><b>anmol098/anmol098</b></a><br><sub>If you are forking please do not forget to star the repo</sub></td>
 <td align="right"><b>695</b></td>
-<td align="right">812</td>
+<td align="right">811</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/NajiElKotob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NajiElKotob/Awesome-Power-BI"><b>NajiElKotob/Awesome-Power-BI</b></a><br><sub>Awesome Power BI</sub></td>
-<td align="right"><b>676</b></td>
-<td align="right">219</td>
-<td>—</td>
+<td><img src="https://github.com/spytensor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spytensor/muster"><b>spytensor/muster</b></a><br><sub>Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control pl…</sub></td>
+<td align="right"><b>684</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 21 | ████████ | 43k | #3 <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> |
-| No language detected | 12 | ████▋ | 25k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
 | JavaScript | 11 | ████▎ | 28k | #4 <a href="https://github.com/arasatasaygin/is.js">arasatasaygin/is.js</a> |
+| No language detected | 11 | ████▎ | 24k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
 | PHP | 10 | ███▊ | 13k | #23 <a href="https://github.com/saleem-hadad/larecipe">saleem-hadad/larecipe</a> |
 | Go | 8 | ███ | 56k | #1 <a href="https://github.com/vxcontrol/pentagi">vxcontrol/pentagi</a> |
-| TypeScript | 7 | ██▋ | 18k | #7 <a href="https://github.com/builderz-labs/mission-control">builderz-labs/mission-control</a> |
+| TypeScript | 8 | ███ | 18k | #7 <a href="https://github.com/builderz-labs/mission-control">builderz-labs/mission-control</a> |
 | Swift | 6 | ██▎ | 13k | #13 <a href="https://github.com/Ahmed-Ali/JSONExport">Ahmed-Ali/JSONExport</a> |
 | Shell | 4 | █▌ | 10k | #15 <a href="https://github.com/Gictorbit/photoshopCClinux">Gictorbit/photoshopCClinux</a> |
 | C# | 3 | █▏ | 3.1k | #49 <a href="https://github.com/leap71/PicoGK">leap71/PicoGK</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 676 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 684 stars; 150 attributed candidates are tracked.
 - 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

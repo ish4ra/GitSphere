@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/MedouneSGB"><img src="https://avatars.githubusercontent.com/u/40875400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedouneSGB"><b>Médoune Siby Georges Baldé</b></a><br><sub>&#64;MedouneSGB</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">84</td>
 <td><sub>Dakar</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/patheGobel"><img src="https://avatars.githubusercontent.com/u/81058174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patheGobel"><b>Pathé BA</b></a><br><sub>&#64;patheGobel</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">35</td>
 <td><sub>Senegal</sub></td>
 </tr>

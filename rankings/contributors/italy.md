@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler · 2,694 followers</sub></td>
+<td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler · 2,696 followers</sub></td>
 <td align="right"><b>17,042</b></td>
 <td align="right">15,508</td>
 <td align="right">450</td>
@@ -1146,9 +1146,9 @@
 | 302 | [Gabe Rodriguez](https://github.com/grod220) <sub>&#64;grod220</sub> | **894** | 365 | 226 | 279 | 10 |
 | 303 | [Roland Bernard](https://github.com/rolandbernard) <sub>&#64;rolandbernard</sub> | **893** | 878 | 0 | 0 | 0 |
 | 304 | [Luca Stefani](https://github.com/luca020400) <sub>&#64;luca020400</sub> | **892** | 644 | 131 | 92 | 9 |
-| 305 | [Marco Pivetta](https://github.com/Ocramius) <sub>&#64;Ocramius</sub> | **887** | 739 | 20 | 97 | 27 |
-| 306 | [Amir Douzandeh](https://github.com/amirzenoozi) <sub>&#64;amirzenoozi</sub> | **886** | 846 | 17 | 0 | 4 |
-| 307 | [Fundor333](https://github.com/fundor333) <sub>&#64;fundor333</sub> | **884** | 839 | 21 | 7 | 7 |
+| 305 | [Amir Douzandeh](https://github.com/amirzenoozi) <sub>&#64;amirzenoozi</sub> | **886** | 846 | 17 | 0 | 4 |
+| 306 | [Fundor333](https://github.com/fundor333) <sub>&#64;fundor333</sub> | **884** | 839 | 21 | 7 | 7 |
+| 307 | [Marco Pivetta](https://github.com/Ocramius) <sub>&#64;Ocramius</sub> | **883** | 741 | 19 | 94 | 25 |
 | 308 | [Daniel Lando](https://github.com/robertsLando) <sub>&#64;robertsLando</sub> | **882** | 276 | 238 | 257 | 99 |
 | 309 | [Lorenzo Rapetti](https://github.com/lorenzorapetti) <sub>&#64;lorenzorapetti</sub> | **876** | 835 | 3 | 0 | 21 |
 | 310 | [Alessio Tosto](https://github.com/Rinnegatamante) <sub>&#64;Rinnegatamante</sub> | **876** | 800 | 24 | 1 | 5 |
@@ -1686,33 +1686,33 @@
 | 826 | [Gerson Enriquez](https://github.com/GersonEC) <sub>&#64;GersonEC</sub> | **114** | 108 | 1 | 0 | 0 |
 | 827 | [Giacomo Rizzi](https://github.com/gufoe) <sub>&#64;gufoe</sub> | **112** | 107 | 1 | 0 | 1 |
 | 828 | [Fabio Mangione](https://github.com/bu3) <sub>&#64;bu3</sub> | **112** | 105 | 2 | 2 | 1 |
-| 829 | [Irene Oppo](https://github.com/souljuse) <sub>&#64;souljuse</sub> | **111** | 106 | 4 | 0 | 0 |
-| 830 | [Khadija Batool Gardezi](https://github.com/khadijagardezi) <sub>&#64;khadijagardezi</sub> | **111** | 97 | 1 | 1 | 1 |
-| 831 | [Manuel Bovo](https://github.com/mbovo) <sub>&#64;mbovo</sub> | **110** | 85 | 12 | 4 | 1 |
-| 832 | [m4ll0k (mallok)](https://github.com/m4ll0k) <sub>&#64;m4ll0k</sub> | **110** | 62 | 1 | 0 | 0 |
-| 833 | [Nathan van Doorn](https://github.com/Taneb) <sub>&#64;Taneb</sub> | **110** | 28 | 33 | 39 | 8 |
-| 834 | [morlandi](https://github.com/morlandi) <sub>&#64;morlandi</sub> | **109** | 100 | 0 | 0 | 7 |
-| 835 | [Claudio Capobianco](https://github.com/wbigger) <sub>&#64;wbigger</sub> | **109** | 95 | 3 | 0 | 1 |
-| 836 | [Dileesha R.](https://github.com/dilee) <sub>&#64;dilee</sub> | **108** | 92 | 9 | 0 | 0 |
-| 837 | [Daniele Cruciani](https://github.com/danielecr) <sub>&#64;danielecr</sub> | **108** | 88 | 7 | 0 | 6 |
-| 838 | [Simone Dall&#39;Angelo](https://github.com/simo2409) <sub>&#64;simo2409</sub> | **108** | 87 | 1 | 0 | 2 |
-| 839 | [Bruno Salzano](https://github.com/d4rkstar) <sub>&#64;d4rkstar</sub> | **108** | 39 | 29 | 35 | 2 |
-| 840 | [Simone Ripamonti](https://github.com/ripa1993) <sub>&#64;ripa1993</sub> | **107** | 101 | 2 | 0 | 1 |
-| 841 | [Giorgioggì](https://github.com/SukkoPera) <sub>&#64;SukkoPera</sub> | **107** | 96 | 1 | 0 | 6 |
-| 842 | [Jonathan Ato Markin](https://github.com/jonamarkin) <sub>&#64;jonamarkin</sub> | **107** | 71 | 8 | 0 | 0 |
-| 843 | [Andrea Pappacoda](https://github.com/Tachi107) <sub>&#64;Tachi107</sub> | **107** | 29 | 16 | 4 | 40 |
-| 844 | [Alex Comba](https://github.com/tafaRU) <sub>&#64;tafaRU</sub> | **107** | 5 | 25 | 75 | 2 |
-| 845 | [Ujebor Marvellous](https://github.com/UjeborMarvellous) <sub>&#64;UjeborMarvellous</sub> | **106** | 70 | 28 | 0 | 0 |
-| 846 | [Jaga Santagostino](https://github.com/kandros) <sub>&#64;kandros</sub> | **106** | 63 | 10 | 0 | 18 |
-| 847 | [Daniele Prevedello](https://github.com/dprevedello) <sub>&#64;dprevedello</sub> | **105** | 103 | 0 | 0 | 0 |
-| 848 | [Ferdinando Traversa](https://github.com/ferdi2005) <sub>&#64;ferdi2005</sub> | **105** | 101 | 2 | 1 | 0 |
-| 849 | [Nicolò Santilio](https://github.com/fenix-hub) <sub>&#64;fenix-hub</sub> | **104** | 86 | 3 | 2 | 7 |
-| 850 | [Tanc](https://github.com/tanc) <sub>&#64;tanc</sub> | **104** | 70 | 11 | 0 | 11 |
-| 851 | [Simone Sanfratello](https://github.com/simone-sanfratello) <sub>&#64;simone-sanfratello</sub> | **104** | 64 | 24 | 13 | 0 |
-| 852 | [Rocco](https://github.com/roccodev) <sub>&#64;roccodev</sub> | **104** | 53 | 34 | 2 | 11 |
-| 853 | [Massimiliano Mantione](https://github.com/massimiliano-mantione) <sub>&#64;massimiliano-mantione</sub> | **103** | 99 | 0 | 0 | 1 |
-| 854 | [Valeriy Litkovskyy](https://github.com/xFA25E) <sub>&#64;xFA25E</sub> | **102** | 101 | 0 | 0 | 0 |
-| 855 | [Luca G. Soave](https://github.com/lgs) <sub>&#64;lgs</sub> | **102** | 6 | 2 | 0 | 6 |
+| 829 | [Luca G. Soave](https://github.com/lgs) <sub>&#64;lgs</sub> | **112** | 12 | 5 | 1 | 6 |
+| 830 | [Irene Oppo](https://github.com/souljuse) <sub>&#64;souljuse</sub> | **111** | 106 | 4 | 0 | 0 |
+| 831 | [Khadija Batool Gardezi](https://github.com/khadijagardezi) <sub>&#64;khadijagardezi</sub> | **111** | 97 | 1 | 1 | 1 |
+| 832 | [Manuel Bovo](https://github.com/mbovo) <sub>&#64;mbovo</sub> | **110** | 85 | 12 | 4 | 1 |
+| 833 | [m4ll0k (mallok)](https://github.com/m4ll0k) <sub>&#64;m4ll0k</sub> | **110** | 62 | 1 | 0 | 0 |
+| 834 | [Nathan van Doorn](https://github.com/Taneb) <sub>&#64;Taneb</sub> | **110** | 28 | 33 | 39 | 8 |
+| 835 | [morlandi](https://github.com/morlandi) <sub>&#64;morlandi</sub> | **109** | 100 | 0 | 0 | 7 |
+| 836 | [Claudio Capobianco](https://github.com/wbigger) <sub>&#64;wbigger</sub> | **109** | 95 | 3 | 0 | 1 |
+| 837 | [Dileesha R.](https://github.com/dilee) <sub>&#64;dilee</sub> | **108** | 92 | 9 | 0 | 0 |
+| 838 | [Daniele Cruciani](https://github.com/danielecr) <sub>&#64;danielecr</sub> | **108** | 88 | 7 | 0 | 6 |
+| 839 | [Simone Dall&#39;Angelo](https://github.com/simo2409) <sub>&#64;simo2409</sub> | **108** | 87 | 1 | 0 | 2 |
+| 840 | [Bruno Salzano](https://github.com/d4rkstar) <sub>&#64;d4rkstar</sub> | **108** | 39 | 29 | 35 | 2 |
+| 841 | [Simone Ripamonti](https://github.com/ripa1993) <sub>&#64;ripa1993</sub> | **107** | 101 | 2 | 0 | 1 |
+| 842 | [Giorgioggì](https://github.com/SukkoPera) <sub>&#64;SukkoPera</sub> | **107** | 96 | 1 | 0 | 6 |
+| 843 | [Jonathan Ato Markin](https://github.com/jonamarkin) <sub>&#64;jonamarkin</sub> | **107** | 71 | 8 | 0 | 0 |
+| 844 | [Andrea Pappacoda](https://github.com/Tachi107) <sub>&#64;Tachi107</sub> | **107** | 29 | 16 | 4 | 40 |
+| 845 | [Alex Comba](https://github.com/tafaRU) <sub>&#64;tafaRU</sub> | **107** | 5 | 25 | 75 | 2 |
+| 846 | [Ujebor Marvellous](https://github.com/UjeborMarvellous) <sub>&#64;UjeborMarvellous</sub> | **106** | 70 | 28 | 0 | 0 |
+| 847 | [Jaga Santagostino](https://github.com/kandros) <sub>&#64;kandros</sub> | **106** | 63 | 10 | 0 | 18 |
+| 848 | [Daniele Prevedello](https://github.com/dprevedello) <sub>&#64;dprevedello</sub> | **105** | 103 | 0 | 0 | 0 |
+| 849 | [Ferdinando Traversa](https://github.com/ferdi2005) <sub>&#64;ferdi2005</sub> | **105** | 101 | 2 | 1 | 0 |
+| 850 | [Nicolò Santilio](https://github.com/fenix-hub) <sub>&#64;fenix-hub</sub> | **104** | 86 | 3 | 2 | 7 |
+| 851 | [Tanc](https://github.com/tanc) <sub>&#64;tanc</sub> | **104** | 70 | 11 | 0 | 11 |
+| 852 | [Simone Sanfratello](https://github.com/simone-sanfratello) <sub>&#64;simone-sanfratello</sub> | **104** | 64 | 24 | 13 | 0 |
+| 853 | [Rocco](https://github.com/roccodev) <sub>&#64;roccodev</sub> | **104** | 53 | 34 | 2 | 11 |
+| 854 | [Massimiliano Mantione](https://github.com/massimiliano-mantione) <sub>&#64;massimiliano-mantione</sub> | **103** | 99 | 0 | 0 | 1 |
+| 855 | [Valeriy Litkovskyy](https://github.com/xFA25E) <sub>&#64;xFA25E</sub> | **102** | 101 | 0 | 0 | 0 |
 | 856 | [Filippo Quaranta](https://github.com/filippoquaranta) <sub>&#64;filippoquaranta</sub> | **102** | 0 | 0 | 0 | 1 |
 | 857 | [Aya de Raghũl](https://github.com/ayaderaghul) <sub>&#64;ayaderaghul</sub> | **101** | 84 | 0 | 0 | 0 |
 | 858 | [Lorenzo Bernini](https://github.com/templarec) <sub>&#64;templarec</sub> | **100** | 99 | 0 | 0 | 0 |

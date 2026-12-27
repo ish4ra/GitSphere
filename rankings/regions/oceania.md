@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <b>🌏 Oceania</b> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,401 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,160 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,153 ranked · 28 countries</sub></a> |
+| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,401 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,161 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,153 ranked · 28 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -41,11 +41,11 @@
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/76661?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ageron"><b>Aurélien Geron</b></a> <sub>&#64;ageron</sub> | <b>18,114</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5948934?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a> <sub>&#64;nicknochnack</sub> | <b>13,149</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,137</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/179065?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/haileys"><b>Hailey Somerville</b></a> <sub>&#64;haileys</sub> | <b>9,483</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/179065?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/haileys"><b>Hailey Somerville</b></a> <sub>&#64;haileys</sub> | <b>9,484</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/1101211?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a> <sub>&#64;brendangregg</sub> | <b>9,040</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/2911921?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong"><b>ChenYilong</b></a> <sub>&#64;ChenYilong</sub> | <b>8,561</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/2911921?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong"><b>ChenYilong</b></a> <sub>&#64;ChenYilong</sub> | <b>8,562</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/346999?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jph00"><b>Jeremy Howard</b></a> <sub>&#64;jph00</sub> | <b>7,815</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/8456633?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield"><b>Jesse Duffield</b></a> <sub>&#64;jesseduffield</sub> | <b>7,140</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/8456633?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield"><b>Jesse Duffield</b></a> <sub>&#64;jesseduffield</sub> | <b>7,142</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/7171?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/davecheney"><b>Dave Cheney</b></a> <sub>&#64;davecheney</sub> | <b>6,975</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/74385?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a> <sub>&#64;rstacruz</sub> | <b>6,743</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 
@@ -112,7 +112,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | 🇵🇳 <a href="../pitcairn-islands.md">Pitcairn Islands</a> | 🟢 <a href="../pitcairn-islands.md">62</a> | 99 | 🟢 <a href="../developers/pitcairn-islands.md">16</a> | 🟢 <a href="../contributors/pitcairn-islands.md">2</a> |
 | 🇼🇸 <a href="../samoa.md">Samoa</a> | 🟢 <a href="../samoa.md">100</a> | 79 | 🟢 <a href="../developers/samoa.md">45</a> | 🟢 <a href="../contributors/samoa.md">18</a> |
 | 🇨🇰 <a href="../cook-islands.md">Cook Islands</a> | 🟢 <a href="../cook-islands.md">100</a> | 62 | 🟢 <a href="../developers/cook-islands.md">34</a> | 🟢 <a href="../contributors/cook-islands.md">11</a> |
-| 🇹🇻 <a href="../tuvalu.md">Tuvalu</a> | 🟢 <a href="../tuvalu.md">96</a> | 56 | 🟢 <a href="../developers/tuvalu.md">25</a> | 🟢 <a href="../contributors/tuvalu.md">7</a> |
+| 🇹🇻 <a href="../tuvalu.md">Tuvalu</a> | 🟢 <a href="../tuvalu.md">96</a> | 56 | 🟢 <a href="../developers/tuvalu.md">26</a> | 🟡 <a href="../contributors/tuvalu.md">7</a> |
 | 🇳🇺 <a href="../niue.md">Niue</a> | 🟢 <a href="../niue.md">40</a> | 12 | 🟢 <a href="../developers/niue.md">15</a> | 🟢 <a href="../contributors/niue.md">1</a> |
 | 🇼🇫 <a href="../wallis-futuna.md">Wallis &amp; Futuna</a> | 🟢 <a href="../wallis-futuna.md">20</a> | 2 | 🟢 <a href="../developers/wallis-futuna.md">9</a> | 🟢 <a href="../contributors/wallis-futuna.md">1</a> |
 

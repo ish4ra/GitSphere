@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/codiume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codiume/orbit"><b>codiume/orbit</b></a><br><sub>Collection of useful integrations &amp; components for the Astro ecosystem. ⭐️ Star to support our work!</sub></td>
-<td align="right"><b>628</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>

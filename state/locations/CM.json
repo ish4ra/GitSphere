@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:00:46.505Z",
 "terms": {"count":115,"fingerprint":"115:624078a2"},
-"termIndex": 18,
-"specIndex": 0,
-"active": {"term":"Bamenda","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-27T07:28:31.028Z","stats":{"pages":3}},
+"termIndex": 19,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":405,"pages":318,"accounts":10699},
-"updatedAt": "2026-12-27T07:28:31.028Z"
+"stats": {"requests":411,"pages":324,"accounts":10933},
+"updatedAt": "2026-12-27T15:33:37.799Z"
 }

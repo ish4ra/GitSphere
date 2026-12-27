@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/nisalgunawardhana"><img src="https://avatars.githubusercontent.com/u/127661397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisalgunawardhana"><b>Nisal Gunawardhana</b></a><br><sub>&#64;nisalgunawardhana</sub></td>
-<td align="right"><b>1,246</b></td>
+<td align="right"><b>1,247</b></td>
 <td align="right">65</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/MadhushaPrasad"><img src="https://avatars.githubusercontent.com/u/50085447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadhushaPrasad"><b>Madhusha Prasad</b></a><br><sub>&#64;MadhushaPrasad</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">239</td>
 <td><sub>Kalutara , Sri Lanka</sub></td>
 </tr>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><a href="https://github.com/hiranthaR"><img src="https://avatars.githubusercontent.com/u/27926576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hiranthaR"><b>нιяαитнα</b></a><br><sub>&#64;hiranthaR</sub></td>
 <td align="right"><b>180</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Colombo,Sri lanka</sub></td>
 </tr>
 <tr>

@@ -378,11 +378,11 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennypowers"><b>Benny Powers</b></a><br><sub>&#64;bennypowers · 333 followers</sub></td>
-<td align="right"><b>4,244</b></td>
-<td align="right">3,017</td>
-<td align="right">608</td>
-<td align="right">187</td>
-<td align="right">388</td>
+<td align="right"><b>4,266</b></td>
+<td align="right">3,041</td>
+<td align="right">597</td>
+<td align="right">189</td>
+<td align="right">395</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1216,15 +1216,15 @@
 | 372 | [Mickey Perlstein](https://github.com/mickeyperlstein) <sub>&#64;mickeyperlstein</sub> | **367** | 350 | 5 | 0 | 2 |
 | 373 | [Oz](https://github.com/OzMaatuk) <sub>&#64;OzMaatuk</sub> | **364** | 323 | 30 | 0 | 1 |
 | 374 | [Adam Cohen Hillel](https://github.com/adamcohenhillel) <sub>&#64;adamcohenhillel</sub> | **362** | 222 | 73 | 7 | 55 |
-| 375 | [Paul Jacobson](https://github.com/pauljacobson) <sub>&#64;pauljacobson</sub> | **359** | 244 | 65 | 0 | 36 |
-| 376 | [Moti](https://github.com/moti-malka) <sub>&#64;moti-malka</sub> | **356** | 277 | 3 | 2 | 64 |
-| 377 | [Yarden Shoham](https://github.com/yardenshoham) <sub>&#64;yardenshoham</sub> | **356** | 245 | 63 | 13 | 18 |
-| 378 | [Tal Perry](https://github.com/talolard) <sub>&#64;talolard</sub> | **356** | 227 | 109 | 3 | 13 |
-| 379 | [Yehuda (Igor) Itkin](https://github.com/YehudaItkin) <sub>&#64;YehudaItkin</sub> | **354** | 328 | 13 | 0 | 0 |
-| 380 | [Ofer Sadan](https://github.com/ofersadan85) <sub>&#64;ofersadan85</sub> | **351** | 318 | 7 | 4 | 3 |
-| 381 | [Gal Elmalah](https://github.com/galElmalah) <sub>&#64;galElmalah</sub> | **351** | 256 | 53 | 23 | 0 |
-| 382 | [Roy](https://github.com/ashr123) <sub>&#64;ashr123</sub> | **349** | 307 | 26 | 4 | 3 |
-| 383 | [Dotan J. Nahum](https://github.com/jondot) <sub>&#64;jondot</sub> | **348** | 256 | 69 | 2 | 0 |
+| 375 | [Dotan J. Nahum](https://github.com/jondot) <sub>&#64;jondot</sub> | **359** | 262 | 74 | 2 | 0 |
+| 376 | [Paul Jacobson](https://github.com/pauljacobson) <sub>&#64;pauljacobson</sub> | **359** | 244 | 65 | 0 | 36 |
+| 377 | [Moti](https://github.com/moti-malka) <sub>&#64;moti-malka</sub> | **356** | 277 | 3 | 2 | 64 |
+| 378 | [Yarden Shoham](https://github.com/yardenshoham) <sub>&#64;yardenshoham</sub> | **356** | 245 | 63 | 13 | 18 |
+| 379 | [Tal Perry](https://github.com/talolard) <sub>&#64;talolard</sub> | **356** | 227 | 109 | 3 | 13 |
+| 380 | [Yehuda (Igor) Itkin](https://github.com/YehudaItkin) <sub>&#64;YehudaItkin</sub> | **354** | 328 | 13 | 0 | 0 |
+| 381 | [Ofer Sadan](https://github.com/ofersadan85) <sub>&#64;ofersadan85</sub> | **351** | 318 | 7 | 4 | 3 |
+| 382 | [Gal Elmalah](https://github.com/galElmalah) <sub>&#64;galElmalah</sub> | **351** | 256 | 53 | 23 | 0 |
+| 383 | [Roy](https://github.com/ashr123) <sub>&#64;ashr123</sub> | **349** | 307 | 26 | 4 | 3 |
 | 384 | [Omer Gaizinger (עומר גייזינגר)](https://github.com/omerg864) <sub>&#64;omerg864</sub> | **347** | 342 | 0 | 0 | 0 |
 | 385 | [Alex](https://github.com/4project-co-il) <sub>&#64;4project-co-il</sub> | **345** | 324 | 0 | 0 | 0 |
 | 386 | [Kidanemaryam Reta](https://github.com/reKidane) <sub>&#64;reKidane</sub> | **343** | 292 | 2 | 0 | 0 |

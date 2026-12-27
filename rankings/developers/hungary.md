@@ -458,24 +458,24 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/arsekil"><img src="https://avatars.githubusercontent.com/u/20362038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsekil"><b>Ciocan Paul Andrei</b></a><br><sub>&#64;arsekil</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">53</td>
+<td><sub>Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">144</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">106</td>
 <td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/arsekil"><img src="https://avatars.githubusercontent.com/u/20362038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsekil"><b>Ciocan Paul Andrei</b></a><br><sub>&#64;arsekil</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">53</td>
-<td><sub>Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/morcibacsi"><img src="https://avatars.githubusercontent.com/u/6507173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morcibacsi"><b>Peter Pinter</b></a><br><sub>&#64;morcibacsi</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">43</td>
 <td><sub>Hungary</sub></td>
 </tr>

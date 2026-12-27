@@ -143,38 +143,38 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/michaelhenderson49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhenderson49/dassault-geovia-gems-2024"><b>michaelhenderson49/dassault-geovia-gems-2024</b></a><br><sub>Models geology and mining operations with drillhole, block and pit design tools in the Windows desktop suite Dassault G…</sub></td>
+<td align="right"><b>606</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/MessengerPro"><b>Mino260806/MessengerPro</b></a><br><sub>A mod that enhances Facebook Messenger with loads of powerful features !</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">65</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/BetterViewer"><b>Ademking/BetterViewer</b></a><br><sub>A fast image viewer and editor for your browser and desktop</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">33</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-dnd"><b>MohamedRejeb/compose-dnd</b></a><br><sub>Compose DND is a library that allows you to easily add drag and drop functionality to your Jetpack Compose or Compose M…</sub></td>
 <td align="right"><b>562</b></td>
 <td align="right">24</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/x3omdax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x3omdax/PenBox"><b>x3omdax/PenBox</b></a><br><sub>PenBox - A Penetration Testing Framework - The Tool With All The Tools , The Hacker&#39;s Repo</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">198</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/michaelhenderson49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelhenderson49/dassault-geovia-gems-2024"><b>michaelhenderson49/dassault-geovia-gems-2024</b></a><br><sub>Models geology and mining operations with drillhole, block and pit design tools in the Windows desktop suite Dassault G…</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -735,8 +735,8 @@
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
 | JavaScript | 10 | █████▊ | 2.6k | #28 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
+| Rust | 8 | ████▋ | 6.6k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Shell | 8 | ████▋ | 6.5k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
-| Rust | 8 | ████▋ | 6.5k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
 | PHP | 6 | ███▍ | 1.6k | #31 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 0 of 154 in round 1.
+- **Location discovery:** term 3 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

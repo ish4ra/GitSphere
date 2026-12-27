@@ -122,94 +122,94 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/net-team07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/net-team07/softube-tsar-1-reverb"><b>net-team07/softube-tsar-1-reverb</b></a><br><sub>Models spring, plate and hall reverb spaces with modulation and filtering controls in the Windows plugin Softube Tsar 1…</sub></td>
+<td align="right"><b>610</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/bytecool2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytecool2/hofa-iq-series"><b>bytecool2/hofa-iq-series</b></a><br><sub>Hofa Iq Series; modular acoustic treatment system for Windows desktop; broadband absorption, diffusion panels, bass tra…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/Pilarprice02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pilarprice02/mathworks-polyspace-2024b"><b>Pilarprice02/mathworks-polyspace-2024b</b></a><br><sub>Mathworks Polyspace 2024B provides the company&#39;s static code analysis for C and C++ verification, run as a Windows clie…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/recipe-app"><b>SEAbdulbasit/recipe-app</b></a><br><sub>Recipe App in Compose Multiplatform (KMP) targeting Android, iOS, Web and Desktop.</sub></td>
 <td align="right"><b>602</b></td>
 <td align="right">88</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">19</td>
 <td><img src="https://github.com/xlmnxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlmnxp/blue-recorder"><b>xlmnxp/blue-recorder</b></a><br><sub>Simple Screen Recorder written in Rust based on Green Recorder</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">31</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><img src="https://github.com/KarimEbrahemAbdelaziz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu"><b>KarimEbrahemAbdelaziz/SwiftyMenu</b></a><br><sub>Simple and Elegant Drop down menu for iOS 🔥💥</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">57</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">21</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHInstagram"><b>BandarHL/BHInstagram</b></a><br><sub>An awesome tweak for Instagram!</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">73</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">22</td>
 <td><img src="https://github.com/cc1a2b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cc1a2b/JShunter"><b>cc1a2b/JShunter</b></a><br><sub>jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes…</sub></td>
 <td align="right"><b>555</b></td>
 <td align="right">61</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">23</td>
 <td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-gmail"><b>0xfff0800/Brute-force-gmail</b></a> <sub>archived</sub><br><sub>Brute force gmail hack</sub></td>
 <td align="right"><b>533</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/bytecool2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytecool2/hofa-iq-series"><b>bytecool2/hofa-iq-series</b></a><br><sub>Hofa Iq Series; modular acoustic treatment system for Windows desktop; broadband absorption, diffusion panels, bass tra…</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
 <td align="right"><b>507</b></td>
 <td align="right">54</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/qapqap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qapqap/TimelineView"><b>qapqap/TimelineView</b></a><br><sub>Customzable TimelineView for Android</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">70</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/usmanbashir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usmanbashir/haikunator"><b>usmanbashir/haikunator</b></a><br><sub>Heroku-like random name generator.</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">46</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><img src="https://github.com/net-team07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/net-team07/softube-tsar-1-reverb"><b>net-team07/softube-tsar-1-reverb</b></a><br><sub>Models spring, plate and hall reverb spaces with modulation and filtering controls in the Windows plugin Softube Tsar 1…</sub></td>
-<td align="right"><b>500</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/KAUST-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KAUST-Academy/Artificial-Intelligence-Courses"><b>KAUST-Academy/Artificial-Intelligence-Courses</b></a></td>
 <td align="right"><b>498</b></td>
 <td align="right">90</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/Pilarprice02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pilarprice02/mathworks-polyspace-2024b"><b>Pilarprice02/mathworks-polyspace-2024b</b></a><br><sub>Mathworks Polyspace 2024B provides the company&#39;s static code analysis for C and C++ verification, run as a Windows clie…</sub></td>
-<td align="right"><b>484</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -733,22 +733,22 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 8.2k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
-| Rust | 11 | █████▏ | 4.5k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
+| Rust | 11 | █████▏ | 4.8k | #15 <a href="https://github.com/net-team07/softube-tsar-1-reverb">net-team07/softube-tsar-1-reverb</a> |
 | No language detected | 8 | ███▊ | 5.4k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
 | JavaScript | 8 | ███▊ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | Jupyter Notebook | 7 | ███▎ | 3.4k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
 | Kotlin | 6 | ██▉ | 3.0k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | PHP | 4 | █▉ | 2.5k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |
-| Java | 4 | █▉ | 1.4k | #23 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
+| Java | 4 | █▉ | 1.4k | #25 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
 | C | 3 | █▍ | 3.2k | #2 <a href="https://github.com/BandarHL/BHTwitter">BandarHL/BHTwitter</a> |
-| Go | 3 | █▍ | 1.5k | #19 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
+| Go | 3 | █▍ | 1.5k | #22 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
 | Shell | 3 | █▍ | 1.1k | #28 <a href="https://github.com/orangci/walls">orangci/walls</a> |
 | Dart | 3 | █▍ | 850 | #31 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
 | C++ | 3 | █▍ | 830 | #50 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
-| Objective-C | 2 | █ | 933 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
-| Swift | 2 | █ | 751 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
-| Ruby | 1 | ▌ | 503 | #24 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
+| Objective-C | 2 | █ | 933 | #21 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
+| Swift | 2 | █ | 751 | #20 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
+| Ruby | 1 | ▌ | 503 | #26 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 421 | #34 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |
 | Astro | 1 | ▌ | 345 | #47 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #70 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |

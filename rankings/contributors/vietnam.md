@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/KennyDizi"><img src="https://avatars.githubusercontent.com/u/16578966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennyDizi"><b>Kenny Dizi</b></a><br><sub>&#64;KennyDizi · 198 followers</sub></td>
+<td><a href="https://github.com/KennyDizi"><img src="https://avatars.githubusercontent.com/u/16578966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennyDizi"><b>Kenny Dizi</b></a><br><sub>&#64;KennyDizi · 197 followers</sub></td>
 <td align="right"><b>10,143</b></td>
 <td align="right">8,918</td>
 <td align="right">1,124</td>

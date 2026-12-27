@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1 · 185 followers</sub></td>
+<td><a href="https://github.com/CristianOlivera1"><img src="https://avatars.githubusercontent.com/u/171596250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristianOlivera1"><b>Cristian Olivera Chávez</b></a><br><sub>&#64;CristianOlivera1 · 186 followers</sub></td>
 <td align="right"><b>2,073</b></td>
 <td align="right">1,857</td>
 <td align="right">171</td>
@@ -983,15 +983,15 @@
 | 147 | [Lucho](https://github.com/luismayta) <sub>&#64;luismayta</sub> | **477** | 423 | 5 | 0 | 49 |
 | 148 | [K3V1N](https://github.com/GarciaKevinFab) <sub>&#64;GarciaKevinFab</sub> | **476** | 399 | 44 | 0 | 0 |
 | 149 | [César Perales](https://github.com/CdeCasurpie) <sub>&#64;CdeCasurpie</sub> | **474** | 443 | 0 | 0 | 0 |
-| 150 | [Linder Hassinger](https://github.com/linder3hs) <sub>&#64;linder3hs</sub> | **474** | 433 | 17 | 2 | 0 |
-| 151 | [Henry Keniding Tarazona Lazaro](https://github.com/Keniding) <sub>&#64;Keniding</sub> | **472** | 406 | 27 | 0 | 1 |
-| 152 | [Roberto Pineda](https://github.com/rpinedaec83) <sub>&#64;rpinedaec83</sub> | **470** | 430 | 10 | 0 | 0 |
-| 153 | [Hax](https://github.com/fabohax) <sub>&#64;fabohax</sub> | **469** | 446 | 4 | 0 | 6 |
-| 154 | [Bruno Vega](https://github.com/bruno-vega-11) <sub>&#64;bruno-vega-11</sub> | **468** | 407 | 12 | 2 | 8 |
-| 155 | [Lautaro Quispe Ballesteros](https://github.com/lautaroballesteros0926) <sub>&#64;lautaroballesteros0926</sub> | **467** | 455 | 0 | 0 | 0 |
-| 156 | [Enzo Lizama Paredes](https://github.com/enzoftware) <sub>&#64;enzoftware</sub> | **466** | 203 | 135 | 1 | 123 |
-| 157 | [Bregy Malpartida](https://github.com/bregydoc) <sub>&#64;bregydoc</sub> | **461** | 395 | 32 | 34 | 0 |
-| 158 | [Andres Pluska](https://github.com/pluska) <sub>&#64;pluska</sub> | **460** | 453 | 4 | 0 | 0 |
+| 150 | [Henry Keniding Tarazona Lazaro](https://github.com/Keniding) <sub>&#64;Keniding</sub> | **472** | 406 | 27 | 0 | 1 |
+| 151 | [Roberto Pineda](https://github.com/rpinedaec83) <sub>&#64;rpinedaec83</sub> | **470** | 430 | 10 | 0 | 0 |
+| 152 | [Hax](https://github.com/fabohax) <sub>&#64;fabohax</sub> | **469** | 446 | 4 | 0 | 6 |
+| 153 | [Bruno Vega](https://github.com/bruno-vega-11) <sub>&#64;bruno-vega-11</sub> | **468** | 407 | 12 | 2 | 8 |
+| 154 | [Lautaro Quispe Ballesteros](https://github.com/lautaroballesteros0926) <sub>&#64;lautaroballesteros0926</sub> | **467** | 455 | 0 | 0 | 0 |
+| 155 | [Enzo Lizama Paredes](https://github.com/enzoftware) <sub>&#64;enzoftware</sub> | **466** | 203 | 135 | 1 | 123 |
+| 156 | [Bregy Malpartida](https://github.com/bregydoc) <sub>&#64;bregydoc</sub> | **461** | 395 | 32 | 34 | 0 |
+| 157 | [Andres Pluska](https://github.com/pluska) <sub>&#64;pluska</sub> | **460** | 453 | 4 | 0 | 0 |
+| 158 | [Linder Hassinger](https://github.com/linder3hs) <sub>&#64;linder3hs</sub> | **455** | 414 | 17 | 2 | 0 |
 | 159 | [Grover](https://github.com/groverongo) <sub>&#64;groverongo</sub> | **451** | 312 | 39 | 66 | 29 |
 | 160 | [Luis Fernando Mayta Campos](https://github.com/jorarmarfin) <sub>&#64;jorarmarfin</sub> | **447** | 423 | 0 | 0 | 0 |
 | 161 | [Giancarlos Isasi](https://github.com/giancarlosisasi) <sub>&#64;giancarlosisasi</sub> | **447** | 400 | 35 | 0 | 3 |
@@ -1032,7 +1032,7 @@
 | 196 | [Oscar Sánchez](https://github.com/dev-lusaja) <sub>&#64;dev-lusaja</sub> | **339** | 306 | 20 | 0 | 2 |
 | 197 | [Bruno Mont](https://github.com/BrunoMont2003) <sub>&#64;BrunoMont2003</sub> | **337** | 238 | 88 | 0 | 6 |
 | 198 | [Luis M Canaval S](https://github.com/lmcanavals) <sub>&#64;lmcanavals</sub> | **335** | 256 | 1 | 0 | 75 |
-| 199 | [jorge jacinto gutarra](https://github.com/jorgejacinto9701) <sub>&#64;jorgejacinto9701</sub> | **330** | 281 | 3 | 0 | 0 |
+| 199 | [jorge jacinto gutarra](https://github.com/jorgejacinto9701) <sub>&#64;jorgejacinto9701</sub> | **333** | 284 | 3 | 0 | 0 |
 | 200 | [Joaquin Quispe](https://github.com/JoaquinQFox) <sub>&#64;JoaquinQFox</sub> | **328** | 272 | 22 | 19 | 0 |
 | 201 | [Edward Antonio](https://github.com/EdwardAR) <sub>&#64;EdwardAR</sub> | **327** | 304 | 1 | 0 | 6 |
 | 202 | [Paulo Llanos](https://github.com/paulo1403) <sub>&#64;paulo1403</sub> | **326** | 304 | 8 | 0 | 2 |

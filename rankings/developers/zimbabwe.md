@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">312</td>
+<td align="right">313</td>
 <td><sub>Arcturus</sub></td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/alistairholmes"><img src="https://avatars.githubusercontent.com/u/22801227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alistairholmes"><b>Alistair Holmes</b></a><br><sub>&#64;alistairholmes</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">114</td>
 <td><sub>Bulawayo, Zimbabwe</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,157 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 62 of 66 in round 1.
+- **Location discovery:** term 65 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

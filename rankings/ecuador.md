@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;54k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;55k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EC.json">JSON</a>
 
 </div>
 
@@ -116,70 +116,70 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/lavat"><b>AngelJumbo/lavat</b></a><br><sub>Lava lamp simulation using metaballs in the terminal</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>655</b></td>
 <td align="right">16</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/Kusumaajay1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kusumaajay1985/dmitry-sches-tantra-2"><b>Kusumaajay1985/dmitry-sches-tantra-2</b></a><br><sub>Modulates multistage envelope and LFO shapes for rhythmic gating and panning in the Windows plugin Tantra 2.</sub></td>
+<td align="right"><b>608</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/sdksmallquery1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdksmallquery1/chaos-vray-6-for-rhino"><b>sdksmallquery1/chaos-vray-6-for-rhino</b></a><br><sub>Chaos Vray 6 For Rhino is a rendering plugin for Rhino on Windows. Includes V-Ray rendering, real-time ray tracing and…</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/Sunwolfdeploy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunwolfdeploy/autodesk-featurecam-2026"><b>Sunwolfdeploy/autodesk-featurecam-2026</b></a><br><sub>Autodesk Featurecam 2026 is a CAM software for CNC programming on Windows. Covers feature-based machining, turning and…</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/laravel-eloquent-state-machines"><b>asantibanez/laravel-eloquent-state-machines</b></a><br><sub>State Machines for your Laravel Eloquent models</sub></td>
 <td align="right"><b>565</b></td>
 <td align="right">75</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">19</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SETSMS"><b>Darkmux/SETSMS</b></a><br><sub>Es una herramienta de automatización de spam de mensajes de texto a un número telefónico de manera gratuita y anónima.…</sub></td>
 <td align="right"><b>545</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">21</td>
 <td><img src="https://github.com/r1vs3c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r1vs3c/auto-bspwm"><b>r1vs3c/auto-bspwm</b></a><br><sub>Bash script that automates the setup of a professional hacking environment for Kali Linux using the tiled window manage…</sub></td>
 <td align="right"><b>538</b></td>
 <td align="right">78</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">19</td>
-<td><img src="https://github.com/Sunwolfdeploy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunwolfdeploy/autodesk-featurecam-2026"><b>Sunwolfdeploy/autodesk-featurecam-2026</b></a><br><sub>Autodesk Featurecam 2026 is a CAM software for CNC programming on Windows. Covers feature-based machining, turning and…</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-select"><b>asantibanez/livewire-select</b></a><br><sub>Livewire component for dependant and/or searchable select inputs</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">100</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/sdksmallquery1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdksmallquery1/chaos-vray-6-for-rhino"><b>sdksmallquery1/chaos-vray-6-for-rhino</b></a><br><sub>Chaos Vray 6 For Rhino is a rendering plugin for Rhino on Windows. Includes V-Ray rendering, real-time ray tracing and…</sub></td>
-<td align="right"><b>511</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/anil-lopez35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anil-lopez35/httpie-desktop"><b>anil-lopez35/httpie-desktop</b></a><br><sub>Composes and sends HTTP, GraphQL and REST requests with environment variables and response inspection in HTTPie Desktop.</sub></td>
 <td align="right"><b>492</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/Kusumaajay1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kusumaajay1985/dmitry-sches-tantra-2"><b>Kusumaajay1985/dmitry-sches-tantra-2</b></a><br><sub>Modulates multistage envelope and LFO shapes for rhythmic gating and panning in the Windows plugin Tantra 2.</sub></td>
-<td align="right"><b>485</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>

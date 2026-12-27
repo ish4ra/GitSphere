@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/jrnxf"><img src="https://avatars.githubusercontent.com/u/21346716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrnxf"><b>Colby Thomas</b></a><br><sub>&#64;jrnxf · 75 followers</sub></td>
+<td><a href="https://github.com/jrnxf"><img src="https://avatars.githubusercontent.com/u/21346716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrnxf"><b>Colby Thomas</b></a><br><sub>&#64;jrnxf · 76 followers</sub></td>
 <td align="right"><b>8,349</b></td>
 <td align="right">6,953</td>
 <td align="right">1,324</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/joamag"><img src="https://avatars.githubusercontent.com/u/25441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joamag"><b>João Magalhães</b></a><br><sub>&#64;joamag · 145 followers</sub></td>
+<td><a href="https://github.com/joamag"><img src="https://avatars.githubusercontent.com/u/25441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joamag"><b>João Magalhães</b></a><br><sub>&#64;joamag · 144 followers</sub></td>
 <td align="right"><b>4,552</b></td>
 <td align="right">3,306</td>
 <td align="right">662</td>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/JoseRFJuniorLLMs"><img src="https://avatars.githubusercontent.com/u/488409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseRFJuniorLLMs"><b>Jose RF Junior</b></a><br><sub>&#64;JoseRFJuniorLLMs · 298 followers</sub></td>
-<td align="right"><b>4,319</b></td>
-<td align="right">3,755</td>
-<td align="right">311</td>
-<td align="right">9</td>
-<td align="right">167</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/nflaig"><img src="https://avatars.githubusercontent.com/u/38436224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nflaig"><b>Nico Flaig</b></a><br><sub>&#64;nflaig · 133 followers</sub></td>
 <td align="right"><b>4,283</b></td>
 <td align="right">1,664</td>
 <td align="right">990</td>
 <td align="right">1,454</td>
 <td align="right">153</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/JoseRFJuniorLLMs"><img src="https://avatars.githubusercontent.com/u/488409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseRFJuniorLLMs"><b>Jose RF Junior</b></a><br><sub>&#64;JoseRFJuniorLLMs · 298 followers</sub></td>
+<td align="right"><b>4,223</b></td>
+<td align="right">3,658</td>
+<td align="right">313</td>
+<td align="right">9</td>
+<td align="right">167</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/roll"><img src="https://avatars.githubusercontent.com/u/557395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roll"><b>roll</b></a><br><sub>&#64;roll · 180 followers</sub></td>
+<td><a href="https://github.com/roll"><img src="https://avatars.githubusercontent.com/u/557395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roll"><b>roll</b></a><br><sub>&#64;roll · 181 followers</sub></td>
 <td align="right"><b>2,083</b></td>
 <td align="right">1,965</td>
 <td align="right">22</td>
@@ -1293,14 +1293,14 @@
 | 449 | [Alexandre Ferreira](https://github.com/alexandreafj) <sub>&#64;alexandreafj</sub> | **205** | 117 | 78 | 2 | 0 |
 | 450 | [Diogo Trindade](https://github.com/diogotr7) <sub>&#64;diogotr7</sub> | **204** | 150 | 35 | 12 | 2 |
 | 451 | [Bruno Valente](https://github.com/valentebruno) <sub>&#64;valentebruno</sub> | **203** | 188 | 4 | 0 | 0 |
-| 452 | [peterpt](https://github.com/peterpt) <sub>&#64;peterpt</sub> | **203** | 179 | 0 | 0 | 1 |
-| 453 | [Luís Oliveira](https://github.com/luismbo) <sub>&#64;luismbo</sub> | **202** | 145 | 27 | 3 | 9 |
-| 454 | [Martim Mourão](https://github.com/mdmourao) <sub>&#64;mdmourao</sub> | **202** | 142 | 19 | 0 | 4 |
-| 455 | [Filipi Pires](https://github.com/filipi86) <sub>&#64;filipi86</sub> | **200** | 152 | 32 | 12 | 0 |
-| 456 | [Saulo Medeiros Guerreiro](https://github.com/saulomedeirosguerreiro) <sub>&#64;saulomedeirosguerreiro</sub> | **197** | 191 | 0 | 0 | 0 |
-| 457 | [Pedro Melo](https://github.com/melo) <sub>&#64;melo</sub> | **197** | 182 | 5 | 0 | 2 |
-| 458 | [Michael DeRazon](https://github.com/mderazon) <sub>&#64;mderazon</sub> | **197** | 109 | 30 | 18 | 29 |
-| 459 | [ulucasfraga](https://github.com/uLucasFraga) <sub>&#64;uLucasFraga</sub> | **196** | 195 | 0 | 0 | 0 |
+| 452 | [Luís Oliveira](https://github.com/luismbo) <sub>&#64;luismbo</sub> | **202** | 145 | 27 | 3 | 9 |
+| 453 | [Martim Mourão](https://github.com/mdmourao) <sub>&#64;mdmourao</sub> | **202** | 142 | 19 | 0 | 4 |
+| 454 | [Filipi Pires](https://github.com/filipi86) <sub>&#64;filipi86</sub> | **200** | 152 | 32 | 12 | 0 |
+| 455 | [Saulo Medeiros Guerreiro](https://github.com/saulomedeirosguerreiro) <sub>&#64;saulomedeirosguerreiro</sub> | **197** | 191 | 0 | 0 | 0 |
+| 456 | [Pedro Melo](https://github.com/melo) <sub>&#64;melo</sub> | **197** | 182 | 5 | 0 | 2 |
+| 457 | [Michael DeRazon](https://github.com/mderazon) <sub>&#64;mderazon</sub> | **197** | 109 | 30 | 18 | 29 |
+| 458 | [ulucasfraga](https://github.com/uLucasFraga) <sub>&#64;uLucasFraga</sub> | **196** | 195 | 0 | 0 | 0 |
+| 459 | [peterpt](https://github.com/peterpt) <sub>&#64;peterpt</sub> | **195** | 172 | 0 | 0 | 1 |
 | 460 | [Hugo Carvalho](https://github.com/hugok79) <sub>&#64;hugok79</sub> | **194** | 105 | 65 | 0 | 4 |
 | 461 | [Vítor Correia](https://github.com/vitorhmcorreia) <sub>&#64;vitorhmcorreia</sub> | **193** | 60 | 27 | 0 | 14 |
 | 462 | [João Nuno Carvalho](https://github.com/joaocarvalhoopen) <sub>&#64;joaocarvalhoopen</sub> | **192** | 117 | 0 | 0 | 0 |
@@ -1890,7 +1890,7 @@
 | 🥈 | [Daniel Franco](https://github.com/DanielFran) <sub>&#64;DanielFran</sub> | **1,869** | #63 |
 | 🥉 | [Nelson](https://github.com/nelsonic) <sub>&#64;nelsonic</sub> | **1,798** | #29 |
 | 4 | [Almeida](https://github.com/almeidx) <sub>&#64;almeidx</sub> | **1,513** | #19 |
-| 5 | [Nico Flaig](https://github.com/nflaig) <sub>&#64;nflaig</sub> | **1,454** | #25 |
+| 5 | [Nico Flaig](https://github.com/nflaig) <sub>&#64;nflaig</sub> | **1,454** | #24 |
 | 6 | [Leandro Damascena](https://github.com/leandrodamascena) <sub>&#64;leandrodamascena</sub> | **1,102** | #46 |
 | 7 | [Paulo Dias](https://github.com/paulojmdias) <sub>&#64;paulojmdias</sub> | **969** | #71 |
 | 8 | [Diogo Ribeiro](https://github.com/DiogoRibeiro7) <sub>&#64;DiogoRibeiro7</sub> | **894** | #2 |

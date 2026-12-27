@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:14:31.405Z",
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
-"termIndex": 26,
-"specIndex": 0,
-"active": {"term":"Morogoro","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-27T07:21:51.130Z","stats":{"pages":2}},
+"termIndex": 28,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":402,"pages":341,"accounts":12305},
-"updatedAt": "2026-12-27T07:21:51.130Z"
+"stats": {"requests":408,"pages":347,"accounts":12412},
+"updatedAt": "2026-12-27T15:27:34.509Z"
 }

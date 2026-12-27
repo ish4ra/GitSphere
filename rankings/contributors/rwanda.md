@@ -171,9 +171,9 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goal651"><b>Wilson Goal BUGIRI</b></a><br><sub>&#64;Goal651 · 385 followers</sub></td>
-<td align="right"><b>2,248</b></td>
-<td align="right">2,034</td>
-<td align="right">189</td>
+<td align="right"><b>2,194</b></td>
+<td align="right">1,981</td>
+<td align="right">186</td>
 <td align="right">1</td>
 <td align="right">1</td>
 </tr>

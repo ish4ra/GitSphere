@@ -1011,8 +1011,8 @@
 | 175 | [Tuguldur Chultemsuren](https://github.com/tgldrchn) <sub>&#64;tgldrchn</sub> | **108** | 87 | 9 | 0 | 0 |
 | 176 | [DarkMooN](https://github.com/DarkMooN-SYS) <sub>&#64;DarkMooN-SYS</sub> | **107** | 95 | 6 | 0 | 0 |
 | 177 | [Dulguun Otgon](https://github.com/dulguun0225) <sub>&#64;dulguun0225</sub> | **106** | 87 | 10 | 0 | 1 |
-| 178 | [buyaka](https://github.com/buyaka) <sub>&#64;buyaka</sub> | **106** | 5 | 1 | 0 | 0 |
-| 179 | [Buyantogtokh](https://github.com/togtokh-dev) <sub>&#64;togtokh-dev</sub> | **105** | 90 | 0 | 0 | 0 |
+| 178 | [Buyantogtokh](https://github.com/togtokh-dev) <sub>&#64;togtokh-dev</sub> | **105** | 90 | 0 | 0 | 0 |
+| 179 | [buyaka](https://github.com/buyaka) <sub>&#64;buyaka</sub> | **105** | 5 | 1 | 0 | 0 |
 | 180 | [Chimeg-Erdene Bat-Amgalan](https://github.com/greiskiiee) <sub>&#64;greiskiiee</sub> | **104** | 96 | 3 | 0 | 3 |
 | 181 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **104** | 90 | 2 | 0 | 2 |
 | 182 | [Zorig](https://github.com/Zorig) <sub>&#64;Zorig</sub> | **103** | 86 | 10 | 0 | 1 |

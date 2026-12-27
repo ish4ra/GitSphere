@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/NightMean"><img src="https://avatars.githubusercontent.com/u/5726996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NightMean"><b>NightMean</b></a><br><sub>&#64;NightMean · 24 followers</sub></td>
+<td><a href="https://github.com/NightMean"><img src="https://avatars.githubusercontent.com/u/5726996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NightMean"><b>NightMean</b></a><br><sub>&#64;NightMean · 25 followers</sub></td>
 <td align="right"><b>3,471</b></td>
 <td align="right">3,411</td>
 <td align="right">9</td>
@@ -611,15 +611,6 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/ingbrzy"><img src="https://avatars.githubusercontent.com/u/1762519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingbrzy"><b>ingbrzy</b></a><br><sub>&#64;ingbrzy · 349 followers</sub></td>
-<td align="right"><b>1,103</b></td>
-<td align="right">1,095</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/vaind"><img src="https://avatars.githubusercontent.com/u/6349682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vaind"><b>Ivan Dlugos</b></a><br><sub>&#64;vaind · 67 followers</sub></td>
 <td align="right"><b>1,090</b></td>
 <td align="right">452</td>
@@ -628,7 +619,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/petereon"><img src="https://avatars.githubusercontent.com/u/47027005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petereon"><b>Peter Výboch</b></a><br><sub>&#64;petereon · 53 followers</sub></td>
 <td align="right"><b>1,087</b></td>
 <td align="right">950</td>
@@ -637,7 +628,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/klymenko-vlad"><img src="https://avatars.githubusercontent.com/u/120576528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klymenko-vlad"><b>Vladyslav Klymenko</b></a><br><sub>&#64;klymenko-vlad · 2 followers</sub></td>
 <td align="right"><b>1,052</b></td>
 <td align="right">837</td>
@@ -646,13 +637,22 @@
 <td align="right">81</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/marekzelinka"><img src="https://avatars.githubusercontent.com/u/176273356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marekzelinka"><b>Marek Zelinka</b></a><br><sub>&#64;marekzelinka · 17 followers</sub></td>
 <td align="right"><b>1,046</b></td>
 <td align="right">1,004</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/ingbrzy"><img src="https://avatars.githubusercontent.com/u/1762519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingbrzy"><b>ingbrzy</b></a><br><sub>&#64;ingbrzy · 349 followers</sub></td>
+<td align="right"><b>1,033</b></td>
+<td align="right">1,016</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -1015,11 +1015,11 @@
 | 179 | [Peter Butkovic](https://github.com/typekpb) <sub>&#64;typekpb</sub> | **444** | 421 | 1 | 0 | 15 |
 | 180 | [Jakub Ivácek](https://github.com/JakubIvacek) <sub>&#64;JakubIvacek</sub> | **437** | 377 | 37 | 1 | 2 |
 | 181 | [Viktor Hutsuliak](https://github.com/Vtoshik) <sub>&#64;Vtoshik</sub> | **435** | 368 | 53 | 0 | 0 |
-| 182 | [Daniel Nováčik](https://github.com/dnovacik) <sub>&#64;dnovacik</sub> | **416** | 240 | 138 | 0 | 35 |
-| 183 | [Daniel Kucera](https://github.com/danielkucera) <sub>&#64;danielkucera</sub> | **413** | 180 | 100 | 74 | 39 |
-| 184 | [Artemii](https://github.com/n45037) <sub>&#64;n45037</sub> | **410** | 396 | 0 | 0 | 0 |
-| 185 | [Maksym Veselov](https://github.com/MAX959954) <sub>&#64;MAX959954</sub> | **410** | 282 | 104 | 1 | 0 |
-| 186 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **408** | 116 | 54 | 144 | 81 |
+| 182 | [Martin Habovštiak](https://github.com/Kixunil) <sub>&#64;Kixunil</sub> | **426** | 116 | 56 | 154 | 87 |
+| 183 | [Daniel Nováčik](https://github.com/dnovacik) <sub>&#64;dnovacik</sub> | **416** | 240 | 138 | 0 | 35 |
+| 184 | [Daniel Kucera](https://github.com/danielkucera) <sub>&#64;danielkucera</sub> | **413** | 180 | 100 | 74 | 39 |
+| 185 | [Artemii](https://github.com/n45037) <sub>&#64;n45037</sub> | **410** | 396 | 0 | 0 | 0 |
+| 186 | [Maksym Veselov](https://github.com/MAX959954) <sub>&#64;MAX959954</sub> | **410** | 282 | 104 | 1 | 0 |
 | 187 | [Michal Magula](https://github.com/Magum23) <sub>&#64;Magum23</sub> | **405** | 379 | 24 | 0 | 1 |
 | 188 | [Artsiom Beniash](https://github.com/n0namedeveloper) <sub>&#64;n0namedeveloper</sub> | **403** | 367 | 13 | 0 | 0 |
 | 189 | [F4nat1c](https://github.com/FanaticExplorer) <sub>&#64;FanaticExplorer</sub> | **401** | 378 | 5 | 0 | 1 |

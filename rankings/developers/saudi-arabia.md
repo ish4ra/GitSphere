@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/obahareth"><img src="https://avatars.githubusercontent.com/u/3428118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obahareth"><b>Omar Bahareth</b></a><br><sub>&#64;obahareth</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">154</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -402,16 +402,16 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">239</td>
+<td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">52</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">52</td>
+<td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">239</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm</sub></td>
 <td align="right"><b>180</b></td>
-<td align="right">213</td>
+<td align="right">214</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>

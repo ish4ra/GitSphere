@@ -341,13 +341,13 @@
 <td align="right">46</td>
 <td><img src="https://github.com/hypnoglow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hypnoglow/helm-s3"><b>hypnoglow/helm-s3</b></a><br><sub>⎈ Helm plugin that adds support for AWS S3 as a chart repository.</sub></td>
 <td align="right"><b>615</b></td>
-<td align="right">172</td>
+<td align="right">173</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/ef-themes"><b>protesilaos/ef-themes</b></a><br><sub>Colourful and legible themes for GNU Emacs</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">34</td>
 <td>Emacs Lisp</td>
 </tr>

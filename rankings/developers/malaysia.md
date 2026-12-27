@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ihatezlp"><img src="https://avatars.githubusercontent.com/u/298579201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihatezlp"><b>ZLP</b></a><br><sub>&#64;ihatezlp</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">19</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">17</td>
 <td><sub>Mompracem, Malaysia</sub></td>
 </tr>
@@ -773,10 +773,10 @@
 | 139 | [Ema Fazillah Abu Bakar](https://github.com/emafazillah) <sub>&#64;emafazillah</sub> | **126** | 38 | <sub>Malaysia</sub> |
 | 140 | [Black Kaiser](https://github.com/khrnchn) <sub>&#64;khrnchn</sub> | **126** | 36 | <sub>Malaysia</sub> |
 | 141 | [Hasan Mahmud Rhidoy](https://github.com/rhidoyhasanmahmud) <sub>&#64;rhidoyhasanmahmud</sub> | **125** | 137 | <sub>Malaysia</sub> |
-| 142 | [Aizat Faiz](https://github.com/aizatto) <sub>&#64;aizatto</sub> | **124** | 141 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 143 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **124** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
-| 144 | [Kai Michaelis](https://github.com/flanfly) <sub>&#64;flanfly</sub> | **124** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 145 | [Kit Loong](https://github.com/kitloong) <sub>&#64;kitloong</sub> | **124** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 142 | [Kit Loong](https://github.com/kitloong) <sub>&#64;kitloong</sub> | **125** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 143 | [Aizat Faiz](https://github.com/aizatto) <sub>&#64;aizatto</sub> | **124** | 141 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 144 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **124** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
+| 145 | [Kai Michaelis](https://github.com/flanfly) <sub>&#64;flanfly</sub> | **124** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 146 | [Aminuddin H.](https://github.com/jeroenvisxa) <sub>&#64;jeroenvisxa</sub> | **124** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 147 | [WJH](https://github.com/wongjiahau) <sub>&#64;wongjiahau</sub> | **123** | 154 | <sub>Malaysia</sub> |
 | 148 | [Kim Mohito](https://github.com/kimmohito) <sub>&#64;kimmohito</sub> | **123** | 79 | <sub>Kuala Lumpur, Malaysia</sub> |

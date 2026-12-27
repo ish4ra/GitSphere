@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/watscho"><img src="https://avatars.githubusercontent.com/u/35995947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watscho"><b>vacho</b></a><br><sub>&#64;watscho</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">7</td>
 <td><sub>Tbilisi, Georgia.</sub></td>
 </tr>

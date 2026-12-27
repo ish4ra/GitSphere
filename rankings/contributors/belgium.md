@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maleadt"><b>Tim Besard</b></a><br><sub>&#64;maleadt · 700 followers</sub></td>
+<td align="right"><b>12,275</b></td>
+<td align="right">7,379</td>
+<td align="right">3,899</td>
+<td align="right">466</td>
+<td align="right">430</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/ovitrif"><img src="https://avatars.githubusercontent.com/u/4588074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ovitrif"><b>Ovi Trif</b></a><br><sub>&#64;ovitrif · 77 followers</sub></td>
 <td align="right"><b>11,482</b></td>
 <td align="right">8,380</td>
@@ -151,7 +160,7 @@
 <td align="right">994</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/mvdbeek"><img src="https://avatars.githubusercontent.com/u/6804901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvdbeek"><b>Marius van den Beek</b></a><br><sub>&#64;mvdbeek · 81 followers</sub></td>
 <td align="right"><b>11,332</b></td>
 <td align="right">8,185</td>
@@ -160,22 +169,13 @@
 <td align="right">106</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/boeboe"><img src="https://avatars.githubusercontent.com/u/415310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boeboe"><b>Bart Van Bos</b></a><br><sub>&#64;boeboe · 67 followers</sub></td>
 <td align="right"><b>11,203</b></td>
 <td align="right">7,044</td>
 <td align="right">3,785</td>
 <td align="right">5</td>
 <td align="right">322</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maleadt"><b>Tim Besard</b></a><br><sub>&#64;maleadt · 700 followers</sub></td>
-<td align="right"><b>11,202</b></td>
-<td align="right">6,603</td>
-<td align="right">3,680</td>
-<td align="right">409</td>
-<td align="right">411</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/dirkvdb"><img src="https://avatars.githubusercontent.com/u/1011958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkvdb"><b>Dirk Vanden Boer</b></a><br><sub>&#64;dirkvdb · 32 followers</sub></td>
+<td><a href="https://github.com/dirkvdb"><img src="https://avatars.githubusercontent.com/u/1011958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkvdb"><b>Dirk Vanden Boer</b></a><br><sub>&#64;dirkvdb · 33 followers</sub></td>
 <td align="right"><b>3,043</b></td>
 <td align="right">3,001</td>
 <td align="right">7</td>
@@ -1871,12 +1871,12 @@
 | 🥇 | [Esteban Zimanyi](https://github.com/estebanzimanyi) <sub>&#64;estebanzimanyi</sub> | **6,399** | #9 |
 | 🥈 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **6,188** | #12 |
 | 🥉 | [Philippe Matray](https://github.com/phmatray) <sub>&#64;phmatray</sub> | **4,203** | #6 |
-| 4 | [Bart Van Bos](https://github.com/boeboe) <sub>&#64;boeboe</sub> | **3,785** | #16 |
-| 5 | [Tim Besard](https://github.com/maleadt) <sub>&#64;maleadt</sub> | **3,680** | #17 |
+| 4 | [Tim Besard](https://github.com/maleadt) <sub>&#64;maleadt</sub> | **3,899** | #14 |
+| 5 | [Bart Van Bos](https://github.com/boeboe) <sub>&#64;boeboe</sub> | **3,785** | #17 |
 | 6 | [Serge van Ginderachter](https://github.com/srgvg) <sub>&#64;srgvg</sub> | **3,368** | #5 |
 | 7 | [Sam Dumont](https://github.com/sam-dumont) <sub>&#64;sam-dumont</sub> | **2,385** | #32 |
 | 8 | [Jovi De Croock](https://github.com/JoviDeCroock) <sub>&#64;JoviDeCroock</sub> | **2,185** | #10 |
-| 9 | [Marius van den Beek](https://github.com/mvdbeek) <sub>&#64;mvdbeek</sub> | **1,892** | #15 |
+| 9 | [Marius van den Beek](https://github.com/mvdbeek) <sub>&#64;mvdbeek</sub> | **1,892** | #16 |
 | 10 | [Marius Andra](https://github.com/mariusandra) <sub>&#64;mariusandra</sub> | **1,784** | #37 |
 
 </details>
@@ -1888,8 +1888,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Pieter De Gendt](https://github.com/pdgendt) <sub>&#64;pdgendt</sub> | **1,907** | #75 |
 | 🥈 | [Kenneth Hoste](https://github.com/boegel) <sub>&#64;boegel</sub> | **1,208** | #57 |
-| 🥉 | [Marius van den Beek](https://github.com/mvdbeek) <sub>&#64;mvdbeek</sub> | **1,109** | #15 |
-| 4 | [Ovi Trif](https://github.com/ovitrif) <sub>&#64;ovitrif</sub> | **1,024** | #14 |
+| 🥉 | [Marius van den Beek](https://github.com/mvdbeek) <sub>&#64;mvdbeek</sub> | **1,109** | #16 |
+| 4 | [Ovi Trif](https://github.com/ovitrif) <sub>&#64;ovitrif</sub> | **1,024** | #15 |
 | 5 | [Ward Peeters](https://github.com/wardpeet) <sub>&#64;wardpeet</sub> | **1,010** | #90 |
 | 6 | [Augustin Mauroy](https://github.com/AugustinMauroy) <sub>&#64;AugustinMauroy</sub> | **986** | #187 |
 | 7 | [Denis Roussel (ACSONE)](https://github.com/rousseldenis) <sub>&#64;rousseldenis</sub> | **905** | #217 |

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SysAdminDoc"><img src="https://avatars.githubusercontent.com/u/54586742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SysAdminDoc"><b>Matthew Parker</b></a><br><sub>&#64;SysAdminDoc · 1,036 followers</sub></td>
+<td><a href="https://github.com/SysAdminDoc"><img src="https://avatars.githubusercontent.com/u/54586742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SysAdminDoc"><b>Matthew Parker</b></a><br><sub>&#64;SysAdminDoc · 1,037 followers</sub></td>
 <td align="right"><b>102,487</b></td>
 <td align="right">102,088</td>
 <td align="right">51</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giswqs"><b>Qiusheng Wu</b></a><br><sub>&#64;giswqs · 8,565 followers</sub></td>
+<td><a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giswqs"><b>Qiusheng Wu</b></a><br><sub>&#64;giswqs · 8,566 followers</sub></td>
 <td align="right"><b>21,279</b></td>
 <td align="right">12,076</td>
 <td align="right">6,491</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,351 followers</sub></td>
+<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,352 followers</sub></td>
 <td align="right"><b>12,922</b></td>
 <td align="right">7,893</td>
 <td align="right">4,808</td>

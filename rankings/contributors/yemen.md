@@ -985,19 +985,19 @@
 | 149 | [Mohsen Al-Mashjari](https://github.com/Moh775-m) <sub>&#64;Moh775-m</sub> | **192** | 176 | 2 | 0 | 0 |
 | 150 | [Abdullah Bashaaib](https://github.com/Abdullah-Bashaaib) <sub>&#64;Abdullah-Bashaaib</sub> | **191** | 179 | 7 | 0 | 0 |
 | 151 | [Hamoud Al-Arifi](https://github.com/alarifi) <sub>&#64;alarifi</sub> | **189** | 156 | 5 | 0 | 0 |
-| 152 | [Watheq Alshowaiter](https://github.com/WatheqAlshowaiter) <sub>&#64;WatheqAlshowaiter</sub> | **188** | 149 | 14 | 1 | 1 |
-| 153 | [AL-zabidi](https://github.com/user-hasan) <sub>&#64;user-hasan</sub> | **188** | 86 | 14 | 0 | 78 |
-| 154 | [Eng-Khaled&#95;Alqady](https://github.com/Khaledll9) <sub>&#64;Khaledll9</sub> | **187** | 173 | 1 | 0 | 0 |
-| 155 | [Mohammed Arif Mahyoub Haider](https://github.com/mohamedarifq8-alt) <sub>&#64;mohamedarifq8-alt</sub> | **187** | 161 | 0 | 0 | 0 |
-| 156 | [Khaled Alshibani](https://github.com/khaledsAlshibani) <sub>&#64;khaledsAlshibani</sub> | **184** | 165 | 6 | 5 | 0 |
-| 157 | [Abdullah Bahamish](https://github.com/AbdullahBahamish) <sub>&#64;AbdullahBahamish</sub> | **183** | 146 | 23 | 2 | 0 |
-| 158 | [wael mohammed ali alward](https://github.com/Waelbloog) <sub>&#64;Waelbloog</sub> | **182** | 173 | 4 | 0 | 0 |
-| 159 | [Ra&#39;ad A. Noman](https://github.com/ra00d) <sub>&#64;ra00d</sub> | **181** | 169 | 0 | 0 | 2 |
-| 160 | [Ahmed AL-jbri](https://github.com/al-jbri) <sub>&#64;al-jbri</sub> | **179** | 169 | 1 | 0 | 1 |
-| 161 | [Saher Qaid](https://github.com/Qaidsaher) <sub>&#64;Qaidsaher</sub> | **179** | 166 | 0 | 0 | 0 |
-| 162 | [Hussam Ahmed Muhammed Alwan](https://github.com/hussam461) <sub>&#64;hussam461</sub> | **175** | 162 | 3 | 0 | 1 |
-| 163 | [Aogolo](https://github.com/mo3stx8) <sub>&#64;mo3stx8</sub> | **175** | 157 | 0 | 0 | 0 |
-| 164 | [Dawood Al kharazy](https://github.com/Dawood-Al-kharazy) <sub>&#64;Dawood-Al-kharazy</sub> | **175** | 140 | 7 | 0 | 0 |
+| 152 | [AL-zabidi](https://github.com/user-hasan) <sub>&#64;user-hasan</sub> | **188** | 86 | 14 | 0 | 78 |
+| 153 | [Eng-Khaled&#95;Alqady](https://github.com/Khaledll9) <sub>&#64;Khaledll9</sub> | **187** | 173 | 1 | 0 | 0 |
+| 154 | [Mohammed Arif Mahyoub Haider](https://github.com/mohamedarifq8-alt) <sub>&#64;mohamedarifq8-alt</sub> | **187** | 161 | 0 | 0 | 0 |
+| 155 | [Khaled Alshibani](https://github.com/khaledsAlshibani) <sub>&#64;khaledsAlshibani</sub> | **184** | 165 | 6 | 5 | 0 |
+| 156 | [Abdullah Bahamish](https://github.com/AbdullahBahamish) <sub>&#64;AbdullahBahamish</sub> | **183** | 146 | 23 | 2 | 0 |
+| 157 | [wael mohammed ali alward](https://github.com/Waelbloog) <sub>&#64;Waelbloog</sub> | **182** | 173 | 4 | 0 | 0 |
+| 158 | [Ra&#39;ad A. Noman](https://github.com/ra00d) <sub>&#64;ra00d</sub> | **181** | 169 | 0 | 0 | 2 |
+| 159 | [Ahmed AL-jbri](https://github.com/al-jbri) <sub>&#64;al-jbri</sub> | **179** | 169 | 1 | 0 | 1 |
+| 160 | [Saher Qaid](https://github.com/Qaidsaher) <sub>&#64;Qaidsaher</sub> | **179** | 166 | 0 | 0 | 0 |
+| 161 | [Hussam Ahmed Muhammed Alwan](https://github.com/hussam461) <sub>&#64;hussam461</sub> | **175** | 162 | 3 | 0 | 1 |
+| 162 | [Aogolo](https://github.com/mo3stx8) <sub>&#64;mo3stx8</sub> | **175** | 157 | 0 | 0 | 0 |
+| 163 | [Dawood Al kharazy](https://github.com/Dawood-Al-kharazy) <sub>&#64;Dawood-Al-kharazy</sub> | **175** | 140 | 7 | 0 | 0 |
+| 164 | [Watheq Alshowaiter](https://github.com/WatheqAlshowaiter) <sub>&#64;WatheqAlshowaiter</sub> | **174** | 135 | 14 | 1 | 0 |
 | 165 | [Eng.Abduqader Al&#95;sakkaf](https://github.com/e-qadr) <sub>&#64;e-qadr</sub> | **171** | 166 | 0 | 0 | 0 |
 | 166 | [Asem Abdullah Najee](https://github.com/AsemNajee) <sub>&#64;AsemNajee</sub> | **171** | 132 | 13 | 1 | 7 |
 | 167 | [Aziz Al-Adny](https://github.com/AzizAlAdny) <sub>&#64;AzizAlAdny</sub> | **170** | 164 | 0 | 0 | 0 |
@@ -1911,7 +1911,7 @@
 | 5 | [Mohammed Hashim Bin Yahya](https://github.com/Mohammed-Hashim18) <sub>&#64;Mohammed-Hashim18</sub> | **93** | #81 |
 | 6 | [Mohammad Alhnani](https://github.com/WWW-Alhnani-COM) <sub>&#64;WWW-Alhnani-COM</sub> | **85** | #7 |
 | 7 | [Hisham Bin Ateya](https://github.com/hishamco) <sub>&#64;hishamco</sub> | **79** | #18 |
-| 8 | [AL-zabidi](https://github.com/user-hasan) <sub>&#64;user-hasan</sub> | **78** | #153 |
+| 8 | [AL-zabidi](https://github.com/user-hasan) <sub>&#64;user-hasan</sub> | **78** | #152 |
 | 9 | [Rasheed](https://github.com/ws-rush) <sub>&#64;ws-rush</sub> | **74** | #48 |
 | 10 | [Eng Mubarak Saeed](https://github.com/mubarak-saeed) <sub>&#64;mubarak-saeed</sub> | **47** | #40 |
 
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,308 of 1,733 discovered developers (425 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 124 of 131 in round 1.
+- **Location discovery:** term 127 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

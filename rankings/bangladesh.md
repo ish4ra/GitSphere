@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/nadimtuhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadimtuhin/claude-token-optimizer"><b>nadimtuhin/claude-token-optimizer</b></a><br><sub>Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures sta…</sub></td>
-<td align="right"><b>694</b></td>
+<td align="right"><b>695</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/PixelLauncherEnhanced"><b>Mahmud0808/PixelLauncherEnhanced</b></a><br><sub>An Xposed module to unleash the full potential of your launcher!</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">54</td>
 <td>Kotlin</td>
 </tr>
@@ -606,15 +606,15 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 45 endpoints across 20 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">72</td>
+<td align="right"><b>666</b></td>
+<td align="right">73</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/MahdiMashrur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MahdiMashrur/Awesome-Application-Security-Checklist"><b>MahdiMashrur/Awesome-Application-Security-Checklist</b></a><br><sub>Checklist of the most important security countermeasures when designing, creating, testing your web/mobile application</sub></td>
 <td align="right"><b>661</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td>—</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
-<td align="right"><b>655</b></td>
+<td align="right"><b>656</b></td>
 <td align="right">57</td>
 <td>TypeScript</td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/MBSTUPC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MBSTUPC/tech-companies-in-bangladesh"><b>MBSTUPC/tech-companies-in-bangladesh</b></a><br><sub>List of tech companies to help developers to find job.</sub></td>
 <td align="right"><b>649</b></td>
-<td align="right">398</td>
+<td align="right">400</td>
 <td>—</td>
 </tr>
 <tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/OpenBangla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBangla/OpenBangla-Keyboard"><b>OpenBangla/OpenBangla-Keyboard</b></a><br><sub>An OpenSource, Unicode compliant Bengali Input Method</sub></td>
-<td align="right"><b>634</b></td>
+<td align="right"><b>635</b></td>
 <td align="right">98</td>
 <td>C++</td>
 </tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/BlackSystems317.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlackSystems317/world-creator"><b>BlackSystems317/world-creator</b></a><br><sub>For worldbuilders and level designers, World Creator is the terrain generation tool that sculpts procedural landscapes…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/cachehighhub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cachehighhub/mimolive"><b>cachehighhub/mimolive</b></a><br><sub>Mimolive from Boinx Software brings its live video production tool to Windows users, with multi-camera switching and re…</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/Sunshane773.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunshane773/antares-articulator"><b>Sunshane773/antares-articulator</b></a><br><sub>Articulates and scores choral and solo vocal performances from MIDI and audio input with Antares Articulator.</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/priyarussell1989.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/priyarussell1989/east-west-ghostwriter"><b>priyarussell1989/east-west-ghostwriter</b></a><br><sub>East West Ghostwriter is a scoring tool from East West for Windows composers, pairing orchestral sample libraries with…</sub></td>
+<td align="right"><b>602</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/TareqMonwer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TareqMonwer/Django-School-Management"><b>TareqMonwer/Django-School-Management</b></a><br><sub>Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admiss…</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">271</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/Hacking-Resources"><b>rng70/Hacking-Resources</b></a><br><sub>This repository contains some resources for ethical hackers penetration tester 😊 This may contain some files, tools, b…</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">147</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/seeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seeam/Practical-Digital-Product-Design-2025-Free"><b>seeam/Practical-Digital-Product-Design-2025-Free</b></a><br><sub>A free version of my paid use interface and digital product design course in Bengali.</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">181</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/hasinhayder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasinhayder/tailwind-cards"><b>hasinhayder/tailwind-cards</b></a><br><sub>A growing collection of text/image cards you can use/copy-paste in your tailwind css projects</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">74</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/grilli"><b>codewithsadee/grilli</b></a><br><sub>Grilli is a fully responsive restaurant website, Responsive for all devices, build using HTML, CSS, and JavaScript.</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">317</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/kmhmubin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmhmubin/Face-Recognition-Attendance-System"><b>kmhmubin/Face-Recognition-Attendance-System</b></a><br><sub>Face Detection &#124; Recognition &#124; Attendance</sub></td>
-<td align="right"><b>587</b></td>
-<td align="right">208</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 20 | ████████ | 25k | #6 <a href="https://github.com/me-shaon/GLWTPL">me-shaon/GLWTPL</a> |
-| Python | 12 | ████▊ | 18k | #7 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
-| TypeScript | 10 | ████ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
-| PHP | 9 | ███▋ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
-| JavaScript | 9 | ███▋ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
-| HTML | 8 | ███▎ | 32k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
-| Kotlin | 7 | ██▊ | 15k | #5 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
+| No language detected | 19 | ████████ | 24k | #6 <a href="https://github.com/me-shaon/GLWTPL">me-shaon/GLWTPL</a> |
+| Python | 11 | ████▋ | 17k | #7 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
+| TypeScript | 10 | ████▎ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
+| PHP | 9 | ███▊ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
+| JavaScript | 9 | ███▊ | 9.0k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
+| HTML | 7 | ███ | 31k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
+| Kotlin | 7 | ███ | 15k | #5 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
+| Rust | 5 | ██▏ | 3.1k | #83 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
 | Shell | 4 | █▋ | 6.8k | #9 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
-| CSS | 4 | █▋ | 4.2k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
 | Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
 | Dart | 3 | █▎ | 3.6k | #21 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
-| C | 2 | ▊ | 7.6k | #4 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
-| Lua | 2 | ▊ | 3.2k | #20 <a href="https://github.com/MunifTanjim/nui.nvim">MunifTanjim/nui.nvim</a> |
+| CSS | 3 | █▎ | 3.6k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
+| C | 2 | ▉ | 7.6k | #4 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
+| Lua | 2 | ▉ | 3.2k | #20 <a href="https://github.com/MunifTanjim/nui.nvim">MunifTanjim/nui.nvim</a> |
 | Jupyter Notebook | 1 | ▍ | 3.2k | #11 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #26 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |
-| Rust | 1 | ▍ | 667 | #83 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
-| C++ | 1 | ▍ | 634 | #91 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
+| C++ | 1 | ▍ | 635 | #91 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 587 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

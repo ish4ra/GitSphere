@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/baianat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baianat/vuse"><b>baianat/vuse</b></a><br><sub>🚧 Build web pages with Vuse, the next-gen interactive page builder powered with Vue.js.</sub></td>
-<td align="right"><b>604</b></td>
-<td align="right">135</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/linkeddata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkeddata/rdflib.js"><b>linkeddata/rdflib.js</b></a><br><sub>Linked Data API for JavaScript</sub></td>
-<td align="right"><b>599</b></td>
-<td align="right">148</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/YahiaAngelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahiaAngelo/vphone-linux"><b>YahiaAngelo/vphone-linux</b></a><br><sub>Run vphone-cli&#39;s virtual iPhone (iOS on Apple&#39;s vresearch101 platform) on Linux with QEMU, reims-vgpu and metal2vulkan</sub></td>
-<td align="right"><b>595</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">91</td>
 <td>Swift</td>
 </tr>
 <tr>
+<td align="right">98</td>
+<td><img src="https://github.com/AmberLiang36.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmberLiang36/3d-slicer"><b>AmberLiang36/3d-slicer</b></a><br><sub>3D Slicer; open-source medical image computing platform for Windows desktop; DICOM import, segmentation, 3D volume rend…</sub></td>
+<td align="right"><b>605</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/gsoto2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsoto2005/maptek-vulcan"><b>gsoto2005/maptek-vulcan</b></a><br><sub>Maptek Vulcan; 3D geological modelling and mine planning software for Windows desktop; block modelling, pit design, res…</sub></td>
+<td align="right"><b>605</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/mkassm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkassm/References_Books"><b>mkassm/References&#95;Books</b></a><br><sub>My awseome reference books library</sub></td>
-<td align="right"><b>593</b></td>
-<td align="right">29</td>
-<td>HTML</td>
+<td><img src="https://github.com/baianat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baianat/vuse"><b>baianat/vuse</b></a><br><sub>🚧 Build web pages with Vuse, the next-gen interactive page builder powered with Vue.js.</sub></td>
+<td align="right"><b>604</b></td>
+<td align="right">135</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -739,10 +739,10 @@
 | JavaScript | 7 | █▌ | 10k | #9 <a href="https://github.com/TarekRaafat/autoComplete.js">TarekRaafat/autoComplete.js</a> |
 | Jupyter Notebook | 6 | █▎ | 6.4k | #32 <a href="https://github.com/mit-han-lab/torchquantum">mit-han-lab/torchquantum</a> |
 | C# | 5 | █▏ | 17k | #3 <a href="https://github.com/dodyg/practical-aspnetcore">dodyg/practical-aspnetcore</a> |
-| HTML | 4 | ▉ | 8.6k | #6 <a href="https://github.com/AhmadIbrahiim/Website-downloader">AhmadIbrahiim/Website-downloader</a> |
+| Rust | 4 | ▉ | 2.8k | #62 <a href="https://github.com/mixooo/Soranix">mixooo/Soranix</a> |
 | Java | 3 | ▋ | 4.9k | #18 <a href="https://github.com/AhmadElsagheer/Competitive-programming-library">AhmadElsagheer/Competitive-programming-…</a> |
 | Go | 3 | ▋ | 4.1k | #23 <a href="https://github.com/alash3al/sqler">alash3al/sqler</a> |
-| Rust | 2 | ▍ | 1.5k | #62 <a href="https://github.com/mixooo/Soranix">mixooo/Soranix</a> |
+| HTML | 2 | ▍ | 7.4k | #6 <a href="https://github.com/AhmadIbrahiim/Website-downloader">AhmadIbrahiim/Website-downloader</a> |
 | Kotlin | 1 | ▎ | 2.3k | #19 <a href="https://github.com/mhss1/MyBrain">mhss1/MyBrain</a> |
 | Cuda | 1 | ▎ | 1.5k | #36 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
 | C | 1 | ▎ | 974 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
@@ -750,7 +750,7 @@
 | Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | ShaderLab | 1 | ▎ | 655 | #88 <a href="https://github.com/marcozakaria/URP-LWRP-Shaders">marcozakaria/URP-LWRP-Shaders</a> |
 | GDScript | 1 | ▎ | 632 | #90 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |
-| Swift | 1 | ▎ | 595 | #99 <a href="https://github.com/YahiaAngelo/vphone-linux">YahiaAngelo/vphone-linux</a> |
+| Swift | 1 | ▎ | 605 | #97 <a href="https://github.com/YahiaAngelo/vphone-linux">YahiaAngelo/vphone-linux</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 593 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 604 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

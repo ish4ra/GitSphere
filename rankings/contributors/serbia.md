@@ -603,9 +603,9 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/kristijanhusak"><img src="https://avatars.githubusercontent.com/u/1782860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristijanhusak"><b>Kristijan Husak</b></a><br><sub>&#64;kristijanhusak · 356 followers</sub></td>
-<td align="right"><b>1,552</b></td>
-<td align="right">964</td>
-<td align="right">495</td>
+<td align="right"><b>1,585</b></td>
+<td align="right">991</td>
+<td align="right">500</td>
 <td align="right">68</td>
 <td align="right">11</td>
 </tr>

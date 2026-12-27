@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/andrejsshell"><img src="https://avatars.githubusercontent.com/u/44305048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrejsshell"><b>Andrej</b></a><br><sub>&#64;andrejsshell</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">34</td>
 <td><sub>Skopje</sub></td>
 </tr>

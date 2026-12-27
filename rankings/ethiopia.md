@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/SkyCascade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkyCascade/SkyLearn"><b>SkyCascade/SkyLearn</b></a><br><sub>The world’s lightweight learning management system. Using django web framework. Basic staff like course add and drop, g…</sub></td>
 <td align="right"><b>674</b></td>
-<td align="right">218</td>
+<td align="right">219</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/noahabe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noahabe/database_system_concepts_answers"><b>noahabe/database&#95;system&#95;concepts&#95;answers</b></a><br><sub>🗄️ Solutions to Database System Concepts Seventh Edition</sub></td>
-<td align="right"><b>598</b></td>
-<td align="right">126</td>
-<td>Python</td>
+<td><img src="https://github.com/Ideproxy30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideproxy30/horos"><b>Ideproxy30/horos</b></a><br><sub>Horos is a DICOM medical image viewer for macOS that organizes and displays radiology studies, letting clinicians revie…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Irfan-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Irfan-soft/brainworx-bx-masterdesk"><b>Irfan-soft/brainworx-bx-masterdesk</b></a><br><sub>Brainworx Bx Masterdesk is a mastering console plugin for Windows DAWs. Includes a 5-band EQ, stereo width control and…</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>606</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/Ideproxy30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideproxy30/horos"><b>Ideproxy30/horos</b></a><br><sub>Horos is a DICOM medical image viewer for macOS that organizes and displays radiology studies, letting clinicians revie…</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/noahabe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noahabe/database_system_concepts_answers"><b>noahabe/database&#95;system&#95;concepts&#95;answers</b></a><br><sub>🗄️ Solutions to Database System Concepts Seventh Edition</sub></td>
+<td align="right"><b>598</b></td>
+<td align="right">126</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 15 | ████████ | 3.0k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
 | C | 15 | ████████ | 1.1k | #40 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
-| Rust | 11 | █████▉ | 7.2k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| Rust | 11 | █████▉ | 7.4k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | PHP | 11 | █████▉ | 995 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 10 | █████▍ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | TypeScript | 9 | ████▊ | 1.0k | #15 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |

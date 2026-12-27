@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/xooshi"><img src="https://avatars.githubusercontent.com/u/254213510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xooshi"><b>Xyl ‹𝟹</b></a><br><sub>&#64;xooshi</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">1</td>
 <td><sub>⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧…</sub></td>
 </tr>

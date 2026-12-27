@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/idank"><img src="https://avatars.githubusercontent.com/u/1277636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idank"><b>Idan Kamara</b></a><br><sub>&#64;idank</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">28</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
@@ -744,11 +744,11 @@
 | 110 | [Dima Krasner](https://github.com/dimkr) <sub>&#64;dimkr</sub> | **204** | 132 | <sub>Israel</sub> |
 | 111 | [Tamir Bahar](https://github.com/tmr232) <sub>&#64;tmr232</sub> | **203** | 179 | <sub>Israel</sub> |
 | 112 | [Mohammad Abu-Garbeyyeh](https://github.com/MohammadAG) <sub>&#64;MohammadAG</sub> | **198** | 122 | <sub>Jerusalem</sub> |
-| 113 | [Yuri](https://github.com/dorimanx) <sub>&#64;dorimanx</sub> | **195** | 54 | <sub>Israel.</sub> |
-| 114 | [Natan Yellin](https://github.com/aantn) <sub>&#64;aantn</sub> | **195** | 50 | <sub>Israel</sub> |
-| 115 | [Harel Ben-Attia](https://github.com/harelba) <sub>&#64;harelba</sub> | **194** | 40 | <sub>Israel</sub> |
-| 116 | [Rhydon](https://github.com/Rhydon1337) <sub>&#64;Rhydon1337</sub> | **193** | 25 | <sub>Israel</sub> |
-| 117 | [Kevin Cusnir (Lirioth Teltanion)](https://github.com/LiriothTeltanion) <sub>&#64;LiriothTeltanion</sub> | **193** | 10 | <sub>Be&#39;er Sheva, Israel</sub> |
+| 113 | [Kevin Cusnir (Lirioth Teltanion)](https://github.com/LiriothTeltanion) <sub>&#64;LiriothTeltanion</sub> | **196** | 11 | <sub>Be&#39;er Sheva, Israel</sub> |
+| 114 | [Yuri](https://github.com/dorimanx) <sub>&#64;dorimanx</sub> | **195** | 54 | <sub>Israel.</sub> |
+| 115 | [Natan Yellin](https://github.com/aantn) <sub>&#64;aantn</sub> | **195** | 50 | <sub>Israel</sub> |
+| 116 | [Harel Ben-Attia](https://github.com/harelba) <sub>&#64;harelba</sub> | **194** | 40 | <sub>Israel</sub> |
+| 117 | [Rhydon](https://github.com/Rhydon1337) <sub>&#64;Rhydon1337</sub> | **193** | 25 | <sub>Israel</sub> |
 | 118 | [Doron Somech](https://github.com/somdoron) <sub>&#64;somdoron</sub> | **191** | 98 | <sub>Tel Aviv, Israel</sub> |
 | 119 | [Omer Katz](https://github.com/omerk2511) <sub>&#64;omerk2511</sub> | **187** | 17 | <sub>Israel</sub> |
 | 120 | [Nir Geier](https://github.com/nirgeier) <sub>&#64;nirgeier</sub> | **185** | 136 | <sub>Israel</sub> |
@@ -944,11 +944,11 @@
 | 302 | [Baruch Odem (Rothkoff)](https://github.com/baruchiro) <sub>&#64;baruchiro</sub> | **88** | 180 | <sub>Israel</sub> |
 | 303 | [Dmitry Weiner](https://github.com/dmitryweiner) <sub>&#64;dmitryweiner</sub> | **87** | 116 | <sub>Haifa, Israel</sub> |
 | 304 | [Tal YAar](https://github.com/obrm) <sub>&#64;obrm</sub> | **87** | 112 | <sub>Ra&#39;anana, Israel</sub> |
-| 305 | [Yosi Attias](https://github.com/yosiat) <sub>&#64;yosiat</sub> | **87** | 74 | <sub>Tel Aviv, Israel</sub> |
-| 306 | [Egor Wexler](https://github.com/Luckykarter) <sub>&#64;Luckykarter</sub> | **87** | 50 | <sub>Israel</sub> |
-| 307 | [Natan Zalkin](https://github.com/Cozmonat) <sub>&#64;Cozmonat</sub> | **87** | 18 | <sub>Israel</sub> |
-| 308 | [Ido Ben-Hur](https://github.com/idoybh) <sub>&#64;idoybh</sub> | **87** | 13 | <sub>Israel</sub> |
-| 309 | [Tal Perry](https://github.com/talolard) <sub>&#64;talolard</sub> | **86** | 85 | <sub>Tel Aviv</sub> |
+| 305 | [Egor Wexler](https://github.com/Luckykarter) <sub>&#64;Luckykarter</sub> | **87** | 50 | <sub>Israel</sub> |
+| 306 | [Natan Zalkin](https://github.com/Cozmonat) <sub>&#64;Cozmonat</sub> | **87** | 18 | <sub>Israel</sub> |
+| 307 | [Ido Ben-Hur](https://github.com/idoybh) <sub>&#64;idoybh</sub> | **87** | 13 | <sub>Israel</sub> |
+| 308 | [Tal Perry](https://github.com/talolard) <sub>&#64;talolard</sub> | **86** | 85 | <sub>Tel Aviv</sub> |
+| 309 | [Yosi Attias](https://github.com/yosiat) <sub>&#64;yosiat</sub> | **86** | 74 | <sub>Tel Aviv, Israel</sub> |
 | 310 | [Eli Belash](https://github.com/Nucs) <sub>&#64;Nucs</sub> | **86** | 64 | <sub>Haifa, Israel</sub> |
 | 311 | [Asaf Ravid](https://github.com/asafravid) <sub>&#64;asafravid</sub> | **86** | 25 | <sub>Israel</sub> |
 | 312 | [Daniel Avinoam](https://github.com/DanielAvinoam) <sub>&#64;DanielAvinoam</sub> | **86** | 5 | <sub>Israel</sub> |

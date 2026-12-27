@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;163k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;164k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IS.json">JSON</a>
 
 </div>
 
@@ -241,80 +241,80 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/DeshmukhDong7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeshmukhDong7/splunk-universal-forwarder"><b>DeshmukhDong7/splunk-universal-forwarder</b></a><br><sub>Splunk Universal Forwarder is a lightweight agent that collects log and event data from Windows machines and forwards i…</sub></td>
+<td align="right"><b>608</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/simsekmason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simsekmason/east-west-voices-of-opera"><b>simsekmason/east-west-voices-of-opera</b></a><br><sub>East West Voices Of Opera; operatic solo vocal sample library for Windows desktop; soprano and tenor legato, phrase bui…</sub></td>
+<td align="right"><b>608</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/Shelanki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shelanki/audiothing-echoes"><b>Shelanki/audiothing-echoes</b></a><br><sub>Audiothing Echoes; tape echo plugin for the Windows desktop; dual-head delays, wow and flutter modulation, self-oscilla…</sub></td>
+<td align="right"><b>607</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/Sea-high-owl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sea-high-owl/audio-imperia-areia"><b>Sea-high-owl/audio-imperia-areia</b></a><br><sub>Audio Imperia Areia is the company&#39;s cinematic vocal sample library for composers, recorded with a full choir and soloi…</sub></td>
+<td align="right"><b>606</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/ueno-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ueno-llc/react-native-starter"><b>ueno-llc/react-native-starter</b></a> <sub>archived</sub><br><sub>Professional react-native starter kit with everything you&#39;ll ever need to deploy rock solid apps</sub></td>
 <td align="right"><b>569</b></td>
 <td align="right">87</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">37</td>
 <td><img src="https://github.com/SuprDewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SuprDewd/CompetitiveProgramming"><b>SuprDewd/CompetitiveProgramming</b></a><br><sub>A collection of algorithms, data structures and other useful information for competitive programming.</sub></td>
 <td align="right"><b>563</b></td>
 <td align="right">110</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">38</td>
 <td><img src="https://github.com/mecid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mecid/swiftui-recipes-app"><b>mecid/swiftui-recipes-app</b></a><br><sub>Recipes app written in SwiftUI using Single State Container</sub></td>
 <td align="right"><b>556</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">39</td>
 <td><img src="https://github.com/sverrirs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sverrirs/jekyll-paginate-v2"><b>sverrirs/jekyll-paginate-v2</b></a><br><sub>Pagination Generator for Jekyll 3 (enhanced replacement for the old built-in jekyll-paginate gem) ⛺</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">277</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">40</td>
 <td><img src="https://github.com/birkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birkir/react-three-gui"><b>birkir/react-three-gui</b></a><br><sub>GUI tools for react-three-fiber and react-spring</sub></td>
 <td align="right"><b>523</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><img src="https://github.com/simsekmason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simsekmason/east-west-voices-of-opera"><b>simsekmason/east-west-voices-of-opera</b></a><br><sub>East West Voices Of Opera; operatic solo vocal sample library for Windows desktop; soprano and tenor legato, phrase bui…</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/DeshmukhDong7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeshmukhDong7/splunk-universal-forwarder"><b>DeshmukhDong7/splunk-universal-forwarder</b></a><br><sub>Splunk Universal Forwarder is a lightweight agent that collects log and event data from Windows machines and forwards i…</sub></td>
-<td align="right"><b>519</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/slamhound"><b>technomancy/slamhound</b></a> <sub>archived</sub><br><sub>Slamhound rips your namespace form apart and reconstructs it.</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">37</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/Shelanki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shelanki/audiothing-echoes"><b>Shelanki/audiothing-echoes</b></a><br><sub>Audiothing Echoes; tape echo plugin for the Windows desktop; dual-head delays, wow and flutter modulation, self-oscilla…</sub></td>
-<td align="right"><b>503</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/trinity"><b>carbonengine/trinity</b></a><br><sub>Rendering engine for the Carbon Game Engine</sub></td>
 <td align="right"><b>490</b></td>
 <td align="right">91</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Sea-high-owl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sea-high-owl/audio-imperia-areia"><b>Sea-high-owl/audio-imperia-areia</b></a><br><sub>Audio Imperia Areia is the company&#39;s cinematic vocal sample library for composers, recorded with a full choir and soloi…</sub></td>
-<td align="right"><b>481</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -735,13 +735,13 @@
 | JavaScript | 17 | ████████ | 84k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
 | TypeScript | 16 | ███████▌ | 12k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
 | Python | 9 | ████▎ | 6.8k | #7 <a href="https://github.com/imbue-bit/AlphaGPT">imbue-bit/AlphaGPT</a> |
-| Rust | 8 | ███▊ | 3.3k | #37 <a href="https://github.com/simsekmason/east-west-voices-of-opera">simsekmason/east-west-voices-of-opera</a> |
+| Rust | 8 | ███▊ | 3.8k | #32 <a href="https://github.com/DeshmukhDong7/splunk-universal-forwarder">DeshmukhDong7/splunk-universal-forwarder</a> |
 | Go | 6 | ██▉ | 9.7k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
 | Objective-C | 5 | ██▍ | 15k | #2 <a href="https://github.com/sveinbjornt/Sloth">sveinbjornt/Sloth</a> |
 | Swift | 4 | █▉ | 2.7k | #15 <a href="https://github.com/mecid/SwiftUICharts">mecid/SwiftUICharts</a> |
 | PHP | 4 | █▉ | 2.6k | #17 <a href="https://github.com/driftingly/rector-laravel">driftingly/rector-laravel</a> |
-| Ruby | 4 | █▉ | 1.6k | #32 <a href="https://github.com/ueno-llc/react-native-starter">ueno-llc/react-native-starter</a> |
-| C++ | 4 | █▉ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
+| Ruby | 4 | █▉ | 1.6k | #36 <a href="https://github.com/ueno-llc/react-native-starter">ueno-llc/react-native-starter</a> |
+| C++ | 4 | █▉ | 1.5k | #37 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
 | Clojure | 3 | █▍ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
 | No language detected | 3 | █▍ | 3.5k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |
 | HTML | 3 | █▍ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |

@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard · 314 followers</sub></td>
+<td align="right"><b>7,302</b></td>
+<td align="right">6,785</td>
+<td align="right">373</td>
+<td align="right">25</td>
+<td align="right">56</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/chefsale"><img src="https://avatars.githubusercontent.com/u/3193842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chefsale"><b>Sandi Fatic</b></a><br><sub>&#64;chefsale · 42 followers</sub></td>
 <td align="right"><b>7,192</b></td>
 <td align="right">3,360</td>
 <td align="right">2,912</td>
 <td align="right">387</td>
 <td align="right">533</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard · 314 followers</sub></td>
-<td align="right"><b>6,413</b></td>
-<td align="right">5,919</td>
-<td align="right">354</td>
-<td align="right">26</td>
-<td align="right">47</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1032,12 +1032,12 @@
 | 196 | [Ivan](https://github.com/ivanbiljan) <sub>&#64;ivanbiljan</sub> | **325** | 315 | 3 | 0 | 3 |
 | 197 | [Roko C. Buljan](https://github.com/rokobuljan) <sub>&#64;rokobuljan</sub> | **322** | 315 | 0 | 1 | 4 |
 | 198 | [Stjepan Poljak](https://github.com/StjepanPoljak) <sub>&#64;StjepanPoljak</sub> | **319** | 311 | 0 | 0 | 0 |
-| 199 | [Martin Šošić](https://github.com/Martinsos) <sub>&#64;Martinsos</sub> | **319** | 209 | 24 | 44 | 40 |
-| 200 | [Maksim Madžar](https://github.com/madzarm) <sub>&#64;madzarm</sub> | **316** | 307 | 1 | 0 | 2 |
-| 201 | [Matija Nalis](https://github.com/mnalis) <sub>&#64;mnalis</sub> | **312** | 120 | 17 | 19 | 150 |
-| 202 | [Milan Košir](https://github.com/kosirm) <sub>&#64;kosirm</sub> | **311** | 306 | 0 | 0 | 1 |
-| 203 | [Igor Saric](https://github.com/karabaja4) <sub>&#64;karabaja4</sub> | **309** | 305 | 0 | 0 | 3 |
-| 204 | [Serg Sagan](https://github.com/sergsagan) <sub>&#64;sergsagan</sub> | **308** | 242 | 62 | 0 | 1 |
+| 199 | [Maksim Madžar](https://github.com/madzarm) <sub>&#64;madzarm</sub> | **316** | 307 | 1 | 0 | 2 |
+| 200 | [Matija Nalis](https://github.com/mnalis) <sub>&#64;mnalis</sub> | **312** | 120 | 17 | 19 | 150 |
+| 201 | [Milan Košir](https://github.com/kosirm) <sub>&#64;kosirm</sub> | **311** | 306 | 0 | 0 | 1 |
+| 202 | [Igor Saric](https://github.com/karabaja4) <sub>&#64;karabaja4</sub> | **309** | 305 | 0 | 0 | 3 |
+| 203 | [Serg Sagan](https://github.com/sergsagan) <sub>&#64;sergsagan</sub> | **308** | 242 | 62 | 0 | 1 |
+| 204 | [Martin Šošić](https://github.com/Martinsos) <sub>&#64;Martinsos</sub> | **308** | 204 | 23 | 38 | 40 |
 | 205 | [Ivan Kelava](https://github.com/ivan119) <sub>&#64;ivan119</sub> | **306** | 278 | 18 | 0 | 0 |
 | 206 | [Svetlana](https://github.com/Ss1107S) <sub>&#64;Ss1107S</sub> | **302** | 289 | 7 | 0 | 0 |
 | 207 | [Silvestar Bistrović](https://github.com/maliMirkec) <sub>&#64;maliMirkec</sub> | **302** | 270 | 12 | 0 | 4 |
@@ -1869,7 +1869,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aleksandar Toplek](https://github.com/AleksandarDev) <sub>&#64;AleksandarDev</sub> | **4,240** | #2 |
-| 🥈 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **2,912** | #5 |
+| 🥈 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **2,912** | #6 |
 | 🥉 | [Ralfo Becher](https://github.com/ralfbecher) <sub>&#64;ralfbecher</sub> | **1,721** | #10 |
 | 4 | [Nevio Vesić](https://github.com/0x19) <sub>&#64;0x19</sub> | **1,686** | #12 |
 | 5 | [David Abram](https://github.com/davidabram) <sub>&#64;davidabram</sub> | **1,590** | #14 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Iskren](https://github.com/izkreny) <sub>&#64;izkreny</sub> | **422** | #15 |
-| 🥈 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **387** | #5 |
+| 🥈 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **387** | #6 |
 | 🥉 | [Ante Gulin](https://github.com/4nte) <sub>&#64;4nte</sub> | **348** | #117 |
 | 4 | [Josip Bojčić](https://github.com/jbojcic1) <sub>&#64;jbojcic1</sub> | **266** | #85 |
 | 5 | [Mihovil Ilakovac](https://github.com/infomiho) <sub>&#64;infomiho</sub> | **245** | #32 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Aleksandar Toplek](https://github.com/AleksandarDev) <sub>&#64;AleksandarDev</sub> | **1,436** | #2 |
 | 🥈 | [Iskren](https://github.com/izkreny) <sub>&#64;izkreny</sub> | **1,074** | #15 |
 | 🥉 | [Ivan Juras](https://github.com/ivanjuras) <sub>&#64;ivanjuras</sub> | **592** | #1 |
-| 4 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **533** | #5 |
+| 4 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **533** | #6 |
 | 5 | [Nevio Vesić](https://github.com/0x19) <sub>&#64;0x19</sub> | **523** | #12 |
 | 6 | [razorblade23](https://github.com/razorblade23) <sub>&#64;razorblade23</sub> | **469** | #17 |
 | 7 | [Trawis](https://github.com/Trawis) <sub>&#64;Trawis</sub> | **374** | #43 |

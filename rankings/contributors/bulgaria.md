@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/kKaskak"><img src="https://avatars.githubusercontent.com/u/117831817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kKaskak"><b>Timothy Z.</b></a><br><sub>&#64;kKaskak · 179 followers</sub></td>
+<td><a href="https://github.com/kKaskak"><img src="https://avatars.githubusercontent.com/u/117831817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kKaskak"><b>Timothy Z.</b></a><br><sub>&#64;kKaskak · 180 followers</sub></td>
 <td align="right"><b>4,699</b></td>
 <td align="right">3,904</td>
 <td align="right">507</td>
@@ -955,8 +955,8 @@
 | 119 | [Olga Zhyzhka](https://github.com/HelgaZhizhka) <sub>&#64;HelgaZhizhka</sub> | **1,096** | 500 | 297 | 112 | 182 |
 | 120 | [ilovethensa](https://github.com/ilovethensa) <sub>&#64;ilovethensa</sub> | **1,094** | 1,084 | 0 | 0 | 1 |
 | 121 | [Ivan Lambrev](https://github.com/ilambrev) <sub>&#64;ilambrev</sub> | **1,068** | 1,055 | 0 | 0 | 9 |
-| 122 | [Simeon Armenchev](https://github.com/monyarm) <sub>&#64;monyarm</sub> | **1,058** | 933 | 9 | 1 | 105 |
-| 123 | [Leon Anavi](https://github.com/leon-anavi) <sub>&#64;leon-anavi</sub> | **1,012** | 925 | 58 | 9 | 1 |
+| 122 | [Leon Anavi](https://github.com/leon-anavi) <sub>&#64;leon-anavi</sub> | **1,066** | 969 | 64 | 12 | 1 |
+| 123 | [Simeon Armenchev](https://github.com/monyarm) <sub>&#64;monyarm</sub> | **1,058** | 933 | 9 | 1 | 105 |
 | 124 | [Teodor Kostov](https://github.com/rebelwithoutacause) <sub>&#64;rebelwithoutacause</sub> | **980** | 931 | 21 | 0 | 1 |
 | 125 | [Ismail Alidzhikov](https://github.com/ialidzhikov) <sub>&#64;ialidzhikov</sub> | **951** | 231 | 188 | 407 | 118 |
 | 126 | [ZemNyux](https://github.com/ZemNyux) <sub>&#64;ZemNyux</sub> | **936** | 857 | 30 | 0 | 0 |
@@ -988,12 +988,12 @@
 | 152 | [Tsvetan Markov](https://github.com/TpMarkov) <sub>&#64;TpMarkov</sub> | **751** | 708 | 15 | 0 | 0 |
 | 153 | [Kiril Tsanov](https://github.com/KikoTs) <sub>&#64;KikoTs</sub> | **748** | 729 | 5 | 0 | 1 |
 | 154 | [Filip Rashev](https://github.com/frashev) <sub>&#64;frashev</sub> | **748** | 710 | 31 | 0 | 0 |
-| 155 | [Grisha Angelov](https://github.com/GrishaAngelovGH) <sub>&#64;GrishaAngelovGH</sub> | **742** | 734 | 0 | 0 | 0 |
-| 156 | [Nikolay Stoyanov](https://github.com/Niko5886) <sub>&#64;Niko5886</sub> | **740** | 686 | 25 | 0 | 0 |
-| 157 | [Atanas Atanasov](https://github.com/scriptex) <sub>&#64;scriptex</sub> | **740** | 582 | 74 | 43 | 39 |
-| 158 | [Svetlozar Iliev](https://github.com/asmodeus812) <sub>&#64;asmodeus812</sub> | **733** | 710 | 7 | 0 | 8 |
-| 159 | [Viktor Iordanov](https://github.com/Viksata7677) <sub>&#64;Viksata7677</sub> | **725** | 660 | 15 | 9 | 12 |
-| 160 | [Genadi Samokovarov](https://github.com/gsamokovarov) <sub>&#64;gsamokovarov</sub> | **724** | 714 | 4 | 1 | 2 |
+| 155 | [Genadi Samokovarov](https://github.com/gsamokovarov) <sub>&#64;gsamokovarov</sub> | **743** | 733 | 4 | 1 | 2 |
+| 156 | [Grisha Angelov](https://github.com/GrishaAngelovGH) <sub>&#64;GrishaAngelovGH</sub> | **742** | 734 | 0 | 0 | 0 |
+| 157 | [Nikolay Stoyanov](https://github.com/Niko5886) <sub>&#64;Niko5886</sub> | **740** | 686 | 25 | 0 | 0 |
+| 158 | [Atanas Atanasov](https://github.com/scriptex) <sub>&#64;scriptex</sub> | **740** | 582 | 74 | 43 | 39 |
+| 159 | [Svetlozar Iliev](https://github.com/asmodeus812) <sub>&#64;asmodeus812</sub> | **733** | 710 | 7 | 0 | 8 |
+| 160 | [Viktor Iordanov](https://github.com/Viksata7677) <sub>&#64;Viksata7677</sub> | **725** | 660 | 15 | 9 | 12 |
 | 161 | [Anton Petrov](https://github.com/tonytech83) <sub>&#64;tonytech83</sub> | **721** | 541 | 68 | 73 | 32 |
 | 162 | [Harry Dobrev](https://github.com/hkdobrev) <sub>&#64;hkdobrev</sub> | **718** | 413 | 284 | 9 | 5 |
 | 163 | [Doncho N. Gunchev](https://github.com/gunchev) <sub>&#64;gunchev</sub> | **714** | 684 | 11 | 1 | 4 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,336 of 2,485 discovered developers (1,149 awaiting measurement).
+- **Measured:** 1,336 of 2,500 discovered developers (1,164 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 140 in round 1.

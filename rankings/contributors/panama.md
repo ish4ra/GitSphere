@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/alebeta06"><img src="https://avatars.githubusercontent.com/u/94909757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alebeta06"><b>Alejandro Betancourt</b></a><br><sub>&#64;alebeta06 · 358 followers</sub></td>
+<td align="right"><b>950</b></td>
+<td align="right">936</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demogar"><b>Demostenes Garcia G.</b></a><br><sub>&#64;demogar · 66 followers</sub></td>
 <td align="right"><b>877</b></td>
 <td align="right">422</td>
@@ -259,7 +268,7 @@
 <td align="right">153</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ioseluiz"><img src="https://avatars.githubusercontent.com/u/42367982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ioseluiz"><b>Jose Luis Muñoz</b></a><br><sub>&#64;ioseluiz · 3 followers</sub></td>
 <td align="right"><b>866</b></td>
 <td align="right">715</td>
@@ -268,22 +277,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/notSoEliel"><img src="https://avatars.githubusercontent.com/u/73372783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notSoEliel"><b>Eliel García</b></a><br><sub>&#64;notSoEliel · 2 followers</sub></td>
 <td align="right"><b>786</b></td>
 <td align="right">517</td>
 <td align="right">128</td>
 <td align="right">3</td>
 <td align="right">132</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/alebeta06"><img src="https://avatars.githubusercontent.com/u/94909757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alebeta06"><b>Alejandro Betancourt</b></a><br><sub>&#64;alebeta06 · 358 followers</sub></td>
-<td align="right"><b>756</b></td>
-<td align="right">742</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1694,7 +1694,7 @@
 | 🥈 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **605** | #4 |
 | 🥉 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **470** | #23 |
 | 4 | [atebites](https://github.com/atebites-hub) <sub>&#64;atebites-hub</sub> | **323** | #31 |
-| 5 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **294** | #26 |
+| 5 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **294** | #27 |
 | 6 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **249** | #7 |
 | 7 | [Freddy Urbano](https://github.com/freddan58) <sub>&#64;freddan58</sub> | **236** | #63 |
 | 8 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **217** | #15 |
@@ -1732,8 +1732,8 @@
 | 4 | [Isaac Mendoza](https://github.com/hiulett) <sub>&#64;hiulett</sub> | **284** | #32 |
 | 5 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **253** | #7 |
 | 6 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **247** | #15 |
-| 7 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **153** | #26 |
-| 8 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **132** | #28 |
+| 7 | [Demostenes Garcia G.](https://github.com/demogar) <sub>&#64;demogar</sub> | **153** | #27 |
+| 8 | [Eliel García](https://github.com/notSoEliel) <sub>&#64;notSoEliel</sub> | **132** | #29 |
 | 9 | [Juan V. Guerrero](https://github.com/coredumped) <sub>&#64;coredumped</sub> | **120** | #46 |
 | 10 | [Matt Berryhill](https://github.com/berryhill) <sub>&#64;berryhill</sub> | **114** | #55 |
 
@@ -1743,7 +1743,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,393 of 1,422 discovered developers (29 awaiting measurement).
+- **Measured:** 1,393 of 1,423 discovered developers (30 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

@@ -5,7 +5,7 @@
 "country": {"code":"BW","name":"Botswana","slug":"botswana"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1342,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1343,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYxMDE4OTM=","login":"Fuzzworth","name":"Nyangasi Mhozya","url":"https://github.com/Fuzzworth","avatarUrl":"https://avatars.githubusercontent.com/u/6101893?s=80&v=4","followers":243,"publicRepos":47,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"U_kgDOCsy-Wg","login":"ramokhua","name":"Boitsholo Ramokhua","url":"https://github.com/ramokhua","avatarUrl":"https://avatars.githubusercontent.com/u/181190234?s=80&v=4","followers":142,"publicRepos":15,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCoQ0qg","login":"Kamogelo2000","name":"KAMOGELO NGONI","url":"https://github.com/Kamogelo2000","avatarUrl":"https://avatars.githubusercontent.com/u/176436394?s=80&v=4","followers":0,"publicRepos":1,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDOCMyXlw","login":"KaraboMHT","name":"Karabo Mandipa Thapelo","url":"https://github.com/KaraboMHT","avatarUrl":"https://avatars.githubusercontent.com/u/147625879?s=80&v=4","followers":0,"publicRepos":1,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "b4afdd0cd87e6b9d",
-"updatedAt": "2026-12-27T15:12:28.050Z",
+"contentHash": "e8866658e246b4c5",
+"updatedAt": "2026-12-27T15:54:34.964Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-27T15:12:28.050Z"
+"generatedAt": "2026-12-27T15:54:34.964Z"
 }

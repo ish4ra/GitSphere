@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/vancura"><img src="https://avatars.githubusercontent.com/u/4982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vancura"><b>Václav Vančura</b></a><br><sub>&#64;vancura · 178 followers</sub></td>
+<td><a href="https://github.com/vancura"><img src="https://avatars.githubusercontent.com/u/4982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vancura"><b>Václav Vančura</b></a><br><sub>&#64;vancura · 179 followers</sub></td>
 <td align="right"><b>10,016</b></td>
 <td align="right">7,563</td>
 <td align="right">1,680</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/fidencio"><img src="https://avatars.githubusercontent.com/u/112762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fidencio"><b>Fabiano Fidêncio</b></a><br><sub>&#64;fidencio · 187 followers</sub></td>
+<td><a href="https://github.com/fidencio"><img src="https://avatars.githubusercontent.com/u/112762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fidencio"><b>Fabiano Fidêncio</b></a><br><sub>&#64;fidencio · 188 followers</sub></td>
 <td align="right"><b>3,921</b></td>
 <td align="right">2,356</td>
 <td align="right">710</td>
@@ -1145,10 +1145,10 @@
 | 301 | [Matej Novotny](https://github.com/manovotn) <sub>&#64;manovotn</sub> | **775** | 345 | 238 | 138 | 42 |
 | 302 | [Jan Vlnas](https://github.com/jnv) <sub>&#64;jnv</sub> | **774** | 646 | 79 | 35 | 3 |
 | 303 | [David Fridrich](https://github.com/gauron99) <sub>&#64;gauron99</sub> | **774** | 304 | 243 | 199 | 11 |
-| 304 | [Matej Sirovatka](https://github.com/S1ro1) <sub>&#64;S1ro1</sub> | **767** | 306 | 258 | 147 | 35 |
-| 305 | [Tomas Tomecek](https://github.com/TomasTomecek) <sub>&#64;TomasTomecek</sub> | **766** | 434 | 107 | 191 | 27 |
-| 306 | [Jakub Jirutka](https://github.com/jirutka) <sub>&#64;jirutka</sub> | **764** | 706 | 18 | 1 | 25 |
-| 307 | [Miro Hrončok](https://github.com/hroncok) <sub>&#64;hroncok</sub> | **764** | 533 | 85 | 47 | 69 |
+| 304 | [Miro Hrončok](https://github.com/hroncok) <sub>&#64;hroncok</sub> | **769** | 539 | 82 | 47 | 71 |
+| 305 | [Matej Sirovatka](https://github.com/S1ro1) <sub>&#64;S1ro1</sub> | **767** | 306 | 258 | 147 | 35 |
+| 306 | [Tomas Tomecek](https://github.com/TomasTomecek) <sub>&#64;TomasTomecek</sub> | **766** | 434 | 107 | 191 | 27 |
+| 307 | [Jakub Jirutka](https://github.com/jirutka) <sub>&#64;jirutka</sub> | **764** | 706 | 18 | 1 | 25 |
 | 308 | [Jan Kratochvíl](https://github.com/jankratochvilcz) <sub>&#64;jankratochvilcz</sub> | **761** | 144 | 287 | 194 | 126 |
 | 309 | [Miloš Kozák](https://github.com/lejmr) <sub>&#64;lejmr</sub> | **760** | 597 | 137 | 0 | 15 |
 | 310 | [Dmitry Misharov](https://github.com/quarckster) <sub>&#64;quarckster</sub> | **760** | 470 | 141 | 60 | 78 |
@@ -1789,19 +1789,19 @@
 | 929 | [Patrik Majer](https://github.com/czhujer) <sub>&#64;czhujer</sub> | **72** | 33 | 8 | 29 | 1 |
 | 930 | [John Peca](https://github.com/theboxer) <sub>&#64;theboxer</sub> | **72** | 29 | 14 | 22 | 4 |
 | 931 | [František Šilhán](https://github.com/FrantisekSilhan) <sub>&#64;FrantisekSilhan</sub> | **71** | 67 | 0 | 0 | 0 |
-| 932 | [Tomáš Hübelbauer](https://github.com/TomasHubelbauer) <sub>&#64;TomasHubelbauer</sub> | **71** | 35 | 8 | 1 | 16 |
-| 933 | [Sasha Chudesnov](https://github.com/Chudesnov) <sub>&#64;Chudesnov</sub> | **71** | 32 | 21 | 1 | 8 |
-| 934 | [Nogard](https://github.com/Nogard-YT) <sub>&#64;Nogard-YT</sub> | **71** | 31 | 26 | 0 | 0 |
-| 935 | [Uğur Oruç](https://github.com/Ketcap) <sub>&#64;Ketcap</sub> | **71** | 13 | 24 | 27 | 2 |
-| 936 | [Dmitry Hrabrov](https://github.com/DeXP) <sub>&#64;DeXP</sub> | **70** | 61 | 4 | 0 | 2 |
-| 937 | [Anton Bushuiev](https://github.com/anton-bushuiev) <sub>&#64;anton-bushuiev</sub> | **69** | 67 | 0 | 1 | 0 |
-| 938 | [Yogender Chandra, PhD](https://github.com/yogenderPalChandra) <sub>&#64;yogenderPalChandra</sub> | **69** | 61 | 5 | 0 | 0 |
-| 939 | [Martin Bajcar](https://github.com/xBajci) <sub>&#64;xBajci</sub> | **69** | 61 | 1 | 0 | 0 |
-| 940 | [Salty Grndpa](https://github.com/tredstart) <sub>&#64;tredstart</sub> | **69** | 56 | 3 | 1 | 0 |
-| 941 | [Veronika Hanulíková](https://github.com/xhanulik) <sub>&#64;xhanulik</sub> | **69** | 46 | 8 | 3 | 1 |
-| 942 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **69** | 30 | 10 | 21 | 6 |
-| 943 | [Jaroslav Jindřich](https://github.com/jjindrich) <sub>&#64;jjindrich</sub> | **68** | 50 | 11 | 0 | 4 |
-| 944 | [Honza Hommer](https://github.com/honzahommer) <sub>&#64;honzahommer</sub> | **68** | 43 | 12 | 0 | 1 |
+| 932 | [Sasha Chudesnov](https://github.com/Chudesnov) <sub>&#64;Chudesnov</sub> | **71** | 32 | 21 | 1 | 8 |
+| 933 | [Nogard](https://github.com/Nogard-YT) <sub>&#64;Nogard-YT</sub> | **71** | 31 | 26 | 0 | 0 |
+| 934 | [Uğur Oruç](https://github.com/Ketcap) <sub>&#64;Ketcap</sub> | **71** | 13 | 24 | 27 | 2 |
+| 935 | [Dmitry Hrabrov](https://github.com/DeXP) <sub>&#64;DeXP</sub> | **70** | 61 | 4 | 0 | 2 |
+| 936 | [Anton Bushuiev](https://github.com/anton-bushuiev) <sub>&#64;anton-bushuiev</sub> | **69** | 67 | 0 | 1 | 0 |
+| 937 | [Yogender Chandra, PhD](https://github.com/yogenderPalChandra) <sub>&#64;yogenderPalChandra</sub> | **69** | 61 | 5 | 0 | 0 |
+| 938 | [Martin Bajcar](https://github.com/xBajci) <sub>&#64;xBajci</sub> | **69** | 61 | 1 | 0 | 0 |
+| 939 | [Salty Grndpa](https://github.com/tredstart) <sub>&#64;tredstart</sub> | **69** | 56 | 3 | 1 | 0 |
+| 940 | [Veronika Hanulíková](https://github.com/xhanulik) <sub>&#64;xhanulik</sub> | **69** | 46 | 8 | 3 | 1 |
+| 941 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **69** | 30 | 10 | 21 | 6 |
+| 942 | [Jaroslav Jindřich](https://github.com/jjindrich) <sub>&#64;jjindrich</sub> | **68** | 50 | 11 | 0 | 4 |
+| 943 | [Honza Hommer](https://github.com/honzahommer) <sub>&#64;honzahommer</sub> | **68** | 43 | 12 | 0 | 1 |
+| 944 | [Tomáš Hübelbauer](https://github.com/TomasHubelbauer) <sub>&#64;TomasHubelbauer</sub> | **68** | 33 | 8 | 1 | 15 |
 | 945 | [Pavel Kriz](https://github.com/pavkriz) <sub>&#64;pavkriz</sub> | **67** | 64 | 0 | 0 | 1 |
 | 946 | [Jan Varmuza](https://github.com/barmuxa) <sub>&#64;barmuxa</sub> | **67** | 63 | 0 | 0 | 0 |
 | 947 | [Alex Devero](https://github.com/alexdevero) <sub>&#64;alexdevero</sub> | **67** | 62 | 0 | 0 | 0 |

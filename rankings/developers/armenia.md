@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">49</td>
 <td><sub>Yerevan/Armenia</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/EngineerSpock"><img src="https://avatars.githubusercontent.com/u/4013012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngineerSpock"><b>EngineerSpock</b></a><br><sub>&#64;EngineerSpock</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">18</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>

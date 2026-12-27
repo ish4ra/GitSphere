@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>984</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;296k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>984</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;297k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LT.json">JSON</a>
 
 </div>
 
@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjudeikis"><b>Mangirdas Judeikis</b></a><br><sub>&#64;mjudeikis · 114 followers</sub></td>
-<td align="right"><b>4,195</b></td>
-<td align="right">2,216</td>
-<td align="right">1,100</td>
-<td align="right">718</td>
-<td align="right">149</td>
+<td align="right"><b>4,452</b></td>
+<td align="right">2,375</td>
+<td align="right">1,167</td>
+<td align="right">746</td>
+<td align="right">152</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1857,7 +1857,7 @@
 | 🥉 | [Xianpeng Shen](https://github.com/shenxianpeng) <sub>&#64;shenxianpeng</sub> | **3,361** | #5 |
 | 4 | [Arturas Razinkovas-Baziukas](https://github.com/razinkele) <sub>&#64;razinkele</sub> | **1,641** | #3 |
 | 5 | [Domas Bitvinskas](https://github.com/Nedomas) <sub>&#64;Nedomas</sub> | **1,469** | #4 |
-| 6 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **1,100** | #10 |
+| 6 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **1,167** | #10 |
 | 7 | [Tomas Achmedovas](https://github.com/minvs1) <sub>&#64;minvs1</sub> | **1,044** | #18 |
 | 8 | [Zy](https://github.com/Ryouku) <sub>&#64;Ryouku</sub> | **1,015** | #6 |
 | 9 | [Tadas Sutkaitis](https://github.com/fitbeard) <sub>&#64;fitbeard</sub> | **884** | #15 |
@@ -1873,7 +1873,7 @@
 | 🥇 | [Ömer Fadıl USTA](https://github.com/usta) <sub>&#64;usta</sub> | **870** | #31 |
 | 🥈 | [Lukas Tyla](https://github.com/LukasTy) <sub>&#64;LukasTy</sub> | **850** | #30 |
 | 🥉 | [Xianpeng Shen](https://github.com/shenxianpeng) <sub>&#64;shenxianpeng</sub> | **825** | #5 |
-| 4 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **718** | #10 |
+| 4 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **746** | #10 |
 | 5 | [Aliaksandr Samatyia](https://github.com/qweered) <sub>&#64;qweered</sub> | **692** | #14 |
 | 6 | [Mikael Korpela](https://github.com/simison) <sub>&#64;simison</sub> | **565** | #13 |
 | 7 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **424** | #34 |

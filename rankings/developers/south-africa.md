@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/naeem2000"><img src="https://avatars.githubusercontent.com/u/73929659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naeem2000"><b>Naeem Carr</b></a><br><sub>&#64;naeem2000</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">17</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunSHamilton"><b>Shaun Hamilton</b></a><br><sub>&#64;ShaunSHamilton</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">101</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -682,10 +682,10 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde</sub></td>
+<td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">50</td>
-<td><sub>South Africa</sub></td>
+<td align="right">25</td>
+<td><sub>Cape Town</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -696,10 +696,10 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">25</td>
-<td><sub>Cape Town</sub></td>
+<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">50</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Simo Mafuxwana](https://github.com/dlodeprojuicer) <sub>&#64;dlodeprojuicer</sub> | **189** | 36 | <sub>South Africa</sub> |
 | 102 | [Mark Whitfeld](https://github.com/markwhitfeld) <sub>&#64;markwhitfeld</sub> | **185** | 37 | <sub>Durban, South Africa</sub> |
-| 103 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **181** | 78 | <sub>johannesburg</sub> |
+| 103 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **182** | 78 | <sub>johannesburg</sub> |
 | 104 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **180** | 51 | <sub>South Africa</sub> |
 | 105 | [IT varsity](https://github.com/itvarsity) <sub>&#64;itvarsity</sub> | **180** | 11 | <sub>Durban, South Africa</sub> |
 | 106 | [Johann Reyneke](https://github.com/Othello1111) <sub>&#64;Othello1111</sub> | **177** | 367 | <sub>South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

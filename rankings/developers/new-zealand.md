@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ChenYilong"><img src="https://avatars.githubusercontent.com/u/2911921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYilong"><b>ChenYilong</b></a><br><sub>&#64;ChenYilong</sub></td>
-<td align="right"><b>8,561</b></td>
+<td align="right"><b>8,562</b></td>
 <td align="right">39</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jamezmca"><img src="https://avatars.githubusercontent.com/u/77163783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamezmca"><b>James</b></a><br><sub>&#64;jamezmca</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,231</b></td>
 <td align="right">202</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -778,16 +778,16 @@
 | 144 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **197** | 89 | <sub>New Zealand</sub> |
 | 145 | [Randy Reddig](https://github.com/ydnar) <sub>&#64;ydnar</sub> | **195** | 45 | <sub>California and New Zealand</sub> |
 | 146 | [Daniel Marsh-Patrick](https://github.com/dm-p) <sub>&#64;dm-p</sub> | **194** | 45 | <sub>Canterbury, New Zealand</sub> |
-| 147 | [Emiliano Borghi](https://github.com/eborghi10) <sub>&#64;eborghi10</sub> | **192** | 138 | <sub>Blenheim, New Zealand</sub> |
-| 148 | [Kyle Den Hartog](https://github.com/kdenhartog) <sub>&#64;kdenhartog</sub> | **192** | 108 | <sub>Christchurch, New Zealand</sub> |
+| 147 | [Kyle Den Hartog](https://github.com/kdenhartog) <sub>&#64;kdenhartog</sub> | **193** | 110 | <sub>Christchurch, New Zealand</sub> |
+| 148 | [Emiliano Borghi](https://github.com/eborghi10) <sub>&#64;eborghi10</sub> | **192** | 138 | <sub>Blenheim, New Zealand</sub> |
 | 149 | [Ackermann Yuriy](https://github.com/yackermann) <sub>&#64;yackermann</sub> | **190** | 79 | <sub>Aotearoa / NZ</sub> |
 | 150 | [Joseph Wynn](https://github.com/wildlyinaccurate) <sub>&#64;wildlyinaccurate</sub> | **189** | 79 | <sub>Ōtautahi</sub> |
 | 151 | [Anders Langlands](https://github.com/anderslanglands) <sub>&#64;anderslanglands</sub> | **187** | 90 | <sub>Wellington, New Zealand</sub> |
-| 152 | [Pourya](https://github.com/0xpourya) <sub>&#64;0xpourya</sub> | **186** | 40 | <sub>New Zealand</sub> |
+| 152 | [Pourya](https://github.com/0xpourya) <sub>&#64;0xpourya</sub> | **187** | 40 | <sub>New Zealand</sub> |
 | 153 | [John Gee](https://github.com/shadowspawn) <sub>&#64;shadowspawn</sub> | **185** | 18 | <sub>Dunedin, New Zealand</sub> |
 | 154 | [Karl von Randow](https://github.com/karlvr) <sub>&#64;karlvr</sub> | **184** | 210 | <sub>Auckland, New Zealand</sub> |
-| 155 | [Leo Zhang](https://github.com/WindZZzzZZzz) <sub>&#64;WindZZzzZZzz</sub> | **181** | 28 | <sub>Auckland, New Zealand</sub> |
-| 156 | [Ben](https://github.com/bscottnz) <sub>&#64;bscottnz</sub> | **181** | 22 | <sub>New Zealand</sub> |
+| 155 | [Ben](https://github.com/bscottnz) <sub>&#64;bscottnz</sub> | **182** | 22 | <sub>New Zealand</sub> |
+| 156 | [Leo Zhang](https://github.com/WindZZzzZZzz) <sub>&#64;WindZZzzZZzz</sub> | **181** | 28 | <sub>Auckland, New Zealand</sub> |
 | 157 | [Hack the Clown](https://github.com/hacktheclown) <sub>&#64;hacktheclown</sub> | **181** | 4 | <sub>New Zealand</sub> |
 | 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **180** | 263 | <sub>Wellington, New Zealand</sub> |
 | 159 | [Brendon J. Brewer](https://github.com/eggplantbren) <sub>&#64;eggplantbren</sub> | **179** | 165 | <sub>Auckland, New Zealand</sub> |
@@ -1040,13 +1040,13 @@
 | 398 | [Piotr Zurek](https://github.com/pzurek) <sub>&#64;pzurek</sub> | **82** | 66 | <sub>Auckland, New Zealand</sub> |
 | 399 | [Rika](https://github.com/akibarika) <sub>&#64;akibarika</sub> | **82** | 51 | <sub>AKL, New Zealand</sub> |
 | 400 | [Connor](https://github.com/vectrixdevelops) <sub>&#64;vectrixdevelops</sub> | **82** | 17 | <sub>New Zealand</sub> |
-| 401 | [Robert Guthrie](https://github.com/robguthrie) <sub>&#64;robguthrie</sub> | **82** | 6 | <sub>Wellington, New Zealand</sub> |
-| 402 | [Xin Zhang](https://github.com/ZhangXinNan) <sub>&#64;ZhangXinNan</sub> | **81** | 481 | <sub>Hamilton, New Zealand</sub> |
-| 403 | [Richard Westenra](https://github.com/richardwestenra) <sub>&#64;richardwestenra</sub> | **81** | 77 | <sub>New Zealand</sub> |
-| 404 | [Ethan](https://github.com/Skelmis) <sub>&#64;Skelmis</sub> | **81** | 68 | <sub>New Zealand</sub> |
-| 405 | [Neon22](https://github.com/Neon22) <sub>&#64;Neon22</sub> | **81** | 62 | <sub>New Zealand</sub> |
-| 406 | [Alexei Drummond](https://github.com/alexeid) <sub>&#64;alexeid</sub> | **81** | 39 | <sub>Auckland, New Zealand</sub> |
-| 407 | [Adam Reis](https://github.com/adamreisnz) <sub>&#64;adamreisnz</sub> | **81** | 16 | <sub>Tauranga, New Zealand</sub> |
+| 401 | [Adam Reis](https://github.com/adamreisnz) <sub>&#64;adamreisnz</sub> | **82** | 16 | <sub>Tauranga, New Zealand</sub> |
+| 402 | [Robert Guthrie](https://github.com/robguthrie) <sub>&#64;robguthrie</sub> | **82** | 6 | <sub>Wellington, New Zealand</sub> |
+| 403 | [Xin Zhang](https://github.com/ZhangXinNan) <sub>&#64;ZhangXinNan</sub> | **81** | 481 | <sub>Hamilton, New Zealand</sub> |
+| 404 | [Richard Westenra](https://github.com/richardwestenra) <sub>&#64;richardwestenra</sub> | **81** | 77 | <sub>New Zealand</sub> |
+| 405 | [Ethan](https://github.com/Skelmis) <sub>&#64;Skelmis</sub> | **81** | 68 | <sub>New Zealand</sub> |
+| 406 | [Neon22](https://github.com/Neon22) <sub>&#64;Neon22</sub> | **81** | 62 | <sub>New Zealand</sub> |
+| 407 | [Alexei Drummond](https://github.com/alexeid) <sub>&#64;alexeid</sub> | **81** | 39 | <sub>Auckland, New Zealand</sub> |
 | 408 | [Sangho Na](https://github.com/microamp) <sub>&#64;microamp</sub> | **80** | 95 | <sub>Auckland, New Zealand</sub> |
 | 409 | [Nick Webster](https://github.com/NickGeek) <sub>&#64;NickGeek</sub> | **80** | 50 | <sub>New Zealand</sub> |
 | 410 | [Pierre Roudier](https://github.com/pierreroudier) <sub>&#64;pierreroudier</sub> | **80** | 33 | <sub>New Zealand</sub> |

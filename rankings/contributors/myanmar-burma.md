@@ -968,10 +968,10 @@
 | 132 | [Htoo Pyae Linn](https://github.com/htoopyaelinn56) <sub>&#64;htoopyaelinn56</sub> | **284** | 260 | 2 | 0 | 2 |
 | 133 | [Kyaw San Htun](https://github.com/Ssnig) <sub>&#64;Ssnig</sub> | **278** | 242 | 15 | 0 | 0 |
 | 134 | [Khant Zaw Thein](https://github.com/CodyK-779) <sub>&#64;CodyK-779</sub> | **277** | 251 | 19 | 0 | 0 |
-| 135 | [Arkar Min](https://github.com/arkarmin-gg) <sub>&#64;arkarmin-gg</sub> | **275** | 241 | 19 | 0 | 0 |
-| 136 | [Htet Wai Yan](https://github.com/gyiptgyipt) <sub>&#64;gyiptgyipt</sub> | **271** | 227 | 6 | 1 | 3 |
-| 137 | [Wai Yan Ko Ko](https://github.com/zeru28112001) <sub>&#64;zeru28112001</sub> | **270** | 216 | 35 | 0 | 0 |
-| 138 | [Maw Kunn Myat](https://github.com/mawkunnmyat) <sub>&#64;mawkunnmyat</sub> | **269** | 262 | 0 | 0 | 0 |
+| 135 | [Htet Wai Yan](https://github.com/gyiptgyipt) <sub>&#64;gyiptgyipt</sub> | **271** | 227 | 6 | 1 | 3 |
+| 136 | [Wai Yan Ko Ko](https://github.com/zeru28112001) <sub>&#64;zeru28112001</sub> | **270** | 216 | 35 | 0 | 0 |
+| 137 | [Maw Kunn Myat](https://github.com/mawkunnmyat) <sub>&#64;mawkunnmyat</sub> | **269** | 262 | 0 | 0 | 0 |
+| 138 | [Arkar Min](https://github.com/arkarmin-gg) <sub>&#64;arkarmin-gg</sub> | **269** | 236 | 19 | 0 | 0 |
 | 139 | [Suanh Sawm Tung (Augustine)](https://github.com/suanhsawmtung) <sub>&#64;suanhsawmtung</sub> | **268** | 233 | 30 | 0 | 0 |
 | 140 | [Oakar Kyaw](https://github.com/Oakar-Kyaw) <sub>&#64;Oakar-Kyaw</sub> | **264** | 250 | 0 | 0 | 0 |
 | 141 | [Min Khant Naung](https://github.com/MinKhantNaung) <sub>&#64;MinKhantNaung</sub> | **263** | 215 | 46 | 0 | 0 |

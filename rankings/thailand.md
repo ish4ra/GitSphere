@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/snowworks35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowworks35/steinberg-dorico-pro-5"><b>snowworks35/steinberg-dorico-pro-5</b></a><br><sub>Steinberg Dorico Pro 5 is the company&#39;s professional notation software for Windows composers, with score layout Engrave…</sub></td>
+<td align="right"><b>608</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nocamera"><b>os6/nocamera</b></a><br><sub>read the color of anything you hold to your macbook&#39;s screen, with the camera off</sub></td>
 <td align="right"><b>595</b></td>
 <td align="right">35</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/wangkanai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wangkanai/wangkanai"><b>wangkanai/wangkanai</b></a><br><sub>Wangkanai is a collection of ASP.NET Core libraries that was developed internally over time and share common usage that…</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">82</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/zdk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zdk/lowfat"><b>zdk/lowfat</b></a><br><sub>lowfat - slim your command output. strips noise, saves tokens.</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/elden-github"><b>SaltyAom/elden-github</b></a><br><sub>Elden Ring experience for GitHub</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/SaltyAom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaltyAom/bun-http-framework-benchmark"><b>SaltyAom/bun-http-framework-benchmark</b></a><br><sub>Compare throughput benchmark from various Bun HTTP framework</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">67</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jomei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomei/notionapi"><b>jomei/notionapi</b></a><br><sub>A Notion API SDK, written in Golang</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">84</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/natural.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natural/java2python"><b>natural/java2python</b></a><br><sub>Simple but effective library to translate Java source code to Python.</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">244</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/afourmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afourmy/flask-gentelella"><b>afourmy/flask-gentelella</b></a><br><sub>Gentelella template powered by Flask</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">190</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/GoogleDirectionLibrary"><b>akexorcist/GoogleDirectionLibrary</b></a><br><sub>&#91;Android&#93; Library for Google Direction API for Google Maps Android API v2</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">171</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/gifgen"><b>lukechilds/gifgen</b></a><br><sub>Simple high quality GIF encoding</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">28</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Le0nX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Le0nX/ModernRoboticsCpp"><b>Le0nX/ModernRoboticsCpp</b></a><br><sub>Modern Robotics: Mechanics, Planning, and Control C++ Library --- The primary purpose of the provided software is to be…</sub></td>
-<td align="right"><b>549</b></td>
-<td align="right">165</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -739,14 +739,14 @@
 | C# | 6 | ███ | 17k | #3 <a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> |
 | Go | 6 | ███ | 12k | #9 <a href="https://github.com/parnurzeal/gorequest">parnurzeal/gorequest</a> |
 | Kotlin | 4 | ██ | 5.5k | #16 <a href="https://github.com/akexorcist/round-corner-progress-bar">akexorcist/round-corner-progress-bar</a> |
-| C++ | 4 | ██ | 5.3k | #14 <a href="https://github.com/worawit/blutter">worawit/blutter</a> |
+| Rust | 4 | ██ | 3.3k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
 | HTML | 4 | ██ | 3.2k | #46 <a href="https://github.com/syabro/neat-annotations">syabro/neat-annotations</a> |
 | Shell | 3 | █▌ | 9.9k | #5 <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom&#95;OpenClash&#95;Rules</a> |
+| C++ | 3 | █▌ | 4.8k | #14 <a href="https://github.com/worawit/blutter">worawit/blutter</a> |
 | Vue | 3 | █▌ | 4.7k | #24 <a href="https://github.com/ratiw/vuetable-2">ratiw/vuetable-2</a> |
 | Swift | 3 | █▌ | 4.6k | #17 <a href="https://github.com/os6/nospeaker">os6/nospeaker</a> |
 | Objective-C | 3 | █▌ | 3.9k | #20 <a href="https://github.com/zoonooz/ZFDragableModalTransition">zoonooz/ZFDragableModalTransition</a> |
 | Java | 3 | █▌ | 3.5k | #32 <a href="https://github.com/akexorcist/BluetoothSPPLibrary">akexorcist/BluetoothSPPLibrary</a> |
-| Rust | 3 | █▌ | 2.7k | #44 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
 | CSS | 1 | ▌ | 6.2k | #6 <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos">Aikoyori/ProgrammingVTuberLogos</a> |
 | Astro | 1 | ▌ | 5.3k | #7 <a href="https://github.com/satnaing/astro-paper">satnaing/astro-paper</a> |
 | Dockerfile | 1 | ▌ | 2.0k | #26 <a href="https://github.com/lukechilds/dockerpi">lukechilds/dockerpi</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 549 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 567 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

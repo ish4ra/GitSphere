@@ -5,7 +5,7 @@
 "country": {"code":"VG","name":"British Virgin Islands","slug":"british-virgin-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":87,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":1,"terms":19,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":87,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":19,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjUzMjMz","login":"justmoon","name":"Stefan Thomas","url":"https://github.com/justmoon","avatarUrl":"https://avatars.githubusercontent.com/u/53233?s=80&v=4","followers":558,"publicRepos":156,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"U_kgDOBhakFg","login":"BazaarsBZR","name":"Bazaars","url":"https://github.com/BazaarsBZR","avatarUrl":"https://avatars.githubusercontent.com/u/102147094?s=80&v=4","followers":86,"publicRepos":3,"location":"Bazaars Limited, Intershore Chambers, Road Town, Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
@@ -53,7 +53,7 @@
   {"rank":44,"id":"U_kgDOEE1hog","login":"DeLenglobal","name":"Delen Global","url":"https://github.com/DeLenglobal","avatarUrl":"https://avatars.githubusercontent.com/u/273506722?s=80&v=4","followers":0,"publicRepos":1,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":45,"id":"U_kgDOByVBbw","login":"EGToken","name":"EG Token","url":"https://github.com/EGToken","avatarUrl":"https://avatars.githubusercontent.com/u/119882095?s=80&v=4","followers":0,"publicRepos":1,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":46,"id":"MDQ6VXNlcjE0MDc4NTAy","login":"facaptain","name":"Fidel Captain","url":"https://github.com/facaptain","avatarUrl":"https://avatars.githubusercontent.com/u/14078502?s=80&v=4","followers":0,"publicRepos":1,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
-  {"rank":47,"id":"U_kgDOCtH7Tw","login":"gabbyqueenidea","name":null,"url":"https://github.com/gabbyqueenidea","avatarUrl":"https://avatars.githubusercontent.com/u/181533519?s=80&v=4","followers":0,"publicRepos":1,"location":"Britse Maagdeneilanden (VG)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
+  {"rank":47,"id":"U_kgDOCtH7Tw","login":"gabbyqueenidea","name":null,"url":"https://github.com/gabbyqueenidea","avatarUrl":"https://avatars.githubusercontent.com/u/181533519?s=80&v=4","followers":0,"publicRepos":1,"location":"Britse Maagdeneilanden (VG)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":48,"id":"U_kgDOCZ133A","login":"Genchiofweb3","name":"Chisom Emegoakor","url":"https://github.com/Genchiofweb3","avatarUrl":"https://avatars.githubusercontent.com/u/161314780?s=80&v=4","followers":0,"publicRepos":1,"location":"116 Main Street, P.O. Box 3342, Road Town, Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":49,"id":"MDQ6VXNlcjgwOTM2OTE3","login":"MisterHD","name":"MONOGRAMA","url":"https://github.com/MisterHD","avatarUrl":"https://avatars.githubusercontent.com/u/80936917?s=80&v=4","followers":0,"publicRepos":1,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":50,"id":"MDQ6VXNlcjQzMDI3MDQ3","login":"MSERMONSTER","name":"MSER","url":"https://github.com/MSERMONSTER","avatarUrl":"https://avatars.githubusercontent.com/u/43027047?s=80&v=4","followers":0,"publicRepos":1,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
@@ -95,8 +95,8 @@
   {"rank":86,"id":"U_kgDODdNbKw","login":"Web3Widget","name":"CryptoWijit","url":"https://github.com/Web3Widget","avatarUrl":"https://avatars.githubusercontent.com/u/231955243?s=80&v=4","followers":0,"publicRepos":0,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":87,"id":"U_kgDOCKmGTA","login":"xltrade","name":"XLTRADE","url":"https://github.com/xltrade","avatarUrl":"https://avatars.githubusercontent.com/u/145327692?s=80&v=4","followers":0,"publicRepos":0,"location":"Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "1d9834933fba9119",
-"updatedAt": "2026-12-27T07:50:49.997Z",
-"verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-27T07:50:49.997Z"
+"contentHash": "cfd0e4e694253de0",
+"updatedAt": "2026-12-27T15:54:34.964Z",
+"verifiedOn": "2026-12-27",
+"generatedAt": "2026-12-27T15:54:34.964Z"
 }

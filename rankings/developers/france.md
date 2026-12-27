@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,961</b></td>
+<td align="right"><b>25,965</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/dunglas"><img src="https://avatars.githubusercontent.com/u/57224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunglas"><b>Kévin Dunglas</b></a><br><sub>&#64;dunglas</sub></td>
-<td align="right"><b>4,670</b></td>
+<td align="right"><b>4,671</b></td>
 <td align="right">498</td>
 <td><sub>Lille, France</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/0vercl0k"><img src="https://avatars.githubusercontent.com/u/1476421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0vercl0k"><b>Axel Souchet</b></a><br><sub>&#64;0vercl0k</sub></td>
-<td align="right"><b>2,536</b></td>
+<td align="right"><b>2,537</b></td>
 <td align="right">47</td>
 <td><sub>US/FR</sub></td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/vstinner"><img src="https://avatars.githubusercontent.com/u/194129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vstinner"><b>Victor Stinner</b></a><br><sub>&#64;vstinner</sub></td>
-<td align="right"><b>1,577</b></td>
+<td align="right"><b>1,578</b></td>
 <td align="right">55</td>
 <td><sub>France</sub></td>
 </tr>
@@ -767,8 +767,8 @@
 | 133 | [Émilie](https://github.com/SarahSMR) <sub>&#64;SarahSMR</sub> | **1,123** | 52 | <sub>Lyon, France</sub> |
 | 134 | [Maëlle Salmon](https://github.com/maelle) <sub>&#64;maelle</sub> | **1,119** | 355 | <sub>Nancy, France</sub> |
 | 135 | [Jean Boussier](https://github.com/byroot) <sub>&#64;byroot</sub> | **1,119** | 260 | <sub>Toulouse, France</sub> |
-| 136 | [Mekhan](https://github.com/v3ktacode) <sub>&#64;v3ktacode</sub> | **1,118** | 2 | <sub>France</sub> |
-| 137 | [Guillaume Lample](https://github.com/glample) <sub>&#64;glample</sub> | **1,117** | 28 | <sub>Paris</sub> |
+| 136 | [Guillaume Lample](https://github.com/glample) <sub>&#64;glample</sub> | **1,118** | 28 | <sub>Paris</sub> |
+| 137 | [Mekhan](https://github.com/v3ktacode) <sub>&#64;v3ktacode</sub> | **1,118** | 2 | <sub>France</sub> |
 | 138 | [Alexandre Chopin](https://github.com/alexchopin) <sub>&#64;alexchopin</sub> | **1,111** | 0 | <sub>France</sub> |
 | 139 | [Thomas Simonini](https://github.com/simoninithomas) <sub>&#64;simoninithomas</sub> | **1,100** | 76 | <sub>Paris, France</sub> |
 | 140 | [Max Halford](https://github.com/MaxHalford) <sub>&#64;MaxHalford</sub> | **1,096** | 97 | <sub>Landes, France</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;77k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;78k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
 
 </div>
 
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/themidnightgospel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themidnightgospel/Imposter"><b>themidnightgospel/Imposter</b></a><br><sub>Mocking library with the perfect balance of Performance and Intuitive API</sub></td>
-<td align="right"><b>652</b></td>
+<td align="right"><b>650</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
@@ -221,79 +221,79 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Nikita-Filonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikita-Filonov/ai-review"><b>Nikita-Filonov/ai-review</b></a><br><sub>🚀 AI-powered code review tool for GitHub, GitLab, Bitbucket Cloud, Bitbucket Server, Azure DevOps and Gitea — built wi…</sub></td>
-<td align="right"><b>623</b></td>
-<td align="right">108</td>
+<td align="right"><b>624</b></td>
+<td align="right">109</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/Talkify"><b>tornikegomareli/Talkify</b></a><br><sub>Lightning-fast, free, local first voice dictation for macOS with on-device transcription</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">42</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/GustavoDing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GustavoDing/kaleidoscope"><b>GustavoDing/kaleidoscope</b></a><br><sub>Kaleidoscope is a color palette and theme manager app for Windows. Includes palette extraction, live theme preview, and…</sub></td>
+<td align="right"><b>608</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/Petrov-victoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Petrov-victoria/tal-mod"><b>Petrov-victoria/tal-mod</b></a><br><sub>Tal Mod is a modular synthesizer plugin for music production on Windows. Includes 3-oscillator voice architecture, a pa…</sub></td>
+<td align="right"><b>606</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/loudcorequiet1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loudcorequiet1985/chaos-vray-6-for-cinema-4d"><b>loudcorequiet1985/chaos-vray-6-for-cinema-4d</b></a><br><sub>Chaos Vray 6 for Cinema 4D is a rendering engine that produces photorealistic images and animations inside Cinema 4D on…</sub></td>
+<td align="right"><b>604</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/create-react-library"><b>DimiMikadze/create-react-library</b></a><br><sub>React NPM library starter kit based on Facebook&#39;s create react app</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><img src="https://github.com/awarebayes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarebayes/RecNN"><b>awarebayes/RecNN</b></a><br><sub>Reinforced Recommendation toolkit built around pytorch 1.7</sub></td>
 <td align="right"><b>589</b></td>
 <td align="right">109</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-server"><b>h-mdm/hmdm-server</b></a><br><sub>Mobile Device Management System for Android: web control panel. Manage Android devices, install and update apps, get de…</sub></td>
 <td align="right"><b>588</b></td>
 <td align="right">274</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">37</td>
 <td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/SoloComponents-iOS"><b>andreyvit/SoloComponents-iOS</b></a><br><sub>Self-contained, two-file (.h/.m) iPhone/iPad components that are dead-easy to drop into your projects</sub></td>
 <td align="right"><b>568</b></td>
 <td align="right">64</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">38</td>
 <td><img src="https://github.com/zgabievi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zgabievi/laravel-promocodes"><b>zgabievi/laravel-promocodes</b></a> <sub>archived</sub><br><sub>Coupons and promotional codes generator for Laravel.</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">136</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><img src="https://github.com/Petrov-victoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Petrov-victoria/tal-mod"><b>Petrov-victoria/tal-mod</b></a><br><sub>Tal Mod is a modular synthesizer plugin for music production on Windows. Includes 3-oscillator voice architecture, a pa…</sub></td>
-<td align="right"><b>522</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/GustavoDing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GustavoDing/kaleidoscope"><b>GustavoDing/kaleidoscope</b></a><br><sub>Kaleidoscope is a color palette and theme manager app for Windows. Includes palette extraction, live theme preview, and…</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/leodevbro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leodevbro/vscode-blockman"><b>leodevbro/vscode-blockman</b></a><br><sub>VSCode extension to highlight nested code blocks</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/loudcorequiet1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loudcorequiet1985/chaos-vray-6-for-cinema-4d"><b>loudcorequiet1985/chaos-vray-6-for-cinema-4d</b></a><br><sub>Chaos Vray 6 for Cinema 4D is a rendering engine that produces photorealistic images and animations inside Cinema 4D on…</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -738,13 +738,13 @@
 | C# | 10 | ████▌ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
 | PHP | 9 | ████ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
 | No language detected | 6 | ██▋ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
-| Rust | 6 | ██▋ | 4.2k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
+| Rust | 6 | ██▋ | 4.5k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
 | Shell | 3 | █▍ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
 | HTML | 2 | ▉ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Java | 2 | ▉ | 972 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
-| Swift | 2 | ▉ | 910 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
-| Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
+| Java | 2 | ▉ | 972 | #36 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Swift | 2 | ▉ | 911 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
+| Objective-C | 2 | ▉ | 809 | #37 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #82 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▌ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
 | Jupyter Notebook | 1 | ▌ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |

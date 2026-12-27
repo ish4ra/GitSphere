@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;513k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;514k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -81,10 +81,10 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris9"><b>Andris Reinman</b></a><br><sub>&#64;andris9 · 1,485 followers</sub></td>
-<td align="right"><b>8,894</b></td>
-<td align="right">8,144</td>
-<td align="right">542</td>
-<td align="right">108</td>
+<td align="right"><b>9,446</b></td>
+<td align="right">8,673</td>
+<td align="right">564</td>
+<td align="right">106</td>
 <td align="right">96</td>
 </tr>
 <tr>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm · 218 followers</sub></td>
+<td align="right"><b>6,241</b></td>
+<td align="right">5,272</td>
+<td align="right">813</td>
+<td align="right">32</td>
+<td align="right">67</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bxcodec"><b>Iman Tumorang</b></a><br><sub>&#64;bxcodec · 997 followers</sub></td>
 <td align="right"><b>6,095</b></td>
 <td align="right">5,213</td>
 <td align="right">865</td>
 <td align="right">16</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm · 218 followers</sub></td>
-<td align="right"><b>5,995</b></td>
-<td align="right">5,050</td>
-<td align="right">793</td>
-<td align="right">32</td>
-<td align="right">67</td>
 </tr>
 <tr>
 <td align="right">14</td>

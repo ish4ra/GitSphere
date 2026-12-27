@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;319k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;320k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus · 395 followers</sub></td>
-<td align="right"><b>7,633</b></td>
-<td align="right">6,880</td>
-<td align="right">647</td>
-<td align="right">11</td>
-<td align="right">6</td>
+<td align="right"><b>8,567</b></td>
+<td align="right">7,593</td>
+<td align="right">867</td>
+<td align="right">12</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -1875,9 +1875,9 @@
 | 5 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **944** | #14 |
 | 6 | [MSc Luis A. Hernández Elias](https://github.com/LuisHdezE) <sub>&#64;LuisHdezE</sub> | **918** | #7 |
 | 7 | [Iván Andrés Arriola Turné](https://github.com/ivan1arriola) <sub>&#64;ivan1arriola</sub> | **872** | #6 |
-| 8 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **674** | #21 |
-| 9 | [Yohan González Almaguer](https://github.com/ZahiriNatZuke) <sub>&#64;ZahiriNatZuke</sub> | **669** | #35 |
-| 10 | [Darío Clavijo](https://github.com/daedalus) <sub>&#64;daedalus</sub> | **647** | #5 |
+| 8 | [Darío Clavijo](https://github.com/daedalus) <sub>&#64;daedalus</sub> | **867** | #5 |
+| 9 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **674** | #21 |
+| 10 | [Yohan González Almaguer](https://github.com/ZahiriNatZuke) <sub>&#64;ZahiriNatZuke</sub> | **669** | #35 |
 
 </details>
 

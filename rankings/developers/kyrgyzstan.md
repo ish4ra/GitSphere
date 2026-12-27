@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/dontsovcmc"><img src="https://avatars.githubusercontent.com/u/6192152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dontsovcmc"><b>Evgeny Dontsov</b></a><br><sub>&#64;dontsovcmc</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">64</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>

@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm"><b>ColdGrub1384/LibTerm</b></a><br><sub>iOS sandboxed terminal with Python, Lua and Clang</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">128</td>
+<td align="right"><b>689</b></td>
+<td align="right">129</td>
 <td>Swift</td>
 </tr>
 <tr>

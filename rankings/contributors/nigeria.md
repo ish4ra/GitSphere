@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;826k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;842k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NG.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>27 Dec 2025</b> to <b>27 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer · 349 followers</sub></td>
-<td align="right"><b>138,014</b></td>
-<td align="right">121,850</td>
-<td align="right">6,724</td>
-<td align="right">3,868</td>
-<td align="right">5,468</td>
+<td align="right"><b>153,230</b></td>
+<td align="right">133,263</td>
+<td align="right">8,118</td>
+<td align="right">4,900</td>
+<td align="right">6,845</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/influx6"><img src="https://avatars.githubusercontent.com/u/131629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/influx6"><b>Ewetumo Alexander</b></a><br><sub>&#64;influx6 · 383 followers</sub></td>
+<td align="right"><b>7,647</b></td>
+<td align="right">4,505</td>
+<td align="right">619</td>
+<td align="right">38</td>
+<td align="right">2,442</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/caxtonacollins"><img src="https://avatars.githubusercontent.com/u/166155946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caxtonacollins"><b>caxton strange</b></a><br><sub>&#64;caxtonacollins · 5 followers</sub></td>
 <td align="right"><b>6,982</b></td>
 <td align="right">4,879</td>
@@ -106,7 +115,7 @@
 <td align="right">1,635</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Ndifreke000"><img src="https://avatars.githubusercontent.com/u/111875002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndifreke000"><b>Ndifreke Ekanem</b></a><br><sub>&#64;Ndifreke000 · 25 followers</sub></td>
 <td align="right"><b>6,951</b></td>
 <td align="right">4,810</td>
@@ -115,22 +124,13 @@
 <td align="right">1,712</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/emperorsixpacks"><img src="https://avatars.githubusercontent.com/u/81461329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emperorsixpacks"><b>Andrew David</b></a><br><sub>&#64;emperorsixpacks · 15 followers</sub></td>
 <td align="right"><b>6,626</b></td>
 <td align="right">4,891</td>
 <td align="right">159</td>
 <td align="right">0</td>
 <td align="right">1,502</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/influx6"><img src="https://avatars.githubusercontent.com/u/131629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/influx6"><b>Ewetumo Alexander</b></a><br><sub>&#64;influx6 · 382 followers</sub></td>
-<td align="right"><b>6,591</b></td>
-<td align="right">4,331</td>
-<td align="right">464</td>
-<td align="right">37</td>
-<td align="right">1,719</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **6,724** | #1 |
+| 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **8,118** | #1 |
 | 🥈 | [Animashaun Fisayo Michael](https://github.com/fmanimashaun) <sub>&#64;fmanimashaun</sub> | **1,406** | #23 |
 | 🥉 | [xwiz](https://github.com/xwiz) <sub>&#64;xwiz</sub> | **945** | #5 |
 | 4 | [Kelvin Oghenerhoro Omereshone](https://github.com/DominusKelvin) <sub>&#64;DominusKelvin</sub> | **943** | #25 |
@@ -1877,7 +1877,7 @@
 | 7 | [Halleluyah](https://github.com/hallelx2) <sub>&#64;hallelx2</sub> | **675** | #41 |
 | 8 | [Muhammad](https://github.com/mijinummi) <sub>&#64;mijinummi</sub> | **670** | #21 |
 | 9 | [oluwadare juwon](https://github.com/wintan1418) <sub>&#64;wintan1418</sub> | **638** | #55 |
-| 10 | [Adeyemi Adekunle](https://github.com/adeyemiadekunle) <sub>&#64;adeyemiadekunle</sub> | **599** | #94 |
+| 10 | [Ewetumo Alexander](https://github.com/influx6) <sub>&#64;influx6</sub> | **619** | #9 |
 
 </details>
 
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **3,868** | #1 |
+| 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **4,900** | #1 |
 | 🥈 | [Lanre Adelowo](https://github.com/adelowo) <sub>&#64;adelowo</sub> | **571** | #104 |
 | 🥉 | [Benard Simon](https://github.com/BigBen-7) <sub>&#64;BigBen-7</sub> | **552** | #7 |
 | 4 | [Feyishola Ologunebi](https://github.com/feyishola) <sub>&#64;feyishola</sub> | **472** | #63 |
@@ -1904,16 +1904,16 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **5,468** | #1 |
+| 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **6,845** | #1 |
 | 🥈 | [Benard Simon](https://github.com/BigBen-7) <sub>&#64;BigBen-7</sub> | **4,985** | #7 |
 | 🥉 | [portable](https://github.com/portableDD) <sub>&#64;portableDD</sub> | **3,921** | #14 |
 | 4 | [Stephen Joseph](https://github.com/Smartdevs17) <sub>&#64;Smartdevs17</sub> | **2,997** | #3 |
 | 5 | [Ayomide Adeniran](https://github.com/ayomideadeniran) <sub>&#64;ayomideadeniran</sub> | **2,987** | #20 |
 | 6 | [Muhammad](https://github.com/mijinummi) <sub>&#64;mijinummi</sub> | **2,497** | #21 |
-| 7 | [Ekanade Adeniyi Abdulhafis](https://github.com/Eniola3321) <sub>&#64;Eniola3321</sub> | **2,249** | #32 |
-| 8 | [Drips](https://github.com/Wilfred007) <sub>&#64;Wilfred007</sub> | **2,186** | #30 |
-| 9 | [Anjorin Damilare](https://github.com/dammy001) <sub>&#64;dammy001</sub> | **2,076** | #48 |
-| 10 | [Levi](https://github.com/Levi-Ojukwu) <sub>&#64;Levi-Ojukwu</sub> | **1,929** | #35 |
+| 7 | [Ewetumo Alexander](https://github.com/influx6) <sub>&#64;influx6</sub> | **2,442** | #9 |
+| 8 | [Ekanade Adeniyi Abdulhafis](https://github.com/Eniola3321) <sub>&#64;Eniola3321</sub> | **2,249** | #32 |
+| 9 | [Drips](https://github.com/Wilfred007) <sub>&#64;Wilfred007</sub> | **2,186** | #30 |
+| 10 | [Anjorin Damilare](https://github.com/dammy001) <sub>&#64;dammy001</sub> | **2,076** | #48 |
 
 </details>
 

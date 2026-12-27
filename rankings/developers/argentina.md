@@ -845,26 +845,26 @@
 | 211 | [PH Reda](https://github.com/phreda4) <sub>&#64;phreda4</sub> | **199** | 24 | <sub>Argentina</sub> |
 | 212 | [Agustín Bergé](https://github.com/K-ballo) <sub>&#64;K-ballo</sub> | **199** | 13 | <sub>Bahía Blanca, Argentina</sub> |
 | 213 | [Damián Suárez](https://github.com/retrofox) <sub>&#64;retrofox</sub> | **197** | 83 | <sub>Centenario, Neuquen, Argentina</sub> |
-| 214 | [David Toledo](https://github.com/DT1010) <sub>&#64;DT1010</sub> | **197** | 0 | <sub>Argentina</sub> |
-| 215 | [Jeremías](https://github.com/JerePrograma) <sub>&#64;JerePrograma</sub> | **196** | 59 | <sub>Argentina</sub> |
+| 214 | [Jeremías](https://github.com/JerePrograma) <sub>&#64;JerePrograma</sub> | **196** | 59 | <sub>Argentina</sub> |
+| 215 | [Alejandro Gonzalo Vera](https://github.com/AlexielArdilla) <sub>&#64;AlexielArdilla</sub> | **196** | 31 | <sub>Argentina</sub> |
 | 216 | [Valentin Barco](https://github.com/ValentinBarco) <sub>&#64;ValentinBarco</sub> | **196** | 14 | <sub>Argentina, Buenos Aires</sub> |
 | 217 | [UTN-FRA. Tecnicaturas en programación](https://github.com/tecnicaturasutnfra) <sub>&#64;tecnicaturasutnfra</sub> | **196** | 2 | <sub>Argentina</sub> |
-| 218 | [Alejandro Gonzalo Vera](https://github.com/AlexielArdilla) <sub>&#64;AlexielArdilla</sub> | **195** | 31 | <sub>Argentina</sub> |
+| 218 | [David Toledo](https://github.com/DT1010) <sub>&#64;DT1010</sub> | **196** | 0 | <sub>Argentina</sub> |
 | 219 | [Johanna Palo](https://github.com/JoaPaloBael) <sub>&#64;JoaPaloBael</sub> | **194** | 10 | <sub>Argentina</sub> |
 | 220 | [Ivan Litteri](https://github.com/ilitteri) <sub>&#64;ilitteri</sub> | **193** | 41 | <sub>Argentina</sub> |
 | 221 | [~lmn](https://github.com/lvm) <sub>&#64;lvm</sub> | **192** | 196 | <sub>Argentina</sub> |
 | 222 | [Christian Villegas](https://github.com/chrisvdev) <sub>&#64;chrisvdev</sub> | **192** | 31 | <sub>Argentina</sub> |
 | 223 | [Javier Verón](https://github.com/JavierVeron) <sub>&#64;JavierVeron</sub> | **189** | 105 | <sub>Buenos Aires, Argentina</sub> |
-| 224 | [Ariel](https://github.com/VintaBytes) <sub>&#64;VintaBytes</sub> | **187** | 46 | <sub>Argentina</sub> |
-| 225 | [Ignacio Alvarez](https://github.com/nachoalvarez) <sub>&#64;nachoalvarez</sub> | **187** | 29 | <sub>Argentina</sub> |
+| 224 | [Ignacio Alvarez](https://github.com/nachoalvarez) <sub>&#64;nachoalvarez</sub> | **188** | 29 | <sub>Argentina</sub> |
+| 225 | [Ariel](https://github.com/VintaBytes) <sub>&#64;VintaBytes</sub> | **187** | 46 | <sub>Argentina</sub> |
 | 226 | [Emiliano Gioia](https://github.com/emilianog94) <sub>&#64;emilianog94</sub> | **187** | 12 | <sub>Buenos Aires, Argentina</sub> |
 | 227 | [Claudio Ledesma](https://github.com/ale687) <sub>&#64;ale687</sub> | **186** | 21 | <sub>buenos aires, Argentina</sub> |
 | 228 | [Gaspar](https://github.com/G4sp4rCS) <sub>&#64;G4sp4rCS</sub> | **185** | 128 | <sub>Ciudad Autónoma de Buenos Aires</sub> |
 | 229 | [Lisa Bauer](https://github.com/Lisbauer) <sub>&#64;Lisbauer</sub> | **185** | 43 | <sub>CABA, Argentina</sub> |
 | 230 | [Gustavo A. Bastian](https://github.com/gustavobastian) <sub>&#64;gustavobastian</sub> | **184** | 91 | <sub>Santo Tomé, Santa Fe, Argentina</sub> |
 | 231 | [Ramiro Morales](https://github.com/ramiro) <sub>&#64;ramiro</sub> | **183** | 115 | <sub>Argentina</sub> |
-| 232 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **181** | 133 | <sub>Argentina, Buenos Aires</sub> |
-| 233 | [Anibal](https://github.com/anaibol) <sub>&#64;anaibol</sub> | **180** | 60 | <sub>Buenos Aires</sub> |
+| 232 | [Anibal](https://github.com/anaibol) <sub>&#64;anaibol</sub> | **181** | 60 | <sub>Buenos Aires</sub> |
+| 233 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **180** | 133 | <sub>Argentina, Buenos Aires</sub> |
 | 234 | [Karina Bartolomé](https://github.com/karbartolome) <sub>&#64;karbartolome</sub> | **180** | 40 | <sub>Argentina</sub> |
 | 235 | [Humberto Rivero](https://github.com/humbertodrc) <sub>&#64;humbertodrc</sub> | **179** | 268 | <sub>Argentina</sub> |
 | 236 | [Lucas Ontivero](https://github.com/lontivero) <sub>&#64;lontivero</sub> | **179** | 124 | <sub>Córdoba, Argentina</sub> |

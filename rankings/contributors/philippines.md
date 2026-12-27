@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lxsmnsyc"><img src="https://avatars.githubusercontent.com/u/4783372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lxsmnsyc"><b>Alexis H. Munsayac</b></a><br><sub>&#64;lxsmnsyc · 624 followers</sub></td>
-<td align="right"><b>15,080</b></td>
-<td align="right">12,960</td>
-<td align="right">1,591</td>
-<td align="right">445</td>
-<td align="right">43</td>
+<td align="right"><b>15,896</b></td>
+<td align="right">13,660</td>
+<td align="right">1,651</td>
+<td align="right">484</td>
+<td align="right">60</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -189,11 +189,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/marcuwynu23"><img src="https://avatars.githubusercontent.com/u/61897063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcuwynu23"><b>Mark Wayne Menorca</b></a><br><sub>&#64;marcuwynu23 · 468 followers</sub></td>
-<td align="right"><b>7,232</b></td>
-<td align="right">7,021</td>
-<td align="right">45</td>
+<td align="right"><b>7,228</b></td>
+<td align="right">7,017</td>
+<td align="right">42</td>
 <td align="right">0</td>
-<td align="right">72</td>
+<td align="right">73</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/nthnn"><img src="https://avatars.githubusercontent.com/u/90981832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nthnn"><b>Nathanne Isip</b></a><br><sub>&#64;nthnn · 197 followers</sub></td>
+<td><a href="https://github.com/nthnn"><img src="https://avatars.githubusercontent.com/u/90981832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nthnn"><b>Nathanne Isip</b></a><br><sub>&#64;nthnn · 198 followers</sub></td>
 <td align="right"><b>4,465</b></td>
 <td align="right">4,457</td>
 <td align="right">1</td>
@@ -1873,7 +1873,7 @@
 | 🥉 | [Kurt Valcorza](https://github.com/kurtvalcorza) <sub>&#64;kurtvalcorza</sub> | **2,413** | #8 |
 | 4 | [Doniele Antonio](https://github.com/donyelqt) <sub>&#64;donyelqt</sub> | **2,045** | #20 |
 | 5 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **1,856** | #10 |
-| 6 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **1,591** | #4 |
+| 6 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **1,651** | #4 |
 | 7 | [Jeff Martinez](https://github.com/J-Akiru5) <sub>&#64;J-Akiru5</sub> | **1,149** | #15 |
 | 8 | [Andrian Lloyd Maagma](https://github.com/andrianllmm) <sub>&#64;andrianllmm</sub> | **886** | #23 |
 | 9 | [Carl Angelo Nievarez](https://github.com/aice09) <sub>&#64;aice09</sub> | **795** | #53 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [John Aerial J. Azcune](https://github.com/STICKnoLOGIC) <sub>&#64;STICKnoLOGIC</sub> | **3,724** | #21 |
 | 🥈 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **1,238** | #99 |
 | 🥉 | [Chael Gutierrez](https://github.com/michaeljymsgutierrez) <sub>&#64;michaeljymsgutierrez</sub> | **597** | #95 |
-| 4 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **445** | #4 |
+| 4 | [Alexis H. Munsayac](https://github.com/lxsmnsyc) <sub>&#64;lxsmnsyc</sub> | **484** | #4 |
 | 5 | [Jhon Keneth Namias](https://github.com/PP-Namias) <sub>&#64;PP-Namias</sub> | **246** | #32 |
 | 6 | [Kurt Valcorza](https://github.com/kurtvalcorza) <sub>&#64;kurtvalcorza</sub> | **240** | #8 |
 | 7 | [Andrian Lloyd Maagma](https://github.com/andrianllmm) <sub>&#64;andrianllmm</sub> | **200** | #23 |

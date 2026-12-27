@@ -647,6 +647,15 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota · 314 followers</sub></td>
+<td align="right"><b>279</b></td>
+<td align="right">207</td>
+<td align="right">54</td>
+<td align="right">9</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/Telmo005"><img src="https://avatars.githubusercontent.com/u/74271135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Telmo005"><b>Telmo Jr.</b></a><br><sub>&#64;Telmo005 · 0 followers</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">134</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Ofice0313"><img src="https://avatars.githubusercontent.com/u/136549988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ofice0313"><b>Marcelo Caleb Júlio Ofice</b></a><br><sub>&#64;Ofice0313 · 43 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">261</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/joseseie"><img src="https://avatars.githubusercontent.com/u/18400142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseseie"><b>Jose Seie</b></a><br><sub>&#64;joseseie · 283 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">268</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/LidsonPave"><img src="https://avatars.githubusercontent.com/u/183230821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LidsonPave"><b>Lidson Pave</b></a><br><sub>&#64;LidsonPave · 0 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">259</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/guinterchissengue"><img src="https://avatars.githubusercontent.com/u/243364846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guinterchissengue"><b>Guinter Chissengue</b></a><br><sub>&#64;guinterchissengue · 0 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">240</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/CelsoDeCarvalho"><img src="https://avatars.githubusercontent.com/u/64174170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CelsoDeCarvalho"><b>Celso Octaviano De Carvalho</b></a><br><sub>&#64;CelsoDeCarvalho · 76 followers</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">175</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/aderitoandala"><img src="https://avatars.githubusercontent.com/u/256509387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aderitoandala"><b>Adérito Andala</b></a><br><sub>&#64;aderitoandala · 4 followers</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">248</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/AzafoCossa"><img src="https://avatars.githubusercontent.com/u/41828713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzafoCossa"><b>Azafo Alexandre Cossa</b></a><br><sub>&#64;AzafoCossa · 5 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">246</td>
@@ -718,22 +727,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/AllanFilimaoZita"><img src="https://avatars.githubusercontent.com/u/205076208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllanFilimaoZita"><b>Allan Filimão Zita</b></a><br><sub>&#64;AllanFilimaoZita · 8 followers</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">217</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota · 315 followers</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">177</td>
-<td align="right">50</td>
-<td align="right">9</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1809,7 +1809,7 @@
 | 5 | [Teofilo Chichume](https://github.com/nhatofo) <sub>&#64;nhatofo</sub> | **172** | #56 |
 | 6 | [Estandar](https://github.com/EstandarMustaq) <sub>&#64;EstandarMustaq</sub> | **167** | #25 |
 | 7 | [Mário Moiane](https://github.com/imariom) <sub>&#64;imariom</sub> | **129** | #24 |
-| 8 | [Telmo Jr.](https://github.com/Telmo005) <sub>&#64;Telmo005</sub> | **122** | #70 |
+| 8 | [Telmo Jr.](https://github.com/Telmo005) <sub>&#64;Telmo005</sub> | **122** | #71 |
 | 9 | [Alberto Cláudio Mandlate](https://github.com/albertomandlate) <sub>&#64;albertomandlate</sub> | **115** | #54 |
 | 10 | [Edmilson Nhabinde](https://github.com/Eddy-Nhabinde) <sub>&#64;Eddy-Nhabinde</sub> | **105** | #35 |
 
@@ -1826,7 +1826,7 @@
 | 4 | [Imre Eilertsen](https://github.com/DandelionSprout) <sub>&#64;DandelionSprout</sub> | **66** | #1 |
 | 5 | [Edmilson Muacigarro](https://github.com/iradoweck) <sub>&#64;iradoweck</sub> | **60** | #22 |
 | 6 | [Edmilson Nhabinde](https://github.com/Eddy-Nhabinde) <sub>&#64;Eddy-Nhabinde</sub> | **54** | #35 |
-| 7 | [Celso Octaviano De Carvalho](https://github.com/CelsoDeCarvalho) <sub>&#64;CelsoDeCarvalho</sub> | **41** | #75 |
+| 7 | [Celso Octaviano De Carvalho](https://github.com/CelsoDeCarvalho) <sub>&#64;CelsoDeCarvalho</sub> | **41** | #76 |
 | 8 | [José Boné](https://github.com/jose-bone) <sub>&#64;jose-bone</sub> | **34** | #209 |
 | 9 | [Estandar](https://github.com/EstandarMustaq) <sub>&#64;EstandarMustaq</sub> | **26** | #25 |
 | 10 | [Ailton Baúque](https://github.com/vybraan) <sub>&#64;vybraan</sub> | **16** | #103 |

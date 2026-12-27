@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
+<td align="right"><b>625</b></td>
+<td align="right">49</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/kripod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kripod/otion"><b>kripod/otion</b></a><br><sub>Atomic CSS-in-JS with a featherweight runtime</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/istvan-ujjmeszaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/istvan-ujjmeszaros/bootstrap-duallistbox"><b>istvan-ujjmeszaros/bootstrap-duallistbox</b></a><br><sub>Bootstrap Dual Listbox</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">260</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">49</td>
-<td>C#</td>
+<td align="right">98</td>
+<td><img src="https://github.com/ikennamitchell1709.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikennamitchell1709/lightwright"><b>ikennamitchell1709/lightwright</b></a><br><sub>Lightwright; entertainment lighting documentation for the Windows desktop; fixture schedules, paperwork and data exchan…</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
+<td><img src="https://github.com/perryirina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perryirina/klevgrand-squaad"><b>perryirina/klevgrand-squaad</b></a><br><sub>Klevgrand Squaad brings the Swedish plugin maker&#39;s multi-tap delay and modulation engine to Windows, with tempo-synced…</sub></td>
+<td align="right"><b>610</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/scr34m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scr34m/php-malware-scanner"><b>scr34m/php-malware-scanner</b></a><br><sub>Scans PHP files for malwares and known threats</sub></td>
 <td align="right"><b>609</b></td>
 <td align="right">104</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/no1msd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/no1msd/mstch"><b>no1msd/mstch</b></a><br><sub>mstch is a complete implementation of {{mustache}} templates using modern C++</sub></td>
-<td align="right"><b>600</b></td>
-<td align="right">89</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/dr34mhacks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dr34mhacks/JwtAuditor"><b>dr34mhacks/JwtAuditor</b></a><br><sub>JWT Auditor – Analyze, break, and understand your tokens like a pro.</sub></td>
-<td align="right"><b>599</b></td>
-<td align="right">92</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -739,14 +739,15 @@
 | Python | 7 | ███▎ | 12k | #9 <a href="https://github.com/arpanghosh8453/garmin-grafana">arpanghosh8453/garmin-grafana</a> |
 | C | 7 | ███▎ | 7.6k | #19 <a href="https://github.com/syslog-ng/syslog-ng">syslog-ng/syslog-ng</a> |
 | Java | 6 | ██▉ | 7.0k | #18 <a href="https://github.com/team-supercharge/ShimmerLayout">team-supercharge/ShimmerLayout</a> |
-| C++ | 6 | ██▉ | 6.2k | #22 <a href="https://github.com/mmatyas/pegasus-frontend">mmatyas/pegasus-frontend</a> |
 | Swift | 5 | ██▍ | 17k | #4 <a href="https://github.com/milanvarady/Applite">milanvarady/Applite</a> |
+| C++ | 5 | ██▍ | 5.6k | #22 <a href="https://github.com/mmatyas/pegasus-frontend">mmatyas/pegasus-frontend</a> |
 | C# | 3 | █▍ | 5.3k | #11 <a href="https://github.com/nxrighthere/UnrealCLR">nxrighthere/UnrealCLR</a> |
 | Tcl | 2 | █ | 3.4k | #17 <a href="https://github.com/rdbende/Sun-Valley-ttk-theme">rdbende/Sun-Valley-ttk-theme</a> |
 | PHP | 2 | █ | 1.7k | #46 <a href="https://github.com/hisorange/browser-detect">hisorange/browser-detect</a> |
 | Shell | 2 | █ | 1.7k | #56 <a href="https://github.com/coderofsalvation/kanban.bash">coderofsalvation/kanban.bash</a> |
 | Kotlin | 2 | █ | 1.5k | #69 <a href="https://github.com/Hexworks/zircon">Hexworks/zircon</a> |
 | CSS | 2 | █ | 1.5k | #73 <a href="https://github.com/asciimoo/cssplot">asciimoo/cssplot</a> |
+| Rust | 2 | █ | 1.2k | #98 <a href="https://github.com/ikennamitchell1709/lightwright">ikennamitchell1709/lightwright</a> |
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |
 | Objective-C | 1 | ▌ | 1.3k | #41 <a href="https://github.com/milgra/macmediakeyforwarder">milgra/macmediakeyforwarder</a> |
 | Dockerfile | 1 | ▌ | 1.2k | #43 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |
@@ -755,7 +756,6 @@
 | Vala | 1 | ▌ | 1.0k | #51 <a href="https://github.com/Aylur/astal">Aylur/astal</a> |
 | Jupyter Notebook | 1 | ▌ | 969 | #53 <a href="https://github.com/vizzuhq/ipyvizzu">vizzuhq/ipyvizzu</a> |
 | Elm | 1 | ▌ | 922 | #58 <a href="https://github.com/gdotdesign/elm-ui">gdotdesign/elm-ui</a> |
-| HTML | 1 | ▌ | 599 | #100 <a href="https://github.com/dr34mhacks/JwtAuditor">dr34mhacks/JwtAuditor</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 609 stars; 150 attributed candidates are tracked.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

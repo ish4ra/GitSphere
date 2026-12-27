@@ -242,11 +242,11 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/dz0ny"><img src="https://avatars.githubusercontent.com/u/239513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dz0ny"><b>Janez Troha</b></a><br><sub>&#64;dz0ny · 288 followers</sub></td>
-<td align="right"><b>2,622</b></td>
-<td align="right">2,312</td>
-<td align="right">155</td>
-<td align="right">118</td>
+<td><a href="https://github.com/dz0ny"><img src="https://avatars.githubusercontent.com/u/239513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dz0ny"><b>Janez Troha</b></a><br><sub>&#64;dz0ny · 287 followers</sub></td>
+<td align="right"><b>2,661</b></td>
+<td align="right">2,370</td>
+<td align="right">153</td>
+<td align="right">100</td>
 <td align="right">9</td>
 </tr>
 <tr>

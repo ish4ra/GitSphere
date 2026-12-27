@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RW.json">JSON</a>
 
 </div>
 
@@ -24,36 +24,36 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><img src="https://github.com/Hawk-north-long.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawk-north-long/exoside-quad-remesher"><b>Hawk-north-long/exoside-quad-remesher</b></a><br><sub>For 3D artists retopologizing scanned or sculpted meshes, Exoside Quad Remesher is the Windows tool that converts trian…</sub></td>
+<td align="right"><b>604</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
+<td><img src="https://github.com/Devzhu1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devzhu1987/siemens-wincc"><b>Devzhu1987/siemens-wincc</b></a><br><sub>Siemens WinCC is SCADA software that connects industrial machines and process data to a Windows control system for plan…</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><img src="https://github.com/DivinPrince.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DivinPrince/quickinbox"><b>DivinPrince/quickinbox</b></a><br><sub>Quickinbox — self-hosted web mail client on Cloudflare Workers.</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">77</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">🥈</td>
+<td align="right">4</td>
 <td><img src="https://github.com/Gardner-zeynep06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear"><b>Gardner-zeynep06/telestream-wirecast-gear</b></a><br><sub>Captures and encodes multi-camera live streams for broadcast and events on the Windows hardware appliance Telestream Wi…</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
-<td><img src="https://github.com/Hawk-north-long.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawk-north-long/exoside-quad-remesher"><b>Hawk-north-long/exoside-quad-remesher</b></a><br><sub>For 3D artists retopologizing scanned or sculpted meshes, Exoside Quad Remesher is the Windows tool that converts trian…</sub></td>
-<td align="right"><b>390</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><img src="https://github.com/East-app-light.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/East-app-light/red-giant-keying-suite"><b>East-app-light/red-giant-keying-suite</b></a><br><sub>Red Giant Keying Suite; chroma key and matte extraction plugin set for Windows desktop; keying, spill suppression, edge…</sub></td>
 <td align="right"><b>389</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><img src="https://github.com/Devzhu1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devzhu1987/siemens-wincc"><b>Devzhu1987/siemens-wincc</b></a><br><sub>Siemens WinCC is SCADA software that connects industrial machines and process data to a Windows control system for plan…</sub></td>
-<td align="right"><b>388</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -732,11 +732,11 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 30 | ████████ | 2.3k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
+| TypeScript | 30 | ████████ | 2.3k | #3 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
 | JavaScript | 19 | █████▏ | 564 | #18 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
 | Python | 11 | ██▉ | 475 | #20 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
 | Dart | 10 | ██▋ | 1.8k | #6 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
-| Rust | 6 | █▋ | 1.9k | #2 <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear">Gardner-zeynep06/telestream-wirecast-ge…</a> |
+| Rust | 6 | █▋ | 2.3k | #1 <a href="https://github.com/Hawk-north-long/exoside-quad-remesher">Hawk-north-long/exoside-quad-remesher</a> |
 | Kotlin | 4 | █▏ | 203 | #22 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | HTML | 3 | ▊ | 98 | #31 <a href="https://github.com/mugisha1555/Aeon-Flux-DeepSeek">mugisha1555/Aeon-Flux-DeepSeek</a> |
 | PHP | 3 | ▊ | 64 | #57 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |

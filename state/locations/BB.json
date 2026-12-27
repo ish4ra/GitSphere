@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-13T05:35:08.339Z",
 "terms": {"count":20,"fingerprint":"20:47951224"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Barbados","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-27T07:25:43.212Z","stats":{"pages":6}},
+"active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:49:53.830Z","completedAt":"2026-12-13T05:35:08.339Z","terms":20,"unresolved":0}
 ],
-"stats": {"requests":54,"pages":54,"accounts":737},
-"updatedAt": "2026-12-11T09:29:52.413Z"
+"stats": {"requests":60,"pages":60,"accounts":877},
+"updatedAt": "2026-12-27T15:31:03.449Z"
 }

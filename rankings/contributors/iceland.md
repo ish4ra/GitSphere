@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/gusthavosouza"><img src="https://avatars.githubusercontent.com/u/2455276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusthavosouza"><b>Gustavo De Souza</b></a><br><sub>&#64;gusthavosouza · 67 followers</sub></td>
-<td align="right"><b>3,987</b></td>
-<td align="right">2,188</td>
-<td align="right">669</td>
-<td align="right">358</td>
-<td align="right">771</td>
+<td align="right"><b>4,178</b></td>
+<td align="right">2,190</td>
+<td align="right">742</td>
+<td align="right">410</td>
+<td align="right">835</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -242,21 +242,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/jokull"><img src="https://avatars.githubusercontent.com/u/701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jokull"><b>Jökull Sólberg Auðunsson</b></a><br><sub>&#64;jokull · 210 followers</sub></td>
+<td align="right"><b>2,388</b></td>
+<td align="right">2,056</td>
+<td align="right">104</td>
+<td align="right">2</td>
+<td align="right">165</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/ic8tem"><img src="https://avatars.githubusercontent.com/u/203515581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ic8tem"><b>IC8TEM Costantino</b></a><br><sub>&#64;ic8tem · 6 followers</sub></td>
 <td align="right"><b>2,362</b></td>
 <td align="right">2,312</td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/jokull"><img src="https://avatars.githubusercontent.com/u/701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jokull"><b>Jökull Sólberg Auðunsson</b></a><br><sub>&#64;jokull · 210 followers</sub></td>
-<td align="right"><b>2,309</b></td>
-<td align="right">1,984</td>
-<td align="right">95</td>
-<td align="right">2</td>
-<td align="right">165</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1842,7 +1842,7 @@
 | 4 | [Garðar Þorsteinsson](https://github.com/gardarthorsteins) <sub>&#64;gardarthorsteins</sub> | **1,397** | #17 |
 | 5 | [Kristinn Roach](https://github.com/KristinnRoach) <sub>&#64;KristinnRoach</sub> | **848** | #11 |
 | 6 | [Hákon Freyr Gunnarsson](https://github.com/RationallyPrime) <sub>&#64;RationallyPrime</sub> | **811** | #29 |
-| 7 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **669** | #13 |
+| 7 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **742** | #13 |
 | 8 | [Gunnar Thor Gestsson](https://github.com/gunnargestsson) <sub>&#64;gunnargestsson</sub> | **660** | #9 |
 | 9 | [Mr. M](https://github.com/DrDrewCain) <sub>&#64;DrDrewCain</sub> | **633** | #3 |
 | 10 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **600** | #46 |
@@ -1855,7 +1855,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Gunnar Thor Gestsson](https://github.com/gunnargestsson) <sub>&#64;gunnargestsson</sub> | **1,288** | #9 |
-| 🥈 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **358** | #13 |
+| 🥈 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **410** | #13 |
 | 🥉 | [Ívar Oddsson](https://github.com/oddsson) <sub>&#64;oddsson</sub> | **328** | #59 |
 | 4 | [Eugene Mamin](https://github.com/TheDZhon) <sub>&#64;TheDZhon</sub> | **325** | #50 |
 | 5 | [Nik Richers](https://github.com/nrichers) <sub>&#64;nrichers</sub> | **291** | #94 |
@@ -1875,7 +1875,7 @@
 | 🥇 | [Kári Rafn Karlsson](https://github.com/karirafn) <sub>&#64;karirafn</sub> | **1,308** | #6 |
 | 🥈 | [Gunnar Thor Gestsson](https://github.com/gunnargestsson) <sub>&#64;gunnargestsson</sub> | **1,191** | #9 |
 | 🥉 | [Mr. M](https://github.com/DrDrewCain) <sub>&#64;DrDrewCain</sub> | **871** | #3 |
-| 4 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **771** | #13 |
+| 4 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **835** | #13 |
 | 5 | [Rebecca](https://github.com/berkeleynerd) <sub>&#64;berkeleynerd</sub> | **474** | #12 |
 | 6 | [Helga Ingimundardóttir](https://github.com/tungufoss) <sub>&#64;tungufoss</sub> | **458** | #16 |
 | 7 | [April White](https://github.com/opsnlops) <sub>&#64;opsnlops</sub> | **452** | #24 |

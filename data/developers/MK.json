@@ -18,8 +18,8 @@
   {"rank":9,"id":"MDQ6VXNlcjI1ODgzNDIw","login":"stefanandonov","name":"Stefan Andonov","url":"https://github.com/stefanandonov","avatarUrl":"https://avatars.githubusercontent.com/u/25883420?s=80&v=4","followers":225,"publicRepos":96,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":10,"id":"MDQ6VXNlcjc1MDEwMTI=","login":"MTrajK","name":"Meto Trajkovski","url":"https://github.com/MTrajK","avatarUrl":"https://avatars.githubusercontent.com/u/7501012?s=80&v=4","followers":216,"publicRepos":15,"location":"Skopje","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"},
   {"rank":11,"id":"MDQ6VXNlcjI5NTg3MA==","login":"hf","name":"Stojan Dimitrovski","url":"https://github.com/hf","avatarUrl":"https://avatars.githubusercontent.com/u/295870?s=80&v=4","followers":205,"publicRepos":82,"location":"Skopje, Republic of North Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
-  {"rank":12,"id":"MDQ6VXNlcjY1MTg5OTU=","login":"davorminchorov","name":"Davor Minchorov","url":"https://github.com/davorminchorov","avatarUrl":"https://avatars.githubusercontent.com/u/6518995?s=80&v=4","followers":186,"publicRepos":33,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
-  {"rank":13,"id":"MDQ6VXNlcjQ0MzA1MDQ4","login":"andrejsshell","name":"Andrej","url":"https://github.com/andrejsshell","avatarUrl":"https://avatars.githubusercontent.com/u/44305048?s=80&v=4","followers":182,"publicRepos":34,"location":"Skopje","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
+  {"rank":12,"id":"MDQ6VXNlcjY1MTg5OTU=","login":"davorminchorov","name":"Davor Minchorov","url":"https://github.com/davorminchorov","avatarUrl":"https://avatars.githubusercontent.com/u/6518995?s=80&v=4","followers":186,"publicRepos":33,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
+  {"rank":13,"id":"MDQ6VXNlcjQ0MzA1MDQ4","login":"andrejsshell","name":"Andrej","url":"https://github.com/andrejsshell","avatarUrl":"https://avatars.githubusercontent.com/u/44305048?s=80&v=4","followers":183,"publicRepos":34,"location":"Skopje","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"},
   {"rank":14,"id":"MDQ6VXNlcjI0MjU1ODA0","login":"MatejMecka","name":"Matej Plavevski","url":"https://github.com/MatejMecka","avatarUrl":"https://avatars.githubusercontent.com/u/24255804?s=80&v=4","followers":178,"publicRepos":179,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":15,"id":"MDQ6VXNlcjExMzc4NzI=","login":"sweko","name":"Wekoslav Stefanovski","url":"https://github.com/sweko","avatarUrl":"https://avatars.githubusercontent.com/u/1137872?s=80&v=4","followers":177,"publicRepos":136,"location":"Skopje","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
   {"rank":16,"id":"MDQ6VXNlcjE4ODI3MA==","login":"visar","name":"Visar Zejnullahu","url":"https://github.com/visar","avatarUrl":"https://avatars.githubusercontent.com/u/188270?s=80&v=4","followers":174,"publicRepos":247,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEyMTAxMzcy","login":"bokiscout","name":"Borche Jankovski","url":"https://github.com/bokiscout","avatarUrl":"https://avatars.githubusercontent.com/u/12101372?s=80&v=4","followers":3,"publicRepos":19,"location":"Skopje, Macedonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjQ3NzgxMzkw","login":"Lazar1983","name":null,"url":"https://github.com/Lazar1983","avatarUrl":"https://avatars.githubusercontent.com/u/47781390?s=80&v=4","followers":3,"publicRepos":19,"location":"Skopje","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "22bc132fb79bb312",
-"updatedAt": "2026-12-27T15:12:28.050Z",
+"contentHash": "e1f8091a90f8bc13",
+"updatedAt": "2026-12-27T15:54:34.964Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-27T15:12:28.050Z"
+"generatedAt": "2026-12-27T15:54:34.964Z"
 }

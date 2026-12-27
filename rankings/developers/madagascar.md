@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">87</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GasyCoder"><b>BEZARA Florent</b></a><br><sub>&#64;GasyCoder</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">169</td>
+<td><sub>Mahajanga Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/Faneva-P15"><img src="https://avatars.githubusercontent.com/u/295792735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faneva-P15"><b>Faneva</b></a><br><sub>&#64;Faneva-P15</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">5</td>
 <td><sub>Fianarantsoa</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/GasyCoder"><img src="https://avatars.githubusercontent.com/u/34341565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GasyCoder"><b>BEZARA Florent</b></a><br><sub>&#64;GasyCoder</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">169</td>
-<td><sub>Mahajanga Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Antananarivo | 333 | ████████ | #2 <a href="https://github.com/Angellatoky">&#64;Angellatoky</a> |
 | Antananarivo Madagascar | 41 | █ | #3 <a href="https://github.com/DavFilsDev">&#64;DavFilsDev</a> |
-| Fianarantsoa | 41 | █ | #56 <a href="https://github.com/Faneva-P15">&#64;Faneva-P15</a> |
+| Fianarantsoa | 41 | █ | #57 <a href="https://github.com/Faneva-P15">&#64;Faneva-P15</a> |
 | Toamasina | 22 | ▌ | #16 <a href="https://github.com/gaetan1903">&#64;gaetan1903</a> |
 | Antananarivo - Madagascar | 21 | ▌ | #11 <a href="https://github.com/NajoroRabiaza">&#64;NajoroRabiaza</a> |
 | Fianarantsoa Madagascar | 9 | ▎ | #47 <a href="https://github.com/alijuvance">&#64;alijuvance</a> |

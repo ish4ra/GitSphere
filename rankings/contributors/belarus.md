@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirich1409"><b>Kirill Rozov</b></a><br><sub>&#64;kirich1409 · 479 followers</sub></td>
-<td align="right"><b>3,400</b></td>
-<td align="right">1,621</td>
-<td align="right">894</td>
+<td align="right"><b>3,661</b></td>
+<td align="right">1,749</td>
+<td align="right">911</td>
 <td align="right">11</td>
-<td align="right">864</td>
+<td align="right">979</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point · 660 followers</sub></td>
-<td align="right"><b>2,445</b></td>
-<td align="right">1,597</td>
-<td align="right">783</td>
+<td align="right"><b>2,348</b></td>
+<td align="right">1,514</td>
+<td align="right">759</td>
 <td align="right">3</td>
-<td align="right">56</td>
+<td align="right">66</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1731,10 +1731,10 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dmitry Kurochkin](https://github.com/kudima03) <sub>&#64;kudima03</sub> | **3,502** | #1 |
 | 🥈 | [Ihar Yermalayeu](https://github.com/ermig1979) <sub>&#64;ermig1979</sub> | **969** | #10 |
-| 🥉 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **894** | #9 |
+| 🥉 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **911** | #9 |
 | 4 | [Sergey Penkovsky](https://github.com/pese-git) <sub>&#64;pese-git</sub> | **854** | #4 |
 | 5 | [Stanislav Kozachenko](https://github.com/StanislavKozachenko) <sub>&#64;StanislavKozachenko</sub> | **811** | #11 |
-| 6 | [Roman](https://github.com/Nice3point) <sub>&#64;Nice3point</sub> | **783** | #13 |
+| 6 | [Roman](https://github.com/Nice3point) <sub>&#64;Nice3point</sub> | **759** | #13 |
 | 7 | [Anton](https://github.com/1337ninjA1337) <sub>&#64;1337ninjA1337</sub> | **568** | #28 |
 | 8 | [Sergey Zakharevich](https://github.com/wobqqq) <sub>&#64;wobqqq</sub> | **444** | #19 |
 | 9 | [MIKITA PILETS](https://github.com/mykytapilec) <sub>&#64;mykytapilec</sub> | **439** | #20 |
@@ -1766,7 +1766,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dmitry Kurochkin](https://github.com/kudima03) <sub>&#64;kudima03</sub> | **1,424** | #1 |
-| 🥈 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **864** | #9 |
+| 🥈 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **979** | #9 |
 | 🥉 | [Stanislav Kozachenko](https://github.com/StanislavKozachenko) <sub>&#64;StanislavKozachenko</sub> | **775** | #11 |
 | 4 | [Mikalai Kryvusha](https://github.com/MikalaiKryvusha) <sub>&#64;MikalaiKryvusha</sub> | **406** | #2 |
 | 5 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **197** | #34 |
@@ -1774,7 +1774,7 @@
 | 7 | [Maksim Nasalevich](https://github.com/DoTheMonkeyBusiness) <sub>&#64;DoTheMonkeyBusiness</sub> | **104** | #119 |
 | 8 | [Maxim](https://github.com/maximsan) <sub>&#64;maximsan</sub> | **86** | #42 |
 | 9 | [Sergey Penkovsky](https://github.com/pese-git) <sub>&#64;pese-git</sub> | **72** | #4 |
-| 10 | [Anton Gameza](https://github.com/antony502189-max) <sub>&#64;antony502189-max</sub> | **56** | #3 |
+| 10 | [Roman](https://github.com/Nice3point) <sub>&#64;Nice3point</sub> | **66** | #13 |
 
 </details>
 

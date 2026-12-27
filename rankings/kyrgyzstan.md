@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dontsovcmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dontsovcmc/waterius"><b>dontsovcmc/waterius</b></a><br><sub>Передача показаний воды по Wi-Fi. Watermeter Wi-Fi transmitter.</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>691</b></td>
 <td align="right">118</td>
 <td>Python</td>
 </tr>

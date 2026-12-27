@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Meriem1551"><img src="https://avatars.githubusercontent.com/u/127052650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meriem1551"><b>BOUSSAID MERIEM</b></a><br><sub>&#64;Meriem1551</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">141</td>
 <td><sub>Algiers-Algeria</sub></td>
 </tr>
@@ -521,73 +521,73 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/soummarin"><img src="https://avatars.githubusercontent.com/u/149207553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soummarin"><b>Inas Soummar</b></a><br><sub>&#64;soummarin</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">31</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/selma-Bentaiba"><img src="https://avatars.githubusercontent.com/u/99991684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selma-Bentaiba"><b>Selma</b></a><br><sub>&#64;selma-Bentaiba</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">32</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ousszizou"><img src="https://avatars.githubusercontent.com/u/26632567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ousszizou"><b>oussama djaidri</b></a><br><sub>&#64;ousszizou</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">124</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/GeekAbdelouahed"><img src="https://avatars.githubusercontent.com/u/22131872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeekAbdelouahed"><b>Abdelouahed Medjoudja</b></a><br><sub>&#64;GeekAbdelouahed</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">90</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/BelkacemYerfa"><img src="https://avatars.githubusercontent.com/u/106016365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BelkacemYerfa"><b>Yerfa Belkacem</b></a><br><sub>&#64;BelkacemYerfa</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">40</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Younesfdj"><img src="https://avatars.githubusercontent.com/u/113609638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younesfdj"><b>Younes Ferradji</b></a><br><sub>&#64;Younesfdj</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">27</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
+<td><a href="https://github.com/Noufel-sf"><img src="https://avatars.githubusercontent.com/u/202407807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noufel-sf"><b>Noufel seif el islam</b></a><br><sub>&#64;Noufel-sf</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">43</td>
+<td><sub>Algeria (mila)</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/ha-manel"><img src="https://avatars.githubusercontent.com/u/50721479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ha-manel"><b>Manel Hammouche</b></a><br><sub>&#64;ha-manel</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">47</td>
 <td><sub>Constantine, Algeria</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><a href="https://github.com/Noufel-sf"><img src="https://avatars.githubusercontent.com/u/202407807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noufel-sf"><b>Noufel seif el islam</b></a><br><sub>&#64;Noufel-sf</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">43</td>
-<td><sub>Algeria (mila)</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/soummarin"><img src="https://avatars.githubusercontent.com/u/149207553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soummarin"><b>Inas Soummar</b></a><br><sub>&#64;soummarin</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">26</td>
-<td><sub>Algeria</sub></td>
-</tr>
-<tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">41</td>
-<td><sub>Algerie</sub></td>
+<td><a href="https://github.com/wailbentafat"><img src="https://avatars.githubusercontent.com/u/150479778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wailbentafat"><b>bentafat wail</b></a><br><sub>&#64;wailbentafat</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">82</td>
+<td><sub>algeria</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/wailbentafat"><img src="https://avatars.githubusercontent.com/u/150479778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wailbentafat"><b>bentafat wail</b></a><br><sub>&#64;wailbentafat</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">82</td>
-<td><sub>algeria</sub></td>
+<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">48</td>
+<td><sub>Algerie</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,329 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 2,330 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 15 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

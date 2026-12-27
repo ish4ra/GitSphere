@@ -5,7 +5,7 @@
 "country": {"code":"BO","name":"Bolivia","slug":"bolivia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":63,"terms":125,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":21,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":66,"terms":125,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGr3TSA","name":"sol","nameWithOwner":"ospfranco/sol","url":"https://github.com/ospfranco/sol","description":"MacOS launcher & command palette","stars":3270,"forks":203,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-01-16T19:08:40Z","pushedAt":"2026-12-01T10:31:49Z","archived":false,"owner":{"login":"ospfranco","name":"Oscar Franco","type":"User","url":"https://github.com/ospfranco","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODYzMjgxODY=","name":"qobuz-dl","nameWithOwner":"vitiko98/qobuz-dl","url":"https://github.com/vitiko98/qobuz-dl","description":"A complete Lossless and Hi-Res music downloader for Qobuz","stars":2456,"forks":319,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-08-09T22:39:40Z","pushedAt":"2025-07-19T03:04:07Z","archived":false,"owner":{"login":"vitiko98","name":"Vitiko","type":"User","url":"https://github.com/vitiko98","location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNzM2NjA1MjM=","name":"wimic","nameWithOwner":"hiro2233/wimic","url":"https://github.com/hiro2233/wimic","description":"WiMic remote wireless microphone server/client.","stars":21,"forks":4,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-20T07:31:01Z","pushedAt":"2021-06-27T02:18:08Z","archived":false,"owner":{"login":"hiro2233","name":"Hiroshi Takey F. (hiro2233)","type":"User","url":"https://github.com/hiro2233","location":"Santa Cruz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDONShcrQ","name":"book_summary_app","nameWithOwner":"paolojoaquinp/book_summary_app","url":"https://github.com/paolojoaquinp/book_summary_app","description":null,"stars":21,"forks":1,"primaryLanguage":"Dart","license":null,"createdAt":"2024-11-21T03:26:23Z","pushedAt":"2024-12-17T21:54:57Z","archived":false,"owner":{"login":"paolojoaquinp","name":"Paolo Joaquin Pinto","type":"User","url":"https://github.com/paolojoaquinp","location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "2b92ef77a02bf362",
-"updatedAt": "2026-12-27T08:34:25.949Z",
+"contentHash": "8edfa96fab7f505f",
+"updatedAt": "2026-12-27T15:54:34.964Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-27T08:34:25.949Z"
+"generatedAt": "2026-12-27T15:54:34.964Z"
 }

@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli · 344 followers</sub></td>
-<td align="right"><b>4,937</b></td>
-<td align="right">4,352</td>
-<td align="right">409</td>
-<td align="right">24</td>
-<td align="right">96</td>
+<td align="right"><b>4,954</b></td>
+<td align="right">4,386</td>
+<td align="right">408</td>
+<td align="right">23</td>
+<td align="right">80</td>
 </tr>
 <tr>
 <td align="right">12</td>

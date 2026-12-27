@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris9"><b>Andris Reinman</b></a><br><sub>&#64;andris9</sub></td>
 <td align="right"><b>1,485</b></td>
-<td align="right">212</td>
+<td align="right">213</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -815,10 +815,10 @@
 | 181 | [Dmitri Korobtsov](https://github.com/dkorobtsov) <sub>&#64;dkorobtsov</sub> | **61** | 15 | <sub>Estonia</sub> |
 | 182 | [Marti Raudsepp](https://github.com/intgr) <sub>&#64;intgr</sub> | **60** | 129 | <sub>Estonia</sub> |
 | 183 | [Vladimir Mikryukov](https://github.com/vmikk) <sub>&#64;vmikk</sub> | **60** | 105 | <sub>Tartu, Estonia</sub> |
-| 184 | [Kaspar Kallas](https://github.com/kasparkallas) <sub>&#64;kasparkallas</sub> | **60** | 35 | <sub>Estonia, Tallinn</sub> |
-| 185 | [Rene Korss](https://github.com/renekorss) <sub>&#64;renekorss</sub> | **60** | 30 | <sub>Tartu, Estonia</sub> |
-| 186 | [Jarmo Pertman](https://github.com/jarmo) <sub>&#64;jarmo</sub> | **59** | 69 | <sub>Estonia</sub> |
-| 187 | [Ragnar Rebase](https://github.com/rrebase) <sub>&#64;rrebase</sub> | **59** | 49 | <sub>Estonia</sub> |
+| 184 | [Ragnar Rebase](https://github.com/rrebase) <sub>&#64;rrebase</sub> | **60** | 49 | <sub>Estonia</sub> |
+| 185 | [Kaspar Kallas](https://github.com/kasparkallas) <sub>&#64;kasparkallas</sub> | **60** | 35 | <sub>Estonia, Tallinn</sub> |
+| 186 | [Rene Korss](https://github.com/renekorss) <sub>&#64;renekorss</sub> | **60** | 30 | <sub>Tartu, Estonia</sub> |
+| 187 | [Jarmo Pertman](https://github.com/jarmo) <sub>&#64;jarmo</sub> | **59** | 69 | <sub>Estonia</sub> |
 | 188 | [Mikk Margus Möll](https://github.com/monoidic) <sub>&#64;monoidic</sub> | **59** | 47 | <sub>Estonia</sub> |
 | 189 | [Boris Dvorkin](https://github.com/worthant) <sub>&#64;worthant</sub> | **59** | 45 | <sub>Estonia, Tallinn</sub> |
 | 190 | [Tormi Tabor](https://github.com/tormi) <sub>&#64;tormi</sub> | **58** | 198 | <sub>Tallinn, Estonia</sub> |

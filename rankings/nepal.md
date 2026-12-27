@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;62k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;63k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
 
 </div>
 
@@ -157,99 +157,99 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/nicholasn63.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicholasn63/embarcadero-rapid-sql-2024"><b>nicholasn63/embarcadero-rapid-sql-2024</b></a><br><sub>For database developers, Embarcadero Rapid SQL 2024 is the Windows IDE that writes and debugs SQL across major database…</sub></td>
+<td align="right"><b>616</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/chopracuong1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chopracuong1/pixar-renderman"><b>chopracuong1/pixar-renderman</b></a><br><sub>Pixar RenderMan is a professional 3D rendering software suite for VFX and animation. Supports path tracing, RIS and XPU…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><img src="https://github.com/MaheshRibeiro65.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaheshRibeiro65/audiobro-modern-scoring-strings"><b>MaheshRibeiro65/audiobro-modern-scoring-strings</b></a><br><sub>Audiobro Modern Scoring Strings; sampled string library for the Windows desktop; divisi sections, legato articulation a…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/RaymondHenderson04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaymondHenderson04/videocopilot-element-3d"><b>RaymondHenderson04/videocopilot-element-3d</b></a><br><sub>Element 3D; 3D animation plugin for the Windows desktop; extruded text, 3D models, material presets. Motion graphics an…</sub></td>
+<td align="right"><b>607</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/tolgashukla80.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolgashukla80/orchestral-tools-berlin-percussion"><b>tolgashukla80/orchestral-tools-berlin-percussion</b></a><br><sub>Orchestral Tools Berlin Percussion is a sampled percussion library for film and orchestral scoring. Includes 60+ instru…</sub></td>
+<td align="right"><b>606</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/jing-carvalho110.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jing-carvalho110/pulseview-sigrok"><b>jing-carvalho110/pulseview-sigrok</b></a><br><sub>Pulseview is a sigrok signal analyzer GUI that displays and decodes logic analyzer captures from oscilloscopes and othe…</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/300Days__MachineLearningDeepLearning"><b>ThinamXx/300Days&#95;&#95;MachineLearningDeepLearning</b></a><br><sub>I am sharing my Journey of 300DaysOfData in Machine Learning and Deep Learning.</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">169</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Dovakiin0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dovakiin0/Kitsune"><b>Dovakiin0/Kitsune</b></a><br><sub>Stream anime with no Ads</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">250</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Saran-pariyar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saran-pariyar/100_Days_Of_Frontend_Interview_Questions"><b>Saran-pariyar/100&#95;Days&#95;Of&#95;Frontend&#95;Interview&#95;Questions</b></a><br><sub>500 HTML, CSS, JavaScript, ReactJS &amp; Typescript Interview Questions.</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">107</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">29</td>
 <td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/notes-app"><b>bimsina/notes-app</b></a><br><sub>Note Taking App made with Flutter with Sqlite as database..</sub></td>
 <td align="right"><b>543</b></td>
 <td align="right">120</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">30</td>
 <td><img src="https://github.com/dipeshdulal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dipeshdulal/clean-gin"><b>dipeshdulal/clean-gin</b></a><br><sub>Implementation of clean architecture in Go, Gin with dependency injection.</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">73</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">31</td>
 <td><img src="https://github.com/NischalDawadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NischalDawadi/Hyprlust"><b>NischalDawadi/Hyprlust</b></a><br><sub>Hyprlust: Minimal hyprland setup</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/chopracuong1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chopracuong1/pixar-renderman"><b>chopracuong1/pixar-renderman</b></a><br><sub>Pixar RenderMan is a professional 3D rendering software suite for VFX and animation. Supports path tracing, RIS and XPU…</sub></td>
-<td align="right"><b>519</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/nicholasn63.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicholasn63/embarcadero-rapid-sql-2024"><b>nicholasn63/embarcadero-rapid-sql-2024</b></a><br><sub>For database developers, Embarcadero Rapid SQL 2024 is the Windows IDE that writes and debugs SQL across major database…</sub></td>
-<td align="right"><b>519</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/jing-carvalho110.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jing-carvalho110/pulseview-sigrok"><b>jing-carvalho110/pulseview-sigrok</b></a><br><sub>Pulseview is a sigrok signal analyzer GUI that displays and decodes logic analyzer captures from oscilloscopes and othe…</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/MaheshRibeiro65.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaheshRibeiro65/audiobro-modern-scoring-strings"><b>MaheshRibeiro65/audiobro-modern-scoring-strings</b></a><br><sub>Audiobro Modern Scoring Strings; sampled string library for the Windows desktop; divisi sections, legato articulation a…</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/romansantoso34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romansantoso34/antares-throat"><b>romansantoso34/antares-throat</b></a><br><sub>Detects and quantizes pitch, formants and breath modulation for vocal synthesis in the Windows app Antares Throat.</sub></td>
 <td align="right"><b>516</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/RaymondHenderson04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaymondHenderson04/videocopilot-element-3d"><b>RaymondHenderson04/videocopilot-element-3d</b></a><br><sub>Element 3D; 3D animation plugin for the Windows desktop; extruded text, 3D models, material presets. Motion graphics an…</sub></td>
-<td align="right"><b>515</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/freerockbranch40.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freerockbranch40/araxis-merge"><b>freerockbranch40/araxis-merge</b></a><br><sub>Araxis Merge; file comparison and merge tool for the Windows desktop; three-way merge, folder sync and byte-level diff.…</sub></td>
 <td align="right"><b>485</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/tolgashukla80.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolgashukla80/orchestral-tools-berlin-percussion"><b>tolgashukla80/orchestral-tools-berlin-percussion</b></a><br><sub>Orchestral Tools Berlin Percussion is a sampled percussion library for film and orchestral scoring. Includes 60+ instru…</sub></td>
-<td align="right"><b>481</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -735,14 +735,14 @@
 | Python | 18 | ████████ | 15k | #2 <a href="https://github.com/casualsnek/waydroid_script">casualsnek/waydroid&#95;script</a> |
 | JavaScript | 15 | ██████▋ | 5.1k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
 | Dart | 14 | ██████▎ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
-| Rust | 11 | ████▉ | 5.1k | #26 <a href="https://github.com/chopracuong1/pixar-renderman">chopracuong1/pixar-renderman</a> |
+| Rust | 11 | ████▉ | 5.7k | #20 <a href="https://github.com/nicholasn63/embarcadero-rapid-sql-2024">nicholasn63/embarcadero-rapid-sql-2024</a> |
 | No language detected | 10 | ████▌ | 4.9k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
 | TypeScript | 8 | ███▌ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
 | Kotlin | 4 | █▊ | 4.0k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | PHP | 4 | █▊ | 1.8k | #13 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
-| HTML | 4 | █▊ | 1.4k | #25 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
+| HTML | 4 | █▊ | 1.4k | #31 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▍ | 1.1k | #41 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
-| Go | 2 | ▉ | 965 | #24 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
+| Go | 2 | ▉ | 965 | #30 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
 | Shell | 1 | ▌ | 1.1k | #11 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
 | Jupyter Notebook | 1 | ▌ | 735 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | PowerShell | 1 | ▌ | 453 | #34 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |

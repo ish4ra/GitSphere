@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde · 193 followers</sub></td>
+<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde · 192 followers</sub></td>
 <td align="right"><b>1,785</b></td>
 <td align="right">1,431</td>
 <td align="right">192</td>
@@ -476,21 +476,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhi18av"><b>Abhinav Sharma</b></a><br><sub>&#64;abhi18av · 310 followers</sub></td>
+<td align="right"><b>1,750</b></td>
+<td align="right">1,583</td>
+<td align="right">147</td>
+<td align="right">7</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Arcktosh"><img src="https://avatars.githubusercontent.com/u/19405113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arcktosh"><b>Ben Henning</b></a><br><sub>&#64;Arcktosh · 21 followers</sub></td>
 <td align="right"><b>1,745</b></td>
 <td align="right">1,518</td>
 <td align="right">135</td>
 <td align="right">14</td>
 <td align="right">70</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/abhi18av"><img src="https://avatars.githubusercontent.com/u/12799326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhi18av"><b>Abhinav Sharma</b></a><br><sub>&#64;abhi18av · 310 followers</sub></td>
-<td align="right"><b>1,729</b></td>
-<td align="right">1,567</td>
-<td align="right">141</td>
-<td align="right">7</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunSHamilton"><b>Shaun Hamilton</b></a><br><sub>&#64;ShaunSHamilton · 194 followers</sub></td>
+<td><a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunSHamilton"><b>Shaun Hamilton</b></a><br><sub>&#64;ShaunSHamilton · 195 followers</sub></td>
 <td align="right"><b>1,059</b></td>
 <td align="right">806</td>
 <td align="right">73</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,464 discovered developers (1,164 awaiting measurement).
+- **Measured:** 1,300 of 2,466 discovered developers (1,166 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

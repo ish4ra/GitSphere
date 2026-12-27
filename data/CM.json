@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":24,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":24,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":91,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOODWSNw","name":"circle","nameWithOwner":"ln-dev7/circle","url":"https://github.com/ln-dev7/circle","description":"UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams.","stars":4809,"forks":505,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-03-05T04:21:49Z","pushedAt":"2026-12-20T07:48:40Z","archived":false,"owner":{"login":"ln-dev7","name":"LN","type":"User","url":"https://github.com/ln-dev7","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzQ5NDA0ODk=","name":"NexoPOS","nameWithOwner":"Blair2004/NexoPOS","url":"https://github.com/Blair2004/NexoPOS","description":"Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support.","stars":1325,"forks":592,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-25T14:40:59Z","pushedAt":"2026-12-22T19:52:55Z","archived":false,"owner":{"login":"Blair2004","name":"Blair Jersyer","type":"User","url":"https://github.com/Blair2004","location":"Cameroon. Yaoundé","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNzI4NTI2MTM=","name":"RelaySMS-GatewayClient-Linux","nameWithOwner":"smswithoutborders/RelaySMS-GatewayClient-Linux","url":"https://github.com/smswithoutborders/RelaySMS-GatewayClient-Linux","description":"Deku is a linux SMS management Gateway. It can both receive and send out SMS messages using the Linux ModemManager utilities. It is aimed at being a complete t…","stars":24,"forks":11,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-06-01T14:08:38Z","pushedAt":"2024-05-07T10:48:44Z","archived":false,"owner":{"login":"smswithoutborders","name":"SMSWithoutBorders - Afkanerd for Offline communications","type":"Organization","url":"https://github.com/smswithoutborders","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-24"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMDk1MzgxODg=","name":"aestheticDialogs","nameWithOwner":"BorisGautier/aestheticDialogs","url":"https://github.com/BorisGautier/aestheticDialogs","description":"📱 Flutter Plugin for 💫fluid, 😍beautiful, 🎨custom Dialogs","stars":24,"forks":3,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2020-11-03T01:21:49Z","pushedAt":"2022-01-01T09:11:20Z","archived":false,"owner":{"login":"BorisGautier","name":"Boris Gautier","type":"User","url":"https://github.com/BorisGautier","location":"Douala,Cameroun","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "364aeab7e2ea92f4",
-"updatedAt": "2026-12-27T15:12:28.050Z",
+"contentHash": "ed68847cc671c774",
+"updatedAt": "2026-12-27T15:54:34.964Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-27T15:12:28.050Z"
+"generatedAt": "2026-12-27T15:54:34.964Z"
 }

@@ -216,11 +216,11 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtamara"><b>Vladimir Támara Patiño</b></a><br><sub>&#64;vtamara · 290 followers</sub></td>
-<td align="right"><b>3,096</b></td>
-<td align="right">2,743</td>
-<td align="right">7</td>
+<td align="right"><b>3,206</b></td>
+<td align="right">2,834</td>
+<td align="right">2</td>
 <td align="right">0</td>
-<td align="right">333</td>
+<td align="right">356</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1912,7 +1912,7 @@
 | 6 | [Sebastián Salazar](https://github.com/Sebastian906) <sub>&#64;Sebastian906</sub> | **479** | #32 |
 | 7 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **454** | #17 |
 | 8 | [Hector Suarez](https://github.com/anothernocoder) <sub>&#64;anothernocoder</sub> | **411** | #104 |
-| 9 | [Vladimir Támara Patiño](https://github.com/vtamara) <sub>&#64;vtamara</sub> | **333** | #22 |
+| 9 | [Vladimir Támara Patiño](https://github.com/vtamara) <sub>&#64;vtamara</sub> | **356** | #22 |
 | 10 | [Johnny IV Young Ospino](https://github.com/johnny4young) <sub>&#64;johnny4young</sub> | **290** | #2 |
 
 </details>

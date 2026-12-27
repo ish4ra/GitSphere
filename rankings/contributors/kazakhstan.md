@@ -170,12 +170,12 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell · 348 followers</sub></td>
-<td align="right"><b>3,525</b></td>
-<td align="right">2,251</td>
-<td align="right">917</td>
+<td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell · 347 followers</sub></td>
+<td align="right"><b>3,527</b></td>
+<td align="right">2,249</td>
+<td align="right">916</td>
 <td align="right">18</td>
-<td align="right">255</td>
+<td align="right">261</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64 · 8,603 followers</sub></td>
+<td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64 · 8,608 followers</sub></td>
 <td align="right"><b>1,614</b></td>
 <td align="right">1,594</td>
 <td align="right">5</td>
@@ -972,7 +972,7 @@
 | 136 | [Olzhas Ydyrys](https://github.com/01zhas) <sub>&#64;01zhas</sub> | **526** | 192 | 134 | 4 | 182 |
 | 137 | [Abzal Orazbek](https://github.com/abzy128) <sub>&#64;abzy128</sub> | **522** | 438 | 51 | 0 | 16 |
 | 138 | [Daulet Ra](https://github.com/dauletra) <sub>&#64;dauletra</sub> | **517** | 507 | 1 | 0 | 0 |
-| 139 | [Andrey](https://github.com/novakand) <sub>&#64;novakand</sub> | **511** | 493 | 0 | 0 | 0 |
+| 139 | [Andrey](https://github.com/novakand) <sub>&#64;novakand</sub> | **507** | 488 | 0 | 0 | 0 |
 | 140 | [Nikolay Savin](https://github.com/biz87) <sub>&#64;biz87</sub> | **505** | 0 | 277 | 32 | 192 |
 | 141 | [Pythagoras](https://github.com/Mad03633) <sub>&#64;Mad03633</sub> | **499** | 431 | 63 | 0 | 0 |
 | 142 | [Amangeldy Kadyl](https://github.com/lEx0) <sub>&#64;lEx0</sub> | **498** | 469 | 19 | 4 | 2 |
@@ -1875,7 +1875,7 @@
 | 5 | [Roman Khegay](https://github.com/thekhegay) <sub>&#64;thekhegay</sub> | **1,230** | #11 |
 | 6 | [Denis](https://github.com/dchernykh1984) <sub>&#64;dchernykh1984</sub> | **1,099** | #3 |
 | 7 | [Maxim Brashenko](https://github.com/j2h4u) <sub>&#64;j2h4u</sub> | **1,026** | #7 |
-| 8 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **917** | #17 |
+| 8 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **916** | #17 |
 | 9 | [Yam Borodetsky](https://github.com/yamcodes) <sub>&#64;yamcodes</sub> | **705** | #21 |
 | 10 | [Yaskhan](https://github.com/yaskhan) <sub>&#64;yaskhan</sub> | **691** | #15 |
 
@@ -1913,7 +1913,7 @@
 | 7 | [Radmir Noirusov](https://github.com/bejiihiu) <sub>&#64;bejiihiu</sub> | **321** | #43 |
 | 8 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **289** | #47 |
 | 9 | [AnmiTaliDev](https://github.com/AnmiTaliDev) <sub>&#64;AnmiTaliDev</sub> | **278** | #5 |
-| 10 | [Yerbol Akhmetov](https://github.com/yerbol-akhmetov) <sub>&#64;yerbol-akhmetov</sub> | **259** | #114 |
+| 10 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **261** | #17 |
 
 </details>
 

@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
-<td align="right"><b>836</b></td>
+<td align="right"><b>835</b></td>
 <td align="right">131</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/RashikaKarki"><img src="https://avatars.githubusercontent.com/u/41114269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RashikaKarki"><b>Rashika Karki</b></a><br><sub>&#64;RashikaKarki</sub></td>
 <td align="right"><b>199</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/mynameisprem-pj"><img src="https://avatars.githubusercontent.com/u/264372241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mynameisprem-pj"><b>Prem Jha</b></a><br><sub>&#64;mynameisprem-pj</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">22</td>
+<td align="right">25</td>
 <td><sub>Harion-10, Sarlahi, Nepal</sub></td>
 </tr>
 <tr>
@@ -605,16 +605,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/hridayarajbanshi"><img src="https://avatars.githubusercontent.com/u/35860420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridayarajbanshi"><b>Hridaya Rajbanshi</b></a><br><sub>&#64;hridayarajbanshi</sub></td>
+<td><a href="https://github.com/Bibekdhkl"><img src="https://avatars.githubusercontent.com/u/48583944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bibekdhkl"><b>Bibek Dhakal</b></a><br><sub>&#64;Bibekdhkl</sub></td>
 <td align="right"><b>182</b></td>
-<td align="right">24</td>
+<td align="right">56</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Bibekdhkl"><img src="https://avatars.githubusercontent.com/u/48583944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bibekdhkl"><b>Bibek Dhakal</b></a><br><sub>&#64;Bibekdhkl</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">56</td>
+<td><a href="https://github.com/hridayarajbanshi"><img src="https://avatars.githubusercontent.com/u/35860420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hridayarajbanshi"><b>Hridaya Rajbanshi</b></a><br><sub>&#64;hridayarajbanshi</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">24</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>

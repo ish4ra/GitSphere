@@ -46,21 +46,21 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/craftdarkred5987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftdarkred5987/keil-uvision"><b>craftdarkred5987/keil-uvision</b></a><br><sub>Keil uVision from Arm provides an integrated development environment for embedded firmware, combining the C compiler to…</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/liangdouglas4432.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangdouglas4432/vir2-electri6ity"><b>liangdouglas4432/vir2-electri6ity</b></a><br><sub>Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitar…</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/catherineonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catherineonline1987/accountedge"><b>catherineonline1987/accountedge</b></a><br><sub>Accountedge is a small-business accounting package from the team behind Accountedge, covering invoicing, bank reconcili…</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 12 | ██████▉ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
 | PHP | 11 | ██████▎ | 1.5k | #15 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | No language detected | 8 | ████▋ | 892 | #17 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
-| Rust | 7 | ████ | 2.3k | #4 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
+| Rust | 7 | ████ | 2.6k | #4 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
 | Python | 7 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ████ | 828 | #11 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | C++ | 4 | ██▎ | 461 | #14 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |

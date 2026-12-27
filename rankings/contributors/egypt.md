@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;379k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;380k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
 
 </div>
 
@@ -80,6 +80,15 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/xmonader"><img src="https://avatars.githubusercontent.com/u/64129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmonader"><b>xmonader</b></a><br><sub>&#64;xmonader · 283 followers</sub></td>
+<td align="right"><b>4,687</b></td>
+<td align="right">4,649</td>
+<td align="right">7</td>
+<td align="right">13</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Eng-Ahmed-Rifai"><img src="https://avatars.githubusercontent.com/u/110114267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Ahmed-Rifai"><b>Eng-Ahmed-Rifai</b></a><br><sub>&#64;Eng-Ahmed-Rifai · 6 followers</sub></td>
 <td align="right"><b>4,268</b></td>
 <td align="right">4,235</td>
@@ -88,22 +97,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Goda-Emad"><img src="https://avatars.githubusercontent.com/u/249110207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goda-Emad"><b>goda emad</b></a><br><sub>&#64;Goda-Emad · 6 followers</sub></td>
 <td align="right"><b>3,841</b></td>
 <td align="right">3,779</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/xmonader"><img src="https://avatars.githubusercontent.com/u/64129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmonader"><b>xmonader</b></a><br><sub>&#64;xmonader · 283 followers</sub></td>
-<td align="right"><b>3,533</b></td>
-<td align="right">3,477</td>
-<td align="right">3</td>
-<td align="right">14</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/abdoabozena7"><img src="https://avatars.githubusercontent.com/u/145558673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoabozena7"><b>Abderahman Mohamed</b></a><br><sub>&#64;abdoabozena7 · 194 followers</sub></td>
+<td><a href="https://github.com/abdoabozena7"><img src="https://avatars.githubusercontent.com/u/145558673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoabozena7"><b>Abderahman Mohamed</b></a><br><sub>&#64;abdoabozena7 · 192 followers</sub></td>
 <td align="right"><b>1,997</b></td>
 <td align="right">1,863</td>
 <td align="right">7</td>
@@ -386,10 +386,10 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/hatemhosny"><img src="https://avatars.githubusercontent.com/u/10176547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatemhosny"><b>Hatem Hosny</b></a><br><sub>&#64;hatemhosny · 512 followers</sub></td>
-<td align="right"><b>1,802</b></td>
-<td align="right">1,586</td>
-<td align="right">152</td>
+<td><a href="https://github.com/hatemhosny"><img src="https://avatars.githubusercontent.com/u/10176547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatemhosny"><b>Hatem Hosny</b></a><br><sub>&#64;hatemhosny · 514 followers</sub></td>
+<td align="right"><b>1,784</b></td>
+<td align="right">1,570</td>
+<td align="right">151</td>
 <td align="right">5</td>
 <td align="right">22</td>
 </tr>

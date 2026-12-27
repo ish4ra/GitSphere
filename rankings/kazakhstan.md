@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/Nai64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nai64/Nai64Patches"><b>Nai64/Nai64Patches</b></a><br><sub>A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks,…</sub></td>
-<td align="right"><b>648</b></td>
+<td align="right"><b>650</b></td>
 <td align="right">18</td>
 <td>Kotlin</td>
 </tr>
@@ -248,52 +248,52 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/hungmukherjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungmukherjee/dhi-mike"><b>hungmukherjee/dhi-mike</b></a><br><sub>Dhi Mike is a background utility built by its solo developer for Windows users who want a lightweight always-on compani…</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/ru-local-communities"><b>Hexlet/ru-local-communities</b></a><br><sub>Список русскоязычных it-комьюнити по городам</sub></td>
 <td align="right"><b>545</b></td>
 <td align="right">174</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/rodion-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodion-m/self_taught_programming"><b>rodion-m/self&#95;taught&#95;programming</b></a><br><sub>База знаний по изучению программирования. Преимущественно на русском языке.</sub></td>
 <td align="right"><b>537</b></td>
 <td align="right">40</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/shinovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinovon/KEmulator"><b>shinovon/KEmulator</b></a><br><sub>KEmulator nnmod</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">52</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/xcode-27-system-prompts"><b>artemnovichkov/xcode-27-system-prompts</b></a><br><sub>Xcode 27 system prompts and internal documentation</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Alua-Kinzhebayeva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alua-Kinzhebayeva/iOS-PDF-Reader"><b>Alua-Kinzhebayeva/iOS-PDF-Reader</b></a><br><sub>PDF Reader for iOS written in Swift</sub></td>
 <td align="right"><b>530</b></td>
 <td align="right">145</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/creewick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creewick/MontereyRainmeter"><b>creewick/MontereyRainmeter</b></a> <sub>archived</sub><br><sub>MacOS style widget pack for Windows</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">62</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/hungmukherjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungmukherjee/dhi-mike"><b>hungmukherjee/dhi-mike</b></a><br><sub>Dhi Mike is a background utility built by its solo developer for Windows users who want a lightweight always-on compani…</sub></td>
-<td align="right"><b>522</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -738,10 +738,10 @@
 | Kotlin | 9 | ████▌ | 7.3k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
 | Shell | 6 | ███ | 8.2k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
-| Rust | 5 | ██▌ | 2.8k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
+| Rust | 5 | ██▌ | 2.9k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | Swift | 4 | ██ | 4.3k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | Go | 4 | ██ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
-| Java | 4 | ██ | 1.6k | #35 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
+| Java | 4 | ██ | 1.6k | #36 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
 | TypeScript | 3 | █▌ | 1.8k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |

@@ -228,86 +228,86 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/CommunityPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CommunityPro/portfolio-html"><b>CommunityPro/portfolio-html</b></a><br><sub>🌍 Open source portfolio template built with plain Html, CSS and JavaScript for developers to create their portfolio we…</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">301</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/Sophiadong1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sophiadong1993/cinesamples-cinestrings"><b>Sophiadong1993/cinesamples-cinestrings</b></a><br><sub>Cinesamples Cinestrings is a sampled string orchestra library for film scoring that runs in Native Instruments Kontakt…</sub></td>
+<td align="right"><b>610</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/mysticwillz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysticwillz/junior-dev-js-interview"><b>mysticwillz/junior-dev-js-interview</b></a><br><sub>A beginner-friendly collection of JavaScript interview questions, answers, and coding challenges for junior developers.…</sub></td>
 <td align="right"><b>608</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/thecodearcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodearcher/limen"><b>thecodearcher/limen</b></a><br><sub>Modern, composable authentication for Go</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/eadwinCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eadwinCode/django-ninja-extra"><b>eadwinCode/django-ninja-extra</b></a><br><sub>Django Ninja Extra - Class-Based Utility and more for Django Ninja(Fast Django REST framework)</sub></td>
 <td align="right"><b>595</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">1,800</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/ayoisaiah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayoisaiah/focus"><b>ayoisaiah/focus</b></a><br><sub>A fully featured productivity timer for the command line, based on the Pomodoro Technique. Supports Linux, Windows, and…</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">37</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/tenseijs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tenseijs/tensei"><b>tenseijs/tensei</b></a><br><sub>🚀 Content management and distribution with a touch of elegance.</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System"><b>amirsanni/Mini-Inventory-and-Sales-Management-System</b></a><br><sub>An Inventory and Sales Management System written in PHP (codeIgniter) with support for MySQL and Sqlite3 databases</sub></td>
 <td align="right"><b>562</b></td>
 <td align="right">277</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/hilory16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilory16/african-states-and-tribes"><b>hilory16/african-states-and-tribes</b></a><br><sub>A lightweight, zero-dependency TypeScript/JavaScript library for accessing African countries, states, and tribal data b…</sub></td>
 <td align="right"><b>558</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Youngestdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Youngestdev/fastapi-mongo"><b>Youngestdev/fastapi-mongo</b></a><br><sub>Template for building FastAPI applications with MongoDB.</sub></td>
 <td align="right"><b>542</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/BolajiAyodeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BolajiAyodeji/technical-writing-template"><b>BolajiAyodeji/technical-writing-template</b></a><br><sub>:unicorn: A sample template with guidelines for writing technical articles.</sub></td>
 <td align="right"><b>527</b></td>
 <td align="right">116</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/Sophiadong1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sophiadong1993/cinesamples-cinestrings"><b>Sophiadong1993/cinesamples-cinestrings</b></a><br><sub>Cinesamples Cinestrings is a sampled string orchestra library for film scoring that runs in Native Instruments Kontakt…</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">42</td>
