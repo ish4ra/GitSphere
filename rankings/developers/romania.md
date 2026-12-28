@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntdevlabs"><img src="https://avatars.githubusercontent.com/u/38796849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntdevlabs"><b>NTDEV</b></a><br><sub>&#64;ntdevlabs</sub></td>
-<td align="right"><b>2,543</b></td>
+<td align="right"><b>2,545</b></td>
 <td align="right">5</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -94,22 +94,22 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/AringoldX"><img src="https://avatars.githubusercontent.com/u/15697781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AringoldX"><b>Aringold</b></a><br><sub>&#64;AringoldX</sub></td>
-<td align="right"><b>1,471</b></td>
-<td align="right">121</td>
-<td><sub>Bacău, Rumania</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/0xcryptosei"><img src="https://avatars.githubusercontent.com/u/26324340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xcryptosei"><b>S.E.I</b></a><br><sub>&#64;0xcryptosei</sub></td>
-<td align="right"><b>1,469</b></td>
+<td align="right"><b>1,471</b></td>
 <td align="right">48</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
+<td align="right">12</td>
+<td><a href="https://github.com/AringoldX"><img src="https://avatars.githubusercontent.com/u/15697781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AringoldX"><b>Aringold</b></a><br><sub>&#64;AringoldX</sub></td>
+<td align="right"><b>1,470</b></td>
+<td align="right">121</td>
+<td><sub>Bacău, Rumania</sub></td>
+</tr>
+<tr>
 <td align="right">13</td>
 <td><a href="https://github.com/RomulusMirauta"><img src="https://avatars.githubusercontent.com/u/181910713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomulusMirauta"><b>Romulus Mirăuță</b></a><br><sub>&#64;RomulusMirauta</sub></td>
-<td align="right"><b>1,205</b></td>
+<td align="right"><b>1,203</b></td>
 <td align="right">58</td>
 <td><sub>Iasi, Romania</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/catalinpit"><img src="https://avatars.githubusercontent.com/u/25515812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catalinpit"><b>Catalin Pit</b></a><br><sub>&#64;catalinpit</sub></td>
-<td align="right"><b>1,077</b></td>
+<td align="right"><b>1,078</b></td>
 <td align="right">25</td>
 <td><sub>Romania</sub></td>
 </tr>

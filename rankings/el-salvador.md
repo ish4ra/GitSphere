@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/rnag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rnag/dataclass-wizard"><b>rnag/dataclass-wizard</b></a><br><sub>Simple, elegant, wizarding tools for interacting with Python&#39;s dataclasses.</sub></td>
 <td align="right"><b>250</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>

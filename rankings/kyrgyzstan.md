@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-qsstats-magic"><b>bashu/django-qsstats-magic</b></a><br><sub>✨ Django microframework that eases the generation of aggregate data for querysets.</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>

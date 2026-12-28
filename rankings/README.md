@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,247** repositories ranked
+**250** countries and territories · **24,248** repositories ranked
 
 <sub>🟢 140 published · 🟡 109 provisional · 🟠 1 stale</sub>
 
@@ -242,7 +242,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 6 | 🇵🇷 [Puerto Rico](./puerto-rico.md) | 🟡 100 | 50k | <sub>EsotericSoftware/kryo · ★ 6.6k</sub> |
 | 7 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟢 100 | 22k | <sub>glittercowboy/taches-cc-resources · ★ 2.0k</sub> |
 | 8 | 🇯🇲 [Jamaica](./jamaica.md) | 🟡 100 | 21k | <sub>HotCakeX/Harden-Windows-Security · ★ 4.9k</sub> |
-| 9 | 🇩🇴 [Dominican Republic](./dominican-republic.md) | 🟢 100 | 20k | <sub>KevRojo/Dulus · ★ 2.4k</sub> |
+| 9 | 🇩🇴 [Dominican Republic](./dominican-republic.md) | 🟢 100 | 21k | <sub>KevRojo/Dulus · ★ 2.4k</sub> |
 | 10 | 🇬🇩 [Grenada](./grenada.md) | 🟡 100 | 18k | <sub>rubenlagus/TelegramBots · ★ 5.6k</sub> |
 | 11 | 🇬🇹 [Guatemala](./guatemala.md) | 🟡 100 | 15k | <sub>robertodevs/flutter&#95;ecommerce&#95;templ… · ★ 1.6k</sub> |
 | 12 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟡 100 | 13k | <sub>gitcoinco/web · ★ 1.8k</sub> |
@@ -273,7 +273,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 52 | 31 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
 | 38 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 86 | 23 | <sub>bluepnwage/yalography-website · ★ 1</sub> |
 | 39 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 24 | 19 | <sub>Hackteam-Red/redteam-ai-benchmark · ★ 4</sub> |
-| 40 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 87 | 16 | <sub>CousinRicky/POV-BrightStar5 · ★ 2</sub> |
+| 40 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 88 | 16 | <sub>CousinRicky/POV-BrightStar5 · ★ 2</sub> |
 | 41 | 🇵🇲 [St. Pierre &amp; Miquelon](./st-pierre-miquelon.md) | 🟢 41 | — | <sub>Biscuiterie975/Biscuiterie · ★ 0</sub> |
 
 ### 🌎 South America
@@ -294,7 +294,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 100 | 16k | <sub>ospfranco/sol · ★ 3.3k</sub> |
 | 11 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 100 | 3.4k | <sub>Equim-chan/Mortal · ★ 1.7k</sub> |
 | 12 | 🇬🇾 [Guyana](./guyana.md) | 🟡 100 | 1.5k | <sub>LUCKYS1NGHH/ChillPill-Shell · ★ 249</sub> |
-| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 244</sub> |
+| 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 245</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 52 | 8 | <sub>hewn-py/hewn · ★ 2</sub> |
 
 ### 🌏 Oceania

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,672</b></td>
+<td align="right"><b>15,671</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/elianortega"><img src="https://avatars.githubusercontent.com/u/54898038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elianortega"><b>Elian Ortega</b></a><br><sub>&#64;elianortega</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">38</td>
 <td><sub>San Jose, Costa Rica</sub></td>
 </tr>
@@ -374,23 +374,23 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/rcstr"><img src="https://avatars.githubusercontent.com/u/532402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcstr"><b>Rommel Castro</b></a><br><sub>&#64;rcstr</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">39</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/itsmichaeldiego"><img src="https://avatars.githubusercontent.com/u/6419886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmichaeldiego"><b>Michael D</b></a><br><sub>&#64;itsmichaeldiego</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">4</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/danielcdz"><img src="https://avatars.githubusercontent.com/u/66186331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielcdz"><b>Daniel C</b></a><br><sub>&#64;danielcdz</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">68</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/rcstr"><img src="https://avatars.githubusercontent.com/u/532402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcstr"><b>Rommel Castro</b></a><br><sub>&#64;rcstr</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">39</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>

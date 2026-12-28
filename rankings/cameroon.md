@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/clementbouni-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clementbouni-arch/hilton-yaounde-rag-concierge"><b>clementbouni-arch/hilton-yaounde-rag-concierge</b></a><br><sub>A Retrieval-Augmented Generation assistant for hotel guest support — case study on the Hilton Yaounde, built with Huggi…</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/GENL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GENL/matice"><b>GENL/matice</b></a><br><sub>Use your Laravel translations in JavaScript.</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">14</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/clementbouni-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clementbouni-arch/hilton-yaounde-rag-concierge"><b>clementbouni-arch/hilton-yaounde-rag-concierge</b></a><br><sub>A Retrieval-Augmented Generation assistant for hotel guest support — case study on the Hilton Yaounde, built with Huggi…</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>

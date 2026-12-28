@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/BrightNights-Structured-Kenan-Modpack"><b>Kenan2000/BrightNights-Structured-Kenan-Modpack</b></a><br><sub>Kenan&#39;s personal modpack for Bright Nights version of CDDA by Coolcthulhu</sub></td>
 <td align="right"><b>96</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/activity-analytics-microservices-app"><b>TuralSuleymani/activity-analytics-microservices-app</b></a><br><sub>A robust analytics platform for multi-tenant web applications, designed to track and display key user activity metrics.…</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">2</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/nihaddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nihaddev/nextjs-discord-auth"><b>nihaddev/nextjs-discord-auth</b></a><br><sub>Next.js and Tailwindcss Discord Oauth2 Example</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
+<td><img src="https://github.com/TuralSuleymani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TuralSuleymani/Rovio.Matchmaking"><b>TuralSuleymani/Rovio.Matchmaking</b></a><br><sub>A production-shaped, DDD-inspired .NET service for multi-game queues (latency + wait-time matching). Built as a game-se…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">4</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/ReadAble"><b>nazarli-shabnam/ReadAble</b></a><br><sub>Mobile assistive reading app that uses on-device OCR, summarization, and TTS to make printed text easier to read for pe…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Memory-Game"><b>MuradIsazade777/Memory-Game</b></a><br><sub>I have got many JS games. This one is perfect game.</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">4</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/MuradIsazade777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuradIsazade777/Task-Tracker-API"><b>MuradIsazade777/Task-Tracker-API</b></a><br><sub>Task Tracker API — A lightweight and container-based task management system built with Go (Gin), PostgreSQL, and Docker…</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -734,15 +734,15 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 5.6k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
 | Rust | 10 | ███▌ | 4.5k | #7 <a href="https://github.com/lopezgalina21/sqlwave-12">lopezgalina21/sqlwave-12</a> |
+| C# | 9 | ███▏ | 898 | #21 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | TypeScript | 8 | ██▊ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▊ | 873 | #24 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | Dart | 8 | ██▊ | 817 | #20 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
-| JavaScript | 8 | ██▊ | 413 | #55 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| C# | 7 | ██▍ | 807 | #21 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| JavaScript | 7 | ██▍ | 369 | #55 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
 | Swift | 5 | █▊ | 431 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
-| Go | 4 | █▍ | 989 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | C | 4 | █▍ | 287 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
+| Go | 3 | █ | 945 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 3 | █ | 479 | #23 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Java | 3 | █ | 319 | #25 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | PHP | 1 | ▍ | 384 | #19 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

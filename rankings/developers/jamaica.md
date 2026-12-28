@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/jordanliu"><img src="https://avatars.githubusercontent.com/u/9423525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordanliu"><b>Jordan Liu</b></a><br><sub>&#64;jordanliu</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">43</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>

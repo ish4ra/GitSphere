@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Elbagoury"><img src="https://avatars.githubusercontent.com/u/9639673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elbagoury"><b>Elbagoury</b></a><br><sub>&#64;Elbagoury</sub></td>
-<td align="right"><b>1,510</b></td>
+<td align="right"><b>1,513</b></td>
 <td align="right">24</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju</sub></td>
-<td align="right"><b>1,385</b></td>
+<td align="right"><b>1,384</b></td>
 <td align="right">77</td>
 <td><sub>Buraydah, Kingdom of Saudi Arabia (KSA)</sub></td>
 </tr>

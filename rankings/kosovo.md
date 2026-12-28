@@ -61,14 +61,14 @@
 <td align="right">6</td>
 <td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/amiranagram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiranagram/localizator"><b>amiranagram/localizator</b></a><br><sub>Scan your Laravel project and generate language files ready to translate in language(s) of choosing.</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td>PHP</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;519k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;522k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CL.json">JSON</a>
 
 </div>
 
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/grisuno"><img src="https://avatars.githubusercontent.com/u/1097185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grisuno"><b>Grisuno</b></a><br><sub>&#64;grisuno · 103 followers</sub></td>
-<td align="right"><b>15,739</b></td>
-<td align="right">6,078</td>
-<td align="right">9,558</td>
+<td align="right"><b>17,377</b></td>
+<td align="right">7,719</td>
+<td align="right">9,551</td>
 <td align="right">3</td>
-<td align="right">5</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/vladimiracunadev-create"><img src="https://avatars.githubusercontent.com/u/244009933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimiracunadev-create"><b>Vladimir Acuña Valdebenito DEV</b></a><br><sub>&#64;vladimiracunadev-create · 184 followers</sub></td>
+<td align="right"><b>6,471</b></td>
+<td align="right">6,196</td>
+<td align="right">160</td>
+<td align="right">1</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/rodyherrera"><img src="https://avatars.githubusercontent.com/u/69746956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodyherrera"><b>Rodolfo Herrera Hernandez</b></a><br><sub>&#64;rodyherrera · 236 followers</sub></td>
 <td align="right"><b>5,902</b></td>
 <td align="right">5,713</td>
 <td align="right">160</td>
 <td align="right">0</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/vladimiracunadev-create"><img src="https://avatars.githubusercontent.com/u/244009933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimiracunadev-create"><b>Vladimir Acuña Valdebenito DEV</b></a><br><sub>&#64;vladimiracunadev-create · 181 followers</sub></td>
-<td align="right"><b>5,737</b></td>
-<td align="right">5,451</td>
-<td align="right">157</td>
-<td align="right">1</td>
-<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NachoOFC"><b>Nacho</b></a><br><sub>&#64;NachoOFC · 2,263 followers</sub></td>
+<td><a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NachoOFC"><b>Nacho</b></a><br><sub>&#64;NachoOFC · 2,262 followers</sub></td>
 <td align="right"><b>4,266</b></td>
 <td align="right">4,093</td>
 <td align="right">75</td>
@@ -503,21 +503,21 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/bastianolea"><img src="https://avatars.githubusercontent.com/u/3477437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastianolea"><b>Bastián Olea Herera</b></a><br><sub>&#64;bastianolea · 385 followers</sub></td>
-<td align="right"><b>1,789</b></td>
-<td align="right">1,729</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">22</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/yojananyosef"><img src="https://avatars.githubusercontent.com/u/196105320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yojananyosef"><b>Johan Gutierrez</b></a><br><sub>&#64;yojananyosef · 1 followers</sub></td>
 <td align="right"><b>1,787</b></td>
 <td align="right">1,676</td>
 <td align="right">72</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/bastianolea"><img src="https://avatars.githubusercontent.com/u/3477437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastianolea"><b>Bastián Olea Herera</b></a><br><sub>&#64;bastianolea · 385 followers</sub></td>
+<td align="right"><b>1,782</b></td>
+<td align="right">1,721</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1028,13 +1028,13 @@
 | 192 | [Francisco Aranda](https://github.com/farandal) <sub>&#64;farandal</sub> | **509** | 452 | 41 | 0 | 0 |
 | 193 | [Diego L.](https://github.com/Diego-LC) <sub>&#64;Diego-LC</sub> | **508** | 333 | 14 | 28 | 127 |
 | 194 | [Carlos Muñoz](https://github.com/DerSarco) <sub>&#64;DerSarco</sub> | **507** | 248 | 118 | 9 | 129 |
-| 195 | [José Daniel Conejeros](https://github.com/JDConejeros) <sub>&#64;JDConejeros</sub> | **506** | 472 | 3 | 0 | 3 |
-| 196 | [Pedro Pablo Pastene](https://github.com/ppastene) <sub>&#64;ppastene</sub> | **504** | 437 | 26 | 0 | 24 |
-| 197 | [Sebastián Schuchhardt](https://github.com/Schuchhardt) <sub>&#64;Schuchhardt</sub> | **502** | 388 | 95 | 1 | 2 |
-| 198 | [Nicolás López Jullian](https://github.com/nicolaslopezj) <sub>&#64;nicolaslopezj</sub> | **500** | 447 | 49 | 0 | 1 |
-| 199 | [Francisco Saldivia Morales](https://github.com/franciscodevccp) <sub>&#64;franciscodevccp</sub> | **499** | 461 | 11 | 0 | 0 |
-| 200 | [Felipe Urzúa](https://github.com/Cheerpipe) <sub>&#64;Cheerpipe</sub> | **498** | 430 | 1 | 0 | 52 |
-| 201 | [Alejandro Bustos](https://github.com/newale) <sub>&#64;newale</sub> | **496** | 484 | 3 | 3 | 3 |
+| 195 | [Pedro Pablo Pastene](https://github.com/ppastene) <sub>&#64;ppastene</sub> | **504** | 437 | 26 | 0 | 24 |
+| 196 | [Sebastián Schuchhardt](https://github.com/Schuchhardt) <sub>&#64;Schuchhardt</sub> | **502** | 388 | 95 | 1 | 2 |
+| 197 | [Nicolás López Jullian](https://github.com/nicolaslopezj) <sub>&#64;nicolaslopezj</sub> | **500** | 447 | 49 | 0 | 1 |
+| 198 | [Francisco Saldivia Morales](https://github.com/franciscodevccp) <sub>&#64;franciscodevccp</sub> | **499** | 461 | 11 | 0 | 0 |
+| 199 | [Felipe Urzúa](https://github.com/Cheerpipe) <sub>&#64;Cheerpipe</sub> | **498** | 430 | 1 | 0 | 52 |
+| 200 | [Alejandro Bustos](https://github.com/newale) <sub>&#64;newale</sub> | **496** | 484 | 3 | 3 | 3 |
+| 201 | [José Daniel Conejeros](https://github.com/JDConejeros) <sub>&#64;JDConejeros</sub> | **492** | 461 | 3 | 0 | 2 |
 | 202 | [Andrés](https://github.com/a-chacon) <sub>&#64;a-chacon</sub> | **491** | 278 | 151 | 20 | 31 |
 | 203 | [Raúl Rosales](https://github.com/Artenlaclase) <sub>&#64;Artenlaclase</sub> | **488** | 463 | 13 | 0 | 0 |
 | 204 | [Luis Alamo](https://github.com/luismalamoc) <sub>&#64;luismalamoc</sub> | **487** | 357 | 66 | 50 | 0 |
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **9,558** | #3 |
+| 🥇 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **9,551** | #3 |
 | 🥈 | [Felipe Santibáñez-Leal](https://github.com/fsantibanezleal) <sub>&#64;fsantibanezleal</sub> | **5,111** | #1 |
 | 🥉 | [Nicolas Mora Bowen](https://github.com/nmorabowen) <sub>&#64;nmorabowen</sub> | **3,880** | #6 |
 | 4 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **3,023** | #4 |

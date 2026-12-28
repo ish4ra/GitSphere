@@ -1342,18 +1342,18 @@
 | 692 | [Big bones](https://github.com/Bigbones0010) <sub>&#64;Bigbones0010</sub> | **4** | 3 | <sub>Nampula-Moçambique</sub> |
 | 693 | [Hélder Tembe](https://github.com/HelderTembe) <sub>&#64;HelderTembe</sub> | **4** | 3 | <sub>Mozambique</sub> |
 | 694 | [Jorge Massingue](https://github.com/Jorge-Massingue) <sub>&#64;Jorge-Massingue</sub> | **4** | 3 | <sub>Maputo, Mozambique</sub> |
-| 695 | [Mariano Mugana](https://github.com/MarianoMugana) <sub>&#64;MarianoMugana</sub> | **4** | 3 | <sub>Maputo, Mozambique</sub> |
-| 696 | [Artur Walemo](https://github.com/Mentorizer) <sub>&#64;Mentorizer</sub> | **4** | 3 | <sub>Maputo, Mozambique</sub> |
-| 697 | [Melvin Chongo](https://github.com/Mvxt1) <sub>&#64;Mvxt1</sub> | **4** | 3 | <sub>Maputo</sub> |
-| 698 | [Adriano Uaeca Jr](https://github.com/uaeca-jr) <sub>&#64;uaeca-jr</sub> | **4** | 3 | <sub>Mozambique</sub> |
-| 699 | [Yuran Macovane](https://github.com/yuranmacovane) <sub>&#64;yuranmacovane</sub> | **4** | 3 | <sub>Mozambique</sub> |
-| 700 | [Arlindo Maibasse](https://github.com/aammaibasse) <sub>&#64;aammaibasse</sub> | **4** | 2 | <sub>Maputo</sub> |
-| 701 | [Benedito Manhice](https://github.com/beneditomanhice) <sub>&#64;beneditomanhice</sub> | **4** | 2 | <sub>Maputo, Moçambique</sub> |
-| 702 | [Cleiton Mombe](https://github.com/cleitonmombe) <sub>&#64;cleitonmombe</sub> | **4** | 2 | <sub>Maputo, Mozambique</sub> |
-| 703 | [Ayko&#95;Sambo](https://github.com/CS15A) <sub>&#64;CS15A</sub> | **4** | 2 | <sub>Mozambique</sub> |
-| 704 | [Benicio Cuna](https://github.com/drifter461) <sub>&#64;drifter461</sub> | **4** | 2 | <sub>Mozambique</sub> |
-| 705 | [Félner Jessen](https://github.com/fjessen) <sub>&#64;fjessen</sub> | **4** | 2 | <sub>Mozambique, Maputo</sub> |
-| 706 | [Kaylalanesha Maelo](https://github.com/kaylalanesha) <sub>&#64;kaylalanesha</sub> | **4** | 2 | <sub>mozambique</sub> |
+| 695 | [Kaylalanesha Maelo](https://github.com/kaylalanesha) <sub>&#64;kaylalanesha</sub> | **4** | 3 | <sub>mozambique</sub> |
+| 696 | [Mariano Mugana](https://github.com/MarianoMugana) <sub>&#64;MarianoMugana</sub> | **4** | 3 | <sub>Maputo, Mozambique</sub> |
+| 697 | [Artur Walemo](https://github.com/Mentorizer) <sub>&#64;Mentorizer</sub> | **4** | 3 | <sub>Maputo, Mozambique</sub> |
+| 698 | [Melvin Chongo](https://github.com/Mvxt1) <sub>&#64;Mvxt1</sub> | **4** | 3 | <sub>Maputo</sub> |
+| 699 | [Adriano Uaeca Jr](https://github.com/uaeca-jr) <sub>&#64;uaeca-jr</sub> | **4** | 3 | <sub>Mozambique</sub> |
+| 700 | [Yuran Macovane](https://github.com/yuranmacovane) <sub>&#64;yuranmacovane</sub> | **4** | 3 | <sub>Mozambique</sub> |
+| 701 | [Arlindo Maibasse](https://github.com/aammaibasse) <sub>&#64;aammaibasse</sub> | **4** | 2 | <sub>Maputo</sub> |
+| 702 | [Benedito Manhice](https://github.com/beneditomanhice) <sub>&#64;beneditomanhice</sub> | **4** | 2 | <sub>Maputo, Moçambique</sub> |
+| 703 | [Cleiton Mombe](https://github.com/cleitonmombe) <sub>&#64;cleitonmombe</sub> | **4** | 2 | <sub>Maputo, Mozambique</sub> |
+| 704 | [Ayko&#95;Sambo](https://github.com/CS15A) <sub>&#64;CS15A</sub> | **4** | 2 | <sub>Mozambique</sub> |
+| 705 | [Benicio Cuna](https://github.com/drifter461) <sub>&#64;drifter461</sub> | **4** | 2 | <sub>Mozambique</sub> |
+| 706 | [Félner Jessen](https://github.com/fjessen) <sub>&#64;fjessen</sub> | **4** | 2 | <sub>Mozambique, Maputo</sub> |
 | 707 | [Lónel Vasco](https://github.com/Lonel-Vasco) <sub>&#64;Lonel-Vasco</sub> | **4** | 2 | <sub>Maputo, Mozambique</sub> |
 | 708 | [Isaias Wate](https://github.com/seazow) <sub>&#64;seazow</sub> | **4** | 2 | <sub>Mozambican, Maputo</sub> |
 | 709 | [Yumna Julaia](https://github.com/yjulaia) <sub>&#64;yjulaia</sub> | **4** | 2 | <sub>Maputo</sub> |

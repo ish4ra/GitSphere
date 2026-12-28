@@ -216,11 +216,11 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/dreikanter"><img src="https://avatars.githubusercontent.com/u/126636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreikanter"><b>Alex Musayev</b></a><br><sub>&#64;dreikanter · 102 followers</sub></td>
-<td align="right"><b>3,986</b></td>
-<td align="right">1,756</td>
-<td align="right">1,608</td>
+<td align="right"><b>3,987</b></td>
+<td align="right">1,757</td>
+<td align="right">1,609</td>
 <td align="right">12</td>
-<td align="right">597</td>
+<td align="right">596</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1356,7 +1356,7 @@
 | 504 | [Stepan](https://github.com/axidex) <sub>&#64;axidex</sub> | **97** | 59 | 25 | 0 | 3 |
 | 505 | [Kravchenko Igor](https://github.com/Gorniv) <sub>&#64;Gorniv</sub> | **96** | 74 | 12 | 0 | 5 |
 | 506 | [Uros Mrkobrada](https://github.com/uros-5) <sub>&#64;uros-5</sub> | **95** | 76 | 11 | 0 | 0 |
-| 507 | [Nikola Đuza](https://github.com/nikolalsvk) <sub>&#64;nikolalsvk</sub> | **94** | 72 | 22 | 0 | 0 |
+| 507 | [Nikola Đuza](https://github.com/nikolalsvk) <sub>&#64;nikolalsvk</sub> | **95** | 72 | 22 | 0 | 1 |
 | 508 | [Tsendrovskii Vladislav](https://github.com/vladtcvs) <sub>&#64;vladtcvs</sub> | **93** | 81 | 9 | 0 | 3 |
 | 509 | [Milos Stojanovic](https://github.com/StojanovicMilos) <sub>&#64;StojanovicMilos</sub> | **93** | 32 | 37 | 21 | 3 |
 | 510 | [Rinat Shigapov](https://github.com/DXist) <sub>&#64;DXist</sub> | **93** | 20 | 32 | 2 | 31 |
@@ -1870,7 +1870,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Advaita Kṛṣṇa Dāsa](https://github.com/akdasa) <sub>&#64;akdasa</sub> | **3,061** | #2 |
 | 🥈 | [Anton Melnikov](https://github.com/botantony) <sub>&#64;botantony</sub> | **2,114** | #1 |
-| 🥉 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **1,608** | #22 |
+| 🥉 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **1,609** | #22 |
 | 4 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **1,315** | #7 |
 | 5 | [Denis Ćorić](https://github.com/dcoric) <sub>&#64;dcoric</sub> | **1,168** | #45 |
 | 6 | [Alexey Panfilov](https://github.com/dzarlax) <sub>&#64;dzarlax</sub> | **1,044** | #31 |
@@ -1908,7 +1908,7 @@
 | 🥈 | [Anton Petrov](https://github.com/Rasslabsya4el) <sub>&#64;Rasslabsya4el</sub> | **1,835** | #9 |
 | 🥉 | [Advaita Kṛṣṇa Dāsa](https://github.com/akdasa) <sub>&#64;akdasa</sub> | **1,780** | #2 |
 | 4 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **670** | #18 |
-| 5 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **597** | #22 |
+| 5 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **596** | #22 |
 | 6 | [maratik123](https://github.com/maratik123) <sub>&#64;maratik123</sub> | **516** | #13 |
 | 7 | [Miodrag Milić](https://github.com/majkinetor) <sub>&#64;majkinetor</sub> | **439** | #37 |
 | 8 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **361** | #72 |

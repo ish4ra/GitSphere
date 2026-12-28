@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ar2rsawseen"><img src="https://avatars.githubusercontent.com/u/399992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar2rsawseen"><b>Arturs Sosins</b></a><br><sub>&#64;ar2rsawseen · 104 followers</sub></td>
-<td align="right"><b>2,563</b></td>
-<td align="right">1,592</td>
-<td align="right">404</td>
-<td align="right">566</td>
+<td align="right"><b>2,611</b></td>
+<td align="right">1,628</td>
+<td align="right">403</td>
+<td align="right">579</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -1106,9 +1106,9 @@
 | 262 | [Uldis Nelsons](https://github.com/uldisn) <sub>&#64;uldisn</sub> | **158** | 149 | 6 | 1 | 0 |
 | 263 | [Lazizjon Asatov](https://github.com/LazizjanAsatov) <sub>&#64;LazizjanAsatov</sub> | **158** | 147 | 2 | 0 | 0 |
 | 264 | [Andris](https://github.com/andrisdru) <sub>&#64;andrisdru</sub> | **158** | 147 | 1 | 0 | 1 |
-| 265 | [&#91;aka&#93;bomb](https://github.com/b0mbie) <sub>&#64;b0mbie</sub> | **158** | 145 | 0 | 0 | 10 |
-| 266 | [Aleksis Ūdris](https://github.com/aleksis-udris) <sub>&#64;aleksis-udris</sub> | **157** | 139 | 4 | 0 | 1 |
-| 267 | [Karlis Upitis](https://github.com/karlisup) <sub>&#64;karlisup</sub> | **157** | 131 | 26 | 0 | 0 |
+| 265 | [Aleksis Ūdris](https://github.com/aleksis-udris) <sub>&#64;aleksis-udris</sub> | **157** | 139 | 4 | 0 | 1 |
+| 266 | [Karlis Upitis](https://github.com/karlisup) <sub>&#64;karlisup</sub> | **157** | 131 | 26 | 0 | 0 |
+| 267 | [&#91;aka&#93;bomb](https://github.com/b0mbie) <sub>&#64;b0mbie</sub> | **156** | 143 | 0 | 0 | 10 |
 | 268 | [Evgeniy Divold](https://github.com/bog5651) <sub>&#64;bog5651</sub> | **155** | 152 | 0 | 0 | 0 |
 | 269 | [Haider Mansoor](https://github.com/Hydra016) <sub>&#64;Hydra016</sub> | **155** | 59 | 23 | 0 | 65 |
 | 270 | [Vladimir Andrejev](https://github.com/mrvzlo) <sub>&#64;mrvzlo</sub> | **154** | 143 | 1 | 0 | 0 |
@@ -1875,7 +1875,7 @@
 | 5 | [Edgars Eglītis](https://github.com/eglitise) <sub>&#64;eglitise</sub> | **526** | #24 |
 | 6 | [Vadim Gedz](https://github.com/shini4i) <sub>&#64;shini4i</sub> | **427** | #50 |
 | 7 | [Kaspars Dambis](https://github.com/kasparsd) <sub>&#64;kasparsd</sub> | **407** | #8 |
-| 8 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **404** | #11 |
+| 8 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **403** | #11 |
 | 9 | [Yar Kravtsov](https://github.com/yarlson) <sub>&#64;yarlson</sub> | **356** | #13 |
 | 10 | [Toms Zvirbulis](https://github.com/tomszir) <sub>&#64;tomszir</sub> | **336** | #59 |
 
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Edgars Eglītis](https://github.com/eglitise) <sub>&#64;eglitise</sub> | **624** | #24 |
-| 🥈 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **566** | #11 |
+| 🥈 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **579** | #11 |
 | 🥉 | [Gennady Yonov](https://github.com/gennadyyonov) <sub>&#64;gennadyyonov</sub> | **491** | #106 |
 | 4 | [Dmitri Fedotov](https://github.com/defo89) <sub>&#64;defo89</sub> | **351** | #62 |
 | 5 | [Lauris B](https://github.com/lafriks) <sub>&#64;lafriks</sub> | **240** | #81 |

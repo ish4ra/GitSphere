@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva</sub></td>
-<td align="right"><b>1,304</b></td>
+<td align="right"><b>1,303</b></td>
 <td align="right">40</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">66</td>
 <td><sub>Mutare, Zimbabwe</sub></td>
 </tr>

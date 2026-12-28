@@ -584,21 +584,21 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Relintai"><img src="https://avatars.githubusercontent.com/u/16229538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Relintai"><b>Péter Magyar</b></a><br><sub>&#64;Relintai · 115 followers</sub></td>
-<td align="right"><b>1,515</b></td>
-<td align="right">1,515</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/kszucs"><img src="https://avatars.githubusercontent.com/u/961747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kszucs"><b>Krisztián Szűcs</b></a><br><sub>&#64;kszucs · 235 followers</sub></td>
+<td align="right"><b>1,502</b></td>
+<td align="right">1,316</td>
+<td align="right">97</td>
+<td align="right">46</td>
+<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/kszucs"><img src="https://avatars.githubusercontent.com/u/961747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kszucs"><b>Krisztián Szűcs</b></a><br><sub>&#64;kszucs · 235 followers</sub></td>
-<td align="right"><b>1,498</b></td>
-<td align="right">1,313</td>
-<td align="right">97</td>
-<td align="right">46</td>
-<td align="right">21</td>
+<td><a href="https://github.com/Relintai"><img src="https://avatars.githubusercontent.com/u/16229538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Relintai"><b>Péter Magyar</b></a><br><sub>&#64;Relintai · 115 followers</sub></td>
+<td align="right"><b>1,495</b></td>
+<td align="right">1,495</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1419,12 +1419,12 @@
 | 567 | [Jobayed Hossain](https://github.com/jobayed003) <sub>&#64;jobayed003</sub> | **101** | 73 | 27 | 0 | 0 |
 | 568 | [Adam Banko](https://github.com/cassus) <sub>&#64;cassus</sub> | **101** | 36 | 24 | 0 | 22 |
 | 569 | [OSVALD LÁSZLÓ](https://github.com/osvaldlaszlo) <sub>&#64;osvaldlaszlo</sub> | **101** | 0 | 0 | 0 | 0 |
-| 570 | [Soma Szelpal](https://github.com/shakahl) <sub>&#64;shakahl</sub> | **100** | 0 | 0 | 0 | 3 |
-| 571 | [Károly Kiripolszky](https://github.com/atomgomba) <sub>&#64;atomgomba</sub> | **99** | 94 | 0 | 1 | 3 |
-| 572 | [Aziz](https://github.com/AbdelazizTina-dev) <sub>&#64;AbdelazizTina-dev</sub> | **99** | 87 | 9 | 0 | 0 |
-| 573 | [Adam Groszer](https://github.com/agroszer) <sub>&#64;agroszer</sub> | **99** | 75 | 11 | 2 | 4 |
-| 574 | [Tamáskovits Gyula Ákos](https://github.com/TGyAkos) <sub>&#64;TGyAkos</sub> | **99** | 71 | 9 | 13 | 1 |
-| 575 | [nmarci89](https://github.com/westito) <sub>&#64;westito</sub> | **99** | 67 | 11 | 0 | 6 |
+| 570 | [Károly Kiripolszky](https://github.com/atomgomba) <sub>&#64;atomgomba</sub> | **99** | 94 | 0 | 1 | 3 |
+| 571 | [Aziz](https://github.com/AbdelazizTina-dev) <sub>&#64;AbdelazizTina-dev</sub> | **99** | 87 | 9 | 0 | 0 |
+| 572 | [Adam Groszer](https://github.com/agroszer) <sub>&#64;agroszer</sub> | **99** | 75 | 11 | 2 | 4 |
+| 573 | [Tamáskovits Gyula Ákos](https://github.com/TGyAkos) <sub>&#64;TGyAkos</sub> | **99** | 71 | 9 | 13 | 1 |
+| 574 | [nmarci89](https://github.com/westito) <sub>&#64;westito</sub> | **99** | 67 | 11 | 0 | 6 |
+| 575 | [Soma Szelpal](https://github.com/shakahl) <sub>&#64;shakahl</sub> | **99** | 0 | 0 | 0 | 3 |
 | 576 | [Krzysztof Borkowski](https://github.com/kborkowski) <sub>&#64;kborkowski</sub> | **98** | 80 | 5 | 0 | 1 |
 | 577 | [Zalan Toth](https://github.com/zlaval) <sub>&#64;zlaval</sub> | **96** | 87 | 0 | 0 | 0 |
 | 578 | [Flórián Lovasi](https://github.com/Floriian) <sub>&#64;Floriian</sub> | **95** | 82 | 5 | 0 | 2 |

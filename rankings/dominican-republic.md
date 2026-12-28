@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;21k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DO.json">JSON</a>
 
 </div>
 
@@ -395,31 +395,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/Alexandro521.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandro521/Tanko"><b>Alexandro521/Tanko</b></a><br><sub>Tanko is a tool for reading and downloading manga from the terminal</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/morphx666.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morphx666/CoreAudio"><b>morphx666/CoreAudio</b></a><br><sub>Windows CoreAudio wrapper for .NET</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">23</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/Spacegame"><b>sgermosen/Spacegame</b></a></td>
 <td align="right"><b>99</b></td>
 <td align="right">79</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/MultilingualPlugin"><b>CrossGeeks/MultilingualPlugin</b></a><br><sub>Multilingual Plugin for Xamarin and Windows</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">37</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/Alexandro521.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandro521/Tanko"><b>Alexandro521/Tanko</b></a><br><sub>Tanko is a tool for reading and downloading manga from the terminal</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -749,7 +749,7 @@
 | Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
 | Batchfile | 1 | ▎ | 149 | #34 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
 | Dockerfile | 1 | ▎ | 110 | #48 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
-| Java | 1 | ▎ | 99 | #55 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
+| Java | 1 | ▎ | 99 | #56 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
 | Elixir | 1 | ▎ | 95 | #58 <a href="https://github.com/elixirprogrammer/InstagramClonePETAL">elixirprogrammer/InstagramClonePETAL</a> |
 | MQL5 | 1 | ▎ | 86 | #61 <a href="https://github.com/carlosrod723/MQL5-Trading-Bot">carlosrod723/MQL5-Trading-Bot</a> |
 | VBA | 1 | ▎ | 84 | #64 <a href="https://github.com/ws-garcia/VBA-CSV-interface">ws-garcia/VBA-CSV-interface</a> |
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 55 stars; 150 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
-- **Location discovery:** term 97 of 134 in round 1.
+- **Location discovery:** term 100 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

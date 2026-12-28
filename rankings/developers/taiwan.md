@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/FongMi"><img src="https://avatars.githubusercontent.com/u/3471963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FongMi"><b>FongMi</b></a><br><sub>&#64;FongMi</sub></td>
-<td align="right"><b>2,771</b></td>
+<td align="right"><b>2,776</b></td>
 <td align="right">26</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><a href="https://github.com/twtrubiks"><img src="https://avatars.githubusercontent.com/u/16622269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twtrubiks"><b>twtrubiks</b></a><br><sub>&#64;twtrubiks</sub></td>
 <td align="right"><b>2,398</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter279k"><b>Chun-Sheng, Li</b></a><br><sub>&#64;peter279k</sub></td>
-<td align="right"><b>2,325</b></td>
+<td align="right"><b>2,323</b></td>
 <td align="right">1,008</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong</sub></td>
-<td align="right"><b>1,686</b></td>
+<td align="right"><b>1,687</b></td>
 <td align="right">242</td>
 <td><sub>Taiwan, Taipei</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/liangjingkanji"><img src="https://avatars.githubusercontent.com/u/21078112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liangjingkanji"><b>劉強東</b></a><br><sub>&#64;liangjingkanji</sub></td>
-<td align="right"><b>1,521</b></td>
+<td align="right"><b>1,520</b></td>
 <td align="right">32</td>
 <td><sub>新竹市</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/CurtisChou-51"><img src="https://avatars.githubusercontent.com/u/71554373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CurtisChou-51"><b>Curtis</b></a><br><sub>&#64;CurtisChou-51</sub></td>
-<td align="right"><b>1,159</b></td>
+<td align="right"><b>1,156</b></td>
 <td align="right">22</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategist922"><b>James Chang</b></a><br><sub>&#64;strategist922</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">9,362</td>
+<td align="right"><b>918</b></td>
+<td align="right">9,364</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>

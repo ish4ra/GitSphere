@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/lfarssi"><img src="https://avatars.githubusercontent.com/u/119127725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lfarssi"><b>MOHAMED EL FARSSI</b></a><br><sub>&#64;lfarssi · 109 followers</sub></td>
-<td align="right"><b>12,885</b></td>
-<td align="right">12,848</td>
+<td align="right"><b>12,358</b></td>
+<td align="right">12,322</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakarialaoui10"><b>ZAKARIA ELALAOUI</b></a><br><sub>&#64;zakarialaoui10 · 1,391 followers</sub></td>
+<td><a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakarialaoui10"><b>ZAKARIA ELALAOUI</b></a><br><sub>&#64;zakarialaoui10 · 1,390 followers</sub></td>
 <td align="right"><b>1,883</b></td>
 <td align="right">1,728</td>
 <td align="right">88</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdellahsyani"><b>Abdellah</b></a><br><sub>&#64;Abdellahsyani · 1,347 followers</sub></td>
+<td><a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdellahsyani"><b>Abdellah</b></a><br><sub>&#64;Abdellahsyani · 1,345 followers</sub></td>
 <td align="right"><b>918</b></td>
 <td align="right">850</td>
 <td align="right">20</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/aymanemehdi"><img src="https://avatars.githubusercontent.com/u/119676798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanemehdi"><b>Aymane Mehdi</b></a><br><sub>&#64;aymanemehdi · 1,627 followers</sub></td>
+<td><a href="https://github.com/aymanemehdi"><img src="https://avatars.githubusercontent.com/u/119676798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanemehdi"><b>Aymane Mehdi</b></a><br><sub>&#64;aymanemehdi · 1,626 followers</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">599</td>
 <td align="right">83</td>

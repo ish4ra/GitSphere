@@ -803,8 +803,8 @@
 | 169 | [Sungkur Seekcha](https://github.com/Seekcha) <sub>&#64;Seekcha</sub> | **11** | 38 | <sub>Goodlands, Riviere Du Rempart,…</sub> |
 | 170 | [Avinash Lingaloo](https://github.com/avinashlng1080) <sub>&#64;avinashlng1080</sub> | **11** | 37 | <sub>Mauritius</sub> |
 | 171 | [Darren Ramen](https://github.com/TheNotOnly) <sub>&#64;TheNotOnly</sub> | **11** | 33 | <sub>Mauritius</sub> |
-| 172 | [Amreesh Phokeer](https://github.com/amreesh) <sub>&#64;amreesh</sub> | **11** | 30 | <sub>Mauritius</sub> |
-| 173 | [Chittesh Sham](https://github.com/shamchittesh) <sub>&#64;shamchittesh</sub> | **11** | 30 | <sub>Mauritius</sub> |
+| 172 | [Chittesh Sham](https://github.com/shamchittesh) <sub>&#64;shamchittesh</sub> | **11** | 31 | <sub>Mauritius</sub> |
+| 173 | [Amreesh Phokeer](https://github.com/amreesh) <sub>&#64;amreesh</sub> | **11** | 30 | <sub>Mauritius</sub> |
 | 174 | [Ezar Affandi](https://github.com/Ezar101) <sub>&#64;Ezar101</sub> | **11** | 24 | <sub>Mauritius</sub> |
 | 175 | [Lyse A. Aneze](https://github.com/A-L-A) <sub>&#64;A-L-A</sub> | **11** | 19 | <sub>Mauritius</sub> |
 | 176 | [Maminirina 🌵](https://github.com/AmbiNtsoah) <sub>&#64;AmbiNtsoah</sub> | **11** | 14 | <sub>Mauritius</sub> |
@@ -867,7 +867,7 @@
 | 233 | [Kaishley](https://github.com/Kaishley) <sub>&#64;Kaishley</sub> | **8** | 3 | <sub>Mauritius</sub> |
 | 234 | [Sahil Roy](https://github.com/sahilroy) <sub>&#64;sahilroy</sub> | **8** | 1 | <sub>Mauritius</sub> |
 | 235 | [Alexandre Mohamudally](https://github.com/alx-m24) <sub>&#64;alx-m24</sub> | **7** | 36 | <sub>Mauritius</sub> |
-| 236 | [Joomun Noor](https://github.com/joomun) <sub>&#64;joomun</sub> | **7** | 32 | <sub>Mauritius</sub> |
+| 236 | [Joomun Noor](https://github.com/joomun) <sub>&#64;joomun</sub> | **7** | 34 | <sub>Mauritius</sub> |
 | 237 | [Abuhuraira Abubakar](https://github.com/Abuhurairaa) <sub>&#64;Abuhurairaa</sub> | **7** | 22 | <sub>Mauritius</sub> |
 | 238 | [Suleiman Omeiza](https://github.com/Omeiza17) <sub>&#64;Omeiza17</sub> | **7** | 20 | <sub>Mauritius</sub> |
 | 239 | [Arbaaz Mowlabucus](https://github.com/arbxz) <sub>&#64;arbxz</sub> | **7** | 19 | <sub>Mauritius</sub> |

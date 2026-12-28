@@ -1053,9 +1053,9 @@
 | 411 | [Buyandelger Batbayar](https://github.com/buy-aka) <sub>&#64;buy-aka</sub> | **4** | 7 | <sub>Ulaanbaatar</sub> |
 | 412 | [Byambadorj Otgonbaatar](https://github.com/Evilhaem) <sub>&#64;Evilhaem</sub> | **4** | 7 | <sub>Ulaanbaatar</sub> |
 | 413 | [shipdaily](https://github.com/sakhnaahan) <sub>&#64;sakhnaahan</sub> | **4** | 7 | <sub>Mongolia</sub> |
-| 414 | [Enkjargal](https://github.com/ulirenge) <sub>&#64;ulirenge</sub> | **4** | 6 | <sub>Ulaanbaatar,Mongolia</sub> |
-| 415 | [Ulziibat Nansaltsog](https://github.com/ulziibat-n) <sub>&#64;ulziibat-n</sub> | **4** | 6 | <sub>Mongolia</sub> |
-| 416 | [Micheal](https://github.com/0xdmicheal) <sub>&#64;0xdmicheal</sub> | **4** | 5 | <sub>Mongolia</sub> |
+| 414 | [Micheal](https://github.com/0xdmicheal) <sub>&#64;0xdmicheal</sub> | **4** | 6 | <sub>Mongolia</sub> |
+| 415 | [Enkjargal](https://github.com/ulirenge) <sub>&#64;ulirenge</sub> | **4** | 6 | <sub>Ulaanbaatar,Mongolia</sub> |
+| 416 | [Ulziibat Nansaltsog](https://github.com/ulziibat-n) <sub>&#64;ulziibat-n</sub> | **4** | 6 | <sub>Mongolia</sub> |
 | 417 | [Zoljargal](https://github.com/cosmos-cosmic) <sub>&#64;cosmos-cosmic</sub> | **4** | 5 | <sub>Mongolia</sub> |
 | 418 | [Kurw?02MN](https://github.com/Kurw402MN) <sub>&#64;Kurw402MN</sub> | **4** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 419 | [Dom](https://github.com/odmandakh) <sub>&#64;odmandakh</sub> | **4** | 5 | <sub>Ulaanbaatar</sub> |
@@ -1419,11 +1419,11 @@
 | 761 | [Saruulbayar](https://github.com/Saruul-bayar) <sub>&#64;Saruul-bayar</sub> | **1** | 15 | <sub>Mongolia, Ulaanbaatar</sub> |
 | 762 | [MAyorla](https://github.com/mayorla247) <sub>&#64;mayorla247</sub> | **1** | 14 | <sub>Ulaanbaatar</sub> |
 | 763 | [Nominjin Tsogtbayar](https://github.com/NOMINJIN3) <sub>&#64;NOMINJIN3</sub> | **1** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 764 | [Munkhtogtokh](https://github.com/Tuuduu) <sub>&#64;Tuuduu</sub> | **1** | 14 | <sub>Mongolia</sub> |
-| 765 | [Jiigee](https://github.com/Amgaa88) <sub>&#64;Amgaa88</sub> | **1** | 13 | <sub>Ulaanbaatar</sub> |
-| 766 | [Erdenebulgan Boldsaikhan](https://github.com/eBu14) <sub>&#64;eBu14</sub> | **1** | 13 | <sub>Mongolia</sub> |
-| 767 | [sukhochird](https://github.com/sukhochird) <sub>&#64;sukhochird</sub> | **1** | 13 | <sub>Ulaanbaatar</sub> |
-| 768 | [Tsengel](https://github.com/Tsengel1129) <sub>&#64;Tsengel1129</sub> | **1** | 13 | <sub>UB, Mongolia, MN tower, 9th flo…</sub> |
+| 764 | [Jiigee](https://github.com/Amgaa88) <sub>&#64;Amgaa88</sub> | **1** | 13 | <sub>Ulaanbaatar</sub> |
+| 765 | [Erdenebulgan Boldsaikhan](https://github.com/eBu14) <sub>&#64;eBu14</sub> | **1** | 13 | <sub>Mongolia</sub> |
+| 766 | [sukhochird](https://github.com/sukhochird) <sub>&#64;sukhochird</sub> | **1** | 13 | <sub>Ulaanbaatar</sub> |
+| 767 | [Tsengel](https://github.com/Tsengel1129) <sub>&#64;Tsengel1129</sub> | **1** | 13 | <sub>UB, Mongolia, MN tower, 9th flo…</sub> |
+| 768 | [Munkhtogtokh](https://github.com/Tuuduu) <sub>&#64;Tuuduu</sub> | **1** | 13 | <sub>Mongolia</sub> |
 | 769 | [UMIRSYERIK Bazarkhan](https://github.com/Umi3031) <sub>&#64;Umi3031</sub> | **1** | 13 | <sub>Mongolia</sub> |
 | 770 | [Bat-Enkh Badarch](https://github.com/21-5Savage) <sub>&#64;21-5Savage</sub> | **1** | 12 | <sub>Mongolia</sub> |
 | 771 | [Aabii](https://github.com/Ariuk810) <sub>&#64;Ariuk810</sub> | **1** | 12 | <sub>Mongolia</sub> |

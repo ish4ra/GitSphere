@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/Tech-Watt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tech-Watt/YOUTUBE-TUTORIAL-CODES"><b>Tech-Watt/YOUTUBE-TUTORIAL-CODES</b></a><br><sub>How to Use the Repository You can browse the code for each playlist and episode by navigating to the corresponding fold…</sub></td>
 <td align="right"><b>98</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>

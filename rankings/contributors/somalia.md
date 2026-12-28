@@ -512,9 +512,9 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/abdikadirqulle"><img src="https://avatars.githubusercontent.com/u/121563789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdikadirqulle"><b>Abdikadir qulle</b></a><br><sub>&#64;abdikadirqulle · 13 followers</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">234</td>
+<td><a href="https://github.com/abdikadirqulle"><img src="https://avatars.githubusercontent.com/u/121563789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdikadirqulle"><b>Abdikadir qulle</b></a><br><sub>&#64;abdikadirqulle · 14 followers</sub></td>
+<td align="right"><b>243</b></td>
+<td align="right">236</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -575,15 +575,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Ashakour1"><img src="https://avatars.githubusercontent.com/u/116094561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashakour1"><b>A.shakour Mohammed</b></a><br><sub>&#64;Ashakour1 · 53 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">222</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/nuur252"><img src="https://avatars.githubusercontent.com/u/193113321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuur252"><b>Nor Ali Adan</b></a><br><sub>&#64;nuur252 · 1 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">203</td>
@@ -592,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Maamaanka12"><img src="https://avatars.githubusercontent.com/u/208848269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maamaanka12"><b>Abdirahman Mohamed Abdirahman</b></a><br><sub>&#64;Maamaanka12 · 1 followers</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">176</td>
@@ -601,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/fatima-moha143"><img src="https://avatars.githubusercontent.com/u/197410448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatima-moha143"><b>Fadumo Mohamed omar</b></a><br><sub>&#64;fatima-moha143 · 0 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">182</td>
@@ -610,7 +601,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/maktabadda"><img src="https://avatars.githubusercontent.com/u/16282487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maktabadda"><b>maktabadda &#124; Af-Soomaaliga</b></a><br><sub>&#64;maktabadda · 8 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">212</td>
@@ -619,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Mohamed-saYid-Mohamed"><img src="https://avatars.githubusercontent.com/u/180472214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-saYid-Mohamed"><b>Mohamed Sayid Mohamed</b></a><br><sub>&#64;Mohamed-saYid-Mohamed · 13 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">184</td>
@@ -628,7 +619,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/SadaqElmi"><img src="https://avatars.githubusercontent.com/u/113880668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadaqElmi"><b>Sadaq Elmi</b></a><br><sub>&#64;SadaqElmi · 16 followers</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">166</td>
@@ -637,13 +628,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/abdullahi-dev-so"><img src="https://avatars.githubusercontent.com/u/165807663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullahi-dev-so"><b>Abdullahi ibrahim</b></a><br><sub>&#64;abdullahi-dev-so · 3 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">174</td>
 <td align="right">11</td>
 <td align="right">3</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/Ashakour1"><img src="https://avatars.githubusercontent.com/u/116094561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashakour1"><b>A.shakour Mohammed</b></a><br><sub>&#64;Ashakour1 · 54 followers</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">203</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1783,9 +1783,9 @@
 | 🥈 | [Mohamed Aweys Iman](https://github.com/MaxamedAweis90) <sub>&#64;MaxamedAweis90</sub> | **34** | #19 |
 | 🥉 | [Mohamed Osman](https://github.com/Mo-Osm-Dev774) <sub>&#64;Mo-Osm-Dev774</sub> | **9** | #79 |
 | 4 | [Hamda Mouhoumed](https://github.com/xamdoo) <sub>&#64;xamdoo</sub> | **9** | #180 |
-| 5 | [Nor Ali Adan](https://github.com/nuur252) <sub>&#64;nuur252</sub> | **5** | #63 |
+| 5 | [Nor Ali Adan](https://github.com/nuur252) <sub>&#64;nuur252</sub> | **5** | #62 |
 | 6 | [Ladan Mahamoud](https://github.com/ladanhamoud) <sub>&#64;ladanhamoud</sub> | **3** | #49 |
-| 7 | [Abdullahi ibrahim](https://github.com/abdullahi-dev-so) <sub>&#64;abdullahi-dev-so</sub> | **3** | #69 |
+| 7 | [Abdullahi ibrahim](https://github.com/abdullahi-dev-so) <sub>&#64;abdullahi-dev-so</sub> | **3** | #68 |
 | 8 | [Abdifitah Abdulkadir](https://github.com/abdifitahaa) <sub>&#64;abdifitahaa</sub> | **3** | #87 |
 | 9 | [Abdirahman yonis](https://github.com/ibnuyoniz) <sub>&#64;ibnuyoniz</sub> | **3** | #105 |
 | 10 | [Memo](https://github.com/mukhtar199) <sub>&#64;mukhtar199</sub> | **3** | #215 |

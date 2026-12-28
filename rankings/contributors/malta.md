@@ -360,11 +360,11 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/dalerank"><img src="https://avatars.githubusercontent.com/u/918081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalerank"><b>dalerank</b></a><br><sub>&#64;dalerank · 146 followers</sub></td>
-<td align="right"><b>797</b></td>
-<td align="right">625</td>
+<td align="right"><b>805</b></td>
+<td align="right">587</td>
 <td align="right">49</td>
-<td align="right">14</td>
-<td align="right">90</td>
+<td align="right">17</td>
+<td align="right">133</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1735,9 +1735,9 @@
 | 5 | [Laniakea Kamasylvia](https://github.com/kamasylvia) <sub>&#64;kamasylvia</sub> | **241** | #10 |
 | 6 | [Oguzhan](https://github.com/0zzyM) <sub>&#64;0zzyM</sub> | **209** | #37 |
 | 7 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **191** | #5 |
-| 8 | [Pablo Agustin Cabrera](https://github.com/pablocabrera85) <sub>&#64;pablocabrera85</sub> | **127** | #64 |
-| 9 | [Sergio Muriana](https://github.com/smuriana) <sub>&#64;smuriana</sub> | **126** | #108 |
-| 10 | [Sergei Romanchuk](https://github.com/GefMar) <sub>&#64;GefMar</sub> | **95** | #26 |
+| 8 | [dalerank](https://github.com/dalerank) <sub>&#64;dalerank</sub> | **133** | #38 |
+| 9 | [Pablo Agustin Cabrera](https://github.com/pablocabrera85) <sub>&#64;pablocabrera85</sub> | **127** | #64 |
+| 10 | [Sergio Muriana](https://github.com/smuriana) <sub>&#64;smuriana</sub> | **126** | #108 |
 
 </details>
 

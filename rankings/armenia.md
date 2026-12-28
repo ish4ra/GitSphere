@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/lotsoftick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lotsoftick/openclaw_client"><b>lotsoftick/openclaw&#95;client</b></a><br><sub>OpenClaw web client</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">24</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/awesome-standards"><b>donbarbos/awesome-standards</b></a><br><sub>A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specificatio…</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">15</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -735,14 +735,14 @@
 | Python | 14 | ████████ | 9.5k | #11 <a href="https://github.com/ai-forever/ru-gpts">ai-forever/ru-gpts</a> |
 | Rust | 12 | ██████▉ | 5.6k | #37 <a href="https://github.com/sotowei1991/redgiant-magic-bullet-denoiser-iii">sotowei1991/redgiant-magic-bullet-denoi…</a> |
 | Kotlin | 11 | ██████▎ | 5.7k | #19 <a href="https://github.com/robertlevonyan/material-chip-view">robertlevonyan/material-chip-view</a> |
-| TypeScript | 9 | █████▏ | 13k | #2 <a href="https://github.com/suren-atoyan/monaco-react">suren-atoyan/monaco-react</a> |
+| TypeScript | 8 | ████▋ | 13k | #2 <a href="https://github.com/suren-atoyan/monaco-react">suren-atoyan/monaco-react</a> |
 | JavaScript | 8 | ████▋ | 6.8k | #5 <a href="https://github.com/screeps/screeps">screeps/screeps</a> |
 | Java | 7 | ████ | 6.3k | #12 <a href="https://github.com/armcha/Space-Navigation-View">armcha/Space-Navigation-View</a> |
 | C# | 6 | ███▍ | 12k | #1 <a href="https://github.com/nopSolutions/nopCommerce">nopSolutions/nopCommerce</a> |
 | C++ | 5 | ██▉ | 7.3k | #3 <a href="https://github.com/unum-cloud/USearch">unum-cloud/USearch</a> |
 | Jupyter Notebook | 5 | ██▉ | 5.5k | #9 <a href="https://github.com/ai-forever/Kandinsky-2">ai-forever/Kandinsky-2</a> |
+| No language detected | 4 | ██▎ | 5.3k | #4 <a href="https://github.com/ivbeg/awesome-status-pages">ivbeg/awesome-status-pages</a> |
 | Swift | 4 | ██▎ | 4.3k | #6 <a href="https://github.com/khoren93/SwiftHub">khoren93/SwiftHub</a> |
-| No language detected | 3 | █▊ | 5.1k | #4 <a href="https://github.com/ivbeg/awesome-status-pages">ivbeg/awesome-status-pages</a> |
 | HTML | 3 | █▊ | 4.1k | #7 <a href="https://github.com/modularcode/modular-admin-html">modularcode/modular-admin-html</a> |
 | C | 3 | █▊ | 4.0k | #10 <a href="https://github.com/vtereshkov/umka-lang">vtereshkov/umka-lang</a> |
 | PHP | 3 | █▊ | 2.1k | #16 <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder">khanamiryan/php-qrcode-detector-decoder</a> |
@@ -760,9 +760,9 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 253 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 254 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 25 of 135 in round 1.
+- **Location discovery:** term 27 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

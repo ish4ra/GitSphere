@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">1,760</td>
+<td align="right">1,763</td>
 <td>JavaScript</td>
 </tr>
 <tr>

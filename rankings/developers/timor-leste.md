@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;392 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;390 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">53</td>
 <td><sub>Timor Leste</sub></td>
 </tr>

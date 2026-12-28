@@ -925,7 +925,7 @@
 | 283 | [Mervin Katjouanga](https://github.com/MervinKay) <sub>&#64;MervinKay</sub> | **3** | 0 | <sub>Namibia</sub> |
 | 284 | [Martin Aoseb](https://github.com/MTCNam) <sub>&#64;MTCNam</sub> | **3** | 0 | <sub>Swakopmund/Namibia</sub> |
 | 285 | [Black&#95;Wolf](https://github.com/TheFirstVictor) <sub>&#64;TheFirstVictor</sub> | **3** | 0 | <sub>Namibia</sub> |
-| 286 | [TAKUDZWA BRANDON KUCHERERA](https://github.com/kuchbestylin) <sub>&#64;kuchbestylin</sub> | **2** | 44 | <sub>Windhoek, Namibia</sub> |
+| 286 | [TAKUDZWA BRANDON KUCHERERA](https://github.com/kuchbestylin) <sub>&#64;kuchbestylin</sub> | **2** | 45 | <sub>Windhoek, Namibia</sub> |
 | 287 | [Samshingenge](https://github.com/Samshingenge) <sub>&#64;Samshingenge</sub> | **2** | 39 | <sub>Windhoek , Namibia</sub> |
 | 288 | [Schultz RL](https://github.com/Schultzlm) <sub>&#64;Schultzlm</sub> | **2** | 33 | <sub>Katima Mulilo, Namibia</sub> |
 | 289 | [Tangeni Matheus](https://github.com/Math0202) <sub>&#64;Math0202</sub> | **2** | 32 | <sub>Namibia, Windhoek</sub> |

@@ -60,22 +60,22 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes</sub></td>
-<td align="right"><b>2,228</b></td>
+<td align="right"><b>2,227</b></td>
 <td align="right">311</td>
 <td><sub>Neuquen-Neuquen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/gerMdz"><img src="https://avatars.githubusercontent.com/u/59092100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerMdz"><b>gerMdz</b></a><br><sub>&#64;gerMdz</sub></td>
-<td align="right"><b>1,992</b></td>
+<td align="right"><b>1,991</b></td>
 <td align="right">92</td>
 <td><sub>Argentina / Mendoza</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/FrMahon"><img src="https://avatars.githubusercontent.com/u/169620028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrMahon"><b>Francisco Mahon</b></a><br><sub>&#64;FrMahon</sub></td>
-<td align="right"><b>1,837</b></td>
-<td align="right">6</td>
+<td align="right"><b>1,836</b></td>
+<td align="right">7</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/choidavid4"><img src="https://avatars.githubusercontent.com/u/64930044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/choidavid4"><b>David Choi</b></a><br><sub>&#64;choidavid4</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">16</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/carolinabentresca"><img src="https://avatars.githubusercontent.com/u/88462536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carolinabentresca"><b>Carolina Bentresca</b></a><br><sub>&#64;carolinabentresca</sub></td>
-<td align="right"><b>1,153</b></td>
+<td align="right"><b>1,152</b></td>
 <td align="right">0</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MarianoVilla"><img src="https://avatars.githubusercontent.com/u/44660612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarianoVilla"><b>Mariano Villa</b></a><br><sub>&#64;MarianoVilla</sub></td>
-<td align="right"><b>1,038</b></td>
+<td align="right"><b>1,041</b></td>
 <td align="right">45</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/valentinawerle"><img src="https://avatars.githubusercontent.com/u/147965244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentinawerle"><b>Valentina Werle</b></a><br><sub>&#64;valentinawerle</sub></td>
-<td align="right"><b>1,026</b></td>
+<td align="right"><b>1,027</b></td>
 <td align="right">7</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/andresriancho"><img src="https://avatars.githubusercontent.com/u/865200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresriancho"><b>Andres Riancho</b></a><br><sub>&#64;andresriancho</sub></td>
-<td align="right"><b>1,002</b></td>
+<td align="right"><b>1,003</b></td>
 <td align="right">109</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/GEJ1"><img src="https://avatars.githubusercontent.com/u/8774034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GEJ1"><b>Gustavo Ezequiel Juantorena</b></a><br><sub>&#64;GEJ1</sub></td>
-<td align="right"><b>582</b></td>
+<td align="right"><b>583</b></td>
 <td align="right">70</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>

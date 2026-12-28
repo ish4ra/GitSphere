@@ -1270,7 +1270,7 @@
 | 620 | [Alexey Rehov](https://github.com/Zorato) <sub>&#64;Zorato</sub> | **11** | 14 | <sub>Riga, Latvia</sub> |
 | 621 | [Aleksejs Karelins](https://github.com/Wolferado) <sub>&#64;Wolferado</sub> | **11** | 12 | <sub>Latvia</sub> |
 | 622 | [Kirils Sivokozs](https://github.com/MadCat9k) <sub>&#64;MadCat9k</sub> | **11** | 11 | <sub>Riga, Latvia</sub> |
-| 623 | [Marcis Luksevics](https://github.com/mluksevics) <sub>&#64;mluksevics</sub> | **11** | 10 | <sub>Latvia</sub> |
+| 623 | [Marcis Luksevics](https://github.com/mluksevics) <sub>&#64;mluksevics</sub> | **11** | 11 | <sub>Latvia</sub> |
 | 624 | [Aleksejs Mjaliks](https://github.com/amjaliks) <sub>&#64;amjaliks</sub> | **11** | 9 | <sub>Sigulda, Latvia</sub> |
 | 625 | [Farrux](https://github.com/Farrux-webs) <sub>&#64;Farrux-webs</sub> | **11** | 9 | <sub>RIga</sub> |
 | 626 | [Romans](https://github.com/romark21) <sub>&#64;romark21</sub> | **11** | 9 | <sub>Riga, Latvija</sub> |

@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GYOM15"><b>Guy Olivier Millimouno</b></a><br><sub>&#64;GYOM15</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">34</td>
+<td align="right">31</td>
 <td><sub>Guinea/Conakry</sub></td>
 </tr>
 <tr>

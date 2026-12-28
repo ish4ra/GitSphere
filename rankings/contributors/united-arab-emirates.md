@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;560k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;561k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AE.json">JSON</a>
 
 </div>
 
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/imMamdouhaboammar"><img src="https://avatars.githubusercontent.com/u/58908124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imMamdouhaboammar"><b>Mamdouh Aboammar</b></a><br><sub>&#64;imMamdouhaboammar · 86 followers</sub></td>
+<td><a href="https://github.com/imMamdouhaboammar"><img src="https://avatars.githubusercontent.com/u/58908124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imMamdouhaboammar"><b>Mamdouh Aboammar</b></a><br><sub>&#64;imMamdouhaboammar · 85 followers</sub></td>
 <td align="right"><b>9,940</b></td>
 <td align="right">7,403</td>
 <td align="right">1,309</td>
@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/mohdibntarek"><img src="https://avatars.githubusercontent.com/u/19524993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohdibntarek"><b>Mohamed Tarek</b></a><br><sub>&#64;mohdibntarek · 155 followers</sub></td>
+<td align="right"><b>3,837</b></td>
+<td align="right">2,817</td>
+<td align="right">856</td>
+<td align="right">1</td>
+<td align="right">150</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/DeadPackets"><img src="https://avatars.githubusercontent.com/u/16590690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeadPackets"><b>DeadPackets</b></a><br><sub>&#64;DeadPackets · 114 followers</sub></td>
 <td align="right"><b>3,593</b></td>
 <td align="right">3,061</td>
@@ -286,7 +295,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/joeVenner"><img src="https://avatars.githubusercontent.com/u/61122897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeVenner"><b>JoeVenner</b></a><br><sub>&#64;joeVenner · 151 followers</sub></td>
 <td align="right"><b>3,224</b></td>
 <td align="right">2,640</td>
@@ -295,7 +304,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/robinebers"><img src="https://avatars.githubusercontent.com/u/16515780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robinebers"><b>Robin Ebers</b></a><br><sub>&#64;robinebers · 259 followers</sub></td>
 <td align="right"><b>3,143</b></td>
 <td align="right">2,045</td>
@@ -304,7 +313,7 @@
 <td align="right">177</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/dhruvin-sarkar"><img src="https://avatars.githubusercontent.com/u/237461796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhruvin-sarkar"><b>Dhruvin Sarkar</b></a><br><sub>&#64;dhruvin-sarkar · 138 followers</sub></td>
 <td align="right"><b>3,080</b></td>
 <td align="right">3,001</td>
@@ -313,22 +322,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anefzaoui"><b>Ahmed Nefzaoui</b></a><br><sub>&#64;anefzaoui · 679 followers</sub></td>
 <td align="right"><b>3,077</b></td>
 <td align="right">1,423</td>
 <td align="right">1,087</td>
 <td align="right">20</td>
 <td align="right">450</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/mohdibntarek"><img src="https://avatars.githubusercontent.com/u/19524993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohdibntarek"><b>Mohamed Tarek</b></a><br><sub>&#64;mohdibntarek · 155 followers</sub></td>
-<td align="right"><b>2,927</b></td>
-<td align="right">2,059</td>
-<td align="right">711</td>
-<td align="right">1</td>
-<td align="right">144</td>
 </tr>
 <tr>
 <td align="right">35</td>

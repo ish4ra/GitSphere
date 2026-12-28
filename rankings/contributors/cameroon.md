@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,409 followers</sub></td>
+<td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,408 followers</sub></td>
 <td align="right"><b>1,505</b></td>
 <td align="right">1,241</td>
 <td align="right">132</td>
@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 119 followers</sub></td>
+<td align="right"><b>1,317</b></td>
+<td align="right">718</td>
+<td align="right">223</td>
+<td align="right">219</td>
+<td align="right">151</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/t-desmond"><img src="https://avatars.githubusercontent.com/u/180980225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t-desmond"><b>Tardzenyuy Desmond</b></a><br><sub>&#64;t-desmond · 17 followers</sub></td>
 <td align="right"><b>1,284</b></td>
 <td align="right">934</td>
@@ -367,7 +376,7 @@
 <td align="right">88</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/TIZIHMARKP"><img src="https://avatars.githubusercontent.com/u/172520359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TIZIHMARKP"><b>TIZIH MARK MARKO</b></a><br><sub>&#64;TIZIHMARKP · 43 followers</sub></td>
 <td align="right"><b>1,277</b></td>
 <td align="right">1,230</td>
@@ -376,22 +385,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/afuhflynn"><img src="https://avatars.githubusercontent.com/u/138466374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afuhflynn"><b>Afuh Flynn</b></a><br><sub>&#64;afuhflynn · 34 followers</sub></td>
 <td align="right"><b>1,243</b></td>
 <td align="right">965</td>
 <td align="right">216</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/Awambeng"><img src="https://avatars.githubusercontent.com/u/114798938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awambeng"><b>Awambeng</b></a><br><sub>&#64;Awambeng · 119 followers</sub></td>
-<td align="right"><b>1,225</b></td>
-<td align="right">647</td>
-<td align="right">222</td>
-<td align="right">194</td>
-<td align="right">155</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -431,21 +431,21 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn · 126 followers</sub></td>
-<td align="right"><b>1,127</b></td>
-<td align="right">927</td>
-<td align="right">139</td>
-<td align="right">0</td>
-<td align="right">2</td>
+<td><a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bansikah22"><b>Noel Bansikah</b></a><br><sub>&#64;bansikah22 · 101 followers</sub></td>
+<td align="right"><b>1,136</b></td>
+<td align="right">972</td>
+<td align="right">102</td>
+<td align="right">10</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bansikah22"><b>Noel Bansikah</b></a><br><sub>&#64;bansikah22 · 101 followers</sub></td>
-<td align="right"><b>1,103</b></td>
-<td align="right">932</td>
-<td align="right">108</td>
-<td align="right">10</td>
-<td align="right">21</td>
+<td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn · 126 followers</sub></td>
+<td align="right"><b>1,118</b></td>
+<td align="right">913</td>
+<td align="right">146</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -1887,13 +1887,13 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Christian Yemele](https://github.com/Christiantyemele) <sub>&#64;Christiantyemele</sub> | **237** | #12 |
-| 🥈 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **216** | #34 |
-| 🥉 | [Maxime NGOE](https://github.com/mngoe) <sub>&#64;mngoe</sub> | **210** | #143 |
-| 4 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **194** | #41 |
+| 🥈 | [Awambeng](https://github.com/Awambeng) <sub>&#64;Awambeng</sub> | **219** | #38 |
+| 🥉 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **216** | #34 |
+| 4 | [Maxime NGOE](https://github.com/mngoe) <sub>&#64;mngoe</sub> | **210** | #143 |
 | 5 | [JU-NINE NGU CHO](https://github.com/chojuninengu) <sub>&#64;chojuninengu</sub> | **185** | #5 |
 | 6 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **120** | #36 |
 | 7 | [Boris Gautier](https://github.com/BorisGautier) <sub>&#64;BorisGautier</sub> | **116** | #78 |
-| 8 | [Tardzenyuy Desmond](https://github.com/t-desmond) <sub>&#64;t-desmond</sub> | **114** | #38 |
+| 8 | [Tardzenyuy Desmond](https://github.com/t-desmond) <sub>&#64;t-desmond</sub> | **114** | #39 |
 | 9 | [Arthur Ndefokou](https://github.com/ndefokou) <sub>&#64;ndefokou</sub> | **108** | #113 |
 | 10 | [tegha-romeo](https://github.com/tegha-romeo) <sub>&#64;tegha-romeo</sub> | **103** | #249 |
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,424 of 2,449 discovered developers (1,025 awaiting measurement).
+- **Measured:** 1,424 of 2,474 discovered developers (1,050 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 23 of 115 in round 1.

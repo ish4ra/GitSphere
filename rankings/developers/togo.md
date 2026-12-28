@@ -929,8 +929,8 @@
 | 287 | [Felix Fale](https://github.com/Felix-fale) <sub>&#64;Felix-fale</sub> | **5** | 62 | <sub>Lomé-Togo</sub> |
 | 288 | [daniwxcode](https://github.com/daniwxcode) <sub>&#64;daniwxcode</sub> | **5** | 59 | <sub>Lomé, Togo</sub> |
 | 289 | [Tchalim Sam tanguy](https://github.com/kirinryu-dev) <sub>&#64;kirinryu-dev</sub> | **5** | 59 | <sub>Lome-Togo</sub> |
-| 290 | [Junior MENSAH](https://github.com/mainframe95) <sub>&#64;mainframe95</sub> | **5** | 46 | <sub>lomé, TOGO</sub> |
-| 291 | [Dieu donné K. Jules MILEGNE](https://github.com/Godwin-Jules) <sub>&#64;Godwin-Jules</sub> | **5** | 44 | <sub>Lomé - Togo</sub> |
+| 290 | [Dieu donné K. Jules MILEGNE](https://github.com/Godwin-Jules) <sub>&#64;Godwin-Jules</sub> | **5** | 47 | <sub>Lomé - Togo</sub> |
+| 291 | [Junior MENSAH](https://github.com/mainframe95) <sub>&#64;mainframe95</sub> | **5** | 46 | <sub>lomé, TOGO</sub> |
 | 292 | [Justin MONDJI](https://github.com/Dev14Justin) <sub>&#64;Dev14Justin</sub> | **5** | 43 | <sub>Togo</sub> |
 | 293 | [Mogao Patrick](https://github.com/Topboy77Mp) <sub>&#64;Topboy77Mp</sub> | **5** | 41 | <sub>Lome-togo</sub> |
 | 294 | [Essomondjona Herman TCHETCHE](https://github.com/htchetchebuilds) <sub>&#64;htchetchebuilds</sub> | **5** | 39 | <sub>Lome, Togo</sub> |

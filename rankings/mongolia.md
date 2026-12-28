@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MN.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/shinebayar-g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shinebayar-g/ufw-docker-automated"><b>shinebayar-g/ufw-docker-automated</b></a><br><sub>Manage UFW (Uncomplicated Firewall) rules for Docker containers.</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
@@ -738,7 +738,7 @@
 | Dart | 12 | ██████▉ | 1.0k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | PHP | 6 | ███▍ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
 | No language detected | 6 | ███▍ | 78 | #52 <a href="https://github.com/DL-Circle/3D-DDPM">DL-Circle/3D-DDPM</a> |
-| Go | 4 | ██▎ | 338 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |
+| Go | 4 | ██▎ | 337 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |
 | Python | 4 | ██▎ | 239 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
 | Shell | 4 | ██▎ | 68 | #47 <a href="https://github.com/tortuvshin/installer">tortuvshin/installer</a> |
 | Jupyter Notebook | 3 | █▊ | 71 | #33 <a href="https://github.com/sharavsambuu/mongolian-text-classification">sharavsambuu/mongolian-text-classificat…</a> |

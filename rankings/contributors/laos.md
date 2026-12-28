@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/SouksavathPMS"><img src="https://avatars.githubusercontent.com/u/91107096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouksavathPMS"><b>KYE</b></a><br><sub>&#64;SouksavathPMS · 4 followers</sub></td>
+<td><a href="https://github.com/SouksavathPMS"><img src="https://avatars.githubusercontent.com/u/91107096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouksavathPMS"><b>KYE</b></a><br><sub>&#64;SouksavathPMS · 3 followers</sub></td>
 <td align="right"><b>1,305</b></td>
 <td align="right">1,238</td>
 <td align="right">14</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med1213"><b>Med</b></a><br><sub>&#64;med1213 · 8 followers</sub></td>
+<td><a href="https://github.com/med1213"><img src="https://avatars.githubusercontent.com/u/68408358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med1213"><b>Med</b></a><br><sub>&#64;med1213 · 7 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">94</td>
 <td align="right">1</td>

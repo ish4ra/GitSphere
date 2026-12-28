@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/KaraBala10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaraBala10/whatsapp-audio-stickers"><b>KaraBala10/whatsapp-audio-stickers</b></a><br><sub>🔊 Make WhatsApp stickers that talk! Turn any video, image or GIF into a sticker with sound and send it straight from W…</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Zaid-Al-Habbal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaid-Al-Habbal/cham-city-3D"><b>Zaid-Al-Habbal/cham-city-3D</b></a><br><sub>An open-source cross-platforms 3D simulation of Cham City Center, a mall located in Damascus, Syria.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">1</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/KaraBala10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaraBala10/whatsapp-audio-stickers"><b>KaraBala10/whatsapp-audio-stickers</b></a><br><sub>🔊 Make WhatsApp stickers that talk! Turn any video, image or GIF into a sticker with sound and send it straight from W…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
-| JavaScript | 13 | █████▌ | 994 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
+| JavaScript | 13 | █████▌ | 995 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
 | TypeScript | 8 | ███▍ | 592 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |

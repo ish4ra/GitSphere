@@ -281,7 +281,7 @@
   {"rank":272,"id":"MDQ6VXNlcjM3NDk0MzA=","login":"Nenirey","name":"Reinier Romero Mir","url":"https://github.com/Nenirey","avatarUrl":"https://avatars.githubusercontent.com/u/3749430?s=80&v=4","followers":31,"publicRepos":21,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":273,"id":"MDQ6VXNlcjQ5MzI4OTUw","login":"cathydev","name":"Catherine","url":"https://github.com/cathydev","avatarUrl":"https://avatars.githubusercontent.com/u/49328950?s=80&v=4","followers":31,"publicRepos":19,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":274,"id":"U_kgDOBZxLQg","login":"Yeraldi29","name":"Yeraldi Mujica","url":"https://github.com/Yeraldi29","avatarUrl":"https://avatars.githubusercontent.com/u/94128962?s=80&v=4","followers":31,"publicRepos":18,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
-  {"rank":275,"id":"MDQ6VXNlcjc1Mjg2NjQ5","login":"newmanls","name":"Newman Sánchez","url":"https://github.com/newmanls","avatarUrl":"https://avatars.githubusercontent.com/u/75286649?s=80&v=4","followers":31,"publicRepos":14,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
+  {"rank":275,"id":"MDQ6VXNlcjc1Mjg2NjQ5","login":"newmanls","name":"Newman Sánchez","url":"https://github.com/newmanls","avatarUrl":"https://avatars.githubusercontent.com/u/75286649?s=80&v=4","followers":31,"publicRepos":14,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":276,"id":"MDQ6VXNlcjQ2MDA3NDcw","login":"rodolfomayora","name":"Rodolfo Mayora Pereda","url":"https://github.com/rodolfomayora","avatarUrl":"https://avatars.githubusercontent.com/u/46007470?s=80&v=4","followers":31,"publicRepos":12,"location":"Catia la Mar, Vargas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
   {"rank":277,"id":"MDQ6VXNlcjEwMzY0Njg=","login":"mmujica","name":"Manuel Mujica","url":"https://github.com/mmujica","avatarUrl":"https://avatars.githubusercontent.com/u/1036468?s=80&v=4","followers":31,"publicRepos":4,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":278,"id":"MDQ6VXNlcjE5NjkxMQ==","login":"apostols","name":"Juan Angulo Moreno","url":"https://github.com/apostols","avatarUrl":"https://avatars.githubusercontent.com/u/196911?s=80&v=4","followers":31,"publicRepos":3,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI3ODkyNzE=","login":"jlctmaster","name":"Jorge Colmenarez","url":"https://github.com/jlctmaster","avatarUrl":"https://avatars.githubusercontent.com/u/2789271?s=80&v=4","followers":11,"publicRepos":16,"location":"Portuguesa - Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQ5MDc2MTAx","login":"lewisggp","name":"Lewis Garcia","url":"https://github.com/lewisggp","avatarUrl":"https://avatars.githubusercontent.com/u/49076101?s=80&v=4","followers":11,"publicRepos":16,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "107dacf7d3c03288",
-"updatedAt": "2026-12-28T04:55:53.135Z",
+"contentHash": "c3afd61e795917ed",
+"updatedAt": "2026-12-28T07:00:20.052Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T04:55:53.135Z"
+"generatedAt": "2026-12-28T07:00:20.052Z"
 }

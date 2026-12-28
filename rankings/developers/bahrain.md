@@ -752,7 +752,7 @@
 | 118 | [iTroy](https://github.com/iTroy0) <sub>&#64;iTroy0</sub> | **10** | 5 | <sub>Bahrain</sub> |
 | 119 | [Norain Almajed](https://github.com/NorainAlmajed) <sub>&#64;NorainAlmajed</sub> | **10** | 5 | <sub>Bahrain</sub> |
 | 120 | [Jean Austin Rodriguez](https://github.com/jeanEUB) <sub>&#64;jeanEUB</sub> | **10** | 3 | <sub>Bahrain</sub> |
-| 121 | [Khalil Habib](https://github.com/KhalilTB) <sub>&#64;KhalilTB</sub> | **10** | 3 | <sub>Bahrain</sub> |
+| 121 | [Khabib](https://github.com/KhalilTB) <sub>&#64;KhalilTB</sub> | **10** | 3 | <sub>Bahrain</sub> |
 | 122 | [Manal Albalushi](https://github.com/manal312) <sub>&#64;manal312</sub> | **10** | 3 | <sub>Bahrain</sub> |
 | 123 | [Khalil Khunji](https://github.com/KhalilKhunji) <sub>&#64;KhalilKhunji</sub> | **9** | 89 | <sub>Bahrain</sub> |
 | 124 | [Husain Al Abbood](https://github.com/husainkarim) <sub>&#64;husainkarim</sub> | **9** | 28 | <sub>Bahrain</sub> |

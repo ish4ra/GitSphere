@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/minlwin"><img src="https://avatars.githubusercontent.com/u/1300121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minlwin"><b>Min Lwin</b></a><br><sub>&#64;minlwin</sub></td>
-<td align="right"><b>1,208</b></td>
+<td align="right"><b>1,209</b></td>
 <td align="right">102</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -486,24 +486,24 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channyeintun"><b>Chan Nyein Tun</b></a><br><sub>&#64;channyeintun</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">291</td>
+<td><sub>Mandalay, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/soesandarwin2201"><img src="https://avatars.githubusercontent.com/u/111097127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soesandarwin2201"><b>Soe Sandar Win</b></a><br><sub>&#64;soesandarwin2201</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">87</td>
 <td><sub>myanmar,mandalay</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/dev-mgkaung"><img src="https://avatars.githubusercontent.com/u/47854201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-mgkaung"><b>Mg Kaung ( Dev MK )</b></a><br><sub>&#64;dev-mgkaung</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">71</td>
 <td><sub>Yangon</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channyeintun"><b>Chan Nyein Tun</b></a><br><sub>&#64;channyeintun</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">291</td>
-<td><sub>Mandalay, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

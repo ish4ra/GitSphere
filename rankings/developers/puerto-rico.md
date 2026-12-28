@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/SolAZDev"><img src="https://avatars.githubusercontent.com/u/6070602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SolAZDev"><b>Carlos Orama</b></a><br><sub>&#64;SolAZDev</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

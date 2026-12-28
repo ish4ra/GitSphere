@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,893 followers</sub></td>
+<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,896 followers</sub></td>
 <td align="right"><b>1,856</b></td>
 <td align="right">1,770</td>
 <td align="right">0</td>
@@ -197,15 +197,6 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson · 104 followers</sub></td>
-<td align="right"><b>793</b></td>
-<td align="right">720</td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/martin-codex3"><img src="https://avatars.githubusercontent.com/u/221571222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-codex3"><b>Martin Silungwe</b></a><br><sub>&#64;martin-codex3 · 0 followers</sub></td>
 <td align="right"><b>754</b></td>
 <td align="right">750</td>
@@ -214,13 +205,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/lcfranklin"><img src="https://avatars.githubusercontent.com/u/167520697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lcfranklin"><b>Franklin</b></a><br><sub>&#64;lcfranklin · 1 followers</sub></td>
 <td align="right"><b>745</b></td>
 <td align="right">506</td>
 <td align="right">225</td>
 <td align="right">7</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson · 104 followers</sub></td>
+<td align="right"><b>738</b></td>
+<td align="right">667</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1780,7 +1780,7 @@
 | 🥇 | [Mclean Kasambala](https://github.com/mcleanka) <sub>&#64;mcleanka</sub> | **391** | #1 |
 | 🥈 | [Troy Kunsauka](https://github.com/priam1247) <sub>&#64;priam1247</sub> | **369** | #10 |
 | 🥉 | [Jelome Ngamuti](https://github.com/jelome265) <sub>&#64;jelome265</sub> | **302** | #7 |
-| 4 | [Franklin](https://github.com/lcfranklin) <sub>&#64;lcfranklin</sub> | **225** | #22 |
+| 4 | [Franklin](https://github.com/lcfranklin) <sub>&#64;lcfranklin</sub> | **225** | #21 |
 | 5 | [Alexmwalec](https://github.com/alexmwalec) <sub>&#64;alexmwalec</sub> | **161** | #17 |
 | 6 | [Medson Kasese](https://github.com/MedsonKasese) <sub>&#64;MedsonKasese</sub> | **156** | #13 |
 | 7 | [Daniel Justin](https://github.com/uniquedj95) <sub>&#64;uniquedj95</sub> | **148** | #16 |

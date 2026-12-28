@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 34 followers</sub></td>
+<td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 32 followers</sub></td>
 <td align="right"><b>1,568</b></td>
 <td align="right">1,160</td>
 <td align="right">173</td>

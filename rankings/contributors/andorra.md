@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 498</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 221</sub> |
+| <a href="../andorra.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/andorra.md">👥<br><sub>Developers</sub><br><sub>🟢 502</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 221</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>221</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;106k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>221</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;106k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 297 followers</sub></td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 298 followers</sub></td>
 <td align="right"><b>59,747</b></td>
 <td align="right">59,225</td>
 <td align="right">504</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda · 29 followers</sub></td>
+<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda · 31 followers</sub></td>
 <td align="right"><b>729</b></td>
 <td align="right">642</td>
 <td align="right">52</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Rokem89"><img src="https://avatars.githubusercontent.com/u/177929744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rokem89"><b>Elies R</b></a><br><sub>&#64;Rokem89 · 4 followers</sub></td>
+<td><a href="https://github.com/Rokem89"><img src="https://avatars.githubusercontent.com/u/177929744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rokem89"><b>Elies R</b></a><br><sub>&#64;Rokem89 · 2 followers</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">230</td>
 <td align="right">183</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/FaZeTitans"><img src="https://avatars.githubusercontent.com/u/39236593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaZeTitans"><b>Axel DA SILVA</b></a><br><sub>&#64;FaZeTitans · 2 followers</sub></td>
+<td><a href="https://github.com/FaZeTitans"><img src="https://avatars.githubusercontent.com/u/39236593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaZeTitans"><b>Axel DA SILVA</b></a><br><sub>&#64;FaZeTitans · 1 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">98</td>
 <td align="right">3</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/peg500and"><img src="https://avatars.githubusercontent.com/u/44753255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peg500and"><b>Erol GIRAUDY</b></a><br><sub>&#64;peg500and · 1 followers</sub></td>
+<td><a href="https://github.com/peg500and"><img src="https://avatars.githubusercontent.com/u/44753255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peg500and"><b>Erol GIRAUDY</b></a><br><sub>&#64;peg500and · 2 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td align="right">6</td>
@@ -1117,8 +1117,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 498 of 498 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 498 of 502 discovered developers (4 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/iamnoseh"><img src="https://avatars.githubusercontent.com/u/189749801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamnoseh"><b>Noseh Taghaymurodzoda</b></a><br><sub>&#64;iamnoseh</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">17</td>
+<td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/usmonzo"><img src="https://avatars.githubusercontent.com/u/104492848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usmonzo"><b>Turaev Usmon</b></a><br><sub>&#64;usmonzo</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/FRahimov84"><img src="https://avatars.githubusercontent.com/u/40468693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FRahimov84"><b>Farrukhruz Rahimov</b></a><br><sub>&#64;FRahimov84</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">31</td>
 <td><sub>Dushanbe, Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/iamnoseh"><img src="https://avatars.githubusercontent.com/u/189749801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamnoseh"><b>Noseh Taghaymurodzoda</b></a><br><sub>&#64;iamnoseh</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
-<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

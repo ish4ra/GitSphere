@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Khiro95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Khiro95/Awqat-Salaat"><b>Khiro95/Awqat-Salaat</b></a><br><sub>A simple Windows widget to show the time of the next prayer alongside a countdown on the taskbar.</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
@@ -750,7 +750,7 @@
 | GDScript | 1 | ▎ | 368 | #31 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 320 | #35 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | Rust | 1 | ▎ | 286 | #40 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
-| C# | 1 | ▎ | 249 | #43 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
+| C# | 1 | ▎ | 250 | #43 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
 | C++ | 1 | ▎ | 196 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 167 | #65 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
 | Lua | 1 | ▎ | 146 | #75 <a href="https://github.com/bkader/Skada-WoTLK">bkader/Skada-WoTLK</a> |

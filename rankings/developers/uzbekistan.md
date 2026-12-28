@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Iqbolshoh"><img src="https://avatars.githubusercontent.com/u/148738947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iqbolshoh"><b>Iqbolshoh Ilhomjonov</b></a><br><sub>&#64;Iqbolshoh</sub></td>
-<td align="right"><b>2,304</b></td>
+<td align="right"><b>2,306</b></td>
 <td align="right">118</td>
 <td><sub>Uzbekistan, Samarqand city</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010</sub></td>
-<td align="right"><b>980</b></td>
+<td align="right"><b>981</b></td>
 <td align="right">192</td>
 <td><sub>uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/foregroundUser"><img src="https://avatars.githubusercontent.com/u/123409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foregroundUser"><b>Khasan</b></a><br><sub>&#64;foregroundUser</sub></td>
-<td align="right"><b>939</b></td>
+<td align="right"><b>940</b></td>
 <td align="right">25</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>

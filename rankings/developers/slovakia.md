@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tibbi"><img src="https://avatars.githubusercontent.com/u/528931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tibbi"><b>Tibor Kaputa</b></a><br><sub>&#64;tibbi</sub></td>
-<td align="right"><b>1,386</b></td>
+<td align="right"><b>1,387</b></td>
 <td align="right">25</td>
 <td><sub>Jasov, Slovakia</sub></td>
 </tr>
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/juffalow"><img src="https://avatars.githubusercontent.com/u/8142965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juffalow"><b>Matej Jellus</b></a><br><sub>&#64;juffalow</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">51</td>
+<td><sub>Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/potyl"><img src="https://avatars.githubusercontent.com/u/56197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/potyl"><b>Emmanuel Rodriguez</b></a><br><sub>&#64;potyl</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">67</td>
 <td><sub>Bratislava, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/juffalow"><img src="https://avatars.githubusercontent.com/u/8142965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juffalow"><b>Matej Jellus</b></a><br><sub>&#64;juffalow</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">51</td>
-<td><sub>Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>

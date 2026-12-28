@@ -892,7 +892,7 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Carol Abang Mosenki](https://github.com/Carol-A-Mosenki) <sub>&#64;Carol-A-Mosenki</sub> | **3** | 15 | <sub>Gaborone, Botswana</sub> |
 | 252 | [Ruby O Khupe](https://github.com/Rubywiz) <sub>&#64;Rubywiz</sub> | **3** | 15 | <sub>Gaborone,Botswana</sub> |
-| 253 | [Ineeleng Bagalatia](https://github.com/Juniorcarl) <sub>&#64;Juniorcarl</sub> | **3** | 13 | <sub>Gaborone,Botswana</sub> |
+| 253 | [Ineeleng Bagalatia](https://github.com/Juniorcarl) <sub>&#64;Juniorcarl</sub> | **3** | 14 | <sub>Gaborone,Botswana</sub> |
 | 254 | [McDavis100](https://github.com/McDavis100) <sub>&#64;McDavis100</sub> | **3** | 13 | <sub>Mogoditshane</sub> |
 | 255 | [Melchizedek Toteng](https://github.com/MelToteng) <sub>&#64;MelToteng</sub> | **3** | 13 | <sub>Gaborone, Botswana</sub> |
 | 256 | [Alexander Bray](https://github.com/alexbray45) <sub>&#64;alexbray45</sub> | **3** | 11 | <sub>Gaborone, Botswana</sub> |

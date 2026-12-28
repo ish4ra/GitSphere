@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/philemongloblehi"><img src="https://avatars.githubusercontent.com/u/20558479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philemongloblehi"><b>PHILEMON GLOBLEHI</b></a><br><sub>&#64;philemongloblehi</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">116</td>
-<td><sub>Ivory Coast</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/flavien-hugs"><img src="https://avatars.githubusercontent.com/u/38668816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flavien-hugs"><b>Flavien HUGS</b></a><br><sub>&#64;flavien-hugs</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">132</td>
 <td><sub>Abidjan - Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/philemongloblehi"><img src="https://avatars.githubusercontent.com/u/20558479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philemongloblehi"><b>PHILEMON GLOBLEHI</b></a><br><sub>&#64;philemongloblehi</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">116</td>
+<td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1669,7 +1669,7 @@
 | Abidjan | 630 | ████████ | #4 <a href="https://github.com/devakone">&#64;devakone</a> |
 | Abidjan Côte d&#39;Ivoire | 22 | ▎ | #1 <a href="https://github.com/Langageneo">&#64;Langageneo</a> |
 | Yamoussoukro | 16 | ▎ | #171 <a href="https://github.com/iDevo-ll">&#64;iDevo-ll</a> |
-| Abidjan - Côte d&#39;Ivoire | 10 | ▏ | #19 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
+| Abidjan - Côte d&#39;Ivoire | 10 | ▏ | #18 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
 | Abidjan Cote d&#39;ivoire | 10 | ▏ | #108 <a href="https://github.com/raucheacho">&#64;raucheacho</a> |
 | Cote d&#39;ivoire | 7 | ▏ | #222 <a href="https://github.com/seven-v73">&#64;seven-v73</a> |
 | Abidjan - Cote d&#39;Ivoire | 4 | ▏ | #47 <a href="https://github.com/ysrael-aime-ndri">&#64;ysrael-aime-ndri</a> |
@@ -1691,7 +1691,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,783 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 116 of 151 in round 1.
+- **Location discovery:** term 119 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

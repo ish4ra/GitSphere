@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/bngesp"><img src="https://avatars.githubusercontent.com/u/12564865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bngesp"><b>bassirou ngom</b></a><br><sub>&#64;bngesp</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">105</td>
+<td align="right">107</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>

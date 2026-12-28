@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergioRibera"><b>Sergio Alejandro Ribera Costa</b></a><br><sub>&#64;SergioRibera · 263 followers</sub></td>
+<td><a href="https://github.com/SergioRibera"><img src="https://avatars.githubusercontent.com/u/56278796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergioRibera"><b>Sergio Alejandro Ribera Costa</b></a><br><sub>&#64;SergioRibera · 264 followers</sub></td>
 <td align="right"><b>7,306</b></td>
 <td align="right">7,201</td>
 <td align="right">27</td>
@@ -939,7 +939,7 @@
 | 103 | [TeroRERO](https://github.com/terorero) <sub>&#64;terorero</sub> | **487** | 59 | 5 | 0 | 412 |
 | 104 | [AngheloJM](https://github.com/AngheloJM) <sub>&#64;AngheloJM</sub> | **482** | 399 | 73 | 0 | 0 |
 | 105 | [Pablo Ivan Chuquimia Huanca](https://github.com/pchuquimia) <sub>&#64;pchuquimia</sub> | **473** | 452 | 7 | 0 | 0 |
-| 106 | [Teddy Paz Muñoz](https://github.com/pazteddy) <sub>&#64;pazteddy</sub> | **465** | 457 | 3 | 0 | 0 |
+| 106 | [Teddy Paz Muñoz](https://github.com/pazteddy) <sub>&#64;pazteddy</sub> | **464** | 455 | 3 | 0 | 0 |
 | 107 | [Victor Chura](https://github.com/dscater) <sub>&#64;dscater</sub> | **464** | 443 | 0 | 0 | 0 |
 | 108 | [Jhonny Gary Mamani Cortez](https://github.com/garyMamaniCortez) <sub>&#64;garyMamaniCortez</sub> | **463** | 452 | 8 | 0 | 0 |
 | 109 | [Andres Merida](https://github.com/andresmerida) <sub>&#64;andresmerida</sub> | **456** | 243 | 194 | 0 | 10 |
@@ -1178,29 +1178,29 @@
 | 334 | [Carlos Daniel Kevin Apaza Villca](https://github.com/CarlosKApaza) <sub>&#64;CarlosKApaza</sub> | **150** | 134 | 0 | 0 | 1 |
 | 335 | [Diego Sarmiento](https://github.com/degosenpai211) <sub>&#64;degosenpai211</sub> | **150** | 124 | 10 | 0 | 0 |
 | 336 | [Leonel Chauca](https://github.com/LeonelChauca) <sub>&#64;LeonelChauca</sub> | **149** | 128 | 9 | 5 | 0 |
-| 337 | [Omar R Mamani](https://github.com/OmarRMC) <sub>&#64;OmarRMC</sub> | **149** | 120 | 22 | 0 | 0 |
-| 338 | [Jonathan Villanueva](https://github.com/jevillanueva) <sub>&#64;jevillanueva</sub> | **149** | 117 | 19 | 3 | 5 |
-| 339 | [Gustavo Villarroel Espinoza](https://github.com/MandragoraDev) <sub>&#64;MandragoraDev</sub> | **149** | 108 | 0 | 0 | 28 |
-| 340 | [omarhuanca](https://github.com/omarhuanca) <sub>&#64;omarhuanca</sub> | **149** | 99 | 34 | 10 | 0 |
-| 341 | [Oscar Denes Aguilar Soliz](https://github.com/xcharag) <sub>&#64;xcharag</sub> | **148** | 136 | 6 | 0 | 0 |
-| 342 | [Daniel Montecinos](https://github.com/daniel-m10) <sub>&#64;daniel-m10</sub> | **148** | 99 | 39 | 0 | 0 |
-| 343 | [Dani&#95;318](https://github.com/Dani3184) <sub>&#64;Dani3184</sub> | **147** | 141 | 0 | 0 | 0 |
-| 344 | [Ludwing Herrera Justiniano](https://github.com/Ludwingh28) <sub>&#64;Ludwingh28</sub> | **147** | 138 | 0 | 0 | 0 |
-| 345 | [mickychog](https://github.com/mickychog) <sub>&#64;mickychog</sub> | **147** | 118 | 17 | 4 | 0 |
-| 346 | [Fliox dev JC](https://github.com/d34903295-ux) <sub>&#64;d34903295-ux</sub> | **147** | 115 | 15 | 0 | 0 |
-| 347 | [Cristian Alexander Beltran Paco](https://github.com/Cristian-Beltran) <sub>&#64;Cristian-Beltran</sub> | **145** | 140 | 0 | 0 | 0 |
-| 348 | [Anthony B. Luizaga S.](https://github.com/BadiLuizaga) <sub>&#64;BadiLuizaga</sub> | **145** | 132 | 0 | 0 | 0 |
-| 349 | [Fernando](https://github.com/FershoUno) <sub>&#64;FershoUno</sub> | **144** | 129 | 4 | 0 | 0 |
-| 350 | [Ryan](https://github.com/rynrizn) <sub>&#64;rynrizn</sub> | **143** | 92 | 23 | 1 | 0 |
-| 351 | [Andres Escobar](https://github.com/Andevc) <sub>&#64;Andevc</sub> | **141** | 106 | 7 | 0 | 1 |
-| 352 | [Julio Oña](https://github.com/thinmanj) <sub>&#64;thinmanj</sub> | **140** | 129 | 2 | 0 | 1 |
-| 353 | [Cristian Canapi Madrid](https://github.com/CrisCanapi730) <sub>&#64;CrisCanapi730</sub> | **140** | 128 | 4 | 0 | 0 |
-| 354 | [Omar Gutiérrez Condori](https://github.com/omarmus) <sub>&#64;omarmus</sub> | **139** | 136 | 0 | 0 | 0 |
-| 355 | [Acedia](https://github.com/Acedi-a) <sub>&#64;Acedi-a</sub> | **139** | 127 | 0 | 0 | 0 |
-| 356 | [Gonzalo](https://github.com/Gonchi1414) <sub>&#64;Gonchi1414</sub> | **139** | 122 | 1 | 0 | 0 |
-| 357 | [Kevin B. Gomez Rocha](https://github.com/runinbk) <sub>&#64;runinbk</sub> | **139** | 119 | 7 | 0 | 0 |
-| 358 | [Francesca Antelo](https://github.com/francescaac190) <sub>&#64;francescaac190</sub> | **138** | 132 | 1 | 0 | 1 |
-| 359 | [Christian Torrico Avila](https://github.com/electricpants01) <sub>&#64;electricpants01</sub> | **138** | 116 | 16 | 0 | 0 |
+| 337 | [Jonathan Villanueva](https://github.com/jevillanueva) <sub>&#64;jevillanueva</sub> | **149** | 117 | 19 | 3 | 5 |
+| 338 | [Gustavo Villarroel Espinoza](https://github.com/MandragoraDev) <sub>&#64;MandragoraDev</sub> | **149** | 108 | 0 | 0 | 28 |
+| 339 | [omarhuanca](https://github.com/omarhuanca) <sub>&#64;omarhuanca</sub> | **149** | 99 | 34 | 10 | 0 |
+| 340 | [Oscar Denes Aguilar Soliz](https://github.com/xcharag) <sub>&#64;xcharag</sub> | **148** | 136 | 6 | 0 | 0 |
+| 341 | [Daniel Montecinos](https://github.com/daniel-m10) <sub>&#64;daniel-m10</sub> | **148** | 99 | 39 | 0 | 0 |
+| 342 | [Dani&#95;318](https://github.com/Dani3184) <sub>&#64;Dani3184</sub> | **147** | 141 | 0 | 0 | 0 |
+| 343 | [Ludwing Herrera Justiniano](https://github.com/Ludwingh28) <sub>&#64;Ludwingh28</sub> | **147** | 138 | 0 | 0 | 0 |
+| 344 | [mickychog](https://github.com/mickychog) <sub>&#64;mickychog</sub> | **147** | 118 | 17 | 4 | 0 |
+| 345 | [Fliox dev JC](https://github.com/d34903295-ux) <sub>&#64;d34903295-ux</sub> | **147** | 115 | 15 | 0 | 0 |
+| 346 | [Cristian Alexander Beltran Paco](https://github.com/Cristian-Beltran) <sub>&#64;Cristian-Beltran</sub> | **145** | 140 | 0 | 0 | 0 |
+| 347 | [Anthony B. Luizaga S.](https://github.com/BadiLuizaga) <sub>&#64;BadiLuizaga</sub> | **145** | 132 | 0 | 0 | 0 |
+| 348 | [Fernando](https://github.com/FershoUno) <sub>&#64;FershoUno</sub> | **144** | 129 | 4 | 0 | 0 |
+| 349 | [Ryan](https://github.com/rynrizn) <sub>&#64;rynrizn</sub> | **143** | 92 | 23 | 1 | 0 |
+| 350 | [Andres Escobar](https://github.com/Andevc) <sub>&#64;Andevc</sub> | **141** | 106 | 7 | 0 | 1 |
+| 351 | [Julio Oña](https://github.com/thinmanj) <sub>&#64;thinmanj</sub> | **140** | 129 | 2 | 0 | 1 |
+| 352 | [Cristian Canapi Madrid](https://github.com/CrisCanapi730) <sub>&#64;CrisCanapi730</sub> | **140** | 128 | 4 | 0 | 0 |
+| 353 | [Omar Gutiérrez Condori](https://github.com/omarmus) <sub>&#64;omarmus</sub> | **139** | 136 | 0 | 0 | 0 |
+| 354 | [Acedia](https://github.com/Acedi-a) <sub>&#64;Acedi-a</sub> | **139** | 127 | 0 | 0 | 0 |
+| 355 | [Gonzalo](https://github.com/Gonchi1414) <sub>&#64;Gonchi1414</sub> | **139** | 122 | 1 | 0 | 0 |
+| 356 | [Kevin B. Gomez Rocha](https://github.com/runinbk) <sub>&#64;runinbk</sub> | **139** | 119 | 7 | 0 | 0 |
+| 357 | [Francesca Antelo](https://github.com/francescaac190) <sub>&#64;francescaac190</sub> | **138** | 132 | 1 | 0 | 1 |
+| 358 | [Christian Torrico Avila](https://github.com/electricpants01) <sub>&#64;electricpants01</sub> | **138** | 116 | 16 | 0 | 0 |
+| 359 | [Omar R Mamani](https://github.com/OmarRMC) <sub>&#64;OmarRMC</sub> | **138** | 111 | 20 | 0 | 0 |
 | 360 | [Elmer](https://github.com/infcle) <sub>&#64;infcle</sub> | **138** | 101 | 12 | 0 | 0 |
 | 361 | [Paola Andrea Tapia Gareca](https://github.com/PaolaTapiaG) <sub>&#64;PaolaTapiaG</sub> | **136** | 131 | 0 | 0 | 0 |
 | 362 | [Ivan Martinez](https://github.com/jesulim) <sub>&#64;jesulim</sub> | **136** | 121 | 2 | 1 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,381 of 2,205 discovered developers (824 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 72 of 125 in round 1.
+- **Location discovery:** term 75 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

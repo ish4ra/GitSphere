@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Yizack"><img src="https://avatars.githubusercontent.com/u/16264115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yizack"><b>Yizack Rangel</b></a><br><sub>&#64;Yizack</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/kurai021"><img src="https://avatars.githubusercontent.com/u/1455724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurai021"><b>Richard Armuelles</b></a><br><sub>&#64;kurai021</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
@@ -1094,7 +1094,7 @@
 | 452 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **3** | 32 | <sub>Panama</sub> |
 | 453 | [Carlos Sisnett](https://github.com/csisnett) <sub>&#64;csisnett</sub> | **3** | 31 | <sub>Panama City, Panamá</sub> |
 | 454 | [Michael Chung](https://github.com/MagikMaik) <sub>&#64;MagikMaik</sub> | **3** | 28 | <sub>Panama</sub> |
-| 455 | [Alexis Liao](https://github.com/Alexisliao10) <sub>&#64;Alexisliao10</sub> | **3** | 26 | <sub>Panama</sub> |
+| 455 | [Alexis Liao](https://github.com/Alexisliao10) <sub>&#64;Alexisliao10</sub> | **3** | 27 | <sub>Panama</sub> |
 | 456 | [Angel](https://github.com/Angelcmp) <sub>&#64;Angelcmp</sub> | **3** | 25 | <sub>Panama, Panama City</sub> |
 | 457 | [Adal García](https://github.com/aodaru) <sub>&#64;aodaru</sub> | **3** | 25 | <sub>Panama</sub> |
 | 458 | [Bryan Quiroz](https://github.com/BQComm) <sub>&#64;BQComm</sub> | **3** | 25 | <sub>David City, Panama</sub> |

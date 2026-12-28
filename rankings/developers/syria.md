@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/amurru"><img src="https://avatars.githubusercontent.com/u/680105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amurru"><b>Ammar Zerouk</b></a><br><sub>&#64;amurru</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>Syria</sub></td>
 </tr>
 <tr>

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jawherr"><img src="https://avatars.githubusercontent.com/u/26824092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jawherr"><b>Jawher</b></a><br><sub>&#64;jawherr</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,233</b></td>
 <td align="right">85</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Nour-yahyaoui"><img src="https://avatars.githubusercontent.com/u/177131499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nour-yahyaoui"><b>Nour-Yahyaoui</b></a><br><sub>&#64;Nour-yahyaoui</sub></td>
-<td align="right"><b>1,142</b></td>
-<td align="right">47</td>
+<td align="right"><b>1,144</b></td>
+<td align="right">48</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403</sub></td>
-<td align="right"><b>1,008</b></td>
+<td align="right"><b>1,009</b></td>
 <td align="right">36</td>
 <td><sub>Gafsa-Tunisia</sub></td>
 </tr>
@@ -787,8 +787,8 @@
 | 153 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |
 | 154 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **97** | 57 | <sub>tunisia</sub> |
 | 155 | [Ahmed Rebai](https://github.com/AhmedRebai) <sub>&#64;AhmedRebai</sub> | **97** | 49 | <sub>Tunis Tunisia</sub> |
-| 156 | [Anis Eleuch](https://github.com/vadmeste) <sub>&#64;vadmeste</sub> | **95** | 73 | <sub>Tunis, Tunisia</sub> |
-| 157 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **94** | 43 | <sub>Tunis, Tunisia</sub> |
+| 156 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **97** | 43 | <sub>Tunis, Tunisia</sub> |
+| 157 | [Anis Eleuch](https://github.com/vadmeste) <sub>&#64;vadmeste</sub> | **95** | 73 | <sub>Tunis, Tunisia</sub> |
 | 158 | [painor](https://github.com/painor) <sub>&#64;painor</sub> | **92** | 56 | <sub>Tunisia</sub> |
 | 159 | [Ali Jendoubi](https://github.com/ichala) <sub>&#64;ichala</sub> | **92** | 41 | <sub>tunisia</sub> |
 | 160 | [Ghabbara hanene](https://github.com/Hanene2004) <sub>&#64;Hanene2004</sub> | **92** | 34 | <sub>Tunisia</sub> |

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:53:26.126Z",
 "terms": {"count":159,"fingerprint":"159:26efe37e"},
-"termIndex": 0,
+"termIndex": 3,
 "specIndex": 1,
-"active": {"term":"Belarus","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-27T15:32:15.648Z","stats":{"pages":18}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":426,"pages":379,"accounts":17304},
-"updatedAt": "2026-12-27T07:27:32.554Z"
+"stats": {"requests":432,"pages":385,"accounts":17328},
+"updatedAt": "2026-12-28T06:33:55.944Z"
 }

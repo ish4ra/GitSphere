@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/Edouble01"><img src="https://avatars.githubusercontent.com/u/289409814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouble01"><b>Emmanuel Khalifa</b></a><br><sub>&#64;Edouble01</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>

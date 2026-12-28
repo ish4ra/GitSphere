@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Abdurrahmaan9"><img src="https://avatars.githubusercontent.com/u/114228057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdurrahmaan9"><b>Abdurrahmaan9</b></a><br><sub>&#64;Abdurrahmaan9 · 26 followers</sub></td>
+<td><a href="https://github.com/Abdurrahmaan9"><img src="https://avatars.githubusercontent.com/u/114228057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdurrahmaan9"><b>Abdurrahmaan9</b></a><br><sub>&#64;Abdurrahmaan9 · 24 followers</sub></td>
 <td align="right"><b>7,003</b></td>
 <td align="right">6,987</td>
 <td align="right">9</td>
@@ -251,15 +251,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/phemia-builds"><img src="https://avatars.githubusercontent.com/u/103880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phemia-builds"><b>Euphemia Chikungulu</b></a><br><sub>&#64;phemia-builds · 88 followers</sub></td>
-<td align="right"><b>684</b></td>
-<td align="right">659</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/chrimztech"><img src="https://avatars.githubusercontent.com/u/78407321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrimztech"><b>Chrishent</b></a><br><sub>&#64;chrimztech · 2 followers</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">639</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa · 311 followers</sub></td>
 <td align="right"><b>652</b></td>
 <td align="right">614</td>
@@ -277,11 +268,20 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/thompsonmanda08"><img src="https://avatars.githubusercontent.com/u/34077586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thompsonmanda08"><b>Thompson Manda</b></a><br><sub>&#64;thompsonmanda08 · 15 followers</sub></td>
 <td align="right"><b>645</b></td>
 <td align="right">633</td>
 <td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/phemia-builds"><img src="https://avatars.githubusercontent.com/u/103880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phemia-builds"><b>Euphemia Chikungulu</b></a><br><sub>&#64;phemia-builds · 88 followers</sub></td>
+<td align="right"><b>608</b></td>
+<td align="right">585</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Bensonmusonda"><img src="https://avatars.githubusercontent.com/u/70434034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bensonmusonda"><b>Benson Musonda</b></a><br><sub>&#64;Bensonmusonda · 6 followers</sub></td>
+<td><a href="https://github.com/Bensonmusonda"><img src="https://avatars.githubusercontent.com/u/70434034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bensonmusonda"><b>Benson Musonda</b></a><br><sub>&#64;Bensonmusonda · 5 followers</sub></td>
 <td align="right"><b>527</b></td>
 <td align="right">506</td>
 <td align="right">4</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/rkchellah"><img src="https://avatars.githubusercontent.com/u/44195939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rkchellah"><b>Chella Kamina</b></a><br><sub>&#64;rkchellah · 14 followers</sub></td>
+<td><a href="https://github.com/rkchellah"><img src="https://avatars.githubusercontent.com/u/44195939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rkchellah"><b>Chella Kamina</b></a><br><sub>&#64;rkchellah · 15 followers</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">391</td>
 <td align="right">7</td>

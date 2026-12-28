@@ -422,21 +422,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia · 104 followers</sub></td>
-<td align="right"><b>1,142</b></td>
-<td align="right">1,098</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/Kasuletrevor"><img src="https://avatars.githubusercontent.com/u/82664582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kasuletrevor"><b>Kasule John Trevor</b></a><br><sub>&#64;Kasuletrevor · 31 followers</sub></td>
 <td align="right"><b>1,131</b></td>
 <td align="right">1,012</td>
 <td align="right">65</td>
 <td align="right">2</td>
 <td align="right">47</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia · 104 followers</sub></td>
+<td align="right"><b>1,096</b></td>
+<td align="right">1,052</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine · 923 followers</sub></td>
+<td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine · 922 followers</sub></td>
 <td align="right"><b>965</b></td>
 <td align="right">951</td>
 <td align="right">1</td>

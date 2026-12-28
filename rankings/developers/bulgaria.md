@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobbyiliev"><b>Bobby Iliev</b></a><br><sub>&#64;bobbyiliev</sub></td>
-<td align="right"><b>1,236</b></td>
-<td align="right">113</td>
+<td align="right"><b>1,237</b></td>
+<td align="right">128</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ivailopapazov"><img src="https://avatars.githubusercontent.com/u/6164175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivailopapazov"><b>Ivaylo Papazov</b></a><br><sub>&#64;ivailopapazov</sub></td>
-<td align="right"><b>1,062</b></td>
+<td align="right"><b>1,061</b></td>
 <td align="right">69</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>

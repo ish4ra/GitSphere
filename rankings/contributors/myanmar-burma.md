@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channyeintun"><b>Chan Nyein Tun</b></a><br><sub>&#64;channyeintun · 85 followers</sub></td>
+<td><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channyeintun"><b>Chan Nyein Tun</b></a><br><sub>&#64;channyeintun · 86 followers</sub></td>
 <td align="right"><b>6,335</b></td>
 <td align="right">6,251</td>
 <td align="right">25</td>
@@ -341,21 +341,21 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/h2kyaw"><img src="https://avatars.githubusercontent.com/u/4678120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h2kyaw"><b>Hein Htet Kyaw</b></a><br><sub>&#64;h2kyaw · 3 followers</sub></td>
+<td align="right"><b>843</b></td>
+<td align="right">786</td>
+<td align="right">23</td>
+<td align="right">3</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/mrmyothet"><img src="https://avatars.githubusercontent.com/u/16772482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrmyothet"><b>MyoThet</b></a><br><sub>&#64;mrmyothet · 55 followers</sub></td>
 <td align="right"><b>839</b></td>
 <td align="right">694</td>
 <td align="right">50</td>
 <td align="right">18</td>
 <td align="right">30</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/h2kyaw"><img src="https://avatars.githubusercontent.com/u/4678120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h2kyaw"><b>Hein Htet Kyaw</b></a><br><sub>&#64;h2kyaw · 3 followers</sub></td>
-<td align="right"><b>838</b></td>
-<td align="right">783</td>
-<td align="right">23</td>
-<td align="right">2</td>
-<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1893,7 +1893,7 @@
 | 5 | [Lwin Moe Paing](https://github.com/lwinmoepaing) <sub>&#64;lwinmoepaing</sub> | **34** | #228 |
 | 6 | [Thaw Thu Han](https://github.com/ThawThuHan) <sub>&#64;ThawThuHan</sub> | **26** | #231 |
 | 7 | [Wint Theingi Aung](https://github.com/Wint-Theingi-Aung) <sub>&#64;Wint-Theingi-Aung</sub> | **25** | #53 |
-| 8 | [MyoThet](https://github.com/mrmyothet) <sub>&#64;mrmyothet</sub> | **18** | #36 |
+| 8 | [MyoThet](https://github.com/mrmyothet) <sub>&#64;mrmyothet</sub> | **18** | #37 |
 | 9 | [Thura Htet Aung](https://github.com/thurahtetaung) <sub>&#64;thurahtetaung</sub> | **18** | #38 |
 | 10 | [Aung Kaung Sett](https://github.com/Radiant-au) <sub>&#64;Radiant-au</sub> | **14** | #71 |
 

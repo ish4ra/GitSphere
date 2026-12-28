@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/ZigaoWang"><img src="https://avatars.githubusercontent.com/u/102006756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZigaoWang"><b>Zigao Wang</b></a><br><sub>&#64;ZigaoWang · 1,546 followers</sub></td>
+<td><a href="https://github.com/ZigaoWang"><img src="https://avatars.githubusercontent.com/u/102006756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZigaoWang"><b>Zigao Wang</b></a><br><sub>&#64;ZigaoWang · 1,545 followers</sub></td>
 <td align="right"><b>11,724</b></td>
 <td align="right">11,403</td>
 <td align="right">5</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/ShixiangWang"><img src="https://avatars.githubusercontent.com/u/25057508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShixiangWang"><b>Shixiang Wang (王诗翔)</b></a><br><sub>&#64;ShixiangWang · 903 followers</sub></td>
+<td><a href="https://github.com/ShixiangWang"><img src="https://avatars.githubusercontent.com/u/25057508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShixiangWang"><b>Shixiang Wang (王诗翔)</b></a><br><sub>&#64;ShixiangWang · 904 followers</sub></td>
 <td align="right"><b>9,995</b></td>
 <td align="right">6,866</td>
 <td align="right">2,312</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,252 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,251 followers</sub></td>
 <td align="right"><b>9,336</b></td>
 <td align="right">7,130</td>
 <td align="right">1,655</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,309 followers</sub></td>
+<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,348 followers</sub></td>
 <td align="right"><b>4,346</b></td>
 <td align="right">3,606</td>
 <td align="right">644</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/RicterZ"><img src="https://avatars.githubusercontent.com/u/5282759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicterZ"><b>Ricter Zheng</b></a><br><sub>&#64;RicterZ · 2,457 followers</sub></td>
+<td><a href="https://github.com/RicterZ"><img src="https://avatars.githubusercontent.com/u/5282759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicterZ"><b>Ricter Zheng</b></a><br><sub>&#64;RicterZ · 2,458 followers</sub></td>
 <td align="right"><b>3,777</b></td>
 <td align="right">3,521</td>
 <td align="right">216</td>
@@ -1167,7 +1167,7 @@
 | 323 | [satanson](https://github.com/satanson) <sub>&#64;satanson</sub> | **643** | 41 | 53 | 542 | 1 |
 | 324 | [jiangtao](https://github.com/jiangtao) <sub>&#64;jiangtao</sub> | **638** | 506 | 72 | 0 | 26 |
 | 325 | [郑树新](https://github.com/zhengshuxin) <sub>&#64;zhengshuxin</sub> | **634** | 628 | 1 | 0 | 0 |
-| 326 | [Jianmin Wang](https://github.com/AspirinCode) <sub>&#64;AspirinCode</sub> | **627** | 617 | 0 | 0 | 0 |
+| 326 | [Jianmin Wang](https://github.com/AspirinCode) <sub>&#64;AspirinCode</sub> | **630** | 620 | 0 | 0 | 0 |
 | 327 | [yihong](https://github.com/yihong0618) <sub>&#64;yihong0618</sub> | **627** | 402 | 70 | 82 | 42 |
 | 328 | [Tom Huang](https://github.com/pftom) <sub>&#64;pftom</sub> | **625** | 415 | 168 | 27 | 3 |
 | 329 | [Yikai Zhao](https://github.com/blahgeek) <sub>&#64;blahgeek</sub> | **621** | 594 | 7 | 7 | 4 |

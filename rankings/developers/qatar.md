@@ -241,16 +241,16 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">45</td>
+<td><a href="https://github.com/rithinskaria"><img src="https://avatars.githubusercontent.com/u/38252976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rithinskaria"><b>Rithin Skaria</b></a><br><sub>&#64;rithinskaria</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">10</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/rithinskaria"><img src="https://avatars.githubusercontent.com/u/38252976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rithinskaria"><b>Rithin Skaria</b></a><br><sub>&#64;rithinskaria</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">10</td>
+<td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">45</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/murka"><img src="https://avatars.githubusercontent.com/u/41015519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murka"><b>Danil Shaymurzin</b></a><br><sub>&#64;murka</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>

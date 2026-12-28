@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/renxiaoyaoo"><img src="https://avatars.githubusercontent.com/u/35550993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renxiaoyaoo"><b>renxiaoyao</b></a><br><sub>&#64;renxiaoyaoo</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">30</td>
+<td align="right">27</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>

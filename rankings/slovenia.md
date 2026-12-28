@@ -697,8 +697,8 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">12</td>
+<td align="right"><b>248</b></td>
+<td align="right">13</td>
 <td>Swift</td>
 </tr>
 <tr>

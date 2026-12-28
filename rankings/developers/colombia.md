@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/guevaraStian"><img src="https://avatars.githubusercontent.com/u/22348210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guevaraStian"><b>GuevaraStian</b></a><br><sub>&#64;guevaraStian</sub></td>
-<td align="right"><b>2,942</b></td>
+<td align="right"><b>2,943</b></td>
 <td align="right">19</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/juandc"><img src="https://avatars.githubusercontent.com/u/15987317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juandc"><b>Juan David Castro</b></a><br><sub>&#64;juandc</sub></td>
-<td align="right"><b>1,739</b></td>
+<td align="right"><b>1,740</b></td>
 <td align="right">86</td>
 <td><sub>Bogota, Colombia.</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Quoriss"><img src="https://avatars.githubusercontent.com/u/209478815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quoriss"><b>Quoriss</b></a><br><sub>&#64;Quoriss</sub></td>
-<td align="right"><b>1,160</b></td>
+<td align="right"><b>1,159</b></td>
 <td align="right">45</td>
 <td><sub>Bogota</sub></td>
 </tr>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/binux"><img src="https://avatars.githubusercontent.com/u/646451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/binux"><b>Roy Binux</b></a><br><sub>&#64;binux</sub></td>
-<td align="right"><b>2,796</b></td>
+<td align="right"><b>2,795</b></td>
 <td align="right">26</td>
 <td><sub>San Jose, US</sub></td>
 </tr>

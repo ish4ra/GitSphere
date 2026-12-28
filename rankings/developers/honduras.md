@@ -1203,7 +1203,7 @@
 | 553 | [Max Flores](https://github.com/maxflorex) <sub>&#64;maxflorex</sub> | **4** | 61 | <sub>San Pedro Sula, Honduras</sub> |
 | 554 | [Orlando Umanzor](https://github.com/OrlandoU) <sub>&#64;OrlandoU</sub> | **4** | 55 | <sub>Honduras</sub> |
 | 555 | [Melvin Jovel Vargas Santos](https://github.com/melvinvargas1608) <sub>&#64;melvinvargas1608</sub> | **4** | 53 | <sub>Honduras</sub> |
-| 556 | [MILTON ALEJANDRO BARRIENTOS HERNÁNDEZ](https://github.com/crywhat7) <sub>&#64;crywhat7</sub> | **4** | 51 | <sub>Honduras</sub> |
+| 556 | [MILTON ALEJANDRO BARRIENTOS HERNÁNDEZ](https://github.com/crywhat7) <sub>&#64;crywhat7</sub> | **4** | 52 | <sub>Honduras</sub> |
 | 557 | [Carlos Ochoa](https://github.com/CDOchoa) <sub>&#64;CDOchoa</sub> | **4** | 49 | <sub>Honduras</sub> |
 | 558 | [Aaron Obed Girón](https://github.com/agirong) <sub>&#64;agirong</sub> | **4** | 47 | <sub>Tegucigalpa, Honduras</sub> |
 | 559 | [Bryan Eduardo](https://github.com/bryaneduarr) <sub>&#64;bryaneduarr</sub> | **4** | 44 | <sub>Honduras</sub> |

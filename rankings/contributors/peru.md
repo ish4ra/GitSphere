@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevaio"><b>anthony</b></a><br><sub>&#64;cuevaio · 131 followers</sub></td>
-<td align="right"><b>5,458</b></td>
-<td align="right">4,320</td>
-<td align="right">594</td>
-<td align="right">49</td>
-<td align="right">431</td>
+<td align="right"><b>5,345</b></td>
+<td align="right">4,252</td>
+<td align="right">578</td>
+<td align="right">47</td>
+<td align="right">410</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -774,8 +774,8 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/jmayta1984"><img src="https://avatars.githubusercontent.com/u/38768001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmayta1984"><b>Jorge M</b></a><br><sub>&#64;jmayta1984 · 241 followers</sub></td>
-<td align="right"><b>903</b></td>
-<td align="right">901</td>
+<td align="right"><b>904</b></td>
+<td align="right">902</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1877,7 +1877,7 @@
 | 7 | [Eliaz Bobadilla](https://github.com/UltiRequiem) <sub>&#64;UltiRequiem</sub> | **721** | #12 |
 | 8 | [Joshua Rosales](https://github.com/loonbac) <sub>&#64;loonbac</sub> | **651** | #16 |
 | 9 | [bastndev](https://github.com/bastndev) <sub>&#64;bastndev</sub> | **602** | #60 |
-| 10 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **594** | #11 |
+| 10 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **578** | #11 |
 
 </details>
 
@@ -1907,7 +1907,7 @@
 | 🥇 | [Sebastian Marat Urdanegui Bisalaya](https://github.com/SebastianUrdaneguiBisalaya) <sub>&#64;SebastianUrdaneguiBisalaya</sub> | **1,220** | #7 |
 | 🥈 | [Nikolas Pinon](https://github.com/NikolasP98) <sub>&#64;NikolasP98</sub> | **536** | #14 |
 | 🥉 | [Joshua Rosales](https://github.com/loonbac) <sub>&#64;loonbac</sub> | **506** | #16 |
-| 4 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **431** | #11 |
+| 4 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **410** | #11 |
 | 5 | [KKogaa](https://github.com/KKogaa) <sub>&#64;KKogaa</sub> | **302** | #55 |
 | 6 | [Shiara Arauzo](https://github.com/shiarauzo) <sub>&#64;shiarauzo</sub> | **281** | #19 |
 | 7 | [Marcelo Vizcarra](https://github.com/mavix21) <sub>&#64;mavix21</sub> | **207** | #36 |

@@ -6,11 +6,11 @@
 "terms": {"count":23,"fingerprint":"23:e5d32dff"},
 "termIndex": 0,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Andorra","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T06:30:54.256Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:46:56.141Z","completedAt":"2026-12-14T02:53:17.271Z","terms":23,"unresolved":0}
 ],
-"stats": {"requests":58,"pages":58,"accounts":747},
+"stats": {"requests":64,"pages":64,"accounts":1047},
 "updatedAt": "2026-12-13T22:21:44.042Z"
 }
