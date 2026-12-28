@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SY.json">JSON</a>
 
 </div>
 
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/alifcommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifcommunity/Alif"><b>alifcommunity/Alif</b></a><br><sub>Alif - Arabic Programming Language - ألف - لغة برمجة عربية</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>C++</td>
 </tr>
 <tr>

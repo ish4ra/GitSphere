@@ -318,38 +318,38 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/ZaynSaul"><img src="https://avatars.githubusercontent.com/u/61361210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaynSaul"><b>Saul Zayn</b></a><br><sub>&#64;ZaynSaul</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">16</td>
+<td><sub>Gambia/Banjul</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/molaminJabbi"><img src="https://avatars.githubusercontent.com/u/178023784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molaminJabbi"><b>Muhammed Lamin Jabbi</b></a><br><sub>&#64;molaminJabbi</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Faraba, WCR, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Sissoho4pf"><img src="https://avatars.githubusercontent.com/u/110915552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sissoho4pf"><b>Ismail sissoho</b></a><br><sub>&#64;Sissoho4pf</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/C-Jalloh"><img src="https://avatars.githubusercontent.com/u/100509637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C-Jalloh"><b>Ebrima S Jallow</b></a><br><sub>&#64;C-Jalloh</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">64</td>
 <td><sub>the Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">31</td>
 <td><sub>Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/ZaynSaul"><img src="https://avatars.githubusercontent.com/u/61361210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaynSaul"><b>Saul Zayn</b></a><br><sub>&#64;ZaynSaul</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">17</td>
-<td><sub>Gambia/Banjul</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/gidavehub"><img src="https://avatars.githubusercontent.com/u/134180241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidavehub"><b>Godswill Iyke Dave</b></a><br><sub>&#64;gidavehub</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">25</td>
-<td><sub>Banjul, The Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/assanlaye"><img src="https://avatars.githubusercontent.com/u/187187735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assanlaye"><b>Alassan Saine</b></a><br><sub>&#64;assanlaye</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">24</td>
 <td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/gidavehub"><img src="https://avatars.githubusercontent.com/u/134180241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidavehub"><b>Godswill Iyke Dave</b></a><br><sub>&#64;gidavehub</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">24</td>
+<td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/fattyomar240"><img src="https://avatars.githubusercontent.com/u/277460808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fattyomar240"><b>Omar Fatty</b></a><br><sub>&#64;fattyomar240</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>The Gambia 🇬🇲</sub></td>
 </tr>
 <tr>

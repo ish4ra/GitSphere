@@ -1026,15 +1026,15 @@
 | 190 | [Max](https://github.com/MaxSiominDev) <sub>&#64;MaxSiominDev</sub> | **329** | 214 | 77 | 2 | 4 |
 | 191 | [Asatur Meltonyan](https://github.com/ameltonyan) <sub>&#64;ameltonyan</sub> | **328** | 270 | 56 | 0 | 0 |
 | 192 | [Nikita Muromtsev](https://github.com/nikmedoed) <sub>&#64;nikmedoed</sub> | **326** | 314 | 1 | 0 | 0 |
-| 193 | [Aram](https://github.com/decoder10) <sub>&#64;decoder10</sub> | **325** | 321 | 2 | 0 | 0 |
-| 194 | [Vatche Tavitian](https://github.com/VatcheTavitian) <sub>&#64;VatcheTavitian</sub> | **322** | 259 | 37 | 19 | 4 |
-| 195 | [Harold Velez Castaño](https://github.com/HaroldVelez13) <sub>&#64;HaroldVelez13</sub> | **318** | 307 | 0 | 0 | 0 |
-| 196 | [Kirill Krasnoschekov](https://github.com/krvkir) <sub>&#64;krvkir</sub> | **313** | 297 | 2 | 0 | 3 |
-| 197 | [Ivan Shamaev](https://github.com/ivanshamaev) <sub>&#64;ivanshamaev</sub> | **312** | 294 | 0 | 0 | 0 |
-| 198 | [Armen Gabrielyan](https://github.com/armgabrielyan) <sub>&#64;armgabrielyan</sub> | **312** | 265 | 27 | 5 | 5 |
-| 199 | [Sergei](https://github.com/semenidov) <sub>&#64;semenidov</sub> | **311** | 133 | 87 | 8 | 80 |
-| 200 | [Georgii Shchennikov](https://github.com/Tuchnyak) <sub>&#64;Tuchnyak</sub> | **309** | 282 | 21 | 0 | 0 |
-| 201 | [Hrant Khachatrian](https://github.com/Hrant-Khachatrian) <sub>&#64;Hrant-Khachatrian</sub> | **304** | 289 | 9 | 0 | 1 |
+| 193 | [Hrant Khachatrian](https://github.com/Hrant-Khachatrian) <sub>&#64;Hrant-Khachatrian</sub> | **326** | 311 | 9 | 0 | 1 |
+| 194 | [Aram](https://github.com/decoder10) <sub>&#64;decoder10</sub> | **325** | 321 | 2 | 0 | 0 |
+| 195 | [Vatche Tavitian](https://github.com/VatcheTavitian) <sub>&#64;VatcheTavitian</sub> | **322** | 259 | 37 | 19 | 4 |
+| 196 | [Harold Velez Castaño](https://github.com/HaroldVelez13) <sub>&#64;HaroldVelez13</sub> | **318** | 307 | 0 | 0 | 0 |
+| 197 | [Kirill Krasnoschekov](https://github.com/krvkir) <sub>&#64;krvkir</sub> | **313** | 297 | 2 | 0 | 3 |
+| 198 | [Ivan Shamaev](https://github.com/ivanshamaev) <sub>&#64;ivanshamaev</sub> | **312** | 294 | 0 | 0 | 0 |
+| 199 | [Armen Gabrielyan](https://github.com/armgabrielyan) <sub>&#64;armgabrielyan</sub> | **312** | 265 | 27 | 5 | 5 |
+| 200 | [Sergei](https://github.com/semenidov) <sub>&#64;semenidov</sub> | **311** | 133 | 87 | 8 | 80 |
+| 201 | [Georgii Shchennikov](https://github.com/Tuchnyak) <sub>&#64;Tuchnyak</sub> | **309** | 282 | 21 | 0 | 0 |
 | 202 | [timothee.bacher](https://github.com/tbacher85) <sub>&#64;tbacher85</sub> | **304** | 253 | 0 | 0 | 0 |
 | 203 | [Sergey Belousov](https://github.com/belousovsn) <sub>&#64;belousovsn</sub> | **301** | 214 | 69 | 0 | 5 |
 | 204 | [Hovhannes Babayan](https://github.com/bhovhannes) <sub>&#64;bhovhannes</sub> | **298** | 285 | 6 | 2 | 3 |

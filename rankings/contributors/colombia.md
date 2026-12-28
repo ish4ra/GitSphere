@@ -1589,7 +1589,7 @@
 | 737 | [Ivan Camilo Buitrago](https://github.com/codigo-natural) <sub>&#64;codigo-natural</sub> | **65** | 59 | 0 | 0 | 0 |
 | 738 | [Julio Cesar Torres Moreno](https://github.com/juliotorresmoreno) <sub>&#64;juliotorresmoreno</sub> | **65** | 58 | 0 | 0 | 0 |
 | 739 | [milton estrada](https://github.com/miltondw) <sub>&#64;miltondw</sub> | **64** | 56 | 2 | 0 | 0 |
-| 740 | [Victor Hugo Cervantes Anaya](https://github.com/victor291201) <sub>&#64;victor291201</sub> | **63** | 53 | 0 | 0 | 0 |
+| 740 | [Victor Hugo Cervantes Anaya](https://github.com/victor291201) <sub>&#64;victor291201</sub> | **64** | 54 | 0 | 0 | 0 |
 | 741 | [Daniel J](https://github.com/D4nielJ) <sub>&#64;D4nielJ</sub> | **63** | 53 | 8 | 0 | 0 |
 | 742 | [Mateo mojica Hernandez](https://github.com/mateomh) <sub>&#64;mateomh</sub> | **62** | 60 | 0 | 0 | 0 |
 | 743 | [Cristian Paez](https://github.com/CRISTIAN0026) <sub>&#64;CRISTIAN0026</sub> | **62** | 49 | 3 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,398 of 2,486 discovered developers (1,088 awaiting measurement).
+- **Measured:** 1,398 of 2,500 discovered developers (1,102 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 119 in round 1.

@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/nthnn"><img src="https://avatars.githubusercontent.com/u/90981832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nthnn"><b>Nathanne Isip</b></a><br><sub>&#64;nthnn · 198 followers</sub></td>
+<td><a href="https://github.com/nthnn"><img src="https://avatars.githubusercontent.com/u/90981832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nthnn"><b>Nathanne Isip</b></a><br><sub>&#64;nthnn · 197 followers</sub></td>
 <td align="right"><b>4,465</b></td>
 <td align="right">4,457</td>
 <td align="right">1</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/jeffreybulanadi"><img src="https://avatars.githubusercontent.com/u/41933086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffreybulanadi"><b>Jeffrey Bulanadi</b></a><br><sub>&#64;jeffreybulanadi · 56 followers</sub></td>
+<td><a href="https://github.com/jeffreybulanadi"><img src="https://avatars.githubusercontent.com/u/41933086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffreybulanadi"><b>Jeffrey Bulanadi</b></a><br><sub>&#64;jeffreybulanadi · 54 followers</sub></td>
 <td align="right"><b>2,465</b></td>
 <td align="right">2,234</td>
 <td align="right">189</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/michaeljymsgutierrez"><img src="https://avatars.githubusercontent.com/u/19644179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljymsgutierrez"><b>Chael Gutierrez</b></a><br><sub>&#64;michaeljymsgutierrez · 210 followers</sub></td>
+<td><a href="https://github.com/michaeljymsgutierrez"><img src="https://avatars.githubusercontent.com/u/19644179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaeljymsgutierrez"><b>Chael Gutierrez</b></a><br><sub>&#64;michaeljymsgutierrez · 211 followers</sub></td>
 <td align="right"><b>1,788</b></td>
 <td align="right">651</td>
 <td align="right">416</td>
@@ -1390,13 +1390,13 @@
 | 538 | [Andrew Loloy](https://github.com/druloloy) <sub>&#64;druloloy</sub> | **176** | 164 | 3 | 0 | 1 |
 | 539 | [Brylle Nuñez](https://github.com/bxavace) <sub>&#64;bxavace</sub> | **176** | 151 | 4 | 1 | 11 |
 | 540 | [Peter John Alvarado](https://github.com/redjoker011) <sub>&#64;redjoker011</sub> | **176** | 129 | 46 | 0 | 0 |
-| 541 | [angelo](https://github.com/angelofallars) <sub>&#64;angelofallars</sub> | **176** | 109 | 35 | 10 | 1 |
-| 542 | [Harvey Javier](https://github.com/harveyjavier) <sub>&#64;harveyjavier</sub> | **175** | 123 | 16 | 18 | 11 |
-| 543 | [Keene](https://github.com/Koala3353) <sub>&#64;Koala3353</sub> | **174** | 144 | 7 | 0 | 0 |
-| 544 | [Christopher Lim](https://github.com/cc-visionary) <sub>&#64;cc-visionary</sub> | **173** | 172 | 0 | 0 | 0 |
-| 545 | [Dave Rhandon Blas](https://github.com/Rh4ndon) <sub>&#64;Rh4ndon</sub> | **172** | 160 | 0 | 0 | 0 |
-| 546 | [John Patrick Valera](https://github.com/withoutwax13) <sub>&#64;withoutwax13</sub> | **170** | 164 | 3 | 0 | 0 |
-| 547 | [Theo R.](https://github.com/TheoInTech) <sub>&#64;TheoInTech</sub> | **169** | 148 | 16 | 1 | 0 |
+| 541 | [Harvey Javier](https://github.com/harveyjavier) <sub>&#64;harveyjavier</sub> | **175** | 123 | 16 | 18 | 11 |
+| 542 | [Keene](https://github.com/Koala3353) <sub>&#64;Koala3353</sub> | **174** | 144 | 7 | 0 | 0 |
+| 543 | [Christopher Lim](https://github.com/cc-visionary) <sub>&#64;cc-visionary</sub> | **173** | 172 | 0 | 0 | 0 |
+| 544 | [Dave Rhandon Blas](https://github.com/Rh4ndon) <sub>&#64;Rh4ndon</sub> | **172** | 160 | 0 | 0 | 0 |
+| 545 | [John Patrick Valera](https://github.com/withoutwax13) <sub>&#64;withoutwax13</sub> | **170** | 164 | 3 | 0 | 0 |
+| 546 | [Theo R.](https://github.com/TheoInTech) <sub>&#64;TheoInTech</sub> | **169** | 148 | 16 | 1 | 0 |
+| 547 | [angelo](https://github.com/angelofallars) <sub>&#64;angelofallars</sub> | **169** | 109 | 31 | 9 | 1 |
 | 548 | [Vustronus](https://github.com/Vustron) <sub>&#64;Vustron</sub> | **168** | 150 | 0 | 0 | 1 |
 | 549 | [ジョン ジェイコブ](https://github.com/jjd214) <sub>&#64;jjd214</sub> | **168** | 146 | 5 | 0 | 0 |
 | 550 | [John Vigilia](https://github.com/nixvigilia) <sub>&#64;nixvigilia</sub> | **168** | 115 | 48 | 0 | 0 |

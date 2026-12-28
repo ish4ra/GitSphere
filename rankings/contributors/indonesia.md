@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Xnuvers007"><img src="https://avatars.githubusercontent.com/u/62522733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnuvers007"><b>XnuxersXploitXen</b></a><br><sub>&#64;Xnuvers007 · 155 followers</sub></td>
-<td align="right"><b>26,880</b></td>
-<td align="right">26,835</td>
+<td align="right"><b>25,277</b></td>
+<td align="right">25,235</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1560,7 +1560,7 @@
 | 708 | [isna nur azis](https://github.com/akivaron) <sub>&#64;akivaron</sub> | **144** | 136 | 0 | 0 | 0 |
 | 709 | [Alvin Alfandy](https://github.com/alvinalfandy) <sub>&#64;alvinalfandy</sub> | **144** | 133 | 0 | 0 | 0 |
 | 710 | [Ibe Dwi](https://github.com/ibedwi) <sub>&#64;ibedwi</sub> | **144** | 86 | 28 | 0 | 17 |
-| 711 | [RiN](https://github.com/r17x) <sub>&#64;r17x</sub> | **143** | 101 | 26 | 5 | 2 |
+| 711 | [RiN](https://github.com/r17x) <sub>&#64;r17x</sub> | **141** | 100 | 25 | 7 | 0 |
 | 712 | [Ahmad Syarifuddin Randiko](https://github.com/ddikodroid) <sub>&#64;ddikodroid</sub> | **140** | 136 | 1 | 0 | 1 |
 | 713 | [Aulya Yarzuki](https://github.com/ayarzuki) <sub>&#64;ayarzuki</sub> | **140** | 102 | 13 | 0 | 0 |
 | 714 | [Hendra Nicholas](https://github.com/hendra) <sub>&#64;hendra</sub> | **140** | 98 | 23 | 0 | 0 |

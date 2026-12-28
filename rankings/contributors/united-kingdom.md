@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/yunwei37"><img src="https://avatars.githubusercontent.com/u/34985212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunwei37"><b>云微</b></a><br><sub>&#64;yunwei37 · 1,381 followers</sub></td>
+<td><a href="https://github.com/yunwei37"><img src="https://avatars.githubusercontent.com/u/34985212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunwei37"><b>云微</b></a><br><sub>&#64;yunwei37 · 1,383 followers</sub></td>
 <td align="right"><b>62,877</b></td>
 <td align="right">59,062</td>
 <td align="right">2,392</td>
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock · 61,957 followers</sub></td>
+<td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock · 62,014 followers</sub></td>
 <td align="right"><b>13,540</b></td>
 <td align="right">7,628</td>
 <td align="right">2,480</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/frostney"><img src="https://avatars.githubusercontent.com/u/554648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frostney"><b>Johannes Stein</b></a><br><sub>&#64;frostney · 203 followers</sub></td>
+<td><a href="https://github.com/frostney"><img src="https://avatars.githubusercontent.com/u/554648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frostney"><b>Johannes Stein</b></a><br><sub>&#64;frostney · 204 followers</sub></td>
 <td align="right"><b>8,241</b></td>
 <td align="right">3,335</td>
 <td align="right">3,025</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/aliceisjustplaying"><img src="https://avatars.githubusercontent.com/u/81575558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliceisjustplaying"><b>Alice</b></a><br><sub>&#64;aliceisjustplaying · 207 followers</sub></td>
+<td><a href="https://github.com/aliceisjustplaying"><img src="https://avatars.githubusercontent.com/u/81575558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliceisjustplaying"><b>Alice</b></a><br><sub>&#64;aliceisjustplaying · 208 followers</sub></td>
 <td align="right"><b>8,065</b></td>
 <td align="right">7,295</td>
 <td align="right">643</td>
@@ -1164,12 +1164,12 @@
 | 320 | [Alex Potsides](https://github.com/achingbrain) <sub>&#64;achingbrain</sub> | **1,247** | 672 | 458 | 55 | 26 |
 | 321 | [Ben Nuttall](https://github.com/bennuttall) <sub>&#64;bennuttall</sub> | **1,244** | 1,151 | 70 | 1 | 13 |
 | 322 | [Tomáš Janoušek](https://github.com/liskin) <sub>&#64;liskin</sub> | **1,235** | 1,090 | 81 | 13 | 34 |
-| 323 | [Peter Souter](https://github.com/petems) <sub>&#64;petems</sub> | **1,227** | 840 | 272 | 5 | 60 |
-| 324 | [Thanh Lee](https://github.com/thanhleviet) <sub>&#64;thanhleviet</sub> | **1,223** | 768 | 44 | 380 | 13 |
-| 325 | [M Somerville](https://github.com/dracos) <sub>&#64;dracos</sub> | **1,221** | 771 | 198 | 226 | 14 |
-| 326 | [Martin Robinson](https://github.com/martinjrobins) <sub>&#64;martinjrobins</sub> | **1,221** | 605 | 420 | 96 | 95 |
-| 327 | [Kevin McDermott](https://github.com/bigkevmcd) <sub>&#64;bigkevmcd</sub> | **1,211** | 599 | 189 | 374 | 25 |
-| 328 | [Chris West](https://github.com/FauxFaux) <sub>&#64;FauxFaux</sub> | **1,204** | 1,137 | 27 | 1 | 12 |
+| 323 | [Chris West](https://github.com/FauxFaux) <sub>&#64;FauxFaux</sub> | **1,234** | 1,164 | 28 | 1 | 12 |
+| 324 | [Peter Souter](https://github.com/petems) <sub>&#64;petems</sub> | **1,227** | 840 | 272 | 5 | 60 |
+| 325 | [Thanh Lee](https://github.com/thanhleviet) <sub>&#64;thanhleviet</sub> | **1,223** | 768 | 44 | 380 | 13 |
+| 326 | [M Somerville](https://github.com/dracos) <sub>&#64;dracos</sub> | **1,221** | 771 | 198 | 226 | 14 |
+| 327 | [Martin Robinson](https://github.com/martinjrobins) <sub>&#64;martinjrobins</sub> | **1,221** | 605 | 420 | 96 | 95 |
+| 328 | [Kevin McDermott](https://github.com/bigkevmcd) <sub>&#64;bigkevmcd</sub> | **1,211** | 599 | 189 | 374 | 25 |
 | 329 | [drbaph](https://github.com/Saganaki22) <sub>&#64;Saganaki22</sub> | **1,195** | 1,101 | 20 | 0 | 13 |
 | 330 | [Warren Buckley](https://github.com/warrenbuckley) <sub>&#64;warrenbuckley</sub> | **1,188** | 888 | 206 | 7 | 73 |
 | 331 | [Daniel Pett](https://github.com/portableant) <sub>&#64;portableant</sub> | **1,177** | 872 | 35 | 0 | 264 |

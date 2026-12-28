@@ -1445,30 +1445,30 @@
 | 593 | [KONADU LORD](https://github.com/legend-crypt) <sub>&#64;legend-crypt</sub> | **73** | 60 | 3 | 0 | 2 |
 | 594 | [Nyanor Nathaniel Owusu Achiaw](https://github.com/nathaniel-nyanor) <sub>&#64;nathaniel-nyanor</sub> | **73** | 44 | 8 | 0 | 0 |
 | 595 | [BILIKSUUN SAMUEL](https://github.com/BiliksuunSamuel) <sub>&#64;BiliksuunSamuel</sub> | **72** | 61 | 0 | 0 | 0 |
-| 596 | [Ebenezer Ametepeh](https://github.com/elidotco) <sub>&#64;elidotco</sub> | **72** | 60 | 2 | 0 | 0 |
-| 597 | [Abel Sebik](https://github.com/ableSebik) <sub>&#64;ableSebik</sub> | **71** | 67 | 2 | 0 | 0 |
-| 598 | [Emmanuel Okyere Gyateng](https://github.com/Emmanuel-Okyere) <sub>&#64;Emmanuel-Okyere</sub> | **71** | 65 | 0 | 0 | 0 |
-| 599 | [Luther Essum](https://github.com/lutheralien) <sub>&#64;lutheralien</sub> | **71** | 64 | 1 | 0 | 0 |
-| 600 | [Amoako Heskey](https://github.com/Amoako419) <sub>&#64;Amoako419</sub> | **71** | 44 | 25 | 0 | 0 |
-| 601 | [Amoako Domson Wahab](https://github.com/amoakodomson25) <sub>&#64;amoakodomson25</sub> | **70** | 62 | 0 | 0 | 0 |
-| 602 | [Sels](https://github.com/officialselase) <sub>&#64;officialselase</sub> | **70** | 52 | 0 | 0 | 0 |
-| 603 | [Addo Michael](https://github.com/codingaddo) <sub>&#64;codingaddo</sub> | **70** | 51 | 14 | 0 | 0 |
-| 604 | [Ofosu Samuel](https://github.com/samuelofosu) <sub>&#64;samuelofosu</sub> | **70** | 41 | 0 | 0 | 0 |
-| 605 | [Michael Opoku](https://github.com/NUACHE) <sub>&#64;NUACHE</sub> | **69** | 56 | 9 | 0 | 0 |
-| 606 | [TheVirginBrokey](https://github.com/waptik) <sub>&#64;waptik</sub> | **69** | 48 | 0 | 0 | 11 |
-| 607 | [Dapilah Sydney](https://github.com/SydDaps) <sub>&#64;SydDaps</sub> | **68** | 68 | 0 | 0 | 0 |
-| 608 | [Sibdou Ibrahim Issifu](https://github.com/iamissifu) <sub>&#64;iamissifu</sub> | **68** | 56 | 0 | 0 | 0 |
-| 609 | [Andy Amponsah](https://github.com/guderian120) <sub>&#64;guderian120</sub> | **68** | 54 | 2 | 1 | 0 |
-| 610 | [Vanessa Baah-Williams](https://github.com/nessa360) <sub>&#64;nessa360</sub> | **68** | 52 | 1 | 0 | 0 |
-| 611 | [Charles Owusu Bih.](https://github.com/charlesbihdev) <sub>&#64;charlesbihdev</sub> | **68** | 47 | 11 | 0 | 0 |
-| 612 | [Bhankid](https://github.com/Alfredbisame) <sub>&#64;Alfredbisame</sub> | **67** | 63 | 0 | 0 | 0 |
-| 613 | [Eric Komla Anku](https://github.com/KomlaRD) <sub>&#64;KomlaRD</sub> | **67** | 62 | 0 | 0 | 0 |
-| 614 | [Faith S. Appoh](https://github.com/appohfaiths) <sub>&#64;appohfaiths</sub> | **67** | 56 | 7 | 0 | 0 |
-| 615 | [Rashad Muntar](https://github.com/Rashad-Muntar) <sub>&#64;Rashad-Muntar</sub> | **67** | 53 | 6 | 0 | 0 |
-| 616 | [Christian Koranteng](https://github.com/kkfergie22) <sub>&#64;kkfergie22</sub> | **67** | 51 | 14 | 0 | 0 |
-| 617 | [Joy Ejeh](https://github.com/joyAj2) <sub>&#64;joyAj2</sub> | **67** | 49 | 0 | 0 | 0 |
-| 618 | [Aggrey](https://github.com/Emmanuel-Aggrey) <sub>&#64;Emmanuel-Aggrey</sub> | **66** | 63 | 0 | 0 | 0 |
-| 619 | [Livingstone David Kwame Hini](https://github.com/DavidLivingstoneHini) <sub>&#64;DavidLivingstoneHini</sub> | **66** | 62 | 0 | 0 | 0 |
+| 596 | [Abel Sebik](https://github.com/ableSebik) <sub>&#64;ableSebik</sub> | **71** | 67 | 2 | 0 | 0 |
+| 597 | [Emmanuel Okyere Gyateng](https://github.com/Emmanuel-Okyere) <sub>&#64;Emmanuel-Okyere</sub> | **71** | 65 | 0 | 0 | 0 |
+| 598 | [Luther Essum](https://github.com/lutheralien) <sub>&#64;lutheralien</sub> | **71** | 64 | 1 | 0 | 0 |
+| 599 | [Amoako Heskey](https://github.com/Amoako419) <sub>&#64;Amoako419</sub> | **71** | 44 | 25 | 0 | 0 |
+| 600 | [Amoako Domson Wahab](https://github.com/amoakodomson25) <sub>&#64;amoakodomson25</sub> | **70** | 62 | 0 | 0 | 0 |
+| 601 | [Sels](https://github.com/officialselase) <sub>&#64;officialselase</sub> | **70** | 52 | 0 | 0 | 0 |
+| 602 | [Addo Michael](https://github.com/codingaddo) <sub>&#64;codingaddo</sub> | **70** | 51 | 14 | 0 | 0 |
+| 603 | [Ofosu Samuel](https://github.com/samuelofosu) <sub>&#64;samuelofosu</sub> | **70** | 41 | 0 | 0 | 0 |
+| 604 | [Michael Opoku](https://github.com/NUACHE) <sub>&#64;NUACHE</sub> | **69** | 56 | 9 | 0 | 0 |
+| 605 | [TheVirginBrokey](https://github.com/waptik) <sub>&#64;waptik</sub> | **69** | 48 | 0 | 0 | 11 |
+| 606 | [Dapilah Sydney](https://github.com/SydDaps) <sub>&#64;SydDaps</sub> | **68** | 68 | 0 | 0 | 0 |
+| 607 | [Sibdou Ibrahim Issifu](https://github.com/iamissifu) <sub>&#64;iamissifu</sub> | **68** | 56 | 0 | 0 | 0 |
+| 608 | [Andy Amponsah](https://github.com/guderian120) <sub>&#64;guderian120</sub> | **68** | 54 | 2 | 1 | 0 |
+| 609 | [Vanessa Baah-Williams](https://github.com/nessa360) <sub>&#64;nessa360</sub> | **68** | 52 | 1 | 0 | 0 |
+| 610 | [Charles Owusu Bih.](https://github.com/charlesbihdev) <sub>&#64;charlesbihdev</sub> | **68** | 47 | 11 | 0 | 0 |
+| 611 | [Bhankid](https://github.com/Alfredbisame) <sub>&#64;Alfredbisame</sub> | **67** | 63 | 0 | 0 | 0 |
+| 612 | [Eric Komla Anku](https://github.com/KomlaRD) <sub>&#64;KomlaRD</sub> | **67** | 62 | 0 | 0 | 0 |
+| 613 | [Faith S. Appoh](https://github.com/appohfaiths) <sub>&#64;appohfaiths</sub> | **67** | 56 | 7 | 0 | 0 |
+| 614 | [Rashad Muntar](https://github.com/Rashad-Muntar) <sub>&#64;Rashad-Muntar</sub> | **67** | 53 | 6 | 0 | 0 |
+| 615 | [Christian Koranteng](https://github.com/kkfergie22) <sub>&#64;kkfergie22</sub> | **67** | 51 | 14 | 0 | 0 |
+| 616 | [Joy Ejeh](https://github.com/joyAj2) <sub>&#64;joyAj2</sub> | **67** | 49 | 0 | 0 | 0 |
+| 617 | [Aggrey](https://github.com/Emmanuel-Aggrey) <sub>&#64;Emmanuel-Aggrey</sub> | **66** | 63 | 0 | 0 | 0 |
+| 618 | [Livingstone David Kwame Hini](https://github.com/DavidLivingstoneHini) <sub>&#64;DavidLivingstoneHini</sub> | **66** | 62 | 0 | 0 | 0 |
+| 619 | [Ebenezer Ametepeh](https://github.com/elidotco) <sub>&#64;elidotco</sub> | **66** | 54 | 2 | 0 | 0 |
 | 620 | [Ama D. Quashie](https://github.com/aquashie14) <sub>&#64;aquashie14</sub> | **66** | 49 | 15 | 0 | 0 |
 | 621 | [Joel Ekeng](https://github.com/JoelEkeng) <sub>&#64;JoelEkeng</sub> | **65** | 58 | 0 | 0 | 0 |
 | 622 | [Bright Arhin Nsarko](https://github.com/brightmore) <sub>&#64;brightmore</sub> | **65** | 56 | 0 | 0 | 0 |

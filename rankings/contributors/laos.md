@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/Phounn"><img src="https://avatars.githubusercontent.com/u/86190698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phounn"><b>Phounn</b></a><br><sub>&#64;Phounn · 3 followers</sub></td>
+<td><a href="https://github.com/Phounn"><img src="https://avatars.githubusercontent.com/u/86190698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phounn"><b>Phounn</b></a><br><sub>&#64;Phounn · 2 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">93</td>
 <td align="right">1</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/luoyi-321"><img src="https://avatars.githubusercontent.com/u/92990994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luoyi-321"><b>SULIXAY VILAIPHONE (罗意)</b></a><br><sub>&#64;luoyi-321 · 2 followers</sub></td>
+<td><a href="https://github.com/luoyi-321"><img src="https://avatars.githubusercontent.com/u/92990994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luoyi-321"><b>SULIXAY VILAIPHONE (罗意)</b></a><br><sub>&#64;luoyi-321 · 1 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">72</td>
 <td align="right">0</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/blurhyun"><img src="https://avatars.githubusercontent.com/u/168893534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blurhyun"><b>blurhyun</b></a><br><sub>&#64;blurhyun · 3 followers</sub></td>
+<td><a href="https://github.com/blurhyun"><img src="https://avatars.githubusercontent.com/u/168893534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blurhyun"><b>hyun</b></a><br><sub>&#64;blurhyun · 3 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">47</td>
 <td align="right">0</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/Doe-P"><img src="https://avatars.githubusercontent.com/u/86103003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doe-P"><b>Doe</b></a><br><sub>&#64;Doe-P · 8 followers</sub></td>
+<td><a href="https://github.com/Doe-P"><img src="https://avatars.githubusercontent.com/u/86103003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doe-P"><b>Doe</b></a><br><sub>&#64;Doe-P · 7 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">16</td>
 <td align="right">17</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/souvls"><img src="https://avatars.githubusercontent.com/u/107106046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souvls"><b>soulixai vilasit</b></a><br><sub>&#64;souvls · 7 followers</sub></td>
+<td><a href="https://github.com/souvls"><img src="https://avatars.githubusercontent.com/u/107106046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souvls"><b>soulixai vilasit</b></a><br><sub>&#64;souvls · 6 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">52</td>
 <td align="right">0</td>

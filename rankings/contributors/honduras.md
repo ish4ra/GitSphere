@@ -737,19 +737,19 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/isinicolle"><img src="https://avatars.githubusercontent.com/u/92564676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isinicolle"><b>Isis Zapata Florentino</b></a><br><sub>&#64;isinicolle · 106 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">328</td>
+<td><a href="https://github.com/bryaneduarr"><img src="https://avatars.githubusercontent.com/u/117232310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryaneduarr"><b>Bryan Eduardo</b></a><br><sub>&#64;bryaneduarr · 4 followers</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">331</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/bryaneduarr"><img src="https://avatars.githubusercontent.com/u/117232310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryaneduarr"><b>Bryan Eduardo</b></a><br><sub>&#64;bryaneduarr · 4 followers</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">332</td>
-<td align="right">13</td>
+<td><a href="https://github.com/isinicolle"><img src="https://avatars.githubusercontent.com/u/92564676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isinicolle"><b>Isis Zapata Florentino</b></a><br><sub>&#64;isinicolle · 106 followers</sub></td>
+<td align="right"><b>348</b></td>
+<td align="right">328</td>
+<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

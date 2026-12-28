@@ -5,7 +5,7 @@
 "country": {"code":"GP","name":"Guadeloupe","slug":"guadeloupe"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":279,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":25,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":279,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":10,"terms":25,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIyNDI1Mzk3","login":"iamcryptoki","name":"Gael Gentil","url":"https://github.com/iamcryptoki","avatarUrl":"https://avatars.githubusercontent.com/u/22425397?s=80&v=4","followers":142,"publicRepos":23,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjE0MDUzMjM3","login":"DanielAbalde","name":"DaniGA","url":"https://github.com/DanielAbalde","avatarUrl":"https://avatars.githubusercontent.com/u/14053237?s=80&v=4","followers":140,"publicRepos":21,"location":"Web3 / London / Vigo","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
@@ -287,8 +287,8 @@
   {"rank":278,"id":"U_kgDOBv-yzw","login":"Wilel0","name":"Wilfrid DUNTER","url":"https://github.com/Wilel0","avatarUrl":"https://avatars.githubusercontent.com/u/117420751?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":279,"id":"MDQ6VXNlcjY0MzI4ODk0","login":"zandoligwada","name":null,"url":"https://github.com/zandoligwada","avatarUrl":"https://avatars.githubusercontent.com/u/64328894?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "694b3f9a6587b18c",
-"updatedAt": "2026-12-28T09:43:20.446Z",
+"contentHash": "e8ed5b66da132548",
+"updatedAt": "2026-12-28T18:26:50.786Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T09:43:20.446Z"
+"generatedAt": "2026-12-28T18:26:50.786Z"
 }

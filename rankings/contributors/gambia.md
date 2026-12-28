@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/ZaynSaul"><img src="https://avatars.githubusercontent.com/u/61361210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaynSaul"><b>Saul Zayn</b></a><br><sub>&#64;ZaynSaul · 6 followers</sub></td>
+<td><a href="https://github.com/ZaynSaul"><img src="https://avatars.githubusercontent.com/u/61361210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaynSaul"><b>Saul Zayn</b></a><br><sub>&#64;ZaynSaul · 7 followers</sub></td>
 <td align="right"><b>990</b></td>
 <td align="right">236</td>
 <td align="right">218</td>

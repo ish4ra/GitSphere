@@ -1543,11 +1543,11 @@
 | 691 | [David Kizivat](https://github.com/kizivat) <sub>&#64;kizivat</sub> | **40** | 31 | 7 | 0 | 0 |
 | 692 | [Patrik Mihalčin](https://github.com/pmihalcin) <sub>&#64;pmihalcin</sub> | **40** | 26 | 2 | 0 | 10 |
 | 693 | [Lubomir Herko](https://github.com/herko) <sub>&#64;herko</sub> | **39** | 38 | 0 | 0 | 0 |
-| 694 | [Tomáš Belák](https://github.com/tomasbelak24) <sub>&#64;tomasbelak24</sub> | **39** | 31 | 0 | 0 | 0 |
-| 695 | [Peter Šuňa](https://github.com/PeterSuna) <sub>&#64;PeterSuna</sub> | **39** | 26 | 4 | 2 | 0 |
-| 696 | [Erik Slovák](https://github.com/effektsvk) <sub>&#64;effektsvk</sub> | **39** | 9 | 15 | 2 | 1 |
-| 697 | [Juraj Pekarík](https://github.com/deetking) <sub>&#64;deetking</sub> | **38** | 34 | 0 | 0 | 0 |
-| 698 | [Michal Chvila](https://github.com/Electry) <sub>&#64;Electry</sub> | **38** | 30 | 5 | 1 | 1 |
+| 694 | [Michal Chvila](https://github.com/Electry) <sub>&#64;Electry</sub> | **39** | 31 | 5 | 1 | 1 |
+| 695 | [Tomáš Belák](https://github.com/tomasbelak24) <sub>&#64;tomasbelak24</sub> | **39** | 31 | 0 | 0 | 0 |
+| 696 | [Peter Šuňa](https://github.com/PeterSuna) <sub>&#64;PeterSuna</sub> | **39** | 26 | 4 | 2 | 0 |
+| 697 | [Erik Slovák](https://github.com/effektsvk) <sub>&#64;effektsvk</sub> | **39** | 9 | 15 | 2 | 1 |
+| 698 | [Juraj Pekarík](https://github.com/deetking) <sub>&#64;deetking</sub> | **38** | 34 | 0 | 0 | 0 |
 | 699 | [pistej](https://github.com/pistej) <sub>&#64;pistej</sub> | **38** | 28 | 7 | 0 | 1 |
 | 700 | [Patrik Nagy](https://github.com/Patrik-OM1EPT) <sub>&#64;Patrik-OM1EPT</sub> | **38** | 23 | 8 | 0 | 0 |
 | 701 | [Michael Bardoň](https://github.com/mikeb2k) <sub>&#64;mikeb2k</sub> | **37** | 35 | 1 | 0 | 0 |

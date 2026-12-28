@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/CryceTruly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryceTruly/trulyexpensesyoutube"><b>CryceTruly/trulyexpensesyoutube</b></a><br><sub>Income expense mgt website w Django</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">155</td>
 <td>Python</td>
 </tr>

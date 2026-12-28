@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>26,998</b></td>
+<td align="right"><b>27,001</b></td>
 <td align="right">355</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -739,9 +739,9 @@
 | 105 | [Patrick Favre](https://github.com/patrickfav) <sub>&#64;patrickfav</sub> | **360** | 50 | <sub>Vienna</sub> |
 | 106 | [Tobias Nießen](https://github.com/tniessen) <sub>&#64;tniessen</sub> | **356** | 155 | <sub>Vienna, Austria</sub> |
 | 107 | [Classic298](https://github.com/Classic298) <sub>&#64;Classic298</sub> | **355** | 17 | <sub>Austria</sub> |
-| 108 | [Cahya Wirawan](https://github.com/cahya-wirawan) <sub>&#64;cahya-wirawan</sub> | **354** | 216 | <sub>Vienna, Austria</sub> |
-| 109 | [Patrizio Bekerle](https://github.com/pbek) <sub>&#64;pbek</sub> | **354** | 175 | <sub>Graz, Austria</sub> |
-| 110 | [Rinat Abdullin](https://github.com/abdullin) <sub>&#64;abdullin</sub> | **354** | 110 | <sub>Austria, Vienna · Worldwide</sub> |
+| 108 | [Patrizio Bekerle](https://github.com/pbek) <sub>&#64;pbek</sub> | **354** | 175 | <sub>Graz, Austria</sub> |
+| 109 | [Rinat Abdullin](https://github.com/abdullin) <sub>&#64;abdullin</sub> | **354** | 110 | <sub>Austria, Vienna · Worldwide</sub> |
+| 110 | [Cahya Wirawan](https://github.com/cahya-wirawan) <sub>&#64;cahya-wirawan</sub> | **353** | 216 | <sub>Vienna, Austria</sub> |
 | 111 | [Lukas Lechner](https://github.com/LukasLechnerDev) <sub>&#64;LukasLechnerDev</sub> | **347** | 22 | <sub>Vienna</sub> |
 | 112 | [Peter Prettenhofer](https://github.com/pprett) <sub>&#64;pprett</sub> | **345** | 47 | <sub>Vienna, Austria</sub> |
 | 113 | [Markus Hintersteiner](https://github.com/markushi) <sub>&#64;markushi</sub> | **344** | 30 | <sub>Austria</sub> |

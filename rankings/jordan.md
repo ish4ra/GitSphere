@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/TheChipMaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheChipMaker/VHDL-100-Projects"><b>TheChipMaker/VHDL-100-Projects</b></a><br><sub>A progressive set of 100 VHDL projects, from logic gates to a simple CPU and SoC.</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">4</td>
 <td>VHDL</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Mutasem-mk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mutasem-mk4/procscope"><b>Mutasem-mk4/procscope</b></a><br><sub>Zero-overhead eBPF process tracer for Linux malware triage and incident response. Traces syscalls, network, and file ev…</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
@@ -745,12 +745,12 @@
 | C++ | 2 | █ | 273 | #55 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #51 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #60 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
-| C | 2 | █ | 168 | #76 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
+| C | 2 | █ | 167 | #76 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 291 | #26 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PHP | 1 | ▌ | 254 | #30 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | PowerShell | 1 | ▌ | 127 | #58 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #67 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
-| VHDL | 1 | ▌ | 93 | #70 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
+| VHDL | 1 | ▌ | 94 | #70 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
 | Shell | 1 | ▌ | 87 | #75 <a href="https://github.com/mohatb/kubectl-exec">mohatb/kubectl-exec</a> |
 | HTML | 1 | ▌ | 68 | #88 <a href="https://github.com/ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel">ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel</a> |
 

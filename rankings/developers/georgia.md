@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/gio-khokhonishvili"><img src="https://avatars.githubusercontent.com/u/69050199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gio-khokhonishvili"><b>Gio Khokhonishvili</b></a><br><sub>&#64;gio-khokhonishvili</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">29</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/NullTale"><img src="https://avatars.githubusercontent.com/u/1497430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NullTale"><b>Andrei Iurin</b></a><br><sub>&#64;NullTale</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">17</td>
 <td><sub>Batumi, Adjara, Georgia</sub></td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/pa7lux"><img src="https://avatars.githubusercontent.com/u/6544403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pa7lux"><b>Sasha Patlukh</b></a><br><sub>&#64;pa7lux</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,366 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 68 of 166 in round 2.
+- **Location discovery:** term 71 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

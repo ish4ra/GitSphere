@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/ShafiqSadat"><img src="https://avatars.githubusercontent.com/u/22668836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShafiqSadat"><b>Shafiq Sadat</b></a><br><sub>&#64;ShafiqSadat</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">123</td>
+<td><sub>Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/sanam453"><img src="https://avatars.githubusercontent.com/u/55902046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanam453"><b>Sanam Hamza</b></a><br><sub>&#64;sanam453</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">22</td>
 <td><sub>kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/ShafiqSadat"><img src="https://avatars.githubusercontent.com/u/22668836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShafiqSadat"><b>Shafiq Sadat</b></a><br><sub>&#64;ShafiqSadat</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">123</td>
-<td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Oluwaseyi89"><img src="https://avatars.githubusercontent.com/u/96322419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oluwaseyi89"><b>Isenewo Oluwaseyi Ephraim</b></a><br><sub>&#64;Oluwaseyi89 · 193 followers</sub></td>
+<td><a href="https://github.com/Oluwaseyi89"><img src="https://avatars.githubusercontent.com/u/96322419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oluwaseyi89"><b>Isenewo Oluwaseyi Ephraim</b></a><br><sub>&#64;Oluwaseyi89 · 196 followers</sub></td>
 <td align="right"><b>5,828</b></td>
 <td align="right">4,266</td>
 <td align="right">322</td>
@@ -1484,15 +1484,15 @@
 | 632 | [Abubakar Ibrahim](https://github.com/abubakar-yinka) <sub>&#64;abubakar-yinka</sub> | **151** | 95 | 0 | 0 | 50 |
 | 633 | [Digitally Virtual Academy](https://github.com/Digitallycamp) <sub>&#64;Digitallycamp</sub> | **150** | 88 | 2 | 18 | 9 |
 | 634 | [Tobi Adeyemi](https://github.com/Jeezman) <sub>&#64;Jeezman</sub> | **148** | 99 | 18 | 6 | 11 |
-| 635 | [Akintunde Oluborode Paul](https://github.com/fidelmak) <sub>&#64;fidelmak</sub> | **147** | 125 | 0 | 0 | 0 |
-| 636 | [Bowofade Oyerinde](https://github.com/oyenet1) <sub>&#64;oyenet1</sub> | **147** | 123 | 1 | 0 | 1 |
-| 637 | [Ezekiel ADEJOBI](https://github.com/Ezeko) <sub>&#64;Ezeko</sub> | **146** | 128 | 8 | 1 | 0 |
-| 638 | [Teslim Ibisomi](https://github.com/alade-dev) <sub>&#64;alade-dev</sub> | **146** | 64 | 59 | 1 | 0 |
-| 639 | [Segun Ajibola](https://github.com/segunajibola) <sub>&#64;segunajibola</sub> | **145** | 133 | 0 | 0 | 0 |
-| 640 | [Edun Joshua](https://github.com/JoshuaOlubori) <sub>&#64;JoshuaOlubori</sub> | **145** | 131 | 3 | 0 | 1 |
-| 641 | [Abdullateef Mubarak](https://github.com/TechLateef) <sub>&#64;TechLateef</sub> | **145** | 33 | 22 | 49 | 13 |
-| 642 | [Curious Paul](https://github.com/Curiouspaul1) <sub>&#64;Curiouspaul1</sub> | **144** | 138 | 0 | 3 | 0 |
-| 643 | [Joel Olawanle](https://github.com/olawanlejoel) <sub>&#64;olawanlejoel</sub> | **144** | 132 | 5 | 0 | 0 |
+| 635 | [Joel Olawanle](https://github.com/olawanlejoel) <sub>&#64;olawanlejoel</sub> | **147** | 135 | 5 | 0 | 0 |
+| 636 | [Akintunde Oluborode Paul](https://github.com/fidelmak) <sub>&#64;fidelmak</sub> | **147** | 125 | 0 | 0 | 0 |
+| 637 | [Bowofade Oyerinde](https://github.com/oyenet1) <sub>&#64;oyenet1</sub> | **147** | 123 | 1 | 0 | 1 |
+| 638 | [Ezekiel ADEJOBI](https://github.com/Ezeko) <sub>&#64;Ezeko</sub> | **146** | 128 | 8 | 1 | 0 |
+| 639 | [Teslim Ibisomi](https://github.com/alade-dev) <sub>&#64;alade-dev</sub> | **146** | 64 | 59 | 1 | 0 |
+| 640 | [Segun Ajibola](https://github.com/segunajibola) <sub>&#64;segunajibola</sub> | **145** | 133 | 0 | 0 | 0 |
+| 641 | [Edun Joshua](https://github.com/JoshuaOlubori) <sub>&#64;JoshuaOlubori</sub> | **145** | 131 | 3 | 0 | 1 |
+| 642 | [Abdullateef Mubarak](https://github.com/TechLateef) <sub>&#64;TechLateef</sub> | **145** | 33 | 22 | 49 | 13 |
+| 643 | [Curious Paul](https://github.com/Curiouspaul1) <sub>&#64;Curiouspaul1</sub> | **144** | 138 | 0 | 3 | 0 |
 | 644 | [Dave](https://github.com/davepartner) <sub>&#64;davepartner</sub> | **144** | 128 | 0 | 0 | 0 |
 | 645 | [CBOW CRYPTEX](https://github.com/Cbowcrptex) <sub>&#64;Cbowcrptex</sub> | **144** | 12 | 24 | 4 | 3 |
 | 646 | [Daniel Toba](https://github.com/Daniel-16) <sub>&#64;Daniel-16</sub> | **143** | 131 | 0 | 0 | 0 |

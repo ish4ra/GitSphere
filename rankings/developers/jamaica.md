@@ -755,7 +755,7 @@
 | 121 | [Andre Piper](https://github.com/andrepiper) <sub>&#64;andrepiper</sub> | **14** | 48 | <sub>Jamaica</sub> |
 | 122 | [Chester Johnson](https://github.com/ceejayps) <sub>&#64;ceejayps</sub> | **14** | 46 | <sub>montego bay, jamaica</sub> |
 | 123 | [Tyrese Morgan](https://github.com/The-Azure-Coder) <sub>&#64;The-Azure-Coder</sub> | **14** | 37 | <sub>Jamaica</sub> |
-| 124 | [Yerodin](https://github.com/yerodin) <sub>&#64;yerodin</sub> | **14** | 32 | <sub>Jamaica</sub> |
+| 124 | [Yerodin](https://github.com/yerodin) <sub>&#64;yerodin</sub> | **14** | 33 | <sub>Jamaica</sub> |
 | 125 | [Gary Roberts](https://github.com/GaryRoberts) <sub>&#64;GaryRoberts</sub> | **14** | 24 | <sub>Jamaica</sub> |
 | 126 | [Dinito Thompson](https://github.com/DinitoThompson) <sub>&#64;DinitoThompson</sub> | **14** | 23 | <sub>Jamaica</sub> |
 | 127 | [Lance Cameron](https://github.com/vishtany) <sub>&#64;vishtany</sub> | **14** | 18 | <sub>Jamaica</sub> |

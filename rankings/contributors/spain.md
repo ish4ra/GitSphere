@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/antoniovazquezblanco"><img src="https://avatars.githubusercontent.com/u/304193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniovazquezblanco"><b>Antonio Vazquez</b></a><br><sub>&#64;antoniovazquezblanco · 210 followers</sub></td>
+<td><a href="https://github.com/antoniovazquezblanco"><img src="https://avatars.githubusercontent.com/u/304193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniovazquezblanco"><b>Antonio Vazquez</b></a><br><sub>&#64;antoniovazquezblanco · 211 followers</sub></td>
 <td align="right"><b>3,426</b></td>
 <td align="right">3,058</td>
 <td align="right">304</td>
@@ -1069,11 +1069,11 @@
 | 233 | [Giuseppe Turitto](https://github.com/GTuritto) <sub>&#64;GTuritto</sub> | **1,295** | 1,086 | 184 | 0 | 0 |
 | 234 | [JOTEGO](https://github.com/jotego) <sub>&#64;jotego</sub> | **1,290** | 1,173 | 30 | 22 | 57 |
 | 235 | [Alejandro R Mosteo](https://github.com/mosteo) <sub>&#64;mosteo</sub> | **1,281** | 706 | 248 | 295 | 24 |
-| 236 | [Roberto Abdelkader Martínez Pérez](https://github.com/nilp0inter) <sub>&#64;nilp0inter</sub> | **1,280** | 744 | 426 | 3 | 42 |
-| 237 | [Felipe Martin](https://github.com/fmartingr) <sub>&#64;fmartingr</sub> | **1,269** | 849 | 210 | 180 | 9 |
-| 238 | [Lucas Ferrnandez Aragon](https://github.com/lucferbux) <sub>&#64;lucferbux</sub> | **1,249** | 500 | 268 | 457 | 2 |
-| 239 | [Héctor Molinero Fernández](https://github.com/hectorm) <sub>&#64;hectorm</sub> | **1,244** | 1,235 | 3 | 0 | 0 |
-| 240 | [StringManolo](https://github.com/StringManolo) <sub>&#64;StringManolo</sub> | **1,244** | 1,169 | 27 | 0 | 2 |
+| 236 | [Felipe Martin](https://github.com/fmartingr) <sub>&#64;fmartingr</sub> | **1,269** | 849 | 210 | 180 | 9 |
+| 237 | [Lucas Ferrnandez Aragon](https://github.com/lucferbux) <sub>&#64;lucferbux</sub> | **1,249** | 500 | 268 | 457 | 2 |
+| 238 | [Héctor Molinero Fernández](https://github.com/hectorm) <sub>&#64;hectorm</sub> | **1,244** | 1,235 | 3 | 0 | 0 |
+| 239 | [StringManolo](https://github.com/StringManolo) <sub>&#64;StringManolo</sub> | **1,244** | 1,169 | 27 | 0 | 2 |
+| 240 | [Roberto Abdelkader Martínez Pérez](https://github.com/nilp0inter) <sub>&#64;nilp0inter</sub> | **1,244** | 748 | 387 | 3 | 42 |
 | 241 | [Cintia Sánchez García](https://github.com/cynthia-sg) <sub>&#64;cynthia-sg</sub> | **1,242** | 417 | 341 | 472 | 0 |
 | 242 | [Santiago Corredoira](https://github.com/scorredoira) <sub>&#64;scorredoira</sub> | **1,236** | 1,212 | 3 | 0 | 0 |
 | 243 | [Marlon Falcón Hernández](https://github.com/falconsoft3d) <sub>&#64;falconsoft3d</sub> | **1,236** | 1,179 | 14 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,341 of 2,486 discovered developers (1,145 awaiting measurement).
+- **Measured:** 1,341 of 2,500 discovered developers (1,159 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

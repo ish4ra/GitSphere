@@ -1264,9 +1264,9 @@
 | 614 | [Fernando Flores](https://github.com/floresvfer) <sub>&#64;floresvfer</sub> | **10** | 46 | <sub>Guatemala City</sub> |
 | 615 | [José Raúl Botzoc Mérida](https://github.com/Raul-OXRI) <sub>&#64;Raul-OXRI</sub> | **10** | 46 | <sub>Guatemala, Cobán, Alta Verapaz</sub> |
 | 616 | [SergioCifuentes](https://github.com/SergioCifuentes) <sub>&#64;SergioCifuentes</sub> | **10** | 45 | <sub>Guatemala</sub> |
-| 617 | [Camila](https://github.com/CamilaGO) <sub>&#64;CamilaGO</sub> | **10** | 43 | <sub>Guatemala</sub> |
-| 618 | [Cristian Hernández](https://github.com/cristiaan05) <sub>&#64;cristiaan05</sub> | **10** | 43 | <sub>Guatemala</sub> |
-| 619 | [Kherin A. Calderón](https://github.com/kherincalderon) <sub>&#64;kherincalderon</sub> | **10** | 42 | <sub>Guatemala City, Guatemala</sub> |
+| 617 | [Kherin A. Calderón](https://github.com/kherincalderon) <sub>&#64;kherincalderon</sub> | **10** | 44 | <sub>Guatemala City, Guatemala</sub> |
+| 618 | [Camila](https://github.com/CamilaGO) <sub>&#64;CamilaGO</sub> | **10** | 43 | <sub>Guatemala</sub> |
+| 619 | [Cristian Hernández](https://github.com/cristiaan05) <sub>&#64;cristiaan05</sub> | **10** | 43 | <sub>Guatemala</sub> |
 | 620 | [Mauricio Flores](https://github.com/itolisto) <sub>&#64;itolisto</sub> | **10** | 41 | <sub>Guatemala</sub> |
 | 621 | [Fernando Vicente](https://github.com/FJVicVel03) <sub>&#64;FJVicVel03</sub> | **10** | 37 | <sub>Guatemala</sub> |
 | 622 | [Rodrigo Reyes](https://github.com/RodrigoReyes01) <sub>&#64;RodrigoReyes01</sub> | **10** | 36 | <sub>Guatemala</sub> |
@@ -1469,96 +1469,96 @@
 | 811 | [Harold Sánchez](https://github.com/haroldal01) <sub>&#64;haroldal01</sub> | **8** | 22 | <sub>Guatemala</sub> |
 | 812 | [Abraham Hernandez](https://github.com/javierhrzgt) <sub>&#64;javierhrzgt</sub> | **8** | 22 | <sub>Guatemala</sub> |
 | 813 | [Mario Jose Roldan](https://github.com/MJRHgt) <sub>&#64;MJRHgt</sub> | **8** | 22 | <sub>Guatemala</sub> |
-| 814 | [WallyMedinaSam](https://github.com/wmedinasam) <sub>&#64;wmedinasam</sub> | **8** | 21 | <sub>Guatemala</sub> |
-| 815 | [FG Calderón](https://github.com/fgcalderon) <sub>&#64;fgcalderon</sub> | **8** | 20 | <sub>Guatemala</sub> |
-| 816 | [Jhonathan Daniel Tocay Cotzojay](https://github.com/JhonathanTocay2020) <sub>&#64;JhonathanTocay2020</sub> | **8** | 20 | <sub>Guatemala</sub> |
-| 817 | [Steven Sis](https://github.com/Stevensishernandez) <sub>&#64;Stevensishernandez</sub> | **8** | 20 | <sub>Guatemala</sub> |
-| 818 | [Isaac Cyrman Casafont](https://github.com/i5s2ac) <sub>&#64;i5s2ac</sub> | **8** | 19 | <sub>Guatemala City</sub> |
-| 819 | [Jeffrey Menéndez](https://github.com/JeffMenca) <sub>&#64;JeffMenca</sub> | **8** | 18 | <sub>Guatemala</sub> |
-| 820 | [Meiling Esteban](https://github.com/Meilingriselda) <sub>&#64;Meilingriselda</sub> | **8** | 17 | <sub>Guatemala</sub> |
-| 821 | [Edwin de León](https://github.com/fernandodeleon) <sub>&#64;fernandodeleon</sub> | **8** | 16 | <sub>Guatemala</sub> |
-| 822 | [Marjorie Gissell Reyes Franco](https://github.com/Marjxg) <sub>&#64;Marjxg</sub> | **8** | 16 | <sub>Guatemala City</sub> |
-| 823 | [Sofia Mejia](https://github.com/asofimp) <sub>&#64;asofimp</sub> | **8** | 14 | <sub>Guatemala</sub> |
-| 824 | [Carlos R. Estrada N.](https://github.com/carlosE17) <sub>&#64;carlosE17</sub> | **8** | 14 | <sub>Guatemala</sub> |
-| 825 | [Juan Carlos Rojas Ortega](https://github.com/juancacorps) <sub>&#64;juancacorps</sub> | **8** | 13 | <sub>Guatemala</sub> |
-| 826 | [Andy Arellano](https://github.com/Anduriz) <sub>&#64;Anduriz</sub> | **8** | 12 | <sub>Guatemala</sub> |
-| 827 | [Elmer](https://github.com/Elmer-Solis) <sub>&#64;Elmer-Solis</sub> | **8** | 11 | <sub>Guatemala</sub> |
-| 828 | [Juan Pablo Monroy](https://github.com/Juampa852) <sub>&#64;Juampa852</sub> | **8** | 11 | <sub>Quetzaltenango, Guatemala</sub> |
-| 829 | [Marco Lee](https://github.com/marcoleejr) <sub>&#64;marcoleejr</sub> | **8** | 11 | <sub>Guatemala</sub> |
-| 830 | [Edward Gómez](https://github.com/edward25nov) <sub>&#64;edward25nov</sub> | **8** | 10 | <sub>Guatemala</sub> |
-| 831 | [Juanta](https://github.com/JuantaMajose) <sub>&#64;JuantaMajose</sub> | **8** | 10 | <sub>Guatemala</sub> |
-| 832 | [Angello Carrillo](https://github.com/kblcreative) <sub>&#64;kblcreative</sub> | **8** | 10 | <sub>Guatemala</sub> |
-| 833 | [Pablo Lòpez Monzòn](https://github.com/Pablolm2008) <sub>&#64;Pablolm2008</sub> | **8** | 10 | <sub>Guatemala</sub> |
-| 834 | [dylanyool](https://github.com/dylanyool) <sub>&#64;dylanyool</sub> | **8** | 9 | <sub>Guatemala city</sub> |
-| 835 | [Kurt Kellner](https://github.com/kekellner) <sub>&#64;kekellner</sub> | **8** | 8 | <sub>Guatemala</sub> |
-| 836 | [Ale Canahui](https://github.com/aleknaui) <sub>&#64;aleknaui</sub> | **8** | 7 | <sub>Guatemala</sub> |
-| 837 | [Juan Jose Tejeda Hernandez](https://github.com/juantjeda) <sub>&#64;juantjeda</sub> | **8** | 7 | <sub>Guatemala</sub> |
-| 838 | [Betsabé Molina](https://github.com/ibethlab) <sub>&#64;ibethlab</sub> | **8** | 5 | <sub>Cobán, Guatemala</sub> |
-| 839 | [Pixela](https://github.com/pixela-gt) <sub>&#64;pixela-gt</sub> | **8** | 5 | <sub>Guatemala</sub> |
-| 840 | [Jaime David Velásquez Romero](https://github.com/velaro11) <sub>&#64;velaro11</sub> | **8** | 4 | <sub>Guatemala City</sub> |
-| 841 | [Cloud Native Guatemala](https://github.com/cloudnativeguatemala) <sub>&#64;cloudnativeguatemala</sub> | **8** | 3 | <sub>Guatemala</sub> |
-| 842 | [Estefani Barrios](https://github.com/Embarriosg) <sub>&#64;Embarriosg</sub> | **8** | 2 | <sub>Guatemala, Guatemala</sub> |
-| 843 | [Israel Obregón](https://github.com/jrisrael7) <sub>&#64;jrisrael7</sub> | **8** | 2 | <sub>Guatemala City</sub> |
-| 844 | [Marielos Paz](https://github.com/marielospaz) <sub>&#64;marielospaz</sub> | **8** | 2 | <sub>Guatemala</sub> |
-| 845 | [Vieri Jacob de León](https://github.com/VieriJDLS) <sub>&#64;VieriJDLS</sub> | **8** | 2 | <sub>Quetzaltenango, Guatemala</sub> |
-| 846 | [Ricardo Dubon](https://github.com/RicardoDubon) <sub>&#64;RicardoDubon</sub> | **8** | 1 | <sub>Guatemala</sub> |
-| 847 | [tufrac](https://github.com/tufrac) <sub>&#64;tufrac</sub> | **8** | 1 | <sub>Guatemala</sub> |
-| 848 | [DanielDubon](https://github.com/DanielDubon) <sub>&#64;DanielDubon</sub> | **7** | 110 | <sub>Guatemala</sub> |
-| 849 | [Francisco Castellanos](https://github.com/fvcastellanos) <sub>&#64;fvcastellanos</sub> | **7** | 102 | <sub>Guatemala</sub> |
-| 850 | [Angel Herrarte](https://github.com/aherrarte2019037) <sub>&#64;aherrarte2019037</sub> | **7** | 98 | <sub>Guatemala, Ciudad de Guatemala</sub> |
-| 851 | [Josue Lopez](https://github.com/JUMPSTONIK) <sub>&#64;JUMPSTONIK</sub> | **7** | 97 | <sub>Guatemala</sub> |
-| 852 | [Juan Diego Solís Martínez](https://github.com/JuanDsm04) <sub>&#64;JuanDsm04</sub> | **7** | 89 | <sub>Guatemala</sub> |
-| 853 | [Edy Joel Xicón](https://github.com/edyjoel) <sub>&#64;edyjoel</sub> | **7** | 78 | <sub>Guatemala</sub> |
-| 854 | [Santiago Julián Barrera Reyes](https://github.com/Santiago78op) <sub>&#64;Santiago78op</sub> | **7** | 78 | <sub>Guatemala City</sub> |
-| 855 | [DiegoGarV](https://github.com/DiegoGarV) <sub>&#64;DiegoGarV</sub> | **7** | 77 | <sub>Guatemala</sub> |
-| 856 | [Carlos Altán](https://github.com/carlosaltan18) <sub>&#64;carlosaltan18</sub> | **7** | 73 | <sub>Guatemala</sub> |
-| 857 | [Marcos Gutierrez](https://github.com/MaaarcosG) <sub>&#64;MaaarcosG</sub> | **7** | 71 | <sub>Guatemala</sub> |
-| 858 | [Samuel Marroquín](https://github.com/ssmg-sg) <sub>&#64;ssmg-sg</sub> | **7** | 67 | <sub>Guatemala</sub> |
-| 859 | [Rodrigo Alvarado](https://github.com/alv16106) <sub>&#64;alv16106</sub> | **7** | 65 | <sub>Guatemala</sub> |
-| 860 | [Fernando Orozco](https://github.com/Fer-dev-gt) <sub>&#64;Fer-dev-gt</sub> | **7** | 61 | <sub>Guatemala City</sub> |
-| 861 | [Alexxus](https://github.com/AlexisOl) <sub>&#64;AlexisOl</sub> | **7** | 57 | <sub>Guatemala</sub> |
-| 862 | [Edwin Castañeda](https://github.com/edwincastaneda) <sub>&#64;edwincastaneda</sub> | **7** | 57 | <sub>Guatemala</sub> |
-| 863 | [Erick Daniel Morales Xicará](https://github.com/9601dani) <sub>&#64;9601dani</sub> | **7** | 56 | <sub>Guatemala</sub> |
-| 864 | [Michelle Bloomfield](https://github.com/bloomfieldfong) <sub>&#64;bloomfieldfong</sub> | **7** | 55 | <sub>Guatemala</sub> |
-| 865 | [Mario Cerna](https://github.com/MarioC3rna) <sub>&#64;MarioC3rna</sub> | **7** | 54 | <sub>Guatemala</sub> |
-| 866 | [Alexander](https://github.com/jonwk-19) <sub>&#64;jonwk-19</sub> | **7** | 47 | <sub>Guatemala</sub> |
-| 867 | [Gerardo Merida](https://github.com/cgmerida) <sub>&#64;cgmerida</sub> | **7** | 45 | <sub>Guatemala</sub> |
-| 868 | [INTEGRALL](https://github.com/allaneramirez) <sub>&#64;allaneramirez</sub> | **7** | 43 | <sub>Guatemala</sub> |
-| 869 | [Alejandro](https://github.com/thealejandro) <sub>&#64;thealejandro</sub> | **7** | 43 | <sub>Guatemala</sub> |
-| 870 | [Geovany Ocaña](https://github.com/egoo16) <sub>&#64;egoo16</sub> | **7** | 42 | <sub>Guatemala</sub> |
-| 871 | [Erick Ramirez](https://github.com/Erickramirez) <sub>&#64;Erickramirez</sub> | **7** | 41 | <sub>Guatemala city</sub> |
-| 872 | [Gus García](https://github.com/Gus657) <sub>&#64;Gus657</sub> | **7** | 41 | <sub>Guatemala, Guatemala City</sub> |
-| 873 | [Diego Auyón](https://github.com/diegoauyon) <sub>&#64;diegoauyon</sub> | **7** | 40 | <sub>Guatemala</sub> |
-| 874 | [GeovannyTS](https://github.com/geovannysalvador) <sub>&#64;geovannysalvador</sub> | **7** | 40 | <sub>Guatemala</sub> |
-| 875 | [Noé Tejaxún](https://github.com/noetejaxun) <sub>&#64;noetejaxun</sub> | **7** | 40 | <sub>Guatemala</sub> |
-| 876 | [Cristian Francisco Meoño Canel](https://github.com/CristianFrancisco85) <sub>&#64;CristianFrancisco85</sub> | **7** | 39 | <sub>Guatemala</sub> |
-| 877 | [Pablo David Puac García](https://github.com/ppuacgarcia) <sub>&#64;ppuacgarcia</sub> | **7** | 39 | <sub>Quetzaltenango,Guatemala</sub> |
-| 878 | [Mario](https://github.com/senioritosly) <sub>&#64;senioritosly</sub> | **7** | 39 | <sub>Guatemala</sub> |
-| 879 | [Jhosef](https://github.com/JhosefGrey) <sub>&#64;JhosefGrey</sub> | **7** | 37 | <sub>Guatemala</sub> |
-| 880 | [Rigoberto Acifuina](https://github.com/racifuina) <sub>&#64;racifuina</sub> | **7** | 37 | <sub>Guatemala City</sub> |
-| 881 | [Adolfo Ajucum](https://github.com/adolfo-ajucum) <sub>&#64;adolfo-ajucum</sub> | **7** | 36 | <sub>Guatemala</sub> |
-| 882 | [Byron Josué Par Rancho](https://github.com/ByronPar) <sub>&#64;ByronPar</sub> | **7** | 36 | <sub>Guatemala, city</sub> |
-| 883 | [Mayan Technology](https://github.com/mayantech) <sub>&#64;mayantech</sub> | **7** | 36 | <sub>Guatemala</sub> |
-| 884 | [Dennis Xiloj](https://github.com/DenJohX) <sub>&#64;DenJohX</sub> | **7** | 35 | <sub>Guatemala</sub> |
-| 885 | [Eduardo Ixén](https://github.com/EduardoIxen) <sub>&#64;EduardoIxen</sub> | **7** | 34 | <sub>Guatemala</sub> |
-| 886 | [Irving Fernando Alvarado Asensio](https://github.com/fercho9134) <sub>&#64;fercho9134</sub> | **7** | 34 | <sub>Guatemala</sub> |
-| 887 | [Jose Block](https://github.com/joseblock) <sub>&#64;joseblock</sub> | **7** | 34 | <sub>Guatemala City</sub> |
-| 888 | [Sergio Ariel Ramírez Castro](https://github.com/SergioUnix) <sub>&#64;SergioUnix</sub> | **7** | 34 | <sub>Ciudad Guatemala</sub> |
-| 889 | [Derek Coronado](https://github.com/dcoronado91) <sub>&#64;dcoronado91</sub> | **7** | 32 | <sub>Guatemala</sub> |
-| 890 | [Luis Eduardo Sotoj](https://github.com/lsotoj) <sub>&#64;lsotoj</sub> | **7** | 32 | <sub>Guatemala</sub> |
-| 891 | [Josué Hurtarte](https://github.com/Josue013) <sub>&#64;Josue013</sub> | **7** | 31 | <sub>Guatemala</sub> |
-| 892 | [Miguel Porras](https://github.com/Magmarx) <sub>&#64;Magmarx</sub> | **7** | 29 | <sub>Guatemala</sub> |
-| 893 | [Sandy Merida](https://github.com/sandymerida) <sub>&#64;sandymerida</sub> | **7** | 29 | <sub>Guatemala</sub> |
-| 894 | [Diego Hernández](https://github.com/Diego090200) <sub>&#64;Diego090200</sub> | **7** | 28 | <sub>Quetzaltenango, Guatemala</sub> |
-| 895 | [Daniel Rivas](https://github.com/r1h1) <sub>&#64;r1h1</sub> | **7** | 28 | <sub>Guatemala</sub> |
-| 896 | [Brian Steve Morales Samayoa](https://github.com/briansm) <sub>&#64;briansm</sub> | **7** | 26 | <sub>Guatemala</sub> |
-| 897 | [Cristian Gómez](https://github.com/cgomez29) <sub>&#64;cgomez29</sub> | **7** | 26 | <sub>Guatemala</sub> |
-| 898 | [Carlos Eduardo Cordón](https://github.com/ccordon01) <sub>&#64;ccordon01</sub> | **7** | 25 | <sub>Ciudad De Guatemala</sub> |
-| 899 | [Mily Matías](https://github.com/Matiasmily) <sub>&#64;Matiasmily</sub> | **7** | 25 | <sub>Quetzaltenango, Guatemala</sub> |
-| 900 | [Daniel Rodriguez](https://github.com/mdaniel543) <sub>&#64;mdaniel543</sub> | **7** | 25 | <sub>Guatemala</sub> |
-| 901 | [Isabel GM](https://github.com/isabelgm) <sub>&#64;isabelgm</sub> | **7** | 24 | <sub>Guatemala City, Guatemala</sub> |
-| 902 | [Nery Eduardo Herrera](https://github.com/NedHerrera) <sub>&#64;NedHerrera</sub> | **7** | 23 | <sub>Guatemala City</sub> |
-| 903 | [Nelson](https://github.com/nelson63db) <sub>&#64;nelson63db</sub> | **7** | 22 | <sub>Guatemala</sub> |
+| 814 | [Nelson](https://github.com/nelson63db) <sub>&#64;nelson63db</sub> | **8** | 22 | <sub>Guatemala</sub> |
+| 815 | [WallyMedinaSam](https://github.com/wmedinasam) <sub>&#64;wmedinasam</sub> | **8** | 21 | <sub>Guatemala</sub> |
+| 816 | [FG Calderón](https://github.com/fgcalderon) <sub>&#64;fgcalderon</sub> | **8** | 20 | <sub>Guatemala</sub> |
+| 817 | [Jhonathan Daniel Tocay Cotzojay](https://github.com/JhonathanTocay2020) <sub>&#64;JhonathanTocay2020</sub> | **8** | 20 | <sub>Guatemala</sub> |
+| 818 | [Steven Sis](https://github.com/Stevensishernandez) <sub>&#64;Stevensishernandez</sub> | **8** | 20 | <sub>Guatemala</sub> |
+| 819 | [Isaac Cyrman Casafont](https://github.com/i5s2ac) <sub>&#64;i5s2ac</sub> | **8** | 19 | <sub>Guatemala City</sub> |
+| 820 | [Jeffrey Menéndez](https://github.com/JeffMenca) <sub>&#64;JeffMenca</sub> | **8** | 18 | <sub>Guatemala</sub> |
+| 821 | [Meiling Esteban](https://github.com/Meilingriselda) <sub>&#64;Meilingriselda</sub> | **8** | 17 | <sub>Guatemala</sub> |
+| 822 | [Edwin de León](https://github.com/fernandodeleon) <sub>&#64;fernandodeleon</sub> | **8** | 16 | <sub>Guatemala</sub> |
+| 823 | [Marjorie Gissell Reyes Franco](https://github.com/Marjxg) <sub>&#64;Marjxg</sub> | **8** | 16 | <sub>Guatemala City</sub> |
+| 824 | [Sofia Mejia](https://github.com/asofimp) <sub>&#64;asofimp</sub> | **8** | 14 | <sub>Guatemala</sub> |
+| 825 | [Carlos R. Estrada N.](https://github.com/carlosE17) <sub>&#64;carlosE17</sub> | **8** | 14 | <sub>Guatemala</sub> |
+| 826 | [Juan Carlos Rojas Ortega](https://github.com/juancacorps) <sub>&#64;juancacorps</sub> | **8** | 13 | <sub>Guatemala</sub> |
+| 827 | [Andy Arellano](https://github.com/Anduriz) <sub>&#64;Anduriz</sub> | **8** | 12 | <sub>Guatemala</sub> |
+| 828 | [Elmer](https://github.com/Elmer-Solis) <sub>&#64;Elmer-Solis</sub> | **8** | 11 | <sub>Guatemala</sub> |
+| 829 | [Juan Pablo Monroy](https://github.com/Juampa852) <sub>&#64;Juampa852</sub> | **8** | 11 | <sub>Quetzaltenango, Guatemala</sub> |
+| 830 | [Marco Lee](https://github.com/marcoleejr) <sub>&#64;marcoleejr</sub> | **8** | 11 | <sub>Guatemala</sub> |
+| 831 | [Edward Gómez](https://github.com/edward25nov) <sub>&#64;edward25nov</sub> | **8** | 10 | <sub>Guatemala</sub> |
+| 832 | [Juanta](https://github.com/JuantaMajose) <sub>&#64;JuantaMajose</sub> | **8** | 10 | <sub>Guatemala</sub> |
+| 833 | [Angello Carrillo](https://github.com/kblcreative) <sub>&#64;kblcreative</sub> | **8** | 10 | <sub>Guatemala</sub> |
+| 834 | [Pablo Lòpez Monzòn](https://github.com/Pablolm2008) <sub>&#64;Pablolm2008</sub> | **8** | 10 | <sub>Guatemala</sub> |
+| 835 | [dylanyool](https://github.com/dylanyool) <sub>&#64;dylanyool</sub> | **8** | 9 | <sub>Guatemala city</sub> |
+| 836 | [Kurt Kellner](https://github.com/kekellner) <sub>&#64;kekellner</sub> | **8** | 8 | <sub>Guatemala</sub> |
+| 837 | [Ale Canahui](https://github.com/aleknaui) <sub>&#64;aleknaui</sub> | **8** | 7 | <sub>Guatemala</sub> |
+| 838 | [Juan Jose Tejeda Hernandez](https://github.com/juantjeda) <sub>&#64;juantjeda</sub> | **8** | 7 | <sub>Guatemala</sub> |
+| 839 | [Betsabé Molina](https://github.com/ibethlab) <sub>&#64;ibethlab</sub> | **8** | 5 | <sub>Cobán, Guatemala</sub> |
+| 840 | [Pixela](https://github.com/pixela-gt) <sub>&#64;pixela-gt</sub> | **8** | 5 | <sub>Guatemala</sub> |
+| 841 | [Jaime David Velásquez Romero](https://github.com/velaro11) <sub>&#64;velaro11</sub> | **8** | 4 | <sub>Guatemala City</sub> |
+| 842 | [Cloud Native Guatemala](https://github.com/cloudnativeguatemala) <sub>&#64;cloudnativeguatemala</sub> | **8** | 3 | <sub>Guatemala</sub> |
+| 843 | [Estefani Barrios](https://github.com/Embarriosg) <sub>&#64;Embarriosg</sub> | **8** | 2 | <sub>Guatemala, Guatemala</sub> |
+| 844 | [Israel Obregón](https://github.com/jrisrael7) <sub>&#64;jrisrael7</sub> | **8** | 2 | <sub>Guatemala City</sub> |
+| 845 | [Marielos Paz](https://github.com/marielospaz) <sub>&#64;marielospaz</sub> | **8** | 2 | <sub>Guatemala</sub> |
+| 846 | [Vieri Jacob de León](https://github.com/VieriJDLS) <sub>&#64;VieriJDLS</sub> | **8** | 2 | <sub>Quetzaltenango, Guatemala</sub> |
+| 847 | [Ricardo Dubon](https://github.com/RicardoDubon) <sub>&#64;RicardoDubon</sub> | **8** | 1 | <sub>Guatemala</sub> |
+| 848 | [tufrac](https://github.com/tufrac) <sub>&#64;tufrac</sub> | **8** | 1 | <sub>Guatemala</sub> |
+| 849 | [DanielDubon](https://github.com/DanielDubon) <sub>&#64;DanielDubon</sub> | **7** | 110 | <sub>Guatemala</sub> |
+| 850 | [Francisco Castellanos](https://github.com/fvcastellanos) <sub>&#64;fvcastellanos</sub> | **7** | 102 | <sub>Guatemala</sub> |
+| 851 | [Angel Herrarte](https://github.com/aherrarte2019037) <sub>&#64;aherrarte2019037</sub> | **7** | 98 | <sub>Guatemala, Ciudad de Guatemala</sub> |
+| 852 | [Josue Lopez](https://github.com/JUMPSTONIK) <sub>&#64;JUMPSTONIK</sub> | **7** | 97 | <sub>Guatemala</sub> |
+| 853 | [Juan Diego Solís Martínez](https://github.com/JuanDsm04) <sub>&#64;JuanDsm04</sub> | **7** | 89 | <sub>Guatemala</sub> |
+| 854 | [Edy Joel Xicón](https://github.com/edyjoel) <sub>&#64;edyjoel</sub> | **7** | 78 | <sub>Guatemala</sub> |
+| 855 | [Santiago Julián Barrera Reyes](https://github.com/Santiago78op) <sub>&#64;Santiago78op</sub> | **7** | 78 | <sub>Guatemala City</sub> |
+| 856 | [DiegoGarV](https://github.com/DiegoGarV) <sub>&#64;DiegoGarV</sub> | **7** | 77 | <sub>Guatemala</sub> |
+| 857 | [Carlos Altán](https://github.com/carlosaltan18) <sub>&#64;carlosaltan18</sub> | **7** | 73 | <sub>Guatemala</sub> |
+| 858 | [Marcos Gutierrez](https://github.com/MaaarcosG) <sub>&#64;MaaarcosG</sub> | **7** | 71 | <sub>Guatemala</sub> |
+| 859 | [Samuel Marroquín](https://github.com/ssmg-sg) <sub>&#64;ssmg-sg</sub> | **7** | 67 | <sub>Guatemala</sub> |
+| 860 | [Rodrigo Alvarado](https://github.com/alv16106) <sub>&#64;alv16106</sub> | **7** | 65 | <sub>Guatemala</sub> |
+| 861 | [Fernando Orozco](https://github.com/Fer-dev-gt) <sub>&#64;Fer-dev-gt</sub> | **7** | 61 | <sub>Guatemala City</sub> |
+| 862 | [Alexxus](https://github.com/AlexisOl) <sub>&#64;AlexisOl</sub> | **7** | 57 | <sub>Guatemala</sub> |
+| 863 | [Edwin Castañeda](https://github.com/edwincastaneda) <sub>&#64;edwincastaneda</sub> | **7** | 57 | <sub>Guatemala</sub> |
+| 864 | [Erick Daniel Morales Xicará](https://github.com/9601dani) <sub>&#64;9601dani</sub> | **7** | 56 | <sub>Guatemala</sub> |
+| 865 | [Michelle Bloomfield](https://github.com/bloomfieldfong) <sub>&#64;bloomfieldfong</sub> | **7** | 55 | <sub>Guatemala</sub> |
+| 866 | [Mario Cerna](https://github.com/MarioC3rna) <sub>&#64;MarioC3rna</sub> | **7** | 54 | <sub>Guatemala</sub> |
+| 867 | [Alexander](https://github.com/jonwk-19) <sub>&#64;jonwk-19</sub> | **7** | 47 | <sub>Guatemala</sub> |
+| 868 | [Gerardo Merida](https://github.com/cgmerida) <sub>&#64;cgmerida</sub> | **7** | 45 | <sub>Guatemala</sub> |
+| 869 | [INTEGRALL](https://github.com/allaneramirez) <sub>&#64;allaneramirez</sub> | **7** | 43 | <sub>Guatemala</sub> |
+| 870 | [Alejandro](https://github.com/thealejandro) <sub>&#64;thealejandro</sub> | **7** | 43 | <sub>Guatemala</sub> |
+| 871 | [Geovany Ocaña](https://github.com/egoo16) <sub>&#64;egoo16</sub> | **7** | 42 | <sub>Guatemala</sub> |
+| 872 | [Erick Ramirez](https://github.com/Erickramirez) <sub>&#64;Erickramirez</sub> | **7** | 41 | <sub>Guatemala city</sub> |
+| 873 | [Gus García](https://github.com/Gus657) <sub>&#64;Gus657</sub> | **7** | 41 | <sub>Guatemala, Guatemala City</sub> |
+| 874 | [Diego Auyón](https://github.com/diegoauyon) <sub>&#64;diegoauyon</sub> | **7** | 40 | <sub>Guatemala</sub> |
+| 875 | [GeovannyTS](https://github.com/geovannysalvador) <sub>&#64;geovannysalvador</sub> | **7** | 40 | <sub>Guatemala</sub> |
+| 876 | [Noé Tejaxún](https://github.com/noetejaxun) <sub>&#64;noetejaxun</sub> | **7** | 40 | <sub>Guatemala</sub> |
+| 877 | [Cristian Francisco Meoño Canel](https://github.com/CristianFrancisco85) <sub>&#64;CristianFrancisco85</sub> | **7** | 39 | <sub>Guatemala</sub> |
+| 878 | [Pablo David Puac García](https://github.com/ppuacgarcia) <sub>&#64;ppuacgarcia</sub> | **7** | 39 | <sub>Quetzaltenango,Guatemala</sub> |
+| 879 | [Mario](https://github.com/senioritosly) <sub>&#64;senioritosly</sub> | **7** | 39 | <sub>Guatemala</sub> |
+| 880 | [Jhosef](https://github.com/JhosefGrey) <sub>&#64;JhosefGrey</sub> | **7** | 37 | <sub>Guatemala</sub> |
+| 881 | [Rigoberto Acifuina](https://github.com/racifuina) <sub>&#64;racifuina</sub> | **7** | 37 | <sub>Guatemala City</sub> |
+| 882 | [Adolfo Ajucum](https://github.com/adolfo-ajucum) <sub>&#64;adolfo-ajucum</sub> | **7** | 36 | <sub>Guatemala</sub> |
+| 883 | [Byron Josué Par Rancho](https://github.com/ByronPar) <sub>&#64;ByronPar</sub> | **7** | 36 | <sub>Guatemala, city</sub> |
+| 884 | [Mayan Technology](https://github.com/mayantech) <sub>&#64;mayantech</sub> | **7** | 36 | <sub>Guatemala</sub> |
+| 885 | [Dennis Xiloj](https://github.com/DenJohX) <sub>&#64;DenJohX</sub> | **7** | 35 | <sub>Guatemala</sub> |
+| 886 | [Eduardo Ixén](https://github.com/EduardoIxen) <sub>&#64;EduardoIxen</sub> | **7** | 34 | <sub>Guatemala</sub> |
+| 887 | [Irving Fernando Alvarado Asensio](https://github.com/fercho9134) <sub>&#64;fercho9134</sub> | **7** | 34 | <sub>Guatemala</sub> |
+| 888 | [Jose Block](https://github.com/joseblock) <sub>&#64;joseblock</sub> | **7** | 34 | <sub>Guatemala City</sub> |
+| 889 | [Sergio Ariel Ramírez Castro](https://github.com/SergioUnix) <sub>&#64;SergioUnix</sub> | **7** | 34 | <sub>Ciudad Guatemala</sub> |
+| 890 | [Derek Coronado](https://github.com/dcoronado91) <sub>&#64;dcoronado91</sub> | **7** | 32 | <sub>Guatemala</sub> |
+| 891 | [Luis Eduardo Sotoj](https://github.com/lsotoj) <sub>&#64;lsotoj</sub> | **7** | 32 | <sub>Guatemala</sub> |
+| 892 | [Josué Hurtarte](https://github.com/Josue013) <sub>&#64;Josue013</sub> | **7** | 31 | <sub>Guatemala</sub> |
+| 893 | [Miguel Porras](https://github.com/Magmarx) <sub>&#64;Magmarx</sub> | **7** | 29 | <sub>Guatemala</sub> |
+| 894 | [Sandy Merida](https://github.com/sandymerida) <sub>&#64;sandymerida</sub> | **7** | 29 | <sub>Guatemala</sub> |
+| 895 | [Diego Hernández](https://github.com/Diego090200) <sub>&#64;Diego090200</sub> | **7** | 28 | <sub>Quetzaltenango, Guatemala</sub> |
+| 896 | [Daniel Rivas](https://github.com/r1h1) <sub>&#64;r1h1</sub> | **7** | 28 | <sub>Guatemala</sub> |
+| 897 | [Brian Steve Morales Samayoa](https://github.com/briansm) <sub>&#64;briansm</sub> | **7** | 26 | <sub>Guatemala</sub> |
+| 898 | [Cristian Gómez](https://github.com/cgomez29) <sub>&#64;cgomez29</sub> | **7** | 26 | <sub>Guatemala</sub> |
+| 899 | [Carlos Eduardo Cordón](https://github.com/ccordon01) <sub>&#64;ccordon01</sub> | **7** | 25 | <sub>Ciudad De Guatemala</sub> |
+| 900 | [Mily Matías](https://github.com/Matiasmily) <sub>&#64;Matiasmily</sub> | **7** | 25 | <sub>Quetzaltenango, Guatemala</sub> |
+| 901 | [Daniel Rodriguez](https://github.com/mdaniel543) <sub>&#64;mdaniel543</sub> | **7** | 25 | <sub>Guatemala</sub> |
+| 902 | [Isabel GM](https://github.com/isabelgm) <sub>&#64;isabelgm</sub> | **7** | 24 | <sub>Guatemala City, Guatemala</sub> |
+| 903 | [Nery Eduardo Herrera](https://github.com/NedHerrera) <sub>&#64;NedHerrera</sub> | **7** | 23 | <sub>Guatemala City</sub> |
 | 904 | [Norman Vicente](https://github.com/normanaspx) <sub>&#64;normanaspx</sub> | **7** | 22 | <sub>Guatemala</sub> |
 | 905 | [Dennis Masaya](https://github.com/Dennis201503413) <sub>&#64;Dennis201503413</sub> | **7** | 21 | <sub>Guatemala</sub> |
 | 906 | [Douglas Alexander Lopez Rodriguez](https://github.com/DouglasLopez) <sub>&#64;DouglasLopez</sub> | **7** | 21 | <sub>Guatemala</sub> |
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,015 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 97 of 115 in round 1.
+- Organizations are excluded. 2,016 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 100 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

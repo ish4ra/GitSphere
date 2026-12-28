@@ -1200,21 +1200,21 @@
 | 356 | [Tijs De Belie](https://github.com/TijsDeBelie) <sub>&#64;TijsDeBelie</sub> | **518** | 335 | 173 | 0 | 6 |
 | 357 | [Martin Erpicum](https://github.com/tintamarre) <sub>&#64;tintamarre</sub> | **514** | 478 | 4 | 4 | 6 |
 | 358 | [Corneliu Cofaru](https://github.com/zgornel) <sub>&#64;zgornel</sub> | **511** | 398 | 22 | 25 | 53 |
-| 359 | [Bart007](https://github.com/groenklimaat) <sub>&#64;groenklimaat</sub> | **509** | 335 | 1 | 0 | 77 |
-| 360 | [Jawira Portugal](https://github.com/jawira) <sub>&#64;jawira</sub> | **506** | 339 | 114 | 1 | 42 |
-| 361 | [Manuel Sousa](https://github.com/mlrcbsousa) <sub>&#64;mlrcbsousa</sub> | **502** | 247 | 254 | 0 | 0 |
-| 362 | [Robbe Beernaert](https://github.com/lolrobbe2) <sub>&#64;lolrobbe2</sub> | **500** | 348 | 79 | 0 | 39 |
-| 363 | [Chakib DAII](https://github.com/Chakib-DAII) <sub>&#64;Chakib-DAII</sub> | **498** | 483 | 12 | 0 | 0 |
-| 364 | [Tim Broddin](https://github.com/TimBroddin) <sub>&#64;TimBroddin</sub> | **496** | 444 | 22 | 0 | 1 |
-| 365 | [Sami](https://github.com/Yshuro) <sub>&#64;Yshuro</sub> | **496** | 154 | 248 | 0 | 0 |
-| 366 | [Louis Jacomet](https://github.com/ljacomet) <sub>&#64;ljacomet</sub> | **491** | 239 | 103 | 102 | 36 |
-| 367 | [MatseVH](https://github.com/Matse2005) <sub>&#64;Matse2005</sub> | **488** | 352 | 109 | 2 | 6 |
-| 368 | [Jean Palate](https://github.com/palatej) <sub>&#64;palatej</sub> | **484** | 396 | 82 | 0 | 1 |
-| 369 | [Alexander Barth](https://github.com/Alexander-Barth) <sub>&#64;Alexander-Barth</sub> | **482** | 433 | 14 | 1 | 28 |
-| 370 | [Roshan Shrestha](https://github.com/roshan2004) <sub>&#64;roshan2004</sub> | **479** | 357 | 114 | 0 | 6 |
-| 371 | [Florent Cardoen](https://github.com/Fllorent0D) <sub>&#64;Fllorent0D</sub> | **476** | 137 | 36 | 0 | 298 |
-| 372 | [Loïs Postula](https://github.com/loispostula) <sub>&#64;loispostula</sub> | **474** | 255 | 106 | 62 | 31 |
-| 373 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **472** | 384 | 26 | 0 | 21 |
+| 359 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **510** | 417 | 31 | 0 | 21 |
+| 360 | [Bart007](https://github.com/groenklimaat) <sub>&#64;groenklimaat</sub> | **509** | 335 | 1 | 0 | 77 |
+| 361 | [Jawira Portugal](https://github.com/jawira) <sub>&#64;jawira</sub> | **506** | 339 | 114 | 1 | 42 |
+| 362 | [Manuel Sousa](https://github.com/mlrcbsousa) <sub>&#64;mlrcbsousa</sub> | **502** | 247 | 254 | 0 | 0 |
+| 363 | [Robbe Beernaert](https://github.com/lolrobbe2) <sub>&#64;lolrobbe2</sub> | **500** | 348 | 79 | 0 | 39 |
+| 364 | [Chakib DAII](https://github.com/Chakib-DAII) <sub>&#64;Chakib-DAII</sub> | **498** | 483 | 12 | 0 | 0 |
+| 365 | [Tim Broddin](https://github.com/TimBroddin) <sub>&#64;TimBroddin</sub> | **496** | 444 | 22 | 0 | 1 |
+| 366 | [Sami](https://github.com/Yshuro) <sub>&#64;Yshuro</sub> | **496** | 154 | 248 | 0 | 0 |
+| 367 | [Louis Jacomet](https://github.com/ljacomet) <sub>&#64;ljacomet</sub> | **491** | 239 | 103 | 102 | 36 |
+| 368 | [MatseVH](https://github.com/Matse2005) <sub>&#64;Matse2005</sub> | **488** | 352 | 109 | 2 | 6 |
+| 369 | [Jean Palate](https://github.com/palatej) <sub>&#64;palatej</sub> | **484** | 396 | 82 | 0 | 1 |
+| 370 | [Alexander Barth](https://github.com/Alexander-Barth) <sub>&#64;Alexander-Barth</sub> | **482** | 433 | 14 | 1 | 28 |
+| 371 | [Roshan Shrestha](https://github.com/roshan2004) <sub>&#64;roshan2004</sub> | **479** | 357 | 114 | 0 | 6 |
+| 372 | [Florent Cardoen](https://github.com/Fllorent0D) <sub>&#64;Fllorent0D</sub> | **476** | 137 | 36 | 0 | 298 |
+| 373 | [Loïs Postula](https://github.com/loispostula) <sub>&#64;loispostula</sub> | **474** | 255 | 106 | 62 | 31 |
 | 374 | [Loïc Magnette](https://github.com/LoMagnette) <sub>&#64;LoMagnette</sub> | **472** | 346 | 111 | 1 | 2 |
 | 375 | [Pierre Paridans](https://github.com/pparidans) <sub>&#64;pparidans</sub> | **471** | 214 | 193 | 64 | 0 |
 | 376 | [Michel Vuijlsteke](https://github.com/mvuijlst) <sub>&#64;mvuijlst</sub> | **465** | 452 | 3 | 0 | 3 |
@@ -1714,13 +1714,13 @@
 | 854 | [Vince](https://github.com/ellvinib) <sub>&#64;ellvinib</sub> | **58** | 40 | 0 | 0 | 13 |
 | 855 | [jaar](https://github.com/jaaraarkey) <sub>&#64;jaaraarkey</sub> | **57** | 55 | 0 | 0 | 0 |
 | 856 | [kiwiidb](https://github.com/kiwiidb) <sub>&#64;kiwiidb</sub> | **57** | 52 | 0 | 0 | 1 |
-| 857 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **57** | 46 | 2 | 0 | 6 |
-| 858 | [Pieter Goetschalckx](https://github.com/314eter) <sub>&#64;314eter</sub> | **57** | 32 | 21 | 0 | 3 |
-| 859 | [Robin Marx](https://github.com/rmarx) <sub>&#64;rmarx</sub> | **57** | 22 | 3 | 30 | 1 |
-| 860 | [merlinfrombelgium](https://github.com/merlinfrombelgium) <sub>&#64;merlinfrombelgium</sub> | **57** | 19 | 29 | 2 | 0 |
-| 861 | [Wouter Verweirder](https://github.com/wouterverweirder) <sub>&#64;wouterverweirder</sub> | **56** | 56 | 0 | 0 | 0 |
-| 862 | [Philippe Vlérick](https://github.com/Pvlerick) <sub>&#64;Pvlerick</sub> | **56** | 52 | 2 | 0 | 0 |
-| 863 | [Robbe Vaes](https://github.com/Robbe95) <sub>&#64;Robbe95</sub> | **56** | 47 | 0 | 0 | 6 |
+| 857 | [Pieter Goetschalckx](https://github.com/314eter) <sub>&#64;314eter</sub> | **57** | 32 | 21 | 0 | 3 |
+| 858 | [Robin Marx](https://github.com/rmarx) <sub>&#64;rmarx</sub> | **57** | 22 | 3 | 30 | 1 |
+| 859 | [merlinfrombelgium](https://github.com/merlinfrombelgium) <sub>&#64;merlinfrombelgium</sub> | **57** | 19 | 29 | 2 | 0 |
+| 860 | [Wouter Verweirder](https://github.com/wouterverweirder) <sub>&#64;wouterverweirder</sub> | **56** | 56 | 0 | 0 | 0 |
+| 861 | [Philippe Vlérick](https://github.com/Pvlerick) <sub>&#64;Pvlerick</sub> | **56** | 52 | 2 | 0 | 0 |
+| 862 | [Robbe Vaes](https://github.com/Robbe95) <sub>&#64;Robbe95</sub> | **56** | 47 | 0 | 0 | 6 |
+| 863 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **56** | 46 | 2 | 0 | 5 |
 | 864 | [Robin Herbots](https://github.com/RobinHerbots) <sub>&#64;RobinHerbots</sub> | **56** | 41 | 1 | 6 | 1 |
 | 865 | [Pavan Kumar Tulasi](https://github.com/thulasipavankumar) <sub>&#64;thulasipavankumar</sub> | **56** | 36 | 17 | 0 | 2 |
 | 866 | [Corentin Leruth](https://github.com/tatchi) <sub>&#64;tatchi</sub> | **56** | 22 | 23 | 3 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,398 of 2,474 discovered developers (1,076 awaiting measurement).
+- **Measured:** 1,398 of 2,480 discovered developers (1,082 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

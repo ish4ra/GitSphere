@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/hollywood"><b>jorge07/hollywood</b></a><br><sub>Hollywood-js is a Framework for building very modular and high scalable server side applications following CQRS (Comman…</sub></td>
-<td align="right"><b>26</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
 | Python | 19 | ████████ | 1.7k | #13 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
-| TypeScript | 9 | ███▊ | 601 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| TypeScript | 9 | ███▊ | 600 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
 | C++ | 6 | ██▌ | 1.3k | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
 | Elixir | 6 | ██▌ | 430 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
 | C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |

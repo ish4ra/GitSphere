@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/tabibyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabibyte/obsifetch"><b>tabibyte/obsifetch</b></a><br><sub>neofetch but for obsidian</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/flutter-web-portfolio"><b>kamranbekirovyz/flutter-web-portfolio</b></a><br><sub>🕸 Flutter WEB Portfolio: responsive layout, comment-rich codebase.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">21</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/tamerlankayak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamerlankayak/SpeedTestCompose"><b>tamerlankayak/SpeedTestCompose</b></a><br><sub>Introducing a sleek and modern curved progress bar built with Jetpack Compose. This animatable display of speed is perf…</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/tabibyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabibyte/obsifetch"><b>tabibyte/obsifetch</b></a><br><sub>neofetch but for obsidian</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>

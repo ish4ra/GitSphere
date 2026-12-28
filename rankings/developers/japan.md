@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/domenic"><img src="https://avatars.githubusercontent.com/u/617481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domenic"><b>Domenic Denicola</b></a><br><sub>&#64;domenic</sub></td>
-<td align="right"><b>5,652</b></td>
+<td align="right"><b>5,653</b></td>
 <td align="right">102</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -1286,16 +1286,16 @@
 | 636 | [Harutaka Kawamura](https://github.com/harupy) <sub>&#64;harupy</sub> | **321** | 249 | <sub>Japan</sub> |
 | 637 | [Taku Amano](https://github.com/usualoma) <sub>&#64;usualoma</sub> | **321** | 179 | <sub>Japan</sub> |
 | 638 | [KAWAZOME Ichiro](https://github.com/ikwzm) <sub>&#64;ikwzm</sub> | **321** | 149 | <sub>Japan</sub> |
-| 639 | [Sho Hashimoto](https://github.com/shokai) <sub>&#64;shokai</sub> | **320** | 377 | <sub>Shinagawa, Japan</sub> |
-| 640 | [Kodai Takao](https://github.com/kodai100) <sub>&#64;kodai100</sub> | **320** | 118 | <sub>Shibuya, Tokyo</sub> |
-| 641 | [Paul McMahon](https://github.com/pwim) <sub>&#64;pwim</sub> | **320** | 117 | <sub>Tokyo, Japan</sub> |
-| 642 | [Kei Nakayama](https://github.com/kexi) <sub>&#64;kexi</sub> | **320** | 83 | <sub>Chiba, Japan</sub> |
-| 643 | [yuky&#95;az](https://github.com/yukinaga) <sub>&#64;yukinaga</sub> | **320** | 76 | <sub>Tokyo, Japan</sub> |
-| 644 | [Pin](https://github.com/spinute) <sub>&#64;spinute</sub> | **320** | 66 | <sub>Tokyo, Japan</sub> |
-| 645 | [Yuto Kazuma](https://github.com/yuto-kazuma) <sub>&#64;yuto-kazuma</sub> | **320** | 32 | <sub>Tokyo</sub> |
-| 646 | [Kana](https://github.com/Pitu) <sub>&#64;Pitu</sub> | **320** | 25 | <sub>Tokyo, Japan</sub> |
-| 647 | [Toyota-InfoTech](https://github.com/pasta-auto) <sub>&#64;pasta-auto</sub> | **320** | 5 | <sub>Tokyo</sub> |
-| 648 | [moznion](https://github.com/moznion) <sub>&#64;moznion</sub> | **319** | 501 | <sub>Tokyo, Japan</sub> |
+| 639 | [moznion](https://github.com/moznion) <sub>&#64;moznion</sub> | **320** | 501 | <sub>Tokyo, Japan</sub> |
+| 640 | [Sho Hashimoto](https://github.com/shokai) <sub>&#64;shokai</sub> | **320** | 377 | <sub>Shinagawa, Japan</sub> |
+| 641 | [Kodai Takao](https://github.com/kodai100) <sub>&#64;kodai100</sub> | **320** | 118 | <sub>Shibuya, Tokyo</sub> |
+| 642 | [Paul McMahon](https://github.com/pwim) <sub>&#64;pwim</sub> | **320** | 117 | <sub>Tokyo, Japan</sub> |
+| 643 | [Kei Nakayama](https://github.com/kexi) <sub>&#64;kexi</sub> | **320** | 83 | <sub>Chiba, Japan</sub> |
+| 644 | [yuky&#95;az](https://github.com/yukinaga) <sub>&#64;yukinaga</sub> | **320** | 76 | <sub>Tokyo, Japan</sub> |
+| 645 | [Pin](https://github.com/spinute) <sub>&#64;spinute</sub> | **320** | 66 | <sub>Tokyo, Japan</sub> |
+| 646 | [Yuto Kazuma](https://github.com/yuto-kazuma) <sub>&#64;yuto-kazuma</sub> | **320** | 32 | <sub>Tokyo</sub> |
+| 647 | [Kana](https://github.com/Pitu) <sub>&#64;Pitu</sub> | **320** | 25 | <sub>Tokyo, Japan</sub> |
+| 648 | [Toyota-InfoTech](https://github.com/pasta-auto) <sub>&#64;pasta-auto</sub> | **320** | 5 | <sub>Tokyo</sub> |
 | 649 | [峯岸 亮](https://github.com/zapabob) <sub>&#64;zapabob</sub> | **319** | 260 | <sub>Tokyo</sub> |
 | 650 | [Yanghua Jin](https://github.com/Aixile) <sub>&#64;Aixile</sub> | **319** | 35 | <sub>Tokyo</sub> |
 | 651 | [Yoshihiro Komaru](https://github.com/4416km) <sub>&#64;4416km</sub> | **319** | 13 | <sub>Japan</sub> |

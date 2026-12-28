@@ -297,7 +297,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/beeduq"><img src="https://avatars.githubusercontent.com/u/142745282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeduq"><b>beeduq</b></a><br><sub>&#64;beeduq</sub></td>
+<td><a href="https://github.com/beeduq"><img src="https://avatars.githubusercontent.com/u/142745282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeduq"><b>beeduq (Abel Olsen)</b></a><br><sub>&#64;beeduq</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Greenland</sub></td>

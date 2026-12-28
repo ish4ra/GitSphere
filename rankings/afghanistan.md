@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AF.json">JSON</a>
 
 </div>
 
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Ph0rk0z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ph0rk0z/SageAttention2"><b>Ph0rk0z/SageAttention2</b></a><br><sub>Sage attention for turning.</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">17</td>
-<td>Cuda</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/ShafiqSadat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShafiqSadat/HamsterKeyGenWeb"><b>ShafiqSadat/HamsterKeyGenWeb</b></a><br><sub>Web version of my python script to generate Hamster Kombat Keys</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-simple-chat-app"><b>afgprogrammer/Flutter-simple-chat-app</b></a><br><sub>Simple chat app UI design in Flutter - Day 61.</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">19</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/Ph0rk0z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ph0rk0z/SageAttention2"><b>Ph0rk0z/SageAttention2</b></a><br><sub>Sage attention for turning.</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">17</td>
+<td>Cuda</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/TariqKingCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TariqKingCoder/DriveMate"><b>TariqKingCoder/DriveMate</b></a><br><sub>A Chrome extension that enables you to securely download shared videos from Google Drive by detecting and extracting th…</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 32 | ████████ | 6.5k | #3 <a href="https://github.com/afgprogrammer/Flutter-Complete-e-commerce">afgprogrammer/Flutter-Complete-e-commer…</a> |
-| JavaScript | 12 | ███ | 936 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
+| JavaScript | 12 | ███ | 935 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
 | No language detected | 11 | ██▊ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | Go | 6 | █▌ | 940 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
@@ -746,7 +746,7 @@
 | C# | 2 | ▌ | 66 | #94 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
 | Kotlin | 1 | ▎ | 420 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
 | SQL | 1 | ▎ | 114 | #36 <a href="https://github.com/ssahibsingh/Social-Media-Database-Project">ssahibsingh/Social-Media-Database-Proje…</a> |
-| Cuda | 1 | ▎ | 86 | #40 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
+| Cuda | 1 | ▎ | 85 | #42 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
 | Shell | 1 | ▎ | 50 | #61 <a href="https://github.com/jnorthrup/conductor2">jnorthrup/conductor2</a> |
 | C++ | 1 | ▎ | 32 | #98 <a href="https://github.com/shayanheidari01/DariX">shayanheidari01/DariX</a> |
 

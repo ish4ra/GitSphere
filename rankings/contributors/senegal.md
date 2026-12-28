@@ -19,19 +19,19 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes · 24 followers</sub></td>
-<td align="right"><b>3,941</b></td>
-<td align="right">3,281</td>
-<td align="right">472</td>
+<td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes · 25 followers</sub></td>
+<td align="right"><b>4,240</b></td>
+<td align="right">3,412</td>
+<td align="right">563</td>
 <td align="right">0</td>
-<td align="right">125</td>
+<td align="right">203</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -1869,8 +1869,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Yaya Drame](https://github.com/Yahyadrame) <sub>&#64;Yahyadrame</sub> | **584** | #16 |
-| 🥈 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **539** | #6 |
-| 🥉 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **472** | #1 |
+| 🥈 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **563** | #1 |
+| 🥉 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **539** | #6 |
 | 4 | [ZOUBEIR IBRAHIMA](https://github.com/Zoubeir23) <sub>&#64;Zoubeir23</sub> | **413** | #3 |
 | 5 | [JEAN CLAUDE](https://github.com/blufa) <sub>&#64;blufa</sub> | **404** | #14 |
 | 6 | [Emmanuel Ebeh](https://github.com/manuelebeh) <sub>&#64;manuelebeh</sub> | **373** | #8 |
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Souleymane Sidibe](https://github.com/soulesidibe) <sub>&#64;soulesidibe</sub> | **266** | #5 |
 | 🥈 | [Elias Waly Ba](https://github.com/elias-ba) <sub>&#64;elias-ba</sub> | **220** | #38 |
-| 🥉 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **125** | #1 |
+| 🥉 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **203** | #1 |
 | 4 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **115** | #21 |
 | 5 | [Yaya Drame](https://github.com/Yahyadrame) <sub>&#64;Yahyadrame</sub> | **96** | #16 |
 | 6 | [Ndiaga Thiongane](https://github.com/thiongane-ndiaga) <sub>&#64;thiongane-ndiaga</sub> | **93** | #109 |

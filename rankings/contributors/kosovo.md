@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/T-h07"><img src="https://avatars.githubusercontent.com/u/139374183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T-h07"><b>Taulant Haxhiu</b></a><br><sub>&#64;T-h07 · 3 followers</sub></td>
+<td><a href="https://github.com/T-h07"><img src="https://avatars.githubusercontent.com/u/139374183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T-h07"><b>Taulant Haxhiu</b></a><br><sub>&#64;T-h07 · 2 followers</sub></td>
 <td align="right"><b>702</b></td>
 <td align="right">637</td>
 <td align="right">51</td>

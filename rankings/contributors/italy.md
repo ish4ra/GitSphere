@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/debba"><img src="https://avatars.githubusercontent.com/u/3198901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debba"><b>Andrea Debernardi</b></a><br><sub>&#64;debba · 199 followers</sub></td>
+<td><a href="https://github.com/debba"><img src="https://avatars.githubusercontent.com/u/3198901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debba"><b>Andrea Debernardi</b></a><br><sub>&#64;debba · 200 followers</sub></td>
 <td align="right"><b>5,191</b></td>
 <td align="right">3,534</td>
 <td align="right">629</td>
@@ -1011,12 +1011,12 @@
 | 175 | [Geremia Taglialatela](https://github.com/tagliala) <sub>&#64;tagliala</sub> | **1,607** | 806 | 534 | 106 | 109 |
 | 176 | [Csaba Kiraly](https://github.com/cskiraly) <sub>&#64;cskiraly</sub> | **1,606** | 1,432 | 119 | 21 | 7 |
 | 177 | [Leonardo Di Giovanna](https://github.com/ekoops) <sub>&#64;ekoops</sub> | **1,599** | 674 | 349 | 558 | 8 |
-| 178 | [Timothy Mario Redaelli](https://github.com/drizzt) <sub>&#64;drizzt</sub> | **1,596** | 1,456 | 80 | 1 | 7 |
+| 178 | [Timothy Mario Redaelli](https://github.com/drizzt) <sub>&#64;drizzt</sub> | **1,597** | 1,456 | 83 | 1 | 7 |
 | 179 | [Brian Picciano](https://github.com/mediocregopher) <sub>&#64;mediocregopher</sub> | **1,592** | 413 | 673 | 485 | 16 |
 | 180 | [Andrea Terzolo](https://github.com/andreaterzolo) <sub>&#64;andreaterzolo</sub> | **1,562** | 910 | 236 | 358 | 49 |
-| 181 | [alessiosavi](https://github.com/alessiosavi) <sub>&#64;alessiosavi</sub> | **1,559** | 1,248 | 296 | 0 | 5 |
-| 182 | [X. Angelo Huang](https://github.com/Flecart) <sub>&#64;Flecart</sub> | **1,555** | 1,460 | 41 | 2 | 5 |
-| 183 | [Marco Trevisan](https://github.com/3v1n0) <sub>&#64;3v1n0</sub> | **1,543** | 1,105 | 172 | 157 | 80 |
+| 181 | [Marco Trevisan](https://github.com/3v1n0) <sub>&#64;3v1n0</sub> | **1,560** | 1,093 | 181 | 162 | 92 |
+| 182 | [alessiosavi](https://github.com/alessiosavi) <sub>&#64;alessiosavi</sub> | **1,559** | 1,248 | 296 | 0 | 5 |
+| 183 | [X. Angelo Huang](https://github.com/Flecart) <sub>&#64;Flecart</sub> | **1,555** | 1,460 | 41 | 2 | 5 |
 | 184 | [Carlo Lobrano](https://github.com/clobrano) <sub>&#64;clobrano</sub> | **1,538** | 970 | 386 | 141 | 1 |
 | 185 | [Vale](https://github.com/vale-c) <sub>&#64;vale-c</sub> | **1,530** | 1,330 | 184 | 0 | 5 |
 | 186 | [Andrea Manzini](https://github.com/ilmanzo) <sub>&#64;ilmanzo</sub> | **1,520** | 1,097 | 131 | 128 | 137 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,484 discovered developers (1,139 awaiting measurement).
+- **Measured:** 1,345 of 2,485 discovered developers (1,140 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 171 in round 1.

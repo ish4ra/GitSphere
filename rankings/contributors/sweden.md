@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jolars"><img src="https://avatars.githubusercontent.com/u/13087841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jolars"><b>Johan Larsson</b></a><br><sub>&#64;jolars · 146 followers</sub></td>
-<td align="right"><b>17,394</b></td>
-<td align="right">16,020</td>
-<td align="right">1,010</td>
+<td align="right"><b>17,904</b></td>
+<td align="right">16,529</td>
+<td align="right">1,030</td>
 <td align="right">70</td>
-<td align="right">192</td>
+<td align="right">173</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/CommanderStorm"><img src="https://avatars.githubusercontent.com/u/26258709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CommanderStorm"><b>Frank Elsinga</b></a><br><sub>&#64;CommanderStorm · 206 followers</sub></td>
+<td><a href="https://github.com/CommanderStorm"><img src="https://avatars.githubusercontent.com/u/26258709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CommanderStorm"><b>Frank Elsinga</b></a><br><sub>&#64;CommanderStorm · 207 followers</sub></td>
 <td align="right"><b>9,534</b></td>
 <td align="right">4,429</td>
 <td align="right">2,514</td>
@@ -1106,10 +1106,10 @@
 | 262 | [Hanna](https://github.com/hannasdev) <sub>&#64;hannasdev</sub> | **985** | 595 | 353 | 0 | 25 |
 | 263 | [Ali Alfredji](https://github.com/alialfredji) <sub>&#64;alialfredji</sub> | **983** | 709 | 159 | 0 | 61 |
 | 264 | [Niklas](https://github.com/nikteg) <sub>&#64;nikteg</sub> | **982** | 961 | 2 | 0 | 6 |
-| 265 | [Björn Claremar](https://github.com/bclaremar) <sub>&#64;bclaremar</sub> | **979** | 909 | 2 | 2 | 63 |
-| 266 | [Hugo Josefson](https://github.com/hugojosefson) <sub>&#64;hugojosefson</sub> | **979** | 742 | 125 | 0 | 89 |
-| 267 | [Ivar Grimstad](https://github.com/ivargrimstad) <sub>&#64;ivargrimstad</sub> | **976** | 640 | 260 | 40 | 22 |
-| 268 | [Uwe Dauernheim](https://github.com/djui) <sub>&#64;djui</sub> | **975** | 723 | 215 | 0 | 3 |
+| 265 | [Uwe Dauernheim](https://github.com/djui) <sub>&#64;djui</sub> | **981** | 728 | 217 | 0 | 3 |
+| 266 | [Björn Claremar](https://github.com/bclaremar) <sub>&#64;bclaremar</sub> | **979** | 909 | 2 | 2 | 63 |
+| 267 | [Hugo Josefson](https://github.com/hugojosefson) <sub>&#64;hugojosefson</sub> | **979** | 742 | 125 | 0 | 89 |
+| 268 | [Ivar Grimstad](https://github.com/ivargrimstad) <sub>&#64;ivargrimstad</sub> | **976** | 640 | 260 | 40 | 22 |
 | 269 | [Anders Björklund](https://github.com/afbjorklund) <sub>&#64;afbjorklund</sub> | **973** | 524 | 178 | 120 | 117 |
 | 270 | [Magnus Persson](https://github.com/magnusp) <sub>&#64;magnusp</sub> | **973** | 430 | 283 | 37 | 197 |
 | 271 | [Mattias Hemmingsson](https://github.com/mattiashem) <sub>&#64;mattiashem</sub> | **971** | 328 | 338 | 0 | 304 |

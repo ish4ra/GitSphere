@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/soegaard"><img src="https://avatars.githubusercontent.com/u/461765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soegaard"><b>Jens Axel Søgaard</b></a><br><sub>&#64;soegaard · 257 followers</sub></td>
+<td align="right"><b>5,688</b></td>
+<td align="right">5,455</td>
+<td align="right">138</td>
+<td align="right">1</td>
+<td align="right">81</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/marktopper"><img src="https://avatars.githubusercontent.com/u/2232539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marktopper"><b>Mark Topper</b></a><br><sub>&#64;marktopper · 205 followers</sub></td>
 <td align="right"><b>5,628</b></td>
 <td align="right">3,688</td>
@@ -313,7 +322,7 @@
 <td align="right">110</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/martin-juul"><img src="https://avatars.githubusercontent.com/u/11337105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-juul"><b>Martin Christiansen</b></a><br><sub>&#64;martin-juul · 20 followers</sub></td>
 <td align="right"><b>5,431</b></td>
 <td align="right">5,343</td>
@@ -322,7 +331,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/devjoinedthechat"><img src="https://avatars.githubusercontent.com/u/235875317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devjoinedthechat"><b>devjoinedthechat</b></a><br><sub>&#64;devjoinedthechat · 2 followers</sub></td>
 <td align="right"><b>5,341</b></td>
 <td align="right">5,240</td>
@@ -331,7 +340,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Saturate"><img src="https://avatars.githubusercontent.com/u/453018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saturate"><b>Allan Kimmer Jensen</b></a><br><sub>&#64;Saturate · 70 followers</sub></td>
 <td align="right"><b>5,334</b></td>
 <td align="right">3,921</td>
@@ -340,22 +349,13 @@
 <td align="right">496</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/AJenbo"><img src="https://avatars.githubusercontent.com/u/204594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJenbo"><b>Anders Jenbo</b></a><br><sub>&#64;AJenbo · 405 followers</sub></td>
 <td align="right"><b>5,259</b></td>
 <td align="right">4,548</td>
 <td align="right">369</td>
 <td align="right">229</td>
 <td align="right">71</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/soegaard"><img src="https://avatars.githubusercontent.com/u/461765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soegaard"><b>Jens Axel Søgaard</b></a><br><sub>&#64;soegaard · 257 followers</sub></td>
-<td align="right"><b>5,117</b></td>
-<td align="right">4,892</td>
-<td align="right">133</td>
-<td align="right">1</td>
-<td align="right">79</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikker"><b>Mikkel Malmberg</b></a><br><sub>&#64;mikker · 981 followers</sub></td>
+<td><a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikker"><b>Mikkel Malmberg</b></a><br><sub>&#64;mikker · 982 followers</sub></td>
 <td align="right"><b>4,536</b></td>
 <td align="right">4,391</td>
 <td align="right">85</td>
@@ -1873,7 +1873,7 @@
 | 🥉 | [Claus Ibsen](https://github.com/davsclaus) <sub>&#64;davsclaus</sub> | **3,325** | #7 |
 | 4 | [Andreas Lorensen](https://github.com/andlo) <sub>&#64;andlo</sub> | **2,490** | #5 |
 | 5 | [Marc BK](https://github.com/CramBL) <sub>&#64;CramBL</sub> | **2,086** | #18 |
-| 6 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **1,764** | #32 |
+| 6 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **1,764** | #33 |
 | 7 | [Christian Bager Bach Houmann](https://github.com/chhoumann) <sub>&#64;chhoumann</sub> | **1,739** | #38 |
 | 8 | [Lars Hvam](https://github.com/larshp) <sub>&#64;larshp</sub> | **1,722** | #27 |
 | 9 | [Søren Louv-Jansen](https://github.com/sorenlouv) <sub>&#64;sorenlouv</sub> | **1,641** | #89 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,383 of 2,435 discovered developers (1,052 awaiting measurement).
+- **Measured:** 1,383 of 2,441 discovered developers (1,058 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

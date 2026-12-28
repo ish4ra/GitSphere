@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/FabioJunik"><img src="https://avatars.githubusercontent.com/u/73350218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FabioJunik"><b>Fábio Junik</b></a><br><sub>&#64;FabioJunik</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">53</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Miguel-Leite"><img src="https://avatars.githubusercontent.com/u/83810436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel-Leite"><b>Miguel Leite</b></a><br><sub>&#64;Miguel-Leite</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">97</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/git-marcopitra"><img src="https://avatars.githubusercontent.com/u/59171412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/git-marcopitra"><b>Marco Pitra</b></a><br><sub>&#64;git-marcopitra</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">82</td>
-<td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/ithustle"><img src="https://avatars.githubusercontent.com/u/5114680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ithustle"><b>Célio Garcia</b></a><br><sub>&#64;ithustle</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">38</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/BaziotaBeans"><img src="https://avatars.githubusercontent.com/u/48324076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaziotaBeans"><b>Fábio Baziota</b></a><br><sub>&#64;BaziotaBeans</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">122</td>
 <td><sub>Angola/Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/git-marcopitra"><img src="https://avatars.githubusercontent.com/u/59171412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/git-marcopitra"><b>Marco Pitra</b></a><br><sub>&#64;git-marcopitra</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">82</td>
+<td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -735,10 +735,10 @@
 | 101 | [Edgar Manuel Janota](https://github.com/ndulomk) <sub>&#64;ndulomk</sub> | **51** | 58 | <sub>Luanda</sub> |
 | 102 | [Mário Coxe](https://github.com/Mario-Coxe) <sub>&#64;Mario-Coxe</sub> | **50** | 212 | <sub>Angola, Luanda</sub> |
 | 103 | [Ray](https://github.com/TyperGuy) <sub>&#64;TyperGuy</sub> | **50** | 81 | <sub>Angola/Luanda</sub> |
-| 104 | [ferrozo](https://github.com/Ferrozo) <sub>&#64;Ferrozo</sub> | **49** | 47 | <sub>Luanda-Angola</sub> |
-| 105 | [Edson Paulo Gregório](https://github.com/EdsonPaulo) <sub>&#64;EdsonPaulo</sub> | **49** | 44 | <sub>Luanda - Angola</sub> |
-| 106 | [Aldair André](https://github.com/aldairandre) <sub>&#64;aldairandre</sub> | **49** | 37 | <sub>Angola</sub> |
-| 107 | [Paulo Pessoa](https://github.com/mr-cerebro) <sub>&#64;mr-cerebro</sub> | **48** | 58 | <sub>Angola, Luanda</sub> |
+| 104 | [Edson Paulo Gregório](https://github.com/EdsonPaulo) <sub>&#64;EdsonPaulo</sub> | **49** | 44 | <sub>Luanda - Angola</sub> |
+| 105 | [Aldair André](https://github.com/aldairandre) <sub>&#64;aldairandre</sub> | **49** | 37 | <sub>Angola</sub> |
+| 106 | [Paulo Pessoa](https://github.com/mr-cerebro) <sub>&#64;mr-cerebro</sub> | **48** | 58 | <sub>Angola, Luanda</sub> |
+| 107 | [ferrozo](https://github.com/Ferrozo) <sub>&#64;Ferrozo</sub> | **48** | 47 | <sub>Luanda-Angola</sub> |
 | 108 | [Adário Muatelembe](https://github.com/PR37O) <sub>&#64;PR37O</sub> | **48** | 3 | <sub>Angola</sub> |
 | 109 | [Tsiangana Zau](https://github.com/Tsiangana) <sub>&#64;Tsiangana</sub> | **47** | 66 | <sub>Angola</sub> |
 | 110 | [Hokage](https://github.com/JosiaAlmeida) <sub>&#64;JosiaAlmeida</sub> | **46** | 113 | <sub>Angola</sub> |

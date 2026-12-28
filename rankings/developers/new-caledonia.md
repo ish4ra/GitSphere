@@ -769,14 +769,14 @@
 | 135 | [Stoyann VELTEN](https://github.com/Krysto-nc-dev) <sub>&#64;Krysto-nc-dev</sub> | **0** | 38 | <sub>Nouvelle-Calédonie</sub> |
 | 136 | [Jay](https://github.com/j-nz) <sub>&#64;j-nz</sub> | **0** | 35 | <sub>New Caledonia</sub> |
 | 137 | [Dominique Colas](https://github.com/domcolas) <sub>&#64;domcolas</sub> | **0** | 23 | <sub>New Caledonia</sub> |
-| 138 | [Angèle KALOI](https://github.com/angelkae7) <sub>&#64;angelkae7</sub> | **0** | 18 | <sub>New Caledonia</sub> |
-| 139 | [Julien PELOILLE](https://github.com/jpeloille) <sub>&#64;jpeloille</sub> | **0** | 14 | <sub>Nouméa - Nouvelle Calédonie</sub> |
-| 140 | [Lucas](https://github.com/Guerison) <sub>&#64;Guerison</sub> | **0** | 12 | <sub>New caledonia</sub> |
-| 141 | [Kevin Trochon](https://github.com/kevintrochon) <sub>&#64;kevintrochon</sub> | **0** | 12 | <sub>Nouvelle Calédonie</sub> |
-| 142 | [Pascal Le Léannec](https://github.com/leleannec) <sub>&#64;leleannec</sub> | **0** | 12 | <sub>Nouméa, New Caledonia</sub> |
-| 143 | [Pj](https://github.com/pjtfr) <sub>&#64;pjtfr</sub> | **0** | 12 | <sub>New Caledonia</sub> |
-| 144 | [Anthony ATTIA](https://github.com/playanth95978) <sub>&#64;playanth95978</sub> | **0** | 10 | <sub>nouméa</sub> |
-| 145 | [roly97](https://github.com/roly97) <sub>&#64;roly97</sub> | **0** | 10 | <sub>Noumea, New Caledonia</sub> |
+| 138 | [Julien PELOILLE](https://github.com/jpeloille) <sub>&#64;jpeloille</sub> | **0** | 14 | <sub>Nouméa - Nouvelle Calédonie</sub> |
+| 139 | [Lucas](https://github.com/Guerison) <sub>&#64;Guerison</sub> | **0** | 12 | <sub>New caledonia</sub> |
+| 140 | [Kevin Trochon](https://github.com/kevintrochon) <sub>&#64;kevintrochon</sub> | **0** | 12 | <sub>Nouvelle Calédonie</sub> |
+| 141 | [Pascal Le Léannec](https://github.com/leleannec) <sub>&#64;leleannec</sub> | **0** | 12 | <sub>Nouméa, New Caledonia</sub> |
+| 142 | [Pj](https://github.com/pjtfr) <sub>&#64;pjtfr</sub> | **0** | 12 | <sub>New Caledonia</sub> |
+| 143 | [Anthony ATTIA](https://github.com/playanth95978) <sub>&#64;playanth95978</sub> | **0** | 10 | <sub>nouméa</sub> |
+| 144 | [roly97](https://github.com/roly97) <sub>&#64;roly97</sub> | **0** | 10 | <sub>Noumea, New Caledonia</sub> |
+| 145 | [Angèle KALOI](https://github.com/angelkae7) <sub>&#64;angelkae7</sub> | **0** | 9 | <sub>New Caledonia</sub> |
 | 146 | [David Cahez](https://github.com/DavidKHZ) <sub>&#64;DavidKHZ</sub> | **0** | 9 | <sub>Nouméa</sub> |
 | 147 | [Kevin](https://github.com/Techktr) <sub>&#64;Techktr</sub> | **0** | 9 | <sub>Nouméa</sub> |
 | 148 | [Dominique Colas](https://github.com/3iData) <sub>&#64;3iData</sub> | **0** | 8 | <sub>Nouméa</sub> |

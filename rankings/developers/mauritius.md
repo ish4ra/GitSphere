@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/thatstraw"><img src="https://avatars.githubusercontent.com/u/61482810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatstraw"><b>Traw</b></a><br><sub>&#64;thatstraw</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">88</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/arwinneil"><img src="https://avatars.githubusercontent.com/u/20010676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arwinneil"><b>Arwin Neil Baichoo</b></a><br><sub>&#64;arwinneil</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">66</td>
 <td><sub>Mauritius</sub></td>
 </tr>

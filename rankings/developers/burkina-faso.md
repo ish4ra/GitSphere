@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Donald179"><img src="https://avatars.githubusercontent.com/u/203954864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donald179"><b>Donald179</b></a><br><sub>&#64;Donald179</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">19</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/Jean-wendepouire"><img src="https://avatars.githubusercontent.com/u/97541743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jean-wendepouire"><b>Jean Wendepouiré Sawadogo</b></a><br><sub>&#64;Jean-wendepouire</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">19</td>
 <td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/rondisfrabron"><img src="https://avatars.githubusercontent.com/u/10894150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rondisfrabron"><b>Donna Ramirez</b></a><br><sub>&#64;rondisfrabron</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Griffinville, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/JuveGeek"><img src="https://avatars.githubusercontent.com/u/104553307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuveGeek"><b>Pilabre Juvenal</b></a><br><sub>&#64;JuveGeek</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">11</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/saki313"><img src="https://avatars.githubusercontent.com/u/199216979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saki313"><b>OUEDRAOGO Amed</b></a><br><sub>&#64;saki313</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">9</td>
+<td><sub>Koudougou, Burkina Faso</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [OUEDRAOGO Amed](https://github.com/saki313) <sub>&#64;saki313</sub> | **8** | 9 | <sub>Koudougou, Burkina Faso</sub> |
-| 102 | [Matrix Foundation](https://github.com/THE-MATRIX-777) <sub>&#64;THE-MATRIX-777</sub> | **8** | 3 | <sub>Burkina Faso</sub> |
-| 103 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **7** | 44 | <sub>OUAGADOUGOU</sub> |
-| 104 | [Landry Ouarma](https://github.com/Killmonger27) <sub>&#64;Killmonger27</sub> | **7** | 36 | <sub>Burkina Faso</sub> |
-| 105 | [Jacob Evariste Tapsoba · Artemis](https://github.com/NeoArtemis37) <sub>&#64;NeoArtemis37</sub> | **7** | 31 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 106 | [Nemmata SANFO](https://github.com/NemmaDev) <sub>&#64;NemmaDev</sub> | **7** | 22 | <sub>Ouagadougou , Burkina Faso</sub> |
-| 107 | [Gerald BARY](https://github.com/geraldbary) <sub>&#64;geraldbary</sub> | **7** | 21 | <sub>Ouagadougou</sub> |
+| 101 | [Matrix Foundation](https://github.com/THE-MATRIX-777) <sub>&#64;THE-MATRIX-777</sub> | **8** | 3 | <sub>Burkina Faso</sub> |
+| 102 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **7** | 44 | <sub>OUAGADOUGOU</sub> |
+| 103 | [Landry Ouarma](https://github.com/Killmonger27) <sub>&#64;Killmonger27</sub> | **7** | 36 | <sub>Burkina Faso</sub> |
+| 104 | [Jacob Evariste Tapsoba · Artemis](https://github.com/NeoArtemis37) <sub>&#64;NeoArtemis37</sub> | **7** | 31 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 105 | [Nemmata SANFO](https://github.com/NemmaDev) <sub>&#64;NemmaDev</sub> | **7** | 22 | <sub>Ouagadougou , Burkina Faso</sub> |
+| 106 | [Gerald BARY](https://github.com/geraldbary) <sub>&#64;geraldbary</sub> | **7** | 21 | <sub>Ouagadougou</sub> |
+| 107 | [Donald179](https://github.com/Donald179) <sub>&#64;Donald179</sub> | **7** | 19 | <sub>Burkina Faso</sub> |
 | 108 | [Ezéchias-Kouda](https://github.com/Mr-BrainGit) <sub>&#64;Mr-BrainGit</sub> | **7** | 17 | <sub>Burkina Faso/Ouagadougou</sub> |
 | 109 | [KONE Abdoul Kader](https://github.com/kak1219Coder) <sub>&#64;kak1219Coder</sub> | **7** | 16 | <sub>Burkina faso</sub> |
 | 110 | [romariclegrand](https://github.com/romariclegrand) <sub>&#64;romariclegrand</sub> | **7** | 14 | <sub>Burkina faso</sub> |

@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uojai"><b>UoJ Artificial Intelligence</b></a><br><sub>&#64;uojai · 33 followers</sub></td>
+<td><a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uojai"><b>UoJ Artificial Intelligence</b></a><br><sub>&#64;uojai · 34 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">362</td>
 <td align="right">0</td>

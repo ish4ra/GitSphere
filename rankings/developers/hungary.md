@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/JuhaszZoltan"><img src="https://avatars.githubusercontent.com/u/37460092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuhaszZoltan"><b>Juhász Zoltán</b></a><br><sub>&#64;JuhaszZoltan</sub></td>
 <td align="right"><b>209</b></td>
-<td align="right">1,025</td>
+<td align="right">1,027</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>

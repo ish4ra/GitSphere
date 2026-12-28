@@ -966,17 +966,17 @@
 | 130 | [zag](https://github.com/danishayman) <sub>&#64;danishayman</sub> | **702** | 649 | 17 | 1 | 7 |
 | 131 | [Lars Boegild Thomsen](https://github.com/lbthomsen) <sub>&#64;lbthomsen</sub> | **701** | 684 | 0 | 0 | 4 |
 | 132 | [A.Hakim Noor](https://github.com/a-hakim) <sub>&#64;a-hakim</sub> | **697** | 692 | 1 | 0 | 0 |
-| 133 | [Izat Emir](https://github.com/pearlxcore) <sub>&#64;pearlxcore</sub> | **688** | 660 | 5 | 0 | 1 |
-| 134 | [Azri Ismail](https://github.com/az-iar) <sub>&#64;az-iar</sub> | **675** | 434 | 139 | 24 | 73 |
-| 135 | [Kazi Ashik](https://github.com/kaziashik) <sub>&#64;kaziashik</sub> | **671** | 632 | 4 | 0 | 1 |
-| 136 | [Ahsan Malik](https://github.com/iamAhsanMalik) <sub>&#64;iamAhsanMalik</sub> | **667** | 536 | 120 | 0 | 2 |
-| 137 | [Yip Rui Fung](https://github.com/ruifung) <sub>&#64;ruifung</sub> | **665** | 635 | 5 | 0 | 14 |
-| 138 | [Selfi Irawan](https://github.com/selfiirawan) <sub>&#64;selfiirawan</sub> | **665** | 634 | 0 | 0 | 0 |
-| 139 | [Amirah Nasihah](https://github.com/amirahnasihah) <sub>&#64;amirahnasihah</sub> | **661** | 567 | 34 | 0 | 23 |
-| 140 | [Wan Nur Shafiqah](https://github.com/shanurwan) <sub>&#64;shanurwan</sub> | **660** | 497 | 52 | 1 | 37 |
-| 141 | [Ishak &quot;Isaac&quot; Darmawan](https://github.com/ishakantony) <sub>&#64;ishakantony</sub> | **651** | 641 | 0 | 0 | 0 |
-| 142 | [Benjamin Looi](https://github.com/Benjaminlooi) <sub>&#64;Benjaminlooi</sub> | **651** | 621 | 11 | 0 | 1 |
-| 143 | [Afrie Irham](https://github.com/afrieirham) <sub>&#64;afrieirham</sub> | **645** | 416 | 115 | 2 | 99 |
+| 133 | [Afrie Irham](https://github.com/afrieirham) <sub>&#64;afrieirham</sub> | **697** | 431 | 152 | 2 | 99 |
+| 134 | [Izat Emir](https://github.com/pearlxcore) <sub>&#64;pearlxcore</sub> | **688** | 660 | 5 | 0 | 1 |
+| 135 | [Azri Ismail](https://github.com/az-iar) <sub>&#64;az-iar</sub> | **675** | 434 | 139 | 24 | 73 |
+| 136 | [Kazi Ashik](https://github.com/kaziashik) <sub>&#64;kaziashik</sub> | **671** | 632 | 4 | 0 | 1 |
+| 137 | [Ahsan Malik](https://github.com/iamAhsanMalik) <sub>&#64;iamAhsanMalik</sub> | **667** | 536 | 120 | 0 | 2 |
+| 138 | [Yip Rui Fung](https://github.com/ruifung) <sub>&#64;ruifung</sub> | **665** | 635 | 5 | 0 | 14 |
+| 139 | [Selfi Irawan](https://github.com/selfiirawan) <sub>&#64;selfiirawan</sub> | **665** | 634 | 0 | 0 | 0 |
+| 140 | [Amirah Nasihah](https://github.com/amirahnasihah) <sub>&#64;amirahnasihah</sub> | **661** | 567 | 34 | 0 | 23 |
+| 141 | [Wan Nur Shafiqah](https://github.com/shanurwan) <sub>&#64;shanurwan</sub> | **660** | 497 | 52 | 1 | 37 |
+| 142 | [Ishak &quot;Isaac&quot; Darmawan](https://github.com/ishakantony) <sub>&#64;ishakantony</sub> | **651** | 641 | 0 | 0 | 0 |
+| 143 | [Benjamin Looi](https://github.com/Benjaminlooi) <sub>&#64;Benjaminlooi</sub> | **651** | 621 | 11 | 0 | 1 |
 | 144 | [Mohammed Yasin](https://github.com/Y-T-G) <sub>&#64;Y-T-G</sub> | **645** | 324 | 197 | 106 | 6 |
 | 145 | [Yousof Selim](https://github.com/yeegz) <sub>&#64;yeegz</sub> | **643** | 483 | 87 | 0 | 0 |
 | 146 | [Muhammad Afiq](https://github.com/apikmeister) <sub>&#64;apikmeister</sub> | **640** | 572 | 67 | 0 | 0 |

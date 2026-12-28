@@ -818,14 +818,14 @@
 | 184 | [moussa sow dieme](https://github.com/Mafieuu) <sub>&#64;Mafieuu</sub> | **26** | 18 | <sub>senegal</sub> |
 | 185 | [Moussalydev](https://github.com/Moussalydev) <sub>&#64;Moussalydev</sub> | **26** | 16 | <sub>Dakar</sub> |
 | 186 | [ReddingCode](https://github.com/asseBadiane) <sub>&#64;asseBadiane</sub> | **25** | 112 | <sub>Senegal</sub> |
-| 187 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **25** | 71 | <sub>Dakar, Senegal</sub> |
-| 188 | [Cheikh Seck](https://github.com/kheuch2018) <sub>&#64;kheuch2018</sub> | **25** | 67 | <sub>Dakar, Senegal</sub> |
-| 189 | [Mbaye Jacques Diop](https://github.com/MJdiop) <sub>&#64;MJdiop</sub> | **25** | 46 | <sub>Dakar SN</sub> |
-| 190 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **25** | 38 | <sub>Dakar</sub> |
-| 191 | [Aliou Ba](https://github.com/aliou27) <sub>&#64;aliou27</sub> | **25** | 18 | <sub>Senegal</sub> |
-| 192 | [Abdoulaye Diallo](https://github.com/Vonewman) <sub>&#64;Vonewman</sub> | **24** | 175 | <sub>Dakar</sub> |
-| 193 | [Mahmoud Barry](https://github.com/Mahmoud-Barry) <sub>&#64;Mahmoud-Barry</sub> | **24** | 120 | <sub>Dakar</sub> |
-| 194 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **24** | 107 | <sub>Senegal</sub> |
+| 187 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **25** | 108 | <sub>Senegal</sub> |
+| 188 | [Thierno](https://github.com/TiDev00) <sub>&#64;TiDev00</sub> | **25** | 71 | <sub>Dakar, Senegal</sub> |
+| 189 | [Cheikh Seck](https://github.com/kheuch2018) <sub>&#64;kheuch2018</sub> | **25** | 67 | <sub>Dakar, Senegal</sub> |
+| 190 | [Mbaye Jacques Diop](https://github.com/MJdiop) <sub>&#64;MJdiop</sub> | **25** | 46 | <sub>Dakar SN</sub> |
+| 191 | [Ousmane SAMBA](https://github.com/ousmaneo) <sub>&#64;ousmaneo</sub> | **25** | 38 | <sub>Dakar</sub> |
+| 192 | [Aliou Ba](https://github.com/aliou27) <sub>&#64;aliou27</sub> | **25** | 18 | <sub>Senegal</sub> |
+| 193 | [Abdoulaye Diallo](https://github.com/Vonewman) <sub>&#64;Vonewman</sub> | **24** | 175 | <sub>Dakar</sub> |
+| 194 | [Mahmoud Barry](https://github.com/Mahmoud-Barry) <sub>&#64;Mahmoud-Barry</sub> | **24** | 120 | <sub>Dakar</sub> |
 | 195 | [Mouhamadou Moustapha CAMARA](https://github.com/mmkmou) <sub>&#64;mmkmou</sub> | **24** | 90 | <sub>Dakar</sub> |
 | 196 | [M. NELSON](https://github.com/MenendezON) <sub>&#64;MenendezON</sub> | **24** | 61 | <sub>Dakar, Sénégal</sub> |
 | 197 | [ousseinii](https://github.com/ousseinii) <sub>&#64;ousseinii</sub> | **24** | 58 | <sub>Dakar, Senegal</sub> |

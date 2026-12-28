@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/jordan-jakisa"><img src="https://avatars.githubusercontent.com/u/72340216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordan-jakisa"><b>jordan mungujakisa</b></a><br><sub>&#64;jordan-jakisa · 24 followers</sub></td>
+<td><a href="https://github.com/jordan-jakisa"><img src="https://avatars.githubusercontent.com/u/72340216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordan-jakisa"><b>jordan mungujakisa</b></a><br><sub>&#64;jordan-jakisa · 23 followers</sub></td>
 <td align="right"><b>675</b></td>
 <td align="right">631</td>
 <td align="right">9</td>
@@ -954,12 +954,12 @@
 | 118 | [Toliva Solomon Iwutung](https://github.com/salmonswan) <sub>&#64;salmonswan</sub> | **513** | 435 | 34 | 24 | 14 |
 | 119 | [Uthuman Moody](https://github.com/uthumany) <sub>&#64;uthumany</sub> | **496** | 400 | 6 | 1 | 0 |
 | 120 | [Unforgivable](https://github.com/BananaChristian) <sub>&#64;BananaChristian</sub> | **493** | 446 | 37 | 0 | 0 |
-| 121 | [Yiga Gilbert](https://github.com/yigagilbert) <sub>&#64;yigagilbert</sub> | **486** | 412 | 57 | 0 | 0 |
-| 122 | [Juma Shafara](https://github.com/jumashafara) <sub>&#64;jumashafara</sub> | **480** | 461 | 8 | 0 | 0 |
-| 123 | [NANKUNDAL](https://github.com/Nandalily) <sub>&#64;Nandalily</sub> | **477** | 407 | 17 | 0 | 0 |
-| 124 | [Kakooza Harunah](https://github.com/devharunah) <sub>&#64;devharunah</sub> | **473** | 329 | 123 | 0 | 0 |
-| 125 | [Joshua Katumba](https://github.com/joshuakatumba) <sub>&#64;joshuakatumba</sub> | **469** | 380 | 25 | 7 | 0 |
-| 126 | [GEORGE WILLIAM KIDDE](https://github.com/kidde60) <sub>&#64;kidde60</sub> | **468** | 457 | 5 | 0 | 0 |
+| 121 | [GEORGE WILLIAM KIDDE](https://github.com/kidde60) <sub>&#64;kidde60</sub> | **488** | 476 | 5 | 0 | 0 |
+| 122 | [Yiga Gilbert](https://github.com/yigagilbert) <sub>&#64;yigagilbert</sub> | **486** | 412 | 57 | 0 | 0 |
+| 123 | [Juma Shafara](https://github.com/jumashafara) <sub>&#64;jumashafara</sub> | **480** | 461 | 8 | 0 | 0 |
+| 124 | [NANKUNDAL](https://github.com/Nandalily) <sub>&#64;Nandalily</sub> | **477** | 407 | 17 | 0 | 0 |
+| 125 | [Kakooza Harunah](https://github.com/devharunah) <sub>&#64;devharunah</sub> | **473** | 329 | 123 | 0 | 0 |
+| 126 | [Joshua Katumba](https://github.com/joshuakatumba) <sub>&#64;joshuakatumba</sub> | **469** | 380 | 25 | 7 | 0 |
 | 127 | [Have Samuel Kabareebe](https://github.com/Have-Samuel) <sub>&#64;Have-Samuel</sub> | **466** | 423 | 30 | 0 | 0 |
 | 128 | [Prefna Vagheni](https://github.com/Prefna-Vagheni) <sub>&#64;Prefna-Vagheni</sub> | **464** | 460 | 0 | 0 | 0 |
 | 129 | [IEXC](https://github.com/nastylex) <sub>&#64;nastylex</sub> | **463** | 357 | 42 | 1 | 5 |

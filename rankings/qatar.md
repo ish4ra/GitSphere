@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
 
 </div>
 
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/ahmed-lakosha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-lakosha/odoo-plugins"><b>ahmed-lakosha/odoo-plugins</b></a><br><sub>Comprehensive Odoo ERP upgrade skill for Claude Code - Automates migrations between Odoo versions 14-19 with pattern de…</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>81</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 2.2k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
-| Python | 12 | ████ | 902 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
+| Python | 12 | ████ | 903 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
 | C++ | 9 | ███ | 2.0k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
 | Jupyter Notebook | 8 | ██▋ | 739 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
 | JavaScript | 6 | ██ | 617 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ageron"><b>Aurélien Geron</b></a><br><sub>&#64;ageron</sub></td>
-<td align="right"><b>18,119</b></td>
+<td align="right"><b>18,120</b></td>
 <td align="right">111</td>
 <td><sub>Auckland</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ChenYilong"><img src="https://avatars.githubusercontent.com/u/2911921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYilong"><b>ChenYilong</b></a><br><sub>&#64;ChenYilong</sub></td>
-<td align="right"><b>8,562</b></td>
+<td align="right"><b>8,563</b></td>
 <td align="right">39</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -774,8 +774,8 @@
 | 140 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 6 | <sub>New Zealand</sub> |
 | 141 | [jesselau76](https://github.com/jesselau76) <sub>&#64;jesselau76</sub> | **203** | 76 | <sub>New Zealand</sub> |
 | 142 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **202** | 41 | <sub>New Zealand</sub> |
-| 143 | [Greg Dennis](https://github.com/gregsdennis) <sub>&#64;gregsdennis</sub> | **198** | 47 | <sub>Auckland, NZ, Earth, Sector ZZ9…</sub> |
-| 144 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **197** | 89 | <sub>New Zealand</sub> |
+| 143 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **198** | 89 | <sub>New Zealand</sub> |
+| 144 | [Greg Dennis](https://github.com/gregsdennis) <sub>&#64;gregsdennis</sub> | **198** | 47 | <sub>Auckland, NZ, Earth, Sector ZZ9…</sub> |
 | 145 | [Randy Reddig](https://github.com/ydnar) <sub>&#64;ydnar</sub> | **195** | 45 | <sub>California and New Zealand</sub> |
 | 146 | [Daniel Marsh-Patrick](https://github.com/dm-p) <sub>&#64;dm-p</sub> | **194** | 45 | <sub>Canterbury, New Zealand</sub> |
 | 147 | [Kyle Den Hartog](https://github.com/kdenhartog) <sub>&#64;kdenhartog</sub> | **193** | 110 | <sub>Christchurch, New Zealand</sub> |

@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchon"><b>Jeongho Nam</b></a><br><sub>&#64;samchon · 2,244 followers</sub></td>
+<td><a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchon"><b>Jeongho Nam</b></a><br><sub>&#64;samchon · 2,245 followers</sub></td>
 <td align="right"><b>22,872</b></td>
 <td align="right">12,727</td>
 <td align="right">3,287</td>
@@ -966,29 +966,29 @@
 | 130 | [Minseok CHOI](https://github.com/PurpleCHOIms) <sub>&#64;PurpleCHOIms</sub> | **2,814** | 1,632 | 1,024 | 61 | 73 |
 | 131 | [Injoon Oh](https://github.com/injoon5) <sub>&#64;injoon5</sub> | **2,785** | 2,400 | 353 | 1 | 0 |
 | 132 | [choisungwook](https://github.com/choisungwook) <sub>&#64;choisungwook</sub> | **2,784** | 946 | 986 | 6 | 813 |
-| 133 | [Sungcheol Kim](https://github.com/skyfe79) <sub>&#64;skyfe79</sub> | **2,715** | 2,200 | 502 | 0 | 3 |
-| 134 | [Nam Se Hyun](https://github.com/namse) <sub>&#64;namse</sub> | **2,600** | 2,437 | 16 | 0 | 138 |
-| 135 | [Dowon](https://github.com/Bing-su) <sub>&#64;Bing-su</sub> | **2,571** | 2,389 | 79 | 75 | 13 |
-| 136 | [Inseok Lee](https://github.com/dlunch) <sub>&#64;dlunch</sub> | **2,567** | 1,783 | 503 | 267 | 5 |
-| 137 | [Hancheol Cho](https://github.com/chcbaram) <sub>&#64;chcbaram</sub> | **2,562** | 2,504 | 8 | 0 | 0 |
-| 138 | [Jihoon Jang](https://github.com/WhiteKiwi) <sub>&#64;WhiteKiwi</sub> | **2,560** | 1,710 | 507 | 117 | 205 |
-| 139 | [Marshall Ku / 구영표](https://github.com/marshallku) <sub>&#64;marshallku</sub> | **2,522** | 2,444 | 30 | 15 | 7 |
-| 140 | [Jongsu Liam Kim](https://github.com/appleparan) <sub>&#64;appleparan</sub> | **2,505** | 2,053 | 348 | 0 | 90 |
-| 141 | [SeoHyeon](https://github.com/csh1668) <sub>&#64;csh1668</sub> | **2,465** | 1,976 | 391 | 8 | 79 |
-| 142 | [Tim Lee](https://github.com/hwiorn) <sub>&#64;hwiorn</sub> | **2,451** | 2,422 | 0 | 0 | 2 |
-| 143 | [yujonglee](https://github.com/yujonglee) <sub>&#64;yujonglee</sub> | **2,447** | 2,061 | 278 | 13 | 87 |
-| 144 | [Park YongJune](https://github.com/VisualAcademy) <sub>&#64;VisualAcademy</sub> | **2,437** | 2,422 | 3 | 0 | 0 |
-| 145 | [Sokcuri](https://github.com/sokcuri) <sub>&#64;sokcuri</sub> | **2,421** | 1,419 | 957 | 30 | 7 |
-| 146 | [Minho Ryu](https://github.com/bzantium) <sub>&#64;bzantium</sub> | **2,394** | 1,846 | 410 | 0 | 87 |
-| 147 | [kimjunhyeong](https://github.com/junhyeongkim2) <sub>&#64;junhyeongkim2</sub> | **2,375** | 2,322 | 47 | 0 | 0 |
-| 148 | [Hyunwoo](https://github.com/jhyunwoo) <sub>&#64;jhyunwoo</sub> | **2,351** | 2,056 | 246 | 0 | 0 |
-| 149 | [GwonHyeok](https://github.com/GwonHyeok) <sub>&#64;GwonHyeok</sub> | **2,340** | 1,767 | 455 | 0 | 72 |
-| 150 | [Lee JunHaeng](https://github.com/rainygirl) <sub>&#64;rainygirl</sub> | **2,295** | 2,144 | 56 | 0 | 1 |
-| 151 | [빌런](https://github.com/villainscode) <sub>&#64;villainscode</sub> | **2,294** | 2,046 | 217 | 0 | 0 |
-| 152 | [Sungmin Han](https://github.com/KennethanCeyer) <sub>&#64;KennethanCeyer</sub> | **2,278** | 2,229 | 16 | 0 | 1 |
-| 153 | [Soon9 (SoonGu Hong)](https://github.com/soongu) <sub>&#64;soongu</sub> | **2,274** | 2,184 | 42 | 8 | 12 |
-| 154 | [Juunini](https://github.com/juunini) <sub>&#64;juunini</sub> | **2,257** | 1,801 | 443 | 3 | 2 |
-| 155 | [Giseop Kim](https://github.com/gisbi-kim) <sub>&#64;gisbi-kim</sub> | **2,214** | 2,091 | 52 | 0 | 2 |
+| 133 | [Giseop Kim](https://github.com/gisbi-kim) <sub>&#64;gisbi-kim</sub> | **2,721** | 2,601 | 52 | 0 | 2 |
+| 134 | [Sungcheol Kim](https://github.com/skyfe79) <sub>&#64;skyfe79</sub> | **2,715** | 2,200 | 502 | 0 | 3 |
+| 135 | [Nam Se Hyun](https://github.com/namse) <sub>&#64;namse</sub> | **2,600** | 2,437 | 16 | 0 | 138 |
+| 136 | [Dowon](https://github.com/Bing-su) <sub>&#64;Bing-su</sub> | **2,571** | 2,389 | 79 | 75 | 13 |
+| 137 | [Inseok Lee](https://github.com/dlunch) <sub>&#64;dlunch</sub> | **2,567** | 1,783 | 503 | 267 | 5 |
+| 138 | [Hancheol Cho](https://github.com/chcbaram) <sub>&#64;chcbaram</sub> | **2,562** | 2,504 | 8 | 0 | 0 |
+| 139 | [Jihoon Jang](https://github.com/WhiteKiwi) <sub>&#64;WhiteKiwi</sub> | **2,560** | 1,710 | 507 | 117 | 205 |
+| 140 | [Marshall Ku / 구영표](https://github.com/marshallku) <sub>&#64;marshallku</sub> | **2,522** | 2,444 | 30 | 15 | 7 |
+| 141 | [Jongsu Liam Kim](https://github.com/appleparan) <sub>&#64;appleparan</sub> | **2,505** | 2,053 | 348 | 0 | 90 |
+| 142 | [SeoHyeon](https://github.com/csh1668) <sub>&#64;csh1668</sub> | **2,465** | 1,976 | 391 | 8 | 79 |
+| 143 | [Tim Lee](https://github.com/hwiorn) <sub>&#64;hwiorn</sub> | **2,451** | 2,422 | 0 | 0 | 2 |
+| 144 | [yujonglee](https://github.com/yujonglee) <sub>&#64;yujonglee</sub> | **2,447** | 2,061 | 278 | 13 | 87 |
+| 145 | [Park YongJune](https://github.com/VisualAcademy) <sub>&#64;VisualAcademy</sub> | **2,437** | 2,422 | 3 | 0 | 0 |
+| 146 | [Sokcuri](https://github.com/sokcuri) <sub>&#64;sokcuri</sub> | **2,421** | 1,419 | 957 | 30 | 7 |
+| 147 | [Minho Ryu](https://github.com/bzantium) <sub>&#64;bzantium</sub> | **2,394** | 1,846 | 410 | 0 | 87 |
+| 148 | [kimjunhyeong](https://github.com/junhyeongkim2) <sub>&#64;junhyeongkim2</sub> | **2,375** | 2,322 | 47 | 0 | 0 |
+| 149 | [Hyunwoo](https://github.com/jhyunwoo) <sub>&#64;jhyunwoo</sub> | **2,351** | 2,056 | 246 | 0 | 0 |
+| 150 | [GwonHyeok](https://github.com/GwonHyeok) <sub>&#64;GwonHyeok</sub> | **2,340** | 1,767 | 455 | 0 | 72 |
+| 151 | [Lee JunHaeng](https://github.com/rainygirl) <sub>&#64;rainygirl</sub> | **2,295** | 2,144 | 56 | 0 | 1 |
+| 152 | [빌런](https://github.com/villainscode) <sub>&#64;villainscode</sub> | **2,294** | 2,046 | 217 | 0 | 0 |
+| 153 | [Sungmin Han](https://github.com/KennethanCeyer) <sub>&#64;KennethanCeyer</sub> | **2,278** | 2,229 | 16 | 0 | 1 |
+| 154 | [Soon9 (SoonGu Hong)](https://github.com/soongu) <sub>&#64;soongu</sub> | **2,274** | 2,184 | 42 | 8 | 12 |
+| 155 | [Juunini](https://github.com/juunini) <sub>&#64;juunini</sub> | **2,257** | 1,801 | 443 | 3 | 2 |
 | 156 | [Neuw15611cbox](https://github.com/neuwcodebox) <sub>&#64;neuwcodebox</sub> | **2,206** | 2,090 | 72 | 0 | 13 |
 | 157 | [Hyungsuk Kang](https://github.com/hskang9) <sub>&#64;hskang9</sub> | **2,198** | 1,788 | 397 | 0 | 1 |
 | 158 | [bbdyno](https://github.com/bbdyno) <sub>&#64;bbdyno</sub> | **2,191** | 1,998 | 74 | 6 | 70 |
@@ -1068,10 +1068,10 @@
 | 232 | [JakeB-5](https://github.com/JakeB-5) <sub>&#64;JakeB-5</sub> | **1,251** | 928 | 106 | 57 | 80 |
 | 233 | [Lee JaeHyun](https://github.com/IndieGameMaker) <sub>&#64;IndieGameMaker</sub> | **1,247** | 1,199 | 2 | 0 | 0 |
 | 234 | [Jay](https://github.com/kjaylee) <sub>&#64;kjaylee</sub> | **1,238** | 1,173 | 34 | 0 | 2 |
-| 235 | [hundong2](https://github.com/hundong2) <sub>&#64;hundong2</sub> | **1,235** | 1,047 | 49 | 17 | 22 |
-| 236 | [Jinny You](https://github.com/tinyjin) <sub>&#64;tinyjin</sub> | **1,233** | 714 | 361 | 102 | 45 |
-| 237 | [Chanhee Lee](https://github.com/iamchanii) <sub>&#64;iamchanii</sub> | **1,224** | 607 | 569 | 25 | 18 |
-| 238 | [Jihwan Kim](https://github.com/Turtle-Hwan) <sub>&#64;Turtle-Hwan</sub> | **1,221** | 1,021 | 149 | 10 | 21 |
+| 235 | [Jinny You](https://github.com/tinyjin) <sub>&#64;tinyjin</sub> | **1,233** | 714 | 361 | 102 | 45 |
+| 236 | [Chanhee Lee](https://github.com/iamchanii) <sub>&#64;iamchanii</sub> | **1,224** | 607 | 569 | 25 | 18 |
+| 237 | [Jihwan Kim](https://github.com/Turtle-Hwan) <sub>&#64;Turtle-Hwan</sub> | **1,221** | 1,021 | 149 | 10 | 21 |
+| 238 | [hundong2](https://github.com/hundong2) <sub>&#64;hundong2</sub> | **1,219** | 1,032 | 49 | 16 | 22 |
 | 239 | [Ben](https://github.com/JUSTIVE) <sub>&#64;JUSTIVE</sub> | **1,216** | 1,170 | 24 | 1 | 2 |
 | 240 | [Laeyoung](https://github.com/Laeyoung) <sub>&#64;Laeyoung</sub> | **1,214** | 717 | 113 | 11 | 357 |
 | 241 | [JongHyeok Kang](https://github.com/timo-kang) <sub>&#64;timo-kang</sub> | **1,185** | 764 | 204 | 31 | 178 |

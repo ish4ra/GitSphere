@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">111</td>
 <td><sub>Mali</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dioman-Keita"><b>Dioman Keïta</b></a><br><sub>&#64;Dioman-Keita</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">59</td>
-<td><sub>Bamako/Mali</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/diarray-hub"><img src="https://avatars.githubusercontent.com/u/114512099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diarray-hub"><b>Diarra Yacouba</b></a><br><sub>&#64;diarray-hub</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">24</td>
 <td><sub>Bamako, Mali</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dioman-Keita"><b>Dioman Keïta</b></a><br><sub>&#64;Dioman-Keita</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">59</td>
+<td><sub>Bamako/Mali</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -770,8 +770,8 @@
 | 136 | [Dramane DOUMBIA](https://github.com/dramanesd) <sub>&#64;dramanesd</sub> | **3** | 42 | <sub>Bamako, Mali</sub> |
 | 137 | [Nyadru Innocent](https://github.com/JacquesInnocent) <sub>&#64;JacquesInnocent</sub> | **3** | 34 | <sub>Bamako</sub> |
 | 138 | [Fatoumata HAIDARA](https://github.com/fatimahaidara) <sub>&#64;fatimahaidara</sub> | **3** | 31 | <sub>Bamako,Mali</sub> |
-| 139 | [Souleymane FOMBA](https://github.com/Overhaul2) <sub>&#64;Overhaul2</sub> | **3** | 23 | <sub>Mali</sub> |
-| 140 | [Mahamadou Issiaka MAIGA (MAIGUS)](https://github.com/maigus223) <sub>&#64;maigus223</sub> | **3** | 22 | <sub>Gao, Mali</sub> |
+| 139 | [Mahamadou Issiaka MAIGA (MAIGUS)](https://github.com/maigus223) <sub>&#64;maigus223</sub> | **3** | 26 | <sub>Gao, Mali</sub> |
+| 140 | [Souleymane FOMBA](https://github.com/Overhaul2) <sub>&#64;Overhaul2</sub> | **3** | 23 | <sub>Mali</sub> |
 | 141 | [Aboubacar Barry](https://github.com/aboucodeur) <sub>&#64;aboucodeur</sub> | **3** | 21 | <sub>Bamako, Mali</sub> |
 | 142 | [Yacouba Camara](https://github.com/hashtag91) <sub>&#64;hashtag91</sub> | **3** | 21 | <sub>Bamako, Mali</sub> |
 | 143 | [Ousmane Fané](https://github.com/OusmaneFane) <sub>&#64;OusmaneFane</sub> | **3** | 18 | <sub>Mali</sub> |
@@ -1450,7 +1450,7 @@
 | Bamako - Mali | 10 | ▎ | #11 <a href="https://github.com/diarisdiakite">&#64;diarisdiakite</a> |
 | Mali Bamako | 6 | ▏ | #57 <a href="https://github.com/aboubacarbane">&#64;aboubacarbane</a> |
 | Mali-Bamako | 5 | ▏ | #250 <a href="https://github.com/kondjiri">&#64;kondjiri</a> |
-| Gao | 4 | ▏ | #140 <a href="https://github.com/maigus223">&#64;maigus223</a> |
+| Gao | 4 | ▏ | #139 <a href="https://github.com/maigus223">&#64;maigus223</a> |
 | Mopti | 3 | ▏ | #106 <a href="https://github.com/kv5t">&#64;kv5t</a> |
 | Sikasso | 3 | ▏ | #302 <a href="https://github.com/Drissa83">&#64;Drissa83</a> |
 | Tombouctou | 3 | ▏ | #607 <a href="https://github.com/PabloHoyo">&#64;PabloHoyo</a> |

@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/oj_serializers"><b>ElMassimo/oj&#95;serializers</b></a><br><sub>⚡️ Faster JSON serialization for Ruby on Rails. Easily migrate away from Active Model Serializers.</sub></td>
 <td align="right"><b>168</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>Ruby</td>
 </tr>
 <tr>

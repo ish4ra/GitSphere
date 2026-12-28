@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/universal-flutter-ssl-pinning"><b>vichhka-git/universal-flutter-ssl-pinning</b></a><br><sub>Universal Flutter &amp; Shorebird SSL pinning bypass — native ELF analyzer for arm64, armeabi-v7a, and x86&#95;64 (stripped or…</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/sophada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sophada/IPSW-to-iBoot"><b>sophada/IPSW-to-iBoot</b></a></td>
 <td align="right"><b>76</b></td>
 <td align="right">26</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/universal-flutter-ssl-pinning"><b>vichhka-git/universal-flutter-ssl-pinning</b></a><br><sub>Universal Flutter &amp; Shorebird SSL pinning bypass — native ELF analyzer for arm64, armeabi-v7a, and x86&#95;64 (stripped or…</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">13</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/KhmerCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhmerCoders/khmercoders-web"><b>KhmerCoders/khmercoders-web</b></a><br><sub>Khmer Coders Offical Platform</sub></td>
-<td align="right"><b>55</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -668,31 +668,31 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/rin-yato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rin-yato/opencode-simulator"><b>rin-yato/opencode-simulator</b></a><br><sub>An OpenCode Desktop plugin that embeds a live iOS Simulator and gives agents tools to drive it.</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/Chensokheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chensokheng/island"><b>Chensokheng/island</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Sovichea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sovichea/avr-i2c-library"><b>Sovichea/avr-i2c-library</b></a><br><sub>This library is the implementation of TWI on AVR microcontrollers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">9</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mrrtmob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrtmob/kiri-ocr"><b>mrrtmob/kiri-ocr</b></a><br><sub>Kiri OCR is a lightweight, OCR library for English and Khmer documents.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">4</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/rin-yato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rin-yato/opencode-simulator"><b>rin-yato/opencode-simulator</b></a><br><sub>An OpenCode Desktop plugin that embeds a live iOS Simulator and gives agents tools to drive it.</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -747,7 +747,7 @@
 | C | 2 | ▊ | 110 | #58 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
 | Jupyter Notebook | 1 | ▍ | 249 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
 | Rust | 1 | ▍ | 204 | #14 <a href="https://github.com/COPPSARY/skylight">COPPSARY/skylight</a> |
-| C# | 1 | ▍ | 76 | #48 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
+| C# | 1 | ▍ | 76 | #49 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
 | Objective-C | 1 | ▍ | 69 | #56 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
 | Swift | 1 | ▍ | 51 | #77 <a href="https://github.com/cheat2001/eyebreak">cheat2001/eyebreak</a> |
 

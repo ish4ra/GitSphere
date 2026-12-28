@@ -954,8 +954,8 @@
 | 118 | [Enayatullah Haqqani](https://github.com/zadkiel9067-hash) <sub>&#64;zadkiel9067-hash</sub> | **230** | 223 | 0 | 0 | 0 |
 | 119 | [Ali Aref](https://github.com/Ali-Aref) <sub>&#64;Ali-Aref</sub> | **228** | 212 | 2 | 0 | 0 |
 | 120 | [Shayan Heidari](https://github.com/shayanheidari01) <sub>&#64;shayanheidari01</sub> | **227** | 208 | 12 | 0 | 0 |
-| 121 | [Mustafa](https://github.com/Mustafaamirzada) <sub>&#64;Mustafaamirzada</sub> | **221** | 203 | 0 | 0 | 0 |
-| 122 | [khaledsaifee](https://github.com/khaledsafee43) <sub>&#64;khaledsafee43</sub> | **221** | 192 | 12 | 0 | 0 |
+| 121 | [khaledsaifee](https://github.com/khaledsafee43) <sub>&#64;khaledsafee43</sub> | **222** | 193 | 12 | 0 | 0 |
+| 122 | [Mustafa](https://github.com/Mustafaamirzada) <sub>&#64;Mustafaamirzada</sub> | **221** | 203 | 0 | 0 | 0 |
 | 123 | [Hayatullah-Zaland](https://github.com/hayatullah-zaland) <sub>&#64;hayatullah-zaland</sub> | **219** | 212 | 0 | 0 | 0 |
 | 124 | [Mahdi Karimi](https://github.com/makarmee) <sub>&#64;makarmee</sub> | **216** | 210 | 0 | 0 | 0 |
 | 125 | [Maryam Mirzada](https://github.com/MaryamMirzada) <sub>&#64;MaryamMirzada</sub> | **216** | 197 | 1 | 0 | 0 |

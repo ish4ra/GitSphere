@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Johnkat-Mj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johnkat-Mj/podcas-landing-page"><b>Johnkat-Mj/podcas-landing-page</b></a><br><sub>Podcast Landing Page made with Nuxt3 and TailwindCss</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">27</td>
 <td>Vue</td>
 </tr>
@@ -743,7 +743,7 @@
 | HTML | 5 | ██▎ | 125 | #23 <a href="https://github.com/Likeur/windows12-concept">Likeur/windows12-concept</a> |
 | TeX | 3 | █▍ | 256 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
 | Shell | 3 | █▍ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
-| Vue | 2 | ▉ | 340 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
+| Vue | 2 | ▉ | 339 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
 | Java | 2 | ▉ | 297 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |
 | C++ | 1 | ▌ | 22 | #32 <a href="https://github.com/ged-flod/google_gemini">ged-flod/google&#95;gemini</a> |
 | Jupyter Notebook | 1 | ▌ | 12 | #59 <a href="https://github.com/Gbelsalvador/malaria-IA">Gbelsalvador/malaria-IA</a> |

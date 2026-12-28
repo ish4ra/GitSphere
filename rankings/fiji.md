@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/lyzr2api"><b>mucsbr/lyzr2api</b></a></td>
 <td align="right"><b>81</b></td>
-<td align="right">50</td>
+<td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>

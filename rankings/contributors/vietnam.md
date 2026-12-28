@@ -989,8 +989,8 @@
 | 153 | [Dat](https://github.com/stevedat) <sub>&#64;stevedat</sub> | **1,079** | 966 | 38 | 1 | 6 |
 | 154 | [Quang Hung](https://github.com/hygef-v4) <sub>&#64;hygef-v4</sub> | **1,075** | 932 | 76 | 0 | 0 |
 | 155 | [ShimeKano](https://github.com/ShimeKano) <sub>&#64;ShimeKano</sub> | **1,069** | 897 | 107 | 3 | 6 |
-| 156 | [Matt Murahashi Kenichi](https://github.com/sanemat) <sub>&#64;sanemat</sub> | **1,063** | 764 | 177 | 6 | 114 |
-| 157 | [Tuan Nguyen](https://github.com/tuan3w) <sub>&#64;tuan3w</sub> | **1,059** | 903 | 125 | 1 | 13 |
+| 156 | [Tuan Nguyen](https://github.com/tuan3w) <sub>&#64;tuan3w</sub> | **1,059** | 903 | 125 | 1 | 13 |
+| 157 | [Matt Murahashi Kenichi](https://github.com/sanemat) <sub>&#64;sanemat</sub> | **1,054** | 757 | 177 | 4 | 114 |
 | 158 | [Danh](https://github.com/VoChiDanh) <sub>&#64;VoChiDanh</sub> | **1,053** | 953 | 66 | 16 | 2 |
 | 159 | [Quan Nguyen](https://github.com/JimmyYouhei) <sub>&#64;JimmyYouhei</sub> | **1,048** | 844 | 61 | 4 | 137 |
 | 160 | [Victor Tran](https://github.com/baysao) <sub>&#64;baysao</sub> | **1,047** | 974 | 17 | 0 | 0 |
@@ -1619,12 +1619,12 @@
 | 759 | [Nguyen Giap](https://github.com/nguyengiap1467) <sub>&#64;nguyengiap1467</sub> | **51** | 47 | 2 | 0 | 0 |
 | 760 | [Long Hoang](https://github.com/tobihoang) <sub>&#64;tobihoang</sub> | **51** | 27 | 14 | 0 | 0 |
 | 761 | [Trần Thanh Vũ](https://github.com/tranthanhvu) <sub>&#64;tranthanhvu</sub> | **51** | 16 | 2 | 0 | 0 |
-| 762 | [Pham Thanh Lam](https://github.com/lampts) <sub>&#64;lampts</sub> | **51** | 7 | 5 | 0 | 0 |
-| 763 | [Travis Tran](https://github.com/travistran1989) <sub>&#64;travistran1989</sub> | **51** | 0 | 0 | 0 | 0 |
-| 764 | [Milimét](https://github.com/ishrek) <sub>&#64;ishrek</sub> | **51** | 0 | 0 | 0 | 1 |
-| 765 | [Nhan Tran](https://github.com/nhantran359) <sub>&#64;nhantran359</sub> | **50** | 45 | 1 | 0 | 0 |
-| 766 | [Duy Le Hong - MSc.IT Hust](https://github.com/DuyLeHong) <sub>&#64;DuyLeHong</sub> | **50** | 35 | 0 | 0 | 3 |
-| 767 | [Thanh Nguyen](https://github.com/thankvn) <sub>&#64;thankvn</sub> | **50** | 25 | 1 | 0 | 0 |
+| 762 | [Travis Tran](https://github.com/travistran1989) <sub>&#64;travistran1989</sub> | **51** | 0 | 0 | 0 | 0 |
+| 763 | [Milimét](https://github.com/ishrek) <sub>&#64;ishrek</sub> | **51** | 0 | 0 | 0 | 1 |
+| 764 | [Nhan Tran](https://github.com/nhantran359) <sub>&#64;nhantran359</sub> | **50** | 45 | 1 | 0 | 0 |
+| 765 | [Duy Le Hong - MSc.IT Hust](https://github.com/DuyLeHong) <sub>&#64;DuyLeHong</sub> | **50** | 35 | 0 | 0 | 3 |
+| 766 | [Thanh Nguyen](https://github.com/thankvn) <sub>&#64;thankvn</sub> | **50** | 25 | 1 | 0 | 0 |
+| 767 | [Pham Thanh Lam](https://github.com/lampts) <sub>&#64;lampts</sub> | **50** | 7 | 5 | 0 | 0 |
 | 768 | [Nguyen Vuu](https://github.com/mikevuu) <sub>&#64;mikevuu</sub> | **50** | 0 | 0 | 0 | 0 |
 | 769 | [linh626688](https://github.com/linh626688) <sub>&#64;linh626688</sub> | **49** | 44 | 2 | 0 | 0 |
 | 770 | [Trung Nguyen](https://github.com/trungnth) <sub>&#64;trungnth</sub> | **49** | 29 | 0 | 0 | 1 |

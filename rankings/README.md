@@ -109,7 +109,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
 | 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 42 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
 | 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 100 | 36 | <sub>faustfizz/footup · ★ 9</sub> |
-| 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 100 | 19 | <sub>ituknown/GitBook · ★ 4</sub> |
+| 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 100 | 21 | <sub>ituknown/GitBook · ★ 4</sub> |
 
 ### 🌏 Asia
 

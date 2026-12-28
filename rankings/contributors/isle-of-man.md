@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht · 57 followers</sub></td>
+<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht · 54 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">31</td>
 <td align="right">3</td>

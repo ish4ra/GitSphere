@@ -692,15 +692,6 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/NexiusTailer"><img src="https://avatars.githubusercontent.com/u/13169094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexiusTailer"><b>Nexius</b></a><br><sub>&#64;NexiusTailer · 121 followers</sub></td>
-<td align="right"><b>512</b></td>
-<td align="right">418</td>
-<td align="right">75</td>
-<td align="right">9</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/rodewitsch"><img src="https://avatars.githubusercontent.com/u/16050840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodewitsch"><b>Dmitry Rodevich</b></a><br><sub>&#64;rodewitsch · 1 followers</sub></td>
 <td align="right"><b>508</b></td>
 <td align="right">492</td>
@@ -709,7 +700,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/rika-milew"><img src="https://avatars.githubusercontent.com/u/95300271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rika-milew"><b>Erika Milevskaya</b></a><br><sub>&#64;rika-milew · 2 followers</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">357</td>
@@ -718,7 +709,7 @@
 <td align="right">55</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/hotrush"><img src="https://avatars.githubusercontent.com/u/1247004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hotrush"><b>hotrush</b></a><br><sub>&#64;hotrush · 11 followers</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">360</td>
@@ -727,7 +718,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/SeRGei93"><img src="https://avatars.githubusercontent.com/u/22496978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeRGei93"><b>Sergei Stefanovich</b></a><br><sub>&#64;SeRGei93 · 4 followers</sub></td>
 <td align="right"><b>492</b></td>
 <td align="right">402</td>
@@ -736,13 +727,22 @@
 <td align="right">39</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/fxpw"><img src="https://avatars.githubusercontent.com/u/84588274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fxpw"><b>fxpw</b></a><br><sub>&#64;fxpw · 82 followers</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">349</td>
 <td align="right">17</td>
 <td align="right">110</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/NexiusTailer"><img src="https://avatars.githubusercontent.com/u/13169094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexiusTailer"><b>Nexius</b></a><br><sub>&#64;NexiusTailer · 121 followers</sub></td>
+<td align="right"><b>490</b></td>
+<td align="right">406</td>
+<td align="right">69</td>
+<td align="right">10</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1775,7 +1775,7 @@
 | 🥈 | [Pavel Pikta](https://github.com/pavelpikta) <sub>&#64;pavelpikta</sub> | **782** | #14 |
 | 🥉 | [Nikita Bulai](https://github.com/nbulaj) <sub>&#64;nbulaj</sub> | **338** | #50 |
 | 4 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **144** | #35 |
-| 5 | [fxpw](https://github.com/fxpw) <sub>&#64;fxpw</sub> | **110** | #80 |
+| 5 | [fxpw](https://github.com/fxpw) <sub>&#64;fxpw</sub> | **110** | #79 |
 | 6 | [Alex](https://github.com/AlexIHavr) <sub>&#64;AlexIHavr</sub> | **102** | #194 |
 | 7 | [Andrei](https://github.com/Intrstng) <sub>&#64;Intrstng</sub> | **91** | #70 |
 | 8 | [Alexander Gramovich](https://github.com/ggramal) <sub>&#64;ggramal</sub> | **83** | #81 |
@@ -1806,10 +1806,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,464 discovered developers (1,164 awaiting measurement).
+- **Measured:** 1,300 of 2,493 discovered developers (1,193 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 6 of 159 in round 1.
+- **Location discovery:** term 9 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

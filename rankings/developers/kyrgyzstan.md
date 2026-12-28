@@ -1228,7 +1228,7 @@
 | 578 | [Bogdan](https://github.com/BogdanTelepov) <sub>&#64;BogdanTelepov</sub> | **9** | 79 | <sub>Bishkek</sub> |
 | 579 | [★★NURISLAM★★](https://github.com/NurislamToygonbaev) <sub>&#64;NurislamToygonbaev</sub> | **9** | 70 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 580 | [edya&#95;993](https://github.com/eldorado-22) <sub>&#64;eldorado-22</sub> | **9** | 62 | <sub>https://2gis.kg/bishkek/firm/70…</sub> |
-| 581 | [Aktan](https://github.com/AktanK13) <sub>&#64;AktanK13</sub> | **9** | 44 | <sub>Bishkek</sub> |
+| 581 | [Aktan](https://github.com/AktanK13) <sub>&#64;AktanK13</sub> | **9** | 43 | <sub>Bishkek</sub> |
 | 582 | [Erlan Kambarov](https://github.com/batyrbek0v) <sub>&#64;batyrbek0v</sub> | **9** | 42 | <sub>Kyrgyzstan &#124; Bishkek (GMT +06:0…</sub> |
 | 583 | [Elaman Nazarkulov](https://github.com/physcom) <sub>&#64;physcom</sub> | **9** | 42 | <sub>Bishkek/Kyrgyzstan</sub> |
 | 584 | [Undefined-deve1oper](https://github.com/Undefined-deve1oper) <sub>&#64;Undefined-deve1oper</sub> | **9** | 40 | <sub>Kyrgyzstan, Bishkek</sub> |

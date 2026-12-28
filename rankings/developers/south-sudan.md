@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/uojai"><img src="https://avatars.githubusercontent.com/u/141369370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uojai"><b>UoJ Artificial Intelligence</b></a><br><sub>&#64;uojai</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">18</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/Moses-com"><img src="https://avatars.githubusercontent.com/u/210231108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-com"><b>Moses Malou Majok</b></a><br><sub>&#64;Moses-com</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
@@ -761,9 +761,9 @@
 | 127 | [Joshua Justin](https://github.com/Joshua2108-dev) <sub>&#64;Joshua2108-dev</sub> | **0** | 31 | <sub>South Sudan</sub> |
 | 128 | [Mach Deng Mach](https://github.com/Prototype20204) <sub>&#64;Prototype20204</sub> | **0** | 31 | <sub>South Sudan</sub> |
 | 129 | [gopher student](https://github.com/gopherstud) <sub>&#64;gopherstud</sub> | **0** | 17 | <sub>Kafia Kingi</sub> |
-| 130 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **0** | 16 | <sub>South Sudan</sub> |
-| 131 | [TUT JAL DIENG](https://github.com/TUTJAL) <sub>&#64;TUTJAL</sub> | **0** | 16 | <sub>SOUTH SUDAN</sub> |
-| 132 | [Lul Gatwech](https://github.com/Lul24) <sub>&#64;Lul24</sub> | **0** | 15 | <sub>Juba, South Sudan</sub> |
+| 130 | [Lul Gatwech](https://github.com/Lul24) <sub>&#64;Lul24</sub> | **0** | 16 | <sub>Juba, South Sudan</sub> |
+| 131 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **0** | 16 | <sub>South Sudan</sub> |
+| 132 | [TUT JAL DIENG](https://github.com/TUTJAL) <sub>&#64;TUTJAL</sub> | **0** | 16 | <sub>SOUTH SUDAN</sub> |
 | 133 | [Taban David Kilo](https://github.com/Tabankilo) <sub>&#64;Tabankilo</sub> | **0** | 14 | <sub>Juba, South Sudan</sub> |
 | 134 | [vanella](https://github.com/haznijiji) <sub>&#64;haznijiji</sub> | **0** | 13 | <sub>South Sudan (SS)</sub> |
 | 135 | [Mangar William Nyok](https://github.com/mangardeng) <sub>&#64;mangardeng</sub> | **0** | 12 | <sub>Juba, South Sudan</sub> |

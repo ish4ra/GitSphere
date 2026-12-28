@@ -826,14 +826,14 @@
 | 192 | [Thato Rammoko](https://github.com/Technifyaf) <sub>&#64;Technifyaf</sub> | **0** | 31 | <sub>Maseru, Lesotho</sub> |
 | 193 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
 | 194 | [Thulo](https://github.com/LocalLso) <sub>&#64;LocalLso</sub> | **0** | 30 | <sub>Maseru, Lesotho</sub> |
-| 195 | [Nkhekhe Innovations](https://github.com/NkhekheRepository) <sub>&#64;NkhekheRepository</sub> | **0** | 27 | <sub>Maseru</sub> |
+| 195 | [Nkhekhe Innovations](https://github.com/NkhekheRepository) <sub>&#64;NkhekheRepository</sub> | **0** | 28 | <sub>Maseru</sub> |
 | 196 | [Rets&#39;elisitsoe Nelson Mathebeng](https://github.com/Nelson5614) <sub>&#64;Nelson5614</sub> | **0** | 26 | <sub>Lesotho, Maseru</sub> |
 | 197 | [Itumeleng Mphoso](https://github.com/Itumphoso) <sub>&#64;Itumphoso</sub> | **0** | 25 | <sub>Maresu Lesotho</sub> |
-| 198 | [Kat&#95;LS](https://github.com/platinumkat213) <sub>&#64;platinumkat213</sub> | **0** | 25 | <sub>Lesotho</sub> |
-| 199 | [Monaheng Ramokhoro](https://github.com/JiGGie145) <sub>&#64;JiGGie145</sub> | **0** | 24 | <sub>Lesotho</sub> |
-| 200 | [Mokopotsatswhany](https://github.com/Mokopotsatswhany) <sub>&#64;Mokopotsatswhany</sub> | **0** | 24 | <sub>Botha-Bothe, Lesotho</sub> |
-| 201 | [Leakay](https://github.com/Rale204mo) <sub>&#64;Rale204mo</sub> | **0** | 24 | <sub>Maseru</sub> |
-| 202 | [Thato Lepelesana](https://github.com/MargaretT-ux) <sub>&#64;MargaretT-ux</sub> | **0** | 23 | <sub>LESOTHO,MASERU</sub> |
+| 198 | [Thato Lepelesana](https://github.com/MargaretT-ux) <sub>&#64;MargaretT-ux</sub> | **0** | 25 | <sub>LESOTHO,MASERU</sub> |
+| 199 | [Kat&#95;LS](https://github.com/platinumkat213) <sub>&#64;platinumkat213</sub> | **0** | 25 | <sub>Lesotho</sub> |
+| 200 | [Monaheng Ramokhoro](https://github.com/JiGGie145) <sub>&#64;JiGGie145</sub> | **0** | 24 | <sub>Lesotho</sub> |
+| 201 | [Mokopotsatswhany](https://github.com/Mokopotsatswhany) <sub>&#64;Mokopotsatswhany</sub> | **0** | 24 | <sub>Botha-Bothe, Lesotho</sub> |
+| 202 | [Leakay](https://github.com/Rale204mo) <sub>&#64;Rale204mo</sub> | **0** | 24 | <sub>Maseru</sub> |
 | 203 | [Mateke Mpholle](https://github.com/matekeAgnes) <sub>&#64;matekeAgnes</sub> | **0** | 22 | <sub>Maesru,Lesotho</sub> |
 | 204 | [dipholo.dev](https://github.com/Dipholo) <sub>&#64;Dipholo</sub> | **0** | 19 | <sub>Maseru, Lesotho</sub> |
 | 205 | [Tumisang Pita](https://github.com/pitatumisang) <sub>&#64;pitatumisang</sub> | **0** | 17 | <sub>Maseru, Lesotho</sub> |

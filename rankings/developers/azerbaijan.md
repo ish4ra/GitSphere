@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,080</b></td>
+<td align="right"><b>2,082</b></td>
 <td align="right">134</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -220,23 +220,23 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/thisisyusub"><img src="https://avatars.githubusercontent.com/u/44983544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisyusub"><b>Kanan Yusubov</b></a><br><sub>&#64;thisisyusub</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">28</td>
+<td><sub>Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/rahimlisarkhan"><img src="https://avatars.githubusercontent.com/u/61918721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimlisarkhan"><b>Sarkhan Rahimli</b></a><br><sub>&#64;rahimlisarkhan</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">126</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/al1abb"><img src="https://avatars.githubusercontent.com/u/60220042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al1abb"><b>Ali Abbasov</b></a><br><sub>&#64;al1abb</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">46</td>
-<td><sub>Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/thisisyusub"><img src="https://avatars.githubusercontent.com/u/44983544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisyusub"><b>Kanan Yusubov</b></a><br><sub>&#64;thisisyusub</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">28</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>

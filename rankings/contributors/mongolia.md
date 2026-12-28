@@ -143,15 +143,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Zolb646"><img src="https://avatars.githubusercontent.com/u/223647411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zolb646"><b>B ZOLBAYAR</b></a><br><sub>&#64;Zolb646 · 2 followers</sub></td>
-<td align="right"><b>1,186</b></td>
-<td align="right">660</td>
-<td align="right">410</td>
-<td align="right">42</td>
-<td align="right">57</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadespresso"><b>Батмэнд Ганбаатар</b></a><br><sub>&#64;sadespresso · 26 followers</sub></td>
 <td align="right"><b>1,045</b></td>
 <td align="right">915</td>
@@ -160,7 +151,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/mo131-yo"><img src="https://avatars.githubusercontent.com/u/234930151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo131-yo"><b>Munkh-Orgil</b></a><br><sub>&#64;mo131-yo · 0 followers</sub></td>
 <td align="right"><b>1,023</b></td>
 <td align="right">674</td>
@@ -169,7 +160,7 @@
 <td align="right">53</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Tuguldur0107"><img src="https://avatars.githubusercontent.com/u/212683926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tuguldur0107"><b>Tuguldur0107</b></a><br><sub>&#64;Tuguldur0107 · 2 followers</sub></td>
 <td align="right"><b>974</b></td>
 <td align="right">708</td>
@@ -178,13 +169,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/kyuna0312"><img src="https://avatars.githubusercontent.com/u/31735410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyuna0312"><b>kyuna0312</b></a><br><sub>&#64;kyuna0312 · 69 followers</sub></td>
 <td align="right"><b>972</b></td>
 <td align="right">810</td>
 <td align="right">57</td>
 <td align="right">1</td>
 <td align="right">71</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Zolb646"><img src="https://avatars.githubusercontent.com/u/223647411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zolb646"><b>B ZOLBAYAR</b></a><br><sub>&#64;Zolb646 · 2 followers</sub></td>
+<td align="right"><b>951</b></td>
+<td align="right">558</td>
+<td align="right">272</td>
+<td align="right">42</td>
+<td align="right">61</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -947,18 +947,18 @@
 | 111 | [Jargalsaikhan Erdenetsetseg](https://github.com/2khan) <sub>&#64;2khan</sub> | **228** | 208 | 19 | 0 | 1 |
 | 112 | [Temuulen Enkhtamir](https://github.com/Ar-temis) <sub>&#64;Ar-temis</sub> | **228** | 183 | 15 | 3 | 21 |
 | 113 | [Badral](https://github.com/Sezos) <sub>&#64;Sezos</sub> | **225** | 215 | 4 | 0 | 0 |
-| 114 | [tuuk](https://github.com/turuuzbi) <sub>&#64;turuuzbi</sub> | **222** | 177 | 22 | 0 | 0 |
-| 115 | [RHS](https://github.com/erkhes9632) <sub>&#64;erkhes9632</sub> | **217** | 136 | 62 | 0 | 12 |
-| 116 | [KuZo](https://github.com/kuzowebsite) <sub>&#64;kuzowebsite</sub> | **215** | 197 | 1 | 0 | 1 |
-| 117 | [Hugo](https://github.com/Orgilsaikhan) <sub>&#64;Orgilsaikhan</sub> | **215** | 186 | 4 | 0 | 2 |
-| 118 | [Meeeeeeeeee](https://github.com/Mmeeer) <sub>&#64;Mmeeer</sub> | **214** | 188 | 24 | 0 | 0 |
-| 119 | [maiki0725](https://github.com/Maiki-Dev) <sub>&#64;Maiki-Dev</sub> | **210** | 201 | 0 | 0 | 0 |
-| 120 | [Hexarion](https://github.com/Hexarion0) <sub>&#64;Hexarion0</sub> | **207** | 199 | 2 | 0 | 0 |
-| 121 | [Kholboo](https://github.com/Kholboo) <sub>&#64;Kholboo</sub> | **205** | 199 | 0 | 0 | 0 |
-| 122 | [HakuRan](https://github.com/WBhlietue) <sub>&#64;WBhlietue</sub> | **204** | 163 | 16 | 2 | 5 |
-| 123 | [togtokhabayar batsvkh](https://github.com/togtokh247) <sub>&#64;togtokh247</sub> | **204** | 116 | 26 | 20 | 28 |
-| 124 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **202** | 188 | 0 | 0 | 0 |
-| 125 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **200** | 178 | 7 | 1 | 0 |
+| 114 | [RHS](https://github.com/erkhes9632) <sub>&#64;erkhes9632</sub> | **217** | 136 | 62 | 0 | 12 |
+| 115 | [KuZo](https://github.com/kuzowebsite) <sub>&#64;kuzowebsite</sub> | **215** | 197 | 1 | 0 | 1 |
+| 116 | [Hugo](https://github.com/Orgilsaikhan) <sub>&#64;Orgilsaikhan</sub> | **215** | 186 | 4 | 0 | 2 |
+| 117 | [Meeeeeeeeee](https://github.com/Mmeeer) <sub>&#64;Mmeeer</sub> | **214** | 188 | 24 | 0 | 0 |
+| 118 | [maiki0725](https://github.com/Maiki-Dev) <sub>&#64;Maiki-Dev</sub> | **210** | 201 | 0 | 0 | 0 |
+| 119 | [Hexarion](https://github.com/Hexarion0) <sub>&#64;Hexarion0</sub> | **207** | 199 | 2 | 0 | 0 |
+| 120 | [Kholboo](https://github.com/Kholboo) <sub>&#64;Kholboo</sub> | **205** | 199 | 0 | 0 | 0 |
+| 121 | [HakuRan](https://github.com/WBhlietue) <sub>&#64;WBhlietue</sub> | **204** | 163 | 16 | 2 | 5 |
+| 122 | [togtokhabayar batsvkh](https://github.com/togtokh247) <sub>&#64;togtokh247</sub> | **204** | 116 | 26 | 20 | 28 |
+| 123 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **202** | 188 | 0 | 0 | 0 |
+| 124 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **200** | 178 | 7 | 1 | 0 |
+| 125 | [tuuk](https://github.com/turuuzbi) <sub>&#64;turuuzbi</sub> | **200** | 160 | 16 | 0 | 0 |
 | 126 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **199** | 54 | 45 | 50 | 31 |
 | 127 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **198** | 191 | 0 | 0 | 0 |
 | 128 | [Khurelkhuyag](https://github.com/hurelhuyag) <sub>&#64;hurelhuyag</sub> | **198** | 152 | 16 | 0 | 7 |
@@ -1682,13 +1682,13 @@
 | 🥇 | [Aviddaram](https://github.com/darjss) <sub>&#64;darjss</sub> | **1,173** | #2 |
 | 🥈 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **628** | #11 |
 | 🥉 | [Bayarsaikhan Otgonbayar](https://github.com/craftzbay) <sub>&#64;craftzbay</sub> | **422** | #4 |
-| 4 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **410** | #14 |
-| 5 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **380** | #13 |
+| 4 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **380** | #13 |
+| 5 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **272** | #18 |
 | 6 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **261** | #7 |
-| 7 | [Tuguldur0107](https://github.com/Tuguldur0107) <sub>&#64;Tuguldur0107</sub> | **256** | #17 |
+| 7 | [Tuguldur0107](https://github.com/Tuguldur0107) <sub>&#64;Tuguldur0107</sub> | **256** | #16 |
 | 8 | [Shady](https://github.com/shadyamaraa) <sub>&#64;shadyamaraa</sub> | **230** | #39 |
 | 9 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **221** | #3 |
-| 10 | [Munkh-Orgil](https://github.com/mo131-yo) <sub>&#64;mo131-yo</sub> | **181** | #16 |
+| 10 | [Munkh-Orgil](https://github.com/mo131-yo) <sub>&#64;mo131-yo</sub> | **181** | #15 |
 
 </details>
 
@@ -1699,7 +1699,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **109** | #7 |
 | 🥈 | [Enkhee](https://github.com/Enkhee-iu) <sub>&#64;Enkhee-iu</sub> | **107** | #21 |
-| 🥉 | [Munkh-Orgil](https://github.com/mo131-yo) <sub>&#64;mo131-yo</sub> | **90** | #16 |
+| 🥉 | [Munkh-Orgil](https://github.com/mo131-yo) <sub>&#64;mo131-yo</sub> | **90** | #15 |
 | 4 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #89 |
 | 5 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **70** | #27 |
 | 6 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **57** | #11 |
@@ -1724,7 +1724,7 @@
 | 7 | [Namuun](https://github.com/Namuun0521) <sub>&#64;Namuun0521</sub> | **88** | #42 |
 | 8 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **85** | #83 |
 | 9 | [Enkhee](https://github.com/Enkhee-iu) <sub>&#64;Enkhee-iu</sub> | **72** | #21 |
-| 10 | [kyuna0312](https://github.com/kyuna0312) <sub>&#64;kyuna0312</sub> | **71** | #18 |
+| 10 | [kyuna0312](https://github.com/kyuna0312) <sub>&#64;kyuna0312</sub> | **71** | #17 |
 
 </details>
 

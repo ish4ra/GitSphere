@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/xcontcom"><img src="https://avatars.githubusercontent.com/u/209551153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcontcom"><b>Serhii Herasymov</b></a><br><sub>&#64;xcontcom</sub></td>
-<td align="right"><b>13,354</b></td>
+<td align="right"><b>13,357</b></td>
 <td align="right">18</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -787,7 +787,7 @@
 | 153 | [Matt Rudge](https://github.com/lechien73) <sub>&#64;lechien73</sub> | **207** | 154 | <sub>Dublin, Ireland</sub> |
 | 154 | [Thiago Kenji Okada](https://github.com/thiagokokada) <sub>&#64;thiagokokada</sub> | **207** | 117 | <sub>Dublin, Ireland</sub> |
 | 155 | [Aemie Jariwala](https://github.com/AemieJ) <sub>&#64;AemieJ</sub> | **206** | 77 | <sub>Dublin, Ireland</sub> |
-| 156 | [Nayeon Ryann Keum](https://github.com/NayeonKeum) <sub>&#64;NayeonKeum</sub> | **206** | 62 | <sub>Dublin</sub> |
+| 156 | [Nayeon Ryann Keum](https://github.com/NayeonKeum) <sub>&#64;NayeonKeum</sub> | **205** | 62 | <sub>Dublin</sub> |
 | 157 | [Alex Martinelli](https://github.com/5agado) <sub>&#64;5agado</sub> | **205** | 21 | <sub>Dublin, Ireland</sub> |
 | 158 | [David Gonzalez](https://github.com/dgonzalez) <sub>&#64;dgonzalez</sub> | **204** | 97 | <sub>Dublin</sub> |
 | 159 | [Saeed Misaghian (SaM)](https://github.com/SaM-92) <sub>&#64;SaM-92</sub> | **204** | 32 | <sub>Dublin, Ireland</sub> |

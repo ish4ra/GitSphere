@@ -153,11 +153,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/andrewm4894"><img src="https://avatars.githubusercontent.com/u/2178292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewm4894"><b>Andrew Maguire</b></a><br><sub>&#64;andrewm4894 · 149 followers</sub></td>
-<td align="right"><b>7,723</b></td>
-<td align="right">3,055</td>
-<td align="right">1,350</td>
-<td align="right">2,250</td>
-<td align="right">1,052</td>
+<td align="right"><b>7,707</b></td>
+<td align="right">3,050</td>
+<td align="right">1,345</td>
+<td align="right">2,245</td>
+<td align="right">1,051</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/emaspa"><img src="https://avatars.githubusercontent.com/u/18552276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emaspa"><b>Emanuele</b></a><br><sub>&#64;emaspa · 16 followers</sub></td>
+<td><a href="https://github.com/emaspa"><img src="https://avatars.githubusercontent.com/u/18552276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emaspa"><b>Emanuele</b></a><br><sub>&#64;emaspa · 17 followers</sub></td>
 <td align="right"><b>4,476</b></td>
 <td align="right">3,698</td>
 <td align="right">694</td>
@@ -1890,7 +1890,7 @@
 | 🥈 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **4,408** | #11 |
 | 🥉 | [Benjamin Pannell](https://github.com/notheotherben) <sub>&#64;notheotherben</sub> | **3,020** | #12 |
 | 4 | [Emanuele Stoppa](https://github.com/ematipico) <sub>&#64;ematipico</sub> | **2,375** | #26 |
-| 5 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **2,250** | #15 |
+| 5 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **2,245** | #15 |
 | 6 | [Matheus Pimenta](https://github.com/matheuscscp) <sub>&#64;matheuscscp</sub> | **1,800** | #16 |
 | 7 | [Dimitri Saridakis](https://github.com/dimakis) <sub>&#64;dimakis</sub> | **1,560** | #22 |
 | 8 | [Stan Ulbrych](https://github.com/StanFromIreland) <sub>&#64;StanFromIreland</sub> | **1,444** | #42 |
@@ -1909,7 +1909,7 @@
 | 🥉 | [Pier Carlo Cadoppi](https://github.com/cad0p) <sub>&#64;cad0p</sub> | **1,439** | #28 |
 | 4 | [Joe Stump](https://github.com/joestump) <sub>&#64;joestump</sub> | **1,384** | #30 |
 | 5 | [Lee](https://github.com/LeeroyHannigan) <sub>&#64;LeeroyHannigan</sub> | **1,054** | #53 |
-| 6 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **1,052** | #15 |
+| 6 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **1,051** | #15 |
 | 7 | [Mick Cooney](https://github.com/kaybenleroll) <sub>&#64;kaybenleroll</sub> | **1,009** | #37 |
 | 8 | [Piaras Hoban](https://github.com/phoban01) <sub>&#64;phoban01</sub> | **911** | #61 |
 | 9 | [Mark McLoughlin](https://github.com/markmc) <sub>&#64;markmc</sub> | **858** | #23 |

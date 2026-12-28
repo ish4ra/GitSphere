@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/juanra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanra/audiobook-forge"><b>juanra/audiobook-forge</b></a><br><sub>A blazing-fast CLI tool for converting audiobook directories to M4B format with chapters and metadata. Written in Rust…</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/globalmpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globalmpc/vibe-preflight"><b>globalmpc/vibe-preflight</b></a><br><sub>Claude Code skill: pre-flight check for vibe-coded apps before launch — leaked secrets, access control, bad dependencie…</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/juanra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanra/audiobook-forge"><b>juanra/audiobook-forge</b></a><br><sub>A blazing-fast CLI tool for converting audiobook directories to M4B format with chapters and metadata. Written in Rust…</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">4</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -740,7 +740,7 @@
 | PHP | 7 | ██▊ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
 | C | 6 | ██▍ | 303 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▋ | 210 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
-| Rust | 3 | █▎ | 114 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
+| Rust | 3 | █▎ | 115 | #23 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
 | Swift | 2 | ▊ | 360 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | Ruby | 2 | ▊ | 138 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
 | GDScript | 2 | ▊ | 79 | #42 <a href="https://github.com/ericdsw/bullet_spawner_test">ericdsw/bullet&#95;spawner&#95;test</a> |

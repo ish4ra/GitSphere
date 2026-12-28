@@ -742,13 +742,13 @@
 | 108 | [Javon Browne](https://github.com/jav-sketch) <sub>&#64;jav-sketch</sub> | **0** | 14 | <sub>Guyana</sub> |
 | 109 | [Jermy](https://github.com/Prestige39-tech) <sub>&#64;Prestige39-tech</sub> | **0** | 12 | <sub>Guyana</sub> |
 | 110 | [Jha’asryel-Akquil Bishop](https://github.com/jhaasryelakquil1) <sub>&#64;jhaasryelakquil1</sub> | **0** | 11 | <sub>Georgetown, Guyana</sub> |
-| 111 | [skyye59](https://github.com/skyye59) <sub>&#64;skyye59</sub> | **0** | 10 | <sub>Bartica, Region 7, Guyana</sub> |
-| 112 | [Devon-Wintz](https://github.com/Devon-Wintz) <sub>&#64;Devon-Wintz</sub> | **0** | 9 | <sub>Guyana</sub> |
-| 113 | [Nicky Melville](https://github.com/NMelville2000) <sub>&#64;NMelville2000</sub> | **0** | 9 | <sub>Guyana</sub> |
-| 114 | [Noland Jervis](https://github.com/Noland-Jervis) <sub>&#64;Noland-Jervis</sub> | **0** | 9 | <sub>Guyana</sub> |
-| 115 | [Sherwin Clarke](https://github.com/shwcl) <sub>&#64;shwcl</sub> | **0** | 9 | <sub>Guyana</sub> |
-| 116 | [Sophia Sumner](https://github.com/sophiaautosystems-code) <sub>&#64;sophiaautosystems-code</sub> | **0** | 9 | <sub>Guyana</sub> |
-| 117 | [Prince](https://github.com/xylentxp) <sub>&#64;xylentxp</sub> | **0** | 9 | <sub>Guyana</sub> |
+| 111 | [Asteria](https://github.com/xylentxp) <sub>&#64;xylentxp</sub> | **0** | 11 | <sub>Guyana</sub> |
+| 112 | [skyye59](https://github.com/skyye59) <sub>&#64;skyye59</sub> | **0** | 10 | <sub>Bartica, Region 7, Guyana</sub> |
+| 113 | [Devon-Wintz](https://github.com/Devon-Wintz) <sub>&#64;Devon-Wintz</sub> | **0** | 9 | <sub>Guyana</sub> |
+| 114 | [Nicky Melville](https://github.com/NMelville2000) <sub>&#64;NMelville2000</sub> | **0** | 9 | <sub>Guyana</sub> |
+| 115 | [Noland Jervis](https://github.com/Noland-Jervis) <sub>&#64;Noland-Jervis</sub> | **0** | 9 | <sub>Guyana</sub> |
+| 116 | [Sherwin Clarke](https://github.com/shwcl) <sub>&#64;shwcl</sub> | **0** | 9 | <sub>Guyana</sub> |
+| 117 | [Sophia Sumner](https://github.com/sophiaautosystems-code) <sub>&#64;sophiaautosystems-code</sub> | **0** | 9 | <sub>Guyana</sub> |
 | 118 | [Kevon Gittens](https://github.com/kevongittens) <sub>&#64;kevongittens</sub> | **0** | 8 | <sub>Guyana</sub> |
 | 119 | [Orin Parris](https://github.com/orinparris) <sub>&#64;orinparris</sub> | **0** | 8 | <sub>Guyana</sub> |
 | 120 | [Pyle](https://github.com/SPARK-Undead) <sub>&#64;SPARK-Undead</sub> | **0** | 8 | <sub>267 Forshaw Street Queenstown,…</sub> |

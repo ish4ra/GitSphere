@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/Antol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Antol/APAutocompleteTextField"><b>Antol/APAutocompleteTextField</b></a><br><sub>Autocomplete text field. It works like Safari (iOS) or Chrome (iOS) search / address bar</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">9</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/sokoloff-rv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokoloff-rv/photopane"><b>sokoloff-rv/photopane</b></a><br><sub>Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouchi…</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -748,7 +748,7 @@
 | Rust | 1 | ▎ | 361 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
 | Pug | 1 | ▎ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |
 | Clojure | 1 | ▎ | 117 | #20 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |
-| TypeScript | 1 | ▎ | 77 | #24 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
+| TypeScript | 1 | ▎ | 79 | #23 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |
 | C# | 1 | ▎ | 71 | #27 <a href="https://github.com/vagrod/zara">vagrod/zara</a> |
 | Lua | 1 | ▎ | 61 | #34 <a href="https://github.com/artur-shaik/jc.nvim">artur-shaik/jc.nvim</a> |
 | PowerShell | 1 | ▎ | 49 | #43 <a href="https://github.com/toksaitov/AndroidStudioPortable">toksaitov/AndroidStudioPortable</a> |

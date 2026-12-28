@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/galexbh"><img src="https://avatars.githubusercontent.com/u/37647434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galexbh"><b>Gabriel Barrientos</b></a><br><sub>&#64;galexbh</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/ab22"><img src="https://avatars.githubusercontent.com/u/1020597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab22"><b>Abelardo Mendoza</b></a><br><sub>&#64;ab22</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><sub>Puerto Cortés, Honduras</sub></td>
 </tr>
 <tr>
@@ -1318,11 +1318,11 @@
 | 668 | [José Vásquez](https://github.com/josevasquezr) <sub>&#64;josevasquezr</sub> | **3** | 20 | <sub>Tegucigalpa, Honduras</sub> |
 | 669 | [Zenitram](https://github.com/MediaBoard) <sub>&#64;MediaBoard</sub> | **3** | 20 | <sub>San Pedro Sula, Honduras</sub> |
 | 670 | [Mercedes Paz](https://github.com/sleepielle) <sub>&#64;sleepielle</sub> | **3** | 20 | <sub>Honduras</sub> |
-| 671 | [Adenier Osorto](https://github.com/AdenierOsorto) <sub>&#64;AdenierOsorto</sub> | **3** | 19 | <sub>Honduras</sub> |
-| 672 | [Andrés Flores](https://github.com/afloresmorales) <sub>&#64;afloresmorales</sub> | **3** | 19 | <sub>San Pedro Sula, HN</sub> |
-| 673 | [Allan R. Mejia](https://github.com/armejiaf) <sub>&#64;armejiaf</sub> | **3** | 19 | <sub>San Pedro Sula, Honduras</sub> |
-| 674 | [Carlos Haddad](https://github.com/carlos-haddad1996) <sub>&#64;carlos-haddad1996</sub> | **3** | 19 | <sub>San Pedro Sula, Honduras</sub> |
-| 675 | [Luis Fernando Solano](https://github.com/XxLuisFer15xX) <sub>&#64;XxLuisFer15xX</sub> | **3** | 19 | <sub>Tegucigalpa, Honduras</sub> |
+| 671 | [Luis Fernando Solano](https://github.com/XxLuisFer15xX) <sub>&#64;XxLuisFer15xX</sub> | **3** | 20 | <sub>Tegucigalpa, Honduras</sub> |
+| 672 | [Adenier Osorto](https://github.com/AdenierOsorto) <sub>&#64;AdenierOsorto</sub> | **3** | 19 | <sub>Honduras</sub> |
+| 673 | [Andrés Flores](https://github.com/afloresmorales) <sub>&#64;afloresmorales</sub> | **3** | 19 | <sub>San Pedro Sula, HN</sub> |
+| 674 | [Allan R. Mejia](https://github.com/armejiaf) <sub>&#64;armejiaf</sub> | **3** | 19 | <sub>San Pedro Sula, Honduras</sub> |
+| 675 | [Carlos Haddad](https://github.com/carlos-haddad1996) <sub>&#64;carlos-haddad1996</sub> | **3** | 19 | <sub>San Pedro Sula, Honduras</sub> |
 | 676 | [Carlos Villanueva](https://github.com/CarlosVilla00896) <sub>&#64;CarlosVilla00896</sub> | **3** | 18 | <sub>Honduras</sub> |
 | 677 | [Jose Alvaro Flores Gambarelli](https://github.com/Gambarelli) <sub>&#64;Gambarelli</sub> | **3** | 18 | <sub>Honduras</sub> |
 | 678 | [Jonathan Joel Laux Brizo](https://github.com/JBRIZO) <sub>&#64;JBRIZO</sub> | **3** | 18 | <sub>Honduras</sub> |

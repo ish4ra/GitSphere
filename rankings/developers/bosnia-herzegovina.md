@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BA.json">JSON</a>
 
 </div>
 
@@ -1090,7 +1090,7 @@
 | 448 | [Nesib Fiso](https://github.com/nesibf) <sub>&#64;nesibf</sub> | **11** | 279 | <sub>Sarajevo</sub> |
 | 449 | [A.Z.](https://github.com/zasarafljivac) <sub>&#64;zasarafljivac</sub> | **11** | 75 | <sub>Sarajevo</sub> |
 | 450 | [Eldar Dautović](https://github.com/eldardautovic) <sub>&#64;eldardautovic</sub> | **11** | 57 | <sub>Travnik, Bosnia &amp; Herzegovina</sub> |
-| 451 | [Said Rašinlić](https://github.com/SaidRasinlic) <sub>&#64;SaidRasinlic</sub> | **11** | 57 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 451 | [Said Rašinlić](https://github.com/SaidRasinlic) <sub>&#64;SaidRasinlic</sub> | **11** | 55 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 452 | [Almir Mustafic](https://github.com/AlmirMBH) <sub>&#64;AlmirMBH</sub> | **11** | 46 | <sub>Sarajevo, BiH</sub> |
 | 453 | [Abdulah Proho](https://github.com/pr0h0) <sub>&#64;pr0h0</sub> | **11** | 44 | <sub>Sarajevo / Bosnia and Herzegovi…</sub> |
 | 454 | [Stefan Ilic](https://github.com/F3real) <sub>&#64;F3real</sub> | **11** | 41 | <sub>Banja Luka</sub> |

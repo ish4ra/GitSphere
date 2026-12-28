@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Kgermando"><img src="https://avatars.githubusercontent.com/u/36142147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kgermando"><b>Kgermain</b></a><br><sub>&#64;Kgermando</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">100</td>
+<td align="right"><b>194</b></td>
+<td align="right">99</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
 <tr>
@@ -270,23 +270,23 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/GedeonTS"><img src="https://avatars.githubusercontent.com/u/97834160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GedeonTS"><b>Ushindi Gedeon</b></a><br><sub>&#64;GedeonTS</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">59</td>
 <td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">49</td>
+<td><sub>Goma, DR Congo</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/smithexauceyayama"><img src="https://avatars.githubusercontent.com/u/211966808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smithexauceyayama"><b>SMITH EXAUCE YAYAMA</b></a><br><sub>&#64;smithexauceyayama</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">13</td>
 <td><sub>Kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/BirushaNdegeya"><img src="https://avatars.githubusercontent.com/u/142086785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirushaNdegeya"><b>Birusha Ndegeya</b></a><br><sub>&#64;BirushaNdegeya</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">49</td>
-<td><sub>Goma, DR Congo</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ivailopapazov"><img src="https://avatars.githubusercontent.com/u/6164175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivailopapazov"><b>Ivaylo Papazov</b></a><br><sub>&#64;ivailopapazov</sub></td>
-<td align="right"><b>1,061</b></td>
+<td align="right"><b>1,060</b></td>
 <td align="right">69</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -1007,13 +1007,13 @@
 | 365 | [Yuriy Georgiev (jeux)](https://github.com/jeuxdemains) <sub>&#64;jeuxdemains</sub> | **62** | 12 | <sub>Sofia, Bulgaria</sub> |
 | 366 | [Jordan Jambazov](https://github.com/jordanjambazov) <sub>&#64;jordanjambazov</sub> | **61** | 58 | <sub>Sofia, Bulgaria</sub> |
 | 367 | [Nayden Gochev](https://github.com/gochev) <sub>&#64;gochev</sub> | **61** | 43 | <sub>Bulgaria</sub> |
-| 368 | [Nikola Krastev](https://github.com/NMKrastev) <sub>&#64;NMKrastev</sub> | **61** | 24 | <sub>Sofia, Bulgaria</sub> |
-| 369 | [Mihail Donchev](https://github.com/MADNMD) <sub>&#64;MADNMD</sub> | **61** | 17 | <sub>Ruse, Bulgaria</sub> |
-| 370 | [Adrian Bobev](https://github.com/adrian-bobev) <sub>&#64;adrian-bobev</sub> | **61** | 3 | <sub>Sofia, Bulgaria</sub> |
-| 371 | [Stanislav Ch. Nikolov](https://github.com/StanislavNikolov) <sub>&#64;StanislavNikolov</sub> | **60** | 80 | <sub>Sofia, Bulgaria</sub> |
-| 372 | [Stanko Metodiev](https://github.com/metodiew) <sub>&#64;metodiew</sub> | **60** | 77 | <sub>Sofia, Bulgaria</sub> |
-| 373 | [Momchil](https://github.com/MomchilGorchev) <sub>&#64;MomchilGorchev</sub> | **60** | 42 | <sub>Bulgaria</sub> |
-| 374 | [Nikolay Sinorov](https://github.com/nsinorov) <sub>&#64;nsinorov</sub> | **60** | 41 | <sub>Bulgaria, Sofia</sub> |
+| 368 | [Nikolay Sinorov](https://github.com/nsinorov) <sub>&#64;nsinorov</sub> | **61** | 41 | <sub>Bulgaria, Sofia</sub> |
+| 369 | [Nikola Krastev](https://github.com/NMKrastev) <sub>&#64;NMKrastev</sub> | **61** | 24 | <sub>Sofia, Bulgaria</sub> |
+| 370 | [Mihail Donchev](https://github.com/MADNMD) <sub>&#64;MADNMD</sub> | **61** | 17 | <sub>Ruse, Bulgaria</sub> |
+| 371 | [Adrian Bobev](https://github.com/adrian-bobev) <sub>&#64;adrian-bobev</sub> | **61** | 3 | <sub>Sofia, Bulgaria</sub> |
+| 372 | [Stanislav Ch. Nikolov](https://github.com/StanislavNikolov) <sub>&#64;StanislavNikolov</sub> | **60** | 80 | <sub>Sofia, Bulgaria</sub> |
+| 373 | [Stanko Metodiev](https://github.com/metodiew) <sub>&#64;metodiew</sub> | **60** | 77 | <sub>Sofia, Bulgaria</sub> |
+| 374 | [Momchil](https://github.com/MomchilGorchev) <sub>&#64;MomchilGorchev</sub> | **60** | 42 | <sub>Bulgaria</sub> |
 | 375 | [Ivan Popov](https://github.com/popov593) <sub>&#64;popov593</sub> | **60** | 14 | <sub>Bulgaria</sub> |
 | 376 | [Danny Berova](https://github.com/DannyBerova) <sub>&#64;DannyBerova</sub> | **60** | 13 | <sub>Sofia, Bulgaria</sub> |
 | 377 | [Kristiyan Stoyanov](https://github.com/krisitown) <sub>&#64;krisitown</sub> | **59** | 70 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

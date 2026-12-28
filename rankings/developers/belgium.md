@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/anthdm"><img src="https://avatars.githubusercontent.com/u/4670056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthdm"><b>Anthony De Meulemeester</b></a><br><sub>&#64;anthdm</sub></td>
-<td align="right"><b>6,319</b></td>
+<td align="right"><b>6,320</b></td>
 <td align="right">108</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -840,14 +840,14 @@
 | 206 | [Hadi Ahmadi](https://github.com/H-Ahmadi) <sub>&#64;H-Ahmadi</sub> | **198** | 8 | <sub>Belgium</sub> |
 | 207 | [Joris Gillis](https://github.com/jgillis) <sub>&#64;jgillis</sub> | **197** | 160 | <sub>Leuven</sub> |
 | 208 | [Robin Marx](https://github.com/rmarx) <sub>&#64;rmarx</sub> | **197** | 48 | <sub>Belgium</sub> |
-| 209 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **196** | 179 | <sub>Belgium</sub> |
-| 210 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **196** | 63 | <sub>Belgium</sub> |
-| 211 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **196** | 24 | <sub>Brussels</sub> |
+| 209 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **197** | 24 | <sub>Brussels</sub> |
+| 210 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **196** | 179 | <sub>Belgium</sub> |
+| 211 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **196** | 63 | <sub>Belgium</sub> |
 | 212 | [Wouter](https://github.com/wouterds) <sub>&#64;wouterds</sub> | **194** | 147 | <sub>Ghent, Belgium</sub> |
-| 213 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **194** | 52 | <sub>Brussels</sub> |
-| 214 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **194** | 19 | <sub>Belgium</sub> |
-| 215 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **193** | 94 | <sub>Evergem</sub> |
-| 216 | [Stéphan Tulkens](https://github.com/stephantul) <sub>&#64;stephantul</sub> | **193** | 43 | <sub>Antwerp, Belgium</sub> |
+| 213 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **194** | 94 | <sub>Evergem</sub> |
+| 214 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **194** | 52 | <sub>Brussels</sub> |
+| 215 | [Stéphan Tulkens](https://github.com/stephantul) <sub>&#64;stephantul</sub> | **194** | 43 | <sub>Antwerp, Belgium</sub> |
+| 216 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **193** | 19 | <sub>Belgium</sub> |
 | 217 | [Frank Delporte](https://github.com/FDelporte) <sub>&#64;FDelporte</sub> | **189** | 91 | <sub>Belgium</sub> |
 | 218 | [Karim Omrane (kaom)](https://github.com/karygauss03) <sub>&#64;karygauss03</sub> | **189** | 22 | <sub>Belgium</sub> |
 | 219 | [BILLXZY1215](https://github.com/BILLXZY1215) <sub>&#64;BILLXZY1215</sub> | **188** | 146 | <sub>Leuven, Belgium</sub> |
@@ -1391,7 +1391,7 @@
 | 741 | [DarshanK](https://github.com/DarshanKumar89) <sub>&#64;DarshanKumar89</sub> | **63** | 370 | <sub>Belgium</sub> |
 | 742 | [Michel Storms](https://github.com/stormychel) <sub>&#64;stormychel</sub> | **63** | 212 | <sub>Belgium</sub> |
 | 743 | [Levi Govaerts](https://github.com/legovaer) <sub>&#64;legovaer</sub> | **63** | 172 | <sub>Belgium</sub> |
-| 744 | [Dave Woestenborghs](https://github.com/dawoe) <sub>&#64;dawoe</sub> | **63** | 62 | <sub>Dilsen-Stokkem, Belgium</sub> |
+| 744 | [Dave Woestenborghs](https://github.com/dawoe) <sub>&#64;dawoe</sub> | **63** | 63 | <sub>Dilsen-Stokkem, Belgium</sub> |
 | 745 | [Felix Van der Jeugt](https://github.com/ninewise) <sub>&#64;ninewise</sub> | **63** | 57 | <sub>Belgium</sub> |
 | 746 | [NicoVermeir](https://github.com/NicoVermeir) <sub>&#64;NicoVermeir</sub> | **63** | 49 | <sub>Belgium</sub> |
 | 747 | [Thomas Chavakis](https://github.com/tomchavakis) <sub>&#64;tomchavakis</sub> | **63** | 32 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

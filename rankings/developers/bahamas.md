@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">8</td>
 <td><sub>cat island</sub></td>
 </tr>
@@ -807,8 +807,8 @@
 | 173 | [Berlin Patience](https://github.com/ladybug1989) <sub>&#64;ladybug1989</sub> | **1** | 20 | <sub>Nassau, Bahamas</sub> |
 | 174 | [RSpringer](https://github.com/RSpringer242) <sub>&#64;RSpringer242</sub> | **1** | 13 | <sub>Nassau, Bahamas</sub> |
 | 175 | [Charles Isaacs II](https://github.com/ImhotepII) <sub>&#64;ImhotepII</sub> | **1** | 9 | <sub>Nassau, The Bahamas</sub> |
-| 176 | [Kalak](https://github.com/kalakrumanov) <sub>&#64;kalakrumanov</sub> | **1** | 8 | <sub>Bahamas</sub> |
-| 177 | [Arvin Wilderink](https://github.com/awilderink) <sub>&#64;awilderink</sub> | **1** | 7 | <sub>Ideally the Bahamas</sub> |
+| 176 | [Arvin Wilderink](https://github.com/awilderink) <sub>&#64;awilderink</sub> | **1** | 8 | <sub>Ideally the Bahamas</sub> |
+| 177 | [Kalak](https://github.com/kalakrumanov) <sub>&#64;kalakrumanov</sub> | **1** | 8 | <sub>Bahamas</sub> |
 | 178 | [Kevin McGregor](https://github.com/KevinMcGregor242) <sub>&#64;KevinMcGregor242</sub> | **1** | 6 | <sub>Nassau, Bahamas</sub> |
 | 179 | [Dakotah Moss](https://github.com/NowisNext) <sub>&#64;NowisNext</sub> | **1** | 6 | <sub>Nassau, Bahamas</sub> |
 | 180 | [Coinbasewallet.inc](https://github.com/BvsCapitalpay) <sub>&#64;BvsCapitalpay</sub> | **1** | 5 | <sub>Bahamas</sub> |

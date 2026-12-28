@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/sasa1977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sasa1977/elixir-in-action"><b>sasa1977/elixir-in-action</b></a><br><sub>Code samples for Elixir in Action book</sub></td>
-<td align="right"><b>1,030</b></td>
+<td align="right"><b>1,029</b></td>
 <td align="right">201</td>
 <td>Elixir</td>
 </tr>

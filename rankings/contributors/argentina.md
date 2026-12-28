@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/tecnomanu"><img src="https://avatars.githubusercontent.com/u/591261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tecnomanu"><b>Manuel Bruña</b></a><br><sub>&#64;tecnomanu · 60 followers</sub></td>
+<td><a href="https://github.com/tecnomanu"><img src="https://avatars.githubusercontent.com/u/591261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tecnomanu"><b>Manuel Bruña</b></a><br><sub>&#64;tecnomanu · 59 followers</sub></td>
 <td align="right"><b>5,641</b></td>
 <td align="right">5,483</td>
 <td align="right">116</td>

@@ -304,58 +304,58 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/0xsissN"><img src="https://avatars.githubusercontent.com/u/100359738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xsissN"><b>Nicolas Sivila</b></a><br><sub>&#64;0xsissN</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">12</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/cr0wg4n"><img src="https://avatars.githubusercontent.com/u/14966182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cr0wg4n"><b>Mauricio Matias C.</b></a><br><sub>&#64;cr0wg4n</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">121</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/edsonmgoz"><img src="https://avatars.githubusercontent.com/u/8063556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsonmgoz"><b>Edson Mollericona Marín</b></a><br><sub>&#64;edsonmgoz</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">47</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/hrnn"><img src="https://avatars.githubusercontent.com/u/854676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrnn"><b>Hernan Payrumani</b></a><br><sub>&#64;hrnn</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">23</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ggonzalez94"><img src="https://avatars.githubusercontent.com/u/17907743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggonzalez94"><b>Gustavo Gonzalez</b></a><br><sub>&#64;ggonzalez94</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">80</td>
 <td><sub>Santa Cruz de la SIerra, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ccaballero"><img src="https://avatars.githubusercontent.com/u/277981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccaballero"><b>Carlos Caballero</b></a><br><sub>&#64;ccaballero</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">61</td>
 <td><sub>Cochabamba</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/lorddemon"><img src="https://avatars.githubusercontent.com/u/6675738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorddemon"><b>Gonzalo Nina M.</b></a><br><sub>&#64;lorddemon</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">13</td>
 <td><sub>Cochabamba - Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/igidio"><img src="https://avatars.githubusercontent.com/u/61283392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igidio"><b>Salvador Cáceres C.</b></a><br><sub>&#64;igidio</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">30</td>
-<td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/0xsissN"><img src="https://avatars.githubusercontent.com/u/100359738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xsissN"><b>Nicolas Sivila</b></a><br><sub>&#64;0xsissN</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">12</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,192 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 78 of 125 in round 1.
+- **Location discovery:** term 81 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

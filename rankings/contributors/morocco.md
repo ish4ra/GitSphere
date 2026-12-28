@@ -1638,22 +1638,22 @@
 | 778 | [Yass NAT.](https://github.com/TheGlitch1) <sub>&#64;TheGlitch1</sub> | **28** | 14 | 0 | 0 | 1 |
 | 779 | [Soufiane Elkhamlichi](https://github.com/MGSXV) <sub>&#64;MGSXV</sub> | **27** | 24 | 0 | 0 | 0 |
 | 780 | [Zaim](https://github.com/Zaim211) <sub>&#64;Zaim211</sub> | **27** | 23 | 0 | 0 | 0 |
-| 781 | [ABDELHAKIM KHAOUITI](https://github.com/khaouitiabdelhakim) <sub>&#64;khaouitiabdelhakim</sub> | **27** | 22 | 4 | 0 | 0 |
-| 782 | [rechy](https://github.com/relmarrakchy) <sub>&#64;relmarrakchy</sub> | **27** | 22 | 0 | 0 | 0 |
-| 783 | [Mohammad Laadidaoui](https://github.com/Joknaa) <sub>&#64;Joknaa</sub> | **27** | 21 | 0 | 0 | 0 |
-| 784 | [Mohamed Aachour](https://github.com/AACHOURMOHAMED) <sub>&#64;AACHOURMOHAMED</sub> | **27** | 20 | 3 | 0 | 0 |
-| 785 | [Reda](https://github.com/RidaKhaoua) <sub>&#64;RidaKhaoua</sub> | **27** | 11 | 11 | 0 | 0 |
-| 786 | [Soufian Bouktaib](https://github.com/sofexbk) <sub>&#64;sofexbk</sub> | **26** | 24 | 0 | 0 | 0 |
-| 787 | [Yahya Benjdy](https://github.com/yahyabenjdy) <sub>&#64;yahyabenjdy</sub> | **26** | 24 | 0 | 0 | 0 |
-| 788 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **26** | 20 | 0 | 0 | 0 |
-| 789 | [Abderrahim AIT BOUNA](https://github.com/abderrahimJK) <sub>&#64;abderrahimJK</sub> | **26** | 20 | 1 | 0 | 0 |
-| 790 | [Rida Akhsas](https://github.com/rakhsas) <sub>&#64;rakhsas</sub> | **26** | 20 | 2 | 0 | 0 |
-| 791 | [ilyass bzitar](https://github.com/ilyassBZ) <sub>&#64;ilyassBZ</sub> | **26** | 19 | 1 | 0 | 0 |
-| 792 | [Jamal Chahir](https://github.com/jvmvl) <sub>&#64;jvmvl</sub> | **26** | 15 | 1 | 0 | 0 |
-| 793 | [Nachat Ayoub](https://github.com/nachat-ayoub) <sub>&#64;nachat-ayoub</sub> | **26** | 15 | 0 | 0 | 7 |
-| 794 | [ismail samil](https://github.com/ismailsamil) <sub>&#64;ismailsamil</sub> | **26** | 12 | 1 | 0 | 0 |
-| 795 | [BOUAZZA Ayyoub](https://github.com/bouazzaayyoub) <sub>&#64;bouazzaayyoub</sub> | **26** | 1 | 1 | 0 | 16 |
-| 796 | [kahmada](https://github.com/kahmada) <sub>&#64;kahmada</sub> | **25** | 22 | 0 | 0 | 0 |
+| 781 | [rechy](https://github.com/relmarrakchy) <sub>&#64;relmarrakchy</sub> | **27** | 22 | 0 | 0 | 0 |
+| 782 | [Mohammad Laadidaoui](https://github.com/Joknaa) <sub>&#64;Joknaa</sub> | **27** | 21 | 0 | 0 | 0 |
+| 783 | [Mohamed Aachour](https://github.com/AACHOURMOHAMED) <sub>&#64;AACHOURMOHAMED</sub> | **27** | 20 | 3 | 0 | 0 |
+| 784 | [Reda](https://github.com/RidaKhaoua) <sub>&#64;RidaKhaoua</sub> | **27** | 11 | 11 | 0 | 0 |
+| 785 | [Soufian Bouktaib](https://github.com/sofexbk) <sub>&#64;sofexbk</sub> | **26** | 24 | 0 | 0 | 0 |
+| 786 | [Yahya Benjdy](https://github.com/yahyabenjdy) <sub>&#64;yahyabenjdy</sub> | **26** | 24 | 0 | 0 | 0 |
+| 787 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **26** | 20 | 0 | 0 | 0 |
+| 788 | [Abderrahim AIT BOUNA](https://github.com/abderrahimJK) <sub>&#64;abderrahimJK</sub> | **26** | 20 | 1 | 0 | 0 |
+| 789 | [Rida Akhsas](https://github.com/rakhsas) <sub>&#64;rakhsas</sub> | **26** | 20 | 2 | 0 | 0 |
+| 790 | [ilyass bzitar](https://github.com/ilyassBZ) <sub>&#64;ilyassBZ</sub> | **26** | 19 | 1 | 0 | 0 |
+| 791 | [Jamal Chahir](https://github.com/jvmvl) <sub>&#64;jvmvl</sub> | **26** | 15 | 1 | 0 | 0 |
+| 792 | [Nachat Ayoub](https://github.com/nachat-ayoub) <sub>&#64;nachat-ayoub</sub> | **26** | 15 | 0 | 0 | 7 |
+| 793 | [ismail samil](https://github.com/ismailsamil) <sub>&#64;ismailsamil</sub> | **26** | 12 | 1 | 0 | 0 |
+| 794 | [BOUAZZA Ayyoub](https://github.com/bouazzaayyoub) <sub>&#64;bouazzaayyoub</sub> | **26** | 1 | 1 | 0 | 16 |
+| 795 | [kahmada](https://github.com/kahmada) <sub>&#64;kahmada</sub> | **25** | 22 | 0 | 0 | 0 |
+| 796 | [ABDELHAKIM KHAOUITI](https://github.com/khaouitiabdelhakim) <sub>&#64;khaouitiabdelhakim</sub> | **25** | 22 | 2 | 0 | 0 |
 | 797 | [Guennoune Abderrahim](https://github.com/aguennoune) <sub>&#64;aguennoune</sub> | **25** | 13 | 2 | 1 | 0 |
 | 798 | [Yassine KLILICH](https://github.com/yassine-klilich) <sub>&#64;yassine-klilich</sub> | **25** | 11 | 9 | 0 | 0 |
 | 799 | [HOUSSAM DAHBI](https://github.com/Dahbi-Dev) <sub>&#64;Dahbi-Dev</sub> | **24** | 20 | 0 | 0 | 0 |

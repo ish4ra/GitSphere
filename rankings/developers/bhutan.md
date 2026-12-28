@@ -746,7 +746,7 @@
 | 112 | [Nar Bdr Kharka](https://github.com/naryeen) <sub>&#64;naryeen</sub> | **4** | 27 | <sub>Mongar, Bhutan</sub> |
 | 113 | [Jigme Tenzin Chogyel](https://github.com/JigmeTenzinChogyel) <sub>&#64;JigmeTenzinChogyel</sub> | **4** | 26 | <sub>Thimphu, Bhutan</sub> |
 | 114 | [Thukten Dendup](https://github.com/thukten) <sub>&#64;thukten</sub> | **4** | 25 | <sub>Thimphu</sub> |
-| 115 | [Jigme Phuntsho Wangyel](https://github.com/JigmePwangyel) <sub>&#64;JigmePwangyel</sub> | **4** | 21 | <sub>Bhutan</sub> |
+| 115 | [Jigme Phuntsho Wangyel](https://github.com/JigmePwangyel) <sub>&#64;JigmePwangyel</sub> | **4** | 22 | <sub>Bhutan</sub> |
 | 116 | [Choedra Gyamtsho](https://github.com/Choedra) <sub>&#64;Choedra</sub> | **4** | 18 | <sub>Chubachu, Thimphu</sub> |
 | 117 | [Dorji Tshering](https://github.com/dorji-tshering) <sub>&#64;dorji-tshering</sub> | **4** | 17 | <sub>Thimphu, Bhutan</sub> |
 | 118 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | 14 | <sub>Thimphu, Bhutan</sub> |

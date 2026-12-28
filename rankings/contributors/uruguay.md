@@ -629,6 +629,15 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/acoppes"><img src="https://avatars.githubusercontent.com/u/591852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acoppes"><b>Ariel Coppes</b></a><br><sub>&#64;acoppes · 138 followers</sub></td>
+<td align="right"><b>978</b></td>
+<td align="right">972</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/kerbaras"><img src="https://avatars.githubusercontent.com/u/5234011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerbaras"><b>Matias Pierobon</b></a><br><sub>&#64;kerbaras · 40 followers</sub></td>
 <td align="right"><b>977</b></td>
 <td align="right">842</td>
@@ -637,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/NicolasGorga"><img src="https://avatars.githubusercontent.com/u/62995075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicolasGorga"><b>Nicolas Gorga</b></a><br><sub>&#64;NicolasGorga · 44 followers</sub></td>
 <td align="right"><b>966</b></td>
 <td align="right">326</td>
@@ -646,22 +655,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/san650"><img src="https://avatars.githubusercontent.com/u/1234607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san650"><b>Santiago Ferreira</b></a><br><sub>&#64;san650 · 82 followers</sub></td>
 <td align="right"><b>959</b></td>
 <td align="right">892</td>
 <td align="right">42</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/acoppes"><img src="https://avatars.githubusercontent.com/u/591852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acoppes"><b>Ariel Coppes</b></a><br><sub>&#64;acoppes · 138 followers</sub></td>
-<td align="right"><b>958</b></td>
-<td align="right">952</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1889,7 +1889,7 @@
 | 🥇 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **2,048** | #7 |
 | 🥈 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **950** | #14 |
 | 🥉 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **706** | #34 |
-| 4 | [Nicolas Gorga](https://github.com/NicolasGorga) <sub>&#64;NicolasGorga</sub> | **433** | #69 |
+| 4 | [Nicolas Gorga](https://github.com/NicolasGorga) <sub>&#64;NicolasGorga</sub> | **433** | #70 |
 | 5 | [Raúl Piaggio](https://github.com/rpiaggio) <sub>&#64;rpiaggio</sub> | **399** | #17 |
 | 6 | [Juan Manuel Pereira](https://github.com/jotaemepereira) <sub>&#64;jotaemepereira</sub> | **249** | #88 |
 | 7 | [guidodinello](https://github.com/guidodinello) <sub>&#64;guidodinello</sub> | **204** | #18 |

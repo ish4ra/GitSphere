@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
 
 </div>
 
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/MyFbFramework"><b>XusinboyBekchanov/MyFbFramework</b></a><br><sub>My FreeBasic Framework</sub></td>
+<td><img src="https://github.com/usmonaliyev99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usmonaliyev99/laravel-simple-rabbitmq"><b>usmonaliyev99/laravel-simple-rabbitmq</b></a><br><sub>This package provides simple usage of rabbitmq.</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">24</td>
-<td>FreeBASIC</td>
+<td align="right">8</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -740,14 +740,14 @@
 | TypeScript | 4 | █▏ | 2.5k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Java | 4 | █▏ | 2.4k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | Nix | 3 | ▉ | 798 | #37 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
+| PHP | 3 | ▉ | 402 | #48 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | CSS | 3 | ▉ | 365 | #70 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 1.0k | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
 | Go | 2 | ▋ | 583 | #17 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
-| PHP | 2 | ▋ | 321 | #48 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
-| FreeBASIC | 2 | ▋ | 317 | #47 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Vue | 1 | ▎ | 457 | #18 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | Ruby | 1 | ▎ | 287 | #42 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
+| FreeBASIC | 1 | ▎ | 236 | #47 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | PLpgSQL | 1 | ▎ | 185 | #57 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | Jupyter Notebook | 1 | ▎ | 169 | #61 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | MDX | 1 | ▎ | 142 | #69 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |

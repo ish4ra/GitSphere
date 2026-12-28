@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;41k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;41k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MD.json">JSON</a>
 
 </div>
 
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/simpals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simpals/onest"><b>simpals/onest</b></a></td>
 <td align="right"><b>82</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/Socialpranker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Socialpranker/agentburn"><b>Socialpranker/agentburn</b></a><br><sub>Local profiler for Claude Code, OpenClaw and Hermes Agent: shows what used up your limits and how to fix it.</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>

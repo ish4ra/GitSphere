@@ -1017,8 +1017,8 @@
 | 375 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **0** | 28 | <sub>Haiti</sub> |
 | 376 | [Claude Henry Delmas](https://github.com/chdelmas) <sub>&#64;chdelmas</sub> | **0** | 19 | <sub>Haiti</sub> |
 | 377 | [Jouby Mathias](https://github.com/le-isshiki) <sub>&#64;le-isshiki</sub> | **0** | 19 | <sub>Haiti</sub> |
-| 378 | [Bigvai Asgard Marcella](https://github.com/Baliba) <sub>&#64;Baliba</sub> | **0** | 17 | <sub>Haiti</sub> |
-| 379 | [Ilmo Emmanuel](https://github.com/ilmoemmanuel) <sub>&#64;ilmoemmanuel</sub> | **0** | 17 | <sub>Haiti</sub> |
+| 378 | [Ilmo Emmanuel](https://github.com/ilmoemmanuel) <sub>&#64;ilmoemmanuel</sub> | **0** | 18 | <sub>Haiti</sub> |
+| 379 | [Bigvai Asgard Marcella](https://github.com/Baliba) <sub>&#64;Baliba</sub> | **0** | 17 | <sub>Haiti</sub> |
 | 380 | [David Jeanty](https://github.com/amidaldave) <sub>&#64;amidaldave</sub> | **0** | 15 | <sub>Haiti</sub> |
 | 381 | [Peterwens Dourolph Denival](https://github.com/Peterwens) <sub>&#64;Peterwens</sub> | **0** | 15 | <sub>Haiti</sub> |
 | 382 | [Cyvesalbert](https://github.com/Cyvesalbert) <sub>&#64;Cyvesalbert</sub> | **0** | 14 | <sub>Haiti</sub> |

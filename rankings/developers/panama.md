@@ -129,23 +129,23 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">32</td>
-<td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/Yizack"><img src="https://avatars.githubusercontent.com/u/16264115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yizack"><b>Yizack Rangel</b></a><br><sub>&#64;Yizack</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">59</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/ibarria0"><img src="https://avatars.githubusercontent.com/u/1660485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibarria0"><b>Ivan Barria</b></a><br><sub>&#64;ibarria0</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">47</td>
+<td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">32</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>508</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>508</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
 
 </div>
 
@@ -741,7 +741,7 @@
 | 107 | [Rafa Madolell Vargas](https://github.com/insanerask77) <sub>&#64;insanerask77</sub> | **5** | 59 | <sub>Andorra</sub> |
 | 108 | [Paul Matencio](https://github.com/PaulMatencio) <sub>&#64;PaulMatencio</sub> | **5** | 59 | <sub>Andorra</sub> |
 | 109 | [Marta Sanchez](https://github.com/MartaSanchez) <sub>&#64;MartaSanchez</sub> | **5** | 21 | <sub>Andorra</sub> |
-| 110 | [Jorge Gomes](https://github.com/Spiderbezno) <sub>&#64;Spiderbezno</sub> | **5** | 21 | <sub>La Massana</sub> |
+| 110 | [Jorge Gomes](https://github.com/Spiderbezno) <sub>&#64;Spiderbezno</sub> | **5** | 20 | <sub>La Massana</sub> |
 | 111 | [Miguel](https://github.com/MigueldeHaroce) <sub>&#64;MigueldeHaroce</sub> | **5** | 12 | <sub>Andorra, La Massana</sub> |
 | 112 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **5** | 12 | <sub>Andorra</sub> |
 | 113 | [jose luis de las heras](https://github.com/luminemotus) <sub>&#64;luminemotus</sub> | **5** | 7 | <sub>andorra</sub> |

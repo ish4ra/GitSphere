@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/afonsoDomingos"><img src="https://avatars.githubusercontent.com/u/52966432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afonsoDomingos"><b>Afonso Domingos (Vibe)</b></a><br><sub>&#64;afonsoDomingos · 4 followers</sub></td>
-<td align="right"><b>6,163</b></td>
-<td align="right">6,117</td>
+<td align="right"><b>6,240</b></td>
+<td align="right">6,192</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/rafael-the-dev"><img src="https://avatars.githubusercontent.com/u/80123646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafael-the-dev"><b>Rafael Tivane</b></a><br><sub>&#64;rafael-the-dev · 61 followers</sub></td>
+<td><a href="https://github.com/rafael-the-dev"><img src="https://avatars.githubusercontent.com/u/80123646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafael-the-dev"><b>Rafael Tivane</b></a><br><sub>&#64;rafael-the-dev · 60 followers</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">224</td>
 <td align="right">0</td>

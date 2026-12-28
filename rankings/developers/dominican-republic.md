@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Hanuel08"><img src="https://avatars.githubusercontent.com/u/142633691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanuel08"><b>Hanuel Martínez</b></a><br><sub>&#64;Hanuel08</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">50</td>
 <td><sub>Republica Dominicana</sub></td>
 </tr>
@@ -830,15 +830,15 @@
 | 196 | [Jhonatan Cuesto](https://github.com/cuesto) <sub>&#64;cuesto</sub> | **30** | 64 | <sub>Dominican Republic</sub> |
 | 197 | [Misael Taveras](https://github.com/taverasmisael) <sub>&#64;taverasmisael</sub> | **30** | 62 | <sub>Dominican Republic</sub> |
 | 198 | [Bryan Florentino](https://github.com/bflorentino) <sub>&#64;bflorentino</sub> | **30** | 58 | <sub>Dominican Republic</sub> |
-| 199 | [Elias Rodriguez](https://github.com/domielias) <sub>&#64;domielias</sub> | **30** | 42 | <sub>Dominican Republic</sub> |
-| 200 | [David Garcia (Deivy)](https://github.com/DeivyCode) <sub>&#64;DeivyCode</sub> | **30** | 39 | <sub>Dominican Republic</sub> |
-| 201 | [fdlamotte](https://github.com/fdlamotte) <sub>&#64;fdlamotte</sub> | **30** | 37 | <sub>Dominican Republic</sub> |
-| 202 | [1antares1](https://github.com/1antares1) <sub>&#64;1antares1</sub> | **30** | 29 | <sub>Dominican Republic</sub> |
-| 203 | [Cristian de la Hoz](https://github.com/cristiandlahoz) <sub>&#64;cristiandlahoz</sub> | **30** | 28 | <sub>Dominican Republic</sub> |
-| 204 | [Joan Peralta](https://github.com/jgdev) <sub>&#64;jgdev</sub> | **30** | 8 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 205 | [Cristian Rodríguez](https://github.com/christianrd) <sub>&#64;christianrd</sub> | **29** | 91 | <sub>Dominican Republic</sub> |
-| 206 | [Jese Rodriguez](https://github.com/jeserodz) <sub>&#64;jeserodz</sub> | **29** | 67 | <sub>Santiago, Dominican Republic</sub> |
-| 207 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **29** | 52 | <sub>Dominican Republic</sub> |
+| 199 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **30** | 52 | <sub>Dominican Republic</sub> |
+| 200 | [Elias Rodriguez](https://github.com/domielias) <sub>&#64;domielias</sub> | **30** | 42 | <sub>Dominican Republic</sub> |
+| 201 | [David Garcia (Deivy)](https://github.com/DeivyCode) <sub>&#64;DeivyCode</sub> | **30** | 39 | <sub>Dominican Republic</sub> |
+| 202 | [fdlamotte](https://github.com/fdlamotte) <sub>&#64;fdlamotte</sub> | **30** | 37 | <sub>Dominican Republic</sub> |
+| 203 | [1antares1](https://github.com/1antares1) <sub>&#64;1antares1</sub> | **30** | 29 | <sub>Dominican Republic</sub> |
+| 204 | [Cristian de la Hoz](https://github.com/cristiandlahoz) <sub>&#64;cristiandlahoz</sub> | **30** | 28 | <sub>Dominican Republic</sub> |
+| 205 | [Joan Peralta](https://github.com/jgdev) <sub>&#64;jgdev</sub> | **30** | 8 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 206 | [Cristian Rodríguez](https://github.com/christianrd) <sub>&#64;christianrd</sub> | **29** | 91 | <sub>Dominican Republic</sub> |
+| 207 | [Jese Rodriguez](https://github.com/jeserodz) <sub>&#64;jeserodz</sub> | **29** | 67 | <sub>Santiago, Dominican Republic</sub> |
 | 208 | [Emilio Ferreyra](https://github.com/emilioferreyra) <sub>&#64;emilioferreyra</sub> | **29** | 41 | <sub>Dominican Republic</sub> |
 | 209 | [Katia Nathaly Pujols Almanzar](https://github.com/katia-tsx) <sub>&#64;katia-tsx</sub> | **29** | 24 | <sub>República Dominicana, Santo Dom…</sub> |
 | 210 | [Anthony Medrano](https://github.com/rozon) <sub>&#64;rozon</sub> | **29** | 20 | <sub>Santo Domingo, Dominican Republ…</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,039 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 103 of 134 in round 1.
+- **Location discovery:** term 106 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

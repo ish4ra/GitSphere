@@ -1610,23 +1610,23 @@
 | 952 | [Aabhash Thapa](https://github.com/aabhash07) <sub>&#64;aabhash07</sub> | **33** | 9 | <sub>Kathmandu, Nepal</sub> |
 | 953 | [Suyog Satyal](https://github.com/dairab444) <sub>&#64;dairab444</sub> | **33** | 9 | <sub>Kathmandu, Nepal</sub> |
 | 954 | [Rushab](https://github.com/Rushab11) <sub>&#64;Rushab11</sub> | **33** | 7 | <sub>Nepal</sub> |
-| 955 | [RRG](https://github.com/RohanRajGautam) <sub>&#64;RohanRajGautam</sub> | **32** | 121 | <sub>Kathmandu, Nepal</sub> |
-| 956 | [Ishwor Panta](https://github.com/ishworpanta10) <sub>&#64;ishworpanta10</sub> | **32** | 120 | <sub>Nepal</sub> |
-| 957 | [Samir Badaila](https://github.com/notsopreety) <sub>&#64;notsopreety</sub> | **32** | 111 | <sub>Kathmandu, Nepal</sub> |
-| 958 | [xentixar](https://github.com/xentixar) <sub>&#64;xentixar</sub> | **32** | 83 | <sub>Pokhara,Nepal</sub> |
-| 959 | [Anjit](https://github.com/anjitpariyar) <sub>&#64;anjitpariyar</sub> | **32** | 78 | <sub>kathmandu, Nepal</sub> |
-| 960 | [Neox](https://github.com/mnshchtri) <sub>&#64;mnshchtri</sub> | **32** | 57 | <sub>Kathmandu, Nepal</sub> |
-| 961 | [Ram Tamang](https://github.com/Ramtamang-2058) <sub>&#64;Ramtamang-2058</sub> | **32** | 55 | <sub>Kathmandu, Nepal</sub> |
-| 962 | [Sangharsha](https://github.com/noob6t5) <sub>&#64;noob6t5</sub> | **32** | 54 | <sub>Nepal</sub> |
-| 963 | [Bibek Pandey](https://github.com/Bibek1604) <sub>&#64;Bibek1604</sub> | **32** | 51 | <sub>Nepal</sub> |
-| 964 | [Anjaan Gaire](https://github.com/Anjaan-g) <sub>&#64;Anjaan-g</sub> | **32** | 50 | <sub>Nepal</sub> |
-| 965 | [Jagadish Bhatta](https://github.com/ifeeldeveloper) <sub>&#64;ifeeldeveloper</sub> | **32** | 49 | <sub>Mahendranagar, Nepal</sub> |
-| 966 | [Subhadaya Bhatta](https://github.com/SubhaBhatta) <sub>&#64;SubhaBhatta</sub> | **32** | 48 | <sub>Kathmandu, Nepal</sub> |
-| 967 | [Ishan Panta](https://github.com/1shanpanta) <sub>&#64;1shanpanta</sub> | **32** | 46 | <sub>Kathmandu,Nepal</sub> |
-| 968 | [Kushal Shah](https://github.com/kushalshah0) <sub>&#64;kushalshah0</sub> | **32** | 46 | <sub>Kathmandu, Nepal</sub> |
-| 969 | [Parbat Lama](https://github.com/lamaparbat) <sub>&#64;lamaparbat</sub> | **32** | 45 | <sub>Kathamandu, Nepal</sub> |
-| 970 | [Saramsh Shrestha](https://github.com/TroublesomeSaramsh789) <sub>&#64;TroublesomeSaramsh789</sub> | **32** | 45 | <sub>Nepal</sub> |
-| 971 | [Rojesh Man Shikhrakar](https://github.com/rojesh-shikhrakar) <sub>&#64;rojesh-shikhrakar</sub> | **32** | 44 | <sub>Kathmandu, Nepal</sub> |
+| 955 | [saugat gurung](https://github.com/siogene) <sub>&#64;siogene</sub> | **33** | 2 | <sub>nepal</sub> |
+| 956 | [RRG](https://github.com/RohanRajGautam) <sub>&#64;RohanRajGautam</sub> | **32** | 121 | <sub>Kathmandu, Nepal</sub> |
+| 957 | [Ishwor Panta](https://github.com/ishworpanta10) <sub>&#64;ishworpanta10</sub> | **32** | 120 | <sub>Nepal</sub> |
+| 958 | [Samir Badaila](https://github.com/notsopreety) <sub>&#64;notsopreety</sub> | **32** | 111 | <sub>Kathmandu, Nepal</sub> |
+| 959 | [xentixar](https://github.com/xentixar) <sub>&#64;xentixar</sub> | **32** | 83 | <sub>Pokhara,Nepal</sub> |
+| 960 | [Anjit](https://github.com/anjitpariyar) <sub>&#64;anjitpariyar</sub> | **32** | 78 | <sub>kathmandu, Nepal</sub> |
+| 961 | [Neox](https://github.com/mnshchtri) <sub>&#64;mnshchtri</sub> | **32** | 57 | <sub>Kathmandu, Nepal</sub> |
+| 962 | [Ram Tamang](https://github.com/Ramtamang-2058) <sub>&#64;Ramtamang-2058</sub> | **32** | 55 | <sub>Kathmandu, Nepal</sub> |
+| 963 | [Sangharsha](https://github.com/noob6t5) <sub>&#64;noob6t5</sub> | **32** | 54 | <sub>Nepal</sub> |
+| 964 | [Bibek Pandey](https://github.com/Bibek1604) <sub>&#64;Bibek1604</sub> | **32** | 51 | <sub>Nepal</sub> |
+| 965 | [Anjaan Gaire](https://github.com/Anjaan-g) <sub>&#64;Anjaan-g</sub> | **32** | 50 | <sub>Nepal</sub> |
+| 966 | [Jagadish Bhatta](https://github.com/ifeeldeveloper) <sub>&#64;ifeeldeveloper</sub> | **32** | 49 | <sub>Mahendranagar, Nepal</sub> |
+| 967 | [Subhadaya Bhatta](https://github.com/SubhaBhatta) <sub>&#64;SubhaBhatta</sub> | **32** | 48 | <sub>Kathmandu, Nepal</sub> |
+| 968 | [Ishan Panta](https://github.com/1shanpanta) <sub>&#64;1shanpanta</sub> | **32** | 46 | <sub>Kathmandu,Nepal</sub> |
+| 969 | [Kushal Shah](https://github.com/kushalshah0) <sub>&#64;kushalshah0</sub> | **32** | 46 | <sub>Kathmandu, Nepal</sub> |
+| 970 | [Parbat Lama](https://github.com/lamaparbat) <sub>&#64;lamaparbat</sub> | **32** | 45 | <sub>Kathamandu, Nepal</sub> |
+| 971 | [Saramsh Shrestha](https://github.com/TroublesomeSaramsh789) <sub>&#64;TroublesomeSaramsh789</sub> | **32** | 45 | <sub>Nepal</sub> |
 | 972 | [Santosh Pandey](https://github.com/St-Luciferr) <sub>&#64;St-Luciferr</sub> | **32** | 44 | <sub>Kathmandu Nepal</sub> |
 | 973 | [Nitesh](https://github.com/Nitesh-mint) <sub>&#64;Nitesh-mint</sub> | **32** | 41 | <sub>Kathmandu, Nepal</sub> |
 | 974 | [Tika Ram Khojwar](https://github.com/khojwar) <sub>&#64;khojwar</sub> | **32** | 40 | <sub>Kathmandu, Nepal</sub> |
@@ -1637,25 +1637,25 @@
 | 979 | [Avash Bhandari](https://github.com/Avashbhandari01) <sub>&#64;Avashbhandari01</sub> | **32** | 29 | <sub>Kathmandu, Nepal</sub> |
 | 980 | [Krishan Yadav](https://github.com/KrishanYadav333) <sub>&#64;KrishanYadav333</sub> | **32** | 29 | <sub>Nepal</sub> |
 | 981 | [Niraj](https://github.com/punkholic) <sub>&#64;punkholic</sub> | **32** | 29 | <sub>Nepal</sub> |
-| 982 | [Bibek Bikram Shahi](https://github.com/ChiefBibek) <sub>&#64;ChiefBibek</sub> | **32** | 28 | <sub>Nepal</sub> |
-| 983 | [Shradha Khatiwada](https://github.com/shradhakhatiwada) <sub>&#64;shradhakhatiwada</sub> | **32** | 25 | <sub>Kathmandu, Nepal</sub> |
-| 984 | [Safal Raj Pandey](https://github.com/SafalPandey) <sub>&#64;SafalPandey</sub> | **32** | 24 | <sub>Kathmandu, Nepal</sub> |
-| 985 | [Niraj Thakur](https://github.com/proniraj) <sub>&#64;proniraj</sub> | **32** | 21 | <sub>Kathmandu, Nepal</sub> |
-| 986 | [Satya Prakash Dahal](https://github.com/SATYADAHAL) <sub>&#64;SATYADAHAL</sub> | **32** | 20 | <sub>Pokhara Nepal</sub> |
-| 987 | [Prabin Thapa](https://github.com/PrabeenThapa) <sub>&#64;PrabeenThapa</sub> | **32** | 19 | <sub>Pokhara, Nepal</sub> |
-| 988 | [Shrawan](https://github.com/ShrawanLakhe) <sub>&#64;ShrawanLakhe</sub> | **32** | 19 | <sub>Kathmandu, Nepal</sub> |
-| 989 | [Sachin Mehta](https://github.com/imsachinmehta) <sub>&#64;imsachinmehta</sub> | **32** | 17 | <sub>Nepal</sub> |
-| 990 | [Roshan chhetri](https://github.com/Ranshchettri) <sub>&#64;Ranshchettri</sub> | **32** | 16 | <sub>NEPAL</sub> |
-| 991 | [Shishir Adhikari](https://github.com/ShishirAdhikari12) <sub>&#64;ShishirAdhikari12</sub> | **32** | 15 | <sub>Nepal</sub> |
+| 982 | [Robin Dhami](https://github.com/RobinDhami) <sub>&#64;RobinDhami</sub> | **32** | 29 | <sub>Kathmandu , Nepal</sub> |
+| 983 | [Bibek Bikram Shahi](https://github.com/ChiefBibek) <sub>&#64;ChiefBibek</sub> | **32** | 28 | <sub>Nepal</sub> |
+| 984 | [Shradha Khatiwada](https://github.com/shradhakhatiwada) <sub>&#64;shradhakhatiwada</sub> | **32** | 25 | <sub>Kathmandu, Nepal</sub> |
+| 985 | [Safal Raj Pandey](https://github.com/SafalPandey) <sub>&#64;SafalPandey</sub> | **32** | 24 | <sub>Kathmandu, Nepal</sub> |
+| 986 | [Niraj Thakur](https://github.com/proniraj) <sub>&#64;proniraj</sub> | **32** | 21 | <sub>Kathmandu, Nepal</sub> |
+| 987 | [Satya Prakash Dahal](https://github.com/SATYADAHAL) <sub>&#64;SATYADAHAL</sub> | **32** | 20 | <sub>Pokhara Nepal</sub> |
+| 988 | [Prabin Thapa](https://github.com/PrabeenThapa) <sub>&#64;PrabeenThapa</sub> | **32** | 19 | <sub>Pokhara, Nepal</sub> |
+| 989 | [Shrawan](https://github.com/ShrawanLakhe) <sub>&#64;ShrawanLakhe</sub> | **32** | 19 | <sub>Kathmandu, Nepal</sub> |
+| 990 | [Sachin Mehta](https://github.com/imsachinmehta) <sub>&#64;imsachinmehta</sub> | **32** | 17 | <sub>Nepal</sub> |
+| 991 | [Roshan chhetri](https://github.com/Ranshchettri) <sub>&#64;Ranshchettri</sub> | **32** | 16 | <sub>NEPAL</sub> |
 | 992 | [Anishka Mukherjee](https://github.com/anishka07) <sub>&#64;anishka07</sub> | **32** | 13 | <sub>Nepal</sub> |
 | 993 | [N1R4](https://github.com/niraletter) <sub>&#64;niraletter</sub> | **32** | 12 | <sub>Kathmandu, Nepal</sub> |
 | 994 | [Saimonoli001](https://github.com/Saimonoli001) <sub>&#64;Saimonoli001</sub> | **32** | 10 | <sub>Nepal</sub> |
 | 995 | [Gaurav Sharma](https://github.com/GauravRajSharma) <sub>&#64;GauravRajSharma</sub> | **32** | 6 | <sub>Kathmandu, Nepal</sub> |
-| 996 | [saugat gurung](https://github.com/siogene) <sub>&#64;siogene</sub> | **32** | 2 | <sub>nepal</sub> |
-| 997 | [Niruta Dahal](https://github.com/nirutadahall) <sub>&#64;nirutadahall</sub> | **32** | 0 | <sub>Kathmandu, Nepal</sub> |
-| 998 | [Everest Paudel](https://github.com/everestp) <sub>&#64;everestp</sub> | **31** | 204 | <sub>Katmandu Nepal</sub> |
-| 999 | [Kishor Shrestha (WINNEE)](https://github.com/winnee0solta) <sub>&#64;winnee0solta</sub> | **31** | 105 | <sub>Jayabageshowri,Kathmandu,Nepal.</sub> |
-| 1000 | [Rodan Ramdam](https://github.com/rodanr) <sub>&#64;rodanr</sub> | **31** | 64 | <sub>Kathmandu, Nepal</sub> |
+| 996 | [Niruta Dahal](https://github.com/nirutadahall) <sub>&#64;nirutadahall</sub> | **32** | 0 | <sub>Kathmandu, Nepal</sub> |
+| 997 | [Everest Paudel](https://github.com/everestp) <sub>&#64;everestp</sub> | **31** | 204 | <sub>Katmandu Nepal</sub> |
+| 998 | [Kishor Shrestha (WINNEE)](https://github.com/winnee0solta) <sub>&#64;winnee0solta</sub> | **31** | 105 | <sub>Jayabageshowri,Kathmandu,Nepal.</sub> |
+| 999 | [Rodan Ramdam](https://github.com/rodanr) <sub>&#64;rodanr</sub> | **31** | 64 | <sub>Kathmandu, Nepal</sub> |
+| 1000 | [Anupam Baral](https://github.com/gomugomucode) <sub>&#64;gomugomucode</sub> | **31** | 59 | <sub>Sunwal -6 ,Nawalparasi ,Nepal</sub> |
 
 </details>
 

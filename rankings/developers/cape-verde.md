@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/tiagorspires"><img src="https://avatars.githubusercontent.com/u/65879894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagorspires"><b>Tiago Pires</b></a><br><sub>&#64;tiagorspires</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">28</td>
+<td align="right">32</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
@@ -839,7 +839,7 @@
 | 205 | [ivaxfernandes](https://github.com/ivaxfernandes) <sub>&#64;ivaxfernandes</sub> | **1** | 64 | <sub>Cabo Verde - Praia, Santiago</sub> |
 | 206 | [Keven Fonseca](https://github.com/KevenFonseca) <sub>&#64;KevenFonseca</sub> | **1** | 34 | <sub>Cabo Verde</sub> |
 | 207 | [Ivan](https://github.com/ivan-moniz) <sub>&#64;ivan-moniz</sub> | **1** | 32 | <sub>Achada Grande Frente, Praia - C…</sub> |
-| 208 | [Esmael Cardoso](https://github.com/esmaelcardoso) <sub>&#64;esmaelcardoso</sub> | **1** | 26 | <sub>Praia, Cabo Verde</sub> |
+| 208 | [Esmael Cardoso](https://github.com/esmaelcardoso) <sub>&#64;esmaelcardoso</sub> | **1** | 28 | <sub>Praia, Cabo Verde</sub> |
 | 209 | [helciotj10](https://github.com/helciotj10) <sub>&#64;helciotj10</sub> | **1** | 12 | <sub>Praia, Cabo verde</sub> |
 | 210 | [Kelton Santos](https://github.com/keltonsantos) <sub>&#64;keltonsantos</sub> | **1** | 12 | <sub>Praia, Cape Verde</sub> |
 | 211 | [Ruby](https://github.com/rubenmartins21) <sub>&#64;rubenmartins21</sub> | **1** | 11 | <sub>Cape Verde</sub> |

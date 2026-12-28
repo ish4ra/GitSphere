@@ -5,7 +5,7 @@
 "country": {"code":"CK","name":"Cook Islands","slug":"cook-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":35,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":35,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCn07CA","login":"cacamelio","name":null,"url":"https://github.com/cacamelio","avatarUrl":"https://avatars.githubusercontent.com/u/175979272?s=80&v=4","followers":17,"publicRepos":35,"location":"Aitutaki, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjQ5MjY2NDUy","login":"Jasielprogramador","name":"Asier","url":"https://github.com/Jasielprogramador","avatarUrl":"https://avatars.githubusercontent.com/u/49266452?s=80&v=4","followers":8,"publicRepos":108,"location":"Islas cook","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -28,7 +28,7 @@
   {"rank":19,"id":"MDQ6VXNlcjI4MzIyOTcw","login":"hilpert51566","name":"Garfield Hilpert","url":"https://github.com/hilpert51566","avatarUrl":"https://avatars.githubusercontent.com/u/28322970?s=80&v=4","followers":0,"publicRepos":2,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":20,"id":"U_kgDOEl4P1w","login":"orderoflightministry","name":"Order of Light Ministry","url":"https://github.com/orderoflightministry","avatarUrl":"https://avatars.githubusercontent.com/u/308154327?s=80&v=4","followers":0,"publicRepos":2,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":21,"id":"MDQ6VXNlcjIwOTgyMjEz","login":"anead","name":"UncleDan","url":"https://github.com/anead","avatarUrl":"https://avatars.githubusercontent.com/u/20982213?s=80&v=4","followers":0,"publicRepos":1,"location":"Rarotonga, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":22,"id":"MDQ6VXNlcjExMzIyOTQ4","login":"irot03","name":"Tamati Iro","url":"https://github.com/irot03","avatarUrl":"https://avatars.githubusercontent.com/u/11322948?s=80&v=4","followers":0,"publicRepos":1,"location":"Rarotonga","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
+  {"rank":22,"id":"MDQ6VXNlcjExMzIyOTQ4","login":"irot03","name":"Tamati Iro","url":"https://github.com/irot03","avatarUrl":"https://avatars.githubusercontent.com/u/11322948?s=80&v=4","followers":0,"publicRepos":1,"location":"Rarotonga","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
   {"rank":23,"id":"MDQ6VXNlcjM2Mzc4Mjcy","login":"OffshoreCoin","name":"OffshoreCoin","url":"https://github.com/OffshoreCoin","avatarUrl":"https://avatars.githubusercontent.com/u/36378272?s=80&v=4","followers":0,"publicRepos":1,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":24,"id":"U_kgDOEQle_A","login":"weareomniscienti","name":"omniscienti.com","url":"https://github.com/weareomniscienti","avatarUrl":"https://avatars.githubusercontent.com/u/285826812?s=80&v=4","followers":0,"publicRepos":1,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":25,"id":"U_kgDOFJvJew","login":"AMarkets1","name":"AMarkets","url":"https://github.com/AMarkets1","avatarUrl":"https://avatars.githubusercontent.com/u/345753979?s=80&v=4","followers":0,"publicRepos":0,"location":"T&F Chambers, Nikao, Avarua, Rarotonga, Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -43,8 +43,8 @@
   {"rank":34,"id":"MDQ6VXNlcjc4NjUzMTQ=","login":"tnapa","name":"Teariki Napa","url":"https://github.com/tnapa","avatarUrl":"https://avatars.githubusercontent.com/u/7865314?s=80&v=4","followers":0,"publicRepos":0,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":35,"id":"U_kgDOD2OR7w","login":"VibeWorX","name":"VibeWorX","url":"https://github.com/VibeWorX","avatarUrl":"https://avatars.githubusercontent.com/u/258183663?s=80&v=4","followers":0,"publicRepos":0,"location":"Cook Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "e4c41cd0efd9ba6f",
-"updatedAt": "2026-12-28T09:04:09.194Z",
+"contentHash": "14dfa3d0f0bc999c",
+"updatedAt": "2026-12-28T18:26:50.786Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T09:04:09.194Z"
+"generatedAt": "2026-12-28T18:26:50.786Z"
 }

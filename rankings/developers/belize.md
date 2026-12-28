@@ -451,16 +451,16 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/daphnestewart"><img src="https://avatars.githubusercontent.com/u/95184352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daphnestewart"><b>Daphne Stewart</b></a><br><sub>&#64;daphnestewart</sub></td>
+<td><a href="https://github.com/raymondcob"><img src="https://avatars.githubusercontent.com/u/161396458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raymondcob"><b>Raymond Cob</b></a><br><sub>&#64;raymondcob</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/raymondcob"><img src="https://avatars.githubusercontent.com/u/161396458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raymondcob"><b>Raymond Cob</b></a><br><sub>&#64;raymondcob</sub></td>
+<td><a href="https://github.com/daphnestewart"><img src="https://avatars.githubusercontent.com/u/95184352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daphnestewart"><b>Daphne Stewart</b></a><br><sub>&#64;daphnestewart</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">9</td>
+<td align="right">7</td>
 <td><sub>Belize</sub></td>
 </tr>
 <tr>
@@ -765,9 +765,9 @@
 | 131 | [jonas6900](https://github.com/beta-side) <sub>&#64;beta-side</sub> | **0** | 11 | <sub>Belize</sub> |
 | 132 | [Daren Wade](https://github.com/dsolutiontech) <sub>&#64;dsolutiontech</sub> | **0** | 11 | <sub>Belize</sub> |
 | 133 | [Caleb Johnson](https://github.com/CalebVJohnson) <sub>&#64;CalebVJohnson</sub> | **0** | 10 | <sub>Belize City</sub> |
-| 134 | [Jarett Metzgen](https://github.com/Jay30005) <sub>&#64;Jay30005</sub> | **0** | 9 | <sub>BELIZE</sub> |
-| 135 | [Paul Elliott](https://github.com/paulute) <sub>&#64;paulute</sub> | **0** | 9 | <sub>Belize</sub> |
-| 136 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **0** | 8 | <sub>Belize</sub> |
+| 134 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **0** | 9 | <sub>Belize</sub> |
+| 135 | [Jarett Metzgen](https://github.com/Jay30005) <sub>&#64;Jay30005</sub> | **0** | 9 | <sub>BELIZE</sub> |
+| 136 | [Paul Elliott](https://github.com/paulute) <sub>&#64;paulute</sub> | **0** | 9 | <sub>Belize</sub> |
 | 137 | [derafehajustskill](https://github.com/derafehajustskill) <sub>&#64;derafehajustskill</sub> | **0** | 8 | <sub>Belize (BZ)</sub> |
 | 138 | [Franck PORCHER](https://github.com/franckporcher) <sub>&#64;franckporcher</sub> | **0** | 8 | <sub>Belize</sub> |
 | 139 | [Johyan](https://github.com/JohyanC) <sub>&#64;JohyanC</sub> | **0** | 8 | <sub>Belize</sub> |

@@ -458,11 +458,11 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken · 113 followers</sub></td>
-<td align="right"><b>566</b></td>
-<td align="right">531</td>
-<td align="right">16</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Makihataima-Ken"><img src="https://avatars.githubusercontent.com/u/153117787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makihataima-Ken"><b>Ahmad Soud</b></a><br><sub>&#64;Makihataima-Ken · 114 followers</sub></td>
+<td align="right"><b>573</b></td>
+<td align="right">529</td>
+<td align="right">23</td>
+<td align="right">2</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -1008,22 +1008,22 @@
 | 172 | [HamzaSyrage](https://github.com/HamzaSyrage) <sub>&#64;HamzaSyrage</sub> | **200** | 186 | 3 | 0 | 2 |
 | 173 | [ibrahim bkkari](https://github.com/Barhoom915) <sub>&#64;Barhoom915</sub> | **200** | 172 | 14 | 0 | 0 |
 | 174 | [Yazan Alrefaai](https://github.com/Yazan-Alrefaai) <sub>&#64;Yazan-Alrefaai</sub> | **200** | 153 | 32 | 0 | 1 |
-| 175 | [hasanShaaban](https://github.com/hasanShaaban) <sub>&#64;hasanShaaban</sub> | **196** | 191 | 0 | 0 | 0 |
-| 176 | [Loay zeid](https://github.com/Loay-zeid) <sub>&#64;Loay-zeid</sub> | **196** | 183 | 8 | 0 | 0 |
-| 177 | [Abdul Rahman Kreit](https://github.com/AbdulRahman-Kreit) <sub>&#64;AbdulRahman-Kreit</sub> | **196** | 181 | 0 | 0 | 0 |
-| 178 | [Hamid Alhaj](https://github.com/hamidAlhaj) <sub>&#64;hamidAlhaj</sub> | **196** | 173 | 4 | 0 | 0 |
-| 179 | [Ahmad Nour Alla](https://github.com/ahmadnourallah) <sub>&#64;ahmadnourallah</sub> | **193** | 189 | 0 | 0 | 0 |
-| 180 | [Asmail Shaheen](https://github.com/asmil-asm) <sub>&#64;asmil-asm</sub> | **192** | 182 | 0 | 0 | 0 |
-| 181 | [Adnan&#95;Alnashef](https://github.com/AdnanAlnashef) <sub>&#64;AdnanAlnashef</sub> | **192** | 174 | 2 | 0 | 1 |
-| 182 | [Mayas Al Khateeb](https://github.com/GitGud-f) <sub>&#64;GitGud-f</sub> | **191** | 179 | 3 | 0 | 0 |
-| 183 | [IbrahimQwaider](https://github.com/iQ-coder) <sub>&#64;iQ-coder</sub> | **187** | 167 | 0 | 0 | 0 |
-| 184 | [osama](https://github.com/osama9994) <sub>&#64;osama9994</sub> | **186** | 175 | 0 | 0 | 0 |
-| 185 | [Abdul aziz Alali](https://github.com/Abdalazeezalali) <sub>&#64;Abdalazeezalali</sub> | **186** | 104 | 0 | 0 | 0 |
-| 186 | [Aisha Khair Allah](https://github.com/AishaKhairAllahOIO) <sub>&#64;AishaKhairAllahOIO</sub> | **185** | 169 | 0 | 0 | 0 |
-| 187 | [ghaith hasan](https://github.com/ghaithhasan963) <sub>&#64;ghaithhasan963</sub> | **184** | 175 | 2 | 2 | 0 |
-| 188 | [Mohammad Momen Defdaa](https://github.com/d3fd44) <sub>&#64;d3fd44</sub> | **181** | 171 | 0 | 0 | 0 |
-| 189 | [Ayman Al-Khatib](https://github.com/aymansalkhatib) <sub>&#64;aymansalkhatib</sub> | **181** | 153 | 4 | 0 | 1 |
-| 190 | [Ali Alomar](https://github.com/KingSlayer3x) <sub>&#64;KingSlayer3x</sub> | **179** | 161 | 4 | 0 | 0 |
+| 175 | [Ali Alomar](https://github.com/KingSlayer3x) <sub>&#64;KingSlayer3x</sub> | **197** | 178 | 6 | 0 | 0 |
+| 176 | [hasanShaaban](https://github.com/hasanShaaban) <sub>&#64;hasanShaaban</sub> | **196** | 191 | 0 | 0 | 0 |
+| 177 | [Loay zeid](https://github.com/Loay-zeid) <sub>&#64;Loay-zeid</sub> | **196** | 183 | 8 | 0 | 0 |
+| 178 | [Abdul Rahman Kreit](https://github.com/AbdulRahman-Kreit) <sub>&#64;AbdulRahman-Kreit</sub> | **196** | 181 | 0 | 0 | 0 |
+| 179 | [Hamid Alhaj](https://github.com/hamidAlhaj) <sub>&#64;hamidAlhaj</sub> | **196** | 173 | 4 | 0 | 0 |
+| 180 | [Ahmad Nour Alla](https://github.com/ahmadnourallah) <sub>&#64;ahmadnourallah</sub> | **193** | 189 | 0 | 0 | 0 |
+| 181 | [Asmail Shaheen](https://github.com/asmil-asm) <sub>&#64;asmil-asm</sub> | **192** | 182 | 0 | 0 | 0 |
+| 182 | [Adnan&#95;Alnashef](https://github.com/AdnanAlnashef) <sub>&#64;AdnanAlnashef</sub> | **192** | 174 | 2 | 0 | 1 |
+| 183 | [Mayas Al Khateeb](https://github.com/GitGud-f) <sub>&#64;GitGud-f</sub> | **191** | 179 | 3 | 0 | 0 |
+| 184 | [IbrahimQwaider](https://github.com/iQ-coder) <sub>&#64;iQ-coder</sub> | **187** | 167 | 0 | 0 | 0 |
+| 185 | [osama](https://github.com/osama9994) <sub>&#64;osama9994</sub> | **186** | 175 | 0 | 0 | 0 |
+| 186 | [Abdul aziz Alali](https://github.com/Abdalazeezalali) <sub>&#64;Abdalazeezalali</sub> | **186** | 104 | 0 | 0 | 0 |
+| 187 | [Aisha Khair Allah](https://github.com/AishaKhairAllahOIO) <sub>&#64;AishaKhairAllahOIO</sub> | **185** | 169 | 0 | 0 | 0 |
+| 188 | [ghaith hasan](https://github.com/ghaithhasan963) <sub>&#64;ghaithhasan963</sub> | **184** | 175 | 2 | 2 | 0 |
+| 189 | [Mohammad Momen Defdaa](https://github.com/d3fd44) <sub>&#64;d3fd44</sub> | **181** | 171 | 0 | 0 | 0 |
+| 190 | [Ayman Al-Khatib](https://github.com/aymansalkhatib) <sub>&#64;aymansalkhatib</sub> | **181** | 153 | 4 | 0 | 1 |
 | 191 | [Yamanco](https://github.com/yy0653563-alt) <sub>&#64;yy0653563-alt</sub> | **179** | 146 | 22 | 0 | 1 |
 | 192 | [Abdulkadir](https://github.com/AboudEy96) <sub>&#64;AboudEy96</sub> | **178** | 170 | 2 | 0 | 0 |
 | 193 | [Hosam Zidany](https://github.com/Hosam-Zidany) <sub>&#64;Hosam-Zidany</sub> | **178** | 164 | 3 | 0 | 1 |

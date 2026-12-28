@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/CustomIcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CustomIcon/GitGram"><b>CustomIcon/GitGram</b></a><br><sub>Github Integration for Telegram Bot API</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">307</td>
+<td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -332,31 +332,31 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr-web"><b>seerr-team/seerr-web</b></a><br><sub>Website for Seerr</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/ameer1234567890.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ameer1234567890/mb_MediaControl"><b>ameer1234567890/mb&#95;MediaControl</b></a><br><sub>Windows 10 Media Control Overlay plugin for MusicBee</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/judiciarymv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judiciarymv/dhivehi-data"><b>judiciarymv/dhivehi-data</b></a><br><sub>Collection of data used to populate databases</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/mismaah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mismaah/dhivehi_nlp"><b>mismaah/dhivehi&#95;nlp</b></a><br><sub>Natural language processing tools for the Dhivehi language.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr-web"><b>seerr-team/seerr-web</b></a><br><sub>Website for Seerr</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -746,7 +746,7 @@
 | AutoHotkey | 1 | ▎ | 45 | #14 <a href="https://github.com/menixator/hotstring">menixator/hotstring</a> |
 | Java | 1 | ▎ | 23 | #32 <a href="https://github.com/muizzu/OpenVPN-Android">muizzu/OpenVPN-Android</a> |
 | Jupyter Notebook | 1 | ▎ | 19 | #40 <a href="https://github.com/DhivehiAI/TTS-Demos">DhivehiAI/TTS-Demos</a> |
-| C# | 1 | ▎ | 17 | #45 <a href="https://github.com/ameer1234567890/mb_MediaControl">ameer1234567890/mb&#95;MediaControl</a> |
+| C# | 1 | ▎ | 17 | #46 <a href="https://github.com/ameer1234567890/mb_MediaControl">ameer1234567890/mb&#95;MediaControl</a> |
 | Go | 1 | ▎ | 9 | #77 <a href="https://github.com/72sevenzy2/Grouter">72sevenzy2/Grouter</a> |
 | Nix | 1 | ▎ | 8 | #89 <a href="https://github.com/menixator/lancache.nix">menixator/lancache.nix</a> |
 | SCSS | 1 | ▎ | 8 | #82 <a href="https://github.com/DhivehiAI/DhivehiAI.github.io">DhivehiAI/DhivehiAI.github.io</a> |

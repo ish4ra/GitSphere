@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/CyreneLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyreneLauncher/CyreneLauncher"><b>CyreneLauncher/CyreneLauncher</b></a><br><sub>Slopified Minecraft Java edition launcher for Orbis, PS4</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/falak-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/falak-sh/falak"><b>falak-sh/falak</b></a><br><sub>Self-hosted deployments, servers and observability — open-source Forge + Envoyer + Nightwatch on your own servers.</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">4</td>
+<td align="right"><b>25</b></td>
+<td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Kotlin | 8 | ███▍ | 537 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | JavaScript | 8 | ███▍ | 171 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
 | Dart | 8 | ███▍ | 135 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
-| PHP | 7 | ███ | 138 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
+| PHP | 7 | ███ | 140 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██▏ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
 | HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
 | Java | 4 | █▋ | 83 | #27 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |

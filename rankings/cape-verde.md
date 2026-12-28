@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CV.json">JSON</a>
 
 </div>
 
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/arthurhenrique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthurhenrique/rusti-cal"><b>arthurhenrique/rusti-cal</b></a><br><sub>⚡️ A cal(1) clone lightning-fast ~ more than 9999 years ~ Written in Rust 🦀</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 14 | █████▏ | 546 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
 | No language detected | 8 | ██▉ | 98 | #38 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▏ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
-| Rust | 5 | █▉ | 289 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
+| Rust | 5 | █▉ | 290 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
 | HTML | 4 | █▌ | 24 | #64 <a href="https://github.com/Brocy/sgit">Brocy/sgit</a> |
 | Java | 4 | █▌ | 12 | #93 <a href="https://github.com/kaffonso/MindelPharma">kaffonso/MindelPharma</a> |
 | Clojure | 2 | ▊ | 783 | #3 <a href="https://github.com/Gonzih/cljs-electron">Gonzih/cljs-electron</a> |

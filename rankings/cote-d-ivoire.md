@@ -304,45 +304,45 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/Ko0ler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ko0ler/HomeLab"><b>Ko0ler/HomeLab</b></a><br><sub>My playground homelab - GNS3 cybersecurity &amp; Active Directory pentesting lab with Cisco ASAv, DMZ, and Kali/Exegol</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">2</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/lilasgs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lilasgs/canopy"><b>lilasgs/canopy</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/ske-ci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ske-ci/vite"><b>ske-ci/vite</b></a><br><sub>A &#64;Vlang module to integrate Veb applications with &#64;ViteJS, providing seamless frontend adaptation.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>V</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/regisbamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/regisbamba/momoapi-java"><b>regisbamba/momoapi-java</b></a><br><sub>A reactive Java client for the new MTN Mobile Money API</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/angebagui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angebagui/equilibre-orm"><b>angebagui/equilibre-orm</b></a><br><sub>Reactive database connection for Android based on ORMLite.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/daniel10027.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daniel10027/homade-machine-learning"><b>daniel10027/homade-machine-learning</b></a><br><sub>https://github.com/trekhleb/homemade-machine-learning.git</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/Ko0ler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ko0ler/HomeLab"><b>Ko0ler/HomeLab</b></a><br><sub>My playground homelab - GNS3 cybersecurity &amp; Active Directory pentesting lab with Cisco ASAv, DMZ, and Kali/Exegol</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">2</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -738,18 +738,18 @@
 | Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | JavaScript | 7 | ████▎ | 478 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
-| Dart | 6 | ███▊ | 57 | #41 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
-| HTML | 6 | ███▊ | 54 | #44 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
+| Dart | 6 | ███▊ | 57 | #42 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
+| HTML | 6 | ███▊ | 54 | #45 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
 | Go | 4 | ██▌ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
 | Jupyter Notebook | 4 | ██▌ | 64 | #21 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
 | Python | 4 | ██▌ | 46 | #37 <a href="https://github.com/kaanari-tech/fastapi-boilerplate">kaanari-tech/fastapi-boilerplate</a> |
 | Kotlin | 3 | █▉ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | C++ | 3 | █▉ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
-| Shell | 3 | █▉ | 29 | #46 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
+| Shell | 3 | █▉ | 30 | #41 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
 | Vue | 2 | █▎ | 282 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
 | C | 2 | █▎ | 218 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | MDX | 2 | █▎ | 55 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
-| V | 2 | █▎ | 22 | #42 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
+| V | 2 | █▎ | 22 | #43 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |
 | Blade | 1 | ▋ | 7 | #97 <a href="https://github.com/gabeta/laravel-custom-sms-channels">gabeta/laravel-custom-sms-channels</a> |
 | PowerShell | 1 | ▋ | 7 | #93 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
-- **Location discovery:** term 122 of 151 in round 1.
+- **Location discovery:** term 125 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

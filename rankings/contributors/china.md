@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/soulteary"><img src="https://avatars.githubusercontent.com/u/1500781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulteary"><b>Su Yang</b></a><br><sub>&#64;soulteary · 2,531 followers</sub></td>
+<td><a href="https://github.com/soulteary"><img src="https://avatars.githubusercontent.com/u/1500781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulteary"><b>Su Yang</b></a><br><sub>&#64;soulteary · 2,532 followers</sub></td>
 <td align="right"><b>17,319</b></td>
 <td align="right">12,328</td>
 <td align="right">4,831</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,350 followers</sub></td>
+<td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac · 17,327 followers</sub></td>
 <td align="right"><b>4,346</b></td>
 <td align="right">3,606</td>
 <td align="right">644</td>
@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/smallnest"><img src="https://avatars.githubusercontent.com/u/865763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smallnest"><b>smallnest</b></a><br><sub>&#64;smallnest · 5,143 followers</sub></td>
+<td><a href="https://github.com/smallnest"><img src="https://avatars.githubusercontent.com/u/865763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smallnest"><b>smallnest</b></a><br><sub>&#64;smallnest · 5,144 followers</sub></td>
 <td align="right"><b>3,765</b></td>
 <td align="right">2,286</td>
 <td align="right">595</td>
@@ -954,15 +954,15 @@
 | 118 | [Yukang](https://github.com/chenyukang) <sub>&#64;chenyukang</sub> | **2,605** | 1,883 | 337 | 302 | 29 |
 | 119 | [Gabriel Wu](https://github.com/lucifer1004) <sub>&#64;lucifer1004</sub> | **2,565** | 1,876 | 486 | 12 | 124 |
 | 120 | [Devin](https://github.com/studyzy) <sub>&#64;studyzy</sub> | **2,510** | 2,365 | 40 | 8 | 18 |
-| 121 | [Jiayi Zhuang](https://github.com/Wybxc) <sub>&#64;Wybxc</sub> | **2,469** | 2,285 | 113 | 1 | 10 |
-| 122 | [Y. Z. Chen](https://github.com/Geno1024) <sub>&#64;Geno1024</sub> | **2,468** | 2,466 | 0 | 0 | 0 |
-| 123 | [Jarrett Ye](https://github.com/L-M-Sherlock) <sub>&#64;L-M-Sherlock</sub> | **2,466** | 2,233 | 61 | 120 | 21 |
-| 124 | [ryan4yin &#124; 二花](https://github.com/ryan4yin) <sub>&#64;ryan4yin</sub> | **2,455** | 1,838 | 511 | 51 | 34 |
-| 125 | [crossoverJie](https://github.com/crossoverJie) <sub>&#64;crossoverJie</sub> | **2,439** | 2,230 | 150 | 32 | 7 |
-| 126 | [Soon](https://github.com/SoonIter) <sub>&#64;SoonIter</sub> | **2,434** | 1,097 | 925 | 341 | 13 |
-| 127 | [Menci](https://github.com/Menci) <sub>&#64;Menci</sub> | **2,430** | 1,631 | 758 | 18 | 7 |
-| 128 | [Ikaros](https://github.com/Ikaros-521) <sub>&#64;Ikaros-521</sub> | **2,405** | 2,335 | 2 | 0 | 5 |
-| 129 | [Maynor](https://github.com/xianyu110) <sub>&#64;xianyu110</sub> | **2,404** | 1,614 | 403 | 0 | 302 |
+| 121 | [Maynor](https://github.com/xianyu110) <sub>&#64;xianyu110</sub> | **2,497** | 1,753 | 406 | 0 | 253 |
+| 122 | [Jiayi Zhuang](https://github.com/Wybxc) <sub>&#64;Wybxc</sub> | **2,469** | 2,285 | 113 | 1 | 10 |
+| 123 | [Y. Z. Chen](https://github.com/Geno1024) <sub>&#64;Geno1024</sub> | **2,468** | 2,466 | 0 | 0 | 0 |
+| 124 | [Jarrett Ye](https://github.com/L-M-Sherlock) <sub>&#64;L-M-Sherlock</sub> | **2,466** | 2,233 | 61 | 120 | 21 |
+| 125 | [ryan4yin &#124; 二花](https://github.com/ryan4yin) <sub>&#64;ryan4yin</sub> | **2,455** | 1,838 | 511 | 51 | 34 |
+| 126 | [crossoverJie](https://github.com/crossoverJie) <sub>&#64;crossoverJie</sub> | **2,439** | 2,230 | 150 | 32 | 7 |
+| 127 | [Soon](https://github.com/SoonIter) <sub>&#64;SoonIter</sub> | **2,434** | 1,097 | 925 | 341 | 13 |
+| 128 | [Menci](https://github.com/Menci) <sub>&#64;Menci</sub> | **2,430** | 1,631 | 758 | 18 | 7 |
+| 129 | [Ikaros](https://github.com/Ikaros-521) <sub>&#64;Ikaros-521</sub> | **2,405** | 2,335 | 2 | 0 | 5 |
 | 130 | [Ray](https://github.com/DotNetAge) <sub>&#64;DotNetAge</sub> | **2,402** | 2,368 | 4 | 0 | 0 |
 | 131 | [Zongle Wang](https://github.com/Goooler) <sub>&#64;Goooler</sub> | **2,359** | 1,037 | 905 | 243 | 88 |
 | 132 | [UzJu](https://github.com/UzJu) <sub>&#64;UzJu</sub> | **2,333** | 2,274 | 21 | 0 | 4 |
@@ -1230,7 +1230,7 @@
 | 386 | [kimmking](https://github.com/kimmking) <sub>&#64;kimmking</sub> | **413** | 353 | 1 | 14 | 2 |
 | 387 | [Yang Yu](https://github.com/reyoung) <sub>&#64;reyoung</sub> | **413** | 326 | 51 | 0 | 6 |
 | 388 | [Marc Chen](https://github.com/6174) <sub>&#64;6174</sub> | **411** | 383 | 6 | 0 | 3 |
-| 389 | [Hai Liang W.](https://github.com/hailiang-wang) <sub>&#64;hailiang-wang</sub> | **409** | 318 | 0 | 0 | 20 |
+| 389 | [Hai Liang W.](https://github.com/hailiang-wang) <sub>&#64;hailiang-wang</sub> | **408** | 316 | 0 | 0 | 20 |
 | 390 | [Anton Kochkov](https://github.com/XVilka) <sub>&#64;XVilka</sub> | **392** | 392 | 0 | 0 | 0 |
 | 391 | [Haoliang Gao](https://github.com/popomore) <sub>&#64;popomore</sub> | **392** | 207 | 164 | 1 | 1 |
 | 392 | [Lellansin Huang](https://github.com/Lellansin) <sub>&#64;Lellansin</sub> | **389** | 288 | 69 | 0 | 15 |

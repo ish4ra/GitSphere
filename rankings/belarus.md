@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">16</td>
+<td>ASL</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/k1ngmang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k1ngmang/lazurite"><b>k1ngmang/lazurite</b></a><br><sub>simple functional programming language</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">14</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/WiNE-iNEFF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WiNE-iNEFF/Simple_Prompt_Generator"><b>WiNE-iNEFF/Simple&#95;Prompt&#95;Generator</b></a><br><sub>A user-friendly tool for generating high-quality text prompts for AI image generation models like Midjourney, DALL-E, S…</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">21</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">16</td>
-<td>ASL</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -760,7 +760,7 @@
 | Lua | 1 | ▋ | 191 | #78 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 182 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #81 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
-| ASL | 1 | ▋ | 166 | #91 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
+| ASL | 1 | ▋ | 167 | #89 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
 | Elixir | 1 | ▋ | 156 | #100 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 
 </details>
@@ -771,8 +771,8 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 156 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 6 of 159 in round 1.
+- 90 multi-repository owners are queued for expansion.
+- **Location discovery:** term 9 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

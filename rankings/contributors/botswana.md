@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/lemonxah"><img src="https://avatars.githubusercontent.com/u/1177450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonxah"><b>lemonxah</b></a><br><sub>&#64;lemonxah · 6 followers</sub></td>
+<td><a href="https://github.com/lemonxah"><img src="https://avatars.githubusercontent.com/u/1177450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonxah"><b>lemonxah</b></a><br><sub>&#64;lemonxah · 7 followers</sub></td>
 <td align="right"><b>549</b></td>
 <td align="right">518</td>
 <td align="right">8</td>

@@ -556,30 +556,30 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/mohamadmansourX"><img src="https://avatars.githubusercontent.com/u/66031317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadmansourX"><b>Mohamad Mansour</b></a><br><sub>&#64;mohamadmansourX</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">68</td>
+<td><sub>Beirut, Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/ANTOINE1128"><img src="https://avatars.githubusercontent.com/u/121253412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ANTOINE1128"><b>Antoine Makdessy</b></a><br><sub>&#64;ANTOINE1128</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">49</td>
 <td><sub>zgharta -lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Ali-Rhayem"><img src="https://avatars.githubusercontent.com/u/173381193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Rhayem"><b>Ali Rhayem</b></a><br><sub>&#64;Ali-Rhayem</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">36</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/EidHachem"><img src="https://avatars.githubusercontent.com/u/91761363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EidHachem"><b>Eid Hachem</b></a><br><sub>&#64;EidHachem</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">70</td>
-<td><sub>Beirut, Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/mohamadmansourX"><img src="https://avatars.githubusercontent.com/u/66031317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadmansourX"><b>Mohamad Mansour</b></a><br><sub>&#64;mohamadmansourX</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">68</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
@@ -1290,7 +1290,7 @@
 | 640 | [Puzant](https://github.com/puzant) <sub>&#64;puzant</sub> | **8** | 7 | <sub>Beirut</sub> |
 | 641 | [Reve](https://github.com/ReveAK) <sub>&#64;ReveAK</sub> | **8** | 7 | <sub>Lebanon</sub> |
 | 642 | [Ralph83s](https://github.com/Sebastan313) <sub>&#64;Sebastan313</sub> | **8** | 7 | <sub>Lebanon</sub> |
-| 643 | [Jean Paul Khawam](https://github.com/subzerojohn) <sub>&#64;subzerojohn</sub> | **8** | 7 | <sub>Lebanon</sub> |
+| 643 | [Jean Paul Khawam](https://github.com/subzerojohn) <sub>&#64;subzerojohn</sub> | **8** | 6 | <sub>Lebanon</sub> |
 | 644 | [ameenmattar](https://github.com/ameenmattar) <sub>&#64;ameenmattar</sub> | **8** | 5 | <sub>Beirut,Lebanon</sub> |
 | 645 | [Bilal Hamdanieh](https://github.com/Bilal-Hamdanieh) <sub>&#64;Bilal-Hamdanieh</sub> | **8** | 5 | <sub>Lebanon</sub> |
 | 646 | [Hassan Jaffal](https://github.com/HasanJaffal) <sub>&#64;HasanJaffal</sub> | **8** | 5 | <sub>Lebanon</sub> |

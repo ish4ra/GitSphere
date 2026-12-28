@@ -675,31 +675,31 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/ronnythedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronnythedev/dotnet-clean-architecture-skills"><b>ronnythedev/dotnet-clean-architecture-skills</b></a><br><sub>27 AI-ready skills for generating production-grade .NET code — Clean Architecture, CQRS, DDD. Works with Claude Code, G…</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-admin"><b>simovilab/databus-admin</b></a><br><sub>Web-based administrative dashboard for transit operators to manage GTFS datasets and configure real-time feeds</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-admin"><b>simovilab/infobus-admin</b></a><br><sub>Administrative interface for managing passenger information services and controlling content distribution across multip…</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/salazarsebas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salazarsebas/cougr"><b>salazarsebas/cougr</b></a><br><sub>ECS framework for on-chain games on Stellar 🎮</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">178</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/ronnythedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronnythedev/dotnet-clean-architecture-skills"><b>ronnythedev/dotnet-clean-architecture-skills</b></a><br><sub>27 AI-ready skills for generating production-grade .NET code — Clean Architecture, CQRS, DDD. Works with Claude Code, G…</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">17</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>

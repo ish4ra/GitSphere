@@ -668,24 +668,24 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/BranislavLazic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BranislavLazic/spring-thymeleaf-pagination"><b>BranislavLazic/spring-thymeleaf-pagination</b></a><br><sub>Spring Boot application that demonstrates pagination with Thymeleaf template engine</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">37</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/Chat-App-UI"><b>BenjaminMahmic/Chat-App-UI</b></a></td>
 <td align="right"><b>73</b></td>
 <td align="right">30</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/zoran-petrovic-87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoran-petrovic-87/WebApiBoilerplate"><b>zoran-petrovic-87/WebApiBoilerplate</b></a><br><sub>Boilerplate project for ASP.NET Core WebAPI: user registration and authentication, localization, logging, sending email…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">14</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/BranislavLazic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BranislavLazic/spring-thymeleaf-pagination"><b>BranislavLazic/spring-thymeleaf-pagination</b></a><br><sub>Spring Boot application that demonstrates pagination with Thymeleaf template engine</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">37</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>

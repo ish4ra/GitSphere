@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BJ.json">JSON</a>
 
 </div>
 
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">20</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/vue-pro-calendar"><b>lbgm/vue-pro-calendar</b></a><br><sub>Professional Calendar for Vue</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">15</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">18</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/Transfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Transfa/sendhooks-engine"><b>Transfa/sendhooks-engine</b></a> <sub>archived</sub><br><sub>Open Source Webhooks Engine Written in Go</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/devalade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devalade/shipnode"><b>devalade/shipnode</b></a><br><sub>Deploy Node.js apps to your own server with a single command. Zero-downtime deployments, automatic rollbacks, HTTPS, an…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/kevindegila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevindegila/deep_learning_course"><b>kevindegila/deep&#95;learning&#95;course</b></a><br><sub>Notebooks pour le cours Deep Learning de zéro à la certification Tensorflow</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">24</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><img src="https://github.com/devalade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devalade/shipnode"><b>devalade/shipnode</b></a><br><sub>Deploy Node.js apps to your own server with a single command. Zero-downtime deployments, automatic rollbacks, HTTPS, an…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">7</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -739,7 +739,7 @@
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | PHP | 4 | █▏ | 158 | #26 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | Jupyter Notebook | 3 | ▉ | 182 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
-| Vue | 3 | ▉ | 140 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
+| Vue | 3 | ▉ | 140 | #25 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
 | MQL5 | 3 | ▉ | 75 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
 | Kotlin | 3 | ▉ | 64 | #64 <a href="https://github.com/fabricethilaw/sonarnet">fabricethilaw/sonarnet</a> |
 | Go | 2 | ▌ | 69 | #39 <a href="https://github.com/Transfa/sendhooks-engine">Transfa/sendhooks-engine</a> |

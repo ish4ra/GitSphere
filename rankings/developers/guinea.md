@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/popytech"><img src="https://avatars.githubusercontent.com/u/76801881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/popytech"><b>POPY TRAORE</b></a><br><sub>&#64;popytech</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Conakry</sub></td>
 </tr>
 <tr>

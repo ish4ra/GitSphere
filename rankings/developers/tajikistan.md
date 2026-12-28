@@ -1003,8 +1003,8 @@
 | 361 | [Akmaljon Halimov](https://github.com/Akmalse04) <sub>&#64;Akmalse04</sub> | **6** | 0 | <sub>Dushanbe,Tajikistan</sub> |
 | 362 | [fyarit](https://github.com/fyarit) <sub>&#64;fyarit</sub> | **6** | 0 | <sub>Tajikistan, Dushanbe</sub> |
 | 363 | [Husniddin](https://github.com/HusniddinAyubjonov) <sub>&#64;HusniddinAyubjonov</sub> | **5** | 74 | <sub>Tajikistan, Dushanbe</sub> |
-| 364 | [Firdavs Abdulloev](https://github.com/firdavs-projects) <sub>&#64;firdavs-projects</sub> | **5** | 46 | <sub>Tajikistan, Khujand</sub> |
-| 365 | [Shams](https://github.com/J-Shams) <sub>&#64;J-Shams</sub> | **5** | 46 | <sub>Dushanbe</sub> |
+| 364 | [Shams](https://github.com/J-Shams) <sub>&#64;J-Shams</sub> | **5** | 46 | <sub>Dushanbe</sub> |
+| 365 | [Firdavs Abdulloev](https://github.com/firdavs-projects) <sub>&#64;firdavs-projects</sub> | **5** | 45 | <sub>Tajikistan, Khujand</sub> |
 | 366 | [isomusoev&#95;dev](https://github.com/Isozoda) <sub>&#64;Isozoda</sub> | **5** | 44 | <sub>Tajikistan, Dushanbe</sub> |
 | 367 | [suhaib](https://github.com/nusratzoda) <sub>&#64;nusratzoda</sub> | **5** | 40 | <sub>Tajikistan</sub> |
 | 368 | [Hikmatullo](https://github.com/AbdunazarovHikmatullo) <sub>&#64;AbdunazarovHikmatullo</sub> | **5** | 39 | <sub>Dushanbe</sub> |

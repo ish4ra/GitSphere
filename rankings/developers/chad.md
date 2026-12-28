@@ -206,66 +206,66 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wusa01"><b>MAHAMAT HAMID</b></a><br><sub>&#64;Wusa01</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">19</td>
-<td><sub>Tchad</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/Korom10"><img src="https://avatars.githubusercontent.com/u/27283962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Korom10"><b>Korom Mahamat</b></a><br><sub>&#64;Korom10</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">17</td>
 <td><sub>N&#39;Djamena-Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Theprogrammer-X007"><img src="https://avatars.githubusercontent.com/u/72468793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theprogrammer-X007"><b>SoumaineBarh</b></a><br><sub>&#64;Theprogrammer-X007</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>N&#39;djamena</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/fmarazi"><img src="https://avatars.githubusercontent.com/u/219822104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmarazi"><b>Florian Ndjerie Marazi</b></a><br><sub>&#64;fmarazi</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/mouazmikail"><img src="https://avatars.githubusercontent.com/u/45897030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouazmikail"><b>Mikail</b></a><br><sub>&#64;mouazmikail</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>CHAD</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/KanaBru"><img src="https://avatars.githubusercontent.com/u/60928633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KanaBru"><b>KAGONBE KANABET Bruno</b></a><br><sub>&#64;KanaBru</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td><sub>N&#39;Djamena</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/djonzoumbek"><img src="https://avatars.githubusercontent.com/u/101951918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonzoumbek"><b>Kamis Laybé Djonzoumbé</b></a><br><sub>&#64;djonzoumbek</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">45</td>
 <td><sub>Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/borkounou"><img src="https://avatars.githubusercontent.com/u/44311725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borkounou"><b>Cherif hassan Nousradine</b></a><br><sub>&#64;borkounou</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">37</td>
 <td><sub>Ndjamena, Chad</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/AliMoussa10"><img src="https://avatars.githubusercontent.com/u/138847373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliMoussa10"><b>AliMoussa10</b></a><br><sub>&#64;AliMoussa10</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">22</td>
 <td><sub>N&#39;Djamena, Chad</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/Wusa01"><img src="https://avatars.githubusercontent.com/u/252774550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wusa01"><b>MAHAMAT HAMID</b></a><br><sub>&#64;Wusa01</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">19</td>
+<td><sub>Tchad</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

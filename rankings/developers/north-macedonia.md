@@ -262,31 +262,31 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/aleksandralazoroska"><img src="https://avatars.githubusercontent.com/u/32485987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksandralazoroska"><b>Aleksandra Lazoroska</b></a><br><sub>&#64;aleksandralazoroska</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">5</td>
-<td><sub>Struga, North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/Nuri1977"><img src="https://avatars.githubusercontent.com/u/58023246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nuri1977"><b>Nuri Lacka</b></a><br><sub>&#64;Nuri1977</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">127</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/EienMosu"><img src="https://avatars.githubusercontent.com/u/82905592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EienMosu"><b>Ozkan Selcuk</b></a><br><sub>&#64;EienMosu</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">60</td>
 <td><sub>North Macedonia/Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/drilon305"><img src="https://avatars.githubusercontent.com/u/46462999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drilon305"><b>Drilon</b></a><br><sub>&#64;drilon305</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">35</td>
 <td><sub>North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/aleksandralazoroska"><img src="https://avatars.githubusercontent.com/u/32485987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleksandralazoroska"><b>Aleksandra Lazoroska</b></a><br><sub>&#64;aleksandralazoroska</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">5</td>
+<td><sub>Struga, North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -535,52 +535,52 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/TRkizaki"><img src="https://avatars.githubusercontent.com/u/58180720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRkizaki"><b>Monchi</b></a><br><sub>&#64;TRkizaki</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">36</td>
-<td><sub>North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/vetonshabani0"><img src="https://avatars.githubusercontent.com/u/68129513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vetonshabani0"><b>Veton Shabani</b></a><br><sub>&#64;vetonshabani0</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/ivokostovski"><img src="https://avatars.githubusercontent.com/u/33513659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivokostovski"><b>Ivo Kostovski</b></a><br><sub>&#64;ivokostovski</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">2</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/gerazov"><img src="https://avatars.githubusercontent.com/u/15214418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerazov"><b>Branislav Gerazov</b></a><br><sub>&#64;gerazov</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">61</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/FlamurL"><img src="https://avatars.githubusercontent.com/u/75123450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlamurL"><b>Flamur Limani</b></a><br><sub>&#64;FlamurL</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td><sub>Kumanovo, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/glisha"><img src="https://avatars.githubusercontent.com/u/47188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glisha"><b>Georgi Stanojevski</b></a><br><sub>&#64;glisha</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/kondinskis"><img src="https://avatars.githubusercontent.com/u/7606608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondinskis"><b>Stefan Kondinski</b></a><br><sub>&#64;kondinskis</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td><sub>Bitola, Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/TRkizaki"><img src="https://avatars.githubusercontent.com/u/58180720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRkizaki"><b>Monchi</b></a><br><sub>&#64;TRkizaki</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">36</td>
+<td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Skopje | 577 | ████████ | #8 <a href="https://github.com/Shekswess">&#64;Shekswess</a> |
 | Bitola | 47 | ▋ | #2 <a href="https://github.com/ZoranPandovski">&#64;ZoranPandovski</a> |
-| Kumanovo | 13 | ▏ | #78 <a href="https://github.com/FlamurL">&#64;FlamurL</a> |
+| Kumanovo | 13 | ▏ | #77 <a href="https://github.com/FlamurL">&#64;FlamurL</a> |
 | Tetovo | 11 | ▏ | #200 <a href="https://github.com/DardanIseni">&#64;DardanIseni</a> |
 | Struga | 10 | ▏ | #17 <a href="https://github.com/eritislami">&#64;eritislami</a> |
 | Ohrid | 9 | ▏ | #101 <a href="https://github.com/Petkoski">&#64;Petkoski</a> |

@@ -395,21 +395,21 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager · 539 followers</sub></td>
+<td align="right"><b>1,754</b></td>
+<td align="right">1,647</td>
+<td align="right">28</td>
+<td align="right">3</td>
+<td align="right">31</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/Abdallah-Ehab"><img src="https://avatars.githubusercontent.com/u/148347769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdallah-Ehab"><b>Abdallah Ehab</b></a><br><sub>&#64;Abdallah-Ehab · 19 followers</sub></td>
 <td align="right"><b>1,713</b></td>
 <td align="right">1,348</td>
 <td align="right">215</td>
 <td align="right">0</td>
 <td align="right">103</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager · 538 followers</sub></td>
-<td align="right"><b>1,706</b></td>
-<td align="right">1,598</td>
-<td align="right">28</td>
-<td align="right">3</td>
-<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,373 of 2,482 discovered developers (1,109 awaiting measurement).
+- **Measured:** 1,373 of 2,500 discovered developers (1,127 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

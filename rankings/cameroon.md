@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert"><b>donaldte/azure-devops-bootcamp-zero-a-expert</b></a><br><sub>Dépôt pour apprendre Azure à partir de zéro. Ce dépôt couvre l&#39;ensemble des fondamentaux d&#39;Azure requis pour un ingénie…</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">187</td>
+<td>HCL</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/Njong392.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njong392/Abbreve"><b>Njong392/Abbreve</b></a><br><sub>A simple website, that fills out abbreviations for popular slangs.</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">186</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert"><b>donaldte/azure-devops-bootcamp-zero-a-expert</b></a><br><sub>Dépôt pour apprendre Azure à partir de zéro. Ce dépôt couvre l&#39;ensemble des fondamentaux d&#39;Azure requis pour un ingénie…</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">185</td>
-<td>HCL</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -747,7 +747,7 @@
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
 | CSS | 1 | ▍ | 377 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 247 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
-| HCL | 1 | ▍ | 167 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
+| HCL | 1 | ▍ | 168 | #18 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
 | MQL5 | 1 | ▍ | 150 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
 | VHDL | 1 | ▍ | 78 | #39 <a href="https://github.com/douggilliland/MultiComp">douggilliland/MultiComp</a> |
 | Go | 1 | ▍ | 51 | #54 <a href="https://github.com/yayolande/go-template-lsp">yayolande/go-template-lsp</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
-- **Location discovery:** term 24 of 115 in round 1.
+- **Location discovery:** term 27 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

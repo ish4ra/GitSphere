@@ -682,29 +682,29 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/Android-FlagSecure-Disabler"><b>BlassGO/Android-FlagSecure-Disabler</b></a><br><sub>Magisk - KSU module to disable FLAG&#95;SECURE and Screenshot Observer of any Android device</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">14</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/TheLeoP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLeoP/powershell.nvim"><b>TheLeoP/powershell.nvim</b></a><br><sub>First class powershell editor integration into Neovim</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/Android-FlagSecure-Disabler"><b>BlassGO/Android-FlagSecure-Disabler</b></a><br><sub>Magisk - KSU module to disable FLAG&#95;SECURE and Screenshot Observer of any Android device</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">14</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-llm-tools"><b>jxlarrea/voice-satellite-card-llm-tools</b></a><br><sub>LLM tools for Home Assistant that extends Voice Satellite with weather, financial, image and video search capabilities.…</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
@@ -750,7 +750,7 @@
 | Ruby | 1 | ▋ | 208 | #47 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
 | Vim Script | 1 | ▋ | 208 | #48 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
 | TeX | 1 | ▋ | 140 | #68 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
-| Lua | 1 | ▋ | 87 | #96 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
+| Lua | 1 | ▋ | 87 | #97 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
 | HTML | 1 | ▋ | 80 | #100 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
 
 </details>
@@ -762,7 +762,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 80 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
-- **Location discovery:** term 7 of 117 in round 1.
+- **Location discovery:** term 10 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

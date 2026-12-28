@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
 
 </div>
 
@@ -332,24 +332,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-safe-migrations"><b>YasserShkeir/django-safe-migrations</b></a><br><sub>Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/Mohamadmourad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamadmourad/turn-phone-into-server"><b>Mohamadmourad/turn-phone-into-server</b></a><br><sub>Step-by-step guide to transform your Android phone into a server using Termux, Debian, and Cloudflare Tunnel for public…</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/MrPancakes39.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrPancakes39/Desmos-Offline-Mode"><b>MrPancakes39/Desmos-Offline-Mode</b></a></td>
 <td align="right"><b>77</b></td>
 <td align="right">7</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-safe-migrations"><b>YasserShkeir/django-safe-migrations</b></a><br><sub>Static analysis for Django migrations that catches table locks, rewrites and risky operations before deploy.</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">3</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>

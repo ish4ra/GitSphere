@@ -115,10 +115,10 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Sanjaya-Danushka"><img src="https://avatars.githubusercontent.com/u/62214882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanjaya-Danushka"><b>sanjaya-Hobby-Profile</b></a><br><sub>&#64;Sanjaya-Danushka</sub></td>
-<td align="right"><b>975</b></td>
-<td align="right">141</td>
-<td><sub>sri lanka</sub></td>
+<td><a href="https://github.com/Sanjaya-Danushka"><img src="https://avatars.githubusercontent.com/u/62214882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanjaya-Danushka"><b>Red Whale</b></a><br><sub>&#64;Sanjaya-Danushka</sub></td>
+<td align="right"><b>976</b></td>
+<td align="right">64</td>
+<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">843</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
