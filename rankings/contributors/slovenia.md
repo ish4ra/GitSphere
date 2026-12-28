@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;348k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;349k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SI.json">JSON</a>
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/titpetric"><img src="https://avatars.githubusercontent.com/u/233360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titpetric"><b>Tit Petric</b></a><br><sub>&#64;titpetric · 260 followers</sub></td>
+<td align="right"><b>5,527</b></td>
+<td align="right">5,116</td>
+<td align="right">240</td>
+<td align="right">13</td>
+<td align="right">147</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/maj113"><img src="https://avatars.githubusercontent.com/u/36992813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maj113"><b>Maj Soklič</b></a><br><sub>&#64;maj113 · 30 followers</sub></td>
 <td align="right"><b>5,393</b></td>
 <td align="right">5,365</td>
 <td align="right">14</td>
 <td align="right">1</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/titpetric"><img src="https://avatars.githubusercontent.com/u/233360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titpetric"><b>Tit Petric</b></a><br><sub>&#64;titpetric · 260 followers</sub></td>
-<td align="right"><b>5,355</b></td>
-<td align="right">4,949</td>
-<td align="right">239</td>
-<td align="right">13</td>
-<td align="right">143</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1109,19 +1109,19 @@
 | 265 | [Davor Val Vega](https://github.com/slovenec88) <sub>&#64;slovenec88</sub> | **215** | 198 | 2 | 0 | 9 |
 | 266 | [Andrej Sersen](https://github.com/andrejs2) <sub>&#64;andrejs2</sub> | **211** | 188 | 14 | 4 | 0 |
 | 267 | [Gasper Vozel](https://github.com/karantan) <sub>&#64;karantan</sub> | **211** | 142 | 63 | 2 | 0 |
-| 268 | [Danijel](https://github.com/metayeti) <sub>&#64;metayeti</sub> | **207** | 202 | 0 | 0 | 1 |
-| 269 | [Anže Starič](https://github.com/astaric) <sub>&#64;astaric</sub> | **207** | 201 | 0 | 0 | 3 |
-| 270 | [Matej](https://github.com/IsxImattI) <sub>&#64;IsxImattI</sub> | **207** | 129 | 65 | 0 | 3 |
-| 271 | [Jure Jures](https://github.com/jurej1) <sub>&#64;jurej1</sub> | **206** | 200 | 2 | 0 | 0 |
-| 272 | [Matic Grobolšek](https://github.com/grobolsek) <sub>&#64;grobolsek</sub> | **205** | 154 | 26 | 2 | 6 |
-| 273 | [Sebastian Mežnar](https://github.com/smeznar) <sub>&#64;smeznar</sub> | **204** | 201 | 2 | 1 | 0 |
-| 274 | [Matjaz Muhic](https://github.com/depy) <sub>&#64;depy</sub> | **204** | 197 | 0 | 2 | 0 |
-| 275 | [Rafael Merlotto](https://github.com/rafaelmerlotto) <sub>&#64;rafaelmerlotto</sub> | **204** | 195 | 5 | 0 | 0 |
-| 276 | [Tjulen](https://github.com/tilenl) <sub>&#64;tilenl</sub> | **203** | 201 | 0 | 0 | 0 |
-| 277 | [Tjaš Ajdovec](https://github.com/ta5946) <sub>&#64;ta5946</sub> | **203** | 191 | 1 | 0 | 0 |
-| 278 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **203** | 185 | 13 | 0 | 0 |
-| 279 | [Aleš Justin](https://github.com/alesj) <sub>&#64;alesj</sub> | **203** | 138 | 30 | 26 | 6 |
-| 280 | [Tomaz Kastrun](https://github.com/tomaztk) <sub>&#64;tomaztk</sub> | **202** | 197 | 1 | 0 | 0 |
+| 268 | [Tomaz Kastrun](https://github.com/tomaztk) <sub>&#64;tomaztk</sub> | **208** | 203 | 1 | 0 | 0 |
+| 269 | [Danijel](https://github.com/metayeti) <sub>&#64;metayeti</sub> | **207** | 202 | 0 | 0 | 1 |
+| 270 | [Anže Starič](https://github.com/astaric) <sub>&#64;astaric</sub> | **207** | 201 | 0 | 0 | 3 |
+| 271 | [Matej](https://github.com/IsxImattI) <sub>&#64;IsxImattI</sub> | **207** | 129 | 65 | 0 | 3 |
+| 272 | [Jure Jures](https://github.com/jurej1) <sub>&#64;jurej1</sub> | **206** | 200 | 2 | 0 | 0 |
+| 273 | [Matic Grobolšek](https://github.com/grobolsek) <sub>&#64;grobolsek</sub> | **205** | 154 | 26 | 2 | 6 |
+| 274 | [Sebastian Mežnar](https://github.com/smeznar) <sub>&#64;smeznar</sub> | **204** | 201 | 2 | 1 | 0 |
+| 275 | [Matjaz Muhic](https://github.com/depy) <sub>&#64;depy</sub> | **204** | 197 | 0 | 2 | 0 |
+| 276 | [Rafael Merlotto](https://github.com/rafaelmerlotto) <sub>&#64;rafaelmerlotto</sub> | **204** | 195 | 5 | 0 | 0 |
+| 277 | [Tjulen](https://github.com/tilenl) <sub>&#64;tilenl</sub> | **203** | 201 | 0 | 0 | 0 |
+| 278 | [Tjaš Ajdovec](https://github.com/ta5946) <sub>&#64;ta5946</sub> | **203** | 191 | 1 | 0 | 0 |
+| 279 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **203** | 185 | 13 | 0 | 0 |
+| 280 | [Aleš Justin](https://github.com/alesj) <sub>&#64;alesj</sub> | **203** | 138 | 30 | 26 | 6 |
 | 281 | [Miha Stopar](https://github.com/miha-stopar) <sub>&#64;miha-stopar</sub> | **201** | 164 | 1 | 21 | 0 |
 | 282 | [Jernej Strasner](https://github.com/jernejstrasner) <sub>&#64;jernejstrasner</sub> | **201** | 130 | 44 | 2 | 16 |
 | 283 | [Leon Košak](https://github.com/leonkosak) <sub>&#64;leonkosak</sub> | **199** | 136 | 56 | 0 | 6 |
@@ -1171,13 +1171,13 @@
 | 327 | [Luka Dragar](https://github.com/TheLukaDragar) <sub>&#64;TheLukaDragar</sub> | **162** | 114 | 30 | 0 | 3 |
 | 328 | [Andrej Marovšek](https://github.com/Mararovsek99) <sub>&#64;Mararovsek99</sub> | **161** | 156 | 1 | 0 | 0 |
 | 329 | [Mihael S.](https://github.com/smihael) <sub>&#64;smihael</sub> | **161** | 128 | 4 | 0 | 19 |
-| 330 | [Andrey Vykhodtsev](https://github.com/vykhand) <sub>&#64;vykhand</sub> | **160** | 134 | 13 | 0 | 5 |
-| 331 | [Tadej Janež](https://github.com/tjanez) <sub>&#64;tjanez</sub> | **158** | 94 | 5 | 17 | 36 |
-| 332 | [Tristan](https://github.com/TristanCebron) <sub>&#64;TristanCebron</sub> | **155** | 142 | 0 | 0 | 0 |
-| 333 | [Marcin Kaczmarek](https://github.com/mkatch) <sub>&#64;mkatch</sub> | **153** | 142 | 3 | 0 | 2 |
-| 334 | [Gjoko Bozhinov](https://github.com/djokobozinov) <sub>&#64;djokobozinov</sub> | **153** | 122 | 18 | 0 | 6 |
-| 335 | [Goran Ferbišek](https://github.com/goranferbisek) <sub>&#64;goranferbisek</sub> | **153** | 85 | 25 | 0 | 38 |
-| 336 | [Matej Šnuderl](https://github.com/Meemaw) <sub>&#64;Meemaw</sub> | **153** | 53 | 63 | 1 | 17 |
+| 330 | [Matej Šnuderl](https://github.com/Meemaw) <sub>&#64;Meemaw</sub> | **161** | 55 | 66 | 1 | 20 |
+| 331 | [Andrey Vykhodtsev](https://github.com/vykhand) <sub>&#64;vykhand</sub> | **160** | 134 | 13 | 0 | 5 |
+| 332 | [Tadej Janež](https://github.com/tjanez) <sub>&#64;tjanez</sub> | **158** | 94 | 5 | 17 | 36 |
+| 333 | [Tristan](https://github.com/TristanCebron) <sub>&#64;TristanCebron</sub> | **155** | 142 | 0 | 0 | 0 |
+| 334 | [Marcin Kaczmarek](https://github.com/mkatch) <sub>&#64;mkatch</sub> | **153** | 142 | 3 | 0 | 2 |
+| 335 | [Gjoko Bozhinov](https://github.com/djokobozinov) <sub>&#64;djokobozinov</sub> | **153** | 122 | 18 | 0 | 6 |
+| 336 | [Goran Ferbišek](https://github.com/goranferbisek) <sub>&#64;goranferbisek</sub> | **153** | 85 | 25 | 0 | 38 |
 | 337 | [Ziga Mahne](https://github.com/ZigaMahne) <sub>&#64;ZigaMahne</sub> | **152** | 95 | 22 | 19 | 3 |
 | 338 | [Janoš Vidali](https://github.com/jaanos) <sub>&#64;jaanos</sub> | **151** | 137 | 7 | 4 | 2 |
 | 339 | [Peter Opara](https://github.com/oparex) <sub>&#64;oparex</sub> | **151** | 129 | 11 | 0 | 4 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 1,945 discovered developers (645 awaiting measurement).
+- **Measured:** 1,300 of 2,060 discovered developers (760 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 92 of 220 in round 1.
+- **Location discovery:** term 93 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

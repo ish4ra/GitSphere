@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/diegomura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegomura/react-pdf"><b>diegomura/react-pdf</b></a><br><sub>📄 Create PDF files using React</sub></td>
 <td align="right"><b>16,876</b></td>
-<td align="right">1,381</td>
+<td align="right">1,383</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/omab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omab/python-social-auth"><b>omab/python-social-auth</b></a><br><sub>Social auth made simple</sub></td>
 <td align="right"><b>2,798</b></td>
-<td align="right">1,055</td>
+<td align="right">1,054</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -333,14 +333,14 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>

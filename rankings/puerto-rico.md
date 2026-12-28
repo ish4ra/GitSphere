@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/Fortnitebuilds"><b>n6617x/Fortnitebuilds</b></a><br><sub>The largest Fortnite Builds archive.</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">98</td>
 <td>—</td>
 </tr>

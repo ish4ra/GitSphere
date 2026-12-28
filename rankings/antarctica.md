@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-dx"><b>ublue-os/bazzite-dx</b></a> <sub>archived</sub><br><sub>The Bazzite Developer Experience</sub></td>
 <td align="right"><b>339</b></td>
-<td align="right">56</td>
+<td align="right">55</td>
 <td>Shell</td>
 </tr>
 <tr>

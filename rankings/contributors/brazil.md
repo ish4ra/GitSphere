@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails · 23,887 followers</sub></td>
+<td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails · 23,889 followers</sub></td>
 <td align="right"><b>14,236</b></td>
 <td align="right">13,586</td>
 <td align="right">362</td>
@@ -1006,7 +1006,7 @@
 | 170 | [Marcel Ribeiro-Dantas](https://github.com/mribeirodantas) <sub>&#64;mribeirodantas</sub> | **1,058** | 647 | 172 | 140 | 93 |
 | 171 | [Isaac Alves Pinheiro](https://github.com/IsaacAlves7) <sub>&#64;IsaacAlves7</sub> | **1,057** | 985 | 3 | 0 | 0 |
 | 172 | [Erick Wendel](https://github.com/ErickWendel) <sub>&#64;ErickWendel</sub> | **1,056** | 662 | 288 | 46 | 30 |
-| 173 | [Osmar de Oliveira Braz Junior](https://github.com/osmarbraz) <sub>&#64;osmarbraz</sub> | **1,054** | 636 | 0 | 0 | 343 |
+| 173 | [Osmar de Oliveira Braz Junior](https://github.com/osmarbraz) <sub>&#64;osmarbraz</sub> | **1,048** | 630 | 0 | 0 | 343 |
 | 174 | [skvggor](https://github.com/skvggor) <sub>&#64;skvggor</sub> | **1,047** | 798 | 215 | 0 | 11 |
 | 175 | [Elder Moraes](https://github.com/eldermoraes) <sub>&#64;eldermoraes</sub> | **1,042** | 734 | 189 | 13 | 94 |
 | 176 | [Jackson Antonio do Prado Lima](https://github.com/jacksonpradolima) <sub>&#64;jacksonpradolima</sub> | **1,037** | 770 | 129 | 34 | 99 |

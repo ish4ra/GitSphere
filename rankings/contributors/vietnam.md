@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/nguyenvanduocit"><img src="https://avatars.githubusercontent.com/u/1256953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguyenvanduocit"><b>Duoc Nguyen</b></a><br><sub>&#64;nguyenvanduocit · 181 followers</sub></td>
-<td align="right"><b>4,518</b></td>
-<td align="right">4,300</td>
+<td align="right"><b>4,511</b></td>
+<td align="right">4,294</td>
 <td align="right">127</td>
 <td align="right">0</td>
 <td align="right">33</td>
@@ -942,7 +942,7 @@
 | 106 | [Dương Tùng Anh](https://github.com/tunnaduong) <sub>&#64;tunnaduong</sub> | **1,481** | 1,374 | 61 | 9 | 11 |
 | 107 | [Hải Trần](https://github.com/haitrr) <sub>&#64;haitrr</sub> | **1,476** | 1,342 | 117 | 7 | 3 |
 | 108 | [Viet Tran](https://github.com/viettranx) <sub>&#64;viettranx</sub> | **1,437** | 1,342 | 62 | 30 | 0 |
-| 109 | [Thinh Le](https://github.com/thinhlpg) <sub>&#64;thinhlpg</sub> | **1,398** | 610 | 230 | 186 | 310 |
+| 109 | [Thinh Le](https://github.com/thinhlpg) <sub>&#64;thinhlpg</sub> | **1,391** | 609 | 229 | 185 | 306 |
 | 110 | [Htet Naing (Rex)](https://github.com/rex-9) <sub>&#64;rex-9</sub> | **1,388** | 1,342 | 22 | 7 | 5 |
 | 111 | [Lê Nguyên Quốc Khánh](https://github.com/khanh020905) <sub>&#64;khanh020905</sub> | **1,367** | 1,198 | 99 | 0 | 2 |
 | 112 | [Trần Phú Đạt](https://github.com/trandat1114) <sub>&#64;trandat1114</sub> | **1,367** | 863 | 268 | 11 | 203 |
@@ -1893,7 +1893,7 @@
 | 5 | [Nguyễn Huỳnh Minh Tiến](https://github.com/TienNHM) <sub>&#64;TienNHM</sub> | **262** | #57 |
 | 6 | [Khanh Tran](https://github.com/khanhtc1202) <sub>&#64;khanhtc1202</sub> | **249** | #304 |
 | 7 | [Tuan Anh (Leo) Huynh](https://github.com/hta218) <sub>&#64;hta218</sub> | **201** | #24 |
-| 8 | [Thinh Le](https://github.com/thinhlpg) <sub>&#64;thinhlpg</sub> | **186** | #109 |
+| 8 | [Thinh Le](https://github.com/thinhlpg) <sub>&#64;thinhlpg</sub> | **185** | #109 |
 | 9 | [Hans Vu](https://github.com/hungvu193) <sub>&#64;hungvu193</sub> | **157** | #126 |
 | 10 | [Giau Tran Minh](https://github.com/giautm) <sub>&#64;giautm</sub> | **130** | #290 |
 

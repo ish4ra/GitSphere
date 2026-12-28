@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;211k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;212k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
 
 </div>
 
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/AliesTaha"><img src="https://avatars.githubusercontent.com/u/103478551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliesTaha"><b>ali taha</b></a><br><sub>&#64;AliesTaha · 214 followers</sub></td>
-<td align="right"><b>3,530</b></td>
-<td align="right">3,491</td>
+<td align="right"><b>4,167</b></td>
+<td align="right">4,129</td>
 <td align="right">25</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1532,15 +1532,15 @@
 | 680 | [Jesús Rivas](https://github.com/Yeashua7) <sub>&#64;Yeashua7</sub> | **25** | 19 | 0 | 0 | 0 |
 | 681 | [crissuper20](https://github.com/crissuper20) <sub>&#64;crissuper20</sub> | **25** | 6 | 7 | 0 | 0 |
 | 682 | [Julio-Perez32](https://github.com/Julio-Perez32) <sub>&#64;Julio-Perez32</sub> | **25** | 0 | 9 | 2 | 0 |
-| 683 | [Carlos Alfaro](https://github.com/Carlos007007) <sub>&#64;Carlos007007</sub> | **24** | 23 | 0 | 0 | 0 |
-| 684 | [mrkadium](https://github.com/mrkadium) <sub>&#64;mrkadium</sub> | **24** | 23 | 0 | 0 | 0 |
-| 685 | [Yasmin García](https://github.com/yasg061) <sub>&#64;yasg061</sub> | **24** | 21 | 0 | 0 | 0 |
-| 686 | [Ashy](https://github.com/i-ashy) <sub>&#64;i-ashy</sub> | **24** | 20 | 0 | 0 | 0 |
-| 687 | [Carlos&#95;Alberto&#95;Sanchez](https://github.com/CallmeCarlos503) <sub>&#64;CallmeCarlos503</sub> | **24** | 20 | 0 | 0 | 0 |
-| 688 | [Fernando Paz](https://github.com/ferpaz) <sub>&#64;ferpaz</sub> | **24** | 19 | 0 | 0 | 0 |
-| 689 | [Ever Enrique Castellon Mazariego](https://github.com/ever012) <sub>&#64;ever012</sub> | **24** | 18 | 0 | 0 | 1 |
-| 690 | [Luis Mazariego](https://github.com/luismazariego) <sub>&#64;luismazariego</sub> | **24** | 15 | 1 | 0 | 2 |
-| 691 | [Carlos Trigueros](https://github.com/TriGit-Hub) <sub>&#64;TriGit-Hub</sub> | **24** | 15 | 0 | 0 | 0 |
+| 683 | [mrkadium](https://github.com/mrkadium) <sub>&#64;mrkadium</sub> | **24** | 23 | 0 | 0 | 0 |
+| 684 | [Yasmin García](https://github.com/yasg061) <sub>&#64;yasg061</sub> | **24** | 21 | 0 | 0 | 0 |
+| 685 | [Ashy](https://github.com/i-ashy) <sub>&#64;i-ashy</sub> | **24** | 20 | 0 | 0 | 0 |
+| 686 | [Carlos&#95;Alberto&#95;Sanchez](https://github.com/CallmeCarlos503) <sub>&#64;CallmeCarlos503</sub> | **24** | 20 | 0 | 0 | 0 |
+| 687 | [Fernando Paz](https://github.com/ferpaz) <sub>&#64;ferpaz</sub> | **24** | 19 | 0 | 0 | 0 |
+| 688 | [Ever Enrique Castellon Mazariego](https://github.com/ever012) <sub>&#64;ever012</sub> | **24** | 18 | 0 | 0 | 1 |
+| 689 | [Luis Mazariego](https://github.com/luismazariego) <sub>&#64;luismazariego</sub> | **24** | 15 | 1 | 0 | 2 |
+| 690 | [Carlos Trigueros](https://github.com/TriGit-Hub) <sub>&#64;TriGit-Hub</sub> | **24** | 15 | 0 | 0 | 0 |
+| 691 | [Carlos Alfaro](https://github.com/Carlos007007) <sub>&#64;Carlos007007</sub> | **23** | 22 | 0 | 0 | 0 |
 | 692 | [Jonathan Reyes](https://github.com/JONHREYES95) <sub>&#64;JONHREYES95</sub> | **23** | 21 | 0 | 0 | 0 |
 | 693 | [Christian Palacios](https://github.com/codepalacios) <sub>&#64;codepalacios</sub> | **23** | 21 | 0 | 0 | 0 |
 | 694 | [Armando Herrera](https://github.com/armandoherrera125) <sub>&#64;armandoherrera125</sub> | **23** | 20 | 0 | 0 | 0 |

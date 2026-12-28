@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/erikfloresq"><img src="https://avatars.githubusercontent.com/u/1220717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikfloresq"><b>Erik Flores</b></a><br><sub>&#64;erikfloresq</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">69</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/IonesioJunior"><img src="https://avatars.githubusercontent.com/u/26658472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IonesioJunior"><b>Ionésio Junior</b></a><br><sub>&#64;IonesioJunior</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">26</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/carlosplanchon"><img src="https://avatars.githubusercontent.com/u/7545890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosplanchon"><b>Carlos A. Planchón</b></a><br><sub>&#64;carlosplanchon</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">74</td>
 <td><sub>Dolores, Soriano, Uruguay</sub></td>
 </tr>
@@ -381,24 +381,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/ignacionr"><img src="https://avatars.githubusercontent.com/u/1210985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignacionr"><b>Ignacio Rodríguez</b></a><br><sub>&#64;ignacionr</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">116</td>
+<td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnacho"><b>Ignacio Gutierrez</b></a><br><sub>&#64;devnacho</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">72</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">216</td>
 <td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/ignacionr"><img src="https://avatars.githubusercontent.com/u/1210985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignacionr"><b>Ignacio Rodríguez</b></a><br><sub>&#64;ignacionr</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">116</td>
-<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

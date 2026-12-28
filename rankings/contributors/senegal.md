@@ -494,21 +494,21 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofbi"><b>dofbi.eth</b></a><br><sub>&#64;dofbi · 189 followers</sub></td>
+<td align="right"><b>580</b></td>
+<td align="right">418</td>
+<td align="right">111</td>
+<td align="right">0</td>
+<td align="right">35</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/NdarawFall"><img src="https://avatars.githubusercontent.com/u/209368431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdarawFall"><b>Ndaraw Fall</b></a><br><sub>&#64;NdarawFall · 3 followers</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">563</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/dofbi"><img src="https://avatars.githubusercontent.com/u/84446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofbi"><b>dofbi.eth</b></a><br><sub>&#64;dofbi · 189 followers</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">414</td>
-<td align="right">109</td>
-<td align="right">0</td>
-<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,336 of 1,758 discovered developers (422 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 110 of 124 in round 1.
+- **Location discovery:** term 113 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

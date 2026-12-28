@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/zveinn"><img src="https://avatars.githubusercontent.com/u/20964930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zveinn"><b>Sveinn ( keyb1nd )</b></a><br><sub>&#64;zveinn</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">93</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -570,31 +570,31 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">4</td>
-<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/zhaoce"><img src="https://avatars.githubusercontent.com/u/16445113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaoce"><b>zhaoce</b></a><br><sub>&#64;zhaoce</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">0</td>
 <td><sub>Null Island</sub></td>
 </tr>
 <tr>
+<td align="right">80</td>
+<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">4</td>
+<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
+</tr>
+<tr>
 <td align="right">81</td>
+<td><a href="https://github.com/oversleptt"><img src="https://avatars.githubusercontent.com/u/220172959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oversleptt"><b>slept / grox . . ^w°</b></a><br><sub>&#64;oversleptt</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">1</td>
+<td><sub>&#42; . island, docks, dw, mcyt, sikayd area, club</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/linenoise"><img src="https://avatars.githubusercontent.com/u/18333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linenoise"><b>Danne Stayskal</b></a><br><sub>&#64;linenoise</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">44</td>
 <td><sub>Orcas Island, WA</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/oversleptt"><img src="https://avatars.githubusercontent.com/u/220172959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oversleptt"><b>slept / grox . . ^w°</b></a><br><sub>&#64;oversleptt</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">1</td>
-<td><sub>&#42; . island, docks, dw, mcyt, sikayd area, club</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/Sugar-coatedtoast"><img src="https://avatars.githubusercontent.com/u/305372280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sugar-coatedtoast"><b>Sugar coated toast</b></a><br><sub>&#64;Sugar-coatedtoast</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">1</td>
 <td><sub>im normally at island &#124; docks &#124; Mcyt/bnha (?) c…</sub></td>
 </tr>

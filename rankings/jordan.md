@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">26</td>
 <td>—</td>
 </tr>
@@ -739,7 +739,7 @@
 | Rust | 9 | ████▌ | 4.6k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Java | 5 | ██▌ | 1.4k | #22 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
-| No language detected | 5 | ██▌ | 865 | #24 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| No language detected | 5 | ██▌ | 866 | #24 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #68 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 456 | #37 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | C++ | 2 | █ | 273 | #54 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |

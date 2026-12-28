@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>872</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>872</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KG.json">JSON</a>
 
 </div>
 
@@ -215,21 +215,21 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/bvasilenko"><img src="https://avatars.githubusercontent.com/u/20611516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bvasilenko"><b>Boris Vasilenko</b></a><br><sub>&#64;bvasilenko · 3 followers</sub></td>
-<td align="right"><b>1,071</b></td>
-<td align="right">1,015</td>
-<td align="right">28</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/teimurjan"><img src="https://avatars.githubusercontent.com/u/17337276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teimurjan"><b>Teimur Gasanov</b></a><br><sub>&#64;teimurjan · 56 followers</sub></td>
 <td align="right"><b>993</b></td>
 <td align="right">768</td>
 <td align="right">155</td>
 <td align="right">21</td>
 <td align="right">20</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/bvasilenko"><img src="https://avatars.githubusercontent.com/u/20611516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bvasilenko"><b>Boris Vasilenko</b></a><br><sub>&#64;bvasilenko · 3 followers</sub></td>
+<td align="right"><b>974</b></td>
+<td align="right">929</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -1315,15 +1315,15 @@
 | 471 | [Aktenir6](https://github.com/KazbekovAktenir) <sub>&#64;KazbekovAktenir</sub> | **26** | 18 | 0 | 0 | 0 |
 | 472 | [Aizhigit Zhigitekov](https://github.com/AizhigitZ) <sub>&#64;AizhigitZ</sub> | **26** | 16 | 2 | 0 | 0 |
 | 473 | [isa](https://github.com/isachef) <sub>&#64;isachef</sub> | **26** | 16 | 5 | 0 | 4 |
-| 474 | [BD](https://github.com/xbaysal11) <sub>&#64;xbaysal11</sub> | **25** | 25 | 0 | 0 | 0 |
-| 475 | [Zhaina](https://github.com/zhainaalmaz) <sub>&#64;zhainaalmaz</sub> | **25** | 24 | 0 | 0 | 0 |
-| 476 | [Kajias](https://github.com/Kajias1) <sub>&#64;Kajias1</sub> | **25** | 23 | 0 | 0 | 0 |
-| 477 | [Tikhonov Ivan](https://github.com/TikhonovIvan) <sub>&#64;TikhonovIvan</sub> | **25** | 23 | 0 | 0 | 0 |
-| 478 | [Bayel Ibraev](https://github.com/Bayafaya) <sub>&#64;Bayafaya</sub> | **25** | 22 | 0 | 0 | 0 |
-| 479 | [Sanchos](https://github.com/DSanchos) <sub>&#64;DSanchos</sub> | **25** | 21 | 0 | 0 | 0 |
-| 480 | [Makebai&#95;0&#95;0](https://github.com/maksattoktorbekov1-eng) <sub>&#64;maksattoktorbekov1-eng</sub> | **25** | 19 | 0 | 0 | 0 |
-| 481 | [ALIBEK](https://github.com/alibeksarinzhiev) <sub>&#64;alibeksarinzhiev</sub> | **25** | 17 | 2 | 0 | 0 |
-| 482 | [Viktor](https://github.com/vitkas26) <sub>&#64;vitkas26</sub> | **25** | 4 | 15 | 0 | 0 |
+| 474 | [Zhaina](https://github.com/zhainaalmaz) <sub>&#64;zhainaalmaz</sub> | **25** | 24 | 0 | 0 | 0 |
+| 475 | [Kajias](https://github.com/Kajias1) <sub>&#64;Kajias1</sub> | **25** | 23 | 0 | 0 | 0 |
+| 476 | [Tikhonov Ivan](https://github.com/TikhonovIvan) <sub>&#64;TikhonovIvan</sub> | **25** | 23 | 0 | 0 | 0 |
+| 477 | [Bayel Ibraev](https://github.com/Bayafaya) <sub>&#64;Bayafaya</sub> | **25** | 22 | 0 | 0 | 0 |
+| 478 | [Sanchos](https://github.com/DSanchos) <sub>&#64;DSanchos</sub> | **25** | 21 | 0 | 0 | 0 |
+| 479 | [Makebai&#95;0&#95;0](https://github.com/maksattoktorbekov1-eng) <sub>&#64;maksattoktorbekov1-eng</sub> | **25** | 19 | 0 | 0 | 0 |
+| 480 | [ALIBEK](https://github.com/alibeksarinzhiev) <sub>&#64;alibeksarinzhiev</sub> | **25** | 17 | 2 | 0 | 0 |
+| 481 | [Viktor](https://github.com/vitkas26) <sub>&#64;vitkas26</sub> | **25** | 4 | 15 | 0 | 0 |
+| 482 | [BD](https://github.com/xbaysal11) <sub>&#64;xbaysal11</sub> | **24** | 24 | 0 | 0 | 0 |
 | 483 | [timplifier雨](https://github.com/timplifier) <sub>&#64;timplifier</sub> | **24** | 19 | 0 | 0 | 4 |
 | 484 | [daulenskript](https://github.com/daulenskript) <sub>&#64;daulenskript</sub> | **24** | 18 | 0 | 0 | 0 |
 | 485 | [Adakhan Nijazov](https://github.com/AdakhanWhy) <sub>&#64;AdakhanWhy</sub> | **24** | 16 | 2 | 0 | 0 |

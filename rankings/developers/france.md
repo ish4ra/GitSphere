@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ornicar"><img src="https://avatars.githubusercontent.com/u/140370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ornicar"><b>Thibault Duplessis</b></a><br><sub>&#64;ornicar</sub></td>
-<td align="right"><b>6,562</b></td>
+<td align="right"><b>6,564</b></td>
 <td align="right">430</td>
 <td><sub>France</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/HoussemDellai"><img src="https://avatars.githubusercontent.com/u/6548359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoussemDellai"><b>Houssem Dellai</b></a><br><sub>&#64;HoussemDellai</sub></td>
-<td align="right"><b>3,520</b></td>
+<td align="right"><b>3,521</b></td>
 <td align="right">229</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/DarkCoderSc"><img src="https://avatars.githubusercontent.com/u/2520298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkCoderSc"><b>Jean-Pierre LESUEUR</b></a><br><sub>&#64;DarkCoderSc</sub></td>
-<td align="right"><b>1,814</b></td>
+<td align="right"><b>1,815</b></td>
 <td align="right">25</td>
 <td><sub>France</sub></td>
 </tr>
@@ -811,7 +811,7 @@
 | 177 | [Colin Fay](https://github.com/ColinFay) <sub>&#64;ColinFay</sub> | **921** | 195 | <sub>Rennes, France</sub> |
 | 178 | [Pixis](https://github.com/Hackndo) <sub>&#64;Hackndo</sub> | **913** | 84 | <sub>Paris</sub> |
 | 179 | [Leo Camus](https://github.com/Dev-next-gen) <sub>&#64;Dev-next-gen</sub> | **912** | 267 | <sub>Paris</sub> |
-| 180 | [Stéphane Caron](https://github.com/stephane-caron) <sub>&#64;stephane-caron</sub> | **894** | 58 | <sub>Paris</sub> |
+| 180 | [Stéphane Caron](https://github.com/stephane-caron) <sub>&#64;stephane-caron</sub> | **896** | 58 | <sub>Paris</sub> |
 | 181 | [Steven K](https://github.com/Xyl2k) <sub>&#64;Xyl2k</sub> | **888** | 83 | <sub>France</sub> |
 | 182 | [Johann-S](https://github.com/Johann-S) <sub>&#64;Johann-S</sub> | **887** | 37 | <sub>France</sub> |
 | 183 | [Furrtek](https://github.com/furrtek) <sub>&#64;furrtek</sub> | **871** | 52 | <sub>France</sub> |
@@ -1592,12 +1592,12 @@
 | 934 | [Tony Gorez](https://github.com/tony-go) <sub>&#64;tony-go</sub> | **233** | 149 | <sub>Paris, FR</sub> |
 | 935 | [Samuel Tardieu](https://github.com/samueltardieu) <sub>&#64;samueltardieu</sub> | **233** | 114 | <sub>Paris, France</sub> |
 | 936 | [Xavier Olive](https://github.com/xoolive) <sub>&#64;xoolive</sub> | **233** | 78 | <sub>Toulouse, France</sub> |
-| 937 | [Sayah EL YATIM](https://github.com/sayahdotdev) <sub>&#64;sayahdotdev</sub> | **233** | 21 | <sub>france</sub> |
-| 938 | [JP Cimalando](https://github.com/jpcima) <sub>&#64;jpcima</sub> | **232** | 298 | <sub>France</sub> |
-| 939 | [Pierre Kestener](https://github.com/pkestene) <sub>&#64;pkestene</sub> | **232** | 138 | <sub>France</sub> |
-| 940 | [Thierry Volpiatto](https://github.com/thierryvolpiatto) <sub>&#64;thierryvolpiatto</sub> | **232** | 63 | <sub>France</sub> |
-| 941 | [YAHYA BANOUK](https://github.com/yahya-banouk) <sub>&#64;yahya-banouk</sub> | **232** | 46 | <sub>Paris France</sub> |
-| 942 | [F-G Fernandez](https://github.com/frgfm) <sub>&#64;frgfm</sub> | **232** | 42 | <sub>Paris, FR</sub> |
+| 937 | [F-G Fernandez](https://github.com/frgfm) <sub>&#64;frgfm</sub> | **233** | 42 | <sub>Paris, FR</sub> |
+| 938 | [Sayah EL YATIM](https://github.com/sayahdotdev) <sub>&#64;sayahdotdev</sub> | **233** | 21 | <sub>france</sub> |
+| 939 | [JP Cimalando](https://github.com/jpcima) <sub>&#64;jpcima</sub> | **232** | 298 | <sub>France</sub> |
+| 940 | [Pierre Kestener](https://github.com/pkestene) <sub>&#64;pkestene</sub> | **232** | 138 | <sub>France</sub> |
+| 941 | [Thierry Volpiatto](https://github.com/thierryvolpiatto) <sub>&#64;thierryvolpiatto</sub> | **232** | 63 | <sub>France</sub> |
+| 942 | [YAHYA BANOUK](https://github.com/yahya-banouk) <sub>&#64;yahya-banouk</sub> | **232** | 46 | <sub>Paris France</sub> |
 | 943 | [Julien Fache](https://github.com/Fantomas42) <sub>&#64;Fantomas42</sub> | **232** | 32 | <sub>Paris, France</sub> |
 | 944 | [milkdrop2077](https://github.com/milkdrop2077) <sub>&#64;milkdrop2077</sub> | **232** | 6 | <sub>France</sub> |
 | 945 | [Daniel Girardeau-Montaut](https://github.com/dgirardeau) <sub>&#64;dgirardeau</sub> | **232** | 4 | <sub>France (Grenoble)</sub> |

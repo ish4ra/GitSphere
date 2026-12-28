@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/darkxex"><img src="https://avatars.githubusercontent.com/u/17991404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkxex"><b>AngelXex</b></a><br><sub>&#64;darkxex</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">161</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -771,13 +771,13 @@
 | 137 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **123** | 149 | <sub>Santiago, Chile</sub> |
 | 138 | [Jose Antonio Castro](https://github.com/Baelfire18) <sub>&#64;Baelfire18</sub> | **123** | 44 | <sub>Santiago, Chile</sub> |
 | 139 | [Darkonnen](https://github.com/darkonnen-10101) <sub>&#64;darkonnen-10101</sub> | **122** | 179 | <sub>Chile</sub> |
-| 140 | [Antonio Ossa-Guerra](https://github.com/aaossa) <sub>&#64;aaossa</sub> | **122** | 31 | <sub>Santiago, Chile</sub> |
-| 141 | [Hugo Araya Carrasco](https://github.com/hugo-araya) <sub>&#64;hugo-araya</sub> | **120** | 62 | <sub>Chile</sub> |
+| 140 | [Hugo Araya Carrasco](https://github.com/hugo-araya) <sub>&#64;hugo-araya</sub> | **120** | 62 | <sub>Chile</sub> |
+| 141 | [Antonio Ossa-Guerra](https://github.com/aaossa) <sub>&#64;aaossa</sub> | **119** | 31 | <sub>Santiago, Chile</sub> |
 | 142 | [Nicolas Bruna Fuentealba](https://github.com/NicolasBruna24) <sub>&#64;NicolasBruna24</sub> | **118** | 9 | <sub>Chile</sub> |
 | 143 | [José Daniel Conejeros](https://github.com/JDConejeros) <sub>&#64;JDConejeros</sub> | **117** | 129 | <sub>Santiago, Chile</sub> |
 | 144 | [Eliseo Ávila](https://github.com/Cheosphere) <sub>&#64;Cheosphere</sub> | **117** | 57 | <sub>Santiago, Chile</sub> |
 | 145 | [Alejandro Exequiel Hernández Lara](https://github.com/Alejandrehl) <sub>&#64;Alejandrehl</sub> | **116** | 196 | <sub>Santiago, Chile</sub> |
-| 146 | [Mauricio Villa](https://github.com/heismauri) <sub>&#64;heismauri</sub> | **115** | 17 | <sub>Chile</sub> |
+| 146 | [Mauricio Villa](https://github.com/heismauri) <sub>&#64;heismauri</sub> | **115** | 18 | <sub>Chile</sub> |
 | 147 | [Fabián](https://github.com/Fabianko) <sub>&#64;Fabianko</sub> | **114** | 39 | <sub>Santiago, Chile</sub> |
 | 148 | [Pamela Bustamante](https://github.com/pambus) <sub>&#64;pambus</sub> | **114** | 10 | <sub>Santiago, Chile</sub> |
 | 149 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **113** | 204 | <sub>Santiago, Chile</sub> |

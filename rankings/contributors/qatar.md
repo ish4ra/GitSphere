@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/qtrcipher"><img src="https://avatars.githubusercontent.com/u/19561096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qtrcipher"><b>Hamam AI</b></a><br><sub>&#64;qtrcipher · 2 followers</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">489</td>
+<td align="right"><b>548</b></td>
+<td align="right">496</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">6</td>
@@ -998,9 +998,9 @@
 | 162 | [Jamal Shuaib](https://github.com/jxmalHS) <sub>&#64;jxmalHS</sub> | **124** | 120 | 0 | 0 | 0 |
 | 163 | [Eduardo Feo-Flushing](https://github.com/EduardoFF) <sub>&#64;EduardoFF</sub> | **123** | 113 | 3 | 0 | 0 |
 | 164 | [Nada Al-mansoor](https://github.com/nada481) <sub>&#64;nada481</sub> | **122** | 116 | 1 | 0 | 0 |
-| 165 | [Mohammed Ziyan](https://github.com/mhdziyan6) <sub>&#64;mhdziyan6</sub> | **116** | 92 | 21 | 0 | 0 |
-| 166 | [Syed Saqlain](https://github.com/syedsaqlain34) <sub>&#64;syedsaqlain34</sub> | **115** | 103 | 0 | 0 | 3 |
-| 167 | [Haci Murat Yaman](https://github.com/muratyaman) <sub>&#64;muratyaman</sub> | **114** | 93 | 19 | 0 | 0 |
+| 165 | [Haci Murat Yaman](https://github.com/muratyaman) <sub>&#64;muratyaman</sub> | **117** | 95 | 19 | 0 | 0 |
+| 166 | [Mohammed Ziyan](https://github.com/mhdziyan6) <sub>&#64;mhdziyan6</sub> | **116** | 92 | 21 | 0 | 0 |
+| 167 | [Syed Saqlain](https://github.com/syedsaqlain34) <sub>&#64;syedsaqlain34</sub> | **115** | 103 | 0 | 0 | 3 |
 | 168 | [Behram Khattak](https://github.com/Behram-Khattak) <sub>&#64;Behram-Khattak</sub> | **114** | 92 | 17 | 0 | 0 |
 | 169 | [Muhammad Hamza Khalid](https://github.com/m-hamzak) <sub>&#64;m-hamzak</sub> | **113** | 104 | 4 | 0 | 0 |
 | 170 | [Amr Deyab](https://github.com/amrsaiddeyab) <sub>&#64;amrsaiddeyab</sub> | **113** | 102 | 0 | 0 | 0 |

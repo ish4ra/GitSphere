@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
 <td align="right"><b>329</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>Assembly</td>
 </tr>
 <tr>

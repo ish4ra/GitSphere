@@ -11,7 +11,7 @@ Discover GitHub users ranked by followers.
 
 **250** countries and territories · **168,403** developers ranked
 
-<sub>🟢 158 published · 🟡 92 provisional</sub>
+<sub>🟢 159 published · 🟡 91 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -113,7 +113,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌏 Asia
 
-<sub>51 countries and territories · 51 with results · 🟢 22 published · 🟡 29 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>51 countries and territories · 51 with results · 🟢 23 published · 🟡 28 provisional · <a href="../regions/asia.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -146,7 +146,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 27 | 🇦🇲 [Armenia](./armenia.md) | 🟡 1,000 | 23k | <sub>&#64;Robi2810 · 1.8k</sub> |
 | 28 | 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟡 1,000 | 23k | <sub>&#64;eimg · 4.4k</sub> |
 | 29 | 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 1,000 | 23k | <sub>&#64;martian56 · 2.1k</sub> |
-| 30 | 🇾🇪 [Yemen](./yemen.md) | 🟡 1,000 | 20k | <sub>&#64;mbahomaid · 7.5k</sub> |
+| 30 | 🇾🇪 [Yemen](./yemen.md) | 🟢 1,000 | 20k | <sub>&#64;mbahomaid · 7.5k</sub> |
 | 31 | 🇱🇧 [Lebanon](./lebanon.md) | 🟢 1,000 | 18k | <sub>&#64;SaraSoueidan · 4.4k</sub> |
 | 32 | 🇯🇴 [Jordan](./jordan.md) | 🟡 1,000 | 16k | <sub>&#64;waelodeh98 · 1.1k</sub> |
 | 33 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 1,000 | 15k | <sub>&#64;afgprogrammer · 3.5k</sub> |

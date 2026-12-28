@@ -133,7 +133,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 | 🇬🇪 <a href="../georgia.md">Georgia</a> | 🟢 <a href="../georgia.md">100</a> | 79k | 🟡 <a href="../developers/georgia.md">1,000</a> | 🟡 <a href="../contributors/georgia.md">1,000</a> |
 | 🇸🇦 <a href="../saudi-arabia.md">Saudi Arabia</a> | 🟢 <a href="../saudi-arabia.md">100</a> | 46k | 🟡 <a href="../developers/saudi-arabia.md">1,000</a> | 🟡 <a href="../contributors/saudi-arabia.md">1,000</a> |
 | 🇴🇲 <a href="../oman.md">Oman</a> | 🟡 <a href="../oman.md">100</a> | 27k | 🟢 <a href="../developers/oman.md">1,000</a> | 🟡 <a href="../contributors/oman.md">881</a> |
-| 🇰🇼 <a href="../kuwait.md">Kuwait</a> | 🟡 <a href="../kuwait.md">100</a> | 27k | 🟢 <a href="../developers/kuwait.md">1,000</a> | 🟢 <a href="../contributors/kuwait.md">683</a> |
+| 🇰🇼 <a href="../kuwait.md">Kuwait</a> | 🟡 <a href="../kuwait.md">100</a> | 27k | 🟢 <a href="../developers/kuwait.md">1,000</a> | 🟡 <a href="../contributors/kuwait.md">683</a> |
 | 🇮🇶 <a href="../iraq.md">Iraq</a> | 🟡 <a href="../iraq.md">100</a> | 27k | 🟡 <a href="../developers/iraq.md">1,000</a> | 🟡 <a href="../contributors/iraq.md">1,000</a> |
 | 🇦🇿 <a href="../azerbaijan.md">Azerbaijan</a> | 🟡 <a href="../azerbaijan.md">100</a> | 25k | 🟡 <a href="../developers/azerbaijan.md">1,000</a> | 🟡 <a href="../contributors/azerbaijan.md">1,000</a> |
 | 🇯🇴 <a href="../jordan.md">Jordan</a> | 🟢 <a href="../jordan.md">100</a> | 24k | 🟡 <a href="../developers/jordan.md">1,000</a> | 🟡 <a href="../contributors/jordan.md">845</a> |
@@ -142,7 +142,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 | 🇸🇾 <a href="../syria.md">Syria</a> | 🟡 <a href="../syria.md">100</a> | 11k | 🟡 <a href="../developers/syria.md">1,000</a> | 🟡 <a href="../contributors/syria.md">1,000</a> |
 | 🇶🇦 <a href="../qatar.md">Qatar</a> | 🟡 <a href="../qatar.md">100</a> | 10k | 🟢 <a href="../developers/qatar.md">1,000</a> | 🟡 <a href="../contributors/qatar.md">916</a> |
 | 🇵🇸 <a href="../palestine.md">Palestine</a> | 🟡 <a href="../palestine.md">100</a> | 6.9k | 🟡 <a href="../developers/palestine.md">1,000</a> | 🟡 <a href="../contributors/palestine.md">1,000</a> |
-| 🇾🇪 <a href="../yemen.md">Yemen</a> | 🟡 <a href="../yemen.md">100</a> | 5.3k | 🟡 <a href="../developers/yemen.md">1,000</a> | 🟡 <a href="../contributors/yemen.md">1,000</a> |
+| 🇾🇪 <a href="../yemen.md">Yemen</a> | 🟡 <a href="../yemen.md">100</a> | 5.3k | 🟢 <a href="../developers/yemen.md">1,000</a> | 🟡 <a href="../contributors/yemen.md">1,000</a> |
 
 
 ---

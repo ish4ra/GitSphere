@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
+<td align="right"><b>335</b></td>
+<td align="right">37</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/patterns"><b>Hexlet/patterns</b></a><br><sub>Language agnostic patterns description</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/kolesa-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kolesa-team/go-webp"><b>kolesa-team/go-webp</b></a><br><sub>Native Go WebP encoder and decoder: pure Go, no cgo, no libwebp. Lossy, lossless and alpha, with SIMD on amd64 and arm6…</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">37</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">67</td>

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah</sub></td>
-<td align="right"><b>1,788</b></td>
+<td align="right"><b>1,786</b></td>
 <td align="right">744</td>
 <td><sub>Shah Alam, Selangor, Malaysia</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/katiehuangx"><img src="https://avatars.githubusercontent.com/u/81607668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katiehuangx"><b>Katie Huang</b></a><br><sub>&#64;katiehuangx</sub></td>
-<td align="right"><b>1,575</b></td>
+<td align="right"><b>1,574</b></td>
 <td align="right">29</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -795,12 +795,12 @@
 | 161 | [Nuriman Quddus](https://github.com/nrmnqdds) <sub>&#64;nrmnqdds</sub> | **117** | 88 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 162 | [Josep Curto](https://github.com/josepcurto) <sub>&#64;josepcurto</sub> | **117** | 16 | <sub>Malaysia</sub> |
 | 163 | [AqFad](https://github.com/AqFad2811) <sub>&#64;AqFad2811</sub> | **117** | 11 | <sub>Malaysia</sub> |
-| 164 | [Fathul Fahmy](https://github.com/fathulfahmy) <sub>&#64;fathulfahmy</sub> | **116** | 27 | <sub>Malaysia</sub> |
-| 165 | [Melvin Chia](https://github.com/melvinchia3636) <sub>&#64;melvinchia3636</sub> | **115** | 230 | <sub>Johor, Malaysia</sub> |
-| 166 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **115** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 167 | [Lars Boegild Thomsen](https://github.com/lbthomsen) <sub>&#64;lbthomsen</sub> | **114** | 355 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 168 | [Wan Zulkarnain](https://github.com/wzul) <sub>&#64;wzul</sub> | **114** | 122 | <sub>Malaysia</sub> |
-| 169 | [soulchild](https://github.com/cupnoodle) <sub>&#64;cupnoodle</sub> | **114** | 114 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 164 | [Melvin Chia](https://github.com/melvinchia3636) <sub>&#64;melvinchia3636</sub> | **115** | 231 | <sub>Johor, Malaysia</sub> |
+| 165 | [soulchild](https://github.com/cupnoodle) <sub>&#64;cupnoodle</sub> | **115** | 114 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 166 | [Fathul Fahmy](https://github.com/fathulfahmy) <sub>&#64;fathulfahmy</sub> | **115** | 27 | <sub>Malaysia</sub> |
+| 167 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **115** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 168 | [Lars Boegild Thomsen](https://github.com/lbthomsen) <sub>&#64;lbthomsen</sub> | **114** | 355 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 169 | [Wan Zulkarnain](https://github.com/wzul) <sub>&#64;wzul</sub> | **114** | 122 | <sub>Malaysia</sub> |
 | 170 | [Hafiq](https://github.com/afiqiqmal) <sub>&#64;afiqiqmal</sub> | **114** | 111 | <sub>Malaysia</sub> |
 | 171 | [Jawish Hameed](https://github.com/jawish) <sub>&#64;jawish</sub> | **113** | 64 | <sub>Malaysia</sub> |
 | 172 | [Sugakesshaa](https://github.com/bheatleyyy) <sub>&#64;bheatleyyy</sub> | **113** | 57 | <sub>Malaysia</sub> |

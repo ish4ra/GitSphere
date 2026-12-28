@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/milanm"><img src="https://avatars.githubusercontent.com/u/578450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milanm"><b>Dr Milan Milanović</b></a><br><sub>&#64;milanm</sub></td>
-<td align="right"><b>2,887</b></td>
+<td align="right"><b>2,886</b></td>
 <td align="right">52</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
@@ -754,18 +754,18 @@
 | 120 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **124** | 191 | <sub>Serbia</sub> |
 | 121 | [tooolg](https://github.com/tooolg) <sub>&#64;tooolg</sub> | **124** | 0 | <sub>lock</sub> |
 | 122 | [Damjan Pavlica](https://github.com/mudroljub) <sub>&#64;mudroljub</sub> | **123** | 50 | <sub>Belgrade</sub> |
-| 123 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **122** | 47 | <sub>Serbia</sub> |
-| 124 | [Nikola Poša](https://github.com/nikolaposa) <sub>&#64;nikolaposa</sub> | **122** | 28 | <sub>Belgrade, Serbia</sub> |
-| 125 | [Nemanja Nedeljković](https://github.com/nemanjan00) <sub>&#64;nemanjan00</sub> | **121** | 260 | <sub>Belgrade, Serbia</sub> |
+| 123 | [Nemanja Nedeljković](https://github.com/nemanjan00) <sub>&#64;nemanjan00</sub> | **122** | 260 | <sub>Belgrade, Serbia</sub> |
+| 124 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **122** | 47 | <sub>Serbia</sub> |
+| 125 | [Nikola Poša](https://github.com/nikolaposa) <sub>&#64;nikolaposa</sub> | **122** | 28 | <sub>Belgrade, Serbia</sub> |
 | 126 | [Arsen Arsenović](https://github.com/ArsenArsen) <sub>&#64;ArsenArsen</sub> | **121** | 66 | <sub>Belgrade, Serbia</sub> |
 | 127 | [Danijel Markovic](https://github.com/dmark1029) <sub>&#64;dmark1029</sub> | **121** | 49 | <sub>Serbia</sub> |
 | 128 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **121** | 4 | <sub>Novi Sad, Serbia</sub> |
 | 129 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **120** | 80 | <sub>Serbia</sub> |
 | 130 | [Ermakov Petr](https://github.com/ermakovpetr) <sub>&#64;ermakovpetr</sub> | **120** | 64 | <sub>Serbia</sub> |
 | 131 | [onajlikezz](https://github.com/onajlikezz) <sub>&#64;onajlikezz</sub> | **119** | 10 | <sub>Serbia</sub> |
-| 132 | [Lazar Telebak](https://github.com/Lazar-T) <sub>&#64;Lazar-T</sub> | **118** | 28 | <sub>Serbia</sub> |
-| 133 | [Nick Kovalsky](https://github.com/taublast) <sub>&#64;taublast</sub> | **117** | 136 | <sub>Serbia, Novi Sad</sub> |
-| 134 | [Vadim Tsesko](https://github.com/incubos) <sub>&#64;incubos</sub> | **117** | 68 | <sub>Serbia</sub> |
+| 132 | [Vadim Tsesko](https://github.com/incubos) <sub>&#64;incubos</sub> | **118** | 68 | <sub>Serbia</sub> |
+| 133 | [Lazar Telebak](https://github.com/Lazar-T) <sub>&#64;Lazar-T</sub> | **118** | 28 | <sub>Serbia</sub> |
+| 134 | [Nick Kovalsky](https://github.com/taublast) <sub>&#64;taublast</sub> | **117** | 136 | <sub>Serbia, Novi Sad</sub> |
 | 135 | [Mladen Plavsic](https://github.com/mladenplavsic) <sub>&#64;mladenplavsic</sub> | **117** | 25 | <sub>Bačka Palanka</sub> |
 | 136 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **116** | 78 | <sub>Belgrade, Serbia</sub> |
 | 137 | [Bojan Janjatović](https://github.com/orange-dot) <sub>&#64;orange-dot</sub> | **115** | 188 | <sub>Kikinda</sub> |

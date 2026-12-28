@@ -563,30 +563,30 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/arnold-plakolli"><img src="https://avatars.githubusercontent.com/u/8707442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold-plakolli"><b>Arnold Plakolli</b></a><br><sub>&#64;arnold-plakolli</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">47</td>
-<td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/ArditBaloku"><img src="https://avatars.githubusercontent.com/u/43915132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArditBaloku"><b>Ardit Baloku</b></a><br><sub>&#64;ArditBaloku</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">23</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/taulantukmata"><img src="https://avatars.githubusercontent.com/u/8060143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taulantukmata"><b>Taulant Ukmata</b></a><br><sub>&#64;taulantukmata</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/GenatHadri"><img src="https://avatars.githubusercontent.com/u/63067800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GenatHadri"><b>GenatHadri</b></a><br><sub>&#64;GenatHadri</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
+<td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/arnold-plakolli"><img src="https://avatars.githubusercontent.com/u/8707442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold-plakolli"><b>Arnold Plakolli</b></a><br><sub>&#64;arnold-plakolli</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">47</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>

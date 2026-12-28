@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>959</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;238k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>959</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;239k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/texpert"><img src="https://avatars.githubusercontent.com/u/2990033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/texpert"><b>Aurel Branzeanu</b></a><br><sub>&#64;texpert · 55 followers</sub></td>
-<td align="right"><b>5,524</b></td>
-<td align="right">5,102</td>
-<td align="right">408</td>
+<td align="right"><b>5,992</b></td>
+<td align="right">5,552</td>
+<td align="right">426</td>
 <td align="right">4</td>
 <td align="right">5</td>
 </tr>
@@ -413,21 +413,21 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kron4eg"><b>Artiom Diomin</b></a><br><sub>&#64;kron4eg · 98 followers</sub></td>
+<td align="right"><b>1,075</b></td>
+<td align="right">346</td>
+<td align="right">273</td>
+<td align="right">400</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/vsilent"><img src="https://avatars.githubusercontent.com/u/42473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsilent"><b>Vasili Pascal</b></a><br><sub>&#64;vsilent · 41 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">576</td>
 <td align="right">438</td>
 <td align="right">2</td>
 <td align="right">47</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kron4eg"><b>Artiom Diomin</b></a><br><sub>&#64;kron4eg · 97 followers</sub></td>
-<td align="right"><b>1,029</b></td>
-<td align="right">330</td>
-<td align="right">251</td>
-<td align="right">392</td>
-<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1272,7 +1272,7 @@
 | 428 | [Erol](https://github.com/Erol314) <sub>&#64;Erol314</sub> | **48** | 36 | 10 | 0 | 0 |
 | 429 | [Nicu Barbaros](https://github.com/nicubarbaros) <sub>&#64;nicubarbaros</sub> | **48** | 32 | 14 | 0 | 0 |
 | 430 | [Andrey Moshnyaga](https://github.com/Symasoiti97) <sub>&#64;Symasoiti97</sub> | **48** | 28 | 5 | 15 | 0 |
-| 431 | [Tudor Plugaru](https://github.com/PlugaruT) <sub>&#64;PlugaruT</sub> | **48** | 22 | 12 | 10 | 1 |
+| 431 | [Tudor Plugaru](https://github.com/PlugaruT) <sub>&#64;PlugaruT</sub> | **48** | 23 | 10 | 11 | 1 |
 | 432 | [Ghidion Adrian](https://github.com/ghidion1) <sub>&#64;ghidion1</sub> | **47** | 45 | 0 | 0 | 0 |
 | 433 | [Alexei Savca](https://github.com/alexeisavca) <sub>&#64;alexeisavca</sub> | **47** | 42 | 0 | 0 | 0 |
 | 434 | [Alexei](https://github.com/swrd1337) <sub>&#64;swrd1337</sub> | **47** | 41 | 1 | 0 | 0 |
@@ -1847,8 +1847,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **579** | #20 |
 | 🥈 | [Alexandru Sclearuc](https://github.com/asclearuc) <sub>&#64;asclearuc</sub> | **474** | #37 |
-| 🥉 | [Victor Maleca](https://github.com/powersemmi) <sub>&#64;powersemmi</sub> | **394** | #10 |
-| 4 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **392** | #45 |
+| 🥉 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **400** | #44 |
+| 4 | [Victor Maleca](https://github.com/powersemmi) <sub>&#64;powersemmi</sub> | **394** | #10 |
 | 5 | [Gabriel Cozma](https://github.com/GabsEdits) <sub>&#64;GabsEdits</sub> | **265** | #28 |
 | 6 | [Alexandru Savinov](https://github.com/alexandru-savinov) <sub>&#64;alexandru-savinov</sub> | **188** | #18 |
 | 7 | [ReWAFFlution](https://github.com/ReWAFFlution) <sub>&#64;ReWAFFlution</sub> | **176** | #68 |

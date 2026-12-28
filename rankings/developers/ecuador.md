@@ -185,31 +185,31 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/Bryan-Herrera-DEV"><img src="https://avatars.githubusercontent.com/u/50712646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-Herrera-DEV"><b>Bryan Herrera ~ ርᚱ1ናተᛰ ᚻህᚥተპᚱ</b></a><br><sub>&#64;Bryan-Herrera-DEV</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">90</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/andrasio"><img src="https://avatars.githubusercontent.com/u/951128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasio"><b>Andrés N. Robalino</b></a><br><sub>&#64;andrasio</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">11</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><a href="https://github.com/Bryan-Herrera-DEV"><img src="https://avatars.githubusercontent.com/u/50712646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-Herrera-DEV"><b>Bryan Herrera ~ ርᚱ1ናተᛰ ᚻህᚥተპᚱ</b></a><br><sub>&#64;Bryan-Herrera-DEV</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right">26</td>
+<td><a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devrchancay"><b>Ramón Chancay Ortega</b></a><br><sub>&#64;devrchancay</sub></td>
+<td align="right"><b>110</b></td>
 <td align="right">90</td>
-<td><sub>Ecuador</sub></td>
+<td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/see-ecuador"><img src="https://avatars.githubusercontent.com/u/59750518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/see-ecuador"><b>see-ecuador</b></a><br><sub>&#64;see-ecuador</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">33</td>
 <td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/devrchancay"><img src="https://avatars.githubusercontent.com/u/4138285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devrchancay"><b>Ramón Chancay Ortega</b></a><br><sub>&#64;devrchancay</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">90</td>
-<td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

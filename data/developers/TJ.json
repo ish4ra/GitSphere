@@ -369,7 +369,7 @@
   {"rank":360,"id":"U_kgDOBiMZCw","login":"tatishsouth","name":"Tahmina","url":"https://github.com/tatishsouth","avatarUrl":"https://avatars.githubusercontent.com/u/102963467?s=80&v=4","followers":6,"publicRepos":1,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":361,"id":"U_kgDOCZ_uJg","login":"Akmalse04","name":"Akmaljon Halimov","url":"https://github.com/Akmalse04","avatarUrl":"https://avatars.githubusercontent.com/u/161476134?s=80&v=4","followers":6,"publicRepos":0,"location":"Dushanbe,Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":362,"id":"U_kgDOCEE-gw","login":"fyarit","name":null,"url":"https://github.com/fyarit","avatarUrl":"https://avatars.githubusercontent.com/u/138493571?s=80&v=4","followers":6,"publicRepos":0,"location":"Tajikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
-  {"rank":363,"id":"U_kgDOCTSFUA","login":"HusniddinAyubjonov","name":"Husniddin","url":"https://github.com/HusniddinAyubjonov","avatarUrl":"https://avatars.githubusercontent.com/u/154436944?s=80&v=4","followers":5,"publicRepos":74,"location":"Tajikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
+  {"rank":363,"id":"U_kgDOCTSFUA","login":"HusniddinAyubjonov","name":"Husniddin","url":"https://github.com/HusniddinAyubjonov","avatarUrl":"https://avatars.githubusercontent.com/u/154436944?s=80&v=4","followers":5,"publicRepos":74,"location":"Tajikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":364,"id":"MDQ6VXNlcjY3NzgyMTY3","login":"firdavs-projects","name":"Firdavs Abdulloev","url":"https://github.com/firdavs-projects","avatarUrl":"https://avatars.githubusercontent.com/u/67782167?s=80&v=4","followers":5,"publicRepos":46,"location":"Tajikistan, Khujand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":365,"id":"U_kgDOCRyXFg","login":"J-Shams","name":"Shams","url":"https://github.com/J-Shams","avatarUrl":"https://avatars.githubusercontent.com/u/152868630?s=80&v=4","followers":5,"publicRepos":46,"location":"Dushanbe","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-24"},
   {"rank":366,"id":"U_kgDODo3Egg","login":"Isozoda","name":"isomusoev_dev","url":"https://github.com/Isozoda","avatarUrl":"https://avatars.githubusercontent.com/u/244171906?s=80&v=4","followers":5,"publicRepos":44,"location":"Tajikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBeUtfg","login":"CyberStalker007","name":"Asliddin Sharifzoda","url":"https://github.com/CyberStalker007","avatarUrl":"https://avatars.githubusercontent.com/u/98905470?s=80&v=4","followers":0,"publicRepos":2,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjIyNDQxMzc5","login":"digitalsails","name":"DigitalSails","url":"https://github.com/digitalsails","avatarUrl":"https://avatars.githubusercontent.com/u/22441379?s=80&v=4","followers":0,"publicRepos":2,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "364765a47d43039c",
-"updatedAt": "2026-12-28T02:00:44.244Z",
+"contentHash": "6240d7f7b7e82035",
+"updatedAt": "2026-12-28T02:44:16.891Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T02:00:44.244Z"
+"generatedAt": "2026-12-28T02:44:16.891Z"
 }

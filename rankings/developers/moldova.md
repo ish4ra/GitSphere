@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/keriat"><img src="https://avatars.githubusercontent.com/u/538438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keriat"><b>Sergey Beresnev</b></a><br><sub>&#64;keriat</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">47</td>
 <td><sub>Moldova, Chisinau</sub></td>
 </tr>
@@ -192,23 +192,23 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kron4eg"><b>Artiom Diomin</b></a><br><sub>&#64;kron4eg</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">78</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/egor-n"><img src="https://avatars.githubusercontent.com/u/378493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egor-n"><b>Egor Neliuba</b></a><br><sub>&#64;egor-n</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">16</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/gherciu"><img src="https://avatars.githubusercontent.com/u/30025953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gherciu"><b>Gheorghe Gherciu</b></a><br><sub>&#64;gherciu</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">1</td>
-<td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kron4eg"><b>Artiom Diomin</b></a><br><sub>&#64;kron4eg</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">78</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>

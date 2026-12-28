@@ -6,9 +6,9 @@
 "terms": {"count":150,"fingerprint":"150:8282c559"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Bratislava","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T17:59:03.483Z","stats":{"splits":25,"leaves":24,"pages":35}},
+"active": {"term":"Bratislava","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-25T17:59:03.483Z","stats":{"splits":25,"leaves":24,"pages":41}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":414,"pages":329,"accounts":11231},
+"stats": {"requests":420,"pages":335,"accounts":11531},
 "updatedAt": "2026-12-25T13:15:32.434Z"
 }

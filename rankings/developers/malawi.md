@@ -157,22 +157,22 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/amusukwa"><img src="https://avatars.githubusercontent.com/u/30260269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amusukwa"><b>Alice</b></a><br><sub>&#64;amusukwa</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">49</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/chikondikamwendo"><img src="https://avatars.githubusercontent.com/u/68282071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chikondikamwendo"><b>Chikondi Kamwendo</b></a><br><sub>&#64;chikondikamwendo</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">6</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/amusukwa"><img src="https://avatars.githubusercontent.com/u/30260269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amusukwa"><b>Alice</b></a><br><sub>&#64;amusukwa</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">49</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
 <td align="right">22</td>
 <td><a href="https://github.com/g1ftmkyelu"><img src="https://avatars.githubusercontent.com/u/62421300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g1ftmkyelu"><b>codemaestro🚀</b></a><br><sub>&#64;g1ftmkyelu</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">4</td>
 <td><sub>🇲🇼 Malawi</sub></td>
 </tr>
@@ -813,7 +813,7 @@
 | 179 | [Noel Phiri](https://github.com/Metro13) <sub>&#64;Metro13</sub> | **19** | 58 | <sub>Malawi</sub> |
 | 180 | [Code0498](https://github.com/0498drew) <sub>&#64;0498drew</sub> | **19** | 31 | <sub>MALAWI</sub> |
 | 181 | [Mzati](https://github.com/Mzati1) <sub>&#64;Mzati1</sub> | **19** | 5 | <sub>Malawi</sub> |
-| 182 | [Kondwani Hara](https://github.com/kondwa) <sub>&#64;kondwa</sub> | **18** | 62 | <sub>Blantyre, Malawi</sub> |
+| 182 | [Kondwani Hara](https://github.com/kondwa) <sub>&#64;kondwa</sub> | **18** | 61 | <sub>Blantyre, Malawi</sub> |
 | 183 | [Patrick Ken Kalonde](https://github.com/Kalondepatrick) <sub>&#64;Kalondepatrick</sub> | **18** | 38 | <sub>Blantyre, Malawi</sub> |
 | 184 | [Mike Andrew Msaka](https://github.com/Omikhe) <sub>&#64;Omikhe</sub> | **18** | 36 | <sub>Malawi</sub> |
 | 185 | [Mathews Jere](https://github.com/jahnical) <sub>&#64;jahnical</sub> | **18** | 27 | <sub>Zomba, Malawi</sub> |

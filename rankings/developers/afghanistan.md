@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/Nasratullah-Shafiq"><img src="https://avatars.githubusercontent.com/u/106862270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nasratullah-Shafiq"><b>Nasratullah Shafiq</b></a><br><sub>&#64;Nasratullah-Shafiq</sub></td>
 <td align="right"><b>76</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,087 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 81 of 171 in round 1.
+- **Location discovery:** term 84 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

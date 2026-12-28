@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/cyberspy"><b>Darkmux/cyberspy</b></a><br><sub>Plugin for Termux in order to extend its functions.</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>

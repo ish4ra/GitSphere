@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-13T05:29:55.673Z",
 "terms": {"count":19,"fingerprint":"19:8a1dcbf6"},
-"termIndex": 7,
-"specIndex": 1,
-"active": null,
+"termIndex": 10,
+"specIndex": 0,
+"active": {"term":"Virgin Islands (British)","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T02:19:48.727Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-24T11:16:21.916Z","completedAt":"2026-12-13T05:29:55.673Z","terms":19,"unresolved":0}
 ],
-"stats": {"requests":62,"pages":62,"accounts":621},
-"updatedAt": "2026-12-28T00:04:16.915Z"
+"stats": {"requests":68,"pages":68,"accounts":671},
+"updatedAt": "2026-12-28T02:19:48.727Z"
 }

@@ -441,8 +441,8 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/Zombie-01"><img src="https://avatars.githubusercontent.com/u/91112558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zombie-01"><b>adiyadorj badamsereejid</b></a><br><sub>&#64;Zombie-01 · 2 followers</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">413</td>
+<td align="right"><b>448</b></td>
+<td align="right">418</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -966,14 +966,14 @@
 | 130 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **197** | 119 | 23 | 7 | 28 |
 | 131 | [Anudari](https://github.com/Anu0201) <sub>&#64;Anu0201</sub> | **194** | 180 | 2 | 0 | 0 |
 | 132 | [theod](https://github.com/theod0154) <sub>&#64;theod0154</sub> | **177** | 150 | 0 | 0 | 0 |
-| 133 | [Ariunbold Bold](https://github.com/ariunbold-bo) <sub>&#64;ariunbold-bo</sub> | **176** | 158 | 4 | 2 | 3 |
-| 134 | [Munkhsaikhan](https://github.com/Little01Giant) <sub>&#64;Little01Giant</sub> | **176** | 130 | 41 | 0 | 0 |
-| 135 | [Nora Munkhsukh](https://github.com/Norovbanzad) <sub>&#64;Norovbanzad</sub> | **174** | 107 | 31 | 14 | 14 |
-| 136 | [Angry Angry](https://github.com/otgoonymka89-design) <sub>&#64;otgoonymka89-design</sub> | **172** | 153 | 0 | 0 | 0 |
-| 137 | [Nyamdorj](https://github.com/Nyamkaann) <sub>&#64;Nyamkaann</sub> | **171** | 163 | 5 | 0 | 0 |
-| 138 | [Munkh-orgil](https://github.com/Munkhorgilb) <sub>&#64;Munkhorgilb</sub> | **165** | 145 | 17 | 0 | 0 |
-| 139 | [MJ](https://github.com/nyamkamunhjin) <sub>&#64;nyamkamunhjin</sub> | **161** | 152 | 6 | 0 | 0 |
-| 140 | [Sugar Temuulen](https://github.com/Apoca72) <sub>&#64;Apoca72</sub> | **161** | 151 | 8 | 0 | 0 |
+| 133 | [Munkhsaikhan](https://github.com/Little01Giant) <sub>&#64;Little01Giant</sub> | **176** | 130 | 41 | 0 | 0 |
+| 134 | [Nora Munkhsukh](https://github.com/Norovbanzad) <sub>&#64;Norovbanzad</sub> | **174** | 107 | 31 | 14 | 14 |
+| 135 | [Angry Angry](https://github.com/otgoonymka89-design) <sub>&#64;otgoonymka89-design</sub> | **172** | 153 | 0 | 0 | 0 |
+| 136 | [Nyamdorj](https://github.com/Nyamkaann) <sub>&#64;Nyamkaann</sub> | **171** | 163 | 5 | 0 | 0 |
+| 137 | [Munkh-orgil](https://github.com/Munkhorgilb) <sub>&#64;Munkhorgilb</sub> | **165** | 145 | 17 | 0 | 0 |
+| 138 | [MJ](https://github.com/nyamkamunhjin) <sub>&#64;nyamkamunhjin</sub> | **161** | 152 | 6 | 0 | 0 |
+| 139 | [Sugar Temuulen](https://github.com/Apoca72) <sub>&#64;Apoca72</sub> | **161** | 151 | 8 | 0 | 0 |
+| 140 | [Ariunbold Bold](https://github.com/ariunbold-bo) <sub>&#64;ariunbold-bo</sub> | **161** | 145 | 4 | 0 | 3 |
 | 141 | [Anar Tuvshinbayar](https://github.com/anartuvshinbayar) <sub>&#64;anartuvshinbayar</sub> | **156** | 150 | 0 | 0 | 0 |
 | 142 | [Temuujin](https://github.com/temuujin98) <sub>&#64;temuujin98</sub> | **154** | 151 | 2 | 0 | 0 |
 | 143 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **145** | 141 | 3 | 0 | 0 |

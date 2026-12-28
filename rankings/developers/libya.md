@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/MohamedFarag6"><img src="https://avatars.githubusercontent.com/u/176765276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedFarag6"><b>Mohamed Farag</b></a><br><sub>&#64;MohamedFarag6</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">34</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
@@ -164,24 +164,24 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Islam-alshiki"><img src="https://avatars.githubusercontent.com/u/25686803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-alshiki"><b>Islam alshiki</b></a><br><sub>&#64;Islam-alshiki</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">78</td>
-<td><sub>Benghazi, Libya</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/ZizouHuweidi"><img src="https://avatars.githubusercontent.com/u/74718685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZizouHuweidi"><b>El Zubeir Huweidi</b></a><br><sub>&#64;ZizouHuweidi</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">24</td>
 <td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Arjeeah"><img src="https://avatars.githubusercontent.com/u/160641647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arjeeah"><b>Arjeeah</b></a><br><sub>&#64;Arjeeah</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">13</td>
 <td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/Islam-alshiki"><img src="https://avatars.githubusercontent.com/u/25686803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-alshiki"><b>Islam alshiki</b></a><br><sub>&#64;Islam-alshiki</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">78</td>
+<td><sub>Benghazi, Libya</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YE.json">JSON</a>
 
 </div>
 
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/MXD-K1"><img src="https://avatars.githubusercontent.com/u/185599708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MXD-K1"><b>Mohammed Al-Shugaa</b></a><br><sub>&#64;MXD-K1</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">11</td>
-<td><sub>Yemen, Sana&#39;a</sub></td>
+<td><a href="https://github.com/Hassanein2030"><img src="https://avatars.githubusercontent.com/u/194364648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hassanein2030"><b>Mohamed Hassanein</b></a><br><sub>&#64;Hassanein2030</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">1</td>
+<td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Hassanein2030"><img src="https://avatars.githubusercontent.com/u/194364648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hassanein2030"><b>Mohamed Hassanein</b></a><br><sub>&#64;Hassanein2030</sub></td>
+<td><a href="https://github.com/MXD-K1"><img src="https://avatars.githubusercontent.com/u/185599708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MXD-K1"><b>Mohammed Al-Shugaa</b></a><br><sub>&#64;MXD-K1</sub></td>
 <td align="right"><b>121</b></td>
-<td align="right">1</td>
-<td><sub>Yemen</sub></td>
+<td align="right">11</td>
+<td><sub>Yemen, Sana&#39;a</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1689,10 +1689,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,732 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 130 of 131 in round 1.
+- **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

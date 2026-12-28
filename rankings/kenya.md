@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/free-ai-resources"><b>JohnMwendwa/free-ai-resources</b></a><br><sub>A curated collection of free, high-quality resources for learning about AI, including ML, deep learning, generative AI,…</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">21</td>
+<td align="right"><b>335</b></td>
+<td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>

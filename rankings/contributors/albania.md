@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>938</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;120k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>938</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;120k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AL.json">JSON</a>
 
 </div>
 
@@ -179,15 +179,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015 · 90 followers</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">774</td>
-<td align="right">15</td>
-<td align="right">77</td>
-<td align="right">34</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/arberzylyftari"><img src="https://avatars.githubusercontent.com/u/199138565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arberzylyftari"><b>Arber Zylyftari</b></a><br><sub>&#64;arberzylyftari · 0 followers</sub></td>
 <td align="right"><b>943</b></td>
 <td align="right">714</td>
@@ -196,13 +187,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/ezekaj"><img src="https://avatars.githubusercontent.com/u/109224674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekaj"><b>Elvi Zekaj</b></a><br><sub>&#64;ezekaj · 32 followers</sub></td>
 <td align="right"><b>940</b></td>
 <td align="right">895</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015 · 90 followers</sub></td>
+<td align="right"><b>939</b></td>
+<td align="right">763</td>
+<td align="right">14</td>
+<td align="right">77</td>
+<td align="right">34</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -449,19 +449,19 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/quolytech-git"><img src="https://avatars.githubusercontent.com/u/338306301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quolytech-git"><b>QuolyTech</b></a><br><sub>&#64;quolytech-git · 0 followers</sub></td>
-<td align="right"><b>519</b></td>
-<td align="right">497</td>
-<td align="right">0</td>
+<td><a href="https://github.com/cyanidium1"><img src="https://avatars.githubusercontent.com/u/99473719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyanidium1"><b>Fedir</b></a><br><sub>&#64;cyanidium1 · 6 followers</sub></td>
+<td align="right"><b>522</b></td>
+<td align="right">442</td>
+<td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/cyanidium1"><img src="https://avatars.githubusercontent.com/u/99473719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyanidium1"><b>Fedir</b></a><br><sub>&#64;cyanidium1 · 6 followers</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">432</td>
-<td align="right">64</td>
+<td><a href="https://github.com/quolytech-git"><img src="https://avatars.githubusercontent.com/u/338306301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quolytech-git"><b>QuolyTech</b></a><br><sub>&#64;quolytech-git · 0 followers</sub></td>
+<td align="right"><b>519</b></td>
+<td align="right">497</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -540,8 +540,8 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/sibalonat"><img src="https://avatars.githubusercontent.com/u/34999323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sibalonat"><b>Marin Nikolli</b></a><br><sub>&#64;sibalonat · 3 followers</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">421</td>
+<td align="right"><b>429</b></td>
+<td align="right">424</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -1811,7 +1811,7 @@
 | 🥉 | [Kostandin Angjellari](https://github.com/kostandinang) <sub>&#64;kostandinang</sub> | **358** | #26 |
 | 4 | [Okan Erturan](https://github.com/okanerturan) <sub>&#64;okanerturan</sub> | **304** | #10 |
 | 5 | [Klesti Selimaj](https://github.com/selimaj-dev) <sub>&#64;selimaj-dev</sub> | **231** | #6 |
-| 6 | [Arber Zylyftari](https://github.com/arberzylyftari) <sub>&#64;arberzylyftari</sub> | **217** | #19 |
+| 6 | [Arber Zylyftari](https://github.com/arberzylyftari) <sub>&#64;arberzylyftari</sub> | **217** | #18 |
 | 7 | [Maruf Sharifi](https://github.com/marufsharifi) <sub>&#64;marufsharifi</sub> | **211** | #68 |
 | 8 | [Romarjo Balukja](https://github.com/rbalukja15) <sub>&#64;rbalukja15</sub> | **206** | #27 |
 | 9 | [Tarik Caykara](https://github.com/tarikcaykara) <sub>&#64;tarikcaykara</sub> | **182** | #43 |
@@ -1827,7 +1827,7 @@
 | 🥇 | [Denis Shehu](https://github.com/denisshehu) <sub>&#64;denisshehu</sub> | **130** | #25 |
 | 🥈 | [Maruf Sharifi](https://github.com/marufsharifi) <sub>&#64;marufsharifi</sub> | **128** | #68 |
 | 🥉 | [Kostandin Angjellari](https://github.com/kostandinang) <sub>&#64;kostandinang</sub> | **117** | #26 |
-| 4 | [PR0F3550R1](https://github.com/orgito1015) <sub>&#64;orgito1015</sub> | **77** | #18 |
+| 4 | [PR0F3550R1](https://github.com/orgito1015) <sub>&#64;orgito1015</sub> | **77** | #20 |
 | 5 | [Anxhelo Lushka](https://github.com/AnXh3L0) <sub>&#64;AnXh3L0</sub> | **62** | #30 |
 | 6 | [Kristi K](https://github.com/kristiker) <sub>&#64;kristiker</sub> | **49** | #35 |
 | 7 | [Enea Jahollari](https://github.com/eneajaho) <sub>&#64;eneajaho</sub> | **32** | #70 |
@@ -1862,7 +1862,7 @@
 - **Measured:** 1,399 of 1,695 discovered developers (296 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 118 of 141 in round 1.
+- **Location discovery:** term 121 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

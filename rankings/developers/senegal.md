@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Xnil0"><img src="https://avatars.githubusercontent.com/u/122977558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnil0"><b>J4ck</b></a><br><sub>&#64;Xnil0</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">28</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,758 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 110 of 124 in round 1.
+- **Location discovery:** term 113 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

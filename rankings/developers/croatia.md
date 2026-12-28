@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrubisic"><b>Marin Grubišić</b></a><br><sub>&#64;mgrubisic</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">418</td>
+<td><sub>Osijek, Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/lukagabric"><img src="https://avatars.githubusercontent.com/u/2492235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukagabric"><b>Luka Gabrić</b></a><br><sub>&#64;lukagabric</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">61</td>
 <td><sub>Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrubisic"><b>Marin Grubišić</b></a><br><sub>&#64;mgrubisic</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">414</td>
-<td><sub>Osijek, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -542,24 +542,24 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/davorrunje"><img src="https://avatars.githubusercontent.com/u/24715380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davorrunje"><b>Davor Runje</b></a><br><sub>&#64;davorrunje</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">41</td>
-<td><sub>Zagreb, Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/andreicek"><img src="https://avatars.githubusercontent.com/u/1520965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreicek"><b>Andrei Zvonimir Crnković</b></a><br><sub>&#64;andreicek</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">34</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/0x19"><img src="https://avatars.githubusercontent.com/u/255984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x19"><b>Nevio Vesić</b></a><br><sub>&#64;0x19</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">88</td>
 <td><sub>Rijeka and Zagreb, Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/davorrunje"><img src="https://avatars.githubusercontent.com/u/24715380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davorrunje"><b>Davor Runje</b></a><br><sub>&#64;davorrunje</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">41</td>
+<td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>

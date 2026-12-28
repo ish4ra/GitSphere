@@ -5,7 +5,7 @@
 "country": {"code":"UM","name":"U.S. Outlying Islands","slug":"u-s-outlying-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":145,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":145,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":29,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOSPICLw","name":"NintenDeck","nameWithOwner":"realjarvis69/NintenDeck","url":"https://github.com/realjarvis69/NintenDeck","description":"SteamOS recreation for L4S distros","stars":25,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2026-04-28T17:27:18Z","pushedAt":"2026-10-11T06:42:28Z","archived":false,"owner":{"login":"realjarvis69","name":"real_jarvis","type":"User","url":"https://github.com/realjarvis69","location":"Jarvis Island","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-27"},
   {"rank":2,"id":"R_kgDOJc8ieQ","name":"Emerald-old","nameWithOwner":"delusionzz/Emerald-old","url":"https://github.com/delusionzz/Emerald-old","description":"The new revamped Emerald Proxy","stars":13,"forks":120,"primaryLanguage":"TypeScript","license":null,"createdAt":"2023-04-29T19:24:29Z","pushedAt":"2023-08-19T00:47:26Z","archived":false,"owner":{"login":"delusionzz","name":"Delusions","type":"Organization","url":"https://github.com/delusionzz","location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJDLCbw","name":"DigDogData","nameWithOwner":"Team-003/DigDogData","url":"https://github.com/Team-003/DigDogData","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-02-27T18:19:49Z","pushedAt":"2023-03-02T17:45:33Z","archived":false,"owner":{"login":"Team-003","name":"DigDogData","type":"Organization","url":"https://github.com/Team-003","location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOJDLHwQ","name":"DigDogData_scripts","nameWithOwner":"Team-003/DigDogData_scripts","url":"https://github.com/Team-003/DigDogData_scripts","description":null,"stars":0,"forks":0,"primaryLanguage":"Shell","license":null,"createdAt":"2023-02-27T18:22:55Z","pushedAt":"2023-03-03T09:10:50Z","archived":false,"owner":{"login":"Team-003","name":"DigDogData","type":"Organization","url":"https://github.com/Team-003","location":"United States Minor Outlying Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "31c606939a98fe0f",
-"updatedAt": "2026-12-27T20:24:43.645Z",
+"contentHash": "e56ec7150ec2d41b",
+"updatedAt": "2026-12-28T02:44:16.891Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-27T20:24:43.645Z"
+"generatedAt": "2026-12-28T02:44:16.891Z"
 }

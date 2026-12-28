@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman</sub></td>
 <td align="right"><b>117</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/yifan"><img src="https://avatars.githubusercontent.com/u/104565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yifan"><b>Yifan Zhang</b></a><br><sub>&#64;yifan</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">68</td>
-<td><sub>Doha, Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/rafatahmed"><img src="https://avatars.githubusercontent.com/u/11280478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafatahmed"><b>Rafat A. Al Khashan</b></a><br><sub>&#64;rafatahmed</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">227</td>
 <td><sub>Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/yifan"><img src="https://avatars.githubusercontent.com/u/104565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yifan"><b>Yifan Zhang</b></a><br><sub>&#64;yifan</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">68</td>
+<td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

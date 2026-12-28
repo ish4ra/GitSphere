@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/jonahoffline"><img src="https://avatars.githubusercontent.com/u/1783738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonahoffline"><b>Jonah Ruiz</b></a><br><sub>&#64;jonahoffline</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">23</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
@@ -234,24 +234,24 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/n6617x"><img src="https://avatars.githubusercontent.com/u/59186634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n6617x"><b>blk</b></a><br><sub>&#64;n6617x</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">4</td>
-<td><sub>Yabucoa, Puerto Rico, United States</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/FutoRicky"><img src="https://avatars.githubusercontent.com/u/7366284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FutoRicky"><b>Ricardo A. Mercado</b></a><br><sub>&#64;FutoRicky</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">47</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/bombillazo"><img src="https://avatars.githubusercontent.com/u/44002321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bombillazo"><b>Hector Ayala</b></a><br><sub>&#64;bombillazo</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">12</td>
 <td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/n6617x"><img src="https://avatars.githubusercontent.com/u/59186634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n6617x"><b>blk</b></a><br><sub>&#64;n6617x</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">4</td>
+<td><sub>Yabucoa, Puerto Rico, United States</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -409,30 +409,30 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/rebelinux"><img src="https://avatars.githubusercontent.com/u/1002783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelinux"><b>Jonathan Colon</b></a><br><sub>&#64;rebelinux</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">95</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/vectorhacker"><img src="https://avatars.githubusercontent.com/u/14634765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vectorhacker"><b>vectorhacker</b></a><br><sub>&#64;vectorhacker</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">49</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/ElDominio"><img src="https://avatars.githubusercontent.com/u/5685108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElDominio"><b>AlphaX</b></a><br><sub>&#64;ElDominio</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">27</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/egmtm"><img src="https://avatars.githubusercontent.com/u/275528374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmtm"><b>EGM™</b></a><br><sub>&#64;egmtm</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">2</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/rebelinux"><img src="https://avatars.githubusercontent.com/u/1002783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelinux"><b>Jonathan Colon</b></a><br><sub>&#64;rebelinux</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">98</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

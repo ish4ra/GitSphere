@@ -987,16 +987,16 @@
 | 151 | [EL HORRE OMAR](https://github.com/omarelhorre) <sub>&#64;omarelhorre</sub> | **494** | 429 | 15 | 0 | 8 |
 | 152 | [Mohamed ED Deryouch](https://github.com/simoderyouch) <sub>&#64;simoderyouch</sub> | **489** | 383 | 78 | 0 | 0 |
 | 153 | [ER-RAHOUTI Achraf](https://github.com/achrafS133) <sub>&#64;achrafS133</sub> | **488** | 428 | 21 | 5 | 0 |
-| 154 | [Ismail ZAHIR](https://github.com/ismailza) <sub>&#64;ismailza</sub> | **487** | 336 | 98 | 14 | 29 |
-| 155 | [Mohamed Anas Fikhi](https://github.com/anasfik) <sub>&#64;anasfik</sub> | **485** | 429 | 22 | 0 | 2 |
-| 156 | [mohammed jebbari](https://github.com/jebbari-mohammed) <sub>&#64;jebbari-mohammed</sub> | **484** | 332 | 136 | 1 | 2 |
-| 157 | [Sidati Nouhi](https://github.com/Sidatii) <sub>&#64;Sidatii</sub> | **482** | 463 | 6 | 5 | 0 |
-| 158 | [ⵣ](https://github.com/Achehri-Hassan) <sub>&#64;Achehri-Hassan</sub> | **472** | 446 | 3 | 0 | 1 |
-| 159 | [Mohammed Darkaoui](https://github.com/darkaoui90) <sub>&#64;darkaoui90</sub> | **469** | 393 | 35 | 0 | 0 |
-| 160 | [isayen](https://github.com/ismailsayen) <sub>&#64;ismailsayen</sub> | **467** | 447 | 1 | 0 | 0 |
-| 161 | [Yassine Amjad](https://github.com/yassine20011) <sub>&#64;yassine20011</sub> | **467** | 364 | 74 | 6 | 11 |
-| 162 | [Rachid](https://github.com/benwmx) <sub>&#64;benwmx</sub> | **458** | 452 | 4 | 0 | 0 |
-| 163 | [𝗛𝗔𝗥𝗨𝗡 Noir](https://github.com/harunnoir) <sub>&#64;harunnoir</sub> | **457** | 407 | 4 | 0 | 0 |
+| 154 | [𝗛𝗔𝗥𝗨𝗡 Noir](https://github.com/harunnoir) <sub>&#64;harunnoir</sub> | **487** | 427 | 4 | 0 | 0 |
+| 155 | [Ismail ZAHIR](https://github.com/ismailza) <sub>&#64;ismailza</sub> | **487** | 336 | 98 | 14 | 29 |
+| 156 | [Mohamed Anas Fikhi](https://github.com/anasfik) <sub>&#64;anasfik</sub> | **485** | 429 | 22 | 0 | 2 |
+| 157 | [mohammed jebbari](https://github.com/jebbari-mohammed) <sub>&#64;jebbari-mohammed</sub> | **484** | 332 | 136 | 1 | 2 |
+| 158 | [Sidati Nouhi](https://github.com/Sidatii) <sub>&#64;Sidatii</sub> | **482** | 463 | 6 | 5 | 0 |
+| 159 | [ⵣ](https://github.com/Achehri-Hassan) <sub>&#64;Achehri-Hassan</sub> | **472** | 446 | 3 | 0 | 1 |
+| 160 | [Mohammed Darkaoui](https://github.com/darkaoui90) <sub>&#64;darkaoui90</sub> | **469** | 393 | 35 | 0 | 0 |
+| 161 | [isayen](https://github.com/ismailsayen) <sub>&#64;ismailsayen</sub> | **467** | 447 | 1 | 0 | 0 |
+| 162 | [Yassine Amjad](https://github.com/yassine20011) <sub>&#64;yassine20011</sub> | **467** | 364 | 74 | 6 | 11 |
+| 163 | [Rachid](https://github.com/benwmx) <sub>&#64;benwmx</sub> | **458** | 452 | 4 | 0 | 0 |
 | 164 | [Achraf El Makaoui](https://github.com/achrafelmakaoui) <sub>&#64;achrafelmakaoui</sub> | **457** | 399 | 13 | 4 | 1 |
 | 165 | [Ayman Elhamioui](https://github.com/AymanElh) <sub>&#64;AymanElh</sub> | **455** | 410 | 29 | 2 | 2 |
 | 166 | [Ayoub Bensalah](https://github.com/ayoubben18) <sub>&#64;ayoubben18</sub> | **452** | 391 | 42 | 0 | 3 |
@@ -1629,19 +1629,19 @@
 | 769 | [Zaim](https://github.com/Zaim211) <sub>&#64;Zaim211</sub> | **27** | 23 | 0 | 0 | 0 |
 | 770 | [ABDELHAKIM KHAOUITI](https://github.com/khaouitiabdelhakim) <sub>&#64;khaouitiabdelhakim</sub> | **27** | 22 | 4 | 0 | 0 |
 | 771 | [rechy](https://github.com/relmarrakchy) <sub>&#64;relmarrakchy</sub> | **27** | 22 | 0 | 0 | 0 |
-| 772 | [Mohamed Aachour](https://github.com/AACHOURMOHAMED) <sub>&#64;AACHOURMOHAMED</sub> | **27** | 20 | 3 | 0 | 0 |
-| 773 | [Reda](https://github.com/RidaKhaoua) <sub>&#64;RidaKhaoua</sub> | **27** | 11 | 11 | 0 | 0 |
-| 774 | [Soufian Bouktaib](https://github.com/sofexbk) <sub>&#64;sofexbk</sub> | **26** | 24 | 0 | 0 | 0 |
-| 775 | [Yahya Benjdy](https://github.com/yahyabenjdy) <sub>&#64;yahyabenjdy</sub> | **26** | 24 | 0 | 0 | 0 |
-| 776 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **26** | 20 | 0 | 0 | 0 |
-| 777 | [Abderrahim AIT BOUNA](https://github.com/abderrahimJK) <sub>&#64;abderrahimJK</sub> | **26** | 20 | 1 | 0 | 0 |
-| 778 | [Rida Akhsas](https://github.com/rakhsas) <sub>&#64;rakhsas</sub> | **26** | 20 | 2 | 0 | 0 |
-| 779 | [Jamal Chahir](https://github.com/jvmvl) <sub>&#64;jvmvl</sub> | **26** | 15 | 1 | 0 | 0 |
-| 780 | [Nachat Ayoub](https://github.com/nachat-ayoub) <sub>&#64;nachat-ayoub</sub> | **26** | 15 | 0 | 0 | 7 |
-| 781 | [ismail samil](https://github.com/ismailsamil) <sub>&#64;ismailsamil</sub> | **26** | 12 | 1 | 0 | 0 |
-| 782 | [BOUAZZA Ayyoub](https://github.com/bouazzaayyoub) <sub>&#64;bouazzaayyoub</sub> | **26** | 1 | 1 | 0 | 16 |
-| 783 | [kahmada](https://github.com/kahmada) <sub>&#64;kahmada</sub> | **25** | 22 | 0 | 0 | 0 |
-| 784 | [Mohammad Laadidaoui](https://github.com/Joknaa) <sub>&#64;Joknaa</sub> | **25** | 19 | 0 | 0 | 0 |
+| 772 | [Mohammad Laadidaoui](https://github.com/Joknaa) <sub>&#64;Joknaa</sub> | **27** | 21 | 0 | 0 | 0 |
+| 773 | [Mohamed Aachour](https://github.com/AACHOURMOHAMED) <sub>&#64;AACHOURMOHAMED</sub> | **27** | 20 | 3 | 0 | 0 |
+| 774 | [Reda](https://github.com/RidaKhaoua) <sub>&#64;RidaKhaoua</sub> | **27** | 11 | 11 | 0 | 0 |
+| 775 | [Soufian Bouktaib](https://github.com/sofexbk) <sub>&#64;sofexbk</sub> | **26** | 24 | 0 | 0 | 0 |
+| 776 | [Yahya Benjdy](https://github.com/yahyabenjdy) <sub>&#64;yahyabenjdy</sub> | **26** | 24 | 0 | 0 | 0 |
+| 777 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **26** | 20 | 0 | 0 | 0 |
+| 778 | [Abderrahim AIT BOUNA](https://github.com/abderrahimJK) <sub>&#64;abderrahimJK</sub> | **26** | 20 | 1 | 0 | 0 |
+| 779 | [Rida Akhsas](https://github.com/rakhsas) <sub>&#64;rakhsas</sub> | **26** | 20 | 2 | 0 | 0 |
+| 780 | [Jamal Chahir](https://github.com/jvmvl) <sub>&#64;jvmvl</sub> | **26** | 15 | 1 | 0 | 0 |
+| 781 | [Nachat Ayoub](https://github.com/nachat-ayoub) <sub>&#64;nachat-ayoub</sub> | **26** | 15 | 0 | 0 | 7 |
+| 782 | [ismail samil](https://github.com/ismailsamil) <sub>&#64;ismailsamil</sub> | **26** | 12 | 1 | 0 | 0 |
+| 783 | [BOUAZZA Ayyoub](https://github.com/bouazzaayyoub) <sub>&#64;bouazzaayyoub</sub> | **26** | 1 | 1 | 0 | 16 |
+| 784 | [kahmada](https://github.com/kahmada) <sub>&#64;kahmada</sub> | **25** | 22 | 0 | 0 | 0 |
 | 785 | [Guennoune Abderrahim](https://github.com/aguennoune) <sub>&#64;aguennoune</sub> | **25** | 13 | 2 | 1 | 0 |
 | 786 | [Yassine KLILICH](https://github.com/yassine-klilich) <sub>&#64;yassine-klilich</sub> | **25** | 11 | 9 | 0 | 0 |
 | 787 | [HOUSSAM DAHBI](https://github.com/Dahbi-Dev) <sub>&#64;Dahbi-Dev</sub> | **24** | 20 | 0 | 0 | 0 |

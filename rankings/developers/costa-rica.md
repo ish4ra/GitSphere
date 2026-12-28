@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/AlonsoGuevara"><img src="https://avatars.githubusercontent.com/u/3671933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlonsoGuevara"><b>Alonso Guevara</b></a><br><sub>&#64;AlonsoGuevara</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">2</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">41</td>
 <td><sub>costa rica</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/AlonsoGuevara"><img src="https://avatars.githubusercontent.com/u/3671933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlonsoGuevara"><b>Alonso Guevara</b></a><br><sub>&#64;AlonsoGuevara</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">2</td>
-<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/maRce10"><img src="https://avatars.githubusercontent.com/u/13245502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maRce10"><b>Marcelo Araya-Salas</b></a><br><sub>&#64;maRce10</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">104</td>
+<td align="right">107</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>

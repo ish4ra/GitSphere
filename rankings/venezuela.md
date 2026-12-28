@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">37</td>
 <td>Swift</td>
 </tr>
@@ -747,7 +747,7 @@
 | Kotlin | 2 | █▏ | 830 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
-| Swift | 1 | ▋ | 319 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
+| Swift | 1 | ▋ | 322 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
 | Nix | 1 | ▋ | 142 | #37 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
 | Pascal | 1 | ▋ | 121 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
 | Go | 1 | ▋ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |

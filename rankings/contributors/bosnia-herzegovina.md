@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>922</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;144k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>922</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;145k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/abjelosevic88"><img src="https://avatars.githubusercontent.com/u/9435800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abjelosevic88"><b>Aleksandar Bjelosevic</b></a><br><sub>&#64;abjelosevic88 · 8 followers</sub></td>
+<td align="right"><b>4,248</b></td>
+<td align="right">4,147</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sake92"><b>Sakib Hadžiavdić</b></a><br><sub>&#64;sake92 · 120 followers</sub></td>
 <td align="right"><b>4,235</b></td>
 <td align="right">3,922</td>
 <td align="right">242</td>
 <td align="right">6</td>
 <td align="right">30</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/abjelosevic88"><img src="https://avatars.githubusercontent.com/u/9435800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abjelosevic88"><b>Aleksandar Bjelosevic</b></a><br><sub>&#64;abjelosevic88 · 8 followers</sub></td>
-<td align="right"><b>4,013</b></td>
-<td align="right">3,914</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1799,7 +1799,7 @@
 | 7 | [Marko Lisica](https://github.com/marko-lisica) <sub>&#64;marko-lisica</sub> | **282** | #32 |
 | 8 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **261** | #27 |
 | 9 | [Denis Badurina](https://github.com/enisdenjo) <sub>&#64;enisdenjo</sub> | **249** | #22 |
-| 10 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **242** | #5 |
+| 10 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **242** | #6 |
 
 </details>
 

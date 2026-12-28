@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟢 683</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">15</td>
 <td><sub>Kuwait City, Kuwait</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/MoathOthman"><img src="https://avatars.githubusercontent.com/u/1166727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoathOthman"><b>Moath othman</b></a><br><sub>&#64;MoathOthman</sub></td>
 <td align="right"><b>82</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -1223,7 +1223,7 @@
 | 573 | [Mohamed AbdElghany](https://github.com/mohabdulghany) <sub>&#64;mohabdulghany</sub> | **2** | 0 | <sub>Kuwait</sub> |
 | 574 | [Olaomar97](https://github.com/Olaomar97) <sub>&#64;Olaomar97</sub> | **2** | 0 | <sub>kuwait</sub> |
 | 575 | [SHAHZAD AHMAD](https://github.com/shahzadq8) <sub>&#64;shahzadq8</sub> | **2** | 0 | <sub>Kuwait</sub> |
-| 576 | [Chris Vaz](https://github.com/chris-vaz) <sub>&#64;chris-vaz</sub> | **1** | 72 | <sub>Kuwait</sub> |
+| 576 | [Chris Vaz](https://github.com/chris-vaz) <sub>&#64;chris-vaz</sub> | **1** | 73 | <sub>Kuwait</sub> |
 | 577 | [Fawaz Naouchi](https://github.com/FNaouchi) <sub>&#64;FNaouchi</sub> | **1** | 61 | <sub>Kuwait</sub> |
 | 578 | [Orderr147](https://github.com/Orderr147) <sub>&#64;Orderr147</sub> | **1** | 51 | <sub>Kuwait</sub> |
 | 579 | [Rahul Sah](https://github.com/MatrixrahulML) <sub>&#64;MatrixrahulML</sub> | **1** | 45 | <sub>Kuwait</sub> |
@@ -1678,7 +1678,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,404 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,405 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 20 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

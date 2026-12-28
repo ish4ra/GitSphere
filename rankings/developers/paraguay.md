@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/cmelgarejo"><img src="https://avatars.githubusercontent.com/u/2163649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmelgarejo"><b>Christian Melgarejo</b></a><br><sub>&#64;cmelgarejo</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

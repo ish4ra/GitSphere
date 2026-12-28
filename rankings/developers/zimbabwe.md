@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/xeroxzen"><img src="https://avatars.githubusercontent.com/u/40607507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeroxzen"><b>Andile Jaden Mbele</b></a><br><sub>&#64;xeroxzen</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">127</td>
-<td><sub>Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/fariraimasocha"><img src="https://avatars.githubusercontent.com/u/114150009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fariraimasocha"><b>Farirai Masocha</b></a><br><sub>&#64;fariraimasocha</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">30</td>
 <td><sub>Harare</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/xeroxzen"><img src="https://avatars.githubusercontent.com/u/40607507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeroxzen"><b>Andile Jaden Mbele</b></a><br><sub>&#64;xeroxzen</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">127</td>
+<td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SysAdminDoc"><img src="https://avatars.githubusercontent.com/u/54586742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SysAdminDoc"><b>Matthew Parker</b></a><br><sub>&#64;SysAdminDoc · 1,040 followers</sub></td>
+<td><a href="https://github.com/SysAdminDoc"><img src="https://avatars.githubusercontent.com/u/54586742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SysAdminDoc"><b>Matthew Parker</b></a><br><sub>&#64;SysAdminDoc · 1,044 followers</sub></td>
 <td align="right"><b>102,487</b></td>
 <td align="right">102,088</td>
 <td align="right">51</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/major"><img src="https://avatars.githubusercontent.com/u/89910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/major"><b>Major Hayden</b></a><br><sub>&#64;major · 1,174 followers</sub></td>
+<td><a href="https://github.com/major"><img src="https://avatars.githubusercontent.com/u/89910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/major"><b>Major Hayden</b></a><br><sub>&#64;major · 1,173 followers</sub></td>
 <td align="right"><b>8,783</b></td>
 <td align="right">6,078</td>
 <td align="right">1,803</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,690 followers</sub></td>
+<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,692 followers</sub></td>
 <td align="right"><b>7,515</b></td>
 <td align="right">5,970</td>
 <td align="right">965</td>

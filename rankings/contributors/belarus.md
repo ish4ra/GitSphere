@@ -531,9 +531,9 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Mixaill"><img src="https://avatars.githubusercontent.com/u/704382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mixaill"><b>Mikhail Paulyshka</b></a><br><sub>&#64;Mixaill · 134 followers</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">695</td>
-<td align="right">7</td>
+<td align="right"><b>697</b></td>
+<td align="right">667</td>
+<td align="right">14</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>

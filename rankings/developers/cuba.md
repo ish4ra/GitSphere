@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/yudivian"><img src="https://avatars.githubusercontent.com/u/5324359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yudivian"><b>Yudivián Almeida Cruz</b></a><br><sub>&#64;yudivian</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">15</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
@@ -798,7 +798,7 @@
 | 164 | [Carlos Fernández](https://github.com/ndy7stillx86ihz) <sub>&#64;ndy7stillx86ihz</sub> | **17** | 15 | <sub>Havana</sub> |
 | 165 | [Frank Aguilar Caraballo](https://github.com/faguilarc) <sub>&#64;faguilarc</sub> | **17** | 14 | <sub>La Habana, Cuba</sub> |
 | 166 | [Yankiel Yong Martínez](https://github.com/YankielYong) <sub>&#64;YankielYong</sub> | **17** | 2 | <sub>La Habana, Cuba</sub> |
-| 167 | [Antonio David Ruban Espinal](https://github.com/antoniodavid) <sub>&#64;antoniodavid</sub> | **16** | 125 | <sub>Cuba</sub> |
+| 167 | [Antonio David Ruban Espinal](https://github.com/antoniodavid) <sub>&#64;antoniodavid</sub> | **16** | 127 | <sub>Cuba</sub> |
 | 168 | [Reinaldo Arsenio Lorenzo Trujillo](https://github.com/reiarseni) <sub>&#64;reiarseni</sub> | **16** | 98 | <sub>Sancti Spiritus, Cuba</sub> |
 | 169 | [Alfredo Fonseca H.](https://github.com/aprog93) <sub>&#64;aprog93</sub> | **16** | 82 | <sub>Cuba, Granma</sub> |
 | 170 | [Esteban Acevedo Santana](https://github.com/acevedoesteban999) <sub>&#64;acevedoesteban999</sub> | **16** | 61 | <sub>Cuba</sub> |
@@ -1048,7 +1048,7 @@
 | 406 | [Pablo Enmanuel Ramos Bermúdez](https://github.com/PabloEnmanuelRamos) <sub>&#64;PabloEnmanuelRamos</sub> | **8** | 1 | <sub>La Habana</sub> |
 | 407 | [Zaniel García Orihuela](https://github.com/zagaro08) <sub>&#64;zagaro08</sub> | **8** | 1 | <sub>Cuba</sub> |
 | 408 | [JVLsoft LLC](https://github.com/JVLsoft) <sub>&#64;JVLsoft</sub> | **8** | 0 | <sub>Holguín, Cuba</sub> |
-| 409 | [RëXol](https://github.com/jorge990125) <sub>&#64;jorge990125</sub> | **7** | 116 | <sub>Holguín - Cuba</sub> |
+| 409 | [RëXol](https://github.com/jorge990125) <sub>&#64;jorge990125</sub> | **7** | 117 | <sub>Holguín - Cuba</sub> |
 | 410 | [Anonimo93](https://github.com/Anonimo93) <sub>&#64;Anonimo93</sub> | **7** | 53 | <sub>Cuba</sub> |
 | 411 | [Angel Labrada Massó](https://github.com/angelitolm) <sub>&#64;angelitolm</sub> | **7** | 46 | <sub>Cuba</sub> |
 | 412 | [Rafael Rubén](https://github.com/rrjorgegz) <sub>&#64;rrjorgegz</sub> | **7** | 43 | <sub>Cuba</sub> |

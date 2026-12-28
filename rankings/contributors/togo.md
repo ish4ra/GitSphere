@@ -1095,11 +1095,11 @@
 | 251 | [FawazDev](https://github.com/fawazdopo934-ctrl) <sub>&#64;fawazdopo934-ctrl</sub> | **73** | 49 | 0 | 0 | 0 |
 | 252 | [Samuel Kpassegna](https://github.com/skpassegna) <sub>&#64;skpassegna</sub> | **72** | 5 | 2 | 0 | 0 |
 | 253 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **71** | 45 | 13 | 9 | 1 |
-| 254 | [ATSOU Kodjo Hubert](https://github.com/Hubert0010) <sub>&#64;Hubert0010</sub> | **71** | 32 | 0 | 0 | 0 |
-| 255 | [Moctar K. NAMADOU](https://github.com/Kamamoctar) <sub>&#64;Kamamoctar</sub> | **70** | 66 | 0 | 0 | 0 |
-| 256 | [Hervé KAKPO](https://github.com/argherve) <sub>&#64;argherve</sub> | **70** | 62 | 1 | 0 | 0 |
-| 257 | [Jacques Wemegan](https://github.com/kokoulittle) <sub>&#64;kokoulittle</sub> | **70** | 59 | 5 | 0 | 0 |
-| 258 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **70** | 47 | 6 | 0 | 0 |
+| 254 | [Moctar K. NAMADOU](https://github.com/Kamamoctar) <sub>&#64;Kamamoctar</sub> | **70** | 66 | 0 | 0 | 0 |
+| 255 | [Hervé KAKPO](https://github.com/argherve) <sub>&#64;argherve</sub> | **70** | 62 | 1 | 0 | 0 |
+| 256 | [Jacques Wemegan](https://github.com/kokoulittle) <sub>&#64;kokoulittle</sub> | **70** | 59 | 5 | 0 | 0 |
+| 257 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **70** | 47 | 6 | 0 | 0 |
+| 258 | [ATSOU Kodjo Hubert](https://github.com/Hubert0010) <sub>&#64;Hubert0010</sub> | **69** | 31 | 0 | 0 | 0 |
 | 259 | [Amenson](https://github.com/Amenson) <sub>&#64;Amenson</sub> | **68** | 51 | 1 | 0 | 0 |
 | 260 | [Adeth](https://github.com/SethAdeth) <sub>&#64;SethAdeth</sub> | **67** | 55 | 5 | 1 | 0 |
 | 261 | [phosphataz](https://github.com/phosphataz) <sub>&#64;phosphataz</sub> | **67** | 40 | 27 | 0 | 0 |

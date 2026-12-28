@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/pbatard"><img src="https://avatars.githubusercontent.com/u/1206968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbatard"><b>Pete Batard</b></a><br><sub>&#64;pbatard</sub></td>
-<td align="right"><b>3,798</b></td>
+<td align="right"><b>3,797</b></td>
 <td align="right">64</td>
 <td><sub>Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purcell"><b>Steve Purcell</b></a><br><sub>&#64;purcell</sub></td>
-<td align="right"><b>3,276</b></td>
+<td align="right"><b>3,277</b></td>
 <td align="right">1,048</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/sfewer-r7"><img src="https://avatars.githubusercontent.com/u/122022313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfewer-r7"><b>Stephen Fewer</b></a><br><sub>&#64;sfewer-r7</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">19</td>
 <td><sub>Ireland</sub></td>
 </tr>

@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-giveaways"><b>Androz2091/discord-giveaways</b></a><br><sub>🎉 Complete framework to facilitate the creation of giveaways using discord.js</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">120</td>
 <td>JavaScript</td>
 </tr>

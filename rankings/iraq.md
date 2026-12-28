@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/en-inflectors"><b>FinNLP/en-inflectors</b></a><br><sub>📦 English inflection library for noun (plural to singular and singular to plural), verb (gerund, present &amp; past) and a…</sub></td>
 <td align="right"><b>347</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>

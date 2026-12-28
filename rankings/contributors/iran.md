@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;542k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;542k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IR.json">JSON</a>
 
 </div>
 
@@ -773,21 +773,21 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/hkalbasi"><img src="https://avatars.githubusercontent.com/u/45197576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkalbasi"><b>hkalbasi</b></a><br><sub>&#64;hkalbasi · 132 followers</sub></td>
-<td align="right"><b>899</b></td>
-<td align="right">777</td>
-<td align="right">24</td>
-<td align="right">14</td>
-<td align="right">63</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/mragetsars"><img src="https://avatars.githubusercontent.com/u/161657590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mragetsars"><b>Rastegar</b></a><br><sub>&#64;mragetsars · 33 followers</sub></td>
 <td align="right"><b>895</b></td>
 <td align="right">858</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/hkalbasi"><img src="https://avatars.githubusercontent.com/u/45197576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkalbasi"><b>hkalbasi</b></a><br><sub>&#64;hkalbasi · 132 followers</sub></td>
+<td align="right"><b>893</b></td>
+<td align="right">775</td>
+<td align="right">22</td>
+<td align="right">14</td>
+<td align="right">62</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1359,10 +1359,10 @@
 | 507 | [mehrshad](https://github.com/khakifirooz) <sub>&#64;khakifirooz</sub> | **98** | 94 | 0 | 0 | 0 |
 | 508 | [Hosein](https://github.com/H-ala) <sub>&#64;H-ala</sub> | **98** | 88 | 1 | 0 | 0 |
 | 509 | [Hossein](https://github.com/ahmadpanah) <sub>&#64;ahmadpanah</sub> | **98** | 68 | 1 | 0 | 0 |
-| 510 | [pejman hkh](https://github.com/pejman-hkh) <sub>&#64;pejman-hkh</sub> | **97** | 92 | 0 | 0 | 3 |
-| 511 | [Ehsan Heydari](https://github.com/uncogeek) <sub>&#64;uncogeek</sub> | **97** | 89 | 0 | 0 | 0 |
-| 512 | [Seyed Saeed Mohammadi](https://github.com/saeed090) <sub>&#64;saeed090</sub> | **97** | 68 | 0 | 0 | 2 |
-| 513 | [Erfan Safari](https://github.com/erfanium) <sub>&#64;erfanium</sub> | **95** | 41 | 9 | 1 | 26 |
+| 510 | [Erfan Safari](https://github.com/erfanium) <sub>&#64;erfanium</sub> | **98** | 44 | 9 | 1 | 26 |
+| 511 | [pejman hkh](https://github.com/pejman-hkh) <sub>&#64;pejman-hkh</sub> | **97** | 92 | 0 | 0 | 3 |
+| 512 | [Ehsan Heydari](https://github.com/uncogeek) <sub>&#64;uncogeek</sub> | **97** | 89 | 0 | 0 | 0 |
+| 513 | [Seyed Saeed Mohammadi](https://github.com/saeed090) <sub>&#64;saeed090</sub> | **97** | 68 | 0 | 0 | 2 |
 | 514 | [Dina](https://github.com/Dina-yazdani97) <sub>&#64;Dina-yazdani97</sub> | **94** | 87 | 0 | 0 | 1 |
 | 515 | [Taha Mousavi](https://github.com/tahamusvi) <sub>&#64;tahamusvi</sub> | **94** | 86 | 0 | 0 | 0 |
 | 516 | [Mostafa Rastegar](https://github.com/MostafaRastegar) <sub>&#64;MostafaRastegar</sub> | **94** | 81 | 5 | 0 | 0 |

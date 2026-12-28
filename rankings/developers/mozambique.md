@@ -974,7 +974,7 @@
 | 332 | [Ismael Valgy](https://github.com/LGYx2) <sub>&#64;LGYx2</sub> | **10** | 2 | <sub>Maputo, Mozambique</sub> |
 | 333 | [Mack Banze](https://github.com/Mack-Banze) <sub>&#64;Mack-Banze</sub> | **10** | 1 | <sub>Mozambique</sub> |
 | 334 | [Momed Jussub](https://github.com/momedjussub) <sub>&#64;momedjussub</sub> | **10** | 0 | <sub>Mozambique</sub> |
-| 335 | [Carsai Mozambique](https://github.com/carsaimz) <sub>&#64;carsaimz</sub> | **9** | 92 | <sub>Mozambique</sub> |
+| 335 | [Carsai Mozambique](https://github.com/carsaimz) <sub>&#64;carsaimz</sub> | **9** | 94 | <sub>Mozambique</sub> |
 | 336 | [Denilson Mucavele](https://github.com/Denilson87) <sub>&#64;Denilson87</sub> | **9** | 87 | <sub>Maputo Mozambique</sub> |
 | 337 | [Daniel Darsamo](https://github.com/DanielDarsamo) <sub>&#64;DanielDarsamo</sub> | **9** | 48 | <sub>Mozambique</sub> |
 | 338 | [Carlos Macarao](https://github.com/carlosmacarao) <sub>&#64;carlosmacarao</sub> | **9** | 47 | <sub>Beira, Mozambique</sub> |

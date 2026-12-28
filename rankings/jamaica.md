@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/CSSFontFace-Exploit"><b>ntfargo/CSSFontFace-Exploit</b></a><br><sub>WebKit CSSFontFace UAF exploit for PlayStation 4/5</sub></td>
+<td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/CSSFontFace-Exploit"><b>ntfargo/CSSFontFace-Exploit</b></a> <sub>archived</sub><br><sub>WebKit CSSFontFace UAF exploit for PlayStation 4/5</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">86</td>
 <td>JavaScript</td>

@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/RshaCuDeVidro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RshaCuDeVidro/larperCord"><b>RshaCuDeVidro/larperCord</b></a><br><sub>A native Discord client of about 100~ MB RAM, whose entire interface is a theme file.</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">29</td>
+<td align="right"><b>331</b></td>
+<td align="right">28</td>
 <td>Zig</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Shell | 5 | ██▏ | 130 | #13 <a href="https://github.com/cmd2001/build-edk2-gvtd">cmd2001/build-edk2-gvtd</a> |
 | HTML | 5 | ██▏ | 18 | #42 <a href="https://github.com/cmd2001/market.sjtu.edu.cn">cmd2001/market.sjtu.edu.cn</a> |
 | CSS | 4 | █▋ | 10 | #55 <a href="https://github.com/AlierPM/myFirstCapstoneProject">AlierPM/myFirstCapstoneProject</a> |
-| Zig | 3 | █▎ | 375 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
+| Zig | 3 | █▎ | 376 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
 | C++ | 3 | █▎ | 10 | #46 <a href="https://github.com/cmd2001/TicketSystem-2020">cmd2001/TicketSystem-2020</a> |
 | Rust | 2 | ▉ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
 | Dart | 2 | ▉ | 25 | #27 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |

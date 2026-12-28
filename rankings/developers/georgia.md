@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/ddatunashvili"><img src="https://avatars.githubusercontent.com/u/71693187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddatunashvili"><b>David Datunashvili</b></a><br><sub>&#64;ddatunashvili</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">142</td>
-<td><sub>თბილისი</sub></td>
+<td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">7</td>
+<td><sub>Batumi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">7</td>
-<td><sub>Batumi, Georgia</sub></td>
+<td><a href="https://github.com/ddatunashvili"><img src="https://avatars.githubusercontent.com/u/71693187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddatunashvili"><b>David Datunashvili</b></a><br><sub>&#64;ddatunashvili</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">143</td>
+<td><sub>თბილისი</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

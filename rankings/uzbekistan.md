@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">82</td>
+<td align="right"><b>330</b></td>
+<td align="right">83</td>
 <td>TypeScript</td>
 </tr>
 <tr>

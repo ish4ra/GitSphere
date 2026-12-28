@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">68</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/dbierer"><img src="https://avatars.githubusercontent.com/u/1141370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbierer"><b>Doug Bierer</b></a><br><sub>&#64;dbierer</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">117</td>
-<td><sub>Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/0x7b1"><img src="https://avatars.githubusercontent.com/u/2180529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x7b1"><b>Carlos R.</b></a><br><sub>&#64;0x7b1</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">0</td>
 <td><sub>phi</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/dbierer"><img src="https://avatars.githubusercontent.com/u/1141370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbierer"><b>Doug Bierer</b></a><br><sub>&#64;dbierer</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">119</td>
+<td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

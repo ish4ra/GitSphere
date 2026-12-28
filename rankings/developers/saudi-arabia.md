@@ -739,13 +739,13 @@
 | 105 | [BrCraft131313 🇸🇦](https://github.com/BrCraft131313) <sub>&#64;BrCraft131313</sub> | **124** | 21 | <sub>Saudi Arabia</sub> |
 | 106 | [Ahmed Sayed](https://github.com/Ahmed525-12) <sub>&#64;Ahmed525-12</sub> | **123** | 75 | <sub>Al Madinah Al Munawara , Saudi…</sub> |
 | 107 | [Hamoud Alhoqbani](https://github.com/alhoqbani) <sub>&#64;alhoqbani</sub> | **122** | 125 | <sub>Jeddah, Saudi Arabia</sub> |
-| 108 | [Abdullah Alhaider](https://github.com/cs4alhaider) <sub>&#64;cs4alhaider</sub> | **121** | 112 | <sub>Riyadh, Saudi Arabia</sub> |
-| 109 | [Mohamed Mostafa](https://github.com/mohamedCleanCode) <sub>&#64;mohamedCleanCode</sub> | **121** | 89 | <sub>Riyadh, Saudi Arabia</sub> |
-| 110 | [Emad Mokhtar](https://github.com/EmadMokhtar) <sub>&#64;EmadMokhtar</sub> | **120** | 112 | <sub>Saudi Arabia</sub> |
-| 111 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **118** | 150 | <sub>Riyadh SA</sub> |
-| 112 | [Bassam](https://github.com/ibaame) <sub>&#64;ibaame</sub> | **118** | 34 | <sub>Saudi Arabia</sub> |
-| 113 | [0xr2r](https://github.com/0xr2r) <sub>&#64;0xr2r</sub> | **118** | 22 | <sub>Saudi Arabia</sub> |
-| 114 | [Omar Ashraf](https://github.com/omarashrafwagih) <sub>&#64;omarashrafwagih</sub> | **118** | 20 | <sub>Saudi Arabia, Riyadh</sub> |
+| 108 | [Abdullah Alhaider](https://github.com/cs4alhaider) <sub>&#64;cs4alhaider</sub> | **122** | 112 | <sub>Riyadh, Saudi Arabia</sub> |
+| 109 | [Emad Mokhtar](https://github.com/EmadMokhtar) <sub>&#64;EmadMokhtar</sub> | **121** | 112 | <sub>Saudi Arabia</sub> |
+| 110 | [Mohamed Mostafa](https://github.com/mohamedCleanCode) <sub>&#64;mohamedCleanCode</sub> | **121** | 89 | <sub>Riyadh, Saudi Arabia</sub> |
+| 111 | [Bassam](https://github.com/ibaame) <sub>&#64;ibaame</sub> | **118** | 34 | <sub>Saudi Arabia</sub> |
+| 112 | [0xr2r](https://github.com/0xr2r) <sub>&#64;0xr2r</sub> | **118** | 22 | <sub>Saudi Arabia</sub> |
+| 113 | [Omar Ashraf](https://github.com/omarashrafwagih) <sub>&#64;omarashrafwagih</sub> | **118** | 20 | <sub>Saudi Arabia, Riyadh</sub> |
+| 114 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **117** | 153 | <sub>Riyadh SA</sub> |
 | 115 | [Heba Omar](https://github.com/Heba-WebDev) <sub>&#64;Heba-WebDev</sub> | **117** | 109 | <sub>Saudi Arabia</sub> |
 | 116 | [Abdullah Almehmadi](https://github.com/abdullaheid) <sub>&#64;abdullaheid</sub> | **117** | 0 | <sub>KSA</sub> |
 | 117 | [Saif Al-Harthi](https://github.com/saifalharthi) <sub>&#64;saifalharthi</sub> | **116** | 23 | <sub>Jeddah</sub> |

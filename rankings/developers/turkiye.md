@@ -831,15 +831,15 @@
 | 197 | [Caleb Maclennan](https://github.com/alerque) <sub>&#64;alerque</sub> | **491** | 553 | <sub>İzmir, Türkiye</sub> |
 | 198 | [Adem Duran](https://github.com/ademduran) <sub>&#64;ademduran</sub> | **489** | 7 | <sub>Türkiye, Ankara</sub> |
 | 199 | [Selim Eminoğlu](https://github.com/SelimEminoglu61) <sub>&#64;SelimEminoglu61</sub> | **487** | 21 | <sub>İzmir,Torbalı</sub> |
-| 200 | [Selim Çınar](https://github.com/SELIMCNR) <sub>&#64;SELIMCNR</sub> | **483** | 352 | <sub>Kahramanmaraş/Turkey</sub> |
-| 201 | [Enes Deniz](https://github.com/3nesdeniz) <sub>&#64;3nesdeniz</sub> | **482** | 44 | <sub>Türkiye</sub> |
+| 200 | [Enes Deniz](https://github.com/3nesdeniz) <sub>&#64;3nesdeniz</sub> | **482** | 44 | <sub>Türkiye</sub> |
+| 201 | [Selim Çınar](https://github.com/SELIMCNR) <sub>&#64;SELIMCNR</sub> | **481** | 354 | <sub>Kahramanmaraş/Turkey</sub> |
 | 202 | [Koray](https://github.com/mq1n) <sub>&#64;mq1n</sub> | **478** | 55 | <sub>Turkey</sub> |
 | 203 | [Burak Berber](https://github.com/burakberber) <sub>&#64;burakberber</sub> | **478** | 19 | <sub>izmir</sub> |
 | 204 | [Mariam Amhan](https://github.com/Mariam-amhan) <sub>&#64;Mariam-amhan</sub> | **478** | 5 | <sub>Mersin, Turkey</sub> |
 | 205 | [Abdurrahman Rajab](https://github.com/a0m0rajab) <sub>&#64;a0m0rajab</sub> | **477** | 191 | <sub>Turkey</sub> |
 | 206 | [Alp](https://github.com/alpkeskin) <sub>&#64;alpkeskin</sub> | **476** | 23 | <sub>Turkey</sub> |
 | 207 | [Varol Maksutoğlu](https://github.com/waroi) <sub>&#64;waroi</sub> | **475** | 100 | <sub>İstanbul</sub> |
-| 208 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **472** | 374 | <sub>Manisa, Turkey</sub> |
+| 208 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **473** | 374 | <sub>Manisa, Turkey</sub> |
 | 209 | [Muhammet Ali Köker](https://github.com/alikoker) <sub>&#64;alikoker</sub> | **470** | 23 | <sub>Ankara, Turkey</sub> |
 | 210 | [Mustafa KIZILTAY](https://github.com/mkiziltay) <sub>&#64;mkiziltay</sub> | **469** | 44 | <sub>Turkey</sub> |
 | 211 | [Yusuf Demirci](https://github.com/meyusufdemirci) <sub>&#64;meyusufdemirci</sub> | **468** | 25 | <sub>Istanbul, Turkey</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 167 followers.
+- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 167 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

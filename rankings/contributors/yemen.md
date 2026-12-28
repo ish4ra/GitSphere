@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 1,000</sub> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 1,000</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/MXD-K1"><img src="https://avatars.githubusercontent.com/u/185599708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MXD-K1"><b>Mohammed Al-Shugaa</b></a><br><sub>&#64;MXD-K1 · 123 followers</sub></td>
+<td><a href="https://github.com/MXD-K1"><img src="https://avatars.githubusercontent.com/u/185599708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MXD-K1"><b>Mohammed Al-Shugaa</b></a><br><sub>&#64;MXD-K1 · 121 followers</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">332</td>
 <td align="right">13</td>
@@ -1202,10 +1202,10 @@
 | 358 | [Amr AL-Hammadi](https://github.com/rovn7759) <sub>&#64;rovn7759</sub> | **60** | 52 | 0 | 0 | 0 |
 | 359 | [ابو الريش اليماني](https://github.com/usb0358616-ux) <sub>&#64;usb0358616-ux</sub> | **60** | 47 | 1 | 0 | 0 |
 | 360 | [Abdullah Al-Nahari](https://github.com/abdunahari) <sub>&#64;abdunahari</sub> | **59** | 52 | 0 | 0 | 0 |
-| 361 | [Muath Alsowadi](https://github.com/muath-ye) <sub>&#64;muath-ye</sub> | **59** | 50 | 0 | 3 | 1 |
-| 362 | [Eng Mohanned Amer](https://github.com/Mohanned-Amer) <sub>&#64;Mohanned-Amer</sub> | **59** | 42 | 4 | 0 | 0 |
-| 363 | [Abdulnasser Alkhwlany](https://github.com/ANasserkh) <sub>&#64;ANasserkh</sub> | **58** | 55 | 0 | 0 | 1 |
-| 364 | [Mohammed Nabeel Ali Taheer](https://github.com/mohammedtaheer-cs) <sub>&#64;mohammedtaheer-cs</sub> | **58** | 50 | 0 | 0 | 1 |
+| 361 | [Eng Mohanned Amer](https://github.com/Mohanned-Amer) <sub>&#64;Mohanned-Amer</sub> | **59** | 42 | 4 | 0 | 0 |
+| 362 | [Abdulnasser Alkhwlany](https://github.com/ANasserkh) <sub>&#64;ANasserkh</sub> | **58** | 55 | 0 | 0 | 1 |
+| 363 | [Mohammed Nabeel Ali Taheer](https://github.com/mohammedtaheer-cs) <sub>&#64;mohammedtaheer-cs</sub> | **58** | 50 | 0 | 0 | 1 |
+| 364 | [Muath Alsowadi](https://github.com/muath-ye) <sub>&#64;muath-ye</sub> | **58** | 49 | 0 | 3 | 1 |
 | 365 | [Basheer Adel](https://github.com/Basheer009) <sub>&#64;Basheer009</sub> | **58** | 47 | 6 | 0 | 0 |
 | 366 | [mohammed bandar](https://github.com/EngYemen21) <sub>&#64;EngYemen21</sub> | **57** | 50 | 0 | 0 | 0 |
 | 367 | [Yasser Abdo Saed](https://github.com/yasserabdosaed) <sub>&#64;yasserabdosaed</sub> | **57** | 49 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,307 of 1,732 discovered developers (425 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 130 of 131 in round 1.
+- **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

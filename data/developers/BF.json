@@ -13,8 +13,8 @@
   {"rank":4,"id":"U_kgDOBk0mdw","login":"Heathclifffs","name":"Yipene Harold BASSOLE","url":"https://github.com/Heathclifffs","avatarUrl":"https://avatars.githubusercontent.com/u/105719415?s=80&v=4","followers":164,"publicRepos":25,"location":"BURKINA FASO","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":5,"id":"MDQ6VXNlcjI0NzIxODEz","login":"ammarsalahi","name":"Ammar Salahi","url":"https://github.com/ammarsalahi","avatarUrl":"https://avatars.githubusercontent.com/u/24721813?s=80&v=4","followers":162,"publicRepos":35,"location":"Guilan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"},
   {"rank":6,"id":"MDQ6VXNlcjIyODg5OQ==","login":"ninjaparade","name":"Ninja","url":"https://github.com/ninjaparade","avatarUrl":"https://avatars.githubusercontent.com/u/228899?s=80&v=4","followers":152,"publicRepos":79,"location":"Near you.","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"},
-  {"rank":7,"id":"U_kgDOB1CjEw","login":"codebadolo","name":"Badolo Geofroy","url":"https://github.com/codebadolo","avatarUrl":"https://avatars.githubusercontent.com/u/122725139?s=80&v=4","followers":119,"publicRepos":165,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
-  {"rank":8,"id":"U_kgDOCjI_Tg","login":"Y4NN777","name":"Ragnang-Newende Yanis Axel DABO","url":"https://github.com/Y4NN777","avatarUrl":"https://avatars.githubusercontent.com/u/171065166?s=80&v=4","followers":117,"publicRepos":65,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
+  {"rank":7,"id":"U_kgDOB1CjEw","login":"codebadolo","name":"Badolo Geofroy","url":"https://github.com/codebadolo","avatarUrl":"https://avatars.githubusercontent.com/u/122725139?s=80&v=4","followers":119,"publicRepos":165,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":8,"id":"U_kgDOCjI_Tg","login":"Y4NN777","name":"Ragnang-Newende Yanis Axel DABO","url":"https://github.com/Y4NN777","avatarUrl":"https://avatars.githubusercontent.com/u/171065166?s=80&v=4","followers":118,"publicRepos":65,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":9,"id":"MDQ6VXNlcjQwMzAzMzI2","login":"faso-dev","name":"Clovis S.J Onadja","url":"https://github.com/faso-dev","avatarUrl":"https://avatars.githubusercontent.com/u/40303326?s=80&v=4","followers":104,"publicRepos":131,"location":"Burkina-Faso,Ouagadougou","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":10,"id":"MDQ6VXNlcjQwMDAyOTI5","login":"adamako","name":"Adama KO","url":"https://github.com/adamako","avatarUrl":"https://avatars.githubusercontent.com/u/40002929?s=80&v=4","followers":103,"publicRepos":89,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":11,"id":"U_kgDOBj8rjw","login":"honokini","name":"KINI Biè Honoré","url":"https://github.com/honokini","avatarUrl":"https://avatars.githubusercontent.com/u/104803215?s=80&v=4","followers":102,"publicRepos":26,"location":"Burkina Faso(Bobo-Dioulasso)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEvfaLA","login":"nadegemillogo","name":"Nadège Millogo","url":"https://github.com/nadegemillogo","avatarUrl":"https://avatars.githubusercontent.com/u/318233132?s=80&v=4","followers":0,"publicRepos":0,"location":"Ouagadougou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjU5MTc4MjYz","login":"nascentafrica","name":null,"url":"https://github.com/nascentafrica","avatarUrl":"https://avatars.githubusercontent.com/u/59178263?s=80&v=4","followers":0,"publicRepos":0,"location":"Ouagadougou, Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "34d03a2cf3d127ab",
-"updatedAt": "2026-12-28T01:16:00.796Z",
+"contentHash": "b2769233be0b5046",
+"updatedAt": "2026-12-28T02:44:16.891Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T01:16:00.796Z"
+"generatedAt": "2026-12-28T02:44:16.891Z"
 }

@@ -332,24 +332,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncalveshigino"><b>Gonçalves Higino</b></a><br><sub>&#64;goncalveshigino</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">111</td>
+<td><sub>Angola-Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/jsilva23"><img src="https://avatars.githubusercontent.com/u/60812100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsilva23"><b>José da Silva</b></a><br><sub>&#64;jsilva23</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">80</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/france00mf"><img src="https://avatars.githubusercontent.com/u/45715924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/france00mf"><b>France!</b></a><br><sub>&#64;france00mf</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">77</td>
 <td><sub>Angola, África</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/goncalveshigino"><img src="https://avatars.githubusercontent.com/u/62660875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goncalveshigino"><b>Gonçalves Higino</b></a><br><sub>&#64;goncalveshigino</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">111</td>
-<td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,336 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 50 of 134 in round 1.
+- **Location discovery:** term 53 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

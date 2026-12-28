@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/mhadiahmed"><img src="https://avatars.githubusercontent.com/u/18582430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhadiahmed"><b>Mhadi Ahmed</b></a><br><sub>&#64;mhadiahmed</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><sub>sudan</sub></td>
 </tr>
 <tr>
@@ -234,16 +234,16 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/asimsharf"><img src="https://avatars.githubusercontent.com/u/19869586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimsharf"><b>Asim Abdelgadir</b></a><br><sub>&#64;asimsharf</sub></td>
+<td><a href="https://github.com/HajMo"><img src="https://avatars.githubusercontent.com/u/50548630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HajMo"><b>Mohamed Elhaj</b></a><br><sub>&#64;HajMo</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">132</td>
+<td align="right">34</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/HajMo"><img src="https://avatars.githubusercontent.com/u/50548630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HajMo"><b>Mohamed Elhaj</b></a><br><sub>&#64;HajMo</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">34</td>
+<td><a href="https://github.com/asimsharf"><img src="https://avatars.githubusercontent.com/u/19869586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimsharf"><b>Asim Abdelgadir</b></a><br><sub>&#64;asimsharf</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">132</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>

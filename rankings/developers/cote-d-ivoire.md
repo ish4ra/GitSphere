@@ -878,7 +878,7 @@
 | 244 | [Karamoko Moussa](https://github.com/MoussaKm) <sub>&#64;MoussaKm</sub> | **9** | 1 | <sub>Abidjan</sub> |
 | 245 | [ADZASU KOFFI DAVID](https://github.com/davtechci2) <sub>&#64;davtechci2</sub> | **9** | 0 | <sub>Côte d&#39;ivoire, Abidjan</sub> |
 | 246 | [Hosein](https://github.com/Hoseinbadrlo) <sub>&#64;Hoseinbadrlo</sub> | **9** | 0 | <sub>Zanzan</sub> |
-| 247 | [Patrick N&#39;DRI](https://github.com/nionsisre) <sub>&#64;nionsisre</sub> | **8** | 303 | <sub>Côte d&#39;Ivoire</sub> |
+| 247 | [Patrick N&#39;DRI](https://github.com/nionsisre) <sub>&#64;nionsisre</sub> | **8** | 305 | <sub>Côte d&#39;Ivoire</sub> |
 | 248 | [Patrick Dagouaga](https://github.com/pentest225) <sub>&#64;pentest225</sub> | **8** | 100 | <sub>Abidjan</sub> |
 | 249 | [Al Moustapha](https://github.com/AlMoustapha01) <sub>&#64;AlMoustapha01</sub> | **8** | 56 | <sub>Cocody, Abidjan, Côte d&#39;Ivoire</sub> |
 | 250 | [N&#39;GUESSAN Omaël](https://github.com/omaelnguessan) <sub>&#64;omaelnguessan</sub> | **8** | 56 | <sub>Abidjan</sub> |

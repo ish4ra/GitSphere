@@ -752,10 +752,10 @@
 | 118 | [Andrej Naumovski](https://github.com/andrej-naumovski) <sub>&#64;andrej-naumovski</sub> | **30** | 22 | <sub>Skopje</sub> |
 | 119 | [Gligor Gudjevski](https://github.com/gudgl) <sub>&#64;gudgl</sub> | **30** | 7 | <sub>Skopje, Macedonia</sub> |
 | 120 | [Ivan Zindl](https://github.com/izindl) <sub>&#64;izindl</sub> | **30** | 2 | <sub>Skopje</sub> |
-| 121 | [Omer Tairi](https://github.com/omertairi04) <sub>&#64;omertairi04</sub> | **29** | 74 | <sub>Kumanovo , North Macedonia</sub> |
-| 122 | [Filip Gavrilovski](https://github.com/gavro081) <sub>&#64;gavro081</sub> | **29** | 25 | <sub>Skopje, North Macedonia</sub> |
-| 123 | [Egecan Akıncıoğlu](https://github.com/egecanakincioglu) <sub>&#64;egecanakincioglu</sub> | **29** | 16 | <sub>Macedonia, Tetovo</sub> |
-| 124 | [Zero Science Lab](https://github.com/zeroscience) <sub>&#64;zeroscience</sub> | **29** | 12 | <sub>Macedonia</sub> |
+| 121 | [Filip Gavrilovski](https://github.com/gavro081) <sub>&#64;gavro081</sub> | **29** | 25 | <sub>Skopje, North Macedonia</sub> |
+| 122 | [Egecan Akıncıoğlu](https://github.com/egecanakincioglu) <sub>&#64;egecanakincioglu</sub> | **29** | 16 | <sub>Macedonia, Tetovo</sub> |
+| 123 | [Zero Science Lab](https://github.com/zeroscience) <sub>&#64;zeroscience</sub> | **29** | 12 | <sub>Macedonia</sub> |
+| 124 | [Omer Tairi](https://github.com/omertairi04) <sub>&#64;omertairi04</sub> | **28** | 74 | <sub>Kumanovo , North Macedonia</sub> |
 | 125 | [Kristijan Gjoshev](https://github.com/Crypter) <sub>&#64;Crypter</sub> | **28** | 53 | <sub>Skopje, Macedonia</sub> |
 | 126 | [Boris Barbulovski](https://github.com/bokic) <sub>&#64;bokic</sub> | **28** | 52 | <sub>North Macedonia</sub> |
 | 127 | [Haled Odat](https://github.com/HalidOdat) <sub>&#64;HalidOdat</sub> | **28** | 38 | <sub>North Macedonia</sub> |
