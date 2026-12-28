@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/Visgean"><img src="https://avatars.githubusercontent.com/u/193832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Visgean"><b>martin</b></a><br><sub>&#64;Visgean</sub></td>
 <td align="right"><b>313</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><sub>Prague</sub></td>
 </tr>
 <tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/Crauzer"><img src="https://avatars.githubusercontent.com/u/18646077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crauzer"><b>Crauzer</b></a><br><sub>&#64;Crauzer</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">73</td>
 <td><sub>Prague, Czechia</sub></td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/awibox"><img src="https://avatars.githubusercontent.com/u/1931010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awibox"><b>Andrei Arkhipov</b></a><br><sub>&#64;awibox</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>292</b></td>
 <td align="right">39</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

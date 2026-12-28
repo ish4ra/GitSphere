@@ -38,7 +38,7 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>119,194</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>119,193</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/54322854?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rafaballerini"><b>Rafaella Ballerini</b></a> <sub>&#64;rafaballerini</sub> | <b>60,176</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/4248081?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/filipedeschamps"><b>Filipe Deschamps</b></a> <sub>&#64;filipedeschamps</sub> | <b>40,800</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/2254731?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/diego3g"><b>Diego Fernandes</b></a> <sub>&#64;diego3g</sub> | <b>32,770</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |

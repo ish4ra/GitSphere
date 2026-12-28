@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/gasangw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers"><b>gasangw/NestJS-Interview-Questions-And-Answers</b></a><br><sub>This repository aims to be a comprehensive resource for NestJS developers preparing for interviews. Whether you&#39;re a be…</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">48</td>
 <td>—</td>
 </tr>
@@ -740,7 +740,7 @@
 | Kotlin | 4 | █▏ | 203 | #22 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | HTML | 3 | ▊ | 98 | #31 <a href="https://github.com/mugisha1555/Aeon-Flux-DeepSeek">mugisha1555/Aeon-Flux-DeepSeek</a> |
 | PHP | 3 | ▊ | 64 | #57 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
-| No language detected | 2 | ▌ | 216 | #15 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
+| No language detected | 2 | ▌ | 215 | #15 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | Go | 2 | ▌ | 99 | #26 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #29 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
 | C | 2 | ▌ | 44 | #71 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |

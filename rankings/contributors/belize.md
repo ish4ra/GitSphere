@@ -359,21 +359,21 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Dmartinbz"><img src="https://avatars.githubusercontent.com/u/70300963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmartinbz"><b>Devan Martinez</b></a><br><sub>&#64;Dmartinbz · 4 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">13</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/amodevinc"><img src="https://avatars.githubusercontent.com/u/100158968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amodevinc"><b>Alain Morris</b></a><br><sub>&#64;amodevinc · 4 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">18</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Dmartinbz"><img src="https://avatars.githubusercontent.com/u/70300963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmartinbz"><b>Devan Martinez</b></a><br><sub>&#64;Dmartinbz · 4 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">12</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">40</td>

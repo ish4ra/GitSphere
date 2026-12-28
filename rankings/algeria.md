@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/Python-Scripts"><b>bing0o/Python-Scripts</b></a><br><sub>Collection of Python Scripts</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">73</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/bash_scripting"><b>bing0o/bash&#95;scripting</b></a><br><sub>bash scripting thing!</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">65</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/bing0o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bing0o/Python-Scripts"><b>bing0o/Python-Scripts</b></a><br><sub>Collection of Python Scripts</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">73</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>

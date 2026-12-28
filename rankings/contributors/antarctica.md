@@ -1025,10 +1025,10 @@
 | 189 | [Caleb H](https://github.com/PenguinWizard) <sub>&#64;PenguinWizard</sub> | **31** | 29 | 0 | 0 | 0 |
 | 190 | [snoooder](https://github.com/snoood) <sub>&#64;snoood</sub> | **31** | 27 | 1 | 0 | 0 |
 | 191 | [Chad Pablo](https://github.com/chadPablo) <sub>&#64;chadPablo</sub> | **31** | 26 | 1 | 0 | 0 |
-| 192 | [Daniel Zhao](https://github.com/P-nguin) <sub>&#64;P-nguin</sub> | **30** | 28 | 0 | 0 | 0 |
-| 193 | [hOoman](https://github.com/samueldee-oss) <sub>&#64;samueldee-oss</sub> | **30** | 17 | 11 | 0 | 0 |
-| 194 | [thegoldeniceberg](https://github.com/Evergreen-Tomato) <sub>&#64;Evergreen-Tomato</sub> | **29** | 27 | 0 | 0 | 0 |
-| 195 | [CuteTux](https://github.com/cutetux) <sub>&#64;cutetux</sub> | **29** | 5 | 4 | 0 | 4 |
+| 192 | [hOoman](https://github.com/samueldee-oss) <sub>&#64;samueldee-oss</sub> | **30** | 17 | 11 | 0 | 0 |
+| 193 | [thegoldeniceberg](https://github.com/Evergreen-Tomato) <sub>&#64;Evergreen-Tomato</sub> | **29** | 27 | 0 | 0 | 0 |
+| 194 | [CuteTux](https://github.com/cutetux) <sub>&#64;cutetux</sub> | **29** | 5 | 4 | 0 | 4 |
+| 195 | [Daniel Zhao](https://github.com/P-nguin) <sub>&#64;P-nguin</sub> | **27** | 25 | 0 | 0 | 0 |
 | 196 | [JuanCruz](https://github.com/JuanCruzmx) <sub>&#64;JuanCruzmx</sub> | **27** | 25 | 0 | 0 | 0 |
 | 197 | [Evgeny](https://github.com/TakashiNord) <sub>&#64;TakashiNord</sub> | **26** | 26 | 0 | 0 | 0 |
 | 198 | [firsalmon](https://github.com/firsalmon) <sub>&#64;firsalmon</sub> | **26** | 24 | 0 | 0 | 0 |
@@ -1069,11 +1069,11 @@
 | 233 | [Christian Nordahl](https://github.com/SugeWorks) <sub>&#64;SugeWorks</sub> | **19** | 13 | 0 | 0 | 0 |
 | 234 | [ANUP KOIRALA](https://github.com/AnupKoirala0) <sub>&#64;AnupKoirala0</sub> | **19** | 12 | 0 | 0 | 0 |
 | 235 | [RyuS](https://github.com/GravityRyu) <sub>&#64;GravityRyu</sub> | **19** | 12 | 1 | 0 | 0 |
-| 236 | [arzo](https://github.com/arzolinux) <sub>&#64;arzolinux</sub> | **19** | 11 | 0 | 0 | 0 |
-| 237 | [ИOƧAႱ•U⅃◄](https://github.com/lujason01) <sub>&#64;lujason01</sub> | **18** | 17 | 0 | 0 | 0 |
-| 238 | [JahonCao](https://github.com/caojiahaocode) <sub>&#64;caojiahaocode</sub> | **18** | 17 | 0 | 0 | 0 |
-| 239 | [Spaghetti Sauce](https://github.com/spaghettisauxe) <sub>&#64;spaghettisauxe</sub> | **18** | 15 | 0 | 0 | 0 |
-| 240 | [nefemnin](https://github.com/sovmeyingo) <sub>&#64;sovmeyingo</sub> | **18** | 15 | 0 | 0 | 0 |
+| 236 | [ИOƧAႱ•U⅃◄](https://github.com/lujason01) <sub>&#64;lujason01</sub> | **18** | 17 | 0 | 0 | 0 |
+| 237 | [JahonCao](https://github.com/caojiahaocode) <sub>&#64;caojiahaocode</sub> | **18** | 17 | 0 | 0 | 0 |
+| 238 | [Spaghetti Sauce](https://github.com/spaghettisauxe) <sub>&#64;spaghettisauxe</sub> | **18** | 15 | 0 | 0 | 0 |
+| 239 | [nefemnin](https://github.com/sovmeyingo) <sub>&#64;sovmeyingo</sub> | **18** | 15 | 0 | 0 | 0 |
+| 240 | [arzo](https://github.com/arzolinux) <sub>&#64;arzolinux</sub> | **18** | 11 | 0 | 0 | 0 |
 | 241 | [Brokk](https://github.com/statecouncil) <sub>&#64;statecouncil</sub> | **17** | 17 | 0 | 0 | 0 |
 | 242 | [Zander Felder](https://github.com/Feishankai) <sub>&#64;Feishankai</sub> | **17** | 14 | 0 | 0 | 0 |
 | 243 | [deadcafebabe](https://github.com/deadcafebabe) <sub>&#64;deadcafebabe</sub> | **17** | 13 | 0 | 0 | 0 |

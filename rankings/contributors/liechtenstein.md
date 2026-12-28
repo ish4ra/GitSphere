@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/AHaldner"><img src="https://avatars.githubusercontent.com/u/88372994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHaldner"><b>Andrin Haldner</b></a><br><sub>&#64;AHaldner · 5 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">102</td>
+<td align="right">17</td>
+<td align="right">2</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/d0dge-dev"><img src="https://avatars.githubusercontent.com/u/82679714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d0dge-dev"><b>David</b></a><br><sub>&#64;d0dge-dev · 6 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">124</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/AHaldner"><img src="https://avatars.githubusercontent.com/u/88372994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHaldner"><b>Andrin Haldner</b></a><br><sub>&#64;AHaldner · 5 followers</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">99</td>
-<td align="right">16</td>
-<td align="right">1</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -260,20 +260,20 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/tinatsina"><img src="https://avatars.githubusercontent.com/u/44028673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinatsina"><b>Tinaye - 天籁</b></a><br><sub>&#64;tinatsina · 22 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">49</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/ironwallet-admin"><img src="https://avatars.githubusercontent.com/u/111350030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ironwallet-admin"><b>IronWallet-admin</b></a><br><sub>&#64;ironwallet-admin · 7 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">49</td>
 <td align="right">7</td>
 <td align="right">7</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/tinatsina"><img src="https://avatars.githubusercontent.com/u/44028673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinatsina"><b>Tinaye - 天籁</b></a><br><sub>&#64;tinatsina · 22 followers</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">48</td>
+<td align="right">6</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -305,15 +305,6 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 14 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">32</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/ColinFrick"><img src="https://avatars.githubusercontent.com/u/5517677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColinFrick"><b>Colin Frick</b></a><br><sub>&#64;ColinFrick · 20 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">17</td>
@@ -322,13 +313,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Isla-Nublar"><img src="https://avatars.githubusercontent.com/u/87873220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Isla-Nublar"><b>Isla&#95;Nublar</b></a><br><sub>&#64;Isla-Nublar · 3 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 14 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -960,8 +960,8 @@
 | 6 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **58** | #6 |
 | 7 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **46** | #9 |
 | 8 | [Felix Jankowski](https://github.com/FeeJai) <sub>&#64;FeeJai</sub> | **23** | #11 |
-| 9 | [Raphael Seiler](https://github.com/Raphael-Seiler) <sub>&#64;Raphael-Seiler</sub> | **17** | #20 |
-| 10 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **16** | #19 |
+| 9 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **17** | #18 |
+| 10 | [Raphael Seiler](https://github.com/Raphael-Seiler) <sub>&#64;Raphael-Seiler</sub> | **17** | #20 |
 
 </details>
 
@@ -975,11 +975,11 @@
 | 🥉 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **101** | #9 |
 | 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
 | 5 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **8** | #12 |
-| 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #28 |
+| 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #27 |
 | 7 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **2** | #3 |
 | 8 | [anon.li](https://github.com/anondotli) <sub>&#64;anondotli</sub> | **2** | #6 |
-| 9 | [Wilhelm Fritsche](https://github.com/SubmitCode) <sub>&#64;SubmitCode</sub> | **2** | #44 |
-| 10 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **1** | #19 |
+| 9 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **2** | #18 |
+| 10 | [Wilhelm Fritsche](https://github.com/SubmitCode) <sub>&#64;SubmitCode</sub> | **2** | #44 |
 
 </details>
 

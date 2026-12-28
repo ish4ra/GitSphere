@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,916</b></td>
+<td align="right"><b>21,917</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Martin322s"><img src="https://avatars.githubusercontent.com/u/117728421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martin322s"><b>Martin Sofroniev</b></a><br><sub>&#64;Martin322s</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">112</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

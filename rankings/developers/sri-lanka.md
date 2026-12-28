@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/nisalgunawardhana"><img src="https://avatars.githubusercontent.com/u/127661397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisalgunawardhana"><b>Nisal Gunawardhana</b></a><br><sub>&#64;nisalgunawardhana</sub></td>
-<td align="right"><b>1,248</b></td>
+<td align="right"><b>1,249</b></td>
 <td align="right">66</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">2</td>
+<td><sub>SRI LANKA</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/machinelearningzuu"><img src="https://avatars.githubusercontent.com/u/41842488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/machinelearningzuu"><b>Isuru Alagiyawanna</b></a><br><sub>&#64;machinelearningzuu</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">239</td>
 <td><sub>colombo, srilanka</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">2</td>
-<td><sub>SRI LANKA</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
+<td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
 <td align="right"><b>314</b></td>
-<td align="right">28</td>
-<td><sub>Sri Lanka</sub></td>
+<td align="right">139</td>
+<td><sub>Matara, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
+<td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
 <td align="right"><b>313</b></td>
-<td align="right">139</td>
-<td><sub>Matara, Sri Lanka</sub></td>
+<td align="right">28</td>
+<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -737,18 +737,18 @@
 | 103 | [Asger Hautop Drewsen](https://github.com/tyilo) <sub>&#64;tyilo</sub> | **322** | 340 | <sub>Aarhus, Denmark</sub> |
 | 104 | [Simon Strandgaard](https://github.com/neoneye) <sub>&#64;neoneye</sub> | **322** | 240 | <sub>Copenhagen - Denmark</sub> |
 | 105 | [Kristoffer Strube](https://github.com/KristofferStrube) <sub>&#64;KristofferStrube</sub> | **319** | 86 | <sub>Aarhus, Denmark</sub> |
-| 106 | [Søren Fuglede Jørgensen](https://github.com/fuglede) <sub>&#64;fuglede</sub> | **317** | 27 | <sub>Denmark</sub> |
-| 107 | [Johan Rosenkilde](https://github.com/johanrosenkilde) <sub>&#64;johanrosenkilde</sub> | **317** | 9 | <sub>Copenhagen, Denmark</sub> |
-| 108 | [Alexander Hansen Færøy](https://github.com/ahf) <sub>&#64;ahf</sub> | **316** | 77 | <sub>Copenhagen, Denmark</sub> |
-| 109 | [Mick Hansen](https://github.com/mickhansen) <sub>&#64;mickhansen</sub> | **316** | 25 | <sub>Copenhagen, Denmark</sub> |
-| 110 | [Christian Bager Bach Houmann](https://github.com/chhoumann) <sub>&#64;chhoumann</sub> | **315** | 90 | <sub>Aalborg, DK</sub> |
-| 111 | [Simon Klee](https://github.com/simonklee) <sub>&#64;simonklee</sub> | **312** | 119 | <sub>Copenhagen</sub> |
+| 106 | [Simon Klee](https://github.com/simonklee) <sub>&#64;simonklee</sub> | **317** | 119 | <sub>Copenhagen</sub> |
+| 107 | [Søren Fuglede Jørgensen](https://github.com/fuglede) <sub>&#64;fuglede</sub> | **317** | 27 | <sub>Denmark</sub> |
+| 108 | [Johan Rosenkilde](https://github.com/johanrosenkilde) <sub>&#64;johanrosenkilde</sub> | **317** | 10 | <sub>Copenhagen, Denmark</sub> |
+| 109 | [Alexander Hansen Færøy](https://github.com/ahf) <sub>&#64;ahf</sub> | **316** | 77 | <sub>Copenhagen, Denmark</sub> |
+| 110 | [Mick Hansen](https://github.com/mickhansen) <sub>&#64;mickhansen</sub> | **316** | 25 | <sub>Copenhagen, Denmark</sub> |
+| 111 | [Christian Bager Bach Houmann](https://github.com/chhoumann) <sub>&#64;chhoumann</sub> | **315** | 90 | <sub>Aalborg, DK</sub> |
 | 112 | [Kristian Mandrup](https://github.com/kristianmandrup) <sub>&#64;kristianmandrup</sub> | **310** | 1,360 | <sub>Copenhagen</sub> |
 | 113 | [Murat Kilic](https://github.com/muratkilic1978) <sub>&#64;muratkilic1978</sub> | **309** | 416 | <sub>Denmark</sub> |
 | 114 | [Andreas Refsgaard](https://github.com/AndreasRef) <sub>&#64;AndreasRef</sub> | **308** | 45 | <sub>Copenhagen</sub> |
 | 115 | [wodx](https://github.com/wodxgod) <sub>&#64;wodxgod</sub> | **305** | 10 | <sub>Denmark</sub> |
 | 116 | [Mads Møller Schrøder](https://github.com/viezel) <sub>&#64;viezel</sub> | **302** | 102 | <sub>Copenhagen, Denmark</sub> |
-| 117 | [Ilya Kashnitsky](https://github.com/ikashnitsky) <sub>&#64;ikashnitsky</sub> | **299** | 79 | <sub>Copenhagen</sub> |
+| 117 | [Ilya Kashnitsky](https://github.com/ikashnitsky) <sub>&#64;ikashnitsky</sub> | **298** | 79 | <sub>Copenhagen</sub> |
 | 118 | [Christian Winther](https://github.com/jippi) <sub>&#64;jippi</sub> | **297** | 103 | <sub>Copenhagen, Denmark</sub> |
 | 119 | [Nikita](https://github.com/nikitapryymak) <sub>&#64;nikitapryymak</sub> | **294** | 27 | <sub>Copenhagen 🇩🇰</sub> |
 | 120 | [Linda Lawton](https://github.com/LindaLawton) <sub>&#64;LindaLawton</sub> | **288** | 62 | <sub>Denmark, Aalborg</sub> |

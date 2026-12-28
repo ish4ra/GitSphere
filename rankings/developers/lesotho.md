@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/KabeloLebitsa"><img src="https://avatars.githubusercontent.com/u/114739922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KabeloLebitsa"><b>Kabelo Lebitsa</b></a><br><sub>&#64;KabeloLebitsa</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><sub>Lesotho,Maseru,Roma</sub></td>
 </tr>
 <tr>

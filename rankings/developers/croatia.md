@@ -753,10 +753,10 @@
 | 119 | [Ratimir Matana](https://github.com/ratimir-matana) <sub>&#64;ratimir-matana</sub> | **79** | 11 | <sub>Zagreb, Croatia</sub> |
 | 120 | [Zdravko Curic](https://github.com/zcuric) <sub>&#64;zcuric</sub> | **78** | 63 | <sub>Split, Croatia</sub> |
 | 121 | [Ivan Ficko](https://github.com/DynamicsNinja) <sub>&#64;DynamicsNinja</sub> | **78** | 53 | <sub>Zagreb, Croatia</sub> |
-| 122 | [Nikola](https://github.com/jurkovic-nikola) <sub>&#64;jurkovic-nikola</sub> | **77** | 11 | <sub>Croatia</sub> |
-| 123 | [Saša Barišić](https://github.com/sbarisic) <sub>&#64;sbarisic</sub> | **76** | 158 | <sub>Bjelovar, Croatia</sub> |
-| 124 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **76** | 67 | <sub>Zagreb, Croatia</sub> |
-| 125 | [Aljosa Mohorovic](https://github.com/aljosa) <sub>&#64;aljosa</sub> | **76** | 15 | <sub>Zagreb, Croatia</sub> |
+| 122 | [Aljosa Mohorovic](https://github.com/aljosa) <sub>&#64;aljosa</sub> | **77** | 15 | <sub>Zagreb, Croatia</sub> |
+| 123 | [Nikola](https://github.com/jurkovic-nikola) <sub>&#64;jurkovic-nikola</sub> | **77** | 11 | <sub>Croatia</sub> |
+| 124 | [Saša Barišić](https://github.com/sbarisic) <sub>&#64;sbarisic</sub> | **76** | 158 | <sub>Bjelovar, Croatia</sub> |
+| 125 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **76** | 67 | <sub>Zagreb, Croatia</sub> |
 | 126 | [Daniel Bratulić](https://github.com/danchyy) <sub>&#64;danchyy</sub> | **75** | 22 | <sub>Croatia</sub> |
 | 127 | [Marin Peko](https://github.com/m-peko) <sub>&#64;m-peko</sub> | **74** | 17 | <sub>Croatia</sub> |
 | 128 | [Filip Krajcar](https://github.com/fkrajcar) <sub>&#64;fkrajcar</sub> | **74** | 9 | <sub>Croatia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,188 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,180 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

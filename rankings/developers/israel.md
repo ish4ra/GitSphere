@@ -523,14 +523,14 @@
 <td align="right">72</td>
 <td><a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexei-led"><b>Alexei Ledenev</b></a><br><sub>&#64;alexei-led</sub></td>
 <td align="right"><b>303</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/adamcohenhillel"><img src="https://avatars.githubusercontent.com/u/633840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamcohenhillel"><b>Adam Cohen Hillel</b></a><br><sub>&#64;adamcohenhillel</sub></td>
 <td align="right"><b>294</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>San Francisco &lt;&gt; Israel</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

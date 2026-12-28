@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/DevCoreXOfficial"><img src="https://avatars.githubusercontent.com/u/153128408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevCoreXOfficial"><b>DevCoreX</b></a><br><sub>&#64;DevCoreXOfficial</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">6</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,318 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 4 of 117 in round 1.
+- **Location discovery:** term 7 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

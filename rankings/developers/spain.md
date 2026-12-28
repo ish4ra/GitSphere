@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/six2dez"><img src="https://avatars.githubusercontent.com/u/24670991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/six2dez"><b>six2dez</b></a><br><sub>&#64;six2dez</sub></td>
-<td align="right"><b>2,665</b></td>
+<td align="right"><b>2,664</b></td>
 <td align="right">98</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -958,8 +958,8 @@
 | 316 | [Sergi Almar](https://github.com/salmar) <sub>&#64;salmar</sub> | **329** | 31 | <sub>Barcelona, Spain</sub> |
 | 317 | [Paula Derrenger](https://github.com/pderrenger) <sub>&#64;pderrenger</sub> | **329** | 6 | <sub>Madrid, Spain</sub> |
 | 318 | [Dominic Clifton](https://github.com/hydra) <sub>&#64;hydra</sub> | **328** | 99 | <sub>Malaga, Spain</sub> |
-| 319 | [Irene RODRIGUEZ RODRIGUEZ](https://github.com/irenerodriguezrod) <sub>&#64;irenerodriguezrod</sub> | **328** | 16 | <sub>Ourense, Galicia, Spain</sub> |
-| 320 | [Felix Ableitner](https://github.com/Nutomic) <sub>&#64;Nutomic</sub> | **327** | 59 | <sub>Spain</sub> |
+| 319 | [Felix Ableitner](https://github.com/Nutomic) <sub>&#64;Nutomic</sub> | **327** | 59 | <sub>Spain</sub> |
+| 320 | [Irene RODRIGUEZ RODRIGUEZ](https://github.com/irenerodriguezrod) <sub>&#64;irenerodriguezrod</sub> | **327** | 16 | <sub>Ourense, Galicia, Spain</sub> |
 | 321 | [Miguel Molina](https://github.com/erizocosmico) <sub>&#64;erizocosmico</sub> | **326** | 267 | <sub>Spain</sub> |
 | 322 | [Jack Vanlightly](https://github.com/Vanlightly) <sub>&#64;Vanlightly</sub> | **326** | 42 | <sub>Barcelona, Spain</sub> |
 | 323 | [Salvador Gomez](https://github.com/sgolivernet) <sub>&#64;sgolivernet</sub> | **325** | 8 | <sub>Spain</sub> |
@@ -967,7 +967,7 @@
 | 325 | [Rafael Caixeta](https://github.com/Caixetadev) <sub>&#64;Caixetadev</sub> | **324** | 54 | <sub>Sama, Astúrias, Espanha</sub> |
 | 326 | [Luis Geniole](https://github.com/librity) <sub>&#64;librity</sub> | **322** | 231 | <sub>Málaga, España</sub> |
 | 327 | [Sam Codes](https://github.com/sammy007-debug) <sub>&#64;sammy007-debug</sub> | **321** | 51 | <sub>Spain</sub> |
-| 328 | [javi santana](https://github.com/javisantana) <sub>&#64;javisantana</sub> | **320** | 98 | <sub>Madrid</sub> |
+| 328 | [javi santana](https://github.com/javisantana) <sub>&#64;javisantana</sub> | **320** | 99 | <sub>Madrid</sub> |
 | 329 | [Niki Vazou](https://github.com/nikivazou) <sub>&#64;nikivazou</sub> | **320** | 60 | <sub>Madrid</sub> |
 | 330 | [Marta Gómez Macías](https://github.com/mgmacias95) <sub>&#64;mgmacias95</sub> | **320** | 57 | <sub>Malaga, Spain</sub> |
 | 331 | [Txus](https://github.com/txus) <sub>&#64;txus</sub> | **319** | 146 | <sub>Spain</sub> |
@@ -993,9 +993,9 @@
 | 351 | [Bruno Paulino](https://github.com/brunojppb) <sub>&#64;brunojppb</sub> | **306** | 271 | <sub>Barcelona, Spain</sub> |
 | 352 | [Victor Bolinches](https://github.com/vicboma1) <sub>&#64;vicboma1</sub> | **305** | 350 | <sub>Spain - Valencia</sub> |
 | 353 | [Pablo Castellano](https://github.com/PabloCastellano) <sub>&#64;PabloCastellano</sub> | **305** | 294 | <sub>Nomad around Spain</sub> |
-| 354 | [Alex Gryzlov](https://github.com/clayrat) <sub>&#64;clayrat</sub> | **304** | 201 | <sub>Madrid</sub> |
-| 355 | [Héctor Molinero Fernández](https://github.com/hectorm) <sub>&#64;hectorm</sub> | **304** | 93 | <sub>Madrid, Spain</sub> |
-| 356 | [bst04](https://github.com/bst04) <sub>&#64;bst04</sub> | **304** | 24 | <sub>Barcelona, Spain</sub> |
+| 354 | [bst04](https://github.com/bst04) <sub>&#64;bst04</sub> | **305** | 24 | <sub>Barcelona, Spain</sub> |
+| 355 | [Alex Gryzlov](https://github.com/clayrat) <sub>&#64;clayrat</sub> | **304** | 201 | <sub>Madrid</sub> |
+| 356 | [Héctor Molinero Fernández](https://github.com/hectorm) <sub>&#64;hectorm</sub> | **304** | 93 | <sub>Madrid, Spain</sub> |
 | 357 | [Alex Fernández](https://github.com/alexfernandez) <sub>&#64;alexfernandez</sub> | **303** | 87 | <sub>Madrid, Spain</sub> |
 | 358 | [Néstor Soriano](https://github.com/Konamiman) <sub>&#64;Konamiman</sub> | **303** | 55 | <sub>Palma de Mallorca, Spain</sub> |
 | 359 | [Architect&#95;D4d](https://github.com/Jaypsmall) <sub>&#64;Jaypsmall</sub> | **303** | 40 | <sub>España</sub> |
@@ -1006,8 +1006,8 @@
 | 364 | [Miguel Araujo](https://github.com/maraujop) <sub>&#64;maraujop</sub> | **298** | 73 | <sub>Madrid, Spain</sub> |
 | 365 | [Onesait Platform Community](https://github.com/onesaitplatform) <sub>&#64;onesaitplatform</sub> | **298** | 56 | <sub>Spain</sub> |
 | 366 | [Wout](https://github.com/wout) <sub>&#64;wout</sub> | **297** | 250 | <sub>Spain</sub> |
-| 367 | [René Romero](https://github.com/ReneGRomCodes) <sub>&#64;ReneGRomCodes</sub> | **296** | 19 | <sub>Spain</sub> |
-| 368 | [Israel Blancas](https://github.com/iblancasa) <sub>&#64;iblancasa</sub> | **294** | 214 | <sub>Granada, Andalucía, Spain</sub> |
+| 367 | [René Romero](https://github.com/ReneGRomCodes) <sub>&#64;ReneGRomCodes</sub> | **295** | 19 | <sub>Spain</sub> |
+| 368 | [Israel Blancas](https://github.com/iblancasa) <sub>&#64;iblancasa</sub> | **294** | 215 | <sub>Granada, Andalucía, Spain</sub> |
 | 369 | [Luis M. Gallardo D.](https://github.com/lgallard) <sub>&#64;lgallard</sub> | **294** | 22 | <sub>Spain</sub> |
 | 370 | [Marc Morera](https://github.com/mmoreram) <sub>&#64;mmoreram</sub> | **293** | 37 | <sub>Barcelona, Catalonia</sub> |
 | 371 | [Ricardo Galli](https://github.com/gallir) <sub>&#64;gallir</sub> | **292** | 44 | <sub>Palma de Mallorca, Spain</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

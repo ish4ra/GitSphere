@@ -794,14 +794,14 @@
 | 160 | [Mikk Mihkel Nurges](https://github.com/rebing) <sub>&#64;rebing</sub> | **67** | 12 | <sub>Estonia</sub> |
 | 161 | [Sander Soots](https://github.com/sala91) <sub>&#64;sala91</sub> | **67** | 7 | <sub>Tallinn, Estonia</sub> |
 | 162 | [Ini Etienam](https://github.com/ietienam) <sub>&#64;ietienam</sub> | **66** | 74 | <sub>Tallinn, Estonia</sub> |
-| 163 | [Gbemi Kadri](https://github.com/KadriGbemi) <sub>&#64;KadriGbemi</sub> | **66** | 22 | <sub>Tallinn, Estonia</sub> |
-| 164 | [Maido Käära](https://github.com/v3rm0n) <sub>&#64;v3rm0n</sub> | **66** | 0 | <sub>Tallinn</sub> |
-| 165 | [Ilja Livenson](https://github.com/livenson) <sub>&#64;livenson</sub> | **65** | 98 | <sub>Estonia</sub> |
-| 166 | [Ismail Dogan](https://github.com/dogaanismail) <sub>&#64;dogaanismail</sub> | **65** | 74 | <sub>Estonia/Tallinn</sub> |
-| 167 | [Evgeny Zborovsky](https://github.com/yuv4ik) <sub>&#64;yuv4ik</sub> | **65** | 36 | <sub>Estonia</sub> |
-| 168 | [Henri Normak](https://github.com/henrinormak) <sub>&#64;henrinormak</sub> | **65** | 24 | <sub>Estonia, Tallinn</sub> |
-| 169 | [Carl-Robert Linnupuu](https://github.com/carlrobertoh) <sub>&#64;carlrobertoh</sub> | **65** | 7 | <sub>Estonia</sub> |
-| 170 | [Nyabsi](https://github.com/Nyabsi) <sub>&#64;Nyabsi</sub> | **64** | 58 | <sub>Sauna</sub> |
+| 163 | [Nyabsi](https://github.com/Nyabsi) <sub>&#64;Nyabsi</sub> | **66** | 58 | <sub>Sauna</sub> |
+| 164 | [Gbemi Kadri](https://github.com/KadriGbemi) <sub>&#64;KadriGbemi</sub> | **66** | 22 | <sub>Tallinn, Estonia</sub> |
+| 165 | [Maido Käära](https://github.com/v3rm0n) <sub>&#64;v3rm0n</sub> | **66** | 0 | <sub>Tallinn</sub> |
+| 166 | [Ilja Livenson](https://github.com/livenson) <sub>&#64;livenson</sub> | **65** | 98 | <sub>Estonia</sub> |
+| 167 | [Ismail Dogan](https://github.com/dogaanismail) <sub>&#64;dogaanismail</sub> | **65** | 74 | <sub>Estonia/Tallinn</sub> |
+| 168 | [Evgeny Zborovsky](https://github.com/yuv4ik) <sub>&#64;yuv4ik</sub> | **65** | 36 | <sub>Estonia</sub> |
+| 169 | [Henri Normak](https://github.com/henrinormak) <sub>&#64;henrinormak</sub> | **65** | 24 | <sub>Estonia, Tallinn</sub> |
+| 170 | [Carl-Robert Linnupuu](https://github.com/carlrobertoh) <sub>&#64;carlrobertoh</sub> | **65** | 7 | <sub>Estonia</sub> |
 | 171 | [Tadas Talaikis](https://github.com/talaikis) <sub>&#64;talaikis</sub> | **64** | 32 | <sub>Estonia</sub> |
 | 172 | [RocketAPI](https://github.com/rocketapi-io) <sub>&#64;rocketapi-io</sub> | **64** | 2 | <sub>Estonia</sub> |
 | 173 | [Katrin](https://github.com/Katrin-AI-br) <sub>&#64;Katrin-AI-br</sub> | **64** | 0 | <sub>Tallinn, Estonia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,041 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 47 of 142 in round 1.
+- Organizations are excluded. 2,042 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 50 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

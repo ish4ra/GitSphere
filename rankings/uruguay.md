@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/matifandy8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matifandy8/NeoBrutalismCSS"><b>matifandy8/NeoBrutalismCSS</b></a><br><sub>NeoBrutalismCSS - Minimalist CSS Library</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">12</td>
 <td>SCSS</td>
 </tr>
@@ -743,7 +743,7 @@
 | No language detected | 3 | █▍ | 1.3k | #19 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
 | HTML | 3 | █▍ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
 | Jupyter Notebook | 2 | ▉ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
-| C++ | 2 | ▉ | 860 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
+| C++ | 2 | ▉ | 861 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
 | Kotlin | 2 | ▉ | 406 | #69 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Clojure | 2 | ▉ | 365 | #85 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
 | Dart | 1 | ▌ | 1.4k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
@@ -753,7 +753,7 @@
 | Perl | 1 | ▌ | 258 | #61 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
 | Groovy | 1 | ▌ | 208 | #76 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
 | Assembly | 1 | ▌ | 195 | #83 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
-| SCSS | 1 | ▌ | 190 | #84 <a href="https://github.com/matifandy8/NeoBrutalismCSS">matifandy8/NeoBrutalismCSS</a> |
+| SCSS | 1 | ▌ | 189 | #84 <a href="https://github.com/matifandy8/NeoBrutalismCSS">matifandy8/NeoBrutalismCSS</a> |
 | Objective-C | 1 | ▌ | 182 | #86 <a href="https://github.com/jeremangnr/JNKeychain">jeremangnr/JNKeychain</a> |
 | C | 1 | ▌ | 179 | #87 <a href="https://github.com/Lowercases/tcprstat">Lowercases/tcprstat</a> |
 | Go | 1 | ▌ | 179 | #88 <a href="https://github.com/pote/philote">pote/philote</a> |

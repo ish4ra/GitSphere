@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/AD0791"><img src="https://avatars.githubusercontent.com/u/32604741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AD0791"><b>Alexandro Disla</b></a><br><sub>&#64;AD0791 · 37 followers</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">204</td>
+<td align="right"><b>278</b></td>
+<td align="right">201</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">50</td>
@@ -314,27 +314,27 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/clarensromeus"><img src="https://avatars.githubusercontent.com/u/108362048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarensromeus"><b>Romeus Clarens</b></a><br><sub>&#64;clarensromeus · 10 followers</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">106</td>
+<td><a href="https://github.com/roodjinocherilus"><img src="https://avatars.githubusercontent.com/u/24461671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roodjinocherilus"><b>Roodjino Cherilus</b></a><br><sub>&#64;roodjinocherilus · 14 followers</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">132</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/roodjinocherilus"><img src="https://avatars.githubusercontent.com/u/24461671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roodjinocherilus"><b>Roodjino Cherilus</b></a><br><sub>&#64;roodjinocherilus · 14 followers</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">127</td>
+<td><a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkenley"><b>Kenley Jean</b></a><br><sub>&#64;jkenley · 84 followers</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">133</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/jkenley"><img src="https://avatars.githubusercontent.com/u/8725648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkenley"><b>Kenley Jean</b></a><br><sub>&#64;jkenley · 85 followers</sub></td>
+<td><a href="https://github.com/clarensromeus"><img src="https://avatars.githubusercontent.com/u/108362048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarensromeus"><b>Romeus Clarens</b></a><br><sub>&#64;clarensromeus · 10 followers</sub></td>
 <td align="right"><b>135</b></td>
-<td align="right">133</td>
+<td align="right">102</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/DEVPRIMIS"><img src="https://avatars.githubusercontent.com/u/210495525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVPRIMIS"><b>DsPrimis</b></a><br><sub>&#64;DEVPRIMIS · 319 followers</sub></td>
+<td><a href="https://github.com/DEVPRIMIS"><img src="https://avatars.githubusercontent.com/u/210495525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVPRIMIS"><b>DsPrimis</b></a><br><sub>&#64;DEVPRIMIS · 318 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">43</td>
 <td align="right">0</td>

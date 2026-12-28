@@ -188,10 +188,10 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/wilsonwolf"><img src="https://avatars.githubusercontent.com/u/9029443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonwolf"><b>wilsonwolf</b></a><br><sub>&#64;wilsonwolf · 5 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">29</td>
-<td align="right">2</td>
+<td><a href="https://github.com/KingNeyme"><img src="https://avatars.githubusercontent.com/u/127268675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingNeyme"><b>Nehemiah Monrose</b></a><br><sub>&#64;KingNeyme · 0 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">39</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -206,10 +206,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/KingNeyme"><img src="https://avatars.githubusercontent.com/u/127268675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingNeyme"><b>Nehemiah Monrose</b></a><br><sub>&#64;KingNeyme · 0 followers</sub></td>
+<td><a href="https://github.com/wilsonwolf"><img src="https://avatars.githubusercontent.com/u/9029443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonwolf"><b>wilsonwolf</b></a><br><sub>&#64;wilsonwolf · 5 followers</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">35</td>
-<td align="right">1</td>
+<td align="right">29</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -780,7 +780,7 @@
 | 6 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #18 |
 | 7 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **6** | #14 |
 | 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #17 |
-| 9 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **2** | #19 |
+| 9 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **2** | #21 |
 | 10 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **1** | #7 |
 
 </details>

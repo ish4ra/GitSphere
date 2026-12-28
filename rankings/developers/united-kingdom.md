@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nilbuild"><img src="https://avatars.githubusercontent.com/u/4921183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a><br><sub>&#64;nilbuild</sub></td>
-<td align="right"><b>41,714</b></td>
+<td align="right"><b>41,715</b></td>
 <td align="right">125</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/samuelcolvin"><img src="https://avatars.githubusercontent.com/u/4039449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelcolvin"><b>Samuel Colvin</b></a><br><sub>&#64;samuelcolvin</sub></td>
-<td align="right"><b>6,818</b></td>
+<td align="right"><b>6,819</b></td>
 <td align="right">318</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/matryer"><img src="https://avatars.githubusercontent.com/u/101659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matryer"><b>Mat Ryer</b></a><br><sub>&#64;matryer</sub></td>
-<td align="right"><b>4,168</b></td>
+<td align="right"><b>4,167</b></td>
 <td align="right">114</td>
 <td><sub>London</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/TryCatchLearn"><img src="https://avatars.githubusercontent.com/u/31762828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TryCatchLearn"><b>Neil Cummings</b></a><br><sub>&#64;TryCatchLearn</sub></td>
-<td align="right"><b>3,158</b></td>
+<td align="right"><b>3,157</b></td>
 <td align="right">61</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -747,7 +747,7 @@
 | 113 | [Dan Harrin](https://github.com/danharrin) <sub>&#64;danharrin</sub> | **2,058** | 11 | <sub>Cardiff, UK</sub> |
 | 114 | [Ben Trevett](https://github.com/bentrevett) <sub>&#64;bentrevett</sub> | **2,051** | 74 | <sub>UK</sub> |
 | 115 | [Sam Aaron](https://github.com/samaaron) <sub>&#64;samaaron</sub> | **2,050** | 122 | <sub>Sheffield, UK</sub> |
-| 116 | [Kadi Kraman](https://github.com/kadikraman) <sub>&#64;kadikraman</sub> | **2,043** | 119 | <sub>London</sub> |
+| 116 | [Kadi Kraman](https://github.com/kadikraman) <sub>&#64;kadikraman</sub> | **2,044** | 119 | <sub>London</sub> |
 | 117 | [Ben {chmark} Adams](https://github.com/benaadams) <sub>&#64;benaadams</sub> | **2,033** | 216 | <sub>Nottingham, UK</sub> |
 | 118 | [Pengly](https://github.com/NotAFlightRisk) <sub>&#64;NotAFlightRisk</sub> | **2,025** | 118 | <sub>Essex, UK</sub> |
 | 119 | [Karl Hadwen](https://github.com/karlhadwen) <sub>&#64;karlhadwen</sub> | **1,996** | 34 | <sub>Leeds, UK</sub> |

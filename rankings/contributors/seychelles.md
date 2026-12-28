@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/jyqalan"><img src="https://avatars.githubusercontent.com/u/7675267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyqalan"><b>Dan Fu</b></a><br><sub>&#64;jyqalan · 1 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/imprezahost"><img src="https://avatars.githubusercontent.com/u/45517946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imprezahost"><b>Impreza Host</b></a><br><sub>&#64;imprezahost · 3 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
@@ -223,7 +232,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/seychellesnationalmun"><img src="https://avatars.githubusercontent.com/u/344410469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seychellesnationalmun"><b>Seychelles National MUN</b></a><br><sub>&#64;seychellesnationalmun · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/ebooNick"><img src="https://avatars.githubusercontent.com/u/159126615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebooNick"><b>ebooNick</b></a><br><sub>&#64;ebooNick · 1 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Infinit001"><img src="https://avatars.githubusercontent.com/u/109748224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Infinit001"><b>Gabriel</b></a><br><sub>&#64;Infinit001 · 3 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/rsinon"><img src="https://avatars.githubusercontent.com/u/185381060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsinon"><b>Rudy Sinon</b></a><br><sub>&#64;rsinon · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
@@ -259,19 +268,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/eoea"><img src="https://avatars.githubusercontent.com/u/59754250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eoea"><b>Emile Antat</b></a><br><sub>&#64;eoea · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/jyqalan"><img src="https://avatars.githubusercontent.com/u/7675267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyqalan"><b>Dan Fu</b></a><br><sub>&#64;jyqalan · 1 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -528,7 +528,7 @@
 | 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
 | 7 | [Tyler Nicholas](https://github.com/chairmanoftheboardeg) <sub>&#64;chairmanoftheboardeg</sub> | **4** | #1 |
 | 8 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **3** | #19 |
-| 9 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #22 |
+| 9 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #23 |
 | 10 | [Seychelles](https://github.com/SeychellesDev) <sub>&#64;SeychellesDev</sub> | **2** | #3 |
 
 </details>
@@ -556,7 +556,7 @@
 | 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #19 |
 | 6 | [nidhogg-1](https://github.com/nidhogg-1) <sub>&#64;nidhogg-1</sub> | **4** | #37 |
 | 7 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
-| 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **2** | #22 |
+| 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **2** | #23 |
 | 9 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **1** | #34 |
 | 10 | [Sebastian Michalowski](https://github.com/smichalowski) <sub>&#64;smichalowski</sub> | **1** | #39 |
 

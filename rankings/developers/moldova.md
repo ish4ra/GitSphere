@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -750,13 +750,13 @@
 | 116 | [Calin](https://github.com/cdiacon) <sub>&#64;cdiacon</sub> | **25** | 16 | <sub>Moldova</sub> |
 | 117 | [Vladislav Siumbeli](https://github.com/WhoSV) <sub>&#64;WhoSV</sub> | **25** | 1 | <sub>Chisinau, Moldova</sub> |
 | 118 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **24** | 62 | <sub>Moldova</sub> |
-| 119 | [Igor Clemencov](https://github.com/clemencov) <sub>&#64;clemencov</sub> | **24** | 17 | <sub>Moldova, Chisinau</sub> |
-| 120 | [ivanm696](https://github.com/ivanm696) <sub>&#64;ivanm696</sub> | **23** | 157 | <sub>Moldova</sub> |
-| 121 | [Badarau Petru](https://github.com/smart--petea) <sub>&#64;smart--petea</sub> | **23** | 137 | <sub>Republic of Moldova, Balti</sub> |
-| 122 | [Constantin Lungu](https://github.com/nemesis) <sub>&#64;nemesis</sub> | **23** | 51 | <sub>Moldova, Republic Of</sub> |
-| 123 | [Stojoc Vladimir](https://github.com/tokyo-s) <sub>&#64;tokyo-s</sub> | **23** | 43 | <sub>Chisinau, Moldova</sub> |
-| 124 | [Maxim Bîrcu](https://github.com/maximbircu) <sub>&#64;maximbircu</sub> | **23** | 32 | <sub>Moldova, Chisinau</sub> |
-| 125 | [Ilya Ghirici](https://github.com/Ilya-Gh) <sub>&#64;Ilya-Gh</sub> | **23** | 19 | <sub>Moldova</sub> |
+| 119 | [ivanm696](https://github.com/ivanm696) <sub>&#64;ivanm696</sub> | **23** | 157 | <sub>Moldova</sub> |
+| 120 | [Badarau Petru](https://github.com/smart--petea) <sub>&#64;smart--petea</sub> | **23** | 137 | <sub>Republic of Moldova, Balti</sub> |
+| 121 | [Constantin Lungu](https://github.com/nemesis) <sub>&#64;nemesis</sub> | **23** | 51 | <sub>Moldova, Republic Of</sub> |
+| 122 | [Stojoc Vladimir](https://github.com/tokyo-s) <sub>&#64;tokyo-s</sub> | **23** | 43 | <sub>Chisinau, Moldova</sub> |
+| 123 | [Maxim Bîrcu](https://github.com/maximbircu) <sub>&#64;maximbircu</sub> | **23** | 32 | <sub>Moldova, Chisinau</sub> |
+| 124 | [Ilya Ghirici](https://github.com/Ilya-Gh) <sub>&#64;Ilya-Gh</sub> | **23** | 19 | <sub>Moldova</sub> |
+| 125 | [Igor Clemencov](https://github.com/clemencov) <sub>&#64;clemencov</sub> | **23** | 17 | <sub>Moldova, Chisinau</sub> |
 | 126 | [Artur Spatari](https://github.com/aspatari) <sub>&#64;aspatari</sub> | **23** | 16 | <sub>Republic of Moldova</sub> |
 | 127 | [Galina](https://github.com/galinapush) <sub>&#64;galinapush</sub> | **23** | 1 | <sub>Moldova</sub> |
 | 128 | [Alex Metreniuc](https://github.com/metreniuk) <sub>&#64;metreniuk</sub> | **22** | 66 | <sub>Republic of Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,745 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,737 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 120 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

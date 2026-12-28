@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/iiiyu"><img src="https://avatars.githubusercontent.com/u/1130144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiiyu"><b>Ewan Xiao</b></a><br><sub>&#64;iiiyu</sub></td>
 <td align="right"><b>324</b></td>
-<td align="right">137</td>
+<td align="right">138</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/passcod"><img src="https://avatars.githubusercontent.com/u/155787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/passcod"><b>Félix Saparelli</b></a><br><sub>&#64;passcod</sub></td>
 <td align="right"><b>318</b></td>
-<td align="right">299</td>
+<td align="right">300</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/jwulf"><img src="https://avatars.githubusercontent.com/u/406975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jwulf"><b>Josh Wulf</b></a><br><sub>&#64;jwulf</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">454</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,385 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

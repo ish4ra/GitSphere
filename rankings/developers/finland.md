@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/alexjungaalto"><img src="https://avatars.githubusercontent.com/u/33456069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexjungaalto"><b>Alex Jung</b></a><br><sub>&#64;alexjungaalto</sub></td>
 <td align="right"><b>326</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Espoo</sub></td>
 </tr>
 <tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

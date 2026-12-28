@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [KINO](https://github.com/HViktorTsoi) <sub>&#64;HViktorTsoi</sub> | **324** | 79 | <sub>Hong Kong</sub> |
-| 102 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **323** | 223 | <sub>Hong Kong</sub> |
+| 102 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **323** | 226 | <sub>Hong Kong</sub> |
 | 103 | [Ilmari Heikkinen](https://github.com/kig) <sub>&#64;kig</sub> | **323** | 116 | <sub>Hong Kong</sub> |
 | 104 | [Rui Xu](https://github.com/Xrvitd) <sub>&#64;Xrvitd</sub> | **323** | 39 | <sub>Hong Kong</sub> |
 | 105 | [Jay Jijie Chen](https://github.com/jijiechen) <sub>&#64;jijiechen</sub> | **320** | 114 | <sub>Hong Kong</sub> |
@@ -752,9 +752,9 @@
 | 118 | [Robert Gabriel Jakabosky](https://github.com/Neopallium) <sub>&#64;Neopallium</sub> | **296** | 107 | <sub>Hong Kong</sub> |
 | 119 | [Junsong Chen](https://github.com/lawrence-cj) <sub>&#64;lawrence-cj</sub> | **296** | 30 | <sub>Hong Kong, SAR</sub> |
 | 120 | [BennyKok](https://github.com/BennyKok) <sub>&#64;BennyKok</sub> | **294** | 66 | <sub>HongKong</sub> |
-| 121 | [Bo Dai](https://github.com/doubledaibo) <sub>&#64;doubledaibo</sub> | **294** | 24 | <sub>Hong Kong</sub> |
-| 122 | [Ruibang Luo](https://github.com/aquaskyline) <sub>&#64;aquaskyline</sub> | **293** | 16 | <sub>Hong Kong</sub> |
-| 123 | [Mofarigano](https://github.com/ThreshoLdnnis) <sub>&#64;ThreshoLdnnis</sub> | **291** | 52 | <sub>Hong Kong</sub> |
+| 121 | [Mofarigano](https://github.com/ThreshoLdnnis) <sub>&#64;ThreshoLdnnis</sub> | **294** | 56 | <sub>Hong Kong</sub> |
+| 122 | [Bo Dai](https://github.com/doubledaibo) <sub>&#64;doubledaibo</sub> | **294** | 24 | <sub>Hong Kong</sub> |
+| 123 | [Ruibang Luo](https://github.com/aquaskyline) <sub>&#64;aquaskyline</sub> | **293** | 16 | <sub>Hong Kong</sub> |
 | 124 | [PEMapModder](https://github.com/PEMapModder) <sub>&#64;PEMapModder</sub> | **290** | 69 | <sub>Hong Kong</sub> |
 | 125 | [Huan Yin](https://github.com/HuanYin94) <sub>&#64;HuanYin94</sub> | **289** | 58 | <sub>Hong Kong SAR</sub> |
 | 126 | [MakerJackie](https://github.com/makerjackie) <sub>&#64;makerjackie</sub> | **288** | 187 | <sub>Hongkong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

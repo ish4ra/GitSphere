@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/samccone"><img src="https://avatars.githubusercontent.com/u/883126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samccone"><b>Sam Saccone</b></a><br><sub>&#64;samccone · 2,264 followers</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">53</td>
+<td align="right">27</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Deng-Goch"><img src="https://avatars.githubusercontent.com/u/173347835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deng-Goch"><b>Deng Goch</b></a><br><sub>&#64;Deng-Goch · 2 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">83</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Joshua2108-dev"><img src="https://avatars.githubusercontent.com/u/319206212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshua2108-dev"><b>Joshua Justin</b></a><br><sub>&#64;Joshua2108-dev · 0 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">56</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/mathyeoyel"><img src="https://avatars.githubusercontent.com/u/103266724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathyeoyel"><b>Mathew Yelose</b></a><br><sub>&#64;mathyeoyel · 8 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">84</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Andrew-1992"><img src="https://avatars.githubusercontent.com/u/224121789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrew-1992"><b>Omol</b></a><br><sub>&#64;Andrew-1992 · 1 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">62</td>
@@ -313,21 +322,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/cholkany"><img src="https://avatars.githubusercontent.com/u/73144638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholkany"><b>Digital</b></a><br><sub>&#64;cholkany · 17 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">55</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/samccone"><img src="https://avatars.githubusercontent.com/u/883126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samccone"><b>Sam Saccone</b></a><br><sub>&#64;samccone · 2,264 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">42</td>
-<td align="right">19</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1022,7 +1022,7 @@
 | 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **161** | #12 |
 | 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **84** | #7 |
 | 5 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #10 |
-| 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #34 |
+| 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **27** | #29 |
 | 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #4 |
 | 8 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #24 |
 | 9 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #27 |
@@ -1039,7 +1039,7 @@
 | 🥈 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #10 |
 | 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **3** | #7 |
 | 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **2** | #12 |
-| 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #34 |
+| 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #29 |
 | 6 | [Riak Isaac](https://github.com/riakizo) <sub>&#64;riakizo</sub> | **1** | #99 |
 | 7 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #126 |
 

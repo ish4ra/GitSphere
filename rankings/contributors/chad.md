@@ -351,15 +351,15 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdelkerim516"><b>ABDEL&#95;ABBO</b></a><br><sub>&#64;Abdelkerim516 · 124 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">20</td>
+<td align="right"><b>40</b></td>
+<td align="right">17</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/mouazmikail"><img src="https://avatars.githubusercontent.com/u/45897030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouazmikail"><b>Mikail</b></a><br><sub>&#64;mouazmikail · 5 followers</sub></td>
+<td><a href="https://github.com/mouazmikail"><img src="https://avatars.githubusercontent.com/u/45897030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouazmikail"><b>Mikail</b></a><br><sub>&#64;mouazmikail · 6 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">33</td>
 <td align="right">0</td>
@@ -368,18 +368,18 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/ernestpayang"><img src="https://avatars.githubusercontent.com/u/101984164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestpayang"><b>HOUSSOUBE PAYANG Ernest</b></a><br><sub>&#64;ernestpayang · 4 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/leScythekill"><img src="https://avatars.githubusercontent.com/u/72173884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leScythekill"><b>leScythekill</b></a><br><sub>&#64;leScythekill · 4 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/leScythekill"><img src="https://avatars.githubusercontent.com/u/72173884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leScythekill"><b>leScythekill</b></a><br><sub>&#64;leScythekill · 4 followers</sub></td>
+<td><a href="https://github.com/ernestpayang"><img src="https://avatars.githubusercontent.com/u/101984164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestpayang"><b>HOUSSOUBE PAYANG Ernest</b></a><br><sub>&#64;ernestpayang · 4 followers</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">29</td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -468,7 +468,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/djonzoumbek"><img src="https://avatars.githubusercontent.com/u/101951918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonzoumbek"><b>Kamis Laybé Djonzoumbé</b></a><br><sub>&#64;djonzoumbek · 5 followers</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>

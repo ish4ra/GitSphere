@@ -449,18 +449,18 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/soulmouctar"><img src="https://avatars.githubusercontent.com/u/20794515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulmouctar"><b>Souleymane Mouctar Diallo</b></a><br><sub>&#64;soulmouctar · 6 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/pathtoscience"><img src="https://avatars.githubusercontent.com/u/38759509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pathtoscience"><b>&#64;MFoula&#95;LY</b></a><br><sub>&#64;pathtoscience · 1 followers</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/pathtoscience"><img src="https://avatars.githubusercontent.com/u/38759509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pathtoscience"><b>&#64;MFoula&#95;LY</b></a><br><sub>&#64;pathtoscience · 1 followers</sub></td>
+<td><a href="https://github.com/soulmouctar"><img src="https://avatars.githubusercontent.com/u/20794515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulmouctar"><b>Souleymane Mouctar Diallo</b></a><br><sub>&#64;soulmouctar · 6 followers</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">59</td>
+<td align="right">53</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

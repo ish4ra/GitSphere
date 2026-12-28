@@ -1326,15 +1326,15 @@
 | 676 | [AVOCE S. Grégoire](https://github.com/avocegregoire-10) <sub>&#64;avocegregoire-10</sub> | **1** | 20 | <sub>Abomey-Calavi, Benin</sub> |
 | 677 | [DRAMANE Hamzath](https://github.com/Anjorin007) <sub>&#64;Anjorin007</sub> | **1** | 19 | <sub>Cotonou, Bénin</sub> |
 | 678 | [Auscence KANHONOU](https://github.com/AUSCENCE) <sub>&#64;AUSCENCE</sub> | **1** | 19 | <sub>Bénin Abomey-calavi</sub> |
-| 679 | [Adeno](https://github.com/OLOUGO) <sub>&#64;OLOUGO</sub> | **1** | 19 | <sub>Benin Abomey-Calavi</sub> |
-| 680 | [Charbel HOUNZA](https://github.com/Charbel0202) <sub>&#64;Charbel0202</sub> | **1** | 18 | <sub>Abomey Calavi</sub> |
-| 681 | [Christella DEKADJEVI](https://github.com/christella333) <sub>&#64;christella333</sub> | **1** | 18 | <sub>Benin</sub> |
-| 682 | [Prudence Dieudonné Assogba](https://github.com/jprud67) <sub>&#64;jprud67</sub> | **1** | 18 | <sub>Benin, cotonou</sub> |
-| 683 | [Mounirou](https://github.com/Mounirou12) <sub>&#64;Mounirou12</sub> | **1** | 18 | <sub>Cotonou</sub> |
-| 684 | [Ridwane Nico](https://github.com/Ridwane777) <sub>&#64;Ridwane777</sub> | **1** | 18 | <sub>Benin</sub> |
-| 685 | [Fleurian CAPO-CHICHI](https://github.com/sylfleur) <sub>&#64;sylfleur</sub> | **1** | 18 | <sub>Cotonou, Bénin</sub> |
-| 686 | [Affoukou Dossou Ossan Prosper Charmel](https://github.com/Charmel7) <sub>&#64;Charmel7</sub> | **1** | 17 | <sub>Benin</sub> |
-| 687 | [harmo](https://github.com/harmo912) <sub>&#64;harmo912</sub> | **1** | 17 | <sub>Cotonou, Bénin</sub> |
+| 679 | [harmo](https://github.com/harmo912) <sub>&#64;harmo912</sub> | **1** | 19 | <sub>Cotonou, Bénin</sub> |
+| 680 | [Adeno](https://github.com/OLOUGO) <sub>&#64;OLOUGO</sub> | **1** | 19 | <sub>Benin Abomey-Calavi</sub> |
+| 681 | [Charbel HOUNZA](https://github.com/Charbel0202) <sub>&#64;Charbel0202</sub> | **1** | 18 | <sub>Abomey Calavi</sub> |
+| 682 | [Christella DEKADJEVI](https://github.com/christella333) <sub>&#64;christella333</sub> | **1** | 18 | <sub>Benin</sub> |
+| 683 | [Prudence Dieudonné Assogba](https://github.com/jprud67) <sub>&#64;jprud67</sub> | **1** | 18 | <sub>Benin, cotonou</sub> |
+| 684 | [Mounirou](https://github.com/Mounirou12) <sub>&#64;Mounirou12</sub> | **1** | 18 | <sub>Cotonou</sub> |
+| 685 | [Ridwane Nico](https://github.com/Ridwane777) <sub>&#64;Ridwane777</sub> | **1** | 18 | <sub>Benin</sub> |
+| 686 | [Fleurian CAPO-CHICHI](https://github.com/sylfleur) <sub>&#64;sylfleur</sub> | **1** | 18 | <sub>Cotonou, Bénin</sub> |
+| 687 | [Affoukou Dossou Ossan Prosper Charmel](https://github.com/Charmel7) <sub>&#64;Charmel7</sub> | **1** | 17 | <sub>Benin</sub> |
 | 688 | [LaryDev](https://github.com/LaryDev-360) <sub>&#64;LaryDev-360</sub> | **1** | 17 | <sub>Benin</sub> |
 | 689 | [AHOUANSOU Maurice](https://github.com/Ahouans84) <sub>&#64;Ahouans84</sub> | **1** | 16 | <sub>Cotonou, Benin</sub> |
 | 690 | [HOUNMENOU Ricardo Angelo](https://github.com/bl4ck-w0lf-project) <sub>&#64;bl4ck-w0lf-project</sub> | **1** | 16 | <sub>BENIN / Porto-Novo</sub> |
@@ -1619,13 +1619,13 @@
 | 961 | [HESSANON](https://github.com/Hsnjim) <sub>&#64;Hsnjim</sub> | **0** | 18 | <sub>Cotonou Benin</sub> |
 | 962 | [AKM](https://github.com/pnj6s5yx96-a11y) <sub>&#64;pnj6s5yx96-a11y</sub> | **0** | 18 | <sub>Cotonou</sub> |
 | 963 | [Tchango Ayodele Barthelemy](https://github.com/Ayode290) <sub>&#64;Ayode290</sub> | **0** | 17 | <sub>Benin</sub> |
-| 964 | [Ekeru Onyeka James](https://github.com/Ekeru-jay) <sub>&#64;Ekeru-jay</sub> | **0** | 17 | <sub>Benin</sub> |
-| 965 | [MOUSSA TOURE](https://github.com/Hachi100) <sub>&#64;Hachi100</sub> | **0** | 17 | <sub>rue 200, Cotonou</sub> |
-| 966 | [Aden Miguil](https://github.com/miguil) <sub>&#64;miguil</sub> | **0** | 17 | <sub>Cotonou, Bénin</sub> |
-| 967 | [Akim Yannick IBIKUNLE](https://github.com/moroti) <sub>&#64;moroti</sub> | **0** | 17 | <sub>Cotonou, Benin</sub> |
-| 968 | [Samuel ETEKA](https://github.com/Samuel1-dev) <sub>&#64;Samuel1-dev</sub> | **0** | 17 | <sub>Cotonou Abomey Calavi</sub> |
-| 969 | [Narcisse Assogba](https://github.com/adn05) <sub>&#64;adn05</sub> | **0** | 16 | <sub>Cotonou, Benin</sub> |
-| 970 | [DANGNIVO Cafu Gilles Stéfan](https://github.com/DGN-droid) <sub>&#64;DGN-droid</sub> | **0** | 16 | <sub>Bénin , Cotonou</sub> |
+| 964 | [DANGNIVO Cafu Gilles Stéfan](https://github.com/DGN-droid) <sub>&#64;DGN-droid</sub> | **0** | 17 | <sub>Bénin , Cotonou</sub> |
+| 965 | [Ekeru Onyeka James](https://github.com/Ekeru-jay) <sub>&#64;Ekeru-jay</sub> | **0** | 17 | <sub>Benin</sub> |
+| 966 | [MOUSSA TOURE](https://github.com/Hachi100) <sub>&#64;Hachi100</sub> | **0** | 17 | <sub>rue 200, Cotonou</sub> |
+| 967 | [Aden Miguil](https://github.com/miguil) <sub>&#64;miguil</sub> | **0** | 17 | <sub>Cotonou, Bénin</sub> |
+| 968 | [Akim Yannick IBIKUNLE](https://github.com/moroti) <sub>&#64;moroti</sub> | **0** | 17 | <sub>Cotonou, Benin</sub> |
+| 969 | [Samuel ETEKA](https://github.com/Samuel1-dev) <sub>&#64;Samuel1-dev</sub> | **0** | 17 | <sub>Cotonou Abomey Calavi</sub> |
+| 970 | [Narcisse Assogba](https://github.com/adn05) <sub>&#64;adn05</sub> | **0** | 16 | <sub>Cotonou, Benin</sub> |
 | 971 | [Eurin HASH](https://github.com/eurinhashworks) <sub>&#64;eurinhashworks</sub> | **0** | 16 | <sub>Benin</sub> |
 | 972 | [MERRELOSE Kennedy](https://github.com/MERRELOSE) <sub>&#64;MERRELOSE</sub> | **0** | 16 | <sub>Benin</sub> |
 | 973 | [Exaucé AGBODJALOU](https://github.com/negi522007) <sub>&#64;negi522007</sub> | **0** | 16 | <sub>Cotonou, Benin</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,532 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,525 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

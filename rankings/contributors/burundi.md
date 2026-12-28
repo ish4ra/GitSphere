@@ -350,19 +350,19 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/matengagrace"><img src="https://avatars.githubusercontent.com/u/145569122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matengagrace"><b>Matenga Grace</b></a><br><sub>&#64;matengagrace · 1 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">100</td>
-<td align="right">0</td>
+<td><a href="https://github.com/ahishakiyeyv"><img src="https://avatars.githubusercontent.com/u/66433859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahishakiyeyv"><b>Yvan Igor AHISHAKIYE</b></a><br><sub>&#64;ahishakiyeyv · 42 followers</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">101</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/ahishakiyeyv"><img src="https://avatars.githubusercontent.com/u/66433859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahishakiyeyv"><b>Yvan Igor AHISHAKIYE</b></a><br><sub>&#64;ahishakiyeyv · 42 followers</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">96</td>
-<td align="right">8</td>
+<td><a href="https://github.com/matengagrace"><img src="https://avatars.githubusercontent.com/u/145569122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matengagrace"><b>Matenga Grace</b></a><br><sub>&#64;matengagrace · 1 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">100</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -458,30 +458,30 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev · 3 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">61</td>
+<td><a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagintel"><b>sagintel</b></a><br><sub>&#64;sagintel · 11 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/ArtcalO"><img src="https://avatars.githubusercontent.com/u/44280172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtcalO"><b>The Lone Wolf</b></a><br><sub>&#64;ArtcalO · 64 followers</sub></td>
+<td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev · 3 followers</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">79</td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagintel"><b>sagintel</b></a><br><sub>&#64;sagintel · 11 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">37</td>
+<td><a href="https://github.com/ArtcalO"><img src="https://avatars.githubusercontent.com/u/44280172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtcalO"><b>The Lone Wolf</b></a><br><sub>&#64;ArtcalO · 64 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">78</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>

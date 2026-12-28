@@ -5,7 +5,7 @@
 "country": {"code":"ZW","name":"Zimbabwe","slug":"zimbabwe"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":3,"candidates":2146,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":66,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":3,"candidates":2139,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":66,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCCSyhg","login":"sehmaluva","name":"Malvin T. Machingura","url":"https://github.com/sehmaluva","avatarUrl":"https://avatars.githubusercontent.com/u/136622726?s=80&v=4","followers":1303,"publicRepos":40,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"U_kgDODElJQQ","login":"mrfr8nk","name":"𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡","url":"https://github.com/mrfr8nk","avatarUrl":"https://avatars.githubusercontent.com/u/206129473?s=80&v=4","followers":626,"publicRepos":111,"location":"Zimbabwe, Harare","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc4OTM4OTQ3","login":"walt199","name":"Walter Kuziva Sagonda","url":"https://github.com/walt199","avatarUrl":"https://avatars.githubusercontent.com/u/78938947?s=80&v=4","followers":3,"publicRepos":2,"location":"Harare Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjYyODQ2MzQ3","login":"collengura","name":"Collen Gura","url":"https://github.com/collengura","avatarUrl":"https://avatars.githubusercontent.com/u/62846347?s=80&v=4","followers":3,"publicRepos":1,"location":"Chakari, Mashonaland West Province, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "cf05e607af3974d1",
-"updatedAt": "2026-12-28T09:04:09.194Z",
+"contentHash": "5900835d4a1d3098",
+"updatedAt": "2026-12-28T09:43:20.446Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T09:04:09.194Z"
+"generatedAt": "2026-12-28T09:43:20.446Z"
 }

@@ -743,9 +743,9 @@
 | 109 | [A. J. Javier](https://github.com/aljavier) <sub>&#64;aljavier</sub> | **49** | 22 | <sub>Dominican Republic</sub> |
 | 110 | [W. García](https://github.com/ws-garcia) <sub>&#64;ws-garcia</sub> | **48** | 84 | <sub>Olegario Fernández #45, Los Coc…</sub> |
 | 111 | [Samil Vargas](https://github.com/xsami) <sub>&#64;xsami</sub> | **48** | 31 | <sub>Dominican Republic</sub> |
-| 112 | [Rafael Suazo](https://github.com/RZzero) <sub>&#64;RZzero</sub> | **48** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 113 | [Brayan Munoz V.](https://github.com/BrayanMnz) <sub>&#64;BrayanMnz</sub> | **47** | 28 | <sub>Santiago, Dominican Republic</sub> |
-| 114 | [Wilmer De La Cruz](https://github.com/wilmerdlc) <sub>&#64;wilmerdlc</sub> | **47** | 26 | <sub>Barahona, Dominican Republic</sub> |
+| 112 | [Wilmer De La Cruz](https://github.com/wilmerdlc) <sub>&#64;wilmerdlc</sub> | **48** | 25 | <sub>Barahona, Dominican Republic</sub> |
+| 113 | [Rafael Suazo](https://github.com/RZzero) <sub>&#64;RZzero</sub> | **48** | 12 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 114 | [Brayan Munoz V.](https://github.com/BrayanMnz) <sub>&#64;BrayanMnz</sub> | **47** | 28 | <sub>Santiago, Dominican Republic</sub> |
 | 115 | [Denys Almaral](https://github.com/piXelicidio) <sub>&#64;piXelicidio</sub> | **47** | 11 | <sub>Dominican Republic</sub> |
 | 116 | [Emmanuel Ramírez Fricá](https://github.com/emmanuelrf) <sub>&#64;emmanuelrf</sub> | **47** | 2 | <sub>Puerto Plata, Dominican Republic</sub> |
 | 117 | [git-ittechca-com](https://github.com/dev-ittechca-com) <sub>&#64;dev-ittechca-com</sub> | **46** | 557 | <sub>Dominican Republic</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,039 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 100 of 134 in round 1.
+- **Location discovery:** term 103 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

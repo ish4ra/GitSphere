@@ -976,14 +976,14 @@
 | 140 | [Armin Ramusovic](https://github.com/Amo0802) <sub>&#64;Amo0802</sub> | **111** | 105 | 0 | 0 | 0 |
 | 141 | [Alex Ivanov](https://github.com/intredd) <sub>&#64;intredd</sub> | **110** | 105 | 0 | 0 | 0 |
 | 142 | [Anton Kudryavtsev](https://github.com/envilogger) <sub>&#64;envilogger</sub> | **109** | 109 | 0 | 0 | 0 |
-| 143 | [Dmitrii Barnukov](https://github.com/Nexus6v2) <sub>&#64;Nexus6v2</sub> | **105** | 44 | 52 | 9 | 0 |
-| 144 | [David A Newton](https://github.com/independ16) <sub>&#64;independ16</sub> | **103** | 102 | 0 | 0 | 0 |
-| 145 | [Michael Pirogov](https://github.com/uu) <sub>&#64;uu</sub> | **102** | 102 | 0 | 0 | 0 |
-| 146 | [Ivan K](https://github.com/miraries) <sub>&#64;miraries</sub> | **101** | 92 | 6 | 0 | 0 |
-| 147 | [Axelux](https://github.com/AxelusSS) <sub>&#64;AxelusSS</sub> | **97** | 94 | 0 | 0 | 0 |
-| 148 | [Aleksei Emelianov](https://github.com/rusmemes) <sub>&#64;rusmemes</sub> | **96** | 52 | 35 | 0 | 0 |
-| 149 | [Alexander Extim](https://github.com/extimsu) <sub>&#64;extimsu</sub> | **95** | 54 | 30 | 0 | 1 |
-| 150 | [Darko Milošević](https://github.com/DarkoMilosevic86) <sub>&#64;DarkoMilosevic86</sub> | **94** | 83 | 3 | 0 | 1 |
+| 143 | [David A Newton](https://github.com/independ16) <sub>&#64;independ16</sub> | **103** | 102 | 0 | 0 | 0 |
+| 144 | [Michael Pirogov](https://github.com/uu) <sub>&#64;uu</sub> | **102** | 102 | 0 | 0 | 0 |
+| 145 | [Ivan K](https://github.com/miraries) <sub>&#64;miraries</sub> | **101** | 92 | 6 | 0 | 0 |
+| 146 | [Dmitrii Barnukov](https://github.com/Nexus6v2) <sub>&#64;Nexus6v2</sub> | **99** | 44 | 47 | 8 | 0 |
+| 147 | [Darko Milošević](https://github.com/DarkoMilosevic86) <sub>&#64;DarkoMilosevic86</sub> | **98** | 87 | 3 | 0 | 1 |
+| 148 | [Axelux](https://github.com/AxelusSS) <sub>&#64;AxelusSS</sub> | **97** | 94 | 0 | 0 | 0 |
+| 149 | [Aleksei Emelianov](https://github.com/rusmemes) <sub>&#64;rusmemes</sub> | **96** | 52 | 35 | 0 | 0 |
+| 150 | [Alexander Extim](https://github.com/extimsu) <sub>&#64;extimsu</sub> | **95** | 54 | 30 | 0 | 1 |
 | 151 | [German Pokinbara](https://github.com/pokinbara-german) <sub>&#64;pokinbara-german</sub> | **94** | 77 | 14 | 0 | 0 |
 | 152 | [KISELEV VASILII](https://github.com/neo37) <sub>&#64;neo37</sub> | **94** | 41 | 22 | 2 | 1 |
 | 153 | [Matheus Goetz](https://github.com/MatheusGoetz) <sub>&#64;MatheusGoetz</sub> | **92** | 78 | 6 | 0 | 0 |

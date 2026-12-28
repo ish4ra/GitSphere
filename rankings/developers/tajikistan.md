@@ -1373,14 +1373,14 @@
 | 723 | [David](https://github.com/Dovudshoh) <sub>&#64;Dovudshoh</sub> | **1** | 5 | <sub>Dushanbe, Tajikistan</sub> |
 | 724 | [Joniibek](https://github.com/Joniibek) <sub>&#64;Joniibek</sub> | **1** | 5 | <sub>Tajikistan</sub> |
 | 725 | [Mirzobakhtiyor Rahmatov](https://github.com/mcduck82342951) <sub>&#64;mcduck82342951</sub> | **1** | 5 | <sub>Tajikistan, Sughd region, Boboj…</sub> |
-| 726 | [Azimkhon](https://github.com/qwertyhiopvr) <sub>&#64;qwertyhiopvr</sub> | **1** | 5 | <sub>Tajikistan</sub> |
-| 727 | [Palla Ramkhudoev](https://github.com/Ramkhudoev11) <sub>&#64;Ramkhudoev11</sub> | **1** | 5 | <sub>Dushanbe/Tajikistan</sub> |
-| 728 | [Abdurashid](https://github.com/Rashid506) <sub>&#64;Rashid506</sub> | **1** | 5 | <sub>Tajikistan</sub> |
-| 729 | [reprimand](https://github.com/reprimandundead) <sub>&#64;reprimandundead</sub> | **1** | 5 | <sub>tajikistan</sub> |
-| 730 | [sherali-yorov](https://github.com/sherali-yorov) <sub>&#64;sherali-yorov</sub> | **1** | 5 | <sub>Dushanbe</sub> |
-| 731 | [Shodruz](https://github.com/Shodtj) <sub>&#64;Shodtj</sub> | **1** | 5 | <sub>Dushanbe</sub> |
-| 732 | [Azam Ashrapov](https://github.com/AzamCorpo) <sub>&#64;AzamCorpo</sub> | **1** | 4 | <sub>Khujand,Tajikistan</sub> |
-| 733 | [Mehrob Mirzoyorov](https://github.com/mehronbll5) <sub>&#64;mehronbll5</sub> | **1** | 4 | <sub>Tajikistan</sub> |
+| 726 | [Mehrob Mirzoyorov](https://github.com/mehronbll5) <sub>&#64;mehronbll5</sub> | **1** | 5 | <sub>Tajikistan</sub> |
+| 727 | [Azimkhon](https://github.com/qwertyhiopvr) <sub>&#64;qwertyhiopvr</sub> | **1** | 5 | <sub>Tajikistan</sub> |
+| 728 | [Palla Ramkhudoev](https://github.com/Ramkhudoev11) <sub>&#64;Ramkhudoev11</sub> | **1** | 5 | <sub>Dushanbe/Tajikistan</sub> |
+| 729 | [Abdurashid](https://github.com/Rashid506) <sub>&#64;Rashid506</sub> | **1** | 5 | <sub>Tajikistan</sub> |
+| 730 | [reprimand](https://github.com/reprimandundead) <sub>&#64;reprimandundead</sub> | **1** | 5 | <sub>tajikistan</sub> |
+| 731 | [sherali-yorov](https://github.com/sherali-yorov) <sub>&#64;sherali-yorov</sub> | **1** | 5 | <sub>Dushanbe</sub> |
+| 732 | [Shodruz](https://github.com/Shodtj) <sub>&#64;Shodtj</sub> | **1** | 5 | <sub>Dushanbe</sub> |
+| 733 | [Azam Ashrapov](https://github.com/AzamCorpo) <sub>&#64;AzamCorpo</sub> | **1** | 4 | <sub>Khujand,Tajikistan</sub> |
 | 734 | [Olim Yuldoshev](https://github.com/olimyuldoshev) <sub>&#64;olimyuldoshev</sub> | **1** | 4 | <sub>Tajikistan, town Hissor, Hissor…</sub> |
 | 735 | [Segei](https://github.com/Sergerui) <sub>&#64;Sergerui</sub> | **1** | 4 | <sub>Tadjikistan</sub> |
 | 736 | [Idris Rajabov](https://github.com/Simple1414) <sub>&#64;Simple1414</sub> | **1** | 4 | <sub>Bokhtar, Tajikistan</sub> |

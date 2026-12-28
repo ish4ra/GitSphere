@@ -1066,24 +1066,24 @@
 | 230 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **23** | 13 | 1 | 0 | 1 |
 | 231 | [Ray Lao](https://github.com/raylao925) <sub>&#64;raylao925</sub> | **22** | 18 | 1 | 0 | 0 |
 | 232 | [LIN YANZHEN](https://github.com/AWSDJIKL) <sub>&#64;AWSDJIKL</sub> | **22** | 15 | 0 | 0 | 4 |
-| 233 | [Jarvis Ao Ieong](https://github.com/jarvisaoieong) <sub>&#64;jarvisaoieong</sub> | **22** | 2 | 2 | 0 | 13 |
-| 234 | [Kenis Chu](https://github.com/kenischu) <sub>&#64;kenischu</sub> | **21** | 20 | 0 | 0 | 0 |
-| 235 | [Ivan Vong](https://github.com/YoshiiHiro) <sub>&#64;YoshiiHiro</sub> | **21** | 19 | 0 | 0 | 0 |
-| 236 | [Nico1e](https://github.com/Nico1eLi) <sub>&#64;Nico1eLi</sub> | **20** | 20 | 0 | 0 | 0 |
-| 237 | [nir](https://github.com/negativedatoper) <sub>&#64;negativedatoper</sub> | **20** | 18 | 0 | 0 | 0 |
-| 238 | [WangShibo](https://github.com/Bioinformatics-CodingTime) <sub>&#64;Bioinformatics-CodingTime</sub> | **20** | 17 | 0 | 0 | 0 |
-| 239 | [Ian Borres](https://github.com/ironshieldph26) <sub>&#64;ironshieldph26</sub> | **20** | 17 | 1 | 0 | 0 |
-| 240 | [Wang Cui](https://github.com/wangcui92) <sub>&#64;wangcui92</sub> | **20** | 16 | 0 | 0 | 0 |
-| 241 | [ZHANG CONGQUAN](https://github.com/CongquanZhang) <sub>&#64;CongquanZhang</sub> | **20** | 15 | 0 | 0 | 0 |
-| 242 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **20** | 7 | 0 | 1 | 8 |
-| 243 | [Peng Zepeng](https://github.com/Chimp-0) <sub>&#64;Chimp-0</sub> | **19** | 19 | 0 | 0 | 0 |
-| 244 | [JOSE FERREIRA PINTO](https://github.com/PINTOMACAU) <sub>&#64;PINTOMACAU</sub> | **19** | 18 | 0 | 0 | 0 |
-| 245 | [Xavier](https://github.com/ArdenteX) <sub>&#64;ArdenteX</sub> | **19** | 17 | 0 | 0 | 1 |
-| 246 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **19** | 16 | 0 | 0 | 0 |
-| 247 | [YAO HONGBIN](https://github.com/yaohongbin-um) <sub>&#64;yaohongbin-um</sub> | **19** | 16 | 0 | 0 | 0 |
-| 248 | [ZEXUAN BIAN](https://github.com/zaxon-b) <sub>&#64;zaxon-b</sub> | **19** | 15 | 0 | 0 | 1 |
-| 249 | [YANG QIANYU(杨芊钰）](https://github.com/Daphne-1747) <sub>&#64;Daphne-1747</sub> | **19** | 15 | 1 | 0 | 0 |
-| 250 | [CHEN ZIZHENG](https://github.com/Alaric2006) <sub>&#64;Alaric2006</sub> | **19** | 14 | 1 | 0 | 0 |
+| 233 | [chen](https://github.com/chenjy16) <sub>&#64;chenjy16</sub> | **22** | 9 | 5 | 0 | 0 |
+| 234 | [Jarvis Ao Ieong](https://github.com/jarvisaoieong) <sub>&#64;jarvisaoieong</sub> | **22** | 2 | 2 | 0 | 13 |
+| 235 | [Kenis Chu](https://github.com/kenischu) <sub>&#64;kenischu</sub> | **21** | 20 | 0 | 0 | 0 |
+| 236 | [Ivan Vong](https://github.com/YoshiiHiro) <sub>&#64;YoshiiHiro</sub> | **21** | 19 | 0 | 0 | 0 |
+| 237 | [Nico1e](https://github.com/Nico1eLi) <sub>&#64;Nico1eLi</sub> | **20** | 20 | 0 | 0 | 0 |
+| 238 | [nir](https://github.com/negativedatoper) <sub>&#64;negativedatoper</sub> | **20** | 18 | 0 | 0 | 0 |
+| 239 | [WangShibo](https://github.com/Bioinformatics-CodingTime) <sub>&#64;Bioinformatics-CodingTime</sub> | **20** | 17 | 0 | 0 | 0 |
+| 240 | [Ian Borres](https://github.com/ironshieldph26) <sub>&#64;ironshieldph26</sub> | **20** | 17 | 1 | 0 | 0 |
+| 241 | [Wang Cui](https://github.com/wangcui92) <sub>&#64;wangcui92</sub> | **20** | 16 | 0 | 0 | 0 |
+| 242 | [ZHANG CONGQUAN](https://github.com/CongquanZhang) <sub>&#64;CongquanZhang</sub> | **20** | 15 | 0 | 0 | 0 |
+| 243 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **20** | 7 | 0 | 1 | 8 |
+| 244 | [Peng Zepeng](https://github.com/Chimp-0) <sub>&#64;Chimp-0</sub> | **19** | 19 | 0 | 0 | 0 |
+| 245 | [JOSE FERREIRA PINTO](https://github.com/PINTOMACAU) <sub>&#64;PINTOMACAU</sub> | **19** | 18 | 0 | 0 | 0 |
+| 246 | [Xavier](https://github.com/ArdenteX) <sub>&#64;ArdenteX</sub> | **19** | 17 | 0 | 0 | 1 |
+| 247 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **19** | 16 | 0 | 0 | 0 |
+| 248 | [YAO HONGBIN](https://github.com/yaohongbin-um) <sub>&#64;yaohongbin-um</sub> | **19** | 16 | 0 | 0 | 0 |
+| 249 | [ZEXUAN BIAN](https://github.com/zaxon-b) <sub>&#64;zaxon-b</sub> | **19** | 15 | 0 | 0 | 1 |
+| 250 | [YANG QIANYU(杨芊钰）](https://github.com/Daphne-1747) <sub>&#64;Daphne-1747</sub> | **19** | 15 | 1 | 0 | 0 |
 
 </details>
 
@@ -1092,7 +1092,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [chen](https://github.com/chenjy16) <sub>&#64;chenjy16</sub> | **19** | 7 | 5 | 0 | 0 |
+| 251 | [CHEN ZIZHENG](https://github.com/Alaric2006) <sub>&#64;Alaric2006</sub> | **19** | 14 | 1 | 0 | 0 |
 | 252 | [Kanye Ye Wang](https://github.com/yeyehhxx) <sub>&#64;yeyehhxx</sub> | **19** | 3 | 2 | 0 | 14 |
 | 253 | [Amang Kim](https://github.com/amangkim) <sub>&#64;amangkim</sub> | **18** | 18 | 0 | 0 | 0 |
 | 254 | [HenryWEi](https://github.com/lh3536) <sub>&#64;lh3536</sub> | **18** | 14 | 0 | 0 | 0 |

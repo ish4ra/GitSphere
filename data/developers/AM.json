@@ -5,7 +5,7 @@
 "country": {"code":"AM","name":"Armenia","slug":"armenia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2494,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2489,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":135,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBevZQw","login":"Robi2810","name":"Rodion","url":"https://github.com/Robi2810","avatarUrl":"https://avatars.githubusercontent.com/u/99342659?s=80&v=4","followers":1796,"publicRepos":31,"location":"Yerevan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjIyNzc0NzI3","login":"alkhachatryan","name":"Alexey","url":"https://github.com/alkhachatryan","avatarUrl":"https://avatars.githubusercontent.com/u/22774727?s=80&v=4","followers":1171,"publicRepos":38,"location":"Erevan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQzNDE3NDc1","login":"edvinhakobyan","name":null,"url":"https://github.com/edvinhakobyan","avatarUrl":"https://avatars.githubusercontent.com/u/43417475?s=80&v=4","followers":9,"publicRepos":21,"location":"Armenia Yerevan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjU2MTg2ODk4","login":"levon-isajanyan","name":null,"url":"https://github.com/levon-isajanyan","avatarUrl":"https://avatars.githubusercontent.com/u/56186898?s=80&v=4","followers":9,"publicRepos":21,"location":"Yerevan,Armenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "e6f560ef4a5c1d19",
-"updatedAt": "2026-12-28T09:04:09.194Z",
+"contentHash": "256bef2516b5a4be",
+"updatedAt": "2026-12-28T09:43:20.446Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T09:04:09.194Z"
+"generatedAt": "2026-12-28T09:43:20.446Z"
 }

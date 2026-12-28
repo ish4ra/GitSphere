@@ -1305,7 +1305,7 @@
 | 655 | [Thiti Mahawannakit](https://github.com/Thiti-Dev) <sub>&#64;Thiti-Dev</sub> | **52** | 118 | <sub>&#64;Thailand, Bangkok</sub> |
 | 656 | [Sila Pakdeewong](https://github.com/misterfocusth) <sub>&#64;misterfocusth</sub> | **52** | 94 | <sub>Krung Thep Maha Nakhon, Thailand</sub> |
 | 657 | [Sutachad Wichai](https://github.com/layerlre) <sub>&#64;layerlre</sub> | **52** | 86 | <sub>Chiang Mai, Thailand</sub> |
-| 658 | [AungYekyaw](https://github.com/FokkerYe) <sub>&#64;FokkerYe</sub> | **52** | 83 | <sub>Thailand, chaing mai</sub> |
+| 658 | [AungYekyaw](https://github.com/FokkerYe) <sub>&#64;FokkerYe</sub> | **52** | 84 | <sub>Thailand, chaing mai</sub> |
 | 659 | [Pongsakorn Thongrak](https://github.com/decemberlnwza007) <sub>&#64;decemberlnwza007</sub> | **52** | 64 | <sub>Bangkok, Thailand</sub> |
 | 660 | [Supakarin Niansupornpun](https://github.com/peam1146) <sub>&#64;peam1146</sub> | **52** | 48 | <sub>Thailand</sub> |
 | 661 | [Kaung Khant Lin](https://github.com/Kinosaur) <sub>&#64;Kinosaur</sub> | **52** | 38 | <sub>Bangkok, Thailand</sub> |

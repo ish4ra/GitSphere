@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">289</td>
 <td><sub>Bermuda</sub></td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/DiamondGo"><img src="https://avatars.githubusercontent.com/u/8674856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiamondGo"><b>Master Coder</b></a><br><sub>&#64;DiamondGo</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>

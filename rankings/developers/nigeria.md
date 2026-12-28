@@ -669,28 +669,28 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/Kanegraffiti"><img src="https://avatars.githubusercontent.com/u/33545211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanegraffiti"><b>Kelechi A. Nwankwo</b></a><br><sub>&#64;Kanegraffiti</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">8</td>
 <td><sub>Aba, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/codehakase"><img src="https://avatars.githubusercontent.com/u/9336187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codehakase"><b>Francis Sunday</b></a><br><sub>&#64;codehakase</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">89</td>
-<td><sub>Lagos, Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/Aroluyoa"><img src="https://avatars.githubusercontent.com/u/36379067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aroluyoa"><b>Aroluyoa</b></a><br><sub>&#64;Aroluyoa</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">5</td>
 <td><sub>Abuja</sub></td>
 </tr>
 <tr>
+<td align="right">95</td>
+<td><a href="https://github.com/codehakase"><img src="https://avatars.githubusercontent.com/u/9336187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codehakase"><b>Francis Sunday</b></a><br><sub>&#64;codehakase</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">89</td>
+<td><sub>Lagos, Nigeria</sub></td>
+</tr>
+<tr>
 <td align="right">96</td>
 <td><a href="https://github.com/BarkaBoss"><img src="https://avatars.githubusercontent.com/u/3891898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarkaBoss"><b>Barka Fori</b></a><br><sub>&#64;BarkaBoss</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">71</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/davedav3e"><img src="https://avatars.githubusercontent.com/u/329704707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davedav3e"><b>Dave David</b></a><br><sub>&#64;davedav3e</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">0</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Goodness Kayode](https://github.com/goodnesskay) <sub>&#64;goodnesskay</sub> | **303** | 89 | <sub>Abuja,Nigeria</sub> |
 | 102 | [Mcdavid Emereuwa](https://github.com/Mcdavid95) <sub>&#64;Mcdavid95</sub> | **302** | 78 | <sub>Lagos, Nigeria</sub> |
-| 103 | [SF](https://github.com/abbarhissarh) <sub>&#64;abbarhissarh</sub> | **302** | 60 | <sub>Nigeria</sub> |
+| 103 | [SF](https://github.com/abbarhissarh) <sub>&#64;abbarhissarh</sub> | **301** | 60 | <sub>Nigeria</sub> |
 | 104 | [Amir](https://github.com/amirsanni) <sub>&#64;amirsanni</sub> | **299** | 15 | <sub>Nigeria</sub> |
 | 105 | [Auwal MS](https://github.com/Auwalms) <sub>&#64;Auwalms</sub> | **296** | 80 | <sub>Abuja, Nigeria</sub> |
 | 106 | [Ekejiuba Chibuzo](https://github.com/i-am-chibuzo) <sub>&#64;i-am-chibuzo</sub> | **293** | 11 | <sub>Lagos Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -654,23 +654,23 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/running-nvidia-sxm-gpus-in-consumer-pcs"><b>l4rz/running-nvidia-sxm-gpus-in-consumer-pcs</b></a><br><sub>Running SXM2/SXM3/SXM4 NVidia data center GPUs in consumer PCs</sub></td>
+<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/building-a-poor-mans-supercomputer"><b>l4rz/building-a-poor-mans-supercomputer</b></a><br><sub>I&#39;ve built a 4x V100 box for less than $5,500.</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">12</td>
+<td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/building-a-poor-mans-supercomputer"><b>l4rz/building-a-poor-mans-supercomputer</b></a><br><sub>I&#39;ve built a 4x V100 box for less than $5,500.</sub></td>
+<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/running-nvidia-sxm-gpus-in-consumer-pcs"><b>l4rz/running-nvidia-sxm-gpus-in-consumer-pcs</b></a><br><sub>Running SXM2/SXM3/SXM4 NVidia data center GPUs in consumer PCs</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">19</td>
+<td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/0xastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xastro/fmcw-RADAR"><b>0xastro/fmcw-RADAR</b></a><br><sub>&#91;mmWave based fmcw radar design files&#93; based on AWR1843 chip operating at 76-GHz to 81-GHz.</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td>C</td>
 </tr>
 <tr>

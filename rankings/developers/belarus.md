@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 871</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/t3z4"><img src="https://avatars.githubusercontent.com/u/334409533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t3z4"><b>Tezza</b></a><br><sub>&#64;t3z4</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">7</td>
 <td><sub>Hrodna</sub></td>
 </tr>
@@ -906,7 +906,7 @@
 | 264 | [Bychkovskaya Vika](https://github.com/Vikvillka) <sub>&#64;Vikvillka</sub> | **23** | 42 | <sub>Minsk, Belarus</sub> |
 | 265 | [Sergey Kovalev](https://github.com/serg-kovalev) <sub>&#64;serg-kovalev</sub> | **23** | 41 | <sub>Belarus</sub> |
 | 266 | [Andrey](https://github.com/andreypopov) <sub>&#64;andreypopov</sub> | **23** | 40 | <sub>Minsk</sub> |
-| 267 | [Denis Suchok](https://github.com/DeNcHiK3713) <sub>&#64;DeNcHiK3713</sub> | **23** | 33 | <sub>Belarus, Minsk</sub> |
+| 267 | [Denis Suchok](https://github.com/DeNcHiK3713) <sub>&#64;DeNcHiK3713</sub> | **23** | 34 | <sub>Belarus, Minsk</sub> |
 | 268 | [Tim Seriakov](https://github.com/timseriakov) <sub>&#64;timseriakov</sub> | **23** | 26 | <sub>Minsk, Belarus</sub> |
 | 269 | [Evgeny Nenartovich](https://github.com/Nenartovich) <sub>&#64;Nenartovich</sub> | **23** | 21 | <sub>Minsk, Belarus</sub> |
 | 270 | [Oleg Solovyoff](https://github.com/osolovyoff) <sub>&#64;osolovyoff</sub> | **23** | 21 | <sub>Belarus/Minsk</sub> |
@@ -1160,7 +1160,7 @@
 | 510 | [Ivan Dauhalaptseu](https://github.com/IvanDolg) <sub>&#64;IvanDolg</sub> | **14** | 32 | <sub>Belarus, Minsk</sub> |
 | 511 | [Shyskov](https://github.com/Victorious-hub) <sub>&#64;Victorious-hub</sub> | **14** | 30 | <sub>Belarus,Minsk</sub> |
 | 512 | [Anatoly Belobrovik](https://github.com/synthetiquely) <sub>&#64;synthetiquely</sub> | **14** | 27 | <sub>Belarus</sub> |
-| 513 | [Pavel Zhelukevich](https://github.com/Zhelukevich) <sub>&#64;Zhelukevich</sub> | **14** | 26 | <sub>Belarus</sub> |
+| 513 | [Pavel Zhelukevich](https://github.com/Zhelukevich) <sub>&#64;Zhelukevich</sub> | **14** | 27 | <sub>Belarus</sub> |
 | 514 | [Maksim Palchevski](https://github.com/BlackPymer) <sub>&#64;BlackPymer</sub> | **14** | 25 | <sub>Minsk, Belarus</sub> |
 | 515 | [MAXIM RUGAL](https://github.com/rugalek) <sub>&#64;rugalek</sub> | **14** | 24 | <sub>Minsk, Belarus</sub> |
 | 516 | [Archy Sharp](https://github.com/homobel) <sub>&#64;homobel</sub> | **14** | 22 | <sub>Belarus</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 6 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

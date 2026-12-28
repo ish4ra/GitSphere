@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/dorjizangpo-067"><img src="https://avatars.githubusercontent.com/u/193038007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorjizangpo-067"><b>Dorji Zangpo</b></a><br><sub>&#64;dorjizangpo-067 · 3 followers</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">128</td>
+<td align="right"><b>135</b></td>
+<td align="right">127</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -288,7 +288,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/ChetanTimsina"><img src="https://avatars.githubusercontent.com/u/148625967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChetanTimsina"><b>Chetan Timsina</b></a><br><sub>&#64;ChetanTimsina · 0 followers</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">97</td>
 <td align="right">12</td>
 <td align="right">1</td>

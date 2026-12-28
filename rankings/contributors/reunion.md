@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 459</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 196</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 459</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 200</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>196</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>200</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/edouard-claude"><img src="https://avatars.githubusercontent.com/u/1480035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edouard-claude"><b>Edouard CLAUDE</b></a><br><sub>&#64;edouard-claude · 37 followers</sub></td>
-<td align="right"><b>3,024</b></td>
-<td align="right">2,306</td>
-<td align="right">268</td>
+<td align="right"><b>3,203</b></td>
+<td align="right">2,437</td>
+<td align="right">297</td>
 <td align="right">20</td>
-<td align="right">373</td>
+<td align="right">390</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/alwyn974"><img src="https://avatars.githubusercontent.com/u/47529956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwyn974"><b>Alwyn974</b></a><br><sub>&#64;alwyn974 · 52 followers</sub></td>
-<td align="right"><b>1,641</b></td>
-<td align="right">1,550</td>
-<td align="right">90</td>
+<td align="right"><b>2,145</b></td>
+<td align="right">1,981</td>
+<td align="right">154</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–196
+### Ranks 101–200
 
 <details>
-<summary><b>Ranks 101–196</b></summary>
+<summary><b>Ranks 101–200</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1013,23 +1013,27 @@
 | 177 | [Guillaume HOAREAU - Alvéoles](https://github.com/guillaumehoareau-sys) <sub>&#64;guillaumehoareau-sys</sub> | **1** | 0 | 0 | 0 | 0 |
 | 178 | [Janri974](https://github.com/Janri974) <sub>&#64;Janri974</sub> | **1** | 0 | 0 | 0 | 0 |
 | 179 | [Julien](https://github.com/Julien-TechOps) <sub>&#64;Julien-TechOps</sub> | **1** | 0 | 0 | 0 | 0 |
-| 180 | [Julien ETHEVE](https://github.com/mfnrun-orus) <sub>&#64;mfnrun-orus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 181 | [Matthieu GURAK](https://github.com/mgurak) <sub>&#64;mgurak</sub> | **1** | 0 | 0 | 0 | 0 |
-| 182 | [Mika974](https://github.com/Mika97400) <sub>&#64;Mika97400</sub> | **1** | 0 | 0 | 0 | 1 |
-| 183 | [Damien N](https://github.com/nativeldamien47-glitch) <sub>&#64;nativeldamien47-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 184 | [Niko Bachata 974](https://github.com/Niko-bachata) <sub>&#64;Niko-bachata</sub> | **1** | 0 | 0 | 0 | 0 |
-| 185 | [Louis OLIÉ](https://github.com/olouisan) <sub>&#64;olouisan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 186 | [PARTAZ&#39; Lokal](https://github.com/partazlokal-tech) <sub>&#64;partazlokal-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 187 | [Pom’Form’Péi](https://github.com/PomFormPei) <sub>&#64;PomFormPei</sub> | **1** | 0 | 0 | 0 | 0 |
-| 188 | [Ralph](https://github.com/Ralph-974) <sub>&#64;Ralph-974</sub> | **1** | 0 | 0 | 0 | 0 |
-| 189 | [Run Ti Chemin](https://github.com/runtichemin) <sub>&#64;runtichemin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 190 | [Said](https://github.com/saidhassani46955-bit) <sub>&#64;saidhassani46955-bit</sub> | **1** | 0 | 0 | 0 | 0 |
-| 191 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 192 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
-| 193 | [Stockage-Reunion](https://github.com/stockage-reunion) <sub>&#64;stockage-reunion</sub> | **1** | 0 | 0 | 0 | 0 |
-| 194 | [M. TELISMART JEROME](https://github.com/TELISMART) <sub>&#64;TELISMART</sub> | **1** | 0 | 0 | 0 | 0 |
-| 195 | [Un P’tit Tuk en Plus](https://github.com/unptittukenplus) <sub>&#64;unptittukenplus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 196 | [TheYab974](https://github.com/zhobbitone-hue) <sub>&#64;zhobbitone-hue</sub> | **1** | 0 | 0 | 0 | 0 |
+| 180 | [LiquiDeveloper](https://github.com/LiquideveloperTeam) <sub>&#64;LiquideveloperTeam</sub> | **1** | 0 | 0 | 0 | 0 |
+| 181 | [Majordome Signature](https://github.com/majordome-signature) <sub>&#64;majordome-signature</sub> | **1** | 0 | 0 | 0 | 0 |
+| 182 | [Julien ETHEVE](https://github.com/mfnrun-orus) <sub>&#64;mfnrun-orus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [Matthieu GURAK](https://github.com/mgurak) <sub>&#64;mgurak</sub> | **1** | 0 | 0 | 0 | 0 |
+| 184 | [AHAMDY Mohamed](https://github.com/mhd2405) <sub>&#64;mhd2405</sub> | **1** | 0 | 0 | 0 | 0 |
+| 185 | [Mika974](https://github.com/Mika97400) <sub>&#64;Mika97400</sub> | **1** | 0 | 0 | 0 | 1 |
+| 186 | [mrboulenc-tech](https://github.com/mrboulenc-tech) <sub>&#64;mrboulenc-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 187 | [Damien N](https://github.com/nativeldamien47-glitch) <sub>&#64;nativeldamien47-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 188 | [Niko Bachata 974](https://github.com/Niko-bachata) <sub>&#64;Niko-bachata</sub> | **1** | 0 | 0 | 0 | 0 |
+| 189 | [Louis OLIÉ](https://github.com/olouisan) <sub>&#64;olouisan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 190 | [PARTAZ&#39; Lokal](https://github.com/partazlokal-tech) <sub>&#64;partazlokal-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 191 | [Pom’Form’Péi](https://github.com/PomFormPei) <sub>&#64;PomFormPei</sub> | **1** | 0 | 0 | 0 | 0 |
+| 192 | [Ralph](https://github.com/Ralph-974) <sub>&#64;Ralph-974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 193 | [Run Ti Chemin](https://github.com/runtichemin) <sub>&#64;runtichemin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 194 | [Said](https://github.com/saidhassani46955-bit) <sub>&#64;saidhassani46955-bit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 195 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 196 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
+| 197 | [Stockage-Reunion](https://github.com/stockage-reunion) <sub>&#64;stockage-reunion</sub> | **1** | 0 | 0 | 0 | 0 |
+| 198 | [M. TELISMART JEROME](https://github.com/TELISMART) <sub>&#64;TELISMART</sub> | **1** | 0 | 0 | 0 | 0 |
+| 199 | [Un P’tit Tuk en Plus](https://github.com/unptittukenplus) <sub>&#64;unptittukenplus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 200 | [TheYab974](https://github.com/zhobbitone-hue) <sub>&#64;zhobbitone-hue</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1042,14 +1046,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **855** | #3 |
 | 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **539** | #1 |
-| 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **268** | #2 |
+| 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **297** | #2 |
 | 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **183** | #11 |
 | 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **179** | #9 |
-| 6 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **146** | #7 |
-| 7 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #21 |
-| 8 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
-| 9 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **91** | #25 |
-| 10 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **90** | #4 |
+| 6 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **154** | #4 |
+| 7 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **146** | #7 |
+| 8 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #21 |
+| 9 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
+| 10 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **91** | #25 |
 
 </details>
 
@@ -1077,7 +1081,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **1,040** | #1 |
-| 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **373** | #2 |
+| 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **390** | #2 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **184** | #20 |
 | 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #37 |
 | 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #60 |
@@ -1092,8 +1096,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 454 of 459 discovered developers (5 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 459 of 459 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

@@ -1000,21 +1000,21 @@
 | 164 | [Kodjo Jean DEGBEVI](https://github.com/kjd-dktech) <sub>&#64;kjd-dktech</sub> | **122** | 107 | 3 | 1 | 0 |
 | 165 | [KOMACLO Didier](https://github.com/Dier-kmc) <sub>&#64;Dier-kmc</sub> | **120** | 95 | 21 | 0 | 0 |
 | 166 | [Ekoé Jean](https://github.com/JeanKouss) <sub>&#64;JeanKouss</sub> | **119** | 79 | 12 | 0 | 8 |
-| 167 | [Bénit EDOUH-SEWA](https://github.com/benit-authentic) <sub>&#64;benit-authentic</sub> | **117** | 111 | 0 | 0 | 0 |
-| 168 | [Hosefis](https://github.com/hosefis) <sub>&#64;hosefis</sub> | **116** | 92 | 21 | 0 | 1 |
-| 169 | [Fabrice Toyi (developpeurtaf)](https://github.com/EtudiantFabre) <sub>&#64;EtudiantFabre</sub> | **116** | 79 | 33 | 0 | 0 |
-| 170 | [Michel Akpabla](https://github.com/mkakpabla) <sub>&#64;mkakpabla</sub> | **115** | 97 | 7 | 0 | 0 |
+| 167 | [Hosefis](https://github.com/hosefis) <sub>&#64;hosefis</sub> | **116** | 92 | 21 | 0 | 1 |
+| 168 | [Fabrice Toyi (developpeurtaf)](https://github.com/EtudiantFabre) <sub>&#64;EtudiantFabre</sub> | **116** | 79 | 33 | 0 | 0 |
+| 169 | [Michel Akpabla](https://github.com/mkakpabla) <sub>&#64;mkakpabla</sub> | **115** | 97 | 7 | 0 | 0 |
+| 170 | [Bénit EDOUH-SEWA](https://github.com/benit-authentic) <sub>&#64;benit-authentic</sub> | **114** | 108 | 0 | 0 | 0 |
 | 171 | [KOLA Balakiyém](https://github.com/enamya007) <sub>&#64;enamya007</sub> | **114** | 101 | 5 | 0 | 1 |
 | 172 | [Wisdom AGBODEKA](https://github.com/StrawHart7) <sub>&#64;StrawHart7</sub> | **111** | 84 | 5 | 0 | 0 |
 | 173 | [KOI-SONN MANES MANA](https://github.com/Amemorte99) <sub>&#64;Amemorte99</sub> | **111** | 82 | 24 | 0 | 2 |
 | 174 | [AMEGADJIN Komlan Josue](https://github.com/lepoly-create) <sub>&#64;lepoly-create</sub> | **111** | 69 | 8 | 0 | 0 |
-| 175 | [Yao. DOGBE](https://github.com/elom354) <sub>&#64;elom354</sub> | **105** | 94 | 0 | 0 | 0 |
-| 176 | [balaky Félix](https://github.com/balakyf) <sub>&#64;balakyf</sub> | **105** | 85 | 16 | 0 | 0 |
+| 175 | [balaky Félix](https://github.com/balakyf) <sub>&#64;balakyf</sub> | **107** | 87 | 16 | 0 | 0 |
+| 176 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **107** | 73 | 12 | 5 | 11 |
 | 177 | [tatasanvi](https://github.com/tatasanvi) <sub>&#64;tatasanvi</sub> | **105** | 85 | 10 | 0 | 0 |
-| 178 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **105** | 72 | 12 | 5 | 11 |
-| 179 | [Is Daouda](https://github.com/Is-Daouda) <sub>&#64;Is-Daouda</sub> | **104** | 103 | 0 | 0 | 0 |
-| 180 | [SALIFOU Aléhéri Christian](https://github.com/itachixa) <sub>&#64;itachixa</sub> | **104** | 90 | 3 | 0 | 0 |
-| 181 | [PAKOU Komi Juste](https://github.com/Juste120) <sub>&#64;Juste120</sub> | **104** | 89 | 5 | 0 | 0 |
+| 178 | [Is Daouda](https://github.com/Is-Daouda) <sub>&#64;Is-Daouda</sub> | **104** | 103 | 0 | 0 | 0 |
+| 179 | [SALIFOU Aléhéri Christian](https://github.com/itachixa) <sub>&#64;itachixa</sub> | **104** | 90 | 3 | 0 | 0 |
+| 180 | [PAKOU Komi Juste](https://github.com/Juste120) <sub>&#64;Juste120</sub> | **104** | 89 | 5 | 0 | 0 |
+| 181 | [Yao. DOGBE](https://github.com/elom354) <sub>&#64;elom354</sub> | **103** | 93 | 0 | 0 | 0 |
 | 182 | [IronSide](https://github.com/Marshall-IronSide) <sub>&#64;Marshall-IronSide</sub> | **103** | 89 | 0 | 0 | 0 |
 | 183 | [Eli](https://github.com/Awoesso) <sub>&#64;Awoesso</sub> | **103** | 86 | 3 | 0 | 0 |
 | 184 | [AGBONAGBAN Constantin](https://github.com/lewenbach228) <sub>&#64;lewenbach228</sub> | **102** | 90 | 0 | 0 | 0 |

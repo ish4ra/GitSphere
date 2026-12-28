@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,295</b></td>
+<td align="right"><b>3,294</b></td>
 <td align="right">97</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Younes-ch"><img src="https://avatars.githubusercontent.com/u/56512077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younes-ch"><b>Younes Chouikh</b></a><br><sub>&#64;Younes-ch</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">32</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -276,22 +276,22 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Ghofrane7469"><img src="https://avatars.githubusercontent.com/u/174385578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghofrane7469"><b>Ghofrane Lamouchi</b></a><br><sub>&#64;Ghofrane7469</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">6</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/Ayoub0Bn"><img src="https://avatars.githubusercontent.com/u/122807620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub0Bn"><b>Ayoub Banani</b></a><br><sub>&#64;Ayoub0Bn</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">5</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
+<td align="right">38</td>
+<td><a href="https://github.com/Ghofrane7469"><img src="https://avatars.githubusercontent.com/u/174385578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghofrane7469"><b>Ghofrane Lamouchi</b></a><br><sub>&#64;Ghofrane7469</sub></td>
+<td align="right"><b>309</b></td>
+<td align="right">6</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
 <td align="right">39</td>
 <td><a href="https://github.com/ennnaftchi-pixel"><img src="https://avatars.githubusercontent.com/u/233833727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ennnaftchi-pixel"><b>Ennnaftchi</b></a><br><sub>&#64;ennnaftchi-pixel</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">11</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -783,11 +783,11 @@
 | 149 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **101** | 43 | <sub>Tunisia</sub> |
 | 150 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
 | 151 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
-| 152 | [Shukri AlGhunmi](https://github.com/chokri29) <sub>&#64;chokri29</sub> | **100** | 5 | <sub>Tunisia</sub> |
-| 153 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |
-| 154 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **97** | 57 | <sub>tunisia</sub> |
-| 155 | [Ahmed Rebai](https://github.com/AhmedRebai) <sub>&#64;AhmedRebai</sub> | **97** | 49 | <sub>Tunis Tunisia</sub> |
-| 156 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **97** | 43 | <sub>Tunis, Tunisia</sub> |
+| 152 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **99** | 67 | <sub>Tunisia, Monastir</sub> |
+| 153 | [matrix](https://github.com/issam2021) <sub>&#64;issam2021</sub> | **97** | 57 | <sub>tunisia</sub> |
+| 154 | [Ahmed Rebai](https://github.com/AhmedRebai) <sub>&#64;AhmedRebai</sub> | **97** | 49 | <sub>Tunis Tunisia</sub> |
+| 155 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **97** | 43 | <sub>Tunis, Tunisia</sub> |
+| 156 | [Shukri AlGhunmi](https://github.com/chokri29) <sub>&#64;chokri29</sub> | **97** | 5 | <sub>Tunisia</sub> |
 | 157 | [Anis Eleuch](https://github.com/vadmeste) <sub>&#64;vadmeste</sub> | **95** | 73 | <sub>Tunis, Tunisia</sub> |
 | 158 | [painor](https://github.com/painor) <sub>&#64;painor</sub> | **92** | 56 | <sub>Tunisia</sub> |
 | 159 | [Ali Jendoubi](https://github.com/ichala) <sub>&#64;ichala</sub> | **92** | 41 | <sub>tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,256 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

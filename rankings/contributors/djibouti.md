@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
 
 </div>
 
@@ -153,7 +153,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/rahimamem03-debug"><img src="https://avatars.githubusercontent.com/u/251786027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimamem03-debug"><b>Rahima Moussoulouhou Eddine</b></a><br><sub>&#64;rahimamem03-debug · 1 followers</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/AbdiR-pixel"><img src="https://avatars.githubusercontent.com/u/192503515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdiR-pixel"><b>Abdirahim</b></a><br><sub>&#64;AbdiR-pixel · 2 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">35</td>
+<td align="right"><b>41</b></td>
+<td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Mouhya01"><img src="https://avatars.githubusercontent.com/u/218439021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mouhya01"><b>Mouhyadine Zakaria</b></a><br><sub>&#64;Mouhya01 · 1 followers</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">36</td>
+<td align="right"><b>36</b></td>
+<td align="right">32</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -216,9 +216,9 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Ama-dou"><img src="https://avatars.githubusercontent.com/u/51505362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ama-dou"><b>Amadou Bah</b></a><br><sub>&#64;Ama-dou · 18 followers</sub></td>
-<td align="right"><b>36</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">0</td>
-<td align="right">36</td>
+<td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -233,15 +233,6 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/nullbyte-low"><img src="https://avatars.githubusercontent.com/u/244079627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullbyte-low"><b>Sébastien</b></a><br><sub>&#64;nullbyte-low · 2 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/YACIN-DEV-100"><img src="https://avatars.githubusercontent.com/u/270619145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YACIN-DEV-100"><b>YACIN YOUSSOUF</b></a><br><sub>&#64;YACIN-DEV-100 · 4 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">5</td>
@@ -250,10 +241,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/AmanAbdillahi"><img src="https://avatars.githubusercontent.com/u/256601725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanAbdillahi"><b>Aman Abdillahi</b></a><br><sub>&#64;AmanAbdillahi · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/nullbyte-low"><img src="https://avatars.githubusercontent.com/u/244079627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullbyte-low"><b>Sébastien</b></a><br><sub>&#64;nullbyte-low · 2 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -809,9 +809,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **157** | #1 |
-| 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **36** | #22 |
+| 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **34** | #22 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **29** | #2 |
-| 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #25 |
+| 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #24 |
 | 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #17 |
 | 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |
 | 7 | [Abdihakim Mohamed](https://github.com/Abdoul-Hakim101) <sub>&#64;Abdoul-Hakim101</sub> | **4** | #7 |

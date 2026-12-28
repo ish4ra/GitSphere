@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/michaelmior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelmior/zotero-remarkable"><b>michaelmior/zotero-remarkable</b></a><br><sub>Sync papers from Zotero to a reMarkable tablet</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
@@ -745,7 +745,7 @@
 | C | 3 | █▎ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |
 | PowerShell | 3 | █▎ | 212 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
 | C++ | 2 | ▉ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
-| PHP | 2 | ▉ | 264 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
+| PHP | 2 | ▉ | 265 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
 | Rust | 2 | ▉ | 178 | #39 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
 | Java | 2 | ▉ | 159 | #32 <a href="https://github.com/marchof/javabubble">marchof/javabubble</a> |
 | Svelte | 1 | ▍ | 150 | #28 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |

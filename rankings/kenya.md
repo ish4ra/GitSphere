@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/react-movies-app"><b>JohnMwendwa/react-movies-app</b></a><br><sub>download HD movies for free without ads</sub></td>
+<td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/chronos-esp32"><b>fbiego/chronos-esp32</b></a><br><sub>A library for ESP32 to interface with Chronos app over BLE</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">35</td>
-<td>TypeScript</td>
+<td align="right">41</td>
+<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -734,15 +734,15 @@
 | :-- | --: | :-- | --: | :-- |
 | Rust | 15 | ████████ | 6.3k | #15 <a href="https://github.com/zavora-ai/adk-rust">zavora-ai/adk-rust</a> |
 | JavaScript | 13 | ██████▉ | 21k | #1 <a href="https://github.com/maxwellito/vivus">maxwellito/vivus</a> |
-| TypeScript | 12 | ██████▍ | 6.7k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
+| TypeScript | 11 | █████▉ | 6.5k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
 | Python | 11 | █████▉ | 6.1k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
 | No language detected | 9 | ████▊ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
 | Kotlin | 9 | ████▊ | 3.1k | #19 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
 | PHP | 5 | ██▋ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
 | C# | 4 | ██▏ | 928 | #73 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
 | Dart | 3 | █▋ | 1.1k | #22 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
+| C++ | 3 | █▋ | 741 | #66 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
 | Shell | 2 | █▏ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
-| C++ | 2 | █▏ | 546 | #66 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
 | HTML | 2 | █▏ | 472 | #71 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
 | CSS | 2 | █▏ | 418 | #89 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
 | Dockerfile | 1 | ▌ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |

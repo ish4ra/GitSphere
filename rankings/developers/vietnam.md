@@ -755,8 +755,8 @@
 | 121 | [Phan Hoang](https://github.com/huyhoang17) <sub>&#64;huyhoang17</sub> | **307** | 396 | <sub>Hanoi, Vietnam</sub> |
 | 122 | [Dr. Gifter](https://github.com/DrGifter) <sub>&#64;DrGifter</sub> | **306** | 55 | <sub>Nha Trang</sub> |
 | 123 | [Tu Nguyen](https://github.com/tunguyenn99) <sub>&#64;tunguyenn99</sub> | **299** | 55 | <sub>Hanoi, Vietnam</sub> |
-| 124 | [Huy Nguyen Quang](https://github.com/hnq90) <sub>&#64;hnq90</sub> | **295** | 825 | <sub>Hanoi, Vietnam</sub> |
-| 125 | [duckmartians](https://github.com/duckmartians) <sub>&#64;duckmartians</sub> | **294** | 22 | <sub>Vietnam</sub> |
+| 124 | [Huy Nguyen Quang](https://github.com/hnq90) <sub>&#64;hnq90</sub> | **296** | 825 | <sub>Hanoi, Vietnam</sub> |
+| 125 | [duckmartians](https://github.com/duckmartians) <sub>&#64;duckmartians</sub> | **294** | 25 | <sub>Vietnam</sub> |
 | 126 | [Hoàng Anh Tiến](https://github.com/hoangtien2k3) <sub>&#64;hoangtien2k3</sub> | **291** | 57 | <sub>Hanoi, Vietnam</sub> |
 | 127 | [Nhan Cao](https://github.com/nhancv) <sub>&#64;nhancv</sub> | **286** | 454 | <sub>Ho Chi Minh City</sub> |
 | 128 | [Bazzi Tr](https://github.com/bazzi24) <sub>&#64;bazzi24</sub> | **286** | 34 | <sub>Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

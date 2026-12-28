@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/OneAboveAll1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneAboveAll1964/ft-app"><b>OneAboveAll1964/ft-app</b></a><br><sub>Puts your Android phone on Chinese-market car screens over Baidu CarLife (ICCOA Carlink experimental): FT&#39;s own car lau…</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>Kotlin</td>
 </tr>
 </tbody>

@@ -24,9 +24,9 @@
   {"rank":15,"id":"U_kgDOBeMblg","login":"piaere","name":"piære","url":"https://github.com/piaere","avatarUrl":"https://avatars.githubusercontent.com/u/98769814?s=80&v=4","followers":10,"publicRepos":16,"location":"greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":16,"id":"U_kgDOBgwEQQ","login":"qovero","name":null,"url":"https://github.com/qovero","avatarUrl":"https://avatars.githubusercontent.com/u/101450817?s=80&v=4","followers":10,"publicRepos":0,"location":"Nuuk, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":17,"id":"MDQ6VXNlcjczMzQzMzQw","login":"DaniEstevezBarcia","name":"Daniel Estévez-Barcia","url":"https://github.com/DaniEstevezBarcia","avatarUrl":"https://avatars.githubusercontent.com/u/73343340?s=80&v=4","followers":8,"publicRepos":5,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":18,"id":"MDQ6VXNlcjIwNjI2NjIx","login":"polarstoat","name":"Polar stoat","url":"https://github.com/polarstoat","avatarUrl":"https://avatars.githubusercontent.com/u/20626621?s=80&v=4","followers":6,"publicRepos":17,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
+  {"rank":18,"id":"MDQ6VXNlcjIwNjI2NjIx","login":"polarstoat","name":"Polar stoat","url":"https://github.com/polarstoat","avatarUrl":"https://avatars.githubusercontent.com/u/20626621?s=80&v=4","followers":6,"publicRepos":17,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":19,"id":"U_kgDOCtaxIg","login":"WingWR","name":null,"url":"https://github.com/WingWR","avatarUrl":"https://avatars.githubusercontent.com/u/181842210?s=80&v=4","followers":6,"publicRepos":15,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
-  {"rank":20,"id":"MDQ6VXNlcjQwNjc1NTU3","login":"Sniperkaos","name":"cworldstar","url":"https://github.com/Sniperkaos","avatarUrl":"https://avatars.githubusercontent.com/u/40675557?s=80&v=4","followers":5,"publicRepos":44,"location":"Qaqortoq, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-27"},
+  {"rank":20,"id":"MDQ6VXNlcjQwNjc1NTU3","login":"Sniperkaos","name":"cworldstar","url":"https://github.com/Sniperkaos","avatarUrl":"https://avatars.githubusercontent.com/u/40675557?s=80&v=4","followers":5,"publicRepos":44,"location":"Qaqortoq, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":21,"id":"MDQ6VXNlcjEzMjM0OTY1","login":"PhuocBull","name":"BLVDE","url":"https://github.com/PhuocBull","avatarUrl":"https://avatars.githubusercontent.com/u/13234965?s=80&v=4","followers":5,"publicRepos":18,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":22,"id":"U_kgDOBuIvCA","login":"adarshdev2","name":"ADARSH","url":"https://github.com/adarshdev2","avatarUrl":"https://avatars.githubusercontent.com/u/115486472?s=80&v=4","followers":5,"publicRepos":15,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":23,"id":"MDQ6VXNlcjE2NDk0NDcz","login":"ProjectAtlantis-dev","name":"hello kitty","url":"https://github.com/ProjectAtlantis-dev","avatarUrl":"https://avatars.githubusercontent.com/u/16494473?s=80&v=4","followers":5,"publicRepos":10,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
@@ -181,8 +181,8 @@
   {"rank":172,"id":"U_kgDODskF2Q","login":"Zasen5510","name":"Zachary Sean","url":"https://github.com/Zasen5510","avatarUrl":"https://avatars.githubusercontent.com/u/248055257?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":173,"id":"U_kgDOEbB0Fw","login":"zhangjunfei611-netizen","name":"Jonathan Zhang","url":"https://github.com/zhangjunfei611-netizen","avatarUrl":"https://avatars.githubusercontent.com/u/296776727?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "02b013d7989dedfd",
-"updatedAt": "2026-12-28T09:04:09.194Z",
+"contentHash": "0eb72d7e6d2097a4",
+"updatedAt": "2026-12-28T09:43:20.446Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T09:04:09.194Z"
+"generatedAt": "2026-12-28T09:43:20.446Z"
 }

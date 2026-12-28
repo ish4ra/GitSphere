@@ -234,45 +234,45 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/mouazmikail"><img src="https://avatars.githubusercontent.com/u/45897030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouazmikail"><b>Mikail</b></a><br><sub>&#64;mouazmikail</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td><sub>CHAD</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/KanaBru"><img src="https://avatars.githubusercontent.com/u/60928633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KanaBru"><b>KAGONBE KANABET Bruno</b></a><br><sub>&#64;KanaBru</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td><sub>N&#39;Djamena</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/djonzoumbek"><img src="https://avatars.githubusercontent.com/u/101951918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonzoumbek"><b>Kamis Laybé Djonzoumbé</b></a><br><sub>&#64;djonzoumbek</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">45</td>
 <td><sub>Tchad</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/borkounou"><img src="https://avatars.githubusercontent.com/u/44311725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borkounou"><b>Cherif hassan Nousradine</b></a><br><sub>&#64;borkounou</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">37</td>
 <td><sub>Ndjamena, Chad</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/AliMoussa10"><img src="https://avatars.githubusercontent.com/u/138847373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliMoussa10"><b>AliMoussa10</b></a><br><sub>&#64;AliMoussa10</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">22</td>
 <td><sub>N&#39;Djamena, Chad</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Makoundji"><img src="https://avatars.githubusercontent.com/u/121180126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Makoundji"><b>Makoundji Francis Diakoundila</b></a><br><sub>&#64;Makoundji</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>N’DJAMENA,TCHAD</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/mouazmikail"><img src="https://avatars.githubusercontent.com/u/45897030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouazmikail"><b>Mikail</b></a><br><sub>&#64;mouazmikail</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">6</td>
-<td><sub>CHAD</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -992,7 +992,7 @@
 | Ndjamena | 17 | █▉ | #4 <a href="https://github.com/Kakaymi10">&#64;Kakaymi10</a> |
 | N&#39;Djaména | 9 | █ | #18 <a href="https://github.com/harundjibrin">&#64;harundjibrin</a> |
 | N&#39;Djamena Tchad | 6 | ▋ | #9 <a href="https://github.com/zepekenhio">&#64;zepekenhio</a> |
-| N’Djamena | 3 | ▍ | #35 <a href="https://github.com/Makoundji">&#64;Makoundji</a> |
+| N’Djamena | 3 | ▍ | #36 <a href="https://github.com/Makoundji">&#64;Makoundji</a> |
 | N&#39;Djaména-Tchad | 3 | ▍ | #39 <a href="https://github.com/djalabimahamat">&#64;djalabimahamat</a> |
 | N&#39;Djamena - Tchad | 3 | ▍ | #46 <a href="https://github.com/DevItnene">&#64;DevItnene</a> |
 | Moundou | 3 | ▍ | #139 <a href="https://github.com/Tachadia">&#64;Tachadia</a> |

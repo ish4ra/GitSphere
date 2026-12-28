@@ -785,9 +785,9 @@
 | 151 | [Rambo SORN](https://github.com/rambosorn) <sub>&#64;rambosorn</sub> | **31** | 15 | <sub>Cambodia</sub> |
 | 152 | [Singhtararaksmey (Joe) Chea](https://github.com/joechea-aupp) <sub>&#64;joechea-aupp</sub> | **30** | 138 | <sub>Phnom Penh, Cambodia</sub> |
 | 153 | [Hy Chhayrith](https://github.com/Hychhayrith) <sub>&#64;Hychhayrith</sub> | **30** | 29 | <sub>Cambodia</sub> |
-| 154 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **29** | 111 | <sub>Cambodia, Phnom Penh</sub> |
-| 155 | [srun-sochettra](https://github.com/srun-sochettra) <sub>&#64;srun-sochettra</sub> | **29** | 46 | <sub>Phnom Penh, Cambodia</sub> |
-| 156 | [TOUCH Nguonchhay](https://github.com/Nguonchhay) <sub>&#64;Nguonchhay</sub> | **29** | 29 | <sub>Cambodia</sub> |
+| 154 | [TOUCH Nguonchhay](https://github.com/Nguonchhay) <sub>&#64;Nguonchhay</sub> | **30** | 29 | <sub>Cambodia</sub> |
+| 155 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **29** | 111 | <sub>Cambodia, Phnom Penh</sub> |
+| 156 | [srun-sochettra](https://github.com/srun-sochettra) <sub>&#64;srun-sochettra</sub> | **29** | 46 | <sub>Phnom Penh, Cambodia</sub> |
 | 157 | [Samnang Deoun](https://github.com/samnangdeoun) <sub>&#64;samnangdeoun</sub> | **29** | 17 | <sub>Phnom Penh, Cambodia</sub> |
 | 158 | [Bunrong Leang](https://github.com/bunrong) <sub>&#64;bunrong</sub> | **29** | 3 | <sub>Phnom Penh</sub> |
 | 159 | [Vathanak Sol](https://github.com/VathanakSol) <sub>&#64;VathanakSol</sub> | **28** | 97 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 38 of 174 in round 2.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 39 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

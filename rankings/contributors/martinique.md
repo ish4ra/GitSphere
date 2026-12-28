@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/b1nj"><img src="https://avatars.githubusercontent.com/u/1835874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1nj"><b>B1nj</b></a><br><sub>&#64;b1nj · 10 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">198</td>
+<td align="right"><b>202</b></td>
+<td align="right">199</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/kodzukye"><img src="https://avatars.githubusercontent.com/u/192614765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodzukye"><b>Jayyy ⋆˚✿˖°</b></a><br><sub>&#64;kodzukye · 4 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">71</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/MNNGT"><img src="https://avatars.githubusercontent.com/u/152828630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNNGT"><b>Marie-Noëlle</b></a><br><sub>&#64;MNNGT · 0 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">71</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/kodzukye"><img src="https://avatars.githubusercontent.com/u/192614765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodzukye"><b>Jayyy ⋆˚✿˖°</b></a><br><sub>&#64;kodzukye · 4 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">67</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -278,15 +278,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/aldofwi"><img src="https://avatars.githubusercontent.com/u/42814580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldofwi"><b>Λldo</b></a><br><sub>&#64;aldofwi · 1 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/jnnkp"><img src="https://avatars.githubusercontent.com/u/211108857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnnkp"><b>jnnkp</b></a><br><sub>&#64;jnnkp · 1 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">1</td>
@@ -295,7 +286,7 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/SoKey7"><img src="https://avatars.githubusercontent.com/u/125098656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoKey7"><b>A N D Y</b></a><br><sub>&#64;SoKey7 · 1 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">31</td>
@@ -304,11 +295,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/BlackHiddens"><img src="https://avatars.githubusercontent.com/u/35044008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackHiddens"><b>Hyddens</b></a><br><sub>&#64;BlackHiddens · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">31</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/aldofwi"><img src="https://avatars.githubusercontent.com/u/42814580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldofwi"><b>Λldo</b></a><br><sub>&#64;aldofwi · 1 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">33</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -801,7 +801,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **52** | #15 |
 | 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **18** | #6 |
-| 🥉 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #30 |
+| 🥉 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #29 |
 | 4 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **9** | #3 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **1** | #11 |
 | 6 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **1** | #14 |
@@ -816,11 +816,11 @@
 | 🥇 | [Pierre-Yves Léglise](https://github.com/pyleglise) <sub>&#64;pyleglise</sub> | **4,670** | #2 |
 | 🥈 | [Guillem Lefait](https://github.com/glefait) <sub>&#64;glefait</sub> | **4,554** | #1 |
 | 🥉 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **158** | #3 |
-| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #30 |
+| 4 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **27** | #29 |
 | 5 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **12** | #11 |
 | 6 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **8** | #6 |
 | 7 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **4** | #8 |
-| 8 | [Jayyy ⋆˚✿˖°](https://github.com/kodzukye) <sub>&#64;kodzukye</sub> | **4** | #20 |
+| 8 | [Jayyy ⋆˚✿˖°](https://github.com/kodzukye) <sub>&#64;kodzukye</sub> | **4** | #21 |
 | 9 | [Hervé de CHAVIGNY](https://github.com/vevedh) <sub>&#64;vevedh</sub> | **3** | #12 |
 | 10 | [ADS](https://github.com/esrid) <sub>&#64;esrid</sub> | **2** | #7 |
 

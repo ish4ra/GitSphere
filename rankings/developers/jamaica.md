@@ -760,12 +760,12 @@
 | 126 | [Dinito Thompson](https://github.com/DinitoThompson) <sub>&#64;DinitoThompson</sub> | **14** | 23 | <sub>Jamaica</sub> |
 | 127 | [Lance Cameron](https://github.com/vishtany) <sub>&#64;vishtany</sub> | **14** | 18 | <sub>Jamaica</sub> |
 | 128 | [Kevin Danvers](https://github.com/ASK3L) <sub>&#64;ASK3L</sub> | **14** | 12 | <sub>Jamaica</sub> |
-| 129 | [Jamel Noel Reid](https://github.com/MrJnrman) <sub>&#64;MrJnrman</sub> | **13** | 48 | <sub>Kingston, Jamaica</sub> |
-| 130 | [Lewiking](https://github.com/lewiking) <sub>&#64;lewiking</sub> | **13** | 44 | <sub>Kingston, Jamaica</sub> |
-| 131 | [Raheem Gordon](https://github.com/raheem81kg) <sub>&#64;raheem81kg</sub> | **13** | 28 | <sub>Kingston, Jamaica</sub> |
-| 132 | [Javian Cummings](https://github.com/JavianTheGreek) <sub>&#64;JavianTheGreek</sub> | **13** | 19 | <sub>Kingston, Jamaica</sub> |
-| 133 | [Jasmine Tracey](https://github.com/jasminetracey) <sub>&#64;jasminetracey</sub> | **13** | 6 | <sub>Kingston, Jamaica</sub> |
-| 134 | [Etta Lin](https://github.com/ettalin) <sub>&#64;ettalin</sub> | **13** | 4 | <sub>Jamaica</sub> |
+| 129 | [Etta Lin](https://github.com/ettalin) <sub>&#64;ettalin</sub> | **14** | 4 | <sub>Jamaica</sub> |
+| 130 | [Jamel Noel Reid](https://github.com/MrJnrman) <sub>&#64;MrJnrman</sub> | **13** | 48 | <sub>Kingston, Jamaica</sub> |
+| 131 | [Lewiking](https://github.com/lewiking) <sub>&#64;lewiking</sub> | **13** | 44 | <sub>Kingston, Jamaica</sub> |
+| 132 | [Raheem Gordon](https://github.com/raheem81kg) <sub>&#64;raheem81kg</sub> | **13** | 28 | <sub>Kingston, Jamaica</sub> |
+| 133 | [Javian Cummings](https://github.com/JavianTheGreek) <sub>&#64;JavianTheGreek</sub> | **13** | 19 | <sub>Kingston, Jamaica</sub> |
+| 134 | [Jasmine Tracey](https://github.com/jasminetracey) <sub>&#64;jasminetracey</sub> | **13** | 6 | <sub>Kingston, Jamaica</sub> |
 | 135 | [Masturain Chand](https://github.com/Masturain-Chand) <sub>&#64;Masturain-Chand</sub> | **12** | 79 | <sub>Jamaica , Queens , NY 11432</sub> |
 | 136 | [Dowen Robinson](https://github.com/enahsor) <sub>&#64;enahsor</sub> | **12** | 58 | <sub>Jamaica</sub> |
 | 137 | [Andre Vidal](https://github.com/vidalCreates) <sub>&#64;vidalCreates</sub> | **12** | 24 | <sub>Jamaica</sub> |
@@ -931,10 +931,10 @@
 | 289 | [Orane Edwards](https://github.com/oraneedwards) <sub>&#64;oraneedwards</sub> | **5** | 6 | <sub>Jamaica</sub> |
 | 290 | [Jovane Smith](https://github.com/chippy1kid) <sub>&#64;chippy1kid</sub> | **5** | 5 | <sub>Westmoreland, Jamaica</sub> |
 | 291 | [Gilly](https://github.com/Kurpp) <sub>&#64;Kurpp</sub> | **5** | 5 | <sub>Jamaica</sub> |
-| 292 | [Jonathan Bryce](https://github.com/brycemacchaveli) <sub>&#64;brycemacchaveli</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
-| 293 | [EduFocal](https://github.com/gordonswaby) <sub>&#64;gordonswaby</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
-| 294 | [Michael Pearson](https://github.com/Michael-117) <sub>&#64;Michael-117</sub> | **5** | 4 | <sub>Jamaica</sub> |
-| 295 | [Brittany Lee Stewart](https://github.com/brittanybstewart) <sub>&#64;brittanybstewart</sub> | **5** | 3 | <sub>Jamaica</sub> |
+| 292 | [EduFocal](https://github.com/gordonswaby) <sub>&#64;gordonswaby</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
+| 293 | [Michael Pearson](https://github.com/Michael-117) <sub>&#64;Michael-117</sub> | **5** | 4 | <sub>Jamaica</sub> |
+| 294 | [Brittany Lee Stewart](https://github.com/brittanybstewart) <sub>&#64;brittanybstewart</sub> | **5** | 3 | <sub>Jamaica</sub> |
+| 295 | [Jonathan Bryce](https://github.com/brycejonathang) <sub>&#64;brycejonathang</sub> | **5** | 3 | <sub>Kingston, Jamaica</sub> |
 | 296 | [dabwsnow](https://github.com/dabwsnow) <sub>&#64;dabwsnow</sub> | **5** | 2 | <sub>Jamaica</sub> |
 | 297 | [Konstantin](https://github.com/makusudi) <sub>&#64;makusudi</sub> | **5** | 2 | <sub>Jamaica</sub> |
 | 298 | [Hal Thompson](https://github.com/hbtjm) <sub>&#64;hbtjm</sub> | **5** | 1 | <sub>Jamaica</sub> |

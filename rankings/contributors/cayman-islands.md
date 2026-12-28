@@ -206,19 +206,19 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/NazgulT"><img src="https://avatars.githubusercontent.com/u/29123182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazgulT"><b>Nazgul Sagatova</b></a><br><sub>&#64;NazgulT · 4 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">77</td>
-<td align="right">1</td>
+<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani · 17 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">79</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani · 17 followers</sub></td>
+<td><a href="https://github.com/NazgulT"><img src="https://avatars.githubusercontent.com/u/29123182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazgulT"><b>Nazgul Sagatova</b></a><br><sub>&#64;NazgulT · 4 followers</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">79</td>
-<td align="right">0</td>
+<td align="right">75</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/AdamMasters"><img src="https://avatars.githubusercontent.com/u/44521667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamMasters"><b>Adam Masters</b></a><br><sub>&#64;AdamMasters · 0 followers</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">17</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/zetske"><img src="https://avatars.githubusercontent.com/u/50806665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zetske"><b>Anzette</b></a><br><sub>&#64;zetske · 5 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/AdamMasters"><img src="https://avatars.githubusercontent.com/u/44521667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamMasters"><b>Adam Masters</b></a><br><sub>&#64;AdamMasters · 0 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">13</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -870,7 +870,7 @@
 | 6 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **12** | #19 |
 | 7 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #16 |
 | 8 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **8** | #48 |
-| 9 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #33 |
+| 9 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #32 |
 | 10 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **3** | #29 |
 
 </details>

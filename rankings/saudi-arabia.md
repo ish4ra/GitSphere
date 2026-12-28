@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/social-media-detector-api"><b>yazeed44/social-media-detector-api</b></a><br><sub>This api would allow you to check if a phone number has a certain social media app</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/yfukasawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yfukasawa/LongQC"><b>yfukasawa/LongQC</b></a><br><sub>LongQC is a tool for the data quality control of the PacBio and ONT long reads.</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">19</td>
+<td align="right">18</td>
 <td>C</td>
 </tr>
 <tr>

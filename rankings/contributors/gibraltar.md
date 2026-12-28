@@ -161,6 +161,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/vizcosity"><img src="https://avatars.githubusercontent.com/u/8880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizcosity"><b>Aaron Baw</b></a><br><sub>&#64;vizcosity · 15 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">61</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/pmozdzynski"><img src="https://avatars.githubusercontent.com/u/7669923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmozdzynski"><b>P.S. Mozdzynski</b></a><br><sub>&#64;pmozdzynski · 2 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">68</td>
@@ -169,19 +178,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/vizcosity"><img src="https://avatars.githubusercontent.com/u/8880289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vizcosity"><b>Aaron Baw</b></a><br><sub>&#64;vizcosity · 15 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">59</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">8</td>
-</tr>
-<tr>
 <td align="right">18</td>
 <td><a href="https://github.com/PeterKottas"><img src="https://avatars.githubusercontent.com/u/10601911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterKottas"><b>Peter Kottas</b></a><br><sub>&#64;PeterKottas · 86 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">75</td>
+<td align="right"><b>64</b></td>
+<td align="right">64</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -197,21 +197,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/nats12"><img src="https://avatars.githubusercontent.com/u/15801768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nats12"><b>Natalie Mclaren</b></a><br><sub>&#64;nats12 · 17 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">21</td>
+<td align="right">5</td>
+<td align="right">23</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/datsimon-design"><img src="https://avatars.githubusercontent.com/u/233260272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datsimon-design"><b>Simon Gendrisch</b></a><br><sub>&#64;datsimon-design · 1 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/nats12"><img src="https://avatars.githubusercontent.com/u/15801768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nats12"><b>Natalie Mclaren</b></a><br><sub>&#64;nats12 · 17 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">21</td>
-<td align="right">5</td>
-<td align="right">21</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -296,18 +296,18 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/0xJB-dev"><img src="https://avatars.githubusercontent.com/u/304675799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xJB-dev"><b>JB</b></a><br><sub>&#64;0xJB-dev · 0 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth · 2 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth · 2 followers</sub></td>
+<td><a href="https://github.com/0xJB-dev"><img src="https://avatars.githubusercontent.com/u/304675799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xJB-dev"><b>JB</b></a><br><sub>&#64;0xJB-dev · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">0</td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -754,7 +754,7 @@
 | 7 | [ZedsArcade](https://github.com/ZedsArcade) <sub>&#64;ZedsArcade</sub> | **72** | #12 |
 | 8 | [Lluis Mora](https://github.com/llmora) <sub>&#64;llmora</sub> | **15** | #14 |
 | 9 | [Duane Licudi](https://github.com/dlicudi) <sub>&#64;dlicudi</sub> | **12** | #7 |
-| 10 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **10** | #17 |
+| 10 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **12** | #16 |
 
 </details>
 
@@ -764,7 +764,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
-| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #21 |
+| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **23** | #20 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **8** | #1 |
 | 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
 | 5 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **1** | #2 |
@@ -783,7 +783,7 @@
 | 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #19 |
 | 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #22 |
 | 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |
-| 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #17 |
+| 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #16 |
 | 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **6** | #9 |
 | 9 | [Marco Scholz](https://github.com/marcoscholz) <sub>&#64;marcoscholz</sub> | **5** | #34 |
 | 10 | [Simon](https://github.com/nutmix) <sub>&#64;nutmix</sub> | **4** | #35 |

@@ -314,19 +314,19 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/astridesaman"><img src="https://avatars.githubusercontent.com/u/146706217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridesaman"><b>Astride</b></a><br><sub>&#64;astridesaman · 3 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">65</td>
-<td align="right">2</td>
+<td><a href="https://github.com/jlefur"><img src="https://avatars.githubusercontent.com/u/28783116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlefur"><b>Jean LE FUR</b></a><br><sub>&#64;jlefur · 1 followers</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">73</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/jlefur"><img src="https://avatars.githubusercontent.com/u/28783116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlefur"><b>Jean LE FUR</b></a><br><sub>&#64;jlefur · 1 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">73</td>
-<td align="right">1</td>
+<td><a href="https://github.com/astridesaman"><img src="https://avatars.githubusercontent.com/u/146706217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridesaman"><b>Astride</b></a><br><sub>&#64;astridesaman · 3 followers</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">60</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -360,11 +360,11 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/maitredede"><img src="https://avatars.githubusercontent.com/u/1765408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitredede"><b>Damien DALY</b></a><br><sub>&#64;maitredede · 14 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">19</td>
-<td align="right">14</td>
+<td align="right"><b>60</b></td>
+<td align="right">20</td>
+<td align="right">15</td>
 <td align="right">0</td>
-<td align="right">14</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1024,7 +1024,7 @@
 | 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |
 | 7 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
 | 8 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |
-| 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #38 |
+| 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **15** | #38 |
 | 10 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #25 |
 
 </details>

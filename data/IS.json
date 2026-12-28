@@ -5,7 +5,7 @@
 "country": {"code":"IS","name":"Iceland","slug":"iceland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":209,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":49,"terms":107,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":209,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":93,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":52,"terms":107,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOjqi0Q","name":"system_prompts_leaks","nameWithOwner":"asgeirtj/system_prompts_leaks","url":"https://github.com/asgeirtj/system_prompts_leaks","description":"Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthr…","stars":75382,"forks":12229,"primaryLanguage":"JavaScript","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-05-03T02:43:56Z","pushedAt":"2026-12-26T04:20:17Z","archived":false,"owner":{"login":"asgeirtj","name":"Ásgeir Thor Johnson","type":"User","url":"https://github.com/asgeirtj","location":"Iceland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTM1MDM4","name":"Sloth","nameWithOwner":"sveinbjornt/Sloth","url":"https://github.com/sveinbjornt/Sloth","description":"Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI for lsof.","stars":9018,"forks":177,"primaryLanguage":"Objective-C","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2011-03-28T02:47:23Z","pushedAt":"2026-12-18T09:10:58Z","archived":false,"owner":{"login":"sveinbjornt","name":"Sveinbjorn Thordarson","type":"User","url":"https://github.com/sveinbjornt","location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMjE1MTY1NjQ=","name":"laravel-ebank","nameWithOwner":"yybawang/laravel-ebank","url":"https://github.com/yybawang/laravel-ebank","description":":robot: 电商类站内虚拟积分与聚合支付解决方案","stars":210,"forks":74,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2018-02-14T13:55:55Z","pushedAt":"2024-11-04T14:14:13Z","archived":false,"owner":{"login":"yybawang","name":"Vision","type":"User","url":"https://github.com/yybawang","location":"冰岛","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDOVqygqg","name":"unref","nameWithOwner":"Apakottur/unref","url":"https://github.com/Apakottur/unref","description":"An extremely fast Python dead code finder, written in Rust.","stars":209,"forks":5,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-11-11T15:27:47Z","pushedAt":"2026-12-26T21:42:33Z","archived":false,"owner":{"login":"Apakottur","name":"Yossi Rozantsev","type":"User","url":"https://github.com/Apakottur","location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "a8a7a4899558c5e4",
-"updatedAt": "2026-12-28T09:04:09.194Z",
+"contentHash": "bc1ed72cb6e33db7",
+"updatedAt": "2026-12-28T09:43:20.446Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T09:04:09.194Z"
+"generatedAt": "2026-12-28T09:43:20.446Z"
 }

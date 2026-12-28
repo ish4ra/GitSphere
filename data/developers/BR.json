@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"global-follower-scan","cutoffFollowers":380,"candidates":2500,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":156,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjg2ODMzNzg=","login":"gustavoguanabara","name":"Gustavo Guanabara","url":"https://github.com/gustavoguanabara","avatarUrl":"https://avatars.githubusercontent.com/u/8683378?s=80&v=4","followers":119194,"publicRepos":16,"location":"Rio de Janeiro, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":1,"id":"MDQ6VXNlcjg2ODMzNzg=","login":"gustavoguanabara","name":"Gustavo Guanabara","url":"https://github.com/gustavoguanabara","avatarUrl":"https://avatars.githubusercontent.com/u/8683378?s=80&v=4","followers":119193,"publicRepos":16,"location":"Rio de Janeiro, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjU0MzIyODU0","login":"rafaballerini","name":"Rafaella Ballerini","url":"https://github.com/rafaballerini","avatarUrl":"https://avatars.githubusercontent.com/u/54322854?s=80&v=4","followers":60176,"publicRepos":62,"location":"Santa Catarina, Brasil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":3,"id":"MDQ6VXNlcjQyNDgwODE=","login":"filipedeschamps","name":"Filipe Deschamps","url":"https://github.com/filipedeschamps","avatarUrl":"https://avatars.githubusercontent.com/u/4248081?s=80&v=4","followers":40800,"publicRepos":22,"location":"Brasil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":4,"id":"MDQ6VXNlcjIyNTQ3MzE=","login":"diego3g","name":"Diego Fernandes","url":"https://github.com/diego3g","avatarUrl":"https://avatars.githubusercontent.com/u/2254731?s=80&v=4","followers":32770,"publicRepos":78,"location":"Brazil","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE3NTM2NDM=","login":"ac-pm","name":"acpm","url":"https://github.com/ac-pm","avatarUrl":"https://avatars.githubusercontent.com/u/1753643?s=80&v=4","followers":381,"publicRepos":7,"location":"Recife","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjQ3NzI1MTYw","login":"DanielSant0s","name":"Daniel Santos","url":"https://github.com/DanielSant0s","avatarUrl":"https://avatars.githubusercontent.com/u/47725160?s=80&v=4","followers":380,"publicRepos":77,"location":"João Pessoa, Brazil","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "98e38f64952a07b7",
-"updatedAt": "2026-12-28T09:04:09.194Z",
+"contentHash": "423cc68c6dcbe9ad",
+"updatedAt": "2026-12-28T09:43:20.446Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-28T09:04:09.194Z"
+"generatedAt": "2026-12-28T09:43:20.446Z"
 }

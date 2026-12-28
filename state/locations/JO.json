@@ -6,9 +6,9 @@
 "terms": {"count":106,"fingerprint":"106:719e0fc9"},
 "termIndex": 14,
 "specIndex": 0,
-"active": {"term":"Amman","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-28T19:53:13Z","2025-10-10T19:35:34Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2022-03-03T20:28:28Z","2024-07-28T19:53:12Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T21:38:59Z","2022-03-03T20:28:27Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T21:38:58Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:17:56.936Z","stats":{"splits":31,"leaves":28,"pages":100}},
+"active": {"term":"Amman","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-28T19:53:13Z","2025-10-10T19:35:34Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":["2022-03-03T20:28:28Z","2024-07-28T19:53:12Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T21:38:59Z","2022-03-03T20:28:27Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T21:38:58Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:17:56.936Z","stats":{"splits":31,"leaves":28,"pages":106}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":432,"pages":364,"accounts":14292},
+"stats": {"requests":438,"pages":370,"accounts":14592},
 "updatedAt": "2026-12-23T19:17:56.936Z"
 }

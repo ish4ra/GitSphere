@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea · 39 followers</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">54</td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td align="right">12</td>
-<td align="right">22</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/co-stig"><img src="https://avatars.githubusercontent.com/u/3603796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/co-stig"><b>Constantine</b></a><br><sub>&#64;co-stig · 13 followers</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">156</td>
+<td align="right"><b>172</b></td>
+<td align="right">152</td>
 <td align="right">4</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">15</td>
 </tr>
 <tr>
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/margauxhaering"><img src="https://avatars.githubusercontent.com/u/47325579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/margauxhaering"><b>Margaux Haering</b></a><br><sub>&#64;margauxhaering · 3 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">93</td>
+<td align="right"><b>100</b></td>
+<td align="right">92</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1005,7 +1005,7 @@
 | 4 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **88** | #13 |
 | 5 | [Trantorian1](https://github.com/Trantorian1) <sub>&#64;Trantorian1</sub> | **82** | #5 |
 | 6 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **76** | #8 |
-| 7 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **47** | #9 |
+| 7 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **48** | #9 |
 | 8 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #6 |
 | 9 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #10 |
 | 10 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **21** | #27 |
@@ -1024,9 +1024,9 @@
 | 5 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #35 |
 | 6 | [Aleksandr Vallejo-Sánchez](https://github.com/alekzandev) <sub>&#64;alekzandev</sub> | **2** | #81 |
 | 7 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | #10 |
-| 8 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **1** | #12 |
-| 9 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **1** | #31 |
-| 10 | [A Literal Pastry](https://github.com/5TXdYWK) <sub>&#64;5TXdYWK</sub> | **1** | #33 |
+| 8 | [Constantine](https://github.com/co-stig) <sub>&#64;co-stig</sub> | **1** | #11 |
+| 9 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **1** | #12 |
+| 10 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **1** | #31 |
 
 </details>
 
@@ -1038,7 +1038,7 @@
 | 🥇 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **47** | #4 |
 | 🥈 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **28** | #6 |
 | 🥉 | [Brokecdx-](https://github.com/Brokecdx) <sub>&#64;Brokecdx</sub> | **26** | #42 |
-| 4 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **22** | #9 |
+| 4 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **24** | #9 |
 | 5 | [Constantine](https://github.com/co-stig) <sub>&#64;co-stig</sub> | **15** | #11 |
 | 6 | [Christopher Mindus](https://github.com/minduch) <sub>&#64;minduch</sub> | **13** | #65 |
 | 7 | [Matteo De Venuto](https://github.com/matteodevenuto) <sub>&#64;matteodevenuto</sub> | **9** | #20 |
