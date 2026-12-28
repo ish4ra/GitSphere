@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mhdhaidarah"><img src="https://avatars.githubusercontent.com/u/204281022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdhaidarah"><b>Mohammed Haidar</b></a><br><sub>&#64;mhdhaidarah</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">22</td>
 <td><sub>Beirut Lebanon</sub></td>
 </tr>

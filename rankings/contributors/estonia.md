@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/mostafasoufi"><img src="https://avatars.githubusercontent.com/u/701520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafasoufi"><b>Mostafa Soufi</b></a><br><sub>&#64;mostafasoufi · 177 followers</sub></td>
+<td><a href="https://github.com/mostafasoufi"><img src="https://avatars.githubusercontent.com/u/701520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafasoufi"><b>Mostafa Soufi</b></a><br><sub>&#64;mostafasoufi · 178 followers</sub></td>
 <td align="right"><b>1,838</b></td>
 <td align="right">1,386</td>
 <td align="right">348</td>
@@ -941,7 +941,7 @@
 | 105 | [Dyego Alexandre Eugenio](https://github.com/dyegoe) <sub>&#64;dyegoe</sub> | **818** | 490 | 205 | 0 | 119 |
 | 106 | [Timo Petmanson](https://github.com/tpetmanson) <sub>&#64;tpetmanson</sub> | **809** | 806 | 2 | 1 | 0 |
 | 107 | [Igor Krupenja](https://github.com/IgorKrupenja) <sub>&#64;IgorKrupenja</sub> | **807** | 732 | 38 | 11 | 19 |
-| 108 | [CyberAlien](https://github.com/cyberalien) <sub>&#64;cyberalien</sub> | **804** | 784 | 2 | 1 | 10 |
+| 108 | [CyberAlien](https://github.com/cyberalien) <sub>&#64;cyberalien</sub> | **797** | 777 | 2 | 1 | 10 |
 | 109 | [Edilson Osorio Jr](https://github.com/eddieoz) <sub>&#64;eddieoz</sub> | **795** | 728 | 42 | 3 | 0 |
 | 110 | [Henri Aunin](https://github.com/tenseoverflow) <sub>&#64;tenseoverflow</sub> | **790** | 759 | 7 | 1 | 7 |
 | 111 | [Rene Saarsoo](https://github.com/nene) <sub>&#64;nene</sub> | **785** | 735 | 4 | 26 | 19 |

@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/oieduardorabelo"><img src="https://avatars.githubusercontent.com/u/829902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oieduardorabelo"><b>Eduardo Rabelo</b></a><br><sub>&#64;oieduardorabelo</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">195</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -792,10 +792,10 @@
 | 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **180** | 263 | <sub>Wellington, New Zealand</sub> |
 | 159 | [Brendon J. Brewer](https://github.com/eggplantbren) <sub>&#64;eggplantbren</sub> | **179** | 165 | <sub>Auckland, New Zealand</sub> |
 | 160 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **177** | 103 | <sub>Palmerston North, New Zealand</sub> |
-| 161 | [Ivan Vanderbyl](https://github.com/ivanvanderbyl) <sub>&#64;ivanvanderbyl</sub> | **175** | 272 | <sub>Queenstown, New Zealand</sub> |
-| 162 | [Aaron Pearce](https://github.com/aaronpearce) <sub>&#64;aaronpearce</sub> | **175** | 36 | <sub>Rotorua, New Zealand</sub> |
-| 163 | [Will Rossiter](https://github.com/wilr) <sub>&#64;wilr</sub> | **175** | 34 | <sub>New Zealand</sub> |
-| 164 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **175** | 32 | <sub>Auckland, New Zealand</sub> |
+| 161 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **176** | 32 | <sub>Auckland, New Zealand</sub> |
+| 162 | [Ivan Vanderbyl](https://github.com/ivanvanderbyl) <sub>&#64;ivanvanderbyl</sub> | **175** | 272 | <sub>Queenstown, New Zealand</sub> |
+| 163 | [Aaron Pearce](https://github.com/aaronpearce) <sub>&#64;aaronpearce</sub> | **175** | 36 | <sub>Rotorua, New Zealand</sub> |
+| 164 | [Will Rossiter](https://github.com/wilr) <sub>&#64;wilr</sub> | **175** | 34 | <sub>New Zealand</sub> |
 | 165 | [iforce2d](https://github.com/iforce2d) <sub>&#64;iforce2d</sub> | **175** | 24 | <sub>New Zealand</sub> |
 | 166 | [Nick Young](https://github.com/neon-ninja) <sub>&#64;neon-ninja</sub> | **173** | 109 | <sub>Auckland, NZ</sub> |
 | 167 | [Yuan Fu](https://github.com/MrFuFuFu) <sub>&#64;MrFuFuFu</sub> | **172** | 35 | <sub>New Zealand</sub> |
@@ -1363,7 +1363,7 @@
 | 713 | [Afolabi Samuel Adedeji](https://github.com/97Afolabi) <sub>&#64;97Afolabi</sub> | **47** | 14 | <sub>Auckland, New Zealand</sub> |
 | 714 | [John Andrews](https://github.com/revenz) <sub>&#64;revenz</sub> | **47** | 14 | <sub>New Zealand</sub> |
 | 715 | [Kian Hibe](https://github.com/KenAmaya) <sub>&#64;KenAmaya</sub> | **47** | 9 | <sub>Auckland, New Zealand</sub> |
-| 716 | [Roger Barraud](https://github.com/rbarraud) <sub>&#64;rbarraud</sub> | **46** | 1,558 | <sub>Up a Mountain, of course - just…</sub> |
+| 716 | [Roger Barraud](https://github.com/rbarraud) <sub>&#64;rbarraud</sub> | **46** | 1,559 | <sub>Up a Mountain, of course - just…</sub> |
 | 717 | [Michael](https://github.com/UXVirtual) <sub>&#64;UXVirtual</sub> | **46** | 160 | <sub>Auckland, New Zealand</sub> |
 | 718 | [Joseph Quested](https://github.com/josephquested) <sub>&#64;josephquested</sub> | **46** | 142 | <sub>New Zealand</sub> |
 | 719 | [James Macfie](https://github.com/jamesmacfie) <sub>&#64;jamesmacfie</sub> | **46** | 129 | <sub>Featherston, New Zealand</sub> |
@@ -1678,7 +1678,7 @@
 | Ōtautahi | 4 | ▏ | #14 <a href="https://github.com/ioquatix">&#64;ioquatix</a> |
 | Aotearoa New Zealand | 4 | ▏ | #211 <a href="https://github.com/rbygrave">&#64;rbygrave</a> |
 | Canterbury | 3 | ▏ | #146 <a href="https://github.com/dm-p">&#64;dm-p</a> |
-| Rotorua | 3 | ▏ | #162 <a href="https://github.com/aaronpearce">&#64;aaronpearce</a> |
+| Rotorua | 3 | ▏ | #163 <a href="https://github.com/aaronpearce">&#64;aaronpearce</a> |
 | Napier | 3 | ▏ | #247 <a href="https://github.com/robert-ancell">&#64;robert-ancell</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,412 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

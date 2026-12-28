@@ -988,16 +988,16 @@
 | 152 | [Victor&#95;io](https://github.com/Veenbreeze) <sub>&#64;Veenbreeze</sub> | **374** | 305 | 39 | 0 | 1 |
 | 153 | [ALEX RWEYEMAMU](https://github.com/daxgraphix) <sub>&#64;daxgraphix</sub> | **368** | 316 | 1 | 0 | 0 |
 | 154 | [&#64;kasimchambulilo](https://github.com/kcham193) <sub>&#64;kcham193</sub> | **366** | 352 | 3 | 0 | 0 |
-| 155 | [Eddie Gulay](https://github.com/eddiegulay) <sub>&#64;eddiegulay</sub> | **362** | 321 | 23 | 3 | 1 |
-| 156 | [Brian Ceasar](https://github.com/Brianceasar) <sub>&#64;Brianceasar</sub> | **358** | 253 | 32 | 0 | 64 |
-| 157 | [Pascal Kibona](https://github.com/proclaimed11) <sub>&#64;proclaimed11</sub> | **354** | 342 | 0 | 0 | 1 |
-| 158 | [Fredy Mgimba](https://github.com/fredygerman) <sub>&#64;fredygerman</sub> | **352** | 337 | 8 | 3 | 2 |
-| 159 | [Chalii wa UI](https://github.com/chaliiwaui) <sub>&#64;chaliiwaui</sub> | **338** | 286 | 43 | 0 | 0 |
-| 160 | [cylvenda](https://github.com/Cylvenda) <sub>&#64;Cylvenda</sub> | **337** | 313 | 0 | 0 | 0 |
-| 161 | [Michael Francis](https://github.com/myk-francis) <sub>&#64;myk-francis</sub> | **336** | 307 | 22 | 0 | 0 |
-| 162 | [Naythe](https://github.com/naythe10) <sub>&#64;naythe10</sub> | **334** | 313 | 4 | 0 | 0 |
-| 163 | [Zepox OG](https://github.com/zepox112) <sub>&#64;zepox112</sub> | **333** | 301 | 2 | 0 | 0 |
-| 164 | [Gilbert Munuo](https://github.com/gilbertmunuotz) <sub>&#64;gilbertmunuotz</sub> | **332** | 267 | 53 | 0 | 0 |
+| 155 | [Gilbert Munuo](https://github.com/gilbertmunuotz) <sub>&#64;gilbertmunuotz</sub> | **366** | 289 | 65 | 0 | 0 |
+| 156 | [Eddie Gulay](https://github.com/eddiegulay) <sub>&#64;eddiegulay</sub> | **362** | 321 | 23 | 3 | 1 |
+| 157 | [Brian Ceasar](https://github.com/Brianceasar) <sub>&#64;Brianceasar</sub> | **358** | 253 | 32 | 0 | 64 |
+| 158 | [Pascal Kibona](https://github.com/proclaimed11) <sub>&#64;proclaimed11</sub> | **354** | 342 | 0 | 0 | 1 |
+| 159 | [Fredy Mgimba](https://github.com/fredygerman) <sub>&#64;fredygerman</sub> | **352** | 337 | 8 | 3 | 2 |
+| 160 | [Chalii wa UI](https://github.com/chaliiwaui) <sub>&#64;chaliiwaui</sub> | **338** | 286 | 43 | 0 | 0 |
+| 161 | [cylvenda](https://github.com/Cylvenda) <sub>&#64;Cylvenda</sub> | **337** | 313 | 0 | 0 | 0 |
+| 162 | [Michael Francis](https://github.com/myk-francis) <sub>&#64;myk-francis</sub> | **336** | 307 | 22 | 0 | 0 |
+| 163 | [Naythe](https://github.com/naythe10) <sub>&#64;naythe10</sub> | **334** | 313 | 4 | 0 | 0 |
+| 164 | [Zepox OG](https://github.com/zepox112) <sub>&#64;zepox112</sub> | **333** | 301 | 2 | 0 | 0 |
 | 165 | [MESHACK MUGANYIZI](https://github.com/Moscow12) <sub>&#64;Moscow12</sub> | **331** | 307 | 19 | 0 | 0 |
 | 166 | [David A. Mbalike](https://github.com/mbalike) <sub>&#64;mbalike</sub> | **325** | 313 | 3 | 0 | 0 |
 | 167 | [Erick Clement Bupilipili](https://github.com/Bupilipili) <sub>&#64;Bupilipili</sub> | **324** | 315 | 4 | 0 | 0 |

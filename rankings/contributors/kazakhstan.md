@@ -1029,18 +1029,18 @@
 | 193 | [Dinmukhamed](https://github.com/duymeke) <sub>&#64;duymeke</sub> | **383** | 280 | 58 | 1 | 15 |
 | 194 | [HekmatSuha](https://github.com/HekmatSuha) <sub>&#64;HekmatSuha</sub> | **382** | 351 | 27 | 0 | 0 |
 | 195 | [purrfect](https://github.com/nurislamaibekuly) <sub>&#64;nurislamaibekuly</sub> | **381** | 349 | 7 | 0 | 1 |
-| 196 | [miko](https://github.com/mikonyaa) <sub>&#64;mikonyaa</sub> | **380** | 324 | 34 | 0 | 0 |
-| 197 | [Leon Kazaryan](https://github.com/LeonKazaryan) <sub>&#64;LeonKazaryan</sub> | **377** | 352 | 9 | 0 | 0 |
-| 198 | [Erzhan](https://github.com/kekland) <sub>&#64;kekland</sub> | **376** | 345 | 3 | 3 | 15 |
-| 199 | [Rinnnnnn&#95;](https://github.com/Uranury) <sub>&#64;Uranury</sub> | **372** | 255 | 88 | 0 | 2 |
-| 200 | [Mikhail Novoseltsev](https://github.com/Sameri11) <sub>&#64;Sameri11</sub> | **370** | 241 | 110 | 7 | 3 |
-| 201 | [Nurislam Aliyev](https://github.com/nursoulqxw) <sub>&#64;nursoulqxw</sub> | **366** | 326 | 14 | 0 | 0 |
-| 202 | [C0nstanta](https://github.com/c0st1nus) <sub>&#64;c0st1nus</sub> | **358** | 315 | 26 | 0 | 1 |
-| 203 | [Sabyrka](https://github.com/sabyrkasoul) <sub>&#64;sabyrkasoul</sub> | **358** | 244 | 0 | 0 | 13 |
-| 204 | [Askarbek Zadauly](https://github.com/Ascarbek) <sub>&#64;Ascarbek</sub> | **357** | 324 | 31 | 0 | 1 |
-| 205 | [Vadim Didenko](https://github.com/mccalpink) <sub>&#64;mccalpink</sub> | **357** | 184 | 85 | 0 | 6 |
-| 206 | [Pavel Pichugin](https://github.com/Pavlentiyys) <sub>&#64;Pavlentiyys</sub> | **354** | 328 | 2 | 0 | 0 |
-| 207 | [nyzbkw](https://github.com/nyzbk) <sub>&#64;nyzbk</sub> | **353** | 352 | 0 | 0 | 0 |
+| 196 | [Leon Kazaryan](https://github.com/LeonKazaryan) <sub>&#64;LeonKazaryan</sub> | **377** | 352 | 9 | 0 | 0 |
+| 197 | [Erzhan](https://github.com/kekland) <sub>&#64;kekland</sub> | **376** | 345 | 3 | 3 | 15 |
+| 198 | [Rinnnnnn&#95;](https://github.com/Uranury) <sub>&#64;Uranury</sub> | **372** | 255 | 88 | 0 | 2 |
+| 199 | [Mikhail Novoseltsev](https://github.com/Sameri11) <sub>&#64;Sameri11</sub> | **370** | 241 | 110 | 7 | 3 |
+| 200 | [Nurislam Aliyev](https://github.com/nursoulqxw) <sub>&#64;nursoulqxw</sub> | **366** | 326 | 14 | 0 | 0 |
+| 201 | [C0nstanta](https://github.com/c0st1nus) <sub>&#64;c0st1nus</sub> | **358** | 315 | 26 | 0 | 1 |
+| 202 | [Sabyrka](https://github.com/sabyrkasoul) <sub>&#64;sabyrkasoul</sub> | **358** | 244 | 0 | 0 | 13 |
+| 203 | [Askarbek Zadauly](https://github.com/Ascarbek) <sub>&#64;Ascarbek</sub> | **357** | 324 | 31 | 0 | 1 |
+| 204 | [Vadim Didenko](https://github.com/mccalpink) <sub>&#64;mccalpink</sub> | **357** | 184 | 85 | 0 | 6 |
+| 205 | [Pavel Pichugin](https://github.com/Pavlentiyys) <sub>&#64;Pavlentiyys</sub> | **354** | 328 | 2 | 0 | 0 |
+| 206 | [nyzbkw](https://github.com/nyzbk) <sub>&#64;nyzbk</sub> | **353** | 352 | 0 | 0 | 0 |
+| 207 | [miko](https://github.com/mikonyaa) <sub>&#64;mikonyaa</sub> | **353** | 299 | 34 | 0 | 0 |
 | 208 | [XaveScor](https://github.com/XaveScor) <sub>&#64;XaveScor</sub> | **353** | 288 | 22 | 1 | 34 |
 | 209 | [Yusuf Kabiden](https://github.com/yqecea) <sub>&#64;yqecea</sub> | **352** | 213 | 71 | 1 | 21 |
 | 210 | [Serabass](https://github.com/Serabass) <sub>&#64;Serabass</sub> | **347** | 335 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,464 discovered developers (1,164 awaiting measurement).
+- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 7 of 144 in round 2.
+- **Location discovery:** term 8 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chronoss09"><img src="https://avatars.githubusercontent.com/u/17669980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chronoss09"><b>Chronoss</b></a><br><sub>&#64;chronoss09</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">68</td>
 <td><sub>Congo</sub></td>
 </tr>

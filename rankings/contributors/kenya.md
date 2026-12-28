@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;371k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;372k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KE.json">JSON</a>
 
 </div>
 
@@ -170,6 +170,15 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/tigawanna"><img src="https://avatars.githubusercontent.com/u/72096712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigawanna"><b>Dennis</b></a><br><sub>&#64;tigawanna · 323 followers</sub></td>
+<td align="right"><b>2,392</b></td>
+<td align="right">2,325</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/immaculate-munde"><img src="https://avatars.githubusercontent.com/u/213469823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/immaculate-munde"><b>Immaculate Munde</b></a><br><sub>&#64;immaculate-munde · 23 followers</sub></td>
 <td align="right"><b>2,361</b></td>
 <td align="right">2,125</td>
@@ -178,22 +187,13 @@
 <td align="right">41</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/ericgitangu"><img src="https://avatars.githubusercontent.com/u/11472845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericgitangu"><b>Eric Gitangu</b></a><br><sub>&#64;ericgitangu · 16 followers</sub></td>
 <td align="right"><b>2,250</b></td>
 <td align="right">1,878</td>
 <td align="right">348</td>
 <td align="right">1</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/tigawanna"><img src="https://avatars.githubusercontent.com/u/72096712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigawanna"><b>Dennis</b></a><br><sub>&#64;tigawanna · 323 followers</sub></td>
-<td align="right"><b>2,229</b></td>
-<td align="right">2,167</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1575,30 +1575,30 @@
 | 723 | [kelvin Mwaniki](https://github.com/kelvin169) <sub>&#64;kelvin169</sub> | **50** | 38 | 0 | 0 | 0 |
 | 724 | [Nelson Bwogora](https://github.com/nelsonBlack) <sub>&#64;nelsonBlack</sub> | **50** | 35 | 4 | 0 | 3 |
 | 725 | [Ronald Bett](https://github.com/EngBett) <sub>&#64;EngBett</sub> | **50** | 18 | 10 | 1 | 3 |
-| 726 | [Brian](https://github.com/Ogutu-Brian) <sub>&#64;Ogutu-Brian</sub> | **50** | 0 | 0 | 0 | 0 |
-| 727 | [Caleb Mayaka](https://github.com/calebmayaka) <sub>&#64;calebmayaka</sub> | **49** | 36 | 4 | 0 | 0 |
-| 728 | [Meshack Njoroge](https://github.com/Njoro24) <sub>&#64;Njoro24</sub> | **49** | 34 | 0 | 0 | 1 |
-| 729 | [Joseph Mindo](https://github.com/Mindo-Joseph) <sub>&#64;Mindo-Joseph</sub> | **49** | 27 | 0 | 0 | 0 |
-| 730 | [Jackiesamo](https://github.com/Jackiesamo) <sub>&#64;Jackiesamo</sub> | **49** | 7 | 3 | 0 | 0 |
-| 731 | [Joel Muigai](https://github.com/kenjoel) <sub>&#64;kenjoel</sub> | **49** | 6 | 0 | 0 | 0 |
-| 732 | [Shaki](https://github.com/Shai9) <sub>&#64;Shai9</sub> | **48** | 43 | 0 | 0 | 0 |
-| 733 | [phillipnzau](https://github.com/PhillipNzau) <sub>&#64;PhillipNzau</sub> | **48** | 41 | 0 | 3 | 0 |
-| 734 | [Michael Saiba](https://github.com/Konyuka) <sub>&#64;Konyuka</sub> | **48** | 36 | 0 | 0 | 1 |
-| 735 | [Denis Muriungi](https://github.com/riush03) <sub>&#64;riush03</sub> | **48** | 28 | 1 | 0 | 1 |
-| 736 | [Mwangi Thiga](https://github.com/Slinjez) <sub>&#64;Slinjez</sub> | **48** | 14 | 0 | 0 | 0 |
-| 737 | [Joseph Thairu](https://github.com/Thairu-dev) <sub>&#64;Thairu-dev</sub> | **47** | 46 | 0 | 0 | 0 |
-| 738 | [Mwaura](https://github.com/MwauratheAlex) <sub>&#64;MwauratheAlex</sub> | **47** | 43 | 1 | 0 | 0 |
-| 739 | [mac&#95;moves](https://github.com/macdonald34) <sub>&#64;macdonald34</sub> | **47** | 41 | 0 | 0 | 0 |
-| 740 | [njerucyrus](https://github.com/njerucyrus) <sub>&#64;njerucyrus</sub> | **47** | 40 | 1 | 0 | 0 |
-| 741 | [MARY MUNGAI](https://github.com/MungaiNjeri) <sub>&#64;MungaiNjeri</sub> | **47** | 35 | 2 | 0 | 0 |
-| 742 | [Silas Jimmy](https://github.com/silasjimmy) <sub>&#64;silasjimmy</sub> | **46** | 44 | 0 | 0 | 0 |
-| 743 | [Michael Kithinji](https://github.com/MICHAELKITH) <sub>&#64;MICHAELKITH</sub> | **46** | 43 | 0 | 0 | 0 |
-| 744 | [Timothy Munene Kariuki](https://github.com/timmoh-king) <sub>&#64;timmoh-king</sub> | **46** | 39 | 0 | 0 | 0 |
-| 745 | [Charity Jelimo](https://github.com/jelimo-charity) <sub>&#64;jelimo-charity</sub> | **46** | 38 | 2 | 0 | 0 |
-| 746 | [Abdullahi mohamed](https://github.com/Damadel) <sub>&#64;Damadel</sub> | **46** | 37 | 0 | 0 | 0 |
-| 747 | [Lucien Makutano](https://github.com/lucienmakutano) <sub>&#64;lucienmakutano</sub> | **46** | 24 | 5 | 0 | 0 |
-| 748 | [Lord Xenu](https://github.com/jijothic) <sub>&#64;jijothic</sub> | **46** | 19 | 0 | 0 | 0 |
-| 749 | [Casey Ochieng](https://github.com/CaseyOchieng) <sub>&#64;CaseyOchieng</sub> | **46** | 1 | 0 | 0 | 0 |
+| 726 | [Casey Ochieng](https://github.com/CaseyOchieng) <sub>&#64;CaseyOchieng</sub> | **50** | 0 | 0 | 0 | 0 |
+| 727 | [Brian](https://github.com/Ogutu-Brian) <sub>&#64;Ogutu-Brian</sub> | **50** | 0 | 0 | 0 | 0 |
+| 728 | [Caleb Mayaka](https://github.com/calebmayaka) <sub>&#64;calebmayaka</sub> | **49** | 36 | 4 | 0 | 0 |
+| 729 | [Meshack Njoroge](https://github.com/Njoro24) <sub>&#64;Njoro24</sub> | **49** | 34 | 0 | 0 | 1 |
+| 730 | [Joseph Mindo](https://github.com/Mindo-Joseph) <sub>&#64;Mindo-Joseph</sub> | **49** | 27 | 0 | 0 | 0 |
+| 731 | [Jackiesamo](https://github.com/Jackiesamo) <sub>&#64;Jackiesamo</sub> | **49** | 7 | 3 | 0 | 0 |
+| 732 | [Joel Muigai](https://github.com/kenjoel) <sub>&#64;kenjoel</sub> | **49** | 6 | 0 | 0 | 0 |
+| 733 | [Shaki](https://github.com/Shai9) <sub>&#64;Shai9</sub> | **48** | 43 | 0 | 0 | 0 |
+| 734 | [phillipnzau](https://github.com/PhillipNzau) <sub>&#64;PhillipNzau</sub> | **48** | 41 | 0 | 3 | 0 |
+| 735 | [Michael Saiba](https://github.com/Konyuka) <sub>&#64;Konyuka</sub> | **48** | 36 | 0 | 0 | 1 |
+| 736 | [Denis Muriungi](https://github.com/riush03) <sub>&#64;riush03</sub> | **48** | 28 | 1 | 0 | 1 |
+| 737 | [Mwangi Thiga](https://github.com/Slinjez) <sub>&#64;Slinjez</sub> | **48** | 14 | 0 | 0 | 0 |
+| 738 | [Joseph Thairu](https://github.com/Thairu-dev) <sub>&#64;Thairu-dev</sub> | **47** | 46 | 0 | 0 | 0 |
+| 739 | [Mwaura](https://github.com/MwauratheAlex) <sub>&#64;MwauratheAlex</sub> | **47** | 43 | 1 | 0 | 0 |
+| 740 | [mac&#95;moves](https://github.com/macdonald34) <sub>&#64;macdonald34</sub> | **47** | 41 | 0 | 0 | 0 |
+| 741 | [njerucyrus](https://github.com/njerucyrus) <sub>&#64;njerucyrus</sub> | **47** | 40 | 1 | 0 | 0 |
+| 742 | [MARY MUNGAI](https://github.com/MungaiNjeri) <sub>&#64;MungaiNjeri</sub> | **47** | 35 | 2 | 0 | 0 |
+| 743 | [Silas Jimmy](https://github.com/silasjimmy) <sub>&#64;silasjimmy</sub> | **46** | 44 | 0 | 0 | 0 |
+| 744 | [Michael Kithinji](https://github.com/MICHAELKITH) <sub>&#64;MICHAELKITH</sub> | **46** | 43 | 0 | 0 | 0 |
+| 745 | [Timothy Munene Kariuki](https://github.com/timmoh-king) <sub>&#64;timmoh-king</sub> | **46** | 39 | 0 | 0 | 0 |
+| 746 | [Charity Jelimo](https://github.com/jelimo-charity) <sub>&#64;jelimo-charity</sub> | **46** | 38 | 2 | 0 | 0 |
+| 747 | [Abdullahi mohamed](https://github.com/Damadel) <sub>&#64;Damadel</sub> | **46** | 37 | 0 | 0 | 0 |
+| 748 | [Lucien Makutano](https://github.com/lucienmakutano) <sub>&#64;lucienmakutano</sub> | **46** | 24 | 5 | 0 | 0 |
+| 749 | [Lord Xenu](https://github.com/jijothic) <sub>&#64;jijothic</sub> | **46** | 19 | 0 | 0 | 0 |
 | 750 | [Danwycliff Ndwiga](https://github.com/ndwiga6769) <sub>&#64;ndwiga6769</sub> | **45** | 42 | 0 | 0 | 0 |
 
 </details>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,302 of 2,479 discovered developers (1,177 awaiting measurement).
+- **Measured:** 1,302 of 2,481 discovered developers (1,179 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

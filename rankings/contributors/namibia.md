@@ -242,6 +242,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/ContradNamiseb"><img src="https://avatars.githubusercontent.com/u/20321785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ContradNamiseb"><b>Bonan</b></a><br><sub>&#64;ContradNamiseb · 1 followers</sub></td>
+<td align="right"><b>403</b></td>
+<td align="right">294</td>
+<td align="right">70</td>
+<td align="right">24</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/Sphellep04"><img src="https://avatars.githubusercontent.com/u/83214577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sphellep04"><b>Phellep.Dev</b></a><br><sub>&#64;Sphellep04 · 6 followers</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">357</td>
@@ -250,22 +259,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/schirau26"><img src="https://avatars.githubusercontent.com/u/200204791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schirau26"><b>Salem Chirau</b></a><br><sub>&#64;schirau26 · 0 followers</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">351</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/ContradNamiseb"><img src="https://avatars.githubusercontent.com/u/20321785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ContradNamiseb"><b>Bonan</b></a><br><sub>&#64;ContradNamiseb · 1 followers</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">252</td>
-<td align="right">71</td>
-<td align="right">24</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1533,7 +1533,7 @@
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **105** | #5 |
 | 8 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #8 |
 | 9 | [WesternJ](https://github.com/222020520) <sub>&#64;222020520</sub> | **76** | #18 |
-| 10 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **71** | #27 |
+| 10 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **70** | #25 |
 
 </details>
 
@@ -1543,7 +1543,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **66** | #4 |
-| 🥈 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **24** | #27 |
+| 🥈 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **24** | #25 |
 | 🥉 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **22** | #5 |
 | 4 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **14** | #8 |
 | 5 | [Simone](https://github.com/simone-bennett) <sub>&#64;simone-bennett</sub> | **9** | #6 |

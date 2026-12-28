@@ -5,7 +5,7 @@
 "country": {"code":"MQ","name":"Martinique","slug":"martinique"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":186,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":16,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":186,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":19,"terms":23,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI3MzE=","login":"diasjorge","name":"Jorge Dias","url":"https://github.com/diasjorge","avatarUrl":"https://avatars.githubusercontent.com/u/2731?s=80&v=4","followers":84,"publicRepos":157,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjcyMTU1","login":"bolom","name":"Bolo Michelin","url":"https://github.com/bolom","avatarUrl":"https://avatars.githubusercontent.com/u/72155?s=80&v=4","followers":33,"publicRepos":32,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -194,8 +194,8 @@
   {"rank":185,"id":"U_kgDODONlLQ","login":"THENEROGENESIS","name":"NEROGENESIS","url":"https://github.com/THENEROGENESIS","avatarUrl":"https://avatars.githubusercontent.com/u/216229165?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":186,"id":"U_kgDOEmRNWQ","login":"vduchamp","name":"Valentin DUCHAMP","url":"https://github.com/vduchamp","avatarUrl":"https://avatars.githubusercontent.com/u/308563289?s=80&v=4","followers":0,"publicRepos":0,"location":"Martinique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "58f9bf10caa88548",
-"updatedAt": "2026-12-28T10:59:22.718Z",
+"contentHash": "32396d4e25bb6125",
+"updatedAt": "2026-12-28T19:11:44.537Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-28T10:59:22.718Z"
+"generatedAt": "2026-12-28T19:11:44.537Z"
 }

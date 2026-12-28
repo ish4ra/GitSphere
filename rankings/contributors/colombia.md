@@ -738,11 +738,11 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccordoba12"><b>Carlos Cordoba</b></a><br><sub>&#64;ccordoba12 · 725 followers</sub></td>
-<td align="right"><b>1,169</b></td>
-<td align="right">632</td>
-<td align="right">159</td>
-<td align="right">351</td>
-<td align="right">23</td>
+<td align="right"><b>1,165</b></td>
+<td align="right">630</td>
+<td align="right">161</td>
+<td align="right">349</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1121,7 +1121,7 @@
 | 277 | [Julian Reyes Escrigas](https://github.com/rkmax) <sub>&#64;rkmax</sub> | **359** | 279 | 37 | 0 | 2 |
 | 278 | [Jesús Barros](https://github.com/barrosjss) <sub>&#64;barrosjss</sub> | **358** | 312 | 3 | 0 | 13 |
 | 279 | [Mauricio Istúriz](https://github.com/isturiz) <sub>&#64;isturiz</sub> | **358** | 309 | 16 | 2 | 16 |
-| 280 | [Miguel Teheran](https://github.com/Mteheran) <sub>&#64;Mteheran</sub> | **358** | 270 | 78 | 5 | 0 |
+| 280 | [Miguel Teheran](https://github.com/Mteheran) <sub>&#64;Mteheran</sub> | **358** | 271 | 79 | 4 | 0 |
 | 281 | [Jhon Erick Jaramillo Restrepo](https://github.com/ERICKJLLO) <sub>&#64;ERICKJLLO</sub> | **356** | 314 | 7 | 0 | 0 |
 | 282 | [Alexander Daza](https://github.com/devalexanderdaza) <sub>&#64;devalexanderdaza</sub> | **356** | 248 | 36 | 7 | 27 |
 | 283 | [Santiago Viana](https://github.com/salviega) <sub>&#64;salviega</sub> | **353** | 273 | 75 | 0 | 0 |
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Sebastian Beltran](https://github.com/bjohansebas) <sub>&#64;bjohansebas</sub> | **864** | #30 |
 | 🥈 | [Daniel](https://github.com/daniel-lxs) <sub>&#64;daniel-lxs</sub> | **513** | #9 |
-| 🥉 | [Carlos Cordoba](https://github.com/ccordoba12) <sub>&#64;ccordoba12</sub> | **351** | #80 |
+| 🥉 | [Carlos Cordoba](https://github.com/ccordoba12) <sub>&#64;ccordoba12</sub> | **349** | #80 |
 | 4 | [Diego Rodríguez Baquero](https://github.com/DiegoRBaquero) <sub>&#64;DiegoRBaquero</sub> | **224** | #333 |
 | 5 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **213** | #120 |
 | 6 | [Pablo Manjarres](https://github.com/pablomanjarres) <sub>&#64;pablomanjarres</sub> | **210** | #6 |

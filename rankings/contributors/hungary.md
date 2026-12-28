@@ -683,21 +683,21 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmiklos"><b>Miklos Vajna</b></a><br><sub>&#64;vmiklos · 136 followers</sub></td>
+<td align="right"><b>1,359</b></td>
+<td align="right">785</td>
+<td align="right">299</td>
+<td align="right">222</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/arongida"><img src="https://avatars.githubusercontent.com/u/40519581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arongida"><b>Áron Gida</b></a><br><sub>&#64;arongida · 8 followers</sub></td>
 <td align="right"><b>1,349</b></td>
 <td align="right">1,014</td>
 <td align="right">332</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmiklos"><b>Miklos Vajna</b></a><br><sub>&#64;vmiklos · 136 followers</sub></td>
-<td align="right"><b>1,343</b></td>
-<td align="right">767</td>
-<td align="right">296</td>
-<td align="right">227</td>
-<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -845,6 +845,15 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/mondalaci"><img src="https://avatars.githubusercontent.com/u/300402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondalaci"><b>László Monda</b></a><br><sub>&#64;mondalaci · 144 followers</sub></td>
+<td align="right"><b>1,134</b></td>
+<td align="right">1,038</td>
+<td align="right">63</td>
+<td align="right">1</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/mazsola739"><img src="https://avatars.githubusercontent.com/u/60824200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazsola739"><b>Rika</b></a><br><sub>&#64;mazsola739 · 3 followers</sub></td>
 <td align="right"><b>1,127</b></td>
 <td align="right">1,098</td>
@@ -853,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/balzss"><img src="https://avatars.githubusercontent.com/u/17277382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balzss"><b>Balazs Saros</b></a><br><sub>&#64;balzss · 32 followers</sub></td>
 <td align="right"><b>1,118</b></td>
 <td align="right">906</td>
@@ -862,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/cellux"><img src="https://avatars.githubusercontent.com/u/399868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cellux"><b>Ruzsa Balázs</b></a><br><sub>&#64;cellux · 20 followers</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">1,105</td>
@@ -871,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/rinderknecht"><img src="https://avatars.githubusercontent.com/u/17618745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinderknecht"><b>Dr. Christian Rinderknecht</b></a><br><sub>&#64;rinderknecht · 26 followers</sub></td>
 <td align="right"><b>1,114</b></td>
 <td align="right">1,111</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/albi005"><img src="https://avatars.githubusercontent.com/u/22728934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albi005"><b>Albert Ragány-Németh</b></a><br><sub>&#64;albi005 · 16 followers</sub></td>
 <td align="right"><b>1,114</b></td>
 <td align="right">830</td>
@@ -889,7 +898,7 @@
 <td align="right">71</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/akarnokd"><img src="https://avatars.githubusercontent.com/u/1269832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akarnokd"><b>David Karnok</b></a><br><sub>&#64;akarnokd · 1,402 followers</sub></td>
 <td align="right"><b>1,109</b></td>
 <td align="right">457</td>
@@ -898,7 +907,7 @@
 <td align="right">41</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/alltilla"><img src="https://avatars.githubusercontent.com/u/45236571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alltilla"><b>Attila Szakacs-Bertok</b></a><br><sub>&#64;alltilla · 32 followers</sub></td>
 <td align="right"><b>1,105</b></td>
 <td align="right">790</td>
@@ -907,22 +916,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/benjaminkincses"><img src="https://avatars.githubusercontent.com/u/4175097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjaminkincses"><b>Benjamin Kincses</b></a><br><sub>&#64;benjaminkincses · 11 followers</sub></td>
 <td align="right"><b>1,102</b></td>
 <td align="right">514</td>
 <td align="right">419</td>
 <td align="right">17</td>
 <td align="right">51</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/xHeaven"><img src="https://avatars.githubusercontent.com/u/14284867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xHeaven"><b>Márk Magyar</b></a><br><sub>&#64;xHeaven · 115 followers</sub></td>
-<td align="right"><b>1,099</b></td>
-<td align="right">646</td>
-<td align="right">381</td>
-<td align="right">27</td>
-<td align="right">29</td>
 </tr>
 </tbody>
 </table>
@@ -934,14 +934,14 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Péter Nagy](https://github.com/nagylakas) <sub>&#64;nagylakas</sub> | **1,090** | 1,061 | 0 | 0 | 0 |
-| 102 | [Gergő Pintér](https://github.com/pintergreg) <sub>&#64;pintergreg</sub> | **1,088** | 1,029 | 0 | 0 | 56 |
-| 103 | [Ayush Porwal](https://github.com/ayush-porwal) <sub>&#64;ayush-porwal</sub> | **1,080** | 936 | 113 | 1 | 2 |
-| 104 | [Ervin Hegedus](https://github.com/airween) <sub>&#64;airween</sub> | **1,080** | 717 | 113 | 225 | 22 |
-| 105 | [fszontagh](https://github.com/fszontagh) <sub>&#64;fszontagh</sub> | **1,077** | 1,040 | 31 | 0 | 2 |
-| 106 | [Arpan Ghosh](https://github.com/arpanghosh8453) <sub>&#64;arpanghosh8453</sub> | **1,055** | 979 | 4 | 45 | 8 |
-| 107 | [Molnár Botond](https://github.com/Gepsonka) <sub>&#64;Gepsonka</sub> | **1,052** | 546 | 260 | 1 | 240 |
-| 108 | [László Monda](https://github.com/mondalaci) <sub>&#64;mondalaci</sub> | **1,043** | 952 | 57 | 1 | 14 |
+| 101 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **1,099** | 646 | 381 | 27 | 29 |
+| 102 | [Péter Nagy](https://github.com/nagylakas) <sub>&#64;nagylakas</sub> | **1,090** | 1,061 | 0 | 0 | 0 |
+| 103 | [Gergő Pintér](https://github.com/pintergreg) <sub>&#64;pintergreg</sub> | **1,088** | 1,029 | 0 | 0 | 56 |
+| 104 | [Ayush Porwal](https://github.com/ayush-porwal) <sub>&#64;ayush-porwal</sub> | **1,080** | 936 | 113 | 1 | 2 |
+| 105 | [Ervin Hegedus](https://github.com/airween) <sub>&#64;airween</sub> | **1,080** | 717 | 113 | 225 | 22 |
+| 106 | [fszontagh](https://github.com/fszontagh) <sub>&#64;fszontagh</sub> | **1,077** | 1,040 | 31 | 0 | 2 |
+| 107 | [Arpan Ghosh](https://github.com/arpanghosh8453) <sub>&#64;arpanghosh8453</sub> | **1,055** | 979 | 4 | 45 | 8 |
+| 108 | [Molnár Botond](https://github.com/Gepsonka) <sub>&#64;Gepsonka</sub> | **1,052** | 546 | 260 | 1 | 240 |
 | 109 | [Gergely Gazda](https://github.com/gazdagergo) <sub>&#64;gazdagergo</sub> | **1,032** | 903 | 95 | 23 | 6 |
 | 110 | [Evan DeLord](https://github.com/edd426) <sub>&#64;edd426</sub> | **1,024** | 754 | 18 | 0 | 211 |
 | 111 | [Rbel12b](https://github.com/Rbel12b) <sub>&#64;Rbel12b</sub> | **1,021** | 930 | 70 | 0 | 6 |
@@ -1394,18 +1394,18 @@
 | 542 | [KaV3R](https://github.com/KaV3R) <sub>&#64;KaV3R</sub> | **111** | 92 | 0 | 0 | 0 |
 | 543 | [Attila Farago](https://github.com/afarago) <sub>&#64;afarago</sub> | **111** | 88 | 2 | 0 | 3 |
 | 544 | [Radován Barnabás](https://github.com/Archeloth) <sub>&#64;Archeloth</sub> | **110** | 105 | 1 | 0 | 0 |
-| 545 | [DreTaX](https://github.com/dretax) <sub>&#64;dretax</sub> | **110** | 102 | 4 | 1 | 2 |
-| 546 | [Roland Dominik Szilágyi](https://github.com/WailGree) <sub>&#64;WailGree</sub> | **110** | 88 | 11 | 8 | 0 |
-| 547 | [Bálint Szekeres](https://github.com/0xb4lint) <sub>&#64;0xb4lint</sub> | **109** | 101 | 7 | 0 | 0 |
-| 548 | [Halacs](https://github.com/halacs) <sub>&#64;halacs</sub> | **108** | 100 | 0 | 4 | 0 |
-| 549 | [Richard A. Dubniczky](https://github.com/dubniczky) <sub>&#64;dubniczky</sub> | **107** | 102 | 0 | 0 | 0 |
-| 550 | [Árpád Horváth](https://github.com/horvatha) <sub>&#64;horvatha</sub> | **107** | 102 | 0 | 0 | 2 |
-| 551 | [Denis Golovachev](https://github.com/WonderBeat) <sub>&#64;WonderBeat</sub> | **107** | 73 | 20 | 7 | 3 |
-| 552 | [Gilad Maoz](https://github.com/evilUrge) <sub>&#64;evilUrge</sub> | **106** | 94 | 6 | 0 | 1 |
-| 553 | [Márk Király](https://github.com/ProgrammerGnome) <sub>&#64;ProgrammerGnome</sub> | **106** | 94 | 2 | 0 | 1 |
-| 554 | [Csete Balázs](https://github.com/cs-balazs) <sub>&#64;cs-balazs</sub> | **106** | 80 | 19 | 0 | 1 |
-| 555 | [Alex Kovács](https://github.com/kalex3) <sub>&#64;kalex3</sub> | **106** | 66 | 15 | 0 | 1 |
-| 556 | [Márton Kónya](https://github.com/koma52) <sub>&#64;koma52</sub> | **106** | 64 | 20 | 0 | 3 |
+| 545 | [Roland Dominik Szilágyi](https://github.com/WailGree) <sub>&#64;WailGree</sub> | **110** | 88 | 11 | 8 | 0 |
+| 546 | [Bálint Szekeres](https://github.com/0xb4lint) <sub>&#64;0xb4lint</sub> | **109** | 101 | 7 | 0 | 0 |
+| 547 | [Halacs](https://github.com/halacs) <sub>&#64;halacs</sub> | **108** | 100 | 0 | 4 | 0 |
+| 548 | [Richard A. Dubniczky](https://github.com/dubniczky) <sub>&#64;dubniczky</sub> | **107** | 102 | 0 | 0 | 0 |
+| 549 | [Árpád Horváth](https://github.com/horvatha) <sub>&#64;horvatha</sub> | **107** | 102 | 0 | 0 | 2 |
+| 550 | [Denis Golovachev](https://github.com/WonderBeat) <sub>&#64;WonderBeat</sub> | **107** | 73 | 20 | 7 | 3 |
+| 551 | [Gilad Maoz](https://github.com/evilUrge) <sub>&#64;evilUrge</sub> | **106** | 94 | 6 | 0 | 1 |
+| 552 | [Márk Király](https://github.com/ProgrammerGnome) <sub>&#64;ProgrammerGnome</sub> | **106** | 94 | 2 | 0 | 1 |
+| 553 | [Csete Balázs](https://github.com/cs-balazs) <sub>&#64;cs-balazs</sub> | **106** | 80 | 19 | 0 | 1 |
+| 554 | [Alex Kovács](https://github.com/kalex3) <sub>&#64;kalex3</sub> | **106** | 66 | 15 | 0 | 1 |
+| 555 | [Márton Kónya](https://github.com/koma52) <sub>&#64;koma52</sub> | **106** | 64 | 20 | 0 | 3 |
+| 556 | [DreTaX](https://github.com/dretax) <sub>&#64;dretax</sub> | **105** | 99 | 2 | 2 | 1 |
 | 557 | [Váraljai Péter](https://github.com/varpeti) <sub>&#64;varpeti</sub> | **105** | 95 | 3 | 0 | 0 |
 | 558 | [Cosmos Junior](https://github.com/BTAG16) <sub>&#64;BTAG16</sub> | **105** | 94 | 3 | 0 | 0 |
 | 559 | [Naara](https://github.com/Lovasz-Akos) <sub>&#64;Lovasz-Akos</sub> | **105** | 69 | 12 | 2 | 4 |

@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/joeVenner"><img src="https://avatars.githubusercontent.com/u/61122897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeVenner"><b>JoeVenner</b></a><br><sub>&#64;joeVenner · 151 followers</sub></td>
+<td align="right"><b>3,868</b></td>
+<td align="right">3,188</td>
+<td align="right">611</td>
+<td align="right">32</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/CodeWithJuber"><img src="https://avatars.githubusercontent.com/u/40266375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeWithJuber"><b>Juber Shaikh</b></a><br><sub>&#64;CodeWithJuber · 24 followers</sub></td>
 <td align="right"><b>3,846</b></td>
 <td align="right">3,233</td>
@@ -277,7 +286,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/mohdibntarek"><img src="https://avatars.githubusercontent.com/u/19524993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohdibntarek"><b>Mohamed Tarek</b></a><br><sub>&#64;mohdibntarek · 155 followers</sub></td>
 <td align="right"><b>3,837</b></td>
 <td align="right">2,817</td>
@@ -286,22 +295,13 @@
 <td align="right">150</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/DeadPackets"><img src="https://avatars.githubusercontent.com/u/16590690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeadPackets"><b>DeadPackets</b></a><br><sub>&#64;DeadPackets · 114 followers</sub></td>
 <td align="right"><b>3,593</b></td>
 <td align="right">3,061</td>
 <td align="right">522</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/joeVenner"><img src="https://avatars.githubusercontent.com/u/61122897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeVenner"><b>JoeVenner</b></a><br><sub>&#64;joeVenner · 151 followers</sub></td>
-<td align="right"><b>3,224</b></td>
-<td align="right">2,640</td>
-<td align="right">537</td>
-<td align="right">11</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/hmdsefi"><img src="https://avatars.githubusercontent.com/u/11541936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmdsefi"><b>Hamed Yousefi</b></a><br><sub>&#64;hmdsefi · 21 followers</sub></td>
+<td><a href="https://github.com/hmdsefi"><img src="https://avatars.githubusercontent.com/u/11541936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmdsefi"><b>Hamed Yousefi</b></a><br><sub>&#64;hmdsefi · 22 followers</sub></td>
 <td align="right"><b>2,842</b></td>
 <td align="right">780</td>
 <td align="right">858</td>
@@ -342,8 +342,8 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/ibare"><img src="https://avatars.githubusercontent.com/u/372263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibare"><b>Kim Mintae</b></a><br><sub>&#64;ibare · 223 followers</sub></td>
-<td align="right"><b>2,762</b></td>
-<td align="right">2,702</td>
+<td align="right"><b>2,755</b></td>
+<td align="right">2,695</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">9</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/marianogappa"><img src="https://avatars.githubusercontent.com/u/1078546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marianogappa"><b>Mariano Gappa</b></a><br><sub>&#64;marianogappa · 184 followers</sub></td>
+<td><a href="https://github.com/marianogappa"><img src="https://avatars.githubusercontent.com/u/1078546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marianogappa"><b>Mariano Gappa</b></a><br><sub>&#64;marianogappa · 185 followers</sub></td>
 <td align="right"><b>1,676</b></td>
 <td align="right">863</td>
 <td align="right">512</td>
@@ -909,8 +909,8 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/priyansh19"><img src="https://avatars.githubusercontent.com/u/33621094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/priyansh19"><b>Priyansh Gupta</b></a><br><sub>&#64;priyansh19 · 196 followers</sub></td>
-<td align="right"><b>1,101</b></td>
-<td align="right">814</td>
+<td align="right"><b>1,105</b></td>
+<td align="right">818</td>
 <td align="right">192</td>
 <td align="right">2</td>
 <td align="right">56</td>

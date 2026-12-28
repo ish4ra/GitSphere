@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy</sub></td>
-<td align="right"><b>2,760</b></td>
+<td align="right"><b>2,759</b></td>
 <td align="right">294</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -863,8 +863,8 @@
 | 229 | [Lisa Bauer](https://github.com/Lisbauer) <sub>&#64;Lisbauer</sub> | **185** | 43 | <sub>CABA, Argentina</sub> |
 | 230 | [Gustavo A. Bastian](https://github.com/gustavobastian) <sub>&#64;gustavobastian</sub> | **184** | 91 | <sub>Santo Tomé, Santa Fe, Argentina</sub> |
 | 231 | [Ramiro Morales](https://github.com/ramiro) <sub>&#64;ramiro</sub> | **183** | 115 | <sub>Argentina</sub> |
-| 232 | [Anibal](https://github.com/anaibol) <sub>&#64;anaibol</sub> | **181** | 60 | <sub>Buenos Aires</sub> |
-| 233 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **180** | 133 | <sub>Argentina, Buenos Aires</sub> |
+| 232 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **182** | 133 | <sub>Argentina, Buenos Aires</sub> |
+| 233 | [Anibal](https://github.com/anaibol) <sub>&#64;anaibol</sub> | **181** | 60 | <sub>Buenos Aires</sub> |
 | 234 | [Karina Bartolomé](https://github.com/karbartolome) <sub>&#64;karbartolome</sub> | **180** | 40 | <sub>Argentina</sub> |
 | 235 | [Humberto Rivero](https://github.com/humbertodrc) <sub>&#64;humbertodrc</sub> | **179** | 268 | <sub>Argentina</sub> |
 | 236 | [Lucas Ontivero](https://github.com/lontivero) <sub>&#64;lontivero</sub> | **179** | 124 | <sub>Córdoba, Argentina</sub> |

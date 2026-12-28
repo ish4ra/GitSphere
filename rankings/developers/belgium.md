@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JiaoXianjun"><img src="https://avatars.githubusercontent.com/u/5212105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JiaoXianjun"><b>Jiao Xianjun</b></a><br><sub>&#64;JiaoXianjun</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">72</td>
 <td><sub>Gent, Belgium</sub></td>
 </tr>
@@ -841,8 +841,8 @@
 | 207 | [Joris Gillis](https://github.com/jgillis) <sub>&#64;jgillis</sub> | **197** | 160 | <sub>Leuven</sub> |
 | 208 | [Robin Marx](https://github.com/rmarx) <sub>&#64;rmarx</sub> | **197** | 48 | <sub>Belgium</sub> |
 | 209 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **197** | 24 | <sub>Brussels</sub> |
-| 210 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **196** | 179 | <sub>Belgium</sub> |
-| 211 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **196** | 63 | <sub>Belgium</sub> |
+| 210 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **196** | 63 | <sub>Belgium</sub> |
+| 211 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **195** | 179 | <sub>Belgium</sub> |
 | 212 | [Wouter](https://github.com/wouterds) <sub>&#64;wouterds</sub> | **194** | 147 | <sub>Ghent, Belgium</sub> |
 | 213 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **194** | 94 | <sub>Evergem</sub> |
 | 214 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **194** | 52 | <sub>Brussels</sub> |
@@ -855,7 +855,7 @@
 | 221 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **186** | 244 | <sub>Leuven, Belgium</sub> |
 | 222 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
 | 223 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **185** | 14 | <sub>Brussels</sub> |
-| 224 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **185** | 12 | <sub>Belgium</sub> |
+| 224 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **185** | 13 | <sub>Belgium</sub> |
 | 225 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **183** | 280 | <sub>Belgium</sub> |
 | 226 | [Andreas Creten](https://github.com/andreascreten) <sub>&#64;andreascreten</sub> | **183** | 55 | <sub>Belgium</sub> |
 | 227 | [Koen Vervloesem](https://github.com/koenvervloesem) <sub>&#64;koenvervloesem</sub> | **183** | 42 | <sub>Belgium</sub> |
@@ -1655,7 +1655,7 @@
 | 997 | [Loubna El Amouri](https://github.com/LoubnaEA) <sub>&#64;LoubnaEA</sub> | **47** | 9 | <sub>Brussels, Belgium</sub> |
 | 998 | [Telraam](https://github.com/Telraam) <sub>&#64;Telraam</sub> | **47** | 7 | <sub>Leuven, Belgium</sub> |
 | 999 | [Jan Tobias Muehlberg](https://github.com/muehlber) <sub>&#64;muehlber</sub> | **47** | 5 | <sub>Brussels, Belgium</sub> |
-| 1000 | [Tauseef](https://github.com/curiousTauseef) <sub>&#64;curiousTauseef</sub> | **46** | 4,279 | <sub>Leuven, Belgium</sub> |
+| 1000 | [Tauseef](https://github.com/curiousTauseef) <sub>&#64;curiousTauseef</sub> | **46** | 4,281 | <sub>Leuven, Belgium</sub> |
 
 </details>
 

@@ -626,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/limalexander2-droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limalexander2-droid/italexander"><b>limalexander2-droid/italexander</b></a><br><sub>webpage for italexander</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/mhscc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhscc/about"><b>mhscc/about</b></a><br><sub>About this GitHub page</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/mhscc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhscc/workshop-tuts"><b>mhscc/workshop-tuts</b></a><br><sub>Workshop code examples</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/didactic-eureka"><b>michaelrodgers-marianas/didactic-eureka</b></a><br><sub>using to demonstrating code necessary to connect external git repository to remote repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/first-web-form"><b>michaelrodgers-marianas/first-web-form</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/FTP_GitHub_Workflow_Action"><b>michaelrodgers-marianas/FTP&#95;GitHub&#95;Workflow&#95;Action</b></a><br><sub>This is a sample project that contains a basic website, pointer to GitHub Secrets, and GitHub Actions for deploying cod…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/grid-web-layout"><b>michaelrodgers-marianas/grid-web-layout</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/website_layout_template"><b>michaelrodgers-marianas/website&#95;layout&#95;template</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk1_assign2"><b>michaelrodgers-marianas/wk1&#95;assign2</b></a><br><sub>folder that stores homework for week 1 assignment 2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk1_assignment2"><b>michaelrodgers-marianas/wk1&#95;assignment2</b></a><br><sub>This repo contains work for NMC Course CS222</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk3_assignement1"><b>michaelrodgers-marianas/wk3&#95;assignement1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/rudi-marshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi-marshall/rudi-marshall"><b>rudi-marshall/rudi-marshall</b></a><br><sub>Rudi Marshall owner of rudimarshall.com</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/rudi-marshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi-marshall/rudimarshall"><b>rudi-marshall/rudimarshall</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/rudi-marshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi-marshall/rudimarshall.com"><b>rudi-marshall/rudimarshall.com</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/authmail"><b>stephenalonzo/authmail</b></a><br><sub>Understanding user authentication and email sending</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -728,13 +728,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by JavaScript (29 repositories)</summary>
+<summary><b>19 languages</b> — led by JavaScript (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 29 | ████████ | 3 | #7 <a href="https://github.com/kallo-project/kallo-student-extension">kallo-project/kallo-student-extension</a> |
 | No language detected | 26 | ███████▏ | 6 | #3 <a href="https://github.com/kallo-project/about">kallo-project/about</a> |
-| HTML | 17 | ████▊ | 3 | #4 <a href="https://github.com/Ar7Backup/generator">Ar7Backup/generator</a> |
+| HTML | 18 | █████ | 3 | #4 <a href="https://github.com/Ar7Backup/generator">Ar7Backup/generator</a> |
 | R | 6 | █▋ | 1 | #10 <a href="https://github.com/ellieroark/StopoverHabitatMonitoring">ellieroark/StopoverHabitatMonitoring</a> |
 | TypeScript | 3 | ▉ | 4 | #6 <a href="https://github.com/kallo-project/kallo-backend">kallo-project/kallo-backend</a> |
 | Vue | 3 | ▉ | 0 | #28 <a href="https://github.com/BaiJaCheng/code">BaiJaCheng/code</a> |
@@ -747,7 +747,6 @@
 | C++ | 1 | ▎ | 0 | #21 <a href="https://github.com/raipay/bitcoin-abc">raipay/bitcoin-abc</a> |
 | Go | 1 | ▎ | 0 | #44 <a href="https://github.com/chris-yng/CloudTech">chris-yng/CloudTech</a> |
 | Handlebars | 1 | ▎ | 0 | #25 <a href="https://github.com/Ar7Backup/SomfyController_WebTOSerial">Ar7Backup/SomfyController&#95;WebTOSerial</a> |
-| PHP | 1 | ▎ | 0 | #100 <a href="https://github.com/stephenalonzo/authmail">stephenalonzo/authmail</a> |
 | Python | 1 | ▎ | 0 | #46 <a href="https://github.com/chris-yng/good_prj">chris-yng/good&#95;prj</a> |
 | SCSS | 1 | ▎ | 0 | #68 <a href="https://github.com/donnaada/portfolio">donnaada/portfolio</a> |
 | Shell | 1 | ▎ | 0 | #56 <a href="https://github.com/donnaada/bearer-auth">donnaada/bearer-auth</a> |
@@ -760,7 +759,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 136 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 137 attributed candidates are tracked.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

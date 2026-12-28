@@ -276,45 +276,45 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Getro31"><img src="https://avatars.githubusercontent.com/u/49842455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Getro31"><b>Semushahu</b></a><br><sub>&#64;Getro31</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">26</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/eloge257"><img src="https://avatars.githubusercontent.com/u/94231582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eloge257"><b>eloge257</b></a><br><sub>&#64;eloge257</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">17</td>
 <td><sub>BUJUMBURA, BURUNDI</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Janeirohurley"><img src="https://avatars.githubusercontent.com/u/93239335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Janeirohurley"><b>Janeiro Hurley</b></a><br><sub>&#64;Janeirohurley</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">90</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Diop-Nikuze"><img src="https://avatars.githubusercontent.com/u/60592474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diop-Nikuze"><b>Diop Nikuze</b></a><br><sub>&#64;Diop-Nikuze</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">22</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Senior033"><img src="https://avatars.githubusercontent.com/u/36989955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Senior033"><b>Senior Sebarundi</b></a><br><sub>&#64;Senior033</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">55</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/alidi-hassani"><img src="https://avatars.githubusercontent.com/u/189802937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alidi-hassani"><b>Alidi Hassani</b></a><br><sub>&#64;alidi-hassani</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">31</td>
 <td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/Getro31"><img src="https://avatars.githubusercontent.com/u/49842455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Getro31"><b>Semushahu</b></a><br><sub>&#64;Getro31</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">26</td>
+<td><sub>Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

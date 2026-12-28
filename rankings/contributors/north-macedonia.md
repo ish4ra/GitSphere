@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/gocemitevski"><img src="https://avatars.githubusercontent.com/u/359855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gocemitevski"><b>Goce Mitevski</b></a><br><sub>&#64;gocemitevski · 70 followers</sub></td>
-<td align="right"><b>1,354</b></td>
-<td align="right">1,342</td>
+<td align="right"><b>1,353</b></td>
+<td align="right">1,339</td>
 <td align="right">3</td>
-<td align="right">1</td>
+<td align="right">3</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Nuri1977"><img src="https://avatars.githubusercontent.com/u/58023246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nuri1977"><b>Nuri Lacka</b></a><br><sub>&#64;Nuri1977 · 73 followers</sub></td>
+<td><a href="https://github.com/Nuri1977"><img src="https://avatars.githubusercontent.com/u/58023246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nuri1977"><b>Nuri Lacka</b></a><br><sub>&#64;Nuri1977 · 74 followers</sub></td>
 <td align="right"><b>804</b></td>
 <td align="right">569</td>
 <td align="right">111</td>
@@ -1837,7 +1837,7 @@
 - **Measured:** 1,300 of 2,282 discovered developers (982 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 91 of 142 in round 1.
+- **Location discovery:** term 94 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

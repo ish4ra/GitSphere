@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 977</sub> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 977</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -941,7 +941,7 @@
 | 105 | [Grosu Igor](https://github.com/grosuigor) <sub>&#64;grosuigor</sub> | **434** | 332 | 83 | 0 | 12 |
 | 106 | [Maxim Isacescu](https://github.com/M1XaM) <sub>&#64;M1XaM</sub> | **432** | 348 | 19 | 25 | 29 |
 | 107 | [Vladislav Titerez](https://github.com/vvtttvv) <sub>&#64;vvtttvv</sub> | **414** | 249 | 44 | 79 | 25 |
-| 108 | [ilya](https://github.com/slash3b) <sub>&#64;slash3b</sub> | **412** | 387 | 16 | 0 | 0 |
+| 108 | [ilya](https://github.com/slash3b) <sub>&#64;slash3b</sub> | **408** | 383 | 17 | 0 | 0 |
 | 109 | [Egor](https://github.com/thatwhichisdev) <sub>&#64;thatwhichisdev</sub> | **397** | 380 | 2 | 1 | 5 |
 | 110 | [Nichita Levandovici](https://github.com/levandovici) <sub>&#64;levandovici</sub> | **391** | 380 | 0 | 0 | 0 |
 | 111 | [Ilya&#95;Sagaidac](https://github.com/blueflyingpanda) <sub>&#64;blueflyingpanda</sub> | **388** | 378 | 1 | 4 | 2 |
@@ -1901,7 +1901,7 @@
 - **Measured:** 1,300 of 1,725 discovered developers (425 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 123 of 126 in round 2.
+- **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

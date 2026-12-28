@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/pylerSM"><img src="https://avatars.githubusercontent.com/u/3438489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylerSM"><b>pyler</b></a><br><sub>&#64;pylerSM</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">114</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -740,8 +740,8 @@
 | 106 | [Ján Trenčanský](https://github.com/j91321) <sub>&#64;j91321</sub> | **78** | 37 | <sub>Slovakia</sub> |
 | 107 | [Jozef Butko](https://github.com/jbutko) <sub>&#64;jbutko</sub> | **78** | 25 | <sub>Slovakia</sub> |
 | 108 | [adrianmihalko](https://github.com/adrianmihalko) <sub>&#64;adrianmihalko</sub> | **75** | 51 | <sub>Slovakia</sub> |
-| 109 | [Aleksandr Murzin](https://github.com/CyberScoper) <sub>&#64;CyberScoper</sub> | **74** | 31 | <sub>Bratislava, Slovakia</sub> |
-| 110 | [Lubomir Carik](https://github.com/horar) <sub>&#64;horar</sub> | **74** | 28 | <sub>Slovakia</sub> |
+| 109 | [Lubomir Carik](https://github.com/horar) <sub>&#64;horar</sub> | **75** | 28 | <sub>Slovakia</sub> |
+| 110 | [Aleksandr Murzin](https://github.com/CyberScoper) <sub>&#64;CyberScoper</sub> | **74** | 31 | <sub>Bratislava, Slovakia</sub> |
 | 111 | [Ivan Sotnikov](https://github.com/defshift) <sub>&#64;defshift</sub> | **74** | 12 | <sub>Bratislava, Slovakia</sub> |
 | 112 | [Henrich Gron](https://github.com/henrichg) <sub>&#64;henrichg</sub> | **74** | 11 | <sub>Slovakia</sub> |
 | 113 | [Peter Drahoš](https://github.com/drahosp) <sub>&#64;drahosp</sub> | **74** | 5 | <sub>Bratislava, Slovakia</sub> |

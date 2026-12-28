@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;185k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;184k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
 
 </div>
 
@@ -946,8 +946,8 @@
 | 110 | [yoadev](https://github.com/yclicourt) <sub>&#64;yclicourt</sub> | **358** | 326 | 12 | 0 | 0 |
 | 111 | [Jorge Luis](https://github.com/Jorge-Luis-Herrera) <sub>&#64;Jorge-Luis-Herrera</sub> | **355** | 310 | 21 | 5 | 3 |
 | 112 | [Brian](https://github.com/mbrianp05) <sub>&#64;mbrianp05</sub> | **350** | 329 | 0 | 0 | 15 |
-| 113 | [Josevdr95](https://github.com/josevdr95new) <sub>&#64;josevdr95new</sub> | **350** | 323 | 2 | 0 | 0 |
-| 114 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **348** | 231 | 6 | 87 | 8 |
+| 113 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **348** | 231 | 6 | 87 | 8 |
+| 114 | [Josevdr95](https://github.com/josevdr95new) <sub>&#64;josevdr95new</sub> | **339** | 314 | 2 | 0 | 0 |
 | 115 | [Anthoan de Jesus Linea Perez](https://github.com/SuperiomEx) <sub>&#64;SuperiomEx</sub> | **337** | 257 | 44 | 1 | 29 |
 | 116 | [Daniel Quesada](https://github.com/dnielpy) <sub>&#64;dnielpy</sub> | **336** | 311 | 17 | 3 | 0 |
 | 117 | [Dave Cuza](https://github.com/cuza) <sub>&#64;cuza</sub> | **335** | 253 | 35 | 16 | 4 |
@@ -965,9 +965,9 @@
 | 129 | [Alejandro de la Torre Almarales](https://github.com/amnesiac-ds) <sub>&#64;amnesiac-ds</sub> | **301** | 254 | 44 | 0 | 0 |
 | 130 | [Germán David Rojas Lam](https://github.com/german05dvd) <sub>&#64;german05dvd</sub> | **299** | 239 | 40 | 0 | 0 |
 | 131 | [Dayron Alexis Díaz Rodríguez](https://github.com/daxhoDev) <sub>&#64;daxhoDev</sub> | **298** | 242 | 49 | 0 | 2 |
-| 132 | [RazorPlay01](https://github.com/RazorPlay01) <sub>&#64;RazorPlay01</sub> | **295** | 242 | 24 | 0 | 10 |
-| 133 | [Dario Martinez](https://github.com/DarioM0715) <sub>&#64;DarioM0715</sub> | **295** | 195 | 66 | 0 | 25 |
-| 134 | [Altro](https://github.com/Altro31) <sub>&#64;Altro31</sub> | **292** | 280 | 3 | 0 | 2 |
+| 132 | [Dario Martinez](https://github.com/DarioM0715) <sub>&#64;DarioM0715</sub> | **295** | 195 | 66 | 0 | 25 |
+| 133 | [Altro](https://github.com/Altro31) <sub>&#64;Altro31</sub> | **292** | 280 | 3 | 0 | 2 |
+| 134 | [RazorPlay01](https://github.com/RazorPlay01) <sub>&#64;RazorPlay01</sub> | **292** | 241 | 23 | 0 | 9 |
 | 135 | [Nilmar Sánchez Muguercia](https://github.com/nilmarsm86) <sub>&#64;nilmarsm86</sub> | **287** | 284 | 0 | 0 | 0 |
 | 136 | [Lázaro Jesús](https://github.com/lazaro-jesus) <sub>&#64;lazaro-jesus</sub> | **287** | 275 | 9 | 0 | 0 |
 | 137 | [Cristhian B](https://github.com/cristhianblaffita-web) <sub>&#64;cristhianblaffita-web</sub> | **283** | 277 | 2 | 0 | 0 |
@@ -1218,10 +1218,10 @@
 | 374 | [Leonardo Castillo Fernandez](https://github.com/Leo0o00) <sub>&#64;Leo0o00</sub> | **66** | 59 | 0 | 0 | 0 |
 | 375 | [Yan Luis González Palomo](https://github.com/yken-neky) <sub>&#64;yken-neky</sub> | **66** | 44 | 4 | 0 | 6 |
 | 376 | [Christian Misael Prado Ciokler](https://github.com/chrisciokler) <sub>&#64;chrisciokler</sub> | **66** | 15 | 0 | 0 | 0 |
-| 377 | [Paúl Rodríguez Leyva](https://github.com/itqpleyva) <sub>&#64;itqpleyva</sub> | **65** | 62 | 0 | 0 | 0 |
-| 378 | [acferriol](https://github.com/acferriol) <sub>&#64;acferriol</sub> | **65** | 51 | 6 | 0 | 0 |
-| 379 | [adb](https://github.com/std-input) <sub>&#64;std-input</sub> | **65** | 44 | 6 | 0 | 2 |
-| 380 | [Rafael Acosta Márquez](https://github.com/theGitNoob) <sub>&#64;theGitNoob</sub> | **65** | 34 | 29 | 0 | 0 |
+| 377 | [acferriol](https://github.com/acferriol) <sub>&#64;acferriol</sub> | **65** | 51 | 6 | 0 | 0 |
+| 378 | [adb](https://github.com/std-input) <sub>&#64;std-input</sub> | **65** | 44 | 6 | 0 | 2 |
+| 379 | [Rafael Acosta Márquez](https://github.com/theGitNoob) <sub>&#64;theGitNoob</sub> | **65** | 34 | 29 | 0 | 0 |
+| 380 | [Paúl Rodríguez Leyva](https://github.com/itqpleyva) <sub>&#64;itqpleyva</sub> | **63** | 61 | 0 | 0 | 0 |
 | 381 | [Edilberto Alba](https://github.com/Edilberto7777) <sub>&#64;Edilberto7777</sub> | **63** | 60 | 0 | 0 | 0 |
 | 382 | [Antutu](https://github.com/AntutuB) <sub>&#64;AntutuB</sub> | **62** | 61 | 0 | 0 | 0 |
 | 383 | [David Alba](https://github.com/dvalba) <sub>&#64;dvalba</sub> | **62** | 55 | 0 | 0 | 0 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [Rolando Pérez Rebollo](https://github.com/rrebollo) <sub>&#64;rrebollo</sub> | **281** | #50 |
 | 🥈 | [Enrique Gonzalez Moreira](https://github.com/QuiquiMatCom2004) <sub>&#64;QuiquiMatCom2004</sub> | **191** | #24 |
 | 🥉 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **103** | #1 |
-| 4 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **87** | #114 |
+| 4 | [Aliet Expósito García](https://github.com/plinkr) <sub>&#64;plinkr</sub> | **87** | #113 |
 | 5 | [Gabriel Pérez Suárez](https://github.com/GaboPS1016) <sub>&#64;GaboPS1016</sub> | **42** | #182 |
 | 6 | [Marcos Avila](https://github.com/markospy) <sub>&#64;markospy</sub> | **29** | #258 |
 | 7 | [Yariel](https://github.com/YarielZC) <sub>&#64;YarielZC</sub> | **27** | #118 |

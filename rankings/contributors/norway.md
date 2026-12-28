@@ -1163,12 +1163,12 @@
 | 319 | [Rebecka Kinn](https://github.com/RebeckaKinn) <sub>&#64;RebeckaKinn</sub> | **639** | 542 | 2 | 0 | 76 |
 | 320 | [Rostislav Melkumyan](https://github.com/RostiMelk) <sub>&#64;RostiMelk</sub> | **636** | 457 | 124 | 49 | 0 |
 | 321 | [Robin T. Sverd](https://github.com/RobinHoodO) <sub>&#64;RobinHoodO</sub> | **635** | 427 | 59 | 0 | 110 |
-| 322 | [Carl-Erik Kopseng](https://github.com/fatso83) <sub>&#64;fatso83</sub> | **633** | 529 | 47 | 35 | 11 |
-| 323 | [Simen](https://github.com/Roxedus) <sub>&#64;Roxedus</sub> | **633** | 404 | 23 | 190 | 9 |
-| 324 | [Avec112](https://github.com/Avec112) <sub>&#64;Avec112</sub> | **629** | 520 | 1 | 0 | 97 |
-| 325 | [Ivar Nesje](https://github.com/ivarne) <sub>&#64;ivarne</sub> | **629** | 226 | 160 | 235 | 6 |
-| 326 | [Lars Aaberg](https://github.com/aaberg) <sub>&#64;aaberg</sub> | **624** | 443 | 152 | 18 | 2 |
-| 327 | [Mikael Brevik](https://github.com/mikaelbr) <sub>&#64;mikaelbr</sub> | **621** | 546 | 33 | 28 | 10 |
+| 322 | [Mikael Brevik](https://github.com/mikaelbr) <sub>&#64;mikaelbr</sub> | **633** | 554 | 36 | 29 | 10 |
+| 323 | [Carl-Erik Kopseng](https://github.com/fatso83) <sub>&#64;fatso83</sub> | **633** | 529 | 47 | 35 | 11 |
+| 324 | [Simen](https://github.com/Roxedus) <sub>&#64;Roxedus</sub> | **633** | 404 | 23 | 190 | 9 |
+| 325 | [Avec112](https://github.com/Avec112) <sub>&#64;Avec112</sub> | **629** | 520 | 1 | 0 | 97 |
+| 326 | [Ivar Nesje](https://github.com/ivarne) <sub>&#64;ivarne</sub> | **629** | 226 | 160 | 235 | 6 |
+| 327 | [Lars Aaberg](https://github.com/aaberg) <sub>&#64;aaberg</sub> | **624** | 443 | 152 | 18 | 2 |
 | 328 | [Ismar Slomic](https://github.com/ismarslomic) <sub>&#64;ismarslomic</sub> | **621** | 483 | 114 | 0 | 21 |
 | 329 | [Anders Evenrud](https://github.com/andersevenrud) <sub>&#64;andersevenrud</sub> | **616** | 601 | 9 | 0 | 1 |
 | 330 | [Alexander Jaust](https://github.com/ajaust) <sub>&#64;ajaust</sub> | **610** | 313 | 74 | 195 | 14 |
@@ -1433,7 +1433,7 @@
 | 581 | [Thomas Viktil](https://github.com/mandarinx) <sub>&#64;mandarinx</sub> | **203** | 192 | 0 | 0 | 9 |
 | 582 | [William V](https://github.com/willosof) <sub>&#64;willosof</sub> | **203** | 191 | 8 | 0 | 0 |
 | 583 | [Filip John](https://github.com/filipjaj) <sub>&#64;filipjaj</sub> | **203** | 179 | 14 | 0 | 0 |
-| 584 | [Radovan Bast](https://github.com/bast) <sub>&#64;bast</sub> | **201** | 174 | 14 | 5 | 3 |
+| 584 | [Radovan Bast](https://github.com/bast) <sub>&#64;bast</sub> | **200** | 173 | 14 | 5 | 3 |
 | 585 | [Alexander Staubo](https://github.com/atombender) <sub>&#64;atombender</sub> | **199** | 162 | 16 | 13 | 1 |
 | 586 | [Abdifatah A. Bashi](https://github.com/abdifatah-bashi) <sub>&#64;abdifatah-bashi</sub> | **199** | 133 | 25 | 22 | 0 |
 | 587 | [Robin Burchell](https://github.com/rburchell) <sub>&#64;rburchell</sub> | **195** | 173 | 5 | 1 | 12 |
@@ -1544,10 +1544,10 @@
 | 692 | [Anders Solstad](https://github.com/AndersSol) <sub>&#64;AndersSol</sub> | **123** | 54 | 11 | 0 | 2 |
 | 693 | [Odin Hultgren Van Der Horst](https://github.com/Miniwoffer) <sub>&#64;Miniwoffer</sub> | **123** | 48 | 19 | 14 | 38 |
 | 694 | [Tallak Tveide](https://github.com/tallakt) <sub>&#64;tallakt</sub> | **122** | 104 | 2 | 0 | 4 |
-| 695 | [Kristian Hovde Liland](https://github.com/khliland) <sub>&#64;khliland</sub> | **120** | 109 | 2 | 0 | 1 |
-| 696 | [TonyStr](https://github.com/tonystr) <sub>&#64;tonystr</sub> | **120** | 108 | 2 | 1 | 3 |
-| 697 | [Eline Henriksen](https://github.com/eliihen) <sub>&#64;eliihen</sub> | **120** | 72 | 33 | 6 | 5 |
-| 698 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **120** | 15 | 6 | 97 | 0 |
+| 695 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **121** | 15 | 5 | 101 | 0 |
+| 696 | [Kristian Hovde Liland](https://github.com/khliland) <sub>&#64;khliland</sub> | **120** | 109 | 2 | 0 | 1 |
+| 697 | [TonyStr](https://github.com/tonystr) <sub>&#64;tonystr</sub> | **120** | 108 | 2 | 1 | 3 |
+| 698 | [Eline Henriksen](https://github.com/eliihen) <sub>&#64;eliihen</sub> | **120** | 72 | 33 | 6 | 5 |
 | 699 | [Julie](https://github.com/julieisobelle) <sub>&#64;julieisobelle</sub> | **119** | 89 | 2 | 0 | 1 |
 | 700 | [Fredrik Fordelsen](https://github.com/btfredr) <sub>&#64;btfredr</sub> | **118** | 116 | 0 | 0 | 0 |
 | 701 | [Anders Øen Fylling](https://github.com/andersfylling) <sub>&#64;andersfylling</sub> | **118** | 32 | 45 | 35 | 4 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,359 of 2,480 discovered developers (1,121 awaiting measurement).
+- **Measured:** 1,359 of 2,482 discovered developers (1,123 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 167 in round 1.

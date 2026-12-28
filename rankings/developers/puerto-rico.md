@@ -1129,7 +1129,7 @@
 | 487 | [Héctor Orellana](https://github.com/horeyes) <sub>&#64;horeyes</sub> | **4** | 35 | <sub>San Lorenzo, Puerto Rico</sub> |
 | 488 | [Gabriel](https://github.com/elpezpr) <sub>&#64;elpezpr</sub> | **4** | 34 | <sub>San Juan, Puerto Rico</sub> |
 | 489 | [Osvaldo D. Rivera, PhD](https://github.com/osvaldorivera) <sub>&#64;osvaldorivera</sub> | **4** | 31 | <sub>Puerto Rico</sub> |
-| 490 | [Jorge A Ortiz](https://github.com/jorgeortiz41) <sub>&#64;jorgeortiz41</sub> | **4** | 29 | <sub>Puerto Rico</sub> |
+| 490 | [Jorge A Ortiz](https://github.com/jorgeortiz41) <sub>&#64;jorgeortiz41</sub> | **4** | 30 | <sub>Puerto Rico</sub> |
 | 491 | [Jose Mayo Jr.](https://github.com/MayitoPR3) <sub>&#64;MayitoPR3</sub> | **4** | 29 | <sub>Caguas, PR</sub> |
 | 492 | [Bryan Ramos](https://github.com/Bryan-tech-coder) <sub>&#64;Bryan-tech-coder</sub> | **4** | 24 | <sub>Puerto Rico</sub> |
 | 493 | [José Miranda](https://github.com/joseamirandavelez) <sub>&#64;joseamirandavelez</sub> | **4** | 24 | <sub>Isabela, Puerto Rico</sub> |

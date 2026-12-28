@@ -1626,9 +1626,9 @@
 | 968 | [Dastan](https://github.com/Dasihub) <sub>&#64;Dasihub</sub> | **5** | 50 | <sub>Bishkek</sub> |
 | 969 | [Dosmart](https://github.com/zhoomartov) <sub>&#64;zhoomartov</sub> | **5** | 50 | <sub>Bishkek</sub> |
 | 970 | [zs](https://github.com/zloisupport) <sub>&#64;zloisupport</sub> | **5** | 47 | <sub>Kyrgyzstan,Chui,Kemin,Tokmok</sub> |
-| 971 | [Azim Zheldenbaev](https://github.com/azimkg) <sub>&#64;azimkg</sub> | **5** | 46 | <sub>Bishkek</sub> |
-| 972 | [Jamulya](https://github.com/Jamulya) <sub>&#64;Jamulya</sub> | **5** | 45 | <sub>Kara-Balta</sub> |
-| 973 | [Artur](https://github.com/ArturInspector) <sub>&#64;ArturInspector</sub> | **5** | 44 | <sub>Bishkek</sub> |
+| 971 | [Artur](https://github.com/ArturInspector) <sub>&#64;ArturInspector</sub> | **5** | 46 | <sub>Bishkek</sub> |
+| 972 | [Azim Zheldenbaev](https://github.com/azimkg) <sub>&#64;azimkg</sub> | **5** | 46 | <sub>Bishkek</sub> |
+| 973 | [Jamulya](https://github.com/Jamulya) <sub>&#64;Jamulya</sub> | **5** | 45 | <sub>Kara-Balta</sub> |
 | 974 | [Eldiyar Dolbekov](https://github.com/codeinee-hash) <sub>&#64;codeinee-hash</sub> | **5** | 44 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 975 | [Nurseiit Tursunkulov](https://github.com/NurseyitTursunkulov) <sub>&#64;NurseyitTursunkulov</sub> | **5** | 43 | <sub>Bishkek Kyrgyzstan (Central Asi…</sub> |
 | 976 | [scry](https://github.com/scry-monsters) <sub>&#64;scry-monsters</sub> | **5** | 42 | <sub>Bishkek, Kyrgyzstan</sub> |

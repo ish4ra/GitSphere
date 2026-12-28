@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Appsource-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Appsource-Technologies/Appsource-School-Management-System"><b>Appsource-Technologies/Appsource-School-Management-System</b></a><br><sub>The Ultimate school management software. For the free Schoolskipper School system go to: https://schoolskipper.org</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">108</td>
 <td>PHP</td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/mizani"><b>has2k1/mizani</b></a><br><sub>A scales package for python</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">21</td>
+<td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 33 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
 | JavaScript | 14 | ███▍ | 820 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
-| PHP | 11 | ██▋ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
+| PHP | 11 | ██▋ | 932 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | TypeScript | 9 | ██▏ | 327 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | C | 4 | █ | 307 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | HTML | 4 | █ | 231 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |

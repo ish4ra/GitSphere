@@ -575,21 +575,21 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/mfvanek"><img src="https://avatars.githubusercontent.com/u/37612014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfvanek"><b>Ivan Vakhrushev</b></a><br><sub>&#64;mfvanek · 102 followers</sub></td>
+<td align="right"><b>994</b></td>
+<td align="right">415</td>
+<td align="right">152</td>
+<td align="right">397</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/sargismarkosyan"><img src="https://avatars.githubusercontent.com/u/3000225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sargismarkosyan"><b>Sargis Markosyan</b></a><br><sub>&#64;sargismarkosyan · 3 followers</sub></td>
 <td align="right"><b>976</b></td>
 <td align="right">624</td>
 <td align="right">195</td>
 <td align="right">1</td>
 <td align="right">146</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/mfvanek"><img src="https://avatars.githubusercontent.com/u/37612014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfvanek"><b>Ivan Vakhrushev</b></a><br><sub>&#64;mfvanek · 102 followers</sub></td>
-<td align="right"><b>976</b></td>
-<td align="right">410</td>
-<td align="right">138</td>
-<td align="right">403</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -1110,13 +1110,13 @@
 | 266 | [Babken Gevorgyan](https://github.com/babgev) <sub>&#64;babgev</sub> | **193** | 121 | 58 | 10 | 1 |
 | 267 | [David](https://github.com/blbulyandavbulyan) <sub>&#64;blbulyandavbulyan</sub> | **192** | 103 | 64 | 5 | 16 |
 | 268 | [Sona Mkrtchyan](https://github.com/sona2711) <sub>&#64;sona2711</sub> | **190** | 150 | 37 | 1 | 0 |
-| 269 | [Hovhannes Hovakimyan](https://github.com/HovhannesHovakimyan) <sub>&#64;HovhannesHovakimyan</sub> | **187** | 171 | 11 | 0 | 0 |
-| 270 | [LevonYeghiazaryan](https://github.com/LevonPython) <sub>&#64;LevonPython</sub> | **187** | 161 | 19 | 0 | 3 |
-| 271 | [MusNik](https://github.com/KeeVeeGames) <sub>&#64;KeeVeeGames</sub> | **187** | 157 | 11 | 0 | 16 |
-| 272 | [Vasily Kuznetsov](https://github.com/RunoLight) <sub>&#64;RunoLight</sub> | **185** | 171 | 3 | 0 | 5 |
-| 273 | [Max Andreev](https://github.com/Maksandre) <sub>&#64;Maksandre</sub> | **185** | 140 | 20 | 2 | 12 |
-| 274 | [Arsen Gevorgyan](https://github.com/Arsen-Gevorgyan) <sub>&#64;Arsen-Gevorgyan</sub> | **181** | 160 | 0 | 0 | 0 |
-| 275 | [Vasiliy Tereshkov](https://github.com/vtereshkov) <sub>&#64;vtereshkov</sub> | **181** | 149 | 5 | 1 | 24 |
+| 269 | [Vasiliy Tereshkov](https://github.com/vtereshkov) <sub>&#64;vtereshkov</sub> | **189** | 153 | 5 | 1 | 28 |
+| 270 | [Hovhannes Hovakimyan](https://github.com/HovhannesHovakimyan) <sub>&#64;HovhannesHovakimyan</sub> | **187** | 171 | 11 | 0 | 0 |
+| 271 | [LevonYeghiazaryan](https://github.com/LevonPython) <sub>&#64;LevonPython</sub> | **187** | 161 | 19 | 0 | 3 |
+| 272 | [MusNik](https://github.com/KeeVeeGames) <sub>&#64;KeeVeeGames</sub> | **187** | 157 | 11 | 0 | 16 |
+| 273 | [Vasily Kuznetsov](https://github.com/RunoLight) <sub>&#64;RunoLight</sub> | **185** | 171 | 3 | 0 | 5 |
+| 274 | [Max Andreev](https://github.com/Maksandre) <sub>&#64;Maksandre</sub> | **185** | 140 | 20 | 2 | 12 |
+| 275 | [Arsen Gevorgyan](https://github.com/Arsen-Gevorgyan) <sub>&#64;Arsen-Gevorgyan</sub> | **181** | 160 | 0 | 0 | 0 |
 | 276 | [Savva Surenkov](https://github.com/surenkov) <sub>&#64;surenkov</sub> | **181** | 148 | 31 | 0 | 1 |
 | 277 | [Vazgen Torosyan](https://github.com/TorosyanV) <sub>&#64;TorosyanV</sub> | **180** | 178 | 0 | 0 | 1 |
 | 278 | [Arman](https://github.com/Arman-Zohrabyan) <sub>&#64;Arman-Zohrabyan</sub> | **179** | 174 | 0 | 0 | 0 |
@@ -1427,11 +1427,11 @@
 | 575 | [Ivan Lomakin](https://github.com/lo-van) <sub>&#64;lo-van</sub> | **49** | 41 | 0 | 0 | 0 |
 | 576 | [Gor](https://github.com/gor999) <sub>&#64;gor999</sub> | **49** | 40 | 0 | 0 | 0 |
 | 577 | [Newtonioapple](https://github.com/tonio22a) <sub>&#64;tonio22a</sub> | **49** | 40 | 0 | 0 | 0 |
-| 578 | [Sergey](https://github.com/solovev) <sub>&#64;solovev</sub> | **49** | 34 | 12 | 3 | 0 |
-| 579 | [EngineerSpock](https://github.com/EngineerSpock) <sub>&#64;EngineerSpock</sub> | **48** | 46 | 0 | 0 | 0 |
-| 580 | [Ivan Kostin](https://github.com/bojark) <sub>&#64;bojark</sub> | **48** | 44 | 0 | 0 | 0 |
-| 581 | [Վահե Մնացականյան](https://github.com/VaheM27) <sub>&#64;VaheM27</sub> | **48** | 41 | 2 | 0 | 0 |
-| 582 | [Gor Hoveyan](https://github.com/Gor-Hoveyan) <sub>&#64;Gor-Hoveyan</sub> | **48** | 37 | 8 | 0 | 0 |
+| 578 | [Gor Hoveyan](https://github.com/Gor-Hoveyan) <sub>&#64;Gor-Hoveyan</sub> | **49** | 37 | 8 | 0 | 1 |
+| 579 | [Sergey](https://github.com/solovev) <sub>&#64;solovev</sub> | **49** | 34 | 12 | 3 | 0 |
+| 580 | [EngineerSpock](https://github.com/EngineerSpock) <sub>&#64;EngineerSpock</sub> | **48** | 46 | 0 | 0 | 0 |
+| 581 | [Ivan Kostin](https://github.com/bojark) <sub>&#64;bojark</sub> | **48** | 44 | 0 | 0 | 0 |
+| 582 | [Վահե Մնացականյան](https://github.com/VaheM27) <sub>&#64;VaheM27</sub> | **48** | 41 | 2 | 0 | 0 |
 | 583 | [Nikita Yatsun](https://github.com/Sh1wOo) <sub>&#64;Sh1wOo</sub> | **48** | 34 | 8 | 0 | 0 |
 | 584 | [Harutyun Kamalyan](https://github.com/harutk7) <sub>&#64;harutk7</sub> | **48** | 32 | 2 | 0 | 0 |
 | 585 | [Alexander Shishkov](https://github.com/alekcac) <sub>&#64;alekcac</sub> | **48** | 5 | 21 | 0 | 2 |
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Nikolay Korotkiy](https://github.com/sikmir) <sub>&#64;sikmir</sub> | **1,065** | #15 |
 | 🥈 | [Petr Makhnev](https://github.com/i582) <sub>&#64;i582</sub> | **412** | #13 |
-| 🥉 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **403** | #63 |
+| 🥉 | [Ivan Vakhrushev](https://github.com/mfvanek) <sub>&#64;mfvanek</sub> | **397** | #62 |
 | 4 | [EugeniyKiyashko](https://github.com/EugeniyKiyashko) <sub>&#64;EugeniyKiyashko</sub> | **336** | #31 |
 | 5 | [Aliullov Vlad](https://github.com/GoodDayForSurf) <sub>&#64;GoodDayForSurf</sub> | **207** | #83 |
 | 6 | [Vladimir Mazunin](https://github.com/mazunin-v-jb) <sub>&#64;mazunin-v-jb</sub> | **198** | #174 |

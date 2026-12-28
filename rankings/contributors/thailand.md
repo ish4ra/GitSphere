@@ -940,8 +940,8 @@
 | 104 | [Wannaphong Phatthiyaphaibun](https://github.com/wannaphong) <sub>&#64;wannaphong</sub> | **1,448** | 1,103 | 56 | 84 | 140 |
 | 105 | [Ja Nakh](https://github.com/janakhpon) <sub>&#64;janakhpon</sub> | **1,440** | 1,210 | 208 | 0 | 0 |
 | 106 | [Tê Chinh](https://github.com/beamMiter) <sub>&#64;beamMiter</sub> | **1,421** | 1,045 | 245 | 61 | 0 |
-| 107 | [Saran Thongplong](https://github.com/lolipuru) <sub>&#64;lolipuru</sub> | **1,398** | 1,364 | 0 | 1 | 0 |
-| 108 | [Thada Wangthammang](https://github.com/mildronize) <sub>&#64;mildronize</sub> | **1,366** | 1,214 | 100 | 13 | 22 |
+| 107 | [Thada Wangthammang](https://github.com/mildronize) <sub>&#64;mildronize</sub> | **1,408** | 1,241 | 109 | 19 | 22 |
+| 108 | [Saran Thongplong](https://github.com/lolipuru) <sub>&#64;lolipuru</sub> | **1,398** | 1,364 | 0 | 1 | 0 |
 | 109 | [Neramit](https://github.com/DavidTh30) <sub>&#64;DavidTh30</sub> | **1,363** | 1,277 | 0 | 0 | 0 |
 | 110 | [Ittipon Teerapruettikulchai](https://github.com/insthync) <sub>&#64;insthync</sub> | **1,359** | 1,315 | 9 | 20 | 0 |
 | 111 | [Nick Ostrovsky](https://github.com/firedev) <sub>&#64;firedev</sub> | **1,358** | 1,303 | 8 | 0 | 34 |
@@ -1155,12 +1155,12 @@
 | 311 | [ผศ.ดร. เอกรัฐ รัฐกาญจน์](https://github.com/ekaratnida) <sub>&#64;ekaratnida</sub> | **370** | 367 | 0 | 0 | 0 |
 | 312 | [jojoprison](https://github.com/jojoprison) <sub>&#64;jojoprison</sub> | **368** | 244 | 101 | 0 | 15 |
 | 313 | [Siwakorn Sittilerdpaisal](https://github.com/SiwakornSitti) <sub>&#64;SiwakornSitti</sub> | **367** | 358 | 1 | 0 | 0 |
-| 314 | [Sarun Rattanasiri](https://github.com/midnight-wonderer) <sub>&#64;midnight-wonderer</sub> | **356** | 283 | 31 | 0 | 9 |
-| 315 | [Xsmity](https://github.com/Xsmitylnwza) <sub>&#64;Xsmitylnwza</sub> | **355** | 342 | 2 | 0 | 0 |
-| 316 | [เอิร์ท](https://github.com/earth774) <sub>&#64;earth774</sub> | **355** | 325 | 8 | 0 | 2 |
-| 317 | [Kittipos &#39;Pos&#39; Wajakajornrit](https://github.com/bossoq) <sub>&#64;bossoq</sub> | **355** | 206 | 142 | 0 | 0 |
-| 318 | [TODSAPORN POOLSILP](https://github.com/Zixzorash) <sub>&#64;Zixzorash</sub> | **354** | 313 | 0 | 0 | 0 |
-| 319 | [DOM CHAROENYOS](https://github.com/dome) <sub>&#64;dome</sub> | **354** | 308 | 21 | 0 | 0 |
+| 314 | [DOM CHAROENYOS](https://github.com/dome) <sub>&#64;dome</sub> | **359** | 312 | 23 | 0 | 0 |
+| 315 | [Sarun Rattanasiri](https://github.com/midnight-wonderer) <sub>&#64;midnight-wonderer</sub> | **356** | 283 | 31 | 0 | 9 |
+| 316 | [Xsmity](https://github.com/Xsmitylnwza) <sub>&#64;Xsmitylnwza</sub> | **355** | 342 | 2 | 0 | 0 |
+| 317 | [เอิร์ท](https://github.com/earth774) <sub>&#64;earth774</sub> | **355** | 325 | 8 | 0 | 2 |
+| 318 | [Kittipos &#39;Pos&#39; Wajakajornrit](https://github.com/bossoq) <sub>&#64;bossoq</sub> | **355** | 206 | 142 | 0 | 0 |
+| 319 | [TODSAPORN POOLSILP](https://github.com/Zixzorash) <sub>&#64;Zixzorash</sub> | **354** | 313 | 0 | 0 | 0 |
 | 320 | [Jiradate Oratai](https://github.com/minyjae) <sub>&#64;minyjae</sub> | **353** | 265 | 65 | 0 | 0 |
 | 321 | [Wachira Duangdee](https://github.com/wachira90) <sub>&#64;wachira90</sub> | **352** | 312 | 0 | 0 | 0 |
 | 322 | [NiceKun](https://github.com/NotNiceKun) <sub>&#64;NotNiceKun</sub> | **350** | 308 | 31 | 0 | 3 |

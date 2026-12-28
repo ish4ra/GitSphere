@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/3bdalla3adil"><img src="https://avatars.githubusercontent.com/u/40760181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3bdalla3adil"><b>abdulla bashir</b></a><br><sub>&#64;3bdalla3adil · 7 followers</sub></td>
+<td align="right"><b>500</b></td>
+<td align="right">389</td>
+<td align="right">98</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/MoAnwer"><img src="https://avatars.githubusercontent.com/u/124696582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoAnwer"><b>Mohamed Anwer</b></a><br><sub>&#64;MoAnwer · 29 followers</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">474</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/3bdalla3adil"><img src="https://avatars.githubusercontent.com/u/40760181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3bdalla3adil"><b>abdulla bashir</b></a><br><sub>&#64;3bdalla3adil · 7 followers</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">364</td>
-<td align="right">77</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1477,7 +1477,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **239** | #12 |
 | 🥈 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **207** | #2 |
-| 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **77** | #15 |
+| 🥉 | [abdulla bashir](https://github.com/3bdalla3adil) <sub>&#64;3bdalla3adil</sub> | **98** | #14 |
 | 4 | [Daoud Tajeldeinn Ahmed](https://github.com/daoudtajeldeinn-png) <sub>&#64;daoudtajeldeinn-png</sub> | **57** | #3 |
 | 5 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **49** | #16 |
 | 6 | [Osama Adil](https://github.com/phr3nzy) <sub>&#64;phr3nzy</sub> | **48** | #45 |

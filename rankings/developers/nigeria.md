@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/segunajibola"><img src="https://avatars.githubusercontent.com/u/74687658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/segunajibola"><b>Segun Ajibola</b></a><br><sub>&#64;segunajibola</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">200</td>
 <td><sub>Lagos, Nigeria.</sub></td>
 </tr>
@@ -873,8 +873,8 @@
 | 239 | [Alimi Muaz](https://github.com/MUAZAlimi) <sub>&#64;MUAZAlimi</sub> | **181** | 34 | <sub>Lagos Nigeria</sub> |
 | 240 | [LimitlessChuks](https://github.com/LimitlessChuks) <sub>&#64;LimitlessChuks</sub> | **181** | 7 | <sub>Nigeria</sub> |
 | 241 | [Haruna Alvin](https://github.com/HarunaDev) <sub>&#64;HarunaDev</sub> | **180** | 96 | <sub>Lagos, Nigeria</sub> |
-| 242 | [Mary Olawoyin](https://github.com/Mariaberyl) <sub>&#64;Mariaberyl</sub> | **180** | 16 | <sub>Nigeria, Ibadan</sub> |
-| 243 | [Isaac John](https://github.com/InvesturOlusegun) <sub>&#64;InvesturOlusegun</sub> | **179** | 17 | <sub>Nigeria</sub> |
+| 242 | [Isaac John](https://github.com/InvesturOlusegun) <sub>&#64;InvesturOlusegun</sub> | **179** | 17 | <sub>Nigeria</sub> |
+| 243 | [Mary Olawoyin](https://github.com/Mariaberyl) <sub>&#64;Mariaberyl</sub> | **179** | 16 | <sub>Nigeria, Ibadan</sub> |
 | 244 | [Ajanaku Segbeyon Moses](https://github.com/Ajanaku1-2) <sub>&#64;Ajanaku1-2</sub> | **179** | 5 | <sub>Lagos state.Nigeria</sub> |
 | 245 | [Kingsley Victor](https://github.com/kingsley-einstein) <sub>&#64;kingsley-einstein</sub> | **178** | 205 | <sub>Lagos, Nigeria</sub> |
 | 246 | [Favour](https://github.com/lilpolymath) <sub>&#64;lilpolymath</sub> | **177** | 147 | <sub>Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/helooselassie"><img src="https://avatars.githubusercontent.com/u/180268346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helooselassie"><b>Selassie Kwabla Heloo</b></a><br><sub>&#64;helooselassie</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">41</td>
 <td><sub>Ghana</sub></td>
 </tr>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">163</td>
+<td><sub>KNUST - Kumasi, GHANA</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/Clifftech123"><img src="https://avatars.githubusercontent.com/u/89735381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clifftech123"><b>Isaiah Clifford Opoku</b></a><br><sub>&#64;Clifftech123</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">147</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/Sami64"><img src="https://avatars.githubusercontent.com/u/18492770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sami64"><b>Samuel Kow Paintsil</b></a><br><sub>&#64;Sami64</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">163</td>
-<td><sub>KNUST - Kumasi, GHANA</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

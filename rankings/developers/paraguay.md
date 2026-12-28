@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">16</td>
-<td><sub>Cosmos</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/kennym"><img src="https://avatars.githubusercontent.com/u/160117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennym"><b>Kenny Meyer</b></a><br><sub>&#64;kennym</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">219</td>
 <td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">16</td>
+<td><sub>Cosmos</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1510,7 +1510,7 @@
 | 852 | [Juan Acosta](https://github.com/juancosta001) <sub>&#64;juancosta001</sub> | **6** | 21 | <sub>Paraguay</sub> |
 | 853 | [Rui Segovia](https://github.com/Rui-s0s) <sub>&#64;Rui-s0s</sub> | **6** | 20 | <sub>Asuncion - Paraguay</sub> |
 | 854 | [Derlis Damian Meza Carballo](https://github.com/3lD4m14n) <sub>&#64;3lD4m14n</sub> | **6** | 19 | <sub>Paraguay</sub> |
-| 855 | [Ralf Waldukat](https://github.com/avion23) <sub>&#64;avion23</sub> | **6** | 18 | <sub>Asunción, Paraguay</sub> |
+| 855 | [Ralf Waldukat](https://github.com/avion23) <sub>&#64;avion23</sub> | **6** | 19 | <sub>Asunción, Paraguay</sub> |
 | 856 | [Federico Roman](https://github.com/dashpy) <sub>&#64;dashpy</sub> | **6** | 18 | <sub>Paraguay - Asuncion</sub> |
 | 857 | [Ginno Garcete](https://github.com/ginnogar) <sub>&#64;ginnogar</sub> | **6** | 18 | <sub>Paraguay</sub> |
 | 858 | [Mathias Ortiz](https://github.com/MathiasOrtiz) <sub>&#64;MathiasOrtiz</sub> | **6** | 16 | <sub>Central - Paraguay</sub> |

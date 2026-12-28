@@ -1100,7 +1100,7 @@
 | 256 | [SaadSenan](https://github.com/saadsenan23) <sub>&#64;saadsenan23</sub> | **135** | 87 | 0 | 0 | 0 |
 | 257 | [Sedra Alsamman](https://github.com/smnsdra) <sub>&#64;smnsdra</sub> | **134** | 124 | 0 | 0 | 0 |
 | 258 | [Abdulhadi Almohammad · عبدالهادي المحمد](https://github.com/abood352) <sub>&#64;abood352</sub> | **134** | 118 | 0 | 0 | 0 |
-| 259 | [Muhammed Elşami](https://github.com/muhammedelsami) <sub>&#64;muhammedelsami</sub> | **133** | 113 | 13 | 0 | 0 |
+| 259 | [Muhammed Elşami](https://github.com/muhammedelsami) <sub>&#64;muhammedelsami</sub> | **134** | 114 | 13 | 0 | 0 |
 | 260 | [BassamXYZ](https://github.com/BassamXYZ) <sub>&#64;BassamXYZ</sub> | **132** | 121 | 0 | 0 | 0 |
 | 261 | [Hala Kadour](https://github.com/hala-kadour) <sub>&#64;hala-kadour</sub> | **132** | 88 | 21 | 0 | 6 |
 | 262 | [Okhtobot](https://github.com/OctopusOkhtobot) <sub>&#64;OctopusOkhtobot</sub> | **131** | 111 | 0 | 0 | 0 |
@@ -1263,13 +1263,13 @@
 | 419 | [Ahed Kaadan Al-Homsi](https://github.com/3HD-FSD) <sub>&#64;3HD-FSD</sub> | **73** | 61 | 4 | 0 | 0 |
 | 420 | [Michel](https://github.com/MichelJarjoura) <sub>&#64;MichelJarjoura</sub> | **73** | 59 | 6 | 0 | 0 |
 | 421 | [Hiba Allah Shakoof](https://github.com/HibaAsh) <sub>&#64;HibaAsh</sub> | **73** | 54 | 15 | 0 | 0 |
-| 422 | [Abdalrhmman Alsyed](https://github.com/Abdalrhmman-Alsyed) <sub>&#64;Abdalrhmman-Alsyed</sub> | **73** | 31 | 31 | 0 | 0 |
-| 423 | [mohammad alnshawaty](https://github.com/Mnshawaty) <sub>&#64;Mnshawaty</sub> | **73** | 17 | 0 | 0 | 2 |
-| 424 | [إياد الفواز](https://github.com/iyadfawwaz) <sub>&#64;iyadfawwaz</sub> | **72** | 66 | 0 | 0 | 0 |
-| 425 | [Mohammed Abdelkarem](https://github.com/MohammedAbdelkarem) <sub>&#64;MohammedAbdelkarem</sub> | **72** | 60 | 0 | 0 | 0 |
-| 426 | [Abdullah Alhumsi](https://github.com/Alhumsiabdo) <sub>&#64;Alhumsiabdo</sub> | **72** | 52 | 9 | 0 | 0 |
-| 427 | [ibrahim karimeddin](https://github.com/ibrahimkarimeddin) <sub>&#64;ibrahimkarimeddin</sub> | **72** | 49 | 10 | 0 | 2 |
-| 428 | [Amro darwiesh](https://github.com/AmroDarwiesh) <sub>&#64;AmroDarwiesh</sub> | **72** | 40 | 0 | 0 | 0 |
+| 422 | [Amro darwiesh](https://github.com/AmroDarwiesh) <sub>&#64;AmroDarwiesh</sub> | **73** | 41 | 0 | 0 | 0 |
+| 423 | [Abdalrhmman Alsyed](https://github.com/Abdalrhmman-Alsyed) <sub>&#64;Abdalrhmman-Alsyed</sub> | **73** | 31 | 31 | 0 | 0 |
+| 424 | [mohammad alnshawaty](https://github.com/Mnshawaty) <sub>&#64;Mnshawaty</sub> | **73** | 17 | 0 | 0 | 2 |
+| 425 | [إياد الفواز](https://github.com/iyadfawwaz) <sub>&#64;iyadfawwaz</sub> | **72** | 66 | 0 | 0 | 0 |
+| 426 | [Mohammed Abdelkarem](https://github.com/MohammedAbdelkarem) <sub>&#64;MohammedAbdelkarem</sub> | **72** | 60 | 0 | 0 | 0 |
+| 427 | [Abdullah Alhumsi](https://github.com/Alhumsiabdo) <sub>&#64;Alhumsiabdo</sub> | **72** | 52 | 9 | 0 | 0 |
+| 428 | [ibrahim karimeddin](https://github.com/ibrahimkarimeddin) <sub>&#64;ibrahimkarimeddin</sub> | **72** | 49 | 10 | 0 | 2 |
 | 429 | [noor](https://github.com/noor1eng) <sub>&#64;noor1eng</sub> | **71** | 65 | 0 | 0 | 0 |
 | 430 | [Hussam Alibrahim](https://github.com/Hussamalibrahim) <sub>&#64;Hussamalibrahim</sub> | **71** | 62 | 0 | 0 | 0 |
 | 431 | [Hussein SALLOUM](https://github.com/hsen1221) <sub>&#64;hsen1221</sub> | **71** | 59 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,324 of 1,963 discovered developers (639 awaiting measurement).
+- **Measured:** 1,324 of 1,962 discovered developers (638 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 102 of 136 in round 1.

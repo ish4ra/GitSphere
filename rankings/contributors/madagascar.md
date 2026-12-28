@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot · 190 followers</sub></td>
+<td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot · 191 followers</sub></td>
 <td align="right"><b>2,765</b></td>
 <td align="right">1,941</td>
 <td align="right">557</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/KiadyNirina"><img src="https://avatars.githubusercontent.com/u/162699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiadyNirina"><b>Kiady Nirina</b></a><br><sub>&#64;KiadyNirina · 178 followers</sub></td>
+<td><a href="https://github.com/KiadyNirina"><img src="https://avatars.githubusercontent.com/u/162699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiadyNirina"><b>Kiady Nirina</b></a><br><sub>&#64;KiadyNirina · 179 followers</sub></td>
 <td align="right"><b>816</b></td>
 <td align="right">720</td>
 <td align="right">93</td>
@@ -1253,7 +1253,7 @@
 | 409 | [RAMAROJAONA Ravaka Ny Aina Sarobidy](https://github.com/ravaka5) <sub>&#64;ravaka5</sub> | **138** | 4 | 1 | 133 | 0 |
 | 410 | [andi](https://github.com/andi-TA) <sub>&#64;andi-TA</sub> | **137** | 124 | 5 | 0 | 1 |
 | 411 | [Meva Soavina RAVELO](https://github.com/RaveloMevaSoavina) <sub>&#64;RaveloMevaSoavina</sub> | **136** | 131 | 0 | 0 | 0 |
-| 412 | [Mario Ratiarivony](https://github.com/MaryRatiary) <sub>&#64;MaryRatiary</sub> | **136** | 118 | 0 | 0 | 0 |
+| 412 | [Mario Ratiarivony](https://github.com/MaryRatiary) <sub>&#64;MaryRatiary</sub> | **135** | 118 | 0 | 0 | 0 |
 | 413 | [Judi](https://github.com/judi1968) <sub>&#64;judi1968</sub> | **135** | 114 | 17 | 0 | 0 |
 | 414 | [Steven](https://github.com/REHARINAAngeSteven) <sub>&#64;REHARINAAngeSteven</sub> | **135** | 110 | 16 | 0 | 0 |
 | 415 | [Ronhy Rakotondrafara](https://github.com/RonhyRaktosMG) <sub>&#64;RonhyRaktosMG</sub> | **135** | 104 | 22 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,398 of 2,029 discovered developers (631 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 109 of 174 in round 1.
+- **Location discovery:** term 112 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

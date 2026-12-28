@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinta"><b>Vinta Chen</b></a><br><sub>&#64;vinta</sub></td>
-<td align="right"><b>10,061</b></td>
+<td align="right"><b>10,036</b></td>
 <td align="right">29</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/aaaddress1"><img src="https://avatars.githubusercontent.com/u/8559056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaaddress1"><b>Sheng-Hao Ma</b></a><br><sub>&#64;aaaddress1</sub></td>
-<td align="right"><b>1,515</b></td>
+<td align="right"><b>1,516</b></td>
 <td align="right">281</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Ethan Huang](https://github.com/ethanhuang13) <sub>&#64;ethanhuang13</sub> | **458** | 51 | <sub>Taipei, Taiwan</sub> |
-| 102 | [DaidoujiChen](https://github.com/DaidoujiChen) <sub>&#64;DaidoujiChen</sub> | **454** | 106 | <sub>台灣</sub> |
+| 102 | [DaidoujiChen](https://github.com/DaidoujiChen) <sub>&#64;DaidoujiChen</sub> | **455** | 106 | <sub>台灣</sub> |
 | 103 | [Luc](https://github.com/luc-github) <sub>&#64;luc-github</sub> | **451** | 69 | <sub>Taiwan</sub> |
 | 104 | [endy 台湾小凡（余昌鸿）](https://github.com/bhnddowinf) <sub>&#64;bhnddowinf</sub> | **448** | 27 | <sub>Taiwan</sub> |
 | 105 | [Hsieh-Ting Lin (林協霆)](https://github.com/htlin222) <sub>&#64;htlin222</sub> | **439** | 212 | <sub>Taiwan</sub> |
@@ -916,7 +916,7 @@
 | 274 | [Ting-gian LUA](https://github.com/banacorn) <sub>&#64;banacorn</sub> | **229** | 104 | <sub>Taipei, Taiwan</sub> |
 | 275 | [Jason(Zhe-You) Liu](https://github.com/jason810496) <sub>&#64;jason810496</sub> | **227** | 66 | <sub>Taiwan</sub> |
 | 276 | [Chao-Wei Peng](https://github.com/cwpeng) <sub>&#64;cwpeng</sub> | **227** | 11 | <sub>Taiwan</sub> |
-| 277 | [Chih-Yu Yeh](https://github.com/cyyeh) <sub>&#64;cyyeh</sub> | **226** | 315 | <sub>New Taipei, Taiwan</sub> |
+| 277 | [Chih-Yu Yeh](https://github.com/cyyeh) <sub>&#64;cyyeh</sub> | **226** | 316 | <sub>New Taipei, Taiwan</sub> |
 | 278 | [rootmelo92118](https://github.com/rootmelo92118) <sub>&#64;rootmelo92118</sub> | **226** | 135 | <sub>Taipei City, Republic of China</sub> |
 | 279 | [陳定宏(Ding-Horng Chen)](https://github.com/chendh) <sub>&#64;chendh</sub> | **226** | 16 | <sub>Taiwan</sub> |
 | 280 | [Iblis Lin](https://github.com/iblislin) <sub>&#64;iblislin</sub> | **225** | 281 | <sub>Taiwan</sub> |
@@ -979,12 +979,12 @@
 | 337 | [Clark](https://github.com/ms314006) <sub>&#64;ms314006</sub> | **191** | 136 | <sub>Taiwan</sub> |
 | 338 | [Asoul Yang](https://github.com/Asoul) <sub>&#64;Asoul</sub> | **191** | 71 | <sub>Taiwan</sub> |
 | 339 | [Cuda Chen](https://github.com/Cuda-Chen) <sub>&#64;Cuda-Chen</sub> | **190** | 205 | <sub>Taipei, Taiwan</sub> |
-| 340 | [Elvis Mao](https://github.com/elvisdragonmao) <sub>&#64;elvisdragonmao</sub> | **190** | 198 | <sub>Taiwan</sub> |
-| 341 | [Doro Wu](https://github.com/fcwu) <sub>&#64;fcwu</sub> | **190** | 63 | <sub>Taipei</sub> |
-| 342 | [Kai-Hsiang Chou](https://github.com/s3131212) <sub>&#64;s3131212</sub> | **190** | 54 | <sub>Taipei, Taiwan</sub> |
-| 343 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **189** | 665 | <sub>Taiwan</sub> |
-| 344 | [Koan-Sin Tan](https://github.com/freedomtan) <sub>&#64;freedomtan</sub> | **189** | 101 | <sub>Hsinchu, Taiwan</sub> |
-| 345 | [ChaosAttractor](https://github.com/LostAttractor) <sub>&#64;LostAttractor</sub> | **189** | 89 | <sub>Shanghai, Republic of China</sub> |
+| 340 | [Elvis Mao](https://github.com/elvisdragonmao) <sub>&#64;elvisdragonmao</sub> | **190** | 199 | <sub>Taiwan</sub> |
+| 341 | [ChaosAttractor](https://github.com/LostAttractor) <sub>&#64;LostAttractor</sub> | **190** | 89 | <sub>Shanghai, Republic of China</sub> |
+| 342 | [Doro Wu](https://github.com/fcwu) <sub>&#64;fcwu</sub> | **190** | 63 | <sub>Taipei</sub> |
+| 343 | [Kai-Hsiang Chou](https://github.com/s3131212) <sub>&#64;s3131212</sub> | **190** | 54 | <sub>Taipei, Taiwan</sub> |
+| 344 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **189** | 665 | <sub>Taiwan</sub> |
+| 345 | [Koan-Sin Tan](https://github.com/freedomtan) <sub>&#64;freedomtan</sub> | **189** | 101 | <sub>Hsinchu, Taiwan</sub> |
 | 346 | [Hans Chiu](https://github.com/chiuhans111) <sub>&#64;chiuhans111</sub> | **188** | 64 | <sub>Taipei</sub> |
 | 347 | [日下部 詩](https://github.com/KusakabeShi) <sub>&#64;KusakabeShi</sub> | **188** | 56 | <sub>Taiwan</sub> |
 | 348 | [HearSilent](https://github.com/hearsilent) <sub>&#64;hearsilent</sub> | **187** | 241 | <sub>Taipei, Taiwan</sub> |
@@ -992,8 +992,8 @@
 | 350 | [JingShing](https://github.com/JingShing) <sub>&#64;JingShing</sub> | **187** | 44 | <sub>Taiwan</sub> |
 | 351 | [Guillaume Chereau](https://github.com/guillaumechereau) <sub>&#64;guillaumechereau</sub> | **187** | 14 | <sub>Taipei, Taiwan</sub> |
 | 352 | [WeiWei](https://github.com/WeiYun0912) <sub>&#64;WeiYun0912</sub> | **186** | 150 | <sub>Kaohsiung, TW</sub> |
-| 353 | [whats2000](https://github.com/whats2000) <sub>&#64;whats2000</sub> | **185** | 150 | <sub>Taiwan</sub> |
-| 354 | [Youjun Yu(余佑駿)](https://github.com/littlefish0331) <sub>&#64;littlefish0331</sub> | **184** | 53 | <sub>Taiwan, Taipei</sub> |
+| 353 | [Youjun Yu(余佑駿)](https://github.com/littlefish0331) <sub>&#64;littlefish0331</sub> | **186** | 53 | <sub>Taiwan, Taipei</sub> |
+| 354 | [whats2000](https://github.com/whats2000) <sub>&#64;whats2000</sub> | **184** | 150 | <sub>Taiwan</sub> |
 | 355 | [Tai An Su](https://github.com/taiansu) <sub>&#64;taiansu</sub> | **183** | 91 | <sub>Taiwan</sub> |
 | 356 | [WeiYuan](https://github.com/v123582) <sub>&#64;v123582</sub> | **183** | 84 | <sub>Taiwan</sub> |
 | 357 | [Alan Li](https://github.com/lebr0nli) <sub>&#64;lebr0nli</sub> | **183** | 54 | <sub>Taiwan</sub> |

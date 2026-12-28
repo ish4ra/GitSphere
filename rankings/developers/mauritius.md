@@ -1019,7 +1019,7 @@
 | 377 | [Jules Mevaa](https://github.com/jules2m1998) <sub>&#64;jules2m1998</sub> | **3** | 99 | <sub>Quatre borne, Mauritius</sub> |
 | 378 | [Daniel Githiomi](https://github.com/danielgithiomi) <sub>&#64;danielgithiomi</sub> | **3** | 55 | <sub>Grand Baie, Mauritius</sub> |
 | 379 | [FANHATCHA](https://github.com/FANHATCHA) <sub>&#64;FANHATCHA</sub> | **3** | 51 | <sub>Albion, Mauritius</sub> |
-| 380 | [Amin Al-Ali Al-Darwish](https://github.com/aminalali8) <sub>&#64;aminalali8</sub> | **3** | 47 | <sub>Mauritius</sub> |
+| 380 | [Amin Al-Ali Al-Darwish](https://github.com/aminalali8) <sub>&#64;aminalali8</sub> | **3** | 48 | <sub>Mauritius</sub> |
 | 381 | [David Tendai Gondo](https://github.com/Stoichiometrical) <sub>&#64;Stoichiometrical</sub> | **3** | 46 | <sub>Beau Bassin,Mauritius</sub> |
 | 382 | [Nissaar](https://github.com/Nissaar) <sub>&#64;Nissaar</sub> | **3** | 40 | <sub>mauritius</sub> |
 | 383 | [Deen](https://github.com/sumailasherif) <sub>&#64;sumailasherif</sub> | **3** | 38 | <sub>Mauritius</sub> |

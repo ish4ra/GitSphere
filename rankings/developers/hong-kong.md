@@ -832,20 +832,20 @@
 | 198 | [Nick Lee](https://github.com/nickoala) <sub>&#64;nickoala</sub> | **197** | 14 | <sub>Hong Kong</sub> |
 | 199 | [Zhiyuan Chen](https://github.com/ZhiyuanChen) <sub>&#64;ZhiyuanChen</sub> | **194** | 145 | <sub>Hong Kong</sub> |
 | 200 | [Yue Su](https://github.com/Selen-Suyue) <sub>&#64;Selen-Suyue</sub> | **194** | 38 | <sub>Hong Kong SAR</sub> |
-| 201 | [Jeremy Lam aka. Vistanz](https://github.com/JLChnToZ) <sub>&#64;JLChnToZ</sub> | **193** | 117 | <sub>Hong Kong</sub> |
+| 201 | [Jeremy Lam aka. Vistanz](https://github.com/JLChnToZ) <sub>&#64;JLChnToZ</sub> | **193** | 118 | <sub>Hong Kong</sub> |
 | 202 | [H.Z](https://github.com/zhuhu00) <sub>&#64;zhuhu00</sub> | **193** | 45 | <sub>Hong Kong</sub> |
-| 203 | [Tianju Xue](https://github.com/tianjuxue) <sub>&#64;tianjuxue</sub> | **192** | 13 | <sub>Hong Kong</sub> |
-| 204 | [Coff0xc](https://github.com/Coff0xc) <sub>&#64;Coff0xc</sub> | **192** | 12 | <sub>Hong kong</sub> |
+| 203 | [Coff0xc](https://github.com/Coff0xc) <sub>&#64;Coff0xc</sub> | **192** | 13 | <sub>Hong kong</sub> |
+| 204 | [Tianju Xue](https://github.com/tianjuxue) <sub>&#64;tianjuxue</sub> | **192** | 13 | <sub>Hong Kong</sub> |
 | 205 | [hongyang](https://github.com/HongyangDu) <sub>&#64;HongyangDu</sub> | **190** | 27 | <sub>Hong Kong</sub> |
 | 206 | [Zhe Liu](https://github.com/happinesslz) <sub>&#64;happinesslz</sub> | **188** | 18 | <sub>Hong Kong</sub> |
 | 207 | [Sida DAI](https://github.com/sddai) <sub>&#64;sddai</sub> | **187** | 783 | <sub>Hong Kong</sub> |
 | 208 | [Harry Wu](https://github.com/HTGAzureX1212) <sub>&#64;HTGAzureX1212</sub> | **187** | 64 | <sub>Hong Kong</sub> |
 | 209 | [Mirza Waleed](https://github.com/waleedgeo) <sub>&#64;waleedgeo</sub> | **187** | 40 | <sub>Hong Kong SAR</sub> |
-| 210 | [Cyrus Wong](https://github.com/wongcyrus) <sub>&#64;wongcyrus</sub> | **184** | 154 | <sub>Hong Kong</sub> |
+| 210 | [Cyrus Wong](https://github.com/wongcyrus) <sub>&#64;wongcyrus</sub> | **184** | 155 | <sub>Hong Kong</sub> |
 | 211 | [Jasonandjay](https://github.com/jasonandjay) <sub>&#64;jasonandjay</sub> | **183** | 29 | <sub>HongKong</sub> |
-| 212 | [Duola](https://github.com/duolaAmengweb3) <sub>&#64;duolaAmengweb3</sub> | **181** | 93 | <sub>Hong Kong / Beijing</sub> |
-| 213 | [Fu Wei](https://github.com/tekkamanninja) <sub>&#64;tekkamanninja</sub> | **181** | 50 | <sub>Hong Kong</sub> |
-| 214 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **180** | 93 | <sub>Hong Kong</sub> |
+| 212 | [Fu Wei](https://github.com/tekkamanninja) <sub>&#64;tekkamanninja</sub> | **181** | 50 | <sub>Hong Kong</sub> |
+| 213 | [Duola](https://github.com/duolaAmengweb3) <sub>&#64;duolaAmengweb3</sub> | **180** | 95 | <sub>Hong Kong / Beijing</sub> |
+| 214 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **180** | 94 | <sub>Hong Kong</sub> |
 | 215 | [luckyzhou](https://github.com/zslucky) <sub>&#64;zslucky</sub> | **180** | 68 | <sub>Hong Kong</sub> |
 | 216 | [Xu-Vision-Group](https://github.com/danxuhk) <sub>&#64;danxuhk</sub> | **180** | 18 | <sub>Clear Water Bay, Kowloon, Hong…</sub> |
 | 217 | [Larry Salibra](https://github.com/larrysalibra) <sub>&#64;larrysalibra</sub> | **179** | 47 | <sub>Hong Kong</sub> |
@@ -1124,13 +1124,13 @@
 | 482 | [Lingen Li](https://github.com/lg-li) <sub>&#64;lg-li</sub> | **95** | 15 | <sub>Hong Kong</sub> |
 | 483 | [siunam](https://github.com/siunam321) <sub>&#64;siunam321</sub> | **95** | 15 | <sub>Hong Kong</sub> |
 | 484 | [Xiaoyu Shi](https://github.com/XiaoyuShi97) <sub>&#64;XiaoyuShi97</sub> | **95** | 10 | <sub>Hong Kong</sub> |
-| 485 | [William Cheung](https://github.com/Troublor) <sub>&#64;Troublor</sub> | **94** | 106 | <sub>Hong Kong</sub> |
-| 486 | [LI S. H.](https://github.com/li012589) <sub>&#64;li012589</sub> | **94** | 62 | <sub>Hong Kong</sub> |
-| 487 | [Wang Junyao](https://github.com/wjy-yy) <sub>&#64;wjy-yy</sub> | **94** | 47 | <sub>Hong Kong SAR</sub> |
-| 488 | [Sierra Tang](https://github.com/Azuelle) <sub>&#64;Azuelle</sub> | **94** | 21 | <sub>Hong Kong</sub> |
-| 489 | [Jinrui Zhang](https://github.com/zjr2000) <sub>&#64;zjr2000</sub> | **94** | 11 | <sub>Hong Kong</sub> |
-| 490 | [juda](https://github.com/juda) <sub>&#64;juda</sub> | **94** | 4 | <sub>Hong Kong</sub> |
-| 491 | [dmdv](https://github.com/Dmdv) <sub>&#64;Dmdv</sub> | **93** | 1,219 | <sub>Hong Kong</sub> |
+| 485 | [dmdv](https://github.com/Dmdv) <sub>&#64;Dmdv</sub> | **94** | 1,222 | <sub>Hong Kong</sub> |
+| 486 | [William Cheung](https://github.com/Troublor) <sub>&#64;Troublor</sub> | **94** | 106 | <sub>Hong Kong</sub> |
+| 487 | [LI S. H.](https://github.com/li012589) <sub>&#64;li012589</sub> | **94** | 62 | <sub>Hong Kong</sub> |
+| 488 | [Wang Junyao](https://github.com/wjy-yy) <sub>&#64;wjy-yy</sub> | **94** | 47 | <sub>Hong Kong SAR</sub> |
+| 489 | [Sierra Tang](https://github.com/Azuelle) <sub>&#64;Azuelle</sub> | **94** | 21 | <sub>Hong Kong</sub> |
+| 490 | [Jinrui Zhang](https://github.com/zjr2000) <sub>&#64;zjr2000</sub> | **94** | 11 | <sub>Hong Kong</sub> |
+| 491 | [juda](https://github.com/juda) <sub>&#64;juda</sub> | **94** | 4 | <sub>Hong Kong</sub> |
 | 492 | [Von Lu](https://github.com/SleepyLGod) <sub>&#64;SleepyLGod</sub> | **93** | 86 | <sub>Hong Kong SAR</sub> |
 | 493 | [Ice Lam](https://github.com/icelam) <sub>&#64;icelam</sub> | **93** | 55 | <sub>Hong Kong</sub> |
 | 494 | [lslrh](https://github.com/lslrh) <sub>&#64;lslrh</sub> | **93** | 50 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

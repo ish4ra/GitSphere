@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/yzddmr6"><img src="https://avatars.githubusercontent.com/u/46088090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yzddmr6"><b>yzddmr6</b></a><br><sub>&#64;yzddmr6 · 1,880 followers</sub></td>
+<td><a href="https://github.com/yzddmr6"><img src="https://avatars.githubusercontent.com/u/46088090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yzddmr6"><b>yzddmr6</b></a><br><sub>&#64;yzddmr6 · 1,884 followers</sub></td>
 <td align="right"><b>2,980</b></td>
 <td align="right">2,870</td>
 <td align="right">75</td>
@@ -937,7 +937,7 @@
 | 101 | [Richard Dominick](https://github.com/RichDom2185) <sub>&#64;RichDom2185</sub> | **2,325** | 888 | 89 | 1,318 | 13 |
 | 102 | [Alan Guo Xiang Tan](https://github.com/tgxworld) <sub>&#64;tgxworld</sub> | **2,301** | 692 | 926 | 675 | 0 |
 | 103 | [Denis O](https://github.com/denis256) <sub>&#64;denis256</sub> | **2,280** | 493 | 338 | 1,366 | 78 |
-| 104 | [Chee Aun](https://github.com/cheeaun) <sub>&#64;cheeaun</sub> | **2,143** | 1,999 | 117 | 2 | 7 |
+| 104 | [Chee Aun](https://github.com/cheeaun) <sub>&#64;cheeaun</sub> | **2,207** | 2,062 | 117 | 2 | 7 |
 | 105 | [LUO WENJIE](https://github.com/LUOaini1213) <sub>&#64;LUOaini1213</sub> | **2,128** | 1,788 | 218 | 2 | 22 |
 | 106 | [venjiang](https://github.com/venjiang) <sub>&#64;venjiang</sub> | **2,095** | 2,058 | 7 | 4 | 10 |
 | 107 | [Fang Chen (Frank)](https://github.com/frankfika) <sub>&#64;frankfika</sub> | **2,030** | 1,784 | 157 | 0 | 24 |
@@ -1065,8 +1065,8 @@
 | 229 | [Mingzhe](https://github.com/Elfsong) <sub>&#64;Elfsong</sub> | **834** | 781 | 25 | 3 | 2 |
 | 230 | [Patronum](https://github.com/maweis1981) <sub>&#64;maweis1981</sub> | **829** | 423 | 333 | 1 | 42 |
 | 231 | [Artavazd Balaian](https://github.com/REASY) <sub>&#64;REASY</sub> | **828** | 753 | 38 | 3 | 12 |
-| 232 | [James Lim](https://github.com/lim-james) <sub>&#64;lim-james</sub> | **815** | 588 | 83 | 57 | 71 |
-| 233 | [hasufell](https://github.com/hasufell) <sub>&#64;hasufell</sub> | **815** | 568 | 105 | 43 | 83 |
+| 232 | [hasufell](https://github.com/hasufell) <sub>&#64;hasufell</sub> | **822** | 574 | 104 | 43 | 84 |
+| 233 | [James Lim](https://github.com/lim-james) <sub>&#64;lim-james</sub> | **815** | 588 | 83 | 57 | 71 |
 | 234 | [Liu Sida](https://github.com/liusida) <sub>&#64;liusida</sub> | **813** | 773 | 5 | 0 | 2 |
 | 235 | [Kay Yan](https://github.com/yankay) <sub>&#64;yankay</sub> | **796** | 182 | 248 | 98 | 254 |
 | 236 | [Darius Foo](https://github.com/dariusf) <sub>&#64;dariusf</sub> | **790** | 778 | 1 | 0 | 0 |

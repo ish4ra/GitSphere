@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">12</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Benjacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjacho/belongs-to-many-field-nova"><b>Benjacho/belongs-to-many-field-nova</b></a><br><sub>Belongs To Many field Laravel nova to represent many to many relationship in field.</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">87</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">11</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>

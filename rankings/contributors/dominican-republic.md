@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/pcbeingused33"><img src="https://avatars.githubusercontent.com/u/82875882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pcbeingused33"><b>Alex Castillo González</b></a><br><sub>&#64;pcbeingused33 · 19 followers</sub></td>
+<td><a href="https://github.com/pcbeingused33"><img src="https://avatars.githubusercontent.com/u/82875882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pcbeingused33"><b>Alex Castillo González</b></a><br><sub>&#64;pcbeingused33 · 21 followers</sub></td>
 <td align="right"><b>10,891</b></td>
 <td align="right">4,201</td>
 <td align="right">6,191</td>
@@ -719,6 +719,15 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/chrisvasqm"><img src="https://avatars.githubusercontent.com/u/8799179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvasqm"><b>Christian Vasquez</b></a><br><sub>&#64;chrisvasqm · 75 followers</sub></td>
+<td align="right"><b>715</b></td>
+<td align="right">429</td>
+<td align="right">269</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeasoft"><b>Jearel Alcantara</b></a><br><sub>&#64;jeasoft · 83 followers</sub></td>
 <td align="right"><b>714</b></td>
 <td align="right">704</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/JuanReyesVazquez23"><img src="https://avatars.githubusercontent.com/u/283263368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanReyesVazquez23"><b>JuanReyesVazquez23</b></a><br><sub>&#64;JuanReyesVazquez23 · 84 followers</sub></td>
 <td align="right"><b>713</b></td>
 <td align="right">666</td>
@@ -736,7 +745,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/caribbeansc"><img src="https://avatars.githubusercontent.com/u/17452634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caribbeansc"><b>Jean Calderon</b></a><br><sub>&#64;caribbeansc · 39 followers</sub></td>
 <td align="right"><b>711</b></td>
 <td align="right">694</td>
@@ -745,22 +754,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Arowarlin"><img src="https://avatars.githubusercontent.com/u/188790953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arowarlin"><b>Arowarlin Suarez</b></a><br><sub>&#64;Arowarlin · 1 followers</sub></td>
 <td align="right"><b>709</b></td>
 <td align="right">700</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/chrisvasqm"><img src="https://avatars.githubusercontent.com/u/8799179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisvasqm"><b>Christian Vasquez</b></a><br><sub>&#64;chrisvasqm · 75 followers</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">426</td>
-<td align="right">266</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">83</td>

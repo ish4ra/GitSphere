@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/jofranqueira"><img src="https://avatars.githubusercontent.com/u/205443412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jofranqueira"><b>José Frangueira</b></a><br><sub>&#64;jofranqueira</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">8</td>
 <td><sub>Angola</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/julianasoba"><img src="https://avatars.githubusercontent.com/u/73260408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julianasoba"><b>Juliana Soba</b></a><br><sub>&#64;julianasoba</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">5</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>

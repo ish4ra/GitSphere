@@ -854,6 +854,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavertMik"><b>Michael Bodnarchuk</b></a><br><sub>&#64;DavertMik · 594 followers</sub></td>
+<td align="right"><b>1,359</b></td>
+<td align="right">537</td>
+<td align="right">551</td>
+<td align="right">196</td>
+<td align="right">67</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/sawich"><img src="https://avatars.githubusercontent.com/u/10461884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sawich"><b>sawich</b></a><br><sub>&#64;sawich · 29 followers</sub></td>
 <td align="right"><b>1,354</b></td>
 <td align="right">1,349</td>
@@ -862,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/YouSysAdmin"><img src="https://avatars.githubusercontent.com/u/1385374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YouSysAdmin"><b>YouSysAdmin</b></a><br><sub>&#64;YouSysAdmin · 31 followers</sub></td>
 <td align="right"><b>1,330</b></td>
 <td align="right">1,264</td>
@@ -871,7 +880,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/iZonex"><img src="https://avatars.githubusercontent.com/u/2759749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iZonex"><b>Dmytro Chystiakov</b></a><br><sub>&#64;iZonex · 34 followers</sub></td>
 <td align="right"><b>1,317</b></td>
 <td align="right">1,275</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/dkulyk"><img src="https://avatars.githubusercontent.com/u/370042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkulyk"><b>Dmytro Kulyk</b></a><br><sub>&#64;dkulyk · 53 followers</sub></td>
 <td align="right"><b>1,316</b></td>
 <td align="right">892</td>
@@ -889,7 +898,7 @@
 <td align="right">40</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/mihailShumilov"><img src="https://avatars.githubusercontent.com/u/1096785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihailShumilov"><b>Mykhailo Shumilov</b></a><br><sub>&#64;mihailShumilov · 18 followers</sub></td>
 <td align="right"><b>1,307</b></td>
 <td align="right">1,089</td>
@@ -898,7 +907,7 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/chpock"><img src="https://avatars.githubusercontent.com/u/3234796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chpock"><b>Kostiantyn Kushnir</b></a><br><sub>&#64;chpock · 20 followers</sub></td>
 <td align="right"><b>1,301</b></td>
 <td align="right">1,192</td>
@@ -907,22 +916,13 @@
 <td align="right">64</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ZIMkaRU"><img src="https://avatars.githubusercontent.com/u/16489235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZIMkaRU"><b>Vladimir Voronkov</b></a><br><sub>&#64;ZIMkaRU · 94 followers</sub></td>
 <td align="right"><b>1,296</b></td>
 <td align="right">1,036</td>
 <td align="right">221</td>
 <td align="right">9</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Gur0v"><img src="https://avatars.githubusercontent.com/u/103680464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gur0v"><b>Gurov</b></a><br><sub>&#64;Gur0v · 9 followers</sub></td>
-<td align="right"><b>1,286</b></td>
-<td align="right">1,199</td>
-<td align="right">29</td>
-<td align="right">1</td>
-<td align="right">4</td>
 </tr>
 </tbody>
 </table>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Super Zombi](https://github.com/SuperZombi) <sub>&#64;SuperZombi</sub> | **1,285** | 1,206 | 72 | 0 | 1 |
-| 102 | [JV](https://github.com/postfix) <sub>&#64;postfix</sub> | **1,281** | 1,210 | 33 | 0 | 3 |
-| 103 | [Dmytro Mitin](https://github.com/DmytroMitin) <sub>&#64;DmytroMitin</sub> | **1,270** | 1,244 | 10 | 0 | 1 |
-| 104 | [Michael Bodnarchuk](https://github.com/DavertMik) <sub>&#64;DavertMik</sub> | **1,266** | 505 | 503 | 185 | 65 |
+| 101 | [Gurov](https://github.com/Gur0v) <sub>&#64;Gur0v</sub> | **1,286** | 1,199 | 29 | 1 | 4 |
+| 102 | [Super Zombi](https://github.com/SuperZombi) <sub>&#64;SuperZombi</sub> | **1,285** | 1,206 | 72 | 0 | 1 |
+| 103 | [JV](https://github.com/postfix) <sub>&#64;postfix</sub> | **1,281** | 1,210 | 33 | 0 | 3 |
+| 104 | [Dmytro Mitin](https://github.com/DmytroMitin) <sub>&#64;DmytroMitin</sub> | **1,270** | 1,244 | 10 | 0 | 1 |
 | 105 | [Serhii Londar](https://github.com/serhii-londar) <sub>&#64;serhii-londar</sub> | **1,263** | 846 | 383 | 23 | 1 |
 | 106 | [Vova Yatsyuk](https://github.com/vovayatsyuk) <sub>&#64;vovayatsyuk</sub> | **1,262** | 1,200 | 25 | 2 | 28 |
 | 107 | [Dmytro Gladkyi](https://github.com/gladimdim) <sub>&#64;gladimdim</sub> | **1,242** | 1,140 | 31 | 3 | 35 |

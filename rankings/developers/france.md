@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougier"><b>Nicolas P. Rougier</b></a><br><sub>&#64;rougier</sub></td>
-<td align="right"><b>8,037</b></td>
+<td align="right"><b>8,039</b></td>
 <td align="right">301</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ogrisel"><img src="https://avatars.githubusercontent.com/u/89061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogrisel"><b>Olivier Grisel</b></a><br><sub>&#64;ogrisel</sub></td>
-<td align="right"><b>5,057</b></td>
+<td align="right"><b>5,058</b></td>
 <td align="right">229</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/michael-dm"><img src="https://avatars.githubusercontent.com/u/26444186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael-dm"><b>Michaël</b></a><br><sub>&#64;michael-dm</sub></td>
-<td align="right"><b>2,607</b></td>
+<td align="right"><b>2,608</b></td>
 <td align="right">42</td>
 <td><sub>France</sub></td>
 </tr>

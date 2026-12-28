@@ -819,8 +819,8 @@
 | 185 | [Hector Benitez](https://github.com/hectorbenitez) <sub>&#64;hectorbenitez</sub> | **187** | 55 | <sub>San Luis Potosi, S.L.P. Mexico</sub> |
 | 186 | [Manuel Ortiz](https://github.com/ManuOSMx) <sub>&#64;ManuOSMx</sub> | **186** | 74 | <sub>Mexico</sub> |
 | 187 | [Adolfo De Unánue](https://github.com/nanounanue) <sub>&#64;nanounanue</sub> | **186** | 55 | <sub>Mexico City, MX</sub> |
-| 188 | [Héctor Pérez](https://github.com/hprez21) <sub>&#64;hprez21</sub> | **184** | 124 | <sub>México</sub> |
-| 189 | [Ricardo Arce](https://github.com/ricardoiarced) <sub>&#64;ricardoiarced</sub> | **184** | 26 | <sub>Mexico</sub> |
+| 188 | [Ricardo Arce](https://github.com/ricardoiarced) <sub>&#64;ricardoiarced</sub> | **185** | 26 | <sub>Mexico</sub> |
+| 189 | [Héctor Pérez](https://github.com/hprez21) <sub>&#64;hprez21</sub> | **184** | 124 | <sub>México</sub> |
 | 190 | [Emmanuel Arenas](https://github.com/EmmanuelArenas) <sub>&#64;EmmanuelArenas</sub> | **184** | 8 | <sub>Minatitlan, Veracruz. México</sub> |
 | 191 | [Jhasiel](https://github.com/lilthread) <sub>&#64;lilthread</sub> | **184** | 5 | <sub>México</sub> |
 | 192 | [Ish Ot Jr.](https://github.com/ishotjr) <sub>&#64;ishotjr</sub> | **183** | 193 | <sub>MEXICO?</sub> |
@@ -1650,7 +1650,7 @@
 | 992 | [Ernesto](https://github.com/enchf) <sub>&#64;enchf</sub> | **43** | 14 | <sub>Mexico</sub> |
 | 993 | [Fernando Romo](https://github.com/elpop) <sub>&#64;elpop</sub> | **43** | 8 | <sub>Mexico D.F.</sub> |
 | 994 | [Fernando&#95;Vazquez](https://github.com/Chilangdon20) <sub>&#64;Chilangdon20</sub> | **43** | 0 | <sub>Mexico&#95;CDMX</sub> |
-| 995 | [Heber Romero Tellez](https://github.com/psehgaft) <sub>&#64;psehgaft</sub> | **42** | 698 | <sub>Puebla / Mexico / Boston</sub> |
+| 995 | [Heber Romero Tellez](https://github.com/psehgaft) <sub>&#64;psehgaft</sub> | **42** | 699 | <sub>Puebla / Mexico / Boston</sub> |
 | 996 | [Carlos Eduardo Simón Zepeda](https://github.com/casimon-rh) <sub>&#64;casimon-rh</sub> | **42** | 140 | <sub>Mexico</sub> |
 | 997 | [Walter Eli Bernal](https://github.com/WaltBernalM) <sub>&#64;WaltBernalM</sub> | **42** | 92 | <sub>Mexico</sub> |
 | 998 | [David Sanchez](https://github.com/Sanchezdav) <sub>&#64;Sanchezdav</sub> | **42** | 70 | <sub>Guadalajara, Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

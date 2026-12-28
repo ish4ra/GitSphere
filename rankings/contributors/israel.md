@@ -1037,7 +1037,7 @@
 | 201 | [Ilya Sibiryakov](https://github.com/moxno) <sub>&#64;moxno</sub> | **905** | 768 | 66 | 0 | 18 |
 | 202 | [John Yaghobieh](https://github.com/yaghobieh) <sub>&#64;yaghobieh</sub> | **905** | 355 | 295 | 1 | 212 |
 | 203 | [Eliran Bivas](https://github.com/bivas) <sub>&#64;bivas</sub> | **899** | 669 | 15 | 5 | 208 |
-| 204 | [Ayende Rahien](https://github.com/ayende) <sub>&#64;ayende</sub> | **891** | 273 | 155 | 319 | 129 |
+| 204 | [Ayende Rahien](https://github.com/ayende) <sub>&#64;ayende</sub> | **885** | 266 | 153 | 323 | 129 |
 | 205 | [Or Noyman](https://github.com/fullkomnun) <sub>&#64;fullkomnun</sub> | **872** | 616 | 117 | 128 | 3 |
 | 206 | [newtonleibnitz](https://github.com/devbrain) <sub>&#64;devbrain</sub> | **867** | 860 | 0 | 0 | 0 |
 | 207 | [amit](https://github.com/amitgilad3) <sub>&#64;amitgilad3</sub> | **860** | 441 | 301 | 30 | 73 |
@@ -1115,11 +1115,11 @@
 | 271 | [Roy Golan](https://github.com/rgolangh) <sub>&#64;rgolangh</sub> | **630** | 316 | 156 | 116 | 16 |
 | 272 | [Ami Heines](https://github.com/amih) <sub>&#64;amih</sub> | **624** | 489 | 29 | 0 | 91 |
 | 273 | [Tom Bigelajzen](https://github.com/tombigel) <sub>&#64;tombigel</sub> | **620** | 600 | 8 | 1 | 6 |
-| 274 | [Yuval Avidani](https://github.com/hoodini) <sub>&#64;hoodini</sub> | **620** | 548 | 26 | 2 | 0 |
-| 275 | [Amit Oren](https://github.com/amito) <sub>&#64;amito</sub> | **616** | 387 | 121 | 74 | 2 |
-| 276 | [elad-refoua](https://github.com/elad-refoua) <sub>&#64;elad-refoua</sub> | **612** | 575 | 0 | 0 | 2 |
-| 277 | [SIKTEC](https://github.com/siktec-lab) <sub>&#64;siktec-lab</sub> | **608** | 233 | 208 | 0 | 154 |
-| 278 | [David Levy](https://github.com/davidvoler) <sub>&#64;davidvoler</sub> | **607** | 594 | 10 | 0 | 0 |
+| 274 | [Amit Oren](https://github.com/amito) <sub>&#64;amito</sub> | **616** | 387 | 121 | 74 | 2 |
+| 275 | [elad-refoua](https://github.com/elad-refoua) <sub>&#64;elad-refoua</sub> | **612** | 575 | 0 | 0 | 2 |
+| 276 | [SIKTEC](https://github.com/siktec-lab) <sub>&#64;siktec-lab</sub> | **608** | 233 | 208 | 0 | 154 |
+| 277 | [David Levy](https://github.com/davidvoler) <sub>&#64;davidvoler</sub> | **607** | 594 | 10 | 0 | 0 |
+| 278 | [Yuval Avidani](https://github.com/hoodini) <sub>&#64;hoodini</sub> | **600** | 529 | 26 | 1 | 0 |
 | 279 | [Davi Abreu da Silveira](https://github.com/daviiabreu) <sub>&#64;daviiabreu</sub> | **596** | 564 | 3 | 0 | 2 |
 | 280 | [Baruch Odem (Rothkoff)](https://github.com/baruchiro) <sub>&#64;baruchiro</sub> | **596** | 202 | 157 | 169 | 50 |
 | 281 | [Gameoholic](https://github.com/Gameoholic) <sub>&#64;Gameoholic</sub> | **587** | 577 | 2 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,360 of 2,471 discovered developers (1,111 awaiting measurement).
+- **Measured:** 1,360 of 2,485 discovered developers (1,125 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

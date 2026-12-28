@@ -576,8 +576,8 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/KhitMinnyo"><img src="https://avatars.githubusercontent.com/u/31130776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhitMinnyo"><b>KhitMinnyo</b></a><br><sub>&#64;KhitMinnyo · 160 followers</sub></td>
-<td align="right"><b>561</b></td>
-<td align="right">545</td>
+<td align="right"><b>563</b></td>
+<td align="right">547</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1027,13 +1027,13 @@
 | 191 | [frankmungnodev](https://github.com/frankmungnodev) <sub>&#64;frankmungnodev</sub> | **191** | 186 | 2 | 0 | 1 |
 | 192 | [Min Min Phyo](https://github.com/Min-MinPhyo) <sub>&#64;Min-MinPhyo</sub> | **191** | 167 | 0 | 0 | 0 |
 | 193 | [Agga](https://github.com/HanZawNyein) <sub>&#64;HanZawNyein</sub> | **190** | 157 | 20 | 0 | 1 |
-| 194 | [Naing Ye Minn](https://github.com/naingyeminn) <sub>&#64;naingyeminn</sub> | **189** | 167 | 6 | 0 | 10 |
-| 195 | [Win Htoo Naing](https://github.com/WinHtooNaing) <sub>&#64;WinHtooNaing</sub> | **189** | 139 | 34 | 0 | 2 |
-| 196 | [ThuraNyi](https://github.com/Thuranyi98) <sub>&#64;Thuranyi98</sub> | **187** | 179 | 1 | 0 | 0 |
-| 197 | [PYAE SONE](https://github.com/pyae198022) <sub>&#64;pyae198022</sub> | **186** | 164 | 2 | 0 | 0 |
-| 198 | [Htet Aung Khant](https://github.com/HtetAungKhant23) <sub>&#64;HtetAungKhant23</sub> | **185** | 176 | 2 | 0 | 0 |
-| 199 | [Paing Thura Kyaw](https://github.com/Paingthuyakyaw) <sub>&#64;Paingthuyakyaw</sub> | **184** | 169 | 0 | 0 | 0 |
-| 200 | [Win Tun Hlaing](https://github.com/wintun-devop) <sub>&#64;wintun-devop</sub> | **184** | 166 | 11 | 0 | 0 |
+| 194 | [Win Htoo Naing](https://github.com/WinHtooNaing) <sub>&#64;WinHtooNaing</sub> | **189** | 139 | 34 | 0 | 2 |
+| 195 | [ThuraNyi](https://github.com/Thuranyi98) <sub>&#64;Thuranyi98</sub> | **187** | 179 | 1 | 0 | 0 |
+| 196 | [PYAE SONE](https://github.com/pyae198022) <sub>&#64;pyae198022</sub> | **186** | 164 | 2 | 0 | 0 |
+| 197 | [Htet Aung Khant](https://github.com/HtetAungKhant23) <sub>&#64;HtetAungKhant23</sub> | **185** | 176 | 2 | 0 | 0 |
+| 198 | [Paing Thura Kyaw](https://github.com/Paingthuyakyaw) <sub>&#64;Paingthuyakyaw</sub> | **184** | 169 | 0 | 0 | 0 |
+| 199 | [Win Tun Hlaing](https://github.com/wintun-devop) <sub>&#64;wintun-devop</sub> | **184** | 166 | 11 | 0 | 0 |
+| 200 | [Naing Ye Minn](https://github.com/naingyeminn) <sub>&#64;naingyeminn</sub> | **184** | 163 | 6 | 0 | 11 |
 | 201 | [nph](https://github.com/naing-pyae-hlyan) <sub>&#64;naing-pyae-hlyan</sub> | **183** | 179 | 0 | 0 | 0 |
 | 202 | [Bo Bo Yan Zaw](https://github.com/BoBoYanZawDev) <sub>&#64;BoBoYanZawDev</sub> | **181** | 173 | 0 | 0 | 0 |
 | 203 | [Lakyar](https://github.com/lakyar) <sub>&#64;lakyar</sub> | **181** | 171 | 1 | 0 | 0 |
@@ -1177,12 +1177,12 @@
 | 333 | [Sithu Naing](https://github.com/sithu-developer) <sub>&#64;sithu-developer</sub> | **93** | 90 | 1 | 0 | 0 |
 | 334 | [Thadar Shin Htet](https://github.com/Thadar01) <sub>&#64;Thadar01</sub> | **93** | 88 | 0 | 0 | 0 |
 | 335 | [Keo Tan](https://github.com/Khant-Min-Htut) <sub>&#64;Khant-Min-Htut</sub> | **92** | 85 | 0 | 0 | 0 |
-| 336 | [Dolores](https://github.com/DoloresAx) <sub>&#64;DoloresAx</sub> | **92** | 58 | 10 | 0 | 0 |
-| 337 | [Phone Waiyam Hein](https://github.com/pwhb) <sub>&#64;pwhb</sub> | **91** | 85 | 0 | 0 | 0 |
-| 338 | [SoeHtetLin](https://github.com/soehtetlinn) <sub>&#64;soehtetlinn</sub> | **91** | 80 | 0 | 0 | 0 |
-| 339 | [James Marcus](https://github.com/kaung222) <sub>&#64;kaung222</sub> | **90** | 79 | 6 | 0 | 0 |
-| 340 | [Paing Lin Htike](https://github.com/PaingLinHtike) <sub>&#64;PaingLinHtike</sub> | **90** | 73 | 4 | 0 | 0 |
-| 341 | [Win Khaing](https://github.com/winkhaing) <sub>&#64;winkhaing</sub> | **90** | 64 | 5 | 0 | 0 |
+| 336 | [Win Khaing](https://github.com/winkhaing) <sub>&#64;winkhaing</sub> | **92** | 63 | 5 | 0 | 0 |
+| 337 | [Dolores](https://github.com/DoloresAx) <sub>&#64;DoloresAx</sub> | **92** | 58 | 10 | 0 | 0 |
+| 338 | [Phone Waiyam Hein](https://github.com/pwhb) <sub>&#64;pwhb</sub> | **91** | 85 | 0 | 0 | 0 |
+| 339 | [SoeHtetLin](https://github.com/soehtetlinn) <sub>&#64;soehtetlinn</sub> | **91** | 80 | 0 | 0 | 0 |
+| 340 | [James Marcus](https://github.com/kaung222) <sub>&#64;kaung222</sub> | **90** | 79 | 6 | 0 | 0 |
+| 341 | [Paing Lin Htike](https://github.com/PaingLinHtike) <sub>&#64;PaingLinHtike</sub> | **90** | 73 | 4 | 0 | 0 |
 | 342 | [Phyoe Ko](https://github.com/PhyoeKo) <sub>&#64;PhyoeKo</sub> | **88** | 87 | 0 | 0 | 0 |
 | 343 | [Zaw Linn Htet](https://github.com/zawlinnhtet03) <sub>&#64;zawlinnhtet03</sub> | **88** | 85 | 1 | 0 | 0 |
 | 344 | [Phongram](https://github.com/mabuphongram) <sub>&#64;mabuphongram</sub> | **88** | 82 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,300 of 2,367 discovered developers (1,067 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 55 of 161 in round 1.
+- **Location discovery:** term 58 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

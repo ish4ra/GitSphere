@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;181k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;180k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
 
 </div>
 
@@ -323,15 +323,6 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder · 59 followers</sub></td>
-<td align="right"><b>935</b></td>
-<td align="right">834</td>
-<td align="right">67</td>
-<td align="right">0</td>
-<td align="right">10</td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/fariraimasocha"><img src="https://avatars.githubusercontent.com/u/114150009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fariraimasocha"><b>Farirai Masocha</b></a><br><sub>&#64;fariraimasocha · 99 followers</sub></td>
 <td align="right"><b>930</b></td>
 <td align="right">655</td>
@@ -340,13 +331,22 @@
 <td align="right">209</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/tawandachiteshe"><img src="https://avatars.githubusercontent.com/u/42421121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tawandachiteshe"><b>Tawanda Chiteshe</b></a><br><sub>&#64;tawandachiteshe · 24 followers</sub></td>
 <td align="right"><b>928</b></td>
 <td align="right">686</td>
 <td align="right">190</td>
 <td align="right">3</td>
 <td align="right">38</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder · 59 followers</sub></td>
+<td align="right"><b>926</b></td>
+<td align="right">825</td>
+<td align="right">68</td>
+<td align="right">0</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/tatendatembojnr-code"><img src="https://avatars.githubusercontent.com/u/282596577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatendatembojnr-code"><b>Tatenda Tembo</b></a><br><sub>&#64;tatendatembojnr-code · 42 followers</sub></td>
+<td><a href="https://github.com/tatendatembojnr-code"><img src="https://avatars.githubusercontent.com/u/282596577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatendatembojnr-code"><b>Tatenda Tembo</b></a><br><sub>&#64;tatendatembojnr-code · 41 followers</sub></td>
 <td align="right"><b>717</b></td>
 <td align="right">686</td>
 <td align="right">5</td>
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **215** | #3 |
-| 🥈 | [Farirai Masocha](https://github.com/fariraimasocha) <sub>&#64;fariraimasocha</sub> | **209** | #35 |
+| 🥈 | [Farirai Masocha](https://github.com/fariraimasocha) <sub>&#64;fariraimasocha</sub> | **209** | #34 |
 | 🥉 | [Praise Masunga](https://github.com/PraiseTechzw) <sub>&#64;PraiseTechzw</sub> | **200** | #7 |
 | 4 | [Munyaradzi Makosa](https://github.com/farmhutsoftwareteam) <sub>&#64;farmhutsoftwareteam</sub> | **98** | #50 |
 | 5 | [Moreblessing Nyemba](https://github.com/morebnyemba) <sub>&#64;morebnyemba</sub> | **78** | #6 |

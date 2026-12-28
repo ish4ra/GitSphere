@@ -743,8 +743,8 @@
 | 109 | [Hernando Enrique Moreno Moreno](https://github.com/hulkike) <sub>&#64;hulkike</sub> | **190** | 172 | <sub>Colombia, Bogotá</sub> |
 | 110 | [Steveen Echeverri](https://github.com/StyvenSoft) <sub>&#64;StyvenSoft</sub> | **187** | 101 | <sub>Colombia</sub> |
 | 111 | [Pedraza A. Henry](https://github.com/merlinepedra) <sub>&#64;merlinepedra</sub> | **186** | 1,076 | <sub>Colombia</sub> |
-| 112 | [Tomas Cardona](https://github.com/TomasCardona07) <sub>&#64;TomasCardona07</sub> | **186** | 32 | <sub>Envigado, Colombia</sub> |
-| 113 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **185** | 44 | <sub>Cali, Colombia</sub> |
+| 112 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **185** | 44 | <sub>Cali, Colombia</sub> |
+| 113 | [Tomas Cardona](https://github.com/TomasCardona07) <sub>&#64;TomasCardona07</sub> | **185** | 32 | <sub>Envigado, Colombia</sub> |
 | 114 | [Clark](https://github.com/Ciprwoo) <sub>&#64;Ciprwoo</sub> | **184** | 51 | <sub>Columbia</sub> |
 | 115 | [Sebastian Agudelo](https://github.com/illuminaki) <sub>&#64;illuminaki</sub> | **183** | 107 | <sub>Medellin Colombia</sub> |
 | 116 | [Dev101x](https://github.com/DevCop95) <sub>&#64;DevCop95</sub> | **182** | 40 | <sub>Colombia</sub> |

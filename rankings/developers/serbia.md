@@ -493,16 +493,16 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/LukeWasTakenn"><img src="https://avatars.githubusercontent.com/u/39926192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeWasTakenn"><b>Luke</b></a><br><sub>&#64;LukeWasTakenn</sub></td>
+<td><a href="https://github.com/marko-jankovic"><img src="https://avatars.githubusercontent.com/u/908092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marko-jankovic"><b>Marko Jankovic</b></a><br><sub>&#64;marko-jankovic</sub></td>
 <td align="right"><b>193</b></td>
-<td align="right">24</td>
+<td align="right">8</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/marko-jankovic"><img src="https://avatars.githubusercontent.com/u/908092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marko-jankovic"><b>Marko Jankovic</b></a><br><sub>&#64;marko-jankovic</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/LukeWasTakenn"><img src="https://avatars.githubusercontent.com/u/39926192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeWasTakenn"><b>Luke</b></a><br><sub>&#64;LukeWasTakenn</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">24</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>

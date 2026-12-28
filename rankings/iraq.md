@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/NoRecoil-CS2"><b>McDaived/NoRecoil-CS2</b></a><br><sub>A simple script AutoHotKey NoRecoil for CS2 &amp; CSGO</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">7</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Emailbomb"><b>Ha3MrX/Emailbomb</b></a><br><sub>There are three ways to create an email bomb Mass mailing</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">26</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">18</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -738,7 +738,7 @@
 | Shell | 6 | ██▍ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
 | C# | 6 | ██▍ | 964 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | Dart | 6 | ██▍ | 871 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
-| No language detected | 6 | ██▍ | 563 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
+| No language detected | 6 | ██▍ | 564 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | PHP | 5 | ██ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | ██ | 454 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | ██ | 378 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
@@ -749,7 +749,7 @@
 | HTML | 2 | ▊ | 79 | #78 <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io">tatsumoto-ren/tatsumoto-ren.github.io</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | Objective-C | 1 | ▍ | 725 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
-| AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
+| AutoHotkey | 1 | ▍ | 72 | #45 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
 | Hack | 1 | ▍ | 48 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |

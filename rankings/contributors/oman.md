@@ -575,6 +575,15 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia · 35 followers</sub></td>
+<td align="right"><b>603</b></td>
+<td align="right">528</td>
+<td align="right">61</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/montherwaili"><img src="https://avatars.githubusercontent.com/u/296135454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/montherwaili"><b>Almonther Alwaili</b></a><br><sub>&#64;montherwaili · 2 followers</sub></td>
 <td align="right"><b>601</b></td>
 <td align="right">588</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Talal-88"><img src="https://avatars.githubusercontent.com/u/210650633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Talal-88"><b>Talal Al-Bulushi</b></a><br><sub>&#64;Talal-88 · 6 followers</sub></td>
 <td align="right"><b>601</b></td>
 <td align="right">434</td>
@@ -592,7 +601,7 @@
 <td align="right">88</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/salwa-said"><img src="https://avatars.githubusercontent.com/u/190997256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salwa-said"><b>Salwa Said Al-Zuhibi</b></a><br><sub>&#64;salwa-said · 0 followers</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">565</td>
@@ -601,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/HAFISAALBAHRI"><img src="https://avatars.githubusercontent.com/u/277403798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HAFISAALBAHRI"><b>Hafisa Albahri</b></a><br><sub>&#64;HAFISAALBAHRI · 3 followers</sub></td>
 <td align="right"><b>553</b></td>
 <td align="right">415</td>
@@ -610,22 +619,13 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/omdezo"><img src="https://avatars.githubusercontent.com/u/61612974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omdezo"><b>Omar Al-Kindi</b></a><br><sub>&#64;omdezo · 9 followers</sub></td>
 <td align="right"><b>551</b></td>
 <td align="right">196</td>
 <td align="right">58</td>
 <td align="right">55</td>
 <td align="right">228</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/nRafinia"><img src="https://avatars.githubusercontent.com/u/3767882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nRafinia"><b>Vali (naser) Rafinia</b></a><br><sub>&#64;nRafinia · 35 followers</sub></td>
-<td align="right"><b>547</b></td>
-<td align="right">475</td>
-<td align="right">59</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1796,9 +1796,9 @@
 | 4 | [DIPIKA VAMAN KANTAPPA POOJARI](https://github.com/Dippp10-ally) <sub>&#64;Dippp10-ally</sub> | **425** | #1 |
 | 5 | [Kiarash Minoo](https://github.com/KiarashMinoo) <sub>&#64;KiarashMinoo</sub> | **378** | #16 |
 | 6 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **271** | #45 |
-| 7 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **228** | #66 |
+| 7 | [Omar Al-Kindi](https://github.com/omdezo) <sub>&#64;omdezo</sub> | **228** | #67 |
 | 8 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **221** | #22 |
-| 9 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **88** | #63 |
+| 9 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **88** | #64 |
 | 10 | [Fatemeh Arabi](https://github.com/FatemehArabi860303) <sub>&#64;FatemehArabi860303</sub> | **84** | #159 |
 
 </details>

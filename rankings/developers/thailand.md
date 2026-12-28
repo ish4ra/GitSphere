@@ -750,13 +750,13 @@
 | 116 | [PanJ](https://github.com/PanJ) <sub>&#64;PanJ</sub> | **196** | 53 | <sub>Thailand</sub> |
 | 117 | [Kobkrit Viriyayudhakorn](https://github.com/kobkrit) <sub>&#64;kobkrit</sub> | **195** | 148 | <sub>Bangkok</sub> |
 | 118 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **195** | 76 | <sub>Chiang Mai, Thailand</sub> |
-| 119 | [Narate Ketram](https://github.com/narate) <sub>&#64;narate</sub> | **194** | 139 | <sub>Bangkok, Thailand</sub> |
+| 119 | [Narate Ketram](https://github.com/narate) <sub>&#64;narate</sub> | **193** | 139 | <sub>Bangkok, Thailand</sub> |
 | 120 | [Ilya Rice](https://github.com/IlyaRice) <sub>&#64;IlyaRice</sub> | **191** | 26 | <sub>Thailand, Chiangmai</sub> |
 | 121 | [Korakot Chaovavanich](https://github.com/korakot) <sub>&#64;korakot</sub> | **190** | 51 | <sub>Bangkok, Thailand</sub> |
 | 122 | [Jittagorn Pitakmetagoon](https://github.com/jittagornp) <sub>&#64;jittagornp</sub> | **189** | 117 | <sub>bangkok thailand</sub> |
 | 123 | [Thada Wangthammang](https://github.com/mildronize) <sub>&#64;mildronize</sub> | **187** | 278 | <sub>Hatyai, Songkhla, Thailand</sub> |
 | 124 | [Anuchit Prasertsang](https://github.com/AnuchitO) <sub>&#64;AnuchitO</sub> | **186** | 552 | <sub>Kalasin, Thailand</sub> |
-| 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 370 | <sub>Bangkok</sub> |
+| 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 380 | <sub>Bangkok</sub> |
 | 126 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **185** | 99 | <sub>Koh Samui, Thailand</sub> |
 | 127 | [Thammarat Thamma](https://github.com/thammarat-ai) <sub>&#64;thammarat-ai</sub> | **185** | 91 | <sub>Phayao, Thailand</sub> |
 | 128 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **184** | 225 | <sub>Chiang Mai, Thailand</sub> |
@@ -765,7 +765,7 @@
 | 131 | [Oleg Proskurin](https://github.com/usulpro) <sub>&#64;usulpro</sub> | **182** | 122 | <sub>Glob, Thailand, Remote</sub> |
 | 132 | [Kaung Myat Lwin](https://github.com/kaungmyatlwin) <sub>&#64;kaungmyatlwin</sub> | **182** | 59 | <sub>Bangkok</sub> |
 | 133 | [Wiput Pootong](https://github.com/wiput1999) <sub>&#64;wiput1999</sub> | **181** | 173 | <sub>Bangkok, Thailand</sub> |
-| 134 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **179** | 564 | <sub>Bangkok Thailand</sub> |
+| 134 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **179** | 565 | <sub>Bangkok Thailand</sub> |
 | 135 | [Chakrit Wichian](https://github.com/chakrit) <sub>&#64;chakrit</sub> | **179** | 189 | <sub>Bangkok, Thailand</sub> |
 | 136 | [Dan Stein / DJ Fresh](https://github.com/happy-machine) <sub>&#64;happy-machine</sub> | **179** | 25 | <sub>Bangkok, Thailand</sub> |
 | 137 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **178** | 108 | <sub>Khon Kaen Thailand</sub> |

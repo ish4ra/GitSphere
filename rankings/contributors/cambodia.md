@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/skuong"><img src="https://avatars.githubusercontent.com/u/77433349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuong"><b>Sokhuong Uon</b></a><br><sub>&#64;skuong · 14 followers</sub></td>
+<td><a href="https://github.com/skuong"><img src="https://avatars.githubusercontent.com/u/77433349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skuong"><b>Sokhuong Uon</b></a><br><sub>&#64;skuong · 15 followers</sub></td>
 <td align="right"><b>1,040</b></td>
 <td align="right">905</td>
 <td align="right">111</td>
@@ -1477,12 +1477,12 @@
 | 625 | [Phuoy Makara](https://github.com/phuoymakara) <sub>&#64;phuoymakara</sub> | **81** | 53 | 23 | 0 | 0 |
 | 626 | [Chensokheng](https://github.com/Chensokheng) <sub>&#64;Chensokheng</sub> | **80** | 68 | 0 | 0 | 3 |
 | 627 | [Kevin Hernot](https://github.com/ElitistNoob) <sub>&#64;ElitistNoob</sub> | **79** | 72 | 2 | 0 | 0 |
-| 628 | [Ly Vireak Dara](https://github.com/Vireakdara) <sub>&#64;Vireakdara</sub> | **79** | 65 | 0 | 0 | 0 |
-| 629 | [Sorn Sophamarinet](https://github.com/Sorn-Sophamarinet) <sub>&#64;Sorn-Sophamarinet</sub> | **79** | 60 | 2 | 0 | 0 |
-| 630 | [Dong Darong](https://github.com/dngdarong) <sub>&#64;dngdarong</sub> | **79** | 57 | 12 | 0 | 0 |
-| 631 | [Leang phearun](https://github.com/seego8001-cell) <sub>&#64;seego8001-cell</sub> | **79** | 55 | 0 | 0 | 1 |
-| 632 | [mouylang](https://github.com/POMMOUYLANG) <sub>&#64;POMMOUYLANG</sub> | **78** | 75 | 0 | 0 | 0 |
-| 633 | [Randolph Ipnu Hill](https://github.com/rdhillbb) <sub>&#64;rdhillbb</sub> | **78** | 71 | 0 | 0 | 1 |
+| 628 | [Sorn Sophamarinet](https://github.com/Sorn-Sophamarinet) <sub>&#64;Sorn-Sophamarinet</sub> | **79** | 60 | 2 | 0 | 0 |
+| 629 | [Dong Darong](https://github.com/dngdarong) <sub>&#64;dngdarong</sub> | **79** | 57 | 12 | 0 | 0 |
+| 630 | [Leang phearun](https://github.com/seego8001-cell) <sub>&#64;seego8001-cell</sub> | **79** | 55 | 0 | 0 | 1 |
+| 631 | [mouylang](https://github.com/POMMOUYLANG) <sub>&#64;POMMOUYLANG</sub> | **78** | 75 | 0 | 0 | 0 |
+| 632 | [Randolph Ipnu Hill](https://github.com/rdhillbb) <sub>&#64;rdhillbb</sub> | **78** | 71 | 0 | 0 | 1 |
+| 633 | [Ly Vireak Dara](https://github.com/Vireakdara) <sub>&#64;Vireakdara</sub> | **78** | 65 | 0 | 0 | 0 |
 | 634 | [Rina Buoy](https://github.com/rinabuoy) <sub>&#64;rinabuoy</sub> | **78** | 60 | 1 | 0 | 1 |
 | 635 | [CHOU Kosol](https://github.com/KosolCHOU) <sub>&#64;KosolCHOU</sub> | **78** | 59 | 13 | 0 | 0 |
 | 636 | [puthtik](https://github.com/Puthtik) <sub>&#64;Puthtik</sub> | **77** | 52 | 1 | 2 | 0 |
@@ -1496,10 +1496,10 @@
 | 644 | [Yun Menghuy](https://github.com/K3yyy) <sub>&#64;K3yyy</sub> | **75** | 59 | 1 | 0 | 0 |
 | 645 | [Kong Sothearith](https://github.com/K-Rithz) <sub>&#64;K-Rithz</sub> | **75** | 57 | 3 | 0 | 0 |
 | 646 | [E Ek](https://github.com/eek-dataguy) <sub>&#64;eek-dataguy</sub> | **75** | 55 | 0 | 0 | 1 |
-| 647 | [Sovanna Ra](https://github.com/sovanna-dev) <sub>&#64;sovanna-dev</sub> | **75** | 39 | 1 | 0 | 0 |
-| 648 | [Khem Visal](https://github.com/Visalkh2025) <sub>&#64;Visalkh2025</sub> | **74** | 62 | 1 | 0 | 0 |
-| 649 | [Sunteang.dev](https://github.com/Sunteang) <sub>&#64;Sunteang</sub> | **74** | 58 | 3 | 0 | 0 |
-| 650 | [茶博士的茶馆](https://github.com/chenkui900) <sub>&#64;chenkui900</sub> | **74** | 48 | 1 | 0 | 5 |
+| 647 | [Khem Visal](https://github.com/Visalkh2025) <sub>&#64;Visalkh2025</sub> | **74** | 62 | 1 | 0 | 0 |
+| 648 | [Sunteang.dev](https://github.com/Sunteang) <sub>&#64;Sunteang</sub> | **74** | 58 | 3 | 0 | 0 |
+| 649 | [茶博士的茶馆](https://github.com/chenkui900) <sub>&#64;chenkui900</sub> | **74** | 48 | 1 | 0 | 5 |
+| 650 | [Sovanna Ra](https://github.com/sovanna-dev) <sub>&#64;sovanna-dev</sub> | **74** | 39 | 1 | 0 | 0 |
 | 651 | [Lean&#95;sokkong](https://github.com/kong-nike) <sub>&#64;kong-nike</sub> | **73** | 60 | 3 | 0 | 0 |
 | 652 | [Sorn Somavatey](https://github.com/sornsomavatey) <sub>&#64;sornsomavatey</sub> | **73** | 49 | 1 | 15 | 0 |
 | 653 | [vibolkhan](https://github.com/vibolkhan) <sub>&#64;vibolkhan</sub> | **73** | 48 | 2 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,392 of 2,488 discovered developers (1,096 awaiting measurement).
+- **Measured:** 1,392 of 2,490 discovered developers (1,098 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 39 of 174 in round 2.
+- **Location discovery:** term 42 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

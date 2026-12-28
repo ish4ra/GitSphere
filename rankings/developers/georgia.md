@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komzpa"><b>Darafei Praliaskouski</b></a><br><sub>&#64;Komzpa</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">219</td>
 <td><sub>Batumi, Georgia</sub></td>
 </tr>

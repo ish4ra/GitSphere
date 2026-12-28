@@ -939,8 +939,8 @@
 | 297 | [Vladimir M](https://github.com/InoriRus) <sub>&#64;InoriRus</sub> | **193** | 1 | <sub>Vladivostok, Russia</sub> |
 | 298 | [Rodion Gorkovenko](https://github.com/RodionGork) <sub>&#64;RodionGork</sub> | **191** | 137 | <sub>Saint-Petersburg</sub> |
 | 299 | [Vlad Trukhin](https://github.com/barbagrigia) <sub>&#64;barbagrigia</sub> | **190** | 655 | <sub>Saint Petersburg</sub> |
-| 300 | [Кладовая](https://github.com/r57zone) <sub>&#64;r57zone</sub> | **190** | 89 | <sub>Russia</sub> |
-| 301 | [MaxMur](https://github.com/TheMaxMur) <sub>&#64;TheMaxMur</sub> | **190** | 58 | <sub>Moscow</sub> |
+| 300 | [Кладовая](https://github.com/r57zone) <sub>&#64;r57zone</sub> | **190** | 91 | <sub>Russia</sub> |
+| 301 | [MaxMur](https://github.com/TheMaxMur) <sub>&#64;TheMaxMur</sub> | **190** | 57 | <sub>Moscow</sub> |
 | 302 | [Andrey Trepalin](https://github.com/dreamerenigma) <sub>&#64;dreamerenigma</sub> | **190** | 39 | <sub>Russia, Ulyanovsk</sub> |
 | 303 | [chebupelka](https://github.com/chebupelka8) <sub>&#64;chebupelka8</sub> | **189** | 24 | <sub>Russia, Chelyabinsk</sub> |
 | 304 | [George Moroz](https://github.com/agricolamz) <sub>&#64;agricolamz</sub> | **188** | 333 | <sub>Russia, Moscow</sub> |
@@ -965,8 +965,8 @@
 | 323 | [Sergei Marochkin](https://github.com/ziggi) <sub>&#64;ziggi</sub> | **181** | 68 | <sub>Russia</sub> |
 | 324 | [Kirill Gavrilov Tartynskih](https://github.com/gkv311) <sub>&#64;gkv311</sub> | **181** | 33 | <sub>Russia</sub> |
 | 325 | [Vladimir Bukhtoyarov](https://github.com/vladimir-bukhtoyarov) <sub>&#64;vladimir-bukhtoyarov</sub> | **181** | 10 | <sub>Saint-Petersburg, Russia</sub> |
-| 326 | [Stas Melnikov](https://github.com/melnik909) <sub>&#64;melnik909</sub> | **181** | 3 | <sub>Penza, Russia</sub> |
-| 327 | [Никита Арипов](https://github.com/Oxotka) <sub>&#64;Oxotka</sub> | **180** | 50 | <sub>Moscow</sub> |
+| 326 | [Никита Арипов](https://github.com/Oxotka) <sub>&#64;Oxotka</sub> | **180** | 50 | <sub>Moscow</sub> |
+| 327 | [Stas Melnikov](https://github.com/melnik909) <sub>&#64;melnik909</sub> | **180** | 3 | <sub>Penza, Russia</sub> |
 | 328 | [Mikhail Shugay](https://github.com/mikessh) <sub>&#64;mikessh</sub> | **179** | 21 | <sub>Moscow, Russia</sub> |
 | 329 | [Aleksandr Loktionov](https://github.com/loktionov129) <sub>&#64;loktionov129</sub> | **178** | 10 | <sub>Russian Federation</sub> |
 | 330 | [Artur Idrisov](https://github.com/RealTheOne) <sub>&#64;RealTheOne</sub> | **177** | 16 | <sub>Ufa</sub> |

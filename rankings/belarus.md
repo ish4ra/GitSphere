@@ -675,24 +675,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/tryhackme"><b>BEPb/tryhackme</b></a></td>
+<td align="right"><b>162</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/nodejsdev.ru"><b>xsltdev/nodejsdev.ru</b></a><br><sub>Справочник Node.js</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/xsltdev.ru"><b>xsltdev/xsltdev.ru</b></a><br><sub>Справочник XSLT и XPath</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">33</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/tryhackme"><b>BEPb/tryhackme</b></a></td>
-<td align="right"><b>161</b></td>
-<td align="right">16</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>

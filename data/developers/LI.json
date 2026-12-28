@@ -5,7 +5,7 @@
 "country": {"code":"LI","name":"Liechtenstein","slug":"liechtenstein"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":291,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":291,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":24,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcyMzQzMTY0","login":"mrmotchy","name":"mr.motchy","url":"https://github.com/mrmotchy","avatarUrl":"https://avatars.githubusercontent.com/u/72343164?s=80&v=4","followers":334,"publicRepos":40,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjU4MTEwMzI1","login":"msanft","name":"Moritz Sanft","url":"https://github.com/msanft","avatarUrl":"https://avatars.githubusercontent.com/u/58110325?s=80&v=4","followers":287,"publicRepos":69,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -201,7 +201,7 @@
   {"rank":192,"id":"U_kgDOCmkIiw","login":"RedBlueCrown","name":"MaGra","url":"https://github.com/RedBlueCrown","avatarUrl":"https://avatars.githubusercontent.com/u/174655627?s=80&v=4","followers":0,"publicRepos":1,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":193,"id":"MDQ6VXNlcjQzMzQzMDAz","login":"ritter1","name":"Marcel Ritter","url":"https://github.com/ritter1","avatarUrl":"https://avatars.githubusercontent.com/u/43343003?s=80&v=4","followers":0,"publicRepos":1,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":194,"id":"U_kgDOBaQO0Q","login":"Slyear","name":"Levin","url":"https://github.com/Slyear","avatarUrl":"https://avatars.githubusercontent.com/u/94637777?s=80&v=4","followers":0,"publicRepos":1,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":195,"id":"U_kgDODYDACA","login":"ThunderBiltz","name":"雷喵嗷呜","url":"https://github.com/ThunderBiltz","avatarUrl":"https://avatars.githubusercontent.com/u/226541576?s=80&v=4","followers":0,"publicRepos":1,"location":"列支敦士登","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":195,"id":"U_kgDODYDACA","login":"ThunderBiltz","name":"雷喵嗷呜","url":"https://github.com/ThunderBiltz","avatarUrl":"https://avatars.githubusercontent.com/u/226541576?s=80&v=4","followers":0,"publicRepos":1,"location":"列支敦士登","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":196,"id":"MDQ6VXNlcjQ0NDc5MzMy","login":"trendda","name":"Alex Berezovskyi","url":"https://github.com/trendda","avatarUrl":"https://avatars.githubusercontent.com/u/44479332?s=80&v=4","followers":0,"publicRepos":1,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":197,"id":"MDQ6VXNlcjkwNTc2ODcx","login":"vulpi00","name":null,"url":"https://github.com/vulpi00","avatarUrl":"https://avatars.githubusercontent.com/u/90576871?s=80&v=4","followers":0,"publicRepos":1,"location":"Schaan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":198,"id":"U_kgDOB4aDfg","login":"w512work","name":null,"url":"https://github.com/w512work","avatarUrl":"https://avatars.githubusercontent.com/u/126255998?s=80&v=4","followers":0,"publicRepos":1,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -299,8 +299,8 @@
   {"rank":290,"id":"U_kgDODPfSgw","login":"ZedeFire","name":null,"url":"https://github.com/ZedeFire","avatarUrl":"https://avatars.githubusercontent.com/u/217567875?s=80&v=4","followers":0,"publicRepos":0,"location":"Vaduz","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":291,"id":"MDQ6VXNlcjEyNTMzMTU0","login":"Zombie-Ciao","name":"Jerik Eakins","url":"https://github.com/Zombie-Ciao","avatarUrl":"https://avatars.githubusercontent.com/u/12533154?s=80&v=4","followers":0,"publicRepos":0,"location":"Liechtenstein","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "5f9e73af12c666dd",
-"updatedAt": "2026-12-28T10:21:49.507Z",
-"verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T10:21:49.507Z"
+"contentHash": "70dfc41195750781",
+"updatedAt": "2026-12-28T19:11:44.537Z",
+"verifiedOn": "2026-12-22",
+"generatedAt": "2026-12-28T19:11:44.537Z"
 }

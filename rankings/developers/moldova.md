@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 977</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 977</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MD.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Ywxig"><img src="https://avatars.githubusercontent.com/u/82500877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ywxig"><b>Ywxig</b></a><br><sub>&#64;Ywxig</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">23</td>
 <td><sub>Moldova Chisinau</sub></td>
 </tr>
@@ -248,24 +248,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/slash3b"><img src="https://avatars.githubusercontent.com/u/3269573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slash3b"><b>ilya</b></a><br><sub>&#64;slash3b</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">37</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/dumkaguv"><img src="https://avatars.githubusercontent.com/u/68027431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumkaguv"><b>Dmitrii</b></a><br><sub>&#64;dumkaguv</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">31</td>
 <td><sub>Moldova, Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/alisnic"><img src="https://avatars.githubusercontent.com/u/1770351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisnic"><b>Andrei Lisnic</b></a><br><sub>&#64;alisnic</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">62</td>
 <td><sub>Chisinau, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/slash3b"><img src="https://avatars.githubusercontent.com/u/3269573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slash3b"><b>ilya</b></a><br><sub>&#64;slash3b</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">37</td>
-<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1180,8 +1180,8 @@
 | 530 | [Victor Timoftii](https://github.com/WictorT) <sub>&#64;WictorT</sub> | **6** | 24 | <sub>Moldova, or.Chisinau</sub> |
 | 531 | [Antonio Lupu](https://github.com/AnLuk13) <sub>&#64;AnLuk13</sub> | **6** | 23 | <sub>Chișinău</sub> |
 | 532 | [Simion Gorgos](https://github.com/cikpak) <sub>&#64;cikpak</sub> | **6** | 23 | <sub>Chisinau, Moldova</sub> |
-| 533 | [Serghei Golovenco](https://github.com/golovencoserghei) <sub>&#64;golovencoserghei</sub> | **6** | 22 | <sub>Chisinau, Moldova</sub> |
-| 534 | [Ion Batîr](https://github.com/IonBatir) <sub>&#64;IonBatir</sub> | **6** | 22 | <sub>Chișinău</sub> |
+| 533 | [Ion Batîr](https://github.com/IonBatir) <sub>&#64;IonBatir</sub> | **6** | 23 | <sub>Chișinău</sub> |
+| 534 | [Serghei Golovenco](https://github.com/golovencoserghei) <sub>&#64;golovencoserghei</sub> | **6** | 22 | <sub>Chisinau, Moldova</sub> |
 | 535 | [Mihail Ivanov](https://github.com/Ivanov-Mihail) <sub>&#64;Ivanov-Mihail</sub> | **6** | 21 | <sub>Moldova</sub> |
 | 536 | [Nichita Svisciuc](https://github.com/NichitaSvisciuc) <sub>&#64;NichitaSvisciuc</sub> | **6** | 21 | <sub>Chisinau Moldova</sub> |
 | 537 | [Cozlovschi Alexandru](https://github.com/AlexCozlovschi) <sub>&#64;AlexCozlovschi</sub> | **6** | 20 | <sub>Moldova</sub> |
@@ -1687,10 +1687,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,725 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 123 of 126 in round 2.
+- **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

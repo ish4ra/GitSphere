@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/OmerAlfiel"><img src="https://avatars.githubusercontent.com/u/174686802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmerAlfiel"><b>omer ahmed</b></a><br><sub>&#64;OmerAlfiel</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>188</b></td>
 <td align="right">41</td>
 <td><sub>KSA</sub></td>
 </tr>

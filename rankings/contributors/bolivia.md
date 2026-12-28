@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/OscarGauss"><img src="https://avatars.githubusercontent.com/u/6438307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OscarGauss"><b>Oscar Gauss Carvajal Yucra</b></a><br><sub>&#64;OscarGauss · 25 followers</sub></td>
+<td><a href="https://github.com/OscarGauss"><img src="https://avatars.githubusercontent.com/u/6438307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OscarGauss"><b>Oscar Gauss Carvajal Yucra</b></a><br><sub>&#64;OscarGauss · 24 followers</sub></td>
 <td align="right"><b>2,690</b></td>
 <td align="right">2,556</td>
 <td align="right">93</td>

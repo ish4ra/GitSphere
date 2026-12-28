@@ -422,21 +422,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/if-not-nil"><img src="https://avatars.githubusercontent.com/u/62560250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/if-not-nil"><b>lung</b></a><br><sub>&#64;if-not-nil · 195 followers</sub></td>
-<td align="right"><b>1,354</b></td>
-<td align="right">1,315</td>
-<td align="right">9</td>
-<td align="right">1</td>
-<td align="right">14</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/jvitkauskas"><img src="https://avatars.githubusercontent.com/u/9928675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvitkauskas"><b>Julius Vitkauskas</b></a><br><sub>&#64;jvitkauskas · 71 followers</sub></td>
 <td align="right"><b>1,333</b></td>
 <td align="right">1,115</td>
 <td align="right">171</td>
 <td align="right">6</td>
 <td align="right">10</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/if-not-nil"><img src="https://avatars.githubusercontent.com/u/62560250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/if-not-nil"><b>lung</b></a><br><sub>&#64;if-not-nil · 195 followers</sub></td>
+<td align="right"><b>1,325</b></td>
+<td align="right">1,288</td>
+<td align="right">8</td>
+<td align="right">1</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,360 discovered developers (1,060 awaiting measurement).
+- **Measured:** 1,300 of 2,403 discovered developers (1,103 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 26 of 135 in round 1.

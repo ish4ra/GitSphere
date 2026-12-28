@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/diangogav"><img src="https://avatars.githubusercontent.com/u/19440044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diangogav"><b>Diango Gavidia</b></a><br><sub>&#64;diangogav · 39 followers</sub></td>
+<td><a href="https://github.com/diangogav"><img src="https://avatars.githubusercontent.com/u/19440044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diangogav"><b>Diango Gavidia</b></a><br><sub>&#64;diangogav · 40 followers</sub></td>
 <td align="right"><b>2,506</b></td>
 <td align="right">1,690</td>
 <td align="right">772</td>
@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel · 129 followers</sub></td>
+<td align="right"><b>1,084</b></td>
+<td align="right">1,021</td>
+<td align="right">36</td>
+<td align="right">3</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/pauloconde"><img src="https://avatars.githubusercontent.com/u/15816942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pauloconde"><b>Paulo Conde</b></a><br><sub>&#64;pauloconde · 2 followers</sub></td>
 <td align="right"><b>1,072</b></td>
 <td align="right">994</td>
@@ -412,22 +421,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ehiber"><img src="https://avatars.githubusercontent.com/u/56272634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehiber"><b>Ehiber Graterol</b></a><br><sub>&#64;ehiber · 39 followers</sub></td>
 <td align="right"><b>1,036</b></td>
 <td align="right">961</td>
 <td align="right">51</td>
 <td align="right">0</td>
 <td align="right">9</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel · 129 followers</sub></td>
-<td align="right"><b>1,029</b></td>
-<td align="right">964</td>
-<td align="right">39</td>
-<td align="right">3</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">46</td>

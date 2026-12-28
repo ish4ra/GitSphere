@@ -973,8 +973,8 @@
 | 137 | [Mohamed Abdullahi Mohamud](https://github.com/ShurieJr) <sub>&#64;ShurieJr</sub> | **121** | 93 | 0 | 0 | 0 |
 | 138 | [Abdirahin Ibrahim Mowliid](https://github.com/apdirahin-ibra) <sub>&#64;apdirahin-ibra</sub> | **119** | 110 | 1 | 0 | 0 |
 | 139 | [Amiin](https://github.com/mohamedamiin10) <sub>&#64;mohamedamiin10</sub> | **118** | 114 | 0 | 0 | 0 |
-| 140 | [Ismail Abdifadil](https://github.com/Diinsaalow) <sub>&#64;Diinsaalow</sub> | **118** | 106 | 0 | 0 | 0 |
-| 141 | [ibrahim](https://github.com/ibrozdev) <sub>&#64;ibrozdev</sub> | **117** | 107 | 1 | 0 | 0 |
+| 140 | [ibrahim](https://github.com/ibrozdev) <sub>&#64;ibrozdev</sub> | **117** | 107 | 1 | 0 | 0 |
+| 141 | [Ismail Abdifadil](https://github.com/Diinsaalow) <sub>&#64;Diinsaalow</sub> | **117** | 105 | 0 | 0 | 0 |
 | 142 | [Mohamed Bashir Ali](https://github.com/mohabashir17) <sub>&#64;mohabashir17</sub> | **113** | 108 | 0 | 0 | 0 |
 | 143 | [mohamed Barre](https://github.com/mohamedarap2024) <sub>&#64;mohamedarap2024</sub> | **112** | 104 | 4 | 0 | 0 |
 | 144 | [Mohamed Abdirahman Hassan](https://github.com/mohadaacad) <sub>&#64;mohadaacad</sub> | **112** | 89 | 14 | 1 | 0 |

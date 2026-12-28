@@ -5,7 +5,7 @@
 "country": {"code":"KI","name":"Kiribati","slug":"kiribati"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":132,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":30,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":132,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":30,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDONW8H9A","name":"Line22_gamejam-team-01","nameWithOwner":"PAJO-egg/Line22_gamejam-team-01","url":"https://github.com/PAJO-egg/Line22_gamejam-team-01","description":"Line 22 - a game jam project that received 2nd place - completed in 14 hours","stars":4,"forks":2,"primaryLanguage":"ShaderLab","license":null,"createdAt":"2024-11-30T12:54:47Z","pushedAt":"2026-03-18T09:58:04Z","archived":false,"owner":{"login":"PAJO-egg","name":"PAJO.egg","type":"Organization","url":"https://github.com/PAJO-egg","location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOODiaPQ","name":"ancient_defense","nameWithOwner":"PAJO-egg/ancient_defense","url":"https://github.com/PAJO-egg/ancient_defense","description":"A strategic tower defense game where players must build, upgrade, and defend against waves of enemies.","stars":4,"forks":0,"primaryLanguage":"C#","license":null,"createdAt":"2025-03-05T11:28:11Z","pushedAt":"2026-03-18T09:46:25Z","archived":false,"owner":{"login":"PAJO-egg","name":"PAJO.egg","type":"Organization","url":"https://github.com/PAJO-egg","location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOR47-OQ","name":"sahur-system-1","nameWithOwner":"Sahur-PTU/sahur-system-1","url":"https://github.com/Sahur-PTU/sahur-system-1","description":"Автозапуск процессов с приколдесным меню, CLI управлением и записью сессий. Актуальные функции: открытие папок/файлов, открытие ссылок в браузере и копирование…","stars":0,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-04-03T14:50:57Z","pushedAt":"2026-10-18T08:50:25Z","archived":false,"owner":{"login":"Sahur-PTU","name":"Sahur-PTU","type":"Organization","url":"https://github.com/Sahur-PTU","location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOTdi6QQ","name":"sahur-timer","nameWithOwner":"Sahur-PTU/sahur-timer","url":"https://github.com/Sahur-PTU/sahur-timer","description":"Простой таймер считающий дни, часы, минуты и секунды. Управление CLI / Запись данных в json делается","stars":0,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-07-19T22:31:47Z","pushedAt":"2026-12-22T11:28:37Z","archived":false,"owner":{"login":"Sahur-PTU","name":"Sahur-PTU","type":"Organization","url":"https://github.com/Sahur-PTU","location":"Kiribati","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "9719dbed2956f748",
-"updatedAt": "2026-12-28T10:21:49.507Z",
+"contentHash": "a42e95899248b9ad",
+"updatedAt": "2026-12-28T19:11:44.537Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-28T10:21:49.507Z"
+"generatedAt": "2026-12-28T19:11:44.537Z"
 }

@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,435 followers</sub></td>
+<td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai · 24,436 followers</sub></td>
 <td align="right"><b>38,587</b></td>
 <td align="right">35,415</td>
 <td align="right">2,699</td>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal · 20,872 followers</sub></td>
+<td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal · 20,870 followers</sub></td>
 <td align="right"><b>12,965</b></td>
 <td align="right">12,011</td>
 <td align="right">521</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,253 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,254 followers</sub></td>
 <td align="right"><b>9,336</b></td>
 <td align="right">7,130</td>
 <td align="right">1,655</td>
@@ -539,6 +539,15 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/luojiyin1987"><img src="https://avatars.githubusercontent.com/u/6524977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luojiyin1987"><b>luo jiyin</b></a><br><sub>&#64;luojiyin1987 · 349 followers</sub></td>
+<td align="right"><b>5,335</b></td>
+<td align="right">2,932</td>
+<td align="right">1,445</td>
+<td align="right">11</td>
+<td align="right">842</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/codehz"><img src="https://avatars.githubusercontent.com/u/13158903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codehz"><b>Neko Hz</b></a><br><sub>&#64;codehz · 515 followers</sub></td>
 <td align="right"><b>5,259</b></td>
 <td align="right">5,134</td>
@@ -547,22 +556,13 @@
 <td align="right">68</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/zbbsdsb"><img src="https://avatars.githubusercontent.com/u/99160798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbbsdsb"><b>CeaserZhao</b></a><br><sub>&#64;zbbsdsb · 544 followers</sub></td>
 <td align="right"><b>5,228</b></td>
 <td align="right">5,121</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/luojiyin1987"><img src="https://avatars.githubusercontent.com/u/6524977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luojiyin1987"><b>luo jiyin</b></a><br><sub>&#64;luojiyin1987 · 349 followers</sub></td>
-<td align="right"><b>5,208</b></td>
-<td align="right">2,868</td>
-<td align="right">1,404</td>
-<td align="right">11</td>
-<td align="right">820</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/jiegec"><img src="https://avatars.githubusercontent.com/u/6127678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiegec"><b>Chen</b></a><br><sub>&#64;jiegec · 1,523 followers</sub></td>
+<td><a href="https://github.com/jiegec"><img src="https://avatars.githubusercontent.com/u/6127678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiegec"><b>Chen</b></a><br><sub>&#64;jiegec · 1,524 followers</sub></td>
 <td align="right"><b>5,137</b></td>
 <td align="right">5,015</td>
 <td align="right">29</td>

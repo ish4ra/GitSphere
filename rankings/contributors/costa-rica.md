@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro · 136 followers</sub></td>
+<td align="right"><b>1,653</b></td>
+<td align="right">1,186</td>
+<td align="right">158</td>
+<td align="right">309</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/jordelmir"><img src="https://avatars.githubusercontent.com/u/91930722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordelmir"><b>Jorge David Del Valle Miranda</b></a><br><sub>&#64;jordelmir · 6 followers</sub></td>
 <td align="right"><b>1,652</b></td>
 <td align="right">1,527</td>
@@ -313,7 +322,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/jpravetz"><img src="https://avatars.githubusercontent.com/u/154432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpravetz"><b>Jim Pravetz</b></a><br><sub>&#64;jpravetz · 13 followers</sub></td>
 <td align="right"><b>1,637</b></td>
 <td align="right">1,633</td>
@@ -322,22 +331,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/maulberto3"><img src="https://avatars.githubusercontent.com/u/22672781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maulberto3"><b>Mauricio</b></a><br><sub>&#64;maulberto3 · 23 followers</sub></td>
 <td align="right"><b>1,636</b></td>
 <td align="right">1,610</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro · 136 followers</sub></td>
-<td align="right"><b>1,627</b></td>
-<td align="right">1,169</td>
-<td align="right">153</td>
-<td align="right">305</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1892,7 +1892,7 @@
 | 4 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **436** | #3 |
 | 5 | [Josué Araya Marín](https://github.com/Josue19-08) <sub>&#64;Josue19-08</sub> | **406** | #4 |
 | 6 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **383** | #2 |
-| 7 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **305** | #35 |
+| 7 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **309** | #32 |
 | 8 | [Gilberto Bermúdez Garro](https://github.com/curiosumcoder) <sub>&#64;curiosumcoder</sub> | **240** | #147 |
 | 9 | [Jefferson](https://github.com/xJeffx23) <sub>&#64;xJeffx23</sub> | **188** | #92 |
 | 10 | [NewGreivin](https://github.com/NewGreivin) <sub>&#64;NewGreivin</sub> | **186** | #98 |

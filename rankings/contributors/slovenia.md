@@ -747,9 +747,9 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/refaktor"><img src="https://avatars.githubusercontent.com/u/1375005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/refaktor"><b>Refaktor</b></a><br><sub>&#64;refaktor · 165 followers</sub></td>
-<td align="right"><b>882</b></td>
-<td align="right">723</td>
-<td align="right">143</td>
+<td align="right"><b>899</b></td>
+<td align="right">738</td>
+<td align="right">145</td>
 <td align="right">2</td>
 <td align="right">2</td>
 </tr>

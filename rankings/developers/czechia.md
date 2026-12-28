@@ -751,7 +751,7 @@
 | 117 | [Roman Parak](https://github.com/rparak) <sub>&#64;rparak</sub> | **259** | 64 | <sub>Brno, Czech Republic</sub> |
 | 118 | [Sergey Iryupin](https://github.com/biblelamp) <sub>&#64;biblelamp</sub> | **258** | 35 | <sub>Czech Republic</sub> |
 | 119 | [Michal Danilák](https://github.com/Mimino666) <sub>&#64;Mimino666</sub> | **258** | 17 | <sub>Czechia</sub> |
-| 120 | [Jan Vlnas](https://github.com/jnv) <sub>&#64;jnv</sub> | **256** | 181 | <sub>Prague, Czech Republic</sub> |
+| 120 | [Jan Vlnas](https://github.com/jnv) <sub>&#64;jnv</sub> | **257** | 181 | <sub>Prague, Czech Republic</sub> |
 | 121 | [SeshatCZ](https://github.com/SeshatCZ) <sub>&#64;SeshatCZ</sub> | **252** | 1 | <sub>Czech republic</sub> |
 | 122 | [Hynek Petrak](https://github.com/HynekPetrak) <sub>&#64;HynekPetrak</sub> | **250** | 41 | <sub>Czech Republic</sub> |
 | 123 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **249** | 98 | <sub>Czech Republic</sub> |
@@ -798,8 +798,8 @@
 | 164 | [David Frnoch](https://github.com/dfrnoch) <sub>&#64;dfrnoch</sub> | **192** | 57 | <sub>Czech Republic</sub> |
 | 165 | [Pavel Stehule](https://github.com/okbob) <sub>&#64;okbob</sub> | **192** | 42 | <sub>Benesov, Czech Republic</sub> |
 | 166 | [Martin Cohen](https://github.com/martincohen) <sub>&#64;martincohen</sub> | **192** | 13 | <sub>Prague, Czech republic</sub> |
-| 167 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **188** | 153 | <sub>Prague</sub> |
-| 168 | [Fabiano Fidêncio](https://github.com/fidencio) <sub>&#64;fidencio</sub> | **188** | 146 | <sub>Brno, Czech Republic</sub> |
+| 167 | [Fabiano Fidêncio](https://github.com/fidencio) <sub>&#64;fidencio</sub> | **189** | 146 | <sub>Brno, Czech Republic</sub> |
+| 168 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **188** | 153 | <sub>Prague</sub> |
 | 169 | [Marek Posolda](https://github.com/mposolda) <sub>&#64;mposolda</sub> | **188** | 92 | <sub>Brno, Czech republic</sub> |
 | 170 | [Jakub Kadlčík](https://github.com/FrostyX) <sub>&#64;FrostyX</sub> | **185** | 143 | <sub>Czech Republic</sub> |
 | 171 | [Viktor Bezdek](https://github.com/viktorbezdek) <sub>&#64;viktorbezdek</sub> | **185** | 61 | <sub>Prague, Czech republic</sub> |

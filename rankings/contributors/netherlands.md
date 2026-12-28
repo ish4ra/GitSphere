@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/jaenster"><img src="https://avatars.githubusercontent.com/u/31186222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaenster"><b>Jan Stoots</b></a><br><sub>&#64;jaenster · 71 followers</sub></td>
+<td><a href="https://github.com/jaenster"><img src="https://avatars.githubusercontent.com/u/31186222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaenster"><b>Jan Stoots</b></a><br><sub>&#64;jaenster · 72 followers</sub></td>
 <td align="right"><b>7,935</b></td>
 <td align="right">7,758</td>
 <td align="right">117</td>
@@ -584,21 +584,21 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/wolph"><img src="https://avatars.githubusercontent.com/u/270571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wolph"><b>Rick van Hattem</b></a><br><sub>&#64;wolph · 303 followers</sub></td>
+<td align="right"><b>5,469</b></td>
+<td align="right">5,114</td>
+<td align="right">282</td>
+<td align="right">4</td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/cyberjunky"><img src="https://avatars.githubusercontent.com/u/5447161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberjunky"><b>cyberjunky</b></a><br><sub>&#64;cyberjunky · 282 followers</sub></td>
 <td align="right"><b>5,307</b></td>
 <td align="right">4,570</td>
 <td align="right">656</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/wolph"><img src="https://avatars.githubusercontent.com/u/270571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wolph"><b>Rick van Hattem</b></a><br><sub>&#64;wolph · 303 followers</sub></td>
-<td align="right"><b>5,302</b></td>
-<td align="right">4,978</td>
-<td align="right">254</td>
-<td align="right">4</td>
-<td align="right">30</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -764,6 +764,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/jeroenjanssens"><img src="https://avatars.githubusercontent.com/u/1368256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeroenjanssens"><b>Jeroen Janssens</b></a><br><sub>&#64;jeroenjanssens · 1,019 followers</sub></td>
+<td align="right"><b>4,004</b></td>
+<td align="right">3,768</td>
+<td align="right">145</td>
+<td align="right">28</td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/bramstroker"><img src="https://avatars.githubusercontent.com/u/2345875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bramstroker"><b>Bram Gerritsen</b></a><br><sub>&#64;bramstroker · 882 followers</sub></td>
 <td align="right"><b>3,973</b></td>
 <td align="right">3,146</td>
@@ -772,7 +781,7 @@
 <td align="right">48</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Ilyes512"><img src="https://avatars.githubusercontent.com/u/2445415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ilyes512"><b>Ilyes512</b></a><br><sub>&#64;Ilyes512 · 44 followers</sub></td>
 <td align="right"><b>3,936</b></td>
 <td align="right">2,797</td>
@@ -781,22 +790,13 @@
 <td align="right">304</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/jfversluis"><img src="https://avatars.githubusercontent.com/u/939291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jfversluis"><b>Gerald Versluis</b></a><br><sub>&#64;jfversluis · 1,948 followers</sub></td>
 <td align="right"><b>3,934</b></td>
 <td align="right">2,137</td>
 <td align="right">1,002</td>
 <td align="right">710</td>
 <td align="right">50</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/jeroenjanssens"><img src="https://avatars.githubusercontent.com/u/1368256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeroenjanssens"><b>Jeroen Janssens</b></a><br><sub>&#64;jeroenjanssens · 1,019 followers</sub></td>
-<td align="right"><b>3,892</b></td>
-<td align="right">3,668</td>
-<td align="right">135</td>
-<td align="right">28</td>
-<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,492 discovered developers (1,147 awaiting measurement).
+- **Measured:** 1,345 of 2,500 discovered developers (1,155 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

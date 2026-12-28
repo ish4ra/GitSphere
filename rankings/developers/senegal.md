@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/dickoa"><img src="https://avatars.githubusercontent.com/u/500140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dickoa"><b>Ahmadou Dicko</b></a><br><sub>&#64;dickoa</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">145</td>
+<td align="right"><b>176</b></td>
+<td align="right">146</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsylla"><b>Mouhamed Sylla</b></a><br><sub>&#64;mouhamedsylla</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">72</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/khadim210"><img src="https://avatars.githubusercontent.com/u/286816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadim210"><b>MBACKE</b></a><br><sub>&#64;khadim210</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">14</td>
 <td><sub>Dakar (SN)</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/aliounekanoute"><img src="https://avatars.githubusercontent.com/u/32100236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliounekanoute"><b>Alioune Kanoute</b></a><br><sub>&#64;aliounekanoute</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">33</td>
 <td><sub>Senegal, Dakar</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/mouhamedsylla"><img src="https://avatars.githubusercontent.com/u/84444144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsylla"><b>Mouhamed Sylla</b></a><br><sub>&#64;mouhamedsylla</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">72</td>
+<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1595,7 +1595,7 @@
 | 937 | [ElhadjOmar1802](https://github.com/OmarKEITA1802) <sub>&#64;OmarKEITA1802</sub> | **2** | 31 | <sub>Dakar</sub> |
 | 938 | [Lamine NDIAYE](https://github.com/LamineOzilJr) <sub>&#64;LamineOzilJr</sub> | **2** | 30 | <sub>Dakar-Sénégal</sub> |
 | 939 | [sarrpademba](https://github.com/PaDeSa) <sub>&#64;PaDeSa</sub> | **2** | 30 | <sub>senegal</sub> |
-| 940 | [Iki Dev](https://github.com/melialog) <sub>&#64;melialog</sub> | **2** | 28 | <sub>Sénégal, Dakar</sub> |
+| 940 | [Iki Dev](https://github.com/melialog) <sub>&#64;melialog</sub> | **2** | 29 | <sub>Sénégal, Dakar</sub> |
 | 941 | [Barhama sow](https://github.com/barhamas) <sub>&#64;barhamas</sub> | **2** | 27 | <sub>dakar</sub> |
 | 942 | [Papa Diop](https://github.com/LordThiouk) <sub>&#64;LordThiouk</sub> | **2** | 27 | <sub>Dakar</sub> |
 | 943 | [Alioune Badara](https://github.com/abd-sultan) <sub>&#64;abd-sultan</sub> | **2** | 26 | <sub>Senegal</sub> |

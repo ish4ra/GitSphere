@@ -1492,10 +1492,10 @@
 | 834 | [Brayan Jose Peña Perez](https://github.com/DmGowther) <sub>&#64;DmGowther</sub> | **2** | 14 | <sub>Honduras</sub> |
 | 835 | [Flavio Carmona](https://github.com/fcarmonab) <sub>&#64;fcarmonab</sub> | **2** | 14 | <sub>Honduras</sub> |
 | 836 | [Luis Booth](https://github.com/luisbooth7) <sub>&#64;luisbooth7</sub> | **2** | 14 | <sub>Honduras</sub> |
-| 837 | [Emiliano Agurcia](https://github.com/Emiliano-Agurcia) <sub>&#64;Emiliano-Agurcia</sub> | **2** | 13 | <sub>Honduras</sub> |
-| 838 | [Hacknel](https://github.com/Hacknel) <sub>&#64;Hacknel</sub> | **2** | 13 | <sub>Honduras</sub> |
-| 839 | [Jeral Pineda](https://github.com/JCPMBHC) <sub>&#64;JCPMBHC</sub> | **2** | 13 | <sub>Tegucigalpa</sub> |
-| 840 | [Manuel Padilla](https://github.com/SOLFAHSA) <sub>&#64;SOLFAHSA</sub> | **2** | 13 | <sub>Honduras</sub> |
+| 837 | [Manuel Padilla](https://github.com/SOLFAHSA) <sub>&#64;SOLFAHSA</sub> | **2** | 14 | <sub>Honduras</sub> |
+| 838 | [Emiliano Agurcia](https://github.com/Emiliano-Agurcia) <sub>&#64;Emiliano-Agurcia</sub> | **2** | 13 | <sub>Honduras</sub> |
+| 839 | [Hacknel](https://github.com/Hacknel) <sub>&#64;Hacknel</sub> | **2** | 13 | <sub>Honduras</sub> |
+| 840 | [Jeral Pineda](https://github.com/JCPMBHC) <sub>&#64;JCPMBHC</sub> | **2** | 13 | <sub>Tegucigalpa</sub> |
 | 841 | [Any Raquel Martínez Sanchez](https://github.com/anyr-martinez) <sub>&#64;anyr-martinez</sub> | **2** | 12 | <sub>Siguatepeque, Comayagua</sub> |
 | 842 | [Fernando Jose Carbajal Martinez](https://github.com/ferock) <sub>&#64;ferock</sub> | **2** | 12 | <sub>Honduras</sub> |
 | 843 | [Jabdiel Valladares](https://github.com/Jabper) <sub>&#64;Jabper</sub> | **2** | 12 | <sub>Tegucigalpa, Honduras</sub> |

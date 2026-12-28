@@ -164,24 +164,24 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/erassynathingo"><img src="https://avatars.githubusercontent.com/u/15435646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erassynathingo"><b>Erastus Nathingo</b></a><br><sub>&#64;erassynathingo</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">1</td>
+<td><sub>Windhoek</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/rigred"><img src="https://avatars.githubusercontent.com/u/5716332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rigred"><b>Rigo Reddig</b></a><br><sub>&#64;rigred</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">54</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/akechuu"><img src="https://avatars.githubusercontent.com/u/191440786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akechuu"><b>Eli</b></a><br><sub>&#64;akechuu</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">1</td>
 <td><sub>Aus</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/erassynathingo"><img src="https://avatars.githubusercontent.com/u/15435646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erassynathingo"><b>Erastus Nathingo</b></a><br><sub>&#64;erassynathingo</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">1</td>
-<td><sub>Windhoek</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>

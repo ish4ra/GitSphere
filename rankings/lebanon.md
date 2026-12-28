@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/NFSHubster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NFSHubster/PS-Vita-Data-Files"><b>NFSHubster/PS-Vita-Data-Files</b></a><br><sub>A PlayStation Vita Data Files Repo</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">1</td>
+<td>Hack</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/nova-logs-tool"><b>KABBOUCHI/nova-logs-tool</b></a><br><sub>A Laravel Nova tool to manage and keep track of each one of your logs files.</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">17</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/NFSHubster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NFSHubster/PS-Vita-Data-Files"><b>NFSHubster/PS-Vita-Data-Files</b></a><br><sub>A PlayStation Vita Data Files Repo</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">1</td>
-<td>Hack</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -751,7 +751,7 @@
 | Vue | 2 | █▏ | 223 | #20 <a href="https://github.com/netvariant/workflow-designer">netvariant/workflow-designer</a> |
 | Shell | 2 | █▏ | 109 | #64 <a href="https://github.com/taktekhq/auto-minify">taktekhq/auto-minify</a> |
 | Go | 1 | ▌ | 137 | #23 <a href="https://github.com/hrtsegv/gitcs">hrtsegv/gitcs</a> |
-| Hack | 1 | ▌ | 71 | #49 <a href="https://github.com/NFSHubster/PS-Vita-Data-Files">NFSHubster/PS-Vita-Data-Files</a> |
+| Hack | 1 | ▌ | 72 | #48 <a href="https://github.com/NFSHubster/PS-Vita-Data-Files">NFSHubster/PS-Vita-Data-Files</a> |
 | RouterOS Script | 1 | ▌ | 70 | #50 <a href="https://github.com/mhdhaidarah/RouterOS-Library">mhdhaidarah/RouterOS-Library</a> |
 | Gleam | 1 | ▌ | 64 | #55 <a href="https://github.com/MAHcodes/gleez">MAHcodes/gleez</a> |
 | GDScript | 1 | ▌ | 61 | #59 <a href="https://github.com/OmarBalita/HudMod-Public">OmarBalita/HudMod-Public</a> |

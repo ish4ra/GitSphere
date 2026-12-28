@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/nico-arch"><img src="https://avatars.githubusercontent.com/u/76443393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nico-arch"><b>Nick AAz</b></a><br><sub>&#64;nico-arch</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>
@@ -808,8 +808,8 @@
 | 174 | [hey beethov](https://github.com/maprann) <sub>&#64;maprann</sub> | **4** | 0 | <sub>Haiti</sub> |
 | 175 | [James Declerus](https://github.com/Declerusjames93) <sub>&#64;Declerusjames93</sub> | **3** | 186 | <sub>Port-au-prince</sub> |
 | 176 | [Agnus Dei Louis GABRIEL](https://github.com/AgnusDeiGabriel) <sub>&#64;AgnusDeiGabriel</sub> | **3** | 68 | <sub>Delmas, Port-au-Prince Haiti</sub> |
-| 177 | [Louis Marc Leonard](https://github.com/LlMrc) <sub>&#64;LlMrc</sub> | **3** | 39 | <sub>Port au prince, Haiti</sub> |
-| 178 | [Castin Stanley](https://github.com/ninjaroot-509) <sub>&#64;ninjaroot-509</sub> | **3** | 36 | <sub>Haiti</sub> |
+| 177 | [Castin Stanley](https://github.com/ninjaroot-509) <sub>&#64;ninjaroot-509</sub> | **3** | 45 | <sub>Haiti</sub> |
+| 178 | [Louis Marc Leonard](https://github.com/LlMrc) <sub>&#64;LlMrc</sub> | **3** | 39 | <sub>Port au prince, Haiti</sub> |
 | 179 | [Jean Renel Fanfan](https://github.com/jrfanfan) <sub>&#64;jrfanfan</sub> | **3** | 27 | <sub>Haiti</sub> |
 | 180 | [David Kernizan](https://github.com/daknizan) <sub>&#64;daknizan</sub> | **3** | 24 | <sub>Port-Au-Prince - Haiti</sub> |
 | 181 | [wadson joseph](https://github.com/wadson333) <sub>&#64;wadson333</sub> | **3** | 17 | <sub>Haiti</sub> |

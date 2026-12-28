@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/jo-chemla"><img src="https://avatars.githubusercontent.com/u/16822841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jo-chemla"><b>Jonathan Chemla</b></a><br><sub>&#64;jo-chemla · 182 followers</sub></td>
+<td><a href="https://github.com/jo-chemla"><img src="https://avatars.githubusercontent.com/u/16822841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jo-chemla"><b>Jonathan Chemla</b></a><br><sub>&#64;jo-chemla · 181 followers</sub></td>
 <td align="right"><b>4,916</b></td>
 <td align="right">4,511</td>
 <td align="right">218</td>
@@ -773,6 +773,15 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/lovasoa"><img src="https://avatars.githubusercontent.com/u/552629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lovasoa"><b>Ophir LOJKINE</b></a><br><sub>&#64;lovasoa · 658 followers</sub></td>
+<td align="right"><b>4,800</b></td>
+<td align="right">3,541</td>
+<td align="right">898</td>
+<td align="right">217</td>
+<td align="right">102</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/glehmann"><img src="https://avatars.githubusercontent.com/u/325401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glehmann"><b>Gaëtan Lehmann</b></a><br><sub>&#64;glehmann · 50 followers</sub></td>
 <td align="right"><b>4,784</b></td>
 <td align="right">3,821</td>
@@ -781,22 +790,13 @@
 <td align="right">185</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/jdrouet"><img src="https://avatars.githubusercontent.com/u/6329508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdrouet"><b>Jérémie Drouet</b></a><br><sub>&#64;jdrouet · 237 followers</sub></td>
 <td align="right"><b>4,766</b></td>
 <td align="right">3,096</td>
 <td align="right">821</td>
 <td align="right">10</td>
 <td align="right">820</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/lovasoa"><img src="https://avatars.githubusercontent.com/u/552629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lovasoa"><b>Ophir LOJKINE</b></a><br><sub>&#64;lovasoa · 658 followers</sub></td>
-<td align="right"><b>4,765</b></td>
-<td align="right">3,530</td>
-<td align="right">884</td>
-<td align="right">209</td>
-<td align="right">102</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1323,7 +1323,7 @@
 | 479 | [PierreLgol](https://github.com/pierrelgol) <sub>&#64;pierrelgol</sub> | **732** | 644 | 18 | 0 | 1 |
 | 480 | [Lucas Bonomi](https://github.com/LukyVj) <sub>&#64;LukyVj</sub> | **731** | 704 | 14 | 1 | 4 |
 | 481 | [David Nowinsky](https://github.com/davinov) <sub>&#64;davinov</sub> | **730** | 608 | 59 | 5 | 47 |
-| 482 | [Damien Cassou](https://github.com/DamienCassou) <sub>&#64;DamienCassou</sub> | **725** | 600 | 29 | 51 | 35 |
+| 482 | [Damien Cassou](https://github.com/DamienCassou) <sub>&#64;DamienCassou</sub> | **726** | 599 | 29 | 53 | 35 |
 | 483 | [corinnekrych](https://github.com/corinnekrych) <sub>&#64;corinnekrych</sub> | **720** | 162 | 147 | 203 | 205 |
 | 484 | [Siegfried Bozza](https://github.com/SiegfriedBz) <sub>&#64;SiegfriedBz</sub> | **715** | 468 | 242 | 0 | 0 |
 | 485 | [Vincent Rabaud](https://github.com/vrabaud) <sub>&#64;vrabaud</sub> | **707** | 382 | 208 | 103 | 11 |
