@@ -823,9 +823,9 @@
 | 189 | [Theodore Tsirpanis](https://github.com/teo-tsirpanis) <sub>&#64;teo-tsirpanis</sub> | **126** | 162 | <sub>Greece</sub> |
 | 190 | [Andreas Loupasakis](https://github.com/alup) <sub>&#64;alup</sub> | **126** | 40 | <sub>Athens, Greece</sub> |
 | 191 | [Alexander Papageorgiou](https://github.com/alex-ppg) <sub>&#64;alex-ppg</sub> | **125** | 47 | <sub>Athens, Greece</sub> |
-| 192 | [Salih Emin](https://github.com/cerebrux) <sub>&#64;cerebrux</sub> | **124** | 50 | <sub>Greece</sub> |
-| 193 | [Markos Gogoulos](https://github.com/mgogoulos) <sub>&#64;mgogoulos</sub> | **123** | 62 | <sub>Athens, Greece</sub> |
-| 194 | [George Delaportas (ViR4X)](https://github.com/g0d) <sub>&#64;g0d</sub> | **123** | 51 | <sub>Greece</sub> |
+| 192 | [George Delaportas (ViR4X)](https://github.com/g0d) <sub>&#64;g0d</sub> | **124** | 51 | <sub>Greece</sub> |
+| 193 | [Salih Emin](https://github.com/cerebrux) <sub>&#64;cerebrux</sub> | **124** | 50 | <sub>Greece</sub> |
+| 194 | [Markos Gogoulos](https://github.com/mgogoulos) <sub>&#64;mgogoulos</sub> | **123** | 62 | <sub>Athens, Greece</sub> |
 | 195 | [Chris](https://github.com/chrisvel) <sub>&#64;chrisvel</sub> | **122** | 140 | <sub>Athens, Greece</sub> |
 | 196 | [chrispetrou](https://github.com/chrispetrou) <sub>&#64;chrispetrou</sub> | **122** | 28 | <sub>Greece</sub> |
 | 197 | [Evan Yfantis](https://github.com/octoper) <sub>&#64;octoper</sub> | **121** | 71 | <sub>Heraklion, Crete, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

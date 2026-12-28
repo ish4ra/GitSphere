@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;509 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;507 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FK.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/trrt54999"><img src="https://avatars.githubusercontent.com/u/144596981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trrt54999"><b>trrt54999</b></a><br><sub>&#64;trrt54999 · 6 followers</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">269</td>
-<td align="right">31</td>
+<td align="right"><b>326</b></td>
+<td align="right">272</td>
+<td align="right">28</td>
 <td align="right">0</td>
-<td align="right">19</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -80,7 +80,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Adam Crowie](https://github.com/C1yLco) <sub>&#64;C1yLco</sub> | **110** | #2 |
-| 🥈 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **31** | #1 |
+| 🥈 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **28** | #1 |
 
 </details>
 
@@ -89,7 +89,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **19** | #1 |
+| 🥇 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **16** | #1 |
 | 🥈 | [toastershock](https://github.com/toastershock) <sub>&#64;toastershock</sub> | **2** | #4 |
 
 </details>

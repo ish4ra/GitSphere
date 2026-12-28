@@ -189,7 +189,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/bendy2509"><img src="https://avatars.githubusercontent.com/u/135654002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bendy2509"><b>Bendy SERVILUS</b></a><br><sub>&#64;bendy2509 · 7 followers</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">227</td>
 <td align="right">32</td>
 <td align="right">0</td>

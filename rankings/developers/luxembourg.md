@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/clawfire"><img src="https://avatars.githubusercontent.com/u/1178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawfire"><b>Thibault Milan</b></a><br><sub>&#64;clawfire</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">73</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/geoffreycrofte"><img src="https://avatars.githubusercontent.com/u/452767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoffreycrofte"><b>Geoffrey Crofte</b></a><br><sub>&#64;geoffreycrofte</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">81</td>
 <td><sub>Luxembourg, Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/clawfire"><img src="https://avatars.githubusercontent.com/u/1178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawfire"><b>Thibault Milan</b></a><br><sub>&#64;clawfire</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">73</td>
-<td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

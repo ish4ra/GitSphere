@@ -796,8 +796,8 @@
 | 162 | [Lex](https://github.com/xelvhk) <sub>&#64;xelvhk</sub> | **291** | 30 | <sub>Saint-Petersburg</sub> |
 | 163 | [Lesovsky Alexey](https://github.com/lesovsky) <sub>&#64;lesovsky</sub> | **284** | 25 | <sub>Yekaterinburg, Russian Federati…</sub> |
 | 164 | [Mikhail Trofimov](https://github.com/geffy) <sub>&#64;geffy</sub> | **280** | 13 | <sub>Moscow</sub> |
-| 165 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **280** | 10 | <sub>Russia, Moscow</sub> |
-| 166 | [Arthur Stolyar](https://github.com/NekR) <sub>&#64;NekR</sub> | **279** | 95 | <sub>Russia, St. Petersburg</sub> |
+| 165 | [Arthur Stolyar](https://github.com/NekR) <sub>&#64;NekR</sub> | **279** | 95 | <sub>Russia, St. Petersburg</sub> |
+| 166 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **279** | 10 | <sub>Russia, Moscow</sub> |
 | 167 | [Sergey](https://github.com/ufocoder) <sub>&#64;ufocoder</sub> | **278** | 113 | <sub>Russia</sub> |
 | 168 | [Vitalij Ryndin](https://github.com/crashmax-dev) <sub>&#64;crashmax-dev</sub> | **278** | 104 | <sub>Russia</sub> |
 | 169 | [Dmitriy Afanasyev](https://github.com/Skeltex) <sub>&#64;Skeltex</sub> | **278** | 7 | <sub>Saratov, Russia</sub> |
@@ -1134,12 +1134,12 @@
 | 492 | [Bulanov Konstantin](https://github.com/leech001) <sub>&#64;leech001</sub> | **127** | 35 | <sub>Moscow</sub> |
 | 493 | [Sergey Dryabzhinsky](https://github.com/sergey-dryabzhinsky) <sub>&#64;sergey-dryabzhinsky</sub> | **127** | 30 | <sub>Zelenograd, Moscow, Russian Fed…</sub> |
 | 494 | [Alex Egony](https://github.com/egony) <sub>&#64;egony</sub> | **127** | 16 | <sub>Saint-Petersburg, Russia</sub> |
-| 495 | [Fedor Vlasov](https://github.com/thest1) <sub>&#64;thest1</sub> | **127** | 6 | <sub>Perm, Russia</sub> |
-| 496 | [Leeksov](https://github.com/Leeksov) <sub>&#64;Leeksov</sub> | **126** | 79 | <sub>Moscow</sub> |
-| 497 | [Ruslan Strogov](https://github.com/RuslanStrogov) <sub>&#64;RuslanStrogov</sub> | **126** | 23 | <sub>Moscow, Russia</sub> |
-| 498 | [Ivan](https://github.com/ismetskoy) <sub>&#64;ismetskoy</sub> | **126** | 10 | <sub>Rostov</sub> |
-| 499 | [Stop War in Ukraine](https://github.com/StopWarInUkraineInstantly) <sub>&#64;StopWarInUkraineInstantly</sub> | **126** | 4 | <sub>Russia</sub> |
-| 500 | [asahiocean](https://github.com/asahiocean) <sub>&#64;asahiocean</sub> | **126** | 0 | <sub>Russia</sub> |
+| 495 | [Ivan](https://github.com/ismetskoy) <sub>&#64;ismetskoy</sub> | **127** | 10 | <sub>Rostov</sub> |
+| 496 | [Fedor Vlasov](https://github.com/thest1) <sub>&#64;thest1</sub> | **127** | 6 | <sub>Perm, Russia</sub> |
+| 497 | [Stop War in Ukraine](https://github.com/StopWarInUkraineInstantly) <sub>&#64;StopWarInUkraineInstantly</sub> | **127** | 4 | <sub>Russia</sub> |
+| 498 | [Leeksov](https://github.com/Leeksov) <sub>&#64;Leeksov</sub> | **126** | 79 | <sub>Moscow</sub> |
+| 499 | [Ruslan Strogov](https://github.com/RuslanStrogov) <sub>&#64;RuslanStrogov</sub> | **126** | 23 | <sub>Moscow, Russia</sub> |
+| 500 | [Дмитрий](https://github.com/bin2738) <sub>&#64;bin2738</sub> | **126** | 4 | <sub>Россия</sub> |
 
 </details>
 
@@ -1148,10 +1148,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Vladimir Mikhailov](https://github.com/BeYkeRYkt) <sub>&#64;BeYkeRYkt</sub> | **125** | 175 | <sub>Russian Federation, Yakutsk</sub> |
-| 502 | [Timofey Samsonov](https://github.com/tsamsonov) <sub>&#64;tsamsonov</sub> | **125** | 75 | <sub>Moscow, Russia</sub> |
-| 503 | [Igor Suntsev](https://github.com/Dragosha) <sub>&#64;Dragosha</sub> | **125** | 19 | <sub>Perm, Russia</sub> |
-| 504 | [Дмитрий](https://github.com/bin2738) <sub>&#64;bin2738</sub> | **125** | 4 | <sub>Россия</sub> |
+| 501 | [asahiocean](https://github.com/asahiocean) <sub>&#64;asahiocean</sub> | **126** | 0 | <sub>Russia</sub> |
+| 502 | [Vladimir Mikhailov](https://github.com/BeYkeRYkt) <sub>&#64;BeYkeRYkt</sub> | **125** | 175 | <sub>Russian Federation, Yakutsk</sub> |
+| 503 | [Timofey Samsonov](https://github.com/tsamsonov) <sub>&#64;tsamsonov</sub> | **125** | 75 | <sub>Moscow, Russia</sub> |
+| 504 | [Igor Suntsev](https://github.com/Dragosha) <sub>&#64;Dragosha</sub> | **125** | 19 | <sub>Perm, Russia</sub> |
 | 505 | [Sergey Makletsov](https://github.com/Smak80) <sub>&#64;Smak80</sub> | **124** | 318 | <sub>Russia, Kazan</sub> |
 | 506 | [Nicholas Freeman](https://github.com/nr-electronics) <sub>&#64;nr-electronics</sub> | **124** | 121 | <sub>Russia</sub> |
 | 507 | [Roman Makarevich](https://github.com/xrem) <sub>&#64;xrem</sub> | **124** | 53 | <sub>Saint-Petersburg</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

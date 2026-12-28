@@ -117,9 +117,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/morgan2023972"><img src="https://avatars.githubusercontent.com/u/139392246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgan2023972"><b>Yann Morgan</b></a><br><sub>&#64;morgan2023972 · 0 followers</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">201</td>
-<td align="right">20</td>
+<td align="right"><b>259</b></td>
+<td align="right">207</td>
+<td align="right">28</td>
 <td align="right">1</td>
 <td align="right">12</td>
 </tr>
@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/marieangeliquepied"><img src="https://avatars.githubusercontent.com/u/208732229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marieangeliquepied"><b>Marie-Angélique PIED</b></a><br><sub>&#64;marieangeliquepied · 1 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">140</td>
-<td align="right">45</td>
+<td align="right"><b>202</b></td>
+<td align="right">147</td>
+<td align="right">47</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -783,8 +783,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **288** | #3 |
 | 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **84** | #6 |
-| 🥉 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **45** | #14 |
-| 4 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **20** | #11 |
+| 🥉 | [Marie-Angélique PIED](https://github.com/marieangeliquepied) <sub>&#64;marieangeliquepied</sub> | **47** | #14 |
+| 4 | [Yann Morgan](https://github.com/morgan2023972) <sub>&#64;morgan2023972</sub> | **28** | #11 |
 | 5 | [Célia JEAN-BART](https://github.com/Jb-Analytics) <sub>&#64;Jb-Analytics</sub> | **18** | #16 |
 | 6 | [Cédric RICARD](https://github.com/ricard33) <sub>&#64;ricard33</sub> | **13** | #8 |
 | 7 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **9** | #15 |

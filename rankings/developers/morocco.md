@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/seuros"><img src="https://avatars.githubusercontent.com/u/2394703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seuros"><b>Abdelkader Boudih</b></a><br><sub>&#64;seuros</sub></td>
-<td align="right"><b>653</b></td>
+<td align="right"><b>654</b></td>
 <td align="right">521</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
@@ -916,19 +916,19 @@
 | 274 | [Boutzougarte walid](https://github.com/walidbtz7) <sub>&#64;walidbtz7</sub> | **126** | 92 | <sub>Morocco</sub> |
 | 275 | [Elmehdi SOUMMER](https://github.com/Strifee) <sub>&#64;Strifee</sub> | **126** | 38 | <sub>Casablanca, Morocco</sub> |
 | 276 | [Hicham Abadour](https://github.com/Apyhtml20) <sub>&#64;Apyhtml20</sub> | **126** | 15 | <sub>MOROCCO</sub> |
-| 277 | [IDRISSI Mohamed](https://github.com/midrissi) <sub>&#64;midrissi</sub> | **125** | 217 | <sub>Kénitra, morocco</sub> |
+| 277 | [IDRISSI Mohamed](https://github.com/midrissi) <sub>&#64;midrissi</sub> | **125** | 216 | <sub>Kénitra, morocco</sub> |
 | 278 | [Abdellah Abnoune](https://github.com/abdel2000-dply) <sub>&#64;abdel2000-dply</sub> | **125** | 46 | <sub>Morocco</sub> |
 | 279 | [FIRAR Ilyass](https://github.com/Ilyass-FIRAR) <sub>&#64;Ilyass-FIRAR</sub> | **125** | 20 | <sub>Morocco</sub> |
-| 280 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **124** | 76 | <sub>Casablanca, Morocco</sub> |
-| 281 | [Anas Ait Baani](https://github.com/0x9z) <sub>&#64;0x9z</sub> | **124** | 18 | <sub>Morocco</sub> |
+| 280 | [Anas Ait Baani](https://github.com/0x9z) <sub>&#64;0x9z</sub> | **125** | 18 | <sub>Morocco</sub> |
+| 281 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **124** | 76 | <sub>Casablanca, Morocco</sub> |
 | 282 | [Ahmed Jadani](https://github.com/0xPacman) <sub>&#64;0xPacman</sub> | **123** | 96 | <sub>Casablanca, Morocco</sub> |
 | 283 | [Oumayma Mazoz](https://github.com/omazoz) <sub>&#64;omazoz</sub> | **123** | 44 | <sub>MOROCCO</sub> |
 | 284 | [Mountassir](https://github.com/le-mountassir) <sub>&#64;le-mountassir</sub> | **123** | 31 | <sub>Morocco</sub> |
 | 285 | [usefchihab](https://github.com/usefJoseph) <sub>&#64;usefJoseph</sub> | **123** | 26 | <sub>Morocco</sub> |
 | 286 | [Wadie.](https://github.com/Wadie-ess) <sub>&#64;Wadie-ess</sub> | **123** | 10 | <sub>Casablanca, Morocco</sub> |
-| 287 | [Belgasim Outhmane](https://github.com/outhmanebelgasim) <sub>&#64;outhmanebelgasim</sub> | **123** | 9 | <sub>Morocco, Marrakesh</sub> |
-| 288 | [madagha](https://github.com/madaghaxx) <sub>&#64;madaghaxx</sub> | **122** | 42 | <sub>Oujda</sub> |
-| 289 | [Hajar Lamharchi](https://github.com/hajarLamharchi) <sub>&#64;hajarLamharchi</sub> | **122** | 26 | <sub>Morocco</sub> |
+| 287 | [madagha](https://github.com/madaghaxx) <sub>&#64;madaghaxx</sub> | **122** | 42 | <sub>Oujda</sub> |
+| 288 | [Hajar Lamharchi](https://github.com/hajarLamharchi) <sub>&#64;hajarLamharchi</sub> | **122** | 26 | <sub>Morocco</sub> |
+| 289 | [Belgasim Outhmane](https://github.com/outhmanebelgasim) <sub>&#64;outhmanebelgasim</sub> | **122** | 9 | <sub>Morocco, Marrakesh</sub> |
 | 290 | [KHADIJA ZRAQ](https://github.com/khadija-zraq) <sub>&#64;khadija-zraq</sub> | **122** | 3 | <sub>Tangier, Morocco</sub> |
 | 291 | [Mohamed El Bahja](https://github.com/melbahja) <sub>&#64;melbahja</sub> | **121** | 32 | <sub>Morocco</sub> |
 | 292 | [Ennaya Yassine](https://github.com/Ysen1903) <sub>&#64;Ysen1903</sub> | **121** | 24 | <sub>morocco</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 41 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 41 followers.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

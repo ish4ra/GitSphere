@@ -807,7 +807,7 @@
 | 173 | [Riyaaz Singh](https://github.com/Riyaazct) <sub>&#64;Riyaazct</sub> | **126** | 67 | <sub>Cape Town, South Africa</sub> |
 | 174 | [Pi](https://github.com/PiDelport) <sub>&#64;PiDelport</sub> | **125** | 214 | <sub>Cape Town, South Africa</sub> |
 | 175 | [Ross MacArthur](https://github.com/rossmacarthur) <sub>&#64;rossmacarthur</sub> | **125** | 67 | <sub>Cape Town, South Africa, Earth,…</sub> |
-| 176 | [Axulo Technologies (Axulo Inc.)](https://github.com/Axulo-Inc) <sub>&#64;Axulo-Inc</sub> | **124** | 30 | <sub>Johannesburg</sub> |
+| 176 | [Axulo Technologies (Axulo Inc.)](https://github.com/Axulo-Inc) <sub>&#64;Axulo-Inc</sub> | **125** | 30 | <sub>Johannesburg</sub> |
 | 177 | [Jason Smythe](https://github.com/JasoonS) <sub>&#64;JasoonS</sub> | **123** | 215 | <sub>Cape Town</sub> |
 | 178 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **123** | 163 | <sub>Cape Town, South Africa</sub> |
 | 179 | [Saul van der Walt](https://github.com/SaulDoesCode) <sub>&#64;SaulDoesCode</sub> | **123** | 67 | <sub>South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

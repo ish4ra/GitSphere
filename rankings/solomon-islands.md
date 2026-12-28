@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | <a href="./contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 29</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | <a href="./contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 28</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/h-a-s-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-a-s-k/clewd"><b>h-a-s-k/clewd</b></a></td>
 <td align="right"><b>128</b></td>
-<td align="right">1,176</td>
+<td align="right">1,175</td>
 <td>JavaScript</td>
 </tr>
 <tr>

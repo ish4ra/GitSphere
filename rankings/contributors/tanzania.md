@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;477k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;477k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
 
 </div>
 
@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/ronaldgosso"><img src="https://avatars.githubusercontent.com/u/72539731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronaldgosso"><b>Ronald Gosso</b></a><br><sub>&#64;ronaldgosso · 14 followers</sub></td>
+<td align="right"><b>1,719</b></td>
+<td align="right">1,395</td>
+<td align="right">233</td>
+<td align="right">7</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/dawillygene"><img src="https://avatars.githubusercontent.com/u/121281452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dawillygene"><b>Dawilly gene</b></a><br><sub>&#64;dawillygene · 30 followers</sub></td>
 <td align="right"><b>1,592</b></td>
 <td align="right">1,572</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/ronaldgosso"><img src="https://avatars.githubusercontent.com/u/72539731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronaldgosso"><b>Ronald Gosso</b></a><br><sub>&#64;ronaldgosso · 14 followers</sub></td>
-<td align="right"><b>1,454</b></td>
-<td align="right">1,195</td>
-<td align="right">170</td>
-<td align="right">7</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -948,8 +948,8 @@
 | 112 | [apox-rider](https://github.com/apox-rider) <sub>&#64;apox-rider</sub> | **516** | 506 | 0 | 0 | 0 |
 | 113 | [Shija](https://github.com/Shija-cmd) <sub>&#64;Shija-cmd</sub> | **512** | 507 | 0 | 0 | 0 |
 | 114 | [Dionis L Nasuwa](https://github.com/dionis36) <sub>&#64;dionis36</sub> | **510** | 498 | 2 | 0 | 0 |
-| 115 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **503** | 352 | 139 | 9 | 1 |
-| 116 | [Mussa Charles](https://github.com/mussacharles60) <sub>&#64;mussacharles60</sub> | **495** | 470 | 2 | 0 | 0 |
+| 115 | [Mussa Charles](https://github.com/mussacharles60) <sub>&#64;mussacharles60</sub> | **510** | 484 | 2 | 0 | 0 |
+| 116 | [neicore](https://github.com/neicore) <sub>&#64;neicore</sub> | **503** | 352 | 139 | 9 | 1 |
 | 117 | [kadeghe G Fue](https://github.com/kadefue) <sub>&#64;kadefue</sub> | **494** | 468 | 2 | 0 | 4 |
 | 118 | [danfordChris](https://github.com/danfordChris) <sub>&#64;danfordChris</sub> | **490** | 445 | 20 | 1 | 0 |
 | 119 | [Willykez](https://github.com/Willykez) <sub>&#64;Willykez</sub> | **486** | 457 | 1 | 0 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,393 discovered developers (1,093 awaiting measurement).
+- **Measured:** 1,300 of 2,392 discovered developers (1,092 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 47 of 145 in round 1.

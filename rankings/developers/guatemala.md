@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">89</td>
 <td><sub>Guatemala</sub></td>
 </tr>

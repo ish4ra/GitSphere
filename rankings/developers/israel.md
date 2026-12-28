@@ -828,14 +828,14 @@
 | 194 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **125** | 185 | <sub>Israel</sub> |
 | 195 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **125** | 85 | <sub>Israel</sub> |
 | 196 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **125** | 85 | <sub>Israel</sub> |
-| 197 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **125** | 24 | <sub>Israel</sub> |
-| 198 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **124** | 66 | <sub>Israel</sub> |
-| 199 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 35 | <sub>Israel</sub> |
-| 200 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **124** | 12 | <sub>israel</sub> |
-| 201 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **123** | 285 | <sub>Israel</sub> |
-| 202 | [Gilad Peleg](https://github.com/pgilad) <sub>&#64;pgilad</sub> | **123** | 106 | <sub>Tel Aviv, Israel</sub> |
-| 203 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 79 | <sub>Israel</sub> |
-| 204 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **123** | 46 | <sub>Israel</sub> |
+| 197 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **125** | 46 | <sub>Israel</sub> |
+| 198 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **125** | 25 | <sub>Israel</sub> |
+| 199 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **124** | 66 | <sub>Israel</sub> |
+| 200 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 35 | <sub>Israel</sub> |
+| 201 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **124** | 12 | <sub>israel</sub> |
+| 202 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **123** | 285 | <sub>Israel</sub> |
+| 203 | [Gilad Peleg](https://github.com/pgilad) <sub>&#64;pgilad</sub> | **123** | 106 | <sub>Tel Aviv, Israel</sub> |
+| 204 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 79 | <sub>Israel</sub> |
 | 205 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **123** | 8 | <sub>Tel Aviv, Israel</sub> |
 | 206 | [Shalev Arazi](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **122** | 128 | <sub>Israel</sub> |
 | 207 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
@@ -1377,7 +1377,7 @@
 | 727 | [Omer Weissbrod](https://github.com/omerwe) <sub>&#64;omerwe</sub> | **39** | 10 | <sub>Israel</sub> |
 | 728 | [Itai Gat](https://github.com/itaigat) <sub>&#64;itaigat</sub> | **39** | 9 | <sub>Tel Aviv, Israel</sub> |
 | 729 | [Yoav Voichek](https://github.com/voichek) <sub>&#64;voichek</sub> | **39** | 2 | <sub>Tel-Aviv, Israel</sub> |
-| 730 | [Ben Abulafia](https://github.com/bensynapse) <sub>&#64;bensynapse</sub> | **38** | 673 | <sub>Tel Aviv, Israel</sub> |
+| 730 | [Ben Abulafia](https://github.com/bensynapse) <sub>&#64;bensynapse</sub> | **38** | 695 | <sub>Tel Aviv, Israel</sub> |
 | 731 | [Roy Golan](https://github.com/rgolangh) <sub>&#64;rgolangh</sub> | **38** | 195 | <sub>Raanana, Israel</sub> |
 | 732 | [Mor Shemesh](https://github.com/morsh) <sub>&#64;morsh</sub> | **38** | 74 | <sub>Israel</sub> |
 | 733 | [Dor Lugasi-Gal](https://github.com/dorlugasigal) <sub>&#64;dorlugasigal</sub> | **38** | 71 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

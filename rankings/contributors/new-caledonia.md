@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/tom333"><img src="https://avatars.githubusercontent.com/u/132428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tom333"><b>tom333</b></a><br><sub>&#64;tom333 · 8 followers</sub></td>
-<td align="right"><b>1,573</b></td>
-<td align="right">1,515</td>
+<td align="right"><b>1,576</b></td>
+<td align="right">1,518</td>
 <td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/jchable"><img src="https://avatars.githubusercontent.com/u/10860719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jchable"><b>Julien CHABLE</b></a><br><sub>&#64;jchable · 11 followers</sub></td>
-<td align="right"><b>779</b></td>
-<td align="right">273</td>
-<td align="right">234</td>
+<td align="right"><b>806</b></td>
+<td align="right">296</td>
+<td align="right">237</td>
 <td align="right">12</td>
-<td align="right">247</td>
+<td align="right">248</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -984,7 +984,7 @@
 | 🥈 | [Berry-Mappemonde](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **650** | #2 |
 | 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **397** | #5 |
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **306** | #3 |
-| 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **234** | #7 |
+| 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **237** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #12 |
 | 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **108** | #11 |
 | 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **62** | #20 |
@@ -1018,7 +1018,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **418** | #1 |
 | 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **294** | #3 |
-| 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **247** | #7 |
+| 🥉 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **248** | #7 |
 | 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **152** | #5 |
 | 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **44** | #10 |
 | 6 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #19 |

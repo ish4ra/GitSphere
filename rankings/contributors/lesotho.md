@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/dev-penniel"><img src="https://avatars.githubusercontent.com/u/80741566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-penniel"><b>Penniel Mothae</b></a><br><sub>&#64;dev-penniel · 2 followers</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">246</td>
+<td align="right"><b>270</b></td>
+<td align="right">258</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

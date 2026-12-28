@@ -1167,10 +1167,10 @@
 | 517 | [Po-Ying Chen](https://github.com/poying) <sub>&#64;poying</sub> | **130** | 44 | <sub>Taipei, Taiwan</sub> |
 | 518 | [ChangZhuo Chen (陳昌倬)](https://github.com/czchen) <sub>&#64;czchen</sub> | **130** | 31 | <sub>Taipei</sub> |
 | 519 | [ChenYing Kuo (CY)](https://github.com/evshary) <sub>&#64;evshary</sub> | **129** | 142 | <sub>Taiwan</sub> |
-| 520 | [Dada878](https://github.com/dada878) <sub>&#64;dada878</sub> | **129** | 99 | <sub>Taiwan</sub> |
-| 521 | [Jeff Huang](https://github.com/s8321414) <sub>&#64;s8321414</sub> | **129** | 4 | <sub>Kaohsiung City, Taiwan</sub> |
-| 522 | [Wayne Chen](https://github.com/WeiWeiK) <sub>&#64;WeiWeiK</sub> | **129** | 2 | <sub>Taiwan</sub> |
-| 523 | [Gasol Wu](https://github.com/Gasol) <sub>&#64;Gasol</sub> | **128** | 213 | <sub>Taiwan</sub> |
+| 520 | [Jeff Huang](https://github.com/s8321414) <sub>&#64;s8321414</sub> | **129** | 4 | <sub>Kaohsiung City, Taiwan</sub> |
+| 521 | [Wayne Chen](https://github.com/WeiWeiK) <sub>&#64;WeiWeiK</sub> | **129** | 2 | <sub>Taiwan</sub> |
+| 522 | [Gasol Wu](https://github.com/Gasol) <sub>&#64;Gasol</sub> | **128** | 213 | <sub>Taiwan</sub> |
+| 523 | [Dada878](https://github.com/dada878) <sub>&#64;dada878</sub> | **128** | 99 | <sub>Taiwan</sub> |
 | 524 | [YiHungWONG](https://github.com/yihong1120) <sub>&#64;yihong1120</sub> | **128** | 84 | <sub>Hsinchu, Taiwan, ROC</sub> |
 | 525 | [Patrick Wang](https://github.com/patw0929) <sub>&#64;patw0929</sub> | **127** | 123 | <sub>Taipei, Taiwan</sub> |
 | 526 | [David Lu](https://github.com/davidyslu) <sub>&#64;davidyslu</sub> | **127** | 99 | <sub>Taipei City, Taiwan</sub> |
@@ -1181,21 +1181,21 @@
 | 531 | [Douglas Makey Mendez Molero](https://github.com/douglasmakey) <sub>&#64;douglasmakey</sub> | **126** | 113 | <sub>Taipei</sub> |
 | 532 | [Ice1187](https://github.com/Ice1187) <sub>&#64;Ice1187</sub> | **126** | 61 | <sub>Taiwan</sub> |
 | 533 | [Fyodor Y](https://github.com/fygrave) <sub>&#64;fygrave</sub> | **126** | 46 | <sub>Taiwan</sub> |
-| 534 | [SamHacker](https://github.com/510208) <sub>&#64;510208</sub> | **125** | 93 | <sub>Taichung, Taiwan</sub> |
-| 535 | [Daniel Tseng](https://github.com/kpman) <sub>&#64;kpman</sub> | **125** | 70 | <sub>Taiwan</sub> |
-| 536 | [Gao Dalie (高達烈)](https://github.com/GaoDalie) <sub>&#64;GaoDalie</sub> | **125** | 45 | <sub>taiwan</sub> |
-| 537 | [Tse-Ching Ho](https://github.com/tsechingho) <sub>&#64;tsechingho</sub> | **125** | 38 | <sub>Taipei, Taiwan</sub> |
-| 538 | [Mant0u](https://github.com/mant0u0) <sub>&#64;mant0u0</sub> | **125** | 13 | <sub>Taiwan, Kaohsiung</sub> |
+| 534 | [Mant0u](https://github.com/mant0u0) <sub>&#64;mant0u0</sub> | **126** | 13 | <sub>Taiwan, Kaohsiung</sub> |
+| 535 | [SamHacker](https://github.com/510208) <sub>&#64;510208</sub> | **125** | 93 | <sub>Taichung, Taiwan</sub> |
+| 536 | [Daniel Tseng](https://github.com/kpman) <sub>&#64;kpman</sub> | **125** | 70 | <sub>Taiwan</sub> |
+| 537 | [Gao Dalie (高達烈)](https://github.com/GaoDalie) <sub>&#64;GaoDalie</sub> | **125** | 45 | <sub>taiwan</sub> |
+| 538 | [Tse-Ching Ho](https://github.com/tsechingho) <sub>&#64;tsechingho</sub> | **125** | 38 | <sub>Taipei, Taiwan</sub> |
 | 539 | [David Ko](https://github.com/innobead) <sub>&#64;innobead</sub> | **125** | 9 | <sub>Taiwan</sub> |
 | 540 | [Wang Pin Shih](https://github.com/wpsteak) <sub>&#64;wpsteak</sub> | **124** | 156 | <sub>Taipei, Taiwan</sub> |
 | 541 | [David Peng](https://github.com/DanSnow) <sub>&#64;DanSnow</sub> | **124** | 137 | <sub>Taiwan</sub> |
-| 542 | [CSY54](https://github.com/CSY54) <sub>&#64;CSY54</sub> | **124** | 18 | <sub>Taiwan</sub> |
-| 543 | [劉育維 Simon Liu](https://github.com/LiuYuWei) <sub>&#64;LiuYuWei</sub> | **123** | 143 | <sub>Taiwan</sub> |
-| 544 | [JayChung](https://github.com/xJkit) <sub>&#64;xJkit</sub> | **123** | 129 | <sub>Taipei, Taiwan.</sub> |
-| 545 | [Amo Wu](https://github.com/amowu) <sub>&#64;amowu</sub> | **123** | 103 | <sub>Taipei, Taiwan</sub> |
-| 546 | [Bruno Antinomio](https://github.com/Mosoc) <sub>&#64;Mosoc</sub> | **122** | 202 | <sub>Taiwan</sub> |
-| 547 | [Clyde Huang (黃漢軒)](https://github.com/c1ydehhx) <sub>&#64;c1ydehhx</sub> | **122** | 91 | <sub>Taiwan, Hsinchu</sub> |
-| 548 | [ChenYuHsu](https://github.com/ChenYuHsu413) <sub>&#64;ChenYuHsu413</sub> | **122** | 34 | <sub>Taichung, Taiwan</sub> |
+| 542 | [ChenYuHsu](https://github.com/ChenYuHsu413) <sub>&#64;ChenYuHsu413</sub> | **124** | 34 | <sub>Taichung, Taiwan</sub> |
+| 543 | [CSY54](https://github.com/CSY54) <sub>&#64;CSY54</sub> | **124** | 18 | <sub>Taiwan</sub> |
+| 544 | [劉育維 Simon Liu](https://github.com/LiuYuWei) <sub>&#64;LiuYuWei</sub> | **123** | 141 | <sub>Taiwan</sub> |
+| 545 | [JayChung](https://github.com/xJkit) <sub>&#64;xJkit</sub> | **123** | 129 | <sub>Taipei, Taiwan.</sub> |
+| 546 | [Amo Wu](https://github.com/amowu) <sub>&#64;amowu</sub> | **123** | 103 | <sub>Taipei, Taiwan</sub> |
+| 547 | [Bruno Antinomio](https://github.com/Mosoc) <sub>&#64;Mosoc</sub> | **122** | 202 | <sub>Taiwan</sub> |
+| 548 | [Clyde Huang (黃漢軒)](https://github.com/c1ydehhx) <sub>&#64;c1ydehhx</sub> | **122** | 91 | <sub>Taiwan, Hsinchu</sub> |
 | 549 | [Victor Huang](https://github.com/victoresque) <sub>&#64;victoresque</sub> | **122** | 18 | <sub>Taipei, Taiwan</sub> |
 | 550 | [Maojui](https://github.com/maojui) <sub>&#64;maojui</sub> | **122** | 15 | <sub>Taiwan</sub> |
 | 551 | [AllenK (kwyshell)](https://github.com/allenk) <sub>&#64;allenk</sub> | **121** | 1,527 | <sub>Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

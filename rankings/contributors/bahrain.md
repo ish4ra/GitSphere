@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>726</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;95k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>726</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;95k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -332,15 +332,6 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/fatima-ali97"><img src="https://avatars.githubusercontent.com/u/144288747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatima-ali97"><b>Fatima</b></a><br><sub>&#64;fatima-ali97 · 11 followers</sub></td>
-<td align="right"><b>583</b></td>
-<td align="right">491</td>
-<td align="right">77</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/zahraa-hubail"><img src="https://avatars.githubusercontent.com/u/246467966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahraa-hubail"><b>Zahraa</b></a><br><sub>&#64;zahraa-hubail · 7 followers</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">473</td>
@@ -349,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/almoamendev"><img src="https://avatars.githubusercontent.com/u/14903668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almoamendev"><b>Murtadha (Hussain) Almomen</b></a><br><sub>&#64;almoamendev · 6 followers</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">554</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/falansari"><img src="https://avatars.githubusercontent.com/u/16529150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falansari"><b>Fatima Alansari</b></a><br><sub>&#64;falansari · 4 followers</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">363</td>
@@ -367,7 +358,7 @@
 <td align="right">88</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Mrymhussain"><img src="https://avatars.githubusercontent.com/u/182623027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrymhussain"><b>Maryam Al-Qassab</b></a><br><sub>&#64;Mrymhussain · 2 followers</sub></td>
 <td align="right"><b>538</b></td>
 <td align="right">475</td>
@@ -376,11 +367,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Sayed-2003"><img src="https://avatars.githubusercontent.com/u/180191257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sayed-2003"><b>sayed baqer</b></a><br><sub>&#64;Sayed-2003 · 1 followers</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">421</td>
 <td align="right">44</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/fatima-ali97"><img src="https://avatars.githubusercontent.com/u/144288747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatima-ali97"><b>Fatima</b></a><br><sub>&#64;fatima-ali97 · 11 followers</sub></td>
+<td align="right"><b>496</b></td>
+<td align="right">419</td>
+<td align="right">63</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1607,7 +1607,7 @@
 | 🥇 | [Ahmed](https://github.com/FnrDev) <sub>&#64;FnrDev</sub> | **64** | #29 |
 | 🥈 | [Mitterand](https://github.com/babamottos-bit) <sub>&#64;babamottos-bit</sub> | **54** | #135 |
 | 🥉 | [Ahmed Tarek](https://github.com/ctarek2015-wq) <sub>&#64;ctarek2015-wq</sub> | **21** | #13 |
-| 4 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **18** | #38 |
+| 4 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **18** | #37 |
 | 5 | [r3](https://github.com/Rohin333) <sub>&#64;Rohin333</sub> | **18** | #280 |
 | 6 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **16** | #17 |
 | 7 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **11** | #9 |
@@ -1626,7 +1626,7 @@
 | 🥈 | [Khalil Khunji](https://github.com/KhalilKhunji) <sub>&#64;KhalilKhunji</sub> | **328** | #56 |
 | 🥉 | [Ahmed Alsaffaf](https://github.com/A-Alsaffaf) <sub>&#64;A-Alsaffaf</sub> | **167** | #28 |
 | 4 | [Muhammad Abubakar](https://github.com/Abubakarstu) <sub>&#64;Abubakarstu</sub> | **90** | #64 |
-| 5 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **88** | #38 |
+| 5 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **88** | #37 |
 | 6 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **56** | #8 |
 | 7 | [Salman Murtaza](https://github.com/SalmanMurtazaMinhas) <sub>&#64;SalmanMurtazaMinhas</sub> | **51** | #140 |
 | 8 | [Hajar Aljafen](https://github.com/Haaljafen) <sub>&#64;Haaljafen</sub> | **46** | #44 |

@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/beeduq"><img src="https://avatars.githubusercontent.com/u/142745282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeduq"><b>beeduq (Abel Olsen)</b></a><br><sub>&#64;beeduq · 2 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">222</td>
+<td align="right"><b>229</b></td>
+<td align="right">226</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

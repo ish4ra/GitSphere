@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/mbrksntrk"><img src="https://avatars.githubusercontent.com/u/32896514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrksntrk"><b>M Burak Şentürk</b></a><br><sub>&#64;mbrksntrk</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">27</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;863 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;882 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EH.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/suzuya1331"><img src="https://avatars.githubusercontent.com/u/60817875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzuya1331"><b>Hassan mansour</b></a><br><sub>&#64;suzuya1331 · 30 followers</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">149</td>
+<td align="right"><b>212</b></td>
+<td align="right">168</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">10</td>

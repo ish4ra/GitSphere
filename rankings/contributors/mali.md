@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dioman-Keita"><b>Dioman Keïta</b></a><br><sub>&#64;Dioman-Keita · 22 followers</sub></td>
-<td align="right"><b>1,524</b></td>
-<td align="right">1,129</td>
-<td align="right">275</td>
+<td align="right"><b>1,501</b></td>
+<td align="right">1,108</td>
+<td align="right">273</td>
 <td align="right">20</td>
 <td align="right">46</td>
 </tr>
@@ -1229,7 +1229,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **275** | #3 |
+| 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **273** | #3 |
 | 🥈 | [Professor Issa Minta](https://github.com/Professor-minta) <sub>&#64;Professor-minta</sub> | **148** | #11 |
 | 🥉 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **99** | #4 |
 | 4 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **72** | #21 |

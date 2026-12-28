@@ -874,13 +874,13 @@
 | 240 | [. 𝚖𝚊𝚌](https://github.com/BigM4Cc) <sub>&#64;BigM4Cc</sub> | **127** | 4 | <sub>tadc area / cav</sub> |
 | 241 | [Yaoispit](https://github.com/KillienYSerman) <sub>&#64;KillienYSerman</sub> | **127** | 2 | <sub>Philippines</sub> |
 | 242 | [Lloric Mayuga Garcia](https://github.com/lloricode) <sub>&#64;lloricode</sub> | **126** | 125 | <sub>Philippines</sub> |
-| 243 | [RhonzKieee](https://github.com/darknecrocities) <sub>&#64;darknecrocities</sub> | **125** | 232 | <sub>Philippines</sub> |
-| 244 | [Arnold R. Paghunasan](https://github.com/arnoldpaghunasan00-beep) <sub>&#64;arnoldpaghunasan00-beep</sub> | **125** | 14 | <sub>Kalibo, Aklan, Philippines</sub> |
+| 243 | [Arnold R. Paghunasan](https://github.com/arnoldpaghunasan00-beep) <sub>&#64;arnoldpaghunasan00-beep</sub> | **126** | 14 | <sub>Kalibo, Aklan, Philippines</sub> |
+| 244 | [RhonzKieee](https://github.com/darknecrocities) <sub>&#64;darknecrocities</sub> | **125** | 232 | <sub>Philippines</sub> |
 | 245 | [Frouen M. Medina Jr.](https://github.com/WenDEVLIFE) <sub>&#64;WenDEVLIFE</sub> | **124** | 149 | <sub>Davao City, Philippines</sub> |
-| 246 | [Rhalp Darren Cabrera](https://github.com/rhalp10) <sub>&#64;rhalp10</sub> | **123** | 97 | <sub>Province of Cavite Trece Martir…</sub> |
-| 247 | [Benjie Jiao](https://github.com/benjiao) <sub>&#64;benjiao</sub> | **123** | 81 | <sub>Philippines</sub> |
-| 248 | [MrValdez](https://github.com/MrValdez) <sub>&#64;MrValdez</sub> | **123** | 75 | <sub>Philippines</sub> |
-| 249 | [Wency Gellica Casiño](https://github.com/wency01x) <sub>&#64;wency01x</sub> | **123** | 20 | <sub>CDO, Philippines</sub> |
+| 246 | [Wency Gellica Casiño](https://github.com/wency01x) <sub>&#64;wency01x</sub> | **124** | 20 | <sub>CDO, Philippines</sub> |
+| 247 | [Rhalp Darren Cabrera](https://github.com/rhalp10) <sub>&#64;rhalp10</sub> | **123** | 97 | <sub>Province of Cavite Trece Martir…</sub> |
+| 248 | [Benjie Jiao](https://github.com/benjiao) <sub>&#64;benjiao</sub> | **123** | 81 | <sub>Philippines</sub> |
+| 249 | [MrValdez](https://github.com/MrValdez) <sub>&#64;MrValdez</sub> | **123** | 75 | <sub>Philippines</sub> |
 | 250 | [Doji Creates](https://github.com/dojicreates) <sub>&#64;dojicreates</sub> | **123** | 4 | <sub>Philippines</sub> |
 
 </details>
@@ -992,11 +992,11 @@
 | 350 | [Evan Aromin](https://github.com/avendael) <sub>&#64;avendael</sub> | **93** | 30 | <sub>Philippines</sub> |
 | 351 | [Reena Roy](https://github.com/reenaroy012016) <sub>&#64;reenaroy012016</sub> | **93** | 8 | <sub>Philippines</sub> |
 | 352 | [Liora](https://github.com/jasonbunod-oss) <sub>&#64;jasonbunod-oss</sub> | **93** | 6 | <sub>Mindanao, Philippines</sub> |
-| 353 | [Marlon](https://github.com/lonmarsDev) <sub>&#64;lonmarsDev</sub> | **92** | 37 | <sub>Philippines</sub> |
-| 354 | [Val Mandantes](https://github.com/veez21) <sub>&#64;veez21</sub> | **92** | 35 | <sub>Somewhere in the Philippines</sub> |
-| 355 | [Cₕᵢ // ꒰ঌ( •ө• )໒꒱](https://github.com/hachitupperwaresS) <sub>&#64;hachitupperwaresS</sub> | **92** | 1 | <sub>Philippines</sub> |
-| 356 | [pauldavid23](https://github.com/pauldavid23) <sub>&#64;pauldavid23</sub> | **91** | 131 | <sub>Philippines</sub> |
-| 357 | [Karlo Espiritu](https://github.com/karloespiritu) <sub>&#64;karloespiritu</sub> | **91** | 80 | <sub>Manila, Philippines</sub> |
+| 353 | [Karlo Espiritu](https://github.com/karloespiritu) <sub>&#64;karloespiritu</sub> | **92** | 80 | <sub>Manila, Philippines</sub> |
+| 354 | [Marlon](https://github.com/lonmarsDev) <sub>&#64;lonmarsDev</sub> | **92** | 37 | <sub>Philippines</sub> |
+| 355 | [Val Mandantes](https://github.com/veez21) <sub>&#64;veez21</sub> | **92** | 35 | <sub>Somewhere in the Philippines</sub> |
+| 356 | [Cₕᵢ // ꒰ঌ( •ө• )໒꒱](https://github.com/hachitupperwaresS) <sub>&#64;hachitupperwaresS</sub> | **92** | 1 | <sub>Philippines</sub> |
+| 357 | [pauldavid23](https://github.com/pauldavid23) <sub>&#64;pauldavid23</sub> | **91** | 131 | <sub>Philippines</sub> |
 | 358 | [Kadeh](https://github.com/kadehna) <sub>&#64;kadehna</sub> | **91** | 0 | <sub>Philippines</sub> |
 | 359 | [DragunDev](https://github.com/DragunWF) <sub>&#64;DragunWF</sub> | **90** | 81 | <sub>Philippines</sub> |
 | 360 | [Mario Inguito](https://github.com/riomar0001) <sub>&#64;riomar0001</sub> | **90** | 46 | <sub>Davao City Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;406k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;406k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
 
 </div>
 
@@ -1442,14 +1442,14 @@
 | 590 | [Shema Collins](https://github.com/shetou07) <sub>&#64;shetou07</sub> | **122** | 105 | 3 | 0 | 0 |
 | 591 | [Shadrach Jimice Jr](https://github.com/SHA-DRACH) <sub>&#64;SHA-DRACH</sub> | **122** | 105 | 1 | 0 | 0 |
 | 592 | [Josephine Duba Kanu](https://github.com/DubaKanu) <sub>&#64;DubaKanu</sub> | **121** | 112 | 0 | 0 | 0 |
-| 593 | [Eric Maniraguha](https://github.com/ericmaniraguha) <sub>&#64;ericmaniraguha</sub> | **121** | 91 | 16 | 0 | 0 |
-| 594 | [Vincent DUSHIME](https://github.com/Vincidax) <sub>&#64;Vincidax</sub> | **120** | 114 | 0 | 0 | 0 |
-| 595 | [MUHIMPUNDU Anne](https://github.com/muhimpunduanne) <sub>&#64;muhimpunduanne</sub> | **120** | 108 | 2 | 0 | 0 |
-| 596 | [NIZEYIMANA Jean de Dieu](https://github.com/Jadoiconic) <sub>&#64;Jadoiconic</sub> | **120** | 104 | 13 | 0 | 0 |
-| 597 | [Grace Lungu](https://github.com/gracelungu) <sub>&#64;gracelungu</sub> | **120** | 79 | 31 | 0 | 0 |
-| 598 | [Placide IRANDORA](https://github.com/placideirandora) <sub>&#64;placideirandora</sub> | **119** | 118 | 0 | 0 | 0 |
-| 599 | [Joshua Akintemi](https://github.com/Joshjayboy) <sub>&#64;Joshjayboy</sub> | **119** | 115 | 3 | 0 | 0 |
-| 600 | [MPATSWENIMANA J D&#39;amour](https://github.com/JDamour) <sub>&#64;JDamour</sub> | **119** | 105 | 1 | 0 | 0 |
+| 593 | [MPATSWENIMANA J D&#39;amour](https://github.com/JDamour) <sub>&#64;JDamour</sub> | **121** | 106 | 1 | 0 | 0 |
+| 594 | [Eric Maniraguha](https://github.com/ericmaniraguha) <sub>&#64;ericmaniraguha</sub> | **121** | 91 | 16 | 0 | 0 |
+| 595 | [Vincent DUSHIME](https://github.com/Vincidax) <sub>&#64;Vincidax</sub> | **120** | 114 | 0 | 0 | 0 |
+| 596 | [MUHIMPUNDU Anne](https://github.com/muhimpunduanne) <sub>&#64;muhimpunduanne</sub> | **120** | 108 | 2 | 0 | 0 |
+| 597 | [NIZEYIMANA Jean de Dieu](https://github.com/Jadoiconic) <sub>&#64;Jadoiconic</sub> | **120** | 104 | 13 | 0 | 0 |
+| 598 | [Grace Lungu](https://github.com/gracelungu) <sub>&#64;gracelungu</sub> | **120** | 79 | 31 | 0 | 0 |
+| 599 | [Placide IRANDORA](https://github.com/placideirandora) <sub>&#64;placideirandora</sub> | **119** | 118 | 0 | 0 | 0 |
+| 600 | [Joshua Akintemi](https://github.com/Joshjayboy) <sub>&#64;Joshjayboy</sub> | **119** | 115 | 3 | 0 | 0 |
 | 601 | [ITANGISHATSE Musa](https://github.com/musa11it) <sub>&#64;musa11it</sub> | **119** | 90 | 8 | 0 | 2 |
 | 602 | [Erioluwa](https://github.com/ema-love) <sub>&#64;ema-love</sub> | **118** | 88 | 6 | 0 | 0 |
 | 603 | [Mugisha chrispin](https://github.com/Mchiir) <sub>&#64;Mchiir</sub> | **117** | 100 | 0 | 0 | 4 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,355 of 2,381 discovered developers (1,026 awaiting measurement).
+- **Measured:** 1,357 of 2,381 discovered developers (1,024 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.

@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">55</td>
 <td><sub>Lithuania</sub></td>
 </tr>
@@ -795,7 +795,7 @@
 | 161 | [Dmitry Maganov](https://github.com/vonagam) <sub>&#64;vonagam</sub> | **49** | 78 | <sub>Vilnius, Lithuania</sub> |
 | 162 | [Tomas Vanagas](https://github.com/tomasvanagas) <sub>&#64;tomasvanagas</sub> | **49** | 17 | <sub>Lithuania, Kaunas</sub> |
 | 163 | [Agnius](https://github.com/AgniusBartninkas) <sub>&#64;AgniusBartninkas</sub> | **49** | 4 | <sub>Lithuania</sub> |
-| 164 | [Xianpeng Shen](https://github.com/shenxianpeng) <sub>&#64;shenxianpeng</sub> | **48** | 210 | <sub>Lithuania</sub> |
+| 164 | [Xianpeng Shen](https://github.com/shenxianpeng) <sub>&#64;shenxianpeng</sub> | **48** | 215 | <sub>Lithuania</sub> |
 | 165 | [Raimondas Rimkevičius](https://github.com/MekDrop) <sub>&#64;MekDrop</sub> | **48** | 36 | <sub>Vilnius, Lithuania</sub> |
 | 166 | [Pavel Trostianko](https://github.com/rengetsu) <sub>&#64;rengetsu</sub> | **48** | 25 | <sub>Vilnius, Lithuania</sub> |
 | 167 | [Titas Gailius](https://github.com/TitasGailius) <sub>&#64;TitasGailius</sub> | **48** | 20 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 26 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/boring-dragon"><img src="https://avatars.githubusercontent.com/u/28459081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boring-dragon"><b>Boring Dragon</b></a><br><sub>&#64;boring-dragon</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">114</td>
 <td><sub>Maldives</sub></td>
 </tr>

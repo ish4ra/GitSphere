@@ -957,7 +957,7 @@
 | 315 | [Ramón Sesma](https://github.com/ramonsesma) <sub>&#64;ramonsesma</sub> | **128** | 38 | <sub>Puebla, Mexico</sub> |
 | 316 | [Alejandro Mendoza](https://github.com/Rust-Monster) <sub>&#64;Rust-Monster</sub> | **128** | 4 | <sub>Mexico</sub> |
 | 317 | [Luis Fernando Cázares Bulbarela](https://github.com/CazaresLuis) <sub>&#64;CazaresLuis</sub> | **128** | 2 | <sub>Ciudad de México</sub> |
-| 318 | [Josué Acevedo (Neomatrix)](https://github.com/neomatrixcode) <sub>&#64;neomatrixcode</sub> | **127** | 418 | <sub>Oaxaca, Mexico</sub> |
+| 318 | [Josué Acevedo (Neomatrix)](https://github.com/neomatrixcode) <sub>&#64;neomatrixcode</sub> | **127** | 419 | <sub>Oaxaca, Mexico</sub> |
 | 319 | [Rubén Medellín](https://github.com/chubas) <sub>&#64;chubas</sub> | **127** | 66 | <sub>México</sub> |
 | 320 | [Carlos Hasbun](https://github.com/josecaos) <sub>&#64;josecaos</sub> | **127** | 46 | <sub>CDMX</sub> |
 | 321 | [Fabián Heredia Montiel](https://github.com/fabianhjr) <sub>&#64;fabianhjr</sub> | **127** | 31 | <sub>Mexico City, Mexico</sub> |
@@ -965,18 +965,18 @@
 | 323 | [Diego De la Fuente Prats](https://github.com/Delafupra) <sub>&#64;Delafupra</sub> | **127** | 23 | <sub>México</sub> |
 | 324 | [Mario &quot;Ninho&quot; Hernández](https://github.com/ninhoProgrammer) <sub>&#64;ninhoProgrammer</sub> | **127** | 16 | <sub>San Luis Potosí, México</sub> |
 | 325 | [Marco Robles](https://github.com/mroblesdev) <sub>&#64;mroblesdev</sub> | **126** | 47 | <sub>México</sub> |
-| 326 | [Shadow](https://github.com/ShadowOne333) <sub>&#64;ShadowOne333</sub> | **126** | 27 | <sub>Mexico</sub> |
+| 326 | [Shadow](https://github.com/ShadowOne333) <sub>&#64;ShadowOne333</sub> | **126** | 28 | <sub>Mexico</sub> |
 | 327 | [Daniel Crespo](https://github.com/danCrespo) <sub>&#64;danCrespo</sub> | **126** | 4 | <sub>Mexico</sub> |
 | 328 | [Brandon G. Neri](https://github.com/arcanite24) <sub>&#64;arcanite24</sub> | **125** | 85 | <sub>CDMX</sub> |
 | 329 | [César Salazar](https://github.com/cesarsalazar) <sub>&#64;cesarsalazar</sub> | **125** | 39 | <sub>Mexico City</sub> |
 | 330 | [Carlos Ordonez](https://github.com/softwarechido) <sub>&#64;softwarechido</sub> | **125** | 24 | <sub>Mexico</sub> |
 | 331 | [Jorge Chávez](https://github.com/kubos777) <sub>&#64;kubos777</sub> | **124** | 58 | <sub>MÉXICO, CDMX</sub> |
 | 332 | [rakion99](https://github.com/rakion99) <sub>&#64;rakion99</sub> | **124** | 16 | <sub>Mexico</sub> |
-| 333 | [Ray Parra](https://github.com/RayParra) <sub>&#64;RayParra</sub> | **123** | 8 | <sub>Mexico</sub> |
-| 334 | [Segasi](https://github.com/segasi) <sub>&#64;segasi</sub> | **122** | 40 | <sub>Ciudad de México</sub> |
-| 335 | [RicardoCorderoR](https://github.com/CorderoRicardo) <sub>&#64;CorderoRicardo</sub> | **122** | 19 | <sub>Puebla, México.</sub> |
-| 336 | [Gibran Fuentes-Pineda](https://github.com/gibranfp) <sub>&#64;gibranfp</sub> | **122** | 16 | <sub>Mexico City, Mexico</sub> |
-| 337 | [Guillermo A. Amaral](https://github.com/gamaral) <sub>&#64;gamaral</sub> | **122** | 15 | <sub>Tijuana, MX</sub> |
+| 333 | [Guillermo A. Amaral](https://github.com/gamaral) <sub>&#64;gamaral</sub> | **123** | 15 | <sub>Tijuana, MX</sub> |
+| 334 | [Ray Parra](https://github.com/RayParra) <sub>&#64;RayParra</sub> | **123** | 8 | <sub>Mexico</sub> |
+| 335 | [Segasi](https://github.com/segasi) <sub>&#64;segasi</sub> | **122** | 40 | <sub>Ciudad de México</sub> |
+| 336 | [RicardoCorderoR](https://github.com/CorderoRicardo) <sub>&#64;CorderoRicardo</sub> | **122** | 19 | <sub>Puebla, México.</sub> |
+| 337 | [Gibran Fuentes-Pineda](https://github.com/gibranfp) <sub>&#64;gibranfp</sub> | **122** | 16 | <sub>Mexico City, Mexico</sub> |
 | 338 | [Jesse Heaslip](https://github.com/funador) <sub>&#64;funador</sub> | **122** | 10 | <sub>San Miguel de Allende, Mexico</sub> |
 | 339 | [Noe Nieto](https://github.com/misaelnieto) <sub>&#64;misaelnieto</sub> | **121** | 145 | <sub>México</sub> |
 | 340 | [Fernando Mendoza R.](https://github.com/fmendozaro) <sub>&#64;fmendozaro</sub> | **121** | 97 | <sub>Mexico City</sub> |

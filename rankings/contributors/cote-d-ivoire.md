@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;122k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;122k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CI.json">JSON</a>
 
 </div>
 
@@ -818,19 +818,19 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Tiemsky"><img src="https://avatars.githubusercontent.com/u/42318635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiemsky"><b>Tiemsky</b></a><br><sub>&#64;Tiemsky · 0 followers</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">294</td>
-<td align="right">19</td>
+<td><a href="https://github.com/Ange-Pascal"><img src="https://avatars.githubusercontent.com/u/105104189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ange-Pascal"><b>Ange-Pascal</b></a><br><sub>&#64;Ange-Pascal · 0 followers</sub></td>
+<td align="right"><b>327</b></td>
+<td align="right">281</td>
+<td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Ange-Pascal"><img src="https://avatars.githubusercontent.com/u/105104189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ange-Pascal"><b>Ange-Pascal</b></a><br><sub>&#64;Ange-Pascal · 0 followers</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">281</td>
-<td align="right">37</td>
+<td><a href="https://github.com/Tiemsky"><img src="https://avatars.githubusercontent.com/u/42318635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiemsky"><b>Tiemsky</b></a><br><sub>&#64;Tiemsky · 0 followers</sub></td>
+<td align="right"><b>323</b></td>
+<td align="right">294</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1068,9 +1068,9 @@
 | 232 | [Diallo Soumaila](https://github.com/soumcode) <sub>&#64;soumcode</sub> | **111** | 91 | 3 | 0 | 0 |
 | 233 | [Vianney Aka](https://github.com/vianney-aka) <sub>&#64;vianney-aka</sub> | **110** | 105 | 3 | 0 | 0 |
 | 234 | [Grimaël](https://github.com/grimael) <sub>&#64;grimael</sub> | **110** | 96 | 4 | 0 | 0 |
-| 235 | [JEAN STEPHANE ELIEL](https://github.com/JeanStephDev) <sub>&#64;JeanStephDev</sub> | **108** | 102 | 2 | 0 | 0 |
-| 236 | [Kone Issa](https://github.com/kone-issa) <sub>&#64;kone-issa</sub> | **108** | 91 | 6 | 1 | 2 |
-| 237 | [bigdahaut](https://github.com/bigdahaut) <sub>&#64;bigdahaut</sub> | **108** | 27 | 0 | 0 | 0 |
+| 235 | [bigdahaut](https://github.com/bigdahaut) <sub>&#64;bigdahaut</sub> | **109** | 27 | 0 | 0 | 0 |
+| 236 | [JEAN STEPHANE ELIEL](https://github.com/JeanStephDev) <sub>&#64;JeanStephDev</sub> | **108** | 102 | 2 | 0 | 0 |
+| 237 | [Kone Issa](https://github.com/kone-issa) <sub>&#64;kone-issa</sub> | **108** | 91 | 6 | 1 | 2 |
 | 238 | [Amadou Coulibaly](https://github.com/amadoucodeur) <sub>&#64;amadoucodeur</sub> | **107** | 103 | 0 | 0 | 0 |
 | 239 | [Symplice Boni](https://github.com/Sympol) <sub>&#64;Sympol</sub> | **107** | 98 | 5 | 0 | 0 |
 | 240 | [Le Naziréen de la Tech](https://github.com/JrGenius) <sub>&#64;JrGenius</sub> | **106** | 101 | 2 | 0 | 0 |
@@ -1433,17 +1433,17 @@
 | 581 | [Alexandre DAGO](https://github.com/Ddago123) <sub>&#64;Ddago123</sub> | **24** | 19 | 0 | 0 | 0 |
 | 582 | [TRAORE Khadidia Mahamane](https://github.com/khadidiamahamane) <sub>&#64;khadidiamahamane</sub> | **24** | 16 | 0 | 0 | 0 |
 | 583 | [OUATTARA ABOU](https://github.com/ouattara-abou-web) <sub>&#64;ouattara-abou-web</sub> | **24** | 16 | 0 | 0 | 0 |
-| 584 | [Sidibé Djakaridja](https://github.com/SidibeDjakaridja) <sub>&#64;SidibeDjakaridja</sub> | **24** | 10 | 0 | 0 | 0 |
-| 585 | [TRO OPONG EBENEZER JEAN CEDRIC](https://github.com/tro-jean-cedric) <sub>&#64;tro-jean-cedric</sub> | **24** | 4 | 2 | 0 | 5 |
-| 586 | [Dannick Edoukou](https://github.com/dannick-edoukou) <sub>&#64;dannick-edoukou</sub> | **23** | 20 | 0 | 0 | 0 |
-| 587 | [Kouadio Felix](https://github.com/felixcoder08) <sub>&#64;felixcoder08</sub> | **23** | 20 | 0 | 0 | 0 |
-| 588 | [TOURE Dibonan Anicet](https://github.com/dibonan) <sub>&#64;dibonan</sub> | **23** | 18 | 2 | 0 | 0 |
-| 589 | [KONE N&#39;GAZANA MOAHAMED](https://github.com/NgazanaMohamedKONE) <sub>&#64;NgazanaMohamedKONE</sub> | **23** | 18 | 1 | 0 | 0 |
-| 590 | [Abdel Kouyate](https://github.com/Djony225) <sub>&#64;Djony225</sub> | **23** | 17 | 0 | 0 | 0 |
-| 591 | [Fabrice Dosso](https://github.com/fabricedosso-sketch) <sub>&#64;fabricedosso-sketch</sub> | **23** | 16 | 0 | 0 | 0 |
-| 592 | [K.Gauthier kader wilfried](https://github.com/Gauthier7312) <sub>&#64;Gauthier7312</sub> | **23** | 15 | 1 | 0 | 0 |
-| 593 | [AMIAN ATTOBRA JEAN CHARLY](https://github.com/Chaarly15) <sub>&#64;Chaarly15</sub> | **23** | 14 | 3 | 0 | 0 |
-| 594 | [Emmanuel Kouame](https://github.com/emmanuelkouame1321) <sub>&#64;emmanuelkouame1321</sub> | **23** | 14 | 0 | 0 | 0 |
+| 584 | [TRO OPONG EBENEZER JEAN CEDRIC](https://github.com/tro-jean-cedric) <sub>&#64;tro-jean-cedric</sub> | **24** | 4 | 2 | 0 | 5 |
+| 585 | [Dannick Edoukou](https://github.com/dannick-edoukou) <sub>&#64;dannick-edoukou</sub> | **23** | 20 | 0 | 0 | 0 |
+| 586 | [Kouadio Felix](https://github.com/felixcoder08) <sub>&#64;felixcoder08</sub> | **23** | 20 | 0 | 0 | 0 |
+| 587 | [TOURE Dibonan Anicet](https://github.com/dibonan) <sub>&#64;dibonan</sub> | **23** | 18 | 2 | 0 | 0 |
+| 588 | [KONE N&#39;GAZANA MOAHAMED](https://github.com/NgazanaMohamedKONE) <sub>&#64;NgazanaMohamedKONE</sub> | **23** | 18 | 1 | 0 | 0 |
+| 589 | [Abdel Kouyate](https://github.com/Djony225) <sub>&#64;Djony225</sub> | **23** | 17 | 0 | 0 | 0 |
+| 590 | [Fabrice Dosso](https://github.com/fabricedosso-sketch) <sub>&#64;fabricedosso-sketch</sub> | **23** | 16 | 0 | 0 | 0 |
+| 591 | [K.Gauthier kader wilfried](https://github.com/Gauthier7312) <sub>&#64;Gauthier7312</sub> | **23** | 15 | 1 | 0 | 0 |
+| 592 | [AMIAN ATTOBRA JEAN CHARLY](https://github.com/Chaarly15) <sub>&#64;Chaarly15</sub> | **23** | 14 | 3 | 0 | 0 |
+| 593 | [Emmanuel Kouame](https://github.com/emmanuelkouame1321) <sub>&#64;emmanuelkouame1321</sub> | **23** | 14 | 0 | 0 | 0 |
+| 594 | [Sidibé Djakaridja](https://github.com/SidibeDjakaridja) <sub>&#64;SidibeDjakaridja</sub> | **23** | 10 | 0 | 0 | 0 |
 | 595 | [Expedit ALAGBE](https://github.com/esacodebj) <sub>&#64;esacodebj</sub> | **22** | 20 | 0 | 0 | 0 |
 | 596 | [MAËL YAO](https://github.com/Mael-Yao03) <sub>&#64;Mael-Yao03</sub> | **22** | 20 | 0 | 0 | 0 |
 | 597 | [Konan Koffi Innocent](https://github.com/Innocentkonan93) <sub>&#64;Innocentkonan93</sub> | **22** | 20 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,427 of 1,775 discovered developers (348 awaiting measurement).
+- **Measured:** 1,427 of 1,773 discovered developers (346 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 128 of 151 in round 1.
+- **Location discovery:** term 131 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

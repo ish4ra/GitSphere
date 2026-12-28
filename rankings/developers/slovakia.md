@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/alailsonko"><img src="https://avatars.githubusercontent.com/u/35277996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alailsonko"><b>Alailson</b></a><br><sub>&#64;alailsonko</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">67</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/PetoLau"><img src="https://avatars.githubusercontent.com/u/8727028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetoLau"><b>Peter Laurinec</b></a><br><sub>&#64;PetoLau</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">14</td>
 <td><sub>Bratislava</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/alailsonko"><img src="https://avatars.githubusercontent.com/u/35277996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alailsonko"><b>Alailson</b></a><br><sub>&#64;alailsonko</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">67</td>
-<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro</sub></td>
 <td align="right"><b>124</b></td>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -1071,7 +1071,7 @@
 | 429 | [Lukáš](https://github.com/lookino) <sub>&#64;lookino</sub> | **23** | 3 | <sub>Slovakia</sub> |
 | 430 | [Dušan Kopecký](https://github.com/RhodosBerger) <sub>&#64;RhodosBerger</sub> | **23** | 3 | <sub>Slovakia</sub> |
 | 431 | [Milan Novota](https://github.com/milann) <sub>&#64;milann</sub> | **23** | 1 | <sub>Slovakia</sub> |
-| 432 | [WizzardSK](https://github.com/WizzardSK) <sub>&#64;WizzardSK</sub> | **22** | 468 | <sub>Bratislava, Slovakia</sub> |
+| 432 | [WizzardSK](https://github.com/WizzardSK) <sub>&#64;WizzardSK</sub> | **22** | 473 | <sub>Bratislava, Slovakia</sub> |
 | 433 | [Johny](https://github.com/jvalentik) <sub>&#64;jvalentik</sub> | **22** | 155 | <sub>Slovakia</sub> |
 | 434 | [Ctibor Laky](https://github.com/luckylooke) <sub>&#64;luckylooke</sub> | **22** | 69 | <sub>Bratislava</sub> |
 | 435 | [Matej Bunček](https://github.com/TheMartes) <sub>&#64;TheMartes</sub> | **22** | 65 | <sub>Slovakia</sub> |
@@ -1223,7 +1223,7 @@
 | 573 | [Michal Barabas](https://github.com/mbs44) <sub>&#64;mbs44</sub> | **17** | 3 | <sub>Bratislava, Slovakia</sub> |
 | 574 | [Jan Raska](https://github.com/rusho) <sub>&#64;rusho</sub> | **17** | 2 | <sub>Slovakia</sub> |
 | 575 | [Saqirmdev](https://github.com/saqirmdev) <sub>&#64;saqirmdev</sub> | **17** | 1 | <sub>Slovakia</sub> |
-| 576 | [Richard Gibbons](https://github.com/digitalapplied) <sub>&#64;digitalapplied</sub> | **16** | 688 | <sub>Bratislava, Slovakia</sub> |
+| 576 | [Richard Gibbons](https://github.com/digitalapplied) <sub>&#64;digitalapplied</sub> | **16** | 689 | <sub>Bratislava, Slovakia</sub> |
 | 577 | [Michal Kovac](https://github.com/mirelon) <sub>&#64;mirelon</sub> | **16** | 99 | <sub>Košice, Slovakia</sub> |
 | 578 | [Michal Nalevanko](https://github.com/mnalevanko) <sub>&#64;mnalevanko</sub> | **16** | 98 | <sub>Banská Bystrica, Slovakia</sub> |
 | 579 | [Dominik Dancs](https://github.com/dodancs) <sub>&#64;dodancs</sub> | **16** | 56 | <sub>Bratislava, Slovakia</sub> |

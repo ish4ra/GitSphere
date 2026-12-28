@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/naywint3"><img src="https://avatars.githubusercontent.com/u/221839829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naywint3"><b>Nay Wint</b></a><br><sub>&#64;naywint3</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">303</td>
-<td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/arkarWebDev"><img src="https://avatars.githubusercontent.com/u/95039295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarWebDev"><b>Dev 4RK4R</b></a><br><sub>&#64;arkarWebDev</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">90</td>
 <td><sub>Yangon</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/naywint3"><img src="https://avatars.githubusercontent.com/u/221839829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naywint3"><b>Nay Wint</b></a><br><sub>&#64;naywint3</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">303</td>
+<td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -451,45 +451,45 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channyeintun"><b>Chan Nyein Tun</b></a><br><sub>&#64;channyeintun</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">291</td>
+<td><sub>Mandalay, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/SaingHmineTun"><img src="https://avatars.githubusercontent.com/u/41017501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaingHmineTun"><b>Sai Saing Hmine Tun</b></a><br><sub>&#64;SaingHmineTun</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">137</td>
 <td><sub>Muse, Shan State, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/KyawNaingTun"><img src="https://avatars.githubusercontent.com/u/6079250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KyawNaingTun"><b>Kyaw Naing Tun</b></a><br><sub>&#64;KyawNaingTun</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">88</td>
 <td><sub>Monywa</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/PyaeSoneAungRgn"><img src="https://avatars.githubusercontent.com/u/44226349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PyaeSoneAungRgn"><b>Pyae Sone Aung</b></a><br><sub>&#64;PyaeSoneAungRgn</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">71</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/aungzinphyo94"><img src="https://avatars.githubusercontent.com/u/21188148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aungzinphyo94"><b>Aung Zin Phyo</b></a><br><sub>&#64;aungzinphyo94</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">95</td>
 <td><sub>Yango, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/thetmyoekhaing"><img src="https://avatars.githubusercontent.com/u/108823930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thetmyoekhaing"><b>Thet Myoe Khaing</b></a><br><sub>&#64;thetmyoekhaing</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">64</td>
 <td><sub>Yangon Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/channyeintun"><img src="https://avatars.githubusercontent.com/u/29679269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channyeintun"><b>Chan Nyein Tun</b></a><br><sub>&#64;channyeintun</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">291</td>
-<td><sub>Mandalay, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1672,7 +1672,7 @@
 | Taunggyi | 10 | ▏ | #107 <a href="https://github.com/ronaldaug">&#64;ronaldaug</a> |
 | Magway | 9 | ▏ | #685 <a href="https://github.com/oakkeraung03-pixel">&#64;oakkeraung03-pixel</a> |
 | Mawlamyine | 8 | ▏ | #91 <a href="https://github.com/pndaza">&#64;pndaza</a> |
-| Yangon Myanmar | 6 | ▏ | #66 <a href="https://github.com/thetmyoekhaing">&#64;thetmyoekhaing</a> |
+| Yangon Myanmar | 6 | ▏ | #67 <a href="https://github.com/thetmyoekhaing">&#64;thetmyoekhaing</a> |
 | Myeik | 5 | ▏ | #55 <a href="https://github.com/Kaung-Myat-Hun">&#64;Kaung-Myat-Hun</a> |
 | Rakhine State | 5 | ▏ | #189 <a href="https://github.com/thandar-kw">&#64;thandar-kw</a> |
 | Bago | 3 | ▏ | #90 <a href="https://github.com/zwelhtetyan">&#64;zwelhtetyan</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,370 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 61 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

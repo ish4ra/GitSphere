@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Maduna2000"><img src="https://avatars.githubusercontent.com/u/189276419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maduna2000"><b>Maduna Siyabonga Siphesihle</b></a><br><sub>&#64;Maduna2000 · 1 followers</sub></td>
-<td align="right"><b>1,035</b></td>
-<td align="right">1,030</td>
+<td align="right"><b>1,027</b></td>
+<td align="right">1,022</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/jasclarke"><img src="https://avatars.githubusercontent.com/u/61100900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasclarke"><b>Jason Clarke</b></a><br><sub>&#64;jasclarke · 0 followers</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">160</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Snickdx"><img src="https://avatars.githubusercontent.com/u/5845054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snickdx"><b>Nicholas Mendez</b></a><br><sub>&#64;Snickdx · 51 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">133</td>
@@ -412,7 +421,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/leoyukin"><img src="https://avatars.githubusercontent.com/u/248577024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoyukin"><b>Anakin Beckles</b></a><br><sub>&#64;leoyukin · 0 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">132</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/KelsACzr"><img src="https://avatars.githubusercontent.com/u/179323598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KelsACzr"><b>Kelsey A. Caesar</b></a><br><sub>&#64;KelsACzr · 4 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">154</td>
@@ -430,21 +439,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/LiannMaicoo"><img src="https://avatars.githubusercontent.com/u/118642483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiannMaicoo"><b>Liann Maicoo</b></a><br><sub>&#64;LiannMaicoo · 1 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">100</td>
 <td align="right">24</td>
 <td align="right">33</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/jasclarke"><img src="https://avatars.githubusercontent.com/u/61100900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasclarke"><b>Jason Clarke</b></a><br><sub>&#64;jasclarke · 0 followers</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">150</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1199,7 +1199,7 @@
 | 🥇 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **90** | #5 |
 | 🥈 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **50** | #1 |
 | 🥉 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **38** | #2 |
-| 4 | [Liann Maicoo](https://github.com/LiannMaicoo) <sub>&#64;LiannMaicoo</sub> | **33** | #46 |
+| 4 | [Liann Maicoo](https://github.com/LiannMaicoo) <sub>&#64;LiannMaicoo</sub> | **33** | #47 |
 | 5 | [Toni de la Fuente](https://github.com/toniblyx) <sub>&#64;toniblyx</sub> | **20** | #88 |
 | 6 | [アレクシス ジョサイア](https://github.com/JOSIAHTHEPROGRAMMER) <sub>&#64;JOSIAHTHEPROGRAMMER</sub> | **19** | #8 |
 | 7 | [Marcus Sanatan](https://github.com/msanatan) <sub>&#64;msanatan</sub> | **13** | #25 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>644</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>644</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
@@ -287,15 +287,6 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/rragoomundun"><img src="https://avatars.githubusercontent.com/u/15065784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rragoomundun"><b>Raphael Ragoomundun</b></a><br><sub>&#64;rragoomundun · 1 followers</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">632</td>
-<td align="right">49</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/Nissaar"><img src="https://avatars.githubusercontent.com/u/34180849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nissaar"><b>Nissaar</b></a><br><sub>&#64;Nissaar · 3 followers</sub></td>
 <td align="right"><b>672</b></td>
 <td align="right">508</td>
@@ -304,13 +295,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/w1am"><img src="https://avatars.githubusercontent.com/u/33353798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w1am"><b>William Chong</b></a><br><sub>&#64;w1am · 20 followers</sub></td>
 <td align="right"><b>659</b></td>
 <td align="right">458</td>
 <td align="right">157</td>
 <td align="right">29</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/rragoomundun"><img src="https://avatars.githubusercontent.com/u/15065784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rragoomundun"><b>Raphael Ragoomundun</b></a><br><sub>&#64;rragoomundun · 1 followers</sub></td>
+<td align="right"><b>625</b></td>
+<td align="right">585</td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -378,7 +378,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/512banque"><img src="https://avatars.githubusercontent.com/u/3962578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/512banque"><b>Kevin Richard</b></a><br><sub>&#64;512banque · 28 followers</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">431</td>
 <td align="right">13</td>
 <td align="right">0</td>
@@ -1200,26 +1200,26 @@
 | 356 | [Faheem M. Ramjaun](https://github.com/rmfaheem) <sub>&#64;rmfaheem</sub> | **15** | 11 | 0 | 0 | 1 |
 | 357 | [Anita Otoo](https://github.com/otooanita86-netizen) <sub>&#64;otooanita86-netizen</sub> | **15** | 9 | 0 | 0 | 0 |
 | 358 | [Mervyn Manilall](https://github.com/mervynmanilall) <sub>&#64;mervynmanilall</sub> | **15** | 7 | 1 | 0 | 1 |
-| 359 | [Dinitri Ragoo](https://github.com/dinitri) <sub>&#64;dinitri</sub> | **15** | 5 | 5 | 5 | 0 |
-| 360 | [Varun Horril](https://github.com/varunhorril) <sub>&#64;varunhorril</sub> | **14** | 13 | 0 | 0 | 0 |
-| 361 | [Mehrine](https://github.com/YarAllyMehrine) <sub>&#64;YarAllyMehrine</sub> | **14** | 13 | 0 | 0 | 0 |
-| 362 | [LakshDevs](https://github.com/St0rmingShadow) <sub>&#64;St0rmingShadow</sub> | **14** | 12 | 0 | 0 | 0 |
-| 363 | [Reeshal Rittoo](https://github.com/reeshal) <sub>&#64;reeshal</sub> | **14** | 11 | 0 | 0 | 0 |
-| 364 | [Zahra Sumun](https://github.com/zahra-sumun17) <sub>&#64;zahra-sumun17</sub> | **14** | 11 | 0 | 0 | 0 |
-| 365 | [Jaden Ah Yuen](https://github.com/JadenGamma) <sub>&#64;JadenGamma</sub> | **14** | 10 | 4 | 0 | 0 |
-| 366 | [Princy](https://github.com/princyivin) <sub>&#64;princyivin</sub> | **14** | 8 | 0 | 0 | 0 |
-| 367 | [Mateusz](https://github.com/MGabala) <sub>&#64;MGabala</sub> | **14** | 7 | 0 | 0 | 4 |
-| 368 | [Culloo Avinesh](https://github.com/avinesh1906) <sub>&#64;avinesh1906</sub> | **14** | 7 | 0 | 0 | 0 |
-| 369 | [Benjamin Le Du](https://github.com/ledubenjamin) <sub>&#64;ledubenjamin</sub> | **14** | 4 | 0 | 0 | 8 |
-| 370 | [Danshil Kokil Mungur](https://github.com/danshilm) <sub>&#64;danshilm</sub> | **14** | 3 | 4 | 3 | 4 |
-| 371 | [Soobratty Anas](https://github.com/Nass2912) <sub>&#64;Nass2912</sub> | **13** | 13 | 0 | 0 | 0 |
-| 372 | [Nikhil Aukhaj](https://github.com/Aurazor) <sub>&#64;Aurazor</sub> | **13** | 12 | 0 | 0 | 0 |
-| 373 | [Irfaan Nujjoo](https://github.com/aliirfaan) <sub>&#64;aliirfaan</sub> | **13** | 12 | 0 | 0 | 0 |
-| 374 | [Muntaswir Waliyullah](https://github.com/muntaswir72562) <sub>&#64;muntaswir72562</sub> | **13** | 12 | 0 | 0 | 0 |
-| 375 | [jlowell3](https://github.com/jlowell3) <sub>&#64;jlowell3</sub> | **13** | 12 | 0 | 0 | 0 |
-| 376 | [Jeevesh R. Dindyal](https://github.com/ryndia) <sub>&#64;ryndia</sub> | **13** | 11 | 0 | 0 | 0 |
-| 377 | [pranav](https://github.com/pranavxdev) <sub>&#64;pranavxdev</sub> | **13** | 11 | 0 | 0 | 0 |
-| 378 | [Yvan Ako&#39;o](https://github.com/oziriz31) <sub>&#64;oziriz31</sub> | **13** | 5 | 1 | 0 | 0 |
+| 359 | [Yvan Ako&#39;o](https://github.com/oziriz31) <sub>&#64;oziriz31</sub> | **15** | 7 | 1 | 0 | 0 |
+| 360 | [Dinitri Ragoo](https://github.com/dinitri) <sub>&#64;dinitri</sub> | **15** | 5 | 5 | 5 | 0 |
+| 361 | [Varun Horril](https://github.com/varunhorril) <sub>&#64;varunhorril</sub> | **14** | 13 | 0 | 0 | 0 |
+| 362 | [Mehrine](https://github.com/YarAllyMehrine) <sub>&#64;YarAllyMehrine</sub> | **14** | 13 | 0 | 0 | 0 |
+| 363 | [LakshDevs](https://github.com/St0rmingShadow) <sub>&#64;St0rmingShadow</sub> | **14** | 12 | 0 | 0 | 0 |
+| 364 | [Reeshal Rittoo](https://github.com/reeshal) <sub>&#64;reeshal</sub> | **14** | 11 | 0 | 0 | 0 |
+| 365 | [Zahra Sumun](https://github.com/zahra-sumun17) <sub>&#64;zahra-sumun17</sub> | **14** | 11 | 0 | 0 | 0 |
+| 366 | [Jaden Ah Yuen](https://github.com/JadenGamma) <sub>&#64;JadenGamma</sub> | **14** | 10 | 4 | 0 | 0 |
+| 367 | [Princy](https://github.com/princyivin) <sub>&#64;princyivin</sub> | **14** | 8 | 0 | 0 | 0 |
+| 368 | [Mateusz](https://github.com/MGabala) <sub>&#64;MGabala</sub> | **14** | 7 | 0 | 0 | 4 |
+| 369 | [Culloo Avinesh](https://github.com/avinesh1906) <sub>&#64;avinesh1906</sub> | **14** | 7 | 0 | 0 | 0 |
+| 370 | [Benjamin Le Du](https://github.com/ledubenjamin) <sub>&#64;ledubenjamin</sub> | **14** | 4 | 0 | 0 | 8 |
+| 371 | [Danshil Kokil Mungur](https://github.com/danshilm) <sub>&#64;danshilm</sub> | **14** | 3 | 4 | 3 | 4 |
+| 372 | [Soobratty Anas](https://github.com/Nass2912) <sub>&#64;Nass2912</sub> | **13** | 13 | 0 | 0 | 0 |
+| 373 | [Nikhil Aukhaj](https://github.com/Aurazor) <sub>&#64;Aurazor</sub> | **13** | 12 | 0 | 0 | 0 |
+| 374 | [Irfaan Nujjoo](https://github.com/aliirfaan) <sub>&#64;aliirfaan</sub> | **13** | 12 | 0 | 0 | 0 |
+| 375 | [Muntaswir Waliyullah](https://github.com/muntaswir72562) <sub>&#64;muntaswir72562</sub> | **13** | 12 | 0 | 0 | 0 |
+| 376 | [jlowell3](https://github.com/jlowell3) <sub>&#64;jlowell3</sub> | **13** | 12 | 0 | 0 | 0 |
+| 377 | [Jeevesh R. Dindyal](https://github.com/ryndia) <sub>&#64;ryndia</sub> | **13** | 11 | 0 | 0 | 0 |
+| 378 | [pranav](https://github.com/pranavxdev) <sub>&#64;pranavxdev</sub> | **13** | 11 | 0 | 0 | 0 |
 | 379 | [TΞΞL❍CK M!th\lesh](https://github.com/teelock) <sub>&#64;teelock</sub> | **13** | 2 | 0 | 0 | 0 |
 | 380 | [Fabien Jeremie Noellette](https://github.com/fabz-jz19) <sub>&#64;fabz-jz19</sub> | **12** | 11 | 0 | 0 | 0 |
 | 381 | [Le Tardif de Honnefleur](https://github.com/le-tardif) <sub>&#64;le-tardif</sub> | **12** | 11 | 0 | 0 | 0 |
@@ -1529,7 +1529,7 @@
 | 5 | [Pranav Seewoodharry](https://github.com/PranavSeew) <sub>&#64;PranavSeew</sub> | **53** | #49 |
 | 6 | [Shaan Nobee](https://github.com/shaan1337) <sub>&#64;shaan1337</sub> | **41** | #161 |
 | 7 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **36** | #193 |
-| 8 | [William Chong](https://github.com/w1am) <sub>&#64;w1am</sub> | **29** | #32 |
+| 8 | [William Chong](https://github.com/w1am) <sub>&#64;w1am</sub> | **29** | #31 |
 | 9 | [Mugisha Eric](https://github.com/mugisha-eric) <sub>&#64;mugisha-eric</sub> | **19** | #62 |
 | 10 | [Zafir Sk Heerah](https://github.com/zfir) <sub>&#64;zfir</sub> | **16** | #19 |
 

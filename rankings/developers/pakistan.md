@@ -1159,11 +1159,11 @@
 | 509 | [Khanzadi Wazir Ali](https://github.com/khanzadigithubid) <sub>&#64;khanzadigithubid</sub> | **128** | 186 | <sub>Karachi, Pakistan</sub> |
 | 510 | [Kinza Malik](https://github.com/kinzamalik) <sub>&#64;kinzamalik</sub> | **128** | 111 | <sub>Pakistan</sub> |
 | 511 | [Ali Kahoot](https://github.com/kahootali) <sub>&#64;kahootali</sub> | **128** | 88 | <sub>Pakistan</sub> |
-| 512 | [Hammad Ali](https://github.com/Hammad-Ali07) <sub>&#64;Hammad-Ali07</sub> | **128** | 41 | <sub>pakistan</sub> |
-| 513 | [Numan Yaqoob](https://github.com/numan8) <sub>&#64;numan8</sub> | **128** | 38 | <sub>Lahore</sub> |
-| 514 | [MUHAMMAD SAMIULLAH](https://github.com/samipak458) <sub>&#64;samipak458</sub> | **127** | 97 | <sub>Karachi, Pakistan</sub> |
-| 515 | [Rehman Ali](https://github.com/rehman-al) <sub>&#64;rehman-al</sub> | **127** | 75 | <sub>Sahiwal, Punjab, Pakistan</sub> |
-| 516 | [MUHAMMAD IMMAD AHMED KHAN](https://github.com/immad-khan) <sub>&#64;immad-khan</sub> | **127** | 69 | <sub>Pakistan</sub> |
+| 512 | [MUHAMMAD IMMAD AHMED KHAN](https://github.com/immad-khan) <sub>&#64;immad-khan</sub> | **128** | 69 | <sub>Pakistan</sub> |
+| 513 | [Hammad Ali](https://github.com/Hammad-Ali07) <sub>&#64;Hammad-Ali07</sub> | **128** | 41 | <sub>pakistan</sub> |
+| 514 | [Numan Yaqoob](https://github.com/numan8) <sub>&#64;numan8</sub> | **128** | 38 | <sub>Lahore</sub> |
+| 515 | [MUHAMMAD SAMIULLAH](https://github.com/samipak458) <sub>&#64;samipak458</sub> | **127** | 97 | <sub>Karachi, Pakistan</sub> |
+| 516 | [Rehman Ali](https://github.com/rehman-al) <sub>&#64;rehman-al</sub> | **127** | 75 | <sub>Sahiwal, Punjab, Pakistan</sub> |
 | 517 | [Bilal Aslam](https://github.com/Bilal-Aslam-Dev) <sub>&#64;Bilal-Aslam-Dev</sub> | **127** | 16 | <sub>Karachi, Pakistan</sub> |
 | 518 | [Syed Ali Naqi Hasni](https://github.com/syedalinaqihasni) <sub>&#64;syedalinaqihasni</sub> | **127** | 12 | <sub>Karachi, Pakistan</sub> |
 | 519 | [Kashif Rashid](https://github.com/ch-kashif) <sub>&#64;ch-kashif</sub> | **127** | 7 | <sub>Lahore</sub> |
@@ -1172,9 +1172,9 @@
 | 522 | [Fayaz Ahmed Saand](https://github.com/fayazahmedsaand123) <sub>&#64;fayazahmedsaand123</sub> | **126** | 25 | <sub>Hyderabad, Sindh, Pakistan</sub> |
 | 523 | [Muhammad Naveed](https://github.com/muhammad-naveed-saleem) <sub>&#64;muhammad-naveed-saleem</sub> | **126** | 19 | <sub>Karachi Pakistan</sub> |
 | 524 | [Mustafa Zaidi](https://github.com/zaideiXcode) <sub>&#64;zaideiXcode</sub> | **126** | 12 | <sub>Lahore, Pakistan</sub> |
-| 525 | [Noaman Adnan](https://github.com/bytenmn) <sub>&#64;bytenmn</sub> | **126** | 4 | <sub>Lahore, Pakistan</sub> |
-| 526 | [Mirza Shaharyar Baig](https://github.com/MirzaGe) <sub>&#64;MirzaGe</sub> | **125** | 88 | <sub>Karachi</sub> |
-| 527 | [Taqi](https://github.com/ArchTaqi) <sub>&#64;ArchTaqi</sub> | **125** | 17 | <sub>Islamabad, Pakistan</sub> |
+| 525 | [Mirza Shaharyar Baig](https://github.com/MirzaGe) <sub>&#64;MirzaGe</sub> | **125** | 88 | <sub>Karachi</sub> |
+| 526 | [Taqi](https://github.com/ArchTaqi) <sub>&#64;ArchTaqi</sub> | **125** | 17 | <sub>Islamabad, Pakistan</sub> |
+| 527 | [Noaman Adnan](https://github.com/bytenmn) <sub>&#64;bytenmn</sub> | **125** | 4 | <sub>Lahore, Pakistan</sub> |
 | 528 | [Sharjeel Yunus](https://github.com/sharjeelyunus) <sub>&#64;sharjeelyunus</sub> | **124** | 96 | <sub>Lahore, Pakistan</sub> |
 | 529 | [Kanza Tahreem](https://github.com/KanzaTahreem) <sub>&#64;KanzaTahreem</sub> | **124** | 59 | <sub>Pakistan</sub> |
 | 530 | [Noor Fatima](https://github.com/noorfatima-infosec) <sub>&#64;noorfatima-infosec</sub> | **124** | 50 | <sub>pakistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>671</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;83k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>671</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;83k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
 
 </div>
 
@@ -584,6 +584,15 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/JMRMINGORANCE"><img src="https://avatars.githubusercontent.com/u/150859167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JMRMINGORANCE"><b>Jose Manuel Rueda Mingorance</b></a><br><sub>&#64;JMRMINGORANCE · 0 followers</sub></td>
+<td align="right"><b>335</b></td>
+<td align="right">263</td>
+<td align="right">64</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/igomezv"><img src="https://avatars.githubusercontent.com/u/26952913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igomezv"><b>Isidro Gómez-Vargas</b></a><br><sub>&#64;igomezv · 63 followers</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">316</td>
@@ -592,22 +601,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/FernandoCastilla"><img src="https://avatars.githubusercontent.com/u/164048568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FernandoCastilla"><b>Fernando Castilla</b></a><br><sub>&#64;FernandoCastilla · 2 followers</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">39</td>
 <td align="right">47</td>
 <td align="right">228</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/JMRMINGORANCE"><img src="https://avatars.githubusercontent.com/u/150859167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JMRMINGORANCE"><b>Jose Manuel Rueda Mingorance</b></a><br><sub>&#64;JMRMINGORANCE · 0 followers</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">251</td>
-<td align="right">56</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -940,16 +940,16 @@
 | 104 | [José Luis París Reyes](https://github.com/XileonXL) <sub>&#64;XileonXL</sub> | **172** | 169 | 0 | 0 | 2 |
 | 105 | [Javier Rivera](https://github.com/Javiride22) <sub>&#64;Javiride22</sub> | **170** | 115 | 18 | 14 | 20 |
 | 106 | [Gonzalo](https://github.com/GonzaloTorreras) <sub>&#64;GonzaloTorreras</sub> | **170** | 103 | 65 | 1 | 0 |
-| 107 | [Guillermo García Alguacil](https://github.com/guille-gga) <sub>&#64;guille-gga</sub> | **166** | 151 | 0 | 0 | 0 |
-| 108 | [Pablo Garcia Borja](https://github.com/pablogxrcia) <sub>&#64;pablogxrcia</sub> | **162** | 114 | 46 | 0 | 0 |
-| 109 | [Alberto](https://github.com/Alberuto) <sub>&#64;Alberuto</sub> | **160** | 151 | 0 | 0 | 0 |
-| 110 | [Carlos Javier Navarro](https://github.com/kampax) <sub>&#64;kampax</sub> | **158** | 123 | 15 | 0 | 13 |
-| 111 | [Federico Coca](https://github.com/fgcoca) <sub>&#64;fgcoca</sub> | **155** | 143 | 0 | 0 | 0 |
-| 112 | [Olmo Gallegos](https://github.com/voghDev) <sub>&#64;voghDev</sub> | **155** | 106 | 25 | 0 | 19 |
-| 113 | [Jose Manuel](https://github.com/jxsem) <sub>&#64;jxsem</sub> | **154** | 144 | 7 | 0 | 0 |
-| 114 | [Ángel Moreno Expósito](https://github.com/AngelMorExpo04) <sub>&#64;AngelMorExpo04</sub> | **154** | 142 | 0 | 0 | 0 |
-| 115 | [Sergio Izquierdo González](https://github.com/Sergioig17) <sub>&#64;Sergioig17</sub> | **152** | 136 | 12 | 0 | 0 |
-| 116 | [Luis Moya](https://github.com/byLuisMoya) <sub>&#64;byLuisMoya</sub> | **150** | 141 | 3 | 0 | 0 |
+| 107 | [Luis Moya](https://github.com/byLuisMoya) <sub>&#64;byLuisMoya</sub> | **169** | 159 | 3 | 0 | 0 |
+| 108 | [Guillermo García Alguacil](https://github.com/guille-gga) <sub>&#64;guille-gga</sub> | **166** | 151 | 0 | 0 | 0 |
+| 109 | [Pablo Garcia Borja](https://github.com/pablogxrcia) <sub>&#64;pablogxrcia</sub> | **162** | 114 | 46 | 0 | 0 |
+| 110 | [Alberto](https://github.com/Alberuto) <sub>&#64;Alberuto</sub> | **160** | 151 | 0 | 0 | 0 |
+| 111 | [Carlos Javier Navarro](https://github.com/kampax) <sub>&#64;kampax</sub> | **158** | 123 | 15 | 0 | 13 |
+| 112 | [Federico Coca](https://github.com/fgcoca) <sub>&#64;fgcoca</sub> | **155** | 143 | 0 | 0 | 0 |
+| 113 | [Olmo Gallegos](https://github.com/voghDev) <sub>&#64;voghDev</sub> | **155** | 106 | 25 | 0 | 19 |
+| 114 | [Jose Manuel](https://github.com/jxsem) <sub>&#64;jxsem</sub> | **154** | 144 | 7 | 0 | 0 |
+| 115 | [Ángel Moreno Expósito](https://github.com/AngelMorExpo04) <sub>&#64;AngelMorExpo04</sub> | **154** | 142 | 0 | 0 | 0 |
+| 116 | [Sergio Izquierdo González](https://github.com/Sergioig17) <sub>&#64;Sergioig17</sub> | **152** | 136 | 12 | 0 | 0 |
 | 117 | [Juan José Díaz Rodríguez](https://github.com/karug) <sub>&#64;karug</sub> | **150** | 123 | 24 | 0 | 0 |
 | 118 | [Daniel Muñoz Gonzalez](https://github.com/DaniMG95) <sub>&#64;DaniMG95</sub> | **150** | 109 | 5 | 0 | 29 |
 | 119 | [Enrique GRX](https://github.com/enriquegrx) <sub>&#64;enriquegrx</sub> | **148** | 139 | 4 | 0 | 0 |
@@ -1554,7 +1554,7 @@
 | 🥉 | [Daniel Barranquero](https://github.com/danibarranqueroo) <sub>&#64;danibarranqueroo</sub> | **401** | #11 |
 | 4 | [Marcel Kemp Muñoz](https://github.com/MarcelKemp) <sub>&#64;MarcelKemp</sub> | **318** | #18 |
 | 5 | [Fero Jiménez](https://github.com/ferooo23) <sub>&#64;ferooo23</sub> | **275** | #33 |
-| 6 | [Fernando Castilla](https://github.com/FernandoCastilla) <sub>&#64;FernandoCastilla</sub> | **228** | #64 |
+| 6 | [Fernando Castilla](https://github.com/FernandoCastilla) <sub>&#64;FernandoCastilla</sub> | **228** | #65 |
 | 7 | [Ángel Oreste](https://github.com/alpargatagazer) <sub>&#64;alpargatagazer</sub> | **140** | #54 |
 | 8 | [Antonio Manuel García Mesa](https://github.com/Antoniogm03) <sub>&#64;Antoniogm03</sub> | **107** | #17 |
 | 9 | [César Vargas Casaseca](https://github.com/toupper) <sub>&#64;toupper</sub> | **105** | #9 |

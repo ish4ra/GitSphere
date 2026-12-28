@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/doofzoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doofzoff/SIMURG"><b>doofzoff/SIMURG</b></a><br><sub>Zero-leak online detection of LLM decoding corruption and Free Web Search for your AI agents! Catch repetition loops, l…</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

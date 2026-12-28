@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>829</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;147k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>829</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;147k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MT.json">JSON</a>
 
 </div>
 
@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/silvandiepen"><img src="https://avatars.githubusercontent.com/u/5363051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvandiepen"><b>Sil van Diepen</b></a><br><sub>&#64;silvandiepen · 23 followers</sub></td>
-<td align="right"><b>3,910</b></td>
-<td align="right">3,418</td>
-<td align="right">448</td>
+<td align="right"><b>3,949</b></td>
+<td align="right">3,432</td>
+<td align="right">473</td>
 <td align="right">0</td>
 <td align="right">17</td>
 </tr>
@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ivanmolto"><img src="https://avatars.githubusercontent.com/u/7421479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanmolto"><b>Ivan Molto</b></a><br><sub>&#64;ivanmolto · 45 followers</sub></td>
-<td align="right"><b>1,524</b></td>
-<td align="right">1,446</td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/w1ck3ds0d4"><img src="https://avatars.githubusercontent.com/u/57948187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w1ck3ds0d4"><b>W1ck3dS0d4</b></a><br><sub>&#64;w1ck3ds0d4 · 3 followers</sub></td>
 <td align="right"><b>1,460</b></td>
 <td align="right">1,263</td>
 <td align="right">188</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/ivanmolto"><img src="https://avatars.githubusercontent.com/u/7421479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanmolto"><b>Ivan Molto</b></a><br><sub>&#64;ivanmolto · 45 followers</sub></td>
+<td align="right"><b>1,451</b></td>
+<td align="right">1,374</td>
+<td align="right">26</td>
+<td align="right">0</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/olljanat"><img src="https://avatars.githubusercontent.com/u/6213926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olljanat"><b>Olli Janatuinen</b></a><br><sub>&#64;olljanat · 34 followers</sub></td>
+<td align="right"><b>788</b></td>
+<td align="right">591</td>
+<td align="right">20</td>
+<td align="right">135</td>
+<td align="right">28</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/LLCForge"><img src="https://avatars.githubusercontent.com/u/352104663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LLCForge"><b>LLCForge</b></a><br><sub>&#64;LLCForge · 14 followers</sub></td>
 <td align="right"><b>763</b></td>
 <td align="right">661</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/STOMACOstudio"><img src="https://avatars.githubusercontent.com/u/69104463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/STOMACOstudio"><b>STOMACO Studio</b></a><br><sub>&#64;STOMACOstudio · 10 followers</sub></td>
 <td align="right"><b>754</b></td>
 <td align="right">549</td>
@@ -394,22 +403,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/chrisbartolo"><img src="https://avatars.githubusercontent.com/u/1541616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbartolo"><b>Christopher Bartolo</b></a><br><sub>&#64;chrisbartolo · 4 followers</sub></td>
 <td align="right"><b>725</b></td>
 <td align="right">723</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/olljanat"><img src="https://avatars.githubusercontent.com/u/6213926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olljanat"><b>Olli Janatuinen</b></a><br><sub>&#64;olljanat · 34 followers</sub></td>
-<td align="right"><b>705</b></td>
-<td align="right">507</td>
-<td align="right">20</td>
-<td align="right">135</td>
-<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -951,7 +951,7 @@
 | 115 | [Mandy Farrugia](https://github.com/mandyfarrugia) <sub>&#64;mandyfarrugia</sub> | **218** | 203 | 0 | 0 | 0 |
 | 116 | [Damain Peter Ramsajan](https://github.com/DamainRamsajan) <sub>&#64;DamainRamsajan</sub> | **215** | 209 | 0 | 0 | 0 |
 | 117 | [Matthew Camilleri](https://github.com/mattcam98) <sub>&#64;mattcam98</sub> | **215** | 209 | 0 | 0 | 0 |
-| 118 | [Imoh Etuk](https://github.com/imohweb) <sub>&#64;imohweb</sub> | **215** | 159 | 20 | 0 | 9 |
+| 118 | [Imoh Etuk](https://github.com/imohweb) <sub>&#64;imohweb</sub> | **214** | 159 | 20 | 0 | 9 |
 | 119 | [Neil Mallia](https://github.com/siko001) <sub>&#64;siko001</sub> | **213** | 192 | 3 | 0 | 0 |
 | 120 | [Johnny Kessler](https://github.com/jhKessler) <sub>&#64;jhKessler</sub> | **210** | 168 | 40 | 0 | 0 |
 | 121 | [LionTech](https://github.com/TykoDev) <sub>&#64;TykoDev</sub> | **208** | 142 | 50 | 0 | 3 |
@@ -1135,13 +1135,13 @@
 | 291 | [Johan Furelid](https://github.com/furelid) <sub>&#64;furelid</sub> | **46** | 25 | 7 | 3 | 1 |
 | 292 | [Modith Hadya](https://github.com/PHNX-MOD) <sub>&#64;PHNX-MOD</sub> | **45** | 45 | 0 | 0 | 0 |
 | 293 | [Jonata](https://github.com/devjony) <sub>&#64;devjony</sub> | **45** | 36 | 2 | 0 | 3 |
-| 294 | [Justin Calleja](https://github.com/justin-calleja) <sub>&#64;justin-calleja</sub> | **45** | 19 | 7 | 0 | 3 |
-| 295 | [cintya huaire](https://github.com/blanedi) <sub>&#64;blanedi</sub> | **44** | 42 | 0 | 0 | 0 |
-| 296 | [Sacha Cassar](https://github.com/wonkywonka) <sub>&#64;wonkywonka</sub> | **44** | 37 | 7 | 0 | 0 |
-| 297 | [Jonathan Vella](https://github.com/Jvella94) <sub>&#64;Jvella94</sub> | **44** | 28 | 3 | 0 | 4 |
-| 298 | [Berkay Mattéo Aykose](https://github.com/Berkay-Aykose) <sub>&#64;Berkay-Aykose</sub> | **43** | 43 | 0 | 0 | 0 |
-| 299 | [Vince](https://github.com/Coder-Vince) <sub>&#64;Coder-Vince</sub> | **43** | 37 | 0 | 0 | 0 |
-| 300 | [Zia Khalid](https://github.com/ZiaKhalid23355) <sub>&#64;ZiaKhalid23355</sub> | **43** | 37 | 0 | 0 | 0 |
+| 294 | [cintya huaire](https://github.com/blanedi) <sub>&#64;blanedi</sub> | **44** | 42 | 0 | 0 | 0 |
+| 295 | [Sacha Cassar](https://github.com/wonkywonka) <sub>&#64;wonkywonka</sub> | **44** | 37 | 7 | 0 | 0 |
+| 296 | [Jonathan Vella](https://github.com/Jvella94) <sub>&#64;Jvella94</sub> | **44** | 28 | 3 | 0 | 4 |
+| 297 | [Berkay Mattéo Aykose](https://github.com/Berkay-Aykose) <sub>&#64;Berkay-Aykose</sub> | **43** | 43 | 0 | 0 | 0 |
+| 298 | [Vince](https://github.com/Coder-Vince) <sub>&#64;Coder-Vince</sub> | **43** | 37 | 0 | 0 | 0 |
+| 299 | [Zia Khalid](https://github.com/ZiaKhalid23355) <sub>&#64;ZiaKhalid23355</sub> | **43** | 37 | 0 | 0 | 0 |
+| 300 | [Justin Calleja](https://github.com/justin-calleja) <sub>&#64;justin-calleja</sub> | **43** | 19 | 7 | 0 | 3 |
 | 301 | [Alex](https://github.com/Spollyy) <sub>&#64;Spollyy</sub> | **42** | 41 | 0 | 0 | 0 |
 | 302 | [Keith Goodlip](https://github.com/nekoyokoshima) <sub>&#64;nekoyokoshima</sub> | **42** | 37 | 2 | 0 | 0 |
 | 303 | [valentin-dev](https://github.com/val07tin) <sub>&#64;val07tin</sub> | **42** | 35 | 0 | 0 | 0 |
@@ -1704,7 +1704,7 @@
 | 5 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **643** | #5 |
 | 6 | [Daniel Gauci](https://github.com/gaucidaniel) <sub>&#64;gaucidaniel</sub> | **599** | #32 |
 | 7 | [Michael Gauci](https://github.com/mikegauci) <sub>&#64;mikegauci</sub> | **542** | #20 |
-| 8 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **448** | #4 |
+| 8 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **473** | #4 |
 | 9 | [Sergei Romanchuk](https://github.com/GefMar) <sub>&#64;GefMar</sub> | **432** | #26 |
 | 10 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **402** | #12 |
 
@@ -1722,7 +1722,7 @@
 | 5 | [Sergei Romanchuk](https://github.com/GefMar) <sub>&#64;GefMar</sub> | **203** | #26 |
 | 6 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **199** | #37 |
 | 7 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **138** | #29 |
-| 8 | [Olli Janatuinen](https://github.com/olljanat) <sub>&#64;olljanat</sub> | **135** | #43 |
+| 8 | [Olli Janatuinen](https://github.com/olljanat) <sub>&#64;olljanat</sub> | **135** | #40 |
 | 9 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **91** | #7 |
 | 10 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **85** | #31 |
 
@@ -1750,7 +1750,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,351 of 1,549 discovered developers (198 awaiting measurement).
+- **Measured:** 1,353 of 1,549 discovered developers (196 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

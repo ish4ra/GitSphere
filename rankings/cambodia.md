@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/uvr-mdx-infer"><b>seanghay/uvr-mdx-infer</b></a><br><sub>Ultimate Vocal Remover Inference CLI</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>

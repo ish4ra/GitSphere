@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;112k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;112k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZM.json">JSON</a>
 
 </div>
 
@@ -993,26 +993,26 @@
 | 157 | [Alexander Musonda](https://github.com/musondaAlexander) <sub>&#64;musondaAlexander</sub> | **161** | 147 | 2 | 0 | 0 |
 | 158 | [mwiko sinyangwe](https://github.com/mdsnn) <sub>&#64;mdsnn</sub> | **161** | 137 | 0 | 0 | 0 |
 | 159 | [joseph mbuzi](https://github.com/josephmbuzi) <sub>&#64;josephmbuzi</sub> | **157** | 152 | 0 | 0 | 0 |
-| 160 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **155** | 114 | 0 | 0 | 0 |
-| 161 | [Mwambu Kaumba](https://github.com/Mwambu1) <sub>&#64;Mwambu1</sub> | **154** | 153 | 0 | 0 | 0 |
-| 162 | [David Nkana](https://github.com/DavidNkana) <sub>&#64;DavidNkana</sub> | **153** | 147 | 0 | 0 | 0 |
-| 163 | [Chizzo Cheese](https://github.com/Chizzoz) <sub>&#64;Chizzoz</sub> | **153** | 103 | 41 | 0 | 0 |
-| 164 | [Daniel Seta](https://github.com/Danielseta-ui) <sub>&#64;Danielseta-ui</sub> | **152** | 136 | 0 | 0 | 5 |
-| 165 | [Terrence Ng&#39;andu](https://github.com/terrence3333) <sub>&#64;terrence3333</sub> | **151** | 147 | 1 | 0 | 0 |
-| 166 | [Noro San](https://github.com/noro-sama) <sub>&#64;noro-sama</sub> | **151** | 123 | 7 | 0 | 0 |
-| 167 | [Lameck Mpoyo](https://github.com/LameckM) <sub>&#64;LameckM</sub> | **150** | 138 | 1 | 0 | 0 |
-| 168 | [GIVEN CHINYAMA](https://github.com/GIVEN-CHINYAMA) <sub>&#64;GIVEN-CHINYAMA</sub> | **150** | 132 | 0 | 0 | 0 |
-| 169 | [Nyasha Kampila](https://github.com/Kampila45) <sub>&#64;Kampila45</sub> | **150** | 119 | 25 | 0 | 0 |
-| 170 | [Moses Lyengamuwa](https://github.com/Happy984) <sub>&#64;Happy984</sub> | **149** | 139 | 0 | 0 | 0 |
-| 171 | [Madalitso Tembo](https://github.com/tembomadalitso) <sub>&#64;tembomadalitso</sub> | **147** | 126 | 15 | 0 | 1 |
-| 172 | [Tom](https://github.com/tomyxlungu) <sub>&#64;tomyxlungu</sub> | **146** | 119 | 13 | 0 | 0 |
-| 173 | [Wisdom Jere](https://github.com/izzyjere) <sub>&#64;izzyjere</sub> | **145** | 135 | 1 | 0 | 0 |
-| 174 | [Ray Sage](https://github.com/Ray-Sage) <sub>&#64;Ray-Sage</sub> | **144** | 139 | 0 | 0 | 0 |
-| 175 | [Rabson J Phiri](https://github.com/rabsonj) <sub>&#64;rabsonj</sub> | **144** | 104 | 37 | 1 | 0 |
-| 176 | [Majata-Hichimi](https://github.com/Majata-Hichimi) <sub>&#64;Majata-Hichimi</sub> | **144** | 102 | 3 | 0 | 0 |
-| 177 | [timtiml](https://github.com/manguwe) <sub>&#64;manguwe</sub> | **143** | 134 | 2 | 0 | 0 |
-| 178 | [Emmanuel Siamoonga](https://github.com/Emmanuel-cpp) <sub>&#64;Emmanuel-cpp</sub> | **142** | 133 | 0 | 0 | 0 |
-| 179 | [HIZVOICE](https://github.com/HIZVOICE) <sub>&#64;HIZVOICE</sub> | **142** | 123 | 1 | 0 | 8 |
+| 160 | [Mwambu Kaumba](https://github.com/Mwambu1) <sub>&#64;Mwambu1</sub> | **154** | 153 | 0 | 0 | 0 |
+| 161 | [David Nkana](https://github.com/DavidNkana) <sub>&#64;DavidNkana</sub> | **153** | 147 | 0 | 0 | 0 |
+| 162 | [Chizzo Cheese](https://github.com/Chizzoz) <sub>&#64;Chizzoz</sub> | **153** | 103 | 41 | 0 | 0 |
+| 163 | [Daniel Seta](https://github.com/Danielseta-ui) <sub>&#64;Danielseta-ui</sub> | **152** | 136 | 0 | 0 | 5 |
+| 164 | [Terrence Ng&#39;andu](https://github.com/terrence3333) <sub>&#64;terrence3333</sub> | **151** | 147 | 1 | 0 | 0 |
+| 165 | [Noro San](https://github.com/noro-sama) <sub>&#64;noro-sama</sub> | **151** | 123 | 7 | 0 | 0 |
+| 166 | [Lameck Mpoyo](https://github.com/LameckM) <sub>&#64;LameckM</sub> | **150** | 138 | 1 | 0 | 0 |
+| 167 | [GIVEN CHINYAMA](https://github.com/GIVEN-CHINYAMA) <sub>&#64;GIVEN-CHINYAMA</sub> | **150** | 132 | 0 | 0 | 0 |
+| 168 | [Nyasha Kampila](https://github.com/Kampila45) <sub>&#64;Kampila45</sub> | **150** | 119 | 25 | 0 | 0 |
+| 169 | [Moses Lyengamuwa](https://github.com/Happy984) <sub>&#64;Happy984</sub> | **149** | 139 | 0 | 0 | 0 |
+| 170 | [Madalitso Tembo](https://github.com/tembomadalitso) <sub>&#64;tembomadalitso</sub> | **147** | 126 | 15 | 0 | 1 |
+| 171 | [Tom](https://github.com/tomyxlungu) <sub>&#64;tomyxlungu</sub> | **146** | 119 | 13 | 0 | 0 |
+| 172 | [Wisdom Jere](https://github.com/izzyjere) <sub>&#64;izzyjere</sub> | **145** | 135 | 1 | 0 | 0 |
+| 173 | [Ray Sage](https://github.com/Ray-Sage) <sub>&#64;Ray-Sage</sub> | **144** | 139 | 0 | 0 | 0 |
+| 174 | [Rabson J Phiri](https://github.com/rabsonj) <sub>&#64;rabsonj</sub> | **144** | 104 | 37 | 1 | 0 |
+| 175 | [Majata-Hichimi](https://github.com/Majata-Hichimi) <sub>&#64;Majata-Hichimi</sub> | **144** | 102 | 3 | 0 | 0 |
+| 176 | [timtiml](https://github.com/manguwe) <sub>&#64;manguwe</sub> | **143** | 134 | 2 | 0 | 0 |
+| 177 | [Emmanuel Siamoonga](https://github.com/Emmanuel-cpp) <sub>&#64;Emmanuel-cpp</sub> | **142** | 133 | 0 | 0 | 0 |
+| 178 | [HIZVOICE](https://github.com/HIZVOICE) <sub>&#64;HIZVOICE</sub> | **142** | 123 | 1 | 0 | 8 |
+| 179 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **142** | 100 | 0 | 0 | 0 |
 | 180 | [Tatenda](https://github.com/tatendavondo-lgtm) <sub>&#64;tatendavondo-lgtm</sub> | **139** | 131 | 0 | 0 | 0 |
 | 181 | [Matthew](https://github.com/mattsheba) <sub>&#64;mattsheba</sub> | **139** | 130 | 4 | 0 | 0 |
 | 182 | [ian](https://github.com/ian-chanda) <sub>&#64;ian-chanda</sub> | **139** | 102 | 26 | 0 | 0 |
@@ -1260,12 +1260,12 @@
 | 416 | [GIZMO 😊](https://github.com/Adon-Chilembo) <sub>&#64;Adon-Chilembo</sub> | **45** | 38 | 0 | 0 | 0 |
 | 417 | [benjaminsimenda](https://github.com/benjaminsimenda) <sub>&#64;benjaminsimenda</sub> | **45** | 37 | 1 | 0 | 0 |
 | 418 | [KALENGA MUMA](https://github.com/kalengamuma) <sub>&#64;kalengamuma</sub> | **45** | 29 | 0 | 0 | 0 |
-| 419 | [Kangwa Bwali](https://github.com/kangwa) <sub>&#64;kangwa</sub> | **44** | 40 | 0 | 0 | 1 |
-| 420 | [Basswell Mbilima](https://github.com/Basswell234) <sub>&#64;Basswell234</sub> | **44** | 37 | 0 | 0 | 0 |
-| 421 | [Mupo Mubita](https://github.com/Mubita767) <sub>&#64;Mubita767</sub> | **44** | 34 | 0 | 0 | 0 |
-| 422 | [David Peter Zulu](https://github.com/davidpzulu) <sub>&#64;davidpzulu</sub> | **44** | 33 | 2 | 0 | 0 |
-| 423 | [Aubrey Zulu](https://github.com/aubreyzulu) <sub>&#64;aubreyzulu</sub> | **44** | 29 | 9 | 1 | 0 |
-| 424 | [Malumbo Sinkamba](https://github.com/Malumbo21) <sub>&#64;Malumbo21</sub> | **44** | 0 | 0 | 0 | 0 |
+| 419 | [Malumbo Sinkamba](https://github.com/Malumbo21) <sub>&#64;Malumbo21</sub> | **45** | 0 | 0 | 0 | 0 |
+| 420 | [Kangwa Bwali](https://github.com/kangwa) <sub>&#64;kangwa</sub> | **44** | 40 | 0 | 0 | 1 |
+| 421 | [Basswell Mbilima](https://github.com/Basswell234) <sub>&#64;Basswell234</sub> | **44** | 37 | 0 | 0 | 0 |
+| 422 | [Mupo Mubita](https://github.com/Mubita767) <sub>&#64;Mubita767</sub> | **44** | 34 | 0 | 0 | 0 |
+| 423 | [David Peter Zulu](https://github.com/davidpzulu) <sub>&#64;davidpzulu</sub> | **44** | 33 | 2 | 0 | 0 |
+| 424 | [Aubrey Zulu](https://github.com/aubreyzulu) <sub>&#64;aubreyzulu</sub> | **44** | 29 | 9 | 1 | 0 |
 | 425 | [Chibuta Sam](https://github.com/chibuta) <sub>&#64;chibuta</sub> | **43** | 43 | 0 | 0 | 0 |
 | 426 | [Chintu Lungu](https://github.com/Tunchi1k) <sub>&#64;Tunchi1k</sub> | **43** | 39 | 1 | 0 | 0 |
 | 427 | [Rodney Chilufya Kanyense](https://github.com/RodneyCK) <sub>&#64;RodneyCK</sub> | **43** | 39 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,324 of 1,852 discovered developers (528 awaiting measurement).
+- **Measured:** 1,325 of 1,852 discovered developers (527 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 27 Dec 2026.

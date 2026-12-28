@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;124k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;124k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CD.json">JSON</a>
 
 </div>
 
@@ -1095,19 +1095,19 @@
 | 251 | [NTAMBWE](https://github.com/john591) <sub>&#64;john591</sub> | **109** | 101 | 0 | 0 | 0 |
 | 252 | [C](https://github.com/clevones11) <sub>&#64;clevones11</sub> | **109** | 44 | 59 | 0 | 1 |
 | 253 | [ariel tshibangu](https://github.com/jason-01-dev) <sub>&#64;jason-01-dev</sub> | **107** | 102 | 0 | 0 | 0 |
-| 254 | [Andy Mbuyi](https://github.com/Mkandy25) <sub>&#64;Mkandy25</sub> | **106** | 92 | 9 | 0 | 0 |
-| 255 | [J-KUTI 💻](https://github.com/kuti-jeanmarie) <sub>&#64;kuti-jeanmarie</sub> | **105** | 99 | 0 | 0 | 1 |
-| 256 | [Musongela](https://github.com/Mcleroi01) <sub>&#64;Mcleroi01</sub> | **105** | 83 | 9 | 0 | 0 |
-| 257 | [JUSTIN MUGANZA](https://github.com/JUSTN-MUGANZA) <sub>&#64;JUSTN-MUGANZA</sub> | **104** | 72 | 29 | 0 | 0 |
-| 258 | [Emmanuel&#95;Deko&#95;W](https://github.com/EMMADEKO10) <sub>&#64;EMMADEKO10</sub> | **103** | 103 | 0 | 0 | 0 |
-| 259 | [Habamungu Batachoka](https://github.com/Habamungu22) <sub>&#64;Habamungu22</sub> | **103** | 97 | 0 | 0 | 0 |
-| 260 | [Excellence KAWEJ](https://github.com/ethanpyth) <sub>&#64;ethanpyth</sub> | **103** | 83 | 10 | 0 | 1 |
-| 261 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **103** | 69 | 7 | 0 | 9 |
-| 262 | [bonyi](https://github.com/bonyi06) <sub>&#64;bonyi06</sub> | **101** | 89 | 2 | 0 | 0 |
-| 263 | [Jo Bless M](https://github.com/Jose-moyo) <sub>&#64;Jose-moyo</sub> | **101** | 75 | 1 | 0 | 2 |
-| 264 | [Chaldin mulongo](https://github.com/chaldinmulongo977-oss) <sub>&#64;chaldinmulongo977-oss</sub> | **101** | 64 | 3 | 0 | 0 |
-| 265 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **99** | 89 | 5 | 0 | 0 |
-| 266 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **99** | 86 | 2 | 0 | 0 |
+| 254 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **106** | 92 | 2 | 0 | 0 |
+| 255 | [Andy Mbuyi](https://github.com/Mkandy25) <sub>&#64;Mkandy25</sub> | **106** | 92 | 9 | 0 | 0 |
+| 256 | [J-KUTI 💻](https://github.com/kuti-jeanmarie) <sub>&#64;kuti-jeanmarie</sub> | **105** | 99 | 0 | 0 | 1 |
+| 257 | [Musongela](https://github.com/Mcleroi01) <sub>&#64;Mcleroi01</sub> | **105** | 83 | 9 | 0 | 0 |
+| 258 | [JUSTIN MUGANZA](https://github.com/JUSTN-MUGANZA) <sub>&#64;JUSTN-MUGANZA</sub> | **104** | 72 | 29 | 0 | 0 |
+| 259 | [Emmanuel&#95;Deko&#95;W](https://github.com/EMMADEKO10) <sub>&#64;EMMADEKO10</sub> | **103** | 103 | 0 | 0 | 0 |
+| 260 | [Habamungu Batachoka](https://github.com/Habamungu22) <sub>&#64;Habamungu22</sub> | **103** | 97 | 0 | 0 | 0 |
+| 261 | [Excellence KAWEJ](https://github.com/ethanpyth) <sub>&#64;ethanpyth</sub> | **103** | 83 | 10 | 0 | 1 |
+| 262 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **103** | 69 | 7 | 0 | 9 |
+| 263 | [bonyi](https://github.com/bonyi06) <sub>&#64;bonyi06</sub> | **101** | 89 | 2 | 0 | 0 |
+| 264 | [Jo Bless M](https://github.com/Jose-moyo) <sub>&#64;Jose-moyo</sub> | **101** | 75 | 1 | 0 | 2 |
+| 265 | [Chaldin mulongo](https://github.com/chaldinmulongo977-oss) <sub>&#64;chaldinmulongo977-oss</sub> | **101** | 64 | 3 | 0 | 0 |
+| 266 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **99** | 89 | 5 | 0 | 0 |
 | 267 | [MALOANI SAIDI GEORGES](https://github.com/Maloani) <sub>&#64;Maloani</sub> | **99** | 82 | 0 | 0 | 0 |
 | 268 | [Cosmas MUSAFIRI MUGONGO](https://github.com/cosmas-webdev) <sub>&#64;cosmas-webdev</sub> | **97** | 89 | 0 | 0 | 0 |
 | 269 | [Mardo](https://github.com/Mardo-k12) <sub>&#64;Mardo-k12</sub> | **96** | 87 | 2 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,409 of 1,777 discovered developers (368 awaiting measurement).
+- **Measured:** 1,409 of 1,775 discovered developers (366 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/LhacenMed"><img src="https://avatars.githubusercontent.com/u/134001661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LhacenMed"><b>Lhacen Med</b></a><br><sub>&#64;LhacenMed · 9 followers</sub></td>
-<td align="right"><b>1,571</b></td>
-<td align="right">1,523</td>
+<td align="right"><b>1,583</b></td>
+<td align="right">1,535</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OussamaTeyib"><b>Oussama Teyib</b></a><br><sub>&#64;OussamaTeyib · 17 followers</sub></td>
+<td align="right"><b>1,245</b></td>
+<td align="right">894</td>
+<td align="right">201</td>
+<td align="right">105</td>
+<td align="right">34</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-abdat"><b>Ahmed Abdellahi Abdat</b></a><br><sub>&#64;ahmed-abdat · 33 followers</sub></td>
 <td align="right"><b>1,233</b></td>
 <td align="right">1,201</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/OussamaTeyib"><img src="https://avatars.githubusercontent.com/u/103289000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OussamaTeyib"><b>Oussama Teyib</b></a><br><sub>&#64;OussamaTeyib · 17 followers</sub></td>
-<td align="right"><b>1,217</b></td>
-<td align="right">868</td>
-<td align="right">199</td>
-<td align="right">105</td>
-<td align="right">34</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1111,7 +1111,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **382** | #2 |
-| 🥈 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **199** | #6 |
+| 🥈 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **201** | #5 |
 | 🥉 | [abdy mohameden](https://github.com/mohameden19961) <sub>&#64;mohameden19961</sub> | **158** | #1 |
 | 4 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **97** | #4 |
 | 5 | [Amar](https://github.com/amarjedou1993) <sub>&#64;amarjedou1993</sub> | **84** | #18 |
@@ -1128,7 +1128,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **105** | #6 |
+| 🥇 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **105** | #5 |
 | 🥈 | [Zeini Cheikh](https://github.com/Zeini-23025) <sub>&#64;Zeini-23025</sub> | **2** | #15 |
 | 🥉 | [FOFANA BAKARY](https://github.com/FOFANA12) <sub>&#64;FOFANA12</sub> | **2** | #25 |
 | 4 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **1** | #2 |
@@ -1146,9 +1146,9 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **223** | #2 |
-| 🥈 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **34** | #6 |
+| 🥈 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **34** | #5 |
 | 🥉 | [abdy mohameden](https://github.com/mohameden19961) <sub>&#64;mohameden19961</sub> | **20** | #1 |
-| 4 | [Ahmed Abdellahi Abdat](https://github.com/ahmed-abdat) <sub>&#64;ahmed-abdat</sub> | **20** | #5 |
+| 4 | [Ahmed Abdellahi Abdat](https://github.com/ahmed-abdat) <sub>&#64;ahmed-abdat</sub> | **20** | #6 |
 | 5 | [Lalle Vatma Cheikh Mohamed Vadel](https://github.com/maminelalle) <sub>&#64;maminelalle</sub> | **15** | #27 |
 | 6 | [Sidi Eyel](https://github.com/SidiEyel) <sub>&#64;SidiEyel</sub> | **7** | #69 |
 | 7 | [secret-moctar](https://github.com/secret-moctar) <sub>&#64;secret-moctar</sub> | **4** | #40 |

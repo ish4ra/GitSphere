@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Estemobs"><img src="https://avatars.githubusercontent.com/u/57631804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Estemobs"><b>estemobs</b></a><br><sub>&#64;Estemobs · 4 followers</sub></td>
-<td align="right"><b>934</b></td>
-<td align="right">828</td>
-<td align="right">72</td>
+<td align="right"><b>977</b></td>
+<td align="right">843</td>
+<td align="right">77</td>
 <td align="right">0</td>
-<td align="right">26</td>
+<td align="right">49</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1112,9 +1112,9 @@
 | 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **231** | #5 |
 | 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **165** | #29 |
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **138** | #11 |
-| 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
-| 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **41** | #8 |
-| 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **26** | #9 |
+| 5 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **49** | #9 |
+| 6 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
+| 7 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **41** | #8 |
 | 8 | [Eric Risco de la Torre](https://github.com/ericrisco) <sub>&#64;ericrisco</sub> | **24** | #1 |
 | 9 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
 | 10 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **13** | #24 |

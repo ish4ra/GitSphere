@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/alcueca"><img src="https://avatars.githubusercontent.com/u/38806121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcueca"><b>Alberto Cuesta Cañada</b></a><br><sub>&#64;alcueca</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">63</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -1006,9 +1006,9 @@
 | 364 | [Tomás Pinho](https://github.com/tomaspinho) <sub>&#64;tomaspinho</sub> | **129** | 67 | <sub>Portugal</sub> |
 | 365 | [Mariana Morais](https://github.com/marianaobmorais) <sub>&#64;marianaobmorais</sub> | **129** | 17 | <sub>Portugal</sub> |
 | 366 | [Ana Phi Sancho](https://github.com/anasancho) <sub>&#64;anasancho</sub> | **127** | 419 | <sub>Lisbon,Portugal</sub> |
-| 367 | [José Luis Pereira](https://github.com/oNaiPs) <sub>&#64;oNaiPs</sub> | **127** | 22 | <sub>Marco de Canaveses, Portugal</sub> |
-| 368 | [Mariana](https://github.com/golangis) <sub>&#64;golangis</sub> | **127** | 12 | <sub>Porto, Portugal</sub> |
-| 369 | [Aitor Viana](https://github.com/aitorvs) <sub>&#64;aitorvs</sub> | **126** | 57 | <sub>Portugal</sub> |
+| 367 | [Aitor Viana](https://github.com/aitorvs) <sub>&#64;aitorvs</sub> | **127** | 57 | <sub>Portugal</sub> |
+| 368 | [José Luis Pereira](https://github.com/oNaiPs) <sub>&#64;oNaiPs</sub> | **127** | 22 | <sub>Marco de Canaveses, Portugal</sub> |
+| 369 | [Mariana](https://github.com/golangis) <sub>&#64;golangis</sub> | **127** | 12 | <sub>Porto, Portugal</sub> |
 | 370 | [Bruno Oliveira](https://github.com/Process-ing) <sub>&#64;Process-ing</sub> | **126** | 41 | <sub>Vila Nova de Gaia, Portugal</sub> |
 | 371 | [Nick](https://github.com/stanch) <sub>&#64;stanch</sub> | **126** | 35 | <sub>Lisbon, Portugal</sub> |
 | 372 | [Ruandré Janse van Rensburg](https://github.com/ruandre) <sub>&#64;ruandre</sub> | **126** | 5 | <sub>Castelo Branco, Portugal</sub> |
@@ -1024,12 +1024,12 @@
 | 382 | [João Pereira](https://github.com/joaopereirawd) <sub>&#64;joaopereirawd</sub> | **124** | 29 | <sub>Porto, Portugal</sub> |
 | 383 | [Vernon de Goede](https://github.com/vernondegoede) <sub>&#64;vernondegoede</sub> | **123** | 60 | <sub>Lisbon, PT</sub> |
 | 384 | [David Pereira](https://github.com/BOLT04) <sub>&#64;BOLT04</sub> | **123** | 26 | <sub>Lisbon / Portugal</sub> |
-| 385 | [Márcio Junior](https://github.com/marmottajr) <sub>&#64;marmottajr</sub> | **123** | 9 | <sub>Portugal</sub> |
-| 386 | [Luca Félix](https://github.com/flixlix) <sub>&#64;flixlix</sub> | **122** | 71 | <sub>Lisbon, Portugal</sub> |
-| 387 | [Art Shendrik](https://github.com/art-shen) <sub>&#64;art-shen</sub> | **122** | 46 | <sub>Lisbon, Portugal</sub> |
-| 388 | [Paulo Moura](https://github.com/pmoura) <sub>&#64;pmoura</sub> | **122** | 46 | <sub>Portugal</sub> |
-| 389 | [Lucas Silva](https://github.com/lucasswed) <sub>&#64;lucasswed</sub> | **122** | 37 | <sub>Portugal</sub> |
-| 390 | [Lucas Húngaro](https://github.com/lucashungaro) <sub>&#64;lucashungaro</sub> | **122** | 17 | <sub>Porto, Portugal</sub> |
+| 385 | [Lucas Húngaro](https://github.com/lucashungaro) <sub>&#64;lucashungaro</sub> | **123** | 17 | <sub>Porto, Portugal</sub> |
+| 386 | [Márcio Junior](https://github.com/marmottajr) <sub>&#64;marmottajr</sub> | **123** | 9 | <sub>Portugal</sub> |
+| 387 | [Luca Félix](https://github.com/flixlix) <sub>&#64;flixlix</sub> | **122** | 72 | <sub>Lisbon, Portugal</sub> |
+| 388 | [Art Shendrik](https://github.com/art-shen) <sub>&#64;art-shen</sub> | **122** | 46 | <sub>Lisbon, Portugal</sub> |
+| 389 | [Paulo Moura](https://github.com/pmoura) <sub>&#64;pmoura</sub> | **122** | 46 | <sub>Portugal</sub> |
+| 390 | [Lucas Silva](https://github.com/lucasswed) <sub>&#64;lucasswed</sub> | **122** | 37 | <sub>Portugal</sub> |
 | 391 | [Akatsuzi](https://github.com/Suzie1) <sub>&#64;Suzie1</sub> | **122** | 6 | <sub>Portugal</sub> |
 | 392 | [szymon](https://github.com/szymxnlvz) <sub>&#64;szymxnlvz</sub> | **122** | 0 | <sub>Funchal, Portugalia</sub> |
 | 393 | [miltinhoc](https://github.com/miltinhoc) <sub>&#64;miltinhoc</sub> | **121** | 176 | <sub>Azores</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

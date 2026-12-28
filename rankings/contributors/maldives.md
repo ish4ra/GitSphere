@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/reseachrandomv"><img src="https://avatars.githubusercontent.com/u/336549507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reseachrandomv"><b>Fathimath Malaak Jaufar</b></a><br><sub>&#64;reseachrandomv · 8 followers</sub></td>
+<td align="right"><b>380</b></td>
+<td align="right">314</td>
+<td align="right">22</td>
+<td align="right">3</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/islandboymv"><img src="https://avatars.githubusercontent.com/u/90321630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islandboymv"><b>Mifzaal Abdul Bari</b></a><br><sub>&#64;islandboymv · 10 followers</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">297</td>
@@ -223,7 +232,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/AhmedSharyph"><img src="https://avatars.githubusercontent.com/u/39231530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedSharyph"><b>Ahmed Sharyph</b></a><br><sub>&#64;AhmedSharyph · 1 followers</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">338</td>
@@ -232,22 +241,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/athphane"><img src="https://avatars.githubusercontent.com/u/13810742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athphane"><b>Athfan Khaleel</b></a><br><sub>&#64;athphane · 67 followers</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">282</td>
 <td align="right">34</td>
 <td align="right">6</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/reseachrandomv"><img src="https://avatars.githubusercontent.com/u/336549507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reseachrandomv"><b>Fathimath Malaak Jaufar</b></a><br><sub>&#64;reseachrandomv · 8 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">281</td>
-<td align="right">21</td>
-<td align="right">3</td>
-<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1248,10 +1248,10 @@
 | 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **127** | #15 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **43** | #21 |
 | 5 | [miljau](https://github.com/menixator) <sub>&#64;menixator</sub> | **9** | #96 |
-| 6 | [Athfan Khaleel](https://github.com/athphane) <sub>&#64;athphane</sub> | **6** | #24 |
+| 6 | [Athfan Khaleel](https://github.com/athphane) <sub>&#64;athphane</sub> | **6** | #25 |
 | 7 | [Sam Crooz](https://github.com/Samcrooz-007) <sub>&#64;Samcrooz-007</sub> | **6** | #124 |
 | 8 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **3** | #6 |
-| 9 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **3** | #25 |
+| 9 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **3** | #22 |
 | 10 | [Mohamed Ashraaf Ibrahim](https://github.com/hadithmv) <sub>&#64;hadithmv</sub> | **2** | #5 |
 
 </details>
@@ -1266,11 +1266,11 @@
 | 🥉 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **108** | #6 |
 | 4 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **40** | #97 |
 | 5 | [fISHIE](https://github.com/WhoIsFishie) <sub>&#64;WhoIsFishie</sub> | **32** | #29 |
-| 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #25 |
+| 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #22 |
 | 7 | [Ameer Dawood](https://github.com/ameer1234567890) <sub>&#64;ameer1234567890</sub> | **17** | #26 |
 | 8 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **14** | #3 |
 | 9 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **13** | #12 |
-| 10 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **13** | #22 |
+| 10 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **13** | #23 |
 
 </details>
 

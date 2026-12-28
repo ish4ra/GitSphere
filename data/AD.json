@@ -5,7 +5,7 @@
 "country": {"code":"AD","name":"Andorra","slug":"andorra"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":20,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":109,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":20,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":109,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":23,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3MzU4NDQy","name":"SWRevealViewController","nameWithOwner":"John-Lluch/SWRevealViewController","url":"https://github.com/John-Lluch/SWRevealViewController","description":"A UIViewController subclass for presenting side view controllers inspired on the FaceBook and Wunderlist apps, done right !","stars":4460,"forks":958,"primaryLanguage":"Objective-C","license":{"spdxId":"NOASSERTION"},"createdAt":"2012-12-28T19:01:59Z","pushedAt":"2022-03-29T16:25:03Z","archived":false,"owner":{"login":"John-Lluch","name":"Joan Lluch","type":"User","url":"https://github.com/John-Lluch","location":"Escaldes - Andorra","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDg2NjcyMDE=","name":"orbital","nameWithOwner":"AlexAltea/orbital","url":"https://github.com/AlexAltea/orbital","description":"Experimental PlayStation 4 emulator","stars":3643,"forks":273,"primaryLanguage":"C","license":{"spdxId":"MIT"},"createdAt":"2017-10-28T16:55:52Z","pushedAt":"2024-04-06T23:38:08Z","archived":false,"owner":{"login":"AlexAltea","name":"Alexandro Sanchez Bach","type":"User","url":"https://github.com/AlexAltea","location":"Les Escaldes, Andorra","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJaSeRw","name":"audits","nameWithOwner":"JMariadlcs/audits","url":"https://github.com/JMariadlcs/audits","description":"Smart Contract Audits conducted by JMariadlcs - devScrooge","stars":20,"forks":2,"primaryLanguage":null,"license":null,"createdAt":"2023-04-23T11:12:21Z","pushedAt":"2025-11-06T09:56:52Z","archived":false,"owner":{"login":"JMariadlcs","name":"Jose María de la Cruz","type":"User","url":"https://github.com/JMariadlcs","location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2MTI0OTU4NQ==","name":"hasher","nameWithOwner":"AlexAltea/hasher","url":"https://github.com/AlexAltea/hasher","description":"Automatic detection of hashing algorithms","stars":20,"forks":1,"primaryLanguage":"JavaScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-06-16T00:19:18Z","pushedAt":"2016-06-18T11:56:54Z","archived":false,"owner":{"login":"AlexAltea","name":"Alexandro Sanchez Bach","type":"User","url":"https://github.com/AlexAltea","location":"Les Escaldes, Andorra","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "77d78731df414691",
-"updatedAt": "2026-12-28T20:41:11.087Z",
+"contentHash": "bf4dddcfd88afe65",
+"updatedAt": "2026-12-28T22:49:15.374Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-28T20:41:11.087Z"
+"generatedAt": "2026-12-28T22:49:15.374Z"
 }

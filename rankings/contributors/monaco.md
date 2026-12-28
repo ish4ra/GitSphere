@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/KavehR"><img src="https://avatars.githubusercontent.com/u/4910077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KavehR"><b>Kaveh Rassoulzadegan</b></a><br><sub>&#64;KavehR · 0 followers</sub></td>
-<td align="right"><b>1,373</b></td>
-<td align="right">1,372</td>
+<td align="right"><b>1,374</b></td>
+<td align="right">1,373</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/giraudremi92"><img src="https://avatars.githubusercontent.com/u/61706260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giraudremi92"><b>Rémi</b></a><br><sub>&#64;giraudremi92 · 9 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">71</td>
+<td align="right"><b>96</b></td>
+<td align="right">79</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">6</td>

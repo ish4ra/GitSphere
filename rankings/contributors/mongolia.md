@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>811</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;99k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>811</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;99k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MN.json">JSON</a>
 
 </div>
 
@@ -135,9 +135,9 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orshih6"><b>Бат-Орших</b></a><br><sub>&#64;orshih6 · 38 followers</sub></td>
-<td align="right"><b>1,195</b></td>
-<td align="right">645</td>
-<td align="right">380</td>
+<td align="right"><b>1,235</b></td>
+<td align="right">692</td>
+<td align="right">387</td>
 <td align="right">0</td>
 <td align="right">90</td>
 </tr>
@@ -954,9 +954,9 @@
 | 118 | [maiki0725](https://github.com/Maiki-Dev) <sub>&#64;Maiki-Dev</sub> | **210** | 201 | 0 | 0 | 0 |
 | 119 | [Hexarion](https://github.com/Hexarion0) <sub>&#64;Hexarion0</sub> | **207** | 199 | 2 | 0 | 0 |
 | 120 | [Kholboo](https://github.com/Kholboo) <sub>&#64;Kholboo</sub> | **205** | 199 | 0 | 0 | 0 |
-| 121 | [HakuRan](https://github.com/WBhlietue) <sub>&#64;WBhlietue</sub> | **204** | 163 | 16 | 2 | 5 |
-| 122 | [togtokhabayar batsvkh](https://github.com/togtokh247) <sub>&#64;togtokh247</sub> | **204** | 116 | 26 | 20 | 28 |
-| 123 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **202** | 188 | 0 | 0 | 0 |
+| 121 | [togtokhabayar batsvkh](https://github.com/togtokh247) <sub>&#64;togtokh247</sub> | **204** | 116 | 26 | 20 | 28 |
+| 122 | [Ankhbayar](https://github.com/itankhbayar) <sub>&#64;itankhbayar</sub> | **202** | 188 | 0 | 0 | 0 |
+| 123 | [HakuRan](https://github.com/WBhlietue) <sub>&#64;WBhlietue</sub> | **202** | 161 | 14 | 2 | 6 |
 | 124 | [Arkhai Batsuuri](https://github.com/barkhai-ux) <sub>&#64;barkhai-ux</sub> | **200** | 178 | 7 | 1 | 0 |
 | 125 | [tuuk](https://github.com/turuuzbi) <sub>&#64;turuuzbi</sub> | **200** | 160 | 16 | 0 | 0 |
 | 126 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **199** | 54 | 45 | 50 | 31 |
@@ -1682,7 +1682,7 @@
 | 🥇 | [Aviddaram](https://github.com/darjss) <sub>&#64;darjss</sub> | **1,173** | #2 |
 | 🥈 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **628** | #11 |
 | 🥉 | [Bayarsaikhan Otgonbayar](https://github.com/craftzbay) <sub>&#64;craftzbay</sub> | **422** | #4 |
-| 4 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **380** | #13 |
+| 4 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **387** | #13 |
 | 5 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **272** | #18 |
 | 6 | [Danny Otgontsetseg](https://github.com/danny-oko) <sub>&#64;danny-oko</sub> | **261** | #7 |
 | 7 | [Tuguldur0107](https://github.com/Tuguldur0107) <sub>&#64;Tuguldur0107</sub> | **256** | #16 |
@@ -1732,7 +1732,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,368 of 1,774 discovered developers (406 awaiting measurement).
+- **Measured:** 1,369 of 1,773 discovered developers (404 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 132 of 152 in round 1.

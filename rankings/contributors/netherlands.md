@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NL.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/saberzero1"><img src="https://avatars.githubusercontent.com/u/8161064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saberzero1"><b>Emile Bangma</b></a><br><sub>&#64;saberzero1 · 90 followers</sub></td>
-<td align="right"><b>287,649</b></td>
-<td align="right">286,196</td>
-<td align="right">1,296</td>
+<td align="right"><b>287,962</b></td>
+<td align="right">286,243</td>
+<td align="right">1,562</td>
 <td align="right">27</td>
-<td align="right">15</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -934,9 +934,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Dirk Lemstra](https://github.com/dlemstra) <sub>&#64;dlemstra</sub> | **3,432** | 2,837 | 98 | 437 | 27 |
-| 102 | [Marijn van der Werf](https://github.com/marijnvdwerf) <sub>&#64;marijnvdwerf</sub> | **3,421** | 3,335 | 39 | 8 | 16 |
-| 103 | [Duncan Doyle](https://github.com/DuncanDoyle) <sub>&#64;DuncanDoyle</sub> | **3,417** | 3,101 | 111 | 2 | 138 |
+| 101 | [Duncan Doyle](https://github.com/DuncanDoyle) <sub>&#64;DuncanDoyle</sub> | **3,506** | 3,136 | 136 | 2 | 167 |
+| 102 | [Dirk Lemstra](https://github.com/dlemstra) <sub>&#64;dlemstra</sub> | **3,432** | 2,837 | 98 | 437 | 27 |
+| 103 | [Marijn van der Werf](https://github.com/marijnvdwerf) <sub>&#64;marijnvdwerf</sub> | **3,421** | 3,335 | 39 | 8 | 16 |
 | 104 | [Elizabeth Mattijsen](https://github.com/lizmat) <sub>&#64;lizmat</sub> | **3,393** | 3,000 | 238 | 86 | 41 |
 | 105 | [Matthew Baggett](https://github.com/matthewbaggett) <sub>&#64;matthewbaggett</sub> | **3,384** | 3,366 | 9 | 0 | 1 |
 | 106 | [Milos Popovic](https://github.com/milos-agathon) <sub>&#64;milos-agathon</sub> | **3,347** | 2,896 | 442 | 1 | 3 |
@@ -1706,8 +1706,8 @@
 | 846 | [Frederik Bosch](https://github.com/frederikbosch) <sub>&#64;frederikbosch</sub> | **125** | 85 | 21 | 3 | 10 |
 | 847 | [Kwaw](https://github.com/gwuah) <sub>&#64;gwuah</sub> | **125** | 81 | 42 | 0 | 1 |
 | 848 | [amir](https://github.com/amirdeljouyi) <sub>&#64;amirdeljouyi</sub> | **125** | 67 | 32 | 0 | 0 |
-| 849 | [Evandro Leopoldino Gonçalves](https://github.com/EvandroLG) <sub>&#64;EvandroLG</sub> | **125** | 44 | 34 | 42 | 1 |
-| 850 | [Franklin Chieze](https://github.com/Chieze-Franklin) <sub>&#64;Chieze-Franklin</sub> | **124** | 90 | 32 | 0 | 0 |
+| 849 | [Franklin Chieze](https://github.com/Chieze-Franklin) <sub>&#64;Chieze-Franklin</sub> | **124** | 90 | 32 | 0 | 0 |
+| 850 | [Evandro Leopoldino Gonçalves](https://github.com/EvandroLG) <sub>&#64;EvandroLG</sub> | **124** | 43 | 33 | 43 | 1 |
 | 851 | [Nikita Tokarchuk](https://github.com/mainnika) <sub>&#64;mainnika</sub> | **123** | 114 | 1 | 1 | 0 |
 | 852 | [Mark van Holsteijn](https://github.com/mvanholsteijn) <sub>&#64;mvanholsteijn</sub> | **123** | 101 | 9 | 4 | 4 |
 | 853 | [Tinco Andringa](https://github.com/tinco) <sub>&#64;tinco</sub> | **123** | 78 | 36 | 1 | 7 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,500 discovered developers (1,155 awaiting measurement).
+- **Measured:** 1,345 of 2,498 discovered developers (1,153 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

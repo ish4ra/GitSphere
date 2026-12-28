@@ -737,7 +737,7 @@
 | 103 | [Thulani Tembo](https://github.com/thulani196) <sub>&#64;thulani196</sub> | **41** | 49 | <sub>Lusaka, Zambia.</sub> |
 | 104 | [Kayonga Chiteta](https://github.com/Kayonga99) <sub>&#64;Kayonga99</sub> | **41** | 47 | <sub>Ndola zambia</sub> |
 | 105 | [Kelvin Nyambe](https://github.com/knyambee) <sub>&#64;knyambee</sub> | **41** | 2 | <sub>Lusaka, Zambia</sub> |
-| 106 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **40** | 245 | <sub>Zambia</sub> |
+| 106 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **40** | 246 | <sub>Zambia</sub> |
 | 107 | [Isiteketo Mutau](https://github.com/teke85) <sub>&#64;teke85</sub> | **40** | 119 | <sub>Zambia</sub> |
 | 108 | [Bwalya Nonde](https://github.com/lazyCode-404) <sub>&#64;lazyCode-404</sub> | **40** | 40 | <sub>Zambia</sub> |
 | 109 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **40** | 37 | <sub>Africa,Zambia</sub> |

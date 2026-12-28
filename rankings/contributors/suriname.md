@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SuriRent"><img src="https://avatars.githubusercontent.com/u/252101088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuriRent"><b>SuriRent N.V.</b></a><br><sub>&#64;SuriRent · 0 followers</sub></td>
-<td align="right"><b>1,003</b></td>
-<td align="right">801</td>
-<td align="right">199</td>
+<td align="right"><b>1,128</b></td>
+<td align="right">891</td>
+<td align="right">232</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -854,7 +854,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **5,323** | #1 |
-| 🥈 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **199** | #4 |
+| 🥈 | [SuriRent N.V.](https://github.com/SuriRent) <sub>&#64;SuriRent</sub> | **232** | #4 |
 | 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **167** | #2 |
 | 4 | [Maya Parbhoe](https://github.com/MeABzZz) <sub>&#64;MeABzZz</sub> | **107** | #7 |
 | 5 | [Mitchel](https://github.com/pawiromitchel) <sub>&#64;pawiromitchel</sub> | **32** | #10 |

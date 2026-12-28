@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:999ce02b"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Denmark","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-05T07:58:57Z","2025-09-11T20:40:16Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-01T19:17:36Z","2025-02-05T07:58:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:14Z","2024-07-01T19:17:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:29Z","2022-02-08T16:32:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:28Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:57.834Z","stats":{"splits":52,"leaves":48,"pages":398}},
+"active": {"term":"Denmark","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-05T07:58:57Z","2025-09-11T20:40:16Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2024-07-01T19:17:36Z","2025-02-05T07:58:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:32:14Z","2024-07-01T19:17:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:01:29Z","2022-02-08T16:32:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:01:28Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:57.834Z","stats":{"splits":52,"leaves":48,"pages":404}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":450,"pages":398,"accounts":18384},
+"stats": {"requests":456,"pages":404,"accounts":18684},
 "updatedAt": "2026-11-22T22:02:57.834Z"
 }

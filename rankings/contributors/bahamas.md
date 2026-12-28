@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/justnardo"><img src="https://avatars.githubusercontent.com/u/32949367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justnardo"><b>Just&#95;Nardo</b></a><br><sub>&#64;justnardo · 5 followers</sub></td>
-<td align="right"><b>430</b></td>
-<td align="right">291</td>
-<td align="right">125</td>
+<td align="right"><b>467</b></td>
+<td align="right">316</td>
+<td align="right">137</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -963,7 +963,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lorant](https://github.com/lorant-one) <sub>&#64;lorant-one</sub> | **844** | #1 |
-| 🥈 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **125** | #6 |
+| 🥈 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **137** | #6 |
 | 🥉 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **29** | #8 |
 | 4 | [Ty Wells](https://github.com/gtsbahamas) <sub>&#64;gtsbahamas</sub> | **24** | #5 |
 | 5 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **23** | #31 |

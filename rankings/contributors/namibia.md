@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>663</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>663</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
 
 </div>
 
@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Sphellep04"><img src="https://avatars.githubusercontent.com/u/83214577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sphellep04"><b>Phellep.Dev</b></a><br><sub>&#64;Sphellep04 · 6 followers</sub></td>
+<td align="right"><b>443</b></td>
+<td align="right">391</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/Math0202"><img src="https://avatars.githubusercontent.com/u/133082450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Math0202"><b>Tangeni Matheus</b></a><br><sub>&#64;Math0202 · 2 followers</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">417</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/Festusnestory"><img src="https://avatars.githubusercontent.com/u/94118465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Festusnestory"><b>Nestor</b></a><br><sub>&#64;Festusnestory · 0 followers</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">411</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Leon2332"><img src="https://avatars.githubusercontent.com/u/150437885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leon2332"><b>Leon</b></a><br><sub>&#64;Leon2332 · 0 followers</sub></td>
 <td align="right"><b>403</b></td>
 <td align="right">385</td>
@@ -241,22 +250,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/ContradNamiseb"><img src="https://avatars.githubusercontent.com/u/20321785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ContradNamiseb"><b>Bonan</b></a><br><sub>&#64;ContradNamiseb · 1 followers</sub></td>
 <td align="right"><b>403</b></td>
 <td align="right">294</td>
 <td align="right">70</td>
 <td align="right">24</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/Sphellep04"><img src="https://avatars.githubusercontent.com/u/83214577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sphellep04"><b>Phellep.Dev</b></a><br><sub>&#64;Sphellep04 · 6 followers</sub></td>
-<td align="right"><b>396</b></td>
-<td align="right">357</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1532,7 +1532,7 @@
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **105** | #5 |
 | 8 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #8 |
 | 9 | [WesternJ](https://github.com/222020520) <sub>&#64;222020520</sub> | **76** | #18 |
-| 10 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **70** | #25 |
+| 10 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **70** | #26 |
 
 </details>
 
@@ -1542,7 +1542,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **66** | #4 |
-| 🥈 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **24** | #25 |
+| 🥈 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **24** | #26 |
 | 🥉 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **22** | #5 |
 | 4 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **14** | #8 |
 | 5 | [Simone](https://github.com/simone-bennett) <sub>&#64;simone-bennett</sub> | **9** | #6 |
@@ -1576,7 +1576,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,435 of 1,455 discovered developers (20 awaiting measurement).
+- **Measured:** 1,435 of 1,453 discovered developers (18 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

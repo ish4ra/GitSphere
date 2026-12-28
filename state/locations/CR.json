@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:01:20.081Z",
 "terms": {"count":58,"fingerprint":"58:ac17d7be"},
-"termIndex": 0,
+"termIndex": 3,
 "specIndex": 1,
-"active": {"term":"Costa Rica","kind":"organizations","queue":[{"metric":[0,0],"created":null,"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T00:25:04.133Z","stats":{"splits":27,"leaves":27,"pages":50}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":450,"pages":378,"accounts":16138},
-"updatedAt": "2026-12-26T00:25:04.133Z"
+"stats": {"requests":456,"pages":384,"accounts":16175},
+"updatedAt": "2026-12-28T22:29:41.917Z"
 }

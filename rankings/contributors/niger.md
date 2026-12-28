@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadelMamar"><b>Fadel</b></a><br><sub>&#64;FadelMamar · 12 followers</sub></td>
-<td align="right"><b>938</b></td>
-<td align="right">895</td>
+<td align="right"><b>898</b></td>
+<td align="right">855</td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/SaniAdamou14"><img src="https://avatars.githubusercontent.com/u/195284580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaniAdamou14"><b>Mahamane Sani Adamou Mahamane</b></a><br><sub>&#64;SaniAdamou14 · 4 followers</sub></td>
+<td align="right"><b>500</b></td>
+<td align="right">415</td>
+<td align="right">69</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Idjibo33"><img src="https://avatars.githubusercontent.com/u/123507989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idjibo33"><b>Djibo ismael</b></a><br><sub>&#64;Idjibo33 · 1 followers</sub></td>
 <td align="right"><b>476</b></td>
 <td align="right">370</td>
 <td align="right">95</td>
 <td align="right">2</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/SaniAdamou14"><img src="https://avatars.githubusercontent.com/u/195284580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaniAdamou14"><b>Mahamane Sani Adamou Mahamane</b></a><br><sub>&#64;SaniAdamou14 · 4 followers</sub></td>
-<td align="right"><b>469</b></td>
-<td align="right">391</td>
-<td align="right">63</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1079,10 +1079,10 @@
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **174** | #10 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **133** | #2 |
 | 4 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **130** | #6 |
-| 5 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **95** | #7 |
+| 5 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **95** | #8 |
 | 6 | [Moh Assane](https://github.com/blakro) <sub>&#64;blakro</sub> | **95** | #12 |
 | 7 | [Aboubacar Sidik Moussa Garba](https://github.com/kidasniger) <sub>&#64;kidasniger</sub> | **88** | #3 |
-| 8 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **63** | #8 |
+| 8 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **69** | #7 |
 | 9 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **40** | #4 |
 | 10 | [NigerCertify-offensive-lab](https://github.com/certify227) <sub>&#64;certify227</sub> | **26** | #60 |
 
@@ -1096,7 +1096,7 @@
 | 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **41** | #1 |
 | 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **26** | #10 |
 | 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **4** | #2 |
-| 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **2** | #7 |
+| 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **2** | #8 |
 | 5 | [Moustapha Kodjo Amadou](https://github.com/kodjodevf) <sub>&#64;kodjodevf</sub> | **2** | #17 |
 | 6 | [Djibo Hamani Abdoulkarim](https://github.com/ABDOULKARIM56) <sub>&#64;ABDOULKARIM56</sub> | **2** | #46 |
 | 7 | [Maman Lawali](https://github.com/MLMD93) <sub>&#64;MLMD93</sub> | **1** | #47 |

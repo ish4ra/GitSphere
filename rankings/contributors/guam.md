@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/StoneyTi"><img src="https://avatars.githubusercontent.com/u/233216091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StoneyTi"><b>Tim</b></a><br><sub>&#64;StoneyTi · 2 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">58</td>
-<td align="right">23</td>
+<td align="right"><b>88</b></td>
+<td align="right">61</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -359,7 +359,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **6,063** | #1 |
-| 🥈 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **23** | #6 |
+| 🥈 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **24** | #6 |
 | 🥉 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **22** | #3 |
 | 4 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **10** | #4 |
 | 5 | [David Gogue](https://github.com/dagogue671) <sub>&#64;dagogue671</sub> | **4** | #8 |

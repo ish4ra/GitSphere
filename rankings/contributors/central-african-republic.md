@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>12</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;773 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>12</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;776 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CF.json">JSON</a>
 
 </div>
 
@@ -53,18 +53,18 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/ahmatmahamatoumar076-lgtm"><img src="https://avatars.githubusercontent.com/u/248477775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmatmahamatoumar076-lgtm"><b>Mahamat Oumar AHMAT</b></a><br><sub>&#64;ahmatmahamatoumar076-lgtm · 0 followers</sub></td>
+<td><a href="https://github.com/josuehdasse"><img src="https://avatars.githubusercontent.com/u/222284095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuehdasse"><b>DASSE TE NGBOKOTA Josué Honoré</b></a><br><sub>&#64;josuehdasse · 1 followers</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">6</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/josuehdasse"><img src="https://avatars.githubusercontent.com/u/222284095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuehdasse"><b>DASSE TE NGBOKOTA Josué Honoré</b></a><br><sub>&#64;josuehdasse · 1 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/ahmatmahamatoumar076-lgtm"><img src="https://avatars.githubusercontent.com/u/248477775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmatmahamatoumar076-lgtm"><b>Mahamat Oumar AHMAT</b></a><br><sub>&#64;ahmatmahamatoumar076-lgtm · 0 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

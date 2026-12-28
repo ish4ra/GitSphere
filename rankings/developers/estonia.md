@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Asko Nõmm](https://github.com/askonomm) <sub>&#64;askonomm</sub> | **96** | 59 | <sub>Tallinn, Estonia</sub> |
+| 101 | [Asko Nõmm](https://github.com/askonomm) <sub>&#64;askonomm</sub> | **97** | 59 | <sub>Tallinn, Estonia</sub> |
 | 102 | [Paul Grau](https://github.com/graup) <sub>&#64;graup</sub> | **93** | 101 | <sub>Tallinn, Estonia</sub> |
 | 103 | [Sreekanth Harigovindan](https://github.com/aiqualitylab) <sub>&#64;aiqualitylab</sub> | **93** | 12 | <sub>Estonia</sub> |
 | 104 | [GNAQ](https://github.com/GNAQ) <sub>&#64;GNAQ</sub> | **93** | 9 | <sub>Tallinn, Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,099 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,098 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 56 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

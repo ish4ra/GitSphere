@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -837,7 +837,7 @@
 | 203 | [Kasymbek R. Tashbaev](https://github.com/tkas9mbek) <sub>&#64;tkas9mbek</sub> | **21** | 6 | <sub>Jalal-Abad, Kyrgyzstan</sub> |
 | 204 | [Alexander Astashov](https://github.com/aastashov) <sub>&#64;aastashov</sub> | **21** | 4 | <sub>Kyrgyzstan Bishkek</sub> |
 | 205 | [Uluk](https://github.com/UlukUlanbekov) <sub>&#64;UlukUlanbekov</sub> | **21** | 3 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 206 | [QwQ](https://github.com/Huiyicc) <sub>&#64;Huiyicc</sub> | **20** | 134 | <sub>Kyrgyzstan</sub> |
+| 206 | [QwQ](https://github.com/Huiyicc) <sub>&#64;Huiyicc</sub> | **20** | 135 | <sub>Kyrgyzstan</sub> |
 | 207 | [Kairat Kubanychbek uulu](https://github.com/ImKairat) <sub>&#64;ImKairat</sub> | **20** | 42 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 208 | [Kozhomuratov Ulan](https://github.com/isratmir) <sub>&#64;isratmir</sub> | **20** | 37 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 209 | [Bekzat](https://github.com/Bekzattdev) <sub>&#64;Bekzattdev</sub> | **20** | 32 | <sub>Kyrgyzstan/Bishkek</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,038 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,037 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

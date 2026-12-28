@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax-next"><b>lusaxweb/vuesax-next</b></a><br><sub>Vuesax v4: framework components for Vuejs</sub></td>
-<td align="right"><b>1,846</b></td>
+<td align="right"><b>1,845</b></td>
 <td align="right">188</td>
 <td>Vue</td>
 </tr>
@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/yepsua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yepsua/filament-rating-field"><b>yepsua/filament-rating-field</b></a><br><sub>Rating field for the Filament forms.</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">14</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/color-converter.nvim"><b>NTBBloodbath/color-converter.nvim</b></a><br><sub>Easily convert your CSS colors without leaving your favorite editor.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/luisCartoGeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisCartoGeo/QGIS_Dashboard"><b>luisCartoGeo/QGIS&#95;Dashboard</b></a><br><sub>Repositorio del código del plugin para la construcción de Dashboards en QGIS</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">17</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/argenisosorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argenisosorio/GuiasLenguajes"><b>argenisosorio/GuiasLenguajes</b></a><br><sub>Guías y Códigos de C, C++, HTML, PHP, Python, Ruby, Django, JavaScript, Jquery, MySQL, PostgreSQL, Nginx, Apache, Larav…</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">15</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 1.4k | #28 <a href="https://github.com/gforcada/flake8-isort">gforcada/flake8-isort</a> |
-| No language detected | 10 | █████▊ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
 | Lua | 9 | █████▏ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
+| No language detected | 9 | █████▏ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
 | TypeScript | 9 | █████▏ | 1.6k | #7 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
+| PHP | 8 | ████▋ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
 | C++ | 8 | ████▋ | 1.3k | #11 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
-| PHP | 7 | ████ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
 | JavaScript | 7 | ████ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
 | C | 5 | ██▉ | 1.5k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Shell | 5 | ██▉ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 46 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

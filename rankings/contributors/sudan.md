@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
 
 </div>
 
@@ -836,21 +836,21 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/hacktolove"><img src="https://avatars.githubusercontent.com/u/87209980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hacktolove"><b>Ashraf Alhaj</b></a><br><sub>&#64;hacktolove · 24 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">64</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">14</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/abazramin"><img src="https://avatars.githubusercontent.com/u/135216609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abazramin"><b>Abazr Amin</b></a><br><sub>&#64;abazramin · 22 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">105</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/hacktolove"><img src="https://avatars.githubusercontent.com/u/87209980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hacktolove"><b>Ashraf Alhaj</b></a><br><sub>&#64;hacktolove · 24 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">63</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1519,7 +1519,7 @@
 | 6 | [Anas Houran](https://github.com/Anasshouran) <sub>&#64;Anasshouran</sub> | **21** | #12 |
 | 7 | [OMER SAEED](https://github.com/blacksud0) <sub>&#64;blacksud0</sub> | **16** | #173 |
 | 8 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **15** | #8 |
-| 9 | [Ashraf Alhaj](https://github.com/hacktolove) <sub>&#64;hacktolove</sub> | **14** | #91 |
+| 9 | [Ashraf Alhaj](https://github.com/hacktolove) <sub>&#64;hacktolove</sub> | **14** | #92 |
 | 10 | [MoKa204](https://github.com/MoKa204) <sub>&#64;MoKa204</sub> | **14** | #189 |
 
 </details>
@@ -1528,7 +1528,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,413 of 1,447 discovered developers (34 awaiting measurement).
+- **Measured:** 1,415 of 1,447 discovered developers (32 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

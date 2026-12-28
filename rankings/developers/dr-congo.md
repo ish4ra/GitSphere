@@ -798,8 +798,8 @@
 | 164 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
 | 165 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
 | 166 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 36 | <sub>Lemba-Kinshasa</sub> |
-| 167 | [Archimede Body](https://github.com/Abarchibody) <sub>&#64;Abarchibody</sub> | **18** | 32 | <sub>Kinshasa, DRC</sub> |
-| 168 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **18** | 32 | <sub>RD Congo</sub> |
+| 167 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **18** | 33 | <sub>RD Congo</sub> |
+| 168 | [Archimede Body](https://github.com/Abarchibody) <sub>&#64;Abarchibody</sub> | **18** | 32 | <sub>Kinshasa, DRC</sub> |
 | 169 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **18** | 27 | <sub>DRC, Bukavu</sub> |
 | 170 | [Alvin BAUMA](https://github.com/alvinBM) <sub>&#64;alvinBM</sub> | **18** | 25 | <sub>Goma DRC</sub> |
 | 171 | [joel Ambu](https://github.com/jambu43) <sub>&#64;jambu43</sub> | **18** | 25 | <sub>Kinshasa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,777 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,775 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/marieangeliquepied"><img src="https://avatars.githubusercontent.com/u/208732229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marieangeliquepied"><b>Marie-Angélique PIED</b></a><br><sub>&#64;marieangeliquepied</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>

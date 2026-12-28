@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/slimani-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slimani-dev/muraqib"><b>slimani-dev/muraqib</b></a><br><sub>A unified, developer-first homelab dashboard. Monitor and orchestrate your infrastructure, containers, and media from a…</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
@@ -740,7 +740,7 @@
 | HTML | 5 | █▍ | 1.7k | #11 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
 | JavaScript | 5 | █▍ | 1.1k | #32 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
 | Shell | 4 | █▏ | 1.8k | #9 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
-| PHP | 4 | █▏ | 612 | #45 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
+| PHP | 4 | █▏ | 611 | #45 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Go | 3 | ▉ | 982 | #25 <a href="https://github.com/mustafachyi/NordVPN-WireGuard-Config-Generator">mustafachyi/NordVPN-WireGuard-Config-Ge…</a> |
 | Java | 3 | ▉ | 692 | #42 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #2 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 29</sub> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 28</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>28</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
 
 </div>
 
@@ -215,15 +215,6 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/alliemade17-web"><img src="https://avatars.githubusercontent.com/u/251252796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alliemade17-web"><b>Allie</b></a><br><sub>&#64;alliemade17-web · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/brilliantbulletsfc"><img src="https://avatars.githubusercontent.com/u/286102947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brilliantbulletsfc"><b>Brilliant Bullets Futsal Club</b></a><br><sub>&#64;brilliantbulletsfc · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/cbsihub"><img src="https://avatars.githubusercontent.com/u/276781841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbsihub"><b>Knoxly Oto</b></a><br><sub>&#64;cbsihub · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/hollisz8k0pw"><img src="https://avatars.githubusercontent.com/u/331272909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollisz8k0pw"><b>Riksai Tahir</b></a><br><sub>&#64;hollisz8k0pw · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jasa64"><img src="https://avatars.githubusercontent.com/u/336301669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasa64"><b>Junior Koua Asa</b></a><br><sub>&#64;jasa64 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/pac-myk"><img src="https://avatars.githubusercontent.com/u/281548309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pac-myk"><b>pac-man</b></a><br><sub>&#64;pac-myk · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/samuelliosulia79-ship-it"><img src="https://avatars.githubusercontent.com/u/287453998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelliosulia79-ship-it"><b>SRLLOGISTICSHOLDINGS</b></a><br><sub>&#64;samuelliosulia79-ship-it · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ScholeaGhub"><img src="https://avatars.githubusercontent.com/u/269965270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScholeaGhub"><b>SAR INNOVATORS</b></a><br><sub>&#64;ScholeaGhub · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

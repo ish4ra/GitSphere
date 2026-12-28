@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orshih6"><b>Бат-Орших</b></a><br><sub>&#64;orshih6</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">86</td>
+<td align="right">83</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
@@ -591,51 +591,51 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/nursoltan-s"><img src="https://avatars.githubusercontent.com/u/7783676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nursoltan-s"><b>Nursoltan Saipolda</b></a><br><sub>&#64;nursoltan-s</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">118</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/thedashpuntsag"><img src="https://avatars.githubusercontent.com/u/86338872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedashpuntsag"><b>thedashpuntsag</b></a><br><sub>&#64;thedashpuntsag</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">36</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/atuvshinjargal"><img src="https://avatars.githubusercontent.com/u/53771399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atuvshinjargal"><b>Түвшинжаргал</b></a><br><sub>&#64;atuvshinjargal</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">33</td>
 <td><sub>Erdenet</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/ebattulga"><img src="https://avatars.githubusercontent.com/u/6389160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebattulga"><b>ebattulga</b></a><br><sub>&#64;ebattulga</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
 <td><sub>Mongolia, Ulaanbaatar</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/sonnar0486"><img src="https://avatars.githubusercontent.com/u/23254324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonnar0486"><b>Uuganbayar</b></a><br><sub>&#64;sonnar0486</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/blgn94"><img src="https://avatars.githubusercontent.com/u/63008494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blgn94"><b>Bilguun</b></a><br><sub>&#64;blgn94</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td><sub>Erdenet, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/galto4ir"><img src="https://avatars.githubusercontent.com/u/3755634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galto4ir"><b>Galt Davaa</b></a><br><sub>&#64;galto4ir</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/nursoltan-s"><img src="https://avatars.githubusercontent.com/u/7783676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nursoltan-s"><b>Nursoltan Saipolda</b></a><br><sub>&#64;nursoltan-s</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">118</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
@@ -1671,7 +1671,7 @@
 | Mongolia Ulaanbaatar | 19 | ▍ | #75 <a href="https://github.com/ITsoftMN">&#64;ITsoftMN</a> |
 | UB | 13 | ▎ | #252 <a href="https://github.com/gantulgats">&#64;gantulgats</a> |
 | Ulan-Bator | 5 | ▏ | #77 <a href="https://github.com/Zolboo21">&#64;Zolboo21</a> |
-| Erdenet | 5 | ▏ | #83 <a href="https://github.com/atuvshinjargal">&#64;atuvshinjargal</a> |
+| Erdenet | 5 | ▏ | #84 <a href="https://github.com/atuvshinjargal">&#64;atuvshinjargal</a> |
 | Ulanbator | 4 | ▏ | #380 <a href="https://github.com/Orgilsaikhan">&#64;Orgilsaikhan</a> |
 | UB Mongolia | 3 | ▏ | #49 <a href="https://github.com/nyamba">&#64;nyamba</a> |
 | Ulan Bator | 3 | ▏ | #250 <a href="https://github.com/idax-exchange">&#64;idax-exchange</a> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,774 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,773 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 132 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

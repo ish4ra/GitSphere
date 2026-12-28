@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/josuehdasse"><img src="https://avatars.githubusercontent.com/u/222284095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josuehdasse"><b>DASSE TE NGBOKOTA Josué Honoré</b></a><br><sub>&#64;josuehdasse</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><sub>Bangui, République Centrafricaine</sub></td>
 </tr>
 <tr>

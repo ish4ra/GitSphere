@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/yoshuawuyts"><img src="https://avatars.githubusercontent.com/u/2467194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoshuawuyts"><b>Yosh</b></a><br><sub>&#64;yoshuawuyts</sub></td>
-<td align="right"><b>3,421</b></td>
+<td align="right"><b>3,422</b></td>
 <td align="right">856</td>
 <td><sub>København, Denmark</sub></td>
 </tr>
@@ -941,14 +941,14 @@
 | 299 | [Joseph Petersen](https://github.com/jetersen) <sub>&#64;jetersen</sub> | **129** | 67 | <sub>Denmark</sub> |
 | 300 | [Morten Knudsen](https://github.com/KnudsenMorten) <sub>&#64;KnudsenMorten</sub> | **129** | 40 | <sub>Kolding, Denmark</sub> |
 | 301 | [Thomas Jensen](https://github.com/tjconcept) <sub>&#64;tjconcept</sub> | **129** | 31 | <sub>Aarhus, Denmark</sub> |
-| 302 | [Harry Vangberg](https://github.com/vangberg) <sub>&#64;vangberg</sub> | **128** | 42 | <sub>Aalborg, Denmark</sub> |
-| 303 | [Marina Vatmakhter](https://github.com/hybridcattt) <sub>&#64;hybridcattt</sub> | **128** | 26 | <sub>Copenhagen</sub> |
-| 304 | [Andrew Lovett-Barron](https://github.com/lovettbarron) <sub>&#64;lovettbarron</sub> | **128** | 20 | <sub>Copenhagen, Denmark</sub> |
-| 305 | [Michell Bak](https://github.com/MizzleDK) <sub>&#64;MizzleDK</sub> | **128** | 14 | <sub>Denmark</sub> |
-| 306 | [Moritz E. Beber](https://github.com/Midnighter) <sub>&#64;Midnighter</sub> | **127** | 192 | <sub>Copenhagen, Denmark</sub> |
-| 307 | [Mads Engel Lundt](https://github.com/madslundt) <sub>&#64;madslundt</sub> | **127** | 81 | <sub>Copenhagen</sub> |
-| 308 | [Gabriel Renaud](https://github.com/grenaud) <sub>&#64;grenaud</sub> | **127** | 74 | <sub>Denmark</sub> |
-| 309 | [Florin Cosmin](https://github.com/bboydflo) <sub>&#64;bboydflo</sub> | **127** | 63 | <sub>Denmark</sub> |
+| 302 | [Florin Cosmin](https://github.com/bboydflo) <sub>&#64;bboydflo</sub> | **128** | 63 | <sub>Denmark</sub> |
+| 303 | [Harry Vangberg](https://github.com/vangberg) <sub>&#64;vangberg</sub> | **128** | 42 | <sub>Aalborg, Denmark</sub> |
+| 304 | [Marina Vatmakhter](https://github.com/hybridcattt) <sub>&#64;hybridcattt</sub> | **128** | 26 | <sub>Copenhagen</sub> |
+| 305 | [Andrew Lovett-Barron](https://github.com/lovettbarron) <sub>&#64;lovettbarron</sub> | **128** | 20 | <sub>Copenhagen, Denmark</sub> |
+| 306 | [Michell Bak](https://github.com/MizzleDK) <sub>&#64;MizzleDK</sub> | **128** | 14 | <sub>Denmark</sub> |
+| 307 | [Moritz E. Beber](https://github.com/Midnighter) <sub>&#64;Midnighter</sub> | **127** | 192 | <sub>Copenhagen, Denmark</sub> |
+| 308 | [Mads Engel Lundt](https://github.com/madslundt) <sub>&#64;madslundt</sub> | **127** | 81 | <sub>Copenhagen</sub> |
+| 309 | [Gabriel Renaud](https://github.com/grenaud) <sub>&#64;grenaud</sub> | **127** | 74 | <sub>Denmark</sub> |
 | 310 | [Christian Danielsen](https://github.com/chribsen) <sub>&#64;chribsen</sub> | **127** | 26 | <sub>Copenhagen</sub> |
 | 311 | [jose](https://github.com/yosoyubik) <sub>&#64;yosoyubik</sub> | **126** | 197 | <sub>Copenhagen</sub> |
 | 312 | [Ahmed Magdy](https://github.com/ahmagdy) <sub>&#64;ahmagdy</sub> | **126** | 40 | <sub>Aarhus, Denmark</sub> |
@@ -1648,7 +1648,7 @@
 | 990 | [diego domenzain](https://github.com/diegozain) <sub>&#64;diegozain</sub> | **44** | 11 | <sub>Denmark</sub> |
 | 991 | [Gizem Soylu](https://github.com/gizemsoylutr) <sub>&#64;gizemsoylutr</sub> | **44** | 5 | <sub>Denmark</sub> |
 | 992 | [ane r v](https://github.com/anerv) <sub>&#64;anerv</sub> | **44** | 0 | <sub>Cph</sub> |
-| 993 | [Marcus Bergo](https://github.com/mbergo) <sub>&#64;mbergo</sub> | **43** | 410 | <sub>Copenhagen</sub> |
+| 993 | [Marcus Bergo](https://github.com/mbergo) <sub>&#64;mbergo</sub> | **43** | 413 | <sub>Copenhagen</sub> |
 | 994 | [Kristoffer Plagborg Bak Sørensen](https://github.com/kpbaks) <sub>&#64;kpbaks</sub> | **43** | 201 | <sub>Aarhus, Denmark</sub> |
 | 995 | [Oliver Bøving](https://github.com/oeb25) <sub>&#64;oeb25</sub> | **43** | 120 | <sub>Denmark</sub> |
 | 996 | [Alexander Junge](https://github.com/JungeAlexander) <sub>&#64;JungeAlexander</sub> | **43** | 84 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

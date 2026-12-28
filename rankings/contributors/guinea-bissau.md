@@ -62,18 +62,18 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/baribucirio-cmyk"><img src="https://avatars.githubusercontent.com/u/268121566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baribucirio-cmyk"><b>Bucirio Bari</b></a><br><sub>&#64;baribucirio-cmyk · 2 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/abduramanedjalo06"><img src="https://avatars.githubusercontent.com/u/313614596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduramanedjalo06"><b>Abduramane Djaló</b></a><br><sub>&#64;abduramanedjalo06 · 0 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">57</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/abduramanedjalo06"><img src="https://avatars.githubusercontent.com/u/313614596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduramanedjalo06"><b>Abduramane Djaló</b></a><br><sub>&#64;abduramanedjalo06 · 0 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/baribucirio-cmyk"><img src="https://avatars.githubusercontent.com/u/268121566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baribucirio-cmyk"><b>Bucirio Bari</b></a><br><sub>&#64;baribucirio-cmyk · 2 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">50</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -280,7 +280,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Atchutchi B Ferreira](https://github.com/atchutchi) <sub>&#64;atchutchi</sub> | **5** | #1 |
 | 🥈 | [Eduardo Dos Santos Teodoro](https://github.com/pastoreduardo235-creator) <sub>&#64;pastoreduardo235-creator</sub> | **3** | #9 |
-| 🥉 | [Mamadu Darame](https://github.com/mamadudarame) <sub>&#64;mamadudarame</sub> | **1** | #14 |
+| 🥉 | [Abduramane Djaló](https://github.com/abduramanedjalo06) <sub>&#64;abduramanedjalo06</sub> | **1** | #5 |
+| 4 | [Mamadu Darame](https://github.com/mamadudarame) <sub>&#64;mamadudarame</sub> | **1** | #14 |
 
 </details>
 

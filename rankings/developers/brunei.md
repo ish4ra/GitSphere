@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/Zylioth"><img src="https://avatars.githubusercontent.com/u/180102364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zylioth"><b>Muhammad Amir Sabrin bin Mohamad Ali</b></a><br><sub>&#64;Zylioth</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>

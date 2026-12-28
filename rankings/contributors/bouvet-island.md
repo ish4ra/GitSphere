@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;702 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BV.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,17 +27,17 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/hexahigh"><img src="https://avatars.githubusercontent.com/u/97455552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hexahigh"><b>Simon Bråten</b></a><br><sub>&#64;hexahigh · 11 followers</sub></td>
-<td align="right"><b>627</b></td>
-<td align="right">590</td>
-<td align="right">6</td>
+<td align="right"><b>142</b></td>
+<td align="right">112</td>
+<td align="right">5</td>
 <td align="right">0</td>
-<td align="right">18</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/PythonshellDebugwindow"><img src="https://avatars.githubusercontent.com/u/65022661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PythonshellDebugwindow"><b>PythonshellDebugwindow</b></a><br><sub>&#64;PythonshellDebugwindow · 14 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">56</td>
+<td align="right"><b>54</b></td>
+<td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -79,7 +79,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Simon Bråten](https://github.com/hexahigh) <sub>&#64;hexahigh</sub> | **6** | #1 |
+| 🥇 | [Simon Bråten](https://github.com/hexahigh) <sub>&#64;hexahigh</sub> | **5** | #1 |
 
 </details>
 
@@ -88,7 +88,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Simon Bråten](https://github.com/hexahigh) <sub>&#64;hexahigh</sub> | **18** | #1 |
+| 🥇 | [Simon Bråten](https://github.com/hexahigh) <sub>&#64;hexahigh</sub> | **12** | #1 |
 
 </details>
 

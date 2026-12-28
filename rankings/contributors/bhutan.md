@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba · 12 followers</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">237</td>
-<td align="right">11</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/Rabtens"><img src="https://avatars.githubusercontent.com/u/141105659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabtens"><b>Kuenzang Rabten</b></a><br><sub>&#64;Rabtens · 0 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">206</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba · 12 followers</sub></td>
+<td align="right"><b>256</b></td>
+<td align="right">233</td>
+<td align="right">11</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">17</td>

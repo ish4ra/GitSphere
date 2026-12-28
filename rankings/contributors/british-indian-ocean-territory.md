@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;357 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;338 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IO.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/LixvYang"><img src="https://avatars.githubusercontent.com/u/66065674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LixvYang"><b>Larson</b></a><br><sub>&#64;LixvYang · 89 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">275</td>
-<td align="right">28</td>
+<td align="right"><b>329</b></td>
+<td align="right">262</td>
+<td align="right">26</td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -61,7 +61,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Larson](https://github.com/LixvYang) <sub>&#64;LixvYang</sub> | **28** | #1 |
+| 🥇 | [Larson](https://github.com/LixvYang) <sub>&#64;LixvYang</sub> | **26** | #1 |
 | 🥈 | [linuxdistribution](https://github.com/linuxdistribution) <sub>&#64;linuxdistribution</sub> | **3** | #2 |
 
 </details>
@@ -71,7 +71,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Larson](https://github.com/LixvYang) <sub>&#64;LixvYang</sub> | **9** | #1 |
+| 🥇 | [Larson](https://github.com/LixvYang) <sub>&#64;LixvYang</sub> | **7** | #1 |
 
 </details>
 

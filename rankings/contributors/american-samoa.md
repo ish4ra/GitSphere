@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;703 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;716 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AS.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>21 Dec 2025</b> to <b>21 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>28 Dec 2025</b> to <b>28 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/angelasmilford"><img src="https://avatars.githubusercontent.com/u/145840618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelasmilford"><b>Angela S. Milford</b></a><br><sub>&#64;angelasmilford · 0 followers</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">396</td>
+<td align="right"><b>426</b></td>
+<td align="right">398</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ZengQT1125"><img src="https://avatars.githubusercontent.com/u/25810164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZengQT1125"><b>Ushek Salan</b></a><br><sub>&#64;ZengQT1125 · 0 followers</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">101</td>
+<td align="right"><b>138</b></td>
+<td align="right">111</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

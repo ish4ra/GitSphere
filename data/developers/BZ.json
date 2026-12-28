@@ -45,7 +45,7 @@
   {"rank":36,"id":"U_kgDOBfhN-A","login":"amodevinc","name":"Alain Morris","url":"https://github.com/amodevinc","avatarUrl":"https://avatars.githubusercontent.com/u/100158968?s=80&v=4","followers":4,"publicRepos":18,"location":"Belize (UTC−6) · Remote","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":37,"id":"MDQ6VXNlcjk1MzE1NDk=","login":"dbaranec","name":"Dominik Baranec","url":"https://github.com/dbaranec","avatarUrl":"https://avatars.githubusercontent.com/u/9531549?s=80&v=4","followers":4,"publicRepos":16,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":38,"id":"MDQ6VXNlcjMxNDYyMTc0","login":"Teeny-Sanguini","name":"Isieni Castro","url":"https://github.com/Teeny-Sanguini","avatarUrl":"https://avatars.githubusercontent.com/u/31462174?s=80&v=4","followers":4,"publicRepos":12,"location":"Belmopan City, Cayo, Belize","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":39,"id":"U_kgDOBiF2-w","login":"krispyre","name":"kris","url":"https://github.com/krispyre","avatarUrl":"https://avatars.githubusercontent.com/u/102856443?s=80&v=4","followers":4,"publicRepos":9,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
+  {"rank":39,"id":"U_kgDOBiF2-w","login":"krispyre","name":"kris","url":"https://github.com/krispyre","avatarUrl":"https://avatars.githubusercontent.com/u/102856443?s=80&v=4","followers":4,"publicRepos":9,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":40,"id":"U_kgDODD8E2A","login":"amirihoare","name":"Amiri Hoare","url":"https://github.com/amirihoare","avatarUrl":"https://avatars.githubusercontent.com/u/205456600?s=80&v=4","followers":4,"publicRepos":6,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":41,"id":"U_kgDOBjoK_w","login":"Energy-Ledger","name":"Energy Ledger","url":"https://github.com/Energy-Ledger","avatarUrl":"https://avatars.githubusercontent.com/u/104467199?s=80&v=4","followers":4,"publicRepos":4,"location":"Belize City, Belize","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":42,"id":"MDQ6VXNlcjcyNDI3NDE=","login":"RushlandFR","name":"RushlandFR","url":"https://github.com/RushlandFR","avatarUrl":"https://avatars.githubusercontent.com/u/7242741?s=80&v=4","followers":4,"publicRepos":2,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -381,8 +381,8 @@
   {"rank":372,"id":"U_kgDODShj0Q","login":"wsanches-crncy","name":"Willian Sanches","url":"https://github.com/wsanches-crncy","avatarUrl":"https://avatars.githubusercontent.com/u/220750801?s=80&v=4","followers":0,"publicRepos":0,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":373,"id":"MDQ6VXNlcjc1NDc5NTY=","login":"Ximbalo","name":"Ximbalo","url":"https://github.com/Ximbalo","avatarUrl":"https://avatars.githubusercontent.com/u/7547956?s=80&v=4","followers":0,"publicRepos":0,"location":"San Ignacio, Belize","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "05c4ebde74214b41",
-"updatedAt": "2026-12-28T22:09:18.584Z",
+"contentHash": "6087989b225786bf",
+"updatedAt": "2026-12-28T22:49:15.374Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T22:09:18.584Z"
+"generatedAt": "2026-12-28T22:49:15.374Z"
 }

@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/mfilippov"><img src="https://avatars.githubusercontent.com/u/927432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfilippov"><b>Mikhail Filippov</b></a><br><sub>&#64;mfilippov</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><sub>Yerevan</sub></td>
 </tr>
 <tr>
@@ -733,10 +733,10 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Tigran Vardanyan](https://github.com/tigranv) <sub>&#64;tigranv</sub> | **70** | 27 | <sub>Yerevan, Armenia</sub> |
-| 102 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **69** | 67 | <sub>Armenia, Yerevan</sub> |
-| 103 | [Adolf Macro](https://github.com/AdolfMacro) <sub>&#64;AdolfMacro</sub> | **69** | 19 | <sub>Yerevan / Armenia</sub> |
-| 104 | [ivan zakutni](https://github.com/m0n0x41d) <sub>&#64;m0n0x41d</sub> | **68** | 82 | <sub>Armenia</sub> |
-| 105 | [Evgeny Kochetkov](https://github.com/evgenykochetkov) <sub>&#64;evgenykochetkov</sub> | **68** | 69 | <sub>Yerevan, Armenia</sub> |
+| 102 | [Evgeny Kochetkov](https://github.com/evgenykochetkov) <sub>&#64;evgenykochetkov</sub> | **69** | 69 | <sub>Yerevan, Armenia</sub> |
+| 103 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **69** | 67 | <sub>Armenia, Yerevan</sub> |
+| 104 | [Adolf Macro](https://github.com/AdolfMacro) <sub>&#64;AdolfMacro</sub> | **69** | 19 | <sub>Yerevan / Armenia</sub> |
+| 105 | [ivan zakutni](https://github.com/m0n0x41d) <sub>&#64;m0n0x41d</sub> | **68** | 82 | <sub>Armenia</sub> |
 | 106 | [Sviatoslav](https://github.com/iggisv9t) <sub>&#64;iggisv9t</sub> | **68** | 25 | <sub>Yerevan, Armenia</sub> |
 | 107 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **67** | 73 | <sub>Yerevan, Armenia</sub> |
 | 108 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
@@ -1682,7 +1682,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 36 of 135 in round 1.
+- **Location discovery:** term 39 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

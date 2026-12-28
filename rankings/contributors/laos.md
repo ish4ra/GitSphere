@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>280</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>280</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
 
 </div>
 
@@ -26,21 +26,21 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
+<td><a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hippietrail"><b>Andrew Dunbar</b></a><br><sub>&#64;hippietrail · 40 followers</sub></td>
+<td align="right"><b>2,721</b></td>
+<td align="right">1,145</td>
+<td align="right">742</td>
+<td align="right">177</td>
+<td align="right">605</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
 <td><a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huevangxp"><b>Hue Vang</b></a><br><sub>&#64;huevangxp · 21 followers</sub></td>
 <td align="right"><b>2,673</b></td>
 <td align="right">2,659</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
-<td><a href="https://github.com/hippietrail"><img src="https://avatars.githubusercontent.com/u/533619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hippietrail"><b>Andrew Dunbar</b></a><br><sub>&#64;hippietrail · 40 followers</sub></td>
-<td align="right"><b>2,590</b></td>
-<td align="right">1,073</td>
-<td align="right">724</td>
-<td align="right">172</td>
-<td align="right">575</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bobby-sills"><img src="https://avatars.githubusercontent.com/u/76852105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobby-sills"><b>Bobby Sills</b></a><br><sub>&#64;bobby-sills · 21 followers</sub></td>
-<td align="right"><b>962</b></td>
-<td align="right">914</td>
-<td align="right">28</td>
+<td align="right"><b>949</b></td>
+<td align="right">899</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -1132,14 +1132,14 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **724** | #2 |
+| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **742** | #1 |
 | 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **241** | #3 |
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #10 |
 | 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #21 |
 | 5 | [Kar&#39;s Tech zone](https://github.com/Kanika-Lmnt) <sub>&#64;Kanika-Lmnt</sub> | **50** | #8 |
 | 6 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #26 |
-| 7 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **29** | #22 |
-| 8 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **28** | #5 |
+| 7 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **30** | #5 |
+| 8 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **29** | #22 |
 | 9 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **25** | #64 |
 | 10 | [Alex Saelao](https://github.com/iamlex01) <sub>&#64;iamlex01</sub> | **24** | #11 |
 
@@ -1150,7 +1150,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **172** | #2 |
+| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **177** | #1 |
 | 🥈 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #10 |
 | 🥉 | [alex saelao](https://github.com/alexsaelao) <sub>&#64;alexsaelao</sub> | **2** | #74 |
 | 4 | [Touxy JK](https://github.com/tou8xiong) <sub>&#64;tou8xiong</sub> | **1** | #20 |
@@ -1168,7 +1168,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **575** | #2 |
+| 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **605** | #1 |
 | 🥈 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **47** | #4 |
 | 🥉 | [Doe](https://github.com/Doe-P) <sub>&#64;Doe-P</sub> | **19** | #68 |
 | 4 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **17** | #47 |

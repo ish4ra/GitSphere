@@ -1120,7 +1120,7 @@
 | 478 | [Vitalii Shusherin](https://github.com/PrideSP) <sub>&#64;PrideSP</sub> | **3** | 0 | <sub>Podgorica, Montenegro</sub> |
 | 479 | [Roman Bondachuk](https://github.com/Romkalis) <sub>&#64;Romkalis</sub> | **2** | 66 | <sub>Montenegro</sub> |
 | 480 | [Seid](https://github.com/Sjehd) <sub>&#64;Sjehd</sub> | **2** | 66 | <sub>Montenegro</sub> |
-| 481 | [Artem Cheremnov](https://github.com/fysh) <sub>&#64;fysh</sub> | **2** | 62 | <sub>Herceg Novi, Montenegro</sub> |
+| 481 | [Artem Cheremnov](https://github.com/fysh) <sub>&#64;fysh</sub> | **2** | 63 | <sub>Herceg Novi, Montenegro</sub> |
 | 482 | [Leonid Melkozerov](https://github.com/danmerus) <sub>&#64;danmerus</sub> | **2** | 56 | <sub>Budva, Montenegro</sub> |
 | 483 | [Andjelko Fustic](https://github.com/Andjelko28) <sub>&#64;Andjelko28</sub> | **2** | 51 | <sub>Podgorica, Montenegro</sub> |
 | 484 | [Jovan Lekic](https://github.com/jovanlekic12) <sub>&#64;jovanlekic12</sub> | **2** | 50 | <sub>Podgorica, Montenegro</sub> |

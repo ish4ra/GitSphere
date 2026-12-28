@@ -5,7 +5,7 @@
 "country": {"code":"AD","name":"Andorra","slug":"andorra"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":508,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":23,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":508,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":23,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjUzMDY4ODY=","login":"AlexAltea","name":"Alexandro Sanchez Bach","url":"https://github.com/AlexAltea","avatarUrl":"https://avatars.githubusercontent.com/u/5306886?s=80&v=4","followers":955,"publicRepos":51,"location":"Les Escaldes, Andorra","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjg0MzY4OQ==","login":"niwinz","name":"Andrey Antukh","url":"https://github.com/niwinz","avatarUrl":"https://avatars.githubusercontent.com/u/843689?s=80&v=4","followers":891,"publicRepos":149,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -516,8 +516,8 @@
   {"rank":507,"id":"MDQ6VXNlcjgyMjI2ODk3","login":"Zerodevpro","name":"Zero","url":"https://github.com/Zerodevpro","avatarUrl":"https://avatars.githubusercontent.com/u/82226897?s=80&v=4","followers":0,"publicRepos":0,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":508,"id":"MDQ6VXNlcjY0MDc4MTMx","login":"zeus10010","name":null,"url":"https://github.com/zeus10010","avatarUrl":"https://avatars.githubusercontent.com/u/64078131?s=80&v=4","followers":0,"publicRepos":0,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "53a28a2745e5fefd",
-"updatedAt": "2026-12-28T19:56:19.193Z",
+"contentHash": "7be4fd8b31d902be",
+"updatedAt": "2026-12-28T22:49:15.374Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-28T19:56:19.193Z"
+"generatedAt": "2026-12-28T22:49:15.374Z"
 }

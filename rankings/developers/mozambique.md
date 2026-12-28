@@ -500,30 +500,30 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/nairo-mudumane"><img src="https://avatars.githubusercontent.com/u/83153592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nairo-mudumane"><b>Nairo Mudumane</b></a><br><sub>&#64;nairo-mudumane</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">145</td>
-<td><sub>Mozambique, Maputo</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/EusebioSimango"><img src="https://avatars.githubusercontent.com/u/56705157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EusebioSimango"><b>Eusebio Simango</b></a><br><sub>&#64;EusebioSimango</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">87</td>
 <td><sub>Matola City, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Quirson"><img src="https://avatars.githubusercontent.com/u/205078274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quirson"><b>Ngale Junior</b></a><br><sub>&#64;Quirson</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">18</td>
 <td><sub>Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Wilson-Bila"><img src="https://avatars.githubusercontent.com/u/134437448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilson-Bila"><b>Wilson Bila</b></a><br><sub>&#64;Wilson-Bila</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">16</td>
+<td><sub>Mozambique, Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/nairo-mudumane"><img src="https://avatars.githubusercontent.com/u/83153592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nairo-mudumane"><b>Nairo Mudumane</b></a><br><sub>&#64;nairo-mudumane</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">145</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,692 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,691 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 26 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

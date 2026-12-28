@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/SaniAdamou14"><img src="https://avatars.githubusercontent.com/u/195284580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaniAdamou14"><b>Mahamane Sani Adamou Mahamane</b></a><br><sub>&#64;SaniAdamou14</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>

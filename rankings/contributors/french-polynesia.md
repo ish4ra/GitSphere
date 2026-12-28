@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/cvinh"><img src="https://avatars.githubusercontent.com/u/7600872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cvinh"><b>Cyril VINH-TUNG</b></a><br><sub>&#64;cvinh · 11 followers</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">65</td>
-<td align="right">149</td>
+<td align="right"><b>264</b></td>
+<td align="right">67</td>
+<td align="right">151</td>
 <td align="right">20</td>
 <td align="right">26</td>
 </tr>
@@ -569,7 +569,7 @@
 | 🥈 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **727** | #2 |
 | 🥉 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **221** | #5 |
 | 4 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **216** | #4 |
-| 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **149** | #14 |
+| 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **151** | #14 |
 | 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #17 |
 | 7 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #13 |
 | 8 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **69** | #6 |

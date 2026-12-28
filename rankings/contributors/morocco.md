@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;314k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;314k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MA.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/seuros"><img src="https://avatars.githubusercontent.com/u/2394703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seuros"><b>Abdelkader Boudih</b></a><br><sub>&#64;seuros · 653 followers</sub></td>
+<td><a href="https://github.com/seuros"><img src="https://avatars.githubusercontent.com/u/2394703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seuros"><b>Abdelkader Boudih</b></a><br><sub>&#64;seuros · 654 followers</sub></td>
 <td align="right"><b>7,515</b></td>
 <td align="right">6,405</td>
 <td align="right">922</td>
@@ -332,21 +332,21 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/moughamir"><img src="https://avatars.githubusercontent.com/u/8163598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moughamir"><b>Mohamed Moughamir</b></a><br><sub>&#64;moughamir · 96 followers</sub></td>
+<td align="right"><b>1,424</b></td>
+<td align="right">1,095</td>
+<td align="right">235</td>
+<td align="right">4</td>
+<td align="right">35</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/Yushi5058"><img src="https://avatars.githubusercontent.com/u/108335997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yushi5058"><b>Yushi&#95;61</b></a><br><sub>&#64;Yushi5058 · 42 followers</sub></td>
 <td align="right"><b>1,414</b></td>
 <td align="right">1,212</td>
 <td align="right">130</td>
 <td align="right">3</td>
 <td align="right">61</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/moughamir"><img src="https://avatars.githubusercontent.com/u/8163598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moughamir"><b>Mohamed Moughamir</b></a><br><sub>&#64;moughamir · 96 followers</sub></td>
-<td align="right"><b>1,409</b></td>
-<td align="right">1,079</td>
-<td align="right">235</td>
-<td align="right">4</td>
-<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1163,8 +1163,8 @@
 | 319 | [mustapha ouchin](https://github.com/ouchin55edcx) <sub>&#64;ouchin55edcx</sub> | **217** | 201 | 8 | 0 | 0 |
 | 320 | [Saad ABOULHODA](https://github.com/saad-aboulhoda) <sub>&#64;saad-aboulhoda</sub> | **215** | 192 | 11 | 0 | 0 |
 | 321 | [zakaria tabati](https://github.com/zakariatabati) <sub>&#64;zakariatabati</sub> | **215** | 171 | 27 | 5 | 0 |
-| 322 | [Ajrass Tajemouti](https://github.com/tajemouti) <sub>&#64;tajemouti</sub> | **213** | 191 | 13 | 0 | 0 |
-| 323 | [Ahmed BARGADY](https://github.com/AhmedCoolProjects) <sub>&#64;AhmedCoolProjects</sub> | **212** | 165 | 2 | 0 | 7 |
+| 322 | [Ahmed BARGADY](https://github.com/AhmedCoolProjects) <sub>&#64;AhmedCoolProjects</sub> | **214** | 168 | 2 | 0 | 7 |
+| 323 | [Ajrass Tajemouti](https://github.com/tajemouti) <sub>&#64;tajemouti</sub> | **213** | 191 | 13 | 0 | 0 |
 | 324 | [Walid Elalaouy](https://github.com/WalidEll) <sub>&#64;WalidEll</sub> | **211** | 141 | 16 | 0 | 49 |
 | 325 | [Elouafiq Ali](https://github.com/elouafiqAli) <sub>&#64;elouafiqAli</sub> | **210** | 154 | 15 | 0 | 29 |
 | 326 | [Mohammed Ali Boutaine](https://github.com/mohammed-ali-boutaine) <sub>&#64;mohammed-ali-boutaine</sub> | **209** | 151 | 49 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,322 of 2,500 discovered developers (1,178 awaiting measurement).
+- **Measured:** 1,322 of 2,498 discovered developers (1,176 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.
