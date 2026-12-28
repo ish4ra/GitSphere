@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/ema28pro"><img src="https://avatars.githubusercontent.com/u/183181665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ema28pro"><b>Emanuel López Franco</b></a><br><sub>&#64;ema28pro</sub></td>
 <td align="right"><b>240</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/contactochronoshield-cyber"><img src="https://avatars.githubusercontent.com/u/250069304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/contactochronoshield-cyber"><b>Chrono Shield Systems</b></a><br><sub>&#64;contactochronoshield-cyber</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">35</td>
 <td><sub>Bogotá,Colombia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

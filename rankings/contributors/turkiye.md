@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/poyrazavsever"><img src="https://avatars.githubusercontent.com/u/78071274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poyrazavsever"><b>Poyraz Avsever</b></a><br><sub>&#64;poyrazavsever · 325 followers</sub></td>
+<td><a href="https://github.com/poyrazavsever"><img src="https://avatars.githubusercontent.com/u/78071274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poyrazavsever"><b>Poyraz Avsever</b></a><br><sub>&#64;poyrazavsever · 326 followers</sub></td>
 <td align="right"><b>2,866</b></td>
 <td align="right">2,423</td>
 <td align="right">97</td>

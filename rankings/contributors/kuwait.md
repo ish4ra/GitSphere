@@ -976,18 +976,18 @@
 | 140 | [Mojtaba Tamimi](https://github.com/mj-tamimi) <sub>&#64;mj-tamimi</sub> | **91** | 83 | 0 | 0 | 0 |
 | 141 | [zainab Antri](https://github.com/zainabAntri) <sub>&#64;zainabAntri</sub> | **90** | 81 | 2 | 0 | 0 |
 | 142 | [Moath othman](https://github.com/MoathOthman) <sub>&#64;MoathOthman</sub> | **90** | 41 | 40 | 1 | 0 |
-| 143 | [Aya](https://github.com/aya-alsakkaf) <sub>&#64;aya-alsakkaf</sub> | **89** | 68 | 5 | 0 | 0 |
-| 144 | [MUSTAFA FAKHRUDDIN](https://github.com/DevopMS79) <sub>&#64;DevopMS79</sub> | **88** | 87 | 0 | 0 | 0 |
-| 145 | [Elijah](https://github.com/elijahsadiq) <sub>&#64;elijahsadiq</sub> | **88** | 84 | 1 | 1 | 0 |
-| 146 | [Sohrab zia](https://github.com/sohrabzia) <sub>&#64;sohrabzia</sub> | **84** | 77 | 0 | 0 | 1 |
-| 147 | [Munaiah Kona](https://github.com/munnakona) <sub>&#64;munnakona</sub> | **84** | 76 | 0 | 0 | 0 |
-| 148 | [khaled aldabet](https://github.com/khaledh4) <sub>&#64;khaledh4</sub> | **83** | 81 | 0 | 0 | 0 |
-| 149 | [YASER MUSAED](https://github.com/yasermusaed-eng) <sub>&#64;yasermusaed-eng</sub> | **82** | 75 | 0 | 0 | 0 |
-| 150 | [Suleman Ali](https://github.com/SulemanAli303) <sub>&#64;SulemanAli303</sub> | **82** | 72 | 0 | 0 | 0 |
-| 151 | [samer abdulla](https://github.com/smss123) <sub>&#64;smss123</sub> | **82** | 68 | 0 | 1 | 0 |
-| 152 | [Ali Tarek Mohamed](https://github.com/Ali-Tarek-Mohd) <sub>&#64;Ali-Tarek-Mohd</sub> | **81** | 75 | 0 | 0 | 0 |
-| 153 | [Emad Alblueshi](https://github.com/EmadAlblueshi) <sub>&#64;EmadAlblueshi</sub> | **79** | 72 | 1 | 0 | 5 |
-| 154 | [Emad Aljumah](https://github.com/emadaljumah-camel) <sub>&#64;emadaljumah-camel</sub> | **79** | 70 | 0 | 0 | 0 |
+| 143 | [MUSTAFA FAKHRUDDIN](https://github.com/DevopMS79) <sub>&#64;DevopMS79</sub> | **88** | 87 | 0 | 0 | 0 |
+| 144 | [Elijah](https://github.com/elijahsadiq) <sub>&#64;elijahsadiq</sub> | **88** | 84 | 1 | 1 | 0 |
+| 145 | [Sohrab zia](https://github.com/sohrabzia) <sub>&#64;sohrabzia</sub> | **86** | 79 | 0 | 0 | 1 |
+| 146 | [Suleman Ali](https://github.com/SulemanAli303) <sub>&#64;SulemanAli303</sub> | **86** | 75 | 0 | 0 | 0 |
+| 147 | [samer abdulla](https://github.com/smss123) <sub>&#64;smss123</sub> | **86** | 72 | 0 | 1 | 0 |
+| 148 | [Munaiah Kona](https://github.com/munnakona) <sub>&#64;munnakona</sub> | **84** | 76 | 0 | 0 | 0 |
+| 149 | [khaled aldabet](https://github.com/khaledh4) <sub>&#64;khaledh4</sub> | **83** | 81 | 0 | 0 | 0 |
+| 150 | [YASER MUSAED](https://github.com/yasermusaed-eng) <sub>&#64;yasermusaed-eng</sub> | **82** | 75 | 0 | 0 | 0 |
+| 151 | [Ali Tarek Mohamed](https://github.com/Ali-Tarek-Mohd) <sub>&#64;Ali-Tarek-Mohd</sub> | **81** | 75 | 0 | 0 | 0 |
+| 152 | [Emad Alblueshi](https://github.com/EmadAlblueshi) <sub>&#64;EmadAlblueshi</sub> | **79** | 72 | 1 | 0 | 5 |
+| 153 | [Emad Aljumah](https://github.com/emadaljumah-camel) <sub>&#64;emadaljumah-camel</sub> | **79** | 70 | 0 | 0 | 0 |
+| 154 | [Aya](https://github.com/aya-alsakkaf) <sub>&#64;aya-alsakkaf</sub> | **78** | 62 | 5 | 0 | 0 |
 | 155 | [Hassan](https://github.com/HassanAbdallah05) <sub>&#64;HassanAbdallah05</sub> | **77** | 72 | 1 | 0 | 0 |
 | 156 | [Nelson D&#39;Souza](https://github.com/nelsondsouza) <sub>&#64;nelsondsouza</sub> | **77** | 37 | 0 | 0 | 0 |
 | 157 | [Q8JAN](https://github.com/JARRAHNOUR) <sub>&#64;JARRAHNOUR</sub> | **76** | 74 | 0 | 0 | 0 |

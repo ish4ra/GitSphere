@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy</sub></td>
-<td align="right"><b>7,593</b></td>
+<td align="right"><b>7,592</b></td>
 <td align="right">609</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
@@ -899,17 +899,17 @@
 | 257 | [BlueT - Matthew Lien - 練喆明](https://github.com/bluet) <sub>&#64;bluet</sub> | **245** | 95 | <sub>Nantou county, Taiwan</sub> |
 | 258 | [雨蒼](https://github.com/billy3321) <sub>&#64;billy3321</sub> | **243** | 131 | <sub>Taiwan Taipei</sub> |
 | 259 | [Chia-An Lee](https://github.com/calee0219) <sub>&#64;calee0219</sub> | **241** | 175 | <sub>Taiwan</sub> |
-| 260 | [Johann CHANG (JAHNG)](https://github.com/johannjahng) <sub>&#64;johannjahng</sub> | **240** | 205 | <sub>Taipei</sub> |
-| 261 | [Gergely Imreh](https://github.com/imrehg) <sub>&#64;imrehg</sub> | **239** | 529 | <sub>Taiwan</sub> |
+| 260 | [Gergely Imreh](https://github.com/imrehg) <sub>&#64;imrehg</sub> | **240** | 529 | <sub>Taiwan</sub> |
+| 261 | [Johann CHANG (JAHNG)](https://github.com/johannjahng) <sub>&#64;johannjahng</sub> | **240** | 205 | <sub>Taipei</sub> |
 | 262 | [gnehs](https://github.com/gnehs) <sub>&#64;gnehs</sub> | **239** | 127 | <sub>Taiwan</sub> |
 | 263 | [Li-Wen Hsu](https://github.com/lwhsu) <sub>&#64;lwhsu</sub> | **238** | 280 | <sub>Taipei, Taiwan</sub> |
 | 264 | [Samina Fu](https://github.com/sufuf3) <sub>&#64;sufuf3</sub> | **238** | 244 | <sub>Hsinchu, Taiwan</sub> |
 | 265 | [戴均民](https://github.com/taichunmin) <sub>&#64;taichunmin</sub> | **237** | 217 | <sub>Taiwan</sub> |
 | 266 | [Yueh-Hua Tu](https://github.com/yuehhua) <sub>&#64;yuehhua</sub> | **236** | 121 | <sub>Taiwan</sub> |
 | 267 | [Kelp](https://github.com/kelp404) <sub>&#64;kelp404</sub> | **235** | 51 | <sub>Taipei, Taiwan</sub> |
-| 268 | [Loki Jiang](https://github.com/summer10920) <sub>&#64;summer10920</sub> | **234** | 28 | <sub>Taiwan</sub> |
-| 269 | [Chun-Hao Lien](https://github.com/FlandreDaisuki) <sub>&#64;FlandreDaisuki</sub> | **233** | 136 | <sub>Taipei, Taiwan</sub> |
-| 270 | [Jerry Y. Chen](https://github.com/Jyny) <sub>&#64;Jyny</sub> | **233** | 40 | <sub>Taiwan</sub> |
+| 268 | [Jerry Y. Chen](https://github.com/Jyny) <sub>&#64;Jyny</sub> | **234** | 40 | <sub>Taiwan</sub> |
+| 269 | [Loki Jiang](https://github.com/summer10920) <sub>&#64;summer10920</sub> | **234** | 28 | <sub>Taiwan</sub> |
+| 270 | [Chun-Hao Lien](https://github.com/FlandreDaisuki) <sub>&#64;FlandreDaisuki</sub> | **233** | 136 | <sub>Taipei, Taiwan</sub> |
 | 271 | [Aby Nimbalkar](https://github.com/abynim) <sub>&#64;abynim</sub> | **231** | 32 | <sub>Taipei, Taiwan</sub> |
 | 272 | [pumpkin](https://github.com/u1f383) <sub>&#64;u1f383</sub> | **231** | 5 | <sub>&#64;Taiwan</sub> |
 | 273 | [Zac Stewart](https://github.com/zacstewart) <sub>&#64;zacstewart</sub> | **229** | 123 | <sub>Taipei, Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

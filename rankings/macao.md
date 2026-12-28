@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MO.json">JSON</a>
 
 </div>
 
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/rebeccaeexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebeccaeexu/Awesome-Demoireing"><b>rebeccaeexu/Awesome-Demoireing</b></a><br><sub>A collection of image &amp; video demoireing papers.</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>

@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Joshk21758"><img src="https://avatars.githubusercontent.com/u/147214909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshk21758"><b>Mwansa kunda</b></a><br><sub>&#64;Joshk21758</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">11</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksikaundi"><b>Mark Sikaundi</b></a><br><sub>&#64;marksikaundi</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>220</b></td>
 <td align="right">295</td>
 <td><sub>Zambia</sub></td>
 </tr>

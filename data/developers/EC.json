@@ -5,7 +5,7 @@
 "country": {"code":"EC","name":"Ecuador","slug":"ecuador"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":2318,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":117,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":2316,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":7,"terms":117,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYxMTIxMTU4","login":"Darkmux","name":"Darkmux","url":"https://github.com/Darkmux","avatarUrl":"https://avatars.githubusercontent.com/u/61121158?s=80&v=4","followers":1550,"publicRepos":48,"location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjc4MjcwNA==","login":"mikehardy","name":"Mike Hardy","url":"https://github.com/mikehardy","avatarUrl":"https://avatars.githubusercontent.com/u/782704?s=80&v=4","followers":1278,"publicRepos":41,"location":"Cuenca, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQzMDkwMTk=","login":"RafaPolit","name":"Rafael Pólit","url":"https://github.com/RafaPolit","avatarUrl":"https://avatars.githubusercontent.com/u/4309019?s=80&v=4","followers":8,"publicRepos":33,"location":"Quito, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjY2ODg0MjE5","login":"xavii07","name":"Xavier Gaspata","url":"https://github.com/xavii07","avatarUrl":"https://avatars.githubusercontent.com/u/66884219?s=80&v=4","followers":8,"publicRepos":33,"location":"Ecuador-Quito","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "79661a90b8f276b8",
-"updatedAt": "2026-12-28T10:21:49.507Z",
+"contentHash": "5ca962fd64d7d20f",
+"updatedAt": "2026-12-28T10:59:22.718Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T10:21:49.507Z"
+"generatedAt": "2026-12-28T10:59:22.718Z"
 }

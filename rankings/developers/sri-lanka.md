@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/R-Tharanka"><img src="https://avatars.githubusercontent.com/u/150226449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-Tharanka"><b>Ruchira Tharanka</b></a><br><sub>&#64;R-Tharanka</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">41</td>
 <td><sub>Malabe, Sri Lanka</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Eranda724"><img src="https://avatars.githubusercontent.com/u/169965407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eranda724"><b>Eranda Jayasinghe</b></a><br><sub>&#64;Eranda724</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">69</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

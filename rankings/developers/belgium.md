@@ -816,7 +816,7 @@
 | 182 | [Thomas Lecocq](https://github.com/ThomasLecocq) <sub>&#64;ThomasLecocq</sub> | **220** | 28 | <sub>Brussels, Belgium</sub> |
 | 183 | [Ahmed Taha](https://github.com/abotaha23) <sub>&#64;abotaha23</sub> | **220** | 24 | <sub>Belgium</sub> |
 | 184 | [Jo Van Bulck](https://github.com/jovanbulck) <sub>&#64;jovanbulck</sub> | **218** | 53 | <sub>Leuven, Belgium</sub> |
-| 185 | [JF](https://github.com/JF002) <sub>&#64;JF002</sub> | **218** | 42 | <sub>Belgium</sub> |
+| 185 | [JF](https://github.com/JF002) <sub>&#64;JF002</sub> | **218** | 43 | <sub>Belgium</sub> |
 | 186 | [Louis Hoebregts](https://github.com/Mamboleoo) <sub>&#64;Mamboleoo</sub> | **218** | 33 | <sub>Belgium</sub> |
 | 187 | [eschnou](https://github.com/eschnou) <sub>&#64;eschnou</sub> | **216** | 54 | <sub>Liège, Belgium</sub> |
 | 188 | [Rojina Kashefi](https://github.com/rojinakashefi) <sub>&#64;rojinakashefi</sub> | **216** | 38 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

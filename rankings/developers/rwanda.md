@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/IMENAKING"><img src="https://avatars.githubusercontent.com/u/197406005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMENAKING"><b>IMENA KING</b></a><br><sub>&#64;IMENAKING</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">3</td>
 <td><sub>rwanda</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">57</td>
 <td><sub>Kigali</sub></td>
 </tr>

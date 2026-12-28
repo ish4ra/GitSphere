@@ -937,13 +937,13 @@
 | 101 | [javigp2002](https://github.com/javigp2002) <sub>&#64;javigp2002</sub> | **180** | 120 | 18 | 24 | 16 |
 | 102 | [Vicente](https://github.com/vicente914) <sub>&#64;vicente914</sub> | **176** | 157 | 4 | 0 | 0 |
 | 103 | [Luis](https://github.com/luisetelm) <sub>&#64;luisetelm</sub> | **175** | 167 | 6 | 0 | 0 |
-| 104 | [Javier Rivera](https://github.com/Javiride22) <sub>&#64;Javiride22</sub> | **170** | 115 | 18 | 14 | 20 |
-| 105 | [Gonzalo](https://github.com/GonzaloTorreras) <sub>&#64;GonzaloTorreras</sub> | **170** | 103 | 65 | 1 | 0 |
-| 106 | [Guillermo García Alguacil](https://github.com/guille-gga) <sub>&#64;guille-gga</sub> | **166** | 151 | 0 | 0 | 0 |
-| 107 | [Pablo Garcia Borja](https://github.com/pablogxrcia) <sub>&#64;pablogxrcia</sub> | **162** | 114 | 46 | 0 | 0 |
-| 108 | [Alberto](https://github.com/Alberuto) <sub>&#64;Alberuto</sub> | **160** | 151 | 0 | 0 | 0 |
-| 109 | [Carlos Javier Navarro](https://github.com/kampax) <sub>&#64;kampax</sub> | **158** | 123 | 15 | 0 | 13 |
-| 110 | [José Luis París Reyes](https://github.com/XileonXL) <sub>&#64;XileonXL</sub> | **156** | 153 | 0 | 0 | 2 |
+| 104 | [José Luis París Reyes](https://github.com/XileonXL) <sub>&#64;XileonXL</sub> | **172** | 169 | 0 | 0 | 2 |
+| 105 | [Javier Rivera](https://github.com/Javiride22) <sub>&#64;Javiride22</sub> | **170** | 115 | 18 | 14 | 20 |
+| 106 | [Gonzalo](https://github.com/GonzaloTorreras) <sub>&#64;GonzaloTorreras</sub> | **170** | 103 | 65 | 1 | 0 |
+| 107 | [Guillermo García Alguacil](https://github.com/guille-gga) <sub>&#64;guille-gga</sub> | **166** | 151 | 0 | 0 | 0 |
+| 108 | [Pablo Garcia Borja](https://github.com/pablogxrcia) <sub>&#64;pablogxrcia</sub> | **162** | 114 | 46 | 0 | 0 |
+| 109 | [Alberto](https://github.com/Alberuto) <sub>&#64;Alberuto</sub> | **160** | 151 | 0 | 0 | 0 |
+| 110 | [Carlos Javier Navarro](https://github.com/kampax) <sub>&#64;kampax</sub> | **158** | 123 | 15 | 0 | 13 |
 | 111 | [Federico Coca](https://github.com/fgcoca) <sub>&#64;fgcoca</sub> | **155** | 143 | 0 | 0 | 0 |
 | 112 | [Olmo Gallegos](https://github.com/voghDev) <sub>&#64;voghDev</sub> | **155** | 106 | 25 | 0 | 19 |
 | 113 | [Jose Manuel](https://github.com/jxsem) <sub>&#64;jxsem</sub> | **154** | 144 | 7 | 0 | 0 |

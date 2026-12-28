@@ -859,7 +859,7 @@
 | 225 | [Vince Erkadoo](https://github.com/vincedotcode) <sub>&#64;vincedotcode</sub> | **8** | 15 | <sub>Mauritius</sub> |
 | 226 | [Kushal Appadu](https://github.com/akushal) <sub>&#64;akushal</sub> | **8** | 13 | <sub>Mauritius</sub> |
 | 227 | [Kevin Yerkiah](https://github.com/KevinYerkiah) <sub>&#64;KevinYerkiah</sub> | **8** | 13 | <sub>Mauritius</sub> |
-| 228 | [Muhammad Idjaz Ali HOSSANEE](https://github.com/ihsaro) <sub>&#64;ihsaro</sub> | **8** | 10 | <sub>Mauritius</sub> |
+| 228 | [Muhammad Idjaz Ali HOSSANEE](https://github.com/ihsaro) <sub>&#64;ihsaro</sub> | **8** | 11 | <sub>Mauritius</sub> |
 | 229 | [Rishikesh Doorgah](https://github.com/RishikeshDoorgah) <sub>&#64;RishikeshDoorgah</sub> | **8** | 8 | <sub>Mauritius</sub> |
 | 230 | [Taroon Kumar S. Beegadhur](https://github.com/whySoSeriousss) <sub>&#64;whySoSeriousss</sub> | **8** | 8 | <sub>Mauritius</sub> |
 | 231 | [Digumber Pravish](https://github.com/Pravish11) <sub>&#64;Pravish11</sub> | **8** | 6 | <sub>Mauritius</sub> |

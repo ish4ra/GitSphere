@@ -1009,21 +1009,21 @@
 | 173 | [KOI-SONN MANES MANA](https://github.com/Amemorte99) <sub>&#64;Amemorte99</sub> | **111** | 82 | 24 | 0 | 2 |
 | 174 | [AMEGADJIN Komlan Josue](https://github.com/lepoly-create) <sub>&#64;lepoly-create</sub> | **111** | 69 | 8 | 0 | 0 |
 | 175 | [Is Daouda](https://github.com/Is-Daouda) <sub>&#64;Is-Daouda</sub> | **107** | 106 | 0 | 0 | 0 |
-| 176 | [balaky Félix](https://github.com/balakyf) <sub>&#64;balakyf</sub> | **107** | 87 | 16 | 0 | 0 |
-| 177 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **107** | 73 | 12 | 5 | 11 |
-| 178 | [h13ris](https://github.com/hi3ris) <sub>&#64;hi3ris</sub> | **107** | 48 | 24 | 0 | 2 |
-| 179 | [tatasanvi](https://github.com/tatasanvi) <sub>&#64;tatasanvi</sub> | **105** | 85 | 10 | 0 | 0 |
-| 180 | [SALIFOU Aléhéri Christian](https://github.com/itachixa) <sub>&#64;itachixa</sub> | **104** | 90 | 3 | 0 | 0 |
-| 181 | [PAKOU Komi Juste](https://github.com/Juste120) <sub>&#64;Juste120</sub> | **104** | 89 | 5 | 0 | 0 |
-| 182 | [Yao. DOGBE](https://github.com/elom354) <sub>&#64;elom354</sub> | **103** | 93 | 0 | 0 | 0 |
-| 183 | [IronSide](https://github.com/Marshall-IronSide) <sub>&#64;Marshall-IronSide</sub> | **103** | 89 | 0 | 0 | 0 |
-| 184 | [AGBONAGBAN Constantin](https://github.com/lewenbach228) <sub>&#64;lewenbach228</sub> | **102** | 90 | 0 | 0 | 0 |
-| 185 | [Xeno-369](https://github.com/Xeno-369) <sub>&#64;Xeno-369</sub> | **102** | 86 | 0 | 0 | 0 |
-| 186 | [IDRISSOU Djabir](https://github.com/djabiridrissou) <sub>&#64;djabiridrissou</sub> | **102** | 74 | 21 | 0 | 0 |
-| 187 | [Devotak&#95;u](https://github.com/GedeonRO) <sub>&#64;GedeonRO</sub> | **100** | 95 | 2 | 0 | 0 |
-| 188 | [Medard MINLEKIB](https://github.com/MedardTesla) <sub>&#64;MedardTesla</sub> | **99** | 93 | 1 | 0 | 0 |
-| 189 | [Winner AWOUNO](https://github.com/windev0) <sub>&#64;windev0</sub> | **99** | 92 | 1 | 0 | 1 |
-| 190 | [Gbeze Kofi Nutefe](https://github.com/Nutefe) <sub>&#64;Nutefe</sub> | **99** | 90 | 2 | 1 | 0 |
+| 176 | [Medard MINLEKIB](https://github.com/MedardTesla) <sub>&#64;MedardTesla</sub> | **107** | 99 | 2 | 0 | 0 |
+| 177 | [balaky Félix](https://github.com/balakyf) <sub>&#64;balakyf</sub> | **107** | 87 | 16 | 0 | 0 |
+| 178 | [Gild&#95;13](https://github.com/BonaventureGildas) <sub>&#64;BonaventureGildas</sub> | **107** | 73 | 12 | 5 | 11 |
+| 179 | [h13ris](https://github.com/hi3ris) <sub>&#64;hi3ris</sub> | **107** | 48 | 24 | 0 | 2 |
+| 180 | [tatasanvi](https://github.com/tatasanvi) <sub>&#64;tatasanvi</sub> | **105** | 85 | 10 | 0 | 0 |
+| 181 | [SALIFOU Aléhéri Christian](https://github.com/itachixa) <sub>&#64;itachixa</sub> | **104** | 90 | 3 | 0 | 0 |
+| 182 | [PAKOU Komi Juste](https://github.com/Juste120) <sub>&#64;Juste120</sub> | **104** | 89 | 5 | 0 | 0 |
+| 183 | [Yao. DOGBE](https://github.com/elom354) <sub>&#64;elom354</sub> | **103** | 93 | 0 | 0 | 0 |
+| 184 | [IronSide](https://github.com/Marshall-IronSide) <sub>&#64;Marshall-IronSide</sub> | **103** | 89 | 0 | 0 | 0 |
+| 185 | [AGBONAGBAN Constantin](https://github.com/lewenbach228) <sub>&#64;lewenbach228</sub> | **102** | 90 | 0 | 0 | 0 |
+| 186 | [Xeno-369](https://github.com/Xeno-369) <sub>&#64;Xeno-369</sub> | **102** | 86 | 0 | 0 | 0 |
+| 187 | [IDRISSOU Djabir](https://github.com/djabiridrissou) <sub>&#64;djabiridrissou</sub> | **102** | 74 | 21 | 0 | 0 |
+| 188 | [Winner AWOUNO](https://github.com/windev0) <sub>&#64;windev0</sub> | **99** | 92 | 1 | 0 | 1 |
+| 189 | [Gbeze Kofi Nutefe](https://github.com/Nutefe) <sub>&#64;Nutefe</sub> | **99** | 90 | 2 | 1 | 0 |
+| 190 | [Devotak&#95;u](https://github.com/GedeonRO) <sub>&#64;GedeonRO</sub> | **98** | 93 | 2 | 0 | 0 |
 | 191 | [AMENOUSSI Ablam Jules](https://github.com/AMENOUSSI) <sub>&#64;AMENOUSSI</sub> | **98** | 92 | 0 | 0 | 0 |
 | 192 | [Teddy ASSIH](https://github.com/Ionfinisher) <sub>&#64;Ionfinisher</sub> | **98** | 79 | 12 | 1 | 0 |
 | 193 | [Nabil-wizard-dev](https://github.com/Nabil-wizard-dev) <sub>&#64;Nabil-wizard-dev</sub> | **97** | 88 | 0 | 0 | 0 |

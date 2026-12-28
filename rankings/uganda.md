@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/grit"><b>MUKE-coder/grit</b></a><br><sub>The Laravel + Filament experience for Go and React. One command scaffolds a production-ready monorepo (API, web, admin,…</sub></td>
 <td align="right"><b>174</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>Go</td>
 </tr>
 <tr>

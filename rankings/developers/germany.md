@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/alexeygrigorev"><img src="https://avatars.githubusercontent.com/u/875246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexeygrigorev"><b>Alexey Grigorev</b></a><br><sub>&#64;alexeygrigorev</sub></td>
-<td align="right"><b>6,491</b></td>
+<td align="right"><b>6,492</b></td>
 <td align="right">223</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -983,8 +983,8 @@
 | 341 | [Mebus](https://github.com/Mebus) <sub>&#64;Mebus</sub> | **816** | 325 | <sub>Aachen, Germany</sub> |
 | 342 | [Daniel](https://github.com/danielfilho) <sub>&#64;danielfilho</sub> | **816** | 7 | <sub>Germany</sub> |
 | 343 | [Simon H](https://github.com/dummdidumm) <sub>&#64;dummdidumm</sub> | **813** | 65 | <sub>Germany</sub> |
-| 344 | [Sebastian Macke](https://github.com/s-macke) <sub>&#64;s-macke</sub> | **809** | 43 | <sub>Munich</sub> |
-| 345 | [XAMPPRocky](https://github.com/XAMPPRocky) <sub>&#64;XAMPPRocky</sub> | **808** | 143 | <sub>Berlin</sub> |
+| 344 | [XAMPPRocky](https://github.com/XAMPPRocky) <sub>&#64;XAMPPRocky</sub> | **809** | 143 | <sub>Berlin</sub> |
+| 345 | [Sebastian Macke](https://github.com/s-macke) <sub>&#64;s-macke</sub> | **809** | 43 | <sub>Munich</sub> |
 | 346 | [James Bee](https://github.com/jamesbii) <sub>&#64;jamesbii</sub> | **808** | 28 | <sub>Seligenstadt</sub> |
 | 347 | [Hani Shaif](https://github.com/Hani-Shaif) <sub>&#64;Hani-Shaif</sub> | **807** | 20 | <sub>Germany</sub> |
 | 348 | [Billie Thompson](https://github.com/PurpleBooth) <sub>&#64;PurpleBooth</sub> | **805** | 198 | <sub>Berlin</sub> |

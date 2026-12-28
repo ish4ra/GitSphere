@@ -795,8 +795,8 @@
 | 161 | [Juan Bono](https://github.com/juanbono) <sub>&#64;juanbono</sub> | **252** | 172 | <sub>Buenos Aires, Argentina</sub> |
 | 162 | [Ezequiel Maraschio](https://github.com/emaraschio) <sub>&#64;emaraschio</sub> | **252** | 58 | <sub>Buenos Aires, Argentina</sub> |
 | 163 | [Mariano Montone](https://github.com/mmontone) <sub>&#64;mmontone</sub> | **246** | 105 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
-| 164 | [Julian Benegas](https://github.com/julianbenegas) <sub>&#64;julianbenegas</sub> | **246** | 78 | <sub>Buenos Aires, Argentina</sub> |
-| 165 | [Matías Guaymas](https://github.com/MatiasGuaymas) <sub>&#64;MatiasGuaymas</sub> | **245** | 35 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
+| 164 | [Julian Benegas](https://github.com/julianbenegas) <sub>&#64;julianbenegas</sub> | **245** | 78 | <sub>Buenos Aires, Argentina</sub> |
+| 165 | [Matías Guaymas](https://github.com/MatiasGuaymas) <sub>&#64;MatiasGuaymas</sub> | **245** | 36 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
 | 166 | [Charly](https://github.com/charlyautomatiza) <sub>&#64;charlyautomatiza</sub> | **244** | 51 | <sub>Argentina</sub> |
 | 167 | [Agustin Fiordelisi](https://github.com/agustinfiorde) <sub>&#64;agustinfiorde</sub> | **244** | 35 | <sub>Argentina, Mendoza</sub> |
 | 168 | [Franco Montini](https://github.com/devmontini) <sub>&#64;devmontini</sub> | **242** | 8 | <sub>Argentina</sub> |
@@ -807,23 +807,23 @@
 | 173 | [Nahuel Rocchetti](https://github.com/LazyDuchess) <sub>&#64;LazyDuchess</sub> | **234** | 88 | <sub>Argentina</sub> |
 | 174 | [Niko Seguro](https://github.com/NicolasSeguro) <sub>&#64;NicolasSeguro</sub> | **234** | 88 | <sub>Buenos Aires - Argentina</sub> |
 | 175 | [Tomas Francisco Lingotti](https://github.com/tomiok) <sub>&#64;tomiok</sub> | **232** | 107 | <sub>Rosario, Argentina</sub> |
-| 176 | [Daniel Lopez Monagas](https://github.com/zokeber) <sub>&#64;zokeber</sub> | **231** | 10 | <sub>Buenos Aires, Argentina</sub> |
-| 177 | [Fab](https://github.com/FabSignal) <sub>&#64;FabSignal</sub> | **230** | 51 | <sub>Argentina</sub> |
-| 178 | [Jose-Luis Rivas](https://github.com/ghostbar) <sub>&#64;ghostbar</sub> | **230** | 49 | <sub>Buenos Aires, AR</sub> |
+| 176 | [Fab](https://github.com/FabSignal) <sub>&#64;FabSignal</sub> | **230** | 51 | <sub>Argentina</sub> |
+| 177 | [Jose-Luis Rivas](https://github.com/ghostbar) <sub>&#64;ghostbar</sub> | **230** | 49 | <sub>Buenos Aires, AR</sub> |
+| 178 | [Daniel Lopez Monagas](https://github.com/zokeber) <sub>&#64;zokeber</sub> | **230** | 10 | <sub>Buenos Aires, Argentina</sub> |
 | 179 | [Dante D. Leoncini](https://github.com/Dante-Leoncini) <sub>&#64;Dante-Leoncini</sub> | **228** | 18 | <sub>Buenos Aires, Argentina</sub> |
 | 180 | [Ulises Jeremias](https://github.com/ulises-jeremias) <sub>&#64;ulises-jeremias</sub> | **227** | 169 | <sub>Argentina</sub> |
 | 181 | [&#91;FacuFalcone&#93;](https://github.com/caidevOficial) <sub>&#64;caidevOficial</sub> | **226** | 81 | <sub>Berazategui, Buenos Aires</sub> |
 | 182 | [Edgar Espina](https://github.com/jknack) <sub>&#64;jknack</sub> | **226** | 62 | <sub>Buenos Aires</sub> |
 | 183 | [Lucas Videla](https://github.com/delucas) <sub>&#64;delucas</sub> | **225** | 65 | <sub>Buenos Aires, Argentina</sub> |
 | 184 | [Andrea Diaz](https://github.com/AndreaDiazCorreia) <sub>&#64;AndreaDiazCorreia</sub> | **225** | 50 | <sub>Argentina</sub> |
-| 185 | [Pablo Zizzutti](https://github.com/pablozizzutti) <sub>&#64;pablozizzutti</sub> | **225** | 11 | <sub>Buenos Aires, Argentina</sub> |
-| 186 | [Martín Isusi Seff](https://github.com/martin919191) <sub>&#64;martin919191</sub> | **225** | 7 | <sub>Avellaneda, Buenos Aires</sub> |
-| 187 | [Cristian Douce](https://github.com/cristiandouce) <sub>&#64;cristiandouce</sub> | **223** | 99 | <sub>Buenos Aires, Argentina</sub> |
+| 185 | [Martín Isusi Seff](https://github.com/martin919191) <sub>&#64;martin919191</sub> | **225** | 7 | <sub>Avellaneda, Buenos Aires</sub> |
+| 186 | [Cristian Douce](https://github.com/cristiandouce) <sub>&#64;cristiandouce</sub> | **223** | 99 | <sub>Buenos Aires, Argentina</sub> |
+| 187 | [Pablo Zizzutti](https://github.com/pablozizzutti) <sub>&#64;pablozizzutti</sub> | **223** | 11 | <sub>Buenos Aires, Argentina</sub> |
 | 188 | [Petr Molchanov](https://github.com/kurkul608) <sub>&#64;kurkul608</sub> | **222** | 23 | <sub>Argentina</sub> |
 | 189 | [Juan Wajnerman](https://github.com/waj) <sub>&#64;waj</sub> | **221** | 85 | <sub>Buenos Aires, Argentina</sub> |
 | 190 | [Afip SDK](https://github.com/AfipSDK) <sub>&#64;AfipSDK</sub> | **220** | 16 | <sub>Argentina</sub> |
-| 191 | [Matias Woloski](https://github.com/woloski) <sub>&#64;woloski</sub> | **218** | 58 | <sub>Buenos Aires, Argentina</sub> |
-| 192 | [Rodrigo Dominguez](https://github.com/rodrigomartind) <sub>&#64;rodrigomartind</sub> | **218** | 15 | <sub>Juana Koslay, San Luis, Argenti…</sub> |
+| 191 | [Rodrigo Dominguez](https://github.com/rodrigomartind) <sub>&#64;rodrigomartind</sub> | **218** | 15 | <sub>Juana Koslay, San Luis, Argenti…</sub> |
+| 192 | [Matias Woloski](https://github.com/woloski) <sub>&#64;woloski</sub> | **217** | 58 | <sub>Buenos Aires, Argentina</sub> |
 | 193 | [Gustavo](https://github.com/cmgustavo) <sub>&#64;cmgustavo</sub> | **216** | 67 | <sub>Argentina</sub> |
 | 194 | [ezelf](https://github.com/ezelf) <sub>&#64;ezelf</sub> | **216** | 19 | <sub>Buenos Aires</sub> |
 | 195 | [Agustín Benassi](https://github.com/abenassi) <sub>&#64;abenassi</sub> | **215** | 62 | <sub>Buenos Aires, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -318,31 +318,31 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/diellidemjaha"><img src="https://avatars.githubusercontent.com/u/26672663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diellidemjaha"><b>Dielli Demjaha</b></a><br><sub>&#64;diellidemjaha</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">45</td>
-<td><sub>Prishtina, Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/aridonkrasniqii"><img src="https://avatars.githubusercontent.com/u/77694113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aridonkrasniqii"><b>Aridon Krasniqi</b></a><br><sub>&#64;aridonkrasniqii</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">22</td>
 <td><sub>Prishtina, Kosova</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/ValmirHazeri"><img src="https://avatars.githubusercontent.com/u/1068115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ValmirHazeri"><b>Valmir</b></a><br><sub>&#64;ValmirHazeri</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td><sub>Kosova, Prishtinë</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/arberiii"><img src="https://avatars.githubusercontent.com/u/8199285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arberiii"><b>Arber</b></a><br><sub>&#64;arberiii</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">66</td>
 <td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/diellidemjaha"><img src="https://avatars.githubusercontent.com/u/26672663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diellidemjaha"><b>Dielli Demjaha</b></a><br><sub>&#64;diellidemjaha</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">45</td>
+<td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Prishtina | 130 | ████████ | #1 <a href="https://github.com/vjanz">&#64;vjanz</a> |
 | Pristina | 109 | ██████▊ | #21 <a href="https://github.com/altinukshini">&#64;altinukshini</a> |
-| Kosova | 53 | ███▎ | #45 <a href="https://github.com/ValmirHazeri">&#64;ValmirHazeri</a> |
+| Kosova | 53 | ███▎ | #44 <a href="https://github.com/ValmirHazeri">&#64;ValmirHazeri</a> |
 | Prishtine | 36 | ██▎ | #59 <a href="https://github.com/partini">&#64;partini</a> |
 | Gjilan | 27 | █▋ | #42 <a href="https://github.com/albeniskerqeli10">&#64;albeniskerqeli10</a> |
 | Prizren | 26 | █▋ | #10 <a href="https://github.com/sallmin">&#64;sallmin</a> |

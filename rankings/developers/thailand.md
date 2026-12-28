@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/phumoonlight"><img src="https://avatars.githubusercontent.com/u/40911687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phumoonlight"><b>phumoonlight</b></a><br><sub>&#64;phumoonlight</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">13</td>
 <td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
@@ -967,10 +967,10 @@
 | 325 | [Kosate Limpongsa](https://github.com/neungkl) <sub>&#64;neungkl</sub> | **95** | 58 | <sub>Thailand</sub> |
 | 326 | [&#95;MadNess](https://github.com/jjentaa) <sub>&#64;jjentaa</sub> | **95** | 46 | <sub>Bangkok, Thailand</sub> |
 | 327 | [Jack](https://github.com/JackAppZa) <sub>&#64;JackAppZa</sub> | **95** | 0 | <sub>Bangkok, Thailand</sub> |
-| 328 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **94** | 184 | <sub>Koh Samui, Thailand</sub> |
-| 329 | [Max](https://github.com/maxpromer) <sub>&#64;maxpromer</sub> | **94** | 138 | <sub>Chon buri, Thailand</sub> |
-| 330 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **94** | 135 | <sub>Thailand</sub> |
-| 331 | [Alireza Bashiri](https://github.com/al3rez) <sub>&#64;al3rez</sub> | **93** | 264 | <sub>Bangkok, Thailand</sub> |
+| 328 | [Alireza Bashiri](https://github.com/al3rez) <sub>&#64;al3rez</sub> | **94** | 264 | <sub>Bangkok, Thailand</sub> |
+| 329 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **94** | 184 | <sub>Koh Samui, Thailand</sub> |
+| 330 | [Max](https://github.com/maxpromer) <sub>&#64;maxpromer</sub> | **94** | 138 | <sub>Chon buri, Thailand</sub> |
+| 331 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **94** | 135 | <sub>Thailand</sub> |
 | 332 | [Phawit Pornwattanakul](https://github.com/HelloYeew) <sub>&#64;HelloYeew</sub> | **93** | 147 | <sub>Pathum Thani, Thailand</sub> |
 | 333 | [komkanit](https://github.com/komkanit) <sub>&#64;komkanit</sub> | **93** | 131 | <sub>Thailand</sub> |
 | 334 | [Anton Lysakov](https://github.com/tonymorony) <sub>&#64;tonymorony</sub> | **93** | 130 | <sub>Bangkok, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

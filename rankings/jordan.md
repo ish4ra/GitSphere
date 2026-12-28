@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 859</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/ahmada3mar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmada3mar/BYD"><b>ahmada3mar/BYD</b></a><br><sub>this repo will contain all Tips and tricks of BYD</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">26</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/OpenSooq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSooq/Gligar"><b>OpenSooq/Gligar</b></a><br><sub>📸Image Picker for Android, Pick an image from Gallery or Capture a new image with Camera.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/ahmada3mar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmada3mar/BYD"><b>ahmada3mar/BYD</b></a><br><sub>this repo will contain all Tips and tricks of BYD</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">25</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/CompetitiveProgramming"><b>AliOsm/CompetitiveProgramming</b></a><br><sub>Here is my all problems I&#39;v solve</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">45</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -739,11 +739,11 @@
 | Rust | 9 | ████▌ | 4.7k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Java | 5 | ██▌ | 1.4k | #22 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
-| No language detected | 5 | ██▌ | 866 | #24 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| No language detected | 5 | ██▌ | 867 | #24 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #68 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 456 | #37 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
-| C++ | 2 | █ | 273 | #54 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
-| Kotlin | 2 | █ | 267 | #50 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
+| C++ | 2 | █ | 273 | #55 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
+| Kotlin | 2 | █ | 267 | #51 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #60 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #76 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 291 | #26 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |

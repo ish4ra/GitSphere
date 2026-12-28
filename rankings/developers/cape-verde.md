@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/cdfortes"><img src="https://avatars.githubusercontent.com/u/8411016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdfortes"><b>Carlos Fortes</b></a><br><sub>&#64;cdfortes</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">33</td>
+<td><sub>Praia - Cabo Verde</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/ataber"><img src="https://avatars.githubusercontent.com/u/1509787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ataber"><b>Andrew Taber</b></a><br><sub>&#64;ataber</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">92</td>
 <td><sub>SF, CA</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/cdfortes"><img src="https://avatars.githubusercontent.com/u/8411016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdfortes"><b>Carlos Fortes</b></a><br><sub>&#64;cdfortes</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">33</td>
-<td><sub>Praia - Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1099,7 +1099,7 @@
 | SF | 18 | █▏ | #2 <a href="https://github.com/tinabyte">&#64;tinabyte</a> |
 | Praia Cabo Verde | 10 | ▋ | #95 <a href="https://github.com/AdilsonRTB">&#64;AdilsonRTB</a> |
 | São Vicente | 7 | ▌ | #89 <a href="https://github.com/eduardospencer">&#64;eduardospencer</a> |
-| Praia - Cabo Verde | 6 | ▍ | #20 <a href="https://github.com/cdfortes">&#64;cdfortes</a> |
+| Praia - Cabo Verde | 6 | ▍ | #19 <a href="https://github.com/cdfortes">&#64;cdfortes</a> |
 | Cabo Verde - Praia | 5 | ▍ | #142 <a href="https://github.com/kjunior-dev">&#64;kjunior-dev</a> |
 | Assomada | 4 | ▎ | #163 <a href="https://github.com/wladitavar">&#64;wladitavar</a> |
 | São Vicente - Cabo Verde | 3 | ▎ | #30 <a href="https://github.com/kaffonso">&#64;kaffonso</a> |

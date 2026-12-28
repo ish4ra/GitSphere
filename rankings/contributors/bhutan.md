@@ -827,15 +827,6 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/ChimiPejung"><img src="https://avatars.githubusercontent.com/u/226173401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChimiPejung"><b>Chimi Pejung</b></a><br><sub>&#64;ChimiPejung · 0 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/dorjisingye"><img src="https://avatars.githubusercontent.com/u/142802961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorjisingye"><b>Dorji Singye</b></a><br><sub>&#64;dorjisingye · 1 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
@@ -844,7 +835,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/gyeltshen-tashi"><img src="https://avatars.githubusercontent.com/u/173046631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gyeltshen-tashi"><b>Tashi Gyeltshen</b></a><br><sub>&#64;gyeltshen-tashi · 1 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
@@ -853,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/NimaThinley"><img src="https://avatars.githubusercontent.com/u/155145985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NimaThinley"><b>Nyima</b></a><br><sub>&#64;NimaThinley · 3 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">20</td>
@@ -862,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Dil999-debug"><img src="https://avatars.githubusercontent.com/u/207546442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dil999-debug"><b>Dil Maya Tamang</b></a><br><sub>&#64;Dil999-debug · 0 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
@@ -871,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/designbhutan"><img src="https://avatars.githubusercontent.com/u/273730917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/designbhutan"><b>designbhutan</b></a><br><sub>&#64;designbhutan · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">24</td>
@@ -880,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/JigmePwangyel"><img src="https://avatars.githubusercontent.com/u/101735576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JigmePwangyel"><b>Jigme Phuntsho Wangyel</b></a><br><sub>&#64;JigmePwangyel · 4 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">17</td>
@@ -889,11 +880,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/CoderKinley"><img src="https://avatars.githubusercontent.com/u/87054251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoderKinley"><b>Kinley Penjor</b></a><br><sub>&#64;CoderKinley · 10 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">15</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/ChimiPejung"><img src="https://avatars.githubusercontent.com/u/226173401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChimiPejung"><b>Chimi Pejung</b></a><br><sub>&#64;ChimiPejung · 0 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1211,7 +1211,7 @@
 | 🥈 | [Yeshey Tenzin](https://github.com/yesheytenzin) <sub>&#64;yesheytenzin</sub> | **46** | #4 |
 | 🥉 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **43** | #2 |
 | 4 | [Sangay Thinley](https://github.com/sangayt1997) <sub>&#64;sangayt1997</sub> | **17** | #7 |
-| 5 | [Dorji Singye](https://github.com/dorjisingye) <sub>&#64;dorjisingye</sub> | **16** | #91 |
+| 5 | [Dorji Singye](https://github.com/dorjisingye) <sub>&#64;dorjisingye</sub> | **16** | #90 |
 | 6 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **13** | #11 |
 | 7 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **3** | #26 |
 | 8 | [Chetan Timsina](https://github.com/ChetanTimsina) <sub>&#64;ChetanTimsina</sub> | **3** | #30 |

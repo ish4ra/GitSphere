@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">27</td>
 <td><sub>Accra,Ghana</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/LighteningCode"><img src="https://avatars.githubusercontent.com/u/30559298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LighteningCode"><b>Elvis Agbesi</b></a><br><sub>&#64;LighteningCode</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">42</td>
 <td><sub>Ghana</sub></td>
 </tr>

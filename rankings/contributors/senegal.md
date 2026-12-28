@@ -1832,32 +1832,32 @@
 | 972 | [Barry Elhadj Sadou](https://github.com/D4wn-Light) <sub>&#64;D4wn-Light</sub> | **3** | 2 | 0 | 0 | 0 |
 | 973 | [Saïdatou Rokhaya Ndiaye](https://github.com/Saidatou14) <sub>&#64;Saidatou14</sub> | **3** | 2 | 0 | 0 | 0 |
 | 974 | [moustapha](https://github.com/taphathiam01) <sub>&#64;taphathiam01</sub> | **3** | 2 | 0 | 0 | 0 |
-| 975 | [Rigo](https://github.com/Gory20) <sub>&#64;Gory20</sub> | **3** | 2 | 0 | 0 | 0 |
-| 976 | [Sami Kaddoura](https://github.com/SamoKrose) <sub>&#64;SamoKrose</sub> | **3** | 2 | 0 | 0 | 0 |
-| 977 | [S4L10U](https://github.com/s4l10u) <sub>&#64;s4l10u</sub> | **3** | 1 | 0 | 0 | 0 |
-| 978 | [Barro](https://github.com/mm230) <sub>&#64;mm230</sub> | **3** | 1 | 0 | 0 | 0 |
-| 979 | [Thierno Omar Diouf](https://github.com/Thiernoomardiouf) <sub>&#64;Thiernoomardiouf</sub> | **3** | 1 | 0 | 0 | 0 |
-| 980 | [Bamba Ndour](https://github.com/ndourbamba18) <sub>&#64;ndourbamba18</sub> | **3** | 1 | 0 | 0 | 0 |
-| 981 | [Ibrahima Diop](https://github.com/BaayXaliil) <sub>&#64;BaayXaliil</sub> | **3** | 1 | 0 | 0 | 0 |
-| 982 | [BA Abdoulaye](https://github.com/balaye94dev) <sub>&#64;balaye94dev</sub> | **3** | 1 | 0 | 0 | 0 |
-| 983 | [serigne saliou faye](https://github.com/sal199) <sub>&#64;sal199</sub> | **3** | 1 | 0 | 0 | 0 |
-| 984 | [Mohamed Sow](https://github.com/sultan2096) <sub>&#64;sultan2096</sub> | **3** | 1 | 1 | 0 | 0 |
-| 985 | [Thierno Ngom](https://github.com/thierno444) <sub>&#64;thierno444</sub> | **3** | 1 | 0 | 0 | 0 |
-| 986 | [Hassim Diallo](https://github.com/hassim506) <sub>&#64;hassim506</sub> | **3** | 0 | 2 | 0 | 0 |
-| 987 | [Mouhamadou Lamine Ka](https://github.com/lamiinek) <sub>&#64;lamiinek</sub> | **3** | 0 | 0 | 0 | 0 |
-| 988 | [Bertrand MAPPA](https://github.com/bmappa1342) <sub>&#64;bmappa1342</sub> | **3** | 0 | 0 | 0 | 0 |
-| 989 | [Nabou&#95;Noor](https://github.com/SeynabouFa) <sub>&#64;SeynabouFa</sub> | **3** | 0 | 0 | 0 | 0 |
-| 990 | [EL HADJI SY](https://github.com/syelhadjij314) <sub>&#64;syelhadjij314</sub> | **3** | 0 | 0 | 0 | 0 |
-| 991 | [Cheikh LO](https://github.com/onyxah) <sub>&#64;onyxah</sub> | **3** | 0 | 0 | 0 | 0 |
-| 992 | [Bilal Diallo](https://github.com/BilalSenyone) <sub>&#64;BilalSenyone</sub> | **3** | 0 | 0 | 0 | 0 |
-| 993 | [Al-Hussein](https://github.com/GalsenDevOps) <sub>&#64;GalsenDevOps</sub> | **3** | 0 | 0 | 0 | 0 |
-| 994 | [Papa Ndongo Sow](https://github.com/bibisow) <sub>&#64;bibisow</sub> | **3** | 0 | 0 | 0 | 0 |
-| 995 | [Yaya diallo](https://github.com/yayadiallo123) <sub>&#64;yayadiallo123</sub> | **3** | 0 | 0 | 0 | 0 |
-| 996 | [Babacar Ndiaye](https://github.com/Baabacar) <sub>&#64;Baabacar</sub> | **2** | 2 | 0 | 0 | 0 |
-| 997 | [GProDev](https://github.com/GProDev) <sub>&#64;GProDev</sub> | **2** | 2 | 0 | 0 | 0 |
-| 998 | [Baye1er](https://github.com/Baye1er) <sub>&#64;Baye1er</sub> | **2** | 2 | 0 | 0 | 0 |
-| 999 | [Boubacar Siddy DIALLO](https://github.com/BoubacarSIDDY) <sub>&#64;BoubacarSIDDY</sub> | **2** | 2 | 0 | 0 | 0 |
-| 1000 | [Sofiane ISSOUFOU ISSAKA](https://github.com/Pheonix64) <sub>&#64;Pheonix64</sub> | **2** | 2 | 0 | 0 | 0 |
+| 975 | [celloupro](https://github.com/celloupro) <sub>&#64;celloupro</sub> | **3** | 2 | 0 | 0 | 0 |
+| 976 | [Rigo](https://github.com/Gory20) <sub>&#64;Gory20</sub> | **3** | 2 | 0 | 0 | 0 |
+| 977 | [Sami Kaddoura](https://github.com/SamoKrose) <sub>&#64;SamoKrose</sub> | **3** | 2 | 0 | 0 | 0 |
+| 978 | [S4L10U](https://github.com/s4l10u) <sub>&#64;s4l10u</sub> | **3** | 1 | 0 | 0 | 0 |
+| 979 | [Barro](https://github.com/mm230) <sub>&#64;mm230</sub> | **3** | 1 | 0 | 0 | 0 |
+| 980 | [Thierno Omar Diouf](https://github.com/Thiernoomardiouf) <sub>&#64;Thiernoomardiouf</sub> | **3** | 1 | 0 | 0 | 0 |
+| 981 | [Bamba Ndour](https://github.com/ndourbamba18) <sub>&#64;ndourbamba18</sub> | **3** | 1 | 0 | 0 | 0 |
+| 982 | [Ibrahima Diop](https://github.com/BaayXaliil) <sub>&#64;BaayXaliil</sub> | **3** | 1 | 0 | 0 | 0 |
+| 983 | [BA Abdoulaye](https://github.com/balaye94dev) <sub>&#64;balaye94dev</sub> | **3** | 1 | 0 | 0 | 0 |
+| 984 | [serigne saliou faye](https://github.com/sal199) <sub>&#64;sal199</sub> | **3** | 1 | 0 | 0 | 0 |
+| 985 | [Mohamed Sow](https://github.com/sultan2096) <sub>&#64;sultan2096</sub> | **3** | 1 | 1 | 0 | 0 |
+| 986 | [Thierno Ngom](https://github.com/thierno444) <sub>&#64;thierno444</sub> | **3** | 1 | 0 | 0 | 0 |
+| 987 | [Hassim Diallo](https://github.com/hassim506) <sub>&#64;hassim506</sub> | **3** | 0 | 2 | 0 | 0 |
+| 988 | [Mouhamadou Lamine Ka](https://github.com/lamiinek) <sub>&#64;lamiinek</sub> | **3** | 0 | 0 | 0 | 0 |
+| 989 | [Bertrand MAPPA](https://github.com/bmappa1342) <sub>&#64;bmappa1342</sub> | **3** | 0 | 0 | 0 | 0 |
+| 990 | [Nabou&#95;Noor](https://github.com/SeynabouFa) <sub>&#64;SeynabouFa</sub> | **3** | 0 | 0 | 0 | 0 |
+| 991 | [EL HADJI SY](https://github.com/syelhadjij314) <sub>&#64;syelhadjij314</sub> | **3** | 0 | 0 | 0 | 0 |
+| 992 | [Cheikh LO](https://github.com/onyxah) <sub>&#64;onyxah</sub> | **3** | 0 | 0 | 0 | 0 |
+| 993 | [Bilal Diallo](https://github.com/BilalSenyone) <sub>&#64;BilalSenyone</sub> | **3** | 0 | 0 | 0 | 0 |
+| 994 | [Al-Hussein](https://github.com/GalsenDevOps) <sub>&#64;GalsenDevOps</sub> | **3** | 0 | 0 | 0 | 0 |
+| 995 | [Papa Ndongo Sow](https://github.com/bibisow) <sub>&#64;bibisow</sub> | **3** | 0 | 0 | 0 | 0 |
+| 996 | [Yaya diallo](https://github.com/yayadiallo123) <sub>&#64;yayadiallo123</sub> | **3** | 0 | 0 | 0 | 0 |
+| 997 | [Babacar Ndiaye](https://github.com/Baabacar) <sub>&#64;Baabacar</sub> | **2** | 2 | 0 | 0 | 0 |
+| 998 | [GProDev](https://github.com/GProDev) <sub>&#64;GProDev</sub> | **2** | 2 | 0 | 0 | 0 |
+| 999 | [Baye1er](https://github.com/Baye1er) <sub>&#64;Baye1er</sub> | **2** | 2 | 0 | 0 | 0 |
+| 1000 | [Boubacar Siddy DIALLO](https://github.com/BoubacarSIDDY) <sub>&#64;BoubacarSIDDY</sub> | **2** | 2 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,351 of 1,746 discovered developers (395 awaiting measurement).
+- **Measured:** 1,352 of 1,745 discovered developers (393 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 119 of 124 in round 1.
+- **Location discovery:** term 122 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

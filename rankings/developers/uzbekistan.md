@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">25</td>
-<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/elmur0d11"><img src="https://avatars.githubusercontent.com/u/171179909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmur0d11"><b>Elmurod Torayev</b></a><br><sub>&#64;elmur0d11</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">33</td>
 <td><sub>Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">25</td>
+<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -821,9 +821,9 @@
 | 187 | [Sultonbek Murodbekovich Rakhimov](https://github.com/sulton-max) <sub>&#64;sulton-max</sub> | **68** | 96 | <sub>Uzbekistan, Tashkent</sub> |
 | 188 | [Olim Saidov](https://github.com/olimsaidov) <sub>&#64;olimsaidov</sub> | **68** | 79 | <sub>Tashkent, Uzbekistan</sub> |
 | 189 | [SardorCoder](https://github.com/SardorbekCoder07) <sub>&#64;SardorbekCoder07</sub> | **68** | 20 | <sub>Uzbekistan Karshi</sub> |
-| 190 | [Kasimov-Muhammad7](https://github.com/Kasimov-Muhammad7) <sub>&#64;Kasimov-Muhammad7</sub> | **67** | 2 | <sub>Uzbekistan Namangan</sub> |
-| 191 | [Daler Sharifkulov](https://github.com/Daler-web-dev) <sub>&#64;Daler-web-dev</sub> | **66** | 94 | <sub>Uzbekistan</sub> |
-| 192 | [Shaxzodbek Qambaraliyev](https://github.com/shaxzodbek-uzb) <sub>&#64;shaxzodbek-uzb</sub> | **66** | 79 | <sub>Tashkent, Uzbekistan</sub> |
+| 190 | [Shaxzodbek Qambaraliyev](https://github.com/shaxzodbek-uzb) <sub>&#64;shaxzodbek-uzb</sub> | **67** | 79 | <sub>Tashkent, Uzbekistan</sub> |
+| 191 | [Kasimov-Muhammad7](https://github.com/Kasimov-Muhammad7) <sub>&#64;Kasimov-Muhammad7</sub> | **67** | 2 | <sub>Uzbekistan Namangan</sub> |
+| 192 | [Daler Sharifkulov](https://github.com/Daler-web-dev) <sub>&#64;Daler-web-dev</sub> | **66** | 94 | <sub>Uzbekistan</sub> |
 | 193 | [Behzod Halil](https://github.com/behzodhalil) <sub>&#64;behzodhalil</sub> | **66** | 31 | <sub>Uzbekistan</sub> |
 | 194 | [Sunnatbek Abdunabiyev](https://github.com/Sunnatbek077) <sub>&#64;Sunnatbek077</sub> | **66** | 15 | <sub>Uzbekistan</sub> |
 | 195 | [JasurbekIsokov](https://github.com/JasurbekIsokov) <sub>&#64;JasurbekIsokov</sub> | **65** | 168 | <sub>Uzbekistan</sub> |
@@ -1676,7 +1676,7 @@
 | Andijan | 6 | ▏ | #84 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
 | Navoi | 5 | ▏ | #23 <a href="https://github.com/shahnozahaydarova">&#64;shahnozahaydarova</a> |
 | Namangan | 5 | ▏ | #106 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |
-| Uzbekistan Namangan | 5 | ▏ | #190 <a href="https://github.com/Kasimov-Muhammad7">&#64;Kasimov-Muhammad7</a> |
+| Uzbekistan Namangan | 5 | ▏ | #191 <a href="https://github.com/Kasimov-Muhammad7">&#64;Kasimov-Muhammad7</a> |
 | Urgench | 4 | ▏ | #337 <a href="https://github.com/amiryusupov">&#64;amiryusupov</a> |
 | Uzbekistan Toshkent | 3 | ▏ | #122 <a href="https://github.com/themusharraf">&#64;themusharraf</a> |
 | Jizzakh | 3 | ▏ | #134 <a href="https://github.com/Alisher778">&#64;Alisher778</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

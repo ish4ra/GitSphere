@@ -5,7 +5,7 @@
 "country": {"code":"TC","name":"Turks & Caicos Islands","slug":"turks-caicos-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":35,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":29,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":35,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":29,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ3MDQxNw==","login":"doobeh","name":"Anthony Plunkett","url":"https://github.com/doobeh","avatarUrl":"https://avatars.githubusercontent.com/u/470417?s=80&v=4","followers":37,"publicRepos":57,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"MDQ6VXNlcjMyNTAxNDY0","login":"Tasheka","name":"Tasheka Hamilton","url":"https://github.com/Tasheka","avatarUrl":"https://avatars.githubusercontent.com/u/32501464?s=80&v=4","followers":15,"publicRepos":41,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -43,8 +43,8 @@
   {"rank":34,"id":"U_kgDOEignJA","login":"villatropidero-rental","name":"villatropidero","url":"https://github.com/villatropidero-rental","avatarUrl":"https://avatars.githubusercontent.com/u/304621348?s=80&v=4","followers":0,"publicRepos":0,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":35,"id":"MDQ6VXNlcjE4NzIyMjMw","login":"visittci","name":"Visit Turks and Caicos Islands","url":"https://github.com/visittci","avatarUrl":"https://avatars.githubusercontent.com/u/18722230?s=80&v=4","followers":0,"publicRepos":0,"location":"Turks and Caicos Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "4a85582bbac922e8",
-"updatedAt": "2026-12-28T08:25:35.023Z",
+"contentHash": "030b205fa395b4c2",
+"updatedAt": "2026-12-28T10:59:22.718Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T08:25:35.023Z"
+"generatedAt": "2026-12-28T10:59:22.718Z"
 }

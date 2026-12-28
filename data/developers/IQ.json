@@ -5,7 +5,7 @@
 "country": {"code":"IQ","name":"Iraq","slug":"iraq"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":2300,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":24,"terms":149,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":7,"candidates":2296,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":24,"terms":149,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc0OTgwMjEy","login":"Aziz-AXG","name":"Aziz falah","url":"https://github.com/Aziz-AXG","avatarUrl":"https://avatars.githubusercontent.com/u/74980212?s=80&v=4","followers":3584,"publicRepos":23,"location":"Baghdad, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"U_kgDOBp1f3w","login":"sajjad-salam","name":"sajjad_salam","url":"https://github.com/sajjad-salam","avatarUrl":"https://avatars.githubusercontent.com/u/110976991?s=80&v=4","followers":2987,"publicRepos":76,"location":"iraq-baghdad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM5NTgxOTYz","login":"maadalnaimiy","name":"Maad M. Mijwil","url":"https://github.com/maadalnaimiy","avatarUrl":"https://avatars.githubusercontent.com/u/39581963?s=80&v=4","followers":7,"publicRepos":0,"location":"Baghdad","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-25"},
   {"rank":1000,"id":"MDQ6VXNlcjQwODkwNTY5","login":"Qzwini","name":"Ali Qzwini","url":"https://github.com/Qzwini","avatarUrl":"https://avatars.githubusercontent.com/u/40890569?s=80&v=4","followers":7,"publicRepos":0,"location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "dc3a86fe1740faef",
-"updatedAt": "2026-12-28T10:21:49.507Z",
+"contentHash": "41c60a5a6406e0b1",
+"updatedAt": "2026-12-28T10:59:22.718Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-28T10:21:49.507Z"
+"generatedAt": "2026-12-28T10:59:22.718Z"
 }

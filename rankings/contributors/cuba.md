@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;184k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;185k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CU.json">JSON</a>
 
 </div>
 
@@ -152,6 +152,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Ranta2025"><img src="https://avatars.githubusercontent.com/u/227747298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ranta2025"><b>Rafael Antonio Tanda Pretel</b></a><br><sub>&#64;Ranta2025 · 4 followers</sub></td>
+<td align="right"><b>1,633</b></td>
+<td align="right">1,581</td>
+<td align="right">31</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/Gothan15"><img src="https://avatars.githubusercontent.com/u/101061097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gothan15"><b>Juan Pablo Ramirez Echevarria</b></a><br><sub>&#64;Gothan15 · 3 followers</sub></td>
+<td align="right"><b>1,538</b></td>
+<td align="right">1,006</td>
+<td align="right">512</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/GloriousTacoo"><img src="https://avatars.githubusercontent.com/u/219691234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GloriousTacoo"><b>GloriousTaco</b></a><br><sub>&#64;GloriousTacoo · 16 followers</sub></td>
 <td align="right"><b>1,531</b></td>
 <td align="right">1,448</td>
@@ -160,7 +178,7 @@
 <td align="right">46</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><a href="https://github.com/dernys"><img src="https://avatars.githubusercontent.com/u/109922678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dernys"><b>Dernys</b></a><br><sub>&#64;dernys · 0 followers</sub></td>
 <td align="right"><b>1,517</b></td>
 <td align="right">1,510</td>
@@ -169,16 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/Gothan15"><img src="https://avatars.githubusercontent.com/u/101061097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gothan15"><b>Juan Pablo Ramirez Echevarria</b></a><br><sub>&#64;Gothan15 · 3 followers</sub></td>
-<td align="right"><b>1,494</b></td>
-<td align="right">964</td>
-<td align="right">509</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chichimokers"><b>Ernesto Rodriguez Castillo</b></a><br><sub>&#64;Chichimokers · 31 followers</sub></td>
 <td align="right"><b>1,457</b></td>
 <td align="right">1,398</td>
@@ -187,7 +196,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/shift3385"><img src="https://avatars.githubusercontent.com/u/44855211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shift3385"><b>Liomar Rodriguez Guerra</b></a><br><sub>&#64;shift3385 · 3 followers</sub></td>
 <td align="right"><b>1,424</b></td>
 <td align="right">1,224</td>
@@ -196,19 +205,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Ranta2025"><img src="https://avatars.githubusercontent.com/u/227747298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ranta2025"><b>Rafael Antonio Tanda Pretel</b></a><br><sub>&#64;Ranta2025 · 4 followers</sub></td>
-<td align="right"><b>1,376</b></td>
-<td align="right">1,332</td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
 <td align="right">21</td>
 <td><a href="https://github.com/denysbuedo"><img src="https://avatars.githubusercontent.com/u/45684658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denysbuedo"><b>Denys Buedo Hidalgo</b></a><br><sub>&#64;denysbuedo · 0 followers</sub></td>
-<td align="right"><b>1,357</b></td>
-<td align="right">1,262</td>
+<td align="right"><b>1,370</b></td>
+<td align="right">1,274</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">56</td>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ArtStyles"><img src="https://avatars.githubusercontent.com/u/110346939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArtStyles"><b>Frank Enrique James Hernández</b></a><br><sub>&#64;ArtStyles · 5 followers</sub></td>
-<td align="right"><b>1,272</b></td>
-<td align="right">1,259</td>
+<td align="right"><b>1,331</b></td>
+<td align="right">1,318</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1871,7 +1871,7 @@
 | 🥇 | [Yasmany Ramos García](https://github.com/yasmramos) <sub>&#64;yasmramos</sub> | **2,440** | #1 |
 | 🥈 | [Eduardo Daniel Pérez Ruiz](https://github.com/AgenciaSeniors) <sub>&#64;AgenciaSeniors</sub> | **2,236** | #3 |
 | 🥉 | [Alejandro Piad](https://github.com/apiad) <sub>&#64;apiad</sub> | **1,327** | #2 |
-| 4 | [Juan Pablo Ramirez Echevarria](https://github.com/Gothan15) <sub>&#64;Gothan15</sub> | **509** | #17 |
+| 4 | [Juan Pablo Ramirez Echevarria](https://github.com/Gothan15) <sub>&#64;Gothan15</sub> | **512** | #16 |
 | 5 | [Lacho](https://github.com/Lacho00) <sub>&#64;Lacho00</sub> | **508** | #11 |
 | 6 | [Alex Sánchez](https://github.com/AlexSanchez-bit) <sub>&#64;AlexSanchez-bit</sub> | **426** | #35 |
 | 7 | [Engels Rodriguez Capote](https://github.com/engelsrc) <sub>&#64;engelsrc</sub> | **348** | #30 |

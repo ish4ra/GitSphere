@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mohamadsleiman963-maker"><img src="https://avatars.githubusercontent.com/u/307889473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadsleiman963-maker"><b>Med963</b></a><br><sub>&#64;mohamadsleiman963-maker</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">0</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -735,7 +735,7 @@
 | 101 | [Yahya Rashwan Abduljawwad](https://github.com/trezeguet74) <sub>&#64;trezeguet74</sub> | **15** | 11 | <sub>Kuwait City, Kuwait</sub> |
 | 102 | [NourTech](https://github.com/NourMeshal) <sub>&#64;NourMeshal</sub> | **15** | 8 | <sub>Kuwait</sub> |
 | 103 | [Abdullah H. AlShaikh](https://github.com/AlShaikh) <sub>&#64;AlShaikh</sub> | **15** | 3 | <sub>Kuwait</sub> |
-| 104 | [Suleman Ali](https://github.com/SulemanAli303) <sub>&#64;SulemanAli303</sub> | **14** | 275 | <sub>Kuwait City,Kuwait</sub> |
+| 104 | [Suleman Ali](https://github.com/SulemanAli303) <sub>&#64;SulemanAli303</sub> | **14** | 276 | <sub>Kuwait City,Kuwait</sub> |
 | 105 | [Royston Akash Dsouza](https://github.com/roystondz) <sub>&#64;roystondz</sub> | **14** | 67 | <sub>Kuwait</sub> |
 | 106 | [Mohammed Mansour](https://github.com/MohammedMansour64) <sub>&#64;MohammedMansour64</sub> | **14** | 57 | <sub>Kuwait</sub> |
 | 107 | [Ahmed Safaa](https://github.com/Mello21century) <sub>&#64;Mello21century</sub> | **14** | 39 | <sub>Kuwait</sub> |

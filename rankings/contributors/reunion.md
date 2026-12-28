@@ -306,9 +306,9 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/guibou"><img src="https://avatars.githubusercontent.com/u/9705357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guibou"><b>Guibou</b></a><br><sub>&#64;guibou · 110 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">183</td>
-<td align="right">12</td>
+<td align="right"><b>217</b></td>
+<td align="right">182</td>
+<td align="right">11</td>
 <td align="right">5</td>
 <td align="right">15</td>
 </tr>
@@ -557,15 +557,6 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/theo-futol"><img src="https://avatars.githubusercontent.com/u/93364057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theo-futol"><b>Théo Futol</b></a><br><sub>&#64;theo-futol · 34 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">29</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">39</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/AntoinePetit95"><img src="https://avatars.githubusercontent.com/u/129684995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntoinePetit95"><b>Antoine PETIT</b></a><br><sub>&#64;AntoinePetit95 · 1 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">63</td>
@@ -574,13 +565,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/zduputel"><img src="https://avatars.githubusercontent.com/u/5542937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zduputel"><b>Zacharie Duputel</b></a><br><sub>&#64;zduputel · 50 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/theo-futol"><img src="https://avatars.githubusercontent.com/u/93364057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theo-futol"><b>Théo Futol</b></a><br><sub>&#64;theo-futol · 34 followers</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">24</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -1084,7 +1084,7 @@
 | 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **390** | #2 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **184** | #20 |
 | 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #37 |
-| 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #60 |
+| 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #62 |
 | 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #28 |
 | 7 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **31** | #22 |
 | 8 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **28** | #47 |

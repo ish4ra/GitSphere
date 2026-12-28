@@ -682,44 +682,44 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/IslamHouse-API.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub"><b>IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub</b></a><br><sub>Official multilingual Islamic API hub providing Quran, Hadith, books, articles, fatwas, videos, and verified translatio…</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">19</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">84</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/xiaomi-miband-cocoa"><b>paulgavrikov/xiaomi-miband-cocoa</b></a><br><sub>Access Xiaomi MiBand from OS X via Bluetooth LE.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Touseefelahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Touseefelahi/GigeVision"><b>Touseefelahi/GigeVision</b></a><br><sub>Simple GigeVision implementation, GVSP, GVCP protocol implemented</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/KMP-Compose-Template"><b>SEAbdulbasit/KMP-Compose-Template</b></a><br><sub>This repo is a template from getting started with Compose Multiplatform or Kotlin Multiplatform with support for Androi…</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">14</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Jaseemakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaseemakhtar/ComposeCG"><b>Jaseemakhtar/ComposeCG</b></a></td>
-<td align="right"><b>165</b></td>
-<td align="right">7</td>
 <td>Kotlin</td>
 </tr>
 </tbody>
@@ -736,9 +736,9 @@
 | Rust | 15 | ███████ | 6.5k | #15 <a href="https://github.com/net-team07/softube-tsar-1-reverb">net-team07/softube-tsar-1-reverb</a> |
 | No language detected | 8 | ███▊ | 5.4k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
-| JavaScript | 7 | ███▎ | 2.2k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
+| JavaScript | 8 | ███▊ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | Jupyter Notebook | 6 | ██▉ | 3.2k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
-| Kotlin | 6 | ██▉ | 3.0k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
+| Kotlin | 5 | ██▍ | 2.8k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | PHP | 4 | █▉ | 2.5k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |
 | Java | 4 | █▉ | 1.4k | #25 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
 | C | 3 | █▍ | 3.3k | #2 <a href="https://github.com/BandarHL/BHTwitter">BandarHL/BHTwitter</a> |
@@ -753,7 +753,7 @@
 | Astro | 1 | ▌ | 345 | #51 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #74 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
 | Makefile | 1 | ▌ | 181 | #91 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
-| C# | 1 | ▌ | 169 | #97 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
+| C# | 1 | ▌ | 169 | #98 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
 
 </details>
 

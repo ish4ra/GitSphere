@@ -557,6 +557,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/bajedev"><img src="https://avatars.githubusercontent.com/u/32736293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bajedev"><b>Theo Taylor</b></a><br><sub>&#64;bajedev · 8 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/Danc22"><img src="https://avatars.githubusercontent.com/u/87482819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danc22"><b>Daniel Clarke</b></a><br><sub>&#64;Danc22 · 0 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">19</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Ron-TheDev"><img src="https://avatars.githubusercontent.com/u/24922476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ron-TheDev"><b>Ron</b></a><br><sub>&#64;Ron-TheDev · 5 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
@@ -574,22 +583,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/badtothebone430"><img src="https://avatars.githubusercontent.com/u/193335288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badtothebone430"><b>Loki Clarke</b></a><br><sub>&#64;badtothebone430 · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/bajedev"><img src="https://avatars.githubusercontent.com/u/32736293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bajedev"><b>Theo Taylor</b></a><br><sub>&#64;bajedev · 8 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">64</td>
